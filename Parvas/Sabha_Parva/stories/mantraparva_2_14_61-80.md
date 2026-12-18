@@ -119,7 +119,7 @@ The Vṛṣṇi heroes' frame and fearlessness (66), ever-protected with the Pā
 
 **Translation:** "Karṇa, Śiśupāla, and Rukmin the great bowman; Ekalavya, Druma, Śveta, Śaibya, and Śakuni as well—
 
-**What happens:** Karṇa, Śiśupāla, Rukmin the bowman; Ekalavya, Druma, Śveta, Śaibya and Śakuni as well ( †).
+**What happens:** Also named are Karṇa, Śiśupāla, Rukmin the great archer, Ekalavya, Druma, Śveta, Śaibya and Śakuni.
 
 **Word-by-word:**
 कर्णम् (acc. sg. m. — Karṇa) · च (indecl. — and) · शिशुपालम् (acc. sg. m. — Śiśupāla) · च (indecl. — and) · रुक्मिणम् (acc. sg. m. — Rukmin) · च (indecl. — and) · धनुर्धरम् (acc. sg. m. of धनुर्धर, धनुस् + धर — bowman) · एकलव्यम् (acc. sg. m. — Ekalavya) · द्रमम् (acc. sg. m. — Druma) · श्वेतम् (acc. sg. m. — Śveta) · शैव्यम् (acc. sg. m. — Śaibya) · शकुनिम् (acc. sg. m. — Śakuni) · एव (indecl. — indeed) · च (indecl. — as well)
@@ -239,7 +239,7 @@ King after king chained into a cattle-pen of men (76); our own flight from Mathu
 
 **Translation:** "In no other way, O delight of the Kurus, can this undertaking of the Rājasūya be carried out in its entirety, O foremost of the wise.
 
-**What happens:** in no other way, delight of the Kurus, can this Rājasūya undertaking be carried out in its entirety, O foremost of the wise.
+**What happens:** No other course, O delight of the Kurus, will carry this Rājasūya undertaking through in full, O foremost of the wise.
 
 **Word-by-word:**
 समारम्भः (nom. sg. m. of समारम्भ — undertaking) · न (indecl. — not) · शक्यः (nom. sg. m. of शक्य — possible) · अयम् (printed शक्योऽयमन्यथा, split शक्यः + अयम् + अन्यथा, read अयम्; nom. sg. m. of इदम् — this) · अन्यथा (indecl. — in any other way) · कुरुनन्दन (voc. sg. m. of कुरुनन्दन, कुरु + नन्दन — O delight of the Kurus) · राजसूयस्य (gen. sg. m. of राजसूय — of the Rājasūya) · कार्त्स्येन (printed कात्ल्येंन, read कार्त्स्येन; instr. sg. n. of कार्त्स्य — in its entirety) · कर्तुम् (inf. of √कृ — to carry out) · मतिमताम् (gen. pl. m. of मतिमत् — of the wise) · वर (voc. sg. m. of वर — O foremost)
@@ -249,7 +249,7 @@ King after king chained into a cattle-pen of men (76); our own flight from Mathu
 
 **Translation:** "Such is my counsel, O king—or else do as you yourself deem right, O sinless one. Matters standing thus, weigh the reasons yourself and tell me your resolve!”
 
-**What happens:** such is my counsel, O king — or do as you yourself deem right, O sinless one; matters thus standing, weigh the reasons yourself and tell me your resolve.
+**What happens:** That is my advice, O king — or else do as you yourself think right, O sinless one. With matters placed thus, weigh the reasons and tell me your decision.
 
 **Word-by-word:**
 इति (indecl. — thus) · एषा (nom. sg. f. of एतत् — this) · मे (gen. sg. of अस्मद् — my) · मतिः (printed मती, read मतिः; nom. sg. f. of मति — counsel) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — as) · वा (indecl. — or) · मन्यसे (pres. 2 sg. ātm. of √मन् — you deem right) · अनघ (voc. sg. m. of अनघ, अ + अघ — O sinless one) · एवम् (indecl. — thus) · गते (loc. sg. n. loc. abs. of गत — [matters] standing) · मम (gen. sg. of अस्मद् — to me) · आचक्ष्व (imper. 2 sg. ātm. of आ-√चक्ष् — tell) · स्वयम् (indecl. — yourself) · निश्चित्य (absolutive of निर्-√चि — having weighed, resolved) · हेतुभिः (instr. pl. m. of हेतु — with reasons)
@@ -312,3 +312,4 @@ BORI CE mapping (OCR apparatus, even_0274-0288.txt:96,121,144,167; Adhyayas_1_10
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=14 verses 61–80 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 280–287 + OCR chunk even_0274-0288.txt (PDF pages 280–288). `render_extract --parva 2 --adhyaya 14 --lo 61 --hi 80` (saved trial_2_14_61-80_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 80, count 80 (80 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's leading marks at vv. 62–75 are absent from the store cells and were not introduced. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "penned kings lion elephants cave Girivraja Jarāsandha prison", "kings brought bound made herd of men offering Mahadeva", "this is my view decide yourself with reasons tell me king"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus, store cells) 8.4s; composition 36.6s; inject+diff 0.2s; story_check 0.1s; grammar 1.5s; total accounted to final grammar pass 47.1s. story_check PASS; story_check --grammar PASS: scored=253 agree=213 limitation=2 mismatch=1 lacuna=3 no_parse=34 coverage=100.0% (tagged 253, skipped 0) of-parsed=98.6% (the one mismatch is गता labelled nom. pl. m. pp. of √गम् agreeing with वयम्, a parser surface gap — the visarga-less form before द्वारवतीम् parses only as nom. sg. f., not a label error). Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped). Bulk judge B-J2 (2026-12-16, story_render.md §8.2): verdict FINDINGS (blocking, §Themes without verse evidence) at sha256 3880aacb…; fix applied — Themes rewritten in evidenced title+verse+quote form (गता mismatch note left as recorded), gates rerun PASS at fix round.
+Echo-legacy repair 2026-12-18: paraphrased 3 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

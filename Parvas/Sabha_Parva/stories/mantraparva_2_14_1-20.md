@@ -39,7 +39,7 @@ Kṛṣṇa said: by every virtue, O great king, you are worthy of Rājasūya; t
 
 **Translation:** Kṛṣṇa said: “By every virtue, O great king, you are worthy of the Rājasūya; though you already know all these things, O Bhārata, yet I shall tell you something further.
 
-**What happens:** by every virtue, O great king, you are worthy of the Rājasūya — though you already know all these things, O Bhārata, yet I shall tell you something further.
+**What happens:** Kṛṣṇa tells the great king he merits the Rājasūya in every way; although this Bhārata already knows it all, Kṛṣṇa will add one more point.
 
 **Word-by-word:** सर्वैः (instr. pl. m. of सर्व — by every) · गुणैः (instr. pl. m. of गुण — virtue) · महाराज (voc. sg. m. of महाराज, महा + राजन् — O great king) · राजसूयम् (acc. sg. m. of राजसूय — of the Rājasūya, worthy of the Rājasūya) · त्वम् (printed त्वम्हसि, split त्वम् + अर्हसि, read त्वम्; nom. sg. of त्वद् — you) · अर्हसि (printed त्वम्हसि, split त्वम् + अर्हसि, read अर्हसि; pres. 2 sg. of √अर्ह् — are worthy) · जानतः (printed जानतस्त्वेव, split जानतः + तु + एव; gen. sg. m. pres. part. of √ज्ञा — though [you] know) · तु (indecl. — though, yet) · एव (indecl. — already, indeed) · ते (gen. sg. of त्वद् — for you) · सर्वम् (acc. sg. n. of सर्व — all [these things]) · किञ्चित् (printed किञ्चि्धक्ष्यामि, split किञ्चित् + वक्ष्यामि, read किञ्चित्; acc. sg. n. of किञ्चित् — something) · वक्ष्यामि (printed किञ्चि्धक्ष्यामि, split किञ्चित् + वक्ष्यामि, read वक्ष्यामि; fut. 1 sg. of √वच् — I shall tell) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -47,7 +47,7 @@ Kṛṣṇa said: by every virtue, O great king, you are worthy of Rājasūya; t
 
 **Translation:** “That kṣatriya stock which was left surviving by Rāma, son of Jamadagni—from it is descended this later order of warriors who bear the name of kṣatriyas in the world today.
 
-**What happens:** that kṣatriya stock which was left surviving by Rāma, son of Jamadagni — from it is descended this later order of warriors who bear the name of kṣatriyas in the world today.
+**What happens:** Today's warriors who carry the kṣatriya name descend from the stock Rāma, Jamadagni's son, left alive.
 
 **Word-by-word:** जामदग्न्येन (printed जामद्येन, read जामदग्न्येन; instr. sg. m. of जामदग्न्य — by Rāma, son of Jamadagni) · रामेण (instr. sg. m. of राम — by Rāma) · क्षत्रम् (nom. sg. n. of क्षत्र — the kṣatriya stock) · यत् (printed यदवशेषितम्, split यत् + अवशेषितम्; nom. sg. n. of यद् — which) · अवशेषितम् (printed यदवशेषितम्, split यत् + अवशेषितम्; nom. sg. n. of अवशेषित — left surviving) · तस्मात् (printed तस्मादवरजम्, split तस्मात् + अवरजम्; abl. sg. m. of तत् — from it) · अवरजम् (printed तस्मादवरजम्, split तस्मात् + अवरजम्; nom. sg. n. of अवरज — descended, later-born) · लोके (loc. sg. m. of लोक — in the world) · यत् (printed यदिदम्, split यत् + इदम्; nom. sg. n. of यद् — which) · इदम् (printed यदिदम्, split यत् + इदम्; nom. sg. n. of इदम् — this) · क्षत्रसंज्ञितम् (printed क्षत्रसंजितम्, read क्षत्रसंज्ञितम्; nom. sg. n. of क्षत्रसंज्ञित — bearing the name of kṣatriyas)
 
@@ -55,7 +55,7 @@ Kṛṣṇa said: by every virtue, O great king, you are worthy of Rājasūya; t
 
 **Translation:** “A compact of royal lineages was established by those kṣatriyas, O lord of the earth; through the authoritative words of ancient tradition this is well known to you, O bull of the Bharatas.
 
-**What happens:** a compact of royal lineages was established by those kṣatriyas, O lord of the earth — through the authoritative words of ancient tradition this is well known to you, O bull of the Bharatas.
+**What happens:** Lord of the earth, those kṣatriyas formed a league of royal families — something ancient, authoritative tradition makes familiar to the bull of the Bharatas.
 
 **Word-by-word:** कृतः (printed कृतोऽयम्, split कृतः + अयम्, read कृतः; nom. sg. m. of कृत — established, made) · अयम् (printed कृतोऽयम्, split कृतः + अयम्; nom. sg. m. of इदम् — this) · कुलसङ्कल्पः (nom. sg. m. of कुलसङ्कल्प, कुल + सङ्कल्प — a compact of royal lineages) · क्षत्रियैः (instr. pl. m. of क्षत्रिय — by those kṣatriyas) · वसुधाधिप (voc. sg. m. of वसुधाधिप, वसुधा + अधिप — O lord of the earth) · निदेशवाग्भिः (printed निदेशवाग्भिस्त्तेह, split निदेशवाग्भिः + तु + इह, read निदेशवाग्भिः; instr. pl. f. of निदेशवाच्, निदेश + वाच् — through authoritative words of ancient tradition) · तु (indecl. — indeed) · इह (indecl. — here, in this [matter]) · विदितम् (printed विदितं भरतर्षभ, split विदितम् + भरतर्षभ; nom. sg. n. of विदित — well known) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas)
 
@@ -63,7 +63,7 @@ Kṛṣṇa said: by every virtue, O great king, you are worthy of Rājasūya; t
 
 **Translation:** “All the confederated kings and the other kṣatriyas upon the earth acknowledge the royal stock of Aila Purūravas and of Ikṣvāku’s line as their sovereign source.
 
-**What happens:** all the confederated kings and the other kṣatriyas upon the earth acknowledge the royal stock of Aila Purūravas and of Ikṣvāku's line as their sovereign source.
+**What happens:** Every allied monarch and other kṣatriya on earth traces his sovereign origin to Aila Purūravas's royal stock and to Ikṣvāku's house.
 
 **Word-by-word:** ऐलस्य (printed ऐलस्येक्वाकुवंशस्य, split ऐलस्य + ऐक्ष्वाकुवंशस्य; gen. sg. m. of ऐल — of Aila [Purūravas]) · ऐक्ष्वाकुवंशस्य (printed ऐलस्येक्वाकुवंशस्य, split ऐलस्य + ऐक्ष्वाकुवंशस्य, read ऐक्ष्वाकुवंशस्य; gen. sg. m. of ऐक्ष्वाकुवंश, ऐक्ष्वाकु + वंश — of Ikṣvāku's line) · प्रकृतिम् (printed प्रकृतिं परिचक्षते, split प्रकृतिम् + परिचक्षते; acc. sg. f. of प्रकृति — sovereign source, origin) · परिचक्षते (pres. 3 pl. ātm. of परि-√चक्ष् — acknowledge) · राजानः (printed राजानः श्रेणिबद्धाश्च, split राजानः + श्रेणिबद्धाः + च; nom. pl. m. of राजन् — kings) · श्रेणिबद्धाः (printed राजानः श्रेणिबद्धाश्च, split राजानः + श्रेणिबद्धाः + च, read श्रेणिबद्धाः; nom. pl. m. of श्रेणिबद्ध, श्रेणि + बद्ध — confederated) · च (indecl. — and) · तथा (indecl. — also) · अन्ये (nom. pl. m. of अन्य — the other) · क्षत्रियाः (printed क्षत्रिया भुवि, split क्षत्रियाः + भुवि, read क्षत्रियाः; nom. pl. m. of क्षत्रिय — kṣatriyas) · भुवि (loc. sg. f. of भू — upon the earth)
 
@@ -71,7 +71,7 @@ Kṛṣṇa said: by every virtue, O great king, you are worthy of Rājasūya; t
 
 **Translation:** “Know, O bull of the Bharatas, that those royal houses sprung from the Aila line and from the Ikṣvāku kings number one hundred and one clans in all.
 
-**What happens:** know, O bull of the Bharatas, that those royal houses sprung from the Aila line and from the Ikṣvāku kings number one hundred and one clans in all.
+**What happens:** The houses descended from Aila and from the Ikṣvāku kings total 101 clans, bull of the Bharatas.
 
 **Word-by-word:** ऐलवंश्याः (printed ऐलवंश्याश्च, split ऐलवंश्याः + च; nom. pl. m. of ऐलवंश्य, ऐल + वंश्य — sprung from the Aila line) · च (indecl. — and) · ये (nom. pl. m. of यद् — those) · राजन् (printed राजंस्तथैवेक्ष्वाकवो, split राजन् + तथा + एव + ऐक्ष्वाकवः, read राजन्; voc. sg. m. of राजन् — O king) · तथा (indecl. — also) · एव (indecl. — indeed) · ऐक्ष्वाकवः (printed राजंस्तथैवेक्ष्वाकवो नृपाः, split तथा + एव + ऐक्ष्वाकवः + नृपाः; nom. pl. m. of ऐक्ष्वाकव — of the Ikṣvāku kings) · नृपाः (printed ऐक्ष्वाकवो नृपाः, split ऐक्ष्वाकवः + नृपाः; nom. pl. m. of नृप — kings) · तानि (nom. pl. n. of तत् — those) · च (indecl. — and) · एकशतम् (printed चैकशतम्, split च + एकशतम्; nom. sg. n. of एकशत — one hundred) · विद्धि (printed विद्द्धि, read विद्धि; impv. 2 sg. of √विद् — know) · कुलानि (nom. pl. n. of कुल — clans, houses) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas)
 
@@ -89,7 +89,7 @@ Great indeed in merit is expanse of Bhojas sprung from Yayāti; to this day, O g
 
 **Translation:** “Great indeed in merit is the expanse of the Bhojas sprung from Yayāti; to this day, O great king, their widespread dominion reaches out toward all four quarters.
 
-**What happens:** great indeed in merit is the expanse of the Bhojas sprung from Yayāti — to this day, O great king, their widespread dominion reaches out toward all four quarters.
+**What happens:** Merit makes the Yayāti-born Bhojas' realm vast; even now, great king, their rule spreads toward every quarter.
 
 **Word-by-word:** ययातेः (printed ययातेस्त्वेव, split ययातेः + तु + एव; gen. sg. m. of ययाति — of Yayāti) · तु (indecl. — indeed) · एव (indecl. — indeed) · भोजानाम् (gen. pl. m. of भोज — of the Bhojas) · विस्तरः (printed विस्तरो गुणतः, split विस्तरः + गुणतः; nom. sg. m. of विस्तर — expanse) · गुणतः (abl. sg. m. of गुण — in merit) · महान् (printed महान् भजते, split महान् + भजते; nom. sg. m. of महत् — great) · भजते (pres. 3 sg. ātm. of √भज् — partakes, reaches) · अद्य (printed भजतेऽद्य, split भजते + अद्य; indecl. — to this day, today) · महाराज (voc. sg. m. of महाराज — O great king) · विस्तरम् (nom./acc. sg. m. of विस्तर — dominion) · सचतुर्दिशम् (printed विस्तरं सचतुर्दिशम्, split विस्तरम् + सचतुर्दिशम्; nom./acc. sg. m. of सचतुर्दिश, स + चतुर्दिश — toward all four quarters, all-quartered)
 
@@ -97,7 +97,7 @@ Great indeed in merit is expanse of Bhojas sprung from Yayāti; to this day, O g
 
 **Translation:** “All the kṣatriyas wait upon that splendor of theirs even as before. Yet at this very hour, O king, the monarch Jarāsandha,
 
-**What happens:** all the kṣatriyas wait upon that splendor of theirs even as before — yet at this very hour, O king, the monarch Jarāsandha.
+**What happens:** Kṣatriyas still attend on their splendour as of old — but at this very moment King Jarāsandha has risen.
 
 **Word-by-word:** तेषाम् (gen. pl. m. of तत् — of theirs) · तथा (indecl. — even as) · एव (indecl. — as before, indeed) · ताम् (acc. sg. f. of तत् — that) · लक्ष्मीम् (acc. sg. f. of लक्ष्मी — splendor) · सर्वक्षत्रम् (nom. sg. n./m. of सर्वक्षत्र, सर्व + क्षत्र — all the kṣatriyas) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon) · इदानीम् (printed इदानीमेव, split इदानीम् + एव; indecl. — at this very hour) · एव (indecl. — very) · वै (indecl. — indeed) · राजन् (printed राजञ्चरासन्धो, split राजन् + जरासन्धः, read राजन्; voc. sg. m. of राजन् — O king) · जरासन्धः (printed राजञ्चरासन्धो महीपतिः, split राजन् + जरासन्धः + महीपतिः, read जरासन्धः; nom. sg. m. of जरासन्ध — Jarāsandha) · महीपतिः (nom. sg. m. of महीपति, मही + पति — the monarch)
 
@@ -105,7 +105,7 @@ Great indeed in merit is expanse of Bhojas sprung from Yayāti; to this day, O g
 
 **Translation:** “having eclipsed the fortune of all those royal houses and been consecrated emperor, stands atop the heads of all kings, having overrun them utterly by his might.
 
-**What happens:** having eclipsed the fortune of all those royal houses and been consecrated emperor, he stands atop the heads of all kings, having overrun them utterly by his might.
+**What happens:** Consecrated emperor, he has dimmed all those houses' fortune and, having crushed them by might, stands over every king's head.
 
 **Word-by-word:** अभिभूय (absolutive of अभि-√भू — having eclipsed, having overrun) · श्रियं (acc. sg. f. of श्री — fortune) · तेषाम् (gen. pl. n. of तत् — of those) · कुलानाम् (gen. pl. n. of कुल — of the royal houses) · अभिषेचितः (nom. sg. m. of अभिषेचित — consecrated emperor) · स्थितः (printed १ स्थितो मूर्धि, split स्थितः + मूर्ध्नि, read स्थितः; nom. sg. m. of स्थित — stands) · मूर्ध्नि (printed मूर्धि नरेन्द्राणाम्, split मूर्ध्नि + नरेन्द्राणाम्, read मूर्ध्नि; loc. sg. m. of मूर्धन् — atop the heads) · नरेन्द्राणाम् (gen. pl. m. of नरेन्द्र, नर + इन्द्र — of all kings) · ओजसा (instr. sg. n. of ओजस् — by his might) · आक्रम्य (absolutive of आ-√क्रम् — having overrun) · सर्वशः (indecl. — utterly, entirely)
 
@@ -113,7 +113,7 @@ Great indeed in merit is expanse of Bhojas sprung from Yayāti; to this day, O g
 
 **Translation:** “Having seized the middle country, he sowed division among us. And that supreme king under whose sole sway the entire world lies—
 
-**What happens:** having seized the middle country, he sowed division among us — and that supreme king under whose sole sway the entire world lies.
+**What happens:** He seized the middle country and drove a wedge among us — Jarāsandha, that supreme ruler whose single sway covers the whole earth.
 
 **Word-by-word:** सः (printed सोऽवनीम्, split सः + अवनीम्; nom. sg. m. of तत् — he) · अवनीम् (acc. sg. f. of अवनी — the country, the earth) · मध्यमाम् (acc. sg. f. of मध्यमा — middle) · भुक्त्वा (absolutive of √भुज् — having seized) · मिथः (printed मिथो भेदम्, split मिथः + भेदम्; indecl. — mutually, among us) · भेदम् (printed मिथो भेदममन्यत, split मिथः + भेदम् + अमन्यत; acc. sg. m. of भेद — division) · अमन्यत (imperf. 3 sg. ātm. of √मन् — he sowed [division], he caused) · प्रभुः (printed प्रभुर्यस्तु, split प्रभुः + यः + तु; nom. sg. m. of प्रभु — lord, supreme [king]) · यः (nom. sg. m. of यद् — who) · तु (indecl. — and) · परः (nom. sg. m. of पर — supreme) · राजा (nom. sg. m. of राजन् — king) · यस्मिन् (printed यस्मिन्नेकवशे, split यस्मिन् + एकवशे; loc. sg. m. of यद् — under whose [sway]) · एकवशे (printed यस्मिन्नेकवशे जगत्, split यस्मिन् + एकवशे + जगत्; loc. sg. m. of एकवश, एक + वश — sole sway) · जगत् (nom. sg. n. of जगत् — the entire world, the world [lies])
 
@@ -121,7 +121,7 @@ Great indeed in merit is expanse of Bhojas sprung from Yayāti; to this day, O g
 
 **Translation:** “he it is, O great king, who by his power has attained imperial sovereignty. And taking refuge wholly in that King Jarāsandha,
 
-**What happens:** he it is, O great king, who by his power has attained imperial sovereignty — and, taking refuge wholly in that King Jarāsandha.
+**What happens:** By his own power he won imperial sovereignty, great king; and mighty Śiśupāla shelters entirely under King Jarāsandha.
 
 **Word-by-word:** सः (nom. sg. m. of तत् — he) · साम्राज्यम् (acc. sg. n. of साम्राज्य — imperial sovereignty) · महाराज (voc. sg. m. of महाराज — O great king) · प्राप्तः (printed प्राप्तो भवति, split प्राप्तः + भवति; nom. sg. m. of प्राप्त — attained [having attained]) · भवति (pres. 3 sg. of √भू — is, has become) · योगतः (abl. sg. m. of योग — by his power, by his might) · तम् (acc. sg. m. of तत् — that) · सः (printed तं स राजा, split तम् + सः + राजा; nom. sg. m. of तत् — he [each king]) · राजा (printed स राजा जरासन्धम्, split सः + राजा + जरासन्धम्; nom. sg. m. of राजन् — a king) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · संश्रित्य (absolutive of सम्-√श्रि — taking refuge) · किल (indecl. — indeed, as is known) · सर्वशः (indecl. — wholly)
 
@@ -139,7 +139,7 @@ Taking refuge wholly in King Jarāsandha (10), mighty Śiśupāla has become his
 
 **Translation:** “the mighty Śiśupāla has become his commander-in-chief, O king; and waiting upon him like a disciple
 
-**What happens:** the mighty Śiśupāla has become his commander-in-chief, O king — and waiting upon him like a disciple.
+**What happens:** Śiśupāla has become his commander-in-chief, king, attending him like a pupil.
 
 **Word-by-word:** राजन् (voc. sg. m. of राजन् — O king) · सेनापतिः (printed सेनापतिर्जातः, split सेनापतिः + जातः; nom. sg. m. of सेनापति, सेना + पति — commander-in-chief) · जातः (printed सेनापतिर्जातः शिशुपालः, split सेनापतिः + जातः + शिशुपालः; nom. sg. m. of जात — has become) · शिशुपालः (nom. sg. m. of शिशुपाल — Śiśupāla) · प्रतापवान् (nom. sg. m. of प्रतापवत् — mighty) · तम् (printed तमेव, split तम् + एव; acc. sg. m. of तत् — him) · एव (indecl. — very, himself) · च (indecl. — and) · महाराज (voc. sg. m. of महाराज — O great king) · शिष्यवत् (indecl. — like a disciple) · समुपस्थितः (nom. sg. m. of समुपस्थित — attending upon, waiting upon)
 
@@ -147,7 +147,7 @@ Taking refuge wholly in King Jarāsandha (10), mighty Śiśupāla has become his
 
 **Translation:** “is Vakra, lord of the Karūṣas, a warrior of immense strength skilled in illusion. Two other mighty, great-souled heroes have also taken refuge
 
-**What happens:** is Vakra, lord of the Karūṣas, a warrior of immense strength skilled in illusion — two other mighty, great-souled heroes have also taken refuge.
+**What happens:** Vakra, Karūṣa lord of immense strength and skill in illusion, waits on him too, as do two other mighty, noble-souled heroes who have taken refuge there.
 
 **Word-by-word:** वक्रः (nom. sg. m. of वक्र — Vakra) · करूषाधिपतिः (printed करूषाधिपतिर्मायायोधी, split करूषाधिपतिः + मायायोधी; nom. sg. m. of करूषाधिपति, करूष + अधिपति — lord of the Karūṣas) · मायायोधी (printed करूषाधिपतिर्मायायोधी महाबलः, split करूषाधिपतिः + मायायोधी + महाबलः; nom. sg. m. of मायायोधिन्, माया + योधिन् — a warrior skilled in illusion) · महाबलः (nom. sg. m. of महाबल, महा + बल — of immense strength) · अपरौ (nom. du. m. of अपर — two other) · च (indecl. — and) · महावीर्यौ (printed महावीयौं, read महावीर्यौ; nom. du. m. of महावीर्य, महा + वीर्य — mighty) · महात्मानौ (nom. du. m. of महात्मन्, महा + आत्मन् — great-souled) · समाश्रितौ (nom. du. m. of समाश्रित — [have] taken refuge)
 
@@ -155,7 +155,7 @@ Taking refuge wholly in King Jarāsandha (10), mighty Śiśupāla has become his
 
 **Translation:** “with valiant Jarāsandha—both Haṃsa and Ḍimbika—as well as Vakradanta of Karūṣa, Karabha, and Meghavāhana, who wears upon his head that celestial gem men call the Wondrous Jewel.
 
-**What happens:** with valiant Jarāsandha — both Haṃsa and Ḍimbika — as well as Vakradanta of Karūṣa, Karabha, and Meghavāhana, who wears upon his head that celestial gem men call the Wondrous Jewel.
+**What happens:** Haṃsa and Ḍimbika have sheltered with valiant Jarāsandha, plus Karūṣa's Vakradanta, Karabha, and Meghavāhana, who wears on his head the heavenly gem called the Wondrous Jewel.
 
 **Word-by-word:** जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · महावीर्यम् (acc. sg. m. of महावीर्य, महा + वीर्य — valiant) · तौ (nom. du. m. of तत् — both) · हंसडिम्बिकौ (printed हंसडिम्बिकावुभौ, split हंसडिम्बिकौ + उभौ; nom. du. m. of हंसडिम्बिका, हंस + डिम्बिका — Haṃsa and Ḍimbika) · उभौ (nom. du. m. of उभ — both) · वक्रदन्तः (nom. sg. m. of वक्रदन्त, वक्र + दन्त — Vakradanta) · करूषस्य (gen. sg. m. of करूष — of Karūṣa) · करभः (nom. sg. m. of करभ — Karabha) · मेघवाहनः (nom. sg. m. of मेघवाहन, मेघ + वाहन — Meghavāhana) · मूर्धनि (printed मूर्धा, read मूर्धनि; loc. sg. m. of मूर्धन् — upon his head) · दिव्यम् (acc. sg. m. of दिव्य — celestial) · मणिम् (acc. sg. m. of मणि — gem) · विभ्रत् (printed विभ्रद्यमद्भुतमणिं, split विभ्रत् + यम् + अद्भुतमणिम्, read विभ्रत्; nom. sg. m. pres. part. of √भृ — wearing) · यम् (printed विभ्रद्यमद्भुतमणिं, split विभ्रत् + यम् + अद्भुतमणिम्; acc. sg. m. of यद् — which) · अद्भुतमणिम् (printed विभ्रद्यमद्भुतमणिं, split विभ्रत् + यम् + अद्भुतमणिम्; acc. sg. m. of अद्भुतमणि, अद्भुत + मणि — the Wondrous Jewel) · विदुः (pres. 3 pl. of √विद् — men call [it])
 
@@ -163,7 +163,7 @@ Taking refuge wholly in King Jarāsandha (10), mighty Śiśupāla has become his
 
 **Translation:** “He too who rules Muru and Naraka, the Yavana king of boundless might, like Varuṇa in the west—
 
-**What happens:** he too who rules Muru and Naraka, the Yavana king of boundless might, like Varuṇa in the west.
+**What happens:** So too has the boundlessly mighty Yavana king ruling Muru and Naraka, like Varuṇa in the west.
 
 **Word-by-word:** मुरम् (acc. sg. m. of मुर — Muru) · च (indecl. — and) · नरकम् (acc. sg. m. of नरक — Naraka) · च (indecl. — and) · एव (indecl. — indeed) · शास्ति (pres. 3 sg. of √शास् — rules) · यः (printed यो यवनाधिपः, split यः + यवनाधिपः; nom. sg. m. of यद् — who) · यवनाधिपः (nom. sg. m. of यवनाधिप, यवन + अधिप — the Yavana king) · अपर्यन्तबलः (printed अपर्यन्तबलो राजा, split अपर्यन्तबलः + राजा; nom. sg. m. of अपर्यन्तबल, अपर्यन्त + बल — of boundless might) · राजा (printed अपर्यन्तबलो राजा प्रतीच्याम्, split अपर्यन्तबलः + राजा + प्रतीच्याम्; nom. sg. m. of राजन् — king) · प्रतीच्याम् (loc. sg. f. of प्रतीची — in the west) · वरुणः (printed वरुणो यथा, split वरुणः + यथा; nom. sg. m. of वरुण — Varuṇa) · यथा (indecl. — like)
 
@@ -171,7 +171,7 @@ Taking refuge wholly in King Jarāsandha (10), mighty Śiśupāla has become his
 
 **Translation:** “and Bhagadatta, O great king, the aged friend of your father—he bows before Jarāsandha in speech and still more in deed,
 
-**What happens:** and Bhagadatta, O great king, the aged friend of your father — he bows before Jarāsandha in speech and still more in deed.
+**What happens:** Great king, aged Bhagadatta — your father's old friend — likewise bends to Jarāsandha in words and even more in deeds.
 
 **Word-by-word:** भगदत्तः (printed भगदत्तो महाराज, split भगदत्तः + महाराज; nom. sg. m. of भगदत्त — Bhagadatta) · महाराज (voc. sg. m. of महाराज — O great king) · वृद्धः (printed वृद्द्धस्तव, split वृद्धः + तव, read वृद्धः; nom. sg. m. of वृद्ध — aged) · तव (gen. sg. of त्वद् — your) · पितुः (gen. sg. m. of पितृ — of your father) · सखा (nom. sg. m. of सखि — friend) · सः (nom. sg. m. of तत् — he) · वाचा (instr. sg. f. of वाच् — in speech) · प्रणतः (printed प्रणतस्तस्य, split प्रणतः + तस्य; nom. sg. m. of प्रणत — bowed) · तस्य (gen. sg. m. of तत् — before him, to him) · कर्मणा (instr. sg. n. of कर्मन् — in deed) · च (indecl. — and) · विशेषतः (indecl. — still more, especially)
 
@@ -189,7 +189,7 @@ Though bound in heart by affection, he (Bhagadatta) holds father's devotion towa
 
 **Translation:** “though bound in heart by affection, he holds a father’s devotion toward you. And that king who guards the western and southern reaches of the earth,
 
-**What happens:** though bound in heart by affection, he holds a father's devotion toward you — and that king who guards the western and southern reaches of the earth.
+**What happens:** Affection binds his heart, so he feels fatherly devotion toward you, even as another king guards earth's western and southern reaches.
 
 **Word-by-word:** स्नेहबद्धः (printed स्नेहब्द्धश्च, split स्नेहबद्धः + च, read स्नेहबद्धः; nom. sg. m. of स्नेहबद्ध, स्नेह + बद्ध — bound by affection) · च (indecl. — though, and) · मनसा (instr. sg. n. of मनस् — in heart) · पितृवत् (indecl. — as a father) · भक्तिमान् (printed भक्तिमांस्त्वयि, split भक्तिमान् + त्वयि; nom. sg. m. of भक्तिमत् — holding devotion) · त्वयि (loc. sg. of त्वद् — toward you) · प्रतीच्याम् (loc. sg. f. of प्रतीची — in the western [reaches]) · दक्षिणम् (acc. sg. m. of दक्षिण — the southern) · च (indecl. — and) · अन्तम् (acc. sg. m. of अन्त — reaches, end) · पृथिव्याः (gen. sg. f. of पृथिवी — of the earth) · प्रति (indecl. — toward, guarding) · यः (nom. sg. m. of यद् — who) · नृपः (nom. sg. m. of नृप — the king)
 
@@ -197,7 +197,7 @@ Though bound in heart by affection, he (Bhagadatta) holds father's devotion towa
 
 **Translation:** “your valiant maternal uncle Purujit, enhancer of the Kuntis—he alone, out of love, remains humbly devoted to you, O scorcher of foes.
 
-**What happens:** your valiant maternal uncle Purujit, enhancer of the Kuntis — he alone, out of love, remains humbly devoted to you, O scorcher of foes.
+**What happens:** Purujit, your brave maternal uncle who exalts the Kuntis, alone stays humbly loyal to you from love, scorcher of foes.
 
 **Word-by-word:** मातुलः (nom. sg. m. of मातुल — maternal uncle) · भवतः (gen. sg. m. of भवत् — your) · शूरः (nom. sg. m. of शूर — valiant) · पुरुजित् (nom. sg. m. of पुरुजित्, पुरु + जित् — Purujit) · कुन्तिवर्धनः (printed कुन्तिवर्धनः स ते, split कुन्तिवर्धनः + सः + ते; nom. sg. m. of कुन्तिवर्धन, कुन्ति + वर्धन — enhancer of the Kuntis) · सः (nom. sg. m. of तत् — he) · ते (gen. sg. of त्वद् — to you) · सन्नतिमान् (printed सन्नतिमानेकः, split सन्नतिमान् + एकः; nom. sg. m. of सन्नतिमत् — humbly devoted) · एकः (nom. sg. m. of एक — alone) · स्नेहतः (abl. sg. m. of स्नेह — out of love) · शत्रुसूदन (voc. sg. m. of शत्रुसूदन, शत्रु + सूदन — O scorcher of foes)
 
@@ -205,7 +205,7 @@ Though bound in heart by affection, he (Bhagadatta) holds father's devotion towa
 
 **Translation:** “He whom I did not slay in former times has likewise gone over to Jarāsandha—that wicked-minded fool known as Puruṣottama among the Cedis,
 
-**What happens:** he whom I did not slay in former times has likewise gone over to Jarāsandha — that wicked-minded fool known as Puruṣottama among the Cedis.
+**What happens:** The wicked-minded Cedi fool called Puruṣottama, whom Kṛṣṇa spared in earlier times, has also defected to Jarāsandha.
 
 **Word-by-word:** जरासन्धम् (acc. sg. m. of जरासन्ध — to Jarāsandha) · गतः (printed गतस्त्वेव, split गतः + तु + एव; nom. sg. m. of गत — gone over) · तु (indecl. — likewise) · एव (indecl. — indeed) · पुरा (indecl. — in former times) · यः (nom. sg. m. of यद् — whom, who) · न (indecl. — not) · मया (instr. sg. of अस्मद् — by me) · हतः (nom. sg. m. of हत — slain) · पुरुषोत्तमविज्ञातः (printed पुरुषोत्तमविज्ञातो योसौ, split पुरुषोत्तमविज्ञातः + यः + असौ; nom. sg. m. of पुरुषोत्तमविज्ञात, पुरुषोत्तम + विज्ञात — known as Puruṣottama) · यः (nom. sg. m. of यद् — who) · असौ (printed योसौ चेदिषु, split यः + असौ + चेदिषु; nom. sg. m. of अदस् — that) · चेदिषु (loc. pl. m. of चेदि — among the Cedis) · दुर्मतिः (nom. sg. m. of दुर्मति, दुः + मति — wicked-minded fool)
 
@@ -213,7 +213,7 @@ Though bound in heart by affection, he (Bhagadatta) holds father's devotion towa
 
 **Translation:** “who proclaims himself to be the Supreme Person in this world, and in his delusion continually assumes my very emblems—
 
-**What happens:** who proclaims himself to be the Supreme Person in this world, and in his delusion continually assumes my very emblems.
+**What happens:** In his delusion he keeps proclaiming himself this world's Supreme Person and constantly taking on Kṛṣṇa's own emblems.
 
 **Word-by-word:** आत्मानम् (acc. sg. m. of आत्मन् — himself) · प्रतिजानाति (pres. 3 sg. of प्रति-√ज्ञा — proclaims) · लोके (loc. sg. m. of लोक — in the world) · अस्मिन् (printed लोकेऽस्मिन्पुरुषोत्तमम्, split लोके + अस्मिन् + पुरुषोत्तमम्; loc. sg. m. of इदम् — in this) · पुरुषोत्तमम् (printed लोकेऽस्मिन्पुरुषोत्तमम्, split लोके + अस्मिन् + पुरुषोत्तमम्; acc. sg. m. of पुरुषोत्तम — the Supreme Person) · आदत्ते (pres. 3 sg. ātm. of आ-√दा — assumes, takes upon himself) · सततम् (indecl. — continually) · मोहात् (abl. sg. m. of मोह — in his delusion) · यः (printed यः स चिह्नम्, split यः + सः + चिह्नम्; nom. sg. m. of यद् — who) · सः (printed यः स चिह्नम्, split यः + सः + चिह्नम्; nom. sg. m. of तत् — he) · चिह्नम् (printed यः स चिह्वं च, split यः + सः + चिह्नम् + च, read चिह्नम्; acc. sg. n. of चिह्न — emblems) · च (indecl. — and) · मामकम् (acc. sg. n. of मामक — my very)
 
@@ -221,7 +221,7 @@ Though bound in heart by affection, he (Bhagadatta) holds father's devotion towa
 
 **Translation:** “the mighty king over Vaṅga, Puṇḍra, and the Kirātas, famed throughout the world as Pauṇḍraka Vāsudeva.
 
-**What happens:** the mighty king over Vaṅga, Puṇḍra, and the Kirātas, famed throughout the world as Pauṇḍraka Vāsudeva.
+**What happens:** He is the powerful ruler of Vaṅga, Puṇḍra, and the Kirātas, world-famous as Pauṇḍraka Vāsudeva.
 
 **Word-by-word:** वङ्गपुण्ड्रकिरातेषु (printed वङ्गपुष्ड्रकिरातेषु, read वङ्गपुण्ड्रकिरातेषु; loc. pl. m. of वङ्गपुण्ड्रकिरात, वङ्ग + पुण्ड्र + किरात — over Vaṅga, Puṇḍra, and the Kirātas) · राजा (printed राजा बलसमन्वितः, split राजा + बलसमन्वितः; nom. sg. m. of राजन् — king) · बलसमन्वितः (printed राजा बलसमन्वितः पौण्ड्रको, split राजा + बलसमन्वितः + पौण्ड्रकः; nom. sg. m. of बलसमन्वित, बल + समन्वित — mighty, endowed with strength) · पौण्ड्रकः (printed बलसमन्वितः पौण्ड्रको वासुदेवेति, split बलसमन्वितः + पौण्ड्रकः + वासुदेवः + इति; nom. sg. m. of पौण्ड्रक — Pauṇḍraka) · वासुदेवः (printed पौण्ड्रको वासुदेवेति, split पौण्ड्रकः + वासुदेवः + इति, read वासुदेवः; nom. sg. m. of वासुदेव — Vāsudeva) · इति (indecl. — thus, as) · यः (printed योसौ लोकेऽभिविश्रुतः, split यः + असौ + लोके + अभिविश्रुतः; nom. sg. m. of यद् — who) · असौ (nom. sg. m. of अदस् — that) · लोके (loc. sg. m. of लोक — in the world) · अभिविश्रुतः (printed लोकेऽभिविश्रुतः, split लोके + अभिविश्रुतः; nom. sg. m. of अभिविश्रुत — famed throughout)
 
@@ -299,3 +299,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 256–262: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=14 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 257–263 + OCR chunks even_0242-0256.txt and even_0258-0272.txt (PDF pages 256–262). `render_extract --parva 2 --adhyaya 14 --lo 1 --hi 20` (saved trial_2_14_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 80, count 80 (80 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the double daṇḍa printed after महाबलः at v. 12 is retained in the blockquote. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "Jarāsandha emperor eclipses kings sole sovereignty middle country seized", "kings surrender to Jarāsandha refugees flee homeland fear", "impostor king Pauṇḍraka calls himself Vāsudeva Puruṣottama emblems"); katha leg NOT used — katha index parked/stale. TIMING: original per-phase timing was not recorded at render (placeholder stood in error); completed at the bulk-judge fix round 2026-12-16 — gates rerun then: story_check PASS; story_check --grammar PASS: scored=247 agree=212 limitation=1 mismatch=0 lacuna=8 no_parse=26 coverage=99.6% (tagged 247, skipped 1) of-parsed=99.5%. Blockquote-vs-store diff 0 (20/20). Bulk judge B-J1 (2026-12-16, story_render.md §8.2): verdict FINDINGS (minor, this pipeline tail) at sha256 7eea8049…; fix applied — this timing/grammar completion.
+Echo-legacy repair 2026-12-18: paraphrased 20 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

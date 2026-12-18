@@ -39,7 +39,7 @@ Transgressing every ordinary bound, they executed back-breaking throw, crushed b
 
 **Translation:** Transgressing every ordinary bound, they executed the back-breaking throw, crushed the breath to utter swooning with their arms, and wrought the ‘full-jar’ lock!
 
-**What happens:** transgressing every ordinary bound, they executed the back-breaking throw, crushed the breath to utter swooning with their arms, and wrought the 'full-jar' lock!
+**What happens:** Going beyond every ordinary limit, they performed the back-breaking throw, crushed breath to utter swooning with their arms, and applied the 'full-jar' lock!
 
 **Word-by-word:** सर्वातिक्रान्तमर्यादम् (acc. sg. n. of सर्वातिक्रान्तमर्याद, सर्व + अतिक्रान्त + मर्यादा — transgressing every ordinary bound) · पृष्ठभङ्गम् (acc. sg. m. of पृष्ठभङ्ग, पृष्ठ + भङ्ग — the back-breaking throw) · च (indecl. — and) · चक्रतुः (perf. 3 du. of √कृ — they executed, the two did) · सम्पूर्णमूर्च्छाम् (acc. sg. f. of सम्पूर्णमूर्च्छा, सम्पूर्ण + मूर्च्छा — utter swooning, complete faint) · बाहुभ्याम् (instr. du. m. of बाहु — with their arms) · पूर्णकुम्भम् (acc. sg. m. of पूर्णकुम्भ, पूर्ण + कुम्भ — the 'full-jar' lock) · प्रचक्रतुः (perf. 3 du. caus. of प्र-√कृ — they wrought, performed)
 
@@ -47,7 +47,7 @@ Transgressing every ordinary bound, they executed back-breaking throw, crushed b
 
 **Translation:** Wielding at will the ‘grass-twist’ grip, the ‘full-stratagem’ feint, and clenched-fist blows, they waged these and manifold other wrestling bouts against one another!
 
-**What happens:** wielding at will the 'grass-twist' grip, the 'full-stratagem' feint, and clenched-fist blows, they waged these and manifold other wrestling bouts against one another!
+**What happens:** At will they used the 'grass-twist' grip, the 'full-stratagem' feint and clenched-fist blows, fighting one another with these and many other wrestling bouts!
 
 **Word-by-word:** तृणपीडम् (acc. sg. n. of तृणपीडा, तृण + पीडा — the 'grass-twist' grip) · यथाकामम् (indecl. — at will, as desired) · पूर्णयोगम् (acc. sg. m. of पूर्णयोग, पूर्ण + योग — the 'full-stratagem' feint, complete application) · समुष्टिकम् (acc. sg. n. of समुष्टिक, स + मुष्टि + क — clenched-fist blows) · एवम् (indecl. — thus) · आदीनि (acc. pl. n. of आदि — manifold other, and the rest) · युद्धानि (acc. pl. n. of युद्ध — wrestling bouts) · प्रकुर्वन्तौ (nom. du. m. pres. part. caus. of प्र-√कृ — waging, performing) · परस्परम् (indecl. — against one another)
 
@@ -55,7 +55,7 @@ Transgressing every ordinary bound, they executed back-breaking throw, crushed b
 
 **Translation:** Then the citizens of the city flocked together to behold their duel—Brāhmaṇas, merchants, and Kṣatriyas by the thousands,
 
-**What happens:** then the citizens of the city flocked together to behold their duel — Brāhmaṇas, merchants, and Kṣatriyas by the thousands.
+**What happens:** Townsfolk gathered en masse to watch the contest — thousands of Brāhmaṇas, traders, and Kṣatriyas,
 
 **Word-by-word:** तयोः (gen. du. m. of तत् — their [two]) · युद्धम् (acc. sg. n. of युद्ध — duel) · ततः (indecl. — then) · द्रष्टुम् (inf. of √दृश् — to behold) · समेताः (nom. pl. m. of समेत — flocked together, assembled) · पुरवासिनः (nom. pl. m. of पुरवासिन्, पुर + वासिन् — the citizens of the city) · ब्राह्मणाः (nom. pl. m. of ब्राह्मण — Brāhmaṇas) · वणिजः (nom. pl. m. of वणिज् — merchants) · च (indecl. — and) · एव (indecl. — indeed) · क्षत्रियाः (nom. pl. m. of क्षत्रिय — Kṣatriyas) · च (indecl. — and) · सहस्रशः (indecl. — by the thousands)
 
@@ -63,7 +63,7 @@ Transgressing every ordinary bound, they executed back-breaking throw, crushed b
 
 **Translation:** And Śūdras too, O tiger among men, along with women and elders on every side, until the whole ground stood packed without a gap by surging throngs of people!
 
-**What happens:** and Śūdras too, O tiger among men, along with women and elders on every side — until the whole ground stood packed without a gap by surging throngs of people!
+**What happens:** and Śūdras too, O tiger among men, along with women and elders on every side, until surging throngs packed the whole ground without a gap!
 
 **Word-by-word:** शूद्राः (nom. pl. m. of शूद्र — Śūdras) · च (indecl. — and, too) · नरशार्दूल (voc. sg. m. of नरशार्दूल, नर + शार्दूल — O tiger among men) · स्त्रियः (nom. pl. f. of स्त्री — women) · वृद्धाः (nom. pl. m. of वृद्ध — elders) · च (indecl. — and) · सर्वशः (indecl. — on every side) · निरन्तरम् (nom./acc. sg. n. of निरन्तर, निर् + अन्तर — without a gap, packed) · अभूत् (aor. 3 sg. of √भू — stood, became) · त्र (indecl. — there, the whole ground [there]) · जनौघैः (instr. pl. m. of जनौघ, जन + ओघ — by surging throngs of people) · अभिसंवृतम् (nom./acc. sg. n. of अभिसंवृत — packed, covered)
 
@@ -71,7 +71,7 @@ Transgressing every ordinary bound, they executed back-breaking throw, crushed b
 
 **Translation:** Then from the crashing of their arms, their locking holds and counter-throws, there arose a most dreadful impact, like the collision of thunderbolt and mountain!
 
-**What happens:** then from the crashing of their arms, their locking holds and counter-throws, there arose a most dreadful impact, like the collision of thunderbolt and mountain!
+**What happens:** From crashing arms, locking holds and counter-throws there then arose a most dreadful impact, like thunderbolt colliding with mountain!
 
 **Word-by-word:** तयोः (gen. du. m. of तत् — their [two]) · अथ (indecl. — then) · भुजाघातात् (abl. sg. m. of भुजाघात, भुज + आघात — from the crashing of their arms) · निग्रहग्रहात् (printed निग्रहप्ग्रहात्तथा, split निग्रहग्रहात् + तथा, read निग्रहग्रहात्; abl. sg. m. of निग्रहग्रह, निग्रह + ग्रह — from their locking holds) · तथा (indecl. — and, likewise) · आसीत् (imperf. 3 sg. of √अस् — there arose) · सुभीमसम्पातः (nom. sg. m. of सुभीमसम्पात, सु + भीम + सम्पात — a most dreadful impact) · वज्रपर्वतयोः (gen. du. m. of वज्रपर्वत, वज्र + पर्वत — of thunderbolt and mountain) · इव (indecl. — like)
 
@@ -89,7 +89,7 @@ Both filled with supreme martial ardor, foremost of strong in sheer might, watch
 
 **Translation:** Both filled with supreme martial ardor, foremost of the strong in sheer might, watched keenly for an opening in the other, each eager for mutual victory.
 
-**What happens:** both filled with supreme martial ardour, foremost of the strong in sheer might, watched keenly for an opening in the other, each eager for mutual victory.
+**What happens:** Highest fighting fervour filled both, strongest in sheer power; each keenly sought a gap in his rival, both hungry for mutual triumph.
 
 **Word-by-word:** उभौ (nom. du. m. of उभ — both) · परमसंहृष्टौ (printed परमसंहष्ट, read परमसंहृष्टौ; nom. du. m. of परमसंहृष्ट, परम + संहृष्ट — filled with supreme martial ardour) · बलेन (instr. sg. n. of बल — in sheer might, by strength) · बलिनाम् (gen. pl. m. of बलिन् — of the strong) · वरौ (nom. du. m. of वर — foremost) · अन्योन्यस्य (gen. sg. m. of अन्योन्य — in the other) · अन्तरम् (acc. sg. n. of अन्तर — opening [to watch for]) · प्रेप्सू (nom. du. m. desiderative of प्र-√आप् — eager to obtain, watching to seize) · परस्परजयैषिणौ (nom. du. m. of परस्परजयैषिन्, परस्पर + जय + एषिन् — each eager for mutual victory)
 
@@ -97,7 +97,7 @@ Both filled with supreme martial ardor, foremost of strong in sheer might, watch
 
 **Translation:** Like two rams clashing with their heads, like two night-stalkers battling with trees, like two noble steeds kicking with hooves, like two partridges striking with beaks!
 
-**What happens:** like two rams clashing with their heads, like two night-stalkers battling with trees, like two noble steeds kicking with hooves, like two partridges striking with beaks!
+**What happens:** As rams butt heads pair after pair, night-prowlers grapple trees, fine horses kick hoofs, partridges jab beaks!
 
 **Word-by-word:** शिरोभिः (instr. pl. n. of शिरस् — with their heads) · इव (indecl. — like) · तौ (nom. du. m. of तत् — those two) · मेषौ (nom. du. m. of मेष — rams) · वृक्षैः (instr. pl. m. of वृक्ष — with trees) · इव (indecl. — like) · निशाचरौ (nom. du. m. of निशाचर, निशा + चर — night-stalkers, rākṣasas) · पदैः (instr. pl. n. of पद — with hooves, with feet) · इव (indecl. — like) · शुभौ (nom. du. m. of शुभ — noble, fair [steeds]) · अश्वौ (nom. du. m. of अश्व — steeds, horses) · तुण्डाभ्याम् (instr. du. n. of तुण्ड — with beaks) · तित्तिरी (nom. du. m. of तित्तिरि — partridges) · इव (indecl. — like)
 
@@ -105,7 +105,7 @@ Both filled with supreme martial ardor, foremost of strong in sheer might, watch
 
 **Translation:** Driving back the crowd of onlookers around the arena, that dread combat raged between those two mighty heroes, O king, like the ancient battle of Vṛtra and Vāsava!
 
-**What happens:** driving back the crowd of onlookers around the arena, that dread combat raged between those two mighty heroes, O king, like the ancient battle of Vṛtra and Vāsava!
+**What happens:** King, watchers ringing the wrestling ground were pushed back while that formidable fight between the pair of heroes surged again, the old Vṛtra–Vāsava battle revisited!
 
 **Word-by-word:** तत् (acc. sg. n. of तत् — that) · धीमम् (printed तद्धीममुत्सार्य, split तत् + धीमम् + उत्सार्य, read धीमम्; acc. sg. n. of धीम — dread [combat]) · उत्सार्य (absolutive caus. of उत्-√सृ — driving back, having driven off) · जनम् (acc. sg. m. of जन — the crowd of onlookers) · युद्धम् (acc. sg. n. of युद्ध — combat) · आसीत् (imperf. 3 sg. of √अस् — raged, was) · उपप्लवे (printed उपप्रुवे, read उपप्लवे; loc. sg. m. of उपप्लव — around the arena, on the field) · बलिनोः (gen. du. m. of बलिन् — between those two mighty heroes) · संयुगे (loc. sg. m. of संयुग, सम् + युग — in combat) · राजन् (voc. sg. m. of राजन् — O king) · वृत्रवासवयोः (gen. du. m. of वृत्रवासव, वृत्र + वासव — of Vṛtra and Vāsava) · इव (indecl. — like)
 
@@ -113,7 +113,7 @@ Both filled with supreme martial ardor, foremost of strong in sheer might, watch
 
 **Translation:** With forward hauls and backward tugs, with swift jerks and wrenching drags, they pulled each other back and forth and battered one another with their knees!
 
-**What happens:** with forward hauls and backward tugs, with swift jerks and wrenching drags, they pulled each other back and forth and battered one another with their knees!
+**What happens:** Hauling ahead, tugging rearward, yanking swiftly, dragging wrenchingly, each drew the other to and fro, knee-battering his opponent!
 
 **Word-by-word:** प्रकर्षणाकर्षणाभ्याम् (instr. du. m. of प्रकर्षणाकर्षण, प्रकर्षण + आकर्षण — with forward hauls and backward tugs) · अनुकर्षविकर्षणैः (instr. pl. m. of अनुकर्षविकर्षण, अनुकर्ष + विकर्षण — with swift jerks and wrenching drags) · आचकर्षतुः (perf. 3 du. of आ-√कृष् — they pulled) · अन्योन्यम् (acc. sg. m. of अन्योन्य — each other) · जानुभिः (instr. pl. n. of जानु — with their knees) · च (indecl. — and) · अवजघ्नतुः (printed चावजम्नतुः, split च + अवजघ्नतुः, read अवजघ्नतुः; perf. 3 du. of अव-√हन् — battered [one another])
 
@@ -121,7 +121,7 @@ Both filled with supreme martial ardor, foremost of strong in sheer might, watch
 
 **Translation:** Then reviling one another with tremendous roars, they pounded each other with blows resembling crashing masses of rock!
 
-**What happens:** then reviling one another with tremendous roars, they pounded each other with blows resembling crashing masses of rock!
+**What happens:** Shouting abuse at top volume, the combatants then hammered each other, punches crashing like tumbling boulders!
 
 **Word-by-word:** ततः (indecl. — then) · शब्देन (instr. sg. m. of शब्द — with roars) · महता (instr. sg. m. of महत् — tremendous) · भर्त्सयन्तौ (nom. du. m. pres. part. caus. of √भर्त्स् — reviling) · परस्परम् (indecl. — one another) · पाषाणसङ्कातनिभैः (instr. pl. m. of पाषाणसङ्कातनिभ, पाषाण + सङ्कात + निभ — resembling crashing masses of rock) · प्रहारैः (instr. pl. m. of प्रहार — with blows) · अभिजघ्नतुः (perf. 3 du. of अभि-√हन् — they pounded)
 
@@ -139,7 +139,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** Then Jarāsandha struck Bhīma full upon the chest with his fist, and Bhīma in turn smote Jarāsandha upon the breast!
 
-**What happens:** then Jarāsandha struck Bhīma full upon the chest with his fist, and Bhīma in turn smote Jarāsandha upon the breast!
+**What happens:** Jarāsandha landed a fist blow full on Bhīma's chest; Bhīma retaliated, hitting Jarāsandha on the breast!
 
 **Word-by-word:** ततः (indecl. — then) · भीमम् (acc. sg. m. of भीम — Bhīma) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · जघान (perf. 3 sg. of √हन् — struck) · उरसि (loc. sg. n. of उरस् — upon the chest) · मुष्टिना (instr. sg. m. of मुष्टि — with his fist) · भीमः (printed भीमोऽपि, split भीमः + अपि, read भीमः; nom. sg. m. of भीम — Bhīma) · अपि (indecl. — in turn, also) · तम् (acc. sg. m. of तत् — Jarāsandha) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · वक्षसि (loc. sg. n. of वक्षस् — upon the breast) · अभिजघान (perf. 3 sg. of अभि-√हन् — smote) · ह (indecl. — indeed)
 
@@ -147,7 +147,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** Broad-chested, long-armed, both master wrestlers, they clashed together with their arms as though with ironbound clubs!
 
-**What happens:** broad-chested, long-armed, both master wrestlers, they clashed together with their arms as though with ironbound clubs!
+**What happens:** Both champion wrestlers, wide-chested and long-of-arm, collided arm-to-arm resembling iron-clad cudgels!
 
 **Word-by-word:** व्यूढोरस्कौ (nom. du. m. of व्यूढोरस्क, व्यूढ + उरस् — broad-chested) · दीर्घभुजौ (nom. du. m. of दीर्घभुज, दीर्घ + भुज — long-armed) · नियुद्धकुशलौ (printed नियुद्धरकुशलावुभौ, split नियुद्धकुशलौ + उभौ, read नियुद्धकुशलौ; nom. du. m. of नियुद्धकुशल, नियुद्ध + कुशल — master wrestlers) · उभौ (printed नियुद्धरकुशलावुभौ, split नियुद्धकुशलौ + उभौ; nom. du. m. of उभ — both) · बाहुभिः (instr. pl. m. of बाहु — with their arms) · समसञ्चेताम् (perf. 3 du. ātm. of सम्-√सञ्च् — they clashed together) · आयसैः (instr. pl. n. of आयस, अयस् + अण् — ironbound, of iron) · परिधैः (instr. pl. m. of परिध — clubs, ironbound clubs) · इव (indecl. — as though)
 
@@ -155,7 +155,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** Commencing on the first day of the month of Kārtika, that duel raged on for fifteen days, continuing day and night without food and without rest!
 
-**What happens:** commencing on the first day of the month of Kārtika, that duel raged on for fifteen days, continuing day and night without food and without rest!
+**What happens:** Starting on Kārtika's opening day, the fight lasted fifteen days and nights straight, neither eating nor resting!
 
 **Word-by-word:** कार्तिकस्य (gen. sg. m. of कार्तिक — of Kārtika) · तु (indecl. — indeed) · मासस्य (gen. sg. m. of मास — of the month) · प्रवृत्तम् (nom./acc. sg. n. of प्रवृत्त — commencing [duel]) · प्रथमे (loc. sg. n. of प्रथम — on the first) · अहनि (loc. sg. n. of अहन् — day) · तदा (indecl. — then, at that time) · तत् (printed तद्युद्धम्, split तत् + युद्धम्, read तत्; nom./acc. sg. n. of तत् — that) · युद्धम् (printed तद्युद्धमभवदिनानि, split तत् + युद्धम् + अभवत् + दिनानि, read युद्धम्; nom./acc. sg. n. of युद्ध — duel) · अभवत् (imperf. 3 sg. of √भू — raged on, was) · दिनानि (acc. pl. n. of दिन — days) · दश (acc. pl. m. of दशन् — fifteen [with पञ्च]) · पञ्च (acc. pl. m. of पञ्चन् — five) · अनाहारम् (acc. sg. n. of अनाहार, अन् + आहार — without food) · दिवारात्रम् (acc. sg. n. of दिवारात्र, दिवा + रात्र — day and night) · अविश्रान्तम् (acc. sg. n. of अविश्रान्त, अ + विश्रान्त — without rest) · अवर्तत (imperf. 3 sg. ātm. of अव-√वृत् — continuing, went on)
 
@@ -163,7 +163,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** Reaching its climax on the thirteenth day between those two high-souled heroes, on the night of the fourteenth day the lord of Magadha faltered from exhaustion!
 
-**What happens:** reaching its climax on the thirteenth day between those two high-souled heroes — on the night of the fourteenth day the lord of Magadha faltered from exhaustion!
+**What happens:** It climaxed on the thirteenth day between those two high-souled heroes; on the fourteenth night Magadha's lord faltered from exhaustion!
 
 **Word-by-word:** तत् (printed तद्युद्धम्, split तत् + युद्धम्, read तत्; nom./acc. sg. n. of तत् — that) · युद्धम् (printed तद्वू्तं, split तत् + युद्धम्, read युद्धम्; nom./acc. sg. n. of युद्ध — duel) · तु (indecl. — then) · त्रयोदश्याम् (loc. sg. f. of त्रयोदशी — on the thirteenth day) · समवेतम् (nom./acc. sg. n. of समवेत — reaching its climax, come together) · महात्मनोः (gen. du. m. of महात्मन्, महा + आत्मन् — between those two high-souled heroes) · चतुर्दश्याम् (loc. sg. f. of चतुर्दशी — on the night of the fourteenth day) · निशायाम् (loc. sg. f. of निशा — night) · तु (indecl. — then) · निवृत्तः (nom. sg. m. of निवृत्त — faltered, withdrew) · मागधः (nom. sg. m. of मागध — the lord of Magadha) · क्रमात् (abl. sg. m. of क्रम — from exhaustion, gradually)
 
@@ -171,7 +171,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** Beholding that king thus spent with fatigue, O sovereign, Janārdana spoke unto Bhīma of dread deeds, as though rousing him to the truth:
 
-**What happens:** beholding that king thus spent with fatigue, O sovereign, Janārdana spoke unto Bhīma of dread deeds, as though rousing him to the truth.
+**What happens:** Seeing the monarch worn out by tiredness, O sovereign, Janārdana addressed Bhīma of terrible deeds, seeming to stir him toward realisation:
 
 **Word-by-word:** तम् (acc. sg. m. of तत् — that) · राजानम् (acc. sg. m. of राजन् — king) · तथा (indecl. — thus) · क्लान्तम् (acc. sg. m. of क्लान्त — spent with fatigue) · दृष्ट्वा (absolutive of √दृश् — beholding) · राजन् (voc. sg. m. of राजन् — O sovereign) · जनार्दनः (printed राजखञ्जनार्दनः, split राजन् + जनार्दनः, read जनार्दनः; nom. sg. m. of जनार्दन — Janārdana) · उवाच (perf. 3 sg. of √वच् — spoke) · भीमकर्माणम् (acc. sg. m. of भीमकर्मन्, भीम + कर्मन् — Bhīma of dread deeds) · भीमम् (acc. sg. m. of भीम — Bhīma) · सम्बोधयन् (nom. sg. m. pres. part. caus. of सम्-√बुध् — rousing, awakening) · इव (indecl. — as though)
 
@@ -189,7 +189,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** “An exhausted foe, O son of Kuntī, can indeed be crushed in battle; for pressed hard on every side, he would yield up his very life!
 
-**What happens:** an exhausted foe, O son of Kuntī, can indeed be crushed in battle — for pressed hard on every side, he would yield up his very life!
+**What happens:** Kuntī's son, a worn-out opponent can truly be crushed in fighting; squeezed hard everywhere, he will surrender his very life!
 
 **Word-by-word:** क्लान्तः (nom. sg. m. of क्लान्त — exhausted) · शत्रुः (printed शत्रुहि, split शत्रुः + हि, read शत्रुः; nom. sg. m. of शत्रु — foe) · हि (printed शत्रुहि कौन्तेय, split शत्रुः + हि + कौन्तेय, read हि; indecl. — indeed) · कौन्तेय (voc. sg. m. of कौन्तेय — O son of Kuntī) · शक्यः (nom. sg. m. of शक्य — can [be]) · पीडयितुम् (inf. caus. of √पीड् — to be crushed, to press) · रणे (loc. sg. n. of रण — in battle) · पीड्यमानः (nom. sg. m. pres. part. pass. of √पीड् — pressed hard) · हि (indecl. — for, indeed) · कार्त्स्न्येन (printed कात्स्येन, read कार्त्स्न्येन; instr. sg. n. of कार्त्स्न्य — on every side, wholly) · जह्यात् (opt. 3 sg. of √हा — would yield up, abandon) · जीवितम् (acc. sg. n. of जीवित — life) · आत्मनः (gen. sg. m. of आत्मन् — his very [life], of himself)
 
@@ -197,7 +197,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** “Therefore today itself, O son of Kuntī, must this lord of men be pressed hard by you; wrestle with him on equal terms with your bare arms, O bull of the Bharatas!”
 
-**What happens:** therefore today itself, O son of Kuntī, must this lord of men be pressed hard by you — wrestle with him on equal terms with your bare arms, O bull of the Bharatas!
+**What happens:** So today itself, son of Kuntī, press this lord of men vigorously; grapple him evenly, bare-armed, O bull of the Bharatas!
 
 **Word-by-word:** तस्मात् (abl. sg. m. of तत् — therefore) · तव (gen. sg. of त्वद् — by you) · अद्य (indecl. — today) · एव (indecl. — itself) · कौन्तेय (voc. sg. m. of कौन्तेय — O son of Kuntī) · पीडनीयः (nom. sg. m. gerundive of √पीड् — must be pressed hard) · जनाधिपः (nom. sg. m. of जनाधिप, जन + अधिप — this lord of men) · समम् (indecl. — on equal terms) · एतेन (instr. sg. m. of एतत् — with him) · युध्यस्व (impv. 2 sg. ātm. of √युध् — wrestle, fight) · बाहुभ्याम् (instr. du. m. of बाहु — with your bare arms) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas)
 
@@ -205,7 +205,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** _Vaiśampāyana spoke:_ Spoken to thus by Kṛṣṇa, that Pāṇḍava, slayer of hostile heroes, perceiving that opening in Jarāsandha, set his mind upon slaying him.
 
-**What happens:** spoken to thus by Kṛṣṇa, that Pāṇḍava, slayer of hostile heroes, perceiving that opening in Jarāsandha, set his mind upon slaying him.
+**What happens:** Vaiśampāyana relates: spoken to thus by Kṛṣṇa, that Pāṇḍava, slayer of hostile heroes, perceiving an opening in Jarāsandha, set his mind on slaying him.
 
 **Word-by-word:** वैशम्पायन (voc. sg. m. of वैशम्पायन — Vaiśampāyana [speaker heading]) · उवाच (perf. 3 sg. of √वच् — spoke [heading]) · एवम् (indecl. — thus) · उक्तः (nom. sg. m. of उक्त — spoken to) · सः (printed स कृष्णेन, split सः + कृष्णेन, read सः; nom. sg. m. of तत् — that [Pāṇḍava]) · कृष्णेन (instr. sg. m. of कृष्ण — by Kṛṣṇa) · पाण्डवः (nom. sg. m. of पाण्डव — that Pāṇḍava) · परवीरहा (nom. sg. m. of परवीरहन्, पर + वीर + हन् — slayer of hostile heroes) · जरासन्धस्य (gen. sg. m. of जरासन्ध — in Jarāsandha) · तत् (acc. sg. n. of तत् — that) · रन्ध्रम् (acc. sg. n. of रन्ध्र — opening [vulnerability]) · ज्ञात्वा (absolutive of √ज्ञा — perceiving) · चक्रे (perf. 3 sg. ātm. of √कृ — set) · मतिम् (acc. sg. f. of मति — his mind) · वधे (loc. sg. m. of वध — upon slaying [him])
 
@@ -285,3 +285,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 428–440: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=24 verses 21–39 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 428–440 + OCR chunks even_0418-0432.txt and even_0434-0448.txt (PDF pages 428–440). `render_extract --parva 2 --adhyaya 24 --lo 21 --hi 39` (saved trial_2_24_21-39_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 39, count 39 (39 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract 0.2s (batch loop); fetch/read (md/OCR apparatus) 25.0s; composition 38.0s; inject+diff 0.2s; story_check 0.1s; grammar 1.5s; pipeline-note update + grammar rerun 3.0s; total ~68.0s. story_check PASS; story_check --grammar PASS: scored=214 agree=187 limitation=2 mismatch=0 lacuna=2 no_parse=23 coverage=99.5% (tagged 214, skipped 1) of-parsed=98.9%. Blockquote-vs-store diff 0 (19/19 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "back-breaking hold full-jar wrestling grip Jarāsandha Bhīma holds", "whole city watched duel thousands citizens ground gapless stare", "fifteen days duel no food no rest day night wrestlers fatigue"); katha leg NOT used — katha index parked/stale.
+Echo-legacy repair 2026-12-18: paraphrased 18 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

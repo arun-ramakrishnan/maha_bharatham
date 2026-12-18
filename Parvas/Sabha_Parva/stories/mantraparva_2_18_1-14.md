@@ -29,7 +29,7 @@ Jarā names herself, blesses the king, and recalls happy palace dwelling (1); in
 
 **Translation:** _The rākṣasī spoke:_ ‘I am a shape-shifting rākṣasī named Jarā—may blessings attend you! Honored in your palace, O king of kings, I have dwelt here in happiness.
 
-**What happens:** the rākṣasī spoke — I am a shape-shifting rākṣasī named Jarā, may blessings attend you; honored in your palace, O king of kings, I have dwelt here happily.
+**What happens:** The rākṣasī says she is Jarā, a shape-shifter — blessings on him! Honoured in his palace, king of kings, she has lived there happily.
 
 **Word-by-word:**
 जरा (nom. sg. f. — Jarā) · नाम (indecl. — named) · अस्मि (pres. 1 sg. of √अस् — I am) · भद्रम् (nom. sg. n. of भद्र — blessings, welfare) · ते (dat. sg. of त्वद् — to you, attend you) · राक्षसी (nom. sg. f. of राक्षसी — rākṣasī) · कामरूपिणी (nom. sg. f. of कामरूपिणी, काम + रूपिणी — shape-shifting, assuming forms at will) · तव (gen. sg. of त्वद् — your) · वेश्मनि (loc. sg. n. of वेश्मन् — in [your] palace) · राजेन्द्र (voc. sg. m. of राजेन्द्र, राजन् + इन्द्र — O king of kings) · पूजिता (nom. sg. f. pp. of √पूज् — honored) · न्यवसम् (imperf. 1 sg. of नि-√वस् — I dwelt) · सुखम् (indecl. — happily)
@@ -119,7 +119,7 @@ Pondering repayment day and night, she chanced on the halves (6); joined by dest
 
 **Translation:** And in this world he shall surely become renowned by my name.’
 
-**What happens:** and in this world he shall surely become renowned by my name ( †).
+**What happens:** And in this world renown will surely come to him by her name.
 
 **Word-by-word:**
 मम (gen. sg. of अस्मद् — my) · नाम्ना (instr. sg. n. of नामन् — by name) · च (indecl. — and) · लोकेऽस्मिन् (printed लोकेऽस्मिन्ख्यात, split लोके + अस्मिन् + ख्यातः, read लोके अस्मिन्; loc. sg. m. of लोक — in this world) · ख्यातः (printed ख्यात in the split above; nom. sg. m. pp. of √ख्या — renowned) · एव (indecl. — surely) · भविष्यति (fut. 3 sg. of √भू — he shall become)
@@ -129,7 +129,7 @@ Pondering repayment day and night, she chanced on the halves (6); joined by dest
 
 **Translation:** _Kṛṣṇa spoke:_ Having spoken thus, O king, she vanished on that very spot; and taking that boy in his arms, the monarch entered his palace.
 
-**What happens:** Kṛṣṇa spoke — having thus spoken, O king, she vanished on that very spot; the monarch, taking that boy in his arms, entered his palace.
+**What happens:** Kṛṣṇa says: having spoken thus, king, she vanished on the spot; the monarch took the boy in his arms and went inside his palace.
 
 **Word-by-word:**
 एवम् (indecl. — thus) · उक्त्वा (absolutive of √वच् — having spoken) · तु (indecl. — indeed) · सा (nom. sg. f. of तद् — she) · राजन् (voc. sg. m. of राजन् — O king) · तत्र (indecl. — there) · एव (indecl. — very) · अन्तरधीयत (imperf. pass. 3 sg. of अन्तर्-√धा — vanished) · सः (nom. sg. m. of तद् — he) · सङ्गृह्य (printed सङ्गुह्य, read सङ्गृह्य; absolutive of सम्-√ग्रह् — taking in his arms) · कुमारम् (acc. sg. m. of कुमार — the boy) · तम् (acc. sg. m. of तद् — that) · प्रविवेश (perf. 3 sg. of प्र-√विश् — entered) · गृहम् (acc. sg. n. of गृह — [his] palace) · नृपः (nom. sg. m. of नृप — the monarch)
@@ -169,7 +169,7 @@ All birth-rites done, a Magadha festival proclaimed for the rākṣasī (11); th
 
 **Translation:** That resplendent son of the lord of Magadha grew swiftly, endowed with vast stature and strength, like a sacred fire fed with oblations.
 
-**What happens:** that resplendent lord-of-Magadha son grew swiftly, vast-stature-and-strength endowed, like a sacred fire fed with oblations.
+**What happens:** Magadha lord's resplendent son shot up swiftly, vast in stature and strength, like a holy fire fed with oblations.
 
 **Word-by-word:**
 सः (nom. sg. m. of तद् — he) · अवर्धत (imperf. 3 sg. ātm. of √वृध् — grew) · महातेजाः (nom. sg. m. of महातेजस्, महा + तेजस् — resplendent, great-splendoured) · मागधाधिपतेः (gen. sg. m. of मागधाधिपति, मागध + अधिपति — of the lord of Magadha) · सुतः (nom. sg. m. of सुत — son) · प्रमाणबलसम्पन्नः (nom. sg. m. of प्रमाणबलसम्पन्न, प्रमाण + बल + सम्पन्न — endowed with vast stature and strength) · हुताहुतिः (nom. sg. m. of हुताहुति, हुत + आहुति — fed with oblations) · इव (indecl. — like) · अनलः (nom. sg. m. of अनल — [sacred] fire)
@@ -240,3 +240,4 @@ BORI CE mapping (OCR apparatus, even_0322-0336.txt:175,200; even_0338-0352.txt:2
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=18 verses 1–14 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 334–343 + OCR chunks even_0322-0336.txt (PDF pages 334–336) and even_0338-0352.txt (pages 338–340). `render_extract --parva 2 --adhyaya 18 --lo 1 --hi 14` (saved trial_2_18_1-14_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 14, count 14 (14 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunks' leading marks at vv. 2–9, 14 are absent from the store cells and were not introduced. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "house goddess worshipped happiness home repaid worship son", "only the cause by your fortune mere instrument gratitude", "joined by Jarā hence named Jarāsandha etymology naming"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus, store cells) 7.3s; composition 24.3s; inject+diff 0.2s; story_check 0.1s; grammar 3.3s; label fix (संश्लेषिते to loc. abs. label) + grammar reruns 15.0s; total accounted to final grammar pass 50.5s. story_check PASS; story_check --grammar PASS: scored=172 agree=150 limitation=3 mismatch=0 lacuna=1 no_parse=18 coverage=99.4% (tagged 172, skipped 1) of-parsed=98.0%. Blockquote-vs-store diff 0 (14/14 blockquotes injected from the store by script, not retyped). Bulk judge B-J3 (2026-12-16, story_render.md §8.2): verdict FINDINGS (blocking, §Themes without verse evidence) at sha256 c67dc602…; fix applied — Themes rewritten in evidenced title+verse+quote form, gates rerun PASS at fix round.
+Echo-legacy repair 2026-12-18: paraphrased 4 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

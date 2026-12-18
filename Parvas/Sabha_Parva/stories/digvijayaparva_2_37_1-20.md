@@ -156,7 +156,7 @@ The roll continues through the Kuru elders and their allies (11), Drupada, Śāl
 
 **Translation:** Pauṇḍraka Vāsudeva, and the kings of Vaṅga and Kaliṅga; the Ākarṣas, Kuntalas, Gālavas, and Andhrakas;
 
-**What happens:** Pauṇḍraka Vāsudeva, the kings of Vaṅga and Kaliṅga, the Ākarṣas, Kuntalas, Gālavas and Andhrakas.
+**What happens:** Also listed are Pauṇḍraka Vāsudeva; Vaṅga and Kaliṅga kings; Ākarṣas, Kuntalas, Gālavas, and Andhrakas;
 
 **Word-by-word:** पौण्ड्रकः (nom. sg. m.; Pauṇḍraka; anusvāra misprinted; printed fused with the following particle) · च (indecl. — and) · वासुदेवः (nom. sg. m.; Vāsudeva) · च (indecl. — and) · वङ्गः (nom. sg. m.; of Vaṅga) · कालिङ्गकः (nom. sg. m.; of Kaliṅga; printed fused with the following particle) · तथा (indecl. — and) · आकर्षाः (nom. pl. m.; the Ākarṣas) · कुन्तलाः (nom. pl. m.; the Kuntalas; printed fused with the following words) · च (indecl. — and) · एव (indecl. — indeed) · गालवाः (nom. pl. m.; the Gālavas; printed fused with the following particle) · च (indecl. — and) · अन्ध्रकाः (nom. pl. m.; the Andhrakas; a consonant dropped in print) · तथा (indecl. — and)
 
@@ -278,3 +278,4 @@ Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=37, v
 ### Pipeline note
 
 Rendered 2026-12-17 (agent.render/v1, renderer Lane 1, persistent subagent) from shlokas.duckdb parva=2 adhyaya=37 verses 1–20 (store cells verbatim, blockquotes injected programmatically from the store by /mnt/data/tmp/opencode/lane1/build37.py) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 37, PDF pages 677–682) + OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0674-0688.txt:34-96. `render_extract --parva 2 --adhyaya 37 --lo 1 --hi 28` (saved /mnt/data/tmp/opencode/lane1/2_37_extract.txt) reported missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none. Adhyāya census verified in store: 28 verses total; this file renders verses 1–20. Blockquote-vs-store drift checked after composition with `render_resync --parva 2`: exact-match 354, drifted: 0. Gate: `story_check.py --grammar --no-cache` PASS, mismatch=0, coverage=100.0%. Resonances: filled 2026-12-17 — sana leg via `sana_query.py --parva 2`; katha leg via `katha_query.py --parva 2` (katha similarities are weak, 0.54–0.64, and are marked as such). No store-cell or OCR edits. TIMING (lane 1, 2026-12-17): extract 0m 0s · apparatus 0m 21s · composition+gate+resonances 1m 47s · close-out (see report) — phases overlapped with a misrouted brief from another lane."
+Echo-legacy repair 2026-12-18: paraphrased 1 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

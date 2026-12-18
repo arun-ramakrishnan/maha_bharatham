@@ -661,19 +661,19 @@ Recension note / Embedding-confirmed resonances).
 |---|---|---|
 | 2.101.1–20 | ✅ | anudyutaparva_2_101_1-20.md |
 | 2.101.21–40 | ✅ | anudyutaparva_2_101_21-40.md |
-| 2.101.41–60 | ⏳ | anudyutaparva_2_101_41-60.md |
-| 2.101.61–67 | ⏳ | anudyutaparva_2_101_61-67.md |
+| 2.101.41–60 | ✅ | anudyutaparva_2_101_41-60.md |
+| 2.101.61–67 | ✅ | anudyutaparva_2_101_61-67.md |
 
 ## Adhyay 102 Anudyūtaparva — Apprehensive, Dhṛtarāṣṭra asks Vidura how each Pāṇḍava departed for exile, and … (58)
 | Range | Status | File |
 |---|---|---|
-| 2.102.1–20 | ⏳ | anudyutaparva_2_102_1-20.md |
-| 2.102.21–40 | ⏳ | anudyutaparva_2_102_21-40.md |
-| 2.102.41–58 | ⏳ | anudyutaparva_2_102_41-58.md |
+| 2.102.1–20 | ✅ | anudyutaparva_2_102_1-20.md |
+| 2.102.21–40 | ✅ | anudyutaparva_2_102_21-40.md |
+| 2.102.41–58 | ✅ | anudyutaparva_2_102_41-58.md |
 
 ## Adhyay 103 Anudyūtaparva — As Dhṛtarāṣṭra sits sighing in anxiety after the Pāṇḍavas’ exile, Sañjaya … (40)
 | Range | Status | File |
 |---|---|---|
-| 2.103.1–20 | ⏳ | anudyutaparva_2_103_1-20.md |
-| 2.103.21–40 | ⏳ | anudyutaparva_2_103_21-40.md |
+| 2.103.1–20 | ✅ | anudyutaparva_2_103_1-20.md |
+| 2.103.21–40 | ✅ | anudyutaparva_2_103_21-40.md |
 

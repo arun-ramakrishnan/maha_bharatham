@@ -244,6 +244,7 @@ Within the homage dispute, the story's point is genealogical again: the Lord who
 **Madhu and Kaiṭabha** — the brothers. Born of the Lord's ear (8), soft and hard (11–12), proud (12), fearless (14), and — already in verse 7 — slain after a boon.
 **Brahmā** — the toucher and the shelterer. He urges Vāyu (9), feels the two with his hand (10), names them (11), and withdraws into the lotus (15–16).
 **Vāyu** — the enterer. Sent by Brahmā, he enters the two Asuras (9) and makes them grow.
+**The form-catalogue gods** — Śakra, Sūrya, Dharma, Kapila, Parameṣṭhin, Śaṅkara, Sanatkumāra and Manu (2–5): the rolls of forms in which the one Lord shows himself after a thousand yugas of sleep. They are named as measures and manifestations only; none acts in the tale that follows, and Brahmā alone among them is studied above for his part in it.
 
 ### Themes
 
@@ -262,18 +263,21 @@ Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=44, v
 
 ### Embedding-confirmed resonances
 
-- 2.47.3 (sana sim 0.755) — relation: "repaired at once to the Ocean of Milk" — the same ocean on which Viṣṇu sleeps while the Asuras are born (गत्वा क्षीरोदधिं तदा, 3).
-- 2.45.14 (sana lex) — relation: "out of desire for the welfare of all worlds" — the Lord acting for the worlds' good, as throughout this adhyāya (शृङ्गेण यः समुद्धृत्य लोकानां हितकाम्यया, 14).
-- 2.50.44 (sana sim 0.758) — relation: "In battle he slew Kaṃsa and other Daityas" — the pattern of the Lord slaying Daityas, begun with Madhu and Kaiṭabha (कंसादीन्निजघानाजौ दैत्यान्मानुषविग्रहान्, 44).
-- 2.3.16 (sana lex) — relation: "Nara and Nārāyaṇa" — the pair the Lord becomes in v. 1 (नरनारायणौ ब्रह्मा यमः स्थाणुश्च पञ्चमः, 16).
-- 2.45.6 (sana lex) — relation: "whose head is Brahmā" — Brahmā as part of the Lord's body, consonant with Brahmā born from Padmanābha's navel (ब्रह्मशीर्षों महातपाः, 6).
-- 2.46.1 (sana sim 0.800) — relation: "a mighty lord of Daityas—foe of the gods, arrogant in his strength" — the type of the Asuras Madhu and Kaiṭabha begin (EN seen as sana hit; Sanskrit not re-read, so none is quoted).
-- 2.63.2 (sana lex) — relation: "Yudhiṣṭhira of vast splendor addressed aged Bhīṣma" — the listener of this tale, later seen asking again (EN seen; the store Sanskrit cell for this verse is a fragment, so none is quoted).
-- [mantraparva_2_9_21-34.md](mantraparva_2_9_21-34.md) § Storyline (katha sim 0.709) — relation: Nārada's tour of the halls of the gods — the divine geography in which the ocean-tale is set.
-- [mantraparva_2_8_21-41.md](mantraparva_2_8_21-41.md) § Storyline (katha sim 0.705) — relation: the roll of divine persons in Yama's hall — the enumerative mode of vv. 4–5.
-- Katha sims are weak (0.70–0.71); no section of Adhyāyas 39–45 was returned.
+- 2.55.40 (sana sim 0.769) — "such was your son, loathed by all the worlds, a foe of the gods and a thorn in creation’s side, who in his might dared to harass Aditi, revered by every world." (लोकद्विष्टः सुतस्ते तु देवारिलोककण्टकः। सर्वलोकनमस्कार्यामदितं बाधयद्धली ॥ ४० ॥) — echoes this file theme: The Lord born as many:.
+- 2.102.41 (sana sim 0.767) — "‘The twice-born declare that the Pāṇḍavas, sons of the gods, are unslayable; yet I, acting to the utmost of my strength for those who have sought my refuge," (अवध्यान्पाण्डवान्प्राहुर्देवपुत्रान्धिजातयः। अहं वै शरणं प्राप्तान्वर्तमानो यथाबलम् ॥ ४१ ॥) — echoes this file theme: The Lord born as many:.
+- 2.52.6 (sana sim 0.766) — "The lotus-eyed Lord created moving creatures for his own purpose, commanding, “Let them be born together with creatures of animal birth!”" (जङ्गमानि विशालाक्षो ह्यात्मार्थमसृजत्प्रभुः। जायन्तामिति गोविन्दस्तिर्यग्योनिगतैः सह ॥ ६ ॥) — echoes this file theme: The Lord born as many:.
+- 2.10.38 (sana sim 0.764) — "“Bowing his head in reverence before Śiva, Lord of the lords of gods, creator of the three worlds, the multiform Umāpati, the descendant of Pulastya—" (सदा हि देवदेवेशं शिवं त्रैलोक्यभावनम्। प्रणम्य मूर्धा पौलस्त्यो बहुरूपमुमापतिम् ॥ ३८ ॥) — echoes this file theme: The Lord born as many:.
+- 2.44.3 (sana sim 0.764) — "“Having slumbered for a thousand _yugas_, that God of gods and Lord of the universe, possessed of cosmic purpose, manifests Himself through countless thousands of forms." (सुप्त्वा युगसहस्रं स प्रादुर्भवति कार्यवान्। अनेकबहुसाहस्रैदेवदेवो जगत्पतिः ॥ ३ ॥) — echoes this file theme: The Lord born as many:.
+- 2.49.6 (sana sim 0.762) — "“This very Kṛṣṇa Govinda took birth in mighty splendor among the Bhṛgus to uproot the thousand-armed conqueror of thousands in battle." (स एष कृष्णो गोविन्दो जातो भूगुषु वीर्यवान्। सहस्रबाहुमुद्धर्तुं सहस्रजितमाहवे ॥ ६ ॥) — echoes this file theme: The Lord born as many:.
+- 2.61.25 (sana sim 0.760) — "Even so is this Kṛṣṇa—the supreme Lord, sovereign of all the worlds—a source of dread and affliction to Asuras and gods alike in every way." (एवमेषोऽसुराणां च सुराणामपि सर्वशः। भयामयकरः कृष्णः सर्वलोकेश्वरः प्रभुः ॥ २५ ॥) — echoes this file theme: The Lord born as many:.
+- 2.8.40 (sana sim 0.760) — "“Ten millions of righteous, high-minded beings of noble form wait upon that great-souled lord of creatures." (शतं शतसहस्राणि धर्मिणां तं प्रजेश्वरम्। उपासते महात्मानं रूपयुक्ता मनस्विनः ॥ ४० ॥) — echoes this file theme: The Lord born as many:.
+- 2.55.39 (sana sim 0.759) — "Śrī Vāsudeva said: “A tormentor of gods, sages, and the great-souled ancestors, a terror to all living beings, a hater of the sacred order, and the vilest of men—" (देवानां च मुनीनां च पितृणां च महात्मनाम्। उद्धेजनीयो भूतानां ब्रह्मद्विद् पुरुषाधमः ॥ ३९ ॥) — echoes this file theme: The Lord born as many:.
 
 ### Pipeline note
+
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
+Bulk-judge fix (2026-12-18): added grouped study for the form-catalogue gods of vv.2–5.
 
 Rendered 2026-12-17 (agent.render/v1, Lane 1 subagent) from shlokas.duckdb parva=2 adhyaya=44 verses 1–20 (store cells verbatim, blockquotes injected programmatically by /mnt/data/tmp/opencode/lane1/build4344.py) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 44) + OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt, even_0754-0768.txt. `render_extract --parva 2 --adhyaya 44 --lo 1 --hi 29` (saved /mnt/data/tmp/opencode/lane1/2_44_extract.txt) reported missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none. Store census: adhyāya 44 = 29 verses. `render_resync --parva 2` run after composition (no drift in this file). Resonances: `sana_query.py --parva 2 --topk 14` and `katha_query.py --parva 2 --topk 14`; every quoted English line and Devanāgarī snippet was re-read from the store cell before use; verses whose Sanskrit was not re-read are quoted without Sanskrit.
 

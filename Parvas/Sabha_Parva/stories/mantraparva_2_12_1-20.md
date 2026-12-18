@@ -39,7 +39,7 @@ Almost the entire host of earthly kings placed by you in assembly-hall of Vaivas
 
 **Translation:** _Yudhiṣṭhira said:_ “Almost the entire host of earthly kings has been placed by you in the assembly-hall of Vaivasvata Yama, O foremost of speakers, according to all that you have told me, O lord.
 
-**What happens:** almost the entire host of earthly kings has been placed by you in the assembly-hall of Vaivasvata Yama, O foremost of speakers, according to all that you have told me, O lord.
+**What happens:** Yudhiṣṭhira says: from all he has been told, almost every earthly king now throngs Vaivasvata Yama's assembly-hall, foremost of speakers, lord.
 
 
 **Word-by-word:** प्रायशः (printed प्रायशो राजलोकस्ते, split प्रायशः + राजलोकः + ते; indecl. — almost, for the most part) · राजलोकः (nom. sg. m. of राजलोक, राजन् + लोक — host of earthly kings) · ते (gen. sg. of त्वद् — by you) · कथितः (printed कथितो वदतां वर, split कथितः + वदताम् + वर; nom. sg. m. of कथित — placed, told, spoken of) · वदताम् (gen. pl. m. pres. part. of √वद् — of speakers) · वर (voc. sg. m. of वर — O foremost) · वैवस्वतसभायाम् (printed वैवस्वतसभायां तु, split वैवस्वतसभायाम् + तु; loc. sg. f. of वैवस्वतसभा, वैवस्वत + सभा — in the assembly-hall of Vaivasvata [Yama]) · तु (indecl. — indeed, but) · यथा (indecl. — according as) · वदसि (pres. 2 sg. of √वद् — you tell) · मे (gen. sg. of अस्मद् — to me) · प्रभो (voc. sg. m. of प्रभु — O lord)
@@ -48,7 +48,7 @@ Almost the entire host of earthly kings placed by you in assembly-hall of Vaivas
 
 **Translation:** “In the hall of Varuṇa, O all-pervading sage, you have spoken of the Nāgas, the foremost Daitya lords, and the rivers and oceans as well;
 
-**What happens:** in Varuṇa's hall, O all-pervading sage, you have spoken of the Nāgas, the foremost Daitya lords, and the rivers and oceans as well.
+**What happens:** In Varuṇa's hall, all-pervading sage, he has described the Nāgas, chief Daitya lords, rivers, and oceans too.
 
 
 **Word-by-word:** वरुणस्य (gen. sg. m. of वरुण — of Varuṇa) · सभायाम् (printed सभायां तु, split सभायाम् + तु; loc. sg. f. of सभा — in the hall) · तु (indecl. — indeed) · नागाः (printed नागास्ते, split नागाः + ते; nom. pl. m. of नाग — the Nāgas) · ते (nom. pl. m. of तत् — they, those) · कथिताः (nom. pl. m. of कथित — spoken of) · विभो (voc. sg. m. of विभु — O all-pervading [sage]) · दैत्येन्द्राः (printed दैत्येन्द्राश्यापि, split दैत्येन्द्राः + च + अपि, read दैत्येन्द्राः; nom. pl. m. of दैत्येन्द्र, दैत्य + इन्द्र — foremost Daitya lords) · च (indecl. — and) · अपि (indecl. — as well, too) · भूयिष्ठाः (printed भूयिष्ठाः सरितः, split भूयिष्ठाः + सरितः; nom. pl. m. of भूयिष्ठ, भूयस् + इष्ठ — foremost, most numerous) · सरितः (nom. pl. f. of सरित् — the rivers) · सागराः (printed सागरास्तथा, split सागराः + तथा; nom. pl. m. of सागर — the oceans) · तथा (indecl. — as well)
@@ -66,7 +66,7 @@ Almost the entire host of earthly kings placed by you in assembly-hall of Vaivas
 
 **Translation:** “In the hall of the Grandsire you have named the great sages, all the companies of gods, and every sacred treatise;
 
-**What happens:** in the hall of the Grandsire you have named the great sages, all the companies of gods, and every sacred treatise.
+**What happens:** Brahmā's hall, the Grandsire's, saw him enumerate great sages, all companies of gods, and every sacred treatise.
 
 
 **Word-by-word:** पितामहसभायाम् (printed पितामहसभायां तु, split पितामहसभायाम् + तु; loc. sg. f. of पितामहसभा, पितामह + सभा — in the hall of the Grandsire) · तु (indecl. — indeed) · कथिताः (printed कथितास्ते, split कथिताः + ते; nom. pl. m. of कथित — named, spoken of) · ते (nom. pl. m. of तत् — those) · महर्षयः (nom. pl. m. of महर्षि, महा + ऋषि — the great sages) · सर्वे (printed सर्वे देवनिकायाश्च, split सर्वे + देवनिकायाः + च; nom. pl. m. of सर्व — all) · देवनिकायाः (nom. pl. m. of देवनिकाय, देव + निकाय — companies of gods) · च (indecl. — and) · सर्वशास्त्राणि (printed सर्वशास्राणि, split सर्वशास्त्राणि, read सर्वशास्त्राणि; nom. pl. n. of सर्वशास्त्र, सर्व + शास्त्र — every sacred treatise) · च (indecl. — and) · एव (printed चैव ह, split च + एव + ह; indecl. — indeed) · ह (indecl. — indeed, emphatic particle)
@@ -75,7 +75,7 @@ Almost the entire host of earthly kings placed by you in assembly-hall of Vaivas
 
 **Translation:** “And in the hall of Śakra, O sage, you have celebrated the gods, and briefly by summary mention the Gandharvas and manifold great seers.
 
-**What happens:** and in the hall of Śakra, O sage, you have celebrated the gods, and briefly by summary mention the Gandharvas and manifold great seers.
+**What happens:** Śakra's hall, sage, heard him celebrate the gods and, in brief summary, Gandharvas and manifold great seers.
 
 **Word-by-word:** शक्रस्य (gen. sg. m. of शक्र — of Śakra) · तु (indecl. — indeed) · सभायाम् (printed सभायां तु, split सभायाम् + तु; loc. sg. f. of सभा — in the hall) · तु (indecl. — indeed) · देवाः (printed देवाः सङ्की्तिता, split देवाः + सङ्कीर्तिताः, read देवाः; nom. pl. m. of देव — the gods) · सङ्कीर्तिताः (printed सङ्की्तिता, read सङ्कीर्तिताः; nom. pl. m. of सङ्कीर्तित, सम् + कीर्तित — celebrated) · मुने (voc. sg. m. of मुनि — O sage) · उद्देशतः (printed उद्देशतश्च, split उद्देशतः + च; indecl. — briefly, by summary mention) · च (indecl. — and) · गन्धर्वाः (printed गन्धर्वा विविधाश्च, split गन्धर्वाः + विविधाः + च, read गन्धर्वाः; nom. pl. m. of गन्धर्व — the Gandharvas) · विविधाः (nom. pl. m. of विविध, वि + विध — manifold) · च (indecl. — and) · महर्षयः (nom. pl. m. of महर्षि, महा + ऋषि — great seers)
 
@@ -93,7 +93,7 @@ One royal sage alone — King Hariścandra, O great sage — named by you in ass
 
 **Translation:** “Yet one royal sage alone—King Hariścandra, O great sage—has been named by you in the assembly-hall of the great-souled Lord of the Gods!
 
-**What happens:** yet one royal sage alone — King Hariścandra, O great sage — has been named by you in the assembly-hall of the great-souled Lord of the Gods!
+**What happens:** Yet only one royal sage — King Hariścandra — was named by him in the great-souled Lord of the Gods' assembly-hall, great sage.
 
 **Word-by-word:** एकः (printed एक एव तु, split एकः + एव + तु; nom. sg. m. of एक — one, alone) · एव (indecl. — alone) · तु (indecl. — yet, but) · राजर्षिः (printed राजर्षिहरिश्चन्द्रो, split राजर्षिः + हरिश्चन्द्रः; nom. sg. m. of राजर्षि — royal sage) · हरिश्चन्द्रः (nom. sg. m. of हरिश्चन्द्र — King Hariścandra) · महामुने (voc. sg. m. of महामुनि, महा + मुनि — O great sage) · कथितः (printed कथितस्ते, split कथितः + ते; nom. sg. m. of कथित — named) · ते (instr. sg. of त्वद् — by you) · सभायाम् (loc. sg. f. of सभा — in the assembly-hall) · वै (indecl. — indeed) · देवेन्द्रस्य (gen. sg. m. of देवेन्द्र, देव + इन्द्र — of the Lord of the Gods) · महात्मनः (gen. sg. m. of महात्मन्, महा + आत्मन् — of the great-souled)
 
@@ -101,7 +101,7 @@ One royal sage alone — King Hariścandra, O great sage — named by you in ass
 
 **Translation:** “What deed did he perform, or what austerity did he practise, O sage of steadfast vows, by which that vastly renowned monarch vies in splendour with Śakra himself?
 
-**What happens:** what deed did he perform, or what austerity did he practise, O sage of steadfast vows — by which that vastly renowned monarch vies in splendour with Śakra himself?
+**What happens:** What act or austerity, steadfast-vowed sage, let that immensely renowned monarch rival Śakra himself in splendour?
 
 **Word-by-word:** किम् (printed किं कर्म, split किम् + कर्म; nom. sg. n. interrog. of किम् — what) · कर्म (printed कर्म तेनाचरितं, split कर्म + तेन + आचरितम्; nom. sg. n. of कर्मन् — deed) · तेन (instr. sg. m. of तत् — by him) · आचरितम् (printed तेनाचरितं तपो वा, split तेन + आचरितम् + तपः + वा; nom. sg. n. of आचरित, आ + चरित — performed) · तपः (printed तपो वा, split तपः + वा; nom. sg. n. of तपस् — austerity) · वा (indecl. — or) · नियतव्रत (printed नियतन्नत, read नियतव्रत; voc. sg. m. of नियतव्रत, नियत + व्रत — O [sage] of steadfast vows) · येन (instr. sg. m. of यद् — by which) · असौ (printed असौ सह, split असौ + सह; nom. sg. m. of अदस् — that [monarch]) · सह (indecl. — with) · शक्रेण (instr. sg. m. of शक्र — with Śakra) · स्पर्धते (pres. 3 sg. ātm. of √स्पर्ध् — vies, rivals) · सुमहायशाः (printed सुमहायशाः at the verse end; nom. sg. m. of सुमहायशस्, सु + महा + यशस् — vastly renowned)
 
@@ -109,7 +109,7 @@ One royal sage alone — King Hariścandra, O great sage — named by you in ass
 
 **Translation:** “And how too, O Brāhmaṇa, did you meet my illustrious father Pāṇḍu, who has gone to the realm of the Pitṛs?
 
-**What happens:** and how too, O Brāhmaṇa, did you meet my illustrious father Pāṇḍu, who has gone to the realm of the Pitṛs?
+**What happens:** Brāhmaṇa, how too did he meet Yudhiṣṭhira's illustrious father Pāṇḍu, now gone to the Pitṛs' realm?
 
 **Word-by-word:** पितृलोकगतः (printed पितृलोकगतश्चैव, split पितृलोकगतः + च + एव; nom. sg. m. of पितृलोकगत, पितृ + लोक + गत — gone to the realm of the Pitṛs) · च (indecl. — and) · एव (indecl. — indeed) · त्वया (instr. sg. of त्वद् — by you) · विप्र (voc. sg. m. of विप्र — O Brāhmaṇa) · पिता (nom. sg. m. of पितृ — father) · मम (gen. sg. of अस्मद् — my) · दृष्टः (printed दृष्टः पाण्डुः, split दृष्टः + पाण्डुः; nom. sg. m. of दृष्ट — met, seen) · पाण्डुः (printed पाण्डुर्महाभागः, split पाण्डुः + महाभागः; nom. sg. m. of पाण्डु — Pāṇḍu) · महाभागः (nom. sg. m. of महाभाग, महा + भाग — illustrious) · कथम् (printed कथं वाऽपि, split कथम् + वा + अपि; indecl. — how?) · वा (indecl. — and, too) · अपि (indecl. — too) · समागतः (nom. sg. m. of समागत, सम् + आगत — met with, come together)
 
@@ -117,7 +117,7 @@ One royal sage alone — King Hariścandra, O great sage — named by you in ass
 
 **Translation:** “And what did he say, O Blessed One of noble vows? Tell me all of it—for intense curiosity burns within me to hear everything from your lips!”
 
-**What happens:** and what did he say, O Blessed One of noble vows? Tell me all of it — for intense curiosity burns within me to hear everything from your lips.
+**What happens:** And what did Pāṇḍu say, noble-vowed Blessed One? A keen curiosity burns to hear it all from his lips — tell everything.
 
 **Word-by-word:** किम् (printed किमुक्तवान्, split किम् + उक्तवान्; nom. sg. n. interrog. of किम् — what) · उक्तवान् (printed उक्तवांश्च, split उक्तवान् + च; nom. sg. m. of उक्तवत् — did say, spoke) · च (indecl. — and) · भगवन् (printed भगवंस्तन्ममाचक्ष्व, split भगवन् + तत् + मम + आचक्ष्व; voc. sg. m. of भगवत् — O Blessed One) · तत् (acc. sg. n. of तत् — that) · मम (gen. sg. of अस्मद् — to me, my) · आचक्ष्व (impv. 2 sg. ātm. of आ-√चक्ष् — tell) · सुव्रत (printed सुन्रत, read सुव्रत; voc. sg. m. of सुव्रत, सु + व्रत — O [one] of noble vows) · त्वत्तः (abl. sg. of त्वद् — from you) · श्रोतुम् (inf. of √श्रु — to hear) · सर्वम् (printed सर्वमिदं, split सर्वम् + इदम्; acc. sg. n. of सर्व — all, everything) · इदम् (acc. sg. n. of इदम् — this) · परम् (printed परं कौतूहलं, split परम् + कौतूहलम्; nom. sg. n. of परम — intense, supreme) · कौतूहलम् (nom. sg. n. of कौतूहल — curiosity) · हि (indecl. — indeed, for) · मे (gen. sg. of अस्मद् — in me, mine)
 
@@ -125,7 +125,7 @@ One royal sage alone — King Hariścandra, O great sage — named by you in ass
 
 **Translation:** _Nārada said:_ “Concerning King Hariścandra, about whom you ask me, O king of kings and lord, I shall now proclaim unto you the full majesty of that wise sovereign.
 
-**What happens:** concerning King Hariścandra, about whom you ask me, O king of kings and lord, I shall now proclaim unto you the full majesty of that wise sovereign.
+**What happens:** Nārada answers: he will now proclaim the wise sovereign's full majesty, king of kings and lord, the Hariścandra he is asked about.
 
 **Word-by-word:** यत् (printed यन्मां पृच्छसि, split यत् + माम् + पृच्छसि; acc. sg. n. of यद् — what, concerning which) · माम् (acc. sg. of अस्मद् — me) · पृच्छसि (pres. 2 sg. of √पृच्छ् — you ask) · राजेन्द्र (voc. sg. m. of राजेन्द्र, राजन् + इन्द्र — O king of kings) · हरिश्चन्द्रं (printed हरिश्चन्द्रं प्रति, split हरिश्चन्द्रं + प्रति; acc. sg. m. of हरिश्चन्द्र — Hariścandra) · प्रति (indecl. — concerning, about) · प्रभो (voc. sg. m. of प्रभु — O lord) · तत् (acc. sg. n. of तत् — that) · ते (dat. sg. of त्वद् — unto you) · अहम् (printed तत्तेऽहं, split तत् + ते + अहम्; nom. sg. of अस्मद् — I) · सम्प्रवक्ष्यामि (printed सम्प्रवक्ष्यामि माहात्म्यं, split सम्प्रवक्ष्यामि + माहात्म्यम्; fut. 1 sg. of सम्-प्र-√वच् — I shall proclaim) · माहात्म्यम् (acc. sg. n. of माहात्म्य — majesty, greatness) · तस्य (gen. sg. m. of तत् — of that [sovereign]) · धीमतः (gen. sg. m. of धीमत् — of the wise)
 
@@ -143,7 +143,7 @@ Born in Ikṣvāku lineage heroic king named Triśaṅku, lord of Ayodhyā, whom
 
 **Translation:** “Born in the lineage of the Ikṣvākus was a heroic king named Triśaṅku, lord of Ayodhyā, whom Viśvāmitra established in heaven.
 
-**What happens:** born in the lineage of the Ikṣvākus was a heroic king named Triśaṅku, lord of Ayodhyā, whom Viśvāmitra established in heaven.
+**What happens:** Triśaṅku, heroic Ikṣvāku-born king and lord of Ayodhyā, was placed in heaven by Viśvāmitra.
 
 **Word-by-word:** इक्ष्वाकूणाम् (printed इक्ष्याकूणां, split इक्ष्वाकूणाम्, read इक्ष्वाकूणाम्; gen. pl. m. of इक्ष्वाकु — of the Ikṣvākus) · कुले (loc. sg. n. of कुल — in the lineage) · जातः (printed जातस्तरिशङ्गर्नाम, split जातः + त्रिशङ्कुः + नाम, read जातः; nom. sg. m. of जात — born) · त्रिशङ्कुः (printed जातस्तरिशङ्गर्नाम, split जातः + त्रिशङ्कुः + नाम, read त्रिशङ्कुः; nom. sg. m. of त्रिशङ्कु — Triśaṅku) · नाम (nom. sg. n. of नामन् — named) · पार्थिवः (printed पार्थिवः अयोध्याधिपतिः, split पार्थिवः + अयोध्याधिपतिः; nom. sg. m. of पार्थिव — king) · अयोध्याधिपतिः (printed अयोध्याधिपतिर्वीरो, split अयोध्याधिपतिः + वीरः; nom. sg. m. of अयोध्याधिपति, अयोध्या + अधिपति — lord of Ayodhyā) · वीरः (nom. sg. m. of वीर — heroic) · विश्वामित्रेण (instr. sg. m. of विश्वामित्र — by Viśvāmitra) · संस्थितः (nom. sg. m. of संस्थित, सम् + स्थित — established)
 
@@ -151,7 +151,7 @@ Born in Ikṣvāku lineage heroic king named Triśaṅku, lord of Ayodhyā, whom
 
 **Translation:** “He had a queen named Satyavatī, sprung from the Kekaya dynasty; in her was conceived a child in accordance with dharma, O joy of the Kurus.
 
-**What happens:** he had a queen named Satyavatī, sprung from the Kekaya dynasty — in her was conceived a child in accordance with dharma, O joy of the Kurus.
+**What happens:** His Kekaya-born queen Satyavatī conceived a child in line with dharma, joy of the Kurus.
 
 **Word-by-word:** तस्य (gen. sg. m. of तत् — his) · सत्यवती (nom. sg. f. of सत्यवती — Satyavatī) · नाम (nom. sg. n. of नामन् — named) · पत्नी (nom. sg. f. of पत्नी — queen, wife) · केकयवंशजा (printed केकयवंशजा तस्यां, split केकयवंशजा + तस्याम्; nom. sg. f. of केकयवंशज, केकय + वंश + ज — sprung from the Kekaya dynasty) · तस्याम् (loc. sg. f. of तत् — in her) · गर्भः (printed गर्भः समभवत्, split गर्भः + समभवत्; nom. sg. m. of गर्भ — a child, the embryo) · समभवत् (printed समभव्द्धमेण, split समभवत् + धर्मेण, read समभवत्; imperf. 3 sg. of सम्-√भू — was conceived, came to be) · धर्मेण (instr. sg. m. of धर्म — in accordance with dharma) · कुरुनन्दन (voc. sg. m. of कुरुनन्दन, कुरु + नन्दन — O joy of the Kurus)
 
@@ -159,7 +159,7 @@ Born in Ikṣvāku lineage heroic king named Triśaṅku, lord of Ayodhyā, whom
 
 **Translation:** “In due season, O king, when her full month arrived, that illustrious queen gave birth to a stainless prince, Hariścandra—and he indeed is the monarch celebrated as Hariścandra, son of Triśaṅku.
 
-**What happens:** in due season, O king, when her full month arrived, that illustrious queen gave birth to a stainless prince, Hariścandra — and he indeed is the monarch celebrated as Hariścandra, son of Triśaṅku.
+**What happens:** At her full month, king, that illustrious queen bore a spotless prince, Hariścandra — Triśaṅku's son, the celebrated monarch.
 
 **Word-by-word:** सा (nom. sg. f. of तत् — she, that [queen]) · च (indecl. — and) · काले (loc. sg. m. of काल — in due season) · महाभागा (printed महाभागा राजन्, split महाभागा + राजन्; nom. sg. f. of महाभाग, महा + भाग — illustrious) · राजन् (voc. sg. m. of राजन् — O king) · मासम् (printed मासं प्रविश्य च, split मासम् + प्रविश्य + च; acc. sg. m. of मास — [her full] month) · प्रविश्य (printed प्रवि्य च, split प्रविश्य + च, read प्रविश्य; absolutive of प्र-√विश् — having entered upon, when [the month] arrived) · च (indecl. — and) · कुमारम् (acc. sg. m. of कुमार — a prince) · जनयामास (aor. 3 sg. caus. of √जन् — gave birth) · हरिश्चन्द्रम् (printed हरिश्चन्द्रमकल्मषम्, split हरिश्चन्द्रम् + अकल्मषम्; acc. sg. m. of हरिश्चन्द्र — Hariścandra) · अकल्मषम् (acc. sg. m. of अकल्मष, अ + कल्मष — stainless) · सः (printed स वै राजा, split सः + वै + राजा, read सः; nom. sg. m. of तत् — he) · वै (indecl. — indeed) · राजा (nom. sg. m. of राजन् — the monarch) · हरिश्चन्द्रः (printed हरिश्चन्द्रस्रैशङ्कव, split हरिश्चन्द्रः + त्रैशङ्कवः, read हरिश्चन्द्रः; nom. sg. m. of हरिश्चन्द्र — Hariścandra) · त्रैशङ्कवः (printed हरिश्चन्द्रस्रैशङ्कव, split हरिश्चन्द्रः + त्रैशङ्कवः; nom. sg. m. of त्रैशङ्कव — son of Triśaṅku) · इति (indecl. — thus, as) · स्मृतः (nom. sg. m. of स्मृत — celebrated, remembered as)
 
@@ -167,7 +167,7 @@ Born in Ikṣvāku lineage heroic king named Triśaṅku, lord of Ayodhyā, whom
 
 **Translation:** “That mighty king became the supreme Emperor over all rulers of the earth, and all kings stood bowed in obedience beneath his command.
 
-**What happens:** that mighty king became the supreme Emperor over all rulers of the earth — and all kings stood bowed in obedience beneath his command.
+**What happens:** That mighty ruler grew supreme Emperor above all earthly kings, with every monarch bowed in obedience under him.
 
 **Word-by-word:** सः (printed स राजा, split सः + राजा, read सः; nom. sg. m. of तत् — that) · राजा (nom. sg. m. of राजन् — king) · बलवान् (printed बलवानासीत्, split बलवान् + आसीत्; nom. sg. m. of बलवत् — mighty) · आसीत् (printed बलवानासीत्सम्राट्, split बलवान् + आसीत् + सम्राट्; aor. 3 sg. of √अस् — became, was) · सम्राट् (printed सम्राट्र, before सर्वमहीक्षिताम्, read सम्राट्; nom. sg. m. of सम्राज् — supreme Emperor) · सर्वमहीक्षिताम् (gen. pl. m. of सर्वमहीक्षित्, सर्व + मही + क्षित् — over all rulers of the earth) · तस्य (gen. sg. m. of तत् — his) · सर्वे (printed सर्वे महीपालाः, split सर्वे + महीपालाः; nom. pl. m. of सर्व — all) · महीपालाः (nom. pl. m. of महीपाल, मही + पाल — kings, earth-rulers) · शासनावनताः (printed शासनावनताः स्थिताः, split शासनावनताः + स्थिताः; nom. pl. m. of शासनावनत, शासन + अवनत — bowed in obedience beneath his command) · स्थिताः (nom. pl. m. of स्थित — stood)
 
@@ -175,7 +175,7 @@ Born in Ikṣvāku lineage heroic king named Triśaṅku, lord of Ayodhyā, whom
 
 **Translation:** “Ascending a single victorious chariot adorned with gold, O lord of men, he conquered all seven continents by the fiery splendour of his arms!
 
-**What happens:** ascending a single victorious chariot adorned with gold, O lord of men, he conquered all seven continents by the fiery splendour of his arms.
+**What happens:** Lord of men, mounting one gold-decked, victorious chariot, he won all seven continents by his arms' fiery splendour.
 
 **Word-by-word:** तेन (instr. sg. m. of तत् — by him) · एकम् (printed एकं रथमास्थाय, split एकम् + रथम् + आस्थाय; acc. sg. m. of एक — a single) · रथम् (acc. sg. m. of रथ — chariot) · आस्थाय (absolutive of आ-√स्था — ascending, mounting) · जैत्रम् (acc. sg. m. of जैत्र — victorious) · हेमविभूषितम् (acc. sg. m. of हेमविभूषित, हेमन् + विभूषित — adorned with gold) · शस्त्रप्रतापेन (printed शसत्रप्रतापेन, read शस्त्रप्रतापेन; instr. sg. m. of शस्त्रप्रताप, शस्त्र + प्रताप — by the fiery splendour of his arms) · जिताः (printed जिता द्वीपाः, split जिताः + द्वीपाः, read जिताः; nom. pl. m. of जित — conquered) · द्वीपाः (nom. pl. m. of द्वीप — continents) · सप्त (nom. pl. m. of सप्तन् — seven) · जनेश्वर (voc. sg. m. of जनेश्वर, जन + ईश्वर — O lord of men)
 
@@ -193,7 +193,7 @@ Having conquered entire earth with all its mountains, woodlands, and forests, O 
 
 **Translation:** “Having conquered the entire earth with all its mountains, woodlands, and forests, O great king, he offered the imperial Rājasūya, that supreme sacrifice.
 
-**What happens:** having conquered the entire earth with all its mountains, woodlands, and forests, O great king, he offered the imperial Rājasūya, that supreme sacrifice.
+**What happens:** Great king, having subdued the whole earth — mountains, woods, and forests included — he offered the imperial Rājasūya, that supreme sacrifice.
 
 **Word-by-word:** सः (printed स निर्जित्य, split सः + निर्जित्य; nom. sg. m. of तत् — he) · निर्जित्य (absolutive of निर्-√जि — having conquered) · महीम् (printed महीं कृत्स्नां, split महीम् + कृत्स्नाम्; acc. sg. f. of मही — the earth) · कृत्स्नाम् (acc. sg. f. of कृत्स्न — entire) · सशैलवनकाननाम् (acc. sg. f. of सशैलवनकानन, स + शैल + वन + कानन — with all its mountains, woodlands, and forests) · आजहार (printed आजहार महाराज, split आजहार + महाराज; perf. 3 sg. of आ-√हृ — he offered, brought) · महाराज (voc. sg. m. of महाराज, महा + राजन् — O great king) · राजसूयम् (acc. sg. m. of राजसूय — the imperial Rājasūya) · महाक्रतुम् (acc. sg. m. of महाक्रतु, महा + क्रतु — that supreme sacrifice)
 
@@ -201,7 +201,7 @@ Having conquered entire earth with all its mountains, woodlands, and forests, O 
 
 **Translation:** “At his command all earthly kings brought tribute of boundless wealth, and those very monarchs served as attendants waiting upon the Brāhmaṇas at that sacrifice.
 
-**What happens:** at his command all earthly kings brought tribute of boundless wealth — and those very monarchs served as attendants waiting upon the Brāhmaṇas at that sacrifice.
+**What happens:** All earthly kings brought him boundless tribute at his command, and those monarchs themselves waited on the Brāhmaṇas at the sacrifice.
 
 **Word-by-word:** तस्य (gen. sg. m. of तत् — his) · सर्वे (printed सर्वें महीपालाः, split सर्वे + महीपालाः, read सर्वे; nom. pl. m. of सर्व — all) · महीपालाः (nom. pl. m. of महीपाल, मही + पाल — earthly kings) · धनानि (printed धनान्याजहरुः, split धनानि + आजहरुः; acc. pl. n. of धन — tribute, wealth) · आजहरुः (printed धनान्याजहराज्ञया, split धनानि + आजहरुः + आज्ञया; perf. 3 pl. of आ-√हृ — brought) · आज्ञया (instr. sg. f. of आज्ञा — at [his] command) · द्विजानाम् (gen. pl. m. of द्विज — upon the Brāhmaṇas) · परिवेष्टारः (printed परिवेष्टारस्तस्मिन्, split परिवेष्टारः + तस्मिन्; nom. pl. m. of परिवेष्टृ, परि + वेष्टृ — attendants waiting upon) · तस्मिन् (loc. sg. m. of तत् — at that) · यज्ञे (loc. sg. m. of यज्ञ — sacrifice) · च (indecl. — and) · ते (nom. pl. m. of तत् — those [monarchs]) · अभवन् (imperf. 3 pl. of √भू — served, became)
 
@@ -209,7 +209,7 @@ Having conquered entire earth with all its mountains, woodlands, and forests, O 
 
 **Translation:** “Having duly completed the sacrifice according to sacred ordinance, radiant King Hariścandra was consecrated in imperial sovereignty and shone in glory.
 
-**What happens:** having duly completed the sacrifice according to sacred ordinance, radiant King Hariścandra was consecrated in imperial sovereignty and shone in glory.
+**What happens:** Rite completed duly by sacred ordinance, radiant Hariścandra was consecrated emperor and shone in glory.
 
 **Word-by-word:** समाप्तयज्ञः (printed समाप्तयज्ञो विधिवत्, split समाप्तयज्ञः + विधिवत्; nom. sg. m. of समाप्तयज्ञ, समाप्त + यज्ञ — having duly completed the sacrifice) · विधिवत् (indecl. — according to sacred ordinance, duly) · हरिश्चन्द्रः (printed विधिवद्धरिश्चन्द्रः, split विधिवत् + हरिश्चन्द्रः, read हरिश्चन्द्रः; nom. sg. m. of हरिश्चन्द्र — Hariścandra) · प्रतापवान् (printed प्रतापवानभिषिक्तश्च, split प्रतापवान् + अभिषिक्तः + च; nom. sg. m. of प्रतापवत् — radiant) · अभिषिक्तः (nom. sg. m. of अभिषिक्त — consecrated) · च (indecl. — and) · शुशुभे (perf. 3 sg. ātm. of √शुभ् — shone) · साम्राज्येन (instr. sg. n. of साम्राज्य — in imperial sovereignty) · नराधिपः (printed नराधिपः at the verse end; nom. sg. m. of नराधिप, नर + अधिप — the sovereign of men)
 
@@ -217,7 +217,7 @@ Having conquered entire earth with all its mountains, woodlands, and forests, O 
 
 **Translation:** “Consecrated in that Rājasūya whose choicest sacrificial stipends had been fulfilled to perfection,
 
-**What happens:** consecrated in that Rājasūya whose choicest sacrificial stipends had been fulfilled to perfection —
+**What happens:** Consecrated in that Rājasūya, its choicest sacrificial fees fulfilled to perfection,
 
 **Word-by-word:** राजसूये (loc. sg. m. of राजसूय — in the Rājasūya) · अभिषिक्तः (printed राजसूयेऽभिषिक्तश्च, split राजसूये + अभिषिक्तः + च; nom. sg. m. of अभिषिक्त — consecrated) · च (indecl. — and) · समाप्तवरदक्षिणे (loc. sg. m. of समाप्तवरदक्षिण, समाप्त + वर + दक्षिण — whose choicest sacrificial stipends had been fulfilled to perfection)
 
@@ -225,7 +225,7 @@ Having conquered entire earth with all its mountains, woodlands, and forests, O 
 
 **Translation:** “That sovereign of men joyfully bestowed wealth upon all suppliants—fivefold more than whatever they asked of him at that rite!
 
-**What happens:** that sovereign of men joyfully bestowed wealth upon all suppliants — fivefold more than whatever they asked of him at that rite.
+**What happens:** that lord of men happily gave every petitioner five times what they asked at the rite.
 
 **Word-by-word:** प्रादात् (printed प्रादाच्च, split प्रादात् + च; aor. 3 sg. of प्र-√दा — bestowed) · च (indecl. — and) · द्रविणम् (acc. sg. n. of द्रविण — wealth) · प्रीत्या (instr. sg. f. of प्रीति — joyfully, with delight) · याचकानाम् (gen. pl. m. of याचक — upon all suppliants) · नरेश्वरः (printed नरेश्वरः यथोक्तवन्तः, split नरेश्वरः + यथोक्तवन्तः; nom. sg. m. of नरेश्वर, नर + ईश्वर — that sovereign of men) · यथोक्तवन्तः (printed यथोक्तवन्तस्ते, split यथोक्तवन्तः + ते; nom. pl. m. of यथोक्तवत्, यथा + उक्तवत् — whatever they asked) · ते (nom. pl. m. of तत् — they) · तस्मिन् (printed तस्मिंस्ततः, split तस्मिन् + ततः; loc. sg. m. of तत् — at that [rite]) · ततः (indecl. — then, more than that) · पञ्चगुणाधिकम् (acc. sg. n. of पञ्चगुणाधिक, पञ्चन् + गुण + अधिक — fivefold more)
 
@@ -302,3 +302,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 216–222: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=12 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 217–223 + OCR chunk even_0210-0224.txt (PDF pages 216–222). `render_extract --parva 2 --adhyaya 12 --lo 1 --hi 20` (saved trial_2_12_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 39, count 39 (39 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's stray leading "|" / "1" marks at vv. 11–13, 19 are absent from the store cells and were not introduced. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'almost entire host of earthly kings spoken of by you Hariścandra alone excepted'; 'Hariścandra conceived by dharma son Triśaṅku Satyavatī Kekaya lineage'; 'Viśvāmitra established Triśaṅku in heaven Hariścandra splendour Indra hall'); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (procedure exemplars, store census, md/OCR apparatus) 11.2s; composition 38.9s; inject+diff 0.3s; story_check 0.1s; grammar 1.6s; label-fix grammar reruns + pipeline-note update 4.0s; total accounted to final grammar pass 56.4s. story_check PASS; story_check --grammar PASS: scored=238 agree=212 limitation=2 mismatch=0 lacuna=0 no_parse=24 coverage=99.6% (tagged 238, skipped 1) of-parsed=99.1%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 19 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

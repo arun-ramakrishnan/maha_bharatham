@@ -244,6 +244,7 @@ The cosmology is cyclical and not linear: creation (14–15), dissolution (16), 
 **Bhīṣma** — the reciter. He bows (नाम्रा, 7), addresses Śiśupāla as well as the king (7), speaks from pity (करुणाम्, 8) and tells what others cannot (5).
 **Śiśupāla** — the silent addressee. Named only as चेदिराजम्, king of the Cedi (7); he is the one the teaching is aimed at.
 **Vāsudeva / Nārāyaṇa** — the subject. Present in the hall as Vāsudeva (5), described as the thousand-headed Puruṣa who alone abides at dissolution (11–17).
+**Brahmā** — created in the waters (14), maker of all worlds (15), and dissolved at the deluge (16): the cosmic frame within which the creation account moves.
 
 ### Themes
 
@@ -262,21 +263,19 @@ Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=43, v
 
 ### Embedding-confirmed resonances
 
-- 2.41.30 (sana sim 0.817) — relation: "the Blessed Lord Keśava is the supreme Head!" — Bhīṣma's earlier answer in the same key: Kṛṣṇa as the head of all worlds, now enlarged into the cosmic body (ऊर्ध्वं तिर्यगधश्चैव यावती जगतो गतिः, 30).
-- 2.47.26 (sana sim 0.800) — relation: "Within His body one beholds the entire universe gathered together" — the same doctrine of the cosmos as God's body, later told of a theophany (तस्य गात्रे जगत्सर्वमानीतमधिपश्यति, 26).
-- 2.3.15 (sana sim 0.800) — relation: "having created all the worlds, abides in fierce effulgence, worshipped by thousands of attendant spirits" — Nārada's earlier description of the same Lord's abode (यत्र भूतपतिः सृष्टा सर्वाल्लोकान्सनातनः, 15).
-- 2.50.44 (sana sim 0.758) — relation: "for the welfare of all worlds is this manifestation of the Great-Souled One" — the phrase that governs every manifestation Bhīṣma lists (अयं लोकहितार्थाय प्रादुर्भावो महात्मनः, 44).
-- 2.36.11 (sana lex) — relation: "the very source of origination and dissolution" — a pradakṣiṇā name for Keśava, the same two acts as vv. 14–16 (प्रभवश्चाप्ययश्च ह, 11).
-- 2.45.6 (sana lex) — relation: "Whose tongue is Agni, whose bristles are _darbha_ grass, whose head is Brahmā" — a later body-cosmos in the same manner as v. 18 (अग्निजिङ्लो दर्भरोमा ब्रह्मशीर्षों महातपाः, 6).
-- 2.68.1 (sana sim 0.883) — relation: "The very instant he heard those words of Bhīṣma, the Cedi king of vast prowess" — what the Cedi does once Bhīṣma's discourse ends (वचः श्रुत्वैव भीष्मस्य चेदिराडुरुविक्रमः, 1).
-- 2.51.1 (sana lex) — relation: "addressed Bhīṣma once again" — the next round of the king's questioning, after the theophany (आबभाषे पुनर्भीष्मं धर्मराजो युधिष्ठिरः, 1).
-- 2.41.5 (sana sim 0.806) — relation: "For Bhīṣma truly knows Kṛṣṇa in His real essence" — the credential on which this whole recital rests (वेद तत्त्वेन कृष्णं हि भीष्मश्चेदिपते भृशम्, 5).
-- [mantraparva_2_3_1-20.md](mantraparva_2_3_1-20.md) § Storyline (katha sim 0.678) — relation: Nārada names the dwelling where Nara and Nārāyaṇa are worshipped — the God Bhīṣma describes at the turning of a thousand ages.
-- [mantraparva_2_8_21-41.md](mantraparva_2_8_21-41.md) § Storyline (katha sim 0.705) — relation: a roll of the dwellers in a divine hall — the same enumerative manner as the thousand-named Puruṣa.
-- Katha sims are weak (0.68–0.71) and return nothing from Adhyāyas 39–45; the verse leg carries this file.
+- 2.43.18 (sana sim 0.817) — "“Heaven is His head, O king, the sky His navel, and the earth His two feet; the twin Aśvins are the deities in His ears, and the moon and sun His two eyes." (शिरस्तस्य दिवं राजन्नाभिः खं चरणौ मही। अश्चिनौ कर्णयोर्देवौ चक्षुषी शशिभास्करौ ॥ १८ ॥) — heaven His head, earth His feet — the cosmos-as-body theme stated (th. 2.43.18).
+- 2.44.1 (sana sim 0.810) — "_Bhīṣma spoke:_ “That very blessed Lord and Master, the Unmanifest abiding in manifest form, became Nara and Nārāyaṇa, O Yudhiṣṭhira—even Hari Himself." (अव्यक्तो व्यक्तलिङ्गस्थो य एव भगवान्प्रभुः। नरनारायणो भूत्वा हरिरासीद्युधिष्ठिर ॥ १ ॥) — the Unmanifest abiding in manifest form become Nara-Nārāyaṇa — the thesis verse of th. 2.43.10.
+- 2.43.14 (sana sim 0.795) — "“First did that Sovereign Nārāyaṇa bring forth the cosmic waters; and then, within those waters, the blessed Lord Himself brought forth Brahmā." (असृजत्सलिलं पूर्वं स च नारायणः प्रभुः। ततस्तु भगवांस्तोये ब्रह्माणमसृजत्स्वयम् ॥ १४ ॥) — Nārāyaṇa brings forth the waters, then Brahmā within them — the creation sequence this file narrates.
+- 2.41.30 (sana sim 0.786) — "“Upward, across, and downward—as far as the entire expanse of the universe extends, throughout all worlds together with the gods, the Blessed Lord Keśava is the supreme Head!”" (ऊर्ध्वं तिर्यगधश्चैव यावती जगतो गतिः। सदेवकेषु लोकेषु भगवान्केशवो मुखम् ॥ ३० ॥) — upward, across, downward — Keśava's expanse framing the all-strung-on-him claim.
+- 2.47.12 (sana sim 0.772) — "“That little child—the all-subduing Lord—encompassed heaven, the middle sky, and the earth alike with His three strides, O lord of the people." (स शिशुः सदिवं खं च पृथिवीं च विशाम्पते। त्रिभिर्विक्रमणैश्चैव सर्वमाक्रमताभिभूः ॥ १२ ॥) — three strides encompassing heaven, sky, earth — the cosmic body in act.
+- 2.47.20 (sana sim 0.775) — "“As He strode across the firmament, they were stationed, so it is told, at His navel; and as He strode onward to the highest realm, the two luminaries stood at His knees.”" (नभस्तु क्रममाणस्य नाभ्यां किल तदा स्थितौ। परमाक्रममाणस्य नानुभ्यां तौ व्यवस्थितौ ॥ २० ॥) — stationed at His navel as He strodes — navel imagery answering th. 2.43.18.
+- 2.43.27 (sana sim 0.778) — "“For the welfare of all worlds abides upon the Ocean of Milk. Brahmā is indeed the Grandsire of all the worlds and of every living realm;" (स लोकानां हितार्थाय क्षीरोदे वसति प्रभुः। ब्रह्मा च सर्वलोकानां लोकस्य च पितामहः ॥ २७ ॥) — on the Ocean of Milk for the welfare of all worlds — the abiding Lord behind the dissolution.
+- 2.43.5 (sana sim 0.776) — "“Before the very eyes of Vāsudeva—who sat radiant as the hundred-sacrificing Indra among the gods—he recounted, O lord of men, those wondrous deeds beyond the reach of any" (समक्षं वासुदेवस्य देवस्येव शतक्रतोः। कर्माण्यसुकराण्यन्यैराचचक्षे जनाधिप ॥ ५ ॥) — deeds recounted before Vāsudeva radiant as Indra — the hall setting of the teaching.
 
 ### Pipeline note
 
 Rendered 2026-12-17 (agent.render/v1, Lane 1 subagent) from shlokas.duckdb parva=2 adhyaya=43 verses 1–20 (store cells verbatim, blockquotes injected programmatically by /mnt/data/tmp/opencode/lane1/build4344.py) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 43) + OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt, even_0754-0768.txt. `render_extract --parva 2 --adhyaya 43 --lo 1 --hi 28` (saved /mnt/data/tmp/opencode/lane1/2_43_extract.txt) reported missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none. Store census: adhyāya 43 = 28 verses. `render_resync --parva 2` run after composition (no drift in this file). Resonances: `sana_query.py --parva 2 --topk 14` and `katha_query.py --parva 2 --topk 14`; every quoted English line and Devanāgarī snippet was re-read from the store cell before use; verses whose Sanskrit was not re-read are quoted without Sanskrit.
 
 Store repairs by the main session (logged in Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json, backup db-backups/shlokas_backup.pre-2.43-44fix.db): 2.43.9 speaker-heading debris stripped — the OCR source gives only the first half-verse, so the second pāda is absent; 2.43.10 first half restored from the OCR chunk. This file was patched from the repaired cells (blockquote, Word-by-word, prose) and re-gated.
+Bulk-judge fix (2026-12-18): added a Brahmā study (vv.14–16).
+Resonance refresh (2026-12-19, sana leg): 8 bullets re-verified against store; katha leg deferred pending katha-fresh.

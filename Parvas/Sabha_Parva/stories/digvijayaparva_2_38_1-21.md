@@ -266,6 +266,7 @@ From there the adhyāya turns to abundance: kings vying in gems (13–15), a hal
 **Vidura** — the steward, सर्वधर्मवित्, 'knower of every dharma' (10), set over expenses: the honest purse.
 **Kuntī and Gāndhārī** — the two queens, set over the honouring of the royal women (11): the Pāṇḍu and Dhṛtarāṣṭra houses joined in one office.
 **Sañjaya, Kṛpa, Aśvatthāman, Yuyutsu, Arjuna** — Sañjaya honours the visiting kings (7), Kṛpa keeps bullion and fees (8), Aśvatthāman receives the Brāhmaṇas (6), Yuyutsu runs the dining rows (5), Arjuna stands by Kṛṣṇa (11).
+**The four elders** — Bāhlika, Dhṛtarāṣṭra, Somadatta and Jayadratha, escorted in by Nakula like masters of the house (9): the senior Kuru generation whose presence turns Nakula's report into a court matter.
 
 ### Themes
 
@@ -284,22 +285,19 @@ Store cells from Parvas/database/shlokas.duckdb (parva=2, adhyaya=38, verses 1�
 
 ### Embedding-confirmed resonances
 
-- 2.40.12 (sana sim 0.808) — forward rupture: Śiśupāla demands "While Duryodhana … sits present here, and Kṛpa, preceptor of the Bhāratas — how have you honored Kṛṣṇa?" — the very men posted in 2.38.7–10 turned into the argument against the feet-washer's honour (कृपे च भारताचार्ये कथं कृष्णस्त्वयाऽर्चितः).
-- 2.65.4 (sana sim 0.801) — echo of the foot-water: the king "offered water for the feet first to this wicked-souled one" — the gesture Kṛṣṇa performs himself in 2.38.12 handed back to him as an insult by another.
-- 2.2.26 (sana sim 0.812) — echo: Govinda "saluted him and clasped his feet; and the King of Dharma raised Keśava up" — the god at the feet, as in चरणक्षालने कृष्णो ब्राह्मणानां स्वयं ह्यभूत् (12).
-- 2.72.33 (sana sim 0.825) — extension of Arjuna's station: Yudhiṣṭhira "together with his brothers, followed mighty Vāsudeva on foot" — the whole family where Arjuna stood beside Kṛṣṇa (तिष्ठेत्कृष्णान्तिके, 11).
-- 2.71.24 (sana sim 0.812) — payoff of the postings: "all sixteen officiating priests duly performed each his appointed office" — the principle of यथायोगमधिकारेषु (4) at the rite's end.
-- 2.62.10 (sana sim 0.811) — payoff of Sañjaya's charge: Sahadeva "having honored all who were worthy of honor … brought that rite to its completion" — प्रतिपूजार्थम् (7) fulfilled.
-- 2.12.22 (sana lex) — echo of the satiety: honoured "with manifold foods and dainties … sated with floods of gems" — the अन्नवान्बहुभक्ष्यश्च and रत्नोपहार of verse 19.
-- 2.4.7 (sana lex) — echo of the dining rows: the king's entry "after feasting ten thousand Brāhmaṇas" — Yuyutsu's oversight (5) seen from the hall.
-- 2.90.91 (sana lex) — dark echo of the food office: Karṇa "commanded Duḥśāsana: 'Lead this slave-woman Kṛṣṇā into the house!'" — the keeper of delicacies (6) in the outrage to come.
-- 2.76.1 (sana lex) — seed of envy: Śakuni "having witnessed that Rājasūya … in the company of Duryodhana" — the receiver of tribute (10) watched.
-- 2.2.9 (sana sim 0.807) — echo of the framing: Kṛṣṇa "encircled by those five brothers, shone like Indra" — the public god of सर्वलोकसमावृत्तः (12).
-- [digvijayaparva_2_26_1-13.md](digvijayaparva_2_26_1-13.md) § Storyline (katha sim 0.683) — the road in: Jarāsandha dead and the captive kings freed — the visitors Sañjaya now honours (7) are those same monarchs.
-- [digvijayaparva_2_29_1-20.md](digvijayaparva_2_29_1-20.md) § 2.29.11-15 (katha lex) — tribute accepted and celestial jewels — the gems the kings now vie in pouring out (14–15).
-- [mantraparva_2_4_1-20.md](mantraparva_2_4_1-20.md) § Story Analysis (katha lex) — Maya's hall and its splendour — the building verse 17 finds shining, filled at last.
-- [digvijayaparva_2_27_1-25.md](digvijayaparva_2_27_1-25.md) § Story Analysis (katha lex) — the eastern campaign's tribute gathered — wealth arriving at the office of Kṛpa (8).
+- 2.85.36 (sana sim 0.743) — "“who drink milk and feast upon choice _śāli_ rice—sixty thousand such heroes, all broad of chest! This, O king, is my wealth—with this I wager against you!” _†_ " (क्षीरं पिबन्तस्तिष्ठन्ति भुञ्जानाः शालितपण्डुलान्। षष्टिस्तानि सहस्राणि सर्वे विपुलवक्षसः। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ ३६ ॥) — echoes this file theme: Vying:.
+- 2.57.34 (sana sim 0.742) — "a full yojana in length and breadth and wrought of every gem for the all-pervading Lord. For all these mansions were fashioned golden-shafted standards bearing banners;" (योजनायतविष्कम्भं सर्वरन्नमयं विभोः। तेषां तु विहिताः सर्वे रुक्मदण्डाः पताकिनः ॥ ३४ ॥) — echoes this file theme: Vying:.
+- 2.65.1 (sana sim 0.737) — "Śiśupāla spoke: High in my esteem stands that mighty king Jarāsandha, who disdained to do battle with this man, declaring in the field of war: ’He is but a servant!’" (स मे बहुमतो राजा जरासन्धो महाबलः। योऽनेन युद्धं नेयेष दासोऽयमिति संयुगे ॥ १ ॥) — echoes this file theme: Surrender as authority:.
+- 2.39.43 (sana sim 0.736) — "“Let an _Arghya_ be brought forth for each of them individually, O king; and first let it be presented to the foremost and worthiest among them all.”" (एषामेकैकशो राजन्नर्घ आनीयतामिति। अथ तैषां वरिष्ठाय समर्थायोपनीयताम् ॥ ४३ ॥) — echoes this file theme: Surrender as authority:.
+- 2.38.19 (sana sim 0.735) — "He gratified all people with every abundant object of desire; rich in food and varied delicacies, thronged with guests who had feasted to their fill, and crowned with" (सर्वाञ्जनान्सर्वकामैः समृद्धैः समतर्पयत्। अन्नवान्बहुभक्ष्यश्च भुक्तवञ्जनसंवृतः। रत्नोपहारसम्पन्नो बभूव स समागमः ॥ १९ ॥) — echoes this file theme: Vying:.
+- 2.8.5 (sana sim 0.734) — "“All objects of desire abide there, both celestial and human, along with abundant and savory foods—both delicacies to chew and rich staples to eat, O subduer of foes." (सर्वे कामाः स्थितास्तस्यां ये दिव्या ये च मानुषाः। रसवच्च प्रभूतं च भक्ष्यं भोज्यमरिन्दम ॥ ५ ॥) — echoes this file theme: Vying:.
+- 2.13.40 (sana sim 0.733) — "desiring the welfare of all the worlds, Pārtha reflected deeply, weighing the measure of his strength and resources, place and time, expenditure and revenue." (भूयो विममृशे पार्थो लोकानां हितकाम्यया। सामर्थ्ययोगं सम्प्रक्ष्य देशकालौ व्ययागमौ ॥ ४० ॥) — echoes this file theme: Vying:.
+- 2.68.6 (sana sim 0.732) — "Filled with rage and arrayed for battle with all the kings, that Sunītha marched swiftly forth, bent upon destroying the sacrifice of the Pāṇḍavas." (स रणायैव सङ्काद्धः सन्नद्धः सर्वराजभिः। सुनीथः प्रययौं क्षिप्रं पार्थयज्ञजिघांसया ॥ ६ ॥) — echoes this file theme: Vying:.
+- 2.7.16 (sana sim 0.731) — "“Sahadeva and Sunītha, and Vālmīki of mighty austerity; Samīka and Satyavāc, and Pracetas true to his vow;" (सहदेवः सुनीथश्च वाल्मीकिश्च महातपाः। समीकः सत्यवाक्यैव प्रचेताः सत्यसङ्गरः ॥ १६ ॥) — echoes this file theme: Vying:.
 
 ### Pipeline note
 
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
 Rendered 2026-12-17 (agent.render/v1, main session, inline) from shlokas.duckdb parva=2 adhyaya=38 verses 1–21 (store cells verbatim, blockquotes injected programmatically from the store) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 38, pages 688–694) + OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0674-0688.txt, even_0690-0704.txt. `render_extract --parva 2 --adhyaya 38 --lo 1 --hi 21` (saved /mnt/data/tmp/opencode/t2_38_extract.txt) after the three cell repairs: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none. Adhyāya census verified in store: 21 verses; single COVERAGE row 2.38.1–21. Blockquote-vs-store drift checked after composition with `render_resync --parva 2`. Resonances: filled 2026-12-17 — sana leg via `sana_query.py --parva 2`; katha leg via `katha_query.py --parva 2` against the converged index. TIMING: extract+repair of 3 store cells (2.38.1, 5, 11) 40 s · apparatus 25 s · composition ~3 min · grammar repair ~30 s · gate+resonances ~1 min · total ≈ 5 min 40 s (inline, main session).
+Bulk-judge fix (2026-12-18): added a grouped study for the four v.9 elders brought in by Nakula.

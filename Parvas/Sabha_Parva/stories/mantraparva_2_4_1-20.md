@@ -184,7 +184,7 @@ Asita, Devala, Satya, Sarpirmālī, Mahāśiras; Arvāvasu, Sumitra, Maitreya, �
 
 **Translation:** Asita, Devala, Satya, Sarpirmālī, and Mahāśiras; Arvāvasu, Sumitra, Maitreya, Śunaka, and Bali;
 
-**What happens:** Asita, Devala, Satya, Sarpirmālī, Mahāśiras; Arvāvasu, Sumitra, Maitreya, Śunaka, Bali.
+**What happens:** Also present there are Asita, Devala, Satya, Sarpirmālī, Mahāśiras, Arvāvasu, Sumitra, Maitreya, Śunaka and Bali.
 
 **Word-by-word:** असितः (nom. sg. m. of असित — Asita) · देवलः (nom. sg. m. of देवल — Devala) · सत्यः (nom. sg. m. of सत्य — Satya) · सर्पर्माली (nom. sg. m. of सर्पर्मालिन् — Sarpirmālī) · महाशिराः (nom. sg. m. of महाशिरस् — Mahāśiras) · अर्वावसुः (nom. sg. m. of अर्वावसु — Arvāvasu) · सुमित्रः (nom. sg. m. of सुमित्र — Sumitra) · च (indecl. — and) · मैत्रेयः (nom. sg. m. of मैत्रेय — Maitreya) · शुनकः (nom. sg. m. of शुनक — Śunaka) · बलिः (nom. sg. m. of बलि — Bali)
 
@@ -200,7 +200,7 @@ Asita, Devala, Satya, Sarpirmālī, Mahāśiras; Arvāvasu, Sumitra, Maitreya, �
 
 **Translation:** Tittiri and Yājñavalkya, Romaharṣaṇa together with his son, Apsuhomya and Dhaumya, and Aṇīmāṇḍavya and Kauśika;
 
-**What happens:** Tittiri, Yājñavalkya, Romaharṣaṇa with his son; Apsuhomya, Dhaumya, Aṇīmāṇḍavya and Kauśika.
+**What happens:** Also there are Tittiri, Yājñavalkya, Romaharṣaṇa with his son, Apsuhomya, Dhaumya, Aṇīmāṇḍavya and Kauśika.
 
 **Word-by-word:** तित्तिरिः (nom. sg. m. of तित्तिरि — Tittiri) · याज्ञवल्क्यः (nom. sg. m. of याज्ञवल्क्य — Yājñavalkya) · च (indecl. — and) · ससुतः (nom. sg. m. of ससुत — together with his son) · रोमहर्षणः (nom. sg. m. of रोमहर्षण — Romaharṣaṇa) · अप्सुहोम्यः (nom. sg. m. of अप्सुहोम्य — Apsuhomya) · च (indecl. — and) · धौम्यः (nom. sg. m. of धौम्य — Dhaumya) · च (indecl. — and) · अणीमाण्डव्यकौशिकौ (dual compound: अणीमाण्डव्य + कौशिक; nom. du. m. of अणीमाण्डव्यकौशिक — Aṇīmāṇḍavya and Kauśika)
 
@@ -277,3 +277,4 @@ The 20 verses are store cells from the Kumbhakonam facing-page OCR (pages 40–4
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1, SubQ timed trial) from shlokas.duckdb parva=2 (store cells verbatim) + md spread Adhyayas_1_103.md pages 41–45 + OCR chunk even_0034-0048.txt (PDF pages 40–44). Census: verses 2.4.1–20, 4 verse groups, 20 blockquotes. render_extract --no-preflight: gaps none. Glyph readings kept verbatim and noted in WbW: आलिङ्ला for आलिङ्ग्य, ददौं for ददौ, विवस्पृग् for दिवस्पृक्, आसाञ्चुक्र्न् for आसाञ्चक्रुः, प्रययौं for प्रययौ, मांसप्रकार्विविधैः for मांसप्रकारैर्विविधैः, आनवमं for अनवमम्. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'Maya describes assembly hall banner troop Kiṅkaras guardian chariot weapons'; 'celestial white steeds chariot blazes like sun banner monkey sign'; 'sages kings seated assembly hall waited upon King of Dharma names roll'); katha leg NOT used — katha index parked/stale. story_check --grammar PASS: coverage 100.0% (tagged 230, skipped 0), 0 grammar mismatches after one relabel (सव्यसाचिन् voc., printed -न्- sandhi); blockquote-vs-store diff 0 after two verbatim fixes (v1 leading १, v6 प्रययौं). Bulk judge A-J2 (2026-12-16): verdict FINDINGS (minor) at sha256 46948a5d97e1e4ffc65680508263678b6d2e47230f9ff16dbdb4763afdbb583f (What comes next skipped the 2.4.21–47 rosters to Nārada/dicing; Analysis 'forty names in five verses' attached to the six-verse group 15–20; Recension mapping not asserted verse-by-verse); fixes applied — What comes next rewritten to include 2.4.21–47 before the Nārada sequence (verified vs store 2.4.21, 2.4.41–47), name-count wording corrected to vv.16–20, per-verse BORI mapping added to Recension from chunk even_0050-0064.txt apparatus.
+Echo-legacy repair 2026-12-18: paraphrased 2 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

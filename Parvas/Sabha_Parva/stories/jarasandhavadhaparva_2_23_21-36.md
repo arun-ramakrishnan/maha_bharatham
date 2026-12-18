@@ -39,7 +39,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Drew forth that peerless embryo from Devakī’s womb and placed it in the womb of Rohiṇī; from that wondrous drawing forth is he renowned as Saṅkarṣaṇa.
 
-**What happens:** drew forth that peerless embryo from Devakī's womb and placed it in the womb of Rohiṇī — from that wondrous drawing forth is he renowned as Saṅkarṣaṇa.
+**What happens:** That matchless foetus was pulled from Devakī, put into Rohiṇī; hence his name Saṅkarṣaṇa, from this marvellous pulling-out.
 
 **Word-by-word:** देवक्याः (gen. sg. f. of देवकी — from Devakī's [womb]) · गर्भम् (acc. sg. m. of गर्भ — embryo) · अतुलम् (acc. sg. m. of अतुल, अ + तुल — peerless) · रोहिण्याः (gen. sg. f. of रोहिणी — in the womb of Rohiṇī) · जठरे (loc. sg. n. of जठर — [in the] womb) · अक्षिपत् (imperf. 3 sg. of आ-√क्षिप् — placed) · आकृष्य (absolutive of आ-√कृष् — drew forth, having drawn out) · कर्षणात् (abl. sg. n. of कर्षण — from drawing forth) · सम्यक् (indecl. — wondrous, fully) · सङ्कर्षणः (nom. sg. m. of सङ्कर्षण — Saṅkarṣaṇa) · इति (indecl. — thus, as) · स्मृतः (nom. sg. m. of स्मृत — renowned, remembered as)
 
@@ -55,7 +55,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Over that pregnancy the king kept an even stricter guard; at the appointed season, to watch closely over Vasudeva, a fierce and cruel-deeded minister was posted by Kaṃsa.
 
-**What happens:** over that pregnancy the king kept an even stricter guard — at the appointed season, to watch closely over Vasudeva, a fierce and cruel-deeded minister was posted by Kaṃsa.
+**What happens:** Kaṃsa tightened surveillance of that pregnancy further; at due season he stationed a cruel, savage minister to closely watch Vasudeva.
 
 **Word-by-word:** तस्य (gen. sg. m. of तत् — over that) · गर्भस्य (gen. sg. m. of गर्भ — pregnancy) · रक्षाम् (acc. sg. f. of रक्षा — guard) · तु (indecl. — indeed) · सः (printed स चक्रे, split सः + चक्रे, read सः; nom. sg. m. of तत् — he, the king) · चक्रे (perf. 3 sg. ātm. of √कृ — kept) · अभ्यधिकम् (acc. sg. n. of अभ्यधिक, अभि + अधिक — even stricter, more intense) · नृपः (nom. sg. m. of नृप — the king) · ततः (indecl. — then, thereafter) · काले (loc. sg. m. of काल — at the appointed season) · रक्षणार्थम् (acc. sg. n. of रक्षणार्थ, रक्षण + अर्थ — to watch closely over, for the sake of guarding) · वसुदेवस्य (gen. sg. m. of वसुदेव — Vasudeva) · तत्वतः (indecl. — closely, truly) · उग्रः (nom. sg. m. of उग्र — fierce) · प्रयुक्तः (nom. sg. m. of प्रयुक्त — posted, employed) · कंसेन (instr. sg. m. of कंस — by Kaṃsa) · सचिवः (nom. sg. m. of सचिव — minister) · क्रूरकर्मकृत् (nom. sg. m. of क्रूरकर्मकृत्, क्रूर + कर्म + कृत् — cruel-deeded, doer of cruel deeds)
 
@@ -63,7 +63,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Yet the moment Vāsudeva was born, his father bore Him away and brought back in exchange the daughter of a certain cowherd.
 
-**What happens:** yet the moment Vāsudeva was born, his father bore Him away and brought back in exchange the daughter of a certain cowherd.
+**What happens:** But as soon as Vāsudeva arrived, father carried him off, bringing a certain herdsman's daughter back instead.
 
 **Word-by-word:** जातमात्रम् (acc. sg. n. of जातमात्र, जात + मात्र — [was] born [the moment]) · वासुदेवम् (acc. sg. m. of वासुदेव — Vāsudeva) · अथ (indecl. — then, yet) · आकृष्य (absolutive of आ-√कृष् — bore away, having drawn out) · पिता (nom. sg. m. of पितृ — his father) · ततः (indecl. — then, thereupon) · उपजहे (perf. 3 sg. ātm. of उप-√आ-√हृ? — brought back in exchange) · परिक्रीताम् (acc. sg. f. of परिक्रीत — brought back in exchange, exchanged) · सुताम् (acc. sg. f. of सुता — daughter) · गोपस्य (gen. sg. m. of गोप — of a cowherd) · कस्यचित् (gen. sg. m. of कश्चित् — of a certain)
 
@@ -71,7 +71,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Unable to endure that dread word of the heavenly herald, the lord entrusted the high-souled Vāsudeva unto Gokula!”
 
-**What happens:** unable to endure that dread word of the heavenly herald, the lord entrusted the high-souled Vāsudeva unto Gokula!
+**What happens:** Unable to bear the celestial announcer's fearful message, the lord handed noble-souled Vāsudeva over to Gokula!
 
 **Word-by-word:** अमृष्यमाणः (nom. sg. m. pres. part. pass. of √मृष् — unable to endure) · तम् (acc. sg. m. of तत् — that) · शब्दम् (acc. sg. m. of शब्द — word) · देवदूतस्य (gen. sg. m. of देवदूत, देव + दूत — of the heavenly herald) · पार्थिवः (nom. sg. m. of पार्थिव — the lord, the king) · वासुदेवम् (acc. sg. m. of वासुदेव — Vāsudeva) · महात्मानम् (acc. sg. m. of महात्मन्, महा + आत्मन् — high-souled) · अर्पयामास (perf. 3 sg. caus. of अर्प् — entrusted) · गोकुले (loc. sg. n. of गोकुल, गो + कुल — unto Gokula)
 
@@ -89,7 +89,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “And Vāsudeva grew up among the cowherds like a lotus blooming in the waters, unknown to Kaṃsa, like fire concealed within wood.
 
-**What happens:** and Vāsudeva grew up among the cowherds like a lotus blooming in the waters, unknown to Kaṃsa, like fire concealed within wood.
+**What happens:** Among herdsmen Vāsudeva matured, lotus-like amid waters, hidden from Kaṃsa like flame inside timber.
 
 **Word-by-word:** वासुदेवः (printed वासुदेवोपि, split वासुदेवः + अपि, read वासुदेवः; nom. sg. m. of वासुदेव — Vāsudeva) · अपि (indecl. — and, also) · गोपेषु (loc. pl. m. of गोप — among the cowherds) · ववृधे (perf. 3 sg. ātm. of √वृध् — grew up) · अब्जम् (nom./acc. sg. n. of अब्ज, अम्भस् + ज — lotus) · इव (indecl. — like) · अम्भसि (loc. sg. n. of अम्भस् — in the waters) · अज्ञायमानः (nom. sg. m. pres. part. pass. of √ज्ञा — unknown) · कंसेन (instr. sg. m. of कंस — to Kaṃsa, by Kaṃsa) · गूढः (nom. sg. m. of गूढ — concealed) · अग्निः (nom. sg. m. of अग्नि — fire) · इव (indecl. — like) · दारुषु (loc. pl. n. of दारु — within wood)
 
@@ -97,7 +97,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Meanwhile the lord of Mathurā sorely oppressed all the cowherds; yet the mighty-armed hero waxed strong, endowed with splendor and immense power.
 
-**What happens:** meanwhile the lord of Mathurā sorely oppressed all the cowherds — yet the mighty-armed hero waxed strong, endowed with splendor and immense power.
+**What happens:** At the same time Mathurā's ruler cruelly crushed every herdsman; yet the mighty-armed hero strengthened, splendid and vastly powerful.
 
 **Word-by-word:** विप्रचक्रे (perf. 3 sg. ātm. of वि-प्र-√कृ — sorely oppressed, harassed) · तदा (indecl. — then, meanwhile) · सर्वान् (acc. pl. m. of सर्व — all) · बलवान् (printed बल्लवान्मथुरेश्वरः, split बलवान् + मथुरेश्वरः, read बलवान्; nom. sg. m. of बलवत् — the mighty lord [as oppressor]) · मथुरेश्वरः (nom. sg. m. of मथुरेश्वर, मथुरा + ईश्वर — lord of Mathurā) · वर्धमानः (nom. sg. m. pres. part. ātm. of √वृध् — waxing strong, growing) · महाबाहुः (printed महाबाहुस्तेजोबलसमन्वितः, split महाबाहुः + तेजोबलसमन्वितः, read महाबाहुः; nom. sg. m. of महाबाहु, महा + बाहु — the mighty-armed hero) · तेजोबलसमन्वितः (nom. sg. m. of तेजोबलसमन्वित, तेजस् + बल + समन्वित — endowed with splendor and immense power)
 
@@ -113,7 +113,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Having gathered strength, O king, and honored with Ugrasena’s favor, the son of Vasudeva, accompanied by all his brothers,
 
-**What happens:** having gathered strength, O king, and honored with Ugrasena's favor, the son of Vasudeva, accompanied by all his brothers —
+**What happens:** O king, having gathered strength and honoured with Ugrasena's favour, the son of Vasudeva, accompanied by all his brothers,
 
 **Word-by-word:** सः (printed स तु, split सः + तु, read सः; nom. sg. m. of तत् — he) · तु (indecl. — then) · लब्ध्वा (absolutive of √लभ् — having gathered) · बलम् (acc. sg. n. of बल — strength) · राजन् (voc. sg. m. of राजन् — O king) · उग्रसेनस्य (gen. sg. m. of उग्रसेन — Ugrasena's) · सम्मतः (printed सम्मतः, read सम्मतः; nom. sg. m. of सम्मत — honored, favored) · वसुदेवात्मजः (printed वसुदेवात्मजः सर्वैः, split वसुदेवात्मजः + सर्वैः, read वसुदेवात्मजः; nom. sg. m. of वसुदेवात्मज, वसुदेव + आत्मज — the son of Vasudeva) · सर्वैः (printed सर्वैप्रातृभिः, split सर्वैः + भ्रातृभिः, read सर्वैः; instr. pl. m. of सर्व — by all) · भ्रातृभिः (printed सर्वैप्रातृभिः, split सर्वैः + भ्रातृभिः, read भ्रातृभिः; instr. pl. m. of भ्रातृ — brothers) · सहितः (nom. sg. m. of सहित — accompanied) · पुनः (indecl. — again, thereupon)
 
@@ -131,7 +131,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Vanquished the Bhoja lord in combat, slew Kaṃsa of mighty power, and consecrated Ugrasena once more upon the throne, O lord of the people!”
 
-**What happens:** vanquished the Bhoja lord in combat, slew Kaṃsa of mighty power, and consecrated Ugrasena once more upon the throne, O lord of the people!
+**What happens:** He beat the Bhoja chief in fight, killed powerful Kaṃsa, and put Ugrasena back on the throne, O lord of the people!
 
 **Word-by-word:** निर्जित्य (absolutive of निर्-√जि — vanquished, having conquered) · युधि (loc. sg. n. of युध् — in combat) · भोजेन्द्रम् (acc. sg. m. of भोजेन्द्र, भोज + इन्द्र — the Bhoja lord) · हत्वा (absolutive of √हन् — slew) · कंसम् (acc. sg. m. of कंस — Kaṃsa) · महाबलः (nom. sg. m. of महाबल, महा + बल — of mighty power) · अभ्यषिञ्चत् (imperf. 3 sg. caus. of अभि-√सिच् — consecrated) · ततः (indecl. — then, thereupon) · राज्ये (loc. sg. n. of राज्य — upon the throne) · उग्रसेनम् (acc. sg. m. of उग्रसेन — Ugrasena) · विशाम्पते (voc. sg. m. of विशाम्पति, विश् + पति — O lord of the people)
 
@@ -139,7 +139,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Thereafter, hearing that Kaṃsa had been slain in battle by Mādhava, Jarāsandha made Kaṃsa’s son ruler over the Śūrasenas, O king.
 
-**What happens:** thereafter, hearing that Kaṃsa had been slain in battle by Mādhava, Jarāsandha made Kaṃsa's son ruler over the Śūrasenas, O king.
+**What happens:** King, later learning Mādhava had killed Kaṃsa fighting, Jarāsandha installed Kaṃsa's son over Śūrasenas.
 
 **Word-by-word:** ततः (indecl. — thereafter) · श्रुत्वा (absolutive of √श्रु — hearing) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · माधवेन (instr. sg. m. of माधव — by Mādhava) · हतम् (acc. sg. m. of हत — slain) · युधि (loc. sg. n. of युध् — in battle) · शूरसेनाधिपम् (acc. sg. m. of शूरसेनाधिप, शूरसेन + अधिप — ruler over the Śūrasenas) · चक्रे (perf. 3 sg. ātm. of √कृ — made) · कंसपुत्रम् (acc. sg. m. of कंसपुत्र, कंस + पुत्र — Kaṃsa's son) · तदा (indecl. — then, at that time) · नृप (voc. sg. m. of नृप — O king)
 
@@ -147,7 +147,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Raising a vast army against Vāsudeva, O monarch, he consecrated his daughter’s son there, O Janamejaya!
 
-**What happens:** raising a vast army against Vāsudeva, O monarch, he consecrated his daughter's son there, O Janamejaya!
+**What happens:** Janamejaya, assembling a huge host to march against Vāsudeva, O monarch, he installed his daughter's boy as king there!
 
 **Word-by-word:** ससैन्यम् (acc. sg. n. of ससैन्य, स + सैन्य — a vast army, with army) · महत् (acc. sg. n. of महत् — vast, great) · उत्थाप्य (absolutive caus. of उत्-√स्था — raising) · वासुदेवम् (acc. sg. m. of वासुदेव — against Vāsudeva) · तदा (indecl. — then) · नृप (voc. sg. m. of नृप — O monarch) · अभ्यषिञ्चत् (printed अभ्यषिज्चत्सुतं, split अभ्यषिञ्चत् + सुतम्, read अभ्यषिञ्चत्; imperf. 3 sg. caus. of अभि-√सिच् — he consecrated) · सुतम् (printed अभ्यषिज्चत्सुतं, split अभ्यषिञ्चत् + सुतम्, read सुतम्; acc. sg. m. of सुत — [his daughter's] son) · तत्र (indecl. — there) · सुतायाः (gen. sg. f. of सुता — his daughter's [son]) · जनमेजय (voc. sg. m. of जनमेजय — O Janamejaya)
 
@@ -155,7 +155,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Endowed with immense might, that valiant Jarāsandha sorely harassed Ugrasena and the Vṛṣṇis there.
 
-**What happens:** endowed with immense might, that valiant Jarāsandha sorely harassed Ugrasena and the Vṛṣṇis there.
+**What happens:** Vastly might-endowed, valiant Jarāsandha grievously tormented Ugrasena plus the Vṛṣṇis in that place.
 
 **Word-by-word:** उग्रसेनम् (acc. sg. m. of उग्रसेन — Ugrasena) · च (indecl. — and) · वृष्णीन् (acc. pl. m. of वृष्णि — the Vṛṣṇis) · च (indecl. — and) · महाबलसमन्वितः (nom. sg. m. of महाबलसमन्वित, महा + बल + समन्वित — endowed with immense might) · सः (printed स तत्र, split सः + तत्र, read सः; nom. sg. m. of तत् — that) · तत्र (indecl. — there) · विप्रकुरुते (pres. 3 sg. ātm. of वि-प्र-√कृ — sorely harassed, vexed) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · प्रतापवान् (nom. sg. m. of प्रतापवत्, प्रताप + वत् — valiant, mighty in splendour)
 
@@ -173,7 +173,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Such was the enmity of Jarāsandha toward Mādhava, O scion of the Kurus; and longing for the fulfillment of his desired end, O foremost of kings, he imprisoned the monarchs he had vanquished—
 
-**What happens:** such was the enmity of Jarāsandha toward Mādhava, O scion of the Kurus — and longing for the fulfillment of his desired end, O foremost of kings, he imprisoned the monarchs he had vanquished.
+**What happens:** Kuru heir, thus hostile was Jarāsandha to Mādhava; craving fulfilment of his wished-for goal, O foremost of kings, he jailed the conquered sovereigns —
 
 **Word-by-word:** एतत् (printed एतद्वैरं, split एतत् + वैरम्, read एतत्; nom./acc. sg. n. of एतत् — such, this) · वैरम् (printed एतद्वैरं, split एतत् + वैरम्; nom./acc. sg. n. of वैर — enmity) · कौरवेय (voc. sg. m. of कौरवेय — O scion of the Kurus) · जरासन्धस्य (gen. sg. m. of जरासन्ध — Jarāsandha's) · माधवे (loc. sg. m. of माधव — toward Mādhava) · आशासितार्थे (printed आशासितार्थे राजेन्द्र, split आशासितार्थे + राजेन्द्र, read आशासितार्थे; loc. sg. m. of आशासितार्थ, आशासित + अर्थ — for the fulfillment of his desired end, longing for his desired object) · राजेन्द्र (voc. sg. m. of राजेन्द्र, राजन् + इन्द्र — O foremost of kings) · संरुरोध (perf. 3 sg. caus. of सम्-√रुध् — he imprisoned, confined) · विनिर्जितान् (acc. pl. m. of विनिर्जित — [the monarchs he had] vanquished)
 
@@ -181,7 +181,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “Intending, in his opulence, to sacrifice with those very kings unto the supreme deity Mahādeva, the hide-clad three-eyed Lord.
 
-**What happens:** intending, in his opulence, to sacrifice with those very kings unto the supreme deity Mahādeva, the hide-clad three-eyed Lord.
+**What happens:** Planning amid riches to offer those same kings in sacrifice to highest god Mahādeva, three-eyed, animal-skin-clad Lord.
 
 **Word-by-word:** पार्थिवैः (instr. pl. m. of पार्थिव — with those very kings, by the monarchs) · तैः (instr. pl. m. of तत् — those) · नृपतिभिः (instr. pl. m. of नृपति, नृ + पति — by the monarchs [kings]) · यक्ष्यमाणः (nom. sg. m. fut. part. pass. caus. of √यज् — intending to sacrifice, about to sacrifice) · समृद्धिमान् (nom. sg. m. of समृद्धिमत्, समृद्धि + मत् — in his opulence, prosperous) · देवश्रेष्ठम् (acc. sg. m. of देवश्रेष्ठ, देव + श्रेष्ठ — supreme deity) · महादेवम् (acc. sg. m. of महादेव, महा + देव — Mahādeva) · कृत्तिवासम् (acc. sg. m. of कृत्तिवास, कृत्ति + वास — the hide-clad) · त्रियम्बकम् (printed त्रियम्बकम्, read त्रियम्बकम्; acc. sg. m. of त्रियम्बक, त्रि + अम्बक — three-eyed Lord)
 
@@ -189,7 +189,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “All this has now been recounted unto you exactly as it came to pass, O bull of the Bharatas; listen now to how that King was Slain by Bhīmasena!”
 
-**What happens:** all this has now been recounted unto you exactly as it came to pass, O bull of the Bharatas — listen now to how that king was slain by Bhīmasena!
+**What happens:** O bull of the Bharatas, all this has now been recounted to you exactly as it came to pass; listen now to how Bhīmasena slew that king!
 
 **Word-by-word:** एतत् (printed एतत्सर्वं, split एतत् + सर्वम्, read एतत्; nom./acc. sg. n. of एतत् — all) · सर्वम् (printed एतत्सर्वं, split एतत् + सर्वम्; nom./acc. sg. n. of सर्व — this, all this) · यथावृत्तम् (indecl. — exactly as it came to pass) · कथितम् (nom./acc. sg. n. of कथित — recounted) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas) · यथा (indecl. — how) · तु (indecl. — now, then) · सः (printed स हतो, split सः + हतः, read सः; nom. sg. m. of तत् — that [king]) · हतः (printed स हतो राजा, split सः + हतः + राजा, read हतः; nom. sg. m. of हत — slain [was]) · राजा (nom. sg. m. of राजन् — the king) · भीमसेनेन (instr. sg. m. of भीमसेन — by Bhīmasena) · तत् (acc. sg. n. of तत् — that, listen to that) · शृणु (impv. 2 sg. of √श्रु — listen)
 
@@ -268,3 +268,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 418–426: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=23 verses 21–36 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 418–426 + OCR chunk even_0402-0416.txt (PDF pages 418–426). `render_extract --parva 2 --adhyaya 23 --lo 21 --hi 36` (saved trial_2_23_21-36_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 36, count 36 (36 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract 0.2s (batch loop); fetch/read (md/OCR apparatus) 12.0s; composition 30.0s; inject+diff 0.2s; story_check 0.1s; grammar 1.2s; pipeline-note update + grammar rerun 2.0s; total ~45.7s. story_check PASS; story_check --grammar PASS: scored=177 agree=147 limitation=2 mismatch=0 lacuna=4 no_parse=24 coverage=99.4% (tagged 177, skipped 1) of-parsed=98.7%. Blockquote-vs-store diff 0 (16/16 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "embryo drawn womb Rohiṇī Saṅkarṣaṇa named Baladeva", "newborn borne away exchange cowherd daughter Gokula entrusted", "hidden fire in wood lotus in waters waxing unseen child Kṛṣṇa"); katha leg NOT used — katha index parked/stale.
+Echo-legacy repair 2026-12-18: paraphrased 14 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

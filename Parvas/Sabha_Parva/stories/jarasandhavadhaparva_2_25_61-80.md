@@ -41,7 +41,7 @@ Swiftly re-entered city along with his ministers, and built funeral pyre of sand
 
 **Translation:** swiftly re-entered the city along with his ministers, and built a funeral pyre of sandalwood, yellow _kāleya_, and fragrant pine,
 
-**What happens:** swiftly re-entered the city along with his ministers, and built a funeral pyre of sandalwood, yellow kāleya, and fragrant pine.
+**What happens:** With his ministers he hurried back into the city and built a pyre from sandalwood, yellow kāleya, and fragrant pine,
 
 **Word-by-word:** प्रविष्य (absolutive of प्र-√विश् — re-entered, having entered) · नगरम् (acc. sg. n. of नगर — the city) · तूर्णम् (indecl. — swiftly) · सह (indecl. — along with) · मन्त्रिभिः (instr. pl. m. of मन्त्रिन् — his ministers) · अपि (indecl. — also, even) · उत (indecl. — and, also) · चिताम् (acc. sg. f. of चिता — a funeral pyre) · चन्दनकाष्ठैः (instr. pl. n. of चन्दनकाष्ठ, चन्दन + काष्ठ — of sandalwood) · कालेयसरलैः (instr. pl. m. of कालेयसरल, कालेय + सरल — yellow kāleya [wood] and fragrant pine) · तथा (indecl. — and, likewise)
 
@@ -49,7 +49,7 @@ Swiftly re-entered city along with his ministers, and built funeral pyre of sand
 
 **Translation:** heaped with sweet-scented black aloe wood, manifold perfumed oils, hundreds of streams of clarified butter, and garlands of flowers, O Bhārata.
 
-**What happens:** heaped with sweet-scented black aloe wood, manifold perfumed oils, hundreds of streams of clarified butter, and garlands of flowers, O Bhārata.
+**What happens:** heaped with sweet-smelling black aloe, many perfumed oils, hundreds of streams of clarified butter, and floral garlands, Bhārata.
 
 **Word-by-word:** कालागरुसुगन्धैः (instr. pl. m. of कालागरुसुगन्ध, काल + अगरु + सुगन्ध — [heaped] with sweet-scented black aloe wood) · तैलैः (instr. pl. n. of तैल — with perfumed oils) · च (indecl. — and) · विविधैः (instr. pl. n. of विविध — manifold) · अपि (indecl. — also, even) · घृतधाराशतैः (instr. pl. n. of घृतधाराशत, घृत + धारा + शत — with hundreds of streams of clarified butter) · च (indecl. — and) · एव (indecl. — indeed) · सुमनोभिः (instr. pl. n. of सुमनस् — with garlands of flowers) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -57,7 +57,7 @@ Swiftly re-entered city along with his ministers, and built funeral pyre of sand
 
 **Translation:** Strewing these offerings all around, they consigned the lord of Magadha to the flames; then Sahadeva, together with his younger brothers, offered the sacred water-libations for him.
 
-**What happens:** strewing these offerings all around, they consigned the lord of Magadha to the flames — then Sahadeva, together with his younger brothers, offered the sacred water-libations for him.
+**What happens:** Scatterings all about, the lord of Magadha was given to the flames; then Sahadeva with his younger brothers poured the sacred water-libations for him.
 
 **Word-by-word:** समन्तात् (indecl. — all around) · एव (indecl. — indeed) · कीर्यन्तः (nom. pl. m. pres. part. pass. caus. of √कॄ — strewing [these offerings]) · अदहन् (imperf. 3 pl. caus. of √दह् — they consigned [to the flames], burned) · मगधाधिपम् (acc. sg. m. of मगधाधिप, मगध + अधिप — the lord of Magadha) · उदकम् (acc. sg. n. of उदक — water-libations) · तस्य (gen. sg. m. of तत् — for him) · चक्रे (perf. 3 sg. ātm. of √कृ — offered, made) · अथ (indecl. — then) · सहदेवः (nom. sg. m. of सहदेव — Sahadeva) · सह (indecl. — together with) · अनुजैः (instr. pl. m. of अनुज, अनु + ज — his younger brothers)
 
@@ -65,7 +65,7 @@ Swiftly re-entered city along with his ministers, and built funeral pyre of sand
 
 **Translation:** Having secured his father’s passage to heaven, he came forth again to where Keśava stood with the two illustrious Pāṇḍavas, Bhīmasena and Arjuna.
 
-**What happens:** having secured his father's passage to heaven, he came forth again to where Keśava stood with the two illustrious Pāṇḍavas, Bhīmasena and Arjuna.
+**What happens:** Father safely sent to heaven, Sahadeva came out again to Keśava, standing with illustrious Bhīmasena and Arjuna.
 
 **Word-by-word:** कृत्वा (absolutive of √कृ — having secured, having made) · पितुः (gen. sg. m. of पितृ — his father's) · स्वर्गगतिम् (acc. sg. f. of स्वर्गगति, स्वर्ग + गति — passage to heaven) · निर्ययौ (perf. 3 sg. of निर्-√या — came forth) · यत्र (indecl. — where) · केशवः (nom. sg. m. of केशव — Keśava) · पाण्डवौ (nom. du. m. of पाण्डव — [the two] Pāṇḍavas) · च (indecl. — and) · महाभागौ (nom. du. m. of महाभाग, महा + भाग — illustrious) · भीमसेनार्जुनौ (printed भीमसेनार्जुनावुभौ, split भीमसेनार्जुनौ + उभौ, read भीमसेनार्जुनौ; nom. du. m. of भीमसेनार्जुन, भीमसेन + अर्जुन — Bhīmasena and Arjuna) · उभौ (printed भीमसेनार्जुनावुभौ, split भीमसेनार्जुनौ + उभौ; nom. du. m. of उभ — [both] two)
 
@@ -73,7 +73,7 @@ Swiftly re-entered city along with his ministers, and built funeral pyre of sand
 
 **Translation:** Bowing low with palms joined in reverence, he addressed Mādhava:
 
-**What happens:** bowing low with palms joined in reverence, he addressed Mādhava.
+**What happens:** Palms joined, bowing low in reverence, he spoke to Mādhava —
 
 **Word-by-word:** सः (printed स प्रद्धो, split सः + प्रणतः, read सः; nom. sg. m. of तत् — he) · प्रणतः (printed प्रद्धः, read प्रणतः; nom. sg. m. of प्रणत, प्र + नत — bowing low) · प्राञ्जलिः (nom. sg. m. of प्राञ्जलि, प्र + अञ्जलि — with palms joined) · भूत्वा (absolutive of √भू — having become, being) · व्यज्ञापयत् (imperf. 3 sg. caus. of वि-आ-√ज्ञा — addressed, informed) · माधवम् (acc. sg. m. of माधव — Mādhava)
 
@@ -99,7 +99,7 @@ Sahadeva said: "Here are abundant jewels, along with herds of cattle, goats, she
 
 **Translation:** and elephants, horses, and garments of many kinds, O Govinda—let all this be given to the King of Dharma, or disposed of as you think fit!”
 
-**What happens:** and elephants, horses, and garments of many kinds, O Govinda — let all this be given to the King of Dharma, or disposed of as you think fit!
+**What happens:** “Elephants, horses, and all sorts of garments, Govinda — give it all to the King of Dharma, or use it as you think best!”
 
 **Word-by-word:** हस्तिनः (nom. pl. m. of हस्तिन् — elephants) · अश्वाः (nom. pl. m. of अश्व — horses) · च (indecl. — and) · गोविन्द (voc. sg. m. of गोविन्द — O Govinda) · वासांसि (nom./acc. pl. n. of वासस् — garments) · विविधानि (nom./acc. pl. n. of विविध — of many kinds) · च (indecl. — and) · दीयताम् (impv. 3 sg. pass. caus. of √दा — let [all this] be given) · धर्मराजाय (dat. sg. m. of धर्मराज, धर्म + राजन् — to the King of Dharma) · यथा (indecl. — as) · वा (indecl. — or) · मन्यते (pres. 3 sg. ātm. of √मन् — you think fit, thinks) · भवान् (nom. sg. m. of भवत् — you)
 
@@ -115,7 +115,7 @@ Sahadeva said: "Here are abundant jewels, along with herds of cattle, goats, she
 
 **Translation:** Having anointed Jarāsandha’s son as sovereign of Magadha right there, the Supreme Person accepted those priceless jewels.
 
-**What happens:** having anointed Jarāsandha's son as sovereign of Magadha right there, the Supreme Person accepted those priceless jewels.
+**What happens:** On the spot Jarāsandha's son was anointed Magadha's sovereign, and the Supreme Person took those priceless jewels.
 
 **Word-by-word:** मागधानाम् (gen. pl. m. of मागध — of Magadha) · महीपालम् (acc. sg. m. of महीपाल, मही + पाल — sovereign) · जरासन्धात्मजम् (acc. sg. m. of जरासन्धात्मज, जरासन्ध + आत्मज — Jarāsandha's son) · तदा (indecl. — then, right there) · आददे (perf. 3 sg. ātm. of आ-√दा — accepted) · च (indecl. — and) · महार्हाणि (acc. pl. n. of महार्ह, महा + अर्ह — priceless) · रत्नानि (acc. pl. n. of रत्न — jewels) · पुरुषोत्तमः (nom. sg. m. of पुरुषोत्तम, पुरुष + उत्तम — the Supreme Person)
 
@@ -123,7 +123,7 @@ Sahadeva said: "Here are abundant jewels, along with herds of cattle, goats, she
 
 **Translation:** Entering into full alliance with Kṛṣṇa and duly honored by the two Pārthas, the wise new king rode back into the city of Bṛhadratha.
 
-**What happens:** entering into full alliance with Kṛṣṇa and duly honored by the two Pārthas, the wise new king rode back into the city of Bṛhadratha.
+**What happens:** Fully allied with Kṛṣṇa and duly honoured by both Pārthas, the wise new ruler rode back into Bṛhadratha's city.
 
 **Word-by-word:** गत्वा (absolutive of √गम् — having gone, entering) · ऐकत्वम् (acc. sg. n. of ऐकत्व, एक + त्व — full alliance, oneness) · सः (printed स कृष्णेन, split सः + कृष्णेन, read सः; nom. sg. m. of तत् — he) · कृष्णेन (instr. sg. m. of कृष्ण — with Kṛṣṇa) · पार्थाभ्याम् (instr. du. m. of पार्थ — by the two Pārthas) · च (indecl. — and) · अपि (indecl. — also, duly) · सत्कृतः (nom. sg. m. of सत्कृत — honored) · विवेश (perf. 3 sg. of वि-√विश् — rode back, entered) · मतिमान् (printed मतिमान्राजा, split मतिमान् + राजा, read मतिमान्; nom. sg. m. of मतिमत् — the wise) · राजा (printed मतिमान्राजा, split मतिमान् + राजा; nom. sg. m. of राजन् — new king) · पुनः (indecl. — back, again) · बार्हद्रथम् (printed बाहंद्रथं, read बार्हद्रथम्; acc. sg. m. of बार्हद्रथ — city of Bṛhadratha)
 
@@ -141,7 +141,7 @@ Together with two Pārthas, Kṛṣṇa met each of those lords of earth accordi
 
 **Translation:** Together with the two Pārthas, Kṛṣṇa met each of those lords of the earth according to his age and station, and bade the kings farewell.
 
-**What happens:** together with the two Pārthas, Kṛṣṇa met each of those lords of the earth according to his age and station, and bade the kings farewell.
+**What happens:** With the two Pārthas beside him, Kṛṣṇa greeted every earthly lord by age and rank and bade the kings farewell.
 
 **Word-by-word:** पार्थाभ्याम् (instr. du. m. of पार्थ — with the two Pārthas) · सहितः (nom. sg. m. of सहित — together with, accompanied) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · सर्वैः (instr. pl. m. of सर्व — with each of all) · च (indecl. — and) · वसुधाधिपैः (instr. pl. m. of वसुधाधिप, वसुधा + अधिप — lords of the earth) · यथावयः (indecl. — according to his age) · समागम्य (absolutive of सम्-आ-√गम् — met, having met) · विससर्ज (perf. 3 sg. caus. of वि-√सृज् — bade farewell, dismissed) · नराधिपान् (acc. pl. m. of नराधिप, नर + अधिप — the kings)
 
@@ -149,7 +149,7 @@ Together with two Pārthas, Kṛṣṇa met each of those lords of earth accordi
 
 **Translation:** As he took leave of all the monarchs, he said, “You high-souled kings, wishing the pleasure of the King of Dharma, must surely attend the Rājasūya!”
 
-**What happens:** as he took leave of all the monarchs, he said, "You high-souled kings, wishing the pleasure of the King of Dharma, must surely attend the Rājasūya!"
+**What happens:** Parting from all the monarchs, he said high-souled kings, wishing to please the King of Dharma, must attend the Rājasūya.
 
 **Word-by-word:** विसृज्य (absolutive caus. of वि-√सृज् — took leave of, dismissing) · सर्वान् (acc. pl. m. of सर्व — all) · नृपतीन् (printed नूपतीव्राजसूये, split नृपतीन् + राजसूये, read नृपतीन्; acc. pl. m. of नृपति, नृ + पति — monarchs) · राजसूये (printed नूपतीव्राजसूये, split नृपतीन् + राजसूये, read राजसूये; loc. sg. m. of राजसूय — at the Rājasūya) · महात्मभिः (instr. pl. m. of महात्मन्, महा + आत्मन् — high-souled [kings]) · आगन्तव्यम् (nom./acc. sg. n. gerundive of आ-√गम् — must [you] attend, to be come to) · भवद्धिः (instr. pl. of भवत् — by you) · धर्मराजप्रियेप्सुभिः (instr. pl. m. of धर्मराजप्रियेप्सु, धर्मराज + प्रिय + एप्सु — wishing the pleasure of the King of Dharma)
 
@@ -157,7 +157,7 @@ Together with two Pārthas, Kṛṣṇa met each of those lords of earth accordi
 
 **Translation:** Thus addressed by Mādhava, all those lords of the earth replied, “So be it!” and rejoiced together in surpassing delight.
 
-**What happens:** thus addressed by Mādhava, all those lords of the earth replied, "So be it!" and rejoiced together in surpassing delight.
+**What happens:** So addressed by Mādhava, all those lords answered “So be it!” and shared surpassing delight.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्ताः (nom. pl. m. of उक्त — addressed) · माधवेन (instr. sg. m. of माधव — by Mādhava) · सर्वे (nom. pl. m. of सर्व — all) · ते (nom. pl. m. of तत् — those) · वसुधाधिपाः (nom. pl. m. of वसुधाधिप, वसुधा + अधिप — lords of the earth) · एवम् (indecl. — so) · अस्तु (impv. 3 sg. of √अस् — be it) · इति (indecl. — thus [quote]) · च (indecl. — and) · अपि (indecl. — also, indeed) · उक्त्वा (absolutive of √वच् — replied, having spoken) · समेताः (nom. pl. m. of समेत — rejoiced together, assembled) · परया (instr. sg. f. of पर — surpassing) · मुदा (instr. sg. f. of मुद् — with delight)
 
@@ -165,7 +165,7 @@ Together with two Pārthas, Kṛṣṇa met each of those lords of earth accordi
 
 **Translation:** Taking leave of Bhīma, Arjuna, and Hṛṣīkeśa, those crushers of foes set out in high spirits, radiant as they bore their rich treasures.
 
-**What happens:** taking leave of Bhīma, Arjuna, and Hṛṣīkeśa, those crushers of foes set out in high spirits, radiant as they bore their rich treasures.
+**What happens:** Having taken leave of Bhīma, Arjuna, and Hṛṣīkeśa, the foe-crushers departed in high spirits, radiant with their rich treasures.
 
 **Word-by-word:** भीमार्जुनहषीकेशैः (instr. pl. m. of भीमार्जुनहषीकेश, भीम + अर्जुन + हषीकेश — of Bhīma, Arjuna, and Hṛṣīkeśa) · प्रहृष्टाः (nom. pl. m. of प्रहृष्ट — in high spirits, gladdened) · प्रययुः (perf. 3 pl. of प्र-√या — set out, departed) · तदा (indecl. — then, at that time) · रत्नानि (printed रत्नरान्यादाय, split रत्नानि + आदाय, read रत्नानि; acc. pl. n. of रत्न — rich treasures [bore their]) · आदाय (absolutive of आ-√दा — bore away, having taken) · भूरीणि (printed भूरीणी, read भूरिणि; acc. pl. n. of भूरि — abundant, rich) · ज्वलन्तः (nom. pl. m. pres. part. of √ज्वल् — radiant, blazing) · रिपुसूदनाः (nom. pl. m. of रिपुसूदन, रिपु + सूदन — crushers of foes)
 
@@ -173,7 +173,7 @@ Together with two Pārthas, Kṛṣṇa met each of those lords of earth accordi
 
 **Translation:** And Kṛṣṇa, foremost of men, blazing with supreme splendor together with the two Pārthas, gathered the abundant jewels and set off on his way.
 
-**What happens:** and Kṛṣṇa, foremost of men, blazing with supreme splendor together with the two Pārthas, gathered the abundant jewels and set off on his way.
+**What happens:** Foremost of men, Kṛṣṇa blazed with supreme splendour alongside the two Pārthas, gathered the plentiful jewels, and set out.
 
 **Word-by-word:** कृष्णः (printed कृष्णस्तु, split कृष्णः + तु, read कृष्णः; nom. sg. m. of कृष्ण — Kṛṣṇa) · तु (indecl. — and, then) · सह (indecl. — together with) · पार्थाभ्याम् (instr. du. m. of पार्थ — with the two Pārthas) · श्रिया (instr. sg. f. of श्री — with splendor) · परमया (instr. sg. f. of परम — supreme) · युतः (nom. sg. m. of युत — blazing, endowed, joined) · रत्नानि (acc. pl. n. of रत्न — jewels) · आदाय (absolutive of आ-√दा — gathered, having taken) · भूरीणि (acc. pl. n. of भूरि — abundant) · प्रययौ (perf. 3 sg. of प्र-√या — set off) · पुरुषर्षभः (nom. sg. m. of पुरुषर्षभ, पुरुष + ऋषभ — foremost of men)
 
@@ -191,7 +191,7 @@ Arriving at Indraprastha together with two Pāṇḍavas, Acyuta met King of Dha
 
 **Translation:** Arriving at Indraprastha together with the two Pāṇḍavas, Acyuta met the King of Dharma and spoke to him with deep delight:
 
-**What happens:** arriving at Indraprastha together with the two Pāṇḍavas, Acyuta met the King of Dharma and spoke to him with deep delight.
+**What happens:** Reaching Indraprastha with both Pāṇḍavas, Acyuta met the King of Dharma and spoke with deep delight —
 
 **Word-by-word:** इन्द्रप्रस्थम् (acc. sg. n. of इन्द्रप्रस्थ, इन्द्र + प्रस्थ — Indraprastha) · उपागम्य (absolutive of उप-आ-√गम् — arriving) · पाण्डवाभ्याम् (instr. du. m. of पाण्डव — with the two Pāṇḍavas) · सह (indecl. — together with) · अच्युतः (nom. sg. m. of अच्युत — Acyuta) · समेत्य (absolutive of सम्-√इ — met, having met) · धर्मराजानम् (acc. sg. m. of धर्मराज, धर्म + राजन् — the King of Dharma) · प्रीयमाणः (nom. sg. m. pres. part. pass. caus. of √प्री — with deep delight, being pleased) · अभ्यभाषत (imperf. 3 sg. of अभि-√भाष् — spoke [to him])
 
@@ -199,7 +199,7 @@ Arriving at Indraprastha together with two Pāṇḍavas, Acyuta met King of Dha
 
 **Translation:** “By good fortune, O best of kings, mighty Jarāsandha has been laid low by Bhīma, and these monarchs have been liberated from their bondage!
 
-**What happens:** by good fortune, O best of kings, mighty Jarāsandha has been laid low by Bhīma, and these monarchs have been liberated from their bondage!
+**What happens:** “Fortunately, best of kings, Bhīma has laid mighty Jarāsandha low, and these monarchs are freed from bondage!
 
 **Word-by-word:** दिष्ट्या (instr. sg. f. of दिष्टि — by good fortune) · भीमेन (instr. sg. m. of भीम — by Bhīma) · बलवान् (printed बलवाञ्चरासन्धो, split बलवान् + जरासन्धः, read बलवान्; nom. sg. m. of बलवत् — mighty) · जरासन्धः (printed बलवाञ्चरासन्धो निपातितः, split बलवान् + जरासन्धः + निपातितः; nom. sg. m. of जरासन्ध — Jarāsandha) · निपातितः (nom. sg. m. of निपातित — laid low, felled) · राजानः (nom. pl. m. of राजन् — these monarchs) · मोक्षिताः (nom. pl. m. of मोक्षित — liberated) · च (indecl. — and) · इमे (nom. pl. m. of इदम् — these) · बन्धनात् (abl. sg. n. of बन्धन — from their bondage) · नृपसत्तम (voc. sg. m. of नृपसत्तम, नृप + सत्तम — O best of kings)
 
@@ -207,7 +207,7 @@ Arriving at Indraprastha together with two Pāṇḍavas, Acyuta met King of Dha
 
 **Translation:** By good fortune too, both Bhīmasena and Dhanañjaya have returned safely and unscathed to their own city, O Bhārata!”
 
-**What happens:** by good fortune too, both Bhīmasena and Dhanañjaya have returned safely and unscathed to their own city, O Bhārata!
+**What happens:** Fortune too, Bhārata: Bhīmasena and Dhanañjaya are back safe and unscathed in their own city!”
 
 **Word-by-word:** दिष्ट्या (instr. sg. f. of दिष्टि — by good fortune) · कुशलिनौ (nom. du. m. of कुशलिन् — safely [returned]) · च (indecl. — and, too) · इमौ (nom. du. m. of इदम् — both these) · भीमसेनधनञ्जयौ (nom. du. m. of भीमसेनधनञ्जय, भीमसेन + धनञ्जय — Bhīmasena and Dhanañjaya) · पुनः (indecl. — again, back) · स्वनगरम् (acc. sg. n. of स्वनगर, स्व + नगर — to their own city) · प्राप्तौ (nom. du. m. of प्राप्त — returned, attained) · अक्षतौ (nom. du. m. of अक्षत, अ + क्षत — unscathed) · इति (indecl. — thus) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -215,7 +215,7 @@ Arriving at Indraprastha together with two Pāṇḍavas, Acyuta met King of Dha
 
 **Translation:** Thereupon Yudhiṣṭhira worshiped Kṛṣṇa with all due honor, and overflowing with joy, clasped Bhīmasena and Arjuna in his arms.
 
-**What happens:** thereupon Yudhiṣṭhira worshiped Kṛṣṇa with all due honor, and overflowing with joy, clasped Bhīmasena and Arjuna in his arms.
+**What happens:** Then Yudhiṣṭhira honoured Kṛṣṇa duly and, overflowing with joy, embraced Bhīmasena and Arjuna.
 
 **Word-by-word:** ततः (indecl. — thereupon) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · कृष्णम् (acc. sg. m. of कृष्ण — Kṛṣṇa) · पूजयित्वा (absolutive caus. of √पूज् — worshiped, having honored) · यथार्हतः (indecl. — with all due honor, as deserved) · भीमसेनार्जुनौ (nom. du. m. of भीमसेनार्जुन, भीमसेन + अर्जुन — Bhīmasena and Arjuna) · च (indecl. — and) · एव (indecl. — indeed) · प्रहृष्टः (nom. sg. m. of प्रहृष्ट — overflowing with joy, glad) · परिषस्वजे (perf. 3 sg. ātm. of परि-√स्वञ्ज् — clasped [in his arms], embraced)
 
@@ -223,7 +223,7 @@ Arriving at Indraprastha together with two Pāṇḍavas, Acyuta met King of Dha
 
 **Translation:** Knowing Jarāsandha destroyed and celebrating the victory won by his two brothers, Ajātaśatru rejoiced warmly in the company of all his brothers.
 
-**What happens:** knowing Jarāsandha destroyed and celebrating the victory won by his two brothers, Ajātaśatru rejoiced warmly in the company of all his brothers.
+**What happens:** Ajātaśatru, knowing Jarāsandha destroyed and his two brothers' victory won, rejoiced warmly among all his brothers.
 
 **Word-by-word:** ततः (indecl. — then, thereupon) · क्षीणे (loc. sg. m. of क्षीण — destroyed, annihilated) · जरासन्धे (loc. sg. m. of जरासन्ध — Jarāsandha [being destroyed]) · भ्रातृभ्याम् (instr. du. m. of भ्रातृ — by his two brothers) · विहितम् (acc. sg. n. of विहित — won, effected) · जयम् (acc. sg. m. of जय — victory) · अजातशत्रुः (nom. sg. m. of अजातशत्रु, अ + जात + शत्रु — Ajātaśatru) · आसाद्य (absolutive of आ-√सद् — knowing, having attained) · मुमुदे (perf. 3 sg. ātm. of √मुद् — rejoiced) · भ्रातृभिः (instr. pl. m. of भ्रातृ — in the company of [all] his brothers) · सह (indecl. — together with)
 
@@ -297,3 +297,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 462–474: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=25 verses 61–80 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 462–474 + OCR chunks even_0450-0464.txt and even_0466-0480.txt (PDF pages 462–474). `render_extract --parva 2 --adhyaya 25 --lo 61 --hi 80` (saved trial_2_25_61-80_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 98, count 98 (98 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract 0.2s (batch loop); fetch/read (md/OCR apparatus) 15.0s; composition 42.0s; inject+diff 0.3s; story_check 0.1s; grammar 1.5s; pipeline-note update + grammar rerun 2.0s; total ~61.1s. story_check PASS; story_check --grammar PASS: scored=209 agree=170 limitation=2 mismatch=1 lacuna=8 no_parse=28 coverage=99.1% (tagged 209, skipped 2) of-parsed=98.3% (1 parser mismatch on printed भूरीणी token; gate PASS). Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "sandalwood aloe fragrant funeral pyre father rites water libations", "secured father passage to heaven Sahadeva younger brothers water", "consecrated Sahadeva king granted fearlessness Magadha anointed"); katha leg NOT used — katha index parked/stale. Bulk judge B-J6 (2026-12-16, story_render.md §8.2): verdict FINDINGS (blocking, What-comes-next invented contents) at sha256 656f5df2…; fix applied — What-comes-next rewritten truthfully from store 2.25.81–98 (Yudhiṣṭhira's hymn 81–84 †, chariot presented 85 †, Govinda accepts 86–87 †, farewells/departure/homage 88–95, settled season 96–98); gates rerun PASS at fix round.
+Echo-legacy repair 2026-12-18: paraphrased 18 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

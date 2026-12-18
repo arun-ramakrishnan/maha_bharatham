@@ -45,7 +45,7 @@ Yudhiṣṭhira spoke: coveting rank of Emperor for my own sake, how could I, O 
 
 **Translation:** Bhīma and Arjuna I count as my two eyes, and Janārdana as my mind; what manner of life would remain to one bereft of both mind and eyes?
 
-**What happens:** Bhīma and Arjuna I count as my two eyes, and Janārdana as my mind — what manner of life would remain to one bereft of both mind and eyes?
+**What happens:** Bhīma and Arjuna are his two eyes, Janārdana his mind — what life remains to someone robbed of mind and eyes both?
 
 **Word-by-word:** भीमार्जुनौ (printed भीमार्जुनावुभौ, split भीमार्जुनौ + उभौ; nom. du. m. of भीमार्जुन, भीम + अर्जुन — Bhīma and Arjuna) · उभौ (nom. du. m. of उभ — both) · नेत्रे (nom. du. n. of नेत्र — [my] two eyes) · मनः (acc. sg. n. of मनस् — mind) · मन्ये (pres. 1 sg. ātm. of √मन् — I count) · जनार्दनम् (acc. sg. m. of जनार्दन — Janārdana [as my mind]) · मनश्चक्षुर्विहीनस्य (printed मनश्च्षुर्विहीनस्य, split मनश्चक्षुर्विहीनस्य, read मनश्चक्षुर्विहीनस्य; gen. sg. m. of मनश्चक्षुर्विहीन, मनस् + चक्षुस् + विहीन — of one bereft of both mind and eyes) · कीदृशं (printed कीद्ृशं जीवितं, split कीदृशम् + जीवितम्, read कीदृशम्; nom. sg. n. of कीदृश — what manner of) · जीवितं (printed कीद्ृशं जीवितं भवेत्, split कीदृशम् + जीवितम् + भवेत्; nom. sg. n. of जीवित — life) · भवेत् (opt. 3 sg. of √भू — would remain, would be)
 
@@ -53,7 +53,7 @@ Yudhiṣṭhira spoke: coveting rank of Emperor for my own sake, how could I, O 
 
 **Translation:** Facing Jarāsandha’s impassable army of dreadful prowess, not even Yama could triumph in battle—what then could your efforts avail there?
 
-**What happens:** facing Jarāsandha's impassable army of dreadful prowess, not even Yama could triumph in battle — what then could your efforts avail there?
+**What happens:** Against Jarāsandha's impassable host of dreadful prowess, even Yama could not win in battle — so what could their efforts avail there?
 
 **Word-by-word:** जरासन्धबलम् (acc. sg. n. of जरासन्धबल, जरासन्ध + बल — Jarāsandha's army) · प्राप्य (absolutive of प्र-√आप् — facing, having come upon) · दुष्पारम् (acc. sg. n. of दुष्पार, दुः + पार — impassable) · भीमविक्रमम् (acc. sg. n. of भीमविक्रम, भीम + विक्रम — of dreadful prowess) · यमः (printed यमोपि, split यमः + अपि; nom. sg. m. of यम — Yama) · अपि (indecl. — even) · न (indecl. — not) · विजेता (printed विजेताऽऽजौ, split विजेता + आजौ, read विजेता; nom. sg. m. of विजेतृ — could triumph, a conqueror) · आजौ (loc. sg. m. of आजि — in battle) · तत्र (indecl. — there) · वः (gen. pl. of त्वद् — your) · किं (indecl. — what) · विचेष्टितम् (nom./acc. sg. n. of विचेष्टित — efforts, exertion [could avail])
 
@@ -61,7 +61,7 @@ Yudhiṣṭhira spoke: coveting rank of Emperor for my own sake, how could I, O 
 
 **Translation:** When one engages in this contrary venture, calamity follows in its train; therefore, in my judgment, to enter upon it is not right.
 
-**What happens:** when one engages in this contrary venture, calamity follows in its train — therefore, in my judgment, to enter upon it is not right.
+**What happens:** Calamity trails anyone who takes up this contrary venture; entering it seems wrong, in his judgment.
 
 **Word-by-word:** अस्मिन् (printed अस्मिस्त्वर्थान्तरे, split अस्मिन् + तु + अर्थान्तरे, read अस्मिन्; loc. sg. m. of इदम् — in this) · तु (indecl. — indeed) · अर्थान्तरे (loc. sg. n. of अर्थान्तर, अर्थ + अन्तर — contrary venture, other matter) · युक्तम् (nom./acc. sg. m. of युक्त — engaged, joined) · अनर्थः (printed अनर्थः प्रतिपद्यते, split अनर्थः + प्रतिपद्यते; nom. sg. m. of अनर्थ — calamity) · प्रतिपद्यते (pres. 3 sg. ātm. of प्रति-√पद् — follows, ensues) · तस्मात् (printed तस्मान्न प्रतिपत्तिस्तु, split तस्मात् + न + प्रतिपत्तिः + तु; abl. sg. m. of तत् — therefore) · न (indecl. — not) · प्रतिपत्तिः (printed तस्मान्न प्रतिपत्तिस्तु, split तस्मात् + न + प्रतिपत्तिः + तु; nom. sg. f. of प्रतिपत्ति — entering upon, undertaking) · तु (indecl. — indeed) · कार्या (nom. sg. f. gerundive of √कृ — [is] to be done, right) · युक्ता (nom. sg. f. of युक्त — right, fitting) · मता (nom. sg. f. of मत — judged, in my judgment) · मम (gen. sg. of अस्मद् — my)
 
@@ -69,7 +69,7 @@ Yudhiṣṭhira spoke: coveting rank of Emperor for my own sake, how could I, O 
 
 **Translation:** Hear then what I conclude as I ponder alone: I warmly favor renunciation of this enterprise, O Janārdana, for the Rājasūya, so hard to accomplish, weighs down my heart today.”
 
-**What happens:** hear then what I conclude as I ponder alone — I warmly favor renunciation of this enterprise, O Janārdana, for the Rājasūya, so hard to accomplish, weighs down my heart today.
+**What happens:** Janārdana, hear his solitary conclusion: he warmly favours abandoning the enterprise, for the hard-to-accomplish Rājasūya weighs on his heart today.
 
 **Word-by-word:** यथा (printed यथाऽहम्, split यथा + अहम्; indecl. — what, as) · अहम् (printed यथाऽहं विमृशाम्येकः, split यथा + अहम् + विमृशामि + एकः; nom. sg. of अस्मद् — I) · विमृशामि (printed विमृशाम्येकस्तत्तावच्छुयताम्, split विमृशामि + एकः + तत् + तावत् + श्रूयताम्; pres. 1 sg. of वि-√मृश् — I ponder) · एकः (printed विमृशाम्येकस्तत्तावच्छुयताम्, split विमृशामि + एकः + तत् + तावत् + श्रूयताम्, read एकः; nom. sg. m. of एक — alone) · तत् (printed विमृशाम्येकस्तत्तावच्छुयताम्, split विमृशामि + एकः + तत् + तावत् + श्रूयताम्; acc. sg. n. of तत् — that) · तावत् (printed विमृशाम्येकस्तत्तावच्छुयताम्, split विमृशामि + एकः + तत् + तावत् + श्रूयताम्; indecl. — then, now) · श्रूयताम् (printed विमृशाम्येकस्तत्तावच्छुयताम्, split विमृशामि + एकः + तत् + तावत् + श्रूयताम्, read श्रूयताम्; impv. 3 sg. pass. of √श्रु — hear) · मम (gen. sg. of अस्मद् — what I [conclude]) · संन्यासम् (acc. sg. m. of संन्यास — renunciation) · रोचये (pres. 1 sg. ātm. of √रुच् caus. — I warmly favor) · साधु (indecl. — warmly, well) · कार्यस्य (gen. sg. n. of कार्य — of the enterprise) · अस्य (gen. sg. n. of इदम् — of this) · जनार्दन (voc. sg. m. of जनार्दन — O Janārdana) · प्रतिहन्ति (pres. 3 sg. of प्रति-√हन् — weighs down) · मनः (acc. sg. n. of मनस् — heart, mind) · मे (gen. sg. of अस्मद् — my) · अद्य (indecl. — today) · राजसूयः (nom. sg. m. of राजसूय — the Rājasūya) · दूराहरः (nom. sg. m. of दूराहर, दूर + आहर — so hard to accomplish, hard to win) · मम (gen. sg. of अस्मद् — my, mine [conclusion])
 
@@ -95,7 +95,7 @@ Vaiśampāyana spoke: then Pārtha — who had obtained foremost bow, two inexha
 
 **Translation:** Arjuna spoke: “Bow, weapons, arrows, prowess, allies, dominion, fame, and strength—all these hard-won treasures that I longed for have been won by me, O king.
 
-**What happens:** bow, weapons, arrows, prowess, allies, dominion, fame, and strength — all these hard-won treasures that I longed for have been won by me, O king.
+**What happens:** Arjuna says bow, weapons, arrows, prowess, allies, dominion, fame, and strength — deep-longed-for gains hard-won — are his now, king.
 
 **Word-by-word:** धनुः (nom./acc. sg. n. of धनुस् — bow) · शस्त्रम् (printed शर्त्रं शरा वीर्यम्, split शस्त्रम् + शराः + वीर्यम्, read शस्त्रम्; nom./acc. sg. n. of शस्त्र — weapons) · शराः (printed शर्त्रं शरा वीर्यम्, split शस्त्रम् + शराः + वीर्यम्; nom. pl. m. of शर — arrows) · वीर्यं (printed शर्त्रं शरा वीर्यम्, split शस्त्रम् + शराः + वीर्यम्; nom./acc. sg. n. of वीर्य — prowess) · पक्षः (printed पक्षो भूमिः, split पक्षः + भूमिः; nom. sg. m. of पक्ष — allies) · भूमिः (printed पक्षो भूमिर्यशो, split पक्षः + भूमिः + यशः; nom. sg. f. of भूमि — dominion) · यशः (printed पक्षो भूमिर्यशो बलम्, split पक्षः + भूमिः + यशः + बलम्; nom./acc. sg. n. of यशस् — fame) · बलम् (acc. sg. n. of बल — strength) · प्राप्तम् (printed प्राप्तमेतन्मया, split प्राप्तम् + एतत् + मया; nom./acc. sg. n. of प्राप्त — won) · एतत् (printed प्राप्तमेतन्मया राजन्, split प्राप्तम् + एतत् + मया + राजन्; nom./acc. sg. n. of एतत् — all these) · मया (printed प्राप्तमेतन्मया राजन्, split प्राप्तम् + एतत् + मया + राजन्, read मया; instr. sg. of अस्मद् — by me) · राजन् (voc. sg. m. of राजन् — O king) · दुष्प्रापम् (acc. sg. n. of दुष्प्राप, दुः + प्राप — hard-won) · यत् (printed यदभीप्सितम्, split यत् + अभीप्सितम्; nom./acc. sg. n. of यद् — which) · अभीप्सितम् (printed यदभीप्सितम्, split यत् + अभीप्सितम्; nom./acc. sg. n. of अभीप्सित — longed for, desired)
 
@@ -103,7 +103,7 @@ Vaiśampāyana spoke: then Pārtha — who had obtained foremost bow, two inexha
 
 **Translation:** Learned scholars firmly grounded in scripture praise birth in a noble line; yet nothing rivals strength, and valor is what delights my heart.
 
-**What happens:** learned scholars firmly grounded in scripture praise birth in a noble line — yet nothing rivals strength, and valor is what delights my heart.
+**What happens:** Scripture-grounded scholars praise noble birth, yet nothing equals strength; valour delights his heart.
 
 **Word-by-word:** कुले (loc. sg. n. of कुल — in [noble] line) · जन्म (nom./acc. sg. n. of जन्मन् — birth) · प्रशंसन्ति (pres. 3 pl. of प्र-√शंस् — praise) · वैद्याः (nom. pl. m. of वैद्य — learned scholars) · साधु (indecl. — firmly, well) · सुनिष्ठिताः (nom. pl. m. of सुनिष्ठित, सु + निष्ठित — firmly grounded) · बलेन (instr. sg. n. of बल — with strength) · सदृशम् (printed सद्दशं नास्ति, split सदृशम् + न + अस्ति, read सदृशम्; nom./acc. sg. n. of सदृश — equal, rival) · न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — is, exists) · वीर्यम् (nom./acc. sg. n. of वीर्य — valor) · तु (indecl. — yet) · मम (gen. sg. of अस्मद् — my) · रोचते (pres. 3 sg. ātm. of √रुच् — delights)
 
@@ -111,7 +111,7 @@ Vaiśampāyana spoke: then Pārtha — who had obtained foremost bow, two inexha
 
 **Translation:** What can a man devoid of valor achieve, though born in the line of Kṛtavīrya? Whereas one born in an unheroic house who possesses valor stands preeminent!
 
-**What happens:** what can a man devoid of valor achieve, though born in the line of Kṛtavīrya? Whereas one born in an unheroic house who possesses valor stands preeminent.
+**What happens:** What can a valorless man do, even Kṛtavīrya-born? One from an unheroic house possessing valour stands foremost instead.
 
 **Word-by-word:** कृतवीर्यकुले (loc. sg. n. of कृतवीर्यकुल, कृतवीर्य + कुल — in the line of Kṛtavīrya) · जातः (nom. sg. m. of जात — born) · निर्वीर्यः (nom. sg. m. of निर्वीर्य, निर् + वीर्य — devoid of valor) · किं (indecl. — what) · करिष्यति (fut. 3 sg. of √कृ — can achieve, will do) · निर्वीर्ये (printed निर्वीरये तु कुले, split निर्वीर्ये + तु + कुले, read निर्वीर्ये; loc. sg. n. of निर्वीर्य — in an unheroic [house]) · तु (indecl. — whereas) · कुले (loc. sg. n. of कुल — in [a] house, in a line) · जातः (nom. sg. m. of जात — born) · वीर्यवान् (nom. sg. m. of वीर्यवत् — possessing valor) · तु (indecl. — indeed) · विशिष्यते (pres. 3 sg. pass. of वि-√शिष् — stands preeminent, excels)
 
@@ -119,7 +119,7 @@ Vaiśampāyana spoke: then Pārtha — who had obtained foremost bow, two inexha
 
 **Translation:** A Kṣatriya in every respect, O king, whose calling lies in vanquishing foes—though lacking every other virtue, if he has valor he shall surmount his enemies.
 
-**What happens:** a kṣatriya in every respect, O king, whose calling lies in vanquishing foes — though lacking every other virtue, if he has valor he shall surmount his enemies.
+**What happens:** King, a Kṣatriya in every respect — his calling is defeating foes — though lacking all else, valour lets him surmount enemies.
 
 **Word-by-word:** क्षत्रियः (nom. sg. m. of क्षत्रिय — a kṣatriya) · सर्वशः (indecl. — in every respect) · राजन् (printed राजन्यस्य, split राजन् + यस्य; voc. sg. m. of राजन् — O king) · यस्य (printed राजन्यस्य वृत्तिः, split राजन् + यस्य + वृत्तिः; gen. sg. m. of यद् — whose) · वृत्तिः (printed वृत्ति्द्िषज्चये, split वृत्तिः + द्विषज्जये, read वृत्तिः; nom. sg. f. of वृत्ति — calling) · द्विषज्जये (printed वृत्ति्द्िषज्चये, split वृत्तिः + द्विषज्जये, read द्विषज्जये; loc. sg. m. of द्विषज्जय, द्विषद् + जय — in vanquishing foes) · सर्वैः (printed सर्वैगुणैर्विहीनोऽपि, split सर्वैः + गुणैः + विहीनः + अपि, read सर्वैः; instr. pl. m. of सर्व — every) · गुणैः (printed सर्वैगुणैर्विहीनोऽपि, split सर्वैः + गुणैः + विहीनः + अपि; instr. pl. m. of गुण — virtue) · विहीनः (printed सर्वैगुणैर्विहीनोऽपि, split सर्वैः + गुणैः + विहीनः + अपि; nom. sg. m. of विहीन — lacking) · अपि (indecl. — though, even) · वीर्यवान् (nom. sg. m. of वीर्यवत् — valorful, possessing valor) · हि (indecl. — indeed) · तरेत् (printed तरेन्द्रिपून्, split तरेत् + रिपून्, read तरेत्; opt. 3 sg. of √तॄ — shall surmount) · रिपून् (printed तरेन्द्रिपून्, split तरेत् + रिपून्; acc. pl. m. of रिपु — his enemies)
 
@@ -137,7 +137,7 @@ Though graced with every other virtue, what can man bereft of valor do? For true
 
 **Translation:** Though graced with every other virtue, what can a man bereft of valor do? For the true cause of victory is resolute accomplishment, resting upon action and destiny.
 
-**What happens:** though graced with every other virtue, what can a man bereft of valor do? For the true cause of victory is resolute accomplishment, resting upon action and destiny.
+**What happens:** What can a man without valour do, however virtuous otherwise? Victory's true cause is resolute accomplishment, resting on action and destiny.
 
 **Word-by-word:** सर्वैः (instr. pl. m. of सर्व — with every) · अपि (indecl. — though, even) · गुणैः (instr. pl. m. of गुण — virtue) · युक्तः (nom. sg. m. of युक्त — graced, endowed) · निर्वीर्यः (nom. sg. m. of निर्वीर्य, निर् + वीर्य — bereft of valor) · किं (indecl. — what) · करिष्यति (fut. 3 sg. of √कृ — can do) · जयस्य (gen. sg. m. of जय — of victory) · हेतुः (nom. sg. m. of हेतु — true cause) · सिद्धिः (printed सिन्द्धि कर्म, split सिद्धिः + कर्म, read सिद्धिः; nom. sg. f. of सिद्धि — resolute accomplishment) · कर्म (nom./acc. sg. n. of कर्मन् — action) · दैवं (nom./acc. sg. n. of दैव — destiny) · च (indecl. — and) · संश्रितम् (nom./acc. sg. n. of संश्रित — resting upon, resorted to)
 
@@ -145,7 +145,7 @@ Though graced with every other virtue, what can man bereft of valor do? For true
 
 **Translation:** Indeed, one equipped with mighty forces sometimes fails to turn them to account through negligence;
 
-**What happens:** indeed, one equipped with mighty forces sometimes fails to turn them to account through negligence.
+**What happens:** Indeed, a mighty-forced man sometimes, through negligence, fails to use them —
 
 **Word-by-word:** संयुक्तः (printed संयुक्तो हि, split संयुक्तः + हि; nom. sg. m. of संयुक्त — equipped) · हि (indecl. — indeed) · बलैः (instr. pl. n. of बल — with mighty forces) · कश्चित् (printed कश्चित्प्रमादान्नोपयुज्यते, split कश्चित् + प्रमादात् + न + उपयुज्यते; nom. sg. m. of कश्चित् — someone, one) · प्रमादात् (printed कश्चित्प्रमादान्नोपयुज्यते, split कश्चित् + प्रमादात् + न + उपयुज्यते; abl. sg. m. of प्रमाद — through negligence) · न (indecl. — not) · उपयुज्यते (pres. 3 sg. pass. of उप-√युज् — fails to turn [them] to account)
 
@@ -153,7 +153,7 @@ Though graced with every other virtue, what can man bereft of valor do? For true
 
 **Translation:** and through that very opening, even a strongly armed enemy is worn down by his foes!
 
-**What happens:** and through that very opening, even a strongly armed enemy is worn down by his foes.
+**What happens:** and through that opening even a well-armed enemy gets worn down by foes.
 
 **Word-by-word:** तेन (instr. sg. n. of तत् — through that) · द्वारेण (instr. sg. n. of द्वार — opening, breach) · शत्रुभ्यः (abl. pl. m. of शत्रु — by his foes) · क्षीयते (pres. 3 sg. pass. of √क्षि — is worn down) · सबलः (nom. sg. m. of सबल, स + बल — strongly armed) · रिपुः (nom. sg. m. of रिपु — enemy)
 
@@ -171,7 +171,7 @@ Just as abjectness ruins strong, so delusion ruins one endowed with might; both 
 
 **Translation:** Just as abjectness ruins the strong, so delusion ruins one endowed with might; both these agents of destruction must be cast aside by a king who longs for victory.
 
-**What happens:** just as abjectness ruins the strong, so delusion ruins one endowed with might — both these agents of destruction must be cast aside by a king who longs for victory.
+**What happens:** As abjectness ruins the strong, delusion ruins the mighty; a victory-longing king must cast both destroyers aside.
 
 **Word-by-word:** दैन्यम् (acc. sg. n. of दैन्य — abjectness) · यथा (indecl. — just as) · बलवति (loc. sg. m. of बलवत् — in the strong) · तथा (indecl. — so) · मोहः (nom. sg. m. of मोह — delusion) · बलान्विते (loc. sg. m. of बलान्वित, बल + अन्वित — in one endowed with might) · तौ (nom. du. m. of तत् — both) · उभौ (nom. du. m. of उभ — both) · नाशकौ (nom. du. m. of नाशक — agents of destruction, destroyers) · हेतू (nom. du. m. of हेतु — causes) · राज्ञा (instr. sg. m. of राजन् — by a king) · त्याज्यौ (nom. du. m. gerundive of √त्यज् — must be cast aside) · जयार्थिना (instr. sg. m. of जयार्थिन्, जय + अर्थिन् — who longs for victory)
 
@@ -179,7 +179,7 @@ Just as abjectness ruins strong, so delusion ruins one endowed with might; both 
 
 **Translation:** If for the sake of the sacrifice we accomplish both the destruction of Jarāsandha and the deliverance of those kings, what could be higher than that?
 
-**What happens:** if for the sake of the sacrifice we accomplish both the destruction of Jarāsandha and the deliverance of those kings, what could be higher than that?
+**What happens:** For the sacrifice, accomplishing Jarāsandha's destruction and those kings' deliverance both — what is higher?
 
 **Word-by-word:** जरासन्धविनाशम् (acc. sg. m. of जरासन्धविनाश, जरासन्ध + विनाश — destruction of Jarāsandha) · च (indecl. — and) · राज्ञाम् (gen. pl. m. of राजन् — of those kings) · च (indecl. — and) · परिरक्षणम् (acc. sg. n. of परिरक्षण — deliverance, preservation) · यदि (indecl. — if) · कुर्याम (opt. 1 pl. of √कृ — we accomplish) · यज्ञार्थम् (acc. sg. m. of यज्ञार्थ, यज्ञ + अर्थ — for the sake of the sacrifice) · किं (indecl. — what) · ततः (abl. sg. m. of तत् — than that) · परमम् (nom./acc. sg. n. of परम — higher) · भवेत् (opt. 3 sg. of √भू — could be)
 
@@ -187,7 +187,7 @@ Just as abjectness ruins strong, so delusion ruins one endowed with might; both 
 
 **Translation:** In inaction lies the certainty of utter worthlessness; why then, O king, turning from an undoubted virtue, do you embrace worthlessness instead?
 
-**What happens:** in inaction lies the certainty of utter worthlessness — why then, O king, turning from an undoubted virtue, do you embrace worthlessness instead?
+**What happens:** King, utter worthlessness is certain in inaction; why turn from undoubted virtue to embrace worthlessness instead?
 
 **Word-by-word:** अनारम्भे (loc. sg. m. of अनारम्भ, अन् + आरम्भ — in inaction) · हि (indecl. — indeed) · नियतः (nom. sg. m. of नियत — certainty, fixed) · भवेत् (opt. 3 sg. of √भू — lies, would be) · अगुणनिश्चयः (nom. sg. m. of अगुणनिश्चय, अ + गुण + निश्चय — certainty of utter worthlessness) · गुणात् (printed गुणान्निः संशयाद्राजन्नर्गुण्यं, split गुणात् + निःसंशयात् + राजन् + अगुण्यम्, read गुणात्; abl. sg. m. of गुण — from [undoubted] virtue) · निःसंशयात् (printed गुणान्निः संशयाद्राजन्नर्गुण्यं, split गुणात् + निःसंशयात् + राजन् + अगुण्यम्, read निःसंशयात्; abl. sg. m. of निःसंशय, निर् + संशय — undoubted) · राजन् (printed गुणान्निः संशयाद्राजन्नर्गुण्यं, split गुणात् + निःसंशयात् + राजन् + अगुण्यम्, read राजन्; voc. sg. m. of राजन् — O king) · अगुण्यम् (printed गुणान्निः संशयाद्राजन्नर्गुण्यं, split गुणात् + निःसंशयात् + राजन् + अगुण्यम्, read अगुण्यम्; acc. sg. n. of अगुण्य, अ + गुण — worthlessness) · मन्यसे (pres. 2 sg. ātm. of √मन् — do you embrace, deem) · कथम् (indecl. — why?, how?)
 
@@ -195,7 +195,7 @@ Just as abjectness ruins strong, so delusion ruins one endowed with might; both 
 
 **Translation:** The ochre robe is easily had later by sages who seek tranquility; imperial sovereignty, however, is within our grasp—we shall do battle with our foes!”
 
-**What happens:** the ochre robe is easily had later by sages who seek tranquility — imperial sovereignty, however, is within our grasp; we shall do battle with our foes.
+**What happens:** Tranquillity-seeking sages can get the ochre robe easily later; imperial sovereignty is within reach now — they shall battle their foes!
 
 **Word-by-word:** काषायम् (nom./acc. sg. n. of काषाय — the ochre robe) · सुलभम् (nom./acc. sg. n. of सुलभ, सु + लभ — easily had) · पश्चात् (indecl. — later) · मुनीनाम् (gen. pl. m. of मुनि — of sages) · शमम् (acc. sg. m. of शम — tranquility) · इच्छताम् (gen. pl. m. pres. part. of √इष् — who seek) · साम्राज्यम् (nom./acc. sg. n. of साम्राज्य — imperial sovereignty) · तु (indecl. — however) · भवेत् (printed भवेच्छक्यम्, split भवेत् + शक्यम्, read भवेत्; opt. 3 sg. of √भू — might be) · शक्यम् (printed भवेच्छक्यम्, split भवेत् + शक्यम्; nom./acc. sg. n. of शक्य — within grasp, possible) · वयम् (nom. pl. of अस्मद् — we) · योत्स्यामहे (fut. 1 pl. ātm. of √युध् — we shall do battle) · परान् (acc. pl. m. of पर — [with] our foes)
 
@@ -269,3 +269,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 300–306: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=16 verses 1–17 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 301–307 + OCR chunks even_0290-0304.txt and even_0306-0320.txt (PDF pages 300–306). `render_extract --parva 2 --adhyaya 16 --lo 1 --hi 17` (saved trial_2_16_1-17_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 17, count 17 (17 verses as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "Bhīma Arjuna my two eyes Janārdana my mind brothers beloved", "strength valor over noble birth nothing rivals valor kṣatriya creed", "king favors renunciation enterprise dispatch beloved rashness refusal"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.4s; fetch/read (md/OCR apparatus) 19.3s; composition 40.3s; inject+diff 0.3s; story_check 0.1s; grammar 1.6s; pipeline-note update + grammar rerun 2.0s; total accounted to final grammar pass 64.0s. story_check PASS; story_check --grammar PASS: scored=215 agree=182 limitation=2 mismatch=0 lacuna=2 no_parse=29 coverage=99.5% (tagged 215, skipped 1) of-parsed=98.9%. Blockquote-vs-store diff 0 (17/17 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 15 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

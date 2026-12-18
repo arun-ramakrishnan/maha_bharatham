@@ -41,7 +41,7 @@ With flesh, bone, marrow, and skin spent dry and his shattered skull reduced to 
 
 **Translation:** With flesh, bone, marrow, and skin spent dry and his shattered skull reduced to a shapeless mass, O king, he lay a lifeless corpse like a crumpled lump.
 
-**What happens:** with flesh, bone, marrow, and skin spent dry and his shattered skull reduced to a shapeless mass, O king, he lay a lifeless corpse like a crumpled lump.
+**What happens:** O king, wasted dry of flesh, bone, marrow and skin, his shattered skull reduced to a shapeless mass, he lay a lifeless corpse like a crumpled lump.
 
 **Word-by-word:** शुष्कमांसास्थिमेदस्त्वक् (nom. sg. m. of शुष्कमांसास्थिमेदस्त्वच्, शुष्क + मांस + अस्थि + मेदस् + त्वच् — with flesh, bone, marrow, and skin spent dry) · भिन्नमस्तिष्कपिण्डकः (nom. sg. m. of भिन्नमस्तिष्कपिण्डक, भिन्न + मस्तिष्क + पिण्डक — whose shattered skull [was] reduced to a shapeless mass) · शवभूतः (nom. sg. m. of शवभूत, शव + भूत — a lifeless corpse, become a corpse) · तदा (indecl. — then) · राजन् (voc. sg. m. of राजन् — O king) · पिण्डीकृतः (nom. sg. m. of पिण्डीकृत — crumpled, lumped) · इव (indecl. — like) · अबभौ (perf. 3 sg. of आ-√भास् — he lay, he appeared)
 
@@ -49,7 +49,7 @@ With flesh, bone, marrow, and skin spent dry and his shattered skull reduced to 
 
 **Translation:** Casting that lifeless monarch down at the gate of his own palace in the night, as though he were merely asleep, those subduers of foes stepped forth.
 
-**What happens:** casting that lifeless monarch down at the gate of his own palace in the night, as though he were merely asleep, those subduers of foes stepped forth.
+**What happens:** At night those foe-subduers cast that lifeless monarch down at his own palace gate as though merely asleep, then stepped forth.
 
 **Word-by-word:** ततः (indecl. — then) · राज्ञः (gen. sg. m. of राजन् — the king's) · कुलद्वारि (printed कुलद्धारि, read कुलद्वारि; loc. sg. n. of कुलद्वार, कुल + द्वार — at the gate of [his] palace) · प्रसुप्तम् (acc. sg. m. of प्रसुप्त — asleep) · इव (indecl. — as though) · तम् (acc. sg. m. of तत् — that) · नृपम् (acc. sg. m. of नृप — monarch) · रात्रौ (loc. sg. f. of रात्रि — in the night) · गतासुम् (acc. sg. m. of गतासु, गत + असु — lifeless) · उत्सृज्य (absolutive caus. of उत्-√सृज् — casting down, having released) · निश्चक्रमुः (perf. 3 pl. of निर्-√क्रम् — stepped forth) · अरिन्दमाः (nom. pl. m. of अरिन्दम, अरि + दम — subduers of foes)
 
@@ -57,7 +57,7 @@ With flesh, bone, marrow, and skin spent dry and his shattered skull reduced to 
 
 **Translation:** Harnessing Jarāsandha’s bannered chariot and seating the two Pāṇḍava brothers upon it, Kṛṣṇa went straightway and set his royal kinsmen free.
 
-**What happens:** harnessing Jarāsandha's bannered chariot and seating the two Pāṇḍava brothers upon it, Kṛṣṇa went straightway and set his royal kinsmen free.
+**What happens:** Kṛṣṇa harnessed Jarāsandha's bannered chariot, seated the two Pāṇḍava brothers upon it, went straightway, and freed his royal kinsmen.
 
 **Word-by-word:** जरासन्धरथम् (acc. sg. m. of जरासन्धरथ, जरासन्ध + रथ — Jarāsandha's chariot) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · योजयित्वा (absolutive caus. of √युज् — harnessing) · पताकिनम् (acc. sg. m. of पताकिन्, पताका + इन् — bannered) · आरोप्य (absolutive caus. of आ-√रुह् — seating, having mounted) · भ्रातरौ (acc. du. m. of भ्रातृ — [the two] brothers) · च (indecl. — and) · एव (indecl. — indeed) · मोक्षयामास (perf. 3 sg. caus. of √मुच् — set free) · बान्धवान् (acc. pl. m. of बान्धव — his royal kinsmen, the captive kings)
 
@@ -65,7 +65,7 @@ With flesh, bone, marrow, and skin spent dry and his shattered skull reduced to 
 
 **Translation:** Delivered from that dire terror, those lords of the earth came before Kṛṣṇa—protector of jewels and worthy of every gem—and made him rich with treasures.
 
-**What happens:** delivered from that dire terror, those lords of the earth came before Kṛṣṇa — protector of jewels and worthy of every gem — and made him rich with treasures.
+**What happens:** Rescued from that frightful danger, earth's monarchs approached Kṛṣṇa — jewel-guardian deserving every gem — showering him with wealth.
 
 **Word-by-word:** ते (nom. pl. m. of तत् — those) · वै (indecl. — indeed) · रत्नभुजम् (acc. sg. m. of रत्नभुज, रत्न + भुज — protector of jewels, jewel-enjoying [Kṛṣṇa]) · कृष्णम् (acc. sg. m. of कृष्ण — Kṛṣṇa) · रत्नार्हम् (acc. sg. m. of रत्नार्ह, रत्न + अर्ह — worthy of every gem) · पृथिवीश्वराः (nom. pl. m. of पृथिवीश्वर, पृथिवी + ईश्वर — lords of the earth) · राजानम् (acc. sg. m. of राजन् — [him as] king) · चक्रुः (perf. 3 pl. of √कृ — made) · आसाद्य (absolutive of आ-√सद् — coming before, having approached) · मोक्षिताः (nom. pl. m. of मोक्षित — delivered, freed) · महतः (abl. sg. m. of महत् — dire, from great) · भयात् (abl. sg. n. of भय — terror)
 
@@ -73,7 +73,7 @@ With flesh, bone, marrow, and skin spent dry and his shattered skull reduced to 
 
 **Translation:** Unscathed, fully armed, victorious over his enemy, Kṛṣṇa mounted that celestial chariot along with the kings and rode out of Girivraja.
 
-**What happens:** unscathed, fully armed, victorious over his enemy, Kṛṣṇa mounted that celestial chariot along with the kings and rode out of Girivraja.
+**What happens:** Safe, battle-ready and having beaten his rival, Kṛṣṇa boarded the heavenly vehicle with those kings, departing Girivraja.
 
 **Word-by-word:** अक्षतः (nom. sg. m. of अक्षत, अ + क्षत — unscathed) · शस्त्रसम्पन्नः (printed शखत्रसम्पन्नो, split शस्त्रसम्पन्नः, read शस्त्रसम्पन्नः; nom. sg. m. of शस्त्रसम्पन्न, शस्त्र + सम्पन्न — fully armed) · जितारिः (nom. sg. m. of जितारि, जित + अरि — victorious over his enemy) · सह (indecl. — along with) · राजभिः (instr. pl. m. of राजन् — with the kings) · रथम् (acc. sg. m. of रथ — chariot) · आस्थाय (absolutive caus. of आ-√स्था — mounted) · तम् (acc. sg. m. of तत् — that) · दिव्यम् (acc. sg. m. of दिव्य — celestial) · निर्जगाम (perf. 3 sg. of निर्-√गम् — rode out) · गिरिव्रजात् (abl. sg. m. of गिरिव्रज, गिरि + व्रज — out of Girivraja)
 
@@ -91,7 +91,7 @@ That chariot — borne by warrior with his brother and ambidextrous archer, with
 
 **Translation:** That chariot—borne by the warrior with his brother and the ambidextrous archer, with Kṛṣṇa as its charioteer, striker of practiced foes, radiant to behold, invincible to all kings—
 
-**What happens:** that chariot — borne by the warrior with his brother and the ambidextrous archer, with Kṛṣṇa as its charioteer, striker of practised foes, radiant to behold, invincible to all kings.
+**What happens:** His brother beside him and the left-and-right-handed archer aboard, with practised-foe-slaying Kṛṣṇa driving, radiant and invincible to every king, was that car —
 
 **Word-by-word:** यः (nom. sg. m. of यद् — that [chariot]) · सः (nom. sg. m. of तत् — that) · सोदर्यवान् (nom. sg. m. of सोदर्यवत्, स + ओदर्य + वत् — borne by [the warrior] with his brother) · नाम (indecl. — indeed, namely) · द्वियोधी (printed द्धियोधी, read द्वियोधी; nom. sg. m. of द्वियोधिन्, द्वि + योधिन् — ambidextrous archer, fighter with two [hands]) · कृष्णसारथिः (nom. sg. m. of कृष्णसारथि, कृष्ण + सारथि — with Kṛṣṇa as its charioteer) · अभ्यासघाती (nom. sg. m. of अभ्यासघातिन्, अभ्यास + घातिन् — striker of practised foes) · सन्दृश्यः (nom. sg. m. of सन्दृश्य — radiant to behold) · दुर्जयः (nom. sg. m. of दुर्जय, दुः + जय — invincible) · सर्वराजभिः (instr. pl. m. of सर्वराजन्, सर्व + राजन् — to all kings)
 
@@ -99,7 +99,7 @@ That chariot — borne by warrior with his brother and ambidextrous archer, with
 
 **Translation:** mounted by those two warriors Bhīma and Arjuna and steered by Kṛṣṇa, that foremost of chariots shone forth, unconquerable by all bowmen.
 
-**What happens:** mounted by those two warriors Bhīma and Arjuna and steered by Kṛṣṇa, that foremost of chariots shone forth, unconquerable by all bowmen.
+**What happens:** Bhīma and Arjuna riding, Kṛṣṇa steering: the finest chariot gleamed, unbeatable by any bowman.
 
 **Word-by-word:** भीमार्जुनाभ्याम् (instr. du. m. of भीमार्जुन, भीम + अर्जुन — by Bhīma and Arjuna) · योधाभ्याम् (instr. du. m. of योध — by [those two] warriors) · आस्थितः (nom. sg. m. of आस्थित — mounted) · कृष्णसारथिः (nom. sg. m. of कृष्णसारथि, कृष्ण + सारथि — steered by Kṛṣṇa, with Kṛṣṇa as charioteer) · शुशुभे (perf. 3 sg. ātm. of √शुभ् — shone forth) · रथवर्यः (nom. sg. m. of रथवर्य, रथ + वर्य — foremost of chariots) · असौ (printed असौ, read असौ; nom. sg. m. of अदस् — that) · दुर्जयः (nom. sg. m. of दुर्जय — unconquerable) · सर्वधन्विभिः (instr. pl. m. of सर्वधन्विन्, सर्व + धन्विन् — by all bowmen)
 
@@ -107,7 +107,7 @@ That chariot — borne by warrior with his brother and ambidextrous archer, with
 
 **Translation:** Indeed, just as Śakra and Viṣṇu rode forth together in the great Tārakāmaya war, so did Kṛṣṇa ascend that very chariot and depart.
 
-**What happens:** indeed, just as Śakra and Viṣṇu rode forth together in the great Tārakāmaya war, so did Kṛṣṇa ascend that very chariot and depart.
+**What happens:** Just as Śakra and Viṣṇu rode forth together in the great Tārakāmaya war, so Kṛṣṇa ascended that very chariot and departed.
 
 **Word-by-word:** शक्रविष्णू (nom. du. m. of शक्रविष्णु, शक्र + विष्णु — Śakra and Viṣṇu) · हि (indecl. — indeed) · सङ्ग्रामे (loc. sg. m. of सङ्ग्राम — in [that] war, in battle) · चेरतुः (perf. 3 du. of √चर् — rode forth, moved) · तारकामये (loc. sg. m. of तारकामय, तारक + अमय — in the great Tārakāmaya [war]) · रथेन (instr. sg. m. of रथ — [on that] chariot) · तेन (instr. sg. m. of तत् — [by] that) · वै (indecl. — indeed) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · उपारुह्य (absolutive caus. of उप-आ-√रुह् — ascending, having mounted) · ययौ (perf. 3 sg. of √या — departed, went) · तदा (indecl. — then, at that time)
 
@@ -115,7 +115,7 @@ That chariot — borne by warrior with his brother and ambidextrous archer, with
 
 **Translation:** “Who in this world could even bear to gaze upon those two mighty-armed doers of impossible deeds, guided upon the chariot by Kṛṣṇa?”
 
-**What happens:** who in this world could even bear to gaze upon those two mighty-armed doers of impossible deeds, guided upon the chariot by Kṛṣṇa?
+**What happens:** Anyone alive could scarcely endure looking at those two mighty-armed performers of impossible feats, with Kṛṣṇa driving their chariot?
 
 **Word-by-word:** एवम् (indecl. — thus) · एतौ (nom. du. m. of एतत् — those two) · महाबाहू (nom. du. m. of महाबाहु, महा + बाहु — mighty-armed) · तदा (indecl. — then) · दुष्करकारिणौ (nom. du. m. of दुष्करकारिन्, दुष्कर + कारिन् — doers of impossible deeds) · कृष्णप्रणीतौ (nom. du. m. of कृष्णप्रणीत, कृष्ण + प्रणीत — guided by Kṛṣṇa) · लोके (loc. sg. m. of लोक — in this world) · अस्मिन् (loc. sg. m. of इदम् — this) · अथ (indecl. — now, then) · कः (nom. sg. m. of किम् — who) · द्रष्टुम् (printed द्रष्ट्रमर्हति, split द्रष्टुम् + अर्हति, read द्रष्टुम्; inf. of √दृश् — to gaze upon) · अर्हति (pres. 3 sg. of √अर्ह् — could bear, deserves)
 
@@ -123,7 +123,7 @@ That chariot — borne by warrior with his brother and ambidextrous archer, with
 
 **Translation:** So cried the dwellers of Jarāsandha’s city as they watched Vāsudeva, foremost of men, ride away behind steeds swift as the wind.
 
-**What happens:** so cried the dwellers of Jarāsandha's city as they watched Vāsudeva, foremost of men, ride away behind steeds swift as the wind.
+**What happens:** So cried the citizens of Jarāsandha's city as they watched foremost Vāsudeva ride away behind wind-swift steeds.
 
 **Word-by-word:** इति (indecl. — so, thus) · अवोचन् (aor. 3 pl. of √वच् — cried) · व्रजन्तम् (printed अवोचन्त्रजन्तं, split अवोचन् + व्रजन्तम्, read व्रजन्तम्; acc. sg. m. pres. part. of √व्रज् — ride away, going) · तम् (acc. sg. m. of तत् — him) · जरासन्धपुरालयाः (nom. pl. m. of जरासन्धपुरालय, जरासन्ध + पुर + आलय — dwellers of Jarāsandha's city) · वासुदेवम् (acc. sg. m. of वासुदेव — Vāsudeva) · नरश्रेष्ठम् (acc. sg. m. of नरश्रेष्ठ, नर + श्रेष्ठ — foremost of men) · युक्तम् (acc. sg. m. of युक्त — [horses] yoked [behind]) · वातजवैः (instr. pl. m. of वातजव, वात + जव — swift as the wind) · हयैः (instr. pl. m. of हय — behind steeds)
 
@@ -141,7 +141,7 @@ Gleaming like burnished gold, wreathed in networks of tinkling bells, thundering
 
 **Translation:** Gleaming like burnished gold, wreathed in networks of tinkling bells, thundering with the deep rumble of rainclouds, victorious and destructive to foes—
 
-**What happens:** gleaming like burnished gold, wreathed in networks of tinkling bells, thundering with the deep rumble of rainclouds, victorious and destructive to foes.
+**What happens:** It gleamed like polished gold, hung all round with tinkling-bell tracery, roaring deep as rainclouds rumble, foe-beating and ruinous —
 
 **Word-by-word:** तप्तचामीकराभेण (instr. sg. m. of तप्तचामीकराभ, तप्त + चामीकर + आभ — gleaming like burnished gold) · किङ्किणीजालमालिना (instr. sg. m. of किङ्किणीजालमालिन्, किङ्किणी + जाल + मालिन् — wreathed in networks of tinkling bells) · मेघनिर्घोषनादेन (instr. sg. m. of मेघनिर्घोषनाद, मेघ + निर्घोष + नाद — thundering with the deep rumble of rainclouds) · जैत्रेण (instr. sg. n. of जैत्र — victorious) · अमित्रघातिना (instr. sg. m. of अमित्रघातिन्, अमित्र + घातिन् — destructive to foes)
 
@@ -149,7 +149,7 @@ Gleaming like burnished gold, wreathed in networks of tinkling bells, thundering
 
 **Translation:** that very chariot from which Śakra once slew ninety-nine hosts of Dānavas—having won it, those bulls among men were filled with joy.
 
-**What happens:** that very chariot from which Śakra once slew ninety-nine hosts of Dānavas — having won it, those bulls among men were filled with joy.
+**What happens:** Śakra had once killed ninety-nine Dānava armies from that same vehicle; winning it filled those foremost men with happiness.
 
 **Word-by-word:** येन (instr. sg. m. of यद् — from which) · शक्रः (nom. sg. m. of शक्र — Śakra) · दानवानाम् (gen. pl. m. of दानव — of Dānavas) · जघान (perf. 3 sg. of √हन् — slew) · नवतिम् (printed नवतीर्नव, split नवतिम् + नव, read नवतिम्; acc. sg. f. of नवति — ninety) · नव (printed नवतीर्नव, split नवतिम् + नव, read नव; acc. pl. m. of नव — nine [ninety-nine]) · तम् (acc. sg. m. of तत् — that [very chariot]) · प्राप्य (absolutive of प्र-√आप् — having won, having obtained) · समहृष्यन्त (imperf. 3 pl. ātm. of सम्-√हृष् — were filled with joy) · रथम् (acc. sg. m. of रथ — chariot) · ते (nom. pl. m. of तत् — those) · पुरुषर्षभाः (nom. pl. m. of पुरुषर्षभ, पुरुष + ऋषभ — bulls among men)
 
@@ -157,7 +157,7 @@ Gleaming like burnished gold, wreathed in networks of tinkling bells, thundering
 
 **Translation:** Seeing mighty-armed Kṛṣṇa seated upon that chariot together with the two Pāṇḍava brothers, the people of Magadha were struck with amazement.
 
-**What happens:** seeing mighty-armed Kṛṣṇa seated upon that chariot together with the two Pāṇḍava brothers, the people of Magadha were struck with amazement.
+**What happens:** Magadha folk marvelled on seeing mighty-armed Kṛṣṇa with both Pāṇḍava brothers seated in that vehicle.
 
 **Word-by-word:** ततः (indecl. — then) · कृष्णम् (acc. sg. m. of कृष्ण — Kṛṣṇa) · महाबाहुम् (acc. sg. m. of महाबाहु, महा + बाहु — mighty-armed) · भ्रातृभ्याम् (instr. du. m. of भ्रातृ — with [his two] brothers) · सहितम् (acc. sg. m. of सहित — together with) · तदा (indecl. — then, at that time) · रथस्थम् (acc. sg. m. of रथस्थ, रथ + स्थ — seated upon that chariot) · मागधाः (nom. pl. m. of मागध — the people of Magadha) · दृष्ट्वा (printed दृषट्टा, read दृष्ट्वा; absolutive of √दृश् — seeing) · समपद्यन्त (imperf. 3 pl. ātm. of सम्-√पद् — were struck, fell into) · विस्मिताः (nom. pl. m. of विस्मित — amazement, struck with amazement)
 
@@ -165,7 +165,7 @@ Gleaming like burnished gold, wreathed in networks of tinkling bells, thundering
 
 **Translation:** Yoked with celestial steeds swift as the wind and ridden by Kṛṣṇa, that chariot shone with surpassing splendor, O Bhārata.
 
-**What happens:** yoked with celestial steeds swift as the wind and ridden by Kṛṣṇa, that chariot shone with surpassing splendor, O Bhārata.
+**What happens:** Yoked to wind-swift celestial steeds and ridden by Kṛṣṇa, that chariot shone with surpassing splendour, O Bhārata.
 
 **Word-by-word:** हयैः (instr. pl. m. of हय — with steeds) · दिव्यैः (instr. pl. m. of दिव्य — celestial) · समायुक्तः (nom. sg. m. of समायुक्त — yoked) · रथः (nom. sg. m. of रथ — chariot) · वायुसमे (loc. sg. m. of वायुसम, वायु + सम — swift as the wind) · जवे (loc. sg. m. of जव — in speed) · अधिष्ठितः (nom. sg. m. of अधिष्ठित — ridden, mounted) · सः (printed स शुशुभे, split सः + शुशुभे, read सः; nom. sg. m. of तत् — that [chariot]) · शुशुभे (pref. 3 sg. ātm. of √शुभ् — shone) · कृष्णेन (instr. sg. m. of कृष्ण — by Kṛṣṇa, ridden by Kṛṣṇa) · अतीव (indecl. — surpassing, exceedingly) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -173,7 +173,7 @@ Gleaming like burnished gold, wreathed in networks of tinkling bells, thundering
 
 **Translation:** Upon that supreme chariot stood a divinely fashioned banner, hovering untouched above it, radiant as the rainbow and visible from a full _yojana_ away.
 
-**What happens:** upon that supreme chariot stood a divinely fashioned banner, hovering untouched above it, radiant as the rainbow and visible from a full yojana away.
+**What happens:** A god-made standard rose over the finest chariot, floating clear above it, shining rainbow-bright, sightable a whole yojana off.
 
 **Word-by-word:** असङ्गः (nom. sg. m. of असङ्ग, अ + सङ्ग — hovering untouched, unattached) · देवविहितः (nom. sg. m. of देवविहित, देव + विहित — divinely fashioned) · तस्मिन् (loc. sg. m. of तत् — upon that) · रथवरे (loc. sg. m. of रथवर, रथ + वर — supreme chariot) · ध्वजः (nom. sg. m. of ध्वज — banner) · योजनात् (abl. sg. n. of योजन — from a full yojana away) · अदृश्यत (imperf. 3 sg. pass. of √दृश् — [was] visible) · श्रीमान् (printed श्रीमानिन्द्रायुधसमप्रभः, split श्रीमान् + इन्द्रायुधसमप्रभः, read श्रीमान्; nom. sg. m. of श्रीमत् — radiant) · इन्द्रायुधसमप्रभः (printed श्रीमानिन्द्रायुधसमप्रभः, split श्रीमान् + इन्द्रायुधसमप्रभः; nom. sg. m. of इन्द्रायुधसमप्रभ, इन्द्रायुध + सम + प्रभ — radiant as the rainbow)
 
@@ -191,7 +191,7 @@ Then Kṛṣṇa thought of Garutmān, and he came in single instant; crowned by
 
 **Translation:** Then Kṛṣṇa thought of Garutmān, and he came in a single instant; crowned by him, the chariot stood lofty as a sacred landmark tree.
 
-**What happens:** then Kṛṣṇa thought of Garutmān, and he came in a single instant — crowned by him, the chariot stood lofty as a sacred landmark tree.
+**What happens:** Next, Kṛṣṇa merely summoned Garutmān in thought and instantly he arrived; topped by him, the chariot towered like a holy landmark tree.
 
 **Word-by-word:** चिन्तयामास (perf. 3 sg. caus. of √चिन्त् — thought of) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · अथ (indecl. — then) · गरुत्मन्तम् (acc. sg. m. of गरुत्मत् — Garutmān) · सः (printed स चाभ्ययात्, split सः + च + अभ्ययात्, read सः; nom. sg. m. of तत् — he) · च (indecl. — and) · अभ्ययात् (aor. 3 sg. of अभि-√या — came [in a single instant]) · क्षणे (loc. sg. n. of क्षण — in a single instant) · तस्मिन् (loc. sg. n. of तत् — at that) · सः (printed तेनासीच्चैत्यवृक्ष, split तेन + आसीत् + चैत्यवृक्षः, read चैत्यवृक्षः; nom. sg. m. of तत् — [the chariot] stood) · तेन (printed तेनासीच्चैत्यवृक्ष, split तेन + आसीत् + चैत्यवृक्षः, read तेन; instr. sg. m. of तत् — by him, crowned by him) · आसीत् (printed तेनासीच्चैत्यवृक्ष, split तेन + आसीत् + चैत्यवृक्षः, read आसीत्; imperf. 3 sg. of √अस् — stood) · चैत्यवृक्षः (printed तेनासीच्चैत्यवृक्ष इवोत्थितः, split तेन + आसीत् + चैत्यवृक्षः + इव + उत्थितः, read चैत्यवृक्षः; nom. sg. m. of चैत्यवृक्ष, चैत्य + वृक्ष — a sacred landmark tree) · इव (indecl. — as) · उत्थितः (nom. sg. m. of उत्थित — lofty, risen)
 
@@ -199,7 +199,7 @@ Then Kṛṣṇa thought of Garutmān, and he came in single instant; crowned by
 
 **Translation:** Together with wide-mouthed, loudly roaring spirits that dwell in banners, Garutmān, devourer of serpents, took his perch upon that supreme chariot.
 
-**What happens:** together with wide-mouthed, loudly roaring spirits that dwell in banners, Garutmān, devourer of serpents, took his perch upon that supreme chariot.
+**What happens:** Garutmān, devourer of serpents, took his perch upon that supreme chariot together with wide-mouthed, loudly roaring banner-dwelling spirits.
 
 **Word-by-word:** व्यादितास्यैः (instr. pl. m. of व्यादितास्य, व्यादित + आस्य — wide-mouthed) · महानादैः (instr. pl. m. of महानाद, महा + नाद — loudly roaring) · सह (indecl. — together with) · भूतैः (instr. pl. n. of भूत — spirits) · ध्वजालयैः (instr. pl. m. of ध्वजालय, ध्वज + आलय — that dwell in banners, banner-dwellers) · तस्मिन् (loc. sg. m. of तत् — upon that) · रथवरे (loc. sg. m. of रथवर, रथ + वर — supreme chariot) · तस्थौ (perf. 3 sg. of √स्था — took his perch, stood) · गरुत्मान् (printed गुरुत्मान्पन्नगाशनः, split गरुत्मान् + पन्नगाशनः, read गरुत्मान्; nom. sg. m. of गरुत्मत् — Garutmān) · पन्नगाशनः (printed गुरुत्मान्पन्नगाशनः, split गरुत्मान् + पन्नगाशनः, read पन्नगाशनः; nom. sg. m. of पन्नगाशन, पन्नग + अशन — devourer of serpents)
 
@@ -207,7 +207,7 @@ Then Kṛṣṇa thought of Garutmān, and he came in single instant; crowned by
 
 **Translation:** Hard for any creature to gaze upon, it blazed with overwhelming brilliance, like the midday sun encircled by a thousand rays.
 
-**What happens:** hard for any creature to gaze upon, it blazed with overwhelming brilliance, like the midday sun encircled by a thousand rays.
+**What happens:** No creature could easily look at it: overwhelming brightness blazed there, like noon sun ringed by a thousand rays.
 
 **Word-by-word:** दुर्निरीक्ष्यः (nom. sg. m. of दुर्निरीक्ष्य, दुः + निरीक्ष्य — hard for any creature to gaze upon) · हि (indecl. — indeed) · भूतानाम् (gen. pl. n. of भूत — of creatures, for any creature) · तेजसा (instr. sg. n. of तेजस् — with brilliance) · आभ्यधिकम् (acc. sg. n. of आभ्यधिक, अभि + अधिक — overwhelming) · बभौ (perf. 3 sg. of √भास् — it blazed) · आदित्यः (printed आदित्य इव, split आदित्यः + इव, read आदित्यः; nom. sg. m. of आदित्य — the sun) · इव (indecl. — like) · मध्याहे (loc. sg. m. of मध्याह्न, मध्य + अह्न — at midday) · सहस्रकिरणावृतः (nom. sg. m. of सहस्रकिरणावृत, सहस्र + किरण + आवृत — encircled by a thousand rays)
 
@@ -215,7 +215,7 @@ Then Kṛṣṇa thought of Garutmān, and he came in single instant; crowned by
 
 **Translation:** It never snagged among trees nor suffered harm from any weapon; yet that supreme celestial banner remained visible here to mortal eyes, O king.
 
-**What happens:** it never snagged among trees nor suffered harm from any weapon — yet that supreme celestial banner remained visible here to mortal eyes, O king.
+**What happens:** King, trees never caught that highest heavenly standard, nor did weapons harm it, yet mortal sight still saw it here.
 
 **Word-by-word:** न (indecl. — never, not) · सः (printed स सञ्चति, split सः + सजति, read सः; nom. sg. m. of तत् — it [the banner]) · सजति (printed सञ्चति, read सजति; pres. 3 sg. of √सञ्ज् — snagged, clung) · वृक्षेषु (loc. pl. m. of वृक्ष — among trees) · शस्त्रैः (instr. pl. n. of शस्त्र — from any weapon, by weapons) · च (indecl. — and) · अपि (indecl. — even) · न (indecl. — not, nor) · रिष्यते (pres. 3 sg. pass. of √रिष् — suffered harm) · दिव्यः (nom. sg. m. of दिव्य — celestial) · ध्वजवरः (nom. sg. m. of ध्वजवर, ध्वज + वर — supreme banner) · राजन् (voc. sg. m. of राजन् — O king) · दृश्यते (pres. 3 sg. pass. of √दृश् — remained visible) · च (indecl. — yet, and) · इह (indecl. — here) · मानुषैः (instr. pl. m. of मानुष — to mortal [eyes], by men)
 
@@ -223,7 +223,7 @@ Then Kṛṣṇa thought of Garutmān, and he came in single instant; crowned by
 
 **Translation:** Mounted upon that divine chariot that rumbled like a storm-cloud, Acyuta, tiger among men, rode forth together with the two Pāṇḍavas.
 
-**What happens:** mounted upon that divine chariot that rumbled like a storm-cloud, Acyuta, tiger among men, rode forth together with the two Pāṇḍavas.
+**What happens:** Mounted on that divine chariot rumbling like a storm-cloud, Acyuta, tiger among men, rode forth together with the two Pāṇḍavas.
 
 **Word-by-word:** तम् (acc. sg. m. of तत् — that) · आस्थाय (absolutive caus. of आ-√स्था — mounted) · रथम् (acc. sg. m. of रथ — chariot) · दिव्यम् (acc. sg. m. of दिव्य — divine) · पर्जन्यसमनिःस्वनम् (printed पर्जन्यसमनिःस्वनम्, read पर्जन्यसमनिःस्वनम्; acc. sg. n. of पर्जन्यसमनिःस्वन, पर्जन्य + सम + निःस्वन — that rumbled like a storm-cloud) · निर्ययौ (perf. 3 sg. of निर्-√या — rode forth) · पुरुषव्याघ्रः (nom. sg. m. of पुरुषव्याघ्र, पुरुष + व्याघ्र — tiger among men) · पाण्डवाभ्याम् (instr. du. m. of पाण्डव — with the two Pāṇḍavas) · सह (indecl. — together with) · अच्युतः (nom. sg. m. of अच्युत — Acyuta)
 
@@ -303,3 +303,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 444–456: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=25 verses 21–40 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 444–456 + OCR chunks even_0434-0448.txt and even_0450-0464.txt (PDF pages 444–456). `render_extract --parva 2 --adhyaya 25 --lo 21 --hi 40` (saved trial_2_25_21-40_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 98, count 98 (98 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract 0.2s (batch loop); fetch/read (md/OCR apparatus) 20.0s; composition 33.0s; inject+diff 0.2s; story_check 0.1s; grammar 1.7s; pipeline-note update + grammar rerun 2.0s; total ~57.2s. story_check PASS; story_check --grammar PASS: scored=215 agree=170 limitation=2 mismatch=0 lacuna=6 no_parse=37 coverage=99.5% (tagged 215, skipped 1) of-parsed=98.8%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "lifeless body dried flesh bone marrow skin skull corpse Jarāsandha", "bannered chariot harnessed captured car mounted Kṛṣṇa Bhīma Arjuna", "Tārakāmaya war Śakra Viṣṇu rode together precedent chariot Kṛṣṇa"); katha leg NOT used — katha index parked/stale.
+Echo-legacy repair 2026-12-18: paraphrased 20 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

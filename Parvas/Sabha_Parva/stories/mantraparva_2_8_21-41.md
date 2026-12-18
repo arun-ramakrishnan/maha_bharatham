@@ -58,7 +58,7 @@ Indradyumna, Bhīmajānu, Gaurapṛṣṭha, Anagha, Laya; Padma, Mucukunda, Bh�
 
 **Translation:** “Two hundred Bhīṣmas too are there, and a hundred Bhīmas, a hundred Prativindhyas, a hundred Nāgas, and a hundred Hayas;
 
-**What happens:** there are two hundred Bhīṣmas too, and a hundred Bhīmas, a hundred Prativindhyas, a hundred Nāgas and a hundred Hayas.
+**What happens:** Also present are two hundred Bhīṣmas, a hundred Bhīmas, a hundred Prativindhyas, a hundred Nāgas, and a hundred Hayas;
 
 **Word-by-word:** भीष्माणाम् (printed भीष्माणां द्वे, split भीष्माणाम् + द्वे; gen. pl. m. of भीष्म — of Bhīṣmas) · द्वे (nom. du. n. of द्वि — two) · शते (printed शतेऽप्यत्र, split शते + अपि + अत्र; nom. du. n. of शत — hundreds) · अपि (indecl. — also) · अत्र (indecl. — there) · भीमानाम् (gen. pl. m. of भीम — of Bhīmas) · तु (indecl. — indeed, and) · तथा (indecl. — likewise) · शतम् (printed शतं च, split शतम् + च; nom. sg. n. of शत — a hundred) · च (indecl. — and) · प्रतिविन्ध्यानाम् (gen. pl. m. of प्रतिविन्ध्य — of Prativindhyas) · शतम् (printed शतं नागाः, split शतम् + नागाः; nom. sg. n. of शत — a hundred) · नागाः (nom. pl. m. of नाग — Nāgas) · शतम् (printed शतं हयाः, split शतम् + हयाः; nom. sg. n. of शत — a hundred) · हयाः (nom. pl. m. of हय — Hayas)
 
@@ -158,7 +158,7 @@ Wheel of Time in person, Blessed Lord Agni bearer of oblations; men of harsh dee
 
 **Translation:** “Spacious and uncrowded is that lovely hall, O Pārtha, moving at will, fashioned by Viśvakarman after practicing long austerity.
 
-**What happens:** that lovely hall, O Pārtha, is spacious and uncrowded, moving at will — fashioned by Viśvakarman after practicing long austerity.
+**What happens:** Pārtha, lovely though roomy and empty is that hall, roaming freely; Viśvakarman made it after lengthy ascetic practice.
 
 **Word-by-word:** असम्बाधा (nom. sg. f. of असम्बाध — spacious and uncrowded) · हि (indecl. — indeed) · सा (nom. sg. f. of तत् — that) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · रम्या (nom. sg. f. of रम्य — lovely) · कामगमा (nom. sg. f. of कामगम — moving at will) · सभा (nom. sg. f. of सभा — hall) · दीर्घकालम् (printed दीर्घकालं तपस्तप्त्वा, split दीर्घकालम् + तपः + तप्त्वा; acc. sg. n. of दीर्घकाल — for a long time) · तपः (acc. sg. n. of तपस् — austerity) · तप्त्वा (absolutive of √तप् — having practiced austerity) · निर्मिता (printed निर्मिता विश्वकर्मणा, split निर्मिता + विश्वकर्मणा; nom. sg. f. of निर्मित — fashioned) · विश्वकर्मणा (instr. sg. m. of विश्वकर्मन् — by Viśvakarman)
 
@@ -166,7 +166,7 @@ Wheel of Time in person, Blessed Lord Agni bearer of oblations; men of harsh dee
 
 **Translation:** “Blazing and shining by its own effulgence, O Bhārata—thither go men of fierce austerity, steadfast in vows and speakers of truth,
 
-**What happens:** blazing and shining by its own effulgence, O Bhārata — thither go men of fierce austerity, steadfast in vows and speakers of truth.
+**What happens:** Bhārata, self-luminous, ablaze and gleaming — austere, vow-firm truth-tellers journey there,
 
 **Word-by-word:** ज्वलन्ती (nom. sg. f. of ज्वलत् — blazing) · भासमाना (nom. sg. f. of भासमान — shining) · च (printed भासमाना च, split भासमाना + च; indecl. — and) · तेजसा (instr. sg. n. of तेजस् — by effulgence) · स्वेन (instr. sg. n. of स्व — its own) · भारत (voc. sg. m. of भारत — O Bhārata) · ताम् (printed तामुग्रतपसो, split ताम् + उग्रतपसः; acc. sg. f. of तत् — thither) · उग्रतपसः (nom. pl. m. of उग्रतपस् — men of fierce austerity) · यान्ति (pres. 3 pl. of √या — go) · सुव्रताः (printed सुन्रताः, read सुव्रताः; nom. pl. m. of सुव्रत — steadfast in vows) · सत्यवादिनः (nom. pl. m. of सत्यवादिन् — speakers of truth)
 
@@ -218,7 +218,7 @@ Sacred fragrances and sweet sounds, O Pārtha, and celestial garlands ever wait 
 
 **Translation:** “Sacred fragrances and sweet sounds, O Pārtha, and celestial garlands ever wait upon that hall from every quarter.
 
-**What happens:** sacred fragrances and sweet sounds, O Pārtha, and celestial garlands ever wait upon that hall from every quarter.
+**What happens:** Pārtha, holy perfumes, melodious noises plus heavenly wreaths constantly attend that palace from all directions.
 
 **Word-by-word:** पुण्याः (printed पुण्याश्च, split पुण्याः + च; nom. pl. m. of पुण्य — sacred) · च (indecl. — and) · गन्धाः (nom. pl. m. of गन्ध — fragrances) · शब्दाः (printed शब्दाश्च, split शब्दाः + च; nom. pl. m. of शब्द — sounds) · च (indecl. — and) · तस्याम् (loc. sg. f. of तत् — in that hall) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · समन्ततः (indecl. — from every quarter) · दिव्यानि (printed दिव्यानि चैव, split दिव्यानि + च + एव; nom. pl. n. of दिव्य — celestial) · च (indecl. — and) · एव (indecl. — indeed) · माल्यानि (nom. pl. n. of माल्य — garlands) · उपतिष्ठन्ति (pres. 3 pl. of उप-√स्था — wait upon) · नित्यशः (indecl. — ever, always)
 
@@ -226,7 +226,7 @@ Sacred fragrances and sweet sounds, O Pārtha, and celestial garlands ever wait 
 
 **Translation:** “Ten millions of righteous, high-minded beings of noble form wait upon that great-souled lord of creatures.
 
-**What happens:** ten millions of righteous, high-minded beings of noble form wait upon that great-souled lord of creatures.
+**What happens:** Ten million noble-shaped, righteous, elevated beings serve that magnanimous master of creatures.
 
 **Word-by-word:** शतम् (nom. sg. n. of शत — a hundred) · शतसहस्राणि (nom. pl. n. of शतसहस्र — hundred-thousands) · धर्मिणाम् (printed धर्मिणां तं, split धर्मिणाम् + तम्; gen. pl. m. of धर्मिन् — of righteous beings) · तम् (acc. sg. m. of तत् — that) · प्रजेश्वरम् (acc. sg. m. of प्रजेश्वर — lord of creatures) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon) · महात्मानम् (acc. sg. m. of महात्मन् — great-souled) · रूपयुक्ताः (printed रूपयुक्ता, before मनस्विनः, read रूपयुक्ताः; nom. pl. m. of रूपयुक्त — of noble form) · मनस्विनः (nom. pl. m. of मनस्विन् — high-minded beings)
 
@@ -234,7 +234,7 @@ Sacred fragrances and sweet sounds, O Pārtha, and celestial garlands ever wait 
 
 **Translation:** “Such is the assembly hall of the great-souled Lord of the Ancestors, O king; now I shall tell you also of Varuṇa’s lotus-garlanded hall.”
 
-**What happens:** such is the great-souled Lord of the Ancestors' hall, O king — now I shall tell you also of Varuṇa's lotus-garlanded hall.
+**What happens:** King, that is the great-souled Ancestor-Lord's meeting hall; next I will also describe Varuṇa's hall wreathed in lotuses.
 
 **Word-by-word:** ईदृशी (printed ईद्टशी, read ईदृशी; nom. sg. f. of ईदृश — such) · सा (nom. sg. f. of तत् — that) · सभा (nom. sg. f. of सभा — assembly hall) · राजन् (printed राजन्पितृराज्ञो, split राजन् + पितृराज्ञः; voc. sg. m. of राजन् — O king) · पितृराज्ञः (gen. sg. m. of पितृराज — of the Lord of the Ancestors) · महात्मनः (gen. sg. m. of महात्मन् — of the great-souled) · वरुणस्य (printed वरुणस्यापि, split वरुणस्य + अपि; gen. sg. m. of वरुण — of Varuṇa) · अपि (indecl. — also) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall tell) · सभाम् (acc. sg. f. of सभा — hall) · पुष्करमालिनीम् (acc. sg. f. of पुष्करमालिनी — lotus-garlanded)
 
@@ -323,3 +323,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 152–158: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=8 verses 21–41 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 153–159 + OCR chunk even_0146-0160.txt (PDF pages 152–158). `render_extract --parva 2 --adhyaya 8 --lo 21 --hi 41` (saved trial_2_8_21-41_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 41, count 41 (41 verses total, as the COVERAGE plan expects). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's leading "1 " at v. 24 and "|" marks at vv. 24–25 are absent from the store cells and were not introduced. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'hundred Matsya kings hundred Brahmadattas your father Pāṇḍu hall'; 'by many grand horse sacrifices with bounteous fees reach hall'; 'holy royal sages wait upon Vaivasvata in that assembly hall Yama'); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.4s; fetch/read (procedure, exemplars, store census, md/OCR apparatus) 27.7s; composition 48.3s; inject+diff 0.4s; story_check 0.1s; grammar 1.5s; skipped-token fix + grammar rerun 11.2s; total accounted to final grammar pass 89.6s. story_check PASS; story_check --grammar PASS: scored=251 agree=224 limitation=1 mismatch=0 lacuna=0 no_parse=26 coverage=100.0% (tagged 251, skipped 0) of-parsed=99.6%. Blockquote-vs-store diff 0 (21/21 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 6 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

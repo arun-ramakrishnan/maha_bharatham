@@ -37,7 +37,7 @@ Meanwhile (46 = CE 2.20.32, verbatim), O king, the all-pervading Śauri — that
 
 **Translation:** “Having gathered these kings for the sake of the Deity, O Kṛṣṇa, how could I release them today out of fear, mindful as I am of the Kṣatriya vow?
 
-**What happens:** having gathered these kings for the sake of the Deity, O Kṛṣṇa, how could I release them today out of fear, mindful as I am of the Kṣatriya vow?
+**What happens:** “Kṛṣṇa, these kings were gathered for the Deity — mindful of my Kṣatriya vow, how could fear make me release them today?
 
 **Word-by-word:** देवतार्थम् (acc. sg. n. of देवतार्थ, देवता + अर्थ — for the sake of the Deity, for the god's purpose) · उपाहृत्य (absolutive caus. of उप-आ-√हृ — having gathered, having brought near) · राज्ञः (acc. pl. m. of राजन् — these kings) · कृष्ण (voc. sg. m. of कृष्ण — O Kṛṣṇa) · कथम् (indecl. — how?) · भयात् (abl. sg. n. of भय — out of fear) · अहम् (nom. sg. of अस्मद् — I) · अद्य (indecl. — today) · विमुच्येयम् (opt. 1 sg. pass. of वि-√मुच् — could [I] release [be released]) · क्षात्रम् (acc. sg. n. of क्षात्र — the Kṣatriya [vow], of the warrior order) · व्रतम् (acc. sg. n. of व्रत — vow) · अनुस्मरन् (nom. sg. m. pres. part. of अनु-√स्मृ — mindful, remembering)
 
@@ -45,7 +45,7 @@ Meanwhile (46 = CE 2.20.32, verbatim), O king, the all-pervading Śauri — that
 
 **Translation:** “Army against arrayed army, or one against one—or against two, or all three of you, together or one by one—I shall fight!”
 
-**What happens:** army against arrayed army, or one against one — or against two, or all three of you, together or one by one — I shall fight!
+**What happens:** Army against drawn-up army, single combat, two at once, all three together or separately — I shall fight!”
 
 **Word-by-word:** सैन्यम् (nom./acc. sg. n. of सैन्य — army) · सैन्येन (instr. sg. n. of सैन्य — against army, with army) · व्यूढेन (instr. sg. n. of व्यूढ — arrayed [army]) · एकः (printed एक एकेन, split एकः + एकेन, read एकः; nom. sg. m. of एक — one) · एकेन (printed एक एकेन वा, split एकः + एकेन + वा, read एकेन; instr. sg. m. of एक — against one) · वा (indecl. — or) · पुनः (indecl. — again, moreover) · द्वाभ्याम् (instr. du. m. of द्वि — against two) · त्रिभिः (instr. pl. m. of त्रि — [against] all three of you) · वा (indecl. — or) · योत्स्ये (fut. 1 sg. ātm. of √युध् — I shall fight) · अहम् (nom. sg. of अस्मद् — I) · युगपत् (indecl. — together, at once) · पृथक् (indecl. — one by one, separately) · एव (indecl. — indeed) · वा (indecl. — or)
 
@@ -53,7 +53,7 @@ Meanwhile (46 = CE 2.20.32, verbatim), O king, the all-pervading Śauri — that
 
 **Translation:** _Vaiśampāyana spoke:_ Having spoken thus, King Jarāsandha, eager to do battle with those heroes of dread deeds, commanded the royal consecration of Sahadeva.
 
-**What happens:** having spoken thus, King Jarāsandha, eager to do battle with those heroes of dread deeds, commanded the royal consecration of Sahadeva.
+**What happens:** Vaiśampāyana says: so speaking, King Jarāsandha, eager to fight those dread-deeded heroes, ordered Sahadeva's royal consecration.
 
 **Word-by-word:** वैशम्पायन (voc. sg. m. of वैशम्पायन — Vaiśampāyana [speaker heading]) · उवाच (perf. 3 sg. of √वच् — spoke [heading]) · एवम् (indecl. — thus) · उक्त्वा (absolutive of √वच् — having spoken) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · सहदेवाभिषेचनम् (acc. sg. n. of सहदेवाभिषेचन, सहदेव + अभिषेचन — the royal consecration of Sahadeva) · अज्ञापयत् (imperf. 3 sg. caus. of √ज्ञा — commanded) · तदा (indecl. — then, at that time) · राजा (nom. sg. m. of राजन् — the king) · युयुत्सुः (printed ययुत्सुरभीमकर्मभिः, split युयुत्सुः + भीमकर्मभिः, read युयुत्सुः; nom. sg. m. of युयुत्सु, desiderative of √युध् — eager to do battle) · भीमकर्मभिः (printed ययुत्सुरभीमकर्मभिः, split युयुत्सुः + भीमकर्मभिः; instr. pl. n. of भीमकर्मन्, भीम + कर्मन् — with heroes of dread deeds, terrifying in action)
 
@@ -61,7 +61,7 @@ Meanwhile (46 = CE 2.20.32, verbatim), O king, the all-pervading Śauri — that
 
 **Translation:** And as combat stood imminent, O bull of the Bharatas, the king remembered his two great generals, Kauśika and Citrasena—
 
-**What happens:** and as combat stood imminent, O bull of the Bharatas, the king remembered his two great generals, Kauśika and Citrasena.
+**What happens:** With combat imminent, bull of the Bharatas, the king recalled his two great generals, Kauśika and Citrasena —
 
 **Word-by-word:** सः (printed स तु, split सः + तु, read सः; nom. sg. m. of तत् — he, the king) · तु (indecl. — then, and) · सेनापतिं (acc. sg. m. of सेनापति, सेना + पति — generals, commanders) · राजा (nom. sg. m. of राजन् — the king) · सस्मार (perf. 3 sg. of √स्मृ — remembered) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas) · कौशिकम् (acc. sg. m. of कौशिक — Kauśika) · चित्रसेनम् (acc. sg. m. of चित्रसेन, चित्र + सेन — Citrasena) · च (indecl. — and) · तस्मिन् (loc. sg. n. of तत् — as combat) · युद्धे (loc. sg. n. of युद्ध — battle stood imminent, was imminent) · उपस्थिते (loc. sg. n. of उपस्थित — imminent, having come upon)
 
@@ -87,7 +87,7 @@ Meanwhile, O king, all-pervading Śauri — tiger among men — contemplating th
 
 **Translation:** Meanwhile, O king, the all-pervading Śauri—that tiger among men—contemplating that foremost of mighty monarchs whose valor matched a tiger’s,
 
-**What happens:** meanwhile, O king, the all-pervading Śauri — that tiger among men — contemplating that foremost of mighty monarchs whose valor matched a tiger's.
+**What happens:** Meanwhile, king, all-pervading Śauri, tiger among men, contemplated that foremost mighty monarch, tiger-valiant,
 
 **Word-by-word:** तम् (acc. sg. m. of तत् — that) · तु (indecl. — meanwhile, and) · राजन् (voc. sg. m. of राजन् — O king) · विभुः (nom. sg. m. of विभु — all-pervading) · शौरी (nom. sg. m. of शौरि — Śauri, Kṛṣṇa son of Śūra) · राजानम् (acc. sg. m. of राजन् — [that] monarch) · बलिनां (gen. pl. m. of बलिन् — of mighty [monarchs]) · वरम् (acc. sg. m. of वर — foremost) · स्मृत्वा (absolutive of √स्मृ — contemplating, having recalled) · पुरुषशार्दूलः (nom. sg. m. of पुरुषशार्दूल, पुरुष + शार्दूल — that tiger among men) · शार्दूलसमविक्रमम् (acc. sg. m. of शार्दूलसमविक्रम, शार्दूल + सम + विक्रम — whose valor matched a tiger's)
 
@@ -95,7 +95,7 @@ Meanwhile, O king, all-pervading Śauri — tiger among men — contemplating th
 
 **Translation:** Truth-bound Acyuta, knowing Jarāsandha of dread prowess upon this earth to be the appointed portion of another and not to be slain by the Yādavas in battle,
 
-**What happens:** truth-bound Acyuta, knowing Jarāsandha of dread prowess upon this earth to be the appointed portion of another and not to be slain by the Yādavas in battle.
+**What happens:** for truth-bound Acyuta knew dread-prowed Jarāsandha on earth was another's appointed share, not to be slain by Yādavas in battle.
 
 **Word-by-word:** सत्यसन्धः (nom. sg. m. of सत्यसन्ध, सत्य + सन्ध — truth-bound) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · भुवि (loc. sg. f. of भू — upon this earth) · भीमपराक्रमम् (acc. sg. m. of भीमपराक्रम, भीम + पराक्रम — of dread prowess) · भागम् (acc. sg. m. of भाग — portion) · अन्यस्य (gen. sg. m. of अन्य — of another) · निर्दिष्टम् (acc. sg. m. of निर्दिष्ट — appointed, designated) · अवध्यम् (acc. sg. m. of अवध्य, अ + वध्य — not to be slain) · मधुभिः (printed मधुर्भिर्मुधेः, split मधुभिः + मुघेः, read मधुभिः; instr. pl. m. of मधु — by the Yādavas, by Madhu's descendants) · मुघेः (printed मधुर्भिर्मुधेः, split मधुभिः + मुघेः, read मुघेः; instr. pl. m. of मुघ — by the Yādavas [closing syllable as printed])
 
@@ -103,7 +103,7 @@ Meanwhile, O king, all-pervading Śauri — tiger among men — contemplating th
 
 **Translation:** That foremost of the self-possessed, Madhusūdana, younger brother of the Plough-bearer, did not wish to slay him by His own hand, honoring the decree of Brahmā.
 
-**What happens:** that foremost of the self-possessed, Madhusūdana, younger brother of the Plough-bearer, did not wish to slay him by his own hand, honoring the decree of Brahmā.
+**What happens:** Madhusūdana, foremost self-possessed one, Plough-bearer's younger brother, would not kill him with his own hand, honouring Brahmā's decree.
 
 **Word-by-word:** न (indecl. — not, did not) · आत्मना (instr. sg. m. of आत्मन् — by His own hand, himself) · आत्मवताम् (gen. pl. m. of आत्मवत् — of the self-possessed) · मुख्यः (printed मुख्य इयेष, split मुख्यः + इयेष, read मुख्यः; nom. sg. m. of मुख्य — foremost) · इयेष (perf. 3 sg. of √इष् — did [he] wish) · मधुसूदनः (nom. sg. m. of मधुसूदन, मधु + सूदन — Madhusūdana) · ब्राह्मीम् (acc. sg. f. of ब्राह्मी — of Brahmā) · आज्ञाम् (acc. sg. f. of आज्ञा — decree) · पुरस्कृत्य (absolutive of पुरः-√कृ — honoring, having placed before [himself]) · हन्तुम् (inf. caus. of √हन् — to slay) · हलधरानुजः (nom. sg. m. of हलधरानुज, हलधर + अनुज — younger brother of the Plough-bearer)
 
@@ -169,3 +169,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 406–409: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=22 verses 41–48 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 406–409 + OCR chunks even_0386-0400.txt and even_0402-0416.txt (PDF pages 406–409). `render_extract --parva 2 --adhyaya 22 --lo 41 --hi 48` (saved trial_2_22_41-48_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 48, count 48 (48 verses total, as expected). Batch B3 census also verified: adhyayas 22=48, 23=36, 24=39, 25=98 (all as planned); extracts for 2.23.21-36, 2.24.21-39, 2.25.21-40 and 2.25.61-80 all clean (`gaps: none`). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract+census 1.8s (batch loop, this file ~0.4s); fetch/read (md/OCR apparatus) 30.0s; composition 22.0s; inject+diff 0.2s; story_check 0.1s; grammar 1.1s; pipeline-note update + grammar rerun 1.5s; total ~56.7s. story_check PASS; story_check --grammar PASS: scored=94 agree=76 limitation=2 mismatch=0 lacuna=2 no_parse=14 coverage=100.0% (tagged 94, skipped 0) of-parsed=97.4%. Blockquote-vs-store diff 0 (8/8 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "kings gathered for the deity release them fear kṣatriya vow mindful", "tiger matching tiger choose Bhīma opponent select wrestler", "appointed portion of another not to be slain by Yādavas Acyuta knowing"); katha leg NOT used — katha index parked/stale.
+Echo-legacy repair 2026-12-18: paraphrased 7 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

@@ -210,7 +210,7 @@ def check_file(path):
 # size, content sha256, CHECK_VERSION). Only new/changed files are
 # re-judged; --changed limits the run to files dirty or new vs HEAD.
 
-CHECK_VERSION = "5"  # 5: echo gate grandfathered for parva-2 adhyaya 1-51 per operator ruling
+CHECK_VERSION = "6"  # 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed)
 
 # --- Echo gate ----------------------------------------------------------
 # "What happens" must be a plain-language restatement, not a copy of the
@@ -227,19 +227,8 @@ def _echo_tokens(s):
     return [w for w in _ECHO_WORD_RE.findall(s.lower()) if len(w) > 1]
 
 
-# Operator ruling (2026-12-18): the echo defect in pre-existing adhyāyas 1–51
-# of Sabha Parva is grandfathered — those files were built before the echo
-# rule was enforced and the operator chose not to rewrite them. Only adhyāya
-# 52 onward (the current lanes) is gated. Key is (parva, adhyaya).
-ECHO_GRANDFATHERED = {(2, a) for a in range(1, 52)}
-
-
 def echo_deficits(text, path=None):
     """List of {verse, ratio} lines whose What happens echoes Translation."""
-    if path is not None:
-        m = re.search(r"(?:^|_)(\d+)_(\d+)_", path.name)
-        if m and (int(m.group(1)), int(m.group(2))) in ECHO_GRANDFATHERED:
-            return []
     wh = [m.group(1) for m in _WH_RE.finditer(text)]
     tr = [m.group(1) for m in _TR_RE.finditer(text)]
     out = []

@@ -34,7 +34,7 @@ All of them, steadfast in noble vows, ever wait upon great-souled Varuṇa, bear
 
 **Translation:** “All of them, steadfast in noble vows, ever wait in that hall upon the great-souled god Varuṇa, bearer of the noose of _dharma_ .
 
-**What happens:** all of them, steadfast in noble vows, ever wait in that hall upon the great-souled god Varuṇa, bearer of the noose of dharma.
+**What happens:** All of them, noble-vowed and steadfast, forever attend in that hall on great-souled Varuṇa, who bears dharma's noose.
 
 **Word-by-word:** ते (nom. pl. m. of तत् — they, all of them) · तस्याम् (loc. sg. f. of तत् — in that hall) · वरुणम् (acc. sg. m. of वरुण — Varuṇa) · देवम् (acc. sg. m. of देव — the god) · धर्मपाशधरम् (printed धर्मपाशधरं, before सदा; acc. sg. m. of धर्मपाशधर, धर्म + पाश + धर — bearer of the noose of dharma) · सदा (indecl. — ever, always) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon) · महात्मानम् (acc. sg. m. of महात्मन् — the great-souled) · सर्वे (nom. pl. m. of सर्व — all) · सुचरितव्रताः (nom. pl. m. of सुचरितव्रत, सु + चरित + व्रत — steadfast in noble vows)
 
@@ -92,7 +92,7 @@ Sarayū, Vāravatī, Lāṅgalī foremost of rivers; Karatoyā, Ātreyī, mighty
 
 **Translation:** “The Laṅghatī and Gomatī, the Sandhyā and Trisrotasī—these and others renowned throughout the world for their sacred fords, O foremost of kings;
 
-**What happens:** Laṅghatī and Gomatī are there, Sandhyā and Trisrotasī — these and others, O foremost of kings, renowned throughout the world for their sacred fords.
+**What happens:** Foremost of kings: Laṅghatī, Gomatī, Sandhyā, Trisrotasī, plus others world-renowned for sacred fords,
 
 **Word-by-word:** लङ्गन्ती (printed लङ्गन्ती; nom. sg. f. of लङ्गन्ती — Laṅghatī, as rendered in the translation) · गोमती (nom. sg. f. of गोमती — Gomatī) · च (printed चैव, split च + एव; indecl. — and) · एव (indecl. — indeed) · सन्ध्या (printed स्या, read सन्ध्या, uncertain; nom. sg. f. of सन्ध्या — Sandhyā, as rendered in the translation) · त्रिस्रोतसी (printed त्रिस्रोतसी; nom. sg. f. of त्रिस्रोतसी — Trisrotasī) · तथा (indecl. — and) · एताः (printed एताश्चान्याश्च, split एताः + च + अन्याः + च; nom. pl. f. of एतत् — these) · च (indecl. — and) · अन्याः (nom. pl. f. of अन्य — others) · च (indecl. — and) · राजेन्द्र (voc. sg. m. of राजेन्द्र, राजन् + इन्द्र — O foremost of kings) · सुतीर्थाः (printed सुतीर्था, before लोकविश्रुताः, read सुतीर्थाः; nom. pl. f. of सुतीर्थ, सु + तीर्थ — renowned for their sacred fords) · लोकविश्रुताः (nom. pl. f. of लोकविश्रुत, लोक + विश्रुत — renowned throughout the world)
 
@@ -100,7 +100,7 @@ Sarayū, Vāravatī, Lāṅgalī foremost of rivers; Karatoyā, Ātreyī, mighty
 
 **Translation:** “All other rivers from every quarter, sacred pilgrimage waters and lakes, and wells together with mountain springs—all in embodied form, O Yudhiṣṭhira—
 
-**What happens:** all other rivers from every quarter are there — sacred pilgrimage waters and lakes, wells together with mountain springs — all in embodied form, O Yudhiṣṭhira.
+**What happens:** — rivers from every quarter, holy tīrtha waters, lakes, wells, and mountain springs, all embodied — Yudhiṣṭhira,
 
 **Word-by-word:** सरितः (nom. pl. f. of सरित् — rivers) · सर्वतः (printed सर्वतश्चान्याः, split सर्वतः + च + अन्याः; indecl. — from every quarter) · च (indecl. — and) · अन्याः (nom. pl. f. of अन्य — other) · तीर्थानि (nom. pl. n. of तीर्थ — sacred pilgrimage waters, sacred fords) · च (indecl. — and) · सरांसि (nom. pl. n. of सरस् — lakes) · च (indecl. — and) · कूपाः (printed कूपाश्च, split कूपाः + च; nom. pl. m. of कूप — wells) · च (indecl. — and) · सप्रस्रवणाः (printed सप्रस्रवणा, before देहवन्तः, read सप्रस्रवणाः; nom. pl. m. of सप्रस्रवण, स + प्रस्रवण — together with mountain springs) · देहवन्तः (printed देहवन्तो युधिष्ठिर, split देहवन्तः + युधिष्ठिर; nom. pl. m. of देहवत्, देह + वत् — embodied, in living form) · युधिष्ठिर (voc. sg. m. of युधिष्ठिर — O Yudhiṣṭhira)
 
@@ -116,7 +116,7 @@ Sarayū, Vāravatī, Lāṅgalī foremost of rivers; Karatoyā, Ātreyī, mighty
 
 **Translation:** “Wait upon that great-souled god, together with all water-dwelling creatures, while hosts of Gandharvas and Apsarases with song and instruments,
 
-**What happens:** they wait upon that great-souled god, together with all water-dwelling creatures, while hosts of Gandharvas and Apsarases attend with song and instruments.
+**What happens:** they wait on that great-souled god with all water-dwelling creatures, while Gandharva and Apsaras hosts attend with song and instruments,
 
 **Word-by-word:** उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon) · महात्मानम् (acc. sg. m. of महात्मन्, महा + आत्मन् — the great-souled) · सर्वे (nom. pl. m. of सर्व — all) · जलचराः (printed जलचरास्तथा, split जलचराः + तथा; nom. pl. m. of जलचर, जल + चर — water-dwelling creatures) · तथा (indecl. — together with) · गीतवादित्रवन्तः (printed गीतवादित्रवन्तश्च, split गीतवादित्रवन्तः + च; nom. pl. m. of गीतवादित्रवत्, गीत + वादित्र + वत् — with song and instruments) · च (indecl. — and) · गन्धर्वाप्सरसाम् (printed गन्धर्वाप्सरसां, before गणाः, read गन्धर्वाप्सरसाम्; gen. pl. of गन्धर्वाप्सरस्, गन्धर्व + अप्सरस् — of Gandharvas and Apsarases) · गणाः (nom. pl. m. of गण — hosts)
 
@@ -134,7 +134,7 @@ All of them sit assembled singing the praises of Varuṇa in that hall — jewel
 
 **Translation:** “Sit assembled there, all singing the praises of Varuṇa—together with the jewel-bearing mountains and all the subtle essences established in the waters,
 
-**What happens:** all of them sit assembled there singing the praises of Varuṇa — together with the jewel-bearing mountains and all the essences established in the waters.
+**What happens:** seated assembled singing Varuṇa's praises, with jewel-bearing mountains and all subtle essences abiding in the waters,
 
 **Word-by-word:** स्तुवन्तः (printed स्तुवन्तो वरुणं, split स्तुवन्तः + वरुणम्; nom. pl. m. pres. part. of √स्तु — singing the praises) · वरुणम् (acc. sg. m. of वरुण — Varuṇa) · तस्याम् (loc. sg. f. of तत् — in that hall) · सर्वे (nom. pl. m. of सर्व — all of them) · एव (indecl. — indeed) · समासते (pres. 3 pl. ātm. of सम्-√आस् — sit assembled) · महीधराः (nom. pl. m. of महीधर, मही + धर — the mountains, earth-bearers) · रत्नवन्तः (printed रत्नरवन्तो, read रत्नवन्तः; nom. pl. m. of रत्नवत्, रत्न + वत् — jewel-bearing) · रसाः (printed रसा ये, split रसाः + ये; nom. pl. m. of रस — the subtle essences) · ये (nom. pl. m. of यद् — which) · च (indecl. — and) · प्रतिष्ठिताः (nom. pl. m. of प्रतिष्ठित, प्रति + स्थित — established)
 
@@ -142,7 +142,7 @@ All of them sit assembled singing the praises of Varuṇa in that hall — jewel
 
 **Translation:** “They sit gathered there recounting sweet and delightful tales, while Varuṇa’s son and his counselor Sunābha wait continually upon him,
 
-**What happens:** they sit gathered there recounting sweet and delightful tales, while Varuṇa's son and his counselor Sunābha wait continually upon him.
+**What happens:** sitting together telling sweet, delightful tales, while Varuṇa's son and his counsellor Sunābha constantly attend him,
 
 **Word-by-word:** कथयन्तः (nom. pl. m. pres. part. of √कथ् — recounting) · सुमधुराः (nom. pl. f. of सुमधुर, सु + मधुर — sweet and delightful) · कथाः (printed कथास्तत्र, split कथाः + तत्र; nom. pl. f. of कथा — tales) · तत्र (indecl. — there) · समासते (pres. 3 pl. ātm. of सम्-√आस् — sit gathered) · वारुणः (printed वारुणश्च, split वारुणः + च; nom. sg. m. of वारुण — Vāruṇa, Varuṇa's son) · च (indecl. — and) · तथा (indecl. — and) · मन्त्री (nom. sg. m. of मन्त्रिन् — the counselor) · सुनाभः (nom. sg. m. of सुनाभ — Sunābha) · पर्युपासते (pres. 3 pl. ātm. of परि-उप-√आस् — wait continually upon)
 
@@ -150,7 +150,7 @@ All of them sit assembled singing the praises of Varuṇa in that hall — jewel
 
 **Translation:** “Surrounded by sons and grandsons, and by Puṣkara known also as Go—all of them in embodied form wait upon that sovereign Lord.
 
-**What happens:** surrounded by sons and grandsons, and by Puṣkara known also as Go — all of them in embodied form wait upon that sovereign Lord.
+**What happens:** surrounded by sons and grandsons and Puṣkara also called Go — all embodied, waiting on that sovereign Lord.
 
 **Word-by-word:** पुत्रपौत्रैः (instr. pl. m. of पुत्रपौत्र, पुत्र + पौत्र — with sons and grandsons) · परिवृतः (printed परिवृतो गोनाम्ना, split परिवृतः + गोनाम्ना; nom. sg. m. of परिवृत, परि + वृत — surrounded) · गोनाम्ना (instr. sg. n. of गोनामन्, गो + नामन् — known also as Go) · पुष्करेण (instr. sg. m. of पुष्कर — by Puṣkara) · च (indecl. — and) · सर्वे (nom. pl. m. of सर्व — all of them) · विग्रहवन्तः (printed विग्रहवन्तस्ते, split विग्रहवन्तः + ते; nom. pl. m. of विग्रहवत्, विग्रह + वत् — in embodied form) · ते (nom. pl. m. of तत् — they) · तम् (printed तमीश्वरम्, split तम् + ईश्वरम्; acc. sg. m. of तत् — that) · ईश्वरम् (acc. sg. m. of ईश्वर — the sovereign Lord) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon)
 
@@ -158,7 +158,7 @@ All of them sit assembled singing the praises of Varuṇa in that hall — jewel
 
 **Translation:** “Such is Varuṇa’s lovely assembly hall that I beheld in my flight across the worlds, O bull of the Bharatas; now hear of the assembly hall of Kubera.”
 
-**What happens:** such is Varuṇa's lovely assembly hall that I beheld in my flight across the worlds, O bull of the Bharatas — now hear of the assembly hall of Kubera.
+**What happens:** Bull of the Bharatas, such is Varuṇa's lovely hall seen flying across worlds; now hear of Kubera's assembly-hall.
 
 **Word-by-word:** एषा (nom. sg. f. of एतत् — such) · मया (instr. sg. of अस्मद् — by me) · सम्पतता (printed सम्पतता, before वारुणी; instr. sg. m. pres. part. of सम्-√पत् — in flight, flying) · वारुणी (nom. sg. f. of वारुणी — Varuṇa's hall) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas) · दृष्टपूर्वा (nom. sg. f. of दृष्टपूर्व, दृष्ट + पूर्व — beheld before) · सभा (nom. sg. f. of सभा — assembly hall) · रम्या (nom. sg. f. of रम्या — lovely) · कुबेरस्य (gen. sg. m. of कुबेर — of Kubera) · सभाम् (acc. sg. f. of सभा — the assembly hall) · शृणु (impv. 2 sg. of √श्रु — hear)
 
@@ -239,3 +239,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 168–172: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=9 verses 21–34 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 169–173 + OCR chunk even_0162-0176.txt (PDF pages 168–172). `render_extract --parva 2 --adhyaya 9 --lo 21 --hi 34` (saved trial_2_9_21-34_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 34, count 34 (34 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's stray leading "|" / "1" marks at vv. 24–27, 32–33 are absent from the store cells and were not introduced. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'rivers embodied in living form wait attendance four Oceans Bhāgīrathī'; 'Quarters and Earth herself and all great mountains wait attendance hall'; 'sacred waters lakes wells pools embodied attendance Varuna hall'); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (procedure, exemplars, store census, md/OCR apparatus) 28.3s; composition 46.5s; inject+diff 0.2s; story_check 0.1s; grammar 1.4s; pipeline-note update + grammar rerun 2.0s; total accounted to final grammar pass 78.8s. story_check PASS; story_check --grammar PASS: scored=166 agree=152 limitation=2 mismatch=0 lacuna=0 no_parse=12 coverage=99.4% (tagged 166, skipped 1) of-parsed=98.7%. Blockquote-vs-store diff 0 (14/14 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 8 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

@@ -252,7 +252,8 @@ The geography itself is the argument. The names run from local hills (Antargiri,
 **Senābindu** — the prince of Devaprastha, driven from his realm (10) and later encamped against at his own city (13).
 **Viṣvagaśva the Paurava** — the Paurava monarch of the mountains (14), whose defended city falls (15).
 **Citrāyudha** — the stout defender of Siṃhapura (20).
-**The kings of the mountain, Modāpura, Vāmadeva, Sudāman, Susaṅkula, the northern Ulūkas, the Trigartas, Dārvas and Kokanadas** — the conquered and self-submitting train that turns the march into a following (4–5, 11, 18).
+**The kings of the mountain, Modāpura, Vāmadeva, Sudāman, Susaṅkula, the northern Ulūkas, the Trigartas, Dārvas, Kokanadas and Rocamāna (19)** — the conquered and self-submitting train that turns the march into a following (4–5, 11, 18–19).
+**Bhagadatta** — the assent-giver of the closing previous scene: Arjuna's reply (1 †) that the king's assent alone accomplishes everything is spoken to him; he does not march.
 **Kubera** — the quarter's guardian, who names the direction: the northern road is धनदपालिता, "guarded by the wealth-giver" (2).
 
 ### Themes
@@ -275,19 +276,21 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 498–502: c
 
 ### Embedding-confirmed resonances
 
-- 2.28.2 (sim 0.813) — self-resonance: having vanquished him, the mighty-armed Dhanañjaya marches forth toward the northern quarter guarded by Kubera, the Lord of Wealth.
-- 2.28.9 (sim 0.785) — self-resonance: recognizing the son of Kuntī to be irresistible, the lord of the mountains bows before him, bringing precious jewels from every quarter.
-- 2.27.2 (sim 0.833) — lead-in: ‘First of all I shall tell you of Dhanañjaya’s triumph, for this whole earth was subdued simultaneously by the sons of Pṛthā.’
-- 2.28.21 (sim 0.793) — forward: with his entire host the bull of the Pāṇḍavas crushes the Suhyas and the Colas — the sweep continues in the next block.
-- 2.28.29 (sim 0.784) — forward: Himavat together with Mount Niṣkuṭa conquered in battle, he reaches the White Mountain and makes camp — the arc's resting point.
-- 2.29.6 (sim 0.804) — forward: from the city of the Gandharvas he receives as abundant tribute splendid steeds dappled like partridges, the Maṇḍūkas — the mountain tribute of v. 9 carries into Adhyāya 29.
-- 2.32.16 (sim 0.835) — sibling circuit: Sahadeva conquers the forest-dwelling rulers and brings King Nātādhipa under his sway — the same mountain-and-forest enrollment in the south.
-- 2.32.11 (sim 0.823) — sibling circuit: Nakula vanquishes Vinda and Anuvinda of Avanti and gathers their treasures.
-- 2.29.79 (sim 0.814) — payoff: that hero returns to Śakraprastha and Pārtha presents all that wealth to the Dharma-king.
-- 2.39.27 (sim 0.859) — payoff: Mādhava sets forth with priceless treasures as Yudhiṣṭhira performs the sacrifice.
-- [digvijayaparva_2_27_1-25.md](digvijayaparva_2_27_1-25.md) § Storyline (katha sim 0.898) — lead-in: the opening file of Arjuna's circuit — ‘Arjuna's conquest of the quarters and the defeat of Bhagadatta.’
+- 2.5.36 (sana sim 0.752) — "“I trust those enterprises are conducted by trustworthy, uncovetous, hereditary officers; and I trust, O king, only deeds already accomplished or nearly complete—" (आप्तैरलुब्धैः क्रमिकैस्ते च कच्चिदनुष्ठिताः। कच्िद्राजन्कृतान्येव कृतप्रायाणि वा पुनः ॥ ३६ ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.14.76 (sana sim 0.749) — "“Conquering king after king who met him in battle, he has brought them to his city in chains and made of them a veritable cattle-pen of men!" (स हि निर्जित्य निर्जित्य पार्थिवान्पृतनागतान्। पुरमानीय बद्द्धा च चकार पुरुषब्रजम् ॥ ७६ ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.30.9 (sana sim 0.748) — "Having vanquished him with no undue harshness, the son of Kuntī, joy of the Kurus, conquered the mighty eastern realm." (स तं निर्जित्य कौन्तेयो नातितीब्रेण कर्मणा। पूर्वदेशं महावीर्यं विजिग्ये कुरुनन्दनः ॥ ९ ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.65.1 (sana sim 0.748) — "Śiśupāla spoke: High in my esteem stands that mighty king Jarāsandha, who disdained to do battle with this man, declaring in the field of war: ’He is but a servant!’" (स मे बहुमतो राजा जरासन्धो महाबलः। योऽनेन युद्धं नेयेष दासोऽयमिति संयुगे ॥ १ ॥) — echoes this file theme: Service rather than self:.
+- 2.5.107 (sana sim 0.747) — "“The realm of a king who abides by this wisdom never sinks into ruin; nay, conquering the whole earth, that monarch thrives in boundless felicity!" (एतया वर्तमानस्य बुद्भ्या राष्ट्र न सीदति। विजित्य च महीं राजा सोत्यन्तं सुखमेधते ॥ १०७ ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.80.10 (sana sim 0.747) — "Non-interference in others’ affairs, unceasing diligence in one’s own duties, and the safeguarding of what has been rightly acquired—this is the mark of true greatness." (अव्यापारः परार्थेषु नित्योद्योगः स्वकर्मसु। रक्षणं समुपात्तानामेतद्वैभवलक्षणम् ॥ १० ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.28.15 (sana sim 0.746) — "Having vanquished in battle the valiant mountain warriors—mighty chariot-fighters all—he conquered with his army, O king, the city guarded by the Paurava." (विजित्य चाहवे शूरान्पार्वतीयान्महारथान्। जिगाय सेनया राजन्पुरं पौरवरक्षितम् ॥ १५ ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.81.12 (sana sim 0.744) — "One must never cling with possessive complacency to sovereignty or wealth—others carry off what was won before; this indeed the wise know as the law of kings." (ममत्वं हि न कर्तव्यमैश्वये वा धनेऽपि वा। पूर्वावाप्तं हरन्त्यन्ये राजधर्मं हि तं विदुः ॥ १२ ॥) — echoes this file theme: Conquest kept, not destroyed:.
+- 2.36.3 (sana sim 0.744) — "Every enterprise thrived auspiciously—cattle-tending, tillage, and trade—and all of this prospered exceedingly through the righteous conduct of the king." (सर्वारम्भाः सुप्रवृत्ता गोरक्षा कर्षणं वणिक्। विशेषात्सर्वमेवैतत्सञ्चज्ञे राजकर्मणः ॥ ३ ॥) — echoes this file theme: Conquest kept, not destroyed:.
 
 ### Pipeline note
+
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
+Bulk-judge fix (2026-12-18): added Bhagadatta study (v.1) and Rocamāna to the conquered-train grouping (v.19).
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=28 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 497–503 (lines 19005–19270) + OCR chunk even_0498-0512.txt (PDF pages 498–502) and even_0482-0496.txt (PDF page ~496 for vv. 1–2). `render_extract --parva 2 --adhyaya 28 --lo 1 --hi 20` (saved /mnt/data/tmp/opencode/t2_28_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`; preflight parva 2 at/under baseline. Adhyāya census verified in store: 29 verses total; this file covers 1–20, the remainder 21–29 is digvijayaparva_2_28_21-29.md. Two slice repairs (2.28.19 marker, missing break after 2.28.2) were made before rendering and logged in the repair manifest. Resonances: filled 2026-12-17 — sana leg via `sana_query.py --parva 2` (storyline and verse-text views, top-14 each); katha leg via `katha_query.py --parva 2` against the katha index as converged by `katha_fresh --update` on 2026-12-17; relevant hits kept, thin ones dropped, sims as reported. These bullets post-date that convergence, so the index now differs from this file's Story Analysis section by the bullets alone (in the two files whose duplicated tail was removed on 2026-12-17, by that removal as well); `katha_fresh --check` therefore reports the arc's files as changed until the next update. Rendered in the main session, inline, at the user's request while the katha embed run was using the CPUs (model: subq-savant-1.4). TIMING is not reported for this inline render (no phase timer was run for it).
 

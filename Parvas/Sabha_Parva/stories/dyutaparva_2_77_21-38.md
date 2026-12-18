@@ -232,6 +232,8 @@ Duryodhana continues his confession. Seeing the entire earth bowed beneath Yudhi
 
 - **Bhīmasena (Vṛkodara)** — the mocker: he laughs at the hitched garment (28) and, laughing, addresses Duryodhana and points the way (37).
 
+- **Pārtha** — the co-laugher: he laughs aloud with Kṛṣṇa at Duryodhana in the pool scene (32).
+
 - **Kṛṣṇa and Draupadī** — the laughers at the pool (32).
 
 - **Yudhiṣṭhira** — the honored host who appoints Duryodhana to receive the jewels (24).
@@ -256,15 +258,20 @@ BORI/CE mapping (md ADHYĀYA 77, DHṚTARĀṢṬRA FORBIDS DICING, spreads of 2
 
 ### Embedding-confirmed resonances
 
-- 2.76.44 (sana sim 0.803) — "‘Then, mistaking a crystal-watered pool graced with crystal lotuses for the floor of the hall, I plunged straight into it, O lord of men!" (तत्र स्फाटिकतोयां हि स्फाटिकाम्बुजशोभिताम्। सभां पुष्करिणीं मत्वा पतितोऽस्मि नराधिप ॥ ४४ ॥) — the pool of 2.77.27, 31 in its first telling.
-- 2.76.48 (sana sim 0.754) — "‘Trying to walk out through a false opening shaped just like a doorway, I smashed against solid stone and wounded my forehead again!" (अद्धारेण विनिर्गच्छन्द्वारसंस्थानरूपिणा। अभिहत्य शिलां भूयो ललाटेनास्मि विक्षतः ॥ ४८ ॥) — the false-door wound of 2.77.34 retold from 2.76.
-- 2.77.32 (sana sim 0.846) — "‘There Kṛṣṇa laughed aloud at me together with Pārtha, and Draupadī too, surrounded by her women, piercing my very heart!" (तत्र मां प्राहसत्कृष्णः पार्थेन सह सुस्वरम्। द्रौपदी च सह स्त्रीभिर्व्यथयन्ती मनो मम ॥ ३२ ॥) — the laughter here, mirrored in this very file.
-- 2.76.46 (sana sim 0.737) — "‘When my clothes were drenched in the water, attendants bidden by the king brought me fresh garments—and that was an even sharper pain to me!" (क्किन्नवखस्य च जले किङ्करा राजचोदिताः। ददुर्वासांसि मेऽ्न्यानि तद्च दुःखतरं मम ॥ ४६ ॥) — the drenched garments of 2.77.33 in their first telling.
-- 2.78.1 (sana sim 0.801) — "Duryodhana spoke: “Hear now, O Bhārata, of the foremost treasures I beheld belonging to the Pāṇḍavas, brought thither from every quarter by the kings of the earth." (यन्मया पाण्डवेयानां दृष्टं तच्छणु भारत। आहतं भूमिपालै्हि वसु मुख्यं ततस्ततः ॥ १ ॥) — the treasure-inventory that follows this confession.
-- 2.74.25 (sana sim 0.738) — "Look how Śiśupāla was struck down by the chief of the Sātvatas, and not a single man there stepped forward to follow in his footsteps and avenge him!" (पश्य सात्वतमुख्येन शिशुपालो निपातितः। न च तत्र पुमानासीत्कश्चित्तस्य पदानुगः ॥ २५ ॥) — the Śiśupāla fate invoked at 2.77.30.
-- 2.81.21 (sana sim 0.790) — "Of what worth is life to me today in such a plight, O lord of the people? The Pāṇḍavas wax mighty day by day, while our own prosperity stands on shifting ground!" (एताद्दशस्य किं मेऽद्य जीवितेन विशाम्पते। वर्धन्ते पाण्डवा नित्यं वयं त्वस्थिरवृद्धयः ॥ २१ ॥) — the stone-hearted survivor's despair (2.77.21).
-- 2.99.23 (sana sim 0.778) — "Vaiśampāyana said: As the Pāṇḍavas were departing from the assembly hall, foolish King Duryodhana, in his exultation, playfully mimicked with his own stride the lion-like gait of Bhīmasena." (तस्य राजा सिंहगतेः सखेलं दुर्योधनो भीमसेनस्य हर्षात्। गतिं स्वगत्याऽनुचकार मन्दो निर्गच्छतां पाण्डवानां सभायाः ॥ २३ ॥) — the volatile pride that survives even this confession.
+- 2.89.55 (sana sim 0.782) — "Not by the theft of their kingdom, nor of their wealth, nor of their choicest jewels had such agony been kindled in them as was kindled then by Kṛṣṇā’s single glance," (हतेन राज्येन तथा धनेन रत्नैश्च मुख्यैर्न तथा बभूव। यथा त्रपाकोपसमीरितेन कृष्णाकटाक्षेण बभूव दुःखम् ॥ ५५ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.94.13 (sana sim 0.778) — "Even while being soothed by Pārtha of unwearied deeds, the mighty-armed hero kept glaring fiercely, consumed and tormented by the fire burning within him." (सान्त्व्यमानो वीक्षमाणः पार्थेनाक्षिष्टकर्मणा। खिद्यत्येव महाबाहुरन्तर्दाहेन वीर्यवान् ॥ १३ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.12.27 (sana sim 0.778) — "“And those who cast off their mortal frame here through fierce austerity likewise reach that lofty realm and shine eternally in glory." (तपसा ये च तीव्रेण त्यजन्तीह कलेवरम्। ते तत्स्थानं समासाद्य श्रीमन्तो भान्ति नित्यशः ॥ २७ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.74.38 (sana sim 0.775) — "Having beheld that fortune, that wondrous hall, and that mockery by the palace guards, I am consumed as though by fire." (सोऽहं श्रियं च तां दृष्ट्टा सभां तां च तथाविधाम्। रक्षिभिश्चावहासं तं परितप्ये यथाऽग्निना ॥ ३८ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.74.33 (sana sim 0.774) — "Beholding such sovereignty over the earth, such immense wealth, and such a sacrifice, what man like me would not burn with fever?" (ईश्वरत्वं पृथिव्याश्च वसुमत्तां च तादृशीम्। यज्ञं च तादृशं दृष्ट्या मादृशः को न संज्वरेत् ॥ ३३ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.74.29 (sana sim 0.774) — "Beholding such radiant fortune blazing in the Pāṇḍava, I am gripped by resentment and burn within, though I am not one deserving of such a fate." (श्रियं तथागतां दृष्ट्या ज्वलन्तीमिव पाण्डवे। अमर्षवशमापन्नो दह्यामि न तथोचितः ॥ २९ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.22.3 (sana sim 0.774) — "“For through injury to wealth and dharma the heart is sorely afflicted; whoever—even though a Kṣatriya— inflicts wrong upon an innocent man, without a doubt," (अर्थध्मोपघातान्द्धि मनः समुपतप्यते। योऽनागसि प्रसृजति क्षत्रियो हि न संशयः ॥ ३ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.89.54 (sana sim 0.770) — "Vaiśampāyana spoke:_ Speaking thus piteously, the slender-waisted queen looked with sidelong glances upon her wrath-filled husbands; with shafts of her sidelong gaze she" (तथा ब्रुवन्ती करुणं सुमध्यमा भर्तृन्कटाक्षैः कुपितानपश्यत्। सा पाण्डवान्कोपपरीतदेहान्सन्दीपयामास कटाक्षपातैः ॥ ५४ ॥) — echoes this file theme: The humiliation of kindness:.
+- 2.8.37 (sana sim 0.769) — "“Adorned with bright armlets, variegated garlands, and gleaming earrings, graced by their righteous, meritorious deeds and royal insignia." (चित्राङ्गदाश्चित्रमाल्याः सर्वे ज्वलितकुण्डलाः। सुकृतैः कर्मभिः पुण्यैः पारिबहैंश्च भूषिताः ॥ ३७ ॥) — echoes this file theme: The humiliation of kindness:.
 
 ### Pipeline note
+
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
+Bulk-judge fix (2026-12-18): added Pārtha study (laughs with Kṛṣṇa at the pool, v.32).
 
 Subagent (lane subG_74_77, /mnt/data/tmp/opencode/subG_74_77) render 2026-12-18 for Adhyāya 77, vv. 21–38 (model `inception/mercury-3` (Mercury 3)); t0 = 2026-12-18T12:12:35Z. Store cells read from Parvas/database/shlokas.duckdb (parva=2, adhyaya=77, vv. 21–38) in one script; EN from /mnt/data/tmp/opencode/subG_74_77/extract77.txt (already clean; no OCR inspection). sana resonance queries run into /mnt/data/tmp/opencode/subG_74_77/q/ (sana_*.txt); selected EN/SK resonance quotes verified verbatim against the store programmatically (all present). Verification `story_check.py --grammar --no-cache` (see final metrics table). No commits; left for main review.

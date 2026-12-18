@@ -39,7 +39,7 @@ Yudhiṣṭhira spoke: words such as no other could utter have been spoken by yo
 
 **Translation:** Yudhiṣṭhira spoke: “Words such as no other could utter have been spoken by you in your wisdom; for on this earth there is none besides you who can untie every doubt.
 
-**What happens:** words such as no other could utter have been spoken by you in your wisdom — for on this earth there is none besides you who can untie every doubt.
+**What happens:** Yudhiṣṭhira says no one else could have uttered such wise words; nobody else on earth can untie every doubt as he does.
 
 **Word-by-word:** उक्तम् (nom./acc. sg. n. of उक्त — words, spoken) · त्वया (instr. sg. of त्वद् — by you) · बुद्धिमता (printed बुद्द्धिमता, read बुद्धिमता; instr. sg. m. of बुद्धिमत् — in your wisdom, by [you] wise) · यत् (printed यन्नान्यो, split यत् + न + अन्यः; nom./acc. sg. n. of यद् — such as, which) · न (indecl. — not) · अन्यः (printed यन्नान्यो वक्तुमर्हति, split यत् + न + अन्यः + वक्तुम् + अर्हति; nom. sg. m. of अन्य — no other) · वक्तुम् (inf. of √वच् — to utter) · अर्हति (pres. 3 sg. of √अर्ह् — could, is able) · संशयानाम् (gen. pl. m. of संशय — of every doubt) · हि (indecl. — for, indeed) · निर्मोक्ता (nom. sg. m. of निर्मोक्तृ — untier, who can untie) · त्वत्तः (printed त्वन्नान्यो, split त्वत्तः + न + अन्यः, read त्वत्तः; abl. sg. of त्वद् — besides you) · न (indecl. — not, no) · अन्यः (printed त्वन्नान्यो विद्यते, split त्वत्तः + न + अन्यः + विद्यते; nom. sg. m. of अन्य — other, none other) · विद्यते (pres. 3 sg. ātm. of √विद् — there is, exists) · भुवि (loc. sg. f. of भू — on this earth)
 
@@ -47,7 +47,7 @@ Yudhiṣṭhira spoke: words such as no other could utter have been spoken by yo
 
 **Translation:** In house after house there are kings who gratify their own kinsmen, yet they attain not imperial sway—for the title of Emperor is hard indeed to win.
 
-**What happens:** in house after house there are kings who gratify their own kinsmen, yet they attain not imperial sway — for the title of Emperor is hard indeed to win.
+**What happens:** House after house holds kings who please their own kin but never reach imperial sway — Emperor is a hard title to win.
 
 **Word-by-word:** गृहे (loc. sg. n. of गृह — in house) · गृहे (loc. sg. n. of गृह — after house, in every house) · हि (indecl. — indeed) · राजानः (nom. pl. m. of राजन् — kings) · स्वस्य (gen. sg. m. of स्व — their own) · स्वस्य (gen. sg. m. of स्व — each one's own) · प्रियङ्कराः (nom. pl. m. of प्रियङ्कर, प्रिय + कर — gratifying, who gratify) · न (indecl. — not) · च (indecl. — yet, and) · साम्राज्यम् (acc. sg. n. of साम्राज्य — imperial sway) · आप्ताः (printed आप्तास्ते, split आप्ताः + ते; nom. pl. m. of आप्त — [having] attained) · ते (nom. pl. m. of तत् — they) · सम्राड्लब्धः (printed सम्रा्लब्दो हि, split सम्राड्लब्धः + हि, read सम्राड्लब्धः; nom. sg. m. of सम्राड्लब्ध, सम्राज् + लब्ध — the title of Emperor [won]) · हि (indecl. — indeed) · कृच्छ्रभाक् (printed कृच्छ्भाक्, read कृच्छ्रभाक्; nom. sg. m. of कृच्छ्रभाज्, कृच्छ्र + भाज् — hard to win, partaking of hardship)
 
@@ -55,7 +55,7 @@ Yudhiṣṭhira spoke: words such as no other could utter have been spoken by yo
 
 **Translation:** How could one who knows the prowess of others sing his own praise? He alone is truly honored who proves worthy of praise when measured beside another.
 
-**What happens:** how could one who knows the prowess of others sing his own praise? He alone is truly honored who proves worthy of praise when measured beside another.
+**What happens:** Knowing others' prowess, how could a man sing his own praise? True honour belongs only to one who proves praiseworthy beside another.
 
 **Word-by-word:** कथं (indecl. — how?) · परानुभावज्ञः (printed परानुभावज्ञः स्वम्, split परानुभावज्ञः + स्वम्; nom. sg. m. of परानुभावज्ञ, पर + अनुभाव + ज्ञ — who knows the prowess of others) · स्वम् (acc. sg. m. of स्व — his own [praise]) · प्रशंसितुम् (inf. caus. of प्र-√शंस् — to sing [his own] praise) · अर्हति (pres. 3 sg. of √अर्ह् — could, deserves) · परेण (instr. sg. m. of पर — beside another, compared with another) · समवेतः (printed समवेतस्तु, split समवेतः + तु; nom. sg. m. of समवेत — measured, come together [with another]) · तु (indecl. — indeed, but) · यः (nom. sg. m. of यद् — who) · प्रशस्यः (nom. sg. m. of प्रशस्य — worthy of praise, to be praised) · सः (printed स पूज्यते, split सः + पूज्यते; nom. sg. m. of तत् — he) · पूज्यते (pres. 3 sg. pass. of √पूज् — is truly honored)
 
@@ -63,7 +63,7 @@ Yudhiṣṭhira spoke: words such as no other could utter have been spoken by yo
 
 **Translation:** Vast and manifold is this earth, brimming with countless treasures; only by going far does a man discern what truly makes for his highest good, O upholder of the Vṛṣṇi line.
 
-**What happens:** vast and manifold is this earth, brimming with countless treasures — only by going far does a man discern what truly makes for his highest good, O upholder of the Vṛṣṇi line.
+**What happens:** This vast, many-sided earth brims with countless treasures; only travelling far reveals what truly serves a man's highest good, upholder of the Vṛṣṇi line.
 
 **Word-by-word:** विशाला (nom. sg. f. of विशाल — vast) · बहुला (nom. sg. f. of बहुल — manifold) · भूमिः (printed भूमिर्बहुरत्नसमाचिता, split भूमिः + बहुरत्नसमाचिता, read भूमिः; nom. sg. f. of भूमि — earth) · बहुरत्नसमाचिता (printed बहुरन्समाचिता, read बहुरत्नसमाचिता; nom. sg. f. of बहुरत्नसमाचिता, बहु + रत्न + समाचिता — brimming with countless treasures) · दूरम् (acc. sg. m./indecl. — far) · गत्वा (absolutive of √गम् — by going) · विजानाति (pres. 3 sg. of वि-√ज्ञा — does [a man] discern) · श्रेयः (acc. sg. n. of श्रेयस् — what truly makes for his highest good) · वृष्णिकुलोद्धह (printed श्रेयो वृष्णिकुलोद्धह, split श्रेयः + वृष्णिकुलोद्धह; voc. sg. m. of वृष्णिकुलोद्धह, वृष्णि + कुल + उद्धह — O upholder of the Vṛṣṇi line)
 
@@ -71,7 +71,7 @@ Yudhiṣṭhira spoke: words such as no other could utter have been spoken by yo
 
 **Translation:** Tranquility alone I deem supreme, for from tranquility shall come my welfare. By launching a great enterprise, supreme sovereignty cannot be attained—such is my judgment.
 
-**What happens:** tranquility alone I deem supreme, for from tranquility shall come my welfare — by launching a great enterprise, supreme sovereignty cannot be attained; such is my judgment.
+**What happens:** Tranquillity alone seems supreme to him, for welfare will spring from it; launching a great enterprise cannot yield supreme sovereignty, he judges.
 
 **Word-by-word:** शमम् (acc. sg. m. of शम — tranquility) · एव (indecl. — alone) · परम् (acc. sg. n. of पर — supreme) · मन्ये (pres. 1 sg. ātm. of √मन् — I deem) · शमात् (abl. sg. m. of शम — from tranquility) · क्षेमं (printed शमात्क्षेमं भवेन्मम, split शमात् + क्षेमम् + भवेत् + मम; nom./acc. sg. n. of क्षेम — welfare) · भवेत् (printed शमात्क्षेमं भवेन्मम, split शमात् + क्षेमम् + भवेत् + मम; opt. 3 sg. of √भू — shall come, would be) · मम (gen. sg. of अस्मद् — my) · आरम्भे (loc. sg. m. of आरम्भ — by launching [a great enterprise]) · पारमेष्ठ्यम् (nom./acc. sg. n. of पारमेष्ठ्य — supreme sovereignty) · तु (indecl. — indeed) · न (indecl. — not) · अप्राप्यम् (printed न प्राप्यमिति, split न + अप्राप्यम् + इति, read अप्राप्यम्; nom./acc. sg. n. of अप्राप्य, अ + प्राप्य — cannot be attained) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — judgment)
 
@@ -89,7 +89,7 @@ These high-minded men born in noble lineages do indeed believe that one among th
 
 **Translation:** These high-minded men born in noble lineages do indeed believe that one among them might at some time become supreme, O Janārdana.
 
-**What happens:** these high-minded men born in noble lineages do indeed believe that one among them might at some time become supreme, O Janārdana.
+**What happens:** These noble-born, high-minded men do believe one of them might someday become supreme, Janārdana.
 
 **Word-by-word:** एवम् (indecl. — thus) · एते (nom. pl. m. of एतत् — these) · हि (indecl. — indeed) · जानन्ति (pres. 3 pl. of √ज्ञा — believe, know) · कुले (loc. sg. n. of कुल — in noble lineage, born in lineages) · जाताः (nom. pl. m. of जात — born) · मनस्विनः (nom. pl. m. of मनस्विन् — high-minded men) · कश्चित् (printed कश्चित्कदाचिदेतेषाम्, split कश्चित् + कदाचित् + एतेषाम्, read कश्चित्; nom. sg. m. of कश्चित् — one) · कदाचित् (printed कश्चित्कदाचिदेतेषाम्, split कश्चित् + कदाचित् + एतेषाम्; indecl. — at some time) · एतेषाम् (printed कश्चित्कदाचिदेतेषाम् भवेच्छ्रेष्ठः, split कश्चित् + कदाचित् + एतेषाम् + भवेत् + श्रेष्ठः; gen. pl. m. of एतत् — among them) · भवेत् (printed भवेच्छ्रेष्ठो जनार्दन, split भवेत् + श्रेष्ठः + जनार्दन; opt. 3 sg. of √भू — might become) · श्रेष्ठः (printed भवेच्छ्रेष्ठो जनार्दन, split भवेत् + श्रेष्ठः + जनार्दन; nom. sg. m. of श्रेष्ठ — supreme) · जनार्दन (voc. sg. m. of जनार्दन — O Janārdana)
 
@@ -97,7 +97,7 @@ These high-minded men born in noble lineages do indeed believe that one among th
 
 **Translation:** Yet we too, O great-souled one, through fear of Jarāsandha even then, have grown apprehensive, O sinless lord, at his wicked arrogance.
 
-**What happens:** yet we too, O great-souled one, through fear of Jarāsandha even then, have grown apprehensive, O sinless lord, at his wicked arrogance.
+**What happens:** Yet even then, great-souled and sinless lord, they too grew fearful of Jarāsandha and anxious at his wicked arrogance.
 
 **Word-by-word:** वयम् (printed वयं यैव, split वयम् + चैव, read वयम्; nom. pl. of अस्मद् — we) · चैव (printed यैव महाभाग, split चैव + महाभाग, read चैव; indecl. — yet too, indeed also) · महाभाग (voc. sg. m. of महाभाग, महा + भाग — O great-souled one) · जरासन्धभयात् (abl. sg. n. of जरासन्धभय, जरासन्ध + भय — through fear of Jarāsandha) · तदा (indecl. — even then) · शङ्किताः (nom. pl. m. of शङ्कित — apprehensive) · स्म (pres. part. encl. of स्म — have grown, we were) · महाभाग (voc. sg. m. of महाभाग — O sinless lord, O great-souled one) · द्वौरात्म्यात् (printed द्वौरात्म्यात्तस्य, split द्वौरात्म्यात् + तस्य; abl. sg. n. of द्वौरात्म्य — at [his] wicked arrogance, through wickedness of nature) · तस्य (gen. sg. m. of तत् — his) · च (indecl. — and) · अनघ (voc. sg. m. of अनघ, अन् + अघ — O sinless lord)
 
@@ -105,7 +105,7 @@ These high-minded men born in noble lineages do indeed believe that one among th
 
 **Translation:** For I, O unconquerable lord, lean upon the might of your arms; when even you are wary of him, I cannot count myself strong.
 
-**What happens:** for I, O unconquerable lord, lean upon the might of your arms — when even you are wary of him, I cannot count myself strong.
+**What happens:** He leans, unconquerable lord, on the strength of Kṛṣṇa's arms; if even Kṛṣṇa is wary of Jarāsandha, he cannot call himself strong.
 
 **Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · हि (indecl. — for, indeed) · तव (gen. sg. of त्वद् — your) · दुर्धर्ष (voc. sg. m. of दुर्धर्ष, दुः + धर्ष — O unconquerable lord) · भुजवीर्याश्रयः (printed भुजवीर्याश्रयः प्रभो, split भुजवीर्याश्रयः + प्रभो; nom. sg. m. of भुजवीर्याश्रय, भुज + वीर्य + आश्रय — leaning upon the might of your arms) · प्रभो (voc. sg. m. of प्रभु — O lord) · न (indecl. — not) · आत्मानम् (acc. sg. m. of आत्मन् — myself) · बलिनम् (acc. sg. m. of बलिन् — strong) · मन्ये (pres. 1 sg. ātm. of √मन् — I count) · त्वयि (loc. sg. of त्वद् — when you [are wary]) · तस्मात् (printed तस्माद्धिशङ्गिते, split तस्मात् + विशङ्किते, read तस्मात्; abl. sg. m. of तत् — therefore, for that reason) · विशङ्किते (printed तस्माद्धिशङ्गिते, split तस्मात् + विशङ्किते; loc. sg. m. of विशङ्कित — wary, apprehensive)
 
@@ -113,7 +113,7 @@ These high-minded men born in noble lineages do indeed believe that one among th
 
 **Translation:** Whether through you, or Balarāma, or Bhīmasena, O Mādhava, or Arjuna, O mighty-armed one, he can be slain or not—pondering this, O Vārṣṇeya, I weigh the matter again and again.
 
-**What happens:** whether through you, or Balarāma, or Bhīmasena, O Mādhava, or Arjuna, O mighty-armed one, he can be slain or not — pondering this, O Vārṣṇeya, I weigh the matter again and again.
+**What happens:** Whether Jarāsandha can be killed through Kṛṣṇa, Balarāma, Bhīmasena, or mighty-armed Arjuna — pondering this again and again, Vārṣṇeya, Mādhava, he weighs the matter.
 
 **Word-by-word:** त्वत्सकाशात् (printed त्वत्सकाशाच्च, split त्वत्सकाशात् + च, read त्वत्सकाशात्; abl. sg. m. of त्वत्सकाश, त्वत् + सकाश — through you, from your presence) · च (indecl. — and) · रामात् (abl. sg. m. of राम — through Balarāma) · च (indecl. — and) · भीमसेनात् (abl. sg. m. of भीमसेन — through Bhīmasena) · च (indecl. — and) · माधव (voc. sg. m. of माधव — O Mādhava) · अर्जुनात् (printed अर्जुनाद्धा, split अर्जुनात् + वा, read अर्जुनात्; abl. sg. m. of अर्जुन — through Arjuna) · वा (indecl. — or) · महाबाहो (voc. sg. m. of महाबाहु, महा + बाहु — O mighty-armed one) · हन्तुम् (inf. caus. of √हन् — to be slain, slay) · शक्यः (nom. sg. m. of शक्य — can [he] be) · न (indecl. — not) · वा (indecl. — or) · इति (indecl. — thus, whether) · वै (indecl. — indeed) · एवम् (indecl. — thus, pondering this) · जानन् (nom. sg. m. pres. part. of √ज्ञा — pondering, knowing) · हि (printed जानन्हि वार्ष्णेय, split जानन् + हि + वार्ष्णेय; indecl. — indeed) · वार्ष्णेय (printed वाष्गेय, read वार्ष्णेय; voc. sg. m. of वार्ष्णेय — O Vārṣṇeya) · विमृशामि (pres. 1 sg. of वि-√मृश् — I weigh) · पुनः (indecl. — again) · पुनः (indecl. — and again)
 
@@ -121,7 +121,7 @@ These high-minded men born in noble lineages do indeed believe that one among th
 
 **Translation:** You are my supreme authority in every undertaking, O Keśava.” Hearing those words, Bhīma, skilled in speech, spoke in reply.
 
-**What happens:** you are my supreme authority in every undertaking, O Keśava — hearing those words, Bhīma, skilled in speech, spoke in reply.
+**What happens:** Keśava is his supreme authority in every undertaking. Hearing this, Bhīma, skilled in speech, replied.
 
 **Word-by-word:** त्वं (nom. sg. of त्वद् — you) · मे (gen. sg. of अस्मद् — my) · प्रमाणभूतः (printed प्रमाणभूतोऽसि, split प्रमाणभूतः + असि; nom. sg. m. of प्रमाणभूत, प्रमाण + भूत — supreme authority) · असि (pres. 2 sg. of √अस् — are) · सर्वकार्येषु (loc. pl. n. of सर्वकार्य, सर्व + कार्य — in every undertaking) · केशव (voc. sg. m. of केशव — O Keśava) · तत् (printed तच्छुत्वा, split तत् + श्रुत्वा; acc. sg. n. of तत् — those [words]) · श्रुत्वा (absolutive of √श्रु — hearing) · च (indecl. — and) · अब्रवीत् (printed चाब्रवीद्धीमो, split च + अब्रवीत् + भीमः, read अब्रवीत्; imperf. 3 sg. of √ब्रू — spoke in reply) · भीमः (printed अब्रवीद्धीमो, split अब्रवीत् + भीमः, read भीमः; nom. sg. m. of भीम — Bhīma) · वाक्यं (acc. sg. n. of वाक्य — words) · वाक्यविशारदः (nom. sg. m. of वाक्यविशारद, वाक्य + विशारद — skilled in speech)
 
@@ -139,7 +139,7 @@ Bhīma spoke: king who shrinks from enterprise crumbles away like anthill, as do
 
 **Translation:** Bhīma spoke: “A king who shrinks from enterprise crumbles away like an anthill, as does a weak ruler who confronts a mighty foe without stratagem.
 
-**What happens:** a king who shrinks from enterprise crumbles away like an anthill, as does a weak ruler who confronts a mighty foe without stratagem.
+**What happens:** Bhīma says a king who shies from enterprise crumbles like an anthill, just like a weak ruler facing a mighty foe without a plan.
 
 **Word-by-word:** अनारम्भपरः (nom. sg. m. of अनारम्भपर, अन् + आरम्भ + पर — who shrinks from enterprise, intent on not beginning) · राजा (nom. sg. m. of राजन् — a king) · वल्मीक (loc. sg. m. of वल्मीक — like an anthill [in locative comparison]) · इव (indecl. — like) · सीदति (pres. 3 sg. of √सद् — crumbles away, sinks) · दुर्बलः (nom. sg. m. of दुर्बल, दुः + बल — weak) · च (indecl. — and, as do) · अनुपायेन (instr. sg. m. of अनुपाय, अन् + उपाय — without stratagem) · बलिनं (acc. sg. m. of बलिन् — a mighty [foe]) · यः (nom. sg. m. of यद् — who) · अधितिष्ठति (pres. 3 sg. of अधि-√स्था — confronts, stands against)
 
@@ -147,7 +147,7 @@ Bhīma spoke: king who shrinks from enterprise crumbles away like anthill, as do
 
 **Translation:** Yet an untiring man, though weaker, will as a rule vanquish a mighty enemy by well-applied means, securing through policy the ends that serve his good.
 
-**What happens:** yet an untiring man, though weaker, will as a rule vanquish a mighty enemy by well-applied means, securing through policy the ends that serve his good.
+**What happens:** Still, an untiring weaker man usually beats a powerful enemy through well-used means, gaining by policy whatever serves his good.
 
 **Word-by-word:** अतन्द्रितः (nom. sg. m. of अतन्द्रित, अ + तन्द्रित — untiring) · च (indecl. — yet, and) · प्रायेण (instr. sg. m. of प्राय — as a rule, for the most part) · दुर्बलः (nom. sg. m. of दुर्बल — weaker) · बलिनं (acc. sg. m. of बलिन् — a mighty [enemy]) · रिपुम् (acc. sg. m. of रिपु — enemy) · जयेत् (opt. 3 sg. of √जि — will vanquish) · सम्यक्प्रयोगेण (instr. sg. m. of सम्यक्प्रयोग, सम्यक् + प्रयोग — by well-applied means) · नीत्या (instr. sg. f. of नीति — through policy) · अर्थान् (acc. pl. m. of अर्थ — ends) · आत्मनो (gen. sg. m. of आत्मन् — his own) · हितान् (acc. pl. m. of हित — that serve his good)
 
@@ -155,7 +155,7 @@ Bhīma spoke: king who shrinks from enterprise crumbles away like anthill, as do
 
 **Translation:** Policy dwells in Kṛṣṇa, strength in me, and victory in Pārtha Dhanañjaya; like the three sacred fires accomplishing a sacrifice, we three shall subdue the Magadhan!
 
-**What happens:** policy dwells in Kṛṣṇa, strength in me, and victory in Pārtha Dhanañjaya — like the three sacred fires accomplishing a sacrifice, we three shall subdue the Magadhan.
+**What happens:** Strategy lives in Kṛṣṇa, strength in Bhīma, victory in Pārtha Dhanañjaya; like three sacred fires completing a sacrifice, the three will subdue the Magadhan.
 
 **Word-by-word:** कृष्णे (loc. sg. m. of कृष्ण — in Kṛṣṇa) · नयः (nom. sg. m. of नय — policy) · मयि (loc. sg. of अस्मद् — in me) · बलं (nom./acc. sg. n. of बल — strength) · जयः (nom. sg. m. of जय — victory) · पार्थे (loc. sg. m. of पार्थ — in Pārtha) · धनञ्जये (loc. sg. m. of धनञ्जय, धन + जय — in Dhanañjaya) · मागधं (acc. sg. m. of मागध — the Magadhan) · साधयिष्यामः (printed साधयिष्याम इष्टं, split साधयिष्यामः + इष्टम्, read साधयिष्यामः; fut. 1 pl. caus. of √साध् — we shall subdue, accomplish) · इष्टम् (printed इृष्टं त्रय इव, split इष्टम् + त्रयः + इव, read इष्टम्; acc. sg. n. of इष्ट — sacrifice [accomplishing]) · त्रयः (printed इृष्टं त्रय इवाग्नयः, split इष्टम् + त्रयः + इव + अग्नयः; nom. pl. m. of त्रय — three) · इव (indecl. — like) · अग्नयः (printed त्रय इवाग्नयः, split त्रयः + इव + अग्नयः; nom. pl. m. of अग्नि — fires)
 
@@ -163,7 +163,7 @@ Bhīma spoke: king who shrinks from enterprise crumbles away like anthill, as do
 
 **Translation:** Relying upon the power of your intellect, the righteous king will win everything; victory is surely ours, O Govinda, whose protector you ever are.”
 
-**What happens:** relying upon the power of your intellect, the righteous king will win everything — victory is surely ours, O Govinda, whose protector you ever are.
+**What happens:** Trusting Kṛṣṇa's intellect, the righteous king will gain everything — victory is certain, Govinda, since he is ever their protector.
 
 **Word-by-word:** त्वद्बुद्धिबलम् (printed त्वद्धुद्द्धिबलमाश्रित्य, split त्वद्बुद्धिबलम् + आश्रित्य, read त्वद्बुद्धिबलम्; acc. sg. n. of त्वद्बुद्धिबल, त्वत् + बुद्धि + बल — the power of your intellect) · आश्रित्य (absolutive of आ-√श्रि — relying upon) · सर्वम् (acc. sg. n. of सर्व — everything) · प्राप्स्यति (fut. 3 sg. of प्र-√आप् — will win, will attain) · धर्मराट् (printed धर्मराट् जयस्, split धर्मराट् + जयः, read धर्मराट्; nom. sg. m. of धर्मराज, धर्म + राजन् — the righteous king) · जयः (printed १ जयोऽस्माकं, split जयः + अस्माकम्, read जयः; nom. sg. m. of जय — victory) · अस्माकम् (printed जयोऽस्माकं हि, split जयः + अस्माकम् + हि; gen. pl. of अस्मद् — ours) · हि (indecl. — surely) · गोविन्द (voc. sg. m. of गोविन्द — O Govinda) · येषां (gen. pl. m. of यद् — whose) · नाथः (nom. sg. m. of नाथ — protector) · भवान् (nom. sg. m. of भवत् — you) · सदा (indecl. — ever)
 
@@ -189,7 +189,7 @@ By conquering those fit to be conquered, Yauvanāśvi became emperor, and by che
 
 **Translation:** By conquering those fit to be conquered, Yauvanāśvi became emperor, and by cherishing his subjects, Bhagīratha; Kārtavīrya by the power of austerity, and mighty Bharata by sheer strength,
 
-**What happens:** by conquering those fit to be conquered, Yauvanāśvi became emperor, and by cherishing his subjects, Bhagīratha — Kārtavīrya by the power of austerity, and mighty Bharata by sheer strength.
+**What happens:** Yauvanāśvi became emperor by conquering those fit to conquer, Bhagīratha by cherishing subjects, Kārtavīrya by austerity's power, mighty Bharata by sheer strength,
 
 **Word-by-word:** जित्वा (absolutive of √जि — by conquering) · जय्यान् (printed जय्यान्यौवनाश्विः, split जय्यान् + यौवनाश्विः, read जय्यान्; acc. pl. m. of जय्य — those fit to be conquered) · यौवनाश्विः (printed जय्यान्यौवनाश्विः पालनाच्च, split जय्यान् + यौवनाश्विः + पालनात् + च; nom. sg. m. of यौवनाश्वि — Yauvanāśvi) · पालनात् (printed यौवनाश्विः पालनाच्च, split यौवनाश्विः + पालनात् + च; abl. sg. n. of पालन — by cherishing [his subjects]) · च (indecl. — and) · भगीरथः (nom. sg. m. of भगीरथ — Bhagīratha) · कार्तवीर्यः (printed कार्तवीर्यस्तपोवीर्याद्धलात्तु, split कार्तवीर्यः + तपोवीर्याद् + बलात् + तु; nom. sg. m. of कार्तवीर्य — Kārtavīrya) · तपोवीर्याद् (printed कार्तवीर्यस्तपोवीर्याद्धलात्तु, split कार्तवीर्यः + तपोवीर्याद् + बलात् + तु; abl. sg. n. of तपोवीर्य, तपस् + वीर्य — by the power of austerity) · बलात् (printed तपोवीर्याद्धलात्तु भरतो, split तपोवीर्याद् + बलात् + तु + भरतः; abl. sg. n. of बल — by sheer strength) · तु (indecl. — and) · भरतः (printed बलात्तु भरतो विभुः, split बलात् + तु + भरतः + विभुः; nom. sg. m. of भरत — Bharata) · विभुः (printed भरतो विभुः, split भरतः + विभुः; nom. sg. m. of विभु — mighty, sovereign)
 
@@ -197,7 +197,7 @@ By conquering those fit to be conquered, Yauvanāśvi became emperor, and by che
 
 **Translation:** and Marutta by boundless wealth—these five we have heard of as emperors. Surveying all royal lineages, such sovereigns do not arise in every age.
 
-**What happens:** and Marutta by boundless wealth — these five we have heard of as emperors; surveying all royal lineages, such sovereigns do not arise in every age.
+**What happens:** and Marutta by boundless wealth — five emperors we have heard of; surveying all lineages, such rulers do not appear in every age.
 
 **Word-by-word:** ऋद्ध्या (printed ऋद्द्भ्या, read ऋद्ध्या; instr. sg. f. of ऋद्धि — by boundless wealth) · मरुत्तः (printed मरुत्तस्तान्पञ्च, split मरुत्तः + तान् + पञ्च, read मरुत्तः; nom. sg. m. of मरुत्त — Marutta) · तान् (printed मरुत्तस्तान्पञ्च सम्राजः, split मरुत्तः + तान् + पञ्च + सम्राजः; acc. pl. m. of तत् — these) · पञ्च (acc. pl. m. of पञ्चन् — five) · सम्राजः (printed सम्राजस्त्वनुशुश्रुम, split सम्राजः + तु + अनुशुश्रुम, read सम्राजः; acc. pl. m. of सम्राज् — as emperors) · तु (indecl. — indeed) · अनुशुश्रुम (perf. 1 pl. of अनु-√श्रु — we have heard) · सर्वान् (acc. pl. m. of सर्व — all) · वंश्यान् (acc. pl. m. of वंश्य — royal lineages, descendants of lineages) · अनुमृशन् (nom. sg. m. pres. part. of अनु-√मृश् — surveying, considering) · एते (nom. pl. m. of एतत् — such [sovereigns]) · सन्ति (pres. 3 pl. of √अस् — [do] arise) · युगे (loc. sg. n./m. of युग — in [every] age) · युगे (loc. sg. n./m. of युग — in every age)
 
@@ -205,7 +205,7 @@ By conquering those fit to be conquered, Yauvanāśvi became emperor, and by che
 
 **Translation:** Yet for you, O Yudhiṣṭhira, who aspire to imperial sovereignty in every aspect, its attainment—marked by the subjugation of foes—rests upon the marks of righteousness, wealth, and statecraft.
 
-**What happens:** yet for you, O Yudhiṣṭhira, who aspire to imperial sovereignty in every aspect, its attainment — marked by the subjugation of foes — rests upon the marks of righteousness, wealth, and statecraft.
+**What happens:** For Yudhiṣṭhira, aspiring to sovereignty in every aspect, attaining it — foes subdued — rests on righteousness, wealth, and statecraft.
 
 **Word-by-word:** साम्राज्यम् (acc. sg. n. of साम्राज्य — imperial sovereignty) · इच्छतः (gen. sg. m. pres. part. of √इष् — who aspire) · ते (gen. sg. of त्वद् — for you) · तु (indecl. — yet) · सर्वाकारम् (acc./nom. sg. n. of सर्वाकार, सर्व + आकार — in every aspect) · युधिष्ठिर (voc. sg. m. of युधिष्ठिर — O Yudhiṣṭhira) · निग्राह्यलक्षणम् (printed निग्राह्यलक्षणं प्राप्तिः, split निग्राह्यलक्षणम् + प्राप्तिः, read निग्राह्यलक्षणम्; nom./acc. sg. n. of निग्राह्यलक्षण, निग्राह्य + लक्षण — marked by the subjugation of foes) · प्राप्तिः (printed निग्राह्यलक्षणं प्राप्तिर्धर्मार्थनयलक्षणैः, split निग्राह्यलक्षणम् + प्राप्तिः + धर्मार्थनयलक्षणैः; nom. sg. f. of प्राप्ति — attainment) · धर्मार्थनयलक्षणैः (instr. pl. n. of धर्मार्थनयलक्षण, धर्म + अर्थ + नय + लक्षण — upon the marks of righteousness, wealth, and statecraft)
 
@@ -213,7 +213,7 @@ By conquering those fit to be conquered, Yauvanāśvi became emperor, and by che
 
 **Translation:** Know that Bārhadratha Jarāsandha stands as that rival, O bull of the Bharatas; nor could the hundred and one royal families withstand him in battle.
 
-**What happens:** know that Bārhadratha Jarāsandha stands as that rival, O bull of the Bharatas — nor could the hundred and one royal families withstand him in battle.
+**What happens:** Bull of the Bharatas, know Bārhadratha Jarāsandha is that rival; the 101 royal families could not withstand him in battle.
 
 **Word-by-word:** बार्हद्रथः (printed बार्द्रथो जरासन्धस्तद्विद्धि, split बार्हद्रथः + जरासन्धः + तत् + विद्धि, read बार्हद्रथः; nom. sg. m. of बार्हद्रथ — Bārhadratha, son of Bṛhadratha) · जरासन्धः (printed बार्द्रथो जरासन्धस्तद्विद्धि भरतर्षभ, split बार्हद्रथः + जरासन्धः + तत् + विद्धि + भरतर्षभ; nom. sg. m. of जरासन्ध — Jarāsandha) · तत् (printed जरासन्धस्तद्विद्धि, split जरासन्धः + तत् + विद्धि; acc. sg. n. of तत् — that) · विद्धि (printed तद्विद्धि भरतर्षभ, split तत् + विद्धि + भरतर्षभ, read विद्धि; impv. 2 sg. of √विद् — know) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas) · न (indecl. — not, nor) · च (indecl. — and) · एनम् (printed चैनं प्रत्ययुध्यन्त, split च + एनम् + प्रत्ययुध्यन्त; acc. sg. m. of एनद् — him) · प्रत्ययुध्यन्त (printed प्रत्यत्युद्भ्यन्त, read प्रत्ययुध्यन्त; imperf. 3 pl. ātm. of प्रति-आ-√युध् — withstand [him] in battle) · कुलानि (nom. pl. n. of कुल — the royal families) · एकशतं (printed कुलान्येकशतं नृपाः, split कुलानि + एकशतम् + नृपाः; nom. sg. n. of एकशत — a hundred and one) · नृपाः (printed कुलान्येकशतं नृपाः, split कुलानि + एकशतम् + नृपाः; nom. pl. m. of नृप — kings, royal families)
 
@@ -221,7 +221,7 @@ By conquering those fit to be conquered, Yauvanāśvi became emperor, and by che
 
 **Translation:** Therefore he exercises imperial sovereignty here by force alone.
 
-**What happens:** therefore he exercises imperial sovereignty here by force alone.
+**What happens:** Hence by sheer force alone he wields imperial sovereignty here.
 
 **Word-by-word:** तस्मात् (printed तस्मादिह, split तस्मात् + इह; abl. sg. m. of तत् — therefore) · इह (indecl. — here) · बलात् (abl. sg. n. of बल — by force) · एव (indecl. — alone) · साम्राज्यम् (acc. sg. n. of साम्राज्य — imperial sovereignty) · कुरुते (pres. 3 sg. ātm. of √कृ — he exercises) · हि (indecl. — indeed) · सः (nom. sg. m. of तत् — he)
 
@@ -296,3 +296,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 288–294: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=15 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 289–295 + OCR chunks even_0274-0288.txt and even_0290-0304.txt (PDF pages 288–294). `render_extract --parva 2 --adhyaya 15 --lo 1 --hi 20` (saved trial_2_15_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none` (after host repair; see Recension note). Adhyāya census verified in store: max verse 27, count 27 (27 verses total, as expected). First attempt stopped on the pre-repair store defect (missing_sk=[11], v. 15 duplicated) at ~1602s epoch; the successful render's timing is accounted below and the stopped attempt is recorded here and in the Recension note. Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "besides you no one unties doubts Kṛṣṇa sole counsellor", "emperor title hard to win sovereignty kings house bound", "only going far does one discern highest good distant knowledge"); katha leg NOT used — katha index parked/stale. TIMING: original per-phase timing was not recorded at render (placeholder stood in error; the stopped-attempt account above stands); completed at the bulk-judge fix round 2026-12-16 — gates rerun then: story_check PASS; story_check --grammar PASS: scored=257 agree=209 limitation=2 mismatch=0 lacuna=4 no_parse=42 coverage=99.6% (tagged 257, skipped 1) of-parsed=99.1%. Blockquote-vs-store diff 0 (20/20). Bulk judge B-J2 (2026-12-16, story_render.md §8.2): verdict FINDINGS (minor, this pipeline tail) at sha256 bba2eb9b…; fix applied — this timing/grammar completion.
+Echo-legacy repair 2026-12-18: paraphrased 19 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

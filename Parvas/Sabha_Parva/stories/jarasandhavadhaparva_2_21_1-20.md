@@ -41,7 +41,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** _Vāsudeva said:_ “Behold, O Pārtha, how splendidly shines this vast, auspicious city of Magadha—rich in cattle, ever abounding in water, free from disease, and graced with stately mansions!
 
-**What happens:** behold, O Pārtha, how splendidly shines this vast, auspicious city of Magadha — rich in cattle, ever abounding in water, free from disease, and graced with stately mansions!
+**What happens:** Look, Pārtha, at how brilliantly this immense, auspicious city of Magadha shines — full of cattle, always well-watered, free of disease, and adorned with grand mansions!
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. of श्रीमन्महाभारत, श्रीमत् + महाभारत — in the glorious Mahābhārata [heading]) · सभापर्व (loc. sg. n. of सभापर्व, सभा + पर्व — in the Sabha Parva [heading]) · जरासन्धवधपर्व (loc. sg. n. of जरासन्धवधपर्व, जरासन्ध + वध + पर्व — in the Jarāsandhavadhaparva [heading]) · २१तमः (nom. sg. m. of एकविंशतितम — twenty-first [heading]) · अध्यायः (nom. sg. m. of अध्याय — chapter [heading]) · गिरिव्रजप्रवेशः (nom. sg. m. of गिरिव्रजप्रवेश, गिरिव्रज + प्रवेश — the entry into Girivraja [heading]) · जरासन्धसंवादश्च (nom. sg. m. of जरासन्धसंवाद, जरासन्ध + संवाद — and discourse with Jarāsandha [heading]) · वासुदेव (voc. sg. m. of वासुदेव — O Vāsudeva [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · एषः (printed एष पार्थ, split एषः + पार्थ, read एषः; nom. sg. m. of एतत् — this) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · महान् (printed महान्भाति, split महान् + भाति, read महान्; nom. sg. m. of महत् — vast) · भाति (pres. 3 sg. of √भा — shines) · पशुमान् (printed पशुमान्नित्यम्बुमान्, split पशुमान् + नित्यम् + अम्बुमान्, read पशुमान्; nom. sg. m. of पशुमत् — rich in cattle) · नित्यम् (printed पशुमान्नित्यम्बुमान्, split पशुमान् + नित्यम् + अम्बुमान्, read नित्यम्; indecl. — ever, always) · अम्बुमान् (printed नित्यम्बुमान् निरामयः, split नित्यम् + अम्बुमान् + निरामयः, read अम्बुमान्; nom. sg. m. of अम्बुमत् — abounding in water) · निरामयः (nom. sg. m. of निरामय, निर् + आमय — free from disease) · सुवेश्माढ्यः (printed सुवेश्माढ्यो निवेशो, split सुवेश्माढ्यः + निवेशः, read सुवेश्माढ्यः; nom. sg. m. of सुवेश्माढ्य, सु + वेश्म + आढ्य — graced with stately mansions) · निवेशः (printed सुवेश्माढ्यो निवेशो मागधः, split सुवेश्माढ्यः + निवेशः + मागधः, read निवेशः; nom. sg. m. of निवेश — city, settlement) · मागधः (nom. sg. m. of मागध — of Magadha) · शुभः (nom. sg. m. of शुभ — auspicious)
 
@@ -49,7 +49,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “The vast mountain Vaihāra, Vārāha, Vṛṣabha, and Ṛṣigiri, O dear friend, with auspicious Caityaka as the fifth—
 
-**What happens:** the vast mountain Vaihāra, Vārāha, Vṛṣabha, and Ṛṣigiri, O dear friend, with auspicious Caityaka as the fifth.
+**What happens:** There are Vaihāra, Vārāha, Vṛṣabha, and fourth Ṛṣigiri, dear friend, and auspicious Caityaka makes the fifth!
 
 **Word-by-word:** वैहारः (printed वैहारो विपुलः, split वैहारः + विपुलः, read वैहारः; nom. sg. m. of वैहार — Vaihāra) · विपुलः (nom. sg. m. of विपुल — vast) · शैलः (printed शैलो वाराहो, split शैलः + वाराहः, read शैलः; nom. sg. m. of शैल — mountain) · वाराहः (printed शैलो वाराहो वृषभस्तथा, split शैलः + वाराहः + वृषभः + तथा, read वाराहः; nom. sg. m. of वाराह — Vārāha) · वृषभः (printed वाराहो वृषभस्तथा, split वाराहः + वृषभः + तथा, read वृषभः; nom. sg. m. of वृषभ — Vṛṣabha) · तथा (indecl. — and, likewise) · ऋषिगिरिः (printed ऋषिगिरिस्तात, split ऋषिगिरिः + तात, read ऋषिगिरिः; nom. sg. m. of ऋषिगिरि, ऋषि + गिरि — Ṛṣigiri) · तात (voc. sg. m. of तात — O dear friend) · शुभाः (printed शुभाश्चैत्यकपञ्चमाः, split शुभाः + चैत्यकपञ्चमाः, read शुभाः; nom. pl. m. of शुभ — auspicious) · चैत्यकपञ्चमाः (nom. pl. m. of चैत्यकपञ्चम, चैत्यक + पञ्चम — with Caityaka as the fifth)
 
@@ -57,7 +57,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “these five lofty-peaked mountains, clothed in cool-shaded trees, stand linked shoulder to shoulder as though clasping and guarding Girivraja.
 
-**What happens:** these five lofty-peaked mountains, clothed in cool-shaded trees, stand linked shoulder to shoulder as though clasping and guarding Girivraja.
+**What happens:** Guarding Girivraja as if clasping it shoulder-to-shoulder, those five high-peaked mountains stand covered with trees casting cool shade.
 
 **Word-by-word:** एते (nom. pl. m. of एतत् — these) · पञ्चमहाशृङ्गाः (printed पञ्चमहाशृङ्गाः पर्वताः, split पञ्चमहाशृङ्गाः + पर्वताः; nom. pl. m. of पञ्चमहाशृङ्ग, पञ्चन् + महा + शृङ्ग — five lofty-peaked) · पर्वताः (nom. pl. m. of पर्वत — mountains) · शीतलद्रुमाः (nom. pl. m. of शीतलद्रुम, शीतल + द्रुम — clothed in cool-shaded trees) · रक्षन्ति (pres. 3 pl. of √रक्ष् — stand guarding, protect) · इव (indecl. — as though) · अभिसंहत्य (absolutive of अभि-सम्-√हन् — having linked together, shoulder to shoulder) · सङ्हताङ्गाः (printed संहताङ्गा गिरिब्रजम्, split सङ्हताङ्गाः + गिरिब्रजम्, read सङ्हताङ्गाः; nom. pl. m. of सङ्हताङ्ग, सम् + हत + अङ्ग — with limbs conjoined) · गिरिब्रजम् (acc. sg. m. of गिरिब्रज — Girivraja)
 
@@ -65,7 +65,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “They appear half-veiled by fragrant, enchanting groves of lodhra trees, dear to lovers, their branch-tips wreathed in blossoms.
 
-**What happens:** they appear half-veiled by fragrant, enchanting groves of lodhra trees, dear to lovers, their branch-tips wreathed in blossoms.
+**What happens:** Fragrant, enchanting lodhra groves, beloved by lovers and wreathed at the branch-tips with blossom, half-veil their appearance.
 
 **Word-by-word:** पुष्पवेष्टितशाखाग्रैः (printed पुष्पवेष्टितशाखाग्र्गन्धवद्धि्मनोहरैः, split पुष्पवेष्टितशाखाग्रैः + गन्धवद्धिः + मनोहरैः, read पुष्पवेष्टितशाखाग्रैः; instr. pl. m. of पुष्पवेष्टितशाखाग्र, पुष्प + वेष्टित + शाखा + अग्र — by [groves] whose branch-tips are wreathed in blossoms) · गन्धवद्धिः (printed पुष्पवेष्टितशाखाग्र्गन्धवद्धि्मनोहरैः, split पुष्पवेष्टितशाखाग्रैः + गन्धवद्धिः + मनोहरैः, read गन्धवद्धिः; instr. pl. m. of गन्धवत् — fragrant) · मनोहरैः (printed गन्धवद्धि्मनोहरैः निगूढा, split गन्धवद्धिः + मनोहरैः + निगूढाः, read मनोहरैः; instr. pl. m. of मनोहर — enchanting) · निगूढाः (printed गन्धवद्धि्मनोहरैः। निगूढा इव, split मनोहरैः + निगूढाः + इव; nom. pl. m. of निगूढ — half-veiled, hidden) · इव (indecl. — as it were, appear) · लोध्राणां (gen. pl. m. of लोध्र — of lodhra trees) · वनैः (instr. pl. n. of वन — by groves) · कामिजनप्रियैः (instr. pl. m. of कामिजनप्रिय, कामिन् + जन + प्रिय — dear to lovers)
 
@@ -73,7 +73,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “It was here that the sage named Dīrghatamas of supreme sanctity dwelt—here that the great-souled Gautama of strict vows begot Kakṣīvat and other sons upon the Śūdra maiden Auśīnarī.
 
-**What happens:** it was here that the sage named Dīrghatamas of supreme sanctity dwelt — here that the great-souled Gautama of strict vows begot Kakṣīvat and other sons upon the Śūdra maiden Auśīnarī.
+**What happens:** Here holy sage Dīrghatamas lived; here strict-vowed, great-souled Gautama fathered Kakṣīvat and other sons on the Śūdra maiden Auśīnarī.
 
 **Word-by-word:** यत्र (indecl. — here, where) · दीर्घतमाः (printed दीर्घतमा नाम, split दीर्घतमाः + नाम, read दीर्घतमाः; nom. sg. m. of दीर्घतमस् — Dīrghatamas) · नाम (indecl. — named) · ऋषिः (nom. sg. m. of ऋषि — the sage) · परमयन्त्रितः (nom. sg. m. of परमयन्त्रित, परम + यन्त्रित — of supreme sanctity) · शूद्रायाम् (loc. sg. f. of शूद्रा — upon the Śūdra maiden) · गौतमः (nom. sg. m. of गौतम — Gautama) · यत्र (indecl. — here, where) · महात्मा (nom. sg. m. of महात्मन्, महा + आत्मन् — great-souled) · संशितव्रतः (printed संशितत्रतः, read संशितव्रतः; nom. sg. m. of संशितव्रत, संशित + व्रत — of strict vows) · औशीनर्याम् (printed औशीनर्यामजनयत्, split औशीनर्याम् + अजनयत्; loc. sg. f. of औशीनरी — upon Auśīnarī) · अजनयत् (printed औशीनर्यामजनयत्काक्षीवाद्यान्, split औशीनर्याम् + अजनयत् + काक्षीवाद्यान्, read अजनयत्; imperf. 3 sg. caus. of √जन् — begot) · काक्षीवाद्यान् (printed अजनयत्काक्षीवाद्यान्सुतान्मुनिः, split अजनयत् + काक्षीवाद्यान् + सुतान् + मुनिः, read काक्षीवाद्यान्; acc. pl. m. of काक्षीवाद्य, काक्षीवान् + आदि — Kakṣīvat and other [sons]) · सुतान् (printed काक्षीवाद्यान्सुतान्मुनिः, split काक्षीवाद्यान् + सुतान् + मुनिः, read सुतान्; acc. pl. m. of सुत — sons) · मुनिः (printed काक्षीवाद्यान्सुतान्मुनिः, split काक्षीवाद्यान् + सुतान् + मुनिः; nom. sg. m. of मुनि — the sage [Gautama])
 
@@ -91,7 +91,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Out of affection for that dwelling, Gautama still favors the Magadhan royal line there—such is his abiding grace upon these kings.
 
-**What happens:** out of affection for that dwelling, Gautama still favors the Magadhan royal line there — such is his abiding grace upon these kings.
+**What happens:** From affection for that home, Gautama still cherishes Magadha's royal house — his lasting grace rests on these kings.
 
 **Word-by-word:** गौतमः (nom. sg. m. of गौतम — Gautama) · प्रणयात् (abl. sg. m. of प्रणय — out of affection) · तस्मात् (abl. sg. m. of तत् — for that [dwelling]) · यथा (indecl. — as, still) · असौ (printed यथाऽसौ तत्र, split यथा + असौ + तत्र, read असौ; nom. sg. m. of अदस् — that [Gautama], he) · तत्र (indecl. — there) · सद्मनि (loc. sg. n. of सद्मन् — dwelling, in [that] home) · भजते (pres. 3 sg. ātm. of √भज् — favors, attends) · मागधं (acc. sg. m. of मागध — the Magadhan) · वंशं (acc. sg. m. of वंश — line) · सः (printed स नृपाणामनुग्रहः, split सः + नृपाणाम् + अनुग्रहः, read सः; nom. sg. m. of तत् — such, he [is]) · नृपाणाम् (gen. pl. m. of नृप — upon kings) · अनुग्रहः (nom. sg. m. of अनुग्रह — grace, favor)
 
@@ -99,7 +99,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “In days of old, O Arjuna, mighty monarchs of Aṅga, Vaṅga, and neighboring realms used to visit Gautama’s abode and delight themselves there.
 
-**What happens:** in days of old, O Arjuna, mighty monarchs of Aṅga, Vaṅga, and neighboring realms used to visit Gautama's abode and delight themselves there.
+**What happens:** Long ago, Arjuna, powerful rulers of Aṅga, Vaṅga and nearby lands would visit Gautama's dwelling and take delight there.
 
 **Word-by-word:** अङ्गवङ्गादयः (printed अङ्गवङ्गादयश्चैव, split अङ्गवङ्गादयः + च + एव, read अङ्गवङ्गादयः; nom. pl. m. of अङ्गवङ्गादि, अङ्ग + वङ्ग + आदि — Aṅga, Vaṅga and neighboring [realms]) · च (indecl. — and) · एव (indecl. — indeed) · राजानः (nom. pl. m. of राजन् — monarchs) · सुमहाबलाः (printed राजानः सुमहाबलाः, split राजानः + सुमहाबलाः; nom. pl. m. of सुमहाबल, सु + महा + बल — mighty) · गौतमक्षयम् (acc. sg. m. of गौतमक्षय, गौतम + क्षय — Gautama's abode) · अभ्येत्य (absolutive of अभि-√इ — having visited, having approached) · रमन्ते (pres. 3 pl. ātm. of √रम् — delighted themselves, they rejoiced) · स्म (pres. part. encl. of स्म — used to, in days of old) · पुरा (printed स्म पुरार्जुन, split स्म + पुरा + अर्जुन; indecl. — in days of old) · अर्जुन (printed पुरार्जुन, split पुरा + अर्जुन, read अर्जुन; voc. sg. m. of अर्जुन — O Arjuna)
 
@@ -107,7 +107,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Look upon these enchanting lines of pippala trees and fair lodhra groves, O Pārtha, springing up near Gautama’s hermitage!
 
-**What happens:** look upon these enchanting lines of pippala trees and fair lodhra groves, O Pārtha, springing up near Gautama's hermitage!
+**What happens:** Pārtha, notice the lovely rows of pippala trees and fine lodhra groves growing beside Gautama's hermitage!
 
 **Word-by-word:** वनराजीः (acc. pl. f. of वनराजि, वन + राजि — lines of trees, groves) · तु (indecl. — indeed) · पश्य (impv. 2 sg. of √दृश् — look upon) · इमाः (acc. pl. f. of इदम् — these) · पिप्पलानां (printed पिष्पुलानां, read पिप्पलानाम्; gen. pl. m. of पिप्पल — of pippala trees) · मनोरमाः (acc. pl. f. of मनोरमा — enchanting) · लोध्राणां (gen. pl. m. of लोध्र — of lodhra [trees]) · च (indecl. — and) · शुभाः (acc. pl. f. of शुभ — fair) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · गौतमौकः (printed गौतमौकः समीपजाः, split गौतमौकसः + समीपजाः, read गौतमौकः; gen. sg. n. of गौतमौकस्, गौतम + ओकस् — of Gautama's hermitage) · समीपजाः (printed गौतमौकः समीपजाः, split गौतमौकसः + समीपजाः; nom. pl. m. of समीपज, समीप + ज — springing up near, grown near)
 
@@ -115,7 +115,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Here abide the two foe-scorching serpents Arbuda and Śakravāpī, and here stands the noble shrine of Svastika and of Maṇināga.
 
-**What happens:** here abide the two foe-scorching serpents Arbuda and Śakravāpī, and here stands the noble shrine of Svastika and of Maṇināga.
+**What happens:** Also dwelling here are foe-burning serpents Arbuda and Śakravāpī, and here too rises Svastika's and Maṇināga's honoured shrine.
 
 **Word-by-word:** अर्बुदः (nom. sg. m. of अर्बुद — Arbuda) · शक्रवापी (printed शक्रवापी च, split शक्रवापी + च, read शक्रवापी; nom. sg. m. of शक्रवापिन्, शक्र + वापिन् — Śakravāpī) · च (indecl. — and) · पन्नगौ (nom. du. m. of पन्नग — [the two] serpents) · शत्रुतापनौ (nom. du. m. of शत्रुतापन, शत्रु + तापन — foe-scorching) · स्वस्तिकस्य (gen. sg. m. of स्वस्तिक — of Svastika) · आलयः (printed आलयश्चात्र, split आलयः + च + अत्र, read आलयः; nom. sg. m. of आलय — shrine, abode) · च (indecl. — and) · अत्र (indecl. — here) · मणिनागस्य (gen. sg. m. of मणिनाग, मणि + नाग — of Maṇināga) · च (indecl. — and) · उत्तमः (nom. sg. m. of उत्तम — noble, excellent)
 
@@ -123,7 +123,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Magadha was ordained by Manu never to be forsaken by rain-clouds; and both Kauśika and Maṇimat bestowed their gracious favor upon this land.
 
-**What happens:** Magadha was ordained by Manu never to be forsaken by rain-clouds — and both Kauśika and Maṇimat bestowed their gracious favor upon this land.
+**What happens:** Manu decreed that Magadha would never be abandoned by rain-clouds, and both Kauśika and Maṇimat graciously favoured this country.
 
 **Word-by-word:** अपारिहार्याः (printed अपारिहार्या मेघानां, split अपारिहार्याः + मेघानाम्, read अपारिहार्याः; nom. pl. m. of अपारिहार्य, अ + पारिहार्य — never to be forsaken, unavoidable) · मेघानाम् (gen. pl. m. of मेघ — by rain-clouds, of clouds) · मागधाः (nom. pl. m. of मागध — Magadha [the Magadhan land]) · मनुना (instr. sg. m. of मनु — by Manu) · कृताः (printed कृताः कौशिको, split कृताः + कौशिकः, read कृताः; nom. pl. m. of कृत — ordained, made) · कौशिकः (printed कृताः कौशिको मणिमांश्चैव, split कृताः + कौशिकः + मणिमान् + च + एव, read कौशिकः; nom. sg. m. of कौशिक — Kauśika) · मणिमान् (printed मणिमांश्चैव, split मणिमान् + च + एव, read मणिमान्; nom. sg. m. of मणिमत्, मणि + मत् — Maṇimat) · च (indecl. — and) · एव (indecl. — indeed) · चक्राते (perf. 3 du. ātm. of √कृ — bestowed, made) · च (indecl. — and) · अपि (indecl. — indeed) · अनुग्रहम् (acc. sg. m. of अनुग्रह — grace, gracious favor)
 
@@ -141,7 +141,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Upon Pāṇḍara and Vipula, upon Vārāhaka as well, upon the noble peak Caityaka, and upon Mount Mātaṅga—
 
-**What happens:** upon Pāṇḍara and Vipula, upon Vārāhaka as well, upon the noble peak Caityaka, and upon Mount Mātaṅga.
+**What happens:** Also included are Pāṇḍara, Vipula, Vārāhaka, noble peak Caityaka, and Mount Mātaṅga —
 
 **Word-by-word:** पाण्डरे (loc. sg. m. of पाण्डर — upon Pāṇḍara) · विपुले (loc. sg. m. of विपुल — upon Vipula) · च (indecl. — and) · एव (indecl. — indeed) · तथा (indecl. — as well, likewise) · वाराहके (loc. sg. m. of वाराहक — upon Vārāhaka) · अपि (indecl. — also) · च (indecl. — and) · चैत्यके (loc. sg. m. of चैत्यक — upon Caityaka) · च (indecl. — and) · गिरिश्रेष्ठे (loc. sg. m. of गिरिश्रेष्ठ, गिरि + श्रेष्ठ — upon the noble peak) · मातङ्गे (loc. sg. m. of मातङ्ग — upon Mātaṅga) · च (indecl. — and) · शिलोच्चये (loc. sg. m. of शिलोच्चय, शिला + उच्चय — upon the rocky height)
 
@@ -149,7 +149,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “upon all these lordly mountains stand the sanctuaries of all the Siddhas, together with the hermitages of ascetics and great-souled sages.
 
-**What happens:** upon all these lordly mountains stand the sanctuaries of all the Siddhas, together with the hermitages of ascetics and great-souled sages.
+**What happens:** on every one of these lordly mountains are sanctuaries of all the Siddhas, along with hermitages of ascetics and great-souled sages.
 
 **Word-by-word:** एतेषु (loc. pl. m. of एतत् — upon these) · पर्वेन्द्रेषु (loc. pl. m. of पर्वेन्द्र, पर्वत + इन्द्र — upon [these] lordly mountains) · सर्वसिद्धसमालयाः (printed सर्वसिन्द्धसमालयाः, read सर्वसिद्धसमालयाः; nom. pl. m. of सर्वसिद्धसमालय, सर्व + सिद्ध + सम + आलय — sanctuaries of all the Siddhas) · यतीनाम् (gen. pl. m. of यति — of ascetics) · आश्रमाः (nom. pl. m. of आश्रम — hermitages) · च (indecl. — and) · एव (indecl. — indeed) · मुनीनां (gen. pl. m. of मुनि — of sages) · च (indecl. — and) · महात्मनाम् (gen. pl. m. of महात्मन्, महा + आत्मन् — and great-souled [sages])
 
@@ -157,7 +157,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “So too upon Vṛṣabha and mighty Tamāla rise the abodes of gandharvas, rākṣasas, and nāgas.
 
-**What happens:** so too upon Vṛṣabha and mighty Tamāla rise the abodes of gandharvas, rākṣasas, and nāgas.
+**What happens:** Likewise, on Vṛṣabha and mighty Tamāla rise the homes of gandharvas, rākṣasas, and nāgas.
 
 **Word-by-word:** वृषभस्य (gen. sg. m. of वृषभ — upon Vṛṣabha) · तमालस्य (gen. sg. m. of तमाल — [upon] mighty Tamāla) · महावीर्यस्य (gen. sg. m. of महावीर्य, महा + वीर्य — of the mighty) · वै (indecl. — indeed) · तथा (indecl. — so too, likewise) · गन्धर्वरक्षसां (gen. pl. m. of गन्धर्वरक्षस्, गन्धर्व + रक्षस् — of gandharvas [and] rākṣasas) · च (indecl. — and) · एव (indecl. — indeed) · नागानां (gen. pl. m. of नाग — of nāgas) · च (indecl. — and) · तथा (indecl. — too, likewise) · आलयाः (nom. pl. m. of आलय — abodes)
 
@@ -165,7 +165,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “By the power of Kakṣīvat’s austerities sprang forth the famed springs called Tapodās; all of them are celebrated as holy tīrthas of the Siddhas, and by the mere sight of Maṇināga one attains auspicious blessing.
 
-**What happens:** by the power of Kakṣīvat's austerities sprang forth the famed springs called Tapodās — all of them are celebrated as holy tīrthas of the Siddhas, and by the mere sight of Maṇināga one attains auspicious blessing.
+**What happens:** Through Kakṣīvat's austerities arose the celebrated springs called Tapodās, famed as holy tīrthas of the Siddhas; merely seeing Maṇināga brings auspicious blessing.
 
 **Word-by-word:** कक्षीवतः (gen. sg. m. of कक्षीवत् — of Kakṣīvat) · तपोवीर्यात् (abl. sg. n. of तपोवीर्य, तपस् + वीर्य — by the power of austerities) · तपोदाः (nom. pl. m. of तपोद — Tapodās, springs) · इति (indecl. — thus, called) · विश्रुताः (nom. pl. m. of विश्रुत — famed) · पुण्यतीर्थाः (printed पुण्यतीर्थाश्च ते सर्वे, split पुण्यतीर्थाः + च + ते + सर्वे, read पुण्यतीर्थाः; nom. pl. n. of पुण्यतीर्थ, पुण्य + तीर्थ — holy tīrthas) · च (indecl. — and) · ते (nom. pl. m. of तत् — they, all of them) · सर्वे (nom. pl. m. of सर्व — all) · सिद्धानां (printed सि्द्धानां, read सिद्धानाम्; gen. pl. m. of सिद्ध — of the Siddhas) · च (indecl. — and) · एव (indecl. — indeed) · कीर्तिताः (nom. pl. m. of कीर्तित — celebrated) · मणेः (gen. sg. m. of मणि — of Maṇi[nāga]) · च (indecl. — and) · दर्शनात् (abl. sg. n. of दर्शन — by [the mere] sight) · एव (indecl. — mere, indeed) · भद्रं (acc. sg. n. of भद्र — auspicious blessing) · शिवम् (acc. sg. n. of शिव — auspicious welfare) · अवाप्नुयात् (opt. 3 sg. of अव-√आप् — one attains)
 
@@ -173,7 +173,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Having gained so enchanting a capital, unassailable on every side, Jarāsandha deems his imperial fortune wholly beyond compare.
 
-**What happens:** having gained so enchanting a capital, unassailable on every side, Jarāsandha deems his imperial fortune wholly beyond compare.
+**What happens:** Possessing such a charming capital, impregnable on every side, Jarāsandha regards his imperial fortune as matchless.
 
 **Word-by-word:** एवं (indecl. — thus, having [gained]) · प्राप्य (absolutive of प्र-√आप् — having gained) · पुरं (acc. sg. n. of पुर — capital) · रम्यं (acc. sg. n. of रम्य — enchanting) · दुराधर्षं (acc. sg. n. of दुराधर्ष, दुः + आघर्ष — unassailable) · समन्ततः (indecl. — on every side) · अर्थसिद्धिं (acc. sg. f. of अर्थसिद्धि, अर्थ + सिद्धि — imperial fortune, accomplishment of his aim) · तु (indecl. — indeed) · अनुपमां (acc. sg. f. of अनुपम, अन् + उपम — wholly beyond compare) · जरासन्धः (printed जरासन्धोऽभिमन्यते, split जरासन्धः + अभिमन्यते, read जरासन्धः; nom. sg. m. of जरासन्ध — Jarāsandha) · अभिमन्यते (pres. 3 sg. ātm. of अभि-√मन् — deems)
 
@@ -191,7 +191,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** “Today, confronting him, we shall surely strip away his pride!”
 
-**What happens:** today, confronting him, we shall surely strip away his pride!
+**What happens:** Facing him today, we shall certainly strip away his pride!
 
 **Word-by-word:** वयम् (nom. pl. of अस्मद् — we) · आसादने (loc. sg. n. of आसादन — confronting, in [our] confrontation) · तस्य (gen. sg. m. of तत् — him) · दर्पम् (acc. sg. m. of दर्प — pride) · अद्य (indecl. — today) · हरेम (opt. 1 pl. of √हृ — we shall strip away) · हि (indecl. — surely, indeed)
 
@@ -207,7 +207,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** the scion of Vṛṣṇi and the two Pāṇḍavas—pressed onward toward the Magadhan capital, teeming with thriving, joyous citizens and bustling with all four social orders.
 
-**What happens:** the scion of Vṛṣṇi and the two Pāṇḍavas pressed onward toward the Magadhan capital, teeming with thriving, joyous citizens and bustling with all four social orders.
+**What happens:** The Vṛṣṇi scion and both Pāṇḍavas kept pressing onward toward Magadha's capital, crowded with prosperous, joyous citizens and bustling with all four social orders.
 
 **Word-by-word:** वार्ष्णेयः (printed वारष्गेयः, read वार्ष्णेयः; nom. sg. m. of वार्ष्णेय — the scion of Vṛṣṇi) · पाण्डवौ (nom. du. m. of पाण्डव — the two Pāṇḍavas) · च (indecl. — and) · एव (indecl. — indeed) · प्रतस्थुः (perf. 3 pl. of प्रति-√स्था — pressed onward, set forth) · मागधं (acc. sg. n. of मागध — toward the Magadhan [capital]) · पुरं (acc. sg. n. of पुर — capital) · हृष्टपुष्टजनोपेतं (acc. sg. n. of हृष्टपुष्टजनोपेत, हृष्ट + पुष्ट + जन + उपेत — teeming with thriving, joyous citizens) · चातुर्वर्ण्यसमाकुलम् (printed चातुर्वरण्यसमाकुलम्, read चातुर्वर्ण्यसमाकुलम्; acc. sg. n. of चातुर्वर्ण्यसमाकुल, चातुर्वर्ण्य + समाकुल — bustling with all four social orders)
 
@@ -215,7 +215,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** They reached unconquerable Girivraja, resonant with abundant festivals; then, shunning the city gate, they approached the towering mountain-bastion of the fortress,
 
-**What happens:** they reached unconquerable Girivraja, resonant with abundant festivals — then, shunning the city gate, they approached the towering mountain-bastion of the fortress.
+**What happens:** They arrived at unconquerable Girivraja, loud with abundant festivals; avoiding the city gate, they then approached the fortress's towering mountain-bastion,
 
 **Word-by-word:** स्फीतोत्सवम् (acc. sg. m. of स्फीतोत्सव, स्फीत + उत्सव — resonant with abundant festivals) · अनाधृष्यम् (acc. sg. m. of अनाधृष्य, अन् + आघृष्य — unconquerable, unassailable) · आसेधुः (printed आसेधुश्च, split आसेधुः + च, read आसेधुः; perf. 3 pl. of आ-√सिध् — they reached) · च (indecl. — and) · गिरिव्रजम् (acc. sg. m. of गिरिव्रज — Girivraja) · ततः (indecl. — then) · द्वारम् (acc. sg. n. of द्वार — [the city] gate) · अनासाद्य (absolutive of अन् + आ-√सद् — shunning, not approaching) · पुरस्य (gen. sg. n. of पुर — of the fortress, of the city) · गिरिम् (acc. sg. m. of गिरि — the mountain[-bastion]) · उच्छ्रितम् (acc. sg. m. of उच्छ्रित — towering)
 
@@ -223,7 +223,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** venerated by the descendants of Bṛhadratha and by the townsfolk alike, and rushed straight toward the fair Caityaka sanctuary of the Magadhas.
 
-**What happens:** venerated by the descendants of Bṛhadratha and by the townsfolk alike, and rushed straight toward the fair Caityaka sanctuary of the Magadhas.
+**What happens:** honoured alike by Bṛhadratha's descendants and the townsfolk, and hurried straight to the Magadhas' fair Caityaka sanctuary.
 
 **Word-by-word:** बार्हद्रथैः (printed बार्द्रथैः, read बार्हद्रथैः; instr. pl. m. of बार्हद्रथ — by the descendants of Bṛhadratha) · पूज्यमानं (acc. sg. n. of पूज्यमान pres. pass. part. of √पूज् — venerated) · तथा (indecl. — alike, and) · नगरवासिभिः (instr. pl. m. of नगरवासिन्, नगर + वासिन् — by the townsfolk) · मागधानाम् (gen. pl. m. of मागध — of the Magadhas) · तु (indecl. — indeed) · रुचिरं (acc. sg. n. of रुचिर — fair) · चैत्यकान्तरम् (acc. sg. n. of चैत्यकान्तर, चैत्यक + अन्तर — the Caityaka sanctuary, the shrine precinct) · आद्रवन् (imperf. 3 pl. of आ-√द्रु — they rushed)
 
@@ -254,7 +254,7 @@ Vaiśampāyana closes the approach (17–20): having spoken thus, all the boundl
 
 **Kṛṣṇa (Vāsudeva)** — city-praiser and sacred geographer (1–10), terrace-guide † (11–14), pride-stripper vowing with the party (16), marcher with the brothers (17–20).
 
-**Arjuna (Pārtha)** — addressed beholder (1, 8), old-kings' fellow hearer (7), entrusted brother marching (17–18), guild-follower (2.20.20) now inside the walls.
+**Arjuna (Pārtha)** — addressed beholder (1, 8), old-kings' fellow hearer (7), entrusted brother marching (17–18).
 
 **Jarāsandha** — absent center: fortune deemed beyond compare (15), pride to be stripped (16), city's lord venerated by townsfolk's sanctuary (20).
 
@@ -267,6 +267,8 @@ Vaiśampāyana closes the approach (17–20): having spoken thus, all the boundl
 **Arbuda, Śakravāpī, Svastika, Maṇināga** — serpent pair abiding foe-scorching (9), noble shrines standing (9), sight-blessing of Maṇināga (14 †).
 
 **Vaiśampāyana** — frame voice of the setting-forth (17).
+
+**Bhīma** — the second of the two Pāṇḍava brothers who march with the Vārṣṇeya toward Girivraja (17–18) and enter by the sanctuary door (19–20).
 
 ### Themes
 
@@ -294,13 +296,20 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 358–372: c
 
 ### Embedding-confirmed resonances
 
-- 2.21.3 (sim 0.867) — self-hit: "these five lofty-peaked mountains … stand linked shoulder to shoulder as though clasping and guarding Girivraja."
-- 2.21.1 (sim 0.720) — self-hit: "how splendidly shines this vast, auspicious city of Magadha — rich in cattle, ever abounding in water, free from disease."
-- 2.21.5 (sim 0.773) — self-hit: Gautama "begot Kakṣīvat and other sons" at the dwelling of Dīrghatamas.
-- 2.21.6 (sim 0.766) — self-hit: "Gautama still favors the Magadhan royal line there — such is his abiding grace upon these kings."
-- 2.21.16 (sim 0.814) — self-hit: the party's vow — "Today, confronting him, we shall surely strip away his pride!"
-- 2.17.24 (sim 0.738) — forward echo: Caṇḍakauśika is "son of Kākṣīvān of the lineage of great-souled Gautama" — the sacred geography's lineage supplies Jarāsandha's own boon-giver.
+- 2.21.3 (sana sim 0.779) — "“these five lofty-peaked mountains, clothed in cool-shaded trees, stand linked shoulder to shoulder as though clasping and guarding Girivraja." (एते पञ्चमहाशृङ्गाः पर्वताः शीतलद्रुमाः। रक्षन्तीवाभिसंहत्य संहताङ्गा गिरिब्रजम् ॥ ३ ॥) — echoes this file theme: Splendid disease-free city:.
+- 2.34.41 (sana sim 0.776) — "Wearing celestial garlands and robes, anointed with heavenly perfumes, auspicious, and shining forth in splendor with the radiance of the sun and fire;" (दिव्यमाल्याम्बरधरं दिव्यगन्धोक्षितं शुभम्। विभ्राजमानं वपुषा सूर्यवैश्वानरप्रभम् ॥ ४१ ॥) — echoes this file theme: Fragrant veil:.
+- 2.57.5 (sana sim 0.760) — "and resplendent with a white, sun-bright rampart wall rising into the zenith of the sky, making the city look like heaven itself robed in clouds." (प्राकारेणार्कवर्णेन पाण्डरेण विराजिताम्। वियन्मूर्धि निविष्टेन द्यामिवाभ्रपरिच्छदाम् ॥ ५ ॥) — echoes this file theme: Splendid disease-free city:.
+- 2.45.9 (sana sim 0.746) — "“Who is the outer and inner Soul of all, whose bones are sacred _mantras_, wondrously wrought yet serene to behold; whose shoulders are the sacrificial altar, whose" (बाह्यान्तरात्मा मन्त्रास्थिविकृतः सौम्यदर्शनः। वेदिस्कन्धो हविर्गन्धो हव्यकव्याभिवेगवान् ॥ ९ ॥) — echoes this file theme: Fragrant veil:.
+- 2.21.25 (sana sim 0.745) — "that steadfast, broad-based, mighty, ancient peak, ever firmly established and worshiped continually with fragrant perfumes and flower garlands." (स्थिरं सुविपुलं शृङ्गं सुमहत्तत्पुरातनम्। अर्चितं गन्धमाल्यैश्च सततं सुप्रतिष्ठितम् ॥ २५ ॥) — echoes this file theme: Fragrant veil:.
+- 2.9.8 (sana sim 0.744) — "“Wearing garlands, breathing celestial fragrance, and anointed with divine unguents, the Ādityas wait there upon Varuṇa, the Lord of the Waters." (स्रग्विणो दिव्यगन्धाश्च दिव्यगन्धानुलेपनाः। आदित्यास्तत्र वरुणं जलेश्वरमुपासते ॥ ८ ॥) — echoes this file theme: Fragrant veil:.
+- 2.5.84 (sana sim 0.743) — "“I trust five valiant, wise, and well-appointed officers in every village work in concert to preserve safety and peace across your countryside, O king!" (कच्चिच्छराः कृतप्रज्ञाः पञ्चपञ्च स्वनुष्ठिताः। क्षेमं कुर्वन्ति संहत्य राजञ्जनपदे तव ॥ ८४ ॥) — echoes this file theme: Splendid disease-free city:.
+- 2.8.39 (sana sim 0.743) — "“Sacred fragrances and sweet sounds, O Pārtha, and celestial garlands ever wait upon that hall from every quarter." (पुण्याश्च गन्धाः शब्दाश्च तस्यां पार्थ समन्ततः। दिव्यानि चैव माल्यानि उपतिष्ठन्ति नित्यशः ॥ ३९ ॥) — echoes this file theme: Fragrant veil:.
+- 2.45.11 (sana sim 0.740) — "“Whose gleaming lips are the Vedic commencement rites, adorned with the _pravargya_ rite as His chest-whorl, attended by the sacred hall-mistress, and towering aloft" (उपाकर्मोष्ठरूचकः प्रावर्ग्यावर्तभूषणः। शालापत्नीसहायो वै मणिशृङ्गसमुच्छ्रितः ॥ ११ ॥) — echoes this file theme: Fragrant veil:.
 
 ### Pipeline note
 
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=21 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 358–372 + OCR chunks even_0354-0368.txt and even_0370-0384.txt (PDF pages 358–372). `render_extract --parva 2 --adhyaya 21 --lo 1 --hi 20` (saved trial_2_21_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none` (after host slice repair; see Recension note). Adhyāya census verified in store: max verse 62, count 62 (62 verses total, as expected). First attempt stopped on the slice gap (`missing_sk=[12]`) before host repair; that attempt is recorded here and in the Recension note. Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "splendid vast city Girivraja five lofty mountains linked guarding", "Gautama dwelling Kakṣīvat sons begotten hermitage grace Magadhan line", "today confronting him strip away his pride vow brothers"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus) 48.0s; composition 55.0s; inject+diff 0.3s; story_check 0.1s; grammar 1.5s; pipeline-note update + grammar rerun 2.0s; total 107.2s (incl. earlier stopped attempt ~5s, overall ~112s). story_check PASS; story_check --grammar PASS: scored=234 agree=174 limitation=2 mismatch=1 lacuna=3 no_parse=54 coverage=99.6% (tagged 234, skipped 1) of-parsed=98.3%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 19 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).
+Bulk-judge fix (2026-12-18): added Bhīma study (one of the two entering Pāṇḍava brothers, vv.17–20); trimmed an out-of-range citation in the Arjuna study.

@@ -93,7 +93,7 @@ Then Maya addressed Pārtha — Arjuna, foremost of conquerors: "I ask your leav
 
 **Translation:** "Laid down of old by King Yauvanāśva after slaying his foes in battle—variegated with spots of gold, massive, staunch under impact, and unyielding.
 
-**What happens:** King Yauvanāśva laid it down of old after slaying his foes in battle — variegated with spots of gold, massive, staunch under impact and unyielding.
+**What happens:** Long ago King Yauvanāśva — foes slain in battle — laid this down: gold-spotted, variegated, massive, impact-staunch, unyielding.
 
 **Word-by-word:** निहिता (nom. sg. f. of निहित, pp. — laid down) · यौवनाश्वेन (instr. sg. m. of यौवनाश्व — by Yauvanāśva) · राज्ञा (instr. sg. m. of राजन् — by the king) · हत्वा (gerund of √हन् — having slain) · रणे (loc. sg. m. of रण — in battle) · रिपून् (acc. pl. m. of रिपु — foes) · सुवर्णबिन्दुभिः (instr. pl. m. of सुवर्णबिन्दु — with gold spots) · चित्रा (nom. sg. f. of चित्रा — variegated) · गुर्वी (nom. sg. f. of गुर्वी — massive) · भारसहा (nom. sg. f. of भारसहा — impact-bearing) · दृढा (nom. sg. f. of दृढा — firm)
 
@@ -117,7 +117,7 @@ Then Maya addressed Pārtha — Arjuna, foremost of conquerors: "I ask your leav
 
 **Translation:** _Vaiśampāyana_ _spoke:_ Having spoken thus unto Pārtha, that Asura set forth toward the northeastern quarter, passing northward of Kailāsa toward Mount Maināka.
 
-**What happens:** Having spoken thus unto Pārtha, that Asura set forth toward the northeastern quarter, passing northward of Kailāsa toward Mount Maināka.
+**What happens:** Vaiśampāyana says: after speaking thus to Pārtha, the Asura departed toward the northeast, passing north of Kailāsa toward Mount Maināka.
 
 **Word-by-word:** इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · सः (nom. sg. m. of तद् — that) · असुरः (nom. sg. m. of असुर — Asura) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · प्रागुदीचीम् (acc. sg. f. of प्रागुदीची — northeastern) · दिशम् (acc. sg. f. of दिश् — quarter) · गतः (nom. sg. m. of गत, pp. — gone) · अथ (indecl. — then) · उत्तरेण (instr. sg. n. of उत्तरा — to the north) · कैलासात् (abl. sg. m. of कैलास — from, north of Kailāsa) · मैनाकम् (acc. sg. m. of मैनाक — Maināka) · पर्वतम् (acc. sg. m. of पर्वत — mountain) · प्रति (indecl. — toward)
 
@@ -135,7 +135,7 @@ There stands Hiraṇyaśṛṅga, a vast mountain of mighty gems, and the lake B
 
 **Translation:** There stands Hiraṇyaśṛṅga, a vast mountain formed of mighty gems, and the enchanting lake named Bindusaras, where King Bhagīratha—
 
-**What happens:** There stands Hiraṇyaśṛṅga, a vast mountain formed of mighty gems, and the enchanting lake named Bindusaras, where King Bhagīratha dwelt.
+**What happens:** Hiraṇyaśṛṅga stands there, a vast gem-formed mountain, with enchanting Bindusaras lake, where King Bhagīratha —
 
 **Word-by-word:** हिरण्यशृङ्गः (nom. sg. m. of हिरण्यशृङ्ग — Hiraṇyaśṛṅga) · सुमहान् (nom. sg. m. of सुमहत् — very great) · महामणिमयः (nom. sg. m. of महामणिमय — formed of mighty gems) · गिरिः (nom. sg. m. of गिरि — mountain) · रम्यम् (nom. sg. n. of रम्य — lovely) · बिन्दुसरः (nom. sg. n. of बिन्दुसरस् — Bindusaras) · नाम (indecl. — named) · यत्र (indecl. — where) · राजा (nom. sg. m. of राजन् — king) · भगीरथः (nom. sg. m. of भगीरथ — Bhagīratha)
 
@@ -159,7 +159,7 @@ There stands Hiraṇyaśṛṅga, a vast mountain of mighty gems, and the lake B
 
 **Translation:** Fashioned solely for splendor there, and not merely after customary precedent—and where thousand-eyed Indra, lord of Śacī, sacrificed and attained perfection;
 
-**What happens:** Fashioned there solely for splendor, not merely after customary precedent — there thousand-eyed Indra, lord of Śacī, sacrificed and attained perfection.
+**What happens:** made for splendour alone, not customary precedent merely — where thousand-eyed Indra, Śacī's lord, sacrificed and won perfection;
 
 **Word-by-word:** शोभार्थम् (acc. sg. n. of शोभार्थ — for splendor) · विहिताः (nom. pl. m. of विहित, pp. — fashioned) · तत्र (indecl. — there) · न (indecl. — not) · तु (indecl. — but) · दृष्टान्ततः (indecl. — after precedent) · कृताः (nom. pl. m. of कृत, pp. — made) · यत्र (indecl. — where) · इष्टा (printed यत्रेष्ठा, read यत्र इष्टा; nom. sg. m. of इष्ट, pp. — having sacrificed) · सः (nom. sg. m. of तद् — he) · गतः (nom. sg. m. of गत, pp. — gone) · सिद्धिम् (acc. sg. f. of सिद्धि — perfection) · सहस्राक्षः (nom. sg. m. of सहस्राक्ष — the thousand-eyed) · शचीपतिः (nom. sg. m. of शचीपति — lord of Śacī, Indra)
 
@@ -217,7 +217,7 @@ Where Nara and Nārāyaṇa, Brahmā, Yama and Sthāṇu as the fifth worship th
 
 **Translation:** And all that vast wealth which he had guarded alongside the Kiṅkara Rākṣasas—journeying there, that mighty Asura Maya gathered it all.
 
-**What happens:** And all that vast wealth which he had guarded alongside the Kiṅkara Rākṣasas — journeying there, that mighty Asura Maya gathered it all.
+**What happens:** Journeying there, mighty Asura Maya collected all the vast wealth he had guarded alongside the Kiṅkara Rākṣasas.
 
 **Word-by-word:** किङ्करैः (instr. pl. m. of किङ्कर — with the Kiṅkaras) · सह (indecl. — together) · रक्षोभिः (instr. pl. n. of रक्षस् — with the Rākṣasas) · यत् (acc. sg. n. of यद् — which) · अरक्षत् (imperfect 3 sg. of √रक्ष् — he guarded) · महत् (acc. sg. n. of महत् — great) · धनम् (acc. sg. n. of धन — wealth) · तत् (acc. sg. n. of तद् — that) · अगृह्णात् (imperfect 3 sg. of √ग्रह् — he gathered) · मयः (nom. sg. m. of मय — Maya) · तत्र (indecl. — there) · गत्वा (gerund of √गम् — having gone) · सर्वम् (acc. sg. n. of सर्व — all) · महासुरः (nom. sg. m. of महासुर — the mighty Asura)
 
@@ -277,3 +277,4 @@ Verses 1–5: 1→BORI CE 2.3.1, 2 KM-only †, 3→2.3.2, 4→2.3.2–3, 5→2.
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1, Muse Ember trial) from shlokas.duckdb parva=2 (store cells verbatim) + md spread Adhyayas_1_103.md pages 35–39 + OCR chunk even_0034-0048.txt (PDF pages 34–38). Census: verses 2.3.1–20, 4 verse groups, 20 blockquotes. render_extract --no-preflight: gaps none; preflight not run clean — parva 2 census now multi_marker=13 vs baseline 0 (see Sabha speed note; not this range). Glyph readings kept verbatim and noted in WbW: प्रह्मादिनीं for प्रह्लादिनीम्, सर्वरन्रविभूषिताम् for सर्वरत्नविभूषिताम्, तद्रह्म split (store: तद् + ब्रह्म). Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'Maya fetches treasure gems beside Lake Bindusaras journey north Kailāsa'; 'mace fit for Bhīma conch Devadatta presented Arjuna Bhīmasena gifts'; 'sacred Bindusaras lake sacrifices gods sages worshipped there'); katha leg NOT used — katha index parked/stale. story_check --grammar PASS: coverage 100.0% (tagged 244, skipped 0), 0 grammar mismatches; blockquote-vs-store diff 0 after two verbatim fixes (v14 यत्रेष्ठा, v19 यदासीद्धषपर्वणः). Bulk judge A-J1 (2026-12-16): verdict FINDINGS (minor) at sha256 b685814eceabfdab72375f870d3deeeca9a360a899cee59b7b3b4653e132e0d8 (What comes next pointed back to own vv.19–20; v.2 KM-only not †-marked in verse text; Kṛṣṇa without character study; calque What-happens lines); fixes applied — What comes next rewritten forward to 2.3.21–40 (gifts delivered, building commenced, verified against 2.3.21–25), v.2 marked KM-only † in Storyline and group summary (blockquote kept store-verbatim), Kṛṣṇa character study added, What-happens lines rewritten as prose.
+Echo-legacy repair 2026-12-18: paraphrased 5 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

@@ -97,7 +97,7 @@ The winds and sacred sacrifices, Resolve and Vital Breath — all embodied, grea
 
 **Translation:** “These and many others wait upon Brahmā, along with _Artha_, _Dharma_, and _Kāma_, Joy and Aversion, Austerity and Self-Restraint.
 
-**What happens:** these and many others wait upon Brahmā — along with Artha, Dharma, and Kāma, Joy and Aversion, Austerity and Self-Restraint.
+**What happens:** Brahmā is served by these figures and countless more, including Artha, Dharma, and Kāma, plus Joy, Aversion, Austerity, and Self-Restraint.
 
 **Word-by-word:** एते (printed एते चान्ये च, split एते + च + अन्ये + च; nom. pl. m. of एतत् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · ब्रह्माणम् (acc. sg. m. of ब्रह्मन् — Brahmā) · समुपस्थिताः (nom. pl. m. of समुपस्थित, सम् + उप + स्थित — waiting upon, present) · अर्थः (printed अर्थो धर्मश्च, split अर्थः + धर्मः + च, read अर्थः; nom. sg. m. of अर्थ — Artha) · धर्मः (nom. sg. m. of धर्म — Dharma) · च (indecl. — and) · कामः (printed कामश्च, split कामः + च; nom. sg. m. of काम — Kāma) · च (indecl. — and) · हर्षः (printed हर्षों द्वेषस्तपो दमः, split हर्षः + द्वेषः + तपः + दमः, read हर्षः; nom. sg. m. of हर्ष — Joy) · द्वेषः (nom. sg. m. of द्वेष — Aversion) · तपः (nom. sg. n. of तपस् — Austerity) · दमः (nom. sg. m. of दम — Self-Restraint)
 
@@ -163,7 +163,7 @@ The Maruts, Viśvakarman, and the Vasus, O Bhārata; all hosts of ancestral Pit�
 
 **Translation:** “Sāvitrī, the sacred Speech that ferries across every peril in its sevenfold form; Retentive Insight, Steadfastness, Sacred Hearing, Wisdom, Intellect, Renown, and Forbearance;
 
-**What happens:** Sāvitrī is there, the sacred Speech that ferries across every peril in its sevenfold form — Retentive Insight, Steadfastness, Sacred Hearing, Wisdom, Intellect, Renown, and Forbearance.
+**What happens:** Present there is Sāvitrī, sacred Speech ferrying across every peril in sevenfold form; Retentive Insight, Steadfastness, Sacred Hearing, Wisdom, Intellect, Renown, and Forbearance are there too;
 
 **Word-by-word:** सावित्री (nom. sg. f. of सावित्री — Sāvitrī) · दुर्गतरणी (nom. sg. f. of दुर्गतरणी, दुर्ग + तरणी — [Speech] that ferries across every peril) · वाणी (nom. sg. f. of वाणी — sacred Speech) · सप्तविधा (nom. sg. f. of सप्तविधा, सप्त + विधा — sevenfold) · तथा (indecl. — in its form, likewise) · मेधा (nom. sg. f. of मेधा — Retentive Insight) · धृतिः (printed धृतिः श्रुतिश्चैव, split धृतिः + श्रुतिः + च + एव; nom. sg. f. of धृति — Steadfastness) · श्रुतिः (nom. sg. f. of श्रुति — Sacred Hearing) · च (indecl. — and) · एव (indecl. — indeed) · प्रज्ञा (printed प्रज्ञा बुद्धिः, split प्रज्ञा + बुद्धिः; nom. sg. f. of प्रज्ञा — Wisdom) · बुद्धिः (nom. sg. f. of बुद्धि — Intellect) · यशः (printed यशः क्षमा, split यशः + क्षमा; nom. sg. n. of यशस् — Renown) · क्षमा (nom. sg. f. of क्षमा — Forbearance)
 
@@ -171,7 +171,7 @@ The Maruts, Viśvakarman, and the Vasus, O Bhārata; all hosts of ancestral Pit�
 
 **Translation:** “The Sāman chants, hymns of praise and recited litanies, manifold _gāthā_ ballads, and reasoned commentaries— all standing there in embodied form, O lord of the people.
 
-**What happens:** the Sāman chants are there, hymns of praise and litanies, manifold gāthā ballads, and reasoned commentaries — all standing there in embodied form, O lord of the people.
+**What happens:** People-lord, embodied Sāman songs, praise hymns, spoken liturgies, varied gāthā lays and reasoned explanations all take form there.
 
 **Word-by-word:** सामानि (nom. pl. n. of सामन् — the Sāman chants) · स्तुतिशस्त्राणि (printed स्तुतिशख्राणि, read स्तुतिशस्त्राणि; nom. pl. n. of स्तुतिशस्त्र, स्तुति + शस्त्र — hymns of praise and recited litanies) · गाथाः (printed गाथाश्च, split गाथाः + च; nom. pl. f. of गाथा — gāthā ballads) · च (indecl. — and) · विविधाः (printed विविधास्तथा, split विविधाः + तथा; nom. pl. f. of विविध — manifold) · तथा (indecl. — and) · भाष्याणि (printed भाष्याणि तर्कयुक्तानि, split भाष्याणि + तर्कयुक्तानि; nom. pl. n. of भाष्य — commentaries) · तर्कयुक्तानि (nom. pl. n. of तर्कयुक्त, तर्क + युक्त — endowed with reasoning, reasoned) · देहवन्ति (printed देहवन्ति विशाम्पते, split देहवन्ति + विशाम्पते; nom. pl. n. of देहवत्, देह + वत् — embodied, in embodied form) · विशाम्पते (voc. sg. m. of विशाम्पति, विश् + पति — O lord of the people)
 
@@ -189,7 +189,7 @@ Manifold dramas, poems, tales, chronicles, verse-treatises abide there, along wi
 
 **Translation:** “Manifold dramas, poems, tales, chronicles, and verse-treatises abide there, along with those meritorious souls who revere their preceptors.
 
-**What happens:** manifold dramas, poems, tales, chronicles, and verse-treatises abide there — along with those meritorious souls who revere their preceptors.
+**What happens:** Dramas of many kinds, verse, stories, records, treatises in verse live there, plus virtuous persons honouring teachers.
 
 **Word-by-word:** नाटकानि (printed नाटका विविधाः, split नाटकानि, read नाटकानि; nom. pl. n. of नाटक — dramas) · विविधाः (printed विविधाः काव्याः, split विविधाः + काव्यानि, read विविधाः; nom. pl. f. of विविध — manifold) · काव्यानि (printed काव्याः, read काव्यानि; nom. pl. n. of काव्य — poems) · कथाख्यायिककारिकाः (nom. pl. f. of कथाख्यायिककारिका, कथा + आख्यायिका + कारिका — tales, chronicles, and verse-treatises) · तत्र (printed तत्रतिष्ठन्ति, split तत्र + तिष्ठन्ति; indecl. — there) · तिष्ठन्ति (pres. 3 pl. of √स्था — abide) · ते (nom. pl. m. of तत् — those) · पुण्याः (printed पुण्या, before ये, read पुण्याः; nom. pl. m. of पुण्य — meritorious) · ये (nom. pl. m. of यद् — who) · च (indecl. — and) · अन्ये (printed चान्ये, split च + अन्ये; nom. pl. m. of अन्य — others) · गुरुपूजकाः (nom. pl. m. of गुरुपूजक, गुरु + पूजक — who revere their preceptors)
 
@@ -213,7 +213,7 @@ Manifold dramas, poems, tales, chronicles, verse-treatises abide there, along wi
 
 **Translation:** “And the Wheel of Dharma too abides there eternally, O Yudhiṣṭhira. There likewise dwell Aditi, Diti, and Danu, Surasā, Vinatā, and Irā,
 
-**What happens:** and the Wheel of Dharma too abides there eternally, O Yudhiṣṭhira — there likewise dwell Aditi, Diti, and Danu, Surasā, Vinatā, and Irā.
+**What happens:** Yudhiṣṭhira, Dharma's Wheel lives there forever as well. Aditi lives there too, with Diti, Danu, Surasā, Vinatā, and Irā,
 
 **Word-by-word:** धर्मचक्रं (printed धर्मचक्रं तथा, split धर्मचक्रं + तथा; nom. sg. n. of धर्मचक्र, धर्म + चक्र — the Wheel of Dharma) · तथा (indecl. — too, likewise) · च (indecl. — and) · अपि (printed चापि नित्यमास्ते, split च + अपि + नित्यम् + आस्ते; indecl. — too) · नित्यम् (nom. sg. n. of नित्य — eternally abiding) · आस्ते (pres. 3 sg. ātm. of √आस् — abides) · युधिष्ठिर (voc. sg. m. of युधिष्ठिर — O Yudhiṣṭhira) · अदितिः (printed अदितिर्दितिर्दनुश्चैव, split अदितिः + दितिः + दनुः + च + एव; nom. sg. f. of अदिति — Aditi) · दितिः (nom. sg. f. of दिति — Diti) · दनुः (nom. sg. f. of दनु — Danu) · च (indecl. — and) · एव (indecl. — indeed) · सुरसा (nom. sg. f. of सुरसा — Surasā) · विनता (nom. sg. f. of विनता — Vinatā) · इरा (nom. sg. f. of इरा — Irā)
 
@@ -309,3 +309,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 198–204: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=11 verses 21–40 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 199–205 + OCR chunk even_0194-0208.txt (PDF pages 198–204). `render_extract --parva 2 --adhyaya 11 --lo 21 --hi 40` (saved trial_2_11_21-40_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 62, count 62 (62 verses total). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's stray leading "|" / "1" marks at vv. 22–24, 26, 36, 39 are absent from the store cells and were not introduced. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'eightfold Āyurveda embodied in form there knowledge attend'; 'Primordial Nature and its evolutes whatever cause of earth attend'; 'reasoned commentaries embodied hymns gāthās dramas poems attend'); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (procedure exemplars, store census, md/OCR apparatus) 14.7s; composition 48.8s; inject+diff 0.3s; story_check 0.1s; grammar 1.4s; pipeline-note update + grammar rerun 2.0s; total accounted to final grammar pass 67.6s. story_check PASS; story_check --grammar PASS: scored=256 agree=242 limitation=1 mismatch=0 lacuna=0 no_parse=13 coverage=99.6% (tagged 256, skipped 1) of-parsed=99.6%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 5 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

@@ -274,7 +274,9 @@ Earth herself closes the file. Beholding her fallen son, she yields up the earri
 **Earth (Bhūmi), the mother** — yields the earrings and presents her grandson (37), then speaks the file's theology: created and laid low by you alone (38). She is answered, absolved, and dismissed with praise (42).
 **The gods with Purandara** — follow hymning Viṣṇu (27–28). Their part is accompaniment: they sing the imperishable one on his way to kill for them.
 **Balarāma, Pradyumna, Aniruddha, Sāmba** — addressed after the promise (25), Balarāma by name and himself (राममेवाभ्यभाषत) and the others in the verse the main session restored from the OCR chunk (the name-pair printed garbled, प्रद्युम्मनिरुद्दधं, read as the English gives it); they take no further part in the telling. The address marks the expedition as a Yādava affair, not a solo feat.
-**Mura, Niśumbha, Hayagrīva, Virūpākṣa** — the four wardens of 2.55.8, dispatched in order: Mura with his kin after his nooses (29), Niśumbha at the mountains (30), Hayagrīva the god-crusher (31), Virūpākṣa in Audakā (33).
+**Hayagrīva, Nikumbha, Pañcajana and Mura** — the four wardens named at 2.55.8, set over the ocean-world. In this file Mura falls at v.29 and Hayagrīva at v.31; Niśumbha (30) and Virūpākṣa (33) are slain in the same rout and are not of the four.
+
+**Aditi** — named at vv.21–23 as the source of the behest and owner of the stolen earrings that set the whole pursuit in motion.
 
 ### Themes
 
@@ -294,12 +296,19 @@ BORI/CE mapping (chunks even_0914-0928.txt and even_0930-0944.txt, English pages
 
 ### Embedding-confirmed resonances
 
-- 2.56.1 (sana sim 0.757) — relation: "Having slain Naraka, the son of Earth, Kṛṣṇa, accompanied by Satyabhāmā and attended by the guardians of the worlds, entered and beheld Naraka’s palace." — the next adhyāya opens where this file’s killing ends: the palace entered with Satyabhāmā and the world-guardians (निहत्य नरकं भौमं सत्यभामासहायवान्, 2.55.35).
-- 2.56.7 (sana sim 0.776) — relation: "Once Bhauma and Niśumbha had been slain, Vāsava with his celestial retinue spoke to the lord of the Dāśārhas, who sat holding the jeweled earrings:" — the second warden’s fall at 2.55.30 recalled in the locative absolute of Indra’s next address, earrings in hand (हते भौमे निशुम्भे च वासवः सगणोऽब्रवीत्, 2.55.30).
-- 2.58.21 (sana sim 0.752) — relation: "The mighty and valiant Dānava Hayagrīva has been slain; Bhauma has been crushed in battle, and the two divine earrings have been recovered once more." — the summary reported at court: Hayagrīva slain (2.55.31), Bhauma crushed (35), earrings recovered (37) (हयग्रीवश्च विक्रान्तो दानवो निहतो बली, 2.55.31).
-- 2.45.16 (sana sim 0.752) — relation: "Was the adorable Goddess Earth, robed in the oceans, uplifted, and all the Dānavas were slain by Viṣṇu, the God of gods." — Earth uplifted in the hymn at 2.45; here Earth herself yields the earrings and speaks (37–38) (निहता दानवाः सर्वे देवदेवेन विष्णुना, 2.55.37).
-- Story-leg (katha) note: the katha run for this adhyāya returned no topical hit (top katha sim 0.585 in the query actually run); the sana leg carries the section.
+- 2.61.14 (sana sim 0.759) — "Then, merely in sport, O foremost of Bhāratas, the all-pervading Madhusūdana vanquished even the wielder of the Gāṇḍīva bow right before the eyes of Kuntī." (अथ गाण्डीवधन्वानं क्रीडार्थं मधुसूदनः। जिगाय भरतश्रेष्ठ कुन्त्याश्च प्रमुखे विभुः ॥ १४ ॥) — echoes this file theme: Sport before killing:.
+- 2.55.38 (sana sim 0.753) — "“By you alone was he created, O Slayer of Madhu, and by you alone has he been laid low. Sport as you will, O Lord, and graciously protect his progeny!”" (सृष्टस्त्वयैव मधुहंस्त्वयैव विनिपातितः। यथेच्छसि तथा क्रीडा प्रजास्तस्यानुपालय ॥ ३८ ॥) — echoes this file theme: Sport before killing:.
+- 2.11.8 (sana sim 0.749) — "“Hearing those words of mine, O best of the Bhāratas, the thousand-rayed Maker of Day enjoined upon me a vow lasting a thousand years:" (स तन्मम वचः श्रुत्वा सह्स्रांशुर्दिवाकरः। प्रोवाच भारतश्रेष्ठ व्रतं वर्षसहस्रकम् ॥ ८ ॥) — echoes this file theme: The promise kept in one verse:.
+- 2.73.32 (sana sim 0.748) — "Keeping strife far away and doing only what is agreeable, I shall never incur reproach in the worlds, O bulls among men.”" (विग्रहं दूरतो रक्षन्प्रियाण्येव समाचरन्। वाच्यतां न गमिष्यामि लोकेषु मनुजर्षभाः ॥ ३२ ॥) — echoes this file theme: The promise kept in one verse:.
+- 2.84.18 (sana sim 0.745) — "Yudhiṣṭhira said: “ ‘Once challenged, I will never turn back’—such is my established vow! And Providence is mighty, O king; I stand wholly under the sway of destiny." (आहूतो न निवर्तेयमिति मे ब्रतमाहितम्। विधिश्च बलवान्नाजन्दिष्टस्यास्मि वशे स्थितः ॥ १८ ॥) — echoes this file theme: The promise kept in one verse:.
+- 2.83.31 (sana sim 0.744) — "And the tumultuous acclaim of the soldiers who marched in the king’s train, O sovereign, rose up and stood fixed against the very vault of heaven." (तथैव सैनिका राजन्राजानमनुयान्ति ये। तेषां हलहलाशब्दो दिवं स्तब्धः प्रतिष्ठितः ॥ ३१ ॥) — echoes this file theme: The promise kept in one verse:.
+- 2.46.3 (sana sim 0.744) — "“For ten thousand years, and ten hundred and five hundred more, he stood steadfast through vows and fasts, immovable as a tree-stump and bound to a strict vow of silence." (दशवर्षसहस्राणि शतानि दश पञ्च च। ब्रतोपवासतस्तस्थौ स्थाणुमौनव्रतो दृढः ॥ ३ ॥) — echoes this file theme: The promise kept in one verse:.
+- 2.78.63 (sana sim 0.741) — "“Bearing abundant tribute, they stood barred at the gate. Priceless seats, carriages, and couches," (बलं मत्तं समादाय द्वारि तिष्ठन्ति वारिताः। आसनानि महार्हाणि यानानि शयनानि च ॥ ६३ ॥) — echoes this file theme: The promise kept in one verse:.
+- 2.80.14 (sana sim 0.740) — "Bestowing wealth upon the sacred sacrificial altar, enjoying cherished delights, and sporting fearlessly with your consorts, be at peace, O bull of the Bhāratas." (अन्तर्वद्यां ददद्धित्तं कामाननुभवन्त्रियान्। क्रीडन्स्त्रीभिर्निरातङ्कः प्रशाम्य भरतर्षभ ॥ १४ ॥) — echoes this file theme: Sport before killing:.
 
 ### Pipeline note
 
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
 Rendered 2026-12-17 (agent.render/v1, Lane 2 subagent) from shlokas.duckdb parva=2 adhyaya=55 verses 21–42 (store cells verbatim, blockquotes injected programmatically from the store) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 55) + OCR chunks even_0914-0928.txt and even_0930-0944.txt. `render_extract` for this adhyāya reported missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none (after main-session repairs, see Recension note). Blockquote-vs-store drift checked after composition with `render_resync --parva 2`. Resonances: sana leg via `sana_query.py --parva 2`; katha leg via `katha_query.py --parva 2`. TIMING: extract 5 s · apparatus 60 s · composition 600 s · grammar repair 20 s (जहि label corrected to imperative 2 sg.) · gate 20 s · resonances 240 s · close-out 40 s · TOTAL ~17 min. 
+Bulk-judge fix (2026-12-18): corrected the 2.55.8 wardens to Hayagrīva–Nikumbha–Pañcajana–Mura (Niśumbha/Virūpākṣa distinguished); added Aditi study.

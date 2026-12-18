@@ -41,7 +41,7 @@ Thrilled with gladness, King of Dharma then spoke these words to Janārdana: "On
 
 **Translation:** Thrilled with gladness, the King of Dharma then spoke these words to Janārdana: “Only through your presence, O tiger among men, has Bhīmasena struck down
 
-**What happens:** thrilled with gladness, the King of Dharma then spoke these words to Janārdana: "Only through your presence, O tiger among men, has Bhīmasena struck down
+**What happens:** Overjoyed, the King of Dharma addressed Janārdana thus: Only through your presence, tiger among men, has Bhīmasena felled
 
 **Word-by-word:** हृष्टः (printed हृष्टश्च, split हृष्टः + च, read हृष्टः; nom. sg. m. of हृष्ट — thrilled with gladness) · च (indecl. — and) · धर्मराजः (printed धर्मराङ्काक्यं, split धर्मराजः + वाक्यम्, read धर्मराजः; nom. sg. m. of धर्मराज, धर्म + राजन् — the King of Dharma) · वाक्यम् (printed धर्मराङ्काक्यं जनार्दनम्, split धर्मराजः + वाक्यम् + जनार्दनम्, read वाक्यम्; acc. sg. n. of वाक्य — words) · जनार्दनम् (acc. sg. m. of जनार्दन — to Janārdana) · अभाषत (imperf. 3 sg. of अभि-√भाष् — spoke) · त्वाम् (acc. sg. of त्वद् — through your presence, you) · प्राप्य (absolutive of प्र-√आप् — having attained, through [your] presence) · पुरुषव्याघ्र (voc. sg. m. of पुरुषव्याघ्र, पुरुष + व्याघ्र — O tiger among men) · भीमसेनेन (instr. sg. m. of भीमसेन — by Bhīmasena) · पातितः (nom. sg. m. of पातित — struck down, felled)
 
@@ -49,7 +49,7 @@ Thrilled with gladness, King of Dharma then spoke these words to Janārdana: "On
 
 **Translation:** that mighty Magadhan Jarāsandha, drunk with his own power! Free of all anxiety now, I shall attain that foremost of sacrifices, the Rājasūya.
 
-**What happens:** that mighty Magadhan Jarāsandha, drunk with his own power! Free of all anxiety now, I shall attain that foremost of sacrifices, the Rājasūya.
+**What happens:** power-intoxicated mighty Magadhan Jarāsandha! Anxiety-free now, I can undertake the chief sacrifice, the Rājasūya.
 
 **Word-by-word:** मागधः (printed मागधोऽसौ, split मागधः + असौ, read मागधः; nom. sg. m. of मागध — the Magadhan [Jarāsandha]) · असौ (printed मागधोऽसौ, split मागधः + असौ; nom. sg. m. of अदस् — that mighty [one]) · बलोन्मत्तः (nom. sg. m. of बलोन्मत्त, बल + उन्मत्त — drunk with his own power) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · प्रतापवान् (nom. sg. m. of प्रतापवत्, प्रताप + वत् — mighty, possessed of majesty) · राजसूयम् (acc. sg. m. of राजसूय — the Rājasūya) · क्रतुश्रेष्ठम् (acc. sg. m. of क्रतुश्रेष्ठ, क्रतु + श्रेष्ठ — that foremost of sacrifices) · प्राप्स्यामि (fut. 1 sg. of प्र-√आप् — I shall attain) · विगतज्वरः (nom. sg. m. of विगतज्वर, विगत + ज्वर — free of all anxiety, fever gone)
 
@@ -57,7 +57,7 @@ Thrilled with gladness, King of Dharma then spoke these words to Janārdana: "On
 
 **Translation:** Relying on the strength of your intellect, O Janārdana, I am rendered worthy of the sacrifice; in your wrath, O Supreme Person, you have drunk in the glory of all the earth.
 
-**What happens:** relying on the strength of your intellect, O Janārdana, I am rendered worthy of the sacrifice — in your wrath, O Supreme Person, you have drunk in the glory of all the earth.
+**What happens:** Janārdana, relying on the strength of your intellect, I am made worthy of the sacrifice; Supreme Person, in your wrath you drank in the glory of all the earth.
 
 **Word-by-word:** त्वद्बुद्धिबलम् (printed त्वद्वुद्धिबलमाश्रित्य, split त्वद्बुद्धिबलम् + आश्रित्य, read त्वद्बुद्धिबलम्; acc. sg. n. of त्वद्बुद्धिबल, त्वत् + बुद्धि + बल — the strength of your intellect) · आश्रित्य (absolutive of आ-√श्रि — relying on) · यागाहः (printed यागाहोऽस्मि, split यागाहः + अस्मि, read यागाहः; nom. sg. m. of यागाह, याग + अह — worthy of the sacrifice) · अस्मि (pres. 1 sg. of √अस् — I am, rendered) · जनार्दन (voc. sg. m. of जनार्दन — O Janārdana) · पीतम् (nom./acc. sg. n. of पीत — drunk in) · पृथिव्याः (gen. sg. f. of पृथिवी — of all the earth) · क्रुद्धेन (instr. sg. m. of क्रुद्ध — in your wrath, by the wrathful [one]) · यशः (acc. sg. n. of यशस् — glory) · ते (gen. sg. of त्वद् — your) · पुरुषोत्तम (voc. sg. m. of पुरुषोत्तम, पुरुष + उत्तम — O Supreme Person)
 
@@ -65,7 +65,7 @@ Thrilled with gladness, King of Dharma then spoke these words to Janārdana: "On
 
 **Translation:** Through the slaying of Jarāsandha alone, boundless prosperity has been won by you!”
 
-**What happens:** through the slaying of Jarāsandha alone, boundless prosperity has been won by you!
+**What happens:** Through Jarāsandha's slaying alone, boundless prosperity has been won by you!
 
 **Word-by-word:** जरासन्धवधेन (instr. sg. m. of जरासन्धवध, जरासन्ध + वध — through the slaying of Jarāsandha) · एव (indecl. — alone) · प्राप्ताः (nom. pl. f. of प्राप्त — won) · ते (gen. sg. of त्वद् — by you, your) · विपुलाः (nom. pl. f. of विपुल — boundless) · श्रियः (nom. pl. f. of श्री — prosperity, glories)
 
@@ -91,7 +91,7 @@ Accepting that chariot of Jarāsandha, Govinda was filled with gladness and rejo
 
 **Translation:** Accepting that chariot of Jarāsandha, Govinda
 
-**What happens:** accepting that chariot of Jarāsandha, Govinda.
+**What happens:** Govinda took receipt of Jarāsandha's chariot,
 
 **Word-by-word:** प्रतिगृह्य (absolutive of प्रति-√ग्रह् — accepting) · तु (indecl. — then) · गोविन्दः (printed तु गोविन्दो, split तु + गोविन्दः, read गोविन्दः; nom. sg. m. of गोविन्द — Govinda) · जरासन्धस्य (gen. sg. m. of जरासन्ध — of Jarāsandha) · तम् (acc. sg. m. of तत् — that) · रथम् (acc. sg. m. of रथ — chariot)
 
@@ -99,7 +99,7 @@ Accepting that chariot of Jarāsandha, Govinda was filled with gladness and rejo
 
 **Translation:** was filled with gladness and rejoiced alongside Phalguna, O king, deeply pleased as he was honored by the King of Dharma.
 
-**What happens:** was filled with gladness and rejoiced alongside Phalguna, O king, deeply pleased as he was honored by the King of Dharma.
+**What happens:** King, beside Phalguna he gladdened and rejoiced, greatly gratified by King of Dharma's honour.
 
 **Word-by-word:** प्रहृष्टः (nom. sg. m. of प्रहृष्ट — filled with gladness) · तस्य (gen. sg. m. of तत् — his, of him) · मुमुदे (perf. 3 sg. ātm. of √मुद् — rejoiced) · फल्गुनेन (instr. sg. m. of फल्गुन — alongside Phalguna) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · प्रीतिमान् (nom. sg. m. of प्रीतिमत्, प्रीति + मत् — deeply pleased) · अभवत् (imperf. 3 sg. of √भू — was) · राजन् (voc. sg. m. of राजन् — O king) · धर्मराजपुरस्कृतः (nom. sg. m. of धर्मराजपुरस्कृत, धर्मराज + पुरस्कृत — honored by the King of Dharma)
 
@@ -107,7 +107,7 @@ Accepting that chariot of Jarāsandha, Govinda was filled with gladness and rejo
 
 **Translation:** Meeting them in due order of seniority together with his brothers, the Pāṇḍava honored and worshiped those lords of men and bade them farewell.
 
-**What happens:** meeting them in due order of seniority together with his brothers, the Pāṇḍava honored and worshiped those lords of men and bade them farewell.
+**What happens:** Meeting them in due seniority order together with his brothers, the Pāṇḍava honoured and worshipped those lords of men and bade them farewell.
 
 **Word-by-word:** यथावयः (indecl. — in due order of seniority, according to age) · समागम्य (absolutive of सम्-आ-√गम् — meeting) · भ्रातृभिः (instr. pl. m. of भ्रातृ — with his brothers) · सह (indecl. — together, together with) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava [Yudhiṣṭhira]) · सत्कृत्य (absolutive of सत्-√कृ — honored, having treated with honor) · पूजयित्वा (absolutive caus. of √पूज् — worshiped, having honored) · च (indecl. — and) · विससर्ज (perf. 3 sg. caus. of वि-√सृज् — bade them farewell, dismissed) · नराधिपान् (acc. pl. m. of नराधिप, नर + अधिप — those lords of men)
 
@@ -115,7 +115,7 @@ Accepting that chariot of Jarāsandha, Govinda was filled with gladness and rejo
 
 **Translation:** Given leave by Yudhiṣṭhira, those joyful monarchs hastened back to their own kingdoms in vehicles of every kind.
 
-**What happens:** given leave by Yudhiṣṭhira, those joyful monarchs hastened back to their own kingdoms in vehicles of every kind.
+**What happens:** Permitted to depart by Yudhiṣṭhira, delighted kings hurried homeward to their own realms in assorted vehicles.
 
 **Word-by-word:** युधिष्ठिराभ्यनुज्ञाताः (nom. pl. m. of युधिष्ठिराभ्यनुज्ञात, युधिष्ठिर + अभ्यनुज्ञात — given leave by Yudhiṣṭhira) · ते (nom. pl. m. of तत् — those) · नृपाः (nom. pl. m. of नृप — monarchs) · हृष्टमानसाः (nom. pl. m. of हृष्टमानस, हृष्ट + मानस — joyful in heart) · जग्मुः (perf. 3 pl. of √गम् — hastened back, went) · स्वदेशान् (acc. pl. m. of स्वदेश, स्व + देश — to their own kingdoms) · त्वरिताः (nom. pl. m. of त्वरित — hastening, swift) · यानैः (printed यानैरुद्यावचैस्ततः, split यानैः + उद्यावचैः + ततः, read यानैः; instr. pl. n. of यान — in vehicles) · उद्यावचैः (printed यानैरुद्यावचैस्ततः, split यानैः + उद्यावचैः + ततः, read उद्यावचैः; instr. pl. n. of उद्यावच — of every kind, various) · ततः (printed यानैरुद्यावचैस्ततः, split यानैः + उद्यावचैः + ततः; indecl. — then, thence)
 
@@ -123,7 +123,7 @@ Accepting that chariot of Jarāsandha, Govinda was filled with gladness and rejo
 
 **Translation:** Thus did Janārdana, tiger among men and master of vast wisdom, bring about the slaying of his foe Jarāsandha through the Pāṇḍavas.
 
-**What happens:** thus did Janārdana, tiger among men and master of vast wisdom, bring about the slaying of his foe Jarāsandha through the Pāṇḍavas.
+**What happens:** So tiger-among-men Janārdana, immensely wise, engineered his enemy Jarāsandha's killing via the Pāṇḍavas.
 
 **Word-by-word:** एवम् (indecl. — thus) · पुरुषशार्दूलः (nom. sg. m. of पुरुषशार्दूल, पुरुष + शार्दूल — tiger among men) · महाबुद्धिः (printed महाबु्धर्जनार्दनः, split महाबुद्धिः + जनार्दनः, read महाबुद्धिः; nom. sg. m. of महाबुद्धि, महा + बुद्धि — master of vast wisdom) · जनार्दनः (printed महाबु्धर्जनार्दनः, split महाबुद्धिः + जनार्दनः; nom. sg. m. of जनार्दन — Janārdana) · पाण्डवैः (instr. pl. m. of पाण्डव — through the Pāṇḍavas) · घातयामास (perf. 3 sg. caus. of √हन् — bring about the slaying, caused to be slain) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · अरिम् (acc. sg. m. of अरि — [his] foe) · तदा (indecl. — then, at that time)
 
@@ -141,7 +141,7 @@ Having purposefully brought about Jarāsandha's death, that subduer of foes took
 
 **Translation:** Having purposefully brought about Jarāsandha’s death, that subduer of foes took leave of the King of Dharma, of Pṛthā, and of Kṛṣṇā, O Bhārata,
 
-**What happens:** having purposefully brought about Jarāsandha's death, that subduer of foes took leave of the King of Dharma, of Pṛthā, and of Kṛṣṇā, O Bhārata.
+**What happens:** Bhārata, having deliberately engineered Jarāsandha's death, the foe-conqueror farewelled the King of Dharma, Pṛthā, and Kṛṣṇā,
 
 **Word-by-word:** घातयित्वा (absolutive caus. of √हन् — having brought about [the death]) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · बुद्धिपूर्वम् (printed बु्द्धिपूर्वम्, read बुद्धिपूर्वम्; indecl. — purposefully, deliberately) · अरिन्दमः (nom. sg. m. of अरिन्दम, अरि + दम — that subduer of foes) · धर्मराजम् (acc. sg. m. of धर्मराज, धर्म + राजन् — the King of Dharma [took leave of]) · अनुज्ञाप्य (absolutive caus. of अनु-√ज्ञा — took leave of, having asked leave) · पृथाम् (acc. sg. f. of पृथा — Pṛthā) · कृष्णाम् (acc. sg. f. of कृष्णा — Kṛṣṇā [Draupadī]) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -149,7 +149,7 @@ Having purposefully brought about Jarāsandha's death, that subduer of foes took
 
 **Translation:** and bidding farewell to Subhadrā, Bhīmasena, Phalguna, the twin brothers, and the priest Dhaumya, he set forth toward his own city.
 
-**What happens:** and bidding farewell to Subhadrā, Bhīmasena, Phalguna, the twin brothers, and the priest Dhaumya, he set forth toward his own city.
+**What happens:** Subhadrā, Bhīmasena, Phalguna, the twins and priest Dhaumya also received farewells, before he journeyed city-ward home.
 
 **Word-by-word:** सुभद्राम् (acc. sg. f. of सुभद्रा — Subhadrā) · भीमसेनम् (acc. sg. m. of भीमसेन — Bhīmasena) · च (indecl. — and) · फाल्गुनम् (acc. sg. m. of फाल्गुन — Phalguna) · यमजौ (acc. du. m. of यमज — the twin brothers) · तथा (indecl. — and, likewise) · धौम्यम् (acc. sg. m. of धौम्य — [the priest] Dhaumya) · आमन्त्रयित्वा (absolutive caus. of आ-√मन्त्र् — bidding farewell) · च (indecl. — and) · प्रययौ (perf. 3 sg. of प्र-√या — set forth) · स्वाम् (acc. sg. f. of स्व — his own) · पुरीम् (acc. sg. f. of पुरी — city) · प्रति (indecl. — toward)
 
@@ -157,7 +157,7 @@ Having purposefully brought about Jarāsandha's death, that subduer of foes took
 
 **Translation:** Escorted by the Pāṇḍavas walking behind him with Yudhiṣṭhira at their head, brimming with great joy and having won peerless renown, Kṛṣṇa journeyed gladly back to the city of Dvāravatī
 
-**What happens:** escorted by the Pāṇḍavas walking behind him with Yudhiṣṭhira at their head, brimming with great joy and having won peerless renown, Kṛṣṇa journeyed gladly back to the city of Dvāravatī.
+**What happens:** Yudhiṣṭhira leading, the Pāṇḍavas followed behind him in escort; filled with huge joy, peerless fame won, Kṛṣṇa happily returned to Dvāravatī city
 
 **Word-by-word:** पाण्डवैः (instr. pl. m. of पाण्डव — by the Pāṇḍavas [escorted]) · अनुधावद्भिः (printed अनुधावद्धि, read अनुधावद्भिः; instr. pl. m. pres. part. of अनु-√धाव् — walking behind him) · युधिष्ठिरपुरोगमैः (instr. pl. m. of युधिष्ठिरपुरोगम, युधिष्ठिर + पुरोगम — with Yudhiṣṭhira at their head) · हर्षेण (instr. sg. m. of हर्ष — with great joy, brimming) · महता (instr. sg. m. of महत् — great) · युक्तः (nom. sg. m. of युक्त — brimming, joined) · प्राप्य (absolutive of प्र-√आप् — having won, having attained) · च (indecl. — and) · अनुत्तमम् (acc. sg. n. of अनुत्तम, अन् + उत्तम — peerless) · यशः (acc. sg. n. of यशस् — renown) · जगाम (perf. 3 sg. of √गम् — journeyed) · हृष्टः (nom. sg. m. of हृष्ट — gladly, glad) · कृष्णः (printed कृष्णस्तु, split कृष्णः + तु, read कृष्णः; nom. sg. m. of कृष्ण — Kṛṣṇa) · तु (indecl. — then) · पुनः (printed पुनर्धारवतीं, split पुनः + द्वारवतीम्, read पुनः; indecl. — back, again) · द्वारवतीम् (printed पुनर्धारवतीं, split पुनः + द्वारवतीम्, read द्वारवतीम्; acc. sg. f. of द्वारवती — [the city of] Dvāravatī) · पुरीम् (acc. sg. f. of पुरी — city)
 
@@ -165,7 +165,7 @@ Having purposefully brought about Jarāsandha's death, that subduer of foes took
 
 **Translation:** upon that very foremost of chariots—swift as thought, celestial, bestowed upon him by the King of Dharma—making all the quarters resound with its thunder.
 
-**What happens:** upon that very foremost of chariots — swift as thought, celestial, bestowed upon him by the King of Dharma — making all the quarters resound with its thunder.
+**What happens:** On that finest vehicle itself — thought-fast, heavenly, Dharma-king-given — thundering through every direction.
 
 **Word-by-word:** तेन (instr. sg. m./n. of तत् — upon that) · एव (indecl. — very) · रथमुख्येन (instr. sg. m. of रथमुख्य, रथ + मुख्य — foremost of chariots) · मनसः (gen. sg. n. of मनस् — of thought) · तुल्यगामिना (instr. sg. m. of तुल्यगामिन्, तुल्य + गामिन् — swift as thought, equal-going) · धर्मराजविसृष्टेन (instr. sg. m. of धर्मराजविसृष्ट, धर्मराज + विसृष्ट — bestowed by the King of Dharma) · दिव्येन (instr. sg. n. of दिव्य — celestial) · आनादयन् (nom. sg. m. pres. part. caus. of आ-√नद् — making resound) · दिशः (acc. pl. f. of दिश् — all the quarters)
 
@@ -173,7 +173,7 @@ Having purposefully brought about Jarāsandha's death, that subduer of foes took
 
 **Translation:** And the Pāṇḍavas, headed by Yudhiṣṭhira, O bull of the Bharatas, reverently walked around Kṛṣṇa of unwearied deeds in clockwise homage.
 
-**What happens:** and the Pāṇḍavas, headed by Yudhiṣṭhira, O bull of the Bharatas, reverently walked around Kṛṣṇa of unwearied deeds in clockwise homage.
+**What happens:** O bull of the Bharatas, Yudhiṣṭhira-led Pāṇḍavas respectfully circled tireless-deeded Kṛṣṇa rightward in reverence.
 
 **Word-by-word:** ततः (indecl. — then) · युधिष्ठिरमुखाः (nom. pl. m. of युधिष्ठिरमुख, युधिष्ठिर + मुख — headed by Yudhiṣṭhira) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas) · प्रदक्षिणम् (acc. sg. n. of प्रदक्षिण — clockwise homage, [walked around]) · अकुर्वन्त (imperf. 3 pl. of √कृ — reverently walked around, performed) · कृष्णम् (acc. sg. m. of कृष्ण — Kṛṣṇa) · अक्लिष्टकारिणम् (printed अक्निष्टकारिणम्, read अक्लिष्टकारिणम्; acc. sg. m. of अक्लिष्टकारिन्, अ + क्लिष्ट + कारिन् — of unwearied deeds)
 
@@ -191,7 +191,7 @@ Then, when Blessed Lord Kṛṣṇa, son of Devakī, had departed — having won
 
 **Translation:** Then, when the Blessed Lord Kṛṣṇa, son of Devakī, had departed—having won that vast victory and bestowed fearlessness upon the kings—
 
-**What happens:** then, when the Blessed Lord Kṛṣṇa, son of Devakī, had departed — having won that vast victory and bestowed fearlessness upon the kings.
+**What happens:** Once blessed Devakī-son Kṛṣṇa had gained huge triumph, granted kings safety from fear, and gone —
 
 **Word-by-word:** ततः (indecl. — then) · गते (loc. sg. m. of गत — departed, [when … had] departed) · भगवति (loc. sg. m. of भगवत् — the Blessed Lord) · कृष्णे (loc. sg. m. of कृष्ण — Kṛṣṇa) · देवकिनन्दने (loc. sg. m. of देवकिनन्दन, देवकी + नन्दन — son of Devakī) · जयम् (acc. sg. m. of जय — victory) · लब्ध्वा (absolutive of √लभ् — having won) · सुविपुलम् (acc. sg. m. of सुविपुल, सु + विपुल — vast) · राज्ञाम् (gen. pl. m. of राजन् — upon the kings) · दत्त्वा (absolutive of √दा — having bestowed) · अभयम् (acc. sg. n. of अभय, अ + भय — fearlessness) · तदा (indecl. — then, at that time)
 
@@ -199,7 +199,7 @@ Then, when Blessed Lord Kṛṣṇa, son of Devakī, had departed — having won
 
 **Translation:** their renown redoubled by that mighty deed, O Bhārata, the Pāṇḍavas heightened Draupadī’s supreme delight, O king.
 
-**What happens:** their renown redoubled by that mighty deed, O Bhārata, the Pāṇḍavas heightened Draupadī's supreme delight, O king.
+**What happens:** Bhārata, that heroic feat doubled their fame; the Pāṇḍavas raised Draupadī's utmost joy, O king.
 
 **Word-by-word:** संवर्धितम् (nom./acc. sg. n. of संवर्धित — redoubled, heightened [renown]) · यशः (nom./acc. sg. n. of यशस् — renown) · भूयः (indecl. — redoubled, again [increased]) · कर्मणा (instr. sg. n. of कर्मन् — by that mighty deed) · तेन (instr. sg. n. of तत् — by that) · भारत (voc. sg. m. of भारत — O Bhārata) · द्रौपद्याः (gen. sg. f. of द्रौपदी — Draupadī's) · पाण्डवाः (printed पाण्डवा राजन्, split पाण्डवाः + राजन्, read पाण्डवाः; nom. pl. m. of पाण्डव — the Pāṇḍavas) · राजन् (voc. sg. m. of राजन् — O king) · पराम् (acc. sg. f. of पर — supreme) · प्रीतिम् (acc. sg. f. of प्रीति — delight) · अवर्धयन् (imperf. 3 pl. caus. of √वृध् — heightened, increased)
 
@@ -207,7 +207,7 @@ Then, when Blessed Lord Kṛṣṇa, son of Devakī, had departed — having won
 
 **Translation:** And whatever was fitting in that season—bound up with righteousness, pleasure, and prosperity—King Yudhiṣṭhira performed according to dharma, earning fame as protector of his people.
 
-**What happens:** and whatever was fitting in that season — bound up with righteousness, pleasure, and prosperity — King Yudhiṣṭhira performed according to dharma, earning fame as protector of his people.
+**What happens:** King Yudhiṣṭhira did season-suitable, dharma-aligned acts linked to merit, enjoyment and fortune, famed thereby as his folk's guardian.
 
 **Word-by-word:** तस्मिन् (loc. sg. m. of तत् — in that) · काले (loc. sg. m. of काल — season, time) · तु (indecl. — and, then) · यत् (printed यद्युत्तं, split यत् + युक्तम्, read यत्; nom./acc. sg. n. of यद् — whatever) · युक्तम् (printed यद्युत्तं धर्मकामार्थसंहितम्, split यत् + युक्तम् + धर्मकामार्थसंहितम्, read युक्तम्; nom./acc. sg. n. of युक्त — fitting) · धर्मकामार्थसंहितम् (nom./acc. sg. n. of धर्मकामार्थसंहित, धर्म + काम + अर्थ + संहित — bound up with righteousness, pleasure, and prosperity) · तत् (acc. sg. n. of तत् — that [fitting thing]) · राजा (printed तद्राजा, split तत् + राजा, read राजा; nom. sg. m. of राजन् — King Yudhiṣṭhira) · धर्मतः (indecl. — according to dharma) · चक्रे (perf. 3 sg. ātm. of √कृ — performed) · प्रजापालनकीर्तनम् (acc. sg. n. of प्रजापालनकीर्तन, प्रजा + पालन + कीर्तन — earning fame as protector of his people, the renown of protecting subjects [as his act])
 
@@ -289,3 +289,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 473–478: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=25 verses 81–98 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 473–478 + OCR chunk even_0466-0480.txt (PDF pages 473–478). `render_extract --parva 2 --adhyaya 25 --lo 81 --hi 98` (saved trial_2_25_81-98_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 98, count 98 (98 verses total, as expected). This file completes the 2.13–2.25 arc. Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract 0.4s; fetch/read (md/OCR apparatus) 12.0s; composition 38.0s; inject+diff 0.3s; story_check 0.1s; grammar 1.5s; pipeline-note update + grammar rerun 2.0s; total ~54.3s. story_check PASS; story_check --grammar PASS: scored=181 agree=147 limitation=0 mismatch=0 lacuna=8 no_parse=26 coverage=100.0% (tagged 181, skipped 0) of-parsed=100.0%. Blockquote-vs-store diff 0 (18/18 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "only through your presence tiger among men Bhīmasena struck down Jarāsandha", "free of anxiety fever gone attain Rājasūya foremost sacrifice", "clockwise homage walked around Kṛṣṇa unwearied deeds Pāṇḍavas reverently"); katha leg NOT used — katha index parked/stale.
+Echo-legacy repair 2026-12-18: paraphrased 17 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

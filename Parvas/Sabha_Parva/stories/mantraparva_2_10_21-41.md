@@ -39,7 +39,7 @@ Brahmarṣis assemble there, with other Devarṣis, fierce flesh-eating Rākṣa
 
 **Translation:** “Brahmarṣis assemble there, along with other Devarṣis, and fierce flesh-eating Rākṣasas as well as mighty Gandharvas—
 
-**What happens:** Brahmarṣis assemble there, along with other Devarṣis — and fierce flesh-eating Rākṣasas, as well as mighty Gandharvas.
+**What happens:** Brahmarṣis gather there, with other Devarṣis, fierce man-eating Rākṣasas, and mighty Gandharvas —
 
 **Word-by-word:** ब्रह्मर्षयः (printed ब्रह्मर्षयो भवन्त्यत्र, split ब्रह्मर्षयः + भवन्ति + अत्र; nom. pl. m. of ब्रह्मर्षि — Brahmarṣis) · भवन्ति (pres. 3 pl. of √भू — assemble, are) · अत्र (indecl. — there) · तथा (indecl. — along with) · देवर्षयः (printed देवर्षयोऽपरे, split देवर्षयः + अपरे; nom. pl. m. of देवर्षि — Devarṣis) · अपरे (nom. pl. m. of अपर — other) · क्रव्यादाः (printed क्रव्यादाश्च, split क्रव्यादाः + च; nom. pl. m. of क्रव्याद, क्रव्य + अद — flesh-eating Rākṣasas) · च (indecl. — and) · तथा (indecl. — likewise) · एव (printed तथैवान्ये, split तथा + एव + अन्ये; indecl. — indeed) · अन्ये (nom. pl. m. of अन्य — other) · गन्धर्वाः (printed गन्धर्वाश्च, split गन्धर्वाः + च; nom. pl. m. of गन्धर्व — Gandharvas) · च (indecl. — and) · महाबलाः (nom. pl. m. of महाबल, महा + बल — mighty)
 
@@ -47,7 +47,7 @@ Brahmarṣis assemble there, with other Devarṣis, fierce flesh-eating Rākṣa
 
 **Translation:** “All waiting in homage upon the great-souled Lord Dhanada in that hall. And there too comes the Blessed Lord, encircled by hundreds of thousands of goblin hosts—
 
-**What happens:** all wait in homage upon the great-souled Lord Dhanada in that hall — and there too comes the Blessed Lord, encircled by hundreds of thousands of goblin hosts.
+**What happens:** all honouring great-souled Lord Dhanada in that hall. The Blessed Lord also arrives ringed by hundreds of thousands of goblin hosts —
 
 **Word-by-word:** उपासते (pres. 3 pl. ātm. of उप-√आस् — wait in homage upon) · महात्मानम् (acc. sg. m. of महात्मन्, महा + आत्मन् — the great-souled) · तस्याम् (loc. sg. f. of तत् — in that [hall]) · धनदम् (acc. sg. m. of धनद — Dhanada, Lord of Treasures) · ईश्वरम् (acc. sg. m. of ईश्वर — Lord) · भगवान् (printed भगवान्मूतसङ्वैश्च, split भगवान् + भूतसङ्घैः + च, read भगवान्; nom. sg. m. of भगवत् — the Blessed Lord) · भूतसङ्घैः (printed भगवान्मूतसङ्वैश्च, split भगवान् + भूतसङ्घैः + च, read भूतसङ्घैः; instr. pl. m. of भूतसङ्घ, भूत + सङ्घ — by goblin hosts) · च (indecl. — and) · वृतः (nom. sg. m. of वृत — encircled) · शतसहस्रशः (indecl. — by hundreds of thousands)
 
@@ -55,7 +55,7 @@ Brahmarṣis assemble there, with other Devarṣis, fierce flesh-eating Rākṣa
 
 **Translation:** “Umāpati, Paśupati, the trident-bearer, destroyer of Bhaga’s eyes, three-eyed Tryambaka, O tiger among kings, together with the ever-untiring Goddess Umā;
 
-**What happens:** Umāpati, Paśupati, the trident-bearer, destroyer of Bhaga's eyes, three-eyed Tryambaka comes — O tiger among kings — together with the ever-untiring Goddess Umā.
+**What happens:** Umāpati, Paśupati, trident-bearer, Bhaga-eye destroyer, three-eyed Tryambaka, tiger among kings, comes with ever-untiring Goddess Umā;
 
 **Word-by-word:** उमापतिः (nom. sg. m. of उमापति, उमा + पति — Umāpati, lord of Umā) · पशुपतिः (nom. sg. m. of पशुपति, पशु + पति — Paśupati, lord of cattle) · शूलभृत् (printed शूलभृद्धगनेत्रहा, split शूलभृत् + भगनेत्रहा, read शूलभृत्; nom. sg. m. of शूलभृत्, शूल + भृत् — the trident-bearer) · भगनेत्रहा (nom. sg. m. of भगनेत्रहन्, भग + नेत्र + हन् — destroyer of Bhaga's eyes) · त्र्यम्बकः (printed त्र्यम्बको राजशार्दूल, split त्र्यम्बकः + राजशार्दूल; nom. sg. m. of त्र्यम्बक — three-eyed Tryambaka) · राजशार्दूल (voc. sg. m. of राजशार्दूल, राजन् + शार्दूल — O tiger among kings) · देवी (nom. sg. f. of देवी — the Goddess) · च (indecl. — and) · विगतक्लमा (printed विगतक्कुमा, read विगतक्लमा; nom. sg. f. of विगतक्लम, विगत + क्लम — ever-untiring [Umā])
 
@@ -63,7 +63,7 @@ Brahmarṣis assemble there, with other Devarṣis, fierce flesh-eating Rākṣa
 
 **Translation:** “Surrounded by dwarfish, monstrous, hunchbacked, blood-red-eyed, thunder-voiced, fierce eaters of fat and flesh—that mighty wielder of the dread bow,
 
-**What happens:** he is surrounded by dwarfish, monstrous, hunchbacked, blood-red-eyed, thunder-voiced, fierce eaters of fat and flesh — that mighty wielder of the dread bow.
+**What happens:** dwarfs, monsters, hunchbacks — blood-red-eyed, thunder-voiced, fierce fat- and flesh-eaters — surround that mighty wielder of the dread bow,
 
 **Word-by-word:** वामनैः (instr. pl. m. of वामन — by dwarfish ones) · विकटैः (instr. pl. m. of विकट — by monstrous ones) · कुब्जैः (instr. pl. m. of कुब्ज — by hunchbacked ones) · क्षतजाक्षैः (instr. pl. m. of क्षतजाक्ष, क्षतज + अक्षि — by blood-red-eyed ones) · महारवैः (instr. pl. m. of महारव, महा + रव — by thunder-voiced ones) · मेदोमांसाशनैः (instr. pl. m. of मेदोमांसाशन, मेदस् + मांस + अशन — by eaters of fat and flesh) · उग्रैः (printed मेदोमांसाशनैरुग्रैः, split मेदोमांसाशनैः + उग्रैः; instr. pl. m. of उग्र — by fierce ones) · उग्रधन्वा (nom. sg. m. of उग्रधन्वन्, उग्र + धन्वन् — wielder of the dread bow) · महाबलः (nom. sg. m. of महाबल, महा + बल — mighty)
 
@@ -71,7 +71,7 @@ Brahmarṣis assemble there, with other Devarṣis, fierce flesh-eating Rākṣa
 
 **Translation:** “Attended by fierce hosts armed with manifold weapons and swift as gales, he ever sits beside his cherished friend Dhanada, O king.
 
-**What happens:** attended by fierce hosts armed with manifold weapons and swift as gales, he ever sits beside his cherished friend Dhanada, O king.
+**What happens:** king, he ever sits by his beloved friend Dhanada, attended by fierce weapon-bearing hosts swift as gales.
 
 **Word-by-word:** नानाप्रहरणैः (instr. pl. n. of नानाप्रहरण, नाना + प्रहरण — armed with manifold weapons) · उग्रैः (printed उग्रैर्वातैरिव, split उग्रैः + वातैः + इव; instr. pl. m. of उग्र — by fierce [hosts]) · वातैः (instr. pl. m. of वात — as gales, by winds) · इव (indecl. — as, like) · महाजवैः (instr. pl. m. of महाजव, महा + जव — swift) · वृतः (printed वृतः सखायम्, split वृतः + सखायम्; nom. sg. m. of वृत — attended) · सखायम् (printed सखायमन्वास्ते, split सखायम् + अन्वास्ते; acc. sg. m. of सखि — friend) · अन्वास्ते (pres. 3 sg. ātm. of अनु-आ-√आस् — sits beside) · सदा (indecl. — ever) · एव (printed सदैव, split सदा + एव; indecl. — indeed) · धनदम् (acc. sg. m. of धनद — Dhanada) · नृप (voc. sg. m. of नृप — O king)
 
@@ -89,7 +89,7 @@ Hundreds of other joyous lords with all their retinues attend there too: chiefs 
 
 **Translation:** “Hundreds of other joyous lords with all their retinues attend there too: the chiefs of the Gandharvas— Viśvāvasu, Hāhā, and Hūhū,
 
-**What happens:** hundreds of other joyous lords with all their retinues attend there too — the chiefs of the Gandharvas: Viśvāvasu, Hāhā, and Hūhū.
+**What happens:** Hundreds of other joyful lords with retinues attend too: Gandharva chiefs Viśvāvasu, Hāhā, and Hūhū,
 
 **Word-by-word:** प्रहृष्टाः (nom. pl. m. of प्रहृष्ट, प्र + हृष्ट — joyous) · शतशः (indecl. — by hundreds) · च (printed शतशश्चान्ये, split शतशः + च + अन्ये; indecl. — and) · अन्ये (nom. pl. m. of अन्य — other) · बहुशः (indecl. — in many hosts) · सपरिच्छदाः (nom. pl. m. of सपरिच्छद, स + परिच्छद — with all their retinues) · गन्धर्वाणाम् (printed गन्धर्वाणां च, split गन्धर्वाणाम् + च; gen. pl. m. of गन्धर्व — of the Gandharvas) · च (indecl. — and) · पतयः (printed पतयो विश्वावसुः, split पतयः + विश्वावसुः; nom. pl. m. of पति — chiefs, lords) · विश्वावसुः (printed विश्वावसुर्हहा, split विश्वावसुः + हहा; nom. sg. m. of विश्वावसु — Viśvāvasu) · हहा (printed हहा हुहूः, split हहा + हुहूः; nom. sg. m. of हहा — Hāhā) · हुहूः (nom. sg. m. of हुहू — Hūhū)
 
@@ -113,7 +113,7 @@ Hundreds of other joyous lords with all their retinues attend there too: chiefs 
 
 **Translation:** “Renders service there to the mighty Master of Riches; and hundreds of Kinnaras likewise serve that sovereign Lord of Wealth.
 
-**What happens:** he renders service there to the mighty Master of Riches — and hundreds of Kinnaras likewise serve that sovereign Lord of Wealth.
+**What happens:** he serves the mighty Master of Riches there; hundreds of Kinnaras likewise serve that sovereign Lord of Wealth.
 
 **Word-by-word:** उपाचरति (pres. 3 sg. of उप-√चर् — renders service) · तत्र (indecl. — there) · स्म (indecl. — indeed, emphatic particle) · धनानाम् (printed धनानामीश्वरं, split धनानाम् + ईश्वरम्; gen. pl. n. of धन — of riches) · ईश्वरम् (acc. sg. m. of ईश्वर — Master) · प्रभुम् (acc. sg. m. of प्रभु — mighty sovereign lord) · किन्नराः (printed किन्नराः शतशस्तत्र, split किन्नराः + शतशः + तत्र; nom. pl. m. of किन्नर — Kinnaras) · शतशः (indecl. — by hundreds) · तत्र (indecl. — there) · धनानाम् (gen. pl. n. of धन — of wealth) · ईश्वरम् (acc. sg. m. of ईश्वर — sovereign Lord) · प्रभुम् (acc. sg. m. of प्रभु — sovereign lord)
 
@@ -121,7 +121,7 @@ Hundreds of other joyous lords with all their retinues attend there too: chiefs 
 
 **Translation:** “There too sit earthly kings headed by Bhagadatta, and Druma, lord of the Kimpuruṣas, waits upon Lord Dhanada.
 
-**What happens:** there too sit earthly kings headed by Bhagadatta — and Druma, lord of the Kimpuruṣas, waits upon Lord Dhanada.
+**What happens:** Kings on earth headed by Bhagadatta sit there too, and Druma, Kimpuruṣa lord, waits on Lord Dhanada.
 
 **Word-by-word:** आसते (pres. 3 pl. ātm. of √आस् — sit) · च (indecl. — and) · अपि (printed चापि राजानः, split च + अपि + राजानः; indecl. — too, also) · राजानः (printed राजानो भगदत्तपुरोगमाः, split राजानः + भगदत्तपुरोगमाः; nom. pl. m. of राजन् — earthly kings) · भगदत्तपुरोगमाः (nom. pl. m. of भगदत्तपुरोगम, भगदत्त + पुरोगम — headed by Bhagadatta) · द्रुमः (printed द्रुमः किम्पुरुषेशश्च, split द्रुमः + किम्पुरुषेशः + च; nom. sg. m. of द्रुम — Druma) · किम्पुरुषेशः (nom. sg. m. of किम्पुरुषेश, किम्पुरुष + ईश — lord of the Kimpuruṣas) · च (indecl. — and) · उपास्ते (pres. 3 sg. ātm. of उप-√आस् — waits upon) · धनदम् (printed धनदेश्वरम्, split धनदम् + ईश्वरम्, read धनदम्; acc. sg. m. of धनद — Dhanada, Lord) · ईश्वरम् (acc. sg. m. of ईश्वर — Lord)
 
@@ -139,7 +139,7 @@ So too Rākṣasa chieftain Mahendra and Gandhamādana, together with Yakṣas, 
 
 **Translation:** “So too the Rākṣasa chieftain Mahendra and Gandhamādana, together with Yakṣas, Gandharvas, and all the night-roaming tribes;
 
-**What happens:** so too the Rākṣasa chieftain Mahendra and Gandhamādana attend — together with Yakṣas, Gandharvas, and all the night-roaming tribes.
+**What happens:** Rākṣasa chieftain Mahendra and Gandhamādana attend as well, with Yakṣas, Gandharvas, and all night-roaming tribes;
 
 **Word-by-word:** राक्षसाधिपतिः (printed राक्षसाधिपतिश्चैव, split राक्षसाधिपतिः + च + एव; nom. sg. m. of राक्षसाधिपति, राक्षस + अधिपति — Rākṣasa chieftain) · च (indecl. — and) · एव (indecl. — indeed) · महेन्द्रः (printed महेन्द्रो गन्धमादनः, split महेन्द्रः + गन्धमादनः; nom. sg. m. of महेन्द्र — Mahendra) · गन्धमादनः (nom. sg. m. of गन्धमादन — Gandhamādana) · सह (indecl. — together with) · यक्षैः (instr. pl. m. of यक्ष — with Yakṣas) · सगन्धर्वैः (instr. pl. m. of सगन्धर्व, स + गन्धर्व — with Gandharvas) · सह (indecl. — together with) · सर्वैः (printed सर्वैर्निशाचरैः, split सर्वैः + निशाचरैः; instr. pl. m. of सर्व — with all) · निशाचरैः (instr. pl. m. of निशाचर, निशा + चर — night-roaming tribes)
 
@@ -147,7 +147,7 @@ So too Rākṣasa chieftain Mahendra and Gandhamādana, together with Yakṣas, 
 
 **Translation:** “And righteous Vibhīṣaṇa waits upon his elder brother and lord. Likewise the personified mountains— Himavān, Pāriyātra, Vindhya, Kailāsa, and Mandara,
 
-**What happens:** and righteous Vibhīṣaṇa waits upon his elder brother and lord — likewise the personified mountains: Himavān, Pāriyātra, Vindhya, Kailāsa, and Mandara.
+**What happens:** righteous Vibhīṣaṇa serves his elder brother and lord. Personified mountains do likewise — Himavān, Pāriyātra, Vindhya, Kailāsa, and Mandara,
 
 **Word-by-word:** विभीषणः (printed विभीषणश्च, split विभीषणः + च; nom. sg. m. of विभीषण — Vibhīṣaṇa) · च (indecl. — and) · धर्मिष्ठः (printed धर्मिष्ठ, before उपास्ते, read धर्मिष्ठः; nom. sg. m. of धर्मिष्ठ, धर्म + इष्ठ — most righteous) · उपास्ते (pres. 3 sg. ātm. of उप-√आस् — waits upon) · भ्रातरम् (acc. sg. m. of भ्रातृ — brother) · प्रभुम् (acc. sg. m. of प्रभु — lord) · हिमवान् (printed हिमवान्पारियात्रश्च, split हिमवान् + पारियात्रः + च; nom. sg. m. of हिमवत् — Himavān) · पारियात्रः (nom. sg. m. of पारियात्र — Pāriyātra) · च (indecl. — and) · विन्ध्यकैलासमन्दराः (nom. pl. m. of विन्ध्यकैलासमन्दर, विन्ध्य + कैलास + मन्दर — Vindhya, Kailāsa, and Mandara)
 
@@ -163,7 +163,7 @@ So too Rākṣasa chieftain Mahendra and Gandhamādana, together with Yakṣas, 
 
 **Translation:** “These and many other mountain lords, all headed by Meru, pay homage to the great-souled sovereign Lord of Treasures.
 
-**What happens:** these and many other mountain lords, all headed by Meru, pay homage to the great-souled sovereign Lord of Treasures.
+**What happens:** Headed by Meru, these mountain lords — and many others besides them — honour the great-souled sovereign who rules the Treasures.
 
 **Word-by-word:** एते (printed एते चान्ये च, split एते + च + अन्ये + च; nom. pl. m. of एतत् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — other) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · सर्वे (nom. pl. m. of सर्व — all) · मेरुपुरोगमाः (printed मेरुपुरोगमाः उपासते, split मेरुपुरोगमाः + उपासते; nom. pl. m. of मेरुपुरोगम, मेरु + पुरोगम — headed by Meru) · उपासते (pres. 3 pl. ātm. of उप-√आस् — pay homage, wait upon) · महात्मानम् (acc. sg. m. of महात्मन्, महा + आत्मन् — the great-souled) · धनानाम् (printed धनानामीश्वरं, split धनानाम् + ईश्वरम्; gen. pl. n. of धन — of Treasures) · ईश्वरम् (acc. sg. m. of ईश्वर — sovereign Lord) · प्रभुम् (acc. sg. m. of प्रभु — sovereign lord)
 
@@ -171,7 +171,7 @@ So too Rākṣasa chieftain Mahendra and Gandhamādana, together with Yakṣas, 
 
 **Translation:** “There too stand Blessed Nandīśvara and Mahākāla, together with all the celestial attendants of Śiva headed by Śaṅkukarṇa—
 
-**What happens:** there too stand Blessed Nandīśvara and Mahākāla — together with all the celestial attendants of Śiva headed by Śaṅkukarṇa.
+**What happens:** Blessed Nandīśvara and Mahākāla stand there too, with all Śiva's celestial attendants led by Śaṅkukarṇa —
 
 **Word-by-word:** नन्दीश्वरः (printed नन्दीश्वरश्च, split नन्दीश्वरः + च; nom. sg. m. of नन्दीश्वर — Nandīśvara) · च (indecl. — and) · भगवान् (printed भगवान्महाकालस्तथैव च, split भगवान् + महाकालः + तथा + एव + च; nom. sg. m. of भगवत् — Blessed) · महाकालः (nom. sg. m. of महाकाल, महा + काल — Mahākāla) · तथा (indecl. — together with) · एव (indecl. — indeed) · च (indecl. — and) · शङ्कुकर्णमुखाः (printed शङ्कुकर्णमुखाः सर्वे, split शङ्कुकर्णमुखाः + सर्वे; nom. pl. m. of शङ्कुकर्णमुख, शङ्कुकर्ण + मुख — headed by Śaṅkukarṇa) · सर्वे (nom. pl. m. of सर्व — all) · दिव्याः (printed दिव्याः पारिषदास्तथा, split दिव्याः + पारिषदाः + तथा; nom. pl. m. of दिव्य — celestial) · पारिषदाः (nom. pl. m. of पारिषद — attendants) · तथा (indecl. — together with)
 
@@ -189,7 +189,7 @@ Kāṣṭha, Kuṭīmukha, Dantin, Vijaya rich in austerity; Śiva's mighty snow
 
 **Translation:** “Kāṣṭha, Kuṭīmukha, Dantin, and Vijaya rich in austerity; and Śiva’s mighty snow-white Bull stands there bellowing in power.
 
-**What happens:** Kāṣṭha, Kuṭīmukha, Dantin, and Vijaya rich in austerity are there — and Śiva's mighty snow-white Bull stands there bellowing in power.
+**What happens:** Kāṣṭha, Kuṭīmukha, austerity-rich Dantin and Vijaya; Śiva's mighty snow-white Bull also stands bellowing mightily.
 
 **Word-by-word:** काष्ठः (nom. sg. m. of काष्ठ — Kāṣṭha) · कुटीमुखः (printed कुटी मुखो दन्ती, split कुटीमुखः, read कुटीमुखः; nom. sg. m. of कुटीमुख, कुटी + मुख — Kuṭīmukha) · दन्ती (printed दन्ती विजयश्च, split दन्ती + विजयः + च; nom. sg. m. of दन्तिन् — Dantin) · विजयः (printed विजयश्च तपोधिकः, split विजयः + च + तपोधिकः; nom. sg. m. of विजय — Vijaya) · च (indecl. — and) · तपोधिकः (nom. sg. m. of तपोधिक, तपस् + अधिक — rich in austerity, exceeding in austerity) · श्वेतः (printed श्वेतश्च वृषभस्त्र, split श्वेतः + च + वृषभः + तत्र, read श्वेतः; nom. sg. m. of श्वेत — snow-white) · च (indecl. — and) · वृषभः (nom. sg. m. of वृषभ — Bull) · तत्र (printed वृषभस्त्र, split वृषभः + तत्र, read तत्र; indecl. — there) · नर्दन् (printed नर्दन्नास्ते, split नर्दन् + आस्ते; nom. sg. m. pres. part. of √नर्द् — bellowing) · आस्ते (pres. 3 sg. ātm. of √आस् — stands) · महाबलः (nom. sg. m. of महाबल, महा + बल — mighty)
 
@@ -205,7 +205,7 @@ Kāṣṭha, Kuṭīmukha, Dantin, Vijaya rich in austerity; Śiva's mighty snow
 
 **Translation:** “Bowing his head in reverence before Śiva, Lord of the lords of gods, creator of the three worlds, the multiform Umāpati, the descendant of Pulastya—
 
-**What happens:** bowing his head in reverence — the descendant of Pulastya does so — before Śiva, Lord of the lords of gods, creator of the three worlds, the multiform Umāpati.
+**What happens:** Pulastya's descendant bows his head reverently before Śiva — lord of god-lords, maker of the three worlds, multiform Umāpati —
 
 **Word-by-word:** सदा (indecl. — ever, whenever) · हि (indecl. — indeed) · देवदेवेशम् (acc. sg. m. of देवदेवेश, देव + देव + ईश — Lord of the lords of gods) · शिवम् (acc. sg. m. of शिव — Śiva) · त्रैलोक्यभावनम् (acc. sg. m. of त्रैलोक्यभावन, त्रैलोक्य + भावन — creator of the three worlds) · प्रणम्य (absolutive of प्र-√नम् — having bowed) · मूर्ध्ना (printed मूर्धा, read मूर्ध्ना; instr. sg. m. of मूर्धन् — with his head) · पौलस्त्यः (printed पौलस्त्यो बहुरूपमुमापतिम्, split पौलस्त्यः + बहुरूपम् + उमापतिम्; nom. sg. m. of पौलस्त्य — descendant of Pulastya [Kubera]) · बहुरूपम् (acc. sg. m. of बहुरूप, बहु + रूप — multiform) · उमापतिम् (acc. sg. m. of उमापति, उमा + पति — Umāpati)
 
@@ -231,7 +231,7 @@ Obtaining gracious permission from Mahādeva, Lord of Wealth then takes his seat
 
 **Translation:** “And Śaṅkha and Padma, foremost among the divine treasure-lords, gathering all the treasures around them, ever wait upon the Lord of Wealth.
 
-**What happens:** and Śaṅkha and Padma, foremost among the divine treasure-lords, gathering all the treasures around them, ever wait upon the Lord of Wealth.
+**What happens:** Śaṅkha and Padma, foremost divine treasure-lords, ever wait on the Lord of Wealth with all treasures gathered round them.
 
 **Word-by-word:** निधिप्रवरमुख्यौ (printed निधिप्रवरमुख्यौ च, split निधिप्रवरमुख्यौ + च; nom. du. m. of निधिप्रवरमुख्य, निधि + प्रवर + मुख्य — foremost among the divine treasure-lords) · च (indecl. — and) · शङ्खपद्मौ (printed शृङ्गुपस्नी, read शङ्खपद्मौ, uncertain; nom. du. m. of शङ्खपद्म, शङ्ख + पद्म — Śaṅkha and Padma) · धनेश्वरौ (nom. du. m. of धनेश्वर, धन + ईश्वर — lords of wealth) · सर्वान् (printed सर्वान्निधीन्प्रगृह्याथ, split सर्वान् + निधीन् + प्रगृह्य + अथ; acc. pl. m. of सर्व — all) · निधीन् (acc. pl. m. of निधि — treasures) · प्रगृह्य (absolutive of प्र-√ग्रह् — gathering) · अथ (indecl. — then) · उपास्ताम् (printed उपास्तां वै, split उपास्ताम् + वै; pres. 3 du. ātm. of उप-√आस् — wait upon [the two]) · वै (indecl. — indeed, ever) · धनेश्वरम् (acc. sg. m. of धनेश्वर, धन + ईश्वर — Lord of Wealth)
 
@@ -239,7 +239,7 @@ Obtaining gracious permission from Mahādeva, Lord of Wealth then takes his seat
 
 **Translation:** “Such is that enchanting, sky-borne assembly-hall I myself have beheld. Now, O king, I shall celebrate the assembly-hall of the Grandsire—hear of it from me!”
 
-**What happens:** such is that enchanting, sky-borne assembly-hall I myself have beheld — now, O king, I shall celebrate the assembly-hall of the Grandsire; hear of it from me.
+**What happens:** Such is the enchanting sky-borne hall the speaker has himself seen; now, king, hear him celebrate the Grandsire's assembly-hall!
 
 **Word-by-word:** सा (nom. sg. f. of तत् — that) · सभा (nom. sg. f. of सभा — assembly-hall) · तादृशी (printed तादृटशी, read तादृशी; nom. sg. f. of तादृश — such) · रम्या (nom. sg. f. of रम्य — enchanting, lovely) · मया (instr. sg. of अस्मद् — by me, I myself) · दृष्टा (printed दृष्टान्तरिक्षगा, split दृष्टा + अन्तरिक्षगा; nom. sg. f. of दृष्ट — beheld) · अन्तरिक्षगा (nom. sg. f. of अन्तरिक्षगा, अन्तरिक्ष + गा — sky-borne) · पितामहसभाम् (printed पितामहसभां राजन्कीर्तयिष्ये, split पितामहसभाम् + राजन् + कीर्तयिष्ये; acc. sg. f. of पितामहसभा, पितामह + सभा — assembly-hall of the Grandsire) · राजन् (voc. sg. m. of राजन् — O king) · कीर्तयिष्ये (fut. 1 sg. ātm. of √कॄत् — I shall celebrate) · निबोध (impv. 2 sg. ātm. of नि-√बुध् — hear, listen) · ताम् (acc. sg. f. of तत् — it, that [hall])
 
@@ -335,3 +335,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 182–188: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=10 verses 21–41 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 183–189 + OCR chunk even_0178-0192.txt (PDF pages 182–188). `render_extract --parva 2 --adhyaya 10 --lo 21 --hi 41` (saved trial_2_10_21-41_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 41, count 41 (41 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's stray leading "|" marks at vv. 26–40 are absent from the store cells and were not introduced. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'they wait in homage upon Lord Dhanada Kubera hall attendance'; 'Śiva friend of Kubera abides companion Nandīśvara attendants bull'; 'Gandharva chiefs attend Kubera hall Viśvavasu Hāhā Hūhū Tumburu'); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (procedure, exemplars, store census, md/OCR apparatus) 18.2s; composition 72.1s; inject+diff 0.4s; story_check 0.1s; grammar 1.6s; pipeline-note update + grammar rerun 2.0s; total accounted to final grammar pass 94.7s. story_check PASS; story_check --grammar PASS: scored=241 agree=211 limitation=1 mismatch=0 lacuna=4 no_parse=25 coverage=99.6% (tagged 241, skipped 1) of-parsed=99.5%. Blockquote-vs-store diff 0 (21/21 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 16 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

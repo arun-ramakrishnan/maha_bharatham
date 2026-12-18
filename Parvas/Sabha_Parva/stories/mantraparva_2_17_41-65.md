@@ -49,7 +49,7 @@ Eight boons granted, dismissal home (41 †); leave-taking and re-entry (42 †)
 
 **Translation:** Mindful of his solemn pledge, that best of kings gave that single fruit to both his wives, O bull of the Bharatas.
 
-**What happens:** mindful of his pledge, the best of kings gave that single fruit to both his wives, O bull of the Bharatas.
+**What happens:** Keeping his solemn vow in mind, that finest of kings gave the single fruit to both his wives, O bull among the Bharatas.
 
 **Word-by-word:**
 यथासमयम् (indecl. — mindful of his solemn pledge, as agreed) · आज्ञाय (absolutive of आ-√ज्ञा — having understood) · तदा (indecl. — then) · सः (nom. sg. m. of तद् — he) · नृपसत्तमः (nom. sg. m. of नृपसत्तम, नृप + सत्तम — best of kings) · द्वाभ्याम् (instr. du. f. of द्वि — to both [wives]) · एकम् (acc. sg. n. of एक — single) · फलम् (acc. sg. n. of फल — fruit) · प्रादात् (imperf. 3 sg. of प्र-√दा — gave) · पत्नीभ्याम् (instr. du. f. of पत्नी — to [his] two wives) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas)
@@ -129,7 +129,7 @@ Both queens bear body-halves (46), each lacking half of everything (47), the sis
 
 **Translation:** Closely swathed in two white silken cloths, both nurses left them at a crossroads unseen by anyone.
 
-**What happens:** closely swathed in two white silken cloths, unseen by anyone, both nurses left them at a crossroads ( †).
+**What happens:** Tightly wrapped in two white silk garments, the two nurses left them unseen at a crossing of roads.
 
 **Word-by-word:**
 दुकूलाभ्याम् (instr. du. n. of दुकूल — in two silken cloths) · सुसञ्छन्ने (nom. du. n. of सुसञ्छन्न, सु + सञ्छन्न — closely swathed) · पाण्डराभ्याम् (instr. du. n. of पाण्डर — in two white [cloths]) · उभे (nom. du. n. of उभ — both [halves]) · तदा (indecl. — then) · अज्ञाते (nom. du. n. of अज्ञात, अ + ज्ञात — unseen) · कस्यचित् (gen. sg. m. of कश्चित् — by anyone) · ते (nom. du. f. of तद् — the two [nurses]) · तु (indecl. — indeed) · जहतुः (perf. 3 du. of √हा — left, abandoned) · ते (nom. du. n. of तद् — them) · चतुष्पथे (loc. sg. m. of चतुष्पथ, चतुस् + पथ — at a crossroads)
@@ -209,7 +209,7 @@ The fist-in-mouth roar like a thundercloud (56); the household rushes out with t
 
 **Translation:** Forming his copper-red palm into a fist and thrusting it into his mouth, the infant roared in fierce agitation like a rain-laden thundercloud!
 
-**What happens:** forming his copper-red palm into a fist, thrusting it into his mouth, the infant roared in fierce agitation like a rain-laden thundercloud.
+**What happens:** The infant made a fist of his copper-red palm, thrust it into his mouth, and roared, fiercely agitated, like a thundercloud laden with rain.
 
 **Word-by-word:**
 बालः (nom. sg. m. of बाल — the infant boy) · ताम्रतलम् (acc. sg. m. of ताम्रतल, ताम्र + तल — [his] copper-red palm) · मुष्टम् (acc. sg. m. of मुष्टि — fist) · कृत्वा (absolutive of √कृ — having formed) · च (indecl. — and) · आस्ये (printed चास्ये, split च + आस्ये, read आस्ये; loc. sg. n. of आस्य — into [his] mouth) · निधाय (absolutive of नि-√धा — having thrust) · सः (nom. sg. m. of तद् — he) · प्राक्रोशत् (imperf. 3 sg. of प्र-आ-√क्रुश् — roared) · अतिसंरब्धः (nom. sg. m. of अतिसंरब्ध, अति + संरब्ध — in fierce agitation) · सतोयः (nom. sg. m. of सतोय, स + तोय — rain-laden) · इव (indecl. — like) · तोयदः (nom. sg. m. of तोयद, तोय + द — thundercloud)
@@ -269,7 +269,7 @@ The child lifted like sun in cloud-line, human form assumed, the earth-lord addr
 
 **Translation:** Taking up that child like a line of cloud holding the radiant sun, she assumed a human form and addressed the lord of the earth:
 
-**What happens:** taking that child up like a cloud-line holding the radiant sun, she assumed human form and addressed the earth-lord.
+**What happens:** She took up that child as a line of cloud holds the radiant sun, took human form, and addressed the lord of the earth:
 
 **Word-by-word:**
 सा (nom. sg. f. of तद् — she) · तम् (acc. sg. m. of तद् — that) · बालम् (acc. sg. m. of बाल — child) · उपादाय (absolutive of उप-आ-√दा — having taken up) · मेघलेखा (nom. sg. f. of मेघलेखा, मेघ + लेखा — line of cloud) · इव (indecl. — like) · भास्करम् (acc. sg. m. of भास्कर — the radiant sun) · कृत्वा (absolutive of √कृ — having assumed) · च (indecl. — and) · मानुषम् (acc. sg. n. of मानुष — human) · रूपम् (acc. sg. n. of रूप — form) · उवाच (perf. 3 sg. of √वच् — addressed) · वसुधाधिपम् (acc. sg. m. of वसुधाधिप, वसुधा + अधिप — the lord of the earth)
@@ -372,3 +372,4 @@ BORI CE mapping (OCR apparatus, even_0322-0336.txt:46,69,92,115,146): vv. 41–4
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=17 verses 41–65 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 324–333 + OCR chunk even_0322-0336.txt (PDF pages 324–334). `render_extract --parva 2 --adhyaya 17 --lo 41 --hi 65` (saved trial_2_17_41-65_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 65, count 65 (65 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's leading marks at vv. 41–51 are absent from the store cells and were not introduced. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "single fruit given to both wives mango halved conception", "two halves joined rākṣasī child one body Jarā joined", "rākṣasī spares infant boy son-longing righteous king conscience"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus, store cells) 13.2s; composition 43.6s; inject+diff 0.2s; story_check 0.1s; grammar 3.4s; total accounted to final grammar pass 60.8s. story_check PASS; story_check --grammar PASS: scored=282 agree=216 limitation=1 mismatch=0 lacuna=6 no_parse=59 coverage=100.0% (tagged 282, skipped 0) of-parsed=99.5%. Blockquote-vs-store diff 0 (25/25 blockquotes injected from the store by script, not retyped). Bulk judge B-J3 (2026-12-16, story_render.md §8.2): verdict FINDINGS (blocking, §Themes without verse evidence) at sha256 d33b9aa4…; fix applied — Themes rewritten in evidenced title+verse+quote form, gates rerun PASS at fix round.
+Echo-legacy repair 2026-12-18: paraphrased 4 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

@@ -39,7 +39,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** _Vāsudeva_ _said:_ “Haṃsa and Ḍibhika have fallen, and Kaṃsa has been slain along with his retinue; now the appointed hour for the destruction of Jarāsandha has arrived.
 
-**What happens:** Haṃsa and Ḍibhika have fallen, and Kaṃsa has been slain along with his retinue — now the appointed hour for the destruction of Jarāsandha has arrived.
+**What happens:** Vāsudeva announces that Haṃsa and Ḍibhika are dead and Kaṃsa has been killed together with his following; the destined moment to destroy Jarāsandha has now come.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. of श्रीमन्महाभारत, श्रीमत् + महाभारत — in the glorious Mahābhārata [heading]) · सभापर्व (loc. sg. n. of सभापर्व, सभा + पर्व — in the Sabha Parva [heading]) · जरासन्धवधपर्व (loc. sg. n. of जरासन्धवधपर्व, जरासन्ध + वध + पर्व — in the Jarāsandhavadhaparva [heading]) · विंशः (nom. sg. m. of विंश — twentieth [heading]) · अध्यायः (nom. sg. m. of अध्याय — chapter [heading]) · मागधपुरप्रस्थानम् (nom. sg. n. of मागधपुरप्रस्थान, मागध + पुर + प्रस्थान — the setting forth to Magadha's city [heading]) · वासुदेव (voc. sg. m. of वासुदेव — O Vāsudeva [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · पतितौ (nom. du. m. of पतित — fallen) · हंसडिभिकौ (nom. du. m. of हंसडिभिक — Haṃsa and Ḍibhika) · कंसः (printed कंसश्च, split कंसः + च, read कंसः; nom. sg. m. of कंस — Kaṃsa) · च (indecl. — and) · सगणः (printed सगणो हतः, split सगणः + हतः, read सगणः; nom. sg. m. of सगण, स + गण — along with his retinue) · हतः (nom. sg. m. of हत — slain) · जरासन्धस्य (gen. sg. m. of जरासन्ध — of Jarāsandha) · निधने (loc. sg. n. of निधन — for the destruction) · कालः (printed कालोऽयं, split कालः + अयम्, read कालः; nom. sg. m. of काल — the appointed hour, time) · अयं (printed कालोऽयं समुपागतः, split कालः + अयम् + समुपागतः, read अयम्; nom. sg. m. of इदम् — this, now) · समुपागतः (nom. sg. m. of समुपागत — has arrived, come)
 
@@ -47,7 +47,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “He cannot be conquered on the open battlefield even by all the gods and asuras together; we hold that he must be overcome in bare-handed personal combat.
 
-**What happens:** he cannot be conquered on the open battlefield even by all the gods and asuras together — we hold that he must be overcome in bare-handed personal combat.
+**What happens:** Jarāsandha cannot be beaten in open battle even if gods and asuras joined forces; in my view he must be tackled in bare-handed personal combat.
 
 **Word-by-word:** न (indecl. — not, cannot) · शक्यः (printed शक्योऽसौ, split शक्यः + असौ, read शक्यः; nom. sg. m. of शक्य — can [he] be conquered) · असौ (printed शक्योऽसौ रणे, split शक्यः + असौ + रणे, read असौ; nom. sg. m. of अदस् — he) · रणे (loc. sg. n. of रण — on the open battlefield) · जेतुम् (inf. of √जि — to be conquered) · सर्वैः (instr. pl. m. of सर्व — by all) · अपि (indecl. — even, together) · सुरासुरैः (instr. pl. m. of सुरासुर, सुर + असुर — by gods and asuras) · प्राणयुद्धेन (instr. sg. n. of प्राणयुद्ध, प्राण + युद्ध — in bare-handed personal combat) · जेतव्यः (printed जेतव्यः स, split जेतव्यः + सः, read जेतव्यः; nom. sg. m. of जेतव्य — must be overcome) · सः (printed जेतव्यः स इति, split जेतव्यः + सः + इति; nom. sg. m. of तत् — he) · इति (indecl. — thus, that) · उपलभामहे (pres. 1 pl. ātm. of उप-√लभ् — we hold, we understand)
 
@@ -55,7 +55,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Policy dwells in me, might in Bhīma, and our protector is Jaya, Arjuna; like the three sacred fires completing an oblation, we shall accomplish the slaying of Magadha’s king.
 
-**What happens:** policy dwells in me, might in Bhīma, and our protector is Jaya, Arjuna — like the three sacred fires completing an oblation, we shall accomplish the slaying of Magadha's king.
+**What happens:** I provide policy, Bhīma supplies might, and Arjuna — Jaya — protects us; just as three sacred fires complete an offering, we three will kill Magadha's king.
 
 **Word-by-word:** मयि (loc. sg. of अस्मद् — in me) · नीतिः (nom. sg. f. of नीति — policy) · बलं (nom./acc. sg. n. of बल — might) · भीमे (loc. sg. m. of भीम — in Bhīma) · रक्षिता (nom. sg. m. of रक्षितृ — protector) · च (indecl. — and) · आवयोः (gen. du. of अस्मद् — of us two, our) · जयः (printed चावयोर्जयः, split च + आवयोः + जयः, read जयः; nom. sg. m. of जय — Victory, our protector is Jaya) · मागधं (acc. sg. m. of मागध — the Magadhan, Magadha's king) · साधयिष्यामः (printed साधयिष्याम इष्टिं, split साधयिष्यामः + इष्टिम्, read साधयिष्यामः; fut. 1 pl. caus. of √साध् — we shall accomplish) · इष्टिम् (acc. sg. f. of इष्टि — oblation) · त्रयः (printed त्रय इवाग्नयः, split त्रयः + इव + अग्नयः; nom. pl. m. of त्रय — three) · इव (indecl. — like) · अग्नयः (printed त्रय इवाग्नयः, split त्रयः + इव + अग्नयः; nom. pl. m. of अग्नि — fires)
 
@@ -63,7 +63,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Confronted in secret by the three of us, that lord of men will without a doubt step forth to fight even one of us in single combat.
 
-**What happens:** confronted in secret by the three of us, that lord of men will without a doubt step forth to fight even one of us in single combat.
+**What happens:** If the three approach him secretly, this lord of men will certainly come out to fight any single one of us alone.
 
 **Word-by-word:** त्रिभिः (instr. pl. m./n. of त्रि — by the three) · आसादितः (nom. sg. m. of आसादित — confronted, approached) · अस्माभिः (instr. pl. of अस्मद् — by us, of us) · विजने (loc. sg. n. of विजन — in secret, in a lone place) · सः (printed स नराधिपः, split सः + नराधिपः, read सः; nom. sg. m. of तत् — that) · नराधिपः (nom. sg. m. of नराधिप, नर + अधिप — lord of men) · न (indecl. — not, no) · सन्देहः (nom. sg. m. of सन्देह — doubt, without a doubt) · यथा (indecl. — that) · युद्धम् (nom./acc. sg. n. of युद्ध — battle, to fight) · एकेन (instr. sg. m. of एक — with even one) · अपि (indecl. — even) · उपयास्यति (fut. 3 sg. of उप-√या — will step forth, will advance)
 
@@ -71,7 +71,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Driven by disdain, greed, and arrogance over the strength of his arms, he will surely advance to do battle with Bhīmasena.
 
-**What happens:** driven by disdain, greed, and arrogance over the strength of his arms, he will surely advance to do battle with Bhīmasena.
+**What happens:** Spurred by contempt, greed, and pride in the strength of his arms, he will certainly sally forth to do battle with Bhīmasena.
 
 **Word-by-word:** अवमानात् (printed अवमानाच्च, split अवमानात् + च, read अवमानात्; abl. sg. n. of अवमान — by disdain, driven by disdain) · च (indecl. — and) · लोभात् (printed लोभाच्च बाहुवीर्याद्, split लोभात् + च + बाहुवीर्याद्, read लोभात्; abl. sg. m. of लोभ — by greed) · च (indecl. — and) · बाहुवीर्याद् (printed लोभाच्च बाहुवीर्याद् दर्पितः, split लोभात् + च + बाहुवीर्याद् + दर्पितः; abl. sg. n. of बाहुवीर्य, बाहु + वीर्य — over [his] arms' strength) · दर्पितः (nom. sg. m. of दर्पित — arrogant, driven by arrogance) · भीमसेनेन (instr. sg. m. of भीमसेन — with Bhīmasena, against Bhīmasena) · युद्धाय (dat. sg. n. of युद्ध — to do battle, for battle) · ध्रुवम् (indecl. — surely) · अपि (indecl. — even, indeed) · उपयास्यति (fut. 3 sg. of उप-√या — will advance)
 
@@ -89,7 +89,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Mighty-armed Bhīmasena of immense strength is a full match for him, even as Death himself suffices to destroy the swollen world.
 
-**What happens:** mighty-armed Bhīmasena of immense strength is a full match for him, even as Death himself suffices to destroy the swollen world.
+**What happens:** Immensely strong, mighty-armed Bhīmasena can match him fully, just as Death alone is enough to destroy the bloated world.
 
 **Word-by-word:** अलं (indecl. — a full match, sufficient) · तस्य (gen. sg. m. of तत् — for him) · महाबाहुः (printed महाबाहुर्भीमसेनो, split महाबाहुः + भीमसेनः, read महाबाहुः; nom. sg. m. of महाबाहु, महा + बाहु — mighty-armed) · भीमसेनः (printed महाबाहुर्भीमसेनो महाबलः, split महाबाहुः + भीमसेनः + महाबलः; nom. sg. m. of भीमसेन — Bhīmasena) · महाबलः (nom. sg. m. of महाबल, महा + बल — of immense strength) · लोकस्य (gen. sg. m. of लोक — of the world) · समुदीर्णस्य (gen. sg. m. of समुदीर्ण — swollen, risen up) · निधनाय (dat. sg. n. of निधन — to destroy) · अन्तकः (nom. sg. m. of अन्तक — Death) · यथा (indecl. — even as)
 
@@ -97,7 +97,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “If you know the measure of Bhīma’s might, and if you place your trust in me, then swiftly entrust Bhīmasena and Arjuna to me as a sacred deposit.”
 
-**What happens:** if you know the measure of Bhīma's might, and if you place your trust in me, then swiftly entrust Bhīmasena and Arjuna to me as a sacred deposit.
+**What happens:** If you grasp Bhīma's strength and trust in me, quickly entrust Bhīmasena and Arjuna to me as a sacred charge.
 
 **Word-by-word:** यदि (indecl. — if) · भीमबलं (acc. sg. n. of भीमबल, भीम + बल — Bhīma's might) · वेत्सि (pres. 2 sg. of √विद् — you know) · यदि (indecl. — if) · ते (dat. sg. of त्वद् — your [trust in me]) · प्रत्ययः (nom. sg. m. of प्रत्यय — trust) · मयि (loc. sg. of अस्मद् — in me) · भीमसेनार्जुनौ (acc. du. m. of भीमसेनार्जुन, भीमसेन + अर्जुन — Bhīmasena and Arjuna) · शीघ्रं (acc. sg. n./indecl. — swiftly) · न्यासभूतौ (acc. du. m. of न्यासभूत, न्यास + भूत — as a sacred deposit) · प्रयच्छ (impv. 2 sg. of प्र-√यम् — entrust) · मे (dat. sg. of अस्मद् — to me)
 
@@ -105,7 +105,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** _Vaiśampāyana said:_ Addressed thus by the Blessed Lord, Yudhiṣṭhira glanced toward Bhīma and Arjuna, who stood with faces radiant with joy, and spoke in reply:
 
-**What happens:** addressed thus by the Blessed Lord, Yudhiṣṭhira glanced toward Bhīma and Arjuna, who stood with faces radiant with joy, and spoke in reply.
+**What happens:** Addressed in this way by the Blessed Lord, Yudhiṣṭhira looked toward Bhīma and Arjuna, radiant-faced with joy, and then replied.
 
 **Word-by-word:** वैशम्पायन (voc. sg. m. of वैशम्पायन — O Vaiśampāyana [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · एवम् (indecl. — thus) · उक्तः (nom. sg. m. of उक्त — addressed) · भगवता (instr. sg. m. of भगवत् — by the Blessed Lord) · प्रत्युवाच (perf. 3 sg. of प्रति-√वच् — spoke in reply) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · भीमार्जुनौ (acc. du. m. of भीमार्जुन, भीम + अर्जुन — Bhīma and Arjuna) · समालोक्य (absolutive of सम्-आ-√लोक् — glancing toward, having looked) · सम्प्रृष्टमुखौ (printed सम्प्रहृष्टमुखौ स्थितौ, split सम्प्रहृष्टमुखौ + स्थितौ; nom. du. m. of सम्प्रहृष्टमुख, सम् + प्रहृष्ट + मुख — with faces radiant with joy) · स्थितौ (nom. du. m. of स्थित — [who] stood)
 
@@ -113,7 +113,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** _Yudhiṣṭhira said:_ “O Acyuta, O unfailing one, speak not to me in such formal terms, O scourge of foes! You are the lord and master of the Pāṇḍavas, and in you we have taken our sole refuge.
 
-**What happens:** "O Acyuta, O unfailing one, speak not to me in such formal terms, O scourge of foes! You are the lord and master of the Pāṇḍavas, and in you we have taken our sole refuge."
+**What happens:** Yudhiṣṭhira replies: Do not address me so formally, Acyuta, unfailing one and scourge of foes! You are lord and master of the Pāṇḍavas, and in you alone we have taken refuge.
 
 **Word-by-word:** युधिष्ठिर (voc. sg. m. of युधिष्ठिर — O Yudhiṣṭhira [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · अच्युत (voc. sg. m. of अच्युत, अ + च्युत — O Acyuta, unfailing one) · अच्युत (voc. sg. m. of अच्युत — O unfailing one) · मा (indecl. — not, do not [prohibitive]) · एवम् (printed मामैवं व्याहरामित्रकर्शन, split मा + एवम् + व्याहर + अमित्रकर्शन, read एवम्; indecl. — thus, in such [formal] terms) · व्याहर (impv. 2 sg. of वि-आ-√हृ — speak) · अमित्रकर्शन (printed व्याहरामित्रकर्शन, split व्याहर + अमित्रकर्शन, read अमित्रकर्शन; voc. sg. m. of अमित्रकर्शन, अमित्र + कर्शन — O scourge of foes) · पाण्डवानां (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · भवान् (printed भवान्नाथो, split भवान् + नाथः, read भवान्; nom. sg. m. of भवत् — you) · नाथः (printed भवान्नाथो भवन्तं, split भवान् + नाथः + भवन्तम्, read नाथः; nom. sg. m. of नाथ — lord and master) · भवन्तं (acc. sg. m. of भवत् — in you) · च (indecl. — and) · आश्रिताः (printed चाश्रिता वयम्, split च + आश्रिताः + वयम्, read आश्रिताः; nom. pl. m. of आश्रित — [having] taken refuge) · वयम् (nom. pl. of अस्मद् — we)
 
@@ -121,7 +121,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Everything you declare, O Govinda, is wholly true and fitting; for never do you stand at the head of those from whom Fortune has turned her face away.
 
-**What happens:** everything you declare, O Govinda, is wholly true and fitting — for never do you stand at the head of those from whom Fortune has turned her face away.
+**What happens:** Govinda, everything you say is completely true and fitting, for you never stand at the head of those whom Fortune has abandoned.
 
 **Word-by-word:** यथा (indecl. — what, everything [that]) · वदसि (pres. 2 sg. of √वद् — you declare) · गोविन्द (voc. sg. m. of गोविन्द — O Govinda) · सर्वं (nom./acc. sg. n. of सर्व — everything) · तत् (nom./acc. sg. n. of तत् — that) · उपपद्यते (pres. 3 sg. ātm. of उप-√पद् — is fitting, comes about as true) · न (indecl. — never, not) · हि (indecl. — indeed, for) · त्वम् (nom. sg. of त्वद् — you) · अग्रतः (indecl. — at the head, before) · तेषां (gen. pl. m. of तत् — of those) · येषां (gen. pl. m. of यद् — from whom) · लक्ष्मीः (nom. sg. f. of लक्ष्मी — Fortune) · पराङ्मुखी (printed लक्ष्मीः पराङ्गखी, split लक्ष्मीः + पराङ्मुखी, read पराङ्मुखी; nom. sg. f. of पराङ्मुखी — turned her face away)
 
@@ -139,7 +139,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Indeed, O Kṛṣṇa, you walk before those toward whom Fortune turns her gracious face; Jarāsandha is already slain, the captive kings are already freed, and the Rājasūya is already mine as I abide by your command!
 
-**What happens:** indeed, O Kṛṣṇa, you walk before those toward whom Fortune turns her gracious face — Jarāsandha is already slain, the captive kings are already freed, and the Rājasūya is already mine as I abide by your command!
+**What happens:** Kṛṣṇa, you walk before those toward whom Fortune turns graciously; Jarāsandha is already slain, the imprisoned kings already released, and the Rājasūya already mine as I obey your command.
 
 **Word-by-word:** येषाम् (gen. pl. m. of यद् — of those toward whom) · अभिमुखी (nom. sg. f. of अभिमुखी — [turns her] gracious face, facing [them]) · लक्ष्मीः (nom. sg. f. of लक्ष्मी — Fortune) · तेषां (gen. pl. m. of तत् — of those) · कृष्ण (voc. sg. m. of कृष्ण — O Kṛṣṇa) · त्वम् (nom. sg. of त्वद् — you) · अग्रतः (indecl. — before, at the head) · निहतः (printed निहतश्च जरासन्धो, split निहतः + च + जरासन्धः, read निहतः; nom. sg. m. of निहत — slain) · च (indecl. — and) · जरासन्धः (printed निहतश्च जरासन्धो मोक्षिताश्च, split निहतः + च + जरासन्धः + मोक्षिताः + च, read जरासन्धः; nom. sg. m. of जरासन्ध — Jarāsandha) · मोक्षिताः (printed जरासन्धो मोक्षिताश्च महीक्षितः, split जरासन्धः + मोक्षिताः + च + महीक्षितः; nom. pl. m. of मोक्षित — freed) · च (indecl. — and) · महीक्षितः (nom. pl. m. of महीक्षित्, मही + क्षित् — the captive kings, earth-possessors) · राजसूयः (printed राजसूयश्च मे लब्धो, split राजसूयः + च + मे + लब्धः, read राजसूयः; nom. sg. m. of राजसूय — the Rājasūya) · च (indecl. — and) · मे (gen. sg. of अस्मद् — mine) · लब्धः (nom. sg. m. of लब्ध — [is] already won) · निदेशे (loc. sg. m. of निदेश — by [your] command, in [your] direction) · तव (gen. sg. of त्वद् — your) · तिष्ठतः (gen./loc. sg. m. of तिष्ठत् pres. part. of √स्था — of [me] abiding)
 
@@ -147,7 +147,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Therefore, O Lord of the World, O best of men, act with unswerving vigilance so that this enterprise may swiftly come to pass.
 
-**What happens:** therefore, O Lord of the World, O best of men, act with unswerving vigilance so that this enterprise may swiftly come to pass.
+**What happens:** So, Lord of the World and best of men, act with unwavering vigilance so that this undertaking is brought swiftly about.
 
 **Word-by-word:** क्षिप्रम् (acc. sg. n./indecl. — swiftly) · एव (indecl. — indeed) · यथा (indecl. — so that) · तु (indecl. — indeed) · एतत् (nom./acc. sg. n. of एतत् — this) · कार्यं (nom./acc. sg. n. of कार्य — enterprise) · समुपपद्यते (pres. 3 sg. ātm. of सम्-उप-√पद् — may come to pass, is accomplished) · अप्रमत्तः (nom. sg. m. of अप्रमत्त, अ + प्रमत्त — vigilant, unswerving) · जगन्नाथ (voc. sg. m. of जगन्नाथ, जगत् + नाथ — O Lord of the World) · तथा (indecl. — so, thus) · कुरु (impv. 2 sg. of √कृ — act) · नरोत्तम (voc. sg. m. of नरोत्तम, नर + उत्तम — O best of men)
 
@@ -155,7 +155,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Without the three of you I have no heart to live—bereft of dharma, pleasure, and wealth, afflicted like a man wasted by disease.
 
-**What happens:** without the three of you I have no heart to live — bereft of dharma, pleasure, and wealth, afflicted like a man wasted by disease.
+**What happens:** Separate from you three, I have no wish to live — without dharma, pleasure, or wealth, afflicted like a man wasted by illness.
 
 **Word-by-word:** त्रिभिः (instr. pl. m. of त्रि — with the three) · भवद्भिः (instr. pl. m. of भवत् — of you) · हि (indecl. — indeed) · विना (indecl. — without) · न (indecl. — not, no) · अहं (printed नाहं जीवितुमुत्सहे, split न + अहम् + जीवितुम् + उत्सहे, read अहम्; nom. sg. of अस्मद् — I) · जीवितुम् (inf. of √जीव् — to live) · उत्सहे (pres. 1 sg. ātm. of उत्-√सह् — I have heart, I can bear) · धर्मकामार्थरहितः (printed धर्मकामार्थरहितो रोगार्त, split धर्मकामार्थरहितः + रोगार्तः, read धर्मकामार्थरहितः; nom. sg. m. of धर्मकामार्थरहित, धर्म + काम + अर्थ + रहित — bereft of dharma, pleasure, and wealth) · रोगार्तः (printed धर्मकामार्थरहितो रोगार्त इव, split धर्मकामार्थरहितः + रोगार्तः + इव; nom. sg. m. of रोगार्त, रोग + आर्त — afflicted [like a man wasted by disease]) · इव (indecl. — like) · दुःखितः (nom. sg. m. of दुःखित — afflicted, distressed)
 
@@ -163,7 +163,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Not without Śauri can Pārtha stand, nor Śauri without the son of Pāṇḍu; nothing in all the worlds is unconquerable for these two Kṛṣṇas—such is my firm belief.
 
-**What happens:** not without Śauri can Pārtha stand, nor Śauri without the son of Pāṇḍu — nothing in all the worlds is unconquerable for these two Kṛṣṇas, such is my firm belief.
+**What happens:** My firm belief is this: Pārtha cannot stand without Śauri, nor can Śauri stand without Pāṇḍu's son, and nothing in any world is unconquerable for these two Kṛṣṇas.
 
 **Word-by-word:** न (indecl. — not) · शौरिणा (instr. sg. m. of शौरि — without Śauri, [not] with Śauri) · विना (indecl. — without) · पार्थः (printed पार्थों न, split पार्थः + न, read पार्थः; nom. sg. m. of पार्थ — Pārtha) · न (indecl. — nor) · शौरिः (nom. sg. m. of शौरि — Śauri) · पाण्डवं (acc. sg. m. of पाण्डव — the son of Pāṇḍu) · विना (indecl. — without) · न (indecl. — not, nothing) · अजेयः (printed नाजेयोऽस्त्यनयोः, split न + अजेयः + अस्ति + अनयोः, read अजेयः; nom. sg. m. of अजेय, अ + जेय — unconquerable) · अस्ति (pres. 3 sg. of √अस् — is) · अनयोः (gen. du. m. of इदम् — for these two) · अलोके (printed अनयोऽलोंके कृष्णयोरिति, split अनयोः + अलोके + कृष्णयोः + इति, read अलोके; loc. sg. m. of अलोक — in all the worlds) · कृष्णयोः (gen. du. m. of कृष्ण — of the two Kṛṣṇas) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — belief, firm judgment)
 
@@ -171,7 +171,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “And here stands the foremost of the strong, the glorious Vṛkodara; joined with you two, O heroes, what could this greatly famed warrior not achieve?
 
-**What happens:** and here stands the foremost of the strong, the glorious Vṛkodara — joined with you two, O heroes, what could this greatly famed warrior not achieve?
+**What happens:** Here stands Vṛkodara, glorious and foremost among the strong; joined with you two heroes, what could this greatly renowned warrior not achieve?
 
 **Word-by-word:** अयं (nom. sg. m. of इदम् — here stands, this [one]) · च (indecl. — and) · बलिनां (gen. pl. m. of बलिन् — of the strong) · श्रेष्ठः (nom. sg. m. of श्रेष्ठ — foremost) · श्रीमान् (printed श्रीमानपि वृकोदरः, split श्रीमान् + अपि + वृकोदरः, read श्रीमान्; nom. sg. m. of श्रीमत् — glorious) · अपि (indecl. — indeed) · वृकोदरः (nom. sg. m. of वृकोदर, वृक + उदर — Vṛkodara) · युवाभ्यां (instr. du. m. of युष्मद् — with you two) · सहितः (nom. sg. m. of सहित — joined) · वीर (voc. sg. m. of वीर — O heroes) · किं (indecl. — what) · न (indecl. — not) · कुर्यात् (opt. 3 sg. of √कृ — could [he] not achieve) · महायशाः (nom. sg. m. of महायशस्, महा + यशस् — this greatly famed [warrior])
 
@@ -189,7 +189,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “A flood of strength, when rightly directed, achieves the highest goal; unguided strength, the wise declare, is blind and inert, and must ever be steered by the discerning.
 
-**What happens:** a flood of strength, when rightly directed, achieves the highest goal — unguided strength, the wise declare, is blind and inert, and must ever be steered by the discerning.
+**What happens:** Strength, when properly directed, achieves the supreme goal; unguided power, say the wise, is blind and inactive, and discerning people must always guide it.
 
 **Word-by-word:** सुप्रणीतः (printed सुप्रणीतो बलौघो, split सुप्रणीतः + बलौघः, read सुप्रणीतः; nom. sg. m. of सुप्रणीत, सु + प्रणीत — rightly directed) · बलौघः (printed सुप्रणीतो बलौघो हि, split सुप्रणीतः + बलौघः + हि, read बलौघः; nom. sg. m. of बलौघ, बल + ओघ — a flood of strength) · हि (indecl. — indeed) · कुरुते (pres. 3 sg. ātm. of √कृ — achieves) · कार्यम् (acc. sg. n. of कार्य — goal) · उत्तमम् (acc. sg. n. of उत्तम — highest) · अन्धं (nom./acc. sg. n. of अन्ध — blind) · बलं (nom./acc. sg. n. of बल — strength) · जडं (nom./acc. sg. n. of जड — inert) · प्राहुः (perf. 3 pl. of प्र-√आह् — the wise declare) · प्रणेतव्यं (nom./acc. sg. n. of प्रणेतव्य — [must] be steered) · विचक्षणैः (instr. pl. m. of विचक्षण — by the discerning)
 
@@ -197,7 +197,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Where the ground slopes low, men channel the waters; and wherever there is a breach, thither astute guides direct the stream.
 
-**What happens:** where the ground slopes low, men channel the waters — and wherever there is a breach, thither astute guides direct the stream.
+**What happens:** Men direct water toward low ground, and skilled guides send the stream wherever a gap opens.
 
 **Word-by-word:** यतः (indecl. — where, whence) · हि (indecl. — indeed) · निम्नं (nom./acc. sg. n. of निम्न — low [ground], slopes low) · भवति (pres. 3 sg. of √भू — is, there is) · नयन्ति (pres. 3 pl. caus. of √नी — men channel, lead) · हि (indecl. — indeed) · ततः (indecl. — thither, there) · जलम् (acc. sg. n. of जल — waters) · यतः (indecl. — wherever, whence) · छिद्रं (nom./acc. sg. n. of छिद्र — a breach) · ततः (indecl. — thither) · च (indecl. — and) · अपि (indecl. — indeed) · नयन्ते (pres. 3 pl. pass. caus. of √नी — [waters] are directed, are led) · धीवराः (printed धीवरा जलम्, split धीवराः + जलम्, read धीवराः; nom. pl. m. of धीवर — astute guides, [skilled men]) · जलम् (acc. sg. n. of जल — the stream, waters)
 
@@ -205,7 +205,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Therefore, relying upon Govinda—famed throughout the world as master of the ordinances of statecraft—let us strive for the fulfillment of our enterprise.
 
-**What happens:** therefore, relying upon Govinda — famed throughout the world as master of the ordinances of statecraft — let us strive for the fulfillment of our enterprise.
+**What happens:** Therefore let us rely on Govinda, famed worldwide as master of the rules of statecraft, and strive to fulfil this enterprise.
 
 **Word-by-word:** तस्मात् (abl. sg. m. of तत् — therefore) · नयविधानज्ञं (acc. sg. m. of नयविधानज्ञ, नय + विधान + ज्ञ — master of the ordinances of statecraft) · पुरुषं (acc. sg. m. of पुरुष — [the] man) · लोकविश्रुतम् (acc. sg. m. of लोकविश्रुत, लोक + विश्रुत — famed throughout the world) · वयम् (nom. pl. of अस्मद् — we) · आश्रित्य (absolutive of आ-√श्रि — relying upon) · गोविन्दं (acc. sg. m. of गोविन्द — Govinda) · यतामः (pres. 1 pl. ātm. of √यत् — let us strive) · कार्यसिद्धये (printed कार्यसिन्द्धये, read कार्यसिद्धये; dat. sg. f. of कार्यसिद्धि, कार्य + सिद्धि — for the fulfillment of our enterprise)
 
@@ -213,7 +213,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Thus should one ever place at the forefront of all undertakings him who unites wisdom, policy, strength, and resourcefulness in action—Kṛṣṇa, for the accomplishment of one’s aim.
 
-**What happens:** thus should one ever place at the forefront of all undertakings him who unites wisdom, policy, strength, and resourcefulness in action — Kṛṣṇa — for the accomplishment of one's aim.
+**What happens:** One should always place at the forefront of every undertaking the man who combines wisdom, policy, strength, and resourcefulness in action — Kṛṣṇa — so that one's aim is accomplished.
 
 **Word-by-word:** एवं (indecl. — thus) · प्रज्ञानयबलं (printed एवं प्ज्ञानयबलं क्रियोपायसमन्वितम्, split एवं + प्रज्ञानयबलम् + क्रियोपायसमन्वितम्, read प्रज्ञानयबलम्; acc. sg. n. of प्रज्ञानयबल, प्रज्ञा + नय + बल — [him] who unites wisdom, policy [and] strength) · क्रियोपायसमन्वितम् (acc. sg. m. of क्रियोपायसमन्वित, क्रिया + उपाय + समन्वित — resourcefulness in action, endowed with means) · पुरस्कुर्वीत (opt. 3 sg. caus. of पुरस्-√कृ — should one place at the forefront) · कार्येषु (loc. pl. n. of कार्य — in all undertakings) · कृष्णं (acc. sg. m. of कृष्ण — Kṛṣṇa) · कार्यार्थसिद्धये (dat. sg. f. of कार्यार्थसिद्धि, कार्य + अर्थ + सिद्धि — for the accomplishment of one's aim)
 
@@ -221,7 +221,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Even so, O foremost of the Yadus, until this purpose is fulfilled, let Arjuna follow Kṛṣṇa, and let Bhīma follow Dhanañjaya; thus policy, victory, and strength together shall reach consummation in prowess!”
 
-**What happens:** even so, O foremost of the Yadus, until this purpose is fulfilled, let Arjuna follow Kṛṣṇa, and let Bhīma follow Dhanañjaya — thus policy, victory, and strength together shall reach consummation in prowess!
+**What happens:** So, foremost of the Yadus, until this purpose is fulfilled, let Arjuna follow Kṛṣṇa and Bhīma follow Dhanañjaya; thus policy, victory, and strength together will reach fulfilment in prowess.
 
 **Word-by-word:** एवम् (indecl. — even so, thus) · एव (indecl. — indeed) · यदुश्रेष्ठ (voc. sg. m. of यदुश्रेष्ठ, यदु + श्रेष्ठ — O foremost of the Yadus) · यावत् (indecl. — until) · कार्यार्थसिद्धये (printed कार्याथिसिन्द्रये, read कार्यार्थसिद्धये; dat. sg. f. of कार्यार्थसिद्धि, कार्य + अर्थ + सिद्धि — for the fulfillment of this purpose) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · कृष्णम् (acc. sg. m. of कृष्ण — Kṛṣṇa) · अन्वेतु (impv. 3 sg. of अनु-√इ — let [him] follow) · भीमः (printed भीमोऽन्वेतु, split भीमः + अन्वेतु, read भीमः; nom. sg. m. of भीम — Bhīma) · अन्वेतु (impv. 3 sg. of अनु-√इ — let [him] follow) · धनञ्जयम् (acc. sg. m. of धनञ्जय, धन + जय — Dhanañjaya) · नयः (nom. sg. m. of नय — policy) · जयः (nom. sg. m. of जय — victory) · बलं (nom./acc. sg. n. of बल — strength) · च (indecl. — and) · एव (indecl. — indeed) · विक्रमे (loc. sg. m. of विक्रम — in prowess) · सिद्धिम् (printed विक्रमे सिन्द्धिमेष्यति, split विक्रमे + सिद्धिम् + एष्यति, read सिद्धिम्; acc. sg. f. of सिद्धि — consummation) · एष्यति (fut. 3 sg. of √इ — shall reach)
 
@@ -300,3 +300,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 347–356: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=20 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 347–356 + OCR chunks even_0338-0352.txt and even_0354-0368.txt (PDF pages 347–356). `render_extract --parva 2 --adhyaya 20 --lo 1 --hi 20` (saved trial_2_20_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none` (after host repair; see Recension note). Adhyāya census verified in store: max verse 30, count 30 (30 verses total, as expected). First attempt stopped on the slice gap (`missing_sk=[1]`) before host repair; that attempt is recorded here and in the Recension note. Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "time has come for Jarāsandha destruction now personal combat bare-handed", "entrusted deposit go to Magadha three brothers policy single combat", "three fires oblation like three brothers undertaking sacrifice"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus) 33.0s; composition 52.0s; inject+diff 0.3s; story_check 0.1s; grammar 1.5s; pipeline-note update + grammar rerun 2.0s; total 89.2s (incl. earlier stopped attempt ~5s, overall ~94s). story_check PASS; story_check --grammar PASS: scored=265 agree=208 limitation=2 mismatch=0 lacuna=2 no_parse=53 coverage=98.1% (tagged 265, skipped 5) of-parsed=99.0%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 20 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

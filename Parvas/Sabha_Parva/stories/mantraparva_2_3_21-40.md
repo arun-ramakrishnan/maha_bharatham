@@ -35,7 +35,7 @@ Bringing all that back, that Asura fashioned the unrivalled assembly hall (21); 
 
 **Translation:** Bringing all that back, that Asura fashioned the unrivalled assembly hall—auspicious, celestial, wrought of precious gems, and renowned throughout the three worlds.
 
-**What happens:** Bringing all that back, that Asura fashioned the unrivalled assembly hall — auspicious, celestial, wrought of precious gems, and renowned throughout the three worlds.
+**What happens:** Fetching everything back, the Asura built the unmatched assembly hall — auspicious and heavenly, made of precious gems, world-famous across the three worlds.
 
 **Word-by-word:** तद् (acc. sg. n. of तद् — that) · आहत्य (gerund of आ-√हन् — having brought back) · च (indecl. — and) · ताम् (acc. sg. f. of तद् — that) · चक्रे (perfect 3 sg. ātm. of √कृ — fashioned) · सः (nom. sg. m. of तद् — that) · असुरः (nom. sg. m. of असुर — Asura) · अप्रतिमाम् (acc. sg. f. of अप्रतिमा — unrivalled) · सभाम् (acc. sg. f. of सभा — hall) · विश्रुताम् (acc. sg. f. of विश्रुता — renowned) · त्रिषु (loc. pl. m. of त्रि — in the three) · लोकेषु (loc. pl. m. of लोक — worlds) · दिव्याम् (acc. sg. f. of दिव्या — celestial) · मणिमयीम् (acc. sg. f. of मणिमयी — wrought of precious gems) · शुभाम् (acc. sg. f. of शुभा — auspicious)
 
@@ -43,7 +43,7 @@ Bringing all that back, that Asura fashioned the unrivalled assembly hall (21); 
 
 **Translation:** Then unto Bhīmasena he presented that foremost of maces, and unto Arjuna he gave Devadatta, the supreme and peerless of conches,
 
-**What happens:** Then unto Bhīmasena he presented that foremost of maces, and unto Arjuna he gave Devadatta, the supreme and peerless of conches.
+**What happens:** Bhīmasena then received the finest mace from him, while Arjuna got Devadatta, the supreme, peerless conch.
 
 **Word-by-word:** गदाम् (acc. sg. f. of गदा — mace) · च (indecl. — and) · भीमसेनाय (dat. sg. m. of भीमसेन — unto Bhīmasena) · प्रवराम् (acc. sg. f. of प्रवरा — foremost) · प्रददौं (perfect 3 sg. of प्रदा-√दा — presented) · तदा (indecl. — then) · देवदत्तम् (acc. sg. m. of देवदत्त — Devadatta) · च (indecl. — and) · अर्जुनाय (dat. sg. m. of अर्जुन — unto Arjuna) · शङ्खप्रवरम् (printed शङ्कुप्रवरम्, read शङ्खप्रवरम्; acc. sg. m. of शङ्खप्रवर — supreme of conches) · उत्तमम् (acc. sg. m. of उत्तम — peerless)
 
@@ -51,7 +51,7 @@ Bringing all that back, that Asura fashioned the unrivalled assembly hall (21); 
 
 **Translation:** At the thunderous roar of which conch all living beings trembled. Having rested awhile and pondered well, that Viśvakarman—
 
-**What happens:** At the thunderous roar of that conch all living beings trembled. Having rested awhile and pondered well, that Viśvakarman —
+**What happens:** Every living creature trembled at that conch's thunderous blast. After resting a while and thinking it over, Viśvakarman —
 
 **Word-by-word:** यस्य (gen. sg. m. of यद् — whose) · शङ्खस्य (printed शङ्कस्य, read शङ्खस्य; gen. sg. m. of शङ्ख — of the conch) · नादेन (instr. sg. m. of नाद — by the roar) · भूतानि (nom. pl. n. of भूत — beings) · प्रचकम्पिरे (perfect 3 pl. ātm. of प्र-√कम्प् — trembled) · सः (nom. sg. m. of तद् — he) · कालम् (acc. sg. m. of काल — a while) · कञ्चित् (acc. sg. m. of कश्चित् — some) · आश्वस्य (gerund of आ-√श्वस् — having rested) · विश्वकर्मा (nom. sg. m. of विश्वकर्मन् — Viśvakarman) · विचिन्त्य (gerund of वि-√चिन्त् — having pondered) · च (indecl. — and)
 
@@ -59,7 +59,7 @@ Bringing all that back, that Asura fashioned the unrivalled assembly hall (21); 
 
 **Translation:** Commenced the building of the assembly hall of the high-souled Pāṇḍavas, in full accord with the wishes of the sons of Pṛthā and of high-souled Kṛṣṇa.
 
-**What happens:** Commenced the building of the assembly hall of the high-souled Pāṇḍavas, in full accord with the wishes of Pṛthā's sons and of high-souled Kṛṣṇa.
+**What happens:** began building the Pāṇḍavas' assembly hall, exactly as Pṛthā's sons and high-souled Kṛṣṇa wished.
 
 **Word-by-word:** सभाम् (acc. sg. f. of सभा — hall) · प्रचक्रमे (perfect 3 sg. ātm. of प्र-√क्रम् — commenced) · कर्तुम् (infinitive of √कृ — to build) · पाण्डवानाम् (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · महात्मनाम् (gen. pl. m. of महात्मन् — of the high-souled) · अभिप्रायेण (instr. sg. m. of अभिप्राय — by the wish) · पार्थानाम् (gen. pl. m. of पार्थ — of the sons of Pṛthā) · कृष्णस्य (gen. sg. m. of कृष्ण — of Kṛṣṇa) · च (indecl. — and) · महात्मनः (gen. sg. m. of महात्मन् — of the high-souled)
 
@@ -67,7 +67,7 @@ Bringing all that back, that Asura fashioned the unrivalled assembly hall (21); 
 
 **Translation:** Endowed with the graces of every season, divine in form and richly adorned—having gratified foremost Brāhmaṇas by the thousands with sweet milk-rice—that assembly hall, O great king, was graced with trees of pure burnished gold.
 
-**What happens:** Endowed with the graces of every season, divine in form and richly adorned — having gratified foremost Brāhmaṇas by the thousands with sweet milk-rice, that assembly hall, O great king, was graced with trees of pure burnished gold.
+**What happens:** Great king, thousands of foremost Brāhmaṇas were pleased with sweet milk-rice; the hall, graced by every season, divine and richly adorned, had trees of pure polished gold.
 
 **Word-by-word:** सर्वर्तुगुणसम्पन्नाम् (printed सर्व्तुगुणसम्पन्नां, read सर्वर्तुगुणसम्पन्नाम्; acc. sg. f. of सर्वर्तुगुणसम्पन्ना — endowed with every season's graces) · दिव्यरूपाम् (acc. sg. f. of दिव्यरूपा — divine in form) · अलङ्कृताम् (printed अलङ्क्ताम्, read अलङ्कृताम्; acc. sg. f. of अलङ्कृता — adorned) · तर्पयित्वा (gerund of √तृप् caus. — having gratified) · द्विजश्रेष्ठान् (acc. pl. m. of द्विजश्रेष्ठ — foremost twice-born) · पायसेन (instr. sg. n. of पायस — with sweet milk-rice) · सहस्रशः (indecl. — by thousands) · सभा (nom. sg. f. of सभा — hall) · च (indecl. — and) · सा (nom. sg. f. of तद् — that) · महाराज (voc. sg. m. of महाराज — O great king) · शातकुम्भमयद्रुमा (printed शातकुम्भमयंद्रुमा, read शातकुम्भमयद्रुमा; nom. sg. f. of शातकुम्भमयद्रुमा — of gold-made trees)
 
@@ -85,7 +85,7 @@ Ten thousand cubits in breadth on every side (26), blazing beyond the sun's own 
 
 **Translation:** Ten thousand cubits did it extend in breadth on every side; like the assembly hall of Agni, like that of Sūrya, and like that of Soma,
 
-**What happens:** Ten thousand cubits did it extend in breadth on every side, like the assembly hall of Agni, like that of Sūrya, and like that of Soma.
+**What happens:** Ten thousand cubits wide on every side, it resembled Agni's hall, Sūrya's, and Soma's,
 
 **Word-by-word:** दशकिष्कुसहस्राणि (nom. pl. n. of दशकिष्कुसहस्र — ten thousand cubits) · समन्तात् (indecl. — on every side) · आयता (nom. sg. f. of आयता — extended) · अभवत् (imperfect 3 sg. of √भू — it was) · यथा (indecl. — as) · वह्नेः (gen. sg. m. of वह्नि — of Agni) · यथा (indecl. — as) · अर्कस्य (gen. sg. m. of अर्क — of the Sun) · सोमस्य (gen. sg. m. of सोम — of Soma) · च (indecl. — and) · यथा (indecl. — as) · सभा (nom. sg. f. of सभा — hall)
 
@@ -101,7 +101,7 @@ Ten thousand cubits in breadth on every side (26), blazing beyond the sun's own 
 
 **Translation:** It shone as though aflame, celestial with celestial effulgence; resembling fresh rainclouds, it stood filling the very heavens—vast, spacious, enchanting, sin-dispelling, and banishing all weariness.
 
-**What happens:** It shone as though aflame, celestial with celestial effulgence; resembling fresh rainclouds, it stood filling the very heavens — vast, spacious, enchanting, sin-dispelling and weariness-banishing.
+**What happens:** filling the heavens like fresh rainclouds — vast, spacious, enchanting, sin-dispelling, weariness-banishing — and blazing with heavenly brilliance.
 
 **Word-by-word:** प्रबभौ (perfect 3 sg. of प्र-√भा — shone forth) · ज्वलमाना (nom. sg. f. of ज्वलमान, pres. part. ātm. — burning) · इव (indecl. — as though) · दिव्या (nom. sg. f. of दिव्या — celestial) · दिव्येन (instr. sg. n. of दिव्य — by celestial) · वर्चसा (instr. sg. n. of वर्चस् — by effulgence) · नवमेघप्रतीकाशा (nom. sg. f. of नवमेघप्रतीकाशा — resembling fresh rainclouds) · दिवम् (acc. sg. f. of दिव् — heaven) · आवृत्य (gerund of आ-√वृ — having filled) · विष्ठिता (nom. sg. f. of विष्ठित, pp. — standing) · आयता (nom. sg. f. of आयता — extended) · विपुला (nom. sg. f. of विपुला — vast) · रम्या (nom. sg. f. of रम्या — enchanting) · विपाप्मा (nom. sg. f. of विपाप्मन् — sin-dispelling) · विगतश्रमा (printed विगतक्गुमा, read विगतश्रमा; nom. sg. f. of विगतश्रमा — weariness banished)
 
@@ -109,7 +109,7 @@ Ten thousand cubits in breadth on every side (26), blazing beyond the sun's own 
 
 **Translation:** Rich in the choicest materials, ringed with jeweled ramparts and arched gateways, wondrously varied and abounding in treasure, it was superbly wrought by that Viśvakarman.
 
-**What happens:** Rich in the choicest materials, ringed with jeweled ramparts and arched gateways, wondrously varied and abounding in treasure, it was superbly wrought by that Viśvakarman.
+**What happens:** Viśvakarman superbly crafted it from choicest materials, ringed by jewelled ramparts and arched gateways, wondrously varied and treasure-rich.
 
 **Word-by-word:** उत्तमद्रव्यसम्पन्ना (nom. sg. f. of उत्तमद्रव्यसम्पन्ना — rich in the choicest materials) · रत्नप्राकारतोरणा (nom. sg. f. of रत्नप्राकारतोरणा — with jeweled ramparts and gateways) · बहुचित्रा (nom. sg. f. of बहुचित्रा — wondrously varied) · बहुधना (nom. sg. f. of बहुधना — abounding in treasure) · सुकृता (nom. sg. f. of सुकृत, pp. — superbly wrought) · विश्वकर्मणा (instr. sg. m. of विश्वकर्मन् — by Viśvakarman)
 
@@ -117,7 +117,7 @@ Ten thousand cubits in breadth on every side (26), blazing beyond the sun's own 
 
 **Translation:** Neither Sudharmā of the Daśārhas nor even the hall of Brahmā himself was endowed with beauty such as that assembly hall which wise Maya fashioned.
 
-**What happens:** Neither Sudharmā of the Daśārhas nor even the hall of Brahmā himself was endowed with beauty such as that assembly hall which wise Maya fashioned.
+**What happens:** Wise Maya's hall outbeautified even the Daśārhas' Sudharmā and Brahmā's own hall.
 
 **Word-by-word:** न (indecl. — not) · दाशाहीम् (acc. sg. f. of दाशाही — of the Daśārhas) · सुधर्मा (nom. sg. f. of सुधर्मन् — Sudharmā) · वा (indecl. — nor) · ब्रह्मणः (gen. sg. m. of ब्रह्मन् — of Brahmā) · वा (indecl. — or) · अथ (indecl. — even) · तादृशी (nom. sg. f. of तादृशी — such) · सभा (nom. sg. f. of सभा — hall) · रूपेण (instr. sg. n. of रूप — with beauty) · सम्पन्ना (nom. sg. f. of सम्पन्न, pp. — endowed) · याम् (acc. sg. f. of यद् — which) · चक्रे (perfect 3 sg. ātm. of √कृ — fashioned) · मतिमान् (nom. sg. m. of मतिमत् — wise) · मयः (nom. sg. m. of मय — Maya)
 
@@ -135,7 +135,7 @@ Eight thousand Rākṣasas named Kiṅkaras, commanded by Maya, guarded and bore
 
 **Translation:** Eight thousand Rākṣasas named Kiṅkaras, commanded there by Maya, continually guarded and bore up that assembly hall—
 
-**What happens:** Eight thousand Rākṣasas named Kiṅkaras, commanded there by Maya, continually guarded and bore up that assembly hall.
+**What happens:** Eight thousand Kiṅkara Rākṣasas under Maya's command ceaselessly guarded and supported the hall —
 
 **Word-by-word:** ताम् (acc. sg. f. of तद् — her, that hall) · स्म (indecl. — continually) · तत्र (indecl. — there) · मयेन (instr. sg. m. of मय — by Maya) · उक्ताः (nom. pl. m. of उक्त, pp. — commanded) · रक्षन्ति (pres. 3 pl. of √रक्ष् — they guard) · च (indecl. — and) · वहन्ति (pres. 3 pl. of √वह् — they bear up) · च (indecl. — and) · सभाम् (acc. sg. f. of सभा — hall) · अष्टौ (nom. pl. n. of अष्टन् — eight) · सहस्राणि (nom. pl. n. of सहस्र — thousands) · किङ्कराः (nom. pl. m. of किङ्कर — Kiṅkaras) · नाम (indecl. — named) · राक्षसाः (nom. pl. m. of राक्षस — Rākṣasas)
 
@@ -143,7 +143,7 @@ Eight thousand Rākṣasas named Kiṅkaras, commanded by Maya, guarded and bore
 
 **Translation:** Fierce rangers of the sky, huge of frame and mighty in strength, red-eyed and tawny-eyed, shell-eared, and terrible strikers.
 
-**What happens:** Fierce rangers of the sky, huge of frame and mighty in strength — red-eyed and tawny-eyed, shell-eared, and terrible strikers.
+**What happens:** fierce sky-rangers, huge and mighty, red- and tawny-eyed, shell-eared, terrible strikers.
 
 **Word-by-word:** अन्तरिक्षचराः (nom. pl. m. of अन्तरिक्षचर — rangers of the sky) · घोराः (nom. pl. m. of घोर — fierce) · महाकायाः (nom. pl. m. of महाकाय — huge of frame) · महाबलाः (nom. pl. m. of महाबल — mighty in strength) · रक्ताक्षाः (nom. pl. m. of रक्ताक्ष — red-eyed) · पिङ्गलाक्षाः (nom. pl. m. of पिङ्गलाक्ष — tawny-eyed) · च (indecl. — and) · शुक्तिकर्णाः (nom. pl. m. of शुक्तिकर्ण — shell-eared) · प्रहारिणः (nom. pl. m. of प्रहारिन् — strikers)
 
@@ -151,7 +151,7 @@ Eight thousand Rākṣasas named Kiṅkaras, commanded by Maya, guarded and bore
 
 **Translation:** Within that assembly hall Maya fashioned an unrivalled lotus pool, overspread with leaves of cat’s-eye gem and gleaming with golden lotuses upon jeweled stalks—
 
-**What happens:** Within that assembly hall Maya fashioned an unrivalled lotus pool, overspread with leaves of cat's-eye gem and gleaming with golden lotuses upon jeweled stalks.
+**What happens:** Inside, Maya made an unrivalled lotus pool spread with cat's-eye gem leaves and golden lotuses gleaming on jewelled stalks —
 
 **Word-by-word:** तस्याम् (loc. sg. f. of तद् — in that) · सभायाम् (loc. sg. f. of सभा — in the hall) · नलिनीम् (acc. sg. f. of नलिनी — lotus pool) · चकार (perfect 3 sg. of √कृ — fashioned) · अप्रतिमाम् (acc. sg. f. of अप्रतिमा — unrivalled) · मयः (nom. sg. m. of मय — Maya) · वैदूर्यपत्रवितताम् (acc. sg. f. of वैदूर्यपत्रवितता — overspread with cat's-eye leaves) · मणिनालमयाम्बुजाम् (acc. sg. f. of मणिनालमयाम्बुजा — with jeweled-stalk lotuses)
 
@@ -159,7 +159,7 @@ Eight thousand Rākṣasas named Kiṅkaras, commanded by Maya, guarded and bore
 
 **Translation:** Abounding in ruby-red fragrant lotuses, alive with varied flocks of birds, bright with full-blown blooms and tortoises and fishes of gold, fitted with lovely crystal steps and crystal-clear, mudless water,
 
-**What happens:** Abounding in ruby-red fragrant lotuses, alive with varied flocks of birds, bright with full-blown blooms and tortoises and fishes of gold, fitted with lovely crystal steps and mudless, auspicious water.
+**What happens:** ruby-red fragrant lotuses in plenty, varied flocks of birds, full-blown blooms, tortoises and fish of gold, fine crystal steps, and clear, mud-free water,
 
 **Word-by-word:** पद्मसौगन्धिकवतीम् (printed पद्मसौगन्धिकवतीं, read पद्मसौगन्धिकवतीम्; acc. sg. f. of पद्मसौगन्धिकवती — abounding in ruby-red fragrant lotuses) · नानाद्विजगणायुताम् (printed नानाद्धिजगणायुताम्, read नानाद्विजगणायुताम्; acc. sg. f. of नानाद्विजगणायुता — alive with varied bird-flocks) · पुष्पितैः (instr. pl. n. of पुष्पित — with full-blown) · पङ्कजैः (instr. pl. n. of पङ्कज — lotuses) · चित्राम् (acc. sg. f. of चित्रा — varied) · कूर्मैः (printed कूरैः, read कूर्मैः; instr. pl. m. of कूर्म — with tortoises) · मत्स्यैः (printed मत्स्यैश्च, read मत्स्यैः; instr. pl. m. of मत्स्य — with fishes) · च (indecl. — and) · काञ्चनैः (instr. pl. m. of काञ्चन — of gold) · चित्रस्फटिकसोपानाम् (acc. sg. f. of चित्रस्फटिकसोपाना — with lovely crystal steps) · निष्पङ्कसलिलाम् (acc. sg. f. of निष्पङ्कसलिला — of mudless water) · शुभाम् (acc. sg. f. of शुभा — auspicious)
 
@@ -167,7 +167,7 @@ Eight thousand Rākṣasas named Kiṅkaras, commanded by Maya, guarded and bore
 
 **Translation:** Rippled gently by soft breezes, scattered with pearl-like drops of spray, and bordered all around with raised terraces bound by massive slabs of precious gem.
 
-**What happens:** Rippled gently by soft breezes, scattered with pearl-like drops of spray, and bordered all around with raised terraces bound by massive slabs of precious gem.
+**What happens:** soft breezes rippling it gently, pearl-like spray scattered over it, raised terraces all around bound with massive slabs of precious gem.
 
 **Word-by-word:** मन्दानिलसमुद्धूताम् (printed मन्दानिलसमु्द्धूतां, read मन्दानिलसमुद्धूताम्; acc. sg. f. of मन्दानिलसमुद्धूता — rippled by soft breezes) · मुक्ताबिन्दुभिः (instr. pl. m. of मुक्ताबिन्दु — with pearl-drops) · आचिताम् (acc. sg. f. of आचिता — scattered) · महामणिशिलापट्टबद्धपर्यन्तवेदिकाम् (printed महामणिशिलापट्टब्द्धपर्यन्तवेदिकाम्, read महामणिशिलापट्टबद्धपर्यन्तवेदिकाम्; acc. sg. f. of महामणिशिलापट्टबद्धपर्यन्तवेदिका — with edge-terraces bound by great gem-slabs)
 
@@ -185,7 +185,7 @@ Certain visiting kings, even gazing straight at the gem-inlaid pool, failed to r
 
 **Translation:** Coming upon that pool inlaid with gems and jewels, certain visiting kings—even while gazing straight at it— failed to recognize it as water, and fell straightway in through bewilderment.
 
-**What happens:** Coming upon that pool inlaid with gems and jewels, certain visiting kings — even while gazing straight at it — failed to recognize it as water, and fell straightway in through bewilderment.
+**What happens:** Some visiting kings, coming on the gem-inlaid pool, stared straight at it yet failed to see water, and tumbled in bewildered.
 
 **Word-by-word:** मणिरत्नचिताम् (acc. sg. f. of मणिरत्नचिता — inlaid with gems and jewels) · ताम् (acc. sg. f. of तद् — that) · तु (indecl. — but indeed) · केचित् (nom. pl. m. of कश्चित् — certain) · अभ्येत्य (gerund of अभि-√इ — having come upon) · पार्थिवाः (nom. pl. m. of पार्थिव — kings) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; gerund of √दृश् — having seen) · अपि (indecl. — even) · न (indecl. — not) · अभ्यजानन्त (imperfect 3 pl. of अभि-√ज्ञा — they recognized) · ते (nom. pl. m. of तद् — they) · अज्ञानात् (abl. sg. n. of अज्ञान — through not-knowing) · प्रपतन्ति (pres. 3 pl. of प्र-√पत् — they fall in) · उत (indecl. — straightway)
 
@@ -193,7 +193,7 @@ Certain visiting kings, even gazing straight at the gem-inlaid pool, failed to r
 
 **Translation:** Surrounding that assembly hall on every side stood mighty trees ever in blossom, of varied kinds, gently swaying, cool-shaded, and enchanting to the heart,
 
-**What happens:** Surrounding that assembly hall on every side stood mighty trees ever in blossom, of varied kinds, gently swaying, cool-shaded, and enchanting to the heart.
+**What happens:** Mighty blossoming trees of many kinds surrounded the hall everywhere, swaying gently, cool-shaded, heart-enchanting,
 
 **Word-by-word:** ताम् (acc. sg. f. of तद् — that) · सभाम् (acc. sg. f. of सभा — hall) · अभितः (indecl. — on every side) · नित्यम् (indecl. — ever) · पुष्पवन्तः (nom. pl. m. of पुष्पवत् — blossoming) · महाद्रुमाः (printed महाद्वुमाः, read महाद्रुमाः; nom. pl. m. of महाद्रुम — mighty trees) · आसन् (imperfect 3 pl. of √अस् — stood) · नानाविधाः (nom. pl. m. of नानाविध — of varied kinds) · लोलाः (nom. pl. m. of लोल — gently swaying) · शीतच्छायाः (nom. pl. m. of शीतच्छाय — cool-shaded) · मनोरमाः (nom. pl. m. of मनोरम — enchanting to the heart)
 
@@ -201,7 +201,7 @@ Certain visiting kings, even gazing straight at the gem-inlaid pool, failed to r
 
 **Translation:** Together with fragrant groves and lotus-tanks on every side, alive with swans and wild ducks and graced by pairs of _cakravāka_ birds.
 
-**What happens:** Together with fragrant groves and lotus-tanks on every side, alive with swans and wild ducks and graced by pairs of cakravāka birds.
+**What happens:** along with fragrant groves and lotus-tanks alive with swans and wild ducks and pairs of cakravāka birds.
 
 **Word-by-word:** काननानि (nom. pl. n. of कानन — groves) · सुगन्धीनि (nom. pl. n. of सुगन्धि — fragrant) · पुष्करिण्यः (nom. pl. f. of पुष्करिणी — lotus-tanks) · च (indecl. — and) · सर्वशः (indecl. — on every side) · हंसकारण्डवोपेताः (nom. pl. f. of हंसकारण्डवोपेता — with swans and wild ducks) · चक्रवाकोपशोभिताः (nom. pl. f. of चक्रवाकोपशोभिता — graced by cakravāka pairs)
 
@@ -209,7 +209,7 @@ Certain visiting kings, even gazing straight at the gem-inlaid pool, failed to r
 
 **Translation:** Gathering the sweet perfume of aquatic lotuses and terrestrial blooms from every side, gentle breezes continually waited upon the Pāṇḍavas.
 
-**What happens:** Gathering the sweet perfume of aquatic lotuses and terrestrial blooms from every side, gentle breezes continually waited upon the Pāṇḍavas.
+**What happens:** Gentle breezes served the Pāṇḍavas constantly, gathering sweet scent from aquatic lotuses and land blooms on every side.
 
 **Word-by-word:** जलजानाम् (gen. pl. n. of जलज — of water-born) · च (indecl. — and) · पद्मानाम् (gen. pl. n. of पद्म — of lotuses) · स्थलजानाम् (gen. pl. n. of स्थलज — of land-born) · च (indecl. — and) · सर्वशः (indecl. — from every side) · मारुतः (nom. sg. m. of मारुत — wind) · गन्धम् (acc. sg. m. of गन्ध — perfume) · आदाय (gerund of आ-√दा — having taken, gathering) · पाण्डवान् (acc. pl. m. of पाण्डव — the Pāṇḍavas) · स्म (indecl. — continually) · निषेवते (pres. ātm. 3 sg. of नि-√षेव् — waited upon)
 
@@ -217,7 +217,7 @@ Certain visiting kings, even gazing straight at the gem-inlaid pool, failed to r
 
 **Translation:** Having brought such an assembly hall to completion over full fourteen months, O king, Maya announced unto the King of Dharma that the work stood finished.
 
-**What happens:** Having brought such an assembly hall to completion over full fourteen months, O king, Maya announced unto the King of Dharma that the work stood finished.
+**What happens:** King, after a full fourteen months Maya told the King of Dharma the hall was complete.
 
 **Word-by-word:** ईदृशीम् (printed ईद्टशीं, read ईदृशीम्; acc. sg. f. of ईदृशी — such a) · ताम् (acc. sg. f. of तद् — that) · सभाम् (acc. sg. f. of सभा — hall) · कृत्वा (gerund of √कृ — having made) · मासैः (instr. pl. m. of मास — in months) · परिचतुर्दशैः (instr. pl. m. of परिचतुर्दश — full fourteen) · निष्ठिताम् (acc. sg. f. of निष्ठित, pp. — completed) · धर्मराजाय (dat. sg. m. of धर्मराज — unto the King of Dharma) · मयः (printed मयो, read मयः; nom. sg. m. of मय — Maya) · राजन् (voc. sg. m. of राजन् — O king) · न्यवेदयत् (imperfect 3 sg. caus. of नि-√विद् — announced)
 
@@ -235,7 +235,7 @@ The catalogue's second half shifts from scale to staff and scenery. Eight thousa
 
 ### The arc, scene by scene
 
-1. **The return and the gifts (21–25):** the hall fashioned; mace to Bhīma, Devadatta to Arjuna; beings trembling at the roar; Viśvakarman commences; gold trees after the milk-rice feast.
+1. **The return and the gifts (21–25):** the hall fashioned; mace to Bhīma, Devadatta to Arjuna; beings trembling at the roar; “that Viśvakarman” (Maya) commences; gold trees after the milk-rice feast.
 2. **The measure of splendor (26–30):** ten thousand cubits; Agni's, Sūrya's, Soma's halls; eclipsing the sun; raincloud in heaven; beyond Sudharmā and Brahmā's hall.
 3. **The garrison and the pool (31–35):** eight thousand Kiṅkaras bearing up the hall; the gem-leafed, gold-fish lotus pool with crystal steps.
 4. **The fall and the finish (36–40):** kings plunge unrecognizing into the pool; groves, tanks, cakravākas, perfume-wind; fourteen months — Maya announces completion.
@@ -244,7 +244,9 @@ The catalogue's second half shifts from scale to staff and scenery. Eight thousa
 
 **Maya** — the reporting builder. He delivers (22), fashions (21, 33), commands the garrison (31), and finally announces (40) — the file is his work-report, and in its last verse मयः stands nominative as subject of न्यवेदयत्, announcing the finished work to धर्मराजाय, to the King of Dharma in the dative.
 
-**Viśvakarman** — the divine architect invoked as finisher (23, 29): the hall is "superbly wrought by that Viśvakarman," lending heaven's own craftsman-god as guarantor of the human palace.
+**“That Viśvakarman”** — Maya's epithet, not a second architect: vv.21–24 keep Maya as subject throughout (he fashions, 21; delivers, 22), and the hall is “superbly wrought by that Viśvakarman” (23, 29) as a title for the same builder, lending heaven's craftsman-god's name as guarantor of the human palace.
+
+**Yudhiṣṭhira** — the King of Dharma (धर्मराजाय, 40) to whom Maya announces the completed work: the file's closing report is made to him, and the hall's splendour is thereafter his to use — and to be envied for.
 
 **Bhīma and Arjuna** — recipients (22): their arms arrive before their owner's hall is entered; the mace and conch are the file's first gifts, weapons preceding architecture.
 
@@ -268,12 +270,19 @@ Per-verse BORI CE mapping (chunk even_0034-0048.txt, collation notes at lines 13
 
 ### Embedding-confirmed resonances
 
-- 2.3.36 (sim 0.816) — self-resonance: visiting kings, though seeing, did not recognize the pool as water and fell straightway in.
-- 2.74.6 (sim 0.796) — the consequence: mistaking a crystal-clear pool adorned with crystal lotuses for solid ground, he tumbled straight into the water fully clothed.
-- 2.76.44 (sim 0.775) — Duryodhana's own report: mistaking a crystal-watered pool for the hall's floor, “I plunged straight into it.”
-- 2.75.9 (sim 0.779) — the Kiṅkara guard echoed: at Maya's command the fearsome Kiṅkaras bear up that hall.
-- 2.7.1 (sim 0.811) — the splendor register echoed: Indra's celestial hall radiant, “shining with the brilliance of the sun.”
+- 2.3.36 (sana sim 0.802) — "Coming upon that pool inlaid with gems and jewels, certain visiting kings—even while gazing straight at it— failed to recognize it as water, and fell straightway in through" (मणिरत्नचितां तां तु केचिदभ्येत्य पार्थिवाः। दृष्ट्रापि नाभ्यजानन्त तेऽज्ञानात्त्रपतन्त्युत ॥) — kings gazing, failed to recognize water, fell in — deceptive beauty (th. 2.3.36).
+- 2.3.40 (sana sim 0.779) — "Having brought such an assembly hall to completion over full fourteen months, O king, Maya announced unto the King of Dharma that the work stood finished." (ईद्टशीं तां सभां कृत्वा मासैः परिचतुर्दशैः। निष्ठितां धर्मराजाय मयो राजन्न्यवेदयत् ॥ ४० ॥) — fourteen months, Maya announced the work finished — report as completion (th. 2.3.40).
+- 2.1.32 (sana sim 0.793) — "Measured out on every side that enchanting hall of divine form, endowed with the graces of every season, extending ten thousand cubits in measure." (सर्वर्तुगुणसम्पन्नां दिव्यरूपां मनोरमाम्। दशकिष्कुसह्रां तां मापयामास सर्वतः ॥ ३२ ॥) — ten thousand cubits measured on every side — splendor as scale.
+- 2.11.62 (sana sim 0.786) — "“These are the assembly-halls among the gods that I have beheld in times past, O Bhārata; and among all halls in the human world, this hall of yours stands supreme above" (एता मया दृष्टपूर्वाः सभा देवेषु भारत। सभेयं मानुषे लोके सर्वश्रेष्ठतमा तव ॥ ६२ ॥) — among human halls yours stands supreme — beyond the gods' halls claimed.
+- 2.6.12 (sana sim 0.793) — "“And I shall tell you of Brahmā’s celestial assembly hall, untouched by weariness—all-formed and endowed with every object of desire, both celestial and mortal;" (ब्रह्मणश्च सभां दिव्यां कथयिष्ये गतक्कमाम्। दिव्यादिव्यैरभिप्रायैरुपेतां विश्वरूपिणीम् ॥ १२ ॥) — Brahmā's celestial hall, all-formed, every desire — the measure surpassed.
+- 2.51.44 (sana sim 0.799) — "All those gods with Brahmā entered that resplendent, auspicious assembly hall established upon the summit of Mount Meru, O Bhārata." (मेरोः शिरसि विन्यस्तां ज्वलन्तीं तां शुभां सभाम्। विविशुस्ते सुराः सर्वे ब्रह्मणा सह भारत ॥ ४४) — gods with Brahmā entered the Meru hall — the divine assembly mirrored.
+- 2.39.3 (sana sim 0.813) — "Assembled like the gods and divine seers in the hall of Brahmā, those sages of immeasurable splendor conversed animatedly during the intervals between the rites." (समेता ब्रह्मभवने देवा देवर्षयस्तथा। कर्मान्तरमुपासन्तो जजल्पुरमितौजसः ॥ ३ ॥) — sages conversing between rites like gods in Brahmā's hall — splendor as stage.
+- 2.74.19 (sana sim 0.774) — "Walking along with a distracted mind, he brooded solely upon that assembly hall and upon the matchless prosperity of the wise King of Dharma." (स तु गच्छन्ननेकाग्रः सभामेकोऽन्वचिन्तयत्। श्रियं च तामनुपमां धर्मराजस्य धीमतः ॥ १९ ॥) — brooding solely on that hall and matchless prosperity — splendor breeding envy.
 
 ### Pipeline note
 
+Bulk-judge fix (2026-12-18): recast “Viśvakarman” as Maya's epithet (not a second architect) in arc/studies and added Yudhiṣṭhira study (v.40 report recipient).
+
 Rendered 2026-12-16 (agent.render/v1, Muse Ember timed trial) from shlokas.duckdb parva=2 (store cells verbatim) + md spread Adhyayas_1_103.md pages 37–41 + OCR chunk even_0034-0048.txt (PDF pages 36–40). Census: verses 2.3.21–40, 4 verse groups, 20 blockquotes. render_extract --no-preflight: gaps none (extract 0.3 s). Glyph readings kept verbatim and noted in WbW: शङ्कु- for शङ्ख-, सर्व्तु- for सर्वर्तु-, अलङ्क्ताम् for अलङ्कृताम्, शातकुम्भमयंद्रुमा for शातकुम्भमयद्रुमा, विगतक्गुमा for विगतश्रमा, कूरैः for कूर्मैः, दृष्ट्रा for दृष्ट्वा, महाद्वुमाः for महाद्रुमाः, ईद्टशीं for ईदृशीम्, मयो for मयः. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'lotus pool illusion kings fell into water not recognized crystal floor'; 'assembly hall blazing splendor eclipsing sun radiance celestial'; 'eight thousand Kiṅkara Rākṣasas guard bear up assembly hall'); katha leg NOT used — katha index parked/stale. story_check --grammar PASS first run: coverage 100.0% (tagged 223, skipped 0), 0 grammar mismatches; blockquote-vs-store diff 0 after one verbatim fix (v34). Bulk judge A-J1 (2026-12-16): verdict FINDINGS (minor) at sha256 9cad34a95ca98ef7b18f8eecbf55b9701dc26f24d8848d71d30dadc17c3437f4 (What comes next named no next range; Maya study slip 'name in the dative' against v.40 मयः nom. / धर्मराजाय dat.; vague recension mapping without † units; calque What-happens lines); fixes applied — What comes next now names 2.4.1–20 (Kiṅkara banner-guard, Agni's chariot; verified against 2.4.1), Maya study corrected to the nominative subject, per-verse BORI mapping with † partials (vv.23, 25, 34, 35) added to header apparatus and Recension note, What-happens lines rewritten as prose.
+Echo-legacy repair 2026-12-18: paraphrased 19 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).
+Resonance refresh (2026-12-19, sana leg): 8 bullets re-verified against store; katha leg deferred pending katha-fresh.

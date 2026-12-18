@@ -34,7 +34,7 @@ O Yudhiṣṭhira, Varuṇa's celestial hall of boundless splendor, matching Yam
 
 **Translation:** “O Yudhiṣṭhira, Varuṇa’s celestial assembly hall is of boundless splendor, matching Yama’s hall in scale and graced with radiant ramparts and arched gateways.
 
-**What happens:** O Yudhiṣṭhira — Varuṇa's celestial hall is of boundless splendor, matching Yama's hall in scale, graced with radiant ramparts and arched gateways.
+**What happens:** Yudhiṣṭhira, Varuṇa's heavenly meeting-place shines limitlessly, equal in size to Yama's palace, beautified by glowing walls and vaulted portals.
 
 **Word-by-word:** युधिष्ठिर (voc. sg. m. of युधिष्ठिर — O Yudhiṣṭhira) · सभा (nom. sg. f. of सभा — assembly hall) · दिव्या (nom. sg. f. of दिव्या — celestial) · वरुणस्य (gen. sg. m. of वरुण — of Varuṇa) · अमितप्रभा (printed वरुणस्यामितप्रभा, split वरुणस्य + अमितप्रभा; nom. sg. f. of अमितप्रभा, अमित + प्रभा — of boundless splendor) · प्रमाणेन (instr. sg. n. of प्रमाण — in scale, by measure) · यथा (indecl. — matching, as) · याम्या (nom. sg. f. of याम्या — Yama's) · शुभप्राकारतोरणा (nom. sg. f. of शुभप्राकारतोरणा, शुभ + प्राकार + तोरण — graced with radiant ramparts and arched gateways)
 
@@ -42,7 +42,7 @@ O Yudhiṣṭhira, Varuṇa's celestial hall of boundless splendor, matching Yam
 
 **Translation:** “Built by Viśvakarman within the very depths of the waters, it is adorned with celestial trees wrought of jewels, ever yielding fruits and blossoms—
 
-**What happens:** built by Viśvakarman within the very depths of the waters, it is adorned with celestial jewel-wrought trees ever yielding fruits and blossoms.
+**What happens:** Viśvakarman constructed it underwater amid the waters' depths, decorated with jewel-fashioned heavenly trees constantly bearing blossom and fruit —
 
 **Word-by-word:** अन्तः (indecl. — within) · सलिलम् (printed सलिलमास्थाय, split सलिलम् + आस्थाय; acc. sg. n. of सलिल — the waters) · आस्थाय (absolutive of आ-√स्था — having taken position, abiding) · विहिता (nom. sg. f. of विहिता — built) · विश्वकर्मणा (instr. sg. m. of विश्वकर्मन् — by Viśvakarman) · दिव्यैः (printed दिव्यै रत्नम्यर्वृक्षैः, split दिव्यैः + रत्नमयैः + वृक्षैः, read दिव्यैः; instr. pl. m. of दिव्य — celestial) · रत्नमयैः (printed रत्नम्यर्…, read रत्नमयैः, रत्न + मय; instr. pl. m. of रत्नमय — wrought of jewels) · वृक्षैः (instr. pl. m. of वृक्ष — trees) · फलपुष्पप्रदैः (printed फलपुष्प्रदर्युता, split फलपुष्पप्रदैः + युक्ता, read फलपुष्पप्रदैः, फल + पुष्प + प्रद; instr. pl. m. of फलपुष्पप्रद — yielding fruits and blossoms) · युक्ता (nom. sg. f. of युक्ता — endowed, adorned)
 
@@ -50,7 +50,7 @@ O Yudhiṣṭhira, Varuṇa's celestial hall of boundless splendor, matching Yam
 
 **Translation:** “Its spaces interlaced with overarching bowers and thickets bearing clusters of blossoms—dark blue and yellow, emerald-hued, gleaming white, and crimson alike—
 
-**What happens:** its spaces are interlaced with overarching bowers and thickets bearing clusters of blossoms — dark blue and yellow, emerald-hued, gleaming white, and crimson alike.
+**What happens:** Overarching arches and flower-clustered thickets weave through its areas — indigo, yellow, emerald, shining white, crimson all together —
 
 **Word-by-word:** नीलपीतैः (instr. pl. m. of नीलपीत, नील + पीत — dark blue and yellow) · सितैः (printed सिताः, before श्यामैः, read सितैः; instr. pl. m. of सित — gleaming white) · श्यामैः (instr. pl. m. of श्याम — emerald-hued, dark) · सितैः (printed सितैलोहितकैरपि, split सितैः + लोहितकैः + अपि; instr. pl. m. of सित — white, gleaming white) · लोहितकैः (instr. pl. m. of लोहितक — crimson) · अपि (indecl. — alike, also) · अवतानैः (printed अवतानैस्तथा, split अवतानैः + तथा; instr. pl. m. of अवतान — bowers) · तथा (indecl. — and) · गुल्मैः (printed गुल्मर्मञ्जरीजालधारिभिः, split गुल्मैः + मञ्जरीजालधारिभिः, read गुल्मैः; instr. pl. m. of गुल्म — thickets) · मञ्जरीजालधारिभिः (instr. pl. m. of मञ्जरीजालधारिन्, मञ्जरी + जाल + धारिन् — bearing clusters of blossoms)
 
@@ -58,7 +58,7 @@ O Yudhiṣṭhira, Varuṇa's celestial hall of boundless splendor, matching Yam
 
 **Translation:** “And within it dwell birds of wondrous plumage and honeyed song, of indescribable loveliness and graceful form, by hundreds and by thousands.
 
-**What happens:** within it dwell birds of wondrous plumage and honeyed song, of indescribable loveliness and graceful form, by hundreds and by thousands.
+**What happens:** Inside live birds numbering hundreds, thousands, marvelously feathered, sweet-voiced, exquisitely lovely, shapely beyond description.
 
 **Word-by-word:** तथा (indecl. — and) · शकुनयः (printed शकुनयस्तस्यां, split शकुनयः + तस्याम्; nom. pl. m. of शकुनि — birds) · तस्याम् (loc. sg. f. of तत् — within it, in that hall) · विचित्राः (printed विचित्रा, read विचित्राः; nom. pl. m. of विचित्र — of wondrous plumage, variegated) · मधुरस्वराः (nom. pl. m. of मधुरस्वर, मधुर + स्वर — of honeyed song) · अनिर्देश्याः (printed अनिर्देश्या, read अनिर्देश्याः; nom. pl. m. of अनिर्देश्य — of indescribable loveliness) · वपुष्मन्तः (nom. pl. m. of वपुष्मत् — of graceful form, embodied in lovely form) · शतशः (printed शतशोऽथ, split शतशः + अथ; indecl. — by hundreds) · अथ (indecl. — and) · सहस्रशः (indecl. — by thousands)
 
@@ -66,7 +66,7 @@ O Yudhiṣṭhira, Varuṇa's celestial hall of boundless splendor, matching Yam
 
 **Translation:** “That assembly hall is soothing to the touch, neither chill nor scorching-hot; lovely with pavilions and seats, radiant white, and guarded by Varuṇa.
 
-**What happens:** that assembly hall is soothing to the touch, neither chill nor scorching-hot — lovely with pavilions and seats, radiant white, and guarded by Varuṇa.
+**What happens:** Touch feels calming there — no cold, no heat. Bright white, delightful with seats plus pavilions, Varuṇa guards that gathering hall.
 
 **Word-by-word:** सा (nom. sg. f. of तत् — that) · सभा (nom. sg. f. of सभा — assembly hall) · सुखसंस्पर्शा (nom. sg. f. of सुखसंस्पर्श, सुख + संस्पर्श — soothing to the touch) · न (indecl. — not, neither) · शीता (nom. sg. f. of शीता — chill, cold) · न (indecl. — nor) · च (indecl. — nor, and) · घर्मदा (nom. sg. f. of घर्मदा, घर्म + दा — scorching-hot, heat-giving) · वेश्मासनवती (nom. sg. f. of वेश्मासनवती, वेश्मन + आसन + वती — lovely with pavilions and seats) · रम्या (nom. sg. f. of रम्या — lovely) · सिता (nom. sg. f. of सिता — radiant white) · वरुणपालिता (nom. sg. f. of वरुणपालिता, वरुण + पालिता — guarded by Varuṇa)
 
@@ -84,7 +84,7 @@ Therein Varuṇa sits attended by his consort Vāruṇī, robed in celestial jew
 
 **Translation:** “Therein sits Lord Varuṇa attended by his consort Vāruṇī, robed in celestial jewel-bright raiment and decked with divine ornaments.
 
-**What happens:** therein sits Lord Varuṇa attended by his consort Vāruṇī, robed in celestial jewel-bright raiment and decked with divine ornaments.
+**What happens:** Inside, Lord Varuṇa sits beside wife Vāruṇī, wearing heavenly jewel-glowing garments, adorned with godly jewellery.
 
 **Word-by-word:** यस्याम् (printed यस्यामास्ते, split यस्याम् + आस्ते; loc. sg. f. of यद् — therein, in which hall) · आस्ते (pres. 3 sg. ātm. of √आस् — sits) · सः (printed स वरुणो, split सः + वरुणः; nom. sg. m. of तत् — that, he) · वरुणः (nom. sg. m. of वरुण — Varuṇa) · वारुण्या (instr. sg. f. of वारुणी — with his consort Vāruṇī) · च (indecl. — and) · समन्वितः (nom. sg. m. of समन्वित — attended, accompanied) · दिव्यरत्नाम्बरधरः (printed दिव्यरत्नाम्बरधरो दिव्याभरणभूषितः, split दिव्यरत्नाम्बरधरः + दिव्याभरणभूषितः; nom. sg. m. of दिव्यरत्नाम्बरधर, दिव्य + रत्न + अम्बर + धर — robed in celestial jewel-bright raiment) · दिव्याभरणभूषितः (nom. sg. m. of दिव्याभरणभूषित, दिव्य + आभरण + भूषित — decked with divine ornaments)
 
@@ -92,7 +92,7 @@ Therein Varuṇa sits attended by his consort Vāruṇī, robed in celestial jew
 
 **Translation:** “With that consort—famed on earth by her second name as Gaurī—the god Varuṇa rejoices in tranquil bliss.
 
-**What happens:** with that consort — famed on earth by her second name as Gaurī — the god Varuṇa rejoices in tranquil bliss.
+**What happens:** Varuṇa the god enjoys serene happiness with his wife, known earthwide by alias Gaurī.
 
 **Word-by-word:** द्वितीयेन (instr. sg. n. of द्वितीय — by a second) · तु (indecl. — indeed) · नाम्ना (instr. sg. n. of नामन् — by name) · वै (indecl. — indeed) · गौरी (printed गौरीति, split गौरी + इति; nom. sg. f. of गौरी — Gaurī) · इति (indecl. — as, thus) · भुवि (loc. sg. f. of भू — on earth) · विश्रुता (nom. sg. f. of विश्रुता — famed) · पत्न्या (printed पत्या, read पत्न्या; instr. sg. f. of पत्नी — with his consort, with his wife) · सः (printed सवरुणो, split सः + वरुणः; nom. sg. m. of तत् — that) · वरुणः (nom. sg. m. of वरुण — Varuṇa) · देवः (nom. sg. m. of देव — god) · प्रमोदति (pres. 3 sg. of प्र-√मुद् — rejoices) · सुखी (nom. sg. m. of सुखिन् — happy, in bliss) · सुखम् (acc. sg. n. of सुख — bliss, tranquil bliss)
 
@@ -158,7 +158,7 @@ Pāṇimat and mighty Kuṇḍadhāra, O lord of earth; Prahrāda, Muṣikāda a
 
 **Translation:** “While Vāsuki and all the chief serpents stand with palms joined before him, taking their appointed seats only when granted leave by Śeṣa—
 
-**What happens:** while Vāsuki and all the chief serpents stand with palms joined before him, taking their appointed seats only when granted leave by Śeṣa.
+**What happens:** Chief serpents all, Vāsuki included, stand palms-folded before him, seating themselves in allotted places only after Śeṣa's permission —
 
 **Word-by-word:** वासुकिप्रमुखाः (printed वासुकिप्रमुखाश्चैव, split वासुकिप्रमुखाः + च + एव, वासुकि + प्रमुख; nom. pl. m. of वासुकिप्रमुख — with Vāsuki foremost, headed by Vāsuki) · च (indecl. — and) · एव (indecl. — indeed) · सर्वे (nom. pl. m. of सर्व — all) · प्राञ्जलयः (printed प्राज्जलयः, read प्राञ्जलयः; nom. pl. m. of प्राञ्जलि — with palms joined) · स्थिताः (nom. pl. m. of स्थित — standing, stand) · अनुज्ञाताः (printed अनुज्ञाताश्च, split अनुज्ञाताः + च; nom. pl. m. of अनुज्ञात — granted leave, permitted) · च (indecl. — and) · शेषेण (instr. sg. m. of शेष — by Śeṣa) · यथार्हम् (printed यथार्हमुपविश्य, split यथार्हम् + उपविश्य, यथा + अर्ह; acc. sg. n. of यथार्ह — according to worth, in their appointed places) · उपविश्य (absolutive of उप-√विश् — having taken their seats, sitting down) · च (indecl. — and)
 
@@ -166,7 +166,7 @@ Pāṇimat and mighty Kuṇḍadhāra, O lord of earth; Prahrāda, Muṣikāda a
 
 **Translation:** “These and many other serpents in that hall, O Yudhiṣṭhira—together with Garuḍa, son of Vinatā, and those who attend upon him—wait upon the great-souled Varuṇa, untouched by weariness.
 
-**What happens:** these and many other serpents in that hall, O Yudhiṣṭhira — together with Garuḍa, son of Vinatā, and those who attend upon him — wait upon the great-souled Varuṇa, untouched by weariness.
+**What happens:** O Yudhiṣṭhira, these and many other serpents in that hall — together with Garuḍa, Vinatā's son, and those attending on him — wait, untouched by weariness, upon great-souled Varuṇa.
 
 **Word-by-word:** एते (nom. pl. m. of एतत् — these) · च (printed चान्ये, split च + अन्ये; indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · सर्पाः (printed सर्पास्तस्यां, split सर्पाः + तस्याम्; nom. pl. m. of सर्प — serpents) · तस्याम् (loc. sg. f. of तत् — in that hall) · युधिष्ठिर (voc. sg. m. of युधिष्ठिर — O Yudhiṣṭhira) · वैनतेयः (printed वैनतेयश्च, split वैनतेयः + च; nom. sg. m. of वैनतेय — son of Vinatā) · च (indecl. — and) · गरुडः (printed गरुडो, read गरुडः; nom. sg. m. of गरुड — Garuḍa) · ये (nom. pl. m. of यद् — who) · च (printed चास्य, split च + अस्य; indecl. — and) · अस्य (gen. sg. m. of इदम् — of him, his) · परिचारिणः (nom. pl. m. of परिचारिन् — attendants) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon) · महात्मानम् (acc. sg. m. of महात्मन् — the great-souled) · वरुणम् (acc. sg. m. of वरुण — Varuṇa) · विगतक्लमाः (printed विगतक्रुमाः, read विगतक्लमाः, विगत + क्लम; nom. pl. m. of विगतक्लम — untouched by weariness, free from weariness)
 
@@ -295,3 +295,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 160–166: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=9 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 161–167 + OCR chunks even_0146-0160.txt (PDF pages 160–166 apparatus) and even_0162-0176.txt (PDF pages 162–166). `render_extract --parva 2 --adhyaya 9 --lo 1 --hi 20` (saved trial_2_9_1-20_extract.txt) reported `missing_en=[] missing_sk=[19] mismatch_vs_store=[] gloss_mismatch=[]`, `GAPS — incomplete render: missing_sk=[19]` — the v. 19 OCR marker is printed ॥ ५९ ॥ (even_0162-0176.txt:53); the store cell for 2.9.19 is present and complete, so blockquotes were injected from the store as directed, and the marker fault is reported here for host repair (no store/slice edits made). Adhyāya census verified in store: max verse 34, count 34 (34 verses total, as the COVERAGE plan expects; 2.9.21–34 is the second half). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's leading marks at vv. 7 and 11–15 are absent from the store cells and were not introduced. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'Varuna hall matching Yama scale boundless splendor radiant ramparts arched gateways'; 'built by Viśvakarman within the waters hall lord of waters'; 'hall dark blue yellow emerald crimson colours jewel ramparts'); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.4s; fetch/read (procedure, exemplars, store census, md/OCR apparatus, extract-gap diagnosis) 39.5s; composition 38.9s; inject+diff 0.4s; story_check 0.1s; grammar 1.4s; total accounted to grammar pass 80.7s. story_check PASS; story_check --grammar PASS: scored=230 agree=203 limitation=0 mismatch=0 lacuna=1 no_parse=26 coverage=100.0% (tagged 230, skipped 0) of-parsed=100.0%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 9 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

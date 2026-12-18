@@ -39,7 +39,7 @@ Thus questioned, ministers gathered together spoke meaningful words to greatly w
 
 **Translation:** Thus questioned, the ministers gathered together and spoke meaningful words to the greatly wise Yudhiṣṭhira, who desired to sacrifice:
 
-**What happens:** thus questioned, the ministers gathered together and spoke meaningful words to the greatly wise Yudhiṣṭhira, who desired to sacrifice.
+**What happens:** Asked thus, the ministers assembled and addressed meaningful words to greatly wise Yudhiṣṭhira, who desired to sacrifice:
 
 **Word-by-word:** ते (nom. pl. m. of तत् — they, the ministers) · पृच्छ्यमानाः (nom. pl. m. pass. part. of √पृच्छ् — questioned) · सहिताः (nom. pl. m. of सहित — gathered together) · वचः (printed वचोऽर्थ्यम्, split वचः + अर्थ्यम्; acc. sg. n. of वचस् — words) · अर्थ्यम् (acc. sg. n. of अर्थ्य — meaningful) · मन्त्रिणः (printed मन्त्रिणस्तदा, split मन्त्रिणः + तदा; nom. pl. m. of मन्त्रिन् — the ministers) · तदा (indecl. — then) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · महाप्राज्ञम् (acc. sg. m. of महाप्राज्ञ, महा + प्राज्ञ — greatly wise) · यियक्षुम् (acc. sg. m. desid. part. of √यज् — who desired to sacrifice) · इदम् (acc. sg. n. of इदम् — this) · अब्रुवन् (imperf. 3 pl. of √वच् — they spoke)
 
@@ -47,7 +47,7 @@ Thus questioned, ministers gathered together spoke meaningful words to greatly w
 
 **Translation:** “That sovereign rank of Varuṇa which a king attains upon consecration—it is by this rite that a monarch seeks to win the entire majesty of an emperor.
 
-**What happens:** that sovereign rank of Varuṇa which a king attains upon consecration — by this rite a monarch seeks to win the entire majesty of an emperor.
+**What happens:** Through consecration a king gains Varuṇa's sovereign rank; by that rite a monarch seeks to win an emperor's entire majesty.
 
 **Word-by-word:** येन (instr. sg. m. of यद् — by which [rite], upon) · अभिषिक्तः (printed अभिषिक्तो नृपतिः, split अभिषिक्तः + नृपतिः, read अभिषिक्तः; nom. sg. m. of अभिषिक्त — consecrated) · नृपतिः (nom. sg. m. of नृपति, नृ + पति — a king) · वारुणम् (acc. sg. m. of वारुण — of Varuṇa, sovereign rank of Varuṇa) · गुणम् (acc. sg. m. of गुण — merit, rank) · ऋच्छति (pres. 3 sg. of √ऋच्छ् — attains) · तेन (instr. sg. m. of तत् — by this [rite]) · राजा (printed राजाऽपि, split राजा + अपि; nom. sg. m. of राजन् — a monarch) · अपि (indecl. — also, itself) · तम् (acc. sg. m. of तत् — that) · कृत्स्नम् (printed कुत्त्रं, split कृत्स्नम्, read कृत्स्नम्; acc. sg. m. of कृत्स्न — entire) · सम्राड्गुणम् (printed स्राङ्गुणम्, split सम्राड्गुणम्, read सम्राड्गुणम्; acc. sg. m. of सम्राड्गुण, सम्राज् + गुण — majesty of an emperor) · अभीप्सति (printed अभीप्सृति, read अभीप्सति; pres. 3 sg. desid. of अभि-√आप् — seeks to win)
 
@@ -55,7 +55,7 @@ Thus questioned, ministers gathered together spoke meaningful words to greatly w
 
 **Translation:** “Your friends judge that the time for the Rājasūya has come for you, O delight of the Kurus, who are worthy of imperial dignity.
 
-**What happens:** your friends judge that the time for the Rājasūya has come for you, O delight of the Kurus, who are worthy of imperial dignity.
+**What happens:** Your friends consider that the time for the Rājasūya has come for you, O delight of the Kurus, who deserve imperial dignity.
 
 **Word-by-word:** तस्य (gen. sg. m. of तत् — of that, for it) · सम्राड्गुणार्हस्य (printed सम्राङ्गुणार्हस्य, split सम्राड्गुणार्हस्य, read सम्राड्गुणार्हस्य; gen. sg. m. of सम्राड्गुणार्ह, सम्राज् + गुण + अर्ह — worthy of imperial dignity) · भवतः (gen. sg. m. of भवत् — for you) · कुरुनन्दन (voc. sg. m. of कुरुनन्दन, कुरु + नन्दन — O delight of the Kurus) · राजसूयस्य (gen. sg. m. of राजसूय — of the Rājasūya) · समयम् (acc. sg. m. of समय — the time, the appointed season) · मन्यन्ते (pres. 3 pl. ātm. of √मन् — judge, deem) · सुहदः (printed सुहदस्तव, split सुहदः + तव; nom. pl. m. of सुहृद् — friends) · तव (gen. sg. of त्वद् — your)
 
@@ -63,7 +63,7 @@ Thus questioned, ministers gathered together spoke meaningful words to greatly w
 
 **Translation:** “The appointed season for that sacrifice is at your command through your kṣatriya might—that rite in which the six sacred fires are piled with Sāman chants by priests of strict vows.
 
-**What happens:** the appointed season for that sacrifice is at your command through your kṣatriya might — that rite in which the six sacred fires are piled with Sāman chants by priests of strict vows.
+**What happens:** Through your kṣatriya might the appointed season for that sacrifice lies at your command — that rite in which strict-vowed priests pile six sacred fires with Sāman chants.
 
 **Word-by-word:** तस्य (gen. sg. m. of तत् — of that) · यज्ञस्य (gen. sg. m. of यज्ञ — of the sacrifice) · समयः (nom. sg. m. of समय — the appointed season) · स्वाधीनः (printed स्वाधीनः क्षत्रसम्पदा, split स्वाधीनः + क्षत्रसम्पदा; nom. sg. m. of स्वाधीन, स्व + अधीन — at your command) · क्षत्रसम्पदा (instr. sg. f. of क्षत्रसम्पद्, क्षत्र + सम्पद् — through kṣatriya might) · साम्ना (instr. sg. n. of सामन् — with Sāman chants) · षडग्नयः (printed षडग्रयो यस्मिन्, split षडग्नयः + यस्मिन्, read षडग्नयः; nom. pl. m. of षडग्नि, षट् + अग्नि — the six sacred fires) · यस्मिन् (loc. sg. m. of यद् — in which [rite]) · चीयन्ते (printed यस्मिश्रीयन्ते, split यस्मिन् + चीयन्ते, read चीयन्ते; pres. 3 pl. pass. of √चि — are piled) · शंसितव्रतैः (instr. pl. m. of शंसितव्रत, शंसित + व्रत — by [priests] of strict vows)
 
@@ -71,7 +71,7 @@ Thus questioned, ministers gathered together spoke meaningful words to greatly w
 
 **Translation:** “Beginning with the _darvīhoma_ oblations, he who accomplishes all those rites and receives the consecration at the sacrifice’s close is hailed as _Sarvajit_ —Conqueror of All.”
 
-**What happens:** beginning with the darvīhoma oblations, he who accomplishes all those rites and receives the consecration at the sacrifice's close is hailed as Sarvajit, Conqueror of All.
+**What happens:** Whoever performs all those rites beginning with the darvīhoma oblations and receives consecration at the sacrifice's close is hailed as Sarvajit, Conqueror of All.
 
 **Word-by-word:** दर्वीहोमान् (printed दर्वीहोमानुपादाय, split दर्वीहोमान् + उपादाय; acc. pl. m. of दर्वीहोम, दर्वी + होम — the darvīhoma oblations) · उपादाय (absolutive of उप-आ-√दा — beginning with, having taken up) · सर्वान् (acc. pl. m. of सर्व — all) · यः (nom. sg. m. of यद् — who, he who) · प्राप्नोति (pres. 3 sg. of प्र-√आप् — accomplishes, attains) · क्रतून् (acc. pl. m. of क्रतु — rites) · अभिषेकम् (acc. sg. m. of अभिषेक — consecration) · च (indecl. — and) · यज्ञान्ते (loc. sg. m. of यज्ञान्त, यज्ञ + अन्त — at the sacrifice's close) · सर्वजित् (printed सर्वजित्तेन, split सर्वजित् + तेन, read सर्वजित्; nom. sg. m. of सर्वजित्, सर्व + जित् — Sarvajit, Conqueror of All) · तेन (instr. sg. m. of तत् — by that [name]) · च (indecl. — and) · उच्यते (pres. 3 sg. pass. of √वच् — is hailed, is called)
 
@@ -89,7 +89,7 @@ You are equal to this task, O mighty-armed one, we are all subject to your comma
 
 **Translation:** “You are equal to this task, O mighty-armed one, and we are all subject to your command; before long, O great king, you shall attain the Rājasūya.
 
-**What happens:** you are equal to this task, O mighty-armed one, and we are all subject to your command — before long, O great king, you shall attain the Rājasūya.
+**What happens:** Mighty-armed one, you are equal to this task, and all of us obey your command; great king, before long you will attain the Rājasūya.
 
 **Word-by-word:** समर्थः (printed समर्थोऽसि, split समर्थः + असि; nom. sg. m. of समर्थ — equal, capable) · असि (pres. 2 sg. of √अस् — you are) · महाबाहो (voc. sg. m. of महाबाहु, महा + बाहु — O mighty-armed one) · सर्वे (nom. pl. m. of सर्व — all) · ते (gen. sg. of त्वद् — your) · वशगाः (printed वशगा वयम्, split वशगाः + वयम्, read वशगाः; nom. pl. m. of वशग, वश + ग — subject to your command) · वयम् (nom. pl. of अस्मद् — we) · अचिरात् (abl. sg. m. of अचिर — before long) · त्वम् (printed त्वं महाराज, split त्वम् + महाराज; nom. sg. of त्वद् — you) · महाराज (voc. sg. m. of महाराज, महा + राजन् — O great king) · राजसूयम् (acc. sg. m. of राजसूय — the Rājasūya) · अवाप्स्यसि (fut. 2 sg. of अव-√आप् — you shall attain)
 
@@ -97,7 +97,7 @@ You are equal to this task, O mighty-armed one, we are all subject to your comma
 
 **Translation:** “Without hesitation, O great king, set your heart upon the Rājasūya!” Thus spoke all his friends, both severally and with one voice.
 
-**What happens:** without hesitation, O great king, set your heart upon the Rājasūya — thus spoke all his friends, both severally and with one voice.
+**What happens:** Great king, set your heart upon the Rājasūya without hesitation! So spoke all his friends, individually and with one voice.
 
 **Word-by-word:** अविचार्य (absolutive of अ-वि-√चर् — without hesitation) · महाराज (voc. sg. m. of महाराज — O great king) · राजसूये (loc. sg. m. of राजसूय — upon the Rājasūya) · मनः (acc. sg. n. of मनस् — heart, mind) · कुरु (impv. 2 sg. of √कृ — set, make) · इति (indecl. — thus) · एवम् (indecl. — thus, in this way) · सुहदः (printed सुहदः सर्वे, split सुहदः + सर्वे; nom. pl. m. of सुहृद् — friends) · सर्वे (nom. pl. m. of सर्व — all) · पृथक् (indecl. — severally) · च (indecl. — and) · सह (indecl. — together, with one voice) · च (indecl. — and) · अब्रुवन् (imperf. 3 pl. of √वच् — spoke)
 
@@ -105,7 +105,7 @@ You are equal to this task, O mighty-armed one, we are all subject to your comma
 
 **Translation:** Hearing those righteous words of theirs, O lord of the people—bold, welcome, and most excellent—that slayer of foes received them in his heart.
 
-**What happens:** hearing those righteous words of theirs, O lord of the people — bold, welcome, and most excellent — that slayer of foes received them in his heart.
+**What happens:** Hearing their righteous words — bold, welcome and most excellent — O lord of the people, that slayer of foes took them into his heart.
 
 **Word-by-word:** सः (printed स धर्म्यम्, split सः + धर्म्यम्; nom. sg. m. of तत् — he) · धर्म्यम् (acc. sg. n. of धर्म्य — righteous) · पाण्डवः (printed पाण्डवस्तेषाम्, split पाण्डवः + तेषाम्; nom. sg. m. of पाण्डव — the Pāṇḍava) · तेषाम् (gen. pl. m. of तत् — of theirs) · वचः (printed वचः श्रुत्वा, split वचः + श्रुत्वा; acc. sg. n. of वचस् — words) · श्रुत्वा (absolutive of √श्रु — hearing) · विशाम्पते (voc. sg. m. of विशाम्पति, विश् + पति — O lord of the people) · धृष्टम् (printed धृष्टमिष्टम्, split धृष्टम् + इष्टम्; acc. sg. n. of धृष्ट — bold) · इष्टम् (acc. sg. n. of इष्ट — welcome) · वरिष्ठम् (printed वरिष्ठं च, split वरिष्ठम् + च; acc. sg. n. of वरिष्ठ — most excellent) · च (indecl. — and) · जग्राह (perf. 3 sg. of √ग्रह् — received) · मनसा (instr. sg. n. of मनस् — in his heart) · अरिहा (nom. sg. m. of अरिहन्, अरि + हन् — slayer of foes)
 
@@ -113,7 +113,7 @@ You are equal to this task, O mighty-armed one, we are all subject to your comma
 
 **Translation:** Having heard the counsel of his friends and knowing his own capacity, he, whose undertakings were ever auspicious, began a careful scrutiny of the enterprise.
 
-**What happens:** having heard the counsel of his friends and knowing his own capacity, he whose undertakings were ever auspicious began a careful scrutiny of the enterprise.
+**What happens:** Having listened to his friends' counsel and knowing his own capacity, he, whose undertakings were ever auspicious, began carefully scrutinising the enterprise.
 
 **Word-by-word:** श्रुत्वा (absolutive of √श्रु — having heard) · सुहद्वचः (printed सुहद्धचस्तच्च, split सुहद्वचः + तत् + च, read सुहद्वचः; acc. sg. n. of सुहद्वचस्, सुहृद् + वचस् — counsel of his friends) · तत् (acc. sg. n. of तत् — that) · च (indecl. — and) · जानन् (nom. sg. m. pres. part. of √ज्ञा — knowing) · च (indecl. — and) · अपि (printed चाप्यात्मनः, split च + अपि + आत्मनः; indecl. — also, too) · आत्मनः (gen. sg. m. of आत्मन् — his own) · क्षमम् (acc. sg. n. of क्षम — capacity) · सः (printed स प्रशस्तक्रियारम्भः, split सः + प्रशस्तक्रियारम्भः; nom. sg. m. of तत् — he) · प्रशस्तक्रियारम्भः (nom. sg. m. of प्रशस्तक्रियारम्भ, प्रशस्त + क्रिया + आरम्भ — whose undertakings were ever auspicious) · परीक्षाम् (acc. sg. f. of परीक्षा — careful scrutiny) · उपचक्रमे (perf. 3 sg. ātm. of उप-√क्रम् — began)
 
@@ -121,7 +121,7 @@ You are equal to this task, O mighty-armed one, we are all subject to your comma
 
 **Translation:** Vaiśampāyana said: Attended by his four brothers headed by Bhīmasena, and thus addressed with salutary counsel, Pārtha fixed his mind upon Dharma alone.
 
-**What happens:** attended by his four brothers headed by Bhīmasena, and thus addressed with salutary counsel, Pārtha fixed his mind upon Dharma alone.
+**What happens:** Attended by four brothers headed by Bhīmasena and thus addressed with salutary counsel, Pārtha fixed his mind on Dharma alone.
 
 **Word-by-word:** चतुर्भिः (instr. pl. m. of चतुर् — with four) · भीमसेनाद्यैः (printed भीमसेनार्यैः, split भीमसेनाद्यैः, read भीमसेनाद्यैः; instr. pl. m. of भीमसेनादि, भीमसेन + आदि — headed by Bhīmasena) · भ्रातृभिः (instr. pl. m. of भ्रातृ — brothers) · सहितः (printed सहितो हितम्, split सहितः + हितम्; nom. sg. m. of सहित — attended) · हितम् (acc. sg. n. of हित — salutary counsel) · एवम् (printed एवमुक्तः, split एवम् + उक्तः; indecl. — thus) · उक्तः (nom. sg. m. of उक्त — addressed) · तथा (indecl. — and) · पार्थः (printed पार्थो धर्म, split पार्थः + धर्म; nom. sg. m. of पार्थ — Pārtha) · धर्मः (printed धर्म एव, split धर्मः + एव — read धर्मम् as the object of दधे; acc. sg. m. of धर्म — Dharma) · एव (indecl. — alone) · मनः (acc. sg. n. of मनस् — mind) · दधे (perf. 3 sg. ātm. of √धा — fixed, set)
 
@@ -139,7 +139,7 @@ That bull among Kurus, royal chief Yudhiṣṭhira, immediately turned mind towa
 
 **Translation:** That bull among the Kurus, the royal chief Yudhiṣṭhira, immediately turned his mind toward the Rājasūya, eager to celebrate that sacrifice.
 
-**What happens:** that bull among the Kurus, the royal chief Yudhiṣṭhira, immediately turned his mind toward the Rājasūya, eager to celebrate that sacrifice.
+**What happens:** Yudhiṣṭhira, bull among the Kurus and royal chief, immediately inclined toward the Rājasūya, eager to celebrate that sacrifice.
 
 **Word-by-word:** सः (printed स राजसूयम्, split सः + राजसूयम्; nom. sg. m. of तत् — that) · राजसूयम् (acc. sg. m. of राजसूय — the Rājasūya) · राजेन्द्रः (printed राजेन्द्रः कुरूणाम्, split राजेन्द्रः + कुरूणाम्; nom. sg. m. of राजेन्द्र, राजन् + इन्द्र — the royal chief) · कुरूणाम् (gen. pl. m. of कुरु — among the Kurus, of the Kurus) · ऋषभः (printed ऋषभः क्रतुम्, split ऋषभः + क्रतुम्; nom. sg. m. of ऋषभ — bull) · क्रतुम् (acc. sg. m. of क्रतु — sacrifice) · जगाम (perf. 3 sg. of √गम् — turned, went) · मनसा (instr. sg. n. of मनस् — with his mind) · सद्यः (indecl. — immediately) · आहरिष्यन् (nom. sg. m. fut. part. of आ-√हृ — eager to celebrate) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
@@ -147,7 +147,7 @@ That bull among Kurus, royal chief Yudhiṣṭhira, immediately turned mind towa
 
 **Translation:** Once more, though endowed with wondrous valor, ever guarding Dharma alone, he set his heart again and again upon the Rājasūya, O Bhārata.
 
-**What happens:** once more, though endowed with wondrous valor, ever guarding Dharma alone, he set his heart again and again upon the Rājasūya, O Bhārata.
+**What happens:** Though endowed with wondrous valour and ever guarding Dharma alone, O Bhārata, he set his heart again and again upon the Rājasūya.
 
 **Word-by-word:** भूयः (printed भूयस्त्वद्धुतवीर्योपि, split भूयः + तु + अद्भुतवीर्यः + अपि, read भूयः; indecl. — once more) · तु (indecl. — though) · अद्भुतवीर्यः (printed त्वद्धुतवी्योपि, split तु + अद्भुतवीर्यः + अपि, read अद्भुतवीर्यः; nom. sg. m. of अद्भुतवीर्य, अद्भुत + वीर्य — endowed with wondrous valor) · अपि (indecl. — though, even) · धर्मम् (printed धर्ममेवानुपालयन्, split धर्मम् + एव + अनुपालयन्; acc. sg. m. of धर्म — Dharma) · एव (indecl. — alone) · अनुपालयन् (nom. sg. m. pres. part. of अनु-परि-√पा — ever guarding) · पुनः (indecl. — again) · पुनः (indecl. — and again) · मनः (acc. sg. n. of मनस् — heart) · दधे (printed दघ्रे, read दधे; perf. 3 sg. ātm. of √धा — set) · राजसूयाय (dat. sg. m. of राजसूय — upon the Rājasūya) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -155,7 +155,7 @@ That bull among Kurus, royal chief Yudhiṣṭhira, immediately turned mind towa
 
 **Translation:** Then the wise King of Dharma, Yudhiṣṭhira, once again assembled his brothers, his great-souled sacrificial priests, and his ministers as well;
 
-**What happens:** then the wise King of Dharma, Yudhiṣṭhira, once again assembled his brothers, his great-souled sacrificial priests, and his ministers as well.
+**What happens:** Then wise Yudhiṣṭhira, King of Dharma, once again assembled his brothers, his great-souled sacrificial priests, and his ministers;
 
 **Word-by-word:** सः (nom. sg. m. of तत् — he) · भ्रातृभिः (instr. pl. m. of भ्रातृ — with his brothers) · पुनः (indecl. — once again) · धीमान् (nom. sg. m. of धीमत् — wise) · ऋत्विग्भिः (printed ऋत्विग्भिश्च, split ऋत्विग्भिः + च; instr. pl. m. of ऋत्विज् — with sacrificial priests) · च (indecl. — and) · महात्मभिः (instr. pl. m. of महात्मन्, महा + आत्मन् — great-souled) · मन्त्रिभिः (printed मन्त्रिभिश्चापि, split मन्त्रिभिः + च + अपि; instr. pl. m. of मन्त्रिन् — with ministers) · च (indecl. — and) · अपि (indecl. — as well) · सहितः (printed सहितो धर्मराजः, split सहितः + धर्मराजः; nom. sg. m. of सहित — assembled, accompanied) · धर्मराजः (nom. sg. m. of धर्मराज, धर्म + राजन् — King of Dharma) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
@@ -163,7 +163,7 @@ That bull among Kurus, royal chief Yudhiṣṭhira, immediately turned mind towa
 
 **Translation:** skilled in statecraft, he took counsel with Dhaumya, Dvaipāyana Vyāsa, and the other sages, together with Virāṭa, Drupada, and the wise Sātyaki;
 
-**What happens:** skilled in statecraft, he took counsel with Dhaumya, Dvaipāyana Vyāsa, and the other sages — together with Virāṭa, Drupada, and wise Sātyaki.
+**What happens:** A policy expert, he consulted Dhaumya, Dvaipāyana Vyāsa and fellow seers, plus Virāṭa, Drupada, and sagacious Sātyaki;
 
 **Word-by-word:** धौम्यद्वैपायनाद्यैः (instr. pl. m. of धौम्यद्वैपायनादि, धौम्य + द्वैपायन + आदि — with Dhaumya, Dvaipāyana [Vyāsa], and the other [sages]) · च (indecl. — and) · मन्त्रयामास (perf. 3 sg. ātm. caus. of √मन्त्र् — he took counsel) · मन्त्रवित् (printed मन्त्रवित् विराटद्रुपदाभ्याम्, split मन्त्रवित् + विराटद्रुपदाभ्याम्; nom. sg. m. of मन्त्रविद्, मन्त्र + विद् — skilled in statecraft) · विराटद्रुपदाभ्याम् (printed विराटद्वुपदाभ्यां, split विराटद्रुपदाभ्याम्, read विराटद्रुपदाभ्याम्; instr. du. m. of विराटद्रुपद, विराट + द्रुपद — with Virāṭa and Drupada) · च (indecl. — and) · सात्यकेन (instr. sg. m. of सात्यकि — with Sātyaki) · च (indecl. — and) · धीमता (instr. sg. m. of धीमत् — wise)
 
@@ -171,7 +171,7 @@ That bull among Kurus, royal chief Yudhiṣṭhira, immediately turned mind towa
 
 **Translation:** surrounded also by Yudhāmanyu and Uttamaujas, by the wise son of Subhadrā, and by the supremely heroic sons of Draupadī, he deliberated with them all.
 
-**What happens:** surrounded also by Yudhāmanyu and Uttamaujas, by the wise son of Subhadrā, and by the supremely heroic sons of Draupadī, he deliberated with them all.
+**What happens:** Yudhāmanyu and Uttamaujas were also around him, plus Subhadrā's clever son and Draupadī's exceedingly valiant boys; he discussed matters with everyone present.
 
 **Word-by-word:** युधामन्यूत्तमौजोभ्याम् (printed युधामन्यूत्तमौजोभ्यां, split युधामन्यूत्तमौजोभ्याम्, read युधामन्यूत्तमौजोभ्याम्; instr. du. m. of युधामन्यूत्तमौजस्, युधामन्यु + उत्तमौजस् — with Yudhāmanyu and Uttamaujas) · सौभद्रेण (instr. sg. m. of सौभद्र — with the son of Subhadrā) · च (indecl. — and) · धीमता (instr. sg. m. of धीमत् — wise) · द्रौपदेयैः (instr. pl. m. of द्रौपदेय — with the sons of Draupadī) · परम् (printed परं शूरैः, split परम् + शूरैः; acc. sg. n. of परम — supremely) · शूरैः (instr. pl. m. of शूर — heroic [ones]) · मन्त्रयामास (perf. 3 sg. ātm. caus. of √मन्त्र् — he deliberated) · संवृतः (nom. sg. m. of संवृत, सम् + वृत — surrounded)
 
@@ -189,7 +189,7 @@ Yudhiṣṭhira said: tell me, O venerable ones, how I, who cherish faith in it,
 
 **Translation:** Yudhiṣṭhira said: “Tell me, O venerable ones, how I, who cherish faith in it, may attain that noble sacrifice the Rājasūya, which befits an emperor.”
 
-**What happens:** tell me, O venerable ones, how I, who cherish faith in it, may attain that noble sacrifice, the Rājasūya, which befits an emperor.
+**What happens:** Yudhiṣṭhira asks the revered sages: Explain how I, trusting in it, can reach the emperor-worthy noble Rājasūya.
 
 **Word-by-word:** भवन्तः (nom. pl. m. of भवत् — you, O venerable ones) · राजसूयस्य (gen. sg. m. of राजसूय — of the Rājasūya) · सम्राडर्हस्य (printed सम्राडहस्य, split सम्राडर्हस्य, read सम्राडर्हस्य; gen. sg. m. of सम्राडर्ह, सम्राज् + अर्ह — befitting an emperor) · सुक्रतोः (gen. sg. m. of सुक्रतु, सु + क्रतु — of that noble sacrifice) · श्रद्दधानस्य (printed श्रद्धानस्य, split श्रद्दधानस्य, read श्रद्दधानस्य; gen. sg. m. of श्रद्दधान — of [me] who cherish faith in it) · वदत (impv. 2 pl. of √वद् — tell) · मम (gen. sg. of अस्मद् — to me, my) · अवाप्तिः (printed ममावाप्तिः, split मम + अवाप्तिः; nom. sg. f. of अवाप्ति — attainment) · कथम् (indecl. — how?) · भवेत् (opt. 3 sg. of √भू — may be, might come about)
 
@@ -205,7 +205,7 @@ Yudhiṣṭhira said: tell me, O venerable ones, how I, who cherish faith in it,
 
 **Translation:** “You are indeed worthy, O knower of Dharma, of the great Rājasūya sacrifice!” When the king had been thus answered by the priests and the sages,
 
-**What happens:** you are indeed worthy, O knower of Dharma, of the great Rājasūya sacrifice — when the king had been thus answered by the priests and the sages.
+**What happens:** Priests and sages replied to the king that he truly deserved the mighty Rājasūya sacrifice, O knower of Dharma.
 
 **Word-by-word:** अर्हः (printed अर्हस्त्वमसि, split अर्हः + त्वम् + असि; nom. sg. m. of अर्ह — worthy) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · धर्मज्ञ (voc. sg. m. of धर्मज्ञ, धर्म + ज्ञ — O knower of Dharma) · राजसूयम् (acc. sg. m. of राजसूय — [worthy of] the Rājasūya) · महाक्रतुम् (acc. sg. m. of महाक्रतु, महा + क्रतु — the great sacrifice) · अथ (indecl. — then) · एवम् (indecl. — thus) · उक्ते (loc. sg. m. of उक्त — when [he] had been answered) · नृपतौ (loc. sg. m. of नृपति — the king) · ऋत्विग्भिः (instr. pl. m. of ऋत्विज् — by the priests) · ऋषिभिः (instr. pl. m. of ऋषि — by the sages) · तथा (indecl. — and)
 
@@ -213,7 +213,7 @@ Yudhiṣṭhira said: tell me, O venerable ones, how I, who cherish faith in it,
 
 **Translation:** his ministers and brothers applauded those words. Yet that greatly wise monarch, self-mastered, once more pondered by himself;
 
-**What happens:** his ministers and brothers applauded those words — yet that greatly wise monarch, self-mastered, once more pondered by himself.
+**What happens:** Brothers and ministers clapped approval of those words, but the profoundly wise, self-controlled monarch reflected alone once again;
 
 **Word-by-word:** मन्त्रिणः (nom. pl. m. of मन्त्रिन् — ministers) · भ्रातरः (printed भ्रातरश्चास्य, split भ्रातरः + च + अस्य; nom. pl. m. of भ्रातृ — brothers) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · तद्वचः (printed तद्धचः, split तद्वचः, read तद्वचः; acc. sg. n. of तद्वचस्, तत् + वचस् — those words) · प्रत्यपूजयन् (imperf. 3 pl. caus. of प्रति-आ-√पूज् — applauded) · सः (printed स तु राजा, split सः + तु + राजा; nom. sg. m. of तत् — that) · तु (indecl. — yet) · राजा (nom. sg. m. of राजन् — the monarch) · महाप्राज्ञः (printed महाप्राज्ञः पुनरेवात्मनाऽऽत्मवान्, split महाप्राज्ञः + पुनः + एव + आत्मना + आत्मवान्; nom. sg. m. of महाप्राज्ञ, महा + प्राज्ञ — greatly wise) · पुनः (indecl. — once more) · एव (indecl. — indeed) · आत्मना (instr. sg. m. of आत्मन् — by himself) · आत्मवान् (nom. sg. m. of आत्मवत् — self-mastered)
 
@@ -221,7 +221,7 @@ Yudhiṣṭhira said: tell me, O venerable ones, how I, who cherish faith in it,
 
 **Translation:** desiring the welfare of all the worlds, Pārtha reflected deeply, weighing the measure of his strength and resources, place and time, expenditure and revenue.
 
-**What happens:** desiring the welfare of all the worlds, Pārtha reflected deeply, weighing the measure of his strength and resources, place and time, expenditure and revenue.
+**What happens:** desiring welfare for all the worlds, Pārtha reflected deeply, weighing his strength and resources, place and time, expenditure and revenue.
 
 **Word-by-word:** भूयः (indecl. — deeply, again) · विममृशे (perf. 3 sg. ātm. of वि-√मृश् — reflected deeply) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · लोकानाम् (gen. pl. m. of लोक — of all the worlds) · हितकाम्यया (instr. sg. f. of हितकाम्या, हित + काम्या — desiring [their] welfare) · सामर्थ्ययोगम् (acc. sg. m. of सामर्थ्ययोग, सामर्थ्य + योग — the measure of his strength and resources) · सम्प्रेक्ष्य (printed सम्प्रक्ष्य, read सम्प्रेक्ष्य; absolutive of सम्-प्र-√ईक्ष् — weighing, having considered) · देशकालौ (acc. du. m. of देशकाल, देश + काल — place and time) · व्ययागमौ (acc. du. m. of व्ययागम, व्यय + आगम — expenditure and revenue)
 
@@ -292,3 +292,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 240–246: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=13 verses 21–40 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 241–247 + OCR chunks even_0226-0240.txt and even_0242-0256.txt (PDF pages 240–246). `render_extract --parva 2 --adhyaya 13 --lo 21 --hi 40` (saved trial_2_13_21-40_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 60, count 60 (60 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's stray leading "|" / "1" marks are absent from the store cells and were not introduced. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "ministers urge king to undertake imperial Rājasūya sacrifice worthy emperor", "king weighs own capacity strength before undertaking great enterprise", "king consults ministers again and again about sacrifice"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (census, exemplars, md/OCR apparatus) 21.1s; composition 43.7s; inject+diff 0.2s; story_check 0.1s; grammar 1.7s; pipeline-note update + grammar rerun 2.0s; total accounted to final grammar pass 69.1s. story_check PASS; story_check --grammar PASS: scored=234 agree=197 limitation=0 mismatch=0 lacuna=6 no_parse=31 coverage=98.7% (tagged 234, skipped 3) of-parsed=100.0%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 19 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

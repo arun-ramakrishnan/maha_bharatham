@@ -29,7 +29,7 @@ Janamejaya's wherefore-sworn-foes, how-Mādhava-overcome (1 †); who Kaṃsa to
 
 **Translation:** _Janamejaya spoke:_ “Wherefore were those two—Kṛṣṇa and the lord of Magadha—sworn foes? And how was Mādhava overcome in battle by Jarāsandha?
 
-**What happens:** Janamejaya spoke — wherefore were those two sworn foes, Kṛṣṇa and the Magadha [lord]? And how was Mādhava overcome by Jarāsandha in battle ( †)?
+**What happens:** Janamejaya asks why Kṛṣṇa and Magadha's lord were sworn enemies, and how Jarāsandha defeated Mādhava in battle.
 
 **Word-by-word:**
 किमर्थम् (adv. acc. sg. n. of किमर्थ, किम् + अर्थ — wherefore, for what reason) · वैरिणौ (nom. du. m. of वैरिन् — sworn foes) · आस्ताम् (imperf. 3 du. of √अस् — were) · उभौ (nom. du. m. of उभ — both) · तौ (nom. du. m. of तद् — those two) · कृष्णमागधौ (nom. du. m. of कृष्णमागध, कृष्ण + मागध — Kṛṣṇa and the lord of Magadha) · कथम् (indecl. — how) · च (indecl. — and) · निर्जितः (nom. sg. m. pp. of निर्-√जि — overcome, defeated) · सङ्क्षे (printed सङ्को, read सङ्क्षे; loc. sg. m. of सङ्क्ष — in battle, in the clash) · जरासन्धेन (instr. sg. m. of जरासन्ध — by Jarāsandha) · माधवः (nom. sg. m. of माधव — Mādhava)
@@ -89,7 +89,7 @@ For that purpose the fierce-prowess son consecrated king in Mathurā by minister
 
 **Translation:** “For that very purpose, Ugrasena’s son of fierce prowess was then consecrated king in Mathurā by the ministers.
 
-**What happens:** for that very purpose Ugrasena's son, fierce-prowess, was then in Mathurā consecrated king by the ministers ( †).
+**What happens:** For that very aim, Ugrasena's son of fierce prowess was then installed as king in Mathurā by the ministers.
 
 **Word-by-word:**
 तदर्थम् (adv. acc. sg. m. of तदर्थ, तद् + अर्थ — for that very purpose) · उग्रसेनस्य (gen. sg. m. of उग्रसेन — of Ugrasena) · मथुरायाम् (printed मधुरायां, read मथुरायाम्; loc. sg. f. of मथुरा — in Mathurā) · सुतः (nom. sg. m. of सुत — son) · तदा (indecl. — then) · अभिषिक्तः (nom. sg. m. pp. caus. of अभि-√षिच् — consecrated) · अमात्यैः (instr. pl. m. of अमात्य — by the ministers) · सः (nom. sg. m. of तद् — he) · वै (indecl. — indeed) · तीव्रपराक्रमः (nom. sg. m. of तीव्रपराक्रम, तीव्र + पराक्रम — of fierce prowess)
@@ -317,3 +317,4 @@ BORI CE mapping (OCR apparatus, even_0402-0416.txt:135,152,169,186): vv. 1–20 
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=23 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 410–423 + OCR chunk even_0402-0416.txt (PDF pages 410–424). `render_extract --parva 2 --adhyaya 23 --lo 1 --hi 20` (saved trial_2_23_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 36, count 36 (36 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunk's leading marks at vv. 1–20 are absent from the store cells and were not introduced. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "why were Kṛṣṇa and lord of Magadha sworn foes Janamejaya asks", "voice in sky eighth son shall be your death Kaṃsa Vasudeva", "woman inviolable eighth son destroy at birth bargain compact"); katha leg NOT used — katha index parked/stale. TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus, store cells) 3.7s; composition 32.7s; inject+diff 0.2s; story_check 0.1s; grammar 3.6s; label fix (जघान to perf.) + grammar rerun 6.9s; total accounted to final grammar pass 47.5s. story_check PASS; story_check --grammar PASS: scored=240 agree=205 limitation=1 mismatch=0 lacuna=3 no_parse=31 coverage=100.0% (tagged 240, skipped 0) of-parsed=99.5%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped). Bulk judge B-J5 (2026-12-16, story_render.md §8.2): verdict FINDINGS (blocking, §Themes without verse evidence) at sha256 3a40c07a…; fix applied — Themes rewritten in evidenced title+verse+quote form, gates rerun PASS at fix round.
+Echo-legacy repair 2026-12-18: paraphrased 2 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

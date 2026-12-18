@@ -34,7 +34,7 @@ Parvata, Mārkaṇḍeya, Pavitrapāṇi, Sāvarṇa, Bhāluki, Gālava (21); Ja
 
 **Translation:** the illustrious Parvata and the great sage Mārkaṇḍeya; Pavitrapāṇi, Sāvarṇa, Bhāluki, and Gālava;
 
-**What happens:** Parvata, illustrious; the great sage Mārkaṇḍeya; Pavitrapāṇi, Sāvarṇa, Bhāluki, Gālava.
+**What happens:** Among those named are illustrious Parvata and great sage Mārkaṇḍeya, plus Pavitrapāṇi, Sāvarṇa, Bhāluki, and Gālava;
 
 **Word-by-word:** पर्वतः (nom. sg. m. of पर्वत — Parvata) · च (indecl. — and) · महाभागः (nom. sg. m. of महाभाग — illustrious) · मार्कण्डेयः (nom. sg. m. of मार्कण्डेय — Mārkaṇḍeya) · महामुनिः (nom. sg. m. of महामुनि — great sage) · पवित्रपाणिः (nom. sg. m. of पवित्रपाणि — Pavitrapāṇi, "pure-handed") · सावर्णः (printed सावर्णों, read सावर्णः; nom. sg. m. of सावर्ण — Sāvarṇa) · भालुकिः (printed भालुकिर्गालवस्, split भालुकिः + गालवः; nom. sg. m. of भालुकि — Bhāluki) · गालवः (nom. sg. m. of गालव — Gālava) · तथा (indecl. — and)
 
@@ -70,7 +70,7 @@ Parvata, Mārkaṇḍeya, Pavitrapāṇi, Sāvarṇa, Bhāluki, Gālava (21); Ja
 
 **Word-by-word:** एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · वेदवेदाङ्गपारगाः (nom. pl. m. of वेदवेदाङ्गपारग — gone to the far shore of the Vedas and Vedāṅgas) · उपासते (pres. 3 pl. ātm. of उप-√आस् — they wait upon) · महात्मानम् (acc. sg. m. of महात्मन् — the high-souled) · सभायाम् (loc. sg. f. of सभा — in the hall) · ऋषिसत्तमाः (nom. pl. m. of ऋषिसत्तम — best of ṛṣis)
 
-**Imagery, sound & craft:** The list runs nineteen names through four verses and then dissolves into a summary (25): "these and many others" — the roll is deliberately open-ended, a sample of a crowd too large to name.
+**Imagery, sound & craft:** The list runs twenty-six names through four verses and then dissolves into a summary (25): "these and many others" — the roll is deliberately open-ended, a sample of a crowd too large to name.
 
 **The human moment:** "Crossed to the farther shore of the Vedas and their limbs" (25) is the file's one credential: what qualifies these men to sit in the hall is mastery of text, not arms.
 
@@ -142,7 +142,7 @@ Aṅga, Vaṅga, Sumitra, Śaibya, Sumanas of the Kirātas, the Yavana sovereign
 
 **Translation:** Cāṇūra, Devarāta, Bhoja, and Bhīmaratha; Śrutāyudha of Kaliṅga and Jayasena of Magadha;
 
-**What happens:** Cāṇūra, Devarāta, Bhoja, Bhīmaratha; Śrutāyudha, Kaliṅga's, and Jayasena of Magadha.
+**What happens:** also present are Cāṇūra, Devarāta, Bhoja, and Bhīmaratha, Kaliṅga's Śrutāyudha, and Magadha's Jayasena;
 
 **Word-by-word:** चाणूरः (nom. sg. m. of चाणूर — Cāṇūra) · देवरातः (nom. sg. m. of देवरात — Devarāta) · च (indecl. — and) · भोजः (nom. sg. m. of भोज — Bhoja) · भीमरथः (nom. sg. m. of भीमरथ — Bhīmaratha) · च (indecl. — and) · यः (nom. sg. m. of यद् — who) · श्रुतायुधः (nom. sg. m. of श्रुतायुध — Śrutāyudha) · च (indecl. — and) · कालिङ्गः (nom. sg. m. of कालिङ्ग — the Kaliṅga prince) · जयसेनः (nom. sg. m. of जयसेन — Jayasena) · च (indecl. — and) · मागधः (nom. sg. m. of मागध — the Magadha prince)
 
@@ -200,7 +200,7 @@ Aṅga, Vaṅga, Sumitra, Śaibya, Sumanas of the Kirātas, the Yavana sovereign
 
 **Translation:** Ketumān, Vasumān, and the mighty Kṛtāstra—these and many other foremost, honored Kṣatriyas—
 
-**What happens:** Ketumān, Vasumān, Kṛtāstra the mighty; these and many other kṣatriyas honored by the foremost.
+**What happens:** mighty Kṛtāstra appears with Ketumān and Vasumān — these, too, with many other foremost, honoured Kṣatriyas —
 
 **Word-by-word:** केतुमान् (nom. sg. m. of केतुमत् — Ketumān) · वसुमान् (nom. sg. m. of वसुमत् — Vasumān) · च (indecl. — and) · एव (indecl. — also) · कृतास्त्रः (printed कृताखश्च, read कृतास्त्रः; nom. sg. m. of कृतास्त्र — trained in arms) · च (indecl. — and) · महाबलः (nom. sg. m. of महाबल — mighty) · एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · क्षत्रियाः (nom. pl. m. of क्षत्रिय — Kṣatriyas) · मुख्यसंमताः (nom. pl. m. of मुख्यसंमत, pp. — honored by the foremost)
 
@@ -234,7 +234,7 @@ The last two verses break the pattern: the princes "who had resorted to Arjuna" 
 
 ### The arc, scene by scene
 
-1. **The sages finished (21–24):** nineteen more names, closing with the description "learned in dharma, steadfast, sense-mastered."
+1. **The sages finished (21–24):** twenty-six names in all, closing with the description "learned in dharma, steadfast, sense-mastered."
 2. **The open roll (25):** "these and many others" who crossed the Vedas and their limbs.
 3. **The hinge (26):** the same upāsate for sages telling tales and Kṣatriyas waiting on the king.
 4. **Kings of the frontier (27–31):** Muñjaketu to the Yavana sovereign, with the Indra–Kālakeya simile at 29.
@@ -252,7 +252,7 @@ The last two verses break the pattern: the princes "who had resorted to Arjuna" 
 
 **Muñjaketu and Vivardhana** — the glorious, righteous Kṣatriya chiefs at the head of the kings' roll (27), with Saṅgrāmajit, Durmukha and Ugrasena.
 
-**Kampana** — the mighty king of the Kambojas (28) who alone struck terror into the Yavanas (29), compared to Indra with his thunderbolt: the file's one king singled out by a deed.
+**Kampana** — the mighty Kampana (28), who alone struck terror into the Yavanas (29), compared to Indra with his thunderbolt: the file's one king singled out by a deed. (The Kamboja kingship is Kamaṭha's, named just before him at v. 28.)
 
 **Śiśupāla** — the guest who will become the antagonist. He enters without comment, mid-list, with his son and his Karūṣa lordship (35): the epic's economy of introduction.
 
@@ -262,10 +262,10 @@ The last two verses break the pattern: the princes "who had resorted to Arjuna" 
 
 ### Themes
 
-- **The hall as map:** the roster moves geographically (northwest frontier → eastern kingdoms → central clans), so the sabhā becomes a portrait of the known world.
+- **The hall as map:** the roster moves geographically (northwest frontier → eastern kingdoms → central clans), so the sabhā becomes a portrait of the known world. (2.4.27–38).
 - **Two kinds of authority:** textual mastery (the sages, 25) and martial mastery (the bowmen, 37, 40), both seated in the same room.
 - **Open-endedness of the list:** "these and many others" (25, 38) keeps the hall larger than the poem can say.
-- **Succession:** the file ends on students, not kings — the sabhā includes the generation that will inherit its quarrels.
+- **Succession:** the file ends on students, not kings — the sabhā includes the generation that will inherit its quarrels. (2.4.39–40).
 
 ### What comes next
 
@@ -277,12 +277,20 @@ Store cells are the Kumbhakonam facing-page OCR (pages 58–64, chunk even_0050-
 
 ### Embedding-confirmed resonances
 
-- 2.4.25 (sim 0.831) — self-resonance: foremost ṛṣis, crossed to the farther shore of the Vedas, wait upon the king.
-- 2.79.11 (sim 0.803) — the far-shore phrase echoed at a consecration: great seers attending with Jāmadagnya and others who had crossed to the far shore of the Vedas.
-- 2.4.29 (sim 0.756) — self-resonance: Kampana alone struck terror into the Yavanas as Indra with his thunderbolt.
-- 2.8.28 (sim 0.791) — the waited-upon roll paralleled in Yama's hall: holy royal sages wait upon Vaivasvata in his assembly hall.
-- 2.4.40 (sim 0.851) — self-resonance: young Vṛṣṇi princes under Arjuna's tutelage trained in archery in deerskin garments.
+- 2.75.2 (sana sim 0.745) — "Their manifold and supreme destiny has unfolded according to ordinance; though you tried by many expedients in the past, you could not overcome them." (विधानं विविधाकारं परं तेषां विधानतः। अनेकैरभ्युपायैश्च त्वया न शकिताः पुरा ॥ २ ॥) — echoes this file theme: The hall as map:.
+- 2.20.25 (sana sim 0.743) — "For those two great-souled lords are indeed the sovereign controllers who set every undertaking in motion— the ordainers of all deeds and realms of dharma, pleasure, and" (ईशौ हितौ महात्मानौ सर्वकार्यप्रवर्तिनौ। धर्मकामार्थलोकानां कार्याणां च प्रवर्तकौ ॥ २५ ॥) — echoes this file theme: The hall as map:.
+- 2.17.46 (sana sim 0.742) — "Then, O greatly wise one, when the appointed time arrived, both queens gave birth, O king, to two halves of a body!" (अथ काले महाप्राज्ञ यथासमयमागते। प्रजायेतामुभे राजज्शरीरशकले तदा ॥ ४६ ॥) — echoes this file theme: The hall as map:.
+- 2.8.2 (sana sim 0.742) — "“Radiant with fiery luster, O king, that assembly hall measures a hundred _yojanas_ —endowed with vast breadth and length, and greater still, O Pāṇḍava." (तैजसी सा सभा राजन्बभूव शतयोजना। विस्तारायामसम्पन्ना भूयसी चापि पाण्डव ॥ २ ॥) — echoes this file theme: The hall as map:.
+- 2.82.22 (sana sim 0.739) — "In a brief span of time, that wondrous, enchanting hall—rich with countless gems and furnished with resplendent golden seats—reached completion, and with joyful hearts" (कालेनाल्पेनाथ निष्ठां गतां तां सभां रम्यां बहुरत्नां विचित्राम्। चित्रैहैंमैरासनैरभ्युपेतामाचख्युस्ते तस्य राज्ञः प्रतीताः ॥ २२ ॥) — echoes this file theme: The hall as map:.
+- 2.6.11 (sana sim 0.737) — "“Yet I shall tell you of the assembly hall of the Lord of the Ancestors, and of wise Varuṇa, and likewise of Indra, and of him whose abode is Mount Kailāsa." (सभां तु पितृराजस्य वरुणस्य च धीमतः। कथयिष्ये तथेन्द्रस्य कैलासनिलयस्य च ॥ ११ ॥) — echoes this file theme: The hall as map:.
+- 2.37.4 (sana sim 0.734) — "Bearing abundant treasures of varied kinds, those lords of earth journeyed thither, eager to behold both the assembly hall and the Dharma-king, son of Pāṇḍu." (बहु वित्तं समादाय विविधं पार्थिवा ययुः। द्रष्टरकामाः सभां चैव धर्मराजं च पाण्डवम् ॥ ४ ॥) — echoes this file theme: The hall as map:.
+- 2.83.2 (sana sim 0.734) — "Swiftly traversing that highway, the great-minded sage reached the king’s city and entered it, honored on every side by the twice-born." (सोऽभिपत्य तदध्वानमासाद्य नृपतेः पुरम्। प्रविवेश महाबुद्धिः पूज्यमानो द्विजातिभिः ॥ २ ॥) — echoes this file theme: The hall as map:.
+- 2.8.34 (sana sim 0.733) — "“Spacious and uncrowded is that lovely hall, O Pārtha, moving at will, fashioned by Viśvakarman after practicing long austerity." (असम्बाधा हि सा पार्थ रम्या कामगमा सभा। दीर्घकालं तपस्तप्त्वा निर्मिता विश्वकर्मणा ॥ ३४ ॥) — echoes this file theme: The hall as map:.
 
 ### Pipeline note
 
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
 Rendered 2026-12-16 (agent.render/v1, DeepSeek trial) from shlokas.duckdb parva=2 adhyaya=4 verses 21–40 (store cells verbatim, blockquotes injected programmatically) Census: adhyāya 4 in store has max verse 47, count 47 (47 verses total); this file renders vv.21–40, 20 blockquotes. + md spread Adhyayas_1_103.md pages 59–65 + OCR chunk even_0050-0064.txt (PDF pages 58–64). `render_extract --no-preflight` (parva 2 refused by preflight: multi_marker 0→13 vs doc/ingest_baseline.json) reported `missing_sk=[31]`, `mismatch_vs_store=[]`: the print mis-numbers its spread's first verse ३१ as ३५, so the slicer assigned that text to 35 and left 31 empty. Two store repairs (manifest `Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json`, fixes 10–11): verse 35 replaced (old cell duplicated verse 31) with the true verse from PDF page 62 under sequence order + the chunk's own BORI collation ("v.35 matches BORI CE verbatim"); verse 29 lost stray digit debris `1 `. Versus 29 keeps its printed three-line shape (line 2 Kumbhakonam-only). Printed glyph readings kept verbatim and noted in WbW: सावर्णों, भूगुः, पैङ्को, वेणुजङ्ग, धर्मविद्धांसो, सङ्गामजिद्, द्दर्मुखश्च, वज्जधर, सहपुण्ट्रकेण, अनिरुद्र, अक्कूर, भीष्मकोऽधाकृति, कृताख, दुर्धरषा. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'Parvata Mārkaṇḍeya sages crossed far shore of the Vedas waited upon king'; 'kings Kampana struck terror Yavanas Muñjaketu roll Kṣatriyas assembly'; 'royal princes under Arjuna tutelage studied archery deerskin garments'); katha leg NOT used — katha index parked/stale. story_check --grammar PASS: coverage 100.0% (tagged 237, skipped 0), 0 mismatch, 1 recorded limitation (काक्षीवान् nom. sg. of the -vant stem काक्षीवत्; parser only offers acc. pl. of काक्षीव). Blockquote-vs-store diff 0 on the first pass (blockquotes injected from the store by script, not retyped). Bulk judge A-J2 (2026-12-16): verdict FINDINGS with 1 BLOCKING defect at sha256 0687e76295822c16c35a686ab288d623b4af7c728a2495bb0b3828420ed15d85 (What comes next wrongly made Nārada's arrival a hall-comparison question for the next adhyāya; chain lacked next-link; no explicit census line; collective character studies 'The sages' / 'The Vṛṣṇi princes'); fixes applied — What comes next rewritten to the immediate 2.4.41–47 (Vṛṣṇi tail, Gandharva singers; verified vs store 2.4.41–47) with Nārada 2.5 correctly characterised as a kingship audit, chain next-link added, census line added, character studies replaced with present named people (grouping only for the vv.22–24 ṛṣi roll, reason stated).
+Echo-legacy repair 2026-12-18: paraphrased 3 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).
+Bulk-judge fix (2026-12-18): corrected Kampana/Kamaṭha attribution and the 26-name count; added verse citations to the 'hall as map' and 'Succession' themes.

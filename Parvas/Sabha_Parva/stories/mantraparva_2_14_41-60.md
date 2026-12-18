@@ -37,7 +37,7 @@ Nor was this our judgment alone — every other king upon earth held very same c
 
 **Translation:** “Nor was this our judgment alone—every other king upon the earth held the very same conviction, O foremost of the wise.
 
-**What happens:** nor was this our judgment alone — every other king upon the earth held the very same conviction, O foremost of the wise.
+**What happens:** Wisest of men, not only we judged so — each other earthly ruler held precisely that view.
 
 **Word-by-word:** न (indecl. — nor, not) · हि (indecl. — indeed) · केवलम् (nom. sg. n. of केवल — alone) · अस्माकम् (gen. pl. of अस्मद् — our) · यावन्तः (printed यावन्तोऽन्ये, split यावन्तः + अन्ये; nom. pl. m. of यावत् — every) · अन्ये (printed यावन्तोऽन्ये च, split यावन्तः + अन्ये + च; nom. pl. m. of अन्य — other) · च (indecl. — and) · पार्थिवाः (nom. pl. m. of पार्थिव — kings) · तथा (printed तथैव, split तथा + एव; indecl. — very same, thus) · एव (indecl. — very) · तेषाम् (printed तेषामासीच्च, split तेषाम् + आसीत् + च; gen. pl. m. of तत् — of them) · आसीत् (imperf. 3 sg. of √अस् — was, held) · च (indecl. — and) · बुद्धिः (printed बुद्धिबुद्धिमतां वर, split बुद्धिः + बुद्धिमताम् + वर, read बुद्धिः; nom. sg. f. of बुद्धि — conviction, judgment) · बुद्धिमताम् (printed बुद्धिबुद्धिमतां वर, split बुद्धिः + बुद्धिमताम् + वर; gen. pl. m. of बुद्धिमत् — of the wise) · वर (voc. sg. m. of वर — O foremost)
 
@@ -45,7 +45,7 @@ Nor was this our judgment alone — every other king upon earth held very same c
 
 **Translation:** “Eighteen hair-raising battles did I give him, O king, and yet the mighty Jarāsandha was not slain.
 
-**What happens:** eighteen hair-raising battles did I give him, O king — and yet the mighty Jarāsandha was not slain.
+**What happens:** King, I gave him eighteen hair-raising battles, yet mighty Jarāsandha was not slain.
 
 **Word-by-word:** अष्टादश (nom. pl. m. of अष्टादशन् — eighteen) · मया (instr. sg. of अस्मद् — by me, I) · तस्य (gen./dat. sg. m. of तत् — to him, him) · सङ्गामाः (printed सङ्गामा रोमहर्षणाः, split सङ्गामाः + रोमहर्षणाः, read सङ्गामाः; nom. pl. m. of सङ्गाम — battles) · रोमहर्षणाः (nom. pl. m. of रोमहर्षण, रोमन् + हर्षण — hair-raising) · दत्ताः (printed दत्ता न च, split दत्ताः + न + च, read दत्ताः; nom. pl. m. of दत्त — [were] given, did I give) · न (indecl. — not) · च (indecl. — and, yet) · हतः (printed हतो राजञ्चरासन्धो, split हतः + राजन् + जरासन्धः; nom. sg. m. of हत — slain) · राजन् (printed राजञ्चरासन्धो महाबलः, split राजन् + जरासन्धः + महाबलः, read राजन्; voc. sg. m. of राजन् — O king) · जरासन्धः (printed राजञ्चरासन्धो महाबलः, split राजन् + जरासन्धः + महाबलः, read जरासन्धः; nom. sg. m. of जरासन्ध — Jarāsandha) · महाबलः (nom. sg. m. of महाबल, महा + बल — mighty)
 
@@ -53,7 +53,7 @@ Nor was this our judgment alone — every other king upon earth held very same c
 
 **Translation:** “Now there chanced to be another great king known by the name of Haṃsa, who was slain there by Balarāma in that battle of eighteen divisions.
 
-**What happens:** now there chanced to be another great king known by the name of Haṃsa, who was slain there by Balarāma in that battle of eighteen divisions.
+**What happens:** Another great king named Haṃsa also happened to be there; Balarāma slew him in that battle of eighteen divisions.
 
 **Word-by-word:** अथ (indecl. — now, then) · हंसः (printed हंस इति ख्यातः, split हंसः + इति + ख्यातः; nom. sg. m. of हंस — Haṃsa) · इति (indecl. — thus, by name) · ख्यातः (nom. sg. m. of ख्यात — known) · कश्चित् (printed कश्चिदासीन्महान्, split कश्चित् + आसीत् + महान्; nom. sg. m. of कश्चित् — a certain, another) · आसीत् (imperf. 3 sg. of √अस् — there was, chanced to be) · महान् (printed कश्चिदासीन्महान्नूपः, split कश्चित् + आसीत् + महान् + नृपः, read महान्; nom. sg. m. of महत् — great) · नृपः (printed महान्नूपः, split महान् + नृपः, read नृपः; nom. sg. m. of नृप — king) · रामेण (instr. sg. m. of राम — by Balarāma) · सः (printed स हतस्तत्र, split सः + हतः + तत्र; nom. sg. m. of तत् — he) · हतः (printed स हतस्तत्र सङ्गामेऽष्टादशावरे, split सः + हतः + तत्र + सङ्ग्रामे + अष्टादशावरे; nom. sg. m. of हत — slain) · तत्र (indecl. — there) · सङ्ग्रामे (printed सङ्गामेऽष्टादशावरे, split सङ्ग्रामे + अष्टादशावरे, read सङ्ग्रामे; loc. sg. m. of सङ्ग्राम — in that battle) · अष्टादशावरे (printed सङ्गामेऽष्टादशावरे, split सङ्ग्रामे + अष्टादशावरे; loc. sg. m. of अष्टादशावर, अष्टादश + अवर — of eighteen divisions)
 
@@ -61,7 +61,7 @@ Nor was this our judgment alone — every other king upon earth held very same c
 
 **Translation:** “Someone cried out, ‘Haṃsa is slain!’ O Bhārata; and hearing that cry, Ḍimbika plunged into the waters of the Yamunā.
 
-**What happens:** someone cried out, "Haṃsa is slain!", O Bhārata — and hearing that cry, Ḍimbika plunged into the waters of the Yamunā.
+**What happens:** Someone cried out, 'Haṃsa is slain!', O Bhārata; hearing that cry, Ḍimbika plunged into Yamunā's waters.
 
 **Word-by-word:** हतः (nom. sg. m. of हत — slain) · हंसः (printed हंस इति प्रोक्तम्, split हंसः + इति + प्रोक्तम्; nom. sg. m. of हंस — Haṃsa) · इति (indecl. — thus) · प्रोक्तम् (printed हंस इति प्रोक्तमथ, split हंसः + इति + प्रोक्तम् + अथ; nom. sg. n. of प्रोक्त — cried out, spoken) · अथ (indecl. — then) · केनापि (printed केनापि भारत, split केन + अपि + भारत; instr. sg. m. of किम् — by someone) · भारत (voc. sg. m. of भारत — O Bhārata) · तत् (printed तच्छुत्वा, split तत् + श्रुत्वा; acc. sg. n. of तत् — that [cry]) · श्रुत्वा (absolutive of √श्रु — hearing) · डिम्बिकः (printed डिबिको राजन्, split डिम्बिकः + राजन्, read डिम्बिकः; nom. sg. m. of डिम्बिक — Ḍimbika) · राजन् (voc. sg. m. of राजन् — O king) · यमुनाम्भसि (printed यमुनाम्भस्यमञ्चजत, split यमुनाम्भसि + अमञ्चत, read यमुनाम्भसि; loc. sg. n. of यमुनाम्भस्, यमुना + अम्भस् — into the waters of the Yamunā) · अमञ्चत (imperf. 3 sg. of √मञ्ज् — plunged)
 
@@ -69,7 +69,7 @@ Nor was this our judgment alone — every other king upon earth held very same c
 
 **Translation:** “‘Without Haṃsa I have no heart to live in this world!’—fixing his mind on this resolve, Ḍimbika went to his death.
 
-**What happens:** "Without Haṃsa I have no heart to live in this world!" — fixing his mind on this resolve, Ḍimbika went to his death.
+**What happens:** 'Life here without Haṃsa holds no appeal for me!' Resolute in this thought, Ḍimbika died.
 
 **Word-by-word:** विना (indecl. — without) · हंसेन (instr. sg. m. of हंस — with Haṃsa, without Haṃsa) · लोके (loc. sg. m. of लोक — in the world) · अस्मिन् (printed लोकेऽस्मिन्नाहं, split लोके + अस्मिन् + अहं, read अस्मिन्; loc. sg. m. of इदम् — in this) · अहम् (printed लोकेऽस्मिन्नाहं जीवितुम्, split लोके + अस्मिन् + अहं + जीवितुम्; nom. sg. of अस्मद् — I) · जीवितुम् (inf. of √जीव् — to live) · उत्सहे (pres. 1 sg. ātm. of उत्-√सह् — I have [heart], I am able) · इति (indecl. — thus) · एताम् (acc. sg. f. of एतत् — this) · मतिम् (acc. sg. f. of मति — resolve, mind) · आस्थाय (absolutive of आ-√स्था — fixing) · डिम्बिकः (printed डिबिको निधनं, split डिम्बिकः + निधनम्, read डिम्बिकः; nom. sg. m. of डिम्बिक — Ḍimbika) · निधनम् (acc. sg. n. of निधन — death) · गतः (nom. sg. m. of गत — went to)
 
@@ -87,7 +87,7 @@ Hearing likewise of Ḍimbika's fate, that conqueror of hostile cities, Haṃsa,
 
 **Translation:** “Hearing likewise of Ḍimbika’s fate, that conqueror of hostile cities, Haṃsa, went straightway to the Yamunā and cast himself into its waters too.
 
-**What happens:** hearing likewise of Ḍimbika's fate, that conqueror of hostile cities, Haṃsa, went straightway to the Yamunā and cast himself into its waters too.
+**What happens:** Hearing likewise of Ḍimbika's fate, city-conquering Haṃsa went straight to the Yamunā and cast himself into its waters too.
 
 **Word-by-word:** तथा (indecl. — likewise) · तु (indecl. — then) · डिम्बिकम् (printed डिबिकं श्रुत्वा, split डिम्बिकम् + श्रुत्वा, read डिम्बिकम्; acc. sg. m. of डिम्बिक — Ḍimbika) · श्रुत्वा (absolutive of √श्रु — hearing) · हंसः (nom. sg. m. of हंस — Haṃsa) · परपुरञ्जयः (printed परपुरञ्चयः, read परपुरञ्जयः; nom. sg. m. of परपुरञ्जय, पर + पुर + जय — conqueror of hostile cities) · प्रपेदे (perf. 3 sg. ātm. of प्र-√पद् — went straightway) · यमुनाम् (acc. sg. f. of यमुना — to the Yamunā) · एव (indecl. — very, itself) · सः (printed सोपि, split सः + अपि; nom. sg. m. of तत् — he) · अपि (indecl. — too) · तस्याम् (loc. sg. f. of तत् — in its [waters]) · न्यमञ्चत (imperf. 3 sg. of नि-√मञ्ज् — cast himself, plunged)
 
@@ -95,7 +95,7 @@ Hearing likewise of Ḍimbika's fate, that conqueror of hostile cities, Haṃsa,
 
 **Translation:** “When King Jarāsandha heard that those two had perished, he returned to his own city with an empty, desolate heart, O bull of the Bharatas.
 
-**What happens:** when King Jarāsandha heard that those two had perished, he returned to his own city with an empty, desolate heart, O bull of the Bharatas.
+**What happens:** Learning that both had perished, King Jarāsandha went back to his city, O bull of the Bharatas, with a desolate, hollow heart.
 
 **Word-by-word:** तौ (nom. du. m. of तत् — those two) · सः (printed तौ स राजा, split तौ + सः + राजा; nom. sg. m. of तत् — that) · राजा (printed स राजा जरासन्धः, split सः + राजा + जरासन्धः; nom. sg. m. of राजन् — King) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · श्रुत्वा (absolutive of √श्रु — when [he] heard) · च (indecl. — and) · निधनम् (acc. sg. n. of निधन — perished, [gone to] death) · गतौ (nom. du. m. of गत — gone) · पुरम् (acc. sg. n. of पुर — to [his own] city) · शून्येन (instr. sg. n. of शून्य — empty, desolate) · मनसा (instr. sg. n. of मनस् — with heart) · प्रययौ (perf. 3 sg. of प्र-√या — returned) · भरतर्षभ (voc. sg. m. of भरतर्षभ, भरत + ऋषभ — O bull of the Bharatas)
 
@@ -103,7 +103,7 @@ Hearing likewise of Ḍimbika's fate, that conqueror of hostile cities, Haṃsa,
 
 **Translation:** “Then, upon that king’s withdrawal, O slayer of foes, we all dwelt joyfully once more in Mathurā.
 
-**What happens:** then, upon that king's withdrawal, O slayer of foes, we all dwelt joyfully once more in Mathurā.
+**What happens:** Then, foe-slayer, after that king withdrew, we all lived joyfully once more in Mathurā.
 
 **Word-by-word:** ततः (indecl. — then) · वयम् (nom. pl. of अस्मद् — we) · अमित्रघ्न (printed अमित्रप्न, read अमित्रघ्न; voc. sg. m. of अमित्रघ्न, अमित्र + घ्न — O slayer of foes) · तस्मिन् (printed तस्मिन्प्रतिगते, split तस्मिन् + प्रतिगते; loc. sg. m. of तत् — upon [his] withdrawal) · प्रतिगते (loc. sg. m. of प्रतिगत — withdrawn) · नृपे (loc. sg. m. of नृप — the king [having withdrawn]) · पुनः (indecl. — once more) · आनन्दिनः (nom. pl. m. of आनन्दिन् — joyful) · सर्वे (nom. pl. m. of सर्व — all) · मथुरायाम् (printed मधुरायां, read मथुरायाम्; loc. sg. f. of मथुरा — in Mathurā) · वसामहे (pres. 1 pl. ātm. of √वस् — we dwell)
 
@@ -111,7 +111,7 @@ Hearing likewise of Ḍimbika's fate, that conqueror of hostile cities, Haṃsa,
 
 **Translation:** “But when that lotus-eyed lady, Kaṃsa’s wife and the Magadhan king’s own daughter, went to her father, stricken with grief at her husband’s doom, she kept goading him, O best of kings,
 
-**What happens:** but when that lotus-eyed lady, Kaṃsa's wife and the Magadhan king's own daughter, went to her father, stricken with grief at her husband's doom, she kept goading him, O best of kings.
+**What happens:** But lotus-eyed Kaṃsa's wife, the Magadhan king's daughter, grief-stricken at her husband's doom, went to her father and kept prodding him, O best of kings,
 
 **Word-by-word:** यदा (indecl. — when) · तु (printed यदा त्वभ्येत्य, split यदा + तु + अभ्येत्य, read तु; indecl. — but) · अभ्येत्य (absolutive of अभि-√इ — having gone to) · पितरम् (acc. sg. m. of पितृ — to [her] father) · सा (nom. sg. f. of तत् — that) · वै (indecl. — indeed) · राजीवलोचना (nom. sg. f. of राजीवलोचना, राजीव + लोचना — lotus-eyed lady) · कंसभार्या (nom. sg. f. of कंसभार्या, कंस + भार्या — Kaṃsa's wife) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · दुहिता (nom. sg. f. of दुहितृ — [his] daughter) · मागधम् (acc. sg. m. of मागध — the Magadhan [king]) · नृपम् (acc. sg. m. of नृप — king) · चोदयति (pres. 3 sg. caus. of √चुद् — she kept goading) · एव (indecl. — indeed, kept) · राजेन्द्र (voc. sg. m. of राजेन्द्र, राजन् + इन्द्र — O best of kings) · पतिव्यसनदुःखिता (nom. sg. f. of पतिव्यसनदुःखिता, पति + व्यसन + दुःखिता — stricken with grief at her husband's doom)
 
@@ -119,7 +119,7 @@ Hearing likewise of Ḍimbika's fate, that conqueror of hostile cities, Haṃsa,
 
 **Translation:** “crying again and again, ‘Slay the murderer of my husband!’ O subduer of foes. Then, O great king, we remembered that counsel we had taken before,
 
-**What happens:** crying again and again, "Slay the murderer of my husband!", O subduer of foes — then, O great king, we remembered that counsel we had taken before.
+**What happens:** Kill the man who murdered my husband! she wailed repeatedly, O subduer of foes. Then, great king, we recalled our earlier plan,
 
 **Word-by-word:** पतिघ्नम् (printed पतिघ्चं मे जहीत्येवम्, split पतिघ्नम् + मे + जहि + इति + एवम्, read पतिघ्नम्; acc. sg. m. of पतिघ्न, पति + घ्न — the murderer of [my] husband) · मे (gen. sg. of अस्मद् — my) · जहि (printed पतिघ्चं मे जहीत्येवम्, split पतिघ्नम् + मे + जहि + इति + एवम्, read जहि; impv. 2 sg. of √हन् — slay!) · इति (indecl. — thus) · एवम् (indecl. — thus, in this way) · पुनः (indecl. — again) · पुनः (indecl. — and again) · अरिन्दम (voc. sg. m. of अरिन्दम, अरि + दम — O subduer of foes) · ततः (printed ततो वयम्, split ततः + वयम्; indecl. — then) · वयम् (nom. pl. of अस्मद् — we) · महाराज (voc. sg. m. of महाराज — O great king) · तम् (acc. sg. m. of तत् — that) · मन्त्रम् (printed मन्त्र पूर्वमन्त्रितम्, split मन्त्रम् + पूर्वमन्त्रितम्; acc. sg. m. of मन्त्र — counsel) · पूर्वमन्त्रितम् (acc. sg. m. of पूर्वमन्त्रित, पूर्व + मन्त्रित — taken before)
 
@@ -137,7 +137,7 @@ Recalling [that counsel] with heavy hearts, O lord of men, withdrew; each gather
 
 **Translation:** “and recalling it with heavy hearts, O lord of men, we withdrew; each gathering up his abundant wealth,
 
-**What happens:** and recalling it with heavy hearts, O lord of men, we withdrew, each gathering up his abundant wealth.
+**What happens:** and, recalling it with heavy hearts, O lord of men, we withdrew, each gathering up plentiful wealth,
 
 **Word-by-word:** संस्मरन्तः (nom. pl. m. pres. part. of सम्-√स्मृ — recalling) · विमनसः (nom. pl. m. of विमनस्, वि + मनस् — heavy-hearted, dejected) · व्यपयाताः (nom. pl. m. of व्यपयात — withdrew) · नराधिप (voc. sg. m. of नराधिप, नर + अधिप — O lord of men) · पृथक्त्वेन (instr. sg. n. of पृथक्त्व — severally, each) · महाराज (voc. sg. m. of महाराज — O great king) · सञ्चिप्य (printed सङ्गिप्य, read सञ्चिप्य; absolutive of सम्-√चि — gathering up) · महतीम् (acc. sg. f. of महती — abundant) · श्रियं (acc. sg. f. of श्री — wealth)
 
@@ -145,7 +145,7 @@ Recalling [that counsel] with heavy hearts, O lord of men, withdrew; each gather
 
 **Translation:** “we fled in fear of him together with our sons, kinsmen, and relatives. Having thus resolved, we all betook ourselves to the western quarter.
 
-**What happens:** we fled in fear of him together with our sons, kinsmen, and relatives — having thus resolved, we all betook ourselves to the western quarter.
+**What happens:** and fled in fear of him with our sons, kinsmen and relatives. Having resolved thus, we all went to the western quarter.
 
 **Word-by-word:** पलायामः (pres. 1 pl. ātm. of पलाय् — we fled) · भयात् (abl. sg. n. of भय — in fear) · तस्य (gen. sg. m. of तत् — of him) · ससुतज्ञातिबान्धवाः (nom. pl. m. of ससुतज्ञातिबान्धव, स + सुत + ज्ञाति + बान्धव — together with our sons, kinsmen, and relatives) · इति (indecl. — thus) · सञ्चिन्त्य (absolutive of सम्-√चिन्त् — having resolved) · सर्वे (nom. pl. m. of सर्व — all) · स्म (pres. part. encl. of स्म — we were) · प्रतीचीम् (acc. sg. f. of प्रतीची — the western) · दिशम् (acc. sg. f. of दिश् — quarter) · आश्रिताः (nom. pl. m. of आश्रित — betook ourselves to, took refuge in)
 
@@ -153,7 +153,7 @@ Recalling [that counsel] with heavy hearts, O lord of men, withdrew; each gather
 
 **Translation:** “There lies the lovely city of Kuśasthalī, graced by Mount Raivataka; within it, O king, we established our new abode,
 
-**What happens:** there lies the lovely city of Kuśasthalī, graced by Mount Raivataka — within it, O king, we established our new abode.
+**What happens:** O king, there lies lovely Kuśasthalī, adorned by Mount Raivataka; within it we established our new abode,
 
 **Word-by-word:** कुशस्थलीम् (acc. sg. f. of कुशस्थली — Kuśasthalī) · पुरीम् (acc. sg. f. of पुरी — the city) · रम्याम् (acc. sg. f. of रम्य — lovely) · रैवतेन (instr. sg. m. of रैवत — by Mount Raivataka) · उपशोभिताम् (acc. sg. f. of उपशोभित — graced) · ततः (printed ततो निवेशम्, split ततः + निवेशम्; indecl. — there, then) · निवेशम् (acc. sg. m. of निवेश — abode) · तस्याम् (loc. sg. f. of तत् — within it) · च (indecl. — and) · कृतवन्तः (nom. pl. m. perf. part. of √कृ — established, made) · वयम् (nom. pl. of अस्मद् — we) · नृप (voc. sg. m. of नृप — O king)
 
@@ -161,7 +161,7 @@ Recalling [that counsel] with heavy hearts, O lord of men, withdrew; each gather
 
 **Translation:** “and restored its fortifications so thoroughly that even the gods could scarce assail it—a stronghold from which even the women could fight, to say nothing of the great Vṛṣṇi chariot-warriors!
 
-**What happens:** and restored its fortifications so thoroughly that even the gods could scarce assail it — a stronghold from which even the women could fight, to say nothing of the great Vṛṣṇi chariot-warriors.
+**What happens:** restoring its fortifications so thoroughly that even the gods could scarce assail it — a stronghold from which even the women could fight, not to mention the great Vṛṣṇi chariot-warriors!
 
 **Word-by-word:** तथा (indecl. — so thoroughly, thus) · एव (indecl. — even) · दुर्गसंस्कारम् (acc. sg. m. of दुर्गसंस्कार, दुर्ग + संस्कार — restoration of fortifications) · देवैः (instr. pl. m. of देव — by the gods) · अपि (indecl. — even) · दुरासदम् (acc. sg. m. of दुरासद, दुः + आसद — hard to assail) · स्त्रियः (printed सख्रियोऽपि, split स्त्रियः + अपि, read स्त्रियः; nom. pl. f. of स्त्री — even the women) · अपि (indecl. — even) · यस्याम् (loc. sg. f. of यद् — in which [city]) · युध्येयुः (opt. 3 pl. ātm. of √युध् — could fight) · किम् (indecl. — to say nothing of) · उ (indecl. — indeed, how much more) · वृष्णिमहारथाः (nom. pl. m. of वृष्णिमहारथ, वृष्णि + महारथ — the great Vṛṣṇi chariot-warriors)
 
@@ -169,7 +169,7 @@ Recalling [that counsel] with heavy hearts, O lord of men, withdrew; each gather
 
 **Translation:** “Therein, O slayer of foes, we dwell free from fear on every side; beholding that foremost of mountains and having crossed safely beyond the Magadhan peril,
 
-**What happens:** therein, O slayer of foes, we dwell free from fear on every side — beholding that foremost of mountains and having crossed safely beyond the Magadhan peril.
+**What happens:** Foe-slayer, inside those walls we live unafraid all round; having safely escaped Magadhan danger, we see that peerless mountain,
 
 **Word-by-word:** तस्याम् (loc. sg. f. of तत् — therein) · वयम् (nom. pl. of अस्मद् — we) · अमित्रघ्न (printed अमित्रन्न, read अमित्रघ्न; voc. sg. m. of अमित्रघ्न, अमित्र + घ्न — O slayer of foes) · निवसामः (pres. 1 pl. of नि-√वस् — we dwell) · अकुतोभयाः (nom. pl. m. of अकुतोभय, अ + कुतः + भय — free from fear on every side) · आलोक्य (printed आलोच्य; read आलोक्य; absolutive of आ-√लोक् — beholding) · गिरिमुख्यम् (acc. sg. m. of गिरिमुख्य, गिरि + मुख्य — that foremost of mountains) · तम् (acc. sg. m. of तत् — that) · मागधम् (acc. sg. m. of मागध — the Magadhan [peril]) · तीर्णम् (nom./acc. sg. m. pass. part. of √तॄ — crossed safely beyond) · एव (indecl. — indeed, safely) · च (indecl. — and)
 
@@ -187,7 +187,7 @@ Mādhavas attained supreme gladness, O tiger of Kurus (56, line 1); thus, having
 
 **Translation:** “the Mādhavas attained supreme gladness, O tiger of the Kurus. Thus, having incurred Jarāsandha’s relentless hostility on every side,
 
-**What happens:** the Mādhavas attained supreme gladness, O tiger of the Kurus — thus, having incurred Jarāsandha's relentless hostility on every side.
+**What happens:** Kuru tiger, the Mādhavas felt utmost delight. So Jarāsandha's unrelenting enmity now surrounded them everywhere,
 
 **Word-by-word:** माधवाः (nom. pl. m. of माधव — the Mādhavas) · कुरुशार्दूल (voc. sg. m. of कुरुशार्दूल, कुरु + शार्दूल — O tiger of the Kurus) · पराम् (acc. sg. f. of पर — supreme) · मुदम् (acc. sg. f. of मुद् — gladness) · अवाप्रुवन् (imperf. 3 pl. of अव-√आप् — attained) · एवम् (printed एवं वयम्, split एवम् + वयम्; indecl. — thus) · वयम् (nom. pl. of अस्मद् — we) · जरासन्धात् (abl. sg. m. of जरासन्ध — from Jarāsandha) · अभितः (indecl. — on every side) · कृतकिल्बिषाः (nom. pl. m. of कृतकिल्बिष, कृत + किल्बिष — having incurred [hostility], made guilty)
 
@@ -195,7 +195,7 @@ Mādhavas attained supreme gladness, O tiger of Kurus (56, line 1); thus, having
 
 **Translation:** “though rich in might through our alliances, we took refuge in Mount Gomanta—a stronghold stretching three _yojanas_ in length, in three divisions, each a _yojana_ in span,
 
-**What happens:** though rich in might through our alliances, we took refuge in Mount Gomanta — a stronghold stretching three yojanas in length, in three divisions, each a yojana in span.
+**What happens:** though rich in might through our alliances, we took refuge on Mount Gomanta — a stronghold three yojanas long, in three divisions each a yojana in span,
 
 **Word-by-word:** सामर्थ्यवन्तः (nom. pl. m. of सामर्थ्यवत्, सामर्थ्य + वत् — rich in might) · सम्बन्धात् (printed सम्बन्धाद्रोमन्तम्, split सम्बन्धात् + गोमन्तम्, read सम्बन्धात्; abl. sg. m. of सम्बन्ध — through alliances) · गोमन्तम् (printed सम्बन्धाद्रोमन्तम्, split सम्बन्धात् + गोमन्तम्, read गोमन्तम्; acc. sg. m. of गोमन्त — Mount Gomanta) · समुपाश्रिताः (nom. pl. m. of समुपाश्रित — took refuge) · त्रियोजनायतम् (acc. sg. n. of त्रियोजनायत, त्रि + योजन + आयत — stretching three yojanas) · सद्म (printed सद्न, read सद्म; nom./acc. sg. n. of सद्म — a stronghold, abode) · त्रिस्कन्धम् (acc. sg. n. of त्रिस्कन्ध, त्रि + स्कन्ध — in three divisions) · योजनावधि (acc. sg. n. of योजनावधि, योजन + अवधि — each a yojana in span)
 
@@ -203,7 +203,7 @@ Mādhavas attained supreme gladness, O tiger of Kurus (56, line 1); thus, having
 
 **Translation:** “with a hundred gates at each _yojana_ ’s bound, arched with gateways of heroic prowess, and manned by eighteen foremost kṣatriya divisions fierce in battle.
 
-**What happens:** with a hundred gates at each yojana's bound, arched with gateways of heroic prowess, and manned by eighteen foremost kṣatriya divisions fierce in battle.
+**What happens:** Each yojana boundary held a hundred gateways, their arches built by valour, guarded by eighteen leading kṣatriya units, ferocious fighters.
 
 **Word-by-word:** योजनान्ते (loc. sg. m. of योजनान्त, योजन + अन्त — at each yojana's bound) · शतद्वारम् (acc. sg. n. of शतद्वार, शत + द्वार — [with] a hundred gates) · वीरविक्रमतोरणम् (acc. sg. n. of वीरविक्रमतोरण, वीर + विक्रम + तोरण — arched with gateways of heroic prowess) · अष्टादशावरम् (printed अष्टादशावर्नद्धंक्षत्तियैर्युद्धदुर्मदैः, split अष्टादशावरम् + बद्धम् + क्षत्त्रियैः + युद्धदुर्मदैः, read अष्टादशावरम्; acc. sg. n. of अष्टादशावर, अष्टादश + अवर — eighteen foremost [divisions]) · बद्धम् (printed अष्टादशावर्नद्धंक्षत्तियैर्युद्धदुर्मदैः, split अष्टादशावरम् + बद्धम् + क्षत्त्रियैः + युद्धदुर्मदैः, read बद्धम्; nom./acc. sg. n. of बद्ध — manned, bound) · क्षत्त्रियैः (printed अष्टादशावर्नद्धंक्षत्तियैर्युद्धदुर्मदैः, split अष्टादशावरम् + बद्धम् + क्षत्त्रियैः + युद्धदुर्मदैः, read क्षत्त्रियैः; instr. pl. m. of क्षत्त्रिय — by kṣatriyas) · युद्धदुर्मदैः (printed अष्टादशावर्नद्धंक्षत्तियैर्युद्धदुर्मदैः, split अष्टादशावरम् + बद्धम् + क्षत्त्रियैः + युद्धदुर्मदैः; instr. pl. m. of युद्धदुर्मद, युद्ध + दुर्मद — fierce in battle)
 
@@ -211,7 +211,7 @@ Mādhavas attained supreme gladness, O tiger of Kurus (56, line 1); thus, having
 
 **Translation:** “There are eighteen thousand kinsmen in our house, and Āhuka has a hundred sons, every single one scarce inferior to the gods.
 
-**What happens:** there are eighteen thousand kinsmen in our house, and Āhuka has a hundred sons, every single one scarce inferior to the gods.
+**What happens:** Eighteen thousand relatives belong to our clan, while Āhuka counts a hundred sons, each hardly below the gods.
 
 **Word-by-word:** अष्टादश (nom. pl. m. of अष्टादशन् — eighteen) · सहस्राणि (nom. pl. n. of सहस्र — thousand) · भ्रातृणाम् (gen. pl. m. of भ्रातृ — of kinsmen) · सन्ति (pres. 3 pl. of √अस् — there are) · नः (gen. pl. of अस्मद् — in our, our) · कुले (loc. sg. n. of कुल — in the house) · आहुकस्य (gen. sg. m. of आहुक — of Āhuka) · शतम् (nom. sg. n. of शत — a hundred) · पुत्राः (nom. pl. m. of पुत्र — sons) · एकैकस्त्रिदशावरः (printed एकैकसख्रिदशावरः, split एकैकः + त्रिदशावरः, read एकैकस्त्रिदशावरः; nom. sg. m. of एकैकस्त्रिदशावर, एकैक + त्रिदश + अवर — every single one scarce inferior to the gods)
 
@@ -219,7 +219,7 @@ Mādhavas attained supreme gladness, O tiger of Kurus (56, line 1); thus, having
 
 **Translation:** “Cārudeṣṇa with his brother, Cakradeva, and Sātyaki; myself and Rohiṇī’s son Balarāma, Sāmba, and Pradyumna as well—
 
-**What happens:** Cārudeṣṇa with his brother, Cakradeva, and Sātyaki — myself and Rohiṇī's son Balarāma, Sāmba, and Pradyumna as well.
+**What happens:** Also present are Cārudeṣṇa with his brother, Cakradeva and Sātyaki; myself and Rohiṇī's son Balarāma, Sāmba, and Pradyumna as well —
 
 **Word-by-word:** चारुदेष्णः (nom. sg. m. of चारुदेष्ण — Cārudeṣṇa) · सह (indecl. — with) · भ्रात्रा (instr. sg. m. of भ्रातृ — with [his] brother) · चक्रदेवः (printed चक्रदेवोऽथ, split चक्रदेवः + अथ; nom. sg. m. of चक्रदेव — Cakradeva) · अथ (indecl. — and) · सात्यकिः (nom. sg. m. of सात्यकि — Sātyaki) · अहम् (nom. sg. of अस्मद् — myself) · च (indecl. — and) · रोहिणेयः (printed रोहिणेयश्च, split रोहिणेयः + च; nom. sg. m. of रोहिणेय — Rohiṇī's son [Balarāma]) · च (indecl. — and) · साम्बः (nom. sg. m. of साम्ब — Sāmba) · प्रद्युम्नः (printed प्रद्युम्न एव, split प्रद्युम्नः + एव; nom. sg. m. of प्रद्युम्न — Pradyumna) · एव (indecl. — as well) · च (indecl. — and)
 
@@ -290,3 +290,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 272–278: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=14 verses 41–60 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 273–279 + OCR chunks even_0258-0272.txt and even_0274-0288.txt (PDF pages 272–278). `render_extract --parva 2 --adhyaya 14 --lo 41 --hi 60` (saved trial_2_14_41-60_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 80, count 80 (80 verses as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "eighteen battles given Jarāsandha not slain unkillable", "Yādavas flee Mathurā fortify Kuśasthalī Gomanta walls gates western city", "devoted companion drowns himself Yamunā without Haṃsa no heart to live"); katha leg NOT used — katha index parked/stale. TIMING: original per-phase timing was not recorded at render (placeholder stood in error); completed at the bulk-judge fix round 2026-12-16 — gates rerun then: story_check PASS; story_check --grammar PASS: scored=241 agree=191 limitation=2 mismatch=0 lacuna=5 no_parse=43 coverage=99.6% (tagged 241, skipped 1) of-parsed=99.0%. Blockquote-vs-store diff 0 (20/20). Bulk judge B-J1 (2026-12-16, story_render.md §8.2): verdict FINDINGS (minor, this pipeline tail) at sha256 cbb85ca4…; fix applied — this timing/grammar completion.
+Echo-legacy repair 2026-12-18: paraphrased 20 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

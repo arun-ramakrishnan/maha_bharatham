@@ -151,7 +151,7 @@ Swiftly did Śauri, beloved to behold, vanish from their sight; and those sons o
 
 **Translation:** Accompanied by the heroic Sātyaki riding close behind him and by his charioteer Dāruka, Devakī's son — Viṣṇu himself — sped unto Dvārakā swift as Garuḍa on the wing.
 
-**What happens:** Accompanied by the heroic Sātyaki riding close behind him and by his charioteer Dāruka, Devakī's son — Viṣṇu himself — speeds unto Dvārakā swift as Garuḍa on the wing.
+**What happens:** With heroic Sātyaki close behind him and Dāruka driving as charioteer, Devakī's son — Viṣṇu himself — hurried to Dvārakā, swift as Garuḍa in flight.
 
 **Word-by-word:** सात्वतेन (instr. sg. m. of सात्वत — by the Sātvata hero, Sātyaki) · च (indecl. — and) · वीरेण (instr. sg. m. of वीर — by the heroic) · पृष्ठतः (indecl. — from behind) · यायिना (instr. sg. m. of यायिन् — riding) · तदा (indecl. — then) · दारुकेण (instr. sg. m. of दारुक — by Dāruka) · च (indecl. — and) · सूतेन (instr. sg. m. of सूत — the charioteer) · सहितः (nom. sg. m. of सहित — accompanied) · देवकीसुतः (nom. sg. m. of देवकीसुत — son of Devakī) · सः (nom. sg. m. of तद् — he) · गतः (nom. sg. m. of गत, pp. — gone) · द्वारकाम् (acc. sg. f. of द्वारका — to Dvārakā) · विष्णुः (nom. sg. m. of विष्णु — Viṣṇu) · गरुत्मान् (nom. sg. m. of गरुत्मत् — the winged one, Garuḍa) · इव (indecl. — like) · वेगवान् (nom. sg. m. of वेगवत् — swift)
 
@@ -167,7 +167,7 @@ Swiftly did Śauri, beloved to behold, vanish from their sight; and those sons o
 
 **Translation:** Taking leave of all his friends, brothers, and sons, that tiger among men, the King of Dharma, rejoiced in happiness together with Draupadī, O king.
 
-**What happens:** Taking leave of all his friends, brothers and sons, that tiger among men, the King of Dharma, rejoices in happiness together with Draupadī.
+**What happens:** After bidding farewell to all his friends, brothers and sons, the King of Dharma, a tiger among men, rejoiced happily with Draupadī, O king.
 
 **Word-by-word:** विसृज्य (gerund of वि-√सृज् — having taken leave of) · सुहृदः (acc. pl. m. of सुहृद् — friends) · सर्वान् (acc. pl. m. of सर्व — all) · भ्रातॄन् (acc. pl. m. of भ्रातृ — brothers; printed भ्रतृन्, read भ्रातॄन्) · पुत्रांश् (printed पुत्रांश् without च, read पुत्रांश्च; acc. pl. m. of पुत्र — sons and) · धर्मराट् (nom. sg. m. of धर्मराज् — the King of Dharma) · मुमोद (perfect 3 sg. of √मुद् — rejoiced) · पुरुषव्याघ्रः (nom. sg. m. of पुरुषव्याघ्र — tiger among men) · द्रौपद्या (instr. sg. f. of द्रौपदी — with Draupadī) · सहितः (nom. sg. m. of सहित — together) · नृप (voc. sg. m. of नृप — O king)
 
@@ -201,7 +201,7 @@ Keśava too, filled with joy, entered that supreme of cities, worshipped by the 
 
 **Translation:** Embracing Pradyumna, Sāmba, Niśaṭha, Cārudeṣṇa, and Gada, as well as Aniruddha and Bhānu, Janārdana —
 
-**What happens:** Embracing Pradyumna, Sāmba, Niśaṭha, Cārudeṣṇa and Gada, as well as Aniruddha and Bhānu, Janārdana —
+**What happens:** Janārdana embraces Pradyumna, Sāmba, Niśaṭha, Cārudeṣṇa and Gada, plus Aniruddha and Bhānu —
 
 **Word-by-word:** प्रद्युम्न (printed प्र्यम्न, read प्रद्युम्न; nom./acc. pl. m. — Pradyumna) · साम्ब (Sāmba) · निशठान् (acc. pl. m. of निशठ — Niśaṭha; printed निशठांश्वारुदेष्णं = निशठान् + चारुदेष्णम्) · चारुदेष्णम् (acc. sg. m. of चारुदेष्ण — Cārudeṣṇa) · गदम् (acc. sg. m. of गद — Gada) · तथा (indecl. — likewise) · अनिरुद्धम् (acc. sg. m. of अनिरुद्ध — Aniruddha; printed अनिरुन्द्धं) · च (indecl. — and) · भानुम् (acc. sg. m. of भानु — Bhānu) · च (indecl. — and) · परिष्वज्य (gerund of परि-√स्वज् — having embraced) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana)
 
@@ -287,3 +287,4 @@ The tail of this adhyāya is almost entirely KM-side: of verses 26–40 only 28 
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 (store cells verbatim, blockquote-vs-store diff 0 mismatches) + md spread Adhyayas_1_103.md pages 27–33 + OCR chunk even_0018-0032.txt (PDF pages 30 and 32). Census: verses 2.2.21–40, 4 verse groups, 20 blockquotes. Pre-render store repairs (manifest `_store_repairs_20261216.json`, fixes 8–9): verse 31 had over-attached verses 31+32+33 (trimmed to verse 31 alone); verse 35 held a duplicate of the क्षिप्रमन्तर्दधे couplet — restored the true Yudhiṣṭhira-Draupadī verse from chunk PDF page 30 (leading `1 ` debris stripped; md translation confirms). Glyph readings kept verbatim and noted in WbW: वृ्धैः for वृद्धैः, युधिष्ठर for युधिष्ठिर, कृच्छट्रात् for कृच्छ्रात्, भ्रतृन् for भ्रातॄन्, पुत्रांश् split visarga, वृद्द्धं/वृद्द्वैर्, प्र्यम्न for प्रद्युम्न, अनिरुन्द्धं for अनिरुद्धम्, शार्ज्ग for शार्ङ्ग. Shloka embeddings predate the two cell repairs — impact negligible; refresh rides the next sana_fresh. Resonances filled 2026-12-16 from sana_query.py (leg = sana source verses, parva 2; queries: 'followed with their eyes and minds beloved departing reluctant to turn back'; 'homecoming salutes father mother brother enters his city palace joy'; 'Maya plans conceives assembly hall for son of Dharma meanwhile'); katha leg NOT used — katha index parked/stale. story_check --grammar PASS: coverage 97.8% (tagged 224, skipped 5), 0 grammar mismatches; blockquote-vs-store diff 0 after eight verbatim fixes (initial composition had normalized glyph readings — repaired to store verbatim per §6 rule). Bulk judge A-J1 (2026-12-16): verdict FINDINGS with 1 BLOCKING defect at sha256 b253b02e5c81627c5d7e57cc0a8c845f75c82396a78a8fd8e3529a8399bb0ebb (What comes next wrongly described 2.3.1–20 as a saṅkalpa/hall-comparison scene; chain lacked next-link; Imagery vv.37–38 conflation 'seven sons and grandsons'; missing studies for Arjuna, Bhīma, the twins, Draupadī, Rukmiṇī; calque What-happens lines); fixes applied — What comes next rewritten to the actual 2.3.1–20 (Maya's leave-taking, Bindusaras errand, verified against store 2.3.1–8), chain next-link to 2.3.1–20 added, Imagery corrected (seven names = v.38 alone), character studies added, What-happens lines rewritten as prose.
+Echo-legacy repair 2026-12-18: paraphrased 3 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

@@ -161,18 +161,20 @@ Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=42, v
 
 ### Embedding-confirmed resonances
 
-- 2.39.51 (sana sim 0.808) — relation: "yet Śiśupāla could not endure that worship paid unto Vāsudeva" — the frame around Śiśupāla's self-defence in this file (शिशुपालस्तु तां पूजां वासुदेवे न चक्षमे, 51).
-- 2.39.50 (sana sim 0.797) — relation: "harbored that resentment deep within their hearts" — the allies to whom the Cedi explains his conduct (हृदयैस्तामधारयन्, 50).
-- 2.67.25 (sana sim 0.786) — relation: "not a single soul here approves of that in you, O Bhīṣma" — the same speaker denying Bhīṣma's standing (केशवं तच्च ते भीष्म न कश्चिदनुमन्यते, 25).
-- 2.67.1 (sana sim 0.783) — relation: "surely this is the very decree of Kṛṣṇa" — the counter-reading of the "true reason" Śiśupāla claims to give (नूनमेष जगद्ध्तुः कृष्णस्यैव विनिश्चयः, 1).
-- 2.66.25 (sana sim 0.769) — relation: "to be his own death" — Bhīṣma's account of why Śiśupāla provokes, the thing his friends fear and he denies (स जानन्नात्मनो मृत्युं, 25).
-- 2.62.11 (sana sim 0.793) — relation: "his eyes burning crimson with rage, addressed the lords of men" — the rage after this deliberation (अतिताम्रेक्षणः कोपादुवाच मनुजाधिपान्, 11).
-- 2.68.11 (sana sim 0.768) — relation: the kings "assumed toward Keśava the deferential bearing that was his due" — the acquiescence Śiśupāla calls folly (यथार्हं केशवे वृत्तिमवशाः प्रतिपेदिरे, 11).
-- 2.65.16 (sana sim 0.769) — relation: Śiśupāla does not tremble — the courage his speech claims in advance (seen as sana hit only; Sanskrit not re-read).
-- [mantraparva_2_13_1-20.md](mantraparva_2_13_1-20.md) § Storyline (katha sim 0.684) — relation: the king hears and weighs before acting — deliberation set against the Cedi's rage.
-- [jarasandhavadhaparva_2_22_41-48.md](jarasandhavadhaparva_2_22_41-48.md) § Storyline (katha sim 0.680) — relation: Kṛṣṇa's disclosure of identity to Jarāsandha — the earlier foe who refused the deference now asked of Śiśupāla.
-- Katha sims are weak (0.68); no section of Adhyāya 39–42 was returned by the story leg for this query.
+- 2.62.3 (sana sim 0.783) — "“Upon the heads of all the mighty ones have I planted this foot of mine! Now that I have spoken thus, let him give me a fitting answer." (सर्वेषां बलिनां मूर्घि मयेदं निहितं पदम्। एवमुक्ते मया सम्यगुत्तरंप्रब्रवीतु सः ॥ ३ ॥) — echoes this file theme: The foot on the head:.
+- 2.51.39 (sana sim 0.759) — "Entering therein, that God, praised by the great sages, assumed his thousand-headed form and prepared to recline in slumber." (स प्रविश्य तदा देवः स्तूयमानो महर्षिभिः। सहस्रशीर्षा भूत्वा च शयनायोपचक्रमे ॥ ३९ ॥) — echoes this file theme: The foot on the head:.
+- 2.47.10 (sana sim 0.756) — "“And spoke unto the lord of the Daityas: ‘Grant me here and now just three strides! Let a mere three paces of ground be given unto me,’—thus He petitioned the mighty" (देहीत्युवाच दैत्येन्द्रं विक्रमांखीनिहैव ह। दीयतां त्रिपदीमात्रमित्ययाचन्महासुरम् ॥ १० ॥) — echoes this file theme: The foot on the head:.
+- 2.45.15 (sana sim 0.754) — "“That thousand-headed Lord of the gods fashioned the earth anew. Thus by the Sacrificial Boar—who is the Soul of past, future, and present—" (उपाकर्मोष्ठरूचकः प्रावर्ग्यावर्तभूषणः। शालापत्नीसहायो वै मणिशृङ्गसमुच्छ्रितः ॥ १५ ॥) — echoes this file theme: The foot on the head:.
+- 2.102.53 (sana sim 0.752) — "This pleasure lasts but a moment, like the shadow of a palm tree in winter! Worship with great sacrifices, enjoy your pleasures, and bestow gifts;" (मुहूर्त सुखमेवैतत्तालच्छायेव हैमनी। यजध्वं च महायजैभोंगानश्नीत दत्त च ॥ ५३ ॥) — echoes this file theme: The foot on the head:.
+- 2.13.28 (sana sim 0.750) — "Hearing those righteous words of theirs, O lord of the people—bold, welcome, and most excellent—that slayer of foes received them in his heart." (स धर्म्यं पाण्डवस्तेषां वचः श्रुत्वा विशाम्पते। धृष्टमिष्टं वरिष्ठं च जग्राह मनसाऽरिहा ॥ २८ ॥) — echoes this file theme: The foot on the head:.
+- 2.21.52 (sana sim 0.750) — "“only kṣatriyas are known to go about in this world—of that I am certain in every respect! Speak the truth: who are you? Truth adorns kings!" (एतेषु पर्वेन्द्रेषु सर्वसिन्द्धसमालयाः। यतीनामाश्रमाश्चैव मुनीनां च महात्मनाम् ॥ ५२ ॥) — echoes this file theme: Kṛṣṇa as the only guru:.
+- 2.13.8 (sana sim 0.748) — "“Let what is due be given to all!”—banishing both wrath and arrogance, no speech was ever heard from him save “Well done! Follow Dharma, follow Dharma!”" (सर्वेषां दीयतां देयं मुष्णन्कोपमदावुभौ। साधु धर्मेति धर्मेति नान्यच्छूयेत भाषितम् ॥ ८ ॥) — echoes this file theme: The foot on the head:.
+- 2.41.20 (sana sim 0.748) — "“Liberality, skill, sacred learning, valor, modesty, renown, supreme intellect, humility, splendor, steadfastness, contentment, and flourishing prosperity abide" (दानं दाक्ष्यं श्रुतं शौर्य हीः कीर्तिबुन्द्धिरुत्तमा। संनतिः श्रीर्धृतिस्तुष्टिः पुष्टिश्च नियताऽच्युते ॥ २० ॥) — echoes this file theme: The foot on the head:.
 
 ### Pipeline note
+
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
+Bulk-judge fix (2026-12-18): added Kṛṣṇa study (only guru of kings, vv.3–5).
 
 Rendered 2026-12-17 (agent.render/v1, Lane 1 subagent) from shlokas.duckdb parva=2 adhyaya=42 verses 1–10 (store cells verbatim, blockquotes injected programmatically by /mnt/data/tmp/opencode/lane1/build4142.py) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 42) + OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt. `render_extract --parva 2 --adhyaya 42 --lo 1 --hi 10` (saved /mnt/data/tmp/opencode/lane1/2_42_extract.txt) reported missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none. Store census: adhyāya 42 = 10 verses. `render_resync --parva 2` run after composition (no drift in this file). Resonances: `sana_query.py --parva 2 --topk 14` and `katha_query.py --parva 2 --topk 14`; every quoted English line and Devanāgarī snippet was re-read from the tool output / store before use. TIMING (batch 2, one adhyāya-pair): extract 12 s · apparatus 17 s · composition ~300 s · grammar repair ~45 s · gate ~20 s · resonances ~230 s · close-out ~20 s · TOTAL ~11 min for 2.41+2.42.

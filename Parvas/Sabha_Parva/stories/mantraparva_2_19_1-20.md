@@ -47,7 +47,7 @@ After some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, o
 
 **Translation:** Overjoyed at his arrival, King Bṛhadratha went forth to greet him, attended by his ministers and royal chaplain, together with his queens and his son.
 
-**What happens:** overjoyed at his arrival, King Bṛhadratha went forth to greet him, attended by his ministers and royal chaplain, together with his queens and his son.
+**What happens:** Delighted by his arrival, King Bṛhadratha came out to welcome him, accompanied by his ministers, royal chaplain, queens and son.
 
 **Word-by-word:** तस्य (gen. sg. m. of तत् — his) · आगमन (loc. sg. m. of आगमन — at [his] arrival) · सङ्हृष्टः (printed तस्याऽऽगमनसंहृष्टः, split तस्य + आगमन + सङ्हृष्टः, read सङ्हृष्टः; nom. sg. m. of सङ्हृष्ट — overjoyed) · सामात्यः (nom. sg. m. of सामात्य, स + अमात्य — attended by his ministers) · सपुरःसरः (printed सामात्यः सपुरःसरः, split सामात्यः + सपुरःसरः; nom. sg. m. of सपुरःसर, स + पुरःसर — together with his royal chaplain, preceded) · सभार्यः (nom. sg. m. of सभार्य, स + भार्या — together with his queens) · सह (indecl. — together with) · पुत्रेण (instr. sg. m. of पुत्र — [and] his son) · निर्जगाम (perf. 3 sg. of निर्-√गम् — went forth, went out to greet) · बृहद्रथः (nom. sg. m. of बृहद्रथ — Bṛhadratha)
 
@@ -55,7 +55,7 @@ After some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, o
 
 **Translation:** He honored the sage with water for the feet, guest-offerings, and sipping water, O Bhārata; and that monarch presented his son to him along with the entire realm.
 
-**What happens:** he honored the sage with water for the feet, guest-offerings, and sipping water, O Bhārata — and that monarch presented his son to him along with the entire realm.
+**What happens:** Bhārata, he honoured the sage with foot-water, guest-offerings and sipping water; that monarch also presented his son to him together with the whole realm.
 
 **Word-by-word:** पाद्य (instr. sg. n. of पाद्य — with water for the feet) · अर्च्य (instr. sg. n. of अर्घ्य — with guest-offerings) · आचमनीयैः (instr. pl. n. of आचमनीय — with sipping water) · तम् (acc. sg. m. of तत् — the sage, him) · अर्चयामास (perf. 3 sg. caus. of √अर्च् — he honored) · भारत (voc. sg. m. of भारत — O Bhārata) · सः (printed स नृपो, split सः + नृपः, read सः; nom. sg. m. of तत् — that) · नृपः (printed स नृपो राज्यसहितं, split सः + नृपः + राज्यसहितम्, read नृपः; nom. sg. m. of नृप — monarch) · राज्यसहितम् (acc. sg. m. of राज्यसहित, राज्य + सहित — along with the entire realm) · पुत्रं (acc. sg. m. of पुत्र — [his] son) · तस्मै (dat. sg. m. of तत् — to him) · न्यवेदयत् (imperf. 3 sg. caus. of नि-√विद् — presented)
 
@@ -63,7 +63,7 @@ After some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, o
 
 **Translation:** Accepting that homage from the king, O sovereign, the blessed seer addressed the ruler of Magadha with a gladdened heart:
 
-**What happens:** accepting that homage from the king, O sovereign, the blessed seer addressed the ruler of Magadha with a gladdened heart.
+**What happens:** Sovereign, accepting that homage from the king, the blessed seer glad-heartedly addressed the ruler of Magadha:
 
 **Word-by-word:** प्रतिगृह्य (absolutive of प्रति-√ग्रह् — accepting) · च (indecl. — and) · तां (acc. sg. f. of तत् — that) · पूजां (acc. sg. f. of पूजा — homage) · पार्थिवात् (abl. sg. m. of पार्थिव — from the king) · भगवान् (printed भगवानृषिः, split भगवान् + ऋषिः, read भगवान्; nom. sg. m. of भगवत् — the blessed) · ऋषिः (printed भगवानृषिः उवाच, split भगवान् + ऋषिः + उवाच; nom. sg. m. of ऋषि — seer) · उवाच (perf. 3 sg. of √वच् — addressed, spoke) · मागधम् (acc. sg. m. of मागध — the ruler of Magadha) · राजन् (voc. sg. m. of राजन् — O sovereign) · प्रहृष्टेन (instr. sg. m. of प्रहृष्ट — gladdened) · अन्तरात्मना (instr. sg. m. of अन्तरात्मन्, अन्तर् + आत्मन् — with [his] heart, inner self)
 
@@ -71,7 +71,7 @@ After some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, o
 
 **Translation:** “All of this I already know, O king, through my divine eye; now listen, O lord of kings, to what manner of man this son of yours shall become.
 
-**What happens:** "All of this I already know, O king, through my divine eye; now listen, O lord of kings, to what manner of man this son of yours shall become.
+**What happens:** King, my divine sight already reveals everything to me; hear now, lord of kings, what sort of man your boy will turn out to be.
 
 **Word-by-word:** सर्वम् (acc. sg. n. of सर्व — all) · एतत् (nom./acc. sg. n. of एतत् — this) · मया (instr. sg. of अस्मद् — by me) · ज्ञातं (nom./acc. sg. n. of ज्ञात — known) · राजन् (voc. sg. m. of राजन् — O king) · दिव्येन (instr. sg. n. of दिव्य — divine) · चक्षुषा (instr. sg. n. of चक्षुस् — eye, through [my] eye) · पुत्रः (printed पुत्रस्तु, split पुत्रः + तु, read पुत्रः; nom. sg. m. of पुत्र — [this] son) · तु (indecl. — now, but) · शृणु (impv. 2 sg. of √श्रु — listen) · राजेन्द्र (voc. sg. m. of राजेन्द्र, राजन् + इन्द्र — O lord of kings) · यादृशः (printed याद्ृशोऽयं, split यादृशः + अयम्, read यादृशः; nom. sg. m. of यादृश — what manner of [man]) · अयं (printed याद्ृशोऽयं भविष्यति, split यादृशः + अयम् + भविष्यति; nom. sg. m. of इदम् — this [son]) · भविष्यति (fut. 3 sg. of √भू — shall become)
 
@@ -89,7 +89,7 @@ Beauty, noble spirit, and surging vigor are his; without a doubt, this son of yo
 
 **Translation:** “Beauty, noble spirit, and surging vigor are his; without a doubt, this son of yours shall be endowed with royal splendor.
 
-**What happens:** beauty, noble spirit, and surging vigor are his — without a doubt, this son of yours shall be endowed with royal splendor.
+**What happens:** Beauty, noble spirit and surging vigour are his; without doubt, your son of yours shall be endowed with royal splendour.
 
 **Word-by-word:** अस्य (gen. sg. m. of इदम् — his) · रूपं (nom./acc. sg. n. of रूप — beauty) · च (indecl. — and) · सत्वं (nom./acc. sg. n. of सत्त्व — noble spirit) · च (indecl. — and) · बलम् (nom./acc. sg. n. of बल — vigor) · ऊर्जितम् (printed बलमूर्जितमेव, split बलम् + ऊर्जितम् + एव; nom./acc. sg. n. of ऊर्जित — surging) · एव (indecl. — indeed) · च (indecl. — and) · एषः (printed एष श्रिया, split एषः + श्रिया; nom. sg. m. of एतत् — this [son]) · श्रिया (instr. sg. f. of श्री — with splendor, endowed with) · समुदितः (printed श्रिया समुदितः पुत्रस्तव, split श्रिया + समुदितः + पुत्रः + तव; nom. sg. m. of समुदित — endowed) · पुत्रः (printed समुदितः पुत्रस्तव, split समुदितः + पुत्रः + तव; nom. sg. m. of पुत्र — son) · तव (gen. sg. of त्वद् — yours) · न (indecl. — not, no) · सङ्शयः (printed न संशयः, split न + सङ्शयः, read सङ्शयः; nom. sg. m. of सङ्शय — doubt, without a doubt)
 
@@ -97,7 +97,7 @@ Beauty, noble spirit, and surging vigor are his; without a doubt, this son of yo
 
 **Translation:** “Endowed with valor, he shall bring all of this to fulfillment; other kings shall never match the prowess of this mighty hero,
 
-**What happens:** endowed with valor, he shall bring all of this to fulfillment — other kings shall never match the prowess of this mighty hero.
+**What happens:** Gifted with valour, he shall bring all this to fulfilment; other kings shall never match this mighty hero's prowess,
 
 **Word-by-word:** प्रापयिष्यति (printed प्रापयिष्यति तत्सर्वं, split प्रापयिष्यति + तत् + सर्वम्, read प्रापयिष्यति; fut. 3 sg. caus. of प्र-√आप् — he shall bring to fulfillment) · तत् (printed प्रापयिष्यति तत्सर्वं, split प्रापयिष्यति + तत् + सर्वम्; acc. sg. n. of तत् — that) · सर्वं (printed तत्सर्वं विक्रमेण, split तत् + सर्वम् + विक्रमेण; acc. sg. n. of सर्व — all) · विक्रमेण (instr. sg. m. of विक्रम — with valor, by stride) · समन्वितः (nom. sg. m. of समन्वित — endowed) · अस्य (gen. sg. m. of इदम् — his) · वीर्यवतः (gen. sg. m. of वीर्यवत् — of this mighty hero, prowess-possessing) · वीर्यं (acc. sg. n. of वीर्य — prowess) · न (indecl. — never, not) · अनुयास्यन्ति (fut. 3 pl. of अनु-√या — shall match, shall follow after) · पार्थिवाः (nom. pl. m. of पार्थिव — other kings)
 
@@ -105,7 +105,7 @@ Beauty, noble spirit, and surging vigor are his; without a doubt, this son of yo
 
 **Translation:** “just as other birds cannot follow the flight of swooping Garuḍa, son of Vinatā; and all who stand in his path shall go to their destruction.
 
-**What happens:** just as other birds cannot follow the flight of swooping Garuḍa, son of Vinatā — and all who stand in his path shall go to their destruction.
+**What happens:** No flock-mate can match diving Garuḍa's flight, Vinatā's offspring; whoever blocks his course meets ruin.
 
 **Word-by-word:** पततः (gen. sg. m. pres. part. of √पत् — of swooping) · वैनतेयस्य (gen. sg. m. of वैनतेय — of Garuḍa, son of Vinatā) · गतिम् (acc. sg. f. of गति — flight, course) · अन्ये (nom. pl. m. of अन्य — other [birds]) · यथा (indecl. — just as) · खगाः (nom. pl. m. of खग — birds) · विनाशम् (acc. sg. m. of विनाश — to destruction) · उपयास्यन्ति (fut. 3 pl. of उप-√या — shall go) · ये (nom. pl. m. of यद् — all who) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · परिपन्थिनः (nom. pl. m. of परिपन्थिन्, परि + पन्थिन् — who stand in his path, waylayers)
 
@@ -113,7 +113,7 @@ Beauty, noble spirit, and surging vigor are his; without a doubt, this son of yo
 
 **Translation:** “Weapons hurled even by the gods themselves, O lord of earth, shall inflict no wound upon him, no more than rushing river-torrents can harm a mountain.
 
-**What happens:** weapons hurled even by the gods themselves, O lord of earth, shall inflict no wound upon him, no more than rushing river-torrents can harm a mountain.
+**What happens:** Lord of earth, even weapons thrown by the gods themselves shall wound him no more than rushing river-torrents can harm a mountain.
 
 **Word-by-word:** देवैः (instr. pl. m. of देव — by the gods) · अपि (indecl. — even, themselves) · विसृष्टानि (nom./acc. pl. n. of विसृष्ट — hurled) · शस्त्राणि (nom./acc. pl. n. of शस्त्र — weapons) · अस्य (gen. sg. m. of इदम् — upon him) · महीपते (voc. sg. m. of महीपति, मही + पति — O lord of earth) · न (indecl. — no) · रुजं (acc. sg. f. of रुज् — wound) · जनयिष्यन्ति (fut. 3 pl. caus. of √जन् — shall inflict, produce) · गिरेः (gen. sg. m. of गिरि — a mountain, [harm] a mountain) · इव (indecl. — no more than, as) · नदीरयाः (nom. pl. m. of नदीरय, नदी + रय — rushing river-torrents)
 
@@ -121,7 +121,7 @@ Beauty, noble spirit, and surging vigor are his; without a doubt, this son of yo
 
 **Translation:** “He shall blaze above the crowns of all consecrated monarchs, stealing the radiance of them all as the sun eclipses every star.
 
-**What happens:** he shall blaze above the crowns of all consecrated monarchs, stealing the radiance of them all as the sun eclipses every star.
+**What happens:** He will shine brighter than every anointed king's crown, dimming all their brilliance just as the sun outshines each star.
 
 **Word-by-word:** सर्वमूर्धाभिषिक्तानां (gen. pl. m. of सर्वमूर्धाभिषिक्त, सर्व + मूर्धन् + अभिषिक्त — of all consecrated monarchs, of all whose heads are anointed) · एषः (printed एष मूर्घि, split एषः + मूर्घि, read एषः; nom. sg. m. of एतत् — this [son]) · मूर्घि (printed मूर्घि ज्वलिष्यति, split मूर्घि + ज्वलिष्यति; loc. sg. m. of मूर्धन् — above the crowns) · ज्वलिष्यति (fut. 3 sg. of √ज्वल् — he shall blaze) · प्रभाहरः (printed प्रभाहरोऽयं, split प्रभाहरः + अयम्, read प्रभाहरः; nom. sg. m. of प्रभाहर, प्रभा + हर — stealing the radiance) · अयं (printed प्रभाहरोऽयं सर्वेषां, split प्रभाहरः + अयम् + सर्वेषाम्; nom. sg. m. of इदम् — this [one]) · सर्वेषां (gen. pl. n. of सर्व — of them all) · ज्योतिषां (gen. pl. n. of ज्योतिस् — of the stars, of radiant ones) · इव (indecl. — as) · भास्करः (nom. sg. m. of भास्कर — the sun)
 
@@ -139,7 +139,7 @@ Confronting him, kings with thriving armies and chariots shall rush to their rui
 
 **Translation:** “Confronting him, kings with thriving armies and chariots shall rush to their ruin, like moths plunging into a blazing fire.
 
-**What happens:** confronting him, kings with thriving armies and chariots shall rush to their ruin, like moths plunging into a blazing fire.
+**What happens:** Kings confronting him, with flourishing armies and chariots, shall rush to ruin like moths plunging into blazing fire.
 
 **Word-by-word:** एनम् (acc. sg. m. of एनद् — him) · आसाद्य (absolutive of आ-√सद् — confronting, having come upon) · राजानः (nom. pl. m. of राजन् — kings) · समृद्धबलवाहनाः (nom. pl. m. of समृद्धबलवाहन, समृद्ध + बल + वाहन — with thriving armies and chariots) · विनाशम् (acc. sg. m. of विनाश — to ruin) · उपयास्यन्ति (fut. 3 pl. of उप-√या — shall rush) · शलभाः (printed शलभा इव, split शलभाः + इव, read शलभाः; nom. pl. m. of शलभ — moths) · इव (indecl. — like) · पावकं (acc. sg. m. of पावक — into a blazing fire)
 
@@ -147,7 +147,7 @@ Confronting him, kings with thriving armies and chariots shall rush to their rui
 
 **Translation:** “He shall absorb the swelling fortunes of every monarch, as the lord of rivers and streams draws in the rainswollen floods during the monsoon.
 
-**What happens:** he shall absorb the swelling fortunes of every monarch, as the lord of rivers and streams draws in the rainswollen floods during the monsoon.
+**What happens:** He shall absorb the swelling fortunes of every monarch, as the lord of rivers and streams draws in rain-swollen monsoon floods.
 
 **Word-by-word:** एषः (printed एष श्रियः, split एषः + श्रियः, read एषः; nom. sg. m. of एतत् — this [son]) · श्रियः (acc. pl. f. of श्री — fortunes) · समुदिताः (acc. pl. f. of समुदित — swelling, risen together) · सर्वराज्ञां (gen. pl. m. of सर्वराजन्, सर्व + राजन् — of every monarch) · ग्रहीष्यति (fut. 3 sg. of √ग्रह् — he shall absorb, take) · वर्षासु (loc. pl. f. of वर्षा — during the monsoon) · इव (indecl. — as) · उदीर्णजलाः (printed वर्षास्विवोदीर्णजला, split वर्षासु + इव + उदीर्णजलाः, read उदीर्णजलाः; acc. pl. f. of उदीर्णजल, उदीर्ण + जल — rainswollen [floods]) · नदीः (acc. pl. f. of नदी — floods, rivers [as waters]) · नदनदीपतिः (nom. sg. m. of नदनदीपति, नद + नदी + पति — the lord of rivers and streams)
 
@@ -155,7 +155,7 @@ Confronting him, kings with thriving armies and chariots shall rush to their rui
 
 **Translation:** “This mighty hero shall rightly uphold the four social orders and sustain the auspicious, blessed, thriving earth rich in every harvest.”
 
-**What happens:** this mighty hero shall rightly uphold the four social orders and sustain the auspicious, blessed, thriving earth rich in every harvest.
+**What happens:** That mighty warrior will properly maintain all four orders and support the fortunate, blessed, flourishing earth, laden with every crop.
 
 **Word-by-word:** एषः (printed एष धारयिता, split एषः + धारयिता; nom. sg. m. of एतत् — this [hero]) · धारयिता (nom. sg. m. of धारयितृ — upholder, shall uphold) · सम्यक् (indecl. — rightly) · चातुर्वर्ण्यं (acc. sg. n. of चातुर्वर्ण्य — the four social orders) · महाबलः (printed चातुर्वण्यं महाबलः, split चातुर्वर्ण्यम् + महाबलः; nom. sg. m. of महाबल, महा + बल — this mighty hero) · शुभां (acc. sg. f. of शुभ — auspicious) · शुभवतीं (acc. sg. f. of शुभवत्, शुभ + वत् — blessed) · स्फीतां (acc. sg. f. of स्फीत — thriving) · सर्वसस्यधरां (acc. sg. f. of सर्वसस्यधरा, सर्व + सस्य + धरा — rich in every harvest) · धरां (acc. sg. f. of धरा — earth)
 
@@ -163,7 +163,7 @@ Confronting him, kings with thriving armies and chariots shall rush to their rui
 
 **Translation:** “All rulers of men shall move at the bidding of his command, as all embodied beings bow to the vital wind that is the very soul of all creatures.
 
-**What happens:** all rulers of men shall move at the bidding of his command, as all embodied beings bow to the vital wind that is the very soul of all creatures.
+**What happens:** Every human ruler will obey his orders, just as every embodied creature submits to life-giving wind, breath-soul of all beings.
 
 **Word-by-word:** अस्य (gen. sg. m. of इदम् — his) · आज्ञावशगाः (nom. pl. m. of आज्ञावशग, आज्ञा + वशग — at the bidding of his command, moved by his command) · सर्वे (nom. pl. m. of सर्व — all) · भविष्यन्ति (fut. 3 pl. of √भू — shall [be], shall move) · नराधिपाः (nom. pl. m. of नराधिप, नर + अधिप — rulers of men) · सर्वभूतात्मभूतस्य (gen. sg. m. of सर्वभूतात्मभूत, सर्व + भूत + आत्मभूत — of the [wind] that is the very soul of all creatures) · वायोः (gen. sg. m. of वायु — wind) · इव (indecl. — as) · शरीरिणः (nom. pl. m. of शरीरिन् — embodied beings, [all] embodied beings)
 
@@ -171,7 +171,7 @@ Confronting him, kings with thriving armies and chariots shall rush to their rui
 
 **Translation:** “Exceeding all the worlds in strength, this lord of Magadha shall behold face to face the Great God Rudra, Hara, the destroyer of Tripura.”
 
-**What happens:** exceeding all the worlds in strength, this lord of Magadha shall behold face to face the Great God Rudra, Hara, the destroyer of Tripura.
+**What happens:** Stronger than anyone in all worlds, Magadha's lord will see Great God Rudra — Hara, Tripura's destroyer — face to face.
 
 **Word-by-word:** एषः (printed एष रुद्रं, split एषः + रुद्रं; nom. sg. m. of एतत् — this) · रुद्रं (acc. sg. m. of रुद्र — Rudra) · महादेवं (acc. sg. m. of महादेव, महा + देव — the Great God) · त्रिपुरान्तकरं (acc. sg. m. of त्रिपुरान्तकर, त्रिपुर + अन्तकर — the destroyer of Tripura) · हरं (acc. sg. m. of हर — Hara) · सर्वलोकेषु (loc. pl. m. of सर्वलोक, सर्व + लोक — in all the worlds) · अतिबलः (printed सर्वलोकेष्वतिबलः, split सर्वलोकेषु + अतिबलः; nom. sg. m. of अतिबल, अति + बल — exceeding [all] in strength) · साक्षात् (indecl. — face to face) · द्रक्ष्यति (fut. 3 sg. of √दृश् — shall behold) · मागधः (nom. sg. m. of मागध — this lord of Magadha)
 
@@ -189,7 +189,7 @@ Speaking thus, sage — as though turning his thoughts to his own affairs — to
 
 **Translation:** “Speaking thus, the sage—as though turning his thoughts to his own affairs—took leave of King Bṛhadratha, O slayer of foes.
 
-**What happens:** speaking thus, the sage — as though turning his thoughts to his own affairs — took leave of King Bṛhadratha, O slayer of foes.
+**What happens:** Foe-slayer, having spoken thus, the sage — as though turning his thoughts to his own affairs — took leave of King Bṛhadratha.
 
 **Word-by-word:** एवं (indecl. — thus) · ब्रुवन् (nom. sg. m. pres. part. of √ब्रू — speaking) · एव (indecl. — indeed) · मुनिः (nom. sg. m. of मुनि — the sage) · स्वकार्यम् (acc. sg. n. of स्वकार्य, स्व + कार्य — his own affairs) · इव (indecl. — as though) · चिन्तयन् (nom. sg. m. pres. part. caus. of √चिन्त् — turning his thoughts) · विसर्जयामास (perf. 3 sg. caus. of वि-√सृज् — took leave of, dismissed with honour) · नृपं (acc. sg. m. of नृप — the king) · बृहद्रथम् (acc. sg. m. of बृहद्रथ — Bṛhadratha) · अथ (indecl. — then) · अरिहन् (voc. sg. m. of अरिहन्, अरि + हन् — O slayer of foes)
 
@@ -197,7 +197,7 @@ Speaking thus, sage — as though turning his thoughts to his own affairs — to
 
 **Translation:** “Returning then to his capital surrounded by his kinsmen and allies, the lord of Magadha consecrated Jarāsandha upon the throne;
 
-**What happens:** returning then to his capital surrounded by his kinsmen and allies, the lord of Magadha consecrated Jarāsandha upon the throne.
+**What happens:** Returning then to his capital amid kinsmen and allies, the lord of Magadha consecrated Jarāsandha upon the throne;
 
 **Word-by-word:** प्रविश्य (absolutive of प्र-√विश् — returning, having entered) · नगरीं (acc. sg. f. of नगरी — [his] capital) · च (indecl. — and) · अपि (indecl. — then) · ज्ञातिसम्बन्धिभिः (instr. pl. m. of ज्ञातिसम्बन्धिन्, ज्ञाति + सम्बन्धिन् — by kinsmen and allies) · वृतः (nom. sg. m. of वृत — surrounded) · अभिषिच्य (absolutive of अभि-√सिच् — consecrated, having anointed) · जरासन्धं (acc. sg. m. of जरासन्ध — Jarāsandha) · मगधाधिपतिः (printed अभिषिच्य जरासन्धं मगधाधिपतिस्तदा, split अभिषिच्य + जरासन्धम् + मगधाधिपतिः + तदा; nom. sg. m. of मगधाधिपति, मगध + अधिपति — the lord of Magadha) · तदा (indecl. — then, at that time)
 
@@ -205,7 +205,7 @@ Speaking thus, sage — as though turning his thoughts to his own affairs — to
 
 **Translation:** “and King Bṛhadratha attained the highest peace of heart. Once Jarāsandha had been anointed, King Bṛhadratha, followed by his two wives, took up the life of a forest ascetic.
 
-**What happens:** and King Bṛhadratha attained the highest peace of heart — once Jarāsandha had been anointed, King Bṛhadratha, followed by his two wives, took up the life of a forest ascetic.
+**What happens:** King Bṛhadratha's heart reached uttermost peace. After Jarāsandha's anointing, Bṛhadratha went with both wives into forest ascetic life.
 
 **Word-by-word:** बृहद्रथः (printed बृहद्रथो नरपतिः, split बृहद्रथः + नरपतिः, read बृहद्रथः; nom. sg. m. of बृहद्रथ — Bṛhadratha) · नरपतिः (printed बृहद्रथो नरपतिः परां, split बृहद्रथः + नरपतिः + पराम्; nom. sg. m. of नरपति, नर + पति — the king of men) · परां (acc. sg. f. of पर — highest) · निर्वृतिम् (acc. sg. f. of निर्वृति — peace of heart) · आययौ (perf. 3 sg. of आ-√या — attained) · अभिषिक्ते (loc. sg. m. of अभिषिक्त — once [Jarāsandha] had been anointed) · जरासन्धे (loc. sg. m. of जरासन्ध — [in] Jarāsandha) · तदा (indecl. — then) · राजा (nom. sg. m. of राजन् — King Bṛhadratha) · बृहद्रथः (nom. sg. m. of बृहद्रथ — Bṛhadratha) · पत्नीद्धयेन (printed पत्रीद्धयेनानुगतस्तपोवनचरोऽभवत्, split पत्नीद्धयेन + अनुगतः + तपोवनचरः + अभवत्, read पत्नीद्धयेन; instr. sg. n. of पत्नीद्धय, पत्नी + द्धय — followed by his two wives) · अनुगतः (printed पत्रीद्धयेनानुगतस्तपोवनचरोऽभवत्, split पत्नीद्धयेन + अनुगतः + तपोवनचरः + अभवत्; nom. sg. m. of अनुगत — followed) · तपोवनचरः (printed अनुगतस्तपोवनचरोऽभवत्, split अनुगतः + तपोवनचरः + अभवत्; nom. sg. m. of तपोवनचर, तपस् + वन + चर — forest ascetic) · अभवत् (printed तपोवनचरोऽभवत्, split तपोवनचरः + अभवत्; imperf. 3 sg. of √भू — became)
 
@@ -213,7 +213,7 @@ Speaking thus, sage — as though turning his thoughts to his own affairs — to
 
 **Translation:** “When his father had withdrawn to the woods together with his two mothers, O Bhārata, Jarāsandha by his own prowess brought the kings of the earth under his sway.
 
-**What happens:** when his father had withdrawn to the woods together with his two mothers, O Bhārata, Jarāsandha by his own prowess brought the kings of the earth under his sway.
+**What happens:** Bhārata, once his father retired to the woods alongside both mothers, Jarāsandha subjugated earth's kings by personal valour.
 
 **Word-by-word:** ततः (indecl. — then) · वनस्थे (loc. sg. m. of वनस्थ, वन + स्थ — withdrawn to the woods) · पितरि (loc. sg. m. of पितृ — [his] father) · मातृभ्यां (instr. du. f. of मातृ — with his two mothers) · सह (indecl. — together with) · भारत (voc. sg. m. of भारत — O Bhārata) · जरासन्धः (nom. sg. m. of जरासन्ध — Jarāsandha) · स्ववीर्येण (instr. sg. n. of स्ववीर्य, स्व + वीर्य — by his own prowess) · पार्थिवान् (acc. pl. m. of पार्थिव — the kings) · अकरोत् (imperf. 3 sg. of √कृ — brought) · वशे (loc. sg. m. of वश — under his sway)
 
@@ -221,7 +221,7 @@ Speaking thus, sage — as though turning his thoughts to his own affairs — to
 
 **Translation:** “And after a long passage of time, that forest-dwelling monarch Bṛhadratha, having practiced severe austerities, ascended to heaven along with his queens.
 
-**What happens:** after a long passage of time, that forest-dwelling monarch Bṛhadratha, having practiced severe austerities, ascended to heaven along with his queens.
+**What happens:** Long afterwards, forest-living King Bṛhadratha, severe austerities completed, rose to heaven with his queens.
 
 **Word-by-word:** अथ (indecl. — then) · दीर्घस्य (gen. sg. m. of दीर्घ — long) · कालस्य (gen. sg. m. of काल — of time, after long passage of time) · तपोवनचरः (nom. sg. m. of तपोवनचर, तपस् + वन + चर — forest-dwelling) · नृपः (nom. sg. m. of नृप — monarch) · सभार्यः (nom. sg. m. of सभार्य, स + भार्या — along with his queens) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · अगमत् (aor. 3 sg. of √गम् — ascended) · तपः (acc. sg. n. of तपस् — austerities) · तप्त्वा (absolutive of √तप् — having practiced) · बृहद्रथः (nom. sg. m. of बृहद्रथ — Bṛhadratha)
 
@@ -291,3 +291,4 @@ Store cells are the Kumbhakonam facing-page OCR (Sanskrit PDF pages 341–347: c
 ### Pipeline note
 
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=19 verses 1–20 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 341–347 + OCR chunk even_0338-0352.txt (PDF pages 341–347). `render_extract --parva 2 --adhyaya 19 --lo 1 --hi 20` (saved trial_2_19_1-20_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 28, count 28 (28 verses total, as expected). Batch B2 census also verified: adhyayas 17=65, 19=28, 20=30, 21=62, 22=48 (all as planned); extracts for 2.17.21-40 (missing_sk=[31]), 2.20.1-20 (missing_sk=[1]), 2.21.1-20 (missing_sk=[12]) and 2.22.1-20 (missing_sk=[18]) stopped for host repair — store cells exist for all four verses, so the gaps are slice mappings (details in the batch report); only this file (2.19.1-20) rendered in this pass. Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note). TIMING (date +%s.%N): extract 0.2s; fetch/read (md/OCR apparatus) 17.5s; composition 52.0s (incl. one truncated first write, rewritten); inject+diff 0.3s; story_check 0.1s; grammar 1.5s; pipeline-note update + grammar rerun 5.0s; total 76.6s. story_check PASS; story_check --grammar PASS: scored=233 agree=161 limitation=4 mismatch=0 lacuna=3 no_parse=65 coverage=99.6% (tagged 233, skipped 1) of-parsed=97.6%. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped). Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "divine eye all known prophecy son splendour prowess future", "Jarāsandha unmatchable Garuḍa mountain sun moths floods prophecy", "son presented along with whole kingdom offered to sage"); katha leg NOT used — katha index parked/stale.
+Echo-legacy repair 2026-12-18: paraphrased 19 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).

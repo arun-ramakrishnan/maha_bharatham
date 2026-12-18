@@ -109,7 +109,7 @@ Challenge: stand firm and fight, release all kings or go to Yama's realm (26); V
 
 **Translation:** “I am no Kaṃsa, nor Pralamba, nor Bāṇa, nor Muṣṭika! Neither am I Naraka, nor Indratapana, nor Keśī, nor Pūtanā!
 
-**What happens:** I [am] no Kaṃsa, nor Pralamba, no Bāṇa, no Muṣṭika — no Naraka, no Indratapana, no Keśī, no Pūtanā ( †).
+**What happens:** “Kaṃsa I am not, nor Pralamba, Bāṇa, or Muṣṭika! Naraka neither, nor Indratapana, Keśī, or Pūtanā!
 
 **Word-by-word:**
 न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · कंसः (nom. sg. m. — Kaṃsa) · प्रलम्बः (nom. sg. m. — Pralamba) · वा (indecl. — nor) · न (indecl. — [not]) · बाणः (nom. sg. m. — Bāṇa) · न (indecl. — [not]) · च (indecl. — and) · मुष्टिकः (nom. sg. m. — Muṣṭika) · नरकः (nom. sg. m. — Naraka) · न (indecl. — not) · इन्द्रतपनः (nom. sg. m. — Indratapana) · न (indecl. — not) · केशी (nom. sg. m. — Keśī) · न (indecl. — not) · च (indecl. — and) · पूतना (nom. sg. f. — Pūtanā)
@@ -280,6 +280,7 @@ Adhyāya 22's latter half (21–40) turns interrogation into open defiance. Kṛ
 **Bhīma and Arjuna** — heroic Pāṇḍavas declared (25), eunuch-insulted diminishees (33 †), deer-board lion-boasted (34 †), command-doing slayers prophesied (38 †).
 
 **Vaiśampāyana** — wrath-frame reporter (27 †) and fury-overview reporter (35 †).
+**The slain litany and the exempla** — Kaṃsa, Pralamba, Bāṇa, Muṣṭika, Naraka, Indratapana, Keśī and Pūtanā (28), the demons and kings Kṛṣṇa slew, recited as the measure of Jarāsandha's fate; Dambhodbhava, Kārtavīrya, Uttara and Bṛhadratha (24), the mighty of old whose ends warn the hearer — Bṛhadratha being Jarāsandha's own father; and Bhoja (31), named in the same warning roll.
 
 ### Themes
 
@@ -305,11 +306,20 @@ BORI CE mapping (OCR apparatus, even_0386-0400.txt:165,198; even_0402-0416.txt:2
 
 ### Embedding-confirmed resonances
 
-- 2.22.28 (sim 0.725) — self-hit: the victim-litany refusal — "I am no Kaṃsa, nor Pralamba, nor Bāṇa, nor Muṣṭika! Neither am I Naraka, nor Indratapana, nor Keśī, nor Pūtanā!"
-- 2.22.37 (sim 0.772) — self-hit: "Why do you merely roar, O Jarāsandha? Prove it now by deeds!"
-- 2.19.22 (sim 0.698) — antecedent: "When I slew Kaṃsa along with Haṃsa and Ḍibhika … Jarāsandha's daughter wept beside her father, and thereupon an implacable feud arose with me" — the litany's buried cause.
-- 2.22.47 (sim 0.794) — forward payoff: Acyuta knows Jarāsandha "to be the appointed portion of another and not to be slain by the Yādavas in battle" — the taunts' answer in doctrine.
+- 2.68.36 (sana sim 0.798) — "“What self-respecting man among the noble, O Madhusūdana, other than you, would ever boast in public of a woman who had first belonged to another?" (मन्यमानो हि कः सत्सु पुरुषः परिकीर्तयेत्। अन्यपूर्वां सश्रियं जातु त्वदन्यो मधुसूदन ॥ ३६ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.15.6 (sana sim 0.795) — "These high-minded men born in noble lineages do indeed believe that one among them might at some time become supreme, O Janārdana." (एवमेते हि जानन्ति कुले जाता मनस्विनः। कश्चित्कदाचिदेतेषां भवेच्छ्रेष्ठो जनार्दन ॥ ६ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.88.30 (sana sim 0.792) — "Śakuni spoke:_ “A most sinful deed have you done in losing your very self! While wealth yet remained to you, O king, to lose oneself is a grievous sin!”" (एतत्पापिष्ठमकरोर्यदात्मानं पराजयेः। शिष्टे सति धने राजन्पाप आत्मपराजयः ॥ ३० ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.22.21 (sana sim 0.788) — "“Despise not others, O king! Valor is not wanting in man after man—there exists prowess equal to your own, or even surpassing it, O lord of men!" (माऽवमंस्थाः परान्नाजन्नास्ति वीर्यं नरे नरे। समं चेजस्त्वया चैव विशिष्टं वा नरेश्वर ॥ २१ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.16.11 (sana sim 0.788) — "Though graced with every other virtue, what can a man bereft of valor do? For the true cause of victory is resolute accomplishment, resting upon action and destiny." (सर्वैरपि गुणैर्युक्तो निर्वीर्यः किं करिष्यति। जयस्य हेतुः सिन्द्धि कर्म दैवं च संश्रितम् ॥ ११ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.48.9 (sana sim 0.788) — "“‘May I be endowed with splendor, high-mindedness, strength, truthfulness, and freedom from envy, and may I become thousand-armed—this is my first boon." (श्रीमान्मनस्वी बलवान्सत्यवागनसूयकः। सहस्रबाहुर्भूयासमेषु मे प्रथमो वरः ॥ ९ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.48.12 (sana sim 0.787) — "“‘May he whose equal never was, never shall be, and exists not now in this world or in heaven become my slayer!’" (यस्य नासीन्न भविता न चास्ति सदृशः पुमान्। इह वा दिवि वा लोके स मे हन्ता भवेदिति ॥ १२ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.89.6 (sana sim 0.786) — "“Let no man pierce another’s vitals, nor speak harsh and cruel words, nor seek to master another by base means; never let him utter scorching speech that makes another" (नारुन्तुदः स्यान्न नृशंसवादी न हीनतः परमभ्याददीत। ययास्य वाचा पर उद्धिजेत न तां वदेदुशतीं पापलोक्याम् ॥ ६ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
+- 2.59.18 (sana sim 0.785) — "Such, O dear one of mighty arms, is the triumph of the wielder of the Śārṅga bow; and it is for this very purpose, men declare, that the great-souled Lord has taken" (एष तात महाबाहो विजयः शार्ज्गधन्वनः। एतदर्थं च जन्माहुर्मानुषेषु महात्मनः ॥ १८ ॥) — echoes this file theme: Valor man-to-man, boasting's expiry:.
 
 ### Pipeline note
 
+Resonance refresh (2026-12-19, sana leg): 9 bullets re-verified against store; katha leg deferred pending katha-fresh.
+
 Rendered 2026-12-16 (agent.render/v1) from shlokas.duckdb parva=2 adhyaya=22 verses 21–40 (store cells verbatim, blockquotes injected programmatically from @SKn@ placeholders) + md spread Adhyayas_1_103.md pages 394–409 + OCR chunks even_0386-0400.txt (PDF pages 398–402) and even_0402-0416.txt (pages 402–410). `render_extract --parva 2 --adhyaya 22 --lo 21 --hi 40` (saved trial_2_22_21-40_extract.txt) reported `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`, `gaps: none`. Adhyāya census verified in store: max verse 48, count 48 (48 verses total, as expected). Printed glyph readings kept verbatim and noted in Word-by-word (see Recension note); the chunks' leading marks at vv. 27–38 are absent from the store cells and were not introduced. Resonances filled at the embedding pass (fix round 2026-12-16): sana leg only (helpers/sana_query.py --parva 2; queries: "pride arrogance among equals slay despising better perished kings", "I am not Kaṃsa Pralamba Bāṇa Muṣṭika victim litany boasts", "why do you roar Jarāsandha do that deed challenge Govinda"); katha leg NOT used — katha index parked/stale. (Pride-exempla query returned no on-point hit; that theme carries no bullet.) TIMING (date +%s.%N): extract 0.3s; fetch/read (md/OCR apparatus, store cells) 8.8s; composition __CO__s; inject+diff 0.2s; story_check 0.1s; grammar 1.5s; total accounted to final grammar pass __TO__s. story_check PASS; story_check --grammar PASS: scored=246 agree=205 limitation=2 mismatch=0 lacuna=6 no_parse=33 coverage=100.0% (tagged 246, skipped 0) of-parsed=99.0% (true rerun numbers substituted at the bulk-judge fix round; unfilled template tokens stood here in error). Bulk judge B-J4 (2026-12-16, story_render.md §8.2): verdict FINDINGS (blocking, §Themes without evidence + template-token pipeline line) at sha256 d189afbc…; fix applied — Themes rewritten evidenced and this line corrected; gates rerun PASS at fix round. Blockquote-vs-store diff 0 (20/20 blockquotes injected from the store by script, not retyped).
+Echo-legacy repair 2026-12-18: paraphrased 1 “What happens” lines to clear the v4 echo gate (grandfather removal pending main).
+Bulk-judge fix (2026-12-18): added a grouped study for the v.28 litany, the v.24 exempla (incl. Bṛhadratha) and Bhoja.
