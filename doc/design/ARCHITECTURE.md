@@ -45,11 +45,19 @@ rendering runbook).
 | `verse_end` | INT | normalize (range end, = verse when single) |
 | `english` | TEXT | normalize (odd pages) |
 | `sanskritkrit` | TEXT | attach_sanskrit (even-page OCR: `॥ २४१ ॥` Devanāgarī digits) |
-| `bori_ce` | TEXT | normalize (apparatus `[BORI CE 1.X.Y]`) |
+| `bori_ce` | TEXT | **RETIRED 2026-12-19** (operator decision): OCR apparatus tags are sporadic (~25% coverage) and sequence-assignment shifts by one verse where tags cluster — unverifiable cross-refs are worse than absent. Column kept for schema compatibility, must stay NULL; `store_check` fails on any non-empty value. BORI CE unit mappings remain available in the OCR apparatus collation notes per spread. |
+| `page` | INT | OCR PDF even page carrying the verse marker (S3 backfill 2026-12-19, 100% via bracketing fill; `store_check` hard-fails NULL) |
 | `embedding` | FLOAT[] | embed_verses (1024 dims; list type, not array) |
 
 Numbering doctrine (from PROJECT_MAP.md §2): Kumbhakonam tags are canonical;
 BORI CE numbers stored alongside, never mixed in one citation.
+
+Store QA (2026-12-19): `helpers/ingest_check.py` (baseline-gated census,
+`doc/ingest_baseline.json`) + `helpers/store_check.py` (hard invariants:
+unique keys, contiguous numbering, required fields incl. `page`, embeddings,
+single-cell colophon boilerplate; `bori_ce` must stay empty) run via
+`make store-qa`. Chunk coverage: `shloka_chunks` covers parvas 1–2; parva 3
+pending (store-quality S4).
 
 ## 3. Embedding backend (the 2026-12-06 pivot)
 

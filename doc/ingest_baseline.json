@@ -1,21 +1,21 @@
 {
  "1": {
-  "null": 34,
+  "null": 0,
   "fragment": 29,
   "multi_marker": 0,
-  "dup_groups": 9
+  "dup_groups": 8
  },
  "2": {
-  "null": 16,
-  "fragment": 5,
+  "null": 0,
+  "fragment": 2,
   "multi_marker": 0,
   "dup_groups": 0
  },
  "3": {
-  "null": 51,
+  "null": 0,
   "fragment": 0,
   "multi_marker": 0,
-  "dup_groups": 0
+  "dup_groups": 5
  },
  "_gloss_detector": "c9c862b0afda"
 }

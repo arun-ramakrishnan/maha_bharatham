@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-19",
+ "scope": "S3 metadata backfill (page from OCR marker pages; bori_ce from OCR apparatus tags, best-effort)",
+ "backup": "db-backups/shlokas_backup.pre-s3-20261219.db",
+ "stats": {
+  "1": {
+   "rows": 10961,
+   "page": 10961,
+   "bori": 2804,
+   "conflicts": 10819
+  },
+  "2": {
+   "rows": 4383,
+   "page": 4383,
+   "bori": 1033,
+   "conflicts": 3073
+  },
+  "3": {
+   "rows": 12211,
+   "page": 12211,
+   "bori": 3119,
+   "conflicts": 12031
+  }
+ },
+ "samples": [
+  {
+   "key": "1.1.1",
+   "page": 4,
+   "bori_ce": null
+  },
+  {
+   "key": "1.2.1",
+   "page": 126,
+   "bori_ce": null
+  },
+  {
+   "key": "2.1.1",
+   "page": 4,
+   "bori_ce": null
+  },
+  {
+   "key": "2.2.1",
+   "page": 18,
+   "bori_ce": null
+  },
+  {
+   "key": "3.1.1",
+   "page": 4,
+   "bori_ce": "3.1.42"
+  },
+  {
+   "key": "3.2.1",
+   "page": 24,
+   "bori_ce": null
+  }
+ ],
+ "notes": [
+  "page: PDF even page of the verse marker from raw OCR (attach_sanskrit page map + marker walk); remainder bracketing-filled from nearest assigned verse in the same adhyaya. 100% coverage.",
+  "bori_ce: best-effort sequence assignment (tag -> preceding verse marker). Known limitation: where tags cluster after a multi-verse block, assignment can shift by one verse (e.g. 3.215.5 holds 3.202.4; 3.215.4 empty). First-assignment kept on conflicts.",
+  "md-side parse (normalize_verses) yields bori=0/page=0: BORI tags do not occur on md verse lines and _pNNN_img page markers are dropped by clean_lines."
+ ],
+ "retired": {
+  "date": "2026-12-19",
+  "decision": "operator-directed: retire bori_ce fully — best-effort sequence assignment produced unverifiable/shifted cross-refs; wrong pointers worse than absent",
+  "nulled_rows": 6956,
+  "column_kept_for_schema_compat": true
+ }
+}

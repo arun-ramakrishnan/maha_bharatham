@@ -153,6 +153,7 @@ judge-check:
 # pre-store-quality-slice store gate; expanded by shloka_store_quality S5.
 store-qa:
 	$(PY) $(H)/ingest_check.py --check --gloss-review
+	$(PY) $(H)/store_check.py
 
 validate:
 	$(MAKE) story-check CHANGED=1

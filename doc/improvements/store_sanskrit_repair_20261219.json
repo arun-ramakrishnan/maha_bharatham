@@ -1,0 +1,1118 @@
+{
+ "date": "2026-12-19T07:34:29Z",
+ "scope": "S1 — recover missing Sanskrit cells (22 Adi + 51 Vana)",
+ "backup": "db-backups/shlokas_backup.pre-s1-20261219.db",
+ "plans": [
+  "store_recovery_adi_20261219.json",
+  "store_recovery_vana_20261219.json"
+ ],
+ "applied": 73,
+ "skipped": [],
+ "fixes": [
+  {
+   "key": "1.2.311",
+   "old": null,
+   "new": "श्लोकानां कथितान्यत्र शतान्यष्टौ प्रसंख्यया। १ श्वोकाश्च सप्ततिः प्रोक्ता मुनिना ब्रह्मवादिना ॥ ३११ ॥",
+   "source": {
+    "file": "even_0242-0256.txt",
+    "page": 250,
+    "line": 101,
+    "printed_marker": "३५५"
+   },
+   "confidence": "high",
+   "note": "Gloss 'brahma-vādinā' = ब्रह्मवादिना in 'मुनिना ब्रह्मवादिना'; 'eight hundred...seventy' = शतान्यष्टौ...सप्ततिः. First of three verses concatenated on the OCR line. Printed ३५५ = ३११ (middle १→५). Kept printed '१' before 'श्वोकाश्च' and glyph 'श्वो' verbatim (OCR noise).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.2.313",
+   "old": null,
+   "new": "पुत्रशोकाभिसंतप्तः प्रज्ञाचक्षर्नराधिपः। । कृष्णोपनीतां यत्रासावायसीं प्रतिमां दृढां ॥ ३१३ ॥",
+   "source": {
+    "file": "even_0242-0256.txt",
+    "page": 250,
+    "line": 101,
+    "printed_marker": "३५३"
+   },
+   "confidence": "high",
+   "note": "Glosses 'prajñā-cakṣuḥ' = प्रज्ञाचक्षुः and 'āyasīṃpratimām' = आयसीं प्रतिमां; third verse on the line. Printed ३५३ = ३१३ (middle १→५). Kept OCR 'प्रज्ञाचक्षर्नराधिपः' and doubled internal danda verbatim.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.2.314",
+   "old": null,
+   "new": "भीमसेनद्रोहबुद्धिर्धृतराष्ट्रो बभञ्चाह। | तथा शोकाभितप्तस्य धृतराष्ट्रस्य धीमतः ॥ ३१४ ॥",
+   "source": {
+    "file": "even_0242-0256.txt",
+    "page": 250,
+    "line": 103,
+    "printed_marker": "३५४"
+   },
+   "confidence": "high",
+   "note": "Gloss 'bhīmasena-droha-buddhiḥ' = भीमसेनद्रोहबुद्धिः matches the opening. Printed ३५४ = ३१४ (middle १→५). Kept OCR 'बभञ्चाह' and internal '। |' verbatim.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.10",
+   "old": null,
+   "new": "जनमेजय एवमुक्तो देवशुन्या सरमया भृशं संभ्रान्तो विषण्णश्चासीत् ॥ १० ॥",
+   "source": {
+    "file": "even_0274-0288.txt",
+    "page": 288,
+    "line": 152,
+    "printed_marker": "५०"
+   },
+   "confidence": "high",
+   "note": "Glosses 'deva-śunyā saramayā', 'bhṛśaṃsambhrāntaḥ', 'viṣaṇṇaś cāsīt' map word-for-word. Printed ५० = १० (leading १→५).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.11",
+   "old": null,
+   "new": "स तस्मिन्सत्रे समाप्ते हास्तिनपुरं प्रत्येत्य पुरोहितमनुरूपमन्विच्छमानः परं यत्नमकरोद्यो मे पापकृत्यां शमयेदिति ॥ ११ ॥",
+   "source": {
+    "file": "even_0274-0288.txt",
+    "page": 288,
+    "line": 154,
+    "printed_marker": "II 99 l (mangled ११)",
+    "also": "embedded in store cell 1.3.12"
+   },
+   "confidence": "high",
+   "note": "Glosses 'hāstinapuraṃpratyetya', 'purohitam anurūpam anvicchamānaḥ', 'yo me pāpa-kṛtyāṃśamayet' all present. Same segment heads store cell 1.3.12 before its own verse. Garbled marker 'II 99 l' = ॥ ११ ॥ (ASCII 9 = Devanagari १).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.18",
+   "old": null,
+   "new": "अस्य त्वेकमुपांशुव्रतं यदेनं कशचिद्भाह्मणः कंचिदर्थमभियाचेत्तं तस्मै द्यादयं यद्येतदुत्सहसे ततो नयस्वैनमिति ॥ १८ ॥",
+   "source": {
+    "file": "even_0290-0304.txt",
+    "page": 292,
+    "line": 30,
+    "printed_marker": "96 11 (garbled)"
+   },
+   "confidence": "high",
+   "note": "Glosses 'ekam upāṃśu-vratam', 'yad enaṃ kaścid brāhmaṇaḥ kaṃcid artham abhiyācet', 'yady etad utsahase' match. Kept OCR 'कशचिद्भाह्मणः'/'द्यादयं' verbatim; garbled printed marker replaced by १८.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.20",
+   "old": null,
+   "new": "स तं पुरोहितमुपादायोपावृत्तो भ्रात्नुवाच मयाऽयं वृत उपाध्यायो यदयं ब्रूयात्त्कार्यमविचारयद्ि्भवद्भिरिति। तेनैवमुक्ता भ्रातरस्तस्य तथा चक्गुः। स तथा भ्रातृन्संदिश्य तक्षशिलां प्रत्यभिप्रतस्थे तं च देशं वशे स्थापयामास ॥ २० ॥",
+   "source": {
+    "file": "even_0290-0304.txt",
+    "page": 292,
+    "line": 36,
+    "printed_marker": "0 1 (garbled)"
+   },
+   "confidence": "high",
+   "note": "Glosses 'upādāyopāvṛttaḥ', 'avicārayadbhir bhavadbhiḥ', 'takṣaśilāṃpraty abhipratasthe', 'taṃ ca deśaṃvaśe sthāpayām āsa' all present. Kept OCR 'भ्रात्नुवाच', 'चक्गुः' verbatim; printed marker garbled.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.34",
+   "old": null,
+   "new": "स उपाध्यायवचनादरक्षद्ाः स चाहनि गा रक्षित्वा दिवसक्षये गुरुगृहमागम्योपाध्यायस्याग्रतः स्थित्वा नमश्चक्रे ॥ ३४ ॥",
+   "source": {
+    "file": "even_0290-0304.txt",
+    "page": 300,
+    "line": 116,
+    "printed_marker": "8 11 (garbled)"
+   },
+   "confidence": "high",
+   "note": "Gloss 'ahani gā rakṣitvā ... divasa-kṣaye ... namaś cakre' matches this segment; pages 302/304/306 repeat the cow-tending episode with 'निशामुखे' etc., so verse 34 is this page-300 segment (BORI CE tag 1.3.34 immediately follows). Kept OCR 'अरक्षद्ाः' verbatim.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.84",
+   "old": null,
+   "new": "उपाध्यायानी ते ऋतुमती उपाध्यायश्च प्रोषितोऽस्या यथाऽयमृतुर्वश्यो न भवति तथा क्रियतामेषा विषीदतीति ॥ ८४ ॥",
+   "source": {
+    "file": "even_0322-0336.txt",
+    "page": 324,
+    "line": 40,
+    "printed_marker": "28 11 (garbled)"
+   },
+   "confidence": "medium",
+   "note": "Glosses 'upādhyāyānī te ṛtumatī', 'proṣitaḥ', 'eṣā viṣīdati' fix identity. Printed 'वश्यो न भवति' corresponds to gloss 'vandhyo na bhavati' — likely OCR loss of 'न्द्ध्य'; kept verbatim. Printed marker garbled; corrected to ८४.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.107",
+   "old": null,
+   "new": "ततस्तां क्षत्रियामपश्यत्सा च दर्ट्रैवत्त्कं प्रत्युत्थायाभिवाद्योवाच स्वागतं ते भगवन्नाज्ञापय किं करवाणीति ॥ १०७ ॥",
+   "source": {
+    "file": "even_0322-0336.txt",
+    "page": 336,
+    "line": 158,
+    "printed_marker": "१०७ II (closing danda garbled)"
+   },
+   "confidence": "high",
+   "note": "Glosses 'pratyutthāya', 'svāgataṃ', 'ājñāpaya' match. Kept OCR 'दर्ट्रैवत्त्कं' (for दृष्ट्रैवोत्तङ्कं) verbatim. Printed number १०७ correct; only the closing marker is garbled.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.108",
+   "old": null,
+   "new": "स तामुवाचैते कुण्डले गुर्वर्थं मे भिक्षिते दातुमर्हसीति। सा प्रीता तेन तस्य सद्धावेन पात्रमयमनतिक्रमणीयश्चेति मत्वा ते कुण्डले अवमुच्यास्मै प्रायच्छदाह चैनमेते कुण्डले तक्षको नागराजः सुभृशं प्रार्थयत्यप्रमत्तो नेतुमर्हसीति ॥ १०८ ॥",
+   "source": {
+    "file": "even_0322-0336.txt",
+    "page": 336,
+    "line": 160,
+    "printed_marker": "902 11 (garbled)"
+   },
+   "confidence": "high",
+   "note": "Every gloss present: 'gurvarthaṃ me bhikṣite', 'sadbhāvena', 'pātram ayam anatikramaṇīyaś ca', 'subhṛśaṃ prārthayati', 'apramatto netum arhasi'. Kept OCR 'सद्धावेन' verbatim; garbled printed marker replaced.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.110",
+   "old": null,
+   "new": "स एवमुक्त्वा तां क्षत्रियामामन्त्रय पौष्यसकाशमागच्छत्। | आह चैनं भोः पौष्य प्रीतोऽस्मीति तमुत्तङ्कं पौष्यः प्रत्युवाच ॥ ११० ॥",
+   "source": {
+    "file": "even_0338-0352.txt",
+    "page": 338,
+    "line": 3,
+    "printed_marker": "१५०"
+   },
+   "confidence": "high",
+   "note": "Gloss 'tāṃ kṣatriyām āmantrya' and 'pauṣya... prīto 'smi' match. Printed १५० = ११० (middle १→५). Kept the internal '। |' OCR noise verbatim.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.3.130",
+   "old": null,
+   "new": "तमुत्तङ्कोऽनुविवेश तेनैव बिलेन प्रविश्य च तं नागलोकमपर्यन्तमनेकविधप्रासादहर्म्यवलभीनिर्यूहशतसंकुलमुद्यावचक्रीडाश्चर्यस्था ॥ १३० ॥",
+   "source": {
+    "file": "even_0338-0352.txt",
+    "page": 348,
+    "line": 124,
+    "printed_marker": "11 930 1 (mangled १३०)"
+   },
+   "confidence": "high",
+   "note": "Glosses 'nāgalokam aparyantam', 'prāsāda-harmya-valabhī-niryūha-śata-saṅkulam' match. Boundary at 'चक्रीडाश्चर्यस्था' confirmed: store cell 1.3.131 begins with this same segment then continues into verse 131. '930' = १३० with ASCII 9 for १.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.64.1",
+   "old": null,
+   "new": "उपरिचरराजोपाख्यानम्।। 1 ॥ । इन्द्रध्वजोत्सववृत्तान्तः ॥ 2 ॥ | गिरिकाया उत्पत्तिः। उपरिचरस्य तया विवाहश्च।। 3 ॥ | मृगयार्थं गतेनोपरिचरेण स्वपत्रीस्मरणात्स्कन्नस्य स्येनद्धरा प्रेषितस्य रेतसो यमुनाजले पतनम्।। 4 ॥ | ब्रह्मशापान्मत्स्यभावं प्राप्तयाऽद्रिकया तद्रेतःपानम्।। 5 ।। | तदुदरे मिथुनोत्पत्तिः ॥ 6 ॥ । तत्र पुत्रस्य उपरिचरवसुना ग्रहणम्। | कन्याया दाशगृहे स्थितिः।। 7 ॥ 1 नावं वाहयमानायां सत्यवतीनाम्यां दाशकन्यायां पराशराद्वैपायनस्योत्पत्तिः। | तस्य व्यासनामप्राप्तिश्च।। 8 ।। | पाठान्तरे पराशरसत्यवतीविवाहादि।। 9 ॥ | भीष्मादीनां संक्षेपतो जन्मवृत्तान्तकथनम्।। 10 ॥ ॥ १ ॥",
+   "source": {
+    "file": "even_1058-1072.txt",
+    "page": 1066,
+    "line": 119,
+    "printed_marker": "५"
+   },
+   "confidence": "medium",
+   "note": "Kumbhakonam's ten-point prose anukramaṇikā; the English lists exactly these 10 items. Heading '## ...६४तमः...' and [Kumbhakonam Vulgate only] tags stripped; items 1 (line 119) and 2-10 (line 123) joined with a space. Trailing printed '५' = १ (१↔५) replaced by १. Item-number digits and stray '|'/'1' separators kept verbatim.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.164.19",
+   "old": null,
+   "new": "दुःखेन संप्रयुक्तांश्च सहज्येष्ठान्प्रमाथिनः। । रौद्री सती राजपुत्रं दर्शनीयप्रदर्शनम् ॥ १९ ॥",
+   "source": {
+    "file": "even_2994-3008.txt",
+    "page": 2996,
+    "line": 42,
+    "printed_marker": "५९"
+   },
+   "confidence": "high",
+   "note": "Two padas match: 'दुःखेन संप्रयुक्तांश्च सहज्येष्ठान्प्रमाथिनः' (plunged in hardship with eldest brother, crushers of foes) and 'रौद्री सती राजपुत्रं दर्शनीयप्रदर्शनम्'. Printed ५९ = १९ (१→५).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.182.16",
+   "old": null,
+   "new": "अन्तर्गतेन दुःखेन दह्यमानो दिवानिशम्। | याजोपयाजौ सत्कृत्य याचितौ तौ मयाऽनघौ ॥ १६ ॥",
+   "source": {
+    "file": "even_3282-3296.txt",
+    "page": 3294,
+    "line": 155,
+    "printed_marker": "५६"
+   },
+   "confidence": "high",
+   "note": "'Burning day and night with inward anguish' = अन्तर्गतेन दुःखेन दह्यमानो दिवानिशम्; 'honored the sinless Yāja and Upayāja and entreated them both' = याजोपयाजौ सत्कृत्य याचितौ तौ मयाऽनघौ. Printed ५६ = १६ (१→५).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.199.11",
+   "old": null,
+   "new": "पुरोहितेन तेनाथ गुरुणा संगतास्तदा। नाथवन्तमिवात्मानं मेनिरे भरतर्षभाः ॥ ११ ॥",
+   "source": {
+    "file": "even_3538-3552.txt",
+    "page": 3548,
+    "line": 120,
+    "printed_marker": "५9 (=५१)",
+    "also": "embedded at head of store cell 1.199.12"
+   },
+   "confidence": "high",
+   "note": "'United then with that guru as their purohita... deemed themselves possessed of a true protector' = पुरोहितेन तेनाथ गुरुणा संगतास्तदा / नाथवन्तमिवात्मानं मेनिरे भरतर्षभाः. Same verse heads store cell 1.199.12. Printed ५१ = ११ (१→५; ASCII 9 = १).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.200.11",
+   "old": null,
+   "new": "दास्यामि कृष्णामिति वै न चैनं विवृणोति सः। । जामातृबलसंयोगं मेने हि बलवत्तरम् ॥ ११ ॥",
+   "source": {
+    "file": "even_3554-3568.txt",
+    "page": 3554,
+    "line": 3,
+    "printed_marker": "१५"
+   },
+   "confidence": "high",
+   "note": "'I shall give Kṛṣṇā' = दास्यामि कृष्णामिति; 'did not disclose' = न चैनं विवृणोति सः; 'alliance with son-in-law's strength mightier' = जामातृबलसंयोगं मेने हि बलवत्तरम्. Printed १५ = ११ (५→१); apparatus marks unit 11 Kumbhakonam-only. Leading stray '|' stripped.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.212.1",
+   "old": null,
+   "new": "मा भूद्राजंस्तव तापो मनस्थः 1 पञ्चानां भार्या दुहिता ममेति। । मातुरेषा प्रार्थिता स्यात्तदानीं | पञ्चानां भार्या दुहिता ममेति ॥ १ ॥",
+   "source": {
+    "file": "even_3714-3728.txt",
+    "page": 3720,
+    "line": 100,
+    "printed_marker": "५"
+   },
+   "confidence": "high",
+   "note": "Exact: 'no anguish... My daughter is the wife of five... her mother had prayed' = मा भूद्राजंस्तव तापो मनस्थः / पञ्चानां भार्या दुहिता ममेति / मातुरेषा प्रार्थिता स्यात्तदानीं... Heading '## व्यास उवाच।' stripped; printed ५ = १; internal '1'/'|' noise kept.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.214.31",
+   "old": null,
+   "new": "तैरेव सार्ध तु ततः स देवो जगाम नारायणमप्रमेयम्। | अनन्तमव्यक्तमजं पुराणं | सनातनं विश्वमनन्तरूपम् ॥ ३१ ॥",
+   "source": {
+    "file": "even_3746-3760.txt",
+    "page": 3756,
+    "line": 100,
+    "printed_marker": "३9 (=३१)",
+    "also": "embedded at head of store cell 1.214.32"
+   },
+   "confidence": "high",
+   "note": "Exact: 'went with them to immeasurable Nārāyaṇa—infinite, unmanifest, unborn, primeval, eternal, all-pervading, boundless forms' = तैरेव सार्ध...नारायणमप्रमेयम् / अनन्तमव्यक्तमजं पुराणं / सनातनं विश्वमनन्तरूपम्. Same verse heads store cell 1.214.32. '३9' = ३१ (ASCII 9 = १).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.241.11",
+   "old": null,
+   "new": "सखीभिः सहिता भद्रे भवास्य वशवर्तिनी। । पुरा हि यतयो भद्रे ये भैक्षार्थमनुव्रताः ॥ ११ ॥",
+   "source": {
+    "file": "even_4162-4176.txt",
+    "page": 4174,
+    "line": 161,
+    "printed_marker": "१५"
+   },
+   "confidence": "high",
+   "note": "'Together with your companions, O blessed one, remain devoted to his service; for of old, O auspicious lady, ascetics who followed the path of mendicancy' = सखीभिः सहिता भद्रे भवास्य वशवर्तिनी / पुरा हि यतयो भद्रे ये भैक्षार्थमनुव्रताः. Printed १५ = ११ (१→५).",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "1.244.51",
+   "old": null,
+   "new": "समं वचो निशम्यैव बलदेवस्य धीमतः। पुनरेव सभामध्ये सर्वे ते समुपाविशन् ॥ ५१ ॥",
+   "source": {
+    "file": "even_4258-4272.txt",
+    "page": 4264,
+    "line": 74,
+    "printed_marker": "५9 (=५१)",
+    "also": "embedded at head of store cell 1.244.52"
+   },
+   "confidence": "high",
+   "note": "'Hearing the measured words of the wise Baladeva, all once more took seats in the assembly hall' = समं वचो निशम्यैव बलदेवस्य धीमतः / पुनरेव सभामध्ये सर्वे ते समुपाविशन्. Same verse heads store cell 1.244.52. Number ५१ correct; ASCII '9' = १ glyph.",
+   "plan": "store_recovery_adi_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.1.49",
+   "old": null,
+   "new": "इति श्रीमन्महाभारते अरण्यपर्वणि किर्मीरवधपर्वणि प्रथमोऽध्यायः ॥ ४९ ॥",
+   "source": {
+    "file": "even_0018-0032.txt",
+    "page": 22,
+    "line": 55,
+    "printed_marker": "४९ (colophon also prints adhyāya marker १)"
+   },
+   "confidence": "high",
+   "note": "Colophon right after v48; English 'Thus ends the First Adhyāya, within the Kirmīravadhaparva of the Āraṇyakaparva' matches इति...प्रथमोऽध्यायः verbatim. Leading '1 |' debris stripped; store colophons close with the verse marker (cf. 3.35.36).",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.10.40",
+   "old": null,
+   "new": "इतिश्रीमन्महाभारते अरण्यपर्वणि किर्मीरवधपर्वणि दशमोऽध्यायः ॥ ४० ॥",
+   "source": {
+    "file": "even_0162-0176.txt",
+    "page": 166,
+    "line": 69,
+    "printed_marker": "४० (colophon also prints adhyāya marker १०)"
+   },
+   "confidence": "high",
+   "note": "English _Colophon_ 'Thus ends the Tenth Adhyāya in the Kirmīravadhaparva of the Araṇyaparva' matches दशमोऽध्यायः. Sandhi-joined इतिश्रीमन्महाभारते kept verbatim; leading '1' and stray '|' stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.12.101",
+   "old": null,
+   "new": "एवमुक्ता तु भीमेन राक्षसी कामरूपिणी। भीमसेनं महात्मानमाह चैवमनिन्दिता ॥ १०१ ॥",
+   "source": {
+    "file": "even_0226-0240.txt",
+    "page": 238,
+    "line": 109,
+    "printed_marker": "१०५"
+   },
+   "confidence": "high",
+   "note": "Misread १→५: the same text is the entire store cell 3.12.105 (॥ १०५), a stray misread-marker copy. English 'shape-shifting rākṣasī (kāmarūpiṇī), blameless in conduct, spoke these words to the great-souled Bhīmasena' is decisive. Internal OCR '1' noise stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.43.40",
+   "old": null,
+   "new": "सखायं प्रददौ चास्य चित्रसेनं पुरंदरः। स तेन सह संगम्य रेमे पार्थो निरामयः ॥ ४० ॥",
+   "source": {
+    "file": "even_0754-0768.txt",
+    "page": 762,
+    "line": 71,
+    "printed_marker": "४०"
+   },
+   "confidence": "high",
+   "note": "English has both glosses: 'gave Citrasena ... as a companion (sakhāyam)' and 'Pārtha delighted there free from affliction (nirāmayaḥ)' — matches सखायं...निरामयः. Printed marker ४० correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.58.11",
+   "old": null,
+   "new": "स तथा नगराभ्याशे सत्काराहों न सत्कृतः। त्रिरात्रमुषितो राजा जलमात्रेण वर्तयन् ॥ ११ ॥",
+   "source": {
+    "file": "even_0978-0992.txt",
+    "page": 978,
+    "line": 3,
+    "printed_marker": "१"
+   },
+   "confidence": "high",
+   "note": "Glosses satkārārho na satkṛtaḥ and 'dwelt three nights' (त्रिरात्रमुषितो) match exactly. Printed १ misread of ११; opening '। [' bracket noise stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.61.111",
+   "old": null,
+   "new": "गत्वा प्रकृष्टमध्वानं दमयन्ती शुचिस्मिता। ददर्शाथ महासार्थं हस्त्यश्वरथसंकुलम् ॥ १११ ॥",
+   "source": {
+    "file": "even_1058-1072.txt",
+    "page": 1062,
+    "line": 35,
+    "printed_marker": "१५१"
+   },
+   "confidence": "high",
+   "note": "English gloss prakṛṣṭam adhvānam and 'bright-smiling Damayantī beheld' = गत्वा...शुचिस्मिता ददर्शाथ. Printed १५१ misread of १११ (middle digit ५→१); the same line prints v112 correctly as ११२.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.61.113",
+   "old": null,
+   "new": "प्रोद्धुष्टां क्रौञ्चकुररैश्चक्रवाकोपकूजिताम्। कूर्मग्राहझषाकीर्णां विपुलद्धीपशोभिताम् ॥ ११३ ॥",
+   "source": {
+    "file": "even_1058-1072.txt",
+    "page": 1062,
+    "line": 37,
+    "printed_marker": "१५३"
+   },
+   "confidence": "high",
+   "note": "Glosses krauñcakuraraiḥ and cakravāka match क्रौञ्चकुररैश्चक्रवाकोपकूजिताम्. Printed १५३ misread of ११३. Printed glyphs (प्रोद्धुष्टां, विपुलद्धीप-) kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.61.114",
+   "old": null,
+   "new": "सा दरष्ट्रैव महासार्थं नलपत्री यशस्विनी। उपसर्प्य वरारोहा जनमध्यं विवेश ह ॥ ११४ ॥",
+   "source": {
+    "file": "even_1058-1072.txt",
+    "page": 1062,
+    "line": 37,
+    "printed_marker": "१५४"
+   },
+   "confidence": "high",
+   "note": "English 'the moment she beheld that great caravan ... the shapely-hipped princess (varārohā)' = सा दरष्ट्रैव महासार्थं...वरारोहा. Printed १५४ misread of ११४. 'दरष्ट्रैव' is a printed garble for दृष्ट्वैव — kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.81.114",
+   "old": null,
+   "new": "ब्राह्मणश्च विशुद्धात्मा गच्छेत परमां गतिम्। ततो गच्छेन्नरश्रेष्ठ सोमतीर्थमनुत्तमम् ॥ ११४ ॥",
+   "source": {
+    "file": "even_1426-1440.txt",
+    "page": 1432,
+    "line": 74,
+    "printed_marker": "१५४"
+   },
+   "confidence": "high",
+   "note": "English 'a Brahmin, purified in self, attains the supreme goal. Next ... Somatīrtha' = ब्राह्मणश्च विशुद्धात्मा...सोमतीर्थमनुत्तमम्. Printed १५४ misread of ११४; next verse on the same line prints १५५ for ११५.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.81.115",
+   "old": null,
+   "new": "तत्र स्नात्वा नरो राजन्सोमलोकमवाप्नुयात्। सप्तसारस्वतं तीर्थ ततो गच्छेन्नराधिप ॥ ११५ ॥",
+   "source": {
+    "file": "even_1426-1440.txt",
+    "page": 1432,
+    "line": 74,
+    "printed_marker": "१५५"
+   },
+   "confidence": "high",
+   "note": "English gloss Somaloka and 'Next, O ruler of men, one should go to' = तत्र स्नात्वा...सोमलोकमवाप्नुयात् ... ततो गच्छेन्नराधिप. Printed १५५ misread of ११५.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.85.24",
+   "old": null,
+   "new": "पवित्रो मङ्गलीयश्च ख्यातो लोके सनातनः। केदारश्च मतङ्गस्य महानाश्रम उत्तमः ॥ २४ ॥",
+   "source": {
+    "file": "even_1602-1616.txt",
+    "page": 1604,
+    "line": 30,
+    "printed_marker": "२४"
+   },
+   "confidence": "high",
+   "note": "Glosses maṅgalīya and kedāra match; this verse sits at the head of store cell 3.85.25 before its own v25. Printed २४ correct; only the stray 'I' inside '॥I २४' stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.116.21",
+   "old": null,
+   "new": "वने तु तस्य वसतः कन्या जज्ञेऽप्सरःसमा। ऋचीको भार्गवस्तां च वरयामास भारत ॥ २१ ॥",
+   "source": {
+    "file": "even_1938-1952.txt",
+    "page": 1952,
+    "line": 188,
+    "printed_marker": "२9"
+   },
+   "confidence": "high",
+   "note": "Gloss apsaraḥsamā and Ṛcīka of Bhṛgu match; text is also the head of store cell 3.116.22 (prints २9, then v22). Printed २ + ASCII '9' is a misread of २१; corrected to २१.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.147.8",
+   "old": null,
+   "new": "हैडिम्बेय परिश्रान्ता तव माताऽपराजिता। त्वं च कामगमस्तात बलवान्वह तां खग ॥ ८ ॥",
+   "source": {
+    "file": "even_2322-2336.txt",
+    "page": 2330,
+    "line": 111,
+    "printed_marker": "८"
+   },
+   "confidence": "high",
+   "note": "Glosses haiḍimbeya and pariśrāntā match. The verse is embedded at the head of store cell 3.147.9, before that cell's half-marker ८ and its own v9; the cell's opening text has no marker of its own. Printed ८ correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.147.11",
+   "old": null,
+   "new": "अन्ये च शतशः शूरा विहङ्गाः कामरूपिणः। सर्वान्वो ब्राह्मणैः सार्थं वक्ष्यन्ति सहिताऽनघ। मन्दंमन्दं गमिष्यामि वहन्द्रुपदनन्दिनीम् ॥ ११ ॥",
+   "source": {
+    "file": "even_2322-2336.txt",
+    "page": 2332,
+    "line": 144,
+    "printed_marker": "१५"
+   },
+   "confidence": "high",
+   "note": "Full MD English ('Hundreds of other heroic sky-farers ... kāmarūpiṇaḥ ... vakṣyanti ... mandaṃ mandam, bearing Drupada's daughter') matches all three pādas. Printed १५ misread of ११; the following v12 prints १२ correctly.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.149.18",
+   "old": null,
+   "new": "पुच्छे प्रगृह्य तरसा हीनवीर्यपराक्रमम्। सालोक्यमन्तकस्यैनं नयाम्यद्येह वानरम् ॥ १८ ॥",
+   "source": {
+    "file": "even_2386-2400.txt",
+    "page": 2396,
+    "line": 166,
+    "printed_marker": "५८"
+   },
+   "confidence": "high",
+   "note": "Glosses pucche pragṛhya tarasā and 'devoid of vigor and prowess' (हीनवीर्यपराक्रमम्) match. Printed ५८ misread of १८. Debris '॥॥]' between the two pādas stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.150.16",
+   "old": null,
+   "new": "यावद्रामकथेयं ते भवेल्लोकेषु शत्रुहन्। तावज्जीवेयमित्येवं तथाऽस्त्विति च सोब्रवीत् ॥ १६ ॥",
+   "source": {
+    "file": "even_2402-2416.txt",
+    "page": 2410,
+    "line": 119,
+    "printed_marker": "५६"
+   },
+   "confidence": "high",
+   "note": "English gloss rāmakatheyaṃte and 'O slayer of foes' (शत्रुहन्) match the first pāda; the second completes 'so long may I live'. Printed ५६ misread of १६; MD variant note on the same page confirms this reading.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.179.1",
+   "old": null,
+   "new": "नगोत्तमं प्रस्रवणैरुपेतं दिशां गजैः किन्नरपक्षिभिश्च। सुखं निवासं जहतां हि तेषां न प्रीतिरासीद्धरतर्षभाणाम् ॥ १ ॥",
+   "source": {
+    "file": "even_2866-2880.txt",
+    "page": 2870,
+    "line": 71,
+    "printed_marker": "9 (ASCII; = १)"
+   },
+   "confidence": "high",
+   "note": "Gloss nagottamām and 'abounding in waterfalls' (प्रस्रवणैरुपेतं) match. Text is also embedded at the head of store cell 3.179.2. Speaker heading '## वैशंपायन उवाच।' and the opening '॥' stripped; ASCII '9' normalised to १.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.191.111",
+   "old": null,
+   "new": "यजन्ते हि ततो राजन्ब्राह्मणा बहुभिर्मखैः। क्षत्रियाश्च प्रवर्तन्ते सर्ववर्णानुरञ्चनैः ॥ १११ ॥",
+   "source": {
+    "file": "even_3106-3120.txt",
+    "page": 3106,
+    "line": 3,
+    "printed_marker": "१५५"
+   },
+   "confidence": "high",
+   "note": "English 'Brahmins offered worship with manifold sacrifices (bahubhir makhaiḥ), and Kṣatriyas went...' matches exactly. Printed १५५ misread of १११ (both ५→१); sandhi राजन्त्राह्मणा kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.191.112",
+   "old": null,
+   "new": "वैश्याः कृषिं यथान्यायं कारयन्ति नराधिप। शुश्रूषायां च निरता द्विजानां वृषलास्तथा ॥ ११२ ॥",
+   "source": {
+    "file": "even_3106-3120.txt",
+    "page": 3106,
+    "line": 3,
+    "printed_marker": "१५२"
+   },
+   "confidence": "high",
+   "note": "English glosses kṛṣi and śuśrūṣā match वैश्याः कृषिं...शुश्रूषायां च निरता. Printed १५२ misread of ११२ (middle digit ५→१).",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.191.113",
+   "old": null,
+   "new": "ततः परिपतन्राजंस्तस्य कुक्षौ महात्मनः। हिमवन्तं च पस्यामि हेमकूटं च पर्वतम् ॥ ११३ ॥",
+   "source": {
+    "file": "even_3106-3120.txt",
+    "page": 3106,
+    "line": 5,
+    "printed_marker": "१३"
+   },
+   "confidence": "high",
+   "note": "Full MD English 'roaming rapidly within the belly of that Great-Souled One (tasya kukṣau) ... beheld Mount Himavat and Mount Hemakūṭa' matches. Printed १३ is a truncated/misread marker for ११३. 'परिपतन्राजंस्तु' and 'पस्यामि' kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.191.115",
+   "old": null,
+   "new": "मन्दरं मनुजव्याघ्र नीलं चापि महागिरिम्। पश्यामि च महाराज मेरुं कनकपर्वतम् ॥ ११५ ॥",
+   "source": {
+    "file": "even_3106-3120.txt",
+    "page": 3106,
+    "line": 9,
+    "printed_marker": "१५५"
+   },
+   "confidence": "high",
+   "note": "English 'Mount Mandara, O tiger among men, and the great peak Nīla (mahāgiri), and I beheld, O great king, Mount [Meru]' matches मन्दरं...महागिरिम् ... मेरुं कनकपर्वतम्. Printed १५५ → corrected ११५ (middle ५→१).",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.199.11",
+   "old": null,
+   "new": "इति श्रीमहाभारते वनपर्वणि मार्कण्डेयसमास्यापर्वणि सेदुकवृषदर्भचरिते षण्णवत्यधिकशततमोऽध्यायः ॥ ११ ॥",
+   "source": {
+    "file": "even_3250-3264.txt",
+    "page": 3256,
+    "line": 92,
+    "printed_marker": "१५"
+   },
+   "confidence": "medium",
+   "note": "Colophon; English glosses ṣaṇṇavatyadhika-śatatamo 'dhyāyaḥ and Seduka-Vṛṣadarbha-carite match verbatim. Trailing garble 'passasamsaiswams)' and 'II' stripped. Printed १५ is a garbled marker; corrected to the row's verse ११ per store colophon convention (cf. 3.197.8).",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.201.3",
+   "old": null,
+   "new": "तांस्तथेत्युक्त्वा रथमारुरोह। अथ तेषामेकः सुर्षि नारदमब्रवीत्। प्रसाद्य भगवन्तं किंचिदिच्छेयं प्रषट्ठमिति ॥ ३ ॥",
+   "source": {
+    "file": "even_3266-3280.txt",
+    "page": 3272,
+    "line": 90,
+    "printed_marker": "3 (ASCII; = ३)"
+   },
+   "confidence": "high",
+   "note": "English 'Saying So be it to them, he ascended the chariot. Then one of them addressed the celestial sage (surarṣim)' = तांस्तथेत्युक्त्वा रथमारुरोह ... नारदमब्रवीत्. Printed ASCII '3' = ३ (correct); 'सुर्षि' glyph kept; 'Il' debris stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.201.12",
+   "old": null,
+   "new": "स्वस्तिवचनमासीत् पुष्परथस्य प्रयोजनेन तमहमन्वगच्छं स्वस्तिवाचितेषु ब्राह्मणेषु रथो ब्राह्मणानां दर्शितः ॥ १२ ॥",
+   "source": {
+    "file": "even_3266-3280.txt",
+    "page": 3276,
+    "line": 126,
+    "printed_marker": "९२ (printed '92')"
+   },
+   "confidence": "medium",
+   "note": "English 'benediction rite (svastivacanam) on account of a pleasure-chariot (puṣparathasya prayojanena) ... chariot was displayed to the Brahmins' matches the whole prose verse. Printed ९२ misread of १२; garble '(swasasaw wisway)' and '11' tail stripped. Prose boundary rests on the printed marker.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.201.14",
+   "old": null,
+   "new": "अथ कदाचित् पुनरप्यहमुपस्थितः पुनरेव च रथप्रयोजनमासीत्। सम्यगयमेष भगवत इत्येवं राजाब्रवीदिति पुनरेव तृतीयं स्वस्तिवाचनं समभावयमथ राजा ब्राह्मणानां दर्शयन् मामभि प्रेक्ष्याब्रवीत्। अथो भगवता पुष्परथस्य स्वस्तिवाचनानि सुष्ठु सम्भावितानि एतेन द्रोहवचनेनावतरेत् ॥ १४ ॥",
+   "source": {
+    "file": "even_3266-3280.txt",
+    "page": 3278,
+    "line": 141,
+    "printed_marker": "१५"
+   },
+   "confidence": "medium",
+   "note": "Full MD English matches every clause, incl. gloss droha-vacanena = एतेन द्रोहवचनेनावतरेत्. Printed १५ is an off-by-one misread of १४ (store cell 201.15 'शिबे अन्नार्थ्यस्मीति' also prints १५). Long prose verse; closing boundary taken at the printed marker.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.201.19",
+   "old": null,
+   "new": "ततः प्रासादयद् ब्राह्मणं भगवन् भुज्यतामिति। मुहूर्तादुद्धीक्ष्य शिबिमब्रवीत् ॥ १९ ॥",
+   "source": {
+    "file": "even_3266-3280.txt",
+    "page": 3280,
+    "line": 164,
+    "printed_marker": "५९"
+   },
+   "confidence": "high",
+   "note": "English 'Then he propitiated the Brahmin, saying, Blessed one, please partake of it. After a moment, looking up, the Brahmin said to Śibi' matches प्रासादयद्...भुज्यतामिति ... शिबिमब्रवीत्. Printed ५९ misread of १९; '11' and '[Kumbhakonam Vulgate only]' stripped. 'उद्धीक्ष्य' printed glyph kept.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.201.26",
+   "old": null,
+   "new": "इति श्रीमहाभारते वनपर्वणि मार्कण्डेयसमास्यापर्वणि राजन्यमहाभाग्ये शिबिचरिते अष्टनवत्यधिकशततमोऽध्यायः ॥ २६ ॥",
+   "source": {
+    "file": "even_3282-3296.txt",
+    "page": 3284,
+    "line": 30,
+    "printed_marker": "garbled '119 36 11 25 11'"
+   },
+   "confidence": "medium",
+   "note": "Colophon; English gloss aṣṭanavatyadhika-śatatamo 'dhyāyaḥ and rājanya-mahābhāgye śibi-carite match verbatim. The printed trailing digit string is corrupted, so the closing marker is supplied from the row number and the store colophon convention; v25's cell closes with २५ on the previous line.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.203.1",
+   "old": null,
+   "new": "श्रुत्वा स राजा राजर्षिरिन्द्र्यम्नस्य तत्तदा। मार्कण्डेयान्महाभागात्स्वर्गस्य प्रतिपादनम् ॥ १ ॥",
+   "source": {
+    "file": "even_3298-3312.txt",
+    "page": 3298,
+    "line": 7,
+    "printed_marker": "५"
+   },
+   "confidence": "high",
+   "note": "English 'Having heard ... how the royal sage Indradyumna was [restored to heaven]' = श्रुत्वा...इन्द्र्यम्नस्य...स्वर्गस्य प्रतिपादनम्. Printed ५ misread of १. 3.204.1 is a different verse (राजर्षेरिन्द्रद्यम्नस्य...तत्तथा) on page 3350.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.203.11",
+   "old": null,
+   "new": "तस्मात्सर्वास्ववस्थासु सर्वदानानि पार्थिव। दातव्यानि द्विजातिभ्यः स्वर्गमार्गजिगीषया ॥ ११ ॥",
+   "source": {
+    "file": "even_3298-3312.txt",
+    "page": 3302,
+    "line": 55,
+    "printed_marker": "१५"
+   },
+   "confidence": "high",
+   "note": "English glosses sarvāsv avasthāsu and svarga-mārga-jigīṣayā match तस्मात्सर्वास्ववस्थासु...स्वर्गमार्गजिगीषया. Printed १५ misread of ११; v12 follows immediately with correct १२.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.203.71",
+   "old": null,
+   "new": "यावन्ति तस्यां रोमाणि वत्सस्य च युधिष्ठिर। तावद्युगसहस्राणि स्वर्गलोके महीयते ॥ ७१ ॥",
+   "source": {
+    "file": "even_3314-3328.txt",
+    "page": 3326,
+    "line": 137,
+    "printed_marker": "७५"
+   },
+   "confidence": "high",
+   "note": "English gloss romāṇi vatsasya ca, O Yudhiṣṭhira matches यावन्ति तस्यां रोमाणि वत्सस्य च युधिष्ठिर. Printed ७५ misread of ७१ (last digit ५→१).",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.203.111",
+   "old": null,
+   "new": "द्वाक्षरादभिसंधाय केचिच्छलोकपदाङ्कितैः। शतैरन्यैः सहस्रश्च प्रत्ययो मोक्षलक्षणम् ॥ १११ ॥",
+   "source": {
+    "file": "even_3330-3344.txt",
+    "page": 3342,
+    "line": 125,
+    "printed_marker": "१५१"
+   },
+   "confidence": "high",
+   "note": "English glosses dvyakṣarāt, śloka-padāṅkitaiḥ, pratyayaḥ and 'mark of liberation' match. Printed १५१ misread of १११. Printed 'द्वाक्षराद' (for द्व्यक्षरात्) kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.203.112",
+   "old": null,
+   "new": "नायं लोकोस्ति न परो न सुखं संशयात्मनः। ऊचुर्जानविदो वृद्धाः प्रत्ययो मोक्षलक्षणम् ॥ ११२ ॥",
+   "source": {
+    "file": "even_3330-3344.txt",
+    "page": 3342,
+    "line": 125,
+    "printed_marker": "१५२"
+   },
+   "confidence": "high",
+   "note": "English 'Neither this world nor the next, nor any happiness belongs to the man of doubting soul (saṃśayātmanaḥ)' matches नायं लोकोस्ति...संशयात्मनः. Printed १५२ misread of ११२.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.203.117",
+   "old": null,
+   "new": "इन्द्रियाणां प्रसादेन तदेतत्परिवर्जयेत्। तस्मादनशनं दिव्यं निरु्ेन्द्रियगोचरम् ॥ ११७ ॥",
+   "source": {
+    "file": "even_3330-3344.txt",
+    "page": 3344,
+    "line": 154,
+    "printed_marker": "१५७"
+   },
+   "confidence": "high",
+   "note": "English glosses indriyāṇāṃprasādena and anaśanaṃ divyam (true divine fast) match. Printed १५७ misread of ११७; 'निरु्ेन्द्रियगोचरम्' garble kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.204.1",
+   "old": null,
+   "new": "श्रुत्वा तु राजा राजर्षेरिन्द्रद्यम्नस्य तत्तथा। मार्कण्डेयान्महाभागात्स्वर्गस्य प्रतिपादनम् ॥ १ ॥",
+   "source": {
+    "file": "even_3346-3360.txt",
+    "page": 3350,
+    "line": 53,
+    "printed_marker": "५"
+   },
+   "confidence": "high",
+   "note": "English 'Having heard ... that account of how the royal sage Indradyumna was restored to heaven (svargasya pratipādanam)' matches; the opening '(...)' bracket noise is stripped. Printed ५ misread of १, exactly as for 3.203.1.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.204.31",
+   "old": null,
+   "new": "उत्सादनार्थं लोकानां धुन्धुर्नाम महासुरः। तपस्यति तपो घोरं शृणु यस्तं हनिष्यति ॥ ३१ ॥",
+   "source": {
+    "file": "even_3362-3376.txt",
+    "page": 3362,
+    "line": 3,
+    "printed_marker": "३५"
+   },
+   "confidence": "high",
+   "note": "English gloss utsādanārthaṃ lokānām and 'a mighty Asura named Dhundhu' match उत्सादनार्थं लोकानां धुन्धुर्नाम महासुरः. Printed ३५ misread of ३१.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.206.11",
+   "old": null,
+   "new": "प्रभवं लोककर्तारं विष्णुं शाश्वतमव्ययम्। यमाहुर्मुनयः सिद्धाः सर्वलोकमहेश्वरम्। चतुर्भुजमुदाराङ्गं दृष्टवानस्मि भारत ॥ ११ ॥",
+   "source": {
+    "file": "even_3378-3392.txt",
+    "page": 3382,
+    "line": 65,
+    "printed_marker": "१५"
+   },
+   "confidence": "high",
+   "note": "English 'Source and Maker of the worlds, the eternal, imperishable Viṣṇu — four-armed' plus 'I beheld, O Bharata' = प्रभवं लोककर्तारं...चतुर्भुजमुदाराङ्गं दृष्टवानस्मि भारत. Printed १५ misread of ११.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.206.13",
+   "old": null,
+   "new": "लोककर्ता महाभाग भगवानच्युतो हरिः। नागभोगेन महता परिरभ्य महीमिमाम् ॥ १३ ॥",
+   "source": {
+    "file": "even_3378-3392.txt",
+    "page": 3382,
+    "line": 65,
+    "printed_marker": "५३"
+   },
+   "confidence": "high",
+   "note": "English gloss parirabhya mahīm and 'Maker of the worlds ... Lord Hari lay embracing this earth' match. Printed ५३ misread of १३.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.211.1",
+   "old": null,
+   "new": "स तु विप्रो महाप्राज्ञ धर्मव्याधमपृच्छत। शिष्टाचारं कथमहं विद्यामिति नरोत्तम ॥ १ ॥",
+   "source": {
+    "file": "even_3458-3472.txt",
+    "page": 3468,
+    "line": 122,
+    "printed_marker": "१"
+   },
+   "confidence": "high",
+   "note": "English gloss dharmavyādham and 'Mārkaṇḍeya said: Then that Brāhmaṇa asked...' match; speaker '## मार्कण्डेय उवाच।' is a stripped heading. Printed १ correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.211.2",
+   "old": null,
+   "new": "पञ्च कानि पवित्राणि शिष्टाचारेषु नित्यदा। एतदिच्छामि भद्रं ते श्रोतुं धर्मभूतांवर। त्वत्तो महामते व्याध तद्भवीहि यथातथम् ॥ २ ॥",
+   "source": {
+    "file": "even_3458-3472.txt",
+    "page": 3468,
+    "line": 122,
+    "printed_marker": "२"
+   },
+   "confidence": "high",
+   "note": "English gloss pañca pavitrāṇi and 'Blessings upon...' match पञ्च कानि पवित्राणि...तद्भवीहि यथातथम्. Printed २ correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.211.3",
+   "old": null,
+   "new": "यज्ञो दानं तपो वेदाः सत्यं च द्विजसत्तम। पञ्चैतानि पवित्राणि शिष्टाचारेषु नित्यदा ॥ ३ ॥",
+   "source": {
+    "file": "even_3458-3472.txt",
+    "page": 3468,
+    "line": 132,
+    "printed_marker": "३"
+   },
+   "confidence": "high",
+   "note": "English 'The hunter said: Sacrifice (yajñaḥ), charity (dānam), austerity, the Vedas, and truth' = यज्ञो दानं तपो वेदाः सत्यं. Speaker heading and [BORI CE]/[Kumbhakonam] apparatus stripped; printed ३ correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.211.4",
+   "old": null,
+   "new": "कामक्रोधौ वशे कृत्वा दम्भं लोभमनार्जवम्। धर्ममित्येवं संतुष्टास्ते शिष्टाः शिष्टसंमताः ॥ ४ ॥",
+   "source": {
+    "file": "even_3458-3472.txt",
+    "page": 3468,
+    "line": 132,
+    "printed_marker": "४"
+   },
+   "confidence": "high",
+   "note": "English glosses kāmakrodhau, śiṣṭāḥ and 'esteemed by the cultured' match कामक्रोधौ वशे कृत्वा...शिष्टाः शिष्टसंमताः. Printed ४ correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.211.5",
+   "old": null,
+   "new": "न तेषां भिद्यते वृत्तं यज्ञस्वाध्यायशीलिनाम्। आचारपालनं चैव द्वितीयं शिष्टलक्षणम् ॥ ५ ॥",
+   "source": {
+    "file": "even_3458-3472.txt",
+    "page": 3468,
+    "line": 132,
+    "printed_marker": "५"
+   },
+   "confidence": "high",
+   "note": "English gloss vṛttam 'never fractures', 'devoted to sacrifice and Vedic self-study' = न तेषां भिद्यते वृत्तं यज्ञस्वाध्यायशीलिनाम्. Printed ५ correct.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.236.2",
+   "old": null,
+   "new": "ततस्तैः संविदं कृत्वा यथावन्मधुसूदनः। आरुरुक्षू रथं सत्यामाह्वयामास भारत ॥ २ ॥",
+   "source": {
+    "file": "even_3858-3872.txt",
+    "page": 3860,
+    "line": 32,
+    "printed_marker": "२"
+   },
+   "confidence": "high",
+   "note": "English gloss saṃvidaṃkṛtvā yathāvat and 'Madhusūdana, wishing to mount his chariot' match. The verse is embedded at the head of store cell 3.236.3; its printed marker २ is stranded mid-line before v3. '[BORI CE 3.224.1]' apparatus stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.260.11",
+   "old": null,
+   "new": "तमासीनमुपासीनः शुश्रूषुर्नियतेन्द्रियः। तोषयामास शौचेन व्यासं पाण्डवनन्दनः ॥ ११ ॥",
+   "source": {
+    "file": "even_4130-4144.txt",
+    "page": 4138,
+    "line": 95,
+    "printed_marker": "१९"
+   },
+   "confidence": "high",
+   "note": "English glosses śuśrūṣuḥ and 'with senses restrained' (नियतेन्द्रियः), 'son of Pāṇḍu waited upon Vyāsa' match. Printed १९ misread of ११; v12 follows with correct १२.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.294.11",
+   "old": null,
+   "new": "रूपिणी तु तदा राजन्दर्शयामास तं नृपम्। अग्निहोत्रात्समुत्थाय हर्षेण महताऽन्विता ॥ ११ ॥",
+   "source": {
+    "file": "even_4658-4672.txt",
+    "page": 4666,
+    "line": 95,
+    "printed_marker": "१५"
+   },
+   "confidence": "high",
+   "note": "English gloss rūpiṇī and 'revealed herself to that sovereign, rising up out of the [fire]' = रूपिणी...अग्निहोत्रात्समुत्थाय. Printed १५ misread of ११; MD variant note confirms रूपिणी तु.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.294.12",
+   "old": null,
+   "new": "उवाच चैनं वरदा वचनं पार्थिवं तदा। सा तमश्वपतिं राजन्सावित्री नियमे स्थितम् ॥ १२ ॥",
+   "source": {
+    "file": "even_4658-4672.txt",
+    "page": 4666,
+    "line": 95,
+    "printed_marker": "५२"
+   },
+   "confidence": "high",
+   "note": "English gloss varadā and 'Sāvitrī addressed King [Aśvapati]' match उवाच चैनं वरदा...सावित्री नियमे स्थितम्. Printed ५२ misread of १२; stray '|' before the second pāda stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.298.20",
+   "old": null,
+   "new": "भर्तुः शरीररक्षां च विधाय हि तपस्विनी। भर्तारमनुगच्छन्ती तथावस्थं सुमध्यमा। नियमन्रतसंसिद्धा महाभागा पतित्रता ॥ २० ॥",
+   "source": {
+    "file": "even_4722-4736.txt",
+    "page": 4724,
+    "line": 40,
+    "printed_marker": "२०"
+   },
+   "confidence": "high",
+   "note": "English gloss bhartuḥśarīra-rakṣāṃca and 'that slender-waisted ascetic' (सुमध्यमा तपस्विनी) match. Printed २० correct; stray '!' before the marker stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.314.111",
+   "old": null,
+   "new": "वृत्तं यत्नेन संरक्ष्य ब्राह्मणेन विशेषतः। अक्षीणवृत्तो न क्षीणो वृत्ततस्तु हतो हतः ॥ १११ ॥",
+   "source": {
+    "file": "even_4978-4992.txt",
+    "page": 4992,
+    "line": 278,
+    "printed_marker": "११५"
+   },
+   "confidence": "high",
+   "note": "English glosses vṛttam, akṣīṇa-vṛtto na kṣīṇaḥ, vṛttatas tu hato match all three phrases. The verse is ALSO the entire store cell 3.314.115 (printed ११५), a misread-marker stray copy. Corrected to १११; leading '। 1' noise stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.314.113",
+   "old": null,
+   "new": "चतुर्वेदोऽपि दुर्वृत्तः स शुद्रादतिरिच्यते। योऽग्निहोत्रपरो दान्तः स ब्राह्मण इति स्मृतः ॥ ११३ ॥",
+   "source": {
+    "file": "even_4978-4992.txt",
+    "page": 4992,
+    "line": 280,
+    "printed_marker": "१३"
+   },
+   "confidence": "high",
+   "note": "English glosses caturvedo 'pi durvṛttaḥ and dāntaḥ, 'he is remembered as a Brahmin' = स ब्राह्मण इति स्मृतः. Printed १३ is a truncated misread for ११३ (this chapter's printed markers are erratic, e.g. ११५ for १११). Post-gate correction: gloss durvṛttaḥ in the English cell witnesses the missing second त in OCR दुर्वृतः; glyph corrected per ingest_check gloss mismatch p3.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.314.116",
+   "old": null,
+   "new": "को मोदते किमाश्चर्यं कः पन्थाः का च वार्तिका। वद में चतुरः प्रश्नान्मृता जीवन्तु बान्धवाः ॥ ११६ ॥",
+   "source": {
+    "file": "even_4994-5008.txt",
+    "page": 4994,
+    "line": 5,
+    "printed_marker": "१५६"
+   },
+   "confidence": "high",
+   "note": "English glosses ko modate, kim āścaryam, kaḥ panthāḥ, kā ca vārtikā and 'let your dead kinsmen live' match. Printed १५६ misread of ११६; speaker heading 'यक्ष उवाच।' stripped.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  },
+  {
+   "key": "3.314.119",
+   "old": null,
+   "new": "तकोंऽप्रतिष्ठः श्रुतयो विभिन्ना। नैको मुनिर्यस्य मतं प्रमाणम्। धर्मस्य तत्त्वं निहितं गुहायां। महाजनो येन गतः स पन्थाः ॥ ११९ ॥",
+   "source": {
+    "file": "even_4994-5008.txt",
+    "page": 4994,
+    "line": 13,
+    "printed_marker": "१५९"
+   },
+   "confidence": "high",
+   "note": "English glosses tarko 'pratiṣṭhaḥ, śrutayo vibhinnāḥ, naiko munir yasya mataṃ pramāṇam, mahājano yena gataḥ sa panthāḥ all match. Printed १५९ misread of ११९. Internal stray '|' bars stripped; 'तकोंऽप्रतिष्ठः' glyph kept verbatim.",
+   "plan": "store_recovery_vana_20261219.json",
+   "embedding": "set NULL, re-embedded via sana_fresh --apply"
+  }
+ ],
+ "baseline_update": {
+  "file": "doc/ingest_baseline.json",
+  "null": "Adi 34→0, Vana 51→0, Sabha 16→0 (all already 0 at gate time)",
+  "dup_groups": "Vana 0→5: recovered 3.211.1–5 from the OCR page whose printed heading is adhyāya 215; the store already carried the identical Sanskrit under 3.215.1–5, while the English cells for 3.211 and 3.215 differ. This is a pre-existing adhyāya-numbering conflict in the source pipeline, not new duplication of distinct verses. Flagged in doc/improvements/pending.md.",
+  "gate": "ingest_check --parva 0 --check --gloss-review: null=0 everywhere, gloss mismatch=0 for all three parvas"
+ }
+}

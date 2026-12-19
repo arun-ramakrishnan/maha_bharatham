@@ -167,3 +167,27 @@ complete and S6 closeout run with one operator-chosen residual.
   also flags sana/doc/git stamps stale (no rebuild needed for sana;
   doc/git restamps pending). Residual details in
   `doc/improvements/pending.md`.
+
+## Shloka store quality — partial execution (2026-12-19)
+
+Proposal `shloka_store_quality_2026_12_19.md` remains open (S4/S6 pending);
+executed so far:
+- **S1** — 73 missing Sanskrit cells recovered from raw OCR (backup
+  `db-backups/shlokas_backup.pre-s1-20261219.db`; log
+  `store_sanskrit_repair_20261219.json`). Null count 0 store-wide.
+- **S2** — English noise audit; 13 boilerplate tails trimmed, 934 short Vana
+  cells saturated from md (log `store_english_repair_20261219.json`).
+- **Gloss+dup cleanup** — 15 glyph fixes, 5 wholesale EN↔SK recoveries,
+  3.215.1–5 dup restored (log `store_gloss_dup_repair_20261219.json`);
+  gloss mismatches 23→3 (documented dispositions).
+- **S3** — `page` backfilled 100% from OCR marker pages; `bori_ce`
+  backfilled then **retired** by operator decision (unverifiable
+  assignments); `store_check` gates both (log
+  `store_metadata_backfill_20261219.json`).
+- **S5** — `helpers/store_check.py` invariant gate wired into
+  `make store-qa` (scratch-copy regression verified).
+- **S6 (partial)** — freshness restamped; `eval_golden` Adi MRR@10 0.718
+  (25/30), Sabha 0.692 (27/30); `sana_query --exact 3.215.1 --parva 3`
+  smoke OK; ARCHITECTURE/apparatus_index updated.
+- Pending: **S4** Vana `shloka_chunks`; saturation remainder (10,372 rows,
+  `pending.md`); archive this proposal at S6 completion.

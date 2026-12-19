@@ -1,7 +1,8 @@
 # Apparatus index (editorial prose leg)
 
 The verse stores (`shlokas`, `shloka_chunks`) carry only translated verse
-text. Around the verses the printed source carries **editorial apparatus**:
+text. (Store metadata policy: `page` backfilled per verse, `bori_ce`
+retired — see `ARCHITECTURE.md` §2 and `helpers/store_check.py`.) Around the verses the printed source carries **editorial apparatus**:
 chapter titles + introductions, per-spread plot summaries
 (`1.8.4–6 (Title): prose…`), and critical-edition commentary notes. These
 answer story-unit queries ("which upaparva has the Sukanyā tale?",

@@ -6,19 +6,19 @@ area: "Parvas/database/shlokas.duckdb, helpers/ingest_check.py, helpers/sana_fre
 slices:
   - id: S1
     title: "Recover the 73 missing Sanskrit cells (22 Adi, 51 Vana)"
-    status: proposed
+    status: executed
   - id: S2
     title: "Audit English cell noise: colophon tails and short-cell candidates"
-    status: proposed
+    status: executed
   - id: S3
     title: "Backfill or retire bori_ce and page metadata columns"
-    status: proposed
+    status: executed
   - id: S4
     title: "Complete shloka_chunks for Vana Parva and verify chunk embeddings"
     status: proposed
   - id: S5
     title: "Add a store invariant gate and wire it into validation"
-    status: proposed
+    status: executed
   - id: S6
     title: "Refresh derived freshness state and re-baseline eval/docs"
     status: proposed
