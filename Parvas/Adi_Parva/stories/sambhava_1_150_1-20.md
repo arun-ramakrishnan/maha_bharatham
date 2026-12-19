@@ -77,7 +77,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **Translation:** a very long time passed, O king, in his quest for a son; yet that monarch of great splendor undertook still fiercer penance.”
 
-**What happens:** king O; son a for quest in passed time long very a; penance fiercer still undertook splendor great of monarch that yet
+**What happens:** a very long time passes, O king, in his quest for a son; yet that splendour-great monarch undertakes still fiercer penance.
 
 **Word-by-word:** कालः (nom. sg. m. of काल — a very long time) · तु (indecl. — but) · सुमहान् (nom. sg. m. of सुमहत् — very great) · राजन् (voc. sg. m. of राजन् — O king) · अत्ययात् (imperfect 3 sg. of √इ — passed) · सुतकारणात् (abl. sg. n. of सुतकारण — in his quest for a son) · सः (nom. sg. m. of तद् — yet that) · तु (indecl. — but) · राजा (nom. sg. m. of राजन् — monarch) · महातेजाः (nom. sg. m. of महातेजस् — of great splendour) · तपः (acc. sg. n. of तपस् — penance) · तीव्रम् (acc. sg. n. of तीव्र — fiercer) · समाददे (perfect 3 sg. of √दा — undertook)
 
@@ -85,7 +85,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **Translation:** “For a time he subsisted solely upon air, and likewise went entirely without food; as that mighty-armed monarch continued thus, O Bhārata,
 
-**What happens:** Bhārata O; thus continued monarch mighty-armed that as; food without entirely went likewise and; air upon solely subsisted time a for
+**What happens:** 'For a time he lives on air alone, and likewise goes wholly without food; as that mighty-armed monarch continues thus, Bhārata,'
 
 **Word-by-word:** कञ्चित् (acc. sg. m. of किम् — for some) · कालम् (acc. sg. m. of काल — time) · वायुभक्षः (nom. sg. m. of वायुभक्ष — subsisting solely upon air) · निराहारः (nom. sg. m. of निराहार — foodless) · तथा (indecl. — and likewise) · एव (indecl. — entirely) · च (indecl. — and) · तथैव (indecl. — thus) · तु (indecl. — but) · महाबाहोः (gen. sg. m. of महाबाहु — of that mighty-armed monarch) · वर्तमानस्य (printed वरतमानस्य, read वर्तमानस्य; pres. part. gen. sg. m. of √वृत् — continuing thus) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -111,7 +111,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **Translation:** in a blossoming Aśoka grove enchanting to all living beings, the lotus-eyed king went to the bank of the river Gaṅgā.
 
-**What happens:** Gaṅgā river of bank to went king lotus-eyed; beings living all to enchanting grove Aśoka blossoming a in
+**What happens:** in a blossoming Aśoka grove enchanting to all living beings, the lotus-eyed king goes to the Gaṅgā river's bank.
 
 **Word-by-word:** फुल्लाशोकवने (loc. sg. n. of फुल्लाशोकवन — in a blossoming Aśoka grove) · च (indecl. — and) · एव (indecl. — indeed) · प्राणिनाम् (gen. pl. m. of प्राणिन् — enchanting to all living beings) · सुमनोहरे (loc. sg. n. of सुमनोहर — enchanting) · नद्याः (gen. sg. f. of नदी — to the river) · तीरे (loc. sg. n. of तीर — bank) · ततः (indecl. — then) · गत्वा (gerund of √गम् — having gone) · गङ्गायाः (gen. sg. f. of गङ्गा — of the Gaṅgā) · पद्मलोचनः (nom. sg. m. of पद्मलोचन — the lotus-eyed king)
 
@@ -119,7 +119,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **Translation:** There the king remained steadfast in his vows, O best of the Bharatas. Then, not long afterward, into that very forest, O lord of men,
 
-**What happens:** men of lord O; Bharatas of best O; vows in steadfast remained king the there; afterward long not then; forest very that into
+**What happens:** There the king stays steadfast in his vows, best of the Bharatas. Then, not long after, into that very forest, lord of men,
 
 **Word-by-word:** नियमस्थः (nom. sg. m. of नियमस्थ — steadfast in his vows) · च (indecl. — and) · राजा (nom. sg. m. of राजन् — the king remained) · आसीत् (imperfect 3 sg. of √अस् — was) · तदा (indecl. — there) · भरतसत्तम (voc. sg. m. of भरतसत्तम — O best of the Bharatas) · ततः (indecl. — then) · नातिचिरात् (indecl. — not long afterward) · काले (loc. sg. m. of काल — at that time) · वनम् (acc. sg. n. of वन — into that very forest) · तत् (acc. sg. n. of तद् — that) · मनुजेश्वर (voc. sg. m. of मनुजेश्वर — O lord of men)
 
@@ -153,7 +153,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **Translation:** Then that king of kings, overcome with bashfulness, himself stepped upon it with his feet, O long-lived one—and from that, Drupada came into being.
 
-**What happens:** one long-lived O; feet his with upon stepped himself it; bashfulness with overcome kings of king that then; being into came Drupada that from and
+**What happens:** Then that king of kings, overcome with bashfulness, himself steps upon it with his feet, long-lived one — and from that, Drupada comes into being.
 
 **Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. of राजन् — king) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · लज्जया (instr. sg. f. of लज्जा — overcome with bashfulness) · नृपतिः (nom. sg. m. of नृपति — that king) · स्वयम् (indecl. — himself) · पादाभ्याम् (instr. du. m. of पाद — with his feet) · आक्रमत (imperfect 3 sg. of √क्रम् — stepped upon it) · आयुष्मन् (printed आयुष्मंस्ततस्तु, read आयुष्मन्; voc. sg. m. of आयुष्मत् — O long-lived one) · ततः (indecl. — then) · तु (indecl. — but) · द्रुपदः (printed द्वुपदो, read द्रुपदः; nom. sg. m. of द्रुपद — Drupada) · अभवत् (imperfect 3 sg. of √भू — came into being)
 
@@ -169,7 +169,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **Translation:** Therefore all the learned sages rich in austerity assembled and bestowed upon him the name: ‘Let him be called Drupada!’ O Bhārata.
 
-**What happens:** Bhārata O; Drupada called be him let name the him upon bestowed assembled austerity in rich learned sages all therefore
+**What happens:** Therefore austerity-rich learned sages all assemble and bestow on him the name: 'Let him be called Drupada!' Bhārata.
 
 **Word-by-word:** तेन (indecl. — therefore) · अस्य (gen. sg. m. of इदम् — upon him) · ऋषयः (nom. pl. m. of ऋषि — all the sages) · सर्वे (nom. pl. m. of सर्व — all) · समागम्य (gerund of √गम् — assembled) · तपोधनाः (nom. pl. m. of तपोधन — rich in austerity) · नाम (indecl. — the name) · चक्रुः (perfect 3 pl. of √कृ — bestowed upon him) · हि (indecl. — indeed) · विद्वांसः (nom. pl. m. of विद्वत् — the learned) · द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · अस्तु (imperative 3 sg. of √अस् — let him be called) · इति (indecl. — thus) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -187,7 +187,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **Translation:** And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily there, blessed with every comfort, O best of monarchs.”
 
-**What happens:** monarchs of best O; Bhārata O; king O; Bharadvāja of hermitage very the in and; comforts every with blessed; happily grew up there he
+**What happens:** And in Bharadvāja's very hermitage, O king, O Bhārata, he grows up happily, blessed with every comfort, best of monarchs.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — and he) · तस्य (gen. sg. m. of तद् — he) · एव (indecl. — very) · आश्रमे (loc. sg. m. of आश्रम — in the hermitage) · राजन् (voc. sg. m. of राजन् — O king) · भरद्वाजस्य (gen. sg. m. of भरद्वाज — of Bharadvāja) · भारत (voc. sg. m. of भारत — O Bhārata) · ववृधे (perfect 3 sg. of √वृध् — grew up) · सुमुखम् (indecl. — happily) · तत्र (indecl. — there) · कामैः (instr. pl. m. of काम — blessed with every comfort) · सर्वैः (instr. pl. m. of सर्व — all) · नृपोत्तम (voc. sg. m. of नृपोत्तम — O best of monarchs)
 
@@ -195,7 +195,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **Translation:** “The Pāñcāla lord also returned to his own kingdom, O king of kings, having entrusted his son to the greatsouled Bharadvāja for education.
 
-**What happens:** kings of kings O; kingdom own his to returned also lord Pāñcāla the; education for Bharadvāja greatsouled to son his entrusted having
+**What happens:** 'The Pāñcāla lord also returns to his own kingdom, king of kings, having entrusted his son to great-souled Bharadvāja for education.'
 
 **Word-by-word:** पाञ्चालः (nom. sg. m. of पाञ्चाल — the Pāñcāla lord) · अपि (indecl. — also) · हि (indecl. — indeed) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · स्वराज्यम् (acc. sg. n. of स्वराज्य — returned to his own kingdom) · गतवान् (pp. nom. sg. m. of √गम् — returned) · प्रभुः (nom. sg. m. of प्रभु — the lord) · भरद्वाजस्य (gen. sg. m. of भरद्वाज — to the great-souled Bharadvāja) · विद्यार्थं (dat. sg. m. of विद्यार्थ — for education) · सुतम् (acc. sg. m. of सुत — his son) · दत्त्वा (gerund of √दा — having entrusted) · महात्मनः (gen. sg. m. of महात्मन् — great-souled)
 
@@ -203,7 +203,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **Translation:** Then that boy, together with Droṇa in the forest, O king, studied the Vedas with their auxiliary limbs and the science of archery as well, O Bhārata.
 
-**What happens:** Bhārata O; king O; forest the in Droṇa with together boy that then; archery of science the as well Vedas the limbs auxiliary their with studied
+**What happens:** Then that boy, with Droṇa in the forest, O king, studies the Vedas with their auxiliary limbs, and the science of archery too, Bhārata.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — then that) · कुमारः (nom. sg. m. of कुमार — boy) · ततः (indecl. — then) · राजन् (voc. sg. m. of राजन् — O king) · द्रोणेन (instr. sg. m. of द्रोण — together with Droṇa) · सहितः (pp. nom. sg. m. of √सह् — accompanied) · वने (loc. sg. n. of वन — in the forest) · वेदान् (acc. pl. m. of वेद — the Vedas) · च (indecl. — and) · अधिजगे (perfect 3 sg. of √इ — studied) · साङ्गान् (acc. pl. m. of साङ्ग — with their auxiliary limbs) · धनुर्वेदान् (acc. pl. m. of धनुर्वेद — and the science of archery as well) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -221,7 +221,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **Translation:** Filled with supreme joy, he roamed happily in the forest; and while he was living thus in the woods together with the forest-dwellers,
 
-**What happens:** forest-dwellers the with together woods the in thus living was while he and; forest the in happily roamed joy supreme with filled
+**What happens:** Supremely joyful, he roams happily in the forest; and while he lives thus in the woods with the forest-dwellers,
 
 **Word-by-word:** परया (instr. sg. f. of परा — filled with supreme) · सः (nom. sg. m. of तद् — he) · मुदा (instr. sg. f. of मुद् — joy) · युक्तः (pp. nom. sg. m. of √युज् — filled) · विचचार (perfect 3 sg. of √चर् — roamed happily) · वने (loc. sg. n. of वन — in the forest) · सुखम् (indecl. — happily) · तस्य (gen. sg. m. of तद् — and while he was living thus) · एवम् (indecl. — thus) · वर्तमानस्य (pres. part. gen. sg. m. of √वृत् — living thus) · वने (loc. sg. n. of वन — in the woods) · वनचरैः (instr. pl. m. of वनचर — together with the forest-dwellers) · सह (indecl. — with)
 
@@ -229,7 +229,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **Translation:** after a long time, O king, his father ascended to heaven; then, meeting with the Pāñcālas, he was consecrated king over the Pāñcāla realm.
 
-**What happens:** king O; time long a after; heaven to ascended father his; realm Pāñcāla the over king consecrated was Pāñcālas the with meeting then
+**What happens:** after a long time, O king, his father ascends to heaven; then, meeting the Pāñcālas, he is consecrated king over the Pāñcāla realm.
 
 **Word-by-word:** कालेन (instr. sg. m. of काल — after a long time) · अतिचिरात् (indecl. — after a long time) · राजन् (voc. sg. m. of राजन् — O king) · पिता (nom. sg. m. of पितृ — his father) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · उपेयिवान् (perfect 3 sg. of √इ — ascended) · सः (nom. sg. m. of तद् — then he) · समागम्य (gerund of √गम् — meeting) · पाञ्चालैः (instr. pl. m. of पाञ्चाल — with the Pāñcālas) · पाञ्चालेषु (loc. pl. m. of पाञ्चाल — king over the Pāñcāla realm) · अभिषेचितः (pp. nom. sg. m. of √सिच् — was consecrated)
 
@@ -237,7 +237,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **Translation:** Having attained the kingdom, O king of kings, that enhancer of his friends’ delight protected the realm in accordance with dharma, just as Indra guards heaven.
 
-**What happens:** heaven Indra guards as just; dharma with accordance in realm the protected; delight friends' enhancer that kings of king O; kingdom the attained having
+**What happens:** Kingdom attained, O king of kings, that enhancer of friends' delight protects the realm by dharma, just as Indra guards heaven.
 
 **Word-by-word:** प्राप्तः (pp. nom. sg. m. of √आप् — having attained) · च (indecl. — and) · राज्यम् (acc. sg. n. of राज्य — the kingdom) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · सुहदाम् (gen. pl. m. of सुहृद् — of his friends) · प्रीतिवर्धनः (nom. sg. m. of प्रीतिवर्धन — enhancer of their delight) · राज्यम् (acc. sg. n. of राज्य — the realm) · ररक्ष (perfect 3 sg. of √रक्ष् — protected) · धर्मेण (instr. sg. m. of धर्म — in accordance with dharma) · यथा (indecl. — just as) · च (indecl. — and) · इन्द्रः (nom. sg. m. of इन्द्र — Indra) · त्रिविष्टपम् (acc. sg. n. of त्रिविष्टप — heaven)
 
@@ -290,6 +290,8 @@ Rearing completes what Janamejaya asked about weapons. 'In the very hermitage of
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English. Census slice gap missing_sk=[11] verified complete: store150.11 matches EN11 — slice-marker gap only. Repair recorded in Pipeline Note below. Print artifacts kept as stored (v12 लञ्चया for lajhayā, v15 कामैः सर्वर्नुपोत्तम, v20 इन्द्रस्खिविष्टपम्).
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.150.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.150.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

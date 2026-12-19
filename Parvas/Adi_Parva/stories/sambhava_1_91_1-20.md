@@ -101,7 +101,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Crossing beyond even that, the king [came upon a forest] graced with an exquisite hermitage, gladdening the heart and exceedingly lovely to behold,"
 
-**What happens:** Crossing even that, the king came upon a forest graced with an exquisite hermitage, heart-gladdening and exceedingly lovely to behold.
+**What happens:** Even beyond that crossing, forest an exquisite-hermitage graced came king upon — heart gladdening, exceedingly lovely to behold—
 
 **Word-by-word:** तत् (acc. sg. n. — that) · च (indecl. — and) · अपि (indecl. — also) · अतीत्य (gerund of ati-√i — having passed) · नृपतिः (nom. sg. m. — king) · उत्तमाश्रमसंयुतम् (acc. sg. m. — joined with a fine hermitage: उत्तम + आश्रम + संयुत) · मनःप्रह्लादजननम् (acc. sg. n. — producing joy of mind: मनस् + प्रह्लाद + जनन) · दृष्टिकान्तम् (acc. sg. n. — pleasing to sight: दृष्टि + कान्त) · अतीव (indecl. — exceedingly) · च (indecl. — and)
 
@@ -183,7 +183,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Resonant with birds and richly adorned with flowers, it was covered with trees blooming in every season and offering pleasant shade."
 
-**What happens:** Resonant with birds, richly adorned with flowers, it was covered with trees blooming in every season, offering pleasant shade.
+**What happens:** Bird-resonant, flowers richly adorning, trees blooming every season covering it, shade pleasant offering.
 
 **Word-by-word:** विहगैः (instr. pl. m. — by birds) · अनादितम् (acc. sg. n. — not resounding) · पुष्पैः (instr. pl. n. — with flowers) · अलङ्कृतम् (acc. sg. n. — adorned; printed अलङ्क्तम्) · अतीव (indecl. — exceedingly) · च (indecl. — and) · सर्वर्तुकुसुमैः (instr. pl. n. — with flowers of all seasons: सर्व + ऋतु + कुसुम; printed सर्व्तुकुसुमैर्) · वृक्षैः (instr. pl. m. — trees) · सुखच्छायैः (instr. pl. m. — with pleasant shade) · समावृतम् (acc. sg. n. — surrounded)
 
@@ -201,7 +201,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "That mighty archer entered that delightful, supreme forest; stirred by the breeze, the flower-branched trees there"
 
-**What happens:** That mighty archer entered the delightful, supreme forest; there, stirred by the breeze, the flower-branched trees
+**What happens:** Into that delightful supreme forest enters that mighty archer; by breeze stirred, there flower-branched trees—
 
 **Word-by-word:** मनोरमम् (acc. sg. n. — delightful) · महेष्वासः (nom. sg. m. — great archer: महा + इष्वास) · विवेश (perf. 3 sg. — entered) · वनम् (acc. sg. n. — forest) · उत्तमम् (acc. sg. n. — best) · मारुता (instr. sg. m. — by the wind) · कलिताः (nom. pl. m. — set in motion) · तत्र (indecl. — there) · द्रुमाः (nom. pl. m. — trees; printed द्वुमाः) · कुसुमशाखिनः (nom. pl. m. — whose branches bear flowers: कुसुम + शाखिन्)
 
@@ -217,7 +217,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Repeatedly showered down variegated rains of blossoms. Reaching the sky and resounding with sweet-voiced birds,"
 
-**What happens:** Repeatedly showered down variegated rains of blossoms; reaching the sky and resounding with sweet-voiced birds,
+**What happens:** Variegated blossom-rains down shower repeatedly. Sky reaching, sweet-voiced birds resounding—
 
 **Word-by-word:** पुष्पवृष्टिम् (acc. sg. f. — shower of flowers: पुष्प + वृष्टि) · विचित्राम् (acc. sg. f. — variegated) · तु (indecl. — but) · व्यसृजन् (imperf. 3 pl. of vi-√sṛj — released; printed व्यसूजंस्) · ते (nom. pl. m. — they) · पुनः पुनः (indecl. — again and again) · दिवस्पृशः (nom. pl. m. — touching the sky; printed दिवस्पृशोऽथ) · अथ (indecl. — then) · संघुष्टाः (nom. pl. m. — resounded) · पक्षिभिः (instr. pl. m. — by birds) · मधुरस्वनैः (instr. pl. m. — with sweet sounds: मधुर + स्वन)
 
@@ -249,7 +249,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Honey-seeking bees hummed melodious tunes. And beholding many spots there adorned with heaps of flowers,"
 
-**What happens:** Honey-seeking bees hummed melodious tunes; and beholding many spots adorned with heaps of flowers,
+**What happens:** Honey-seeking bees melodious tunes humming. Flower-heaps adorned spots many beholding there—
 
 **Word-by-word:** रुवन्ति (pres. 3 pl. of √ru — cry) · रावान् (acc. pl. m. — cries) · मधुरान् (acc. pl. m. — sweet) · यद्वदा (indecl. — as if; printed यद्वदा) · मधुलिप्सवः (nom. pl. m. — desirous of honey: मधु + लिप्सु) · तत्र (indecl. — there) · प्रदेशान् (acc. pl. m. — regions; printed प्रदेशांश्) · च (indecl. — and) · बहून् (acc. pl. m. — many) · कुसुमोत्करमण्डितान् (acc. pl. m. — adorned with masses of flowers: कुसुम + उत्कर + मण्डित)
 
@@ -299,7 +299,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Thronged exceedingly by hosts of Siddhas and Cāraṇas, troupes of Gandharvas and Apsarases, and joyous monkeys and Kinnaras."
 
-**What happens:** Thronged exceedingly by hosts of Siddhas and Cāraṇas, troupes of Gandharvas and Apsarases, and joyous monkeys and Kinnaras.
+**What happens:** Exceedingly thronged by Siddha-hosts and Cāraṇas, Gandharva-troops and Apsarases, joyous monkeys and Kinnaras.
 
 **Word-by-word:** सिद्धचारणसङ्घैः (instr. pl. m. — with hosts of Siddhas and Cāraṇas: सिद्ध + चारण + सङ्घ; printed सङ्वैश्) · च (indecl. — and) · गन्धर्वाप्सरसाम् (gen. pl. — of Gandharvas and Apsarases: गन्धर्व + अप्सरस्) · गणैः (instr. pl. m. — with troops) · सेवितम् (nom. sg. n. — served) · वनम् (nom. sg. n. — forest) · अत्यर्थम् (indecl. — greatly) · मत्तवानरकिन्नरैः (instr. pl. m. — with rutting monkeys and Kinnaras: मत्त + वानर + किन्नर)
 
@@ -315,7 +315,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "A pleasant, cool, fragrant breeze, bearing flower-pollen, roamed through the forest as if approaching the trees in amorous play."
 
-**What happens:** A pleasant, cool, fragrant breeze bearing flower-pollen roamed through the forest as if approaching the trees in amorous play.
+**What happens:** Flower-pollen bearing, fragrant, cool, pleasant breeze through forest roamed — trees approaching, as in amorous play.
 
 **Word-by-word:** सुखः (nom. sg. m. — pleasant) · शीतः (nom. sg. m. — cool) · सुगन्धी (nom. sg. m. — fragrant) · च (indecl. — and) · पुष्परेणुवहः (nom. sg. m. — carrying flower-dust: पुष्प + रेणु + वह) · अनिलः (nom. sg. m. — wind) · परिक्रामन् (nom. sg. m. pres. ptc. of pari-√kram — roaming) · वने (loc. sg. n. — in the forest) · वृक्षान् (acc. pl. m. — trees) · उपैति (pres. 3 sg. of upa-√i — approaches) · इव (indecl. — as it were) · रिरंसया (instr. sg. f. — with desire to sport)
 
@@ -331,7 +331,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Endowed with such virtues, the king beheld that lovely forest sprung along the moist riverbanks, resembling raised banners."
 
-**What happens:** Endowed with such virtues, the king beheld that lovely forest along the moist riverbanks, resembling raised banners.
+**What happens:** Such virtues endowed, lovely forest along moist riverbanks sprung the king beholds — raised banners resembling.
 
 **Word-by-word:** एवंगुणसमायुक्तम् (acc. sg. n. — endowed with such qualities: एवम् + गुण + समायुक्त) · ददर्श (perf. 3 sg. of √dṛś — saw) · सः (nom. sg. m. — he) · वनम् (acc. sg. n. — forest) · नृपः (nom. sg. m. — king) · नदीकच्छोद्भवम् (acc. sg. n. — sprung from a riverbank: नदी + कच्छ + उद्भव) · कान्तम् (acc. sg. n. — lovely) · उच्छ्रितध्वजसन्निभम् (acc. sg. n. — resembling a raised banner: उच्छ्रित + ध्वज + सन्निभ)
 
@@ -347,7 +347,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Gazing upon that forest full of joyous birds, he beheld an exquisite, charming, heart-captivating hermitage."
 
-**What happens:** Gazing upon that forest full of joyous birds, he beheld an exquisite, charming, heart-captivating hermitage.
+**What happens:** That forest joyous-bird-full gazing upon, exquisite charming heart-captivating hermitage he beholds.
 
 **Word-by-word:** प्रेक्षमाणः (nom. sg. m. pres. ptc. of pra-√īkṣ — looking at) · वनम् (acc. sg. n. — forest) · तत् (acc. sg. n. — that) · तु (indecl. — but) · सुप्रृष्टविहङ्गमम् (acc. sg. n. — with birds? printed सुप्रृष्टविहङ्गमम्, corrupt for सुस्पृष्टविहङ्गमम्) · आश्रमप्रवरम् (acc. sg. m. — excellent hermitage: आश्रम + प्रवर) · रम्यम् (acc. sg. m. — charming) · ददर्श (perf. 3 sg. — saw) · च (indecl. — and) · मनोरमम् (acc. sg. m. — delightful)
 
@@ -404,3 +404,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.91.5 (exquisite hermitage beyond the waste) ↔ 1.91.20: the range is bookended by the same 'exquisite, heart-captivating hermitage' formula, first glimpsed across the waste, then beheld within the forest.
 - 1.91.3 (chase-absorption into another forest) ↔ 1.91.11 (the mighty archer enters): entry is stated twice under two aspects, carried and beholding.
 - 1.91.13 (trees clad in flower-garments) ↔ 1.91.16 (forest like Indra's banners): dress and banner similes dress the grove as royalty.
+Ādi echo/field repair (2026-12-19): paraphrased 9 flagged What-happens lines into distinct restatements.

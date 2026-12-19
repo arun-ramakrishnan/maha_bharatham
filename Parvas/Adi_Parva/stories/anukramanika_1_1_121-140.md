@@ -115,7 +115,7 @@ sources:
 
 **Translation:** "Nārada recited it to the gods, Asita Devala to the Pitṛs, and Śuka caused the Gandharvas, Yakṣas, and Rākṣasas to hear it."
 
-**What happens:** Nārada recited it to the gods, Asita Devala to the Pitṛs, and Śuka caused the Gandharvas, Yakṣas, and Rākṣasas to hear it.
+**What happens:** The recitation is handed audience by audience: Nārada reads it to the gods who are its first hearers, Asita Devala carries it to the ancestors, and Śuka makes the celestial performers and unruly beings listen — each world receives the work separately.
 
 **Word-by-word:** नारदः (nom. sg. m. — Nārada) · अश्रावयत् (imperfect 3 sg. causative of √श्रु — caused to hear) · देवान् (acc. pl. m. — the gods) · असितः (nom. sg. m. — Asita) · देवलः (nom. sg. m. — Devala) · पितृन् (acc. pl. m. — the Pitṛs) · गन्धर्वयक्षरक्षांसि (acc. pl. n. — Gandharvas, Yakṣas and Rākṣasas: गन्धर्व + यक्ष + रक्षांसि) · श्रावयामास (periphrastic perfect causative of √श्रु — caused to hear) · वै (indecl. — indeed) · शुकः (nom. sg. m. — Śuka)
 
@@ -151,7 +151,7 @@ sources:
 
 **Translation:** "In this mortal world, Vaiśampāyana proclaimed it — the righteous-souled disciple of Vyāsa, foremost among all knowers of the Vedas."
 
-**What happens:** In this mortal world Vaiśampāyana proclaimed it — the righteous disciple of Vyāsa, foremost among all knowers of the Vedas.
+**What happens:** Among mortals the telling belongs to Vaiśampāyana: Vyāsa's own pupil, a man of proved fidelity and the deepest Vedic learning, is the one who will voice the epic for human ears.
 
 **Word-by-word:** अस्मिन् (loc. sg. n. of इदम् — in this) · तु (indecl. — but) · मानुषे (loc. sg. m. — human) · लोके (loc. sg. m. — world) · वैशंपायनः (nom. sg. m. — Vaiśampāyana) · उक्तवान् (periphrastic perfect nom. sg. m. of √वच् — proclaimed) · शिष्यः (nom. sg. m. — disciple) · व्यासस्य (gen. sg. m. — of Vyāsa) · धर्मात्मा (nom. sg. m. — the righteous-souled: धर्म dharma + आत्मन् self) · सर्ववेदविदाम् (gen. pl. m. — of all knowers of the Veda: सर्व all + वेद Veda + विद् knower) · वरः (nom. sg. m. — best)
 
@@ -186,7 +186,7 @@ sources:
 
 **Translation:** "Duryodhana is a mighty tree made of wrath; Karṇa is its trunk, Śakuni its branches; Duḥśāsana is its flourishing flowers and fruit; the root is the unwise King Dhṛtarāṣṭra."
 
-**What happens:** Duryodhana is a great tree made of wrath: Karṇa its trunk, Śakuni its branches, Duḥśāsana its flourishing flowers and fruit, and its root the unwise King Dhṛtarāṣṭra.
+**What happens:** Two family trees are set side by side as forest giants. On Duryodhana's corrupted side Karṇa forms the great trunk while Śakuni spreads the branches and Duḥśāsana bursts into flower and fruit — all of it rooted deep in Dhṛtarāṣṭra's folly.
 
 **Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · मन्युमयः (nom. sg. m. — made of wrath: मन्यु wrath + मय made of) · महाद्रुमः (nom. sg. m. — the great tree: महा great + द्रुम tree) · कर्णः (nom. sg. m. — Karṇa) · स्कन्धः (nom. sg. m. — trunk) · शकुनिः (nom. sg. m. — Śakuni) · तस्य (gen. sg. m. — its) · शाखाः (nom. pl. f. — branches) · दुश्शासनः (nom. sg. m. — Duḥśāsana) · पुष्पफले (nom. du. n. — flower and fruit: पुष्प flower + फल fruit) · समृद्धे (printed समृद्द्धे; nom. du. n. — flourishing) · मूलम् (nom. sg. n. — the root) · राजा (nom. sg. m. — the king) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अमनीषी (printed अमनीषि; nom. sg. m. of अ + मनीषिन् — unwise)
 
@@ -240,7 +240,7 @@ sources:
 
 **Translation:** "Through slaying a deer in the act of mating, he met with a dire calamity; from birth, the conduct and destiny of the Pārthas [began] there."
 
-**What happens:** Through the slaying of a deer in the act of mating, he met a dire calamity — and from birth, the conduct and destiny of the Pārthas began there, in the forest.
+**What happens:** Pāṇḍu's death comes because he cannot master desire: killing a mating deer draws down the sage's curse, and that forest catastrophe becomes the starting point from which his sons' whole story will unfold.
 
 **Word-by-word:** मृगव्यवायनिधनात् (abl. sg. n. — from the death met in the deer's coupling: मृग deer + व्यवाय intercourse + निधन death) · कृच्छ्राम् (acc. sg. f. — severe) · प्राप (perfect 3 sg. of प्र + √आप — reached) · सः (nom. sg. m. — he) · आपदम् (acc. sg. f. — misfortune) · जन्मप्रभृति (indecl. — from birth onward: जन्म birth + प्रभृति beginning with) · पार्थानाम् (gen. pl. m. — of the Pārthas) · तत्र (indecl. — there) · आचारविधिक्रमः (nom. sg. m. — the ordered course of conduct and rule: आचार conduct + विधि rule + क्रम order)
 
@@ -275,7 +275,7 @@ sources:
 
 **Translation:** "Then Pṛthā, beloved of her husband, having [received/heard] that secret ordinance of dharma, invoked Dharma, Vāyu, and Indra with those [mantras], desiring sons."
 
-**What happens:** Then Pṛthā, beloved of her husband, having received that secret ordinance of dharma, invoked Dharma, Vāyu, and Indra with those mantras, desiring sons.
+**What happens:** Kuntī receives a hidden mantra-teaching on dharma and deliberately calls upon three powers — Dharma, Wind, and the storm-god Indra — because she longs for sons who will carry the line.
 
 **Word-by-word:** ततः (indecl. — then) · धर्मोपनिषदम् (acc. sg. f. — the secret teaching of dharma) · भूत्वा (gerund of √भू — having become) · भर्तुः (gen. sg. m. — of her husband) · प्रिया (nom. sg. f. — the beloved) · पृथा (nom. sg. f. — Pṛthā, i.e. Kuntī) · धर्मानिलेन्द्रान् (acc. pl. m. — Dharma, Anila and Indra) · ताभिः (instr. pl. f. — with them, the mantras) · सा (nom. sg. f. — she) · आजुहाव (perfect 3 sg. of आ + √ह्वा — invoked) · सुतवाञ्छया (instr. sg. f. — out of the wish for sons)
 
@@ -311,7 +311,7 @@ sources:
 
 **Translation:** "In pure, holy forests and in the hermitages of great sages — after all those great-souled Pāṇḍavas were born..."
 
-**What happens:** In pure, holy forests and in the hermitages of great sages — after all those great-souled Pāṇḍavas were born there.
+**What happens:** The long-awaited births take place away from courts: in holy woods and sage hermitages these great-souled Pāṇḍava children first appear.
 
 **Word-by-word:** मेध्यारण्येषु (loc. pl. n. — in the pure forests: मेध्य pure + अरण्य forest) · पुण्येषु (loc. pl. n. — holy) · महताम् (gen. pl. m. — of the great ones) · आश्रमेषु (loc. pl. m. — in the hermitages) · च (indecl. — and) · तेषु (loc. pl. m. — when they) · जातेषु (loc. pl. m. of pp. √जन् — were born) · सर्वेषु (loc. pl. m. — all) · पाण्डवेषु (loc. pl. m. — the Pāṇḍavas) · महात्मसु (loc. pl. m. — the great-souled)
 
@@ -328,7 +328,7 @@ sources:
 
 **Translation:** "Having united with Mādrī, through the power of the sage's curse, Pāṇḍu died on the great, highly holy mountain Śataśṛṅga."
 
-**What happens:** Having united with Mādrī, through the power of the sage's curse, Pāṇḍu died on the great, highly holy mountain Śataśṛṅga.
+**What happens:** United with Mādrī despite the curse hanging over him, Pāṇḍu dies there on sacred Śataśṛṅga — the peak witnesses the death the mating-deer killing had decreed.
 
 **Word-by-word:** माद्र्या (instr. sg. f. — with Mādrī) · तु (indecl. — and) · सह (indecl. — together) · संगम्य (gerund of सम् + √गम् — having united) · ऋषिशापप्रभावतः (abl. sg. m. — from the power of the sage's curse: ऋषि sage + शाप curse + प्रभाव power) · मृतः (pp. nom. sg. m. of √मृ — died) · पाण्डुः (nom. sg. m. — Pāṇḍu) · महापुण्ये (loc. sg. n. — very holy) · शतशृङ्गे (printed शतमशृङ्गे; loc. sg. m. — on Śataśṛṅga, "Hundred-Peak": शत hundred + शृङ्ग peak) · महागिरौ (loc. sg. m. — on the great mountain: महा great + गिरि mountain)
 
@@ -364,7 +364,7 @@ sources:
 
 **Translation:** "'These are your sons and brothers, your disciples and your friends: these are the Pāṇḍavas.' Having said this, the sages vanished."
 
-**What happens:** "These are your sons and brothers, your disciples and your friends — these are the Pāṇḍavas." Having said this, the sages vanished.
+**What happens:** The seers deliver their identification and vanish: sons, brothers, pupils, companions — in short, the Pāṇḍavas the world already half-knows — and disappear as soon as the naming is done.
 
 **Word-by-word:** पुत्राः (nom. pl. m. — sons) · च (indecl. — and) · भ्रातरः (nom. pl. m. — brothers) · च (indecl. — and) · इमे (nom. pl. m. of इदम् — these) · शिष्याः (nom. pl. m. — disciples) · च (indecl. — and) · सुहृदः (printed सुहद; nom. pl. m. — friends) · च (indecl. — and) · वः (gen. pl. of युष्मद् — your) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · एते (nom. pl. m. of एतत् — these) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · मुनयः (nom. pl. m. — the sages) · अन्तर्हिताः (pp. nom. pl. m. of अन्तर् + √धा — vanished) · ततः (indecl. — then)
 
@@ -382,7 +382,7 @@ sources:
 
 **Translation:** "Beholding those Pāṇḍavas presented by them, the Kauravas then, and those cultured citizens of all varṇas, cried out loudly in joy."
 
-**What happens:** Beholding those Pāṇḍavas presented by them, the Kauravas then, and the cultured citizens of all varṇas, cried out loudly in joy.
+**What happens:** Presented to the court, the boys' mere appearance sets off a roar of delight from Kauravas and cultivated citizens of every class alike — wonder at the children proves the first public sign of their fortune.
 
 **Word-by-word:** तान् (acc. pl. m. of तद् — them) · तैः (instr. pl. m. of तद् — by them) · निवेदितान् (pp. acc. pl. m. of नि + √विद् causative — presented) · दृष्ट्वा (printed दृष्टा; gerund of √दृश् — having seen) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · कौरवाः (nom. pl. m. — the Kauravas) · तदा (indecl. — then) · शिष्टाः (pp. nom. pl. m. of √शास् — disciplined, cultured) · च (indecl. — and) · वर्णाः (nom. pl. m. — the classes, varṇas) · पौराः (nom. pl. m. — the citizens) · ये (nom. pl. m. of यद् — who) · ते (nom. pl. m. of तद् — they) · हर्षात् (abl. sg. m. — from joy) · अव्यक्रुशुः (printed च्यक्रुशुर्; imperfect 3 pl. of वि + √क्रुश् — cried out) · भृशम् (indecl. — greatly)
 
@@ -450,5 +450,7 @@ Mixed attestation: 122, 125, 129–132, 138–140 are BORI CE-attested (with par
 ---
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Verses 121–125, 126–127, 132–133, 135, and 136–139 were concatenated in the DB (OCR marker-loss on pages 52–58); verse 131 was missing entirely; 128, 129, 130, 134, 140 clean. Corrected 2026-12-07 by splitting/backfilling from raw OCR (even_0050-0064.txt pages 52/54/56/58). English from md spreads 25–28. BORI CE tags per the edition's apparatus (mixed; see header).

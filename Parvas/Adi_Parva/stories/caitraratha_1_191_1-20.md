@@ -73,6 +73,11 @@ The block opens with Arjuna's question and the lineage of Viśvāmitra (1.191.1�
 
 **Word-by-word:** तस्य (gen. sg. m. of तद् — of him) · धर्मात्मनः (gen. sg. m. of धर्मात्मन् — of the righteous-souled) · पुत्रः (nom. sg. m. — son) · समृद्धबलवाहनः (nom. sg. m. — with abundant strength and vehicles: समृद्ध abundant + बल strength + वाहन vehicle) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — famed) · बभूव (perfect 3 sg. of √भू — became) · रिपुमर्दनः (nom. sg. m. — crusher of foes: रिपु foe + मर्दन crushing)
 
+**Imagery, sound & craft:** Interrogative form: 'for what cause did enmity arise?' asked inside the divine hermitage frames the feud-tale.
+**The human moment:** 'Tell us all of that': curiosity about two sages' hatred opens the descent into appetite.
+**Significance:** Enmity posed as needing an origin; the ākhyāna will answer appetite, not doctrine.
+
+
 ## 1.191.5–8 — The Hunt; Vasiṣṭha's Welcome [Caitrarathaparva]
 
 Viśvāmitra hunts and comes to Vasiṣṭha's hermitage (1.191.5–8).
@@ -108,6 +113,11 @@ Viśvāmitra hunts and comes to Vasiṣṭha's hermitage (1.191.5–8).
 **What happens:** Received with pādya, arghya, ācamanīya, svāgata, and forest fare.
 
 **Word-by-word:** पाद्यार्च्याचमनीयैः (instr. pl. n. — with water for the feet, for honor, and for sipping: पाद्य foot-water + अर्च्य honorable + आचमनीय sipping-water) · तम् (acc. sg. m. of तद् — him; printed तं) · स्वागतेन (instr. sg. n. — with welcome) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · तथा (indecl. — likewise) · एव (indecl. — indeed; printed तथैव) · परिजग्राह (perfect 3 sg. of परि + √ग्रह् — received) · वन्येन (instr. sg. n. — forest-grown) · हविषा (instr. sg. n. — with oblation, offering) · तदा (indecl. — then)
+
+**Imagery, sound & craft:** Motion carries it: piercing deer and boars with ministers through arid tracts, then turning to the hermitage — royal motion enters sacred stillness.
+**The human moment:** The hunt-weary king is welcomed by Vasiṣṭha before the ask that will poison hospitality.
+**Significance:** Leisure meeting ash-holding stillness seeds the feast — and the coveting — to come.
+
 
 ## 1.191.9–14 — Nandinī's Wish-Granting Feast [Caitrarathaparva]
 
@@ -165,6 +175,11 @@ The cow Nandinī milks forth every desired thing (1.191.9–14).
 
 **Word-by-word:** रत्नानि (nom./acc. pl. n. — jewels) · च (indecl. — and) · महार्हाणि (nom./acc. pl. n. — very precious: महा great + अर्ह worth) · वासांसि (nom./acc. pl. n. — garments) · विविधानि (nom./acc. pl. n. — various) · च (indecl. — and) · तैः (instr. pl. m. of तद् — with those) · कामैः (instr. pl. m. — desires, enjoyments) · सर्वसंपूर्णैः (instr. pl. m. — complete with all: सर्व all + संपूर्ण complete) · पूजितः (pp. nom. sg. m. of √पूज् — honored) · च (indecl. — and) · महीपतिः (nom. sg. m. — earth-lord, king: मही earth + पति lord)
 
+**Imagery, sound & craft:** 'Bestow all desires,' said to the wish-cow, and she milked forth every desired thing: abundance as endless catalogue.
+**The human moment:** An army feasted by a cow's word — wonder performed as hospitality for the guest.
+**Significance:** Kāmadhuk plenty is the feud's true prize: all later violence hungers for what was freely given.
+
+
 ## 1.191.15–17 — The King Beholds Nandinī; Praises Her [Caitrarathaparva]
 
 The king beholds the cow and praises her (1.191.15–17).
@@ -194,6 +209,11 @@ The king beholds the cow and praises her (1.191.15–17).
 **What happens:** Amazed at her sturdy, elongated head and neck, the king praised Nandinī.
 
 **Word-by-word:** पुष्टायतशिरोग्रीवाम् (acc. sg. f. — with full, broad head and neck: पुष्ट full + आयत broad + शिरस् head + ग्रीवा neck) · विस्मितः (pp. nom. sg. m. of वि + √स्मि — astonished) · सः (nom. sg. m. of तद् — he; printed सोऽभिवीक्ष्य) · अभिवीक्ष्य (gerund of अभि + वि + √ईक्ष् — having looked at; printed अभिवीक्ष्यताम्) · ताम् (acc. sg. f. of तद् — her) · अभिनन्द्य (gerund of अभि + √नन्द् — having greeted) · सः (nom. sg. m. of तद् — he) · ताम् (acc. sg. f. of तद् — her) · राजा (nom. sg. m. — king) · नन्दिनीम् (acc. sg. f. — Nandinī) · गाधिनन्दनः (nom. sg. m. — joy/son of Gādhi: गाधि Gādhi + नन्दन son)
+
+**Imagery, sound & craft:** Praise inventories her: lofty in six parts, fine flanks, five broad auspicious features — description turning to appraisal.
+**The human moment:** 'Exceedingly delighted,' king with ministers and army: pleasure openly examining what it covets.
+**Significance:** Cataloguing excellences already prices her: admiration here is the first step of seizure.
+
 
 ## 1.191.18–20 — The Offer; Vasiṣṭha Refuses [Caitrarathaparva]
 
@@ -230,6 +250,10 @@ Viśvāmitra offers his kingdom; Vasiṣṭha refuses (1.191.18–20).
 **Word-by-word:** देवतातिथिपित्रर्थम् (printed देवतातिथिपित्र्थ, read देवतातिथिपित्रर्थम् — for gods, guests and ancestors: देवता god + अतिथि guest + पितृ ancestor + अर्थ sake) · याज्यार्थम् (printed याज्यार्थ, read याज्यार्थम् — for sacrificial offering: याज्य to be offered + अर्थ sake) · च (indecl. — and) · पयस्विनी (nom. sg. f. — milk-giving cow)
 
 **Imagery, sound & craft:** The cow is not property but a ritual instrument — her milk is already spoken for by the gods, guests, ancestors, and sacrifices. This is the crux of the conflict: Viśvāmitra treats Nandinī as a jewel to be bought; Vasiṣṭha treats her as a sacred trust.
+
+**The human moment:** A whole realm refused in exchange for a cow: royal pride learning wealth cannot buy the sage's power to give.
+**Significance:** Refusal plants force: purchase denied, seizure follows — the section ends where violence begins.
+
 
 ## Story Analysis
 
@@ -280,3 +304,4 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The hospitality formulas and the wish-granting cow motif are local to this adhyāya.
+Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.

@@ -280,7 +280,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **Translation:** "'The celebration of sacred fords and holy regions, of rivers, mountains, forests, and the ocean.'"
 
-**What happens:** The sacred geography: the celebration of holy fords and regions, of rivers, mountains, forests, and the ocean.
+**What happens:** Next comes the song of sacred geography — holy river-crossings and pilgrimage lands, great rivers, ranges, woodlands, and the sea itself praised in turn; the whole consecrated landscape is the subject now.
 
 **Word-by-word:** तीर्थानाम् (gen. pl. n. — of the sacred fords) · च (indecl. — and) · एव (indecl. — indeed) · पुण्यानाम् (gen. pl. n. — holy) · देशानाम् (gen. pl. m. — of the lands) · च (indecl. — and) · एव (indecl. — indeed) · कीर्तनम् (nom. sg. n. — the recounting) · नदीनाम् (gen. pl. f. — of rivers) · पर्वतानाम् (gen. pl. m. — of mountains) · च (indecl. — and) · वनानाम् (gen. pl. n. — of forests) · सागरस्य (gen. sg. m. — of the ocean) · च (indecl. — and)
 
@@ -444,3 +444,4 @@ All twenty verses 1.1.81–100 are Kumbhakonam Vulgate-only, omitted from BORI C
 ### Pipeline Note
 
 Verses 81–82, 83–85, 86–90, 92–95, and 97–98 were concatenated in the DB (OCR marker-loss on pages 36–42); verse 91 was missing entirely; 96, 99, 100 were clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0034-0048.txt pages 36/38/40/42). English from md spreads 17–20 (lines 1416–1700). BORI CE: all twenty verses KM-only † (App. I, No. 1) — no BORI CE tag set for these rows. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.

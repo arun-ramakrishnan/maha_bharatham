@@ -37,7 +37,7 @@ Group of verses 21–23 of adhyāya 196.
 
 **Translation:** Vasiṣṭha said: Thereupon, O child, Aurva cast that fire born of wrath into the abode of Varuṇa; and it continually consumes the waters in the great ocean.
 
-**What happens:** Vasiṣṭha said: Thereupon, O child, Aurva cast that fire born of wrath into the abode of Varuṇa; and it continually consumes the waters in the great ocean.
+**What happens:** Vasiṣṭha explains the precedent to young Parāśara: Aurva once hurled his wrath-born fire into Varuṇa's ocean-home, where it still feeds without ceasing on the great waters.
 
 **Word-by-word:** वसिष्ठः (nom. sg. m. — Vasiṣṭha) · उवाच (perf. 3 sg. of √वच् — said) · ततः (indecl. — thereupon) · तम् (acc. sg. m. of तद् — that) · क्रोधजम् (acc. sg. m. — born of wrath: क्रोध wrath + ज born) · तात (voc. sg. m. — O dear one) · और्वः (nom. sg. m. — Aurva) · अग्निम् (acc. sg. m. — fire) · वरुणालये (loc. sg. m. — in the abode of Varuṇa: वरुण Varuṇa + आलय abode) · उत्ससर्ज (perf. 3 sg. of उत् + √सृज् — cast forth) · सः (nom. sg. m. of तद् — it) · च (indecl. — and) · एव (indecl. — indeed) · आपः (acc. pl. f. of अप् — waters) · उपयुङ्के (pres. 3 sg. middle of उप + √युज् — consumes) · महोदधौ (loc. sg. m. — in the great ocean: महा great + उदधि ocean)
 
@@ -47,7 +47,7 @@ Group of verses 21–23 of adhyāya 196.
 
 **Translation:** Assuming the form of a vast mare’s head—which the knowers of the Veda recognize—it emits that fire from its mouth and drinks up the waters in the great ocean.
 
-**What happens:** Assuming the form of a vast mare’s head—which the knowers of the Veda recognize—it emits that fire from its mouth and drinks up the waters in the great ocean.
+**What happens:** The fire shows itself as a vast mare's head, as Veda-knowers recognize it, breathing flame from its mouth and drinking the ocean dry.
 
 **Word-by-word:** महद्वडवाशिरः (printed महद्द्रयशिरो; nom. sg. n. — a great mare's head: महत् great + वडवा mare + शिरस् head) · भूत्वा (gerund of √भू — having become) · यत् (acc. sg. n. of यद् — which) · तत् (acc. sg. n. of तद् — that) · वेदविदः (nom. pl. m. — knowers of the Veda: वेद Veda + विद् knowing) · विदुः (perf. 3 pl. of √विद् — know) · तम् (acc. sg. m. of तद् — that) · अग्निम् (acc. sg. m. — fire) · उद्रिहरद्वक्त्रात् (printed उद्रिहरद्धक्त्रात्, read उद्वमद्वक्त्रात् — emitting from its mouth) · पिबति (pres. 3 sg. of √पा — drinks) · आपः (acc. pl. f. of अप् — waters) · महोदधौ (loc. sg. m. — in the great ocean)
 
@@ -55,7 +55,7 @@ Group of verses 21–23 of adhyāya 196.
 
 **Translation:** Therefore you too, O Parāśara—may blessings attend you!—must not destroy the worlds, knowing as you do the higher worlds, O foremost of the wise.
 
-**What happens:** Therefore you too, O Parāśara—may blessings attend you!—must not destroy the worlds, knowing as you do the higher worlds, O foremost of the wise.
+**What happens:** The lesson is then turned on the hearer: Parāśara too, with blessings, must not destroy the worlds — he knows the higher worlds and stands foremost among the wise.
 
 **Word-by-word:** तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of त्वम् — you) · अपि (indecl. — too) · भद्रम् (nom. sg. n. — blessing) · ते (dat. sg. of त्वम् — to you) · न (indecl. — not) · लोकान् (acc. pl. m. — worlds) · हन्तुम् (infinitive of √हन् — to destroy) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · पराशर (voc. sg. m. — O Parāśara) · परान् (printed पराौ, read परान्; acc. pl. m. — higher) · लोकान् (acc. pl. m. — worlds) · जानन् (printed चानञ्, read जानन्; pres. part. nom. sg. m. of √ज्ञा — knowing) · ज्ञानवताम् (gen. pl. m. — of the wise) · वर (voc. sg. m. — foremost)
 
@@ -100,6 +100,8 @@ The narrative continues into the following slice of adhyāya 196, carrying forwa
 Store cells quoted verbatim in blockquotes. The extract shows no BORI CE divergence placards in this range unless listed above. KM files the adhyāya under its standard division; chapter-title placards preserved where present in the extract.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.196.21–23)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.196.21–23 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)

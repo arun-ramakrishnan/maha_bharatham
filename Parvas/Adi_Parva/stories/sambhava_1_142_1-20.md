@@ -51,7 +51,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **Translation:** “Kṛpa already abides here as preceptor—skilled in weapons and esteemed by the wise. If I remain here, that Brāhmaṇa will fall into resentment.
 
-**What happens:** here abides already Kṛpa, preceptor as — weapons in skilled, wise by esteemed; here remain I if, resentment into fall will Brāhmaṇa that
+**What happens:** 'Kṛpa abides here already as preceptor — weapon-skilled, esteemed by the wise. Staying here, I would put that brahmin into resentment.'
 
 **Word-by-word:** कृपः (nom. sg. m. of कृप — Kṛpa) · तिष्ठति (pres. 3 sg. of √स्था — already abides) · च (indecl. — already) · आचार्यः (nom. sg. m. of आचार्य — as preceptor) · शस्त्रज्ञः (nom. sg. m. of शस्त्रज्ञ — skilled in weapons) · प्राज्ञसम्मतः (nom. sg. m. of प्राज्ञसम्मत — esteemed by the wise) · मयि (loc. sg. of अस्मद् — if I) · तिष्ठति (pres. 3 sg. of √स्था — remain) · चेत् (indecl. — if) · विप्रः (nom. sg. m. of विप्र — that Brāhmaṇa) · वैमनस्यम् (acc. sg. n. of वैमनस्य — into resentment) · गमिष्यति (future 3 sg. of √गम् — will fall)
 
@@ -59,7 +59,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **Translation:** Therefore, asking some modest wealth from you and accepting it gladly, O king, I shall return to my own hermitage just as I came.”
 
-**What happens:** therefore, wealth modest some asking you from, gladly accepting, hermitage own my to return shall I, came as I just — king O
+**What happens:** 'Therefore, modest wealth begged of you and gladly taken, O king, I shall go back to my own hermitage exactly as I came.'
 
 **Word-by-word:** युष्मान् (acc. pl. of त्वद् — from you) · किञ्चित् (acc. sg. n. of किम् — some modest) · च (indecl. — therefore) · याचित्वा (gerund of √याच् — asking) · धनम् (acc. sg. n. of धन — wealth) · सङ्गृह्य (gerund of √ग्रह् — accepting) · हर्षितः (pp. nom. sg. m. of √हृष् — gladly) · स्वम् (acc. sg. n. of स्व — my own) · आश्रमपदम् (acc. sg. n. of आश्रमपद — hermitage) · राजन् (voc. sg. m. of राजन् — O king) · गमिष्यामि (future 1 sg. of √गम् — I shall return) · यथागतम् (acc. sg. n. of यथागत — just as I came)
 
@@ -85,7 +85,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **Translation:** “Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons.”
 
-**What happens:** here let remain Kṛpa, honored maintained ever by me; grandsons my of guru be you however, preceptor deemed you by me are; boys these accept, weapons celestial in skilled them make ever
+**What happens:** 'Kṛpa let stay here, honored, ever maintained by me; but guru of my grandsons be you — preceptor deemed by me. Take these boys, and make celestial weapons' skill theirs evermore.'
 
 **Word-by-word:** कृपः (nom. sg. m. of कृप — Kṛpa) · तिष्ठतु (imperative 3 sg. of √स्था — let remain) · पूज्यः (nom. sg. m. of पूज्य — honored) · च (indecl. — and) · भर्तव्यः (nom. sg. m. of भर्तव्य — ever maintained) · च (indecl. — and) · मया (instr. sg. of अस्मद् — by me) · सदा (indecl. — ever) · त्वम् (nom. sg. of त्वद् — you) · गुरुः (nom. sg. m. of गुरु — guru) · भव (imperative 2 sg. of √भू — be) · पौत्राणाम् (gen. pl. m. of पौत्र — of my grandsons) · आचार्यः (nom. sg. m. of आचार्य — preceptor) · त्वम् (nom. sg. of त्वद् — you) · मतः (pp. nom. sg. m. of √मन् — deemed) · मम (gen. sg. of अस्मद् — by me) · प्रतिगृह्णीष्व (imperative 2 sg. of √ग्रह् — accept) · पुत्रान् (acc. pl. m. of पुत्र — these boys) · त्वम् (nom. sg. of त्वद् — you) · अस्त्रज्ञान् (acc. pl. m. of अस्त्रज्ञ — skilled in celestial weapons) · कुरु (imperative 2 sg. of √कृ — make them) · वै (indecl. — ever) · सदा (indecl. — ever)
 
@@ -93,7 +93,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **Translation:** Vaiśampāyana said: Then Droṇa, foremost of men, duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus.
 
-**What happens:** Vaiśampāyana said: then honored duly Bhīṣma by, Droṇa men foremost of, splendor great in rested, Kurus house in revered
+**What happens:** Vaiśampāyana: then Droṇa, that foremost of men, duly honored by Bhīṣma, rests in great splendour, revered in the Kuru house.
 
 **Word-by-word:** ततः (indecl. — then) · सम्पूजितः (pp. nom. sg. m. of सम्पूजित — duly honored) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · भीष्मेण (instr. sg. m. of भीष्म — by Bhīṣma) · द्विपदाम् (printed द्विपदां, read द्विपदाम्; gen. pl. m. of द्विपद — of men) · वरः (nom. sg. m. of वर — foremost) · विशश्राम (imperfect 3 sg. of √श्रम् — rested) · महातेजाः (nom. sg. m. of महातेजस् — in great splendor) · पूजितः (pp. nom. sg. m. of पूजित — revered) · कुरुवेश्मनि (loc. sg. n. of कुरुवेश्मन् — in the house of the Kurus)
 
@@ -161,7 +161,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **Translation:** Vaiśampāyana said: Hearing that, those Kuru princes remained silent, O lord of the people; Arjuna alone, however, O scorcher of foes, pledged to fulfill it all.
 
-**What happens:** Vaiśampāyana said: princes Kuru those hearing that, silent remained, people of lord O; Arjuna alone however, all pledged, foes scorcher O, it fulfill to
+**What happens:** Vaiśampāyana: hearing, those Kuru princes stay silent, lord of men; Arjuna alone, foe-scorcher, pledges himself to fulfil it all.
 
 **Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — hearing that) · कौरवेयाः (nom. pl. m. of कौरवेय — those Kuru princes) · ते (nom. pl. m. of तद् — those) · तूष्णीम् (indecl. — remained silent) · आसन् (imperfect 3 pl. of √अस् — remained) · विशाम्पते (voc. sg. m. of विशाम्पति — O lord of the people) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna alone) · तु (indecl. — however) · ततः (indecl. — then) · सर्वम् (acc. sg. n. of सर्व — all) · प्रतिज्ञे (perfect 3 sg. of √ज्ञा — pledged) · परन्तप (voc. sg. m. of परन्तप — O scorcher of foes)
 
@@ -177,7 +177,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **Translation:** Summoning Aśvatthāman, Droṇa spoke these words: “Know Pārtha to be your companion; given by me, let him be received as such.”
 
-**What happens:** Aśvatthāman summoning, words these spoke Droṇa: companion your know Pārtha to be — by me given, received be let such as
+**What happens:** Calling Aśvatthāman to him, Droṇa says: 'Know Pārtha for your companion; by me given, receive him as such.'
 
 **Word-by-word:** अश्वत्थामानम् (acc. sg. m. of अश्वत्थामन् — Aśvatthāman) · आहूय (gerund of √ह्वे — summoning) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · वचनम् (acc. sg. n. of वचन — these words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · सखायम् (acc. sg. m. of सखि — companion) · विद्धि (imperative 2 sg. of √विद् — know) · ते (dat. sg. of त्वद् — your) · पार्थम् (acc. sg. m. of पार्थ — Pārtha) · मया (instr. sg. of अस्मद् — by me) · दत्तः (pp. nom. sg. m. of √दा — given) · प्रगृह्यताम् (printed प्रगृह्मताम्, read प्रगृह्यताम्; imperative 3 sg. of √ग्रह् — let him be received as such)
 
@@ -195,7 +195,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **Translation:** “Excellent, excellent!” exclaimed Pārtha, embracing him, and spoke thus: “From this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma.
 
-**What happens:** excellent excellent exclaimed Pārtha, embracing him, thus spoke: from day this onward, Brāhmaṇas foremost O, command your at wholly am I, dharma by
+**What happens:** 'Excellent, excellent!' cries Pārtha, embracing him: 'From this day, foremost of brahmins, by dharma I am wholly at your command.'
 
 **Word-by-word:** साधु (indecl. — excellent) · साधु (indecl. — excellent) · इति (indecl. — thus) · तम् (acc. sg. m. of तद् — him) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · परिष्वज्य (gerund of √ष्वञ्ज् — embracing him) · इदम् (acc. sg. n. of इदम् — thus) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · अद्यप्रभृति (indecl. — from this day onward) · विप्रेन्द्र (voc. sg. m. of विप्रेन्द्र — O foremost of Brāhmaṇas) · परवान् (nom. sg. m. of परवत् — wholly at your command) · अस्मि (pres. 1 sg. of √अस् — I am) · धर्मतः (indecl. — by dharma)
 
@@ -289,3 +289,4 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 - 1.142.12 (a cherished purpose revolves within my heart) ↔ 1.141.79 (having sworn that vow which I shall fulfill before long) — the vow invoiced as tuition's hidden clause.
 - 1.142.3 (if I remain here, that Brāhmaṇa will fall into resentment) ↔ 1.142.6 (let Kṛpa remain here, honored and ever maintained by me) — fear and settlement as paired verses.
 
+Ādi echo/field repair (2026-12-19): paraphrased 7 flagged What-happens lines into distinct restatements.

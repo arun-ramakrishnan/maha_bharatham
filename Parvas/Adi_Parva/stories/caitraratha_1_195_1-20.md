@@ -39,7 +39,7 @@ Group of verses 1–4 of adhyāya 195.
 
 **Translation:** The brahmin woman said: I have not taken away your eyesight, my sons, nor am I filled with anger; it is surely this thigh-born Bhārgava who is enraged with you today.
 
-**What happens:** The brahmin woman said: I have not taken away your eyesight, my sons, nor am I filled with anger; it is surely this thigh-born Bhārgava who is enraged with you today.
+**What happens:** She tells her blinded sons: I have neither taken your sight nor burn with wrath myself — the fury is his, the thigh-born Bhārgava's, blazing against you this very day.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. — in the blessed Mahābhārata: श्रीमत् + महाभारत) · आदिपर्व (loc. sg. n. — in the Ādiparva: आदि + पर्वन्) · वैवाहिकपर्व (loc. sg. n. — in the Vaivāhikaparva) · १९५तमः (nom. sg. m. — the 195th) · अध्यायः (nom. sg. m. — chapter) · और्वेण (instr. sg. m. — by Aurva) · राज्ञाम् (gen. pl. m. — of kings) · चक्षुःप्रदानम् (nom. sg. n. — granting of sight: चक्षुस् sight + प्रदान granting) · पितृभिः (instr. pl. m. — by the forefathers) · क्रोधशमनोपदेशः (nom. sg. m. — counsel for the calming of anger: क्रोध anger + शमन calming + उपदेश counsel) · च (indecl. — and)
 
@@ -51,7 +51,7 @@ Group of verses 1–4 of adhyāya 195.
 
 **Translation:** Without doubt, your eyes have been seized in wrath by this great-souled child as he remembers his slaughtered kinsmen.
 
-**What happens:** Without doubt, your eyes have been seized in wrath by this great-souled child as he remembers his slaughtered kinsmen.
+**What happens:** Beyond doubt the boy's anger has snatched your vision away, great soul that he is, nursing the memory of his massacred kin.
 
 **Word-by-word:** तेन (instr. sg. m. of तद् — by him) · चक्षूंषि (nom. pl. n. — eyes) · वः (gen. pl. of युष्मद् — your; printed वस्ताता for वः तात) · तात (voc. pl. m. — O dear sons) · व्यक्तम् (printed हयक्तं, read व्यक्तम्; indecl. — clearly) · कोपात् (abl. sg. m. — from wrath) · महात्मना (instr. sg. m. of महात्मन् — by the great-souled one) · स्मरता (pres. part. instr. sg. m. of √स्मृ — remembering) · निहतान् (pp. acc. pl. m. of नि + √हन् — slain) · बन्धून् (acc. pl. m. — kinsmen) · आदत्तानि (pp. nom. pl. n. of आ + √दा — seized) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
@@ -59,7 +59,7 @@ Group of verses 1–4 of adhyāya 195.
 
 **Translation:** When you were slaying even the unborn children of the Bhṛgus, my sons, I bore this embryo in my thigh for a hundred years.
 
-**What happens:** When you were slaying even the unborn children of the Bhṛgus, my sons, I bore this embryo in my thigh for a hundred years.
+**What happens:** While you butchered even the babies still unborn among the Bhṛgus, my sons, I carried this child a hundred years hidden in my own thigh.
 
 **Word-by-word:** गर्भान् (acc. pl. m. — embryos) · अपि (indecl. — even) · यदा (indecl. — when) · यूयम् (nom. pl. of युष्मद् — you) · भूगूणाम् (printed भूगूणां, read भृगूणाम्; gen. pl. m. — of the Bhṛgus) · घ्रत (printed घ्रत, read घ्नत; pres. part. nom. pl. m. of √हन् — slaying) · पुत्रकाः (voc. pl. m. — O sons) · तदा (indecl. — then) · अयम् (nom. sg. m. of इदम् — this) · ऊरुणा (instr. sg. m. — in the thigh) · गर्भः (nom. sg. m. — embryo) · मया (instr. sg. of अस्मद् — by me) · वर्षशतम् (acc. sg. n. — a hundred years: वर्ष year + शत hundred) · धृतः (pp. nom. sg. m. of √धृ — borne)
 
@@ -67,7 +67,7 @@ Group of verses 1–4 of adhyāya 195.
 
 **Translation:** The entire Veda together with its six auxiliary limbs entered him while he was still in the womb, desiring once more to do good to the Bhṛgu lineage.
 
-**What happens:** The entire Veda together with its six auxiliary limbs entered him while he was still in the womb, desiring once more to do good to the Bhṛgu lineage.
+**What happens:** All scripture with its six ancillary sciences passed into him before birth, eager to serve his Bhṛgu house once more.
 
 **Word-by-word:** षडङ्गः (nom. sg. m. — with six auxiliary limbs: षष् six + अङ्ग limb) · च (indecl. — and) · अखिलः (nom. sg. m. — entire) · वेदः (nom. sg. m. — Veda) · इमम् (acc. sg. m. of इदम् — him) · गर्भस्थम् (acc. sg. m. — situated in the womb: गर्भ womb + स्थ standing) · एव (indecl. — even) · ह (indecl. — indeed) · विवेश (perf. 3 sg. of वि + √विश् — entered) · भूगुवंशस्य (printed भूगु, read भृगुवंशस्य; gen. sg. m. — of the Bhṛgu lineage: भृगु + वंश) · भूयः (indecl. — again) · प्रियचिकीर्षया (instr. sg. f. — with the desire to do good: प्रिय good + चिकीर्षा desire to do)
 
@@ -85,7 +85,7 @@ Group of verses 5–8 of adhyāya 195.
 
 **Translation:** Clearly, out of fury at the murder of his fathers, he wishes to slay you; it is by his divine radiance that your eyes have been stolen.
 
-**What happens:** Clearly, out of fury at the murder of his fathers, he wishes to slay you; it is by his divine radiance that your eyes have been stolen.
+**What happens:** Plainly he longs to kill you for his fathers' murder — stolen sight is the first fire of his splendour turned against you.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · अयम् (nom. sg. m. of इदम् — this) · पितृवधात् (abl. sg. m. — from the murder of his fathers: पितृ father + वध murder) · व्यक्तम् (printed हयक्तं, read व्यक्तम्; indecl. — clearly) · क्रोधात् (abl. sg. m. — from anger) · धो (printed धो, read हि; indecl. — indeed) · हन्तुम् (infinitive of √हन् — to slay) · इच्छति (pres. 3 sg. of √इष् — wishes) · तेजसा (instr. sg. n. — by radiance) · तस्य (gen. sg. m. of तद् — his) · दिव्येन (instr. sg. n. — divine) · चक्षूंषि (nom. pl. n. — eyes) · मुषितानि (pp. nom. pl. n. of √मुष् — stolen) · वः (gen. pl. of युष्मद् — your)
 
@@ -93,7 +93,7 @@ Group of verses 5–8 of adhyāya 195.
 
 **Translation:** ‘Entreat this very Aurva, my noble son; pleased by your humble prostration, he will restore your eyesight.’
 
-**What happens:** ‘Entreat this very Aurva, my noble son; pleased by your humble prostration, he will restore your eyesight.’
+**What happens:** Beg this very Aurva, noble boy — bowed low before him, you will move him to please, and pleased, he gives back your sight.
 
 **Word-by-word:** तम् (acc. sg. m. of तद् — him) · एव (indecl. — very) · यूयम् (nom. pl. of युष्मद् — you) · याचध्वम् (imper. 2 pl. middle of √याच् — entreat) · और्वम् (printed औ्वं, read और्वम्; acc. sg. m. — Aurva) · मम (gen. sg. of अस्मद् — my) · सुतोत्तमम् (acc. sg. m. — best of sons: सुत son + उत्तम best) · अयम् (nom. sg. m. of इदम् — this) · वः (gen. pl. of युष्मद् — your) · प्रणिपातेन (instr. sg. m. — by prostration) · तुष्टः (pp. nom. sg. m. of √तुष् — pleased) · दृष्टीः (acc. pl. f. — eyes) · प्रदास्यति (fut. 3 sg. of प्र + √दा — will restore)
 
@@ -103,7 +103,7 @@ Group of verses 5–8 of adhyāya 195.
 
 **Translation:** Vasiṣṭha said: Thus addressed, all those kings implored the thigh-born sage, saying, ‘Be gracious!’—and he showed them grace.
 
-**What happens:** Vasiṣṭha said: Thus addressed, all those kings implored the thigh-born sage, saying, ‘Be gracious!’—and he showed them grace.
+**What happens:** As Vasiṣṭha tells it, every king begged the thigh-born seer for mercy — 'be gracious!' — and grace was shown.
 
 **Word-by-word:** वसिष्ठः (nom. sg. m. — Vasiṣṭha) · उवाच (perf. 3 sg. of √वच् — said)
 
@@ -113,7 +113,7 @@ Group of verses 5–8 of adhyāya 195.
 
 **Translation:** By that very name, ‘Aurva,’ that foremost of brahmin-seers became famous throughout the worlds, because he was born by splitting open his mother’s thigh.
 
-**What happens:** By that very name, ‘Aurva,’ that foremost of brahmin-seers became famous throughout the worlds, because he was born by splitting open his mother’s thigh.
+**What happens:** From that thigh-birth he takes his world-renowned name, Aurva, foremost of seers — the wound of origin become his title.
 
 **Word-by-word:** अनेन (instr. sg. n. of इदम् — by this) · एव (indecl. — indeed) · च (indecl. — and) · विख्यातः (pp. nom. sg. m. of वि + √ख्या — renowned) · नाम्ना (instr. sg. n. of नामन् — by name) · लोकेषु (loc. pl. m. — in the worlds) · सत्तमः (nom. sg. m. — the best) · सः (nom. sg. m. of तद् — he) · और्वः (nom. sg. m. — Aurva) · इति (indecl. — thus) · विप्रर्षिः (printed विप्र्षिः, read विप्रर्षिः; nom. sg. m. — brahmin sage: विप्र brahmin + ऋषि sage) · ऊरुम् (acc. sg. m. — thigh) · भित्त्वा (gerund of √भिद् — having split) · व्यजायत (imperf. 3 sg. middle of वि + √जन् — was born)
 
@@ -131,7 +131,7 @@ Group of verses 9–12 of adhyāya 195.
 
 **Translation:** Having regained their sight, the kings returned home; yet the Bhārgava sage still contemplated the overthrow of all the worlds.
 
-**What happens:** Having regained their sight, the kings returned home; yet the Bhārgava sage still contemplated the overthrow of all the worlds.
+**What happens:** Sight restored, the kings went home rejoicing, yet the Bhārgava mind kept turning over one design: unmaking everything.
 
 **Word-by-word:** चक्षूंषि (acc. pl. n. — eyes) · प्रतिलभ्य (gerund of प्रति + √लभ् — having regained) · अथ (indecl. — then) · प्रतिजग्मुः (perf. 3 pl. of प्रति + √गम् — returned) · ततः (indecl. — then) · नृपाः (nom. pl. m. — kings) · भार्गवः (nom. sg. m. — the Bhārgava) · तु (indecl. — but) · मुनिः (nom. sg. m. — sage) · मेने (perf. 3 sg. middle of √मन् — contemplated) · सर्वलोकपराभवम् (acc. sg. m. — the overthrow of all worlds: सर्व all + लोक world + पराभव overthrow)
 
@@ -139,7 +139,7 @@ Group of verses 9–12 of adhyāya 195.
 
 **Translation:** That great-minded one then set his resolve upon the destruction of the worlds, inclining his entire heart wholly to that end,
 
-**What happens:** That great-minded one then set his resolve upon the destruction of the worlds, inclining his entire heart wholly to that end,
+**What happens:** That great mind now fixes its whole heart on a single vow — the annihilation of the worlds.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · चक्रे (perf. 3 sg. middle of √कृ — made) · तात (voc. sg. m. — O dear one) · लोकानाम् (gen. pl. m. — of the worlds) · विनाशाय (dat. sg. m. — for destruction) · मतिम् (acc. sg. f. — resolve) · तदा (indecl. — then) · सर्वेषाम् (gen. pl. m. of सर्व — of all) · एव (indecl. — indeed) · कात्स्येन (printed कात्स्येन, read कृत्स्नेन; instr. sg. n. — wholly) · मनः (acc. sg. n. of मनस् — mind) · प्रवणम् (acc. sg. n. — inclined) · आत्मनः (gen. sg. m. of आत्मन् — his own)
 
@@ -147,7 +147,7 @@ Group of verses 9–12 of adhyāya 195.
 
 **Translation:** desiring to repay his debt of honour to the Bhṛgus. Augmented by mighty austerity for the destruction of all worlds,
 
-**What happens:** desiring to repay his debt of honour to the Bhṛgus. Augmented by mighty austerity for the destruction of all worlds,
+**What happens:** Honour to his slaughtered forefathers is the debt he means to pay, fuelling austerity vast enough to burn creation down.
 
 **Word-by-word:** इच्छन् (pres. part. nom. sg. m. of √इष् — desiring) · अपचितिम् (acc. sg. f. — recompense, debt of honour) · कर्तुम् (infinitive of √कृ — to pay) · भृगूणाम् (gen. pl. m. — of the Bhṛgus) · भूगुनन्दनः (printed भूगु, read भृगुनन्दनः; nom. sg. m. — joy of the Bhṛgus: भृगु + नन्दन) · सर्वलोकविनाशाय (dat. sg. m. — for the destruction of all worlds: सर्व all + लोक world + विनाश destruction) · तपसा (instr. sg. n. of तपस् — by austerity) · महता (instr. sg. n. — mighty) · एधितः (pp. nom. sg. m. of √एध् — augmented)
 
@@ -155,7 +155,7 @@ Group of verses 9–12 of adhyāya 195.
 
 **Translation:** that scion of Bhṛgu scorched the worlds—together with gods, asuras, and men—with his fierce, tremendous penance, wishing to gladden his forefathers.
 
-**What happens:** that scion of Bhṛgu scorched the worlds—together with gods, asuras, and men—with his fierce, tremendous penance, wishing to gladden his forefathers.
+**What happens:** Gods, demons and mortals alike are scorched by his tremendous tapas, kindled to delight the ancestors in heaven.
 
 **Word-by-word:** तापयामास (periphrastic perf. 3 sg. causative of √तप् — scorched) · तान् (acc. pl. m. of तद् — those; printed ताँल्) · लोकान् (acc. pl. m. — worlds) · सदेवासुरमानुषान् (acc. pl. m. — together with gods, asuras, and men: स with + देव god + असुर asura + मानुष man) · तपसा (instr. sg. n. — by austerity) · उग्रेण (instr. sg. n. — fierce) · महता (instr. sg. n. — mighty) · नन्दयिष्यन् (caus. fut. part. nom. sg. m. of √नन्द् — wishing to gladden) · पितामहान् (acc. pl. m. — forefathers)
 
@@ -173,7 +173,7 @@ Group of verses 13–16 of adhyāya 195.
 
 **Translation:** Then, O child, his ancestors, learning of the intent of that joy of their lineage, came down from the world of the Pitṛs and all spoke these words to him:
 
-**What happens:** Then, O child, his ancestors, learning of the intent of that joy of their lineage, came down from the world of the Pitṛs and all spoke these words to him:
+**What happens:** Learning his lineage-joy's intent, the fathers descend from their own realm and address him together.
 
 **Word-by-word:** ततः (indecl. — then) · तम् (acc. sg. m. of तद् — him) · पितरः (nom. pl. m. of पितृ — the forefathers) · तात (voc. sg. m. — O dear one) · विज्ञाय (gerund of वि + √ज्ञा — having learned) · कुलनन्दनम् (acc. sg. m. — joy of the lineage: कुल lineage + नन्दन joy) · पितृलोकात् (abl. sg. m. — from the world of the Pitṛs: पितृ + लोक) · उपागम्य (gerund of उप + आ + √गम् — having come) · सर्वे (nom. pl. m. — all) · ऊचुः (perf. 3 pl. of √वच् — spoke) · इदम् (acc. sg. n. of इदम् — this) · वचः (acc. sg. n. of वचस् — word)
 
@@ -181,7 +181,7 @@ Group of verses 13–16 of adhyāya 195.
 
 **Translation:** ‘O Aurva, we have beheld the power of your fierce austerity, dear son! Show grace to the worlds and restrain your own anger.
 
-**What happens:** ‘O Aurva, we have beheld the power of your fierce austerity, dear son! Show grace to the worlds and restrain your own anger.
+**What happens:** 'We have seen your austerity's might, dear child — spare the worlds now, master your anger.'
 
 **Word-by-word:** और्व (voc. sg. m. — O Aurva) · दृष्टः (pp. nom. sg. m. of √दृश् — beheld) · प्रभावः (nom. sg. m. — power) · ते (gen. sg. of त्वम् — your) · तपसः (gen. sg. n. of तपस् — of austerity) · उग्रस्य (gen. sg. n. — fierce) · पुत्रक (voc. sg. m. — O dear son) · प्रसादम् (acc. sg. m. — grace) · कुरु (imper. 2 sg. of √कृ — show) · लोकानाम् (gen. pl. m. — to the worlds) · नियच्छ (imper. 2 sg. of नि + √यम् — restrain) · क्रोधम् (acc. sg. m. — anger) · आत्मनः (gen. sg. m. of आत्मन् — your own)
 
@@ -189,7 +189,7 @@ Group of verses 13–16 of adhyāya 195.
 
 **Translation:** It was not out of helplessness, O child, that the self-perfected Bhṛgus overlooked their slaughter by the violent kṣatriyas.
 
-**What happens:** It was not out of helplessness, O child, that the self-perfected Bhṛgus overlooked their slaughter by the violent kṣatriyas.
+**What happens:** 'Understand: it was no weakness, child, that the perfected Bhṛgus let violent warrior-kings slaughter them unanswered.'
 
 **Word-by-word:** इच्छन् (pres. part. nom. sg. m. of √इष् — desiring) · अपचितिम् (acc. sg. f. — recompense, debt of honour) · कर्तुम् (infinitive of √कृ — to pay) · भृगूणाम् (gen. pl. m. — of the Bhṛgus) · भूगुनन्दनः (printed भूगु, read भृगुनन्दनः; nom. sg. m. — joy of the Bhṛgus: भृगु + नन्दन) · सर्वलोकविनाशाय (dat. sg. m. — for the destruction of all worlds: सर्व all + लोक world + विनाश destruction) · तपसा (instr. sg. n. of तपस् — by austerity) · महता (instr. sg. n. — mighty) · एधितः (pp. nom. sg. m. of √एध् — augmented)
 
@@ -197,7 +197,7 @@ Group of verses 13–16 of adhyāya 195.
 
 **Translation:** ‘When weariness came upon us from an exceedingly prolonged span of life, O child, we ourselves desired death at the hands of the kṣatriyas.
 
-**What happens:** ‘When weariness came upon us from an exceedingly prolonged span of life, O child, we ourselves desired death at the hands of the kṣatriyas.
+**What happens:** 'Long life itself had wearied us, child; we wished for death, and wished it from kṣatriya hands.'
 
 **Word-by-word:** आयुषा (instr. sg. n. of आयुस् — by lifespan) · विप्रकृष्टेन (instr. sg. n. — exceedingly prolonged: वि + प्र + कृष्ट) · यदा (indecl. — when) · नः (acc. pl. of अस्मद् — us) · खेदः (nom. sg. m. — weariness) · आविशत् (imperf. 3 sg. of आ + √विश् — entered) · तदा (indecl. — then) · अस्माभिः (instr. pl. of अस्मद् — by us) · वधः (nom. sg. m. — death, slaughter) · तात (voc. sg. m. — O dear one) · क्षत्रियैः (instr. pl. m. — by kṣatriyas) · ईप्सितः (pp. nom. sg. m. of desiderative √आप् — desired) · स्वयम् (indecl. — ourselves)
 
@@ -215,7 +215,7 @@ Group of verses 17–20 of adhyāya 195.
 
 **Translation:** And that wealth which was buried by one of us in a Bhṛgu dwelling was placed there solely to stir up enmity, by us who wished to provoke the kṣatriyas.
 
-**What happens:** And that wealth which was buried by one of us in a Bhṛgu dwelling was placed there solely to stir up enmity, by us who wished to provoke the kṣatriyas.
+**What happens:** 'The buried treasure in a Bhṛgu house was planted by us on purpose — bait to provoke the warriors into killing us.'
 
 **Word-by-word:** निखातम् (pp. nom. sg. n. of नि + √खन् — buried) · यत् (nom. sg. n. of यद् — which) · च (indecl. — and) · वै (indecl. — indeed) · वित्तम् (nom. sg. n. — wealth) · केनचित् (instr. sg. n. of कश्चित् — by someone) · भृगुवेश्मनि (printed हगुवेश्मनि, read भृगुवेश्मनि; loc. sg. n. — in a Bhṛgu dwelling: भृगु + वेश्मन्) · वैराय (dat. sg. n. — for enmity) · एव (indecl. — indeed) · तदा (indecl. — then) · न्यस्तम् (pp. nom. sg. n. of नि + √अस् — placed) · क्षत्रियान् (acc. pl. m. — kṣatriyas) · कोपयिष्णुभिः (instr. pl. m. — by those wishing to provoke: कोपयिष्णु)
 
@@ -223,7 +223,7 @@ Group of verses 17–20 of adhyāya 195.
 
 **Translation:** For what need had we of riches, O best of brahmins, longing as we were for heaven—when the lord of wealth himself had brought us abundant treasure?
 
-**What happens:** For what need had we of riches, O best of brahmins, longing as we were for heaven—when the lord of wealth himself had brought us abundant treasure?
+**What happens:** 'What need had heaven-longing men of riches, best of brahmins, when Kubera himself had heaped us with treasure?'
 
 **Word-by-word:** किम् (nom. sg. n. of किम् — what) · हि (indecl. — for) · वित्तेन (instr. sg. n. — with wealth) · नः (gen. pl. of अस्मद् — for us) · कार्यम् (nom. sg. n. — need) · स्वर्गेप्सूनाम् (gen. pl. m. — of those desiring heaven: स्वर्ग heaven + इप्सु desiring) · द्विजोत्तम (voc. sg. m. — O best of the twice-born: द्विज twice-born + उत्तम best) · यत् (indecl. — since) · अस्माकम् (gen. pl. of अस्मद् — our) · धनाध्यक्षः (nom. sg. m. — lord of wealth: धन wealth + अध्यक्ष lord) · प्रभूतम् (acc. sg. n. — abundant) · धनम् (acc. sg. n. — treasure) · आहरत् (imperf. 3 sg. of आ + √हर् — brought)
 
@@ -231,7 +231,7 @@ Group of verses 17–20 of adhyāya 195.
 
 **Translation:** ‘When Death was altogether unable to claim us, O child, this expedient was seen and approved by us.
 
-**What happens:** ‘When Death was altogether unable to claim us, O child, this expedient was seen and approved by us.
+**What happens:** 'Death would not take us, child, however long we waited — so this device was chosen and agreed among us.'
 
 **Word-by-word:** यदा (indecl. — when) · तु (indecl. — but) · मृत्युः (nom. sg. m. — Death) · आदातुम् (infinitive of आ + √दा — to claim) · न (indecl. — not) · नः (acc. pl. of अस्मद् — us) · शक्नोति (printed शक्नरोति, read शक्नोति; pres. 3 sg. of √शक् — is able) · सर्वशः (indecl. — at all) · तदा (indecl. — then) · अस्माभिः (instr. pl. of अस्मद् — by us) · अयम् (nom. sg. m. of इदम् — this) · दृष्टः (pp. nom. sg. m. of √दृश् — seen) · उपायः (nom. sg. m. — expedient) · तात (voc. sg. m. — O dear one) · संमतः (pp. nom. sg. m. of सम् + √मन् — approved)
 
@@ -239,7 +239,7 @@ Group of verses 17–20 of adhyāya 195.
 
 **Translation:** For a man who slays himself, O child, does not attain auspicious worlds; considering this, we did not strike ourselves down by our own hand.
 
-**What happens:** For a man who slays himself, O child, does not attain auspicious worlds; considering this, we did not strike ourselves down by our own hand.
+**What happens:** 'A suicide wins no blessed worlds, child; weighing that, we refused to raise our own hands against ourselves.'
 
 **Word-by-word:** आत्महा (nom. sg. m. — self-slayer: आत्मन् self + हन् slaying) · च (indecl. — and) · पुमान् (nom. sg. m. of पुम्स् — a man) · तात (voc. sg. m. — O dear one) · न (indecl. — not) · लोकान् (acc. pl. m. — worlds) · लभते (pres. 3 sg. middle of √लभ् — attains) · शुभान् (acc. pl. m. — auspicious) · ततः (indecl. — therefore) · अस्माभिः (instr. pl. of अस्मद् — by us) · समीक्ष्य (gerund of सम् + √ईक्ष् — having considered) · एवम् (indecl. — thus) · न (indecl. — not) · आत्मना (instr. sg. m. of आत्मन् — by our own self) · आत्मा (nom. sg. m. — self) · निपातितः (pp. nom. sg. m. of नि + √पत् — struck down)
 
@@ -296,3 +296,4 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Aurva vv.1–20) into distinct restatements.

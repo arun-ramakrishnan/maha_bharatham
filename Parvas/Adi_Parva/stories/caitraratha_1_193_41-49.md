@@ -55,6 +55,9 @@ The city's joy (1.193.41–44).
 
 KM page-boundary: verse 41 is missing_sk; its store cell is quoted verbatim.
 
+**Imagery, sound & craft:** King and purohita seen 'like the risen sun' and the city 'like Amarāvatī' pair solar kingship with a heaven-city simile: Ayodhyā is dressed, swept, and bannered into a capital of the gods.
+**The human moment:** The citizens behold their returning king beside his priest as a sunrise: public joy at a restoration the reader knows is threaded with possession.
+**Significance:** The splendour is deliberately bright before the birth-rite that follows: a city shining like Amarāvatī frames the queen's long childlessness against public completeness.
 ## 1.193.45–49 — Madayantī and the birth of Aśmaka [Caitrarathaparva]
 
 Conception and the twelve-year birth (1.193.45–49).
@@ -82,6 +85,10 @@ Conception and the twelve-year birth (1.193.45–49).
 **What happens:** At the king's command Madayantī approaches Vasiṣṭha; he unites with her by a divine rite; conception takes place; the queen, long childless, strikes her womb with a stone; in the twelfth year Aśmaka is born, founder of Paudanya.
 
 **Word-by-word:** ततः (indecl. — then) · प्रविश्य (gerund of प्र + √विश् — having entered) · राजर्षिः (nom. sg. m. — royal sage) · नगरीं (acc. sg. f. — city) · सपुरम् (acc. sg. n. — with its citadel) · उत्तमम् (acc. sg. n. — supreme) · राज्ञः (gen. sg. m. — of the king) · च (indecl. — and) · आज्ञया (instr. sg. f. — by the command) · देवी (nom. sg. f. — queen) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha) · उपचक्रमे (perfect 3 sg. of उप + √क्रम् — approached) · ऋतौ (loc. sg. m. — in due season) · अथ (indecl. — then) · महर्षिः (nom. sg. m. — great sage) · तु (indecl. — indeed) · संबभूव (perfect 3 sg. of सम् + √भू — united) · तया (instr. sg. f. of तद् — with her) · सह (indecl. — with) · देव्या (instr. sg. f. — with the queen) · दिव्येन (instr. sg. n. — divine) · विधिना (instr. sg. m. — rite) · वसिष्ठः (nom. sg. m. — Vasiṣṭha) · श्रेष्ठभाक् (nom. sg. m. — foremost of the blessed) · ऋषिः (nom. sg. m. — sage) · ततः (indecl. — then) · तस्याम् (loc. sg. f. of तद् — in her) · समुत्पन्ने (pp. loc. sg. m. of सम्-उद् + √पद् — having taken place) · गभे (printed गभे, read गर्भे; loc. sg. m. — in the womb) · स (nom. sg. m. — that) · मुनिसत्तमः (nom. sg. m. — best of sages) · राज्ञा (instr. sg. m. — by the king) · अभिवादितः (pp. nom. sg. m. of अभि + √वद् — saluted) · तेन (instr. sg. n. of तद् — thereupon) · जगाम (perfect 3 sg. of √गम् — returned) · मुनिः (nom. sg. m. — sage) · आश्रमम् (acc. sg. m. — hermitage) · दीर्घकालेन (instr. sg. m. — after a long time) · सा (nom. sg. f. — she) · गर्भ (printed गर्भ, read गर्भम्; acc. sg. m. — child) · सुषुवे (perfect 3 sg. of √सू — brought forth) · न (indecl. — not) · तु (indecl. — but) · तं (acc. sg. m. of तद् — that) · यदा (indecl. — when) · तदा (indecl. — then) · देवी (nom. sg. f. — queen) · अश्मना (instr. sg. m. — with a stone) · कुक्षिं (acc. sg. m. — womb) · निर्बिभेद (perfect 3 sg. of निर् + √भिद् — struck) · यशस्विनी (nom. sg. f. — illustrious) · ततः (printed ततो, read ततः; indecl. — thereupon) · द्वादशमे (loc. sg. n. — twelfth) · वर्षे (loc. sg. n. — year) · स (nom. sg. m. — he) · जज्ञे (perfect 3 sg. of √जन् — was born) · पुरुषर्षभः (nom. sg. m. — bull among men) · अश्मकः (printed अश्मको, read अश्मकः; nom. sg. m. — Aśmaka) · नाम (indecl. — named) · राजर्षिः (nom. sg. m. — royal sage) · पौदन्यं (acc. sg. n. — Paudanya) · यः (nom. sg. m. — who) · न्यवेशयत् (imperf. 3 sg. of नि + √विश् — founded)
+
+**Imagery, sound & craft:** The divine rite of union and the queen striking her womb with a stone stand side by side: sacrament and frustration occupy the same verse-space, conception arriving after twelve years of stone-hard waiting.
+**The human moment:** Madayantī approaches at the king's command and conceives by rite, her long childlessness breaking at last; the hand striking the womb with a stone marks the years of waiting.
+**Significance:** Aśmaka's birth in the twelfth year, founder of Paudanya, closes the possession sequence by founding a city from its ashes: the line survives, displaced, and names a new place.
 
 ## Story Analysis
 
@@ -117,6 +124,8 @@ The next adhyāya (1.194.1–20) opens with Parāśara's birth and Vasiṣṭha'
 Kumbhakonam (Southern) recension; store cells quoted verbatim. Verse 41 lacks even-page Sanskrit (missing_sk) and is supplied from the store cell; the extract's verse 45 SK is verse 41's Sanskrit (KM page-boundary contamination). No BORI CE divergence marked.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): added missing verse-section Imagery/Human-moment/Significance fields.
 
 Rendered 2026-12-14 from `helpers/render_extract.py` output (arc 2). Census: verses 41–49; missing_sk=[41]; mismatch_vs_store=[]; gloss_mismatch=[].
 missing_sk=[41] — those verses have no even-page Sanskrit in the extract; store cell quoted verbatim.

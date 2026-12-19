@@ -53,7 +53,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Summoning Śakuntalā, Kaṇva spoke these words to her:"
 
-**What happens:** Summoning Śakuntalā, Kaṇva spoke these words to her:
+**What happens:** Śakuntalā summoned, Kaṇva addresses her with these words:
 
 **Word-by-word:** शकुन्तलाम् (acc. sg. f. — Śakuntalā) · समाहूय (gerund of सम् + आ + √हू — having summoned) · कण्वः (nom. sg. m. — Kaṇva) · वचनम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
@@ -69,7 +69,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Kaṇva said: “Listen, O blessed one, my daughter of radiant smile, to my words."
 
-**What happens:** Kaṇva said: 'Listen, O blessed one, my daughter of radiant smile, to my words.'
+**What happens:** Kaṇva said: 'Hear me, blessed radiant-smiled daughter of mine:'
 
 **Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · भद्रे (voc. sg. f. — O blessed one) · मम (gen. sg. of अस्मद् — my) · सुते (voc. sg. f. — O daughter) · मम (gen. sg. of अस्मद् — my) · वाक्यम् (acc. sg. n. — word) · शुचिस्मिते (voc. sg. f. — O radiant-smiled one: शुचि + स्मित)
 
@@ -151,7 +151,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Beholding Duṣyanta’s son established as crown prince, you shall attain great joy. For the gods, for elders, for Kṣatriyas, O lovely one,"
 
-**What happens:** Beholding Duṣyanta's son established as crown prince, you shall attain great joy; for the gods, elders, Kṣatriyas, O lovely,
+**What happens:** 'Duṣyanta's son established crown prince beholding, great joy shall you attain. For gods, elders, Kṣatriyas, lovely one —'
 
 **Word-by-word:** दौष्यन्तिम् (acc. sg. m. — son of Duṣyanta) · यौवराज्यस्थम् (acc. sg. m. — established in crown-princeship: यौवराज्य + स्थ) · दृष्ट्वा (printed रष्ट्टा, read दृष्ट्वा; gerund of √दृश् — beholding) · प्रीतिम् (acc. sg. f. — joy) · अवाप्स्यसि (fut. 2 sg. of आ + √आप् — you shall attain) · देवतानाम् (gen. pl. f. — of gods) · गुरूणाम् (gen. pl. m. — of elders) · च (indecl. — and) · क्षत्रियाणाम् (gen. pl. m. — of Kṣatriyas) · च (indecl. — and) · भामिनि (voc. sg. f. — O lovely lady)
 
@@ -183,7 +183,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Give no word in reply—you are sworn by my feet!”"
 
-**What happens:** 'Give no word in reply — you are sworn by my feet!'
+**What happens:** 'No answering word — you are sworn by my feet!'
 
 **Word-by-word:** प्रतिवाक्यम् (acc. sg. n. — answering word: प्रति + वाक्य) · न (indecl. — not) · दद्याः (opt. 2 sg. of √दा — you should give) · त्वम् (printed दद्यास्त्वं, read दद्याः त्वम्; nom. sg. of त्वद् — you) · शपिता (pp. nom. sg. f. of √शप् — adjured) · मम (gen. sg. of अस्मद् — my) · पादयोः (loc. du. m. — by feet)
 
@@ -217,7 +217,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "“Born in the Lunar dynasty is the king renowned as Duṣyanta, and this pure-vowed mother of yours is his foremost queen."
 
-**What happens:** 'Born in the Lunar dynasty is King Duṣyanta, renowned; and this pure-vowed mother of yours is his foremost queen.'
+**What happens:** 'Lunar-dynasty-born is renowned King Duṣyanta, and your pure-vowed mother stands his foremost queen.'
 
 **Word-by-word:** सोमवंशोद्भवः (printed सोमवंशोद्धवो, read सोमवंशोद्भवः; nom. sg. m. — born in the lunar dynasty: सोम + वंश + उद्भव) · राजा (nom. sg. m. — king) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · इति (indecl. — thus) · विश्रुतः (pp. nom. sg. m. of वि + √श्रु — renowned) · तस्य (gen. sg. m. of तद् — of him) · अग्रमहिषी (nom. sg. f. — foremost queen: अग्र + महिषी) · च (indecl. — and) · एषा (printed चैषा, read च एषा; nom. sg. f. of एतद् — this) · तव (gen. sg. of त्वद् — your) · माता (nom. sg. f. — mother) · शुचिव्रता (nom. sg. f. — of pure vow: शुचि + व्रता)
 
@@ -233,7 +233,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Slender-waisted, she desires to go to her husband’s side together with you. Going there and saluting the king, you shall obtain the rank of crown prince."
 
-**What happens:** Slender-waisted she desires to go to her husband's side with you; going there and saluting the king, you shall obtain crown-prince rank.
+**What happens:** 'Slender-waisted, she longs to go beside her husband with you; there going, saluting the king, crown-prince rank you shall obtain.'
 
 **Word-by-word:** गन्तुकामा (nom. sg. f. — desirous to go: गन्तुम् + कामा) · भर्तृपार्श्वम् (printed भर्तृपाश्व, read भर्तृपार्श्वम्; acc. sg. n. — to husband's side: भर्तृ + पार्श्व) · त्वया (instr. sg. of त्वद् — with you) · सह (indecl. — together) · सुमध्यमा (nom. sg. f. — slender-waisted: सु + मध्यमा) · गत्वा (printed गत्वाऽऽभिवाद्य?; gerund of √गम् — having gone) · अभिवाद्य (printed गत्वाऽभिवाद्य, read गत्वा अभिवाद्य; gerund of अभि + √वद् — having saluted) · राजानम् (acc. sg. m. of राजन् — king) · यौवराज्यम् (acc. sg. n. — crown-princeship) · अवाप्स्यसि (fut. 2 sg. of आ + √आप् — you shall obtain)
 
@@ -265,7 +265,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "At that time, established in your own kingdom, remember me, O Paurava.”"
 
-**What happens:** At that time, established in your own kingdom, remember me, O Paurava.'
+**What happens:** 'Then, in your own kingdom established, remember me, Paurava.'
 
 **Word-by-word:** तस्मिन् (loc. sg. m. of तद् — in that) · काले (loc. sg. m. — time) · स्वराज्यस्थः (nom. sg. m. — established in his own kingdom: स्व + राज्य + स्थ) · माम् (acc. sg. of अस्मद् — me) · अनुस्मर (imper. 2 sg. of अनु + √स्मृ — remember) · पौरव (voc. sg. m. — O Paurava)
 
@@ -299,7 +299,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "I recognize no other father apart from you, O great ascetic! Serving you brings merit both in this world and in the next."
 
-**What happens:** I recognize no other father apart from you, O great ascetic! Serving you brings merit both in this world and the next.
+**What happens:** 'No father besides you do I recognize, great ascetic! Serving you in this world and next brings merit.'
 
 **Word-by-word:** न (indecl. — not) · च (indecl. — and) · अन्यम् (acc. sg. m. of अन्य — other) · पितरम् (acc. sg. m. — father) · मन्ये (pres. 1 sg. middle of √मन् — I recognize) · त्वाम् (acc. sg. of त्वद् — you) · ऋते (printed त्वामृते, read त्वाम् ऋते; indecl. — apart from) · तु (indecl. — but) · महातपः (voc. sg. m. — O great-ascetic: महा + तपस्) · तव (gen. sg. of त्वद् — of you) · शुश्रूषणम् (nom. sg. n. — service) · पुण्यम् (nom. sg. n. — meritorious) · इह (indecl. — here) · लोके (loc. sg. m. — in the world) · परत्र (indecl. — in the next world) · च (indecl. — and)
 
@@ -347,7 +347,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Having spoken thus, he clung to the feet of Kaṇva as the sage stood there. Hearing those words of his, Śakuntalā burst into tears."
 
-**What happens:** Having spoken thus, he clung to Kaṇva's feet as the sage stood there; hearing those words, Śakuntalā burst into tears.
+**What happens:** So speaking, he clings to standing Kaṇva's feet; his words heard, Śakuntalā bursts into tears.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तु (indecl. — but) · संश्लिष्य (printed संश्चिष्य, read संश्लिष्य; gerund of सम् + √श्लिष् — clinging) · पादौ (acc. du. m. — feet) · कण्वस्य (gen. sg. m. — of Kaṇva) · तिष्ठतः (pres. part. gen. sg. m. of √स्था — of the standing one) · तस्य (gen. sg. m. of तद् — of him) · तत् (printed तद्धचनं, read तत् वचनम्; acc. sg. n. of तद् — that) · वचनम् (acc. sg. n. — word) · श्रुत्वा (gerund of √श्रु — having heard) · प्ररोद (printed प्रुरोद, read प्ररोद; imperf. 3 sg. of प्र + √रुद् — wept) · शकुन्तला (nom. sg. f. — Śakuntalā)
 
@@ -396,6 +396,8 @@ The previous range (1.95.21–36) brought the naming and the hermitage's recogni
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.96.4 *pati-bṛatānāṃ* as printed, 1.96.5 *puṇyān* as printed, 1.96.6 *lapsyase* as printed, 1.96.8 *dṛṣṭvā* as printed (*r-aṣṭṭa*), 1.96.16 *vipra-ṛṣe* as printed, 1.96.20 *saṃśliṣya … pruroda* as printed. Verses 2, 3, 10, 15 are authentic short verses as numbered, matched by equally short English. Note: the following range (1.96.21–40) was STOP-held at render time (store 1.96.35 duplicated 1.96.31 and mismatched its English); repaired 2026-12-13 via helpers/fix_sanskrit.py READING and rendered — see that file's Pipeline Note.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.96.1–20 (2026-12-13, helpers/render_extract.py). No store repairs known for this range.
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

@@ -59,6 +59,8 @@ The adhyāya's second movement opens with a promise already kept — the Sun's b
 
 **Imagery, sound & craft:** The number 364 (catuṣpaṣṭi = 4×91? here read as 364) yojanas in a nimeṣa is not astronomy but liturgy — it makes the Sun's daily circuit a measurable grace before which a sage may stand and speak.
 
+**The human moment:** The petitioner delays his own asking: praise and a bow come before the words, as if Vasiṣṭha must first steady himself beside the moving chariot before daring the favour he has crossed heaven to request.
+**Significance:** The promise restated here is the section's charter: because 'anything, however hard to obtain, will be given' stands already spoken, the whole marriage-bargain can proceed as the execution of a prior word, not a new negotiation.
 ## 1.189.24–26 — The Threefold Hymn: Unborn, Vivasvat, Savitṛ [Caitrarathaparva]
 
 The hymn is a trinity of addresses — to the Unborn, to Vivasvat, to Savitṛ — each couplet pairing a divine attribute with a cosmic function (1.189.24–26).
@@ -93,6 +95,7 @@ The hymn is a trinity of addresses — to the Unborn, to Vivasvat, to Savitṛ �
 
 **The human moment:** A sage standing beside a chariot that moves 364 yojanas in a blink, choosing words rather than gifts — and asking, in the end, for a bride.
 
+**Significance:** The triadic hymn does doctrinal work beyond flattery: by naming the Sun at once creator and destroyer, Vasiṣṭha's request that follows is framed as addressed to the whole cosmic order, not to a mere bright god.
 ## 1.189.27–32 — The Boon Granted; Tapatī Bestowed [Caitrarathaparva]
 
 Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.189.28–29), and the Sun gives Tapatī away (1.189.30–32).
@@ -161,6 +164,8 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **Imagery, sound & craft:** The gift runs through a mediator — Sun → Vasiṣṭha → Saṃvaraṇa — making the sage both priest and proxy, a pattern the next block (1.189.37–38) will make explicit: Saṃvaraṇa obtains his wife "solely through Vasiṣṭha's spiritual power."
 
+**The human moment:** The Sun's foreknowledge makes the asking strangely tender: he has already decided to give, yet still greets the sage warmly and lets the praise be spoken — generosity that performs surprise for the giver's joy.
+**Significance:** Through the mediator-chain Sun to Vasiṣṭha to Saṃvaraṇa, the marriage is secured as a transaction of merit: a bride descends by proxy, and the sage's spiritual capital, not the king's wealth, pays for her.
 ## 1.189.33–36 — The Return; the King Beholds His Bride [Caitrarathaparva]
 
 Vasiṣṭha receives Tapatī and returns to the waiting king (1.189.33–34); Saṃvaraṇa beholds her and shines with joy (1.189.35–36).
@@ -199,6 +204,8 @@ Vasiṣṭha receives Tapatī and returns to the waiting king (1.189.33–34); S
 
 **Imagery, sound & craft:** The simile of descending lightning (saudāminī) makes Tapatī's arrival a cosmic illumination — the Sun's daughter literally lighting up the quarters as she descends.
 
+**The human moment:** Saṃvaraṇa is shown waiting love-struck, his inner self already fixed on a bride he has not yet seen — desire here is a discipline kept through the king's long vow, not a first-sight impulse.
+**Significance:** Tapatī's lightning-like descent converts a legal grant into visible proof: when the bride arrives blazing, Saṃvaraṇa's twelve nights of austerity are publicly vindicated before the court.
 ## 1.189.37–40 — The Vow Completed; Marriage on the Mountain [Caitrarathaparva]
 
 The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized on the mountain (1.189.37–40).
@@ -236,6 +243,9 @@ The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized 
 **Word-by-word:** वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · अभ्यनुज्ञातः (printed अभ्यनुज्ञातस्, read अभ्यनुज्ञातः; pp. nom. sg. m. of अभि + √ज्ञा — permitted) · तस्मिन् (loc. sg. m. of तद् — upon that) · एव (indecl. — very) · धराधरे (loc. sg. m. — mountain) · सः (printed सो, read सः; nom. sg. m. of तद् — that) · अकामयत (imperf. 3 sg. of √कम् — desired) · राजर्षिः (printed राजर्षिर्, read राजर्षिः; nom. sg. m. — royal seer) · विहर्तुं (printed विहर्तुं, read विहर्तुम्; infinitive of वि + √हृ — to sport) · सह (indecl. — with) · भार्यया (instr. sg. f. — wife)
 
 **Significance:** The block closes the marriage arc and opens the honeymoon arc — permission granted, desire voiced, the mountain as honeymoon site. The next block (1.189.41–57) will show the cost of that sport: twelve years of absence, drought, and return.
+
+**Imagery, sound & craft:** The mountain frequented by gods and Gandharvas supplies the marriage's stage: a wedding performed where celestial witnesses already linger turns a royal alliance into a spectacle the heavens attend.
+**The human moment:** After the long austerity the king's desire to sport with his wife on the very mountain of the rite is stated without embarrassment — the epic lets earned pleasure close the section plainly.
 
 ## Story Analysis
 
@@ -278,6 +288,8 @@ The royal seer, permitted by Vasiṣṭha, sports with his wife on the mountain 
 Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR artifacts included (e.g. दषट्टा for dṛṣṭvā at 1.189.35). No correction is applied inside quotes. BORI divergence placards in this range: 1.189.29 = BORI CE 1.163.1; 1.189.30 = BORI CE 1.163.2. Verses 1.189.27–28 are Kumbhakonam Vulgate only. No KM page-boundary contamination falls within verses 21–40 of this adhyāya (the contamination markers in store189 fall at 1.189.44 and 1.189.56, in the following stem). Judge fix (2026-12-14): the 1.189.30 blockquote was restored to store/extract verbatim — it had carried a duplicated प्रतिनन्द्य; now प्रत्यभाषत तं विप्रं प्रतिनन्द्य दिवाकरः, matching store189 cell 30. The formula correspondence: the triadic hymn structure (aja/Vivasvat/Savitṛ) and the trimūrti identification (1.189.26) are store-authoritative.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.189.21–40)
+
+Ādi echo/field repair (2026-12-19): added missing verse-section Imagery/Human-moment/Significance fields.
 
 - Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
 - Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].

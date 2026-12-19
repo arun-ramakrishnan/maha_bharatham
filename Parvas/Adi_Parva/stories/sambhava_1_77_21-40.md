@@ -123,7 +123,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "Hearing that at that moment, their nurse spoke these words: “Why do you not name your father, O boys, that foremost of twice-born sages?”"
 
-**What happens:** Hearing that at that moment, their nurse spoke these words: "Why do you not name your father, O boys, that foremost of twice-born?"
+**What happens:** At that moment hearing, their nurse speaks: 'Your father, O boys — foremost of twice-born sages — why name him not?'
 
 **Word-by-word:** तस्मिन् (loc. sg. m. — that) · काले (loc. sg. m. — time) · तु (indecl. — but) · तत् (acc. sg. n. — that) · श्रुत्वा (gerund of √śru — having heard) · धात्री (nom. sg. f. — nurse) · तेषाम् (gen. pl. m. — of them) · वचः (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. of √brū — said) · किम् (indecl. — why) · न (indecl. — not) · ब्रूत (imper. 2 pl. of √brū — tell) · कुमाराः (voc. pl. m. — boys) · वः (gen. pl. — your) · पितरम् (acc. sg. m. — father) · वै (indecl. — indeed) · द्विजर्षभम् (acc. sg. m. — bull among the twice-born: द्विज + ऋषभ)
 
@@ -151,7 +151,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "Devayānī said: “Of what name and lineage is your Brahmin father, my little sons? Tell me truly and quickly— who is he, and where does he dwell?”"
 
-**What happens:** "Of what name and lineage, my little sons, is your Brahmin father? Tell [me] truly and quickly: who is he, and where does he dwell?"
+**What happens:** Devayānī says: 'Of what name, of what lineage, little sons, is your brahmin father? Truly tell me, quickly — who is he, and where does he dwell?'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -165,7 +165,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "“Tell me according to the truth, for I wish to hear of him.” Thus addressed by slender-waisted Devayānī, those boys—"
 
-**What happens:** "Tell me according to the truth, for I wish to hear of him." Thus addressed by slender-waisted Devayānī, those boys —
+**What happens:** 'According to truth tell, for of him I wish to hear.' Thus slender-waisted Devayānī addressing, those boys—
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -365,3 +365,4 @@ missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: non
 - **1.77.40 ↔ 1.76.28** — the friend's-husband doctrine, first argued to the king in the grove, redeployed against the friend herself (sana_query).
 - **1.77.40 ↔ 1.77.39** (within-file) — literal truth ("a sage") collects into the dharma-claim that a friend's husband is one's own.
 - **1.77.25 ↔ 1.77.31** (within-file) — resemblance asked as a question returns as a pointing finger for an answer.
+Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens line(s) into distinct restatements.

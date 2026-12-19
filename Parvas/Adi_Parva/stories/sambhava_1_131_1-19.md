@@ -50,7 +50,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Vaiśampāyana said: Duryodhana and Yuyutsu, O king, and Duḥśāsana, Duḥsaha, Duḥśala, Jalasandha, Sama, and Saha;"
 
-**What happens:** Vaiśampāyana said: "Duryodhana and Yuyutsu, O king, and Duḥśāsana; Duḥsaha and Duḥśala indeed, Jalasandha, Sama, Saha…"
+**What happens:** Vaiśampāyana begins the muster: Duryodhana and Yuyutsu, king, with Duḥśāsana, Duḥsaha, Duḥśala, Jalasandha, Sama, and Saha among Dhṛtarāṣṭra's sons named in the roll.
 
 **Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · युयुत्सुः (nom. sg. m. — Yuyutsu) · च (indecl. — and) · राजन् (voc. sg. m. — O king) · दुःशासनः (nom. sg. m. — Duḥśāsana) · तथा (indecl. — and) · दुःसहः (nom. sg. m. — Duḥsaha) · दुःशलः (nom. sg. m. — Duḥśala) · च (indecl. — and) · एव (indecl. — indeed) · जलसन्धः (nom. sg. m. — Jalasandha) · समः (nom. sg. m. — Sama) · सहः (nom. sg. m. — Saha)
 
@@ -68,7 +68,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Vinda and Anuvinda, Durdharṣa, Subāhu, Duṣpradharṣaṇa, Durmarṣaṇa, Durmukha, Duṣkarṇa, and Karṇa;"
 
-**What happens:** "Vinda and Anuvinda, Durdharṣa, Subāhu, Duṣpradharṣaṇa; Durmarṣaṇa and Durmukha, Duṣkarṇa and Karṇa indeed…"
+**What happens:** The catalogue presses on: Vinda and Anuvinda, Durdharṣa, Subāhu, Duṣpradharṣaṇa, Durmarṣaṇa, Durmukha, Duṣkarṇa — and Karṇa too.
 
 **Word-by-word:** विन्दानुविन्दौ (nom. du. m. — Vinda and Anuvinda) · दुर्धर्षः (nom. sg. m. — Durdharṣa) · सुबाहुः (nom. sg. m. — Subāhu) · दुष्प्रधर्षणः (printed दुषप्रधर्षणः, read दुष्प्रधर्षणः; nom. sg. m. — Duṣpradharṣaṇa) · दुर्मर्षणः (nom. sg. m. — Durmarṣaṇa) · दुर्मुखः (nom. sg. m. — Durmukha) · च (indecl. — and) · दुष्कर्णः (nom. sg. m. — Duṣkarṇa) · कर्णः (nom. sg. m. — Karṇa) · एव (indecl. — indeed) · च (indecl. — and)
 
@@ -84,7 +84,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Viviṃśati, Vikarṇa, Śala, Satva, Sulocana, Citra and Upacitra, Citrākṣa, Cārucitra, and Śarāsana;"
 
-**What happens:** "Viviṃśati and Vikarṇa, Śala, Satva, Sulocana; Citra and Upacitra, Citrākṣa, Cārucitra, and Śarāsana…"
+**What happens:** More names follow in the same breath: Viviṃśati, Vikarṇa, Śala, Satva, Sulocana, Citra and Upacitra, Citrākṣa, Cārucitra, and Śarāsana.
 
 **Word-by-word:** विविंशतिः (nom. sg. m. — Viviṃśati) · विकर्णः (nom. sg. m. — Vikarṇa) · च (indecl. — and) · शलः (nom. sg. m. — Śala) · सत्वः (nom. sg. m. — Satva) · सुलोचनः (nom. sg. m. — Sulocana) · चित्रोपचित्रौ (nom. du. m. — Citra and Upacitra) · चित्राक्षः (nom. sg. m. — Citrākṣa) · चारुचित्रः (printed चवारुचित्रः, read चारुचित्रः; nom. sg. m. — Cārucitra) · शरासनः (nom. sg. m. — Śarāsana)
 
@@ -100,7 +100,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Durmada, Durvigāha, Vivitsu, Vikaṭānana, Ūrṇanābha, Sunābha, and Nanda and Upanandaka;"
 
-**What happens:** "Durmada and Durvigāha, Vivitsu, Vikaṭānana; Ūrṇanābha and Sunābha, and Nanda and Upanandaka…"
+**What happens:** The roll continues without pause: Durmada, Durvigāha, Vivitsu, Vikaṭānana, Ūrṇanābha, Sunābha, and the pair Nanda and Upanandaka.
 
 **Word-by-word:** दुर्मदः (nom. sg. m. — Durmada) · दुर्विगाहः (nom. sg. m. — Durvigāha) · च (indecl. — and) · विवित्सुः (nom. sg. m. — Vivitsu) · विकटाननः (nom. sg. m. — Vikaṭānana) · ऊर्णनाभः (nom. sg. m. — Ūrṇanābha) · सुनाभः (nom. sg. m. — Sunābha) · च (indecl. — and) · तथा (indecl. — and) · नन्दोपनन्दकौ (nom. du. m. — Nanda and Upanandaka)
 
@@ -116,7 +116,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Citrabāṇa, Citravarmā, Suvarmā, Durvimocana, Ayobāhu, Mahābāhu, Citrāṅga, and Citrakuṇḍala;"
 
-**What happens:** "Citrabāṇa, Citravarmā, Suvarmā, Durvimocana; Ayobāhu, Mahābāhu, Citrāṅga, and Citrakuṇḍala…"
+**What happens:** Next in the muster come Citrabāṇa, Citravarmā, Suvarmā, Durvimocana, Ayobāhu, Mahābāhu, Citrāṅga, and Citrakuṇḍala.
 
 **Word-by-word:** चित्रबाणः (nom. sg. m. — Citrabāṇa) · चित्रवर्मा (nom. sg. m. — Citravarmā) · सुवर्मा (nom. sg. m. — Suvarmā) · दुर्विमोचनः (nom. sg. m. — Durvimocana) · अयोबाहुः (nom. sg. m. — Ayobāhu: अयस् iron + बाहु arm) · महाबाहुः (nom. sg. m. — Mahābāhu) · चित्राङ्गः (printed चित्राङगश्, read चित्राङ्गः; nom. sg. m. — Citrāṅga) · चित्रकुण्डलः (nom. sg. m. — Citrakuṇḍala)
 
@@ -132,7 +132,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Bhīmavega, Bhīmabala, Balākī, Balavardhana, Ugrāyudha, Suṣeṇa, Kuṇḍadhāra, and Mahodara;"
 
-**What happens:** "Bhīmavega, Bhīmabala, Balākī, Balavardhana; Ugrāyudha and Suṣeṇa, Kuṇḍadhāra, Mahodara…"
+**What happens:** The naming goes on: Bhīmavega, Bhīmabala, Balākī, Balavardhana, Ugrāyudha, Suṣeṇa, Kuṇḍadhāra, and Mahodara.
 
 **Word-by-word:** भीमवेगः (nom. sg. m. — Bhīmavega) · भीमबलः (nom. sg. m. — Bhīmabala) · बलाकी (nom. sg. m. — Balākī) · बलवर्धनः (nom. sg. m. — Balavardhana) · उग्रायुधः (nom. sg. m. — Ugrāyudha) · सुषेणः (nom. sg. m. — Suṣeṇa) · च (indecl. — and) · कुण्डधारः (nom. sg. m. — Kuṇḍadhāra) · महोदरः (nom. sg. m. — Mahodara)
 
@@ -148,7 +148,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Citrāyudha, Niṣaṅgī, Pāśī, Vṛndāraka, Dṛḍhavarmā, Dṛḍhakṣatra, Somakīrti, and Anūdara;"
 
-**What happens:** "Citrāyudha and Niṣaṅgī, Pāśī, Vṛndāraka too; Dṛḍhavarmā, Dṛḍhakṣatra, Somakīrti, Anūdara…"
+**What happens:** Still the list extends: Citrāyudha, Niṣaṅgī, Pāśī, Vṛndāraka, Dṛḍhavarmā, Dṛḍhakṣatra, Somakīrti, and Anūdara.
 
 **Word-by-word:** चित्रायुधः (nom. sg. m. — Citrāyudha) · निषङ्गी (nom. sg. m. — Niṣaṅgī) · च (indecl. — and) · पाशी (nom. sg. m. — Pāśī) · वृन्दारकः (nom. sg. m. — Vṛndāraka) · तथा (indecl. — and) · दृढवर्मा (nom. sg. m. — Dṛḍhavarmā) · दृढक्षत्रः (nom. sg. m. — Dṛḍhakṣatra) · सोमकीर्तिः (nom. sg. m. — Somakīrti) · अनूदरः (nom. sg. m. — Anūdara)
 
@@ -182,7 +182,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Aparājita, Kuṇḍaśāyī, Viśālākṣa, Durādhara, Dṛḍhahasta, Suhasta, and Vātavega and Suvarcas;"
 
-**What happens:** "Aparājita, Kuṇḍaśāyī, Viśālākṣa, Durādhara; Dṛḍhahasta and Suhasta, and Vātavega and Suvarcas…"
+**What happens:** Further names are mustered: Aparājita, Kuṇḍaśāyī, Viśālākṣa, Durādhara, Dṛḍhahasta, Suhasta, and Vātavega with Suvarcas.
 
 **Word-by-word:** अपराजितः (nom. sg. m. — Aparājita) · कुण्डशायी (nom. sg. m. — Kuṇḍaśāyī) · विशालाक्षः (nom. sg. m. — Viśālākṣa) · दुराधरः (nom. sg. m. — Durādhara) · दृढहस्तः (nom. sg. m. — Dṛḍhahasta) · सुहस्तः (nom. sg. m. — Suhasta) · च (indecl. — and) · वातवेगसुवर्चसौ (nom. du. m. — Vātavega and Suvarcas: वातवेग + सुवर्चस्)
 
@@ -214,7 +214,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "the two heroes Ugra and Bhīmaratha, Vīrabāhu, Alolupa, Abhaya, Raudrakarmā, and Dṛḍharathāśraya;"
 
-**What happens:** "Ugra and Bhīmaratha, the two heroes; Vīrabāhu, Alolupa; Abhaya and Raudrakarmā, and Dṛḍharathāśraya too…"
+**What happens:** The roll adds the heroes Ugra and Bhīmaratha, Vīrabāhu, Alolupa, Abhaya, Raudrakarmā, and Dṛḍharathāśraya.
 
 **Word-by-word:** उग्रभीमरथौ (nom. du. m. — Ugra and Bhīmaratha: उग्र + भीमरथ) · वीरौ (nom. du. m. — two heroes) · वीरबाहुः (nom. sg. m. — Vīrabāhu) · अलोलुपः (nom. sg. m. — Alolupa) · अभयः (nom. sg. m. — Abhaya) · रौद्रकर्मा (nom. sg. m. — Raudrakarmā) · च (indecl. — and) · तथा (indecl. — and) · दृढरथाश्रयः (nom. sg. m. — Dṛḍharathāśraya)
 
@@ -230,7 +230,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Anādhṛṣya, Kuṇḍabhedī, Virāvī, Citrakuṇḍala, Pramatha, Pramāthī, and the valiant Dīrgharoma;"
 
-**What happens:** "Anādhṛṣya, Kuṇḍabhedī, Virāvī, Citrakuṇḍala; Pramatha and Pramāthī, and Dīrgharoma the valiant…"
+**What happens:** And the naming closes this stretch with Anādhṛṣya, Kuṇḍabhedī, Virāvī, Citrakuṇḍala, Pramatha, Pramāthī, and valiant Dīrgharoma.
 
 **Word-by-word:** अनाधृष्यः (nom. sg. m. — Anādhṛṣya) · कुण्डभेदी (nom. sg. m. — Kuṇḍabhedī) · विरावी (nom. sg. m. — Virāvī) · चित्रकुण्डलः (nom. sg. m. — Citrakuṇḍala) · प्रमथः (nom. sg. m. — Pramatha) · च (indecl. — and) · प्रमाथी (nom. sg. m. — Pramāthī) · च (indecl. — and) · दीर्घरोमः (printed दीर्घरोमश्, read दीर्घरोमः; nom. sg. m. — Dīrgharoma) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — valiant)
 
@@ -407,6 +407,8 @@ With the rival hundred catalogued, the frame turns to Pāṇḍu's ambition for 
 Store cells quoted verbatim from store131.txt in blockquotes; all cells complete, matching their English. Census: missing_sk=[10] (slice gap; store cell complete and quoted). Apparatus: [BORI CE 1.108.1] at v2 (KM ch. 131 ↔ BORI CE ch. 108 partial). Print artifacts kept, Not corrected: v1 आनुपूर्व्यात्रकीर्तय, v4 चित्राक्षश्चवारुचित्रः, v5 विवित्सुर्विकटाननः, v11 बह्लाशी / धनुर्घरः, v15 विद्द्धि. Word-by-word at vv1/4/5/11/15 follow EN sense at corrupt print points; blockquotes are store-verbatim.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.131.1–19 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[10] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

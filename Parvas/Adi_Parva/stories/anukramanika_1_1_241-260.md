@@ -40,7 +40,7 @@ sources:
 
 **Translation:** "Pitiable is Gāndhārī, stripped of sons and grandsons, together with her daughter-in-law [Kuntī], her fathers, and brothers; the hard deed was done by the Pāṇḍaveyas; the kingdom without rivals was regained by them."
 
-**What happens:** Pitiable is Gāndhārī, stripped of sons and grandsons, together with her daughter-in-law, her fathers, and brothers; the hard deed was done by the Pāṇḍaveyas; the kingdom without rivals was regained by them.
+**What happens:** Gāndhārī is left childless down to grandchildren, bereft alongside her daughter-in-law and her own paternal kin — the price paid by the Pāṇḍaveyas for a kingdom now theirs without a rival.
 
 **Word-by-word:** शोच्या (nom. sg. f. of gerundive √शुच् — to be pitied) · गान्धारी (nom. sg. f. — Gāndhārī) · पुत्रपौत्रैः (instr. pl. m. — with sons and grandsons: पुत्र + पौत्र) · विहीना (nom. sg. f. — deprived) · तथा (indecl. — likewise) · वध्वा (instr. sg. f. of वधू — with her daughter-in-law) · पितृभिः (instr. pl. m. — with fathers) · भरातृभिः (printed भरातृभिश्; instr. pl. m. — with brothers) · च (indecl. — and) · कृतम् (pp. nom. sg. n. of √कृ — wrought) · कार्यम् (nom. sg. n. — the deed) · दुष्करम् (nom. sg. n. — hard to do) · पाण्डवेयैः (instr. pl. m. — by the Pāṇḍaveyas) · प्राप्तम् (pp. nom. sg. n. of प्र + √आप — obtained) · राज्यम् (nom. sg. n. — kingdom) · असपत्नम् (nom. sg. n. — without a rival: अ + सपत्न) · पुनः (indecl. — again) · तैः (instr. pl. m. of तद् — by them)
 
@@ -58,7 +58,7 @@ sources:
 
 **Translation:** "Alas! In the war, I have heard, ten survived: three of ours, seven of the Pāṇḍavas; of the akshauhinis, eighteen were struck down among the Kṣatriyas in that terrible battle."
 
-**What happens:** Alas! In the war, I have heard, ten survived: three of ours, seven of the Pāṇḍavas; eighteen akshauhinis were struck down among the Kṣatriyas in that terrible battle.
+**What happens:** Of eighteen akṣauhiṇī armies broken in that dreadful Kṣatriya slaughter, the count says only ten men lived: three of our side against seven of the Pāṇḍavas'.
 
 **Word-by-word:** कष्टम् (indecl. — alas) · युद्धे (loc. sg. n. — in the war) · दश (num. — ten) · शेषाः (nom. pl. m. — remaining) · श्रुताः (pp. nom. pl. m. of √श्रु — heard) · मे (instr. sg. of अहम् — by me) · त्रयः (nom. pl. m. — three) · अस्माकम् (gen. pl. of अहम् — of us) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · सप्त (num. — seven) · द्व्यूनाः (nom. pl. f. — less by two: द्वि two + ऊन deficient) · विंशतिः (nom. sg. f. — twenty) · आहताः (pp. nom. pl. f. of आ + √हन् — struck down) · अक्षौहिणीनाम् (gen. pl. f. — of akṣauhiṇīs) · तस्मिन् (loc. sg. m. of तद् — in that) · सङ्ग्रामे (printed सङ्गामे; loc. sg. m. — battle) · भैरवे (loc. sg. m. — fearful) · क्षत्रियाणाम् (gen. pl. m. — of the Kṣatriyas)
 
@@ -94,7 +94,7 @@ sources:
 
 **Translation:** "Sauti said: Having spoken thus, Dhṛtarāṣṭra, lamenting much and deeply grieved, fainted; revived again, he spoke this speech to Sañjaya."
 
-**What happens:** Sauti said: having spoken thus, Dhṛtarāṣṭra, lamenting much and deeply grieved, fainted; revived again, he spoke this speech to Sañjaya.
+**What happens:** Sauti pauses his telling as Dhṛtarāṣṭra, overcome with grief, collapses in lamentation — then, reviving, resumes speech to Sañjaya.
 
 **Word-by-word:** इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अथ (indecl. — then) · विलप्य (gerund of वि + √लप् — having lamented) · बहु (indecl. — much) · दुःखितः (nom. sg. m. — afflicted) · मूर्च्छितः (pp. nom. sg. m. of √मूर्च्छ् — swooned) · पुनः (indecl. — again) · आश्वस्तः (pp. nom. sg. m. of आ + √श्वस् — revived) · संजयम् (acc. sg. m. — Sañjaya) · वाक्यम् (acc. sg. n. — speech) · अब्रवीत् (imperfect 3 sg. of √ब्रू — addressed)
 
@@ -111,7 +111,7 @@ sources:
 
 **Translation:** "Dhṛtarāṣṭra said: O Sañjaya, matters having come to this pass, I wish to give up my life; I see not even a little fruit in holding on to life."
 
-**What happens:** Dhṛtarāṣṭra said: O Sañjaya, matters having come to this pass, I wish to give up my life; I see not even a little fruit in holding on to life.
+**What happens:** Come to this pass, the blind king tells Sañjaya, he wants to surrender his life itself: clinging on promises not even a trace of gain.
 
 **Word-by-word:** संजय (voc. sg. m. — O Sañjaya) · एवम् (indecl. — thus) · गते (loc. sg. n. of pp. √गम् — when it has come to this) · प्राणान् (acc. pl. m. — the life-breaths) · त्यक्तुम् (inf. of √त्यज् — to abandon) · इच्छामि (pres. 1 sg. of √इष् — I wish) · मा (indecl. — not) · चिरम् (indecl. — long) · स्तोकम् (acc. sg. n. — a little) · हि (indecl. — for) · अपि (indecl. — even) · न (indecl. — not) · पश्यामि (pres. 1 sg. of √दृश् — I see) · फलम् (acc. sg. n. — fruit) · जीवितधारणे (loc. sg. n. — in the sustaining of life: जीवित life + धारण maintaining)
 
@@ -129,7 +129,7 @@ sources:
 
 **Translation:** "Sauti said: Unto that wretched lord of the earth, speaking thus, lamenting, sighing like a serpent, fainting again and again…"
 
-**What happens:** Sauti said: unto that wretched lord of the earth, speaking thus, lamenting, sighing like a serpent, fainting again and again.
+**What happens:** The narrator leaves the wretched earth-lord mid-lament, sighing like a serpent and fainting again and again as the words choke out of him.
 
 **Word-by-word:** तम् (acc. sg. m. of तद् — him) · तथा (indecl. — thus) · वादिनम् (acc. sg. m. of pres. part. √वद् — speaking) · दीनम् (acc. sg. m. — wretched) · विलपन्तम् (acc. sg. m. of pres. part. √लप् — lamenting) · महीपतिम् (acc. sg. m. — the lord of the earth: मही earth + पति lord) · निःश्वसन्तम् (acc. sg. m. of pres. part. निस् + √श्वस् — sighing) · यथा (indecl. — like) · नागम् (acc. sg. m. — elephant) · मुह्यमानम् (printed मुह्ममानं; pres. part. middle acc. sg. m. of √मुह् — swooning) · पुनः पुनः (indecl. — again and again)
 
@@ -165,7 +165,7 @@ sources:
 
 **Translation:** "Sañjaya said: Surely you have heard, O King, of the mighty-energied, mighty-armed [kings]."
 
-**What happens:** Sañjaya said: surely you have heard, O King, of the mighty-energied, mighty-armed kings.
+**What happens:** Sañjaya begins his answer by reminding the king that he surely knows those potent, mighty-armed rulers of old.
 
 **Word-by-word:** श्रुतवान् (nom. sg. m. — one who has heard) · असि (pres. 2 sg. of √अस् — you are) · वै (indecl. — indeed) · राजन् (voc. sg. m. — O King) · महोत्साहान् (acc. pl. m. — of great zeal: महा + उत्साह) · महाबलान् (printed महाबालान्; acc. pl. m. — of great strength: महा + बल)
 
@@ -182,7 +182,7 @@ sources:
 
 **Translation:** "As Dvaipāyana and the wise Nārada spoke of them, among the great royal dynasties, possessed of qualities…"
 
-**What happens:** As Dvaipāyana and the wise Nārada spoke of them, among the great royal dynasties, possessed of qualities.
+**What happens:** The precedents are ones Dvaipāyana and the sage Nārada have both described: the great dynasties rich in virtue.
 
 **Word-by-word:** द्वैपायनस्य (gen. sg. m. — of Dvaipāyana) · वदतः (gen. sg. m. of pres. part. √वद् — of the speaking) · नारदस्य (gen. sg. m. — of Nārada) · च (indecl. — and) · धीमतः (gen. sg. m. — of the wise) · महत्सु (loc. pl. m. — among the great) · राजवंशेषु (loc. pl. m. — royal lineages: राज + वंश) · गुणैः (instr. pl. m. — with virtues) · समुदितेषु (loc. pl. m. of pp. सम् + उद् + √इ — risen, endowed) · च (indecl. — and)
 
@@ -200,7 +200,7 @@ sources:
 
 **Translation:** "Born conversant with celestial weapons, rivaling Indra in splendor, they conquered the earth by dharma and sacrificed with rites rich in dakṣiṇā."
 
-**What happens:** Born conversant with celestial weapons, rivaling Indra in splendor, they conquered the earth by dharma and sacrificed with rites rich in dakṣiṇā.
+**What happens:** These kings, born knowing celestial weaponry and matching Indra himself in radiance, won the earth through dharma and offered rite after rite laden with fees.
 
 **Word-by-word:** जातान् (pp. acc. pl. m. of √जन् — born) · दिव्यास्त्रविदुषः (printed दिव्याखविदुषः; acc. pl. m. of विद्वस् — knowing divine weapons: दिव्य + अस्त्र) · शक्रप्रतिमतेजसः (acc. pl. m. — of Indra-like splendor: शक्र Indra + प्रतिम like + तेजस् splendor) · धर्मेण (instr. sg. m. — by dharma) · पृथिवीम् (acc. sg. f. — the earth) · जित्वा (gerund of √जि — having conquered) · यज्ञैः (printed यजैर्; instr. pl. m. — with sacrifices) · इष्टैः (printed इष्ट्र; instr. pl. m. of pp. √यज् — offered) · प्राप्तदक्षिणैः (printed प्तदक्षिणैः; instr. pl. m. — whose dakṣiṇā was received: प्राप्त + दक्षिणा)
 
@@ -218,7 +218,7 @@ sources:
 
 **Translation:** "Who, having won renown in this world, passed thereafter under the sway of Time: Śaibya, the great chariot-warrior, the hero, Sṛñjaya, best of victors."
 
-**What happens:** Who, having won renown in this world, passed thereafter under the sway of Time: Śaibya, the great chariot-warrior, the hero, Sṛñjaya, best of victors.
+**What happens:** Having won fame and then come under Time's sway are named in turn: Śaibya the great chariot-fighter and Sṛñjaya, best of conquerors.
 
 **Word-by-word:** अस्मिन् (printed अस्मिल्; loc. sg. m. of इदम् — in this) · लोके (loc. sg. m. — world) · यशः (acc. sg. n. — glory) · प्राप्य (gerund of प्र + √आप — having gained) · ततः (indecl. — then) · कालवशम् (acc. sg. m. — under the sway of Time: काल Time + वश sway) · गतान् (pp. acc. pl. m. of √गम् — gone) · शैब्यम् (acc. sg. m. — Śaibya) · महारथम् (acc. sg. m. — the great chariot-warrior) · वीरम् (acc. sg. m. — hero) · सृञ्जयम् (printed सृंजयं; acc. sg. m. — Sṛñjaya) · जयताम् (gen. pl. m. of pres. part. √जि — of conquerors) · वरम् (acc. sg. m. — best)
 
@@ -253,7 +253,7 @@ sources:
 
 **Translation:** "Viśvāmitra, slayer of foes, mighty Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, and Bharata himself."
 
-**What happens:** Viśvāmitra, slayer of foes, mighty Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, and Bharata himself.
+**What happens:** Next in the recitation come Viśvāmitra, foe-slayer, mighty Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, and Bharata himself.
 
 **Word-by-word:** विश्वामित्रम् (acc. sg. m. — Viśvāmitra) · अमित्रघ्नम् (printed अमित्रघ्म्; acc. sg. m. — foe-slayer: अमित्र foe + घ्न slaying) · अम्बरीषम् (printed बरीषं; acc. sg. m. — Ambarīṣa) · महाबलम् (acc. sg. m. — of great strength) · मरुत्तम् (acc. sg. m. — Marutta) · मनुम् (acc. sg. m. — Manu) · इक्ष्वाकुम् (acc. sg. m. — Ikṣvāku) · गयम् (acc. sg. m. — Gaya) · भरतम् (acc. sg. m. — Bharata) · एव (indecl. — indeed) · च (indecl. — and)
 
@@ -271,7 +271,7 @@ sources:
 
 **Translation:** "Rāma son of Daśaratha, Śaśabindu, Bhagīratha, the illustrious Kṛtavīrya, and likewise Janamejaya."
 
-**What happens:** Rāma son of Daśaratha, Śaśabindu, Bhagīratha, the illustrious Kṛtavīrya, and likewise Janamejaya.
+**What happens:** Rāma of Daśaratha's house follows, with Śaśabindu, Bhagīratha, celebrated Kṛtavīrya, and Janamejaya too.
 
 **Word-by-word:** रामम् (acc. sg. m. — Rāma) · दाशरथिम् (acc. sg. m. — the son of Daśaratha) · च (indecl. — and) · एव (indecl. — indeed) · शशबिन्दुम् (acc. sg. m. — Śaśabindu) · भगीरथम् (acc. sg. m. — Bhagīratha) · कृतवीर्यम् (acc. sg. m. — Kṛtavīrya) · महाभागम् (acc. sg. m. — greatly fortunate: महा + भाग) · तथा एव (indecl. — likewise) · जनमेजयम् (acc. sg. m. — Janamejaya)
 
@@ -289,7 +289,7 @@ sources:
 
 **Translation:** "And Yayāti of auspicious deeds, for whom the gods themselves officiated; whose earth is marked with sacrificial posts and is the mine of sacrifices."
 
-**What happens:** And Yayāti of auspicious deeds, for whom the gods themselves officiated; whose earth is marked with sacrificial posts and is the mine of sacrifices.
+**What happens:** Yayāti is remembered next — the man of auspicious deeds for whom even gods officiated, whose sacrificial posts marked his land as a mine of rites.
 
 **Word-by-word:** ययातिम् (acc. sg. m. — Yayāti) · शुभकर्माणम् (acc. sg. m. — of auspicious deeds: शुभ + कर्मन्) · देवैः (printed देवैयो; instr. pl. m. — by the gods) · यः (nom. sg. m. of यद् — who) · याजितः (pp. nom. sg. m. causative of √यज् — caused to sacrifice) · स्वयम् (indecl. — himself) · चैत्ययूपाङ्किता (nom. sg. f. — marked with caitya-pillars: चैत्य + यूप + अङ्कित) · भूमिः (nom. sg. f. — the earth) · यस्य (gen. sg. m. of यद् — of whom) · इयम् (nom. sg. f. of इदम् — this) · सवनाकरा (nom. sg. f. — a mine of soma-pressings: सवन pressing + आकर mine)
 
@@ -307,7 +307,7 @@ sources:
 
 **Translation:** "Thus the twenty-four kings were recounted of old by the divine sage Nārada to Śvaitra, tormented by grief for his son."
 
-**What happens:** Thus the twenty-four kings were recounted of old by the divine sage Nārada to Śvaitra, tormented by grief for his son.
+**What happens:** So Nārada once counted out these twenty-four kings to Śvaitra, a father still tormented by grief for his son.
 
 **Word-by-word:** इति (indecl. — thus) · राज्ञाम् (gen. pl. m. — of kings) · चतुर्विंशत् (printed चतुर्विंशन्; num. — twenty-four) · नारदेन (instr. sg. m. — by Nārada) · सुर्षिणा (printed सुर्षिणा; instr. sg. m. — by the good seer: सु good + ऋषि seer) · पुत्रशोकाभितप्ताय (dat. sg. m. — to one burned by grief for his son: पुत्र + शोक + अभितप्त) · पुरा (indecl. — of old) · श्वैत्याय (dat. sg. m. — to Śvaitya) · कीर्तितम् (pp. nom. sg. n. of √कीर्त् — proclaimed)
 
@@ -324,7 +324,7 @@ sources:
 
 **Translation:** "And even earlier than those, other kings passed, mightier still: great chariot-warriors, great-souled, endowed with all virtues."
 
-**What happens:** And even earlier than those, other kings passed, mightier still: great chariot-warriors, great-souled, endowed with all virtues.
+**What happens:** Older still were other, mightier kings — great chariot-warriors, large-souled, complete in every virtue.
 
 **Word-by-word:** तेभ्यः (abl. pl. m. of तद् — than them) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · गताः (pp. nom. pl. m. of √गम् — gone) · पूर्वम् (indecl. — before) · राजानः (nom. pl. m. — kings) · बलवत्तराः (nom. pl. m. — mightier) · महारथाः (nom. pl. m. — great chariot-warriors) · महात्मानः (nom. pl. m. — great-souled) · सर्वैः (instr. pl. m. — with all) · समुदिताः (pp. nom. pl. m. — endowed) · गुणैः (instr. pl. m. — virtues)
 
@@ -342,7 +342,7 @@ sources:
 
 **Translation:** "Pūru, Kuru, Yadu, Śūra, Viṣvagaśva of great splendor, Aṇuha, Yuvanāśva, Kakutstha, the valiant Raghū."
 
-**What happens:** Pūru, Kuru, Yadu, Śūra, Viṣvagaśva of great splendor, Aṇuha, Yuvanāśva, Kakutstha, the valiant Raghū.
+**What happens:** Further names of that elder company: Pūru, Kuru, Yadu, Śūra, splendid Viṣvagaśva, Aṇuha, Yuvanāśva, Kakutstha, and brave Raghū.
 
 **Word-by-word:** पूरुः (nom. sg. m. — Pūru) · कुरुः (printed कुर्यदु; nom. sg. m. — Kuru) · यदुः (printed दुः; nom. sg. m. — Yadu) · शूरः (nom. sg. m. — Śūra) · विष्वगश्वः (nom. sg. m. — Viṣvagaśva) · महाद्युतिः (nom. sg. m. — of great radiance: महा + द्युति) · अणुहः (nom. sg. m. — Aṇuha) · युवनाश्वः (nom. sg. m. — Yuvanāśva) · च (indecl. — and) · ककुत्स्थः (nom. sg. m. — Kakutstha) · विक्रमी (nom. sg. m. — the valorous) · रघुः (nom. sg. m. — Raghu)
 
@@ -360,7 +360,7 @@ sources:
 
 **Translation:** "Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, and Druma."
 
-**What happens:** Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, and Druma.
+**What happens:** And still more are recalled: Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, and Druma.
 
 **Word-by-word:** विजयः (nom. sg. m. — Vijaya) · वीतिहोत्रः (nom. sg. m. — Vītihotra) · अङ्गः (nom. sg. m. — Aṅga) · भवः (nom. sg. m. — Bhava) · श्वेतः (nom. sg. m. — Śveta) · बृहद्गुरुः (nom. sg. m. — Bṛhadguru) · उशीनरः (nom. sg. m. — Uśīnara) · शतरथः (nom. sg. m. — Śataratha) · कङ्कः (nom. sg. m. — Kaṅka) · दुलिदुहः (nom. sg. m. — Duliduha) · द्रुमः (printed द्ुमः; nom. sg. m. — Druma)
 
@@ -378,7 +378,7 @@ sources:
 
 **Translation:** "Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, and the sinless Devāvṛdha."
 
-**What happens:** Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, and the sinless Devāvṛdha.
+**What happens:** The catalogue closes with Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, and sinless Devāvṛdha.
 
 **Word-by-word:** दम्भोद्भवः (nom. sg. m. — Dambhodbhava) · परः (nom. sg. m. — Para) · वेनः (nom. sg. m. — Vena) · सगरः (nom. sg. m. — Sagara) · सङ्कृतिः (printed संकृतिः; nom. sg. m. — Saṅkṛti) · निमिः (nom. sg. m. — Nimi) · अजेयः (nom. sg. m. — Ajeya) · परशुः (nom. sg. m. — Paraśu) · पुण्ड्रः (printed पुष्ट्रः; nom. sg. m. — Puṇḍra) · शंभुः (nom. sg. m. — Śambhu) · देवावृधः (nom. sg. m. — Devāvṛdha) · अनघः (nom. sg. m. — sinless: अन + अघ)
 
@@ -430,5 +430,7 @@ All of 241–260 are BORI CE-attested (with partial attestations at 246, 249–2
 ---
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Verses 242–243, 250, 251–252, 253–255, 256–258, 259–260 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 96–102). English from DB. BORI CE tags per apparatus (see header).

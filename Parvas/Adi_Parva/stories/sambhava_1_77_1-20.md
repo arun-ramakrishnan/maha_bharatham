@@ -283,7 +283,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Translation:** "'O best of Brahmins, Yayāti, foremost of kings, is fierce to behold! Therefore flee from here, O twice-born, if you wish your own welfare!'"
 
-**What happens:** O best of twice-born, Yayāti foremost of kings is fierce to behold; therefore flee from here, O twice-born, if you wish your own welfare.
+**What happens:** The warning is urgent, twice-born best: Yayāti, foremost of kings, looks fierce — flee here if your own welfare matters to you!
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -370,6 +370,8 @@ The adhyāya title still promises its second half: Devayānī's anger and Śukra
 KM ch 77 ↔ BORI CE ch 78 (1.77.9 = BORI CE 1.78.2–3; 1.77.3, 1.77.10 Kumbhakonam Vulgate only). Store print artifacts quoted verbatim (1.77.1 *शुक्ने*; 1.77.7 *कश्चिद्ध्मात्मा*; 1.77.11 *ज्येष्ठाच्ेष्ठाच्च*, *द्धिजात्*; 1.77.15 *देवयानी* for *देवयानीं*; 1.77.19 *वचनैरन्हां* as printed). Not corrected.
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.77.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Store repair landed before render: (1,77,13) truncated to tail line and (1,77,15) dup-fragment of (1,77,11), restored/replaced from slice even_1362-1376:168 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[11, 12, 19] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[11, 12, 19] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 

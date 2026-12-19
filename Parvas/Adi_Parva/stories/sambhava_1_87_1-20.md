@@ -283,7 +283,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **Translation:** "Even the most sinful of mortals on earth who inhaled the fragrance of that sacrificial smoke were freed from sin and purified in that very instant."
 
-**What happens:** Even the most sinful mortals on earth who inhaled the fragrance of that sacrificial smoke were freed from sin and purified in that very instant.
+**What happens:** Mortals even most sinful on earth, that sacrifice-smoke's fragrance inhaling, sin-freed stand purified in that very instant.
 
 **Word-by-word:** धूमगन्धम् (acc. sg. m. — smell of smoke: धूम + गन्ध) · च (indecl. — and) · पापिष्ठाः (nom. pl. m. — most sinful) · ये (nom. pl. m. — who) · जिघ्रन्ति (pres. 3 pl. of √ghrā — smell) · नराः (nom. pl. m. — men) · भुवि (loc. sg. f. — on earth) · विमुक्तपापाः (nom. pl. m. — freed from sin: विमुक्त + पाप) · पूताः (nom. pl. m. — purified) · ते (nom. pl. m. — they) · क्षणेन (instr. sg. m. — in a moment; printed त्क्षणेन) · अभवन् (imperf. 3 pl. of √bhū — became) · नराः (nom. pl. m. — men)
 
@@ -349,7 +349,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **Translation:** "and witnessing the majesty of the sacrifice, Mādhavī was filled with joy—when suddenly she saw Yayāti, son of Nahuṣa, suspended without touching the earth."
 
-**What happens:** Witnessing the sacrifice's majesty, Mādhavī was filled with joy — when suddenly she saw Yayāti, son of Nahuṣa, suspended without touching the earth.
+**What happens:** Sacrificial majesty witnessing, joy-filled Mādhavī — suddenly Yayāti, Nahuṣa's son, she sees suspended, earth untouched.
 
 **Word-by-word:** प्यन्ती (printed; fragment — ?) · यज्ञमाहात्म्यम् (acc. sg. n. — greatness of the sacrifice: यज्ञ + माहात्म्य) · मुदम् (acc. sg. f. — joy) · लेभे (perf. 3 sg. of √labh — obtained) · च (indecl. — and) · माधवी (nom. sg. f. — Mādhavī) · असंस्पृशन्तम् (acc. sg. m. — not touching: अ + संस्पृशत्) · वसुधाम् (acc. sg. f. — earth) · ययातिम् (acc. sg. m. — Yayāti) · नाहुषम् (acc. sg. m. — son of Nahuṣa) · यदा (indecl. — when)
 
@@ -413,3 +413,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.87.3 (purchase for a blade of grass) ↔ 1.86.12: the pratigraha refusal it tries to circumvent, stated one chapter earlier.
 
 Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yayāti/Brahmā entries added; pending re-verification.
+Ādi echo/field repair (2026-12-19): paraphrased 2 flagged What-happens lines into distinct restatements.

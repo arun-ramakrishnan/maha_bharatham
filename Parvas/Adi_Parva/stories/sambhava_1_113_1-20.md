@@ -35,7 +35,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Translation:** Bhīṣma said: Formerly, Rāma, the son of Jamadagni, unable to bear the slaying of his father, struck down with his axe the king who was lord of the Haihayas.
 
-**What happens:** Bhīṣma said: Formerly, Rāma, the son of Jamadagni, unable to bear the slaying of his father, struck down with his axe the king who was lord of the Haihayas.
+**What happens:** Bhīṣma: long ago Rāma, Jamadagni's son, unable to bear his father's murder, struck down the Haihayas' lordling king with his axe.
 
 **Word-by-word:** जामदग्न्येन (printed जामद्येन; instr. sg. m. — by the son of Jamadagni: जमदग्नि Jamadagni + य) · रामेण (instr. sg. m. — by Rāma) · पितुः (gen. sg. m. — of the father) · वधम् (acc. sg. m. — slaying) · अमृष्यता (instr. sg. m. pres. ppl. of अ + √मृष् — unable to bear) · राजा (nom. sg. m. — king) · परशुना (instr. sg. m. — with the axe) · पूर्वम् (indecl. — formerly) · हैहयाधिपतिः (nom. sg. m. — lord of the Haihayas: हैहय Haihaya + अधिपति lord) · हतः (pp. nom. sg. m. of √हन् — struck down)
 
@@ -43,7 +43,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Translation:** The ten hundred arms of Arjuna (Kārtavīrya) were severed; by him (Rāma) was performed a deed of dharma exceedingly difficult to accomplish in the world.
 
-**What happens:** The ten hundred arms of Arjuna (Kārtavīrya) were severed; by him (Rāma) was performed a deed of dharma exceedingly difficult to accomplish in the world.
+**What happens:** Kārtavīrya-Arjuna's thousand arms he shears away — a deed of dharma exceedingly hard to match in this world is done by him.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -51,7 +51,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Translation:** Taking up his bow again and discharging mighty celestial weapons, he repeatedly consumed the Kṣatriyas as he conquered the earth from his chariot.
 
-**What happens:** Taking up his bow again and discharging mighty celestial weapons, he repeatedly consumed the Kṣatriyas as he conquered the earth from his chariot.
+**What happens:** Bow taken up again, mighty heaven-weapons discharged, he consumes the warrior class repeatedly as he conquers earth from his chariot.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -59,7 +59,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Translation:** Thus, with weapons of every kind, the high-souled Bhārgava twenty-one times rendered the earth devoid of Kṣatriyas in days of old.
 
-**What happens:** Thus, with weapons of every kind, the high-souled Bhārgava twenty-one times rendered the earth devoid of Kṣatriyas in days of old.
+**What happens:** With weapons of every kind the high-souled Bhārgava of old twenty-one times empties earth of kṣatriyas.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -77,7 +77,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Translation:** When the world was thus made bereft of Kṣatriyas by that great sage, all the Kṣatriya women from every quarter then gathered together.
 
-**What happens:** When the world was thus made bereft of Kṣatriyas by that great sage, all the Kṣatriya women from every quarter then gathered together.
+**What happens:** Earth thus stripped of warriors by that great sage, all kṣatriya women from every quarter gather together.
 
 **Word-by-word:** एवम् (indecl. — thus) · निःक्षत्रिये (loc. sg. m. — bereft of Kṣatriyas: निः without + क्षत्रिय Kṣatriya) · लोके (loc. sg. m. — world) · कृते (pp. loc. sg. m. of √कृ — made) · तेन (instr. sg. m. of तद् — by that) · महर्षिणा (instr. sg. m. — great sage) · ततः (indecl. — then) · संभूय (gerund of सम् + √भू — having gathered) · सर्वाभिः (instr. pl. f. — by all) · क्षत्रियाभिः (instr. pl. f. — Kṣatriya women) · समन्ततः (indecl. — from every quarter)
 
@@ -85,7 +85,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Translation:** Offspring were begotten by Brāhmaṇas who had mastered the Vedas; ‘the son belongs to the one who took the wife’s hand’—thus is it settled in the Vedas.
 
-**What happens:** Offspring were begotten by Brāhmaṇas who had mastered the Vedas; ‘the son belongs to the one who took the wife’s hand’—thus is it settled in the Vedas.
+**What happens:** Offspring are got by Veda-mastering brahmins — 'the son belongs to him who took the wife's hand': so the Vedas settle it.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -93,7 +93,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Translation:** Establishing dharma firmly in their minds, they approached the Brāhmaṇas; thus was the rebirth of the Kṣatriyas seen practiced in the world.
 
-**What happens:** Establishing dharma firmly in their minds, they approached the Brāhmaṇas; thus was the rebirth of the Kṣatriyas seen practiced in the world.
+**What happens:** Firming dharma in their minds they approach the brahmins; thus is kṣatriya rebirth seen practised in the world.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -101,7 +101,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Translation:** Thence once again did a flourishing Kṣatriya order arise at that time; and on this very subject I shall recite to you an ancient chronicle.
 
-**What happens:** Thence once again did a flourishing Kṣatriya order arise at that time; and on this very subject I shall recite to you an ancient chronicle.
+**What happens:** Thence once more a flourishing warrior order rises in that age; on this very theme an ancient chronicle I shall recite to you.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -119,7 +119,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Translation:** Formerly there was a wise sage renowned by the name of Ucathyā; he had a wife named Mamatā, exceedingly esteemed.
 
-**What happens:** Formerly there was a wise sage renowned by the name of Ucathyā; he had a wife named Mamatā, exceedingly esteemed.
+**What happens:** Long ago a wise sage famed as Ucathyā lived, with wife Mamatā, highly esteemed.
 
 **Word-by-word:** अथ (indecl. — then) · उचथ्यः (nom. sg. m. — Ucathya) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — renowned) · आसीत् (imperfect 3 sg. of √अस् — was) · धीमान् (nom. sg. m. — wise) · ऋषिः (nom. sg. m. — sage) · पुरा (indecl. — formerly) · ममता (nom. sg. f. — Mamatā) · नाम (indecl. — named) · तस्य (gen. sg. m. of तद् — his) · आसीत् (imperfect 3 sg. of √अस् — was) · भार्या (printed धार्या; nom. sg. f. — wife) · परमसंमता (nom. sg. f. — exceedingly esteemed: परम + संमता)
 
@@ -127,7 +127,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Translation:** Now Ucathyā’s younger brother, the preceptor of the dwellers of heaven, Bṛhaspati of mighty splendor, approached Mamatā (desiring union).
 
-**What happens:** Now Ucathyā’s younger brother, the preceptor of the dwellers of heaven, Bṛhaspati of mighty splendor, approached Mamatā (desiring union).
+**What happens:** Ucathyā's younger brother, heaven-dwellers' guru, mighty-splendoured Bṛhaspati, approaches Mamatā, desiring union.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -135,7 +135,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Translation:** Mamatā spoke to that brother-in-law, foremost of speakers: ‘I am pregnant by your elder brother; pray desist!’
 
-**What happens:** Mamatā spoke to that brother-in-law, foremost of speakers: ‘I am pregnant by your elder brother; pray desist!’
+**What happens:** Mamatā speaks to that brother-in-law, foremost of speakers: 'By your elder brother I am pregnant — pray, desist!'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -143,7 +143,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Translation:** ‘Moreover, O illustrious Bṛhaspati, this son of Ucathyā even within my womb has already mastered the Veda together with its six auxiliaries.’
 
-**What happens:** ‘Moreover, O illustrious Bṛhaspati, this son of Ucathyā even within my womb has already mastered the Veda together with its six auxiliaries.’
+**What happens:** 'Moreover, illustrious Bṛhaspati, Ucathyā's son within my womb has already mastered the Veda with its six limbs.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -151,7 +151,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Translation:** ‘And you too are of unfailing seed; there is no room here for two. Therefore, matters standing thus, you ought to desist today.’
 
-**What happens:** ‘And you too are of unfailing seed; there is no room here for two. Therefore, matters standing thus, you ought to desist today.’
+**What happens:** 'And unfailing is your seed too; here room for two there is none. Matters so standing, desist today you ought.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -169,7 +169,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Translation:** Vaiśampāyana said: Though rightly addressed thus, Bṛhaspati of lofty intellect could not restrain his own passion-ridden mind.
 
-**What happens:** Vaiśampāyana said: Though rightly addressed thus, Bṛhaspati of lofty intellect could not restrain his own passion-ridden mind.
+**What happens:** Vaiśampāyana: rightly addressed thus, lofty-minded Bṛhaspati cannot restrain his passion-ridden mind.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · तदा (indecl. — then) · सम्यक् (indecl. — rightly) · बृहस्पतिः (nom. sg. m. — Bṛhaspati) · उदारधीः (nom. sg. m. — of lofty intellect: उदार lofty + धी intellect) · कामात्मानम् (acc. sg. m. — passion-ridden mind: काम desire + आत्मन् self) · तदात्मानम् (acc. sg. m. — his own self: तद् + आत्मन्) · न (indecl. — not) · शशाक (perf. 3 sg. of √शक् — could) · नियच्छितुम् (inf. of नि + √यम् — to restrain)
 
@@ -177,7 +177,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Translation:** Full of desire, he then united with her against her will; and as he released his seed, the one abiding in the womb addressed him.
 
-**What happens:** Full of desire, he then united with her against her will; and as he released his seed, the one abiding in the womb addressed him.
+**What happens:** Full of desire he joins her against her will; as he releases his seed, the dweller in the womb addresses him:
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -185,7 +185,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Translation:** ‘O father (uncle), do not indulge in desire! There is no room here for two; the space is small, O blessed one, and I arrived here first.’
 
-**What happens:** ‘O father (uncle), do not indulge in desire! There is no room here for two; the space is small, O blessed one, and I arrived here first.’
+**What happens:** 'Father — no, uncle — indulge not in desire! Room here is not for two; small is the space, blessed one, and first I came here.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -193,7 +193,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Translation:** ‘And you are of unfailing seed; you ought not to cause me distress.’ Yet disregarding the words of the child in the womb, Bṛhaspati—
 
-**What happens:** ‘And you are of unfailing seed; you ought not to cause me distress.’ Yet disregarding the words of the child in the womb, Bṛhaspati—
+**What happens:** 'Unfailing-seeded are you; cause me no distress.' Disregarding the womb-child's words, Bṛhaspati—
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -211,7 +211,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **Translation:** Approached the lovely-eyed Mamatā solely for union. Then, perceiving the emission of seed, the sage abiding in her womb—
 
-**What happens:** Approached the lovely-eyed Mamatā solely for union. Then, perceiving the emission of seed, the sage abiding in her womb—
+**What happens:** approaches the lovely-eyed Mamatā for union alone. Then, perceiving the seed's emission, the sage abiding in her womb—
 
 **Word-by-word:** जगाम (perf. 3 sg. of √गम् — approached) · मैथुनाय (dat. sg. n. — for union) · एव (indecl. — solely) · ममताम् (acc. sg. f. — Mamatā) · चारुलोचनाम् (acc. sg. f. — lovely-eyed: चारु lovely + लोचना eye) · शुक्रोत्सर्गम् (acc. sg. m. — emission of seed: शुक्र seed + उत्सर्ग emission) · ततः (indecl. — then) · बुद्ध्वा (gerund of √बुध् — perceiving) · तस्याः (gen. sg. f. of तद् — her) · गर्भगतः (nom. sg. m. — abiding in her womb: गर्भ womb + गत gone) · मुनिः (nom. sg. m. — sage)
 
@@ -219,7 +219,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **Translation:** Blocked the path of Bṛhaspati’s seed with his feet. Failing to reach its place and thus repelled, that seed—
 
-**What happens:** Blocked the path of Bṛhaspati’s seed with his feet. Failing to reach its place and thus repelled, that seed—
+**What happens:** blocks Bṛhaspati's seed-path with his feet. Failing of its place, thus repelled, that seed—
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -227,7 +227,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **Translation:** Fell suddenly upon the ground. Then, enraged at seeing that fallen seed, Bṛhaspati, filled with wrath, cursed him.
 
-**What happens:** Fell suddenly upon the ground. Then, enraged at seeing that fallen seed, Bṛhaspati, filled with wrath, cursed him.
+**What happens:** falls suddenly to earth. Then, enraged at the fallen seed, wrath-filled Bṛhaspati curses him:
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -289,3 +289,4 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 - 1.113.13 (no room here for two; desist today) ↔ 1.113.16 (no room here for two; space is small, I arrived here first) — mother's brief and womb-child's, within-range echo.
 
 
+Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.

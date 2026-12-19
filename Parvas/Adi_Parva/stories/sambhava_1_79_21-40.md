@@ -35,7 +35,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Translation:** "Yadu was born your eldest son, and after him Turvasu; of Śarmiṣṭhā were born Druhyu, then Anu, and Pūru last."
 
-**What happens:** Yadu was born your eldest son, and after him Turvasu; of Śarmiṣṭhā were born Druhyu, then Anu, and Pūru last.
+**What happens:** Your eldest was Yadu; after him Turvasu held the birth-order — while Śarmiṣṭhā bore Druhyu, then Anu, and Pūru last of all.
 
 **Word-by-word:** यदुः (nom. sg. m. — Yadu) · ज्येष्ठः (nom. sg. m. — eldest; printed जयेष्ठ) · तव (gen. sg. — your) · सुतः (nom. sg. m. — son) · जातः (nom. sg. m. — born) · तम् (acc. sg. m. — him) · अनु (indecl. — after) · तुर्वसुः (nom. sg. m. — Turvasu) · शर्मिष्ठायाः (gen. sg. f. — of Śarmiṣṭhā) · सुतः (nom. sg. m. — son) · द्रुह्युः (nom. sg. m. — Druhyu; printed द्रद्युः) · ततः (indecl. — then) · अनुः (nom. sg. m. — Anu) · पूरुः (nom. sg. m. — Pūru) · एव (indecl. — indeed) · च (indecl. — and)
 
@@ -49,7 +49,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Translation:** "How does the youngest deserve the kingdom, passing over his elders? We remind you of this—uphold the dharma!"
 
-**What happens:** How, passing over the elders, does the youngest deserve the kingdom? We remind you of this; uphold the dharma.
+**What happens:** Shall the youngest take the kingdom over his elders' heads? Dharma, we remind you — uphold it!
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -361,6 +361,8 @@ The settlement is sealed in the closing verses: the kingdom bestowed on Pūru, Y
 KM ch 79 ↔ BORI CE ch 80: 1.79.40 = BORI CE 1.80.22 and BORI CE 1.80.23, flagged Kumbhakonam Vulgate only. 1.79.35 store is a genuine single-line print verse (slice even_1410-1424:159 tail); the extract slice at 1.79.35 is displaced (it carries the 1.79.31 text) — extract slice at 1.79.35 displaced; store quoted. Store print artifacts quoted verbatim (1.79.29 *श्रेयान्युत्रो*, 1.79.33 *मित्रूपिणा* as printed). Not corrected.
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.79.21–40)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 missing_sk=[31] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). (1,79,39) truncated to tail line, restored whole-verse via helpers/fix_sanskrit.py READING (2026-12-13; embedding nulled; arc-end re-embed).
 

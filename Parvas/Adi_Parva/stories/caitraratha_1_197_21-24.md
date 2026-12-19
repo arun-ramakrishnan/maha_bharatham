@@ -35,7 +35,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **Translation:** you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha’s line. Therefore abandon this sacrifice—may all be well with you; let it be concluded!’
 
-**What happens:** you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha’s line. Therefore abandon this sacrifice—may all be well with you; let it be concluded!’
+**What happens:** Pulastya tells him he is only an instrument in this rite, delight of Vasiṣṭha's line: abandon the sacrifice, be well, and let it be concluded.
 
 **Word-by-word:** निमित्तभूतः (nom. sg. m. — become an instrument: निमित्त instrument + भूत become) · त्वम् (nom. sg. of त्वम् — you) · च (indecl. — and) · अत्र (indecl. — here) · क्रतौ (loc. sg. m. — in the sacrifice) · वासिष्ठनन्दन (voc. sg. m. — O joy of Vasiṣṭha's line: वासिष्ठ Vasiṣṭha's + नन्दन joy) · तत् (acc. sg. n. of तद् — that) · सत्रम् (acc. sg. n. — sacrifice) · मुञ्च (imper. 2 sg. of √मुच् — release) · भद्रम् (nom. sg. n. — blessing) · ते (dat. sg. of त्वम् — to you) · समाप्तम् (pp. nom. sg. n. of सम् + √आप् — completed) · इदम् (nom. sg. n. of इदम् — this) · अस्तु (imper. 3 sg. of √अस् — let it be) · ते (dat. sg. — for you)
 
@@ -45,7 +45,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **Translation:** Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close.
 
-**What happens:** Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close.
+**What happens:** Addressed by Pulastya and by wise Vasiṣṭha, the son of Śakti then brings the offering to its close.
 
 **Word-by-word:** गन्धर्वः (nom. sg. m. — the Gandharva) · उवाच (perf. 3 sg. of √वच् — said) · एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · पुलस्त्येन (instr. sg. m. — by Pulastya) · वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · च (indecl. — and) · धीमता (instr. sg. m. — wise) · तदा (indecl. — then) · समापयामास (periphrastic perf. 3 sg. causative of सम् + आ + √पद् — brought to a close) · सत्रम् (acc. sg. n. — sacrifice) · शाक्तः (nom. sg. m. — descendant of Śakti) · महामुनिः (nom. sg. m. — great sage)
 
@@ -55,7 +55,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **Translation:** The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat.
 
-**What happens:** The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat.
+**What happens:** The fire kindled for the all-Rākṣasa rite he next casts into the thick forest on the Himavat's northern slope.
 
 **Word-by-word:** सर्वराक्षससत्राय (dat. sg. n. — for the sacrifice of all rākṣasas: सर्व all + राक्षस rākṣasa + सत्र sacrifice) · संभृतम् (pp. acc. sg. m. of सम् + √भृ — gathered) · पावकम् (acc. sg. m. — fire) · तदा (indecl. — then) · उत्तरे (loc. sg. m. — in the northern) · हिमवत्पार्श्वे (loc. sg. m. — on the side of Himavat: हिमवत् Himavat + पार्श्व side) · उत्ससर्ज (perf. 3 sg. of उत् + √सृज् — cast forth) · महावने (loc. sg. n. — in the great forest: महा great + वन forest)
 
@@ -63,7 +63,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **Translation:** There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change ( _parvan_ ).
 
-**What happens:** There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change ( _parvan_ ).
+**What happens:** There, even today, that fire is seen at every lunar juncture devouring Rākṣasas together with trees and rocks.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — that fire) · तत्र (indecl. — there) · अद्यापि (indecl. — even today) · रक्षांसि (acc. pl. n. — rākṣasas) · वृक्षान् (acc. pl. m. — trees) · अश्मनः (printed अस्मन्, read अश्मनः; acc. pl. m. — rocks) · एव (indecl. — also) · च (indecl. — and) · भक्षयन् (pres. part. nom. sg. m. of √भक्ष् — devouring) · दृश्यते (pres. 3 sg. passive of √दृश् — is seen) · वह्निः (printed वह्धिः, read वह्निः; nom. sg. m. — fire) · सदा (indecl. — always) · पर्वणि (loc. sg. n. of पर्वन् — at each parvan) · पर्वणि (loc. sg. n. — at each parvan)
 
@@ -108,6 +108,8 @@ The narrative continues into the following slice of adhyāya 197, carrying forwa
 Store cells quoted verbatim in blockquotes. The extract shows no BORI CE divergence placards in this range unless listed above. KM files the adhyāya under its standard division; chapter-title placards preserved where present in the extract.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.197.21–24)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.197.21–24 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)

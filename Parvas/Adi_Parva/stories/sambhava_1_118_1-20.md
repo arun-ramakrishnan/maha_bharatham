@@ -34,7 +34,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **Translation:** "Vaiśampāyana said: When these three great-souled princes—Dhṛtarāṣṭra, Pāṇḍu, and Vidura—were born, this triad prospered: Kurujāṅgala, the Kurus, and Kurukṣetra."
 
-**What happens:** Vaiśampāyana said: when these three great-souled ones — Dhṛtarāṣṭra and Pāṇḍu and Vidura — these three princes were born, Kurujāṅgala, the Kurus, and Kurukṣetra — this triad prospered.
+**What happens:** Vaiśampāyana said: when the three great-souled princes Dhṛtarāṣṭra, Pāṇḍu, and Vidura were born, the matching triad prospered — Kurujāṅgala, the Kurus, and Kurukṣetra.
 
 **Word-by-word:** धृतराष्ट्रे (loc. sg. m. — when Dhṛtarāṣṭra) · च (indecl. — and) · पाण्डौ (loc. sg. m. — Pāṇḍu) · च (indecl. — and) · विदुरे (loc. sg. m. — Vidura) · च (indecl. — and) · महात्मनि (loc. sg. m. — great-souled) · एषु (loc. pl. m. — these) · त्रिषु (loc. pl. m. — three) · कुमारेषु (loc. pl. m. — princes) · जातेषु (loc. pl. m. — born) · कुरुजाङ्गलम् (nom. sg. n. — Kurujāṅgala) · कुरवः (nom. pl. m. — the Kurus) · अथ (indecl. — then) · कुरुक्षेत्रम् (nom. sg. n. — Kurukṣetra) · त्रयम् (nom. sg. n. — triad) · एतत् (nom. sg. n. — this) · अवर्धत (imperf. 3 sg. of √vṛdh — prospered)
 
@@ -423,6 +423,8 @@ The offices are distributed: Dhṛtarāṣṭra is consecrated king though blind
 Store cells quoted verbatim from store118.txt in blockquotes; all cells complete, matching their English, no truncation. missing_sk=[19] is a slice-marker gap only; store cells are complete and are quoted here (store v19 complete: धनुर्वेदे च वेदे च गदायुद्धेऽसिचर्मणि… matches EN19). Apparatus: [Kumbhakonam Vulgate only] [BORI CE 1.102.1] at v3 (placard duplicated in extract; listed once). Print artifacts kept, Not corrected: v3 प्रहष्टानि, v6 सत्यन्रतपरायणाः, v9 विजहूर्ुदिता, v12 सर्वर्द्धियुतास्तस्मत्राषट्रे, v13 चैत्ययूपशताङ्कितः, v14 विमृज्याभिप्रवर्धितः, v18 ब्रताध्ययनसंयुताः.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.118.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[19] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

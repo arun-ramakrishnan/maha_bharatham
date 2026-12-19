@@ -66,7 +66,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **Translation:** "And upon her, O delight of the Kurus, Vidura begot sons endowed with modesty and discipline, matching himself in virtues."
 
-**What happens:** "And upon her Vidura begot, O delight of the Kurus, sons endowed with modesty, matching himself in virtues…"
+**What happens:** On her, delight of the Kurus, Vidura fathers sons of modesty and discipline, his very virtues matched in them.
 
 **Word-by-word:** तस्याम् (loc. sg. f. of तद् — upon her) · च (indecl. — and) · उत्पादयामास (periphrastic perfect causative of उत् + √पद् — begot) · विदुरः (nom. sg. m. — Vidura) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus) · पुत्रान् (acc. pl. m. — sons) · विनयसंपन्नान् (acc. pl. m. — endowed with modesty and discipline: विनय + संपन्न) · आत्मनः (gen. sg. m. — of himself) · सदृशान् (printed सद्टशान्; acc. pl. m. — matching) · गुणैः (instr. pl. m. — in virtues)
 
@@ -443,3 +443,4 @@ missing_sk=[11, 19] is a slice-marker gap only; store cells are complete and are
 - 1.126.12 (Gāndhārī, having gratified the sage, chose a hundred sons equal to her husband) ↔ 1.119.10 (the auspicious Gāndhārī had indeed obtained the boon of a hundred sons) — the chosen boon reported as obtained.
 - 1.126.17–20 (born indebted to ancestors, gods, men and sages; freed from three, the ancestors' debt outstanding and surpassing) ↔ 1.255.11 (humans are born in debt through rites, celibate study and progeny) — two ledgers of the same innate debts, discharged by sons.
 - 1.126.14 (embryo placed in Gāndhārī; Pāṇḍu fell into supreme sorrow for offspring) ↔ 1.133.4 (her great grief that she was childless though equal in status; lineage now continued through Kuntī) — rival fertility mirrored as the co-wife's grief.
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.

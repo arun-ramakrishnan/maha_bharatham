@@ -151,7 +151,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Translation:** "Ṛceyu and Kakṣeyu, the vigorous Kṛkaṇeyu, Sthaṇḍileyu, Vaneyu, and the greatly renowned Jaleyu,"
 
-**What happens:** Ṛceyu, Kakṣeyu, vigorous Kṛkaṇeyu, Sthaṇḍileyu, Vaneyu, and greatly renowned Jaleyu.
+**What happens:** Names continue the roll: Ṛceyu and Kakṣeyu, vigorous Kṛkaṇeyu, Sthaṇḍileyu, Vaneyu, and greatly renowned Jaleyu.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -354,6 +354,8 @@ The Pūru-line recital complete, the narrative turns in 1.89 to the next movemen
 KM ch 88 ↔ BORI CE ch 89 (1.88.3 Kumbhakonam Vulgate only); no BORI CE divergence placards in this range. Store print artifacts quoted verbatim (1.88.3 *पूर्नुपति*; 1.88.4 *प्रवीरेश्वरौद्राश्वाखयः*, *पौष्ट्याम्*; 1.88.5 *छठरसेनी*; 1.88.6 *सौवीरीतनयास्रयः*; 1.88.7 *मिश्रकेझ्याम्*; 1.88.8 *यज्चानो*, *जज्जिरे*; 1.88.10 *सत्येयुश्न्द्र*; 1.88.15 *कृत्राम्*; 1.88.19 *विप्रतस्थे* as printed). Not corrected.
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.88.1–19)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 

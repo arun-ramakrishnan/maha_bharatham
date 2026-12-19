@@ -69,6 +69,10 @@ The king's absence begins as governance delegated and ends as catastrophe (1.189
 
 **KM page-boundary contamination:** The store cell for 1.189.44 in store189.txt carries a _†_ marker appending 1.189.45's text ("And as that drought continued to rage..."). The two verses are quoted separately below from their own cells; the contamination is disclosed, not corrected.
 
+**The human moment:** Twelve years of revelry on the heights: delight real, its cost counted only in rain that never falls.
+**Significance:** Indra withholding rain makes absence cosmic: kingship is weather, neglect is drought.
+
+
 ## 1.189.45–49 — Famine, Collapse, and the City of the Dead [Caitrarathaparva]
 
 The drought compounds into famine, social breakdown, and a city of ghosts (1.189.45–49).
@@ -114,6 +118,10 @@ The drought compounds into famine, social breakdown, and a city of ghosts (1.189
 **Word-by-word:** तत् (nom./acc. sg. n. of तद् — that; printed तत्षुधार्तर्) · क्षुधार्तैः (printed क्षुधार्तर्, read क्षुधार्तैः — instr. pl. m. — by those afflicted with hunger: क्षुध् hunger + आर्त afflicted) · निरानन्दैः (instr. pl. m. — joyless: निर् without + आनन्द joy) · शवभूतैः (instr. pl. m. — become like corpses: शव corpse + भूत become) · तथा (indecl. — and likewise) · नरैः (instr. pl. m. — by men) · अभवत् (imperfect 3 sg. of √भू — became; printed अभवत्प्रेतराजस्य) · प्रेतराजस्य (gen. sg. m. — of the king of the dead, Yama: प्रेत dead + राज king) · पुरम् (printed पुरुं, read पुरम् — nom./acc. sg. n. — city) · प्रेतैः (instr. pl. m. — with ghosts) · इव (indecl. — as if; printed प्रेतैरिव) · आवृतम् (pp. nom./acc. sg. n. of आ + √वृ — covered, filled)
 
 **Imagery, sound & craft:** The city-of-the-dead simile (preta-rāja's city) is the moral nadir of the block — the king's absence has literally turned his capital into Yama's realm.
+
+**The human moment:** Starving people wander bewildered from their houses — cost rendered as homelessness before disorder.
+**Significance:** Drought becomes moral collapse: the polity dies from plants upward, proving the king's presence was its life.
+
 
 ## 1.189.50–54 — Vasiṣṭha's Rescue; Rain Returns; Sacrifices Resume [Caitrarathaparva]
 
@@ -161,6 +169,10 @@ Vasiṣṭha rescues the king and the kingdom in the twelfth year (1.189.50–54
 
 **Imagery, sound & craft:** The block's symmetry: twelve years of absence/drought (43–44) answered by twelve years of sacrifices (54); the king's return (51–52) is the hinge on which cosmic order turns.
 
+**The human moment:** The sage sees the calamity and runs to it — rescue begins as witnessing famine.
+**Significance:** Presence restores order on contact: interrupted sacrifices resume, king likened to Indra with Śacī.
+
+
 ## 1.189.55–57 — The Gandharva's Closing; Genealogy and Colophon [Caitrarathaparva]
 
 The Gandharva closes with Tapatī's lineage and the adhyāya's colophon (1.189.55–57).
@@ -198,6 +210,10 @@ The Gandharva closes with Tapatī's lineage and the adhyāya's colophon (1.189.5
 **Imagery, sound & craft:** The genealogy (Tapatī → Kuru → Arjuna/Tāpatya) converts a love story into a lineage claim: Arjuna's solar ancestry is the point of the whole adhyāya.
 
 **KM page-boundary contamination (1.189.56):** The store cell for 1.189.56 in store189.txt carries a _†_ marker appending 1.189.57's colophon text. The two are quoted separately; the contamination is disclosed, not corrected.
+
+**The human moment:** The Gandharva's last gift is identity: ancestry explaining the hearer's epithet.
+**Significance:** Mythic drought ends as documented lineage — narrative certifying itself in colophon.
+
 
 ## Story Analysis
 
@@ -249,3 +265,4 @@ Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The twelve-year symmetry and the city-of-the-dead simile are local to this adhyāya.
+Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.

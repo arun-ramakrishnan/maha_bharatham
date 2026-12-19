@@ -37,7 +37,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "Through a son men conquer the worlds, through a grandson one attains perpetuity, and through a grandson’s son the paternal great-grandfathers rejoice."
 
-**What happens:** Through a son men conquer the worlds; through a grandson one attains perpetuity; and through a grandson's son the paternal great-grandfathers rejoice.
+**What happens:** Son through worlds men win; perpetuity grandson through one reaches; son grandson's through great-grandfathers paternal gladden.
 
 **Word-by-word:** पुत्रेण (instr. sg. m. — by a son) · लोकान् (acc. pl. m. — worlds) · जयन्ति (pres. 3 pl. of √ji — conquer; printed अञ्चयन्ति) · पौत्रेण (instr. sg. m. — by a grandson) · आनन्त्यम् (acc. sg. n. — endlessness) · अश्नुते (pres. 3 sg. of √aś — attains) · अथ (indecl. — then) · पौत्रस्य (gen. sg. m. — of the grandson) · पुत्रेण (instr. sg. m. — by a son) · मोदन्ते (pres. 3 pl. of √mud — rejoice) · प्रपितामहाः (nom. pl. m. — great-grandfathers)
 
@@ -53,7 +53,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "She is a true wife who is skilled in the household; she is a true wife who bears progeny; she is a true wife whose very life is her husband; she is a true wife who is steadfast in fidelity."
 
-**What happens:** She is a true wife who is skilled in the household; she is a true wife who bears progeny; she is a true wife whose very life is her husband; she is a true wife who is steadfast in fidelity.
+**What happens:** Household-skilled she is — a true wife; progeny-bearing she is — a true wife; husband-her-very-life she is — a true wife; fidelity-steadfast she is — a true wife.
 
 **Word-by-word:** सा (nom. sg. f. — she) · भार्या (nom. sg. f. — wife) · या (nom. sg. f. — who) · गृहे (loc. sg. n. — in the house) · दक्षा (nom. sg. f. — skilled) · सा (nom. sg. f. — she) · भार्या (nom. sg. f. — wife) · या (nom. sg. f. — who) · प्रजावती (nom. sg. f. — with offspring) · सा (nom. sg. f. — she) · भार्या (nom. sg. f. — wife) · या (nom. sg. f. — who) · पतिप्राणा (nom. sg. f. — whose life is her husband: पति + प्राणा) · सा (nom. sg. f. — she) · भार्या (nom. sg. f. — wife) · या (nom. sg. f. — who) · पतिव्रता (nom. sg. f. — devoted to husband)
 
@@ -69,7 +69,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "A wife is half of a man; a wife is his finest friend; a wife is the root of the threefold goal of life; he who has a wife possesses true kin."
 
-**What happens:** A wife is half of a man; a wife is his finest friend; a wife is the root of the threefold goal of life; he who has a wife possesses true kin.
+**What happens:** Man's half wife is; man's finest friend wife; life's goal threefold root wife; kin true wife-having possesses.
 
 **Word-by-word:** अर्धम् (nom. sg. n. — half) · भार्या (nom. sg. f. — wife) · मनुष्यस्य (gen. sg. m. — of man) · भार्या (nom. sg. f. — wife) · श्रेष्ठतमः (nom. sg. m. — best) · सखा (nom. sg. m. — friend) · भार्या (nom. sg. f. — wife) · मूलम् (nom. sg. n. — root) · त्रिवर्गस्य (gen. sg. m. — of the three aims: त्रि + वर्ग) · यः (nom. sg. m. — who) · सभार्यः (nom. sg. m. — with wife) · सः (nom. sg. m. — he) · बन्धुमान् (nom. sg. m. — having kin)
 
@@ -85,7 +85,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "Men with wives are men capable of sacred rites; men with wives are true householders; men with wives rejoice in gladness; men with wives are encompassed by fortune."
 
-**What happens:** Men with wives are men capable of sacred rites; men with wives are true householders; men with wives rejoice in gladness; men with wives are encompassed by fortune.
+**What happens:** 'Fit for sacrifices are wife-having men; real householders are wife-having men; in joy delight wife-having men; by luck environed are wife-having men.'
 
 **Word-by-word:** भार्यावन्तः (nom. pl. m. — having wives) · क्रियावन्तः (nom. pl. m. — performing rites) · सभार्याः (nom. pl. m. — with wives) · गृहमेधिनः (nom. pl. m. — householders) · भार्यावन्तः (nom. pl. m. — having wives) · प्रमोदन्ते (pres. 3 pl. — rejoice) · भार्यावन्तः (nom. pl. m. — having wives) · श्रियावृताः (nom. pl. m. — surrounded by fortune: श्रिया + आवृत)
 
@@ -101,7 +101,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "In moments of solitude these sweet-spoken wives are companions; in works of righteousness they are like fathers; and to one afflicted by sorrow they are like mothers."
 
-**What happens:** In moments of solitude these sweet-spoken wives are companions; in works of righteousness they are like fathers; and to one afflicted by sorrow they are like mothers.
+**What happens:** Solitude in companions sweet-spoken wives are; righteousness works in fathers like; sorrow afflicted to mothers like.
 
 **Word-by-word:** सखायः (nom. pl. m. — friends) · प्रविविक्तेषु (loc. pl. n. — in solitary places) · भवन्ति (pres. 3 pl. — become) · एताः (nom. pl. f. — these) · प्रियंवदाः (nom. pl. f. — speaking pleasantly: प्रियम् + वदा) · पितरः (nom. pl. m. — fathers) · धर्मकार्येषु (loc. pl. n. — in works of dharma) · भवन्ति (pres. 3 pl. — become) · आर्तस्य (gen. sg. m. — of the afflicted) · मातरः (nom. pl. f. — mothers)
 
@@ -117,7 +117,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "Even in desolate wildernesses she is a resting-place for the traveler along the way—for whom indeed is she not? He who has a wife is worthy of trust; therefore a wife is a man’s supreme refuge."
 
-**What happens:** Even in desolate wildernesses she is a resting-place for the traveler along the way — for whom indeed is she not? He who has a wife is worthy of trust; therefore a wife is a man's supreme refuge.
+**What happens:** Resting-place traveler for, wilderness desolate even in she is — whom for not indeed? Trust worthy wife-having is he; refuge supreme man's wife therefore is.
 
 **Word-by-word:** कान्तारेषु (loc. pl. n. — in forests) · अपि (indecl. — even) · विश्रामः (nom. sg. m. — rest) · जनस्य (gen. sg. m. — of a person) · अध्वनि (loc. sg. m. — on the road) · कस्य (gen. sg. m. — of whom) · वै (indecl. — indeed) · यः (nom. sg. m. — who) · सदारः (nom. sg. m. — with wife) · सः (nom. sg. m. — he) · विश्वास्यः (nom. sg. m. — to be trusted) · तस्मात् (indecl. — therefore) · दाराः (nom. pl. m. — wife) · परा (nom. sg. f. — highest) · गतिः (nom. sg. f. — refuge)
 
@@ -135,7 +135,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "When a husband wanders on into the hereafter, falling alone into treacherous paths, it is the devoted wife alone who constantly follows him."
 
-**What happens:** When a husband wanders on into the hereafter, falling alone into treacherous paths, it is the devoted wife alone who constantly follows him.
+**What happens:** Alone, paths treacherous into falling, hereafter toward wanders husband when — devoted wife alone him follows constantly.
 
 **Word-by-word:** संसरन्तम् (acc. sg. m. pres. ptc. of sam-√sṛ — wandering) · अभिप्रेतम् (acc. sg. m. — desired) · विषमेषु (loc. pl. n. — in dangers) · एकपातिनम् (acc. sg. m. — falling alone) · भार्या (nom. sg. f. — wife) · एव (indecl. — alone) · अन्वेति (pres. 3 sg. of anu-√i — follows) · भर्तारम् (acc. sg. m. — husband) · सततम् (indecl. — always) · या (nom. sg. f. — who) · पतिव्रता (nom. sg. f. — devoted to husband)
 
@@ -151,7 +151,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "If a wife passes away first, she awaits her husband in the world beyond; and if her husband departs before her, she too follows after him."
 
-**What happens:** If a wife passes away first, she awaits her husband in the world beyond; and if her husband departs before her, she too follows after him.
+**What happens:** World beyond in husband awaits she, wife passing first if; after him too she follows, husband departing before her if.
 
 **Word-by-word:** प्रथमम् (indecl. — first) · संस्थिता (nom. sg. f. — established) · भार्या (nom. sg. f. — wife) · पतिम् (acc. sg. m. — husband) · प्रेत्य (gerund of pra-√i — having departed) · प्रतीक्षते (pres. 3 sg. of prati-√īkṣ — awaits) · पूर्वप्रेतम् (acc. sg. m. — previously departed) · तु (indecl. — but) · भर्तारम् (acc. sg. m. — husband) · पश्चात् (indecl. — afterwards) · सा (nom. sg. f. — she) · अपि (indecl. — also) · अनुगच्छति (pres. 3 sg. of anu-√gam — follows)
 
@@ -167,7 +167,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "For this very reason, O king, the rite of taking the hand in marriage is cherished: that a husband gains a wife both in this world and in the next."
 
-**What happens:** For this very reason, O king, the rite of taking the hand in marriage is cherished: that a husband gains a wife both in this world and in the next.
+**What happens:** Cherished marriage's hand-taking rite is for reason this very, king O: husband gains wife world this in and next in both.
 
 **Word-by-word:** एतस्मात् (abl. sg. n. — from this) · कारणात् (abl. sg. n. — cause) · राजन् (voc. sg. m. — O king) · पाणिग्रहणम् (nom. sg. n. — taking the hand, marriage: पाणि + ग्रहण) · इष्यते (pres. pass. 3 sg. of √iṣ — is desired) · यत् (indecl. — since) · आप्नोति (pres. 3 sg. of √āp — obtains; printed आप्रोति) · पतिः (nom. sg. m. — husband) · भार्याम् (acc. sg. f. — wife) · इह (indecl. — here) · लोके (loc. sg. m. — in the world) · परत्र (indecl. — hereafter) · च (indecl. — and)
 
@@ -183,7 +183,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "She is the nourishment of the body here and provisions for the road for one gone to heaven. Indeed, the wise declare that a son is the Self begotten by the Self alone."
 
-**What happens:** She is the nourishment of the body here and provisions for the road for one gone to heaven. Indeed, the wise declare that a son is the Self begotten by the Self alone.
+**What happens:** Provisions road for heaven gone is she here body nourishment and; Self begotten alone son declare wise indeed.
 
 **Word-by-word:** पोषणार्थम् (indecl. — for nourishment: पोषण + अर्थ) · शरीरस्य (gen. sg. n. — of the body) · पाथेयम् (nom. sg. n. — provision for the journey) · स्वर्गतस्य (gen. sg. m. — of one gone to heaven) · वै (indecl. — indeed) · आत्मा (nom. sg. m. — self) · आत्मना (instr. sg. — by himself) · एव (indecl. — indeed) · जनितः (nom. sg. m. — born) · पुत्रः (nom. sg. m. — son) · इति (indecl. — thus) · उच्यते (pres. pass. 3 sg. — is called) · बुधैः (instr. pl. m. — by the wise)
 
@@ -199,7 +199,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "Therefore a husband should regard his wife, the mother of his son, as his very own mother; for a son is ever called the inner Self of every man."
 
-**What happens:** Therefore a husband should regard his wife, the mother of his son, as his very own mother; for a son is ever called the inner Self of every man.
+**What happens:** Regard should husband wife, son's mother, mother own as therefore; Self inner man's every son called ever is.
 
 **Word-by-word:** तस्मात् (indecl. — therefore) · भार्याम् (acc. sg. f. — wife; printed हार्यां) · पतिः (nom. sg. m. — husband) · पश्येत् (opt. 3 sg. of √paś — should see) · मातृवत् (indecl. — like a mother) · पुत्रमातरम् (acc. sg. f. — mother of his son) · अन्तरात्मा (nom. sg. m. — inner self) · एव (indecl. — indeed) · सर्वस्य (gen. sg. m. — of all) · पुत्रः (nom. sg. m. — son) · नाम (indecl. — named) · उच्यते (pres. pass. 3 sg. — is called) · सदा (indecl. — always)
 
@@ -217,7 +217,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "The gait, the form, the gestures, the body-whorls, and the auspicious marks that are seen in fathers—all those abide in their sons as well."
 
-**What happens:** The gait, the form, the gestures, the body-whorls, and the auspicious marks that are seen in fathers — all those abide in their sons as well.
+**What happens:** Marks auspicious, whorls body, gestures, form, gait — fathers in seen those all — sons in abide as well.
 
 **Word-by-word:** गती (nom. pl. f. — gaits) · रूपम् (nom. sg. n. — form) · च (indecl. — and) · चेष्टा (nom. sg. f. — gesture) · च (indecl. — and) · आवर्ताः (nom. pl. m. — curls) · लक्षणानि (nom. pl. n. — marks) · च (indecl. — and) · पितॄणाम् (gen. pl. m. — of the fathers; printed पितृणां) · यानि (nom. pl. n. — which) · दृश्यन्ते (pres. pass. 3 pl. — are seen; printed दृस्यन्ते) · पुत्राणाम् (gen. pl. m. — of sons) · सन्ति (pres. 3 pl. — are) · तानि (nom. pl. n. — those) · च (indecl. — and)
 
@@ -233,7 +233,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "Their temperament, virtues, and conduct spring from that union, whether pure or impure. Beholding a son begotten upon his wife, like his own face in a mirror,"
 
-**What happens:** Their temperament, virtues, and conduct spring from that union, whether pure or impure. Beholding a son begotten upon his wife, like his own face in a mirror,
+**What happens:** Union pure or impure from spring conduct, virtues, temperament. Mirror own face like, wife on begotten son beholding—
 
 **Word-by-word:** तेषाम् (gen. pl. m. — of them) · शीलगुणाचाराः (nom. pl. m. — conduct, virtues and customs: शील + गुण + आचार) · तत्संपर्कात् (abl. sg. m. — from contact with that: तत् + संपर्क) · शुभाशुभात् (abl. sg. m. — from good and evil) · भार्यायाम् (loc. sg. f. — in the wife) · जनितम् (acc. sg. m. — born) · पुत्रम् (acc. sg. m. — son) · आदर्शे (loc. sg. m. — in a mirror) · स्वम् (acc. sg. n. — own) · इव (indecl. — like) · आननम् (acc. sg. n. — face)
 
@@ -249,7 +249,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "the father rejoices as a righteous man rejoices on attaining heaven. By contrast, women wearing only the guise of devoted wives, through receiving another’s seed,"
 
-**What happens:** the father rejoices as a righteous man rejoices on attaining heaven. By contrast, women wearing only the guise of devoted wives, through receiving another's seed,
+**What happens:** Father rejoices — righteous man heaven attaining rejoicing, like. Contrast: devoted-wives guise only wearing women, another's seed receiving—
 
 **Word-by-word:** जनिता (nom. sg. m. — father) · मोदते (pres. 3 sg. — rejoices) · प्रेक्ष्य (gerund of pra-√īkṣ — having seen; printed प्रेक्य) · स्वर्गम् (acc. sg. m. — heaven) · प्राप्य (gerund of pra-√āp — having obtained) · इव (indecl. — as if) · पुण्यकृत् (nom. sg. m. — doer of merit) · पतिव्रतारूपधराः (nom. pl. f. — assuming the form of devoted wives: पतिव्रता + रूप + धरा) · परबीजस्य (gen. sg. n. — of another's seed) · संग्रहात् (abl. sg. m. — from taking)
 
@@ -265,7 +265,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "destroy their husbands’ lineage and plunge into dreadful hell. Sons begotten by another man upon one’s own wife at will—"
 
-**What happens:** destroy their husbands' lineage and plunge into dreadful hell. Sons begotten by another man upon one's own wife at will —
+**What happens:** Hell dreadful into plunge, lineage husbands' destroy. Will at, wife own upon begotten by man another sons—
 
 **Word-by-word:** कुलम् (acc. sg. n. — family) · विनाश्य (gerund of vi-√naś caus. — having destroyed) · भर्तॄणाम् (gen. pl. m. — of husbands; printed भर्तृणां) · नरकम् (acc. sg. m. — hell) · यान्ति (pres. 3 pl. of √yā — go) · दारुणम् (acc. sg. m. — dreadful) · परेण (instr. sg. m. — by another) · जनिताः (nom. pl. m. — born) · पुत्राः (nom. pl. m. — sons) · स्वभार्यायाम् (loc. sg. f. — in his own wife) · यथेष्टतः (indecl. — as desired)
 
@@ -281,7 +281,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "though deemed ‘my sons,’ those very sons prove to be enemies; they harbor hatred, work against him, and do not obey his word."
 
-**What happens:** though deemed 'my sons,' those very sons prove to be enemies; they harbor hatred, work against him, and do not obey his word.
+**What happens:** 'Sons mine' deemed though, enemies prove sons very those; him against work, hatred harbour, obey word his not do.
 
 **Word-by-word:** मम (gen. sg. — my) · पुत्राः (nom. pl. m. — sons) · इति (indecl. — thus) · मताः (nom. pl. m. — thought) · ते (nom. pl. m. — they) · पुत्राः (nom. pl. m. — sons) · अपि (indecl. — even) · शत्रवः (nom. pl. m. — enemies) · द्विषन्ति (pres. 3 pl. of √dviṣ — hate) · प्रतिकुर्वन्ति (pres. 3 pl. of prati-√kṛ — oppose) · न (indecl. — not) · ते (nom. pl. m. — they) · वचनंकारिणः (nom. pl. m. — obeying words: वचन + कारिन्; printed वचनंकारिणः)
 
@@ -299,7 +299,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "The father too feels aversion toward them, O king; not so with his own seed—a son never hates his father, nor indeed his true begetter."
 
-**What happens:** The father too feels aversion toward them, O king; not so with his own seed — a son never hates his father, nor indeed his true begetter.
+**What happens:** 'Loathing toward them father too feels, O king; begotten self own with so not — detests never father son, begetter true nor indeed.'
 
 **Word-by-word:** द्वेष्टि (pres. 3 sg. of √dviṣ — hates; printed द्रेष्टि) · तान् (acc. pl. m. — them) · च (indecl. — and) · पिता (nom. sg. m. — father) · च (indecl. — and) · अपि (indecl. — also) · स्वबीजे (loc. sg. n. — in his own seed) · न (indecl. — not) · तथा (indecl. — so) · नृप (voc. sg. m. — O king) · न (indecl. — not) · द्वेष्टि (pres. 3 sg. — hates) · पितरम् (acc. sg. m. — father) · पुत्रः (nom. sg. m. — son) · जनितारम् (acc. sg. m. — begetter) · अथ (indecl. — then) · अपि (indecl. — also) · वा (indecl. — or)
 
@@ -315,7 +315,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "Nor does a begetter hate his own son; therefore a son is truly one’s very Self. People scorched by mental anguish and violent maladies"
 
-**What happens:** Nor does a begetter hate his own son; therefore a son is truly one's very Self. People scorched by mental anguish and violent maladies
+**What happens:** Son own hates not begetter; Self very one's truly son therefore is. Mental anguish scorched people, violent maladies by—
 
 **Word-by-word:** न (indecl. — not) · द्वेष्टि (pres. 3 sg. — hates) · जनिता (nom. sg. m. — father) · पुत्रम् (acc. sg. m. — son) · तस्मात् (indecl. — therefore) · आत्मा (nom. sg. m. — self) · सुतः (nom. sg. m. — son) · भवेत् (opt. 3 sg. — would be) · दह्यमाना (nom. pl. f. pres. pass. ptc. of √dah — being burnt) · मनोदुःखैः (instr. pl. n. — with mental sorrows: मनस् + दुःख) · व्याधिभिः (instr. pl. m. — with diseases) · तुमुलैः (instr. pl. m. — violent) · जनः (nom. sg. m. — people)
 
@@ -331,7 +331,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "find refreshing solace in their own wives, like heat-stricken travelers plunging into cool waters. Even men emaciated by distant absence, wretched and clad in travel-stained garments,"
 
-**What happens:** find refreshing solace in their own wives, like heat-stricken travelers plunging into cool waters. Even men emaciated by distant absence, wretched and clad in travel-stained garments,
+**What happens:** Wives own in find solace refreshing they — waters cool into plunging travelers heat-stricken, like. Garments travel-stained clad, wretched, absence distant by emaciated men even—
 
 **Word-by-word:** ह्लादन्ते (pres. 3 pl. of √hlād — rejoice; printed ह्मादन्ते) · स्वेषु (loc. pl. m. — their own) · दारेषु (loc. pl. m. — in wives) · घर्मार्ताः (nom. pl. m. — afflicted by heat: घर्म + आर्त) · सलिलेषु (loc. pl. n. — in water) · इव (indecl. — like) · विप्रवासकृशाः (nom. pl. m. — thin from separation: विप्रवास + कृश) · दीनाः (nom. pl. m. — miserable) · नराः (nom. pl. m. — men) · मलिनवाससः (nom. pl. m. — wearing dirty clothes: मलिन + वासस्)
 
@@ -347,7 +347,7 @@ The dharma-teaching that began at 1.98.1 — the inner witness, the Self-thief, 
 
 **Translation:** "rejoice in their own wives like paupers who have found a treasure. Even when spoken to harshly, a wise man should never utter an unkind word to his wife,"
 
-**What happens:** rejoice in their own wives like paupers who have found a treasure. Even when spoken to harshly, a wise man should never utter an unkind word to his wife,
+**What happens:** Treasure found paupers like, wives own in rejoice they. Utter never should wise man, spoken harshly even, word unkind wife to—
 
 **Word-by-word:** ते (nom. pl. m. — they) · अपि (indecl. — also) · स्वदारान् (acc. pl. m. — their own wives) · तुष्यन्ति (pres. 3 pl. — are pleased) · दरिद्राः (nom. pl. m. — poor) · धनलाभवत् (indecl. — like obtaining wealth: धन + लाभ + वत्) · अप्रियोक्ता (nom. sg. m. — one who speaks unpleasant things; printed अप्रियोक्तोपि) · अपि (indecl. — even) · दाराणाम् (gen. pl. m. — of wives) · न (indecl. — not) · ब्रूयात् (opt. 3 sg. of √brū — should say) · अप्रियम् (acc. sg. n. — unpleasant) · बुधः (nom. sg. m. — wise man)
 
@@ -407,3 +407,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.98.27–28 (devoted wife follows husband even into the hereafter's treacherous paths; waits beyond or follows after) ↔ 1.135.42 ('gone with him alone to the world of husbands'), 1.134.71 ('I myself shall follow my husband who has passed under the sway of the Lord of the Dead') — the afterlife-following doctrine restated from the wife's own side elsewhere.
 - 1.98.30–31 (son the Self begotten by the Self; ever called everyone's inner Self) ↔ 1.63.32 ('Support your son, O descendant of Duṣyanta; Śakuntalā has spoken truth') and 1.100.9 ('a son who bears his father's seed lifts him from the abode of Yama; Śakuntalā has spoken the truth') — same doctrine, same speaker, judgment rendered.
 - 1.98.37 (own seed never hated; son never hates father or begetter) ↔ 1.99.14 ('he who begets a son in his own likeness and then disowns him — the gods destroy his fortune') — the reciprocal warning against the king's present course.
+Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.

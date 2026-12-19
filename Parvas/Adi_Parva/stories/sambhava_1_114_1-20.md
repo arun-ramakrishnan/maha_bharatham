@@ -50,7 +50,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **Translation:** "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.”"
 
-**What happens:** "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya."
+**What happens:** 'Let a virtuous Brahmin be invited, with wealth, to beget offspring on Vicitravīrya's wives.'
 
 **Word-by-word:** ब्राह्मणः (nom. sg. m. — Brāhmaṇa) · गुणवान् (nom. sg. m. — virtuous) · कश्चित् (nom. sg. m. of कश्चित् — some) · धनेन (instr. sg. n. — with wealth) · उपनिमन्त्रयताम् (imper. 3 sg. pass. causative — let be invited) · विचित्रवीर्यक्षेत्रेषु (loc. pl. n. — upon the wives of Vicitravīrya: विचित्रवीर्य Vicitravīrya + क्षेत्र field) · यः (nom. sg. m. of यद् — who) · समुत्पादयेत् (opt. 3 sg. causative of सम् + उत् + √पद् — may beget) · प्रजाः (acc. pl. f. — offspring)
 
@@ -168,7 +168,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **Translation:** "Bhīṣma said: “Undoubtedly, O mother, the highest dharma has been proclaimed by you; yet you also know this solemn vow that abides in me."
 
-**What happens:** Bhīṣma said: "Undoubtedly, O mother, the highest dharma has been proclaimed by you; yet you also know this solemn vow that abides in me…"
+**What happens:** Bhīṣma said: 'Undoubtedly, mother, you proclaim the highest dharma; yet you also know the solemn vow abiding in me.'
 
 **Word-by-word:** असंशयम् (indecl. — undoubtedly) · परः (nom. sg. m. — highest) · धर्मः (nom. sg. m. — dharma) · त्वया (instr. sg. of त्वद् — by you) · मातः (voc. sg. f. — O mother) · प्रकीर्तितः (pp. nom. sg. m. of प्र + √कीर्त् — proclaimed) · त्वम् (nom. sg. of त्वद् — you) · अपि (indecl. — also) · एताम् (acc. sg. f. of एतत् — this) · प्रतिज्ञाम् (acc. sg. f. — solemn vow) · तु (indecl. — but) · वेत्थ (perf. 2 sg. of √विद् — you know) · या (nom. sg. f. of यद् — which) · मयि (loc. sg. of अस्मद् — in me) · वर्तते (pres. 3 sg. mid. of √वृत् — abides)
 
@@ -427,6 +427,8 @@ Satyavatī tells the Vasu tale: from Vasu's seed borne in a fish's womb, drawn f
 Store cells quoted verbatim from the refreshed store in blockquotes; all cells complete, matching their English, no truncation. (1,114,11) NULL sanskrit filled whole-cell from slice even_2018-2032 PDF p.2024 via helpers/fix_sanskrit.py READING (print marker १५ on this verse is a typo for ११; embedding nulled; arc-end re-embed). (1,114,15) held the v11 text; replaced whole-cell with the true v15 from the same slice page via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). Apparatus: [BORI CE 1.99.1] and [BORI CE 1.99.2] at v3; [BORI CE 1.97.20] and [BORI CE 1.97.22] at v13; [Kumbhakonam Vulgate only] at v14. Print artifacts kept, Not corrected: v2 कश्चिद्द्धनेनोपनिमन्त्रयताम्, v4 औचथ्यमधिकृत्येदमङ्गं, v9 त्वयाः मातः, v10 हेतोत्रैलोक्य, v12 कर्तुम्हसि, v13 कुलवृद्द्धासि / वक्तुम्हसि, v14 श्रियो (for स्त्रियो), v15 सीदेद्च, v18 आप्धर्म, v19 वचो म्यं. The extract's pre-repair EN15 duplication of EN11 is superseded by the refreshed store15 quoted here.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.114.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

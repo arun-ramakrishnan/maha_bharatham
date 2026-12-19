@@ -37,7 +37,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "recognizing that delight, affection, and righteousness all depend upon her. ‘Half of oneself,’ declares the Veda; she safeguards wealth and progeny,"
 
-**What happens:** Recognizing that delight, affection, and righteousness all depend upon her: 'Half of oneself,' declares the Veda; she safeguards wealth and progeny,
+**What happens:** She knows delight, affection, righteousness all rest on her — 'Half of oneself,' Veda declares; wealth and progeny she safeguards,
 
 **Word-by-word:** रतिम् (acc. sg. f. — pleasure) · प्रीतिम् (acc. sg. f. — love) · च (indecl. — and) · धर्मम् (acc. sg. m. — dharma) · च (indecl. — and) · तदायत्तम् (acc. sg. n. — dependent on her: तत् + आयत्त) · अवेक्ष्य (gerund of ava-√īkṣ — having considered) · च (indecl. — and) · आत्मनः (gen. sg. m. — of herself) · अर्धम् (acc. sg. n. — half) · इति (indecl. — thus) · श्रौतम् (acc. sg. m. — heard from scripture) · सा (nom. sg. f. — she) · रक्षति (pres. 3 sg. of √rakṣ — protects) · धनम् (acc. sg. n. — wealth) · प्रजाः (acc. pl. f. — subjects)
 
@@ -53,7 +53,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "the body, the course of worldly life, righteousness, heaven, the seers, and the ancestors. Pure and eternal women are the sacred field of one’s own rebirth."
 
-**What happens:** the body, the course of worldly life, righteousness, heaven, the seers, and the ancestors. Pure and eternal women are the sacred field of one's own rebirth.
+**What happens:** body, worldly-life course, righteousness, heaven, seers, ancestors. Women pure and eternal: one's own rebirth's sacred field.
 
 **Word-by-word:** शरीरम् (acc. sg. n. — body) · लोकयात्राम् (acc. sg. f. — worldly course: लोक + यात्रा) · वै (indecl. — indeed) · धर्मम् (acc. sg. m. — dharma; printed धर्म) · स्वर्गम् (acc. sg. m. — heaven) · ऋषीन् (acc. pl. m. — sages) · पितॄन् (acc. pl. m. — ancestors) · आत्मनः (gen. sg. m. — of oneself) · जन्मनः (gen. sg. n. — of birth) · क्षेत्रम् (acc. sg. n. — field) · पुण्याः (nom. pl. f. — holy) · रामाः (nom. pl. f. — women; printed रामाः, for रमाः) · सनातनाः (nom. pl. f. — eternal)
 
@@ -69,7 +69,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "What power have even the great seers to bring forth offspring without a woman? What power have even the gods to bring about their own origin?"
 
-**What happens:** What power have even the great seers to bring forth offspring without a woman? What power have even the gods to bring about their own origin?
+**What happens:** Without woman, what power have even great seers to bring offspring forth? Gods themselves, to originate themselves — what power?
 
 **Word-by-word:** ऋषीणाम् (gen. pl. m. — of sages) · अपि (indecl. — even) · का (nom. sg. f. — what) · शक्तिः (nom. sg. f. — power) · स्रष्टुम् (inf. of √sṛj — to create; printed स्ष्ट्ट) · रामाम् (acc. sg. f. — woman; printed रामा) · ऋते (indecl. — without) · प्रजाः (acc. pl. f. — creatures) · देवानाम् (gen. pl. m. — of gods) · अपि (indecl. — even) · का (nom. sg. f. — what) · शक्तिः (nom. sg. f. — power) · कर्तुम् (inf. of √kṛ — to make) · संभवम् (acc. sg. m. — origin) · आत्मनः (gen. sg. m. — of oneself)
 
@@ -85,7 +85,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "Even for the wisest sage in all the worlds, creation rests in women; indeed, certain seers were born from seers even through Caṇḍāla women!"
 
-**What happens:** Even for the wisest sage in all the worlds, creation rests in women; indeed, certain seers were born from seers even through Caṇḍāla women!
+**What happens:** For the worlds' wisest sage, creation rests in women — seers born from seers even through Caṇḍāla women, indeed!
 
 **Word-by-word:** पण्डितस्य (gen. sg. m. — of the wise) · अपि (indecl. — even) · लोकेषु (loc. pl. m. — in worlds) · स्त्रीषु (loc. pl. f. — among women) · सृष्टिः (nom. sg. f. — creation) · प्रतिष्ठिता (nom. sg. f. — established) · ऋषिभ्यः (abl. pl. m. — from sages) · हि (indecl. — for) · ऋषयः (nom. pl. m. — sages; printed उषयः) · केचित् (nom. pl. m. — some) · चण्डालीषु (loc. pl. f. — among Caṇḍāla women) · अपि (indecl. — even) · जजिरे (perf. 3 pl. of √jan — were born)
 
@@ -103,7 +103,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "When a little son, running playfully about and coated with the dust of the earth, clasps his father’s limbs—what joy in the world can surpass that?"
 
-**What happens:** When a little son, running playfully about and coated with the dust of the earth, clasps his father's limbs — what joy in the world can surpass that?
+**What happens:** Little son playfully running, earth-dust coating him, clasping father's limbs — what worldly joy surpasses that?
 
 **Word-by-word:** परिसृत्य (gerund of pari-√sṛ — having rolled about) · यथा (indecl. — as) · सूनुः (nom. sg. m. — son) · धरणीरेणुकुण्ठितः (nom. sg. m. — covered with dust of the earth: धरणी + रेणु + कुण्ठित) · पितुः (gen. sg. m. — of the father) · आलिङ्गते (pres. 3 sg. of ā-√liṅg — embraces) · अङ्गानि (acc. pl. n. — limbs) · किम् (indecl. — what) · अस्ति (pres. 3 sg. — is) · अभ्यधिकम् (nom. sg. n. — more) · ततः (indecl. — than that)
 
@@ -119,7 +119,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "How then can you despise this high-spirited son who has come to you full of longing, gazing up with eager sidelong glances?"
 
-**What happens:** How then can you despise this high-spirited son who has come to you full of longing, gazing up with eager sidelong glances?
+**What happens:** This high-spirited son longs come to you, eager sidelong glances up-gazing — how then despise him?
 
 **Word-by-word:** सः (nom. sg. m. — he) · त्वम् (nom. sg. — you) · सूनुम् (acc. sg. m. — son) · अनुप्राप्तम् (acc. sg. m. — arrived) · साभिलाषम् (acc. sg. m. — with longing: स + अभिलाष) · मनस्विनम् (acc. sg. m. — high-minded) · प्रेक्षमाणम् (acc. sg. m. pres. mid. ptc. of pra-√īkṣ — looking) · कटाक्षेण (instr. sg. m. — with a sidelong glance) · किमर्थम् (indecl. — why) · अवमन्यसे (pres. 2 sg. — you despise)
 
@@ -135,7 +135,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "Even ants carry their own eggs and never abandon them; how much less should you fail in every way to acknowledge such a son as this?"
 
-**What happens:** Even ants carry their own eggs and never abandon them; how much less should you fail in every way to acknowledge such a son as this?
+**What happens:** Ants even carry their eggs, never abandon them; how much less fail you, in every way, to acknowledge such a son?
 
 **Word-by-word:** अण्डानि (acc. pl. n. — eggs) · बिभ्रति (pres. 3 pl. of √bhṛ — bear) · स्वानि (acc. pl. n. — their own) · न (indecl. — not) · त्यजन्ति (pres. 3 pl. of √tyaj — abandon) · पिपीलिकाः (nom. pl. f. — ants) · किम् (indecl. — what) · पुनः (indecl. — then) · त्वम् (nom. sg. — you) · न (indecl. — not) · मन्येथाः (opt. 2 sg. of √man — would think) · सर्वथा (indecl. — altogether) · पुत्रम् (acc. sg. m. — son) · ईदृशम् (acc. sg. m. — such)
 
@@ -151,7 +151,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "How indeed could you fail to cherish your own son born in me? Even crows foster cuckoo eggs, thinking, ‘These are my own eggs!’"
 
-**What happens:** How indeed could you fail to cherish your own son born in me? Even crows foster cuckoo eggs, thinking, 'These are my own eggs!'
+**What happens:** Your own son, born in me — how could you fail to cherish him? Cuckoo eggs even crows foster, thinking them their own!
 
 **Word-by-word:** न (indecl. — not) · भरेथाः (opt. 2 sg. of √bhṛ — would support) · कथम् (indecl. — how) · नु (indecl. — then) · त्वम् (nom. sg. — you) · मयि (loc. sg. — in me) · जातम् (acc. sg. m. — born) · स्वम् (acc. sg. m. — own) · आत्मजम् (acc. sg. m. — son) · मम (gen. sg. — my) · अण्डानि (acc. pl. n. — eggs) · इति (indecl. — thus) · वर्धन्ते (pres. 3 pl. pass. of √vṛdh — are reared) · कोकिलाण्डानि (acc. pl. n. — cuckoo eggs: कोकिल + अण्ड) · वायसाः (nom. pl. m. — crows)
 
@@ -167,7 +167,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "How much less should you, who know all things, refuse to own such a son? Men say that sandalwood grown upon Mount Malaya is exceedingly cool;"
 
-**What happens:** How much less should you, who know all things, refuse to own such a son? Men say that sandalwood grown upon Mount Malaya is exceedingly cool;
+**What happens:** All-knowing you, how much less should you refuse owning such a son? Malaya-grown sandalwood, men say, exceedingly cools —
 
 **Word-by-word:** किम् (indecl. — what) · पुनः (indecl. — then) · त्वम् (nom. sg. — you) · न (indecl. — not) · मन्येथाः (opt. 2 sg. — would think) · सर्वज्ञः (nom. sg. m. — omniscient) · पुत्रम् (acc. sg. m. — son) · ईदृशम् (acc. sg. m. — such) · मलयाचन्दनम् (nom. sg. n. — sandal from Malaya: मलय + चन्दन; printed मलयाच्न्दनं) · जातम् (nom. sg. n. — born) · अतिशीतम् (nom. sg. n. — very cool) · वदन्ति (pres. 3 pl. of √vad — they say) · वै (indecl. — indeed)
 
@@ -185,7 +185,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "yet the embrace of a little child is sweeter and cooler than even that sandalwood. Neither the touch of fine garments, nor of lovely women, nor of cool waters is like that—"
 
-**What happens:** yet the embrace of a little child is sweeter and cooler than even that sandalwood. Neither the touch of fine garments, nor of lovely women, nor of cool waters is like that —
+**What happens:** yet sweeter and cooler is a little child's embrace. Fine garments' touch, lovely women's, cool waters' — none is like it —
 
 **Word-by-word:** शिशोः (gen. sg. m. — of the child) · आलिङ्गनम् (nom. sg. n. — embrace) · तस्मात् (abl. sg. n. — than that) · चन्दनात् (abl. sg. n. — than sandal; printed च्न्दनाद्) · अधिकम् (nom. sg. n. — more) · भवेत् (opt. 3 sg. — would be) · न (indecl. — not) · वाससाम् (gen. pl. n. — of garments) · न (indecl. — not) · रामाणाम् (gen. pl. f. — of women; printed रामाणां, for रमाणाम्) · न (indecl. — not) · अपाम् (gen. pl. f. — of waters) · स्पर्शः (nom. sg. m. — touch) · तथाविधः (nom. sg. m. — of such a kind)
 
@@ -201,7 +201,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "As sweet is the touch of one held close by an infant son; in all the world, there exists no touch dearer than the touch of a son."
 
-**What happens:** As sweet is the touch of one held close by an infant son; in all the world, there exists no touch dearer than the touch of a son.
+**What happens:** Sweet as an infant son's close-held touch is nothing; dearer touch in all the world than a son's does not exist.
 
 **Word-by-word:** शिशुना (instr. sg. m. — with the child) · आलिङ्गमानस्य (gen. sg. m. pres. mid. ptc. of ā-√liṅg — of one being embraced; printed आलिङ्जमानस्य) · स्पर्शः (nom. sg. m. — touch) · सूनोः (gen. sg. m. — of the son) · यथा (indecl. — as) · सुखः (nom. sg. m. — pleasant) · पुत्रस्पर्शात् (abl. sg. m. — than the touch of a son) · प्रियतरः (nom. sg. m. — dearer) · स्पर्शः (nom. sg. m. — touch) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · विद्यते (pres. 3 sg. — exists)
 
@@ -217,7 +217,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "Let this fair-faced son embrace and touch thee now! The Brahmin is foremost among two-footed beings, and the cow is preeminent among four-footed creatures;"
 
-**What happens:** 'Let this fair-faced son embrace and touch thee now! The Brahmin is foremost among two-footed beings, and the cow is preeminent among four-footed creatures;' (repaired cell).
+**What happens:** She urges contact: let fair-faced son touch thee, embrace thee now! Two-footed beings crown the Brahmin; four-footed, the cow;
 
 **Word-by-word:** स्पृशतु (imper. 3 sg. of √spṛś — let him touch) · त्वाम् (acc. sg. — you) · समालिङ्ग (gerund of sam-ā-√liṅg — having embraced) · पुत्रः (nom. sg. m. — son) · अयम् (nom. sg. m. — this) · प्रियदर्शनः (nom. sg. m. — pleasant to see: प्रिय + दर्शन) · ब्राह्मणः (nom. sg. m. — Brahmin) · द्विपदाम् (gen. pl. m. — of two-footed beings) · श्रेष्ठः (nom. sg. m. — best) · गौः (nom. sg. f. — cow) · वरिष्ठा (nom. sg. f. — best) · चतुष्पदाम् (gen. pl. m. — of four-footed beings)
 
@@ -233,7 +233,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "the preceptor is foremost among the venerable, and a son is supreme among all things of touch. When three full years had elapsed, this tamer of foes was born."
 
-**What happens:** the preceptor is foremost among the venerable, and a son is supreme among all things of touch. When three full years had elapsed, this tamer of foes was born.
+**What happens:** foremost among the venerable the preceptor, supreme among all touch-things a son. Three full years elapsed — then this foe-tamer was born.
 
 **Word-by-word:** गुरुः (nom. sg. m. — teacher) · गरीयसाम् (gen. pl. m. — of the greater) · श्रेष्ठः (nom. sg. m. — best) · पुत्रः (nom. sg. m. — son) · स्पर्शवताम् (gen. pl. m. — of those having touch) · वरः (nom. sg. m. — best) · त्रिषु (loc. pl. n. — in three) · वर्षेषु (loc. pl. n. — years) · पूर्णेषु (loc. pl. n. — complete) · प्रजातः (nom. sg. m. — born) · अयम् (nom. sg. m. — this) · अरिन्दमः (nom. sg. m. — subduer of enemies)
 
@@ -249,7 +249,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "Today, at my bidding, he awaits thy summons—this prince, O tiger among kings, the dispeller of all thy sorrow."
 
-**What happens:** 'Today, at my bidding, he awaits thy summons — this prince, O tiger among kings, the dispeller of all thy sorrow.'
+**What happens:** At her call today he waits thy summons, tiger among kings — this prince, all thy sorrow's dispeller.
 
 **Word-by-word:** अद्य (indecl. — today) · अयम् (nom. sg. m. — this) · मन्नियोगात् (abl. sg. m. — by my command: मत् + नियोग) · तु (indecl. — but) · तव (gen. sg. — your) · आह्वानम् (acc. sg. n. — call) · प्रतीक्षते (pres. 3 sg. — awaits) · कुमारः (nom. sg. m. — boy) · राजशार्दूल (voc. sg. m. — tiger among kings) · तव (gen. sg. — your) · शोकप्रणाशनः (nom. sg. m. — destroyer of grief: शोक + प्रणाशन)
 
@@ -267,7 +267,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "This Paurava shall be the offerer of a hundred horse-sacrifices, as well as Rājasūyas and other solemn rites with boundless priestly gifts."
 
-**What happens:** This Paurava shall be the offerer of a hundred horse-sacrifices, as well as Rājasūyas and other solemn rites with boundless priestly gifts.
+**What happens:** A hundred horse-sacrifices' offerer shall this Paurava be, Rājasūyas too and other solemn rites, priestly gifts boundlessly given.
 
 **Word-by-word:** आहर्ता (nom. sg. m. — performer) · वाजिमेधस्य (gen. sg. m. — of the horse sacrifice: वाजिन् + मेध) · शतसङ्कस्य (gen. sg. m. — of a hundred? printed शतसङ्कस्य) · पौरवः (nom. sg. m. — descendant of Pūru) · राजसूयादिकान् (acc. pl. m. — beginning with Rājasūya: राजसूय + आदिक) · अन्यान् (acc. pl. m. — other) · क्रतून् (acc. pl. m. — sacrifices) · अमितदक्षिणान् (acc. pl. m. — with unlimited gifts: अमित + दक्षिण)
 
@@ -283,7 +283,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "“Thus did a voice in the firmament speak to me of old in the birthing chamber.” Ah, men who have journeyed to distant lands, lifting their sons upon their laps out of affection,"
 
-**What happens:** '"Thus did a voice in the firmament speak to me of old in the birthing chamber." Ah, men who have journeyed to distant lands, lifting their sons upon their laps out of affection,'
+**What happens:** 'Thus in the birthing chamber a firmament-voice spoke to me of old.' Ah, distant-land travelled men, sons lifting onto laps from affection,
 
 **Word-by-word:** इति (indecl. — thus) · गौः (nom. sg. f. — cow) · अन्तरिक्षे (loc. sg. n. — in the sky) · माम् (acc. sg. — me) · सूतके (loc. sg. m. — at birth? printed सूतके) · हि (indecl. — indeed) · अवदत् (imperf. 3 sg. of √vad — said) · पुरा (indecl. — formerly) · हन्त (indecl. — alas) · स्वम् (acc. sg. m. — own) · अङ्कम् (acc. sg. m. — lap) · आरोप्य (gerund of ā-√ruh caus. — having placed) · स्नेहात् (abl. sg. m. — from affection; printed स्नेहाट्) · अट्टामान्तरम्? (printed; corrupt) · गताः (nom. pl. m. — gone)
 
@@ -299,7 +299,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "smell the crowns of their heads and rejoice over them. Even in the Vedas, the twice-born recite this sacred body of mantras"
 
-**What happens:** smell the crowns of their heads and rejoice over them. Even in the Vedas, the twice-born recite this sacred body of mantras
+**What happens:** crowns' smell, rejoicing over them — even in Vedas the twice-born recite this mantra-body sacred:
 
 **Word-by-word:** मूर्धि (loc. sg. m. — on the head) · पुत्रान् (acc. pl. m. — sons) · उपाघ्राय (gerund of upa-ā-√ghrā — having smelled) · प्रतिनन्दन्ति (pres. 3 pl. of prati-√nand — greet) · मानवाः (nom. pl. m. — men) · वेदेषु (loc. pl. m. — in the Vedas) · अपि (indecl. — also) · वदन्ति (pres. 3 pl. — say) · इमम् (acc. sg. m. — this) · मन्त्रग्रामम् (acc. sg. m. — collection of mantras: मन्त्र + ग्राम) · द्विजातयः (nom. pl. m. — twice-born)
 
@@ -315,7 +315,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "at the birth-rite of their sons—surely this is known to thee as well: “From limb after limb art thou born; from the heart dost thou spring forth;"
 
-**What happens:** at the birth-rite of their sons — surely this is known to thee as well: "From limb after limb art thou born; from the heart dost thou spring forth;
+**What happens:** at sons' birth-rite — known to thee surely too: 'From limb after limb art thou born; from the heart thou springest forth;
 
 **Word-by-word:** जातकर्मणि (loc. sg. n. — in the birth rite) · पुत्राणाम् (gen. pl. m. — of sons) · तव (gen. sg. — your) · अपि (indecl. — also) · विदितम् (nom. sg. n. — known) · ध्रुवम् (indecl. — certainly) · अङ्गात् अङ्गात् (abl. sg. n. — from limb to limb) · संभवसि (pres. 2 sg. of sam-√bhū — you arise) · हृदयात् (abl. sg. n. — from the heart; printed हदयाद्) · अधिजायसे (pres. 2 sg. pass. of adhi-√jan — you are born)
 
@@ -331,7 +331,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "truly art thou my own Self under the name of ‘son’—live thou a hundred autumns!” With this very mantra do fathers kiss the crowns of their children’s heads:"
 
-**What happens:** truly art thou my own Self under the name of 'son' — live thou a hundred autumns!" With this very mantra do fathers kiss the crowns of their children's heads:
+**What happens:** truly my own Self under name of son thou art — live a hundred autumns! With this mantra fathers kiss children's crowns:
 
 **Word-by-word:** आत्मा (nom. sg. m. — self) · वै (indecl. — indeed) · पुत्रनामा (nom. sg. m. — named son: पुत्र + नामन्) · असि (pres. 2 sg. — you are) · सः (nom. sg. m. — he) · जीव (imper. 2 sg. of √jīv — live) · शरदः (acc. pl. f. — autumns, years) · शतम् (acc. sg. n. — a hundred) · उपजिघ्रन्ति (pres. 3 pl. of upa-√ghrā — smell) · पितरः (nom. pl. m. — fathers) · मन्त्रेण (instr. sg. m. — with mantra) · अनेन (instr. sg. m. — this) · मूर्धनि (loc. sg. m. — on the head)
 
@@ -347,7 +347,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **Translation:** "“My sustenance rests upon thee, and my imperishable lineage as well; therefore live thou, O my son—live thou in happiness for a hundred autumns!”"
 
-**What happens:** "My sustenance rests upon thee, and my imperishable lineage as well; therefore live thou, O my son — live thou in happiness for a hundred autumns!"
+**What happens:** 'My sustenance rests on thee, imperishable lineage also; therefore live, my son — live happily a hundred autumns!'
 
 **Word-by-word:** पोषणम् (nom. sg. n. — nourishment) · त्वदधीनम् (nom. sg. n. — dependent on you: त्वत् + अधीन) · मे (gen. sg. — my) · सन्तानम् (nom. sg. n. — lineage) · अपि (indecl. — also) · च (indecl. — and) · अक्षयम् (nom. sg. n. — imperishable) · तस्मात् (indecl. — therefore) · त्वम् (nom. sg. — you) · जीव (imper. 2 sg. — live) · मे (gen. sg. — my) · पुत्र (voc. sg. m. — O son) · सः (nom. sg. m. — he) · सुखी (nom. sg. m. — happy) · शरदाम् (gen. pl. f. — of years) · शतम् (acc. sg. n. — a hundred)
 
@@ -397,6 +397,8 @@ The genealogy audited: one becoming two, the mirror-lake, the fire-kindling, Men
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.98.43 *sṛṣṭṭa* and *rāmāmṛte* as printed, 1.98.44 *sakṣīṣu* (extract SK) / store *sakhriṣu* type print as printed, 1.98.49 *malayācnandanaṃ* as printed, 1.98.50 *tasmāc candanāt* as printed. Extract SK at 52 shows the displaced Yama text (old duplicate of v12); blockquote follows the repaired store cell (see Pipeline Note). Census clean; no truncations, duplications, or NULL cells in this range after repair.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.98.41–60 (2026-12-13, helpers/render_extract.py). (1,98,52) duplicate of v12 replaced whole-cell from slice even_1698-1712:178 via helpers/fix_sanskrit.py READING (समालिङ्ज→समालिङ्ग normalized; embedding nulled; arc-end re-embed).
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

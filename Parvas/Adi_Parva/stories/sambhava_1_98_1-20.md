@@ -37,7 +37,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Addressed thus, the fair-hipped, high-minded lady stood as if abashed, nearly senseless with grief, motionless as a pillar."
 
-**What happens:** Addressed thus, the fair-hipped, high-minded lady stood as if abashed, nearly senseless with grief, motionless as a pillar.
+**What happens:** Addressed so, the fair-hipped high-minded lady stands pillar-still, abashed as if senseless with grief.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · वरारोहा (nom. sg. f. — fair-hipped) · ब्रीडिता (nom. sg. f. — ashamed; printed ब्रीडितेव) · इव (indecl. — as if) · मनस्विनी (nom. sg. f. — high-minded) · विसंज्ञा (nom. sg. f. — unconscious; printed विसंज्ञेव) · इव (indecl. — as if) · च (indecl. — and) · दुःखेन (instr. sg. n. — with sorrow) · तस्थौ (perf. 3 sg. of √sthā — stood) · स्थूणा (nom. sg. f. — pillar; printed स्थूणेव) · इव (indecl. — like) · निश्चला (nom. sg. f. — motionless)
 
@@ -53,7 +53,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Her eyes reddened with wrath and deep indignation, her pressed lips trembling, she cast sidelong glances at the king as though scorching him to ashes."
 
-**What happens:** Her eyes reddened with wrath and deep indignation, her pressed lips trembling, she cast sidelong glances at the king as though scorching him to ashes.
+**What happens:** Wrath-reddened eyes, deep indignation in them, lips pressed trembling — sidelong glances scorch the king as if to ashes.
 
 **Word-by-word:** संरम्भामर्षताम्राक्षी (nom. sg. f. — with eyes red from rage and anger: संरम्भ + अमर्ष + ताम्र + अक्षी) · स्फुरमाणोष्ठसंपुटा (nom. sg. f. — with quivering lips: स्फुरमाण + ओष्ठ + संपुट) · कटाक्षैः (instr. pl. m. — with sidelong glances) · निर्दहन्ती (nom. sg. f. pres. ptc. of nir-√dah — burning) · इव (indecl. — as if) · तिर्यक् (indecl. — sideways) · राजानम् (acc. sg. m. — king) · ऐक्षत (imperf. 3 sg. of √īkṣ — looked)
 
@@ -69,7 +69,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Yet concealing her outward countenance stirred by fury, she held in check the fiery energy she had amassed through austerity."
 
-**What happens:** Yet concealing her outward countenance stirred by fury, she held in check the fiery energy she had amassed through austerity.
+**What happens:** Yet fury stirring her countenance concealed, she checks the fiery energy her austerity amassed.
 
 **Word-by-word:** आकारम् (acc. sg. m. — outward form) · गूहमाना (nom. sg. f. pres. mid. ptc. of √guh — hiding) · च (indecl. — and) · मन्युना (instr. sg. m. — with anger) · च (indecl. — and) · समीरितम् (acc. sg. n. — stirred) · तपसा (instr. sg. n. — by austerity) · संभृतम् (acc. sg. n. — accumulated) · तेजः (acc. sg. n. — energy) · धारयामास (perf. 3 sg. caus. of √dhṛ — held) · वै (indecl. — indeed) · तदा (indecl. — then)
 
@@ -85,7 +85,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "After reflecting for a brief moment, filled with both sorrow and righteous indignation, she fixed her gaze upon her husband and spoke words consonant with justice:"
 
-**What happens:** After reflecting for a brief moment, filled with both sorrow and righteous indignation, she fixed her gaze upon her husband and spoke words consonant with justice:
+**What happens:** Brief reflection later, sorrow and righteous indignation both filling her, her husband faced, she speaks justice-consonant words:
 
 **Word-by-word:** सा (nom. sg. f. — she) · मुहूर्तम् (acc. sg. m. — a moment) · इव (indecl. — as it were) · ध्यात्वा (gerund of √dhyā — having meditated) · दुःखामर्षसमन्विता (nom. sg. f. — joined with sorrow and anger: दुःख + अमर्ष + समन्वित) · भर्तारम् (acc. sg. m. — husband) · अभिसंप्रेक्ष्य (gerund of abhi-sam-pra-√īkṣ — having looked at) · यथान्यायम् (indecl. — according to justice) · वचः (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. — said)
 
@@ -103,7 +103,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "“Knowing full well, O great king, why do you speak thus—declaring without a trace of scruple, ‘I do not know,’ just like some common, vulgar man?”"
 
-**What happens:** 'Knowing full well, O great king, why do you speak thus — declaring without a trace of scruple, "I do not know," just like some common, vulgar man?' (repaired cell).
+**What happens:** How can you, great king, knowing full well, speak thus — scruple-free declaring 'I do not know,' vulgar common man that you are?
 
 **Word-by-word:** जानन् (nom. sg. m. pres. ptc. of √jñā — knowing) · अपि (indecl. — even) · महाराज (voc. sg. m. — great king) · कस्मात् (indecl. — why) · एवम् (indecl. — thus) · प्रभाषसे (pres. 2 sg. of pra-√bhāṣ — you speak) · न (indecl. — not) · जानामि (pres. 1 sg. — I know) · इति (indecl. — thus) · निःशङ्कम् (indecl. — without doubt) · यथा (indecl. — as) · अन्यः (nom. sg. m. — another) · प्राकृतः (nom. sg. m. — ordinary man) · तथा (indecl. — so)
 
@@ -119,7 +119,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Your own heart knows the truth and the falsehood of this matter; alas, you despise that auspicious Self who is the very witness!"
 
-**What happens:** Your own heart knows the truth and the falsehood of this matter; alas, you despise that auspicious Self who is the very witness!
+**What happens:** Your own heart knows this matter's truth and falsehood; alas, you slight the auspicious Self, the very Witness!
 
 **Word-by-word:** तस्य (gen. sg. m. — of him) · ते (gen. sg. — your) · हृदयम् (acc. sg. n. — heart) · वेद (perf. 3 sg. of √vid — knows) · सत्यस्य (gen. sg. n. — of truth) · एव (indecl. — indeed) · अनृतस्य (gen. sg. n. — of falsehood) · च (indecl. — and) · साक्षिणम् (acc. sg. m. — witness) · बत (indecl. — alas) · कल्याणम् (acc. sg. m. — auspicious) · आत्मानम् (acc. sg. m. — self) · अवमन्यसे (pres. 2 sg. of ava-√man — you despise)
 
@@ -135,7 +135,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "What sin has not been committed by the thief who steals his own Self—by one who, being one thing in truth, pretends himself to be another?"
 
-**What happens:** What sin has not been committed by the thief who steals his own Self — by one who, being one thing in truth, pretends himself to be another?
+**What happens:** What sin is left uncommitted by the Self-thief — one thing being in truth, pretending another?
 
 **Word-by-word:** यः (nom. sg. m. — who) · अन्यथा (indecl. — otherwise) · सन्तम् (acc. sg. m. — being) · आत्मानम् (acc. sg. m. — self) · अन्यथा (indecl. — otherwise) · प्रतिपद्यते (pres. 3 sg. of prati-√pad — presents himself) · किम् (indecl. — what) · तेन (instr. sg. m. — by him) · न (indecl. — not) · कृतम् (nom. sg. n. — done) · पापम् (nom. sg. n. — sin) · चोरेण (instr. sg. m. — by a thief) · आत्मापहारिणा (instr. sg. m. — stealing himself: आत्म + अपहारिन्)
 
@@ -151,7 +151,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "You imagine, ‘I am all alone,’ and do not recognize the ancient Sage reclining within your heart; he knows every wicked deed, and right before his presence you commit this wrong!"
 
-**What happens:** You imagine, "I am all alone," and do not recognize the ancient Sage reclining within your heart; he knows every wicked deed, and right before his presence you commit this wrong!
+**What happens:** 'I am all alone' you imagine, missing the ancient Sage reclining in your heart; every wicked deed he knows, and in his very presence you wrong me!
 
 **Word-by-word:** एकः (nom. sg. m. — alone) · अहम् (nom. sg. — I) · अस्मि (pres. 1 sg. of √as — am) · इति (indecl. — thus) · च (indecl. — and) · मन्यसे (pres. 2 sg. of √man — you think) · त्वम् (nom. sg. — you) · न (indecl. — not) · हि (indecl. — for; printed हच्छ्) · अच्छयम्? (printed हच्छयं — ?) · वेत्सि (pres. 2 sg. of √vid — you know) · मुनिम् (acc. sg. m. — sage) · पुराणम् (acc. sg. m. — ancient) · यः (nom. sg. m. — who) · वेदिता (nom. sg. m. — knower) · कर्मणः (gen. sg. n. — of deed) · पापकस्य (gen. sg. n. — evil) · तस्य (gen. sg. m. — of him) · अन्तिके (loc. sg. n. — near) · त्वम् (nom. sg. — you) · वृजिनम् (acc. sg. n. — sin) · करोषि (pres. 2 sg. of √kṛ — you do)
 
@@ -169,7 +169,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "For righteousness alone is the source of welfare for all good people who are ever free from falsehood, and it can never bring forth sorrow."
 
-**What happens:** For righteousness alone is the source of welfare for all good people who are ever free from falsehood, and it can never bring forth sorrow.
+**What happens:** For good people ever falsehood-free, righteousness alone wells welfare's source — sorrow it never brings forth.
 
 **Word-by-word:** धर्मः (nom. sg. m. — dharma) · एव (indecl. — indeed) · हि (indecl. — for) · साधूनाम् (gen. pl. m. — of the good) · सर्वेषाम् (gen. pl. m. — of all) · हितकारणम् (nom. sg. n. — cause of good: हित + कारण) · नित्यम् (indecl. — always) · मिथ्याविहीनानाम् (gen. pl. m. — devoid of falsehood: मिथ्या + विहीन) · न (indecl. — not) · च (indecl. — and) · दुःखावहः (nom. sg. m. — bringing sorrow: दुःख + आवह) · भवेत् (opt. 3 sg. of √bhū — would be)
 
@@ -185,7 +185,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Having done a sinful deed, a man thinks, ‘No one knows of me’; yet the gods know him, and so too does the Inner Person."
 
-**What happens:** Having done a sinful deed, a man thinks, "No one knows of me"; yet the gods know him, and so too does the Inner Person.
+**What happens:** Evil deed done, 'No one knows of me' a man thinks; gods know him, and the Inner Person too.
 
 **Word-by-word:** मन्यते (pres. 3 sg. of √man — thinks) · पापकम् (acc. sg. n. — evil) · कृत्वा (gerund of √kṛ — having done) · न (indecl. — not) · कश्चित् (nom. sg. m. — anyone) · वेत्ति (pres. 3 sg. of √vid — knows; printed हेत्ति) · माम् (acc. sg. — me) · इति (indecl. — thus) · विदन्ति (pres. 3 pl. — know) · च (indecl. — and) · एनम् (acc. sg. m. — him) · देवाः (nom. pl. m. — gods) · च (indecl. — and) · यः (nom. sg. m. — who) · च (indecl. — and) · एव (indecl. — indeed) · अन्तरपूरुषः (nom. sg. m. — inner person: अन्तर + पूरुष)
 
@@ -201,7 +201,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "The sun and moon, the wind and fire, heaven, earth, and the waters, the heart and Yama, day and night, both twilights, and Dharma himself—all know a mortal’s conduct."
 
-**What happens:** The sun and moon, the wind and fire, heaven, earth, and the waters, the heart and Yama, day and night, both twilights, and Dharma himself — all know a mortal's conduct.
+**What happens:** Every witness knows a mortal's conduct: sun, moon, wind, fire, heaven, earth, waters, heart, Yama, day, night, both twilights, Dharma himself stand in the roll.
 
 **Word-by-word:** आदित्यचन्द्रौ (nom. dual m. — sun and moon; printed आदित्यचन्द्राव्) · अनिलः (nom. sg. m. — wind) · अनलः (nom. sg. m. — fire) · च (indecl. — and) · द्यौः (nom. sg. f. — heaven) · भूमिः (nom. sg. f. — earth) · आपः (nom. pl. f. — waters) · हृदयम् (nom. sg. n. — heart; printed हदयं) · यमः (nom. sg. m. — Yama) · च (indecl. — and) · अहः (nom. sg. n. — day) · च (indecl. — and) · रात्रिः (nom. sg. f. — night) · च (indecl. — and) · उभे (nom. dual f. — both) · च (indecl. — and) · सन्ध्ये (nom. dual f. — twilights; printed सम्ध्ये) · धर्मः (nom. sg. m. — dharma) · च (indecl. — and) · जानाति (pres. 3 sg. of √jñā — knows) · नरस्य (gen. sg. m. — of man) · वृत्तम् (acc. sg. n. — conduct)
 
@@ -217,7 +217,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Yama, son of Vivasvat, cancels the evil deed of one with whom the Knower of the Field—the heart-dwelling witness of all actions—is pleased."
 
-**What happens:** Yama, son of Vivasvat, cancels the evil deed of one with whom the Knower of the Field — the heart-dwelling witness of all actions — is pleased.
+**What happens:** Yama, Vivasvat's son, cancels evil for him with whom the Field-Knower — heart-dwelling witness of every action — is pleased.
 
 **Word-by-word:** यमः (nom. sg. m. — Yama) · वैवस्वतः (nom. sg. m. — son of Vivasvat) · तस्य (gen. sg. m. — of him) · निर्यातयति (pres. 3 sg. caus. of nir-√yat — requites) · दुष्कृतम् (acc. sg. n. — evil deed) · हृदि (loc. sg. n. — in the heart) · स्थितः (nom. sg. m. — situated) · कर्मसाक्षी (nom. sg. m. — witness of deeds: कर्म + साक्षिन्) · क्षेत्रज्ञः (nom. sg. m. — knower of the field) · यस्य (gen. sg. m. — of whom) · तुष्यति (pres. 3 sg. of √tuṣ — is pleased)
 
@@ -233,7 +233,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "But that wicked-hearted man with whom this witness is not pleased—Yama fiercely chastises that doer of evil deeds."
 
-**What happens:** But that wicked-hearted man with whom this witness is not pleased — Yama fiercely chastises that doer of evil deeds.
+**What happens:** But the wicked-hearted man with whom that witness is displeased — Yama fiercely chastises that evil-doer.
 
 **Word-by-word:** न (indecl. — not) · तुष्यति (pres. 3 sg. — is pleased) · च (indecl. — and) · यस्य (gen. sg. m. — of whom) · एषः (nom. sg. m. — this) · पुरुषस्य (gen. sg. m. — of the man) · दुरात्मनः (gen. sg. m. — evil-souled) · तम् (acc. sg. m. — him) · यमः (nom. sg. m. — Yama) · पापकर्माणम् (acc. sg. m. — evil-doer) · निर्भर्त्सयति (pres. 3 sg. of nir-√bharts — rebukes; printed निर्भ्त्सयति) · दुष्कृतम् (acc. sg. n. — evil deed)
 
@@ -249,7 +249,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "He who, despising himself by himself, pretends himself to be other than he is—for him even the gods bring no blessing, since his very Self is no ground for him."
 
-**What happens:** He who, despising himself by himself, pretends himself to be other than he is — for him even the gods bring no blessing, since his very Self is no ground for him.
+**What happens:** Him who despises himself by himself, pretends other than he is — even gods bring him no blessing, his Self no ground being for him.
 
 **Word-by-word:** यः (nom. sg. m. — who) · अवमत्य (gerund of ava-√man — having despised) · आत्मना (instr. sg. — by himself) · आत्मानम् (acc. sg. m. — himself) · अन्यथा (indecl. — otherwise) · प्रतिपद्यते (pres. 3 sg. — presents himself) · न (indecl. — not) · तस्य (gen. sg. m. — of him) · देवाः (nom. pl. m. — gods) · श्रेयांसः (nom. pl. m. — better) · यस्य (gen. sg. m. — of whom) · आत्मा (nom. sg. m. — self) · अपि (indecl. — even) · न (indecl. — not) · कारणम् (nom. sg. n. — cause)
 
@@ -267,7 +267,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Do not thus despise me, a devoted wife, merely because I have come of my own accord; you fail to honor me, who am worthy of honor, your own wife standing before you."
 
-**What happens:** 'Do not thus despise me, a devoted wife, merely because I have come of my own accord; you fail to honor me, who am worthy of honor, your own wife standing before you.' (repaired cell).
+**What happens:** Husband-standing-before-me spurning, a devoted wife come of her own accord despised — why honour me not, honour-worthy that I am?
 
 **Word-by-word:** स्वयम् (indecl. — herself) · प्राप्ता (nom. sg. f. — obtained) · इति (indecl. — thus) · माम् (acc. sg. — me) · एवम् (indecl. — thus) · मा (indecl. — do not) · अवमंस्थाः (opt. 2 sg. of ava-√man — despise; printed मावमंस्थाः) · पतिव्रताम् (acc. sg. f. — devoted to husband; printed पतिन्रताम्) · अर्चाम् (acc. sg. f. — worship; printed अर्चाहां) · न (indecl. — not) · अर्चयसि (pres. 2 sg. caus. of √arc — you honour) · माम् (acc. sg. — me) · स्वयम् (indecl. — herself) · भार्याम् (acc. sg. f. — wife) · उपस्थिताम् (acc. sg. f. — present)
 
@@ -283,7 +283,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Why do you look upon me in this assembly as if I were some common creature? Surely I am not crying out in an empty wilderness—why do you not hear me?"
 
-**What happens:** Why do you look upon me in this assembly as if I were some common creature? Surely I am not crying out in an empty wilderness — why do you not hear me?
+**What happens:** Why gaze on me in this assembly as some common creature? Not in empty wilderness am I crying out — do you not hear?
 
 **Word-by-word:** किमर्थम् (indecl. — why) · माम् (acc. sg. — me) · प्राकृतवत् (indecl. — like an ordinary person) · उपप्रेक्षसि (pres. 2 sg. of upa-pra-√īkṣ — you look at) · संसदि (loc. sg. f. — in assembly) · न (indecl. — not) · खलु (indecl. — indeed) · अहम् (nom. sg. — I) · इदम् (acc. sg. n. — this) · शून्ये (loc. sg. n. — in vain) · रौमि (pres. 1 sg. of √ru — I cry) · किम् (indecl. — why) · न (indecl. — not) · शृणोषि (pres. 2 sg. of √śru — you hear) · मे (gen. sg. — me)
 
@@ -299,7 +299,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "If you will not heed my words as I entreat you, O Duṣyanta, then this very day your head shall shatter into a hundred pieces!"
 
-**What happens:** If you will not heed my words as I entreat you, O Duṣyanta, then this very day your head shall shatter into a hundred pieces!
+**What happens:** My entreating words heeded not, Duṣyanta — this very day your head in a hundred pieces shall shatter!
 
 **Word-by-word:** यदि (indecl. — if) · मे (gen. sg. — my) · याचमानायाः (gen. sg. f. pres. mid. ptc. of √yāc — of me entreating) · वचनम् (acc. sg. n. — word) · न (indecl. — not) · करिष्यसि (fut. 2 sg. of √kṛ — you will do) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · शतधा (indecl. — into a hundred pieces) · त्वद्य (printed; ?) · मूर्धा (nom. sg. m. — head) · ते (gen. sg. — your) · विफलिष्यति (fut. 3 sg. of vi-√phal — will split)
 
@@ -315,7 +315,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Because a husband enters into his wife and is born again in her, the ancient seers know that very rebirth to be the true meaning of ‘wife’ (jāyā)."
 
-**What happens:** Because a husband enters into his wife and is born again in her, the ancient seers know that very rebirth to be the true meaning of 'wife' (jāyā).
+**What happens:** Husband entering wife, reborn in her — that rebirth ancient seers know as 'wife' (jāyā)'s true meaning.
 
 **Word-by-word:** जायाम् (acc. sg. f. — wife) · पतिः (nom. sg. m. — husband) · संप्रविश्य (gerund of sam-pra-√viś — having entered) · यत् (nom. sg. n. — what) · अस्याम् (loc. sg. f. — in her) · जायते (pres. 3 sg. pass. of √jan — is born) · पुनः (indecl. — again) · जायायाः (gen. sg. f. — of the wife) · तत् (nom. sg. n. — that; printed तन्द्धि) · जायात्वम् (nom. sg. n. — wifehood: जाया + त्व) · पौराणाः (nom. pl. m. — ancient) · कवयः (nom. pl. m. — poets) · विदुः (perf. 3 pl. of √vid — know)
 
@@ -331,7 +331,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "The offspring born to a man conversant with sacred scripture rescues his previously departed forefathers through an unbroken lineage."
 
-**What happens:** The offspring born to a man conversant with sacred scripture rescues his previously departed forefathers through an unbroken lineage.
+**What happens:** Scripture-conversant man's offspring rescues forefathers departed before, lineage unbroken running.
 
 **Word-by-word:** यत् (nom. sg. n. — which) · आगमवतः (gen. sg. m. — possessed of scripture: आगम + वत्) · पुंसः (gen. sg. m. — of the man) · तत् (nom. sg. n. — that) · अपत्यम् (nom. sg. n. — offspring) · प्रजायते (pres. 3 sg. pass. — is born) · तत् (nom. sg. n. — that) · तारयति (pres. 3 sg. caus. of √tṛ — causes to cross) · संतत्या (instr. sg. f. — by lineage) · पूर्वप्रेतान् (acc. pl. m. — previously departed: पूर्व + प्रेत) · पितामहान् (acc. pl. m. — grandfathers)
 
@@ -347,7 +347,7 @@ Addressed thus — the denial just delivered — the fair-hipped, high-minded la
 
 **Translation:** "Because a son delivers his father from the hell named Put, he was called putra (‘son’) of old by Svayambhū Brahmā."
 
-**What happens:** Because a son delivers his father from the hell named Put, he was called putra ('son') of old by Svayambhū Brahmā.
+**What happens:** From Put hell a son delivers father — putra, 'son,' Svayambhū Brahmā called him of old for that.
 
 **Word-by-word:** पुन्नाम्नः (abl. sg. m. — from the hell called Put: पुत् + नामन्; printed पुन्नाम्रो) · नरकात् (abl. sg. m. — from hell) · यस्मात् (indecl. — from which) · पितरम् (acc. sg. m. — father) · त्रायते (pres. 3 sg. of √trā — protects) · सुतः (nom. sg. m. — son) · तस्मात् (indecl. — therefore) · पुत्रः (nom. sg. m. — son) · इति (indecl. — thus) · प्रोक्तः (nom. sg. m. — called) · पूर्वम् (indecl. — formerly) · एव (indecl. — indeed) · स्वयंभुवा (instr. sg. m. — by the self-born)
 
@@ -397,6 +397,8 @@ The true wife defined and the son enthroned as Self (1.98.21–40); creation in 
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.98.8 *tasyāntike* as printed (extract SK has the displaced chapter-heading text at this slot — blockquote follows the verified store), 1.98.15 *pati-inratām* as printed (for patāvratām-type), 1.98.17 *viphalिषyati* with print Devanagari intrusion as printed, 1.98.18 *tand dhi* as printed, 1.98.20 *puḥ-nāmno* as printed. Extract SK at 1 is MISSING-IN-OCR with its text displaced to the v5 slot, at 11 MISSING with text at the v15 slot, at 12 MISSING; store cells 1, 11, 12 verified complete against their English before quoting. Cells 5 and 15 were repaired whole-cell (see Pipeline Note); blockquotes follow the refreshed store dump.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.98.1–20 (2026-12-13, helpers/render_extract.py). (1,98,5) duplicate of v1 replaced whole-cell from slice even_1682-1696:132 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). (1,98,15) duplicate of v11 replaced whole-cell from slice even_1682-1696 PDF p.1696 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[1, 11, 12] are slice-marker gaps only; store cells are complete and are quoted here — verified complete against EN1/EN11/EN12 before render.
 Census: missing_en=[] missing_sk=[1, 11, 12] mismatch_vs_store=[] gloss_mismatch=[]

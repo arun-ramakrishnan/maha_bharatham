@@ -143,7 +143,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **Translation:** The spectators exclaimed: ‘Here is the illustrious son of Kuntī! Here is the middle Pāṇḍava! Here is the son of great Indra! Here is the protector of the Kurus!’
 
-**What happens:** spectators exclaimed: Kuntī son illustrious here is! Pāṇḍava middle the here is! son great Indra's here is! Kurus protector the here is!
+**What happens:** 'Look — Kuntī's illustrious son! The middle Pāṇḍava, that one! Great Indra's son! The Kurus' protector, here!' cry the watchers.
 
 **Word-by-word:** एषः (nom. sg. m. — this) · कुन्तीसुतः (nom. sg. m. — Kuntī's son) · श्रीमान् (nom. sg. m. of श्रीमत् — illustrious) · एषः (nom. sg. m. — this) · मध्यमपाण्डवः (nom. sg. m. — the middle Pāṇḍava) · एषः (nom. sg. m. — this) · पुत्रः (nom. sg. m. of पुत्र — son) · महेन्द्रस्य (gen. sg. m. — of Mahendra) · कुरूणां (gen. pl. m. of कुरु — of the Kurus) · एषः (nom. sg. m. — this) · रक्षिता (nom. sg. m. of रक्षितृ — protector)
 
@@ -151,7 +151,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **Translation:** ‘Here is the foremost of those versed in weapons! Here is the best of upholders of dharma! Here too is the supreme treasury of good conduct and wisdom among the virtuous!’
 
-**What happens:** here is weapons-versed of foremost! here is dharma upholders best of! treasury supreme here too conduct good wisdom and of virtuous the among!
+**What happens:** 'Foremost among weapon-knowers, that one! Best upholder of dharma! Supreme treasury, too, of good conduct and wisdom among the virtuous!'
 
 **Word-by-word:** एषः (nom. sg. m. — this) · अस्त्रविदुषाम् (printed अखविदुषां, read अस्त्रविदुषाम्; gen. pl. m. — of those versed in weapons) · श्रेष्ठः (nom. sg. m. of श्रेष्ठ — foremost) · एषः (nom. sg. m. — this) · धर्मभृताम् (gen. pl. m. — of upholders of dharma) · वरः (nom. sg. m. of वर — best) · एषः (nom. sg. m. — this) · शीलवताम् (gen. pl. m. of शीलवत् — of the virtuous) · च (indecl. — and) · अपि (indecl. — also) · शीलज्ञाननिधिः (nom. sg. m. — treasury of virtue and knowledge) · परः (nom. sg. m. — supreme)
 
@@ -177,7 +177,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **Translation:** His ears filled with that mighty roar, Dhṛtarāṣṭra, best of men, delighted in mind, then spoke to Vidura:
 
-**What happens:** ears filled roar mighty that with, Dhṛtarāṣṭra men best of, mind delighted in, Vidura to spoke then
+**What happens:** That mighty roar filling his ears, Dhṛtarāṣṭra, best of men, mind delighted, then speaks to Vidura:
 
 **Word-by-word:** तेन (instr. sg. m. — by that) · शब्देन (instr. sg. m. of शब्द — roar) · महता (instr. sg. m. — mighty) · पूर्णश्रुतिः (nom. sg. m. — with ears filled) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — spoke) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · नरश्रेष्ठः (printed नरसश्रेष्ठो, read नरश्रेष्ठः; nom. sg. m. — best of men) · विदुरं (acc. sg. m. — Vidura) · हृष्टमानसः (nom. sg. m. — delighted in mind)
 
@@ -290,3 +290,4 @@ missing_sk=[12, 19] is a slice-marker gap only; store cells are complete and are
 - 1.145.20 (with the Āgneya he conjured fire; Vāruṇa water; Vāyavya wind; Pārjanya rain) ↔ 1.260.12 (all weapons of Agni, Vāyu, and mine you shall receive) — sana hit pairs arena conjuring with heaven's grant.
 - 1.145.19 (Bībhatsu displayed before his preceptor his supreme dexterity) ↔ 1.148.2 (Bhāradvāja addressed the princes assembled at the arena gate) — performance recalled at the next assembly.
 
+Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens lines into distinct restatements.

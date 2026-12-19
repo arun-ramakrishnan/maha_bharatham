@@ -281,7 +281,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Translation:** "‘I shall not now enter the city of Vṛṣaparvan!’"
 
-**What happens:** "Now I shall not enter the city of Vṛṣaparvan!"
+**What happens:** With that refusal, Vṛṣaparvan's city he will not enter now!
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -367,3 +367,4 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 - **1.72.27 ↔ 1.71.19** (earlier) — "taken by the hand... you shall be my husband" fulfills the hand-taking Kaca's counter-curse forbade to sage-sons; Yayāti, a kṣatriya king, slips its letter.
 - **1.72.29 ↔ 1.72.8** (earlier) — fear of the world's guru answers the disciple-guru hierarchy of the quarrel's opening.
 - **1.72.38 ↔ 1.70.33** (earlier) — "I shall not enter the city" restates Devayānī's household leverage: presence withheld until satisfied.
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.

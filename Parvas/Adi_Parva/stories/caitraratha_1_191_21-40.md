@@ -59,7 +59,7 @@ The refusal and the kingly claim (1.191.21–24).
 
 **Translation:** " 'Where is martial prowess in tranquil, self-controlled Brahmins? Since you do not grant my wish even for a hundred million cows—' "
 
-**What happens:** Where is martial prowess in tranquil, self-controlled Brahmins? You do not grant my wish even for a hundred million cows.
+**What happens:** Viśvāmitra sneers at the sage's calm: where would unmoved, self-mastered Brahmins keep any fighting spirit — especially one who will not part with a wish even for a hundred million cattle?
 
 **Word-by-word:** ब्राह्मणेषु (loc. pl. m. — among Brāhmaṇas) · कुतः (indecl. — whence? how?) · वीर्यम् (nom./acc. sg. n. — valor; printed वीर्यं) · प्रशान्तेषु (loc. pl. m. — among the pacified: प्र + शान्त) · धृतात्मसु (loc. pl. m. — among the self-controlled: धृत held + आत्मन् self) · अर्बुदेन (instr. sg. n. — by a myriad) · गवाम् (gen. pl. f. of गो — of cows) · यः (nom. sg. m. of यद् — who) · त्वम् (nom. sg. of त्वद् — thou) · न (indecl. — not) · ददासि (pres. 2 sg. of √दा — givest) · मम (gen. sg. of अस्मद् — my; printed ममेप्सितम्) · ईप्सितम् (pp. nom./acc. sg. n. of √आप्/√इष् — desired)
 
@@ -73,6 +73,9 @@ The refusal and the kingly claim (1.191.21–24).
 
 **Word-by-word:** स्वधर्मम् (acc. sg. m. — own dharma: स्व own + धर्म dharma; printed स्वधर्मं) · न (indecl. — not) · प्रहास्यामि (fut. 1 sg. of प्र + √हा — I shall abandon) · नेष्यामि (fut. 1 sg. of √नी — I shall lead away) · च (indecl. — and) · बलेन (instr. sg. n. — by force) · गाम् (acc. sg. f. of गो — the cow)
 
+**Imagery, sound & craft:** The mockery 'where is martial prowess in tranquil Brahmins?' weaponizes a proverb of castes: calm itself is quoted back as cowardice by a king who thinks strength must show.
+**The human moment:** Viśvāmitra escalates from purchase to principle to force in four verses: jewel, caste-right, contempt, seizure — the tempo of a man talking himself into theft.
+**Significance:** The repeated refusal — 'not even for your kingdom' — stakes the section's moral geometry early: the cow is not priceable, so every later blow will fall on a refusal already made absolute.
 ## 1.191.25–26 — Vasiṣṭha's Ironic Permission [Caitrarathaparva]
 
 Vasiṣṭha's ironic answer (1.191.25–26).
@@ -93,12 +96,14 @@ Vasiṣṭha's ironic answer (1.191.25–26).
 
 **Translation:** " '—do quickly as you desire; do not hesitate!' "
 
-**What happens:** Do quickly as you desire; do not hesitate.
+**What happens:** Vasiṣṭha answers with complete release: act at once exactly as you wish, without a shadow of hesitation from me.
 
 **Word-by-word:** यथेच्छसि (pres. 2 sg. of यथा + √इष् — as thou wishest) · तथा (indecl. — so) · क्षिप्रम् (indecl. — swiftly; printed क्षिप्रं) · कुरु (impv. 2 sg. of √कृ — do) · मा (indecl. — do not) · त्वम् (nom. sg. of त्वद् — thou) · विचारय (caus. impv. 2 sg. of वि + √चर् — deliberate)
 
 **Imagery, sound & craft:** Vasiṣṭha's permission is ironic forbearance — he will not fight, will not stop, will not be provoked. The sage's strength is precisely this non-resistance.
 
+**The human moment:** Permission given with a dismissal: 'do quickly as you desire' leaves the king holding a freedom he will use to disgrace himself.
+**Significance:** Vasiṣṭha's ironic release transfers responsibility entirely: whatever follows is Viśvāmitra's own act, and the sage's forbearance is preserved as witness, not accomplice.
 ## 1.191.27–30 — Nandinī Seized; She Will Not Leave the Hermitage [Caitrarathaparva]
 
 Nandinī is seized and driven, yet will not leave (1.191.27–30).
@@ -137,6 +142,9 @@ Nandinī is seized and driven, yet will not leave (1.191.27–30).
 
 **Word-by-word:** भृशम् (indecl. — greatly; printed भृशं) · च (indecl. — and) · ताड्यमाना (passive pres. part. nom. sg. f. of √ताड् — being beaten) · वै (indecl. — indeed) · न (indecl. — not) · जगाम (perfect 3 sg. of √गम् — went) · आश्रमात् (abl. sg. m. — from the hermitage; printed आश्रमात्ततः) · ततः (indecl. — thence)
 
+**Imagery, sound & craft:** The seizing is told through instruments — whips, staves, herding to and fro — so violence against the cow registers as animal-handling brutality before it registers as sacrilege.
+**The human moment:** Beaten severely, Nandinī still will not leave the hermitage ground: the cow's loyalty is the section's emotional centre, set against the master's alarming calm.
+**Significance:** The failed removal proves the conflict cannot be settled by force on either side: the cow's immovability makes the coming protest inevitable.
 ## 1.191.31–36 — Vasiṣṭha's Forbearance; Nandinī's Protest [Caitrarathaparva]
 
 The sage's forbearance and the cow's protest (1.191.31–36).
@@ -147,7 +155,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **Translation:** "Vasiṣṭha said: 'I hear your cry, O gentle one, as you low again and again—'"
 
-**What happens:** Vasiṣṭha: I hear your cry, O gentle one, as you low again and again.
+**What happens:** Vasiṣṭha addresses the cow directly, telling her he hears her repeated lowing and pleading.
 
 **Word-by-word:** शृणोमि (pres. 1 sg. of √श्रु — I hear) · ते (gen. sg. of त्वद् — thy) · रवम् (acc. sg. m. — cry; printed रवं) · भद्रे (voc. sg. f. — O good one) · विनदन्त्याः (pres. part. gen. sg. f. of वि + √नद् — of [thee] crying out) · पुनः पुनः (indecl. — again and again)
 
@@ -211,6 +219,8 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **Imagery, sound & craft:** The formula "tejas vs. kṣamā" (1.191.36) is the block's thesis: the sage's strength is not fire but forbearance, and he lets the cow decide.
 
+**The human moment:** Nandinī's complaint — struck, crying like one without a protector, 'why do you overlook me?' — is the section's wound: the victim arraigns her own guardian's gentleness.
+**Significance:** The tejas against kṣamā formula spoken here is the thesis the whole Viśvāmitra–Vasiṣṭha arc will test: forbearance named as a strength, not the absence of one.
 ## 1.191.37–40 — Nandinī's Defiance; The Army Scattered [Caitrarathaparva]
 
 Nandinī defies abandonment and scatters the army (1.191.37–40).
@@ -259,6 +269,9 @@ Nandinī defies abandonment and scatters the army (1.191.37–40).
 
 **Imagery, sound & craft:** The cow's transformation — from wish-granting hostess to thundercloud-eyed destroyer — is the block's pivot: Nandinī does not need Vasiṣṭha's permission to defend herself; she needs only his word "Stay."
 
+**The human moment:** Hearing a single word — 'Stay!' — the cow rears up transformed: obedience and eruption arrive together, as if permission itself were the trigger of power.
+**Significance:** The scattering of the army answers Viśvāmitra's opening sneer point by point: prowess was never in the Brahmin's arm, but it was in his hermitage all along.
+
 ## Story Analysis
 
 The block is a study in non-violent resistance and its limits. Vasiṣṭha's forbearance (1.191.31–36) is not cowardice but a theory of strength: kṣatriya strength is tejas (fiery might), Brahmin strength is kṣamā (forbearance), and the sage chooses forbearance even as his cow is beaten. But the block also shows that forbearance has a delegate: Nandinī. The sage will not strike, but the cow will — and she does, scattering the army (1.191.40). The epic's point is subtle: the Brahmin's non-violence is not the absence of violence but its redirection; the sage's word ("Stay," 1.191.38–39) is the trigger, and the cow's rage is the instrument. Vasiṣṭha's agency remains primary — he does not abandon Nandinī (1.191.38), he speaks the word that unleashes her — but the violence is hers, not his.
@@ -301,6 +314,8 @@ Nandinī's scattering of the army (1.191.40) is only the beginning. Struck by wh
 Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR artifacts included (e.g. बलै्बलात् at 1.191.28, गौ्हभारवघनस्वना at 1.191.40, ब्रह्ान् at 1.191.37, ब्द्धवैष at 1.191.38, धृतात्मसु at 1.191.23). No correction is applied inside quotes. BORI divergence placards in this range: 1.191.23 = BORI CE 1.165.17–18; 1.191.24 = BORI CE 1.165.18–19; 1.191.32 = BORI CE 1.165.24; 1.191.34 = BORI CE 1.165.25; 1.191.35 = BORI CE 1.165.26; 1.191.37 = BORI CE 1.165.28; 1.191.39 = BORI CE 1.165.29. KM page-boundary contamination: store191 cell for 1.191.31 carries a _†_ marker appending 1.191.32's text. Disclosed above; verses quoted separately. No missing_sk in this range (1.191.21–40 all have store cells).
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.191.21–40)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 - Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
 - Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].

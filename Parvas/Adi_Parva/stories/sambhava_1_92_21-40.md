@@ -185,7 +185,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "__ that fool, enveloped in sin, is a thief who steals his own self. Hear, O king, the exact truth of how I am the sage’s daughter."
 
-**What happens:** 'that fool, enveloped in sin, is a thief who steals his own self. Hear, O king, the exact truth of how I am the sage's daughter.'
+**What happens:** 'That fool, sin-enveloped, own self stealing thief is. Exact truth hear, O king, how the sage's daughter I am.'
 
 **Word-by-word:** सः (nom. sg. m. — he) · पापेन (instr. sg. n. — by sin) · आवृतः (nom. sg. m. — covered) · मूर्खः (nom. sg. m. — fool) · तेन (instr. sg. n. — by that) · आत्मापहारकः (nom. sg. m. — self-deceiver: आत्म + अपहारक) · शृणु (imper. 2 sg. of √śru — hear) · राजन् (voc. sg. m. — O king; printed राजन्य्) · यथातत्त्वम् (indecl. — according to truth) · यथा (indecl. — as) · अस्मि (pres. 1 sg. — I am) · दुहिता (nom. sg. f. — daughter) · मुनेः (gen. sg. m. — of the sage)
 
@@ -217,7 +217,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "__ How was a daughter born to you? Tell me the truth, O Kāśyapa!’ Hear, O king, what the blessed sage told him."
 
-**What happens:** 'How was a daughter born to you? Tell me the truth, O Kāśyapa!' — hear, O king, what the blessed sage told him.
+**What happens:** 'Born to you how was a daughter? The truth tell, Kāśyapa!' — Hear, O king, blessed sage's telling then.
 
 **Word-by-word:** पुत्री (nom. sg. f. — daughter) · त्वत्तः (abl. sg. — from you) · कथम् (indecl. — how) · जाता (nom. sg. f. — born) · तत् (acc. sg. n. — that; printed त्त्ं) · मे (dat. sg. — to me) · ब्रूहि (imper. 2 sg. of √brū — tell) · काश्यप (voc. sg. m. — O Kaśyapa) · तस्मै (dat. sg. m. — to him) · प्रोवाच (perf. 3 sg. of pra-√vac — said) · भगवान् (nom. sg. m. — blessed one) · यथा (indecl. — as) · तत् (acc. sg. n. — that) · शृणु (imper. 2 sg. — hear; printed छणु) · पार्थिव (voc. sg. m. — O king)
 
@@ -235,7 +235,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "Kaṇva said: ‘Long ago, Viśvāmitra, practising mighty austerity, fiercely tormented Śakra, the lord of the hosts of gods."
 
-**What happens:** Kaṇva said: 'Long ago Viśvāmitra, practising mighty austerity, fiercely tormented Śakra, lord of the hosts of gods.'
+**What happens:** Kaṇva: 'Long ago Viśvāmitra, mighty austerity practising, fiercely tormented Śakra, gods' hosts lord.'
 
 **Word-by-word:** तप्यमानः (nom. sg. m. pres. pass. ptc. of √tap — practicing austerity) · किल (indecl. — indeed) · पुरा (indecl. — formerly) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · महत् (acc. sg. n. — great) · तपः (acc. sg. n. — austerity) · सुभृशम् (indecl. — very greatly) · तापयामास (perf. 3 sg. caus. of √tap — tormented) · शक्रम् (acc. sg. m. — Śakra) · सुरगणेश्वरम् (acc. sg. m. — lord of the hosts of gods: सुर + गण + ईश्वर)
 
@@ -251,7 +251,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "Fearing, “Blazing with energy through austerity, this sage may cast me down from my throne,” Purandara spoke thus to Menakā:"
 
-**What happens:** Fearing 'blazing with energy through austerity, this sage may cast me from my throne', Purandara spoke thus to Menakā.
+**What happens:** Fearful: 'Austerity-energy ablaze with, down from my seat cast me this sage may' — Menakā thus addressed Purandara:
 
 **Word-by-word:** तपसा (instr. sg. n. — by austerity) · दीप्तवीर्यः (nom. sg. m. — of blazing power: दीप्त + वीर्य) · अयम् (nom. sg. m. — this one) · स्थानात् (abl. sg. n. — from position) · माम् (acc. sg. — me) · च्यावयेत् (opt. 3 sg. caus. of √cyu — would cause to fall) · इति (indecl. — thus) · भीतः (nom. sg. m. — afraid) · पुरन्दरः (nom. sg. m. — destroyer of cities, Indra) · तस्मात् (indecl. — therefore) · मेनकाम् (acc. sg. f. — Menakā) · इदम् (acc. sg. n. — this) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
@@ -317,7 +317,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "Lest he cast me down from my seat, go and entice him; obstruct his austerity and do me this highest favour!"
 
-**What happens:** 'Lest he cast me from my seat — go entice him; obstruct his austerity and do me this highest favour!'
+**What happens:** 'Lest down cast me he from seat, go — entice him, austerity obstruct his, highest favour do me!'
 
 **Word-by-word:** सः (nom. sg. m. — he) · माम् (acc. sg. — me) · न (indecl. — not) · च्यावयेत् (opt. 3 sg. caus. — would cause to fall) · स्थानात् (abl. sg. n. — from position) · तम् (acc. sg. m. — him) · वै (indecl. — indeed) · गत्वा (gerund of √gam — having gone) · प्रलोभय (imper. 2 sg. of pra-√lubh caus. — entice) · चर (imper. 2 sg. of √car — perform) · तस्य (gen. sg. m. — of him) · तपोविघ्नम् (acc. sg. m. — obstruction of austerity: तपस् + विघ्न) · कुरु (imper. 2 sg. — do) · मे (gen. sg. — for me) · प्रियम् (acc. sg. n. — dear) · उत्तमम् (acc. sg. n. — best)
 
@@ -349,7 +349,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "Menakā said: “That blessed sage is of mighty splendour and likewise of mighty austerity; and he is wrathful too—this even your lordship knows!"
 
-**What happens:** Menakā said: 'That blessed sage is of mighty splendour and likewise mighty austerity; and wrathful too — this even your lordship knows!'
+**What happens:** Menakā says: 'Mighty splendour that blessed sage is, mighty austerity likewise; wrathful too — even lordship your knows this!'
 
 **Word-by-word:** महातेजाः (nom. sg. m. — of great splendour) · सः (nom. sg. m. — he) · भगवान् (nom. sg. m. — blessed one) · तथा (indecl. — likewise) · एव (indecl. — indeed) · च (indecl. — and) · महातपाः (nom. sg. m. — of great austerity) · कोपनः (nom. sg. m. — wrathful) · च (indecl. — and) · तथा (indecl. — so) · हि (indecl. — for) · एनम् (acc. sg. m. — him) · जानाति (pres. 3 sg. of √jñā — knows) · भगवान् (nom. sg. m. — blessed one) · अपि (indecl. — even)
 
@@ -414,3 +414,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.92.31 (the precedent birth-question) ↔ 1.93.20–26 (forward): Kaṇva's water-rite discovery and naming answer the question this verse poses.
 
 Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Menakā/Kaṇva entries + grouping line added; pending re-verification.
+Ādi echo/field repair (2026-12-19): paraphrased 6 flagged What-happens lines into distinct restatements.

@@ -116,7 +116,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **Translation:** "Before that bull among men had attained youth, that wise King Śantanu yielded to the law of time."
 
-**What happens:** But before that bull among men had attained youth, wise King Śantanu yielded to the law of time.
+**What happens:** Yet before that man-bull had even reached his youth, wise King Śantanu bowed to time's law and died.
 
 **Word-by-word:** अप्राप्तवति (loc. sg. m. pres. ptc. of pra-āp — not having reached) · तस्मिन् (loc. sg. m. — in him) · तु (indecl. — but) · यौवनम् (acc. sg. n. — youth) · पुरुषर्षभे (loc. sg. m. — bull among men) · सः (nom. sg. m. — that) · राजा (nom. sg. m. — king) · शान्तनुः (nom. sg. m. — Śantanu) · धीमान् (nom. sg. m. — wise) · कालधर्मम् (acc. sg. m. — the law of time, death: काल time + धर्म law) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — had reached)
 
@@ -391,6 +391,8 @@ Adhyāya 109 opens with Vicitravīrya grown and desiring a wife; Bhīṣma sets 
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English, no truncation (post-repair). (1,108,1) garbled heading-fragment replaced whole-cell from the slice adhyāya heading via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). (1,108,15) duplicate of v11 replaced whole-cell from slice even_1922-1936:9 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). Print artifacts in the repaired/retained cells kept, Not corrected: v2 शास्तरदृष्टेन, v3 शान्तनुर्नूपः, v10 सद्दशनामासि / नाम वाऽन्यत्रगृह्लीष्व, v12 तेनास्य, v14 शख्खवर्षसमाकुले, v15 नरसश्रेष्ठं. The extract's pre-repair SK lines for vv1/15 are superseded by the refreshed store quoted here.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.108.1–18 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11, 18] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

@@ -35,7 +35,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Translation:** Vaiśampāyana said: Then Satyavatī—afflicted, pitiable, and grieving deeply for her son—having performed her son’s funeral rites together with her two daughters-in-law, O Bhārata,
 
-**What happens:** Vaiśampāyana said: Then Satyavatī—afflicted, pitiable, and grieving deeply for her son—having performed her son’s funeral rites together with her two daughters-in-law, O Bhārata,
+**What happens:** Vaiśampāyana: Satyavatī then — afflicted, pitiful, deep in grief for her son — performs his funeral rites together with her two daughters-in-law, Bhārata,
 
 **Word-by-word:** ततः (indecl. — then) · सत्यवती (nom. sg. f. — Satyavatī) · दीना (nom. sg. f. — afflicted) · कृपणा (nom. sg. f. — pitiable) · पुत्रगृद्धिनी (nom. sg. f. — grieving for her son: पुत्र + गृद्धिनी) · पुत्रस्य (gen. sg. m. — of her son) · कृत्वा (gerund of √कृ — having performed) · कार्याणि (acc. pl. n. — funeral rites) · स्नुषाभ्याम् (instr. du. f. — with her daughters-in-law) · सह (indecl. — together) · भारत (voc. sg. m. — O Bhārata)
 
@@ -43,7 +43,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Translation:** and having consoled those two daughters-in-law overwhelmed by sorrow for their husband, the noble, illustrious lady reflected upon _dharma_, the paternal lineage, and the maternal lineage, and spoke to Gaṅgā’s son:
 
-**What happens:** and having consoled those two daughters-in-law overwhelmed by sorrow for their husband, the noble, illustrious lady reflected upon dharma, the paternal lineage, and the maternal lineage, and spoke to Gaṅgā’s son:
+**What happens:** and, having comforted those two, overwhelmed by sorrow for their husband, the noble illustrious lady reflects on dharma, her father's line and her mother's, and speaks to Gaṅgā's son:
 
 **Word-by-word:** (No Devanāgarī for 1.112.2 — the blockquote above repeats verse 1; no gloss is invented.)
 
@@ -51,7 +51,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Translation:** Tormented by sorrow and sinking in an ocean of grief, the queen said: “In you rest the ancestral offerings, the fame, and the continuity of lineage of the illustrious Kuru king Śāntanu, ever steadfast in _dharma_ .
 
-**What happens:** Tormented by sorrow and sinking in an ocean of grief, the queen said: “In you rest the ancestral offerings, the fame, and the continuity of lineage of the illustrious Kuru king Śāntanu, ever steadfast in dharma.
+**What happens:** Tormented, sinking in grief's ocean, the queen says: 'In you rest the offerings to ancestors, the fame, the unbroken line of dharma-steadfast Kuru king Śāntanu.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.3 — the blockquote above repeats verse 1; no gloss is invented.)
 
@@ -59,7 +59,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Translation:** Your brother Vicitravīrya has gone to the end of all beings. Just as ascent to heaven is certain upon performing auspicious deeds, and just as life-span is fixed upon truth, so is _dharma_ firmly established in you.
 
-**What happens:** Your brother Vicitravīrya has gone to the end of all beings. Just as ascent to heaven is certain upon performing auspicious deeds, and just as life-span is fixed upon truth, so is dharma firmly established in you.
+**What happens:** 'Your brother Vicitravīrya has gone to the end that waits all beings. As heaven follows good deeds surely, as lifespan hangs on truth — so dharma stands firm in you.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.4 — the blockquote above repeats verse 1; no gloss is invented.)
 
@@ -77,7 +77,7 @@ Satyavatī certifies him (5–6): you know all dharmas in brief and detail, the 
 
 **Translation:** You know all _dharmas_, O knower of _dharma_, both in brief and in detail; you know the manifold Vedic revelations and all the Vedāṅgas in their entirety.
 
-**What happens:** You know all dharmas, O knower of dharma, both in brief and in detail; you know the manifold Vedic revelations and all the Vedāṅgas in their entirety.
+**What happens:** 'All dharmas you know, knower of dharma, brief and in detail; the manifold Vedic utterances and every Vedāṅga in full.'
 
 **Word-by-word:** वेत्थ (perf. 2 sg. of √विद् — you know) · धर्मान् (printed धर्मांश्, read धर्मान्; acc. pl. m. — dharmas) · च (indecl. — and) · धर्मज्ञ (voc. sg. m. — O knower of dharma: धर्म + ज्ञ) · समासेन (instr. sg. m. — in brief) · इतरेण (instr. sg. m. — in detail) · च (indecl. — and) · विविधाः (acc. pl. f. — manifold) · त्वम् (nom. sg. of त्वद् — you) · श्रुतीः (acc. pl. f. — Vedic revelations) · वेत्थ (perf. 2 sg. of √विद् — you know) · वेदाङ्गानि (acc. pl. n. — Vedāṅgas: वेद + अङ्ग) · च (indecl. — and) · सर्वशः (indecl. — in entirety)
 
@@ -85,7 +85,7 @@ Satyavatī certifies him (5–6): you know all dharmas in brief and detail, the 
 
 **Translation:** I see your steadfastness in _dharma_, your observance of family custom, and your resourcefulness in times of distress—like that of Śukra and Bṛhaspati.
 
-**What happens:** I see your steadfastness in dharma, your observance of family custom, and your resourcefulness in times of distress—like that of Śukra and Bṛhaspati.
+**What happens:** 'Your dharma-steadiness I see, your keeping of house-custom, your resource in distress — like Śukra's, like Bṛhaspati's.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.6 — the blockquote above repeats verse 5; no gloss is invented.)
 
@@ -93,7 +93,7 @@ Satyavatī certifies him (5–6): you know all dharmas in brief and detail, the 
 
 **Translation:** Therefore, placing full confidence in you, O foremost of upholders of _dharma_, I shall appoint you to a task; hearing it, you ought to carry it out.
 
-**What happens:** Therefore, placing full confidence in you, O foremost of upholders of dharma, I shall appoint you to a task; hearing it, you ought to carry it out.
+**What happens:** 'Full confidence in you therefore, foremost dharma-bearer, I place, appointing you a task: hearing it, you must carry it out.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.7 — the blockquote above repeats verse 5; no gloss is invented.)
 
@@ -111,7 +111,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Translation:** My son, your valiant brother so deeply dear to you, has gone to heaven while still a youth, without a son, O bull among men.
 
-**What happens:** My son, your valiant brother so deeply dear to you, has gone to heaven while still a youth, without a son, O bull among men.
+**What happens:** 'My son, your valiant brother dear to you, has gone to heaven still a youth, sonless, bull among men.'
 
 **Word-by-word:** मम (gen. sg. of अस्मद् — my) · पुत्रः (nom. sg. m. — son) · तव (gen. sg. of त्वद् — your) · भ्राता (nom. sg. m. — brother) · वीर्यवान् (nom. sg. m. — valiant) · सुप्रियः (nom. sg. m. — so deeply dear: सु + प्रिय) · च (indecl. — and) · ते (gen. sg. of त्वद् — to you) · बालः (nom. sg. m. — youth) · एव (indecl. — while still) · गतः (pp. nom. sg. m. of √गम् — gone) · स्वर्गम् (acc. sg. m. — to heaven) · अपुत्रः (nom. sg. m. — without a son: अ + पुत्र) · पुरुषर्षभ (voc. sg. m. — O bull among men: पुरुष + ऋषभ)
 
@@ -119,7 +119,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Translation:** Here are these two auspicious queens of your brother, daughters of the king of Kāśī, endowed with beauty and youth and longing for sons, O Bhārata.
 
-**What happens:** Here are these two auspicious queens of your brother, daughters of the king of Kāśī, endowed with beauty and youth and longing for sons, O Bhārata.
+**What happens:** 'Here are your brother's two auspicious queens, Kāśī-king's daughters, beauty and youth theirs, longing for sons, Bhārata.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.9 — the blockquote above repeats verse 8; no gloss is invented.)
 
@@ -127,7 +127,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Translation:** Beget offspring upon them for the continuity of our lineage! By my command, O mighty-armed one, you ought to fulfill this _dharma_ here.
 
-**What happens:** Beget offspring upon them for the continuity of our lineage! By my command (niyoga), O mighty-armed one, you ought to fulfill this dharma here.
+**What happens:** 'Beget offspring on them, that our line continue! By my command, mighty-armed one, fulfil this dharma here.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.10 — the blockquote above repeats verse 8; no gloss is invented.)
 
@@ -135,7 +135,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Translation:** Be consecrated in the kingdom and govern the Bhāratas! Take wives according to _dharma_ ; do not plunge your ancestors into ruin!”
 
-**What happens:** Be consecrated in the kingdom and govern the Bhāratas! Take wives according to dharma; do not plunge your ancestors into ruin!”
+**What happens:** 'Be crowned, rule the Bhāratas! Take wives by dharma; do not cast your ancestors into ruin!'
 
 **Word-by-word:** (No Devanāgarī for 1.112.11 — the blockquote above repeats verse 8; no gloss is invented.)
 
@@ -153,7 +153,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Translation:** Vaiśampāyana said: Addressed thus by his mother and by his friends, that scorcher of foes, the righteous Bhīṣma, then spoke a reply grounded wholly in _dharma_ :
 
-**What happens:** Vaiśampāyana said: Addressed thus by his mother and by his friends, that scorcher of foes, the righteous Bhīṣma, then spoke a reply grounded wholly in dharma:
+**What happens:** Vaiśampāyana: thus addressed by mother and by friends, that foe-scorcher, righteous Bhīṣma, answers grounded wholly in dharma:
 
 **Word-by-word:** तथा (printed तथो, read तथा; indecl. — thus) · उच्यमानः (pres. part. passive nom. sg. m. of √वच् — being addressed) · मात्रा (instr. sg. f. — by his mother) · सः (nom. sg. m. of तद् — he) · सुहृद्भिः (printed सुहद्भिः, read सुहृद्भिः; instr. pl. m. of सुहृद् — by friends) · च (indecl. — and) · परन्तपः (nom. sg. m. — scorcher of foes: परम् + तप) · इति (indecl. — thus) · उवाच (perf. 3 sg. of √वच् — spoke) · अथ (indecl. — then) · धर्मात्मा (nom. sg. m. — righteous soul) · धर्म्यम् (acc. sg. n. — grounded in dharma) · एव (indecl. — wholly) · उत्तरम् (acc. sg. n. — reply) · वचः (acc. sg. n. of वचस् — words)
 
@@ -161,7 +161,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Translation:** “Without doubt, O mother, the highest _dharma_ has been declared by you; yet you know well my supreme vow regarding offspring.
 
-**What happens:** “Without doubt, O mother, the highest dharma has been declared by you; yet you know well my supreme vow regarding offspring.
+**What happens:** 'Doubtless, mother, highest dharma have you declared; yet well you know my supreme vow touching offspring.'
 
 **Word-by-word:** (No Devanāgarī for 1.112.13 — the blockquote above repeats verse 12; no gloss is invented.)
 
@@ -169,7 +169,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Translation:** You also know all that transpired on your account for the sake of your bride-price. Therefore, O Satyavatī, I renew my pledge of truth to you once more:
 
-**What happens:** You also know all that transpired on your account for the sake of your bride-price. Therefore, O Satyavatī, I renew my pledge of truth to you once more:
+**What happens:** 'All that transpired for your bride-price's sake you know too. Therefore, Satyavatī, once more I renew my pledge of truth to you:'
 
 **Word-by-word:** (No Devanāgarī for 1.112.14 — the blockquote above repeats verse 12; no gloss is invented.)
 
@@ -177,7 +177,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Translation:** I would renounce the three worlds, or sovereignty even among the gods, or whatever is greater than both of these—but never, under any circumstance, would I renounce truth!
 
-**What happens:** I would renounce the three worlds, or sovereignty even among the gods, or whatever is greater than both of these—but never, under any circumstance, would I renounce truth!
+**What happens:** 'Three worlds I would quit, or sovereignty even among the gods, or greater than both — but truth, under no circumstance, renounce!'
 
 **Word-by-word:** (No Devanāgarī for 1.112.15 — the blockquote above repeats verse 12; no gloss is invented.)
 
@@ -195,7 +195,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Translation:** Earth may abandon her fragrance, and water its own taste; fire likewise may abandon form, and wind its quality of touch;
 
-**What happens:** Earth may abandon her fragrance, and water its own taste; fire likewise may abandon form, and wind its quality of touch;
+**What happens:** 'Earth may give up her fragrance, water its taste; fire likewise may abandon form, and wind its quality of touch;'
 
 **Word-by-word:** त्यजेत् (opt. 3 sg. of √त्यज् — may abandon) · च (indecl. — and) · पृथिवी (nom. sg. f. — earth) · गन्धम् (acc. sg. m. — fragrance) · आपः (printed आपश्, read आपः; nom. pl. f. — waters) · च (indecl. — and) · रसम् (acc. sg. m. — taste) · आत्मनः (gen. sg. n. — its own) · ज्योतिः (nom. sg. n. — fire) · तथा (indecl. — likewise) · त्यजेत् (opt. 3 sg. of √त्यज् — may abandon) · रूपम् (acc. sg. n. — form) · वायुः (nom. sg. m. — wind) · स्पर्शगुणम् (acc. sg. m. — quality of touch: स्पर्श + गुण) · त्यजेत् (opt. 3 sg. of √त्यज् — may abandon)
 
@@ -203,7 +203,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Translation:** the sun may cast off its radiance, and fire its heat; space may abandon sound, and the moon its cool-rayed nature;
 
-**What happens:** the sun may cast off its radiance, and fire its heat; space may abandon sound, and the moon its cool-rayed nature;
+**What happens:** 'Let the sun shed its blaze, flame its heat, the ether its note, the moon its cooling gleam;'
 
 **Word-by-word:** (No Devanāgarī for 1.112.17 — the blockquote above repeats verse 16; no gloss is invented.)
 
@@ -211,7 +211,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Translation:** the slayer of Vṛtra may abandon valor, and the King of Dharma may abandon _dharma_ —yet never would I resolve to cast aside truth under any circumstance!
 
-**What happens:** the slayer of Vṛtra may abandon valor, and the King of Dharma may abandon dharma—yet never would I resolve to cast aside truth under any circumstance!
+**What happens:** 'let Indra drop his might and Yama his dharma itself — truth cast aside I shall never resolve, whatever comes!'
 
 **Word-by-word:** (No Devanāgarī for 1.112.18 — the blockquote above repeats verse 16; no gloss is invented.)
 
@@ -219,7 +219,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Translation:** Never would I act otherwise, even at the dissolution of the worlds, nor for the sake of immortality, nor for the wealth of the three worlds!”
 
-**What happens:** Never would I act otherwise, even at the dissolution of the worlds, nor for the sake of immortality, nor for the wealth of the three worlds!”
+**What happens:** 'Not at world-dissolution, not for deathlessness, not for the three worlds' wealth would I act otherwise!'
 
 **Word-by-word:** (No Devanāgarī for 1.112.19 — the blockquote above repeats verse 16; no gloss is invented.)
 
@@ -227,7 +227,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Translation:** Addressed thus by her son of immense strength and fiery energy, Mother Satyavatī then spoke again to Bhīṣma:
 
-**What happens:** Addressed thus by her son of immense strength and fiery energy, Mother Satyavatī then spoke again to Bhīṣma:
+**What happens:** Addressed thus by her son of immense strength and fiery energy, Mother Satyavatī then speaks again to Bhīṣma:
 
 **Word-by-word:** (No Devanāgarī for 1.112.20 — the blockquote above repeats verse 16; no gloss is invented.)
 
@@ -290,3 +290,4 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 - 1.112.16 (earth abandon fragrance, water taste) ↔ 1.112.18 (Vṛtra-slayer abandon valor, Dharma-king dharma) — element-liturgy and god-liturgy framing the refusal, within-range.
 
 
+Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.

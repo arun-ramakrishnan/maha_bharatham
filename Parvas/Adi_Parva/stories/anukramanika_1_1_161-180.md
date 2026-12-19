@@ -42,7 +42,7 @@ sources:
 
 **Translation:** "He [Dhṛtarāṣṭra] was not overly pleased at heart, and he indulged the disputes; he tolerated the evil courses beginning with the dice and the various others."
 
-**What happens:** He was not overly pleased at heart, and he indulged the disputes; he tolerated the evil courses beginning with the dice and the various others.
+**What happens:** Dhṛtarāṣṭra's heart is not truly glad: he lets the quarrels run their course and swallows even the early wickedness that starts with the dice board.
 
 **Word-by-word:** न (indecl. — not) · अतिप्रीतमनाः (nom. sg. m. — with a mind not very pleased: अति very + प्रीत pleased + मनस् mind) · च (indecl. — and) · आसीत् (imperfect 3 sg. of √अस् — he was) · विवादान् (acc. pl. m. — disputes) · च (indecl. — and) · अन्वमोदत (imperfect 3 sg. middle of अनु + √मुद् — approved) · द्यूतादीन् (printed द्यतादीन्; acc. pl. m. — those beginning with dice: द्यूत dice + आदि beginning with) · अनयान् (acc. pl. m. — calamities) · अन्यान् (printed अन्योरान्; acc. pl. m. — others) · विविधान् (acc. pl. m. — various) · च (indecl. — and) · अपि (indecl. — too) · उपैक्षत (imperfect 3 sg. middle of उप + √ईक्ष् — looked on, tolerated)
 
@@ -78,7 +78,7 @@ sources:
 
 **Translation:** "When the sons of Pāṇḍu stood victorious, hearing that great unpleasantness, and knowing the counsel of Duryodhana, of Karṇa, and of Śakuni, [he lamented]."
 
-**What happens:** When the sons of Pāṇḍu stood victorious, hearing that very great unpleasantness, and knowing the counsel of Duryodhana, Karṇa, and Śakuni, he lamented.
+**What happens:** News of Pāṇḍu's sons standing triumphant stings him, because he already knows exactly what Duryodhana, Karṇa, and Śakuni have been counselling behind the throne — so he laments.
 
 **Word-by-word:** जयत्सु (loc. pl. m. of pres. part. √जि — while they were winning) · पाण्डुपुत्रेषु (loc. pl. m. — the sons of Pāṇḍu: पाण्डु + पुत्र) · श्रुत्वा (printed श्रत्वा; gerund of √श्रु — having heard) · सुमहत् (acc. sg. n. — very great) · अप्रियम् (acc. sg. n. — unpleasant thing) · दुर्योधनमतम् (acc. sg. n. — Duryodhana's mind: दुर्योधन + मत) · ज्ञात्वा (gerund of √ज्ञा — having known) · कर्णस्य (gen. sg. m. — of Karṇa) · शकुनेः (gen. sg. m. — of Śakuni) · तथा (indecl. — likewise)
 
@@ -96,7 +96,7 @@ sources:
 
 **Translation:** "Dhṛtarāṣṭra, having brooded long, spoke this speech to Sañjaya: 'Listen, Sañjaya, to all of mine; you must not take it ill.'"
 
-**What happens:** Dhṛtarāṣṭra, having brooded long, spoke this speech to Sañjaya: "Listen, Sañjaya, to all of mine; you must not take it ill."
+**What happens:** After long brooding the blind king finally breaks silence and addresses his charioteer-reporter Sañjaya, asking him to hear the whole of it without taking offence.
 
 **Word-by-word:** धृतराष्ट्रः (printed धृतराष्ट्रश्; nom. sg. m. — Dhṛtarāṣṭra) · चिरम् (printed शचिं; indecl. — long) · ध्यात्वा (gerund of √ध्यै — having pondered) · संजयम् (acc. sg. m. — Sañjaya) · वाक्यम् (acc. sg. n. — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · शृणु (imper. 2 sg. of √श्रु — listen) · संजय (voc. sg. m. — O Sañjaya) · सर्वम् (acc. sg. n. — all) · मे (gen. sg. of अहम् — my) · न (indecl. — not) · च (indecl. — and) · असूयितुम् (inf. of √असूय — to resent) · अर्हसि (printed हसि; pres. 2 sg. of √अर्ह — you ought)
 
@@ -131,7 +131,7 @@ sources:
 
 **Translation:** "I make no distinction between my own sons and the sons of Pāṇḍu; but my sons, devoted to wrath, grudge me, the aged one."
 
-**What happens:** I make no distinction between my own sons and the sons of Pāṇḍu; but my sons, devoted to wrath, grudge me, the aged one.
+**What happens:** The old king protests his impartiality — Pāṇḍu's boys and his own are one to him — yet he adds the bitter twist: his wrathful sons resent even him.
 
 **Word-by-word:** न (indecl. — not) · मे (gen. sg. of अहम् — my) · विशेषः (nom. sg. m. — distinction) · पुत्रेषु (loc. pl. m. — among sons) · स्वेषु (loc. pl. m. — my own) · पाण्डुसुतेषु (loc. pl. m. — among the sons of Pāṇḍu: पाण्डु + सुत) · वा (indecl. — or) · वृद्धम् (printed वृ्द्धं; acc. sg. m. — old) · माम् (acc. sg. of अहम् — me) · अभ्यसूयन्ति (pres. 3 pl. of अभि + √असूय — resent) · पुत्राः (nom. pl. m. — sons) · मन्युपरायणाः (nom. pl. m. — given over to wrath: मन्यु wrath + परायण devoted)
 
@@ -202,7 +202,7 @@ sources:
 
 **Translation:** "Together with the king of Gandhāra [Śakuni], he counseled the deceitful dice game; whatever was known by me there, how it was — hear that, Sañjaya."
 
-**What happens:** Together with the king of Gandhāra, he counseled the deceitful dice game; whatever was known by me there, and how it was — hear that, Sañjaya.
+**What happens:** He asks Sañjaya to listen to his own insider account: how, alongside the Gandhāra king Śakuni, he himself promoted the fraudulent match, and exactly what he knew as it unfolded.
 
 **Word-by-word:** गान्धारराजसहितः (nom. sg. m. — together with the king of Gandhāra: गान्धार + राज + सहित) · छद्मद्यूतम् (acc. sg. n. — the dice-game in disguise: छद्म disguise + द्यूत dice) · अमन्त्रयत (imperfect 3 sg. middle of √मन्त्र् — plotted) · तत्र (indecl. — there) · यत् यत् (indecl. — whatever) · यथा (indecl. — how) · ज्ञातम् (pp. nom. sg. n. of √ज्ञा — known) · मया (instr. sg. of अहम् — by me) · संजय (voc. sg. m. — O Sañjaya) · तत् (acc. sg. n. of तद् — that) · शृणु (printed शणु; imper. 2 sg. of √श्रु — hear)
 
@@ -273,7 +273,7 @@ sources:
 
 **Translation:** "When I heard that the King of the Gods, raining [weapons], was checked by Arjuna with divine arrows, and that Agni was likewise satisfied at Khāṇḍava — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the King of the Gods, raining weapons, was checked by Arjuna with divine arrows, and that Agni was likewise satisfied at Khāṇḍava — then I did not hope for victory, Sañjaya.
+**What happens:** News that the storm-lord Indra, raining down missiles, was held off by Arjuna's celestial arrows while fire-god Agni at Khāṇḍava reached satiety destroyed any hope Sañjaya's king had nursed of victory.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · देवराजम् (acc. sg. m. — the king of the gods: देव + राज) · प्रवृष्टम् (pp. acc. sg. m. of प्र + √वृष् — raining) · शरैः (instr. pl. m. — with arrows) · दिव्यैः (instr. pl. m. — celestial) · वारितम् (pp. acc. sg. m. of √वृ — checked) · च (indecl. — and) · अर्जुनेन (instr. sg. m. — by Arjuna) · अग्निम् (acc. sg. m. — Agni) · तथा (indecl. — likewise) · तर्पितम् (pp. acc. sg. m. causative of √तृप् — gratified) · खाण्डवे (loc. sg. n. — in the Khāṇḍava forest) · च (indecl. — and) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -291,7 +291,7 @@ sources:
 
 **Translation:** "When I heard that the five Pārthas, together with Kuntī, were freed from the lac-house, and that Vidura was connected to them for the achievement of their purpose — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the five Pārthas, together with Kuntī, were freed from the lac-house, and that Vidura was connected to them for the achievement of their purpose — then I did not hope for victory, Sañjaya.
+**What happens:** Learning that Kuntī and her five sons had escaped burning in the lacquer house, and that Vidura stood secretly behind their deliverance, the king likewise abandons hope.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · जातुषात् (abl. sg. n. — from the lac [-house]: जातुष lac) · गृहात् (printed हेस्मनस्; abl. sg. n. — from the house) · मुक्तान् (pp. acc. pl. m. of √मुच् — released) · पार्थान् (acc. pl. m. — the Pārthas) · पञ्च (num. — five) · कुन्त्या (instr. sg. f. — with Kuntī) · समेतान् (pp. acc. pl. m. of सम् + आ + √इ — joined) · युक्तम् (pp. acc. sg. m. of √युज् — attached) · च (indecl. — and) · एषाम् (gen. pl. m. — of them) · विदुरम् (acc. sg. m. — Vidura) · स्वार्थसिद्धये (printed सिन्द्धय; dat. sg. f. — for the accomplishment of their ends: स्व own + अर्थ aim + सिद्धि accomplishment) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -309,7 +309,7 @@ sources:
 
 **Translation:** "When I heard that Draupadī, in the middle of the arena, was won by Arjuna after piercing the target, and that the brave Pāñcālas and the Pāṇḍaveyas were united — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Draupadī, in the middle of the arena, was won by Arjuna after piercing the target, and that the brave Pāñcālas and the Pāṇḍaveyas were united — then I did not hope for victory, Sañjaya.
+**What happens:** The svayamvara triumph — Draupadī won by Arjuna's target-piercing shot, with Pāñcālas and Pāṇḍava kin united by it — is another report that leaves the king hopeless.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (printed अश्रीषं; aorist 1 sg. of √श्रु — I heard) · द्रौपदीम् (acc. sg. f. — Draupadī) · रङ्गमध्ये (loc. sg. n. — in the midst of the arena: रङ्ग arena + मध्य midst) · लक्ष्यम् (acc. sg. n. — the target) · भित्त्वा (gerund of √भिद् — having pierced) · निर्जिताम् (pp. acc. sg. f. of निस् + √जि — won) · अर्जुनेन (instr. sg. m. — by Arjuna) · शूरान् (acc. pl. m. — the brave) · पञ्चालान् (acc. pl. m. — the Pāñcālas) · पाण्डवेयान् (printed पाण्डवेयांश्; acc. pl. m. — the Pāṇḍava kinsmen) · च (indecl. — and) · युक्तान् (pp. acc. pl. m. of √युज् — joined) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -326,7 +326,7 @@ sources:
 
 **Translation:** "When I heard that Jarāsandha, foremost of the Magadhas, blazing amidst the Kṣatriyas, was slain by Bhīmasena with his two arms, having gone [there] — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Jarāsandha, foremost of the Magadhas, blazing amidst the Kṣatriyas, was slain by Bhīmasena with his two arms, having gone there — then I did not hope for victory, Sañjaya.
+**What happens:** Even Jarāsandha, Magadha's blazing foremost king, slain bare-armed by Bhīmasena on his own ground, counts for him as proof the cause is lost.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · मागधानाम् (gen. pl. m. — of the Magadhas) · वरिष्ठम् (acc. sg. m. — the foremost) · जरासन्धम् (acc. sg. m. — Jarāsandha) · क्षत्रमध्ये (loc. sg. n. — in the midst of the Kṣatriyas: क्षत्र + मध्य) · ज्वलन्तम् (acc. sg. m. of pres. part. √ज्वल् — blazing) · दोर्भ्याम् (instr. du. f. of दोस् — by the two arms) · हतम् (pp. acc. sg. m. of √हन् — slain) · भीमसेनेन (instr. sg. m. — by Bhīmasena) · गत्वा (gerund of √गम् — having gone) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -362,7 +362,7 @@ sources:
 
 **Translation:** "When I heard that Draupadī, throat choked with tears, grieving, in a single garment, menstruous, having a lord yet as if lordless, was led into the assembly — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Draupadī, throat choked with tears, grieving, in a single garment, menstruous, having a lord yet as if lordless, was led into the assembly — then I did not hope for victory, Sañjaya.
+**What happens:** Dragged weeping into the hall — throat tight with tears, clad in one garment, ritually unclean yet treated as a slave though her lords live — Draupadī's humiliation seals his despair.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (printed अश्रीषं; aorist 1 sg. of √श्रु — I heard) · द्रौपदीम् (acc. sg. f. — Draupadī) · अश्रुकण्ठीम् (acc. sg. f. — with throat choked by tears: अश्रु tear + कण्ठी having a throat) · सभाम् (acc. sg. f. — to the hall) · नीताम् (pp. acc. sg. f. of √नी — led) · दुःखिताम् (acc. sg. f. — distressed) · एकवस्राम् (acc. sg. f. — having a single garment: एक one + वस्र garment) · रजस्वलाम् (acc. sg. f. — menstruous) · नाथवतीम् (acc. sg. f. — having a lord: नाथ lord + वती possessing) · अनाथवत् (indecl. — like one without a lord: अनाथ lordless + वत् like) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -380,7 +380,7 @@ sources:
 
 **Translation:** "When I heard that the dull-witted gambler Duḥśāsana flung the heap of garments there and did not reach the end — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the dull-witted gambler Duḥśāsana flung the heap of garments there and did not reach the end — then I did not hope for victory, Sañjaya.
+**What happens:** At the last, word that the slow-witted gambler Duḥśāsana tore at an endless heap of cloth without reaching its end confirms to the king that victory is unthinkable.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · वाससाम् (gen. pl. n. — of garments) · तत्र (indecl. — there) · राशिम् (acc. sg. m. — the heap) · समाक्षिपत् (imperfect 3 sg. of सम् + आ + √क्षिप् — flung) · कितवः (nom. sg. m. — the gambler) · मन्दबुद्धिः (nom. sg. m. — dull-witted: मन्द dull + बुद्धि intellect) · दुःशासनः (nom. sg. m. — Duḥśāsana) · गतवान् (periphrastic perfect nom. sg. m. of √गम् — went) · न (indecl. — not) · एवम् (indecl. — thus) · च (indecl. — and) · अन्तम् (acc. sg. m. — the end) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -443,5 +443,7 @@ The chosen blows are the epic's great turning points: the svayamvara, the abduct
 ---
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Verses 161–162, 163–165, 166–170, 171–175, 176–177, 179–180 were concatenated in the DB (OCR marker-loss on pages 68–74); 178 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0066-0080.txt pages 68/70/72/74). English from md spreads 33–36. BORI CE tags per the edition's apparatus (see header).

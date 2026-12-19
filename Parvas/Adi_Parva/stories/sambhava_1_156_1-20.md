@@ -71,6 +71,10 @@ Duryodhana's joy at the departure (1.156.1) crystallizes into a resolution taken
 
 **Significance:** These verses convert Kaṇika's abstract doctrine of the whetted razor (1.153.111) into personnel and pretext: the doctrine named no agent and no instrument; this block names Śakuni, Karṇa, Purocana, hemp, lac, and clay. The claim "the earth is mine" (1.156.4) is the plot's whole ideology in one line — ownership asserted as prior fact, with murder merely the paperwork.
 
+**Imagery, sound & craft:** Frame-verse first: lawful dispatch registers as 'pure joy' to Duryodhana — feeling before mechanism.
+**The human moment:** Three architects seal privacy with a ritual right-hand grasp — conspiracy performed like rite.
+
+
 ## 1.156.5–8 — The Trusted Agent Dispatched [Saṃbhavaparva]
 
 Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of rivals (1.156.6); the pretext — the Pāṇḍavas' own lawful journey — is recited (1.156.7); and the dispatch order goes out for that very day (1.156.8).
@@ -106,6 +110,11 @@ Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of 
 **What happens:** The first concrete order: same-day departure by the fast mule-chariot, so that the house is ready before the guests arrive.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — that) · त्वम् (nom. sg. of त्वद् — you) · रासभयुक्तेन (instr. sg. m. of रासभयुक्त — yoked to mules) · स्यन्दनेन (instr. sg. m. of स्यन्दन — in a swift chariot) · आशुगामिना (instr. sg. m. of आशुगामिन् — swift-going) · वारणावतम् (acc. sg. n. of वारणावत — to Vāraṇāvata) · अद्य (indecl. — this very day) · एव (indecl. — very) · यथा (indecl. — so that) · यासि (pres. 2 sg. of √या — go) · तथा (indecl. — so) · कुरु (imperative 2 sg. of √कृ — arrange it)
+
+**Imagery, sound & craft:** Two operative verbs: guard the counsel, uproot the rivals — obedience as violent gardening.
+**The human moment:** 'Most trusted ally' spoken aloud as the fast mule-chariot leaves the same day: trust spent as asset.
+**Significance:** Pretext recited as fact (lawful festival travel) builds the cover story before the house.
+
 
 ## 1.156.9–13 — The Anatomy of the Trap [Saṃbhavaparva]
 
@@ -151,6 +160,11 @@ Five verses of pure construction manual: the site and shell (1.156.9), the incen
 
 **Word-by-word:** लाक्षाशणमधूच्छिष्टवेष्टितानि (acc. pl. n. of लाक्षाशणमधूच्छिष्टवेष्टित — wrapped in lac, hemp, and beeswax) · मृदा (instr. sg. f. of मृद् — with clay too) · अपि (indecl. — too) · च (indecl. — and) · लेपयित्वा (gerund of √लिप् — having plastered) · गुरूणि (acc. pl. n. of गुरु — the heavy ones) · आशु (indecl. — swiftly) · दारुयन्त्राणि (acc. pl. n. of दारुयन्त्र — the wooden apparatus) · दापय (imperative 2 sg. of √आपा — have set in place)
 
+**Imagery, sound & craft:** Architecture as charge: four-winged house on the city's edge stuffed with hemp, resin, beeswax, ghee, oil, fat, lac; plaster weaponized, members wrapped and hidden everywhere.
+**The human moment:** Even the walls are fuel: comfort inventorying a cremation.
+**Significance:** Each substance listed twice — as material and as hidden weapon: specification as horror.
+
+
 ## 1.156.14–17 — Camouflage and Hospitality [Saṃbhavaparva]
 
 The camouflage clause (1.156.14), the welcome (1.156.15), the comforts calibrated for the king's eyes (1.156.16), and the standing order of complete trust until the appointed time (1.156.17).
@@ -187,6 +201,11 @@ The camouflage clause (1.156.14), the welcome (1.156.15), the comforts calibrate
 
 **Word-by-word:** यथा (indecl. — so that) · च (indecl. — and) · तत् (acc. sg. n. of तद् — it) · न (indecl. — do not) · जानन्ति (pres. 3 pl. of √ज्ञा — know it) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. of वारणावत — of Vāraṇāvata) · यथा (indecl. — so that they) · रमेरन् (optative 3 pl. of √रम् — take delight) · विस्रब्धाः (pp. nom. pl. m. of विस्रब्ध — fully trusting) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. of वारणावत — of Vāraṇāvata) · तथा (indecl. — thus) · सर्वम् (acc. sg. n. of सर्व — everything) · विधातव्यम् (nom. sg. n. of विधातव्य — must be arranged) · यावत् (indecl. — until) · कालस्य (gen. sg. m. of काल — of the appointed time) · पर्ययः (nom. sg. m. of पर्यय — arrives)
 
+**Imagery, sound & craft:** Perceptual constraint governs engineering: the house must read innocent 'even to victims who examine it.'
+**The human moment:** Maximal honors scripted, Kuntī lodged inside the trap with the household — the honored guest in the fire's mouth.
+**Significance:** Luxury budget calibrated to satisfy Dhṛtarāṣṭra: perception managed until the chosen moment.
+
+
 ## 1.156.18–20 — The Doorway and the Pledge [Saṃbhavaparva]
 
 The kill clause fires the house from its door (1.156.18); the alibi is pre-written (1.156.19); Purocana says "so be it" and departs (1.156.20).
@@ -220,6 +239,10 @@ The kill clause fires the house from its door (1.156.18); the alibi is pre-writt
 **Human moment:** Purocana's "tathā" (1.156.20). The same syllable Yudhiṣṭhira used, eyes open, to accept the invitation (1.155.14) is now spoken by the agent accepting the murder contract. Two "so be it"s — victim's and instrument's — frame the trap on either side, each speaker consenting to a script written by Duryodhana.
 
 **Significance:** These verses are the operational core of the jatu-gṛha arc: every later detail — the honored reception, the disguised escape, the world's mourning — is either an execution of or a reaction to the clauses laid down here (reception 1.156.15, camouflage 1.156.14, alibi 1.156.19). The block's most terrible sentence is its most administrative: "arrange everything thus until the appointed time arrives" (1.156.17), where murder is made a matter of schedule rather than passion.
+
+**Imagery, sound & craft:** Doorway fixed as strike point — the single exit — with the accidental-fire alibi composed before any fire exists.
+**The human moment:** Purocana's tathā, 'so be it,' closes the contract; same chariot, same day.
+
 
 ## Story Analysis
 
@@ -266,3 +289,4 @@ The Kumbhakonam (Southern) text carries a BORI CE placard at 1.156.2 ([BORI CE 1
 **Embedding-confirmed resonances:** the mule-chariot formula "रासभयुक्तेन स्यन्दनेनाशुगामिना" confirms an in-range frame pair (1.156.8 command ↔ 1.156.20 compliance, sim 0.757 / lex rrf 0.0282) — recorded as structure, not cross-reference; "दग्धानेवं स्वके गेहे दाहिताः पाण्डवा इति" (burned in their own house) resonates with the arc's own future: 1.162.22 (Dhṛtarāṣṭra offers water libations for the "burned" sons of Pāṇḍu — the alibi of 1.156.19 believed by the world), 1.161.12 (torch-lit search for the escaped Pāṇḍavas), 1.182.2 (retrospective frame: "the Dhārtarāṣṭras with ministers took counsel for the destruction of the Pāṇḍavas"), 1.220.8 (the later engineered-perception stratagem echo), 1.136.33 (the earlier libation-consolation formula); the incendiary-materials probe ("शणसर्जरसादीनि") found none beyond generic fire-imagery fillers.
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
 Fix pass (2026-12-14, judge-A findings): v2 was silent — the extract's v2 slice carries the verse-initial pāda `ततः सुबलपुत्रश्च कर्णदुर्योधनावपि।` while the store cell (store156.txt, cell 1.156.2-2) holds only the closing couplet; the blockquote already quoted the store cell verbatim (store-preferred convention) and the extract/store divergence is now disclosed in the Recension Note. No Sanskrit text was changed.
+Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.

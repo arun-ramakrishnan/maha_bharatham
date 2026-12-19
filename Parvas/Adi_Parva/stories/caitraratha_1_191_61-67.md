@@ -59,6 +59,9 @@ Viśvāmitra's shame and his verdict (1.191.61–63).
 
 **Word-by-word:** बलाबले (loc./acc. dual n. — strength and weakness) · विनिश्चित्य (gerund of वि + निस् + √चि — having determined) · तपः (nom./acc. sg. n. — austerity) · एव (indecl. — alone) · परम् (nom./acc. sg. n. — supreme) · बलम् (nom./acc. sg. n. — strength)
 
+**Imagery, sound & craft:** Shame is rendered as speechlessness: the king who lectured on strength 'utters not a word' — the routed army and the silenced tongue mirror each other.
+**The human moment:** Addressed by the sage he came to rob, Viśvāmitra stands overwhelmed and mute: the conqueror of kings cannot find a sentence for his defeat.
+**Significance:** 'Fie upon Kṣatriya strength' spoken by a Kṣatriya is the arc's verdict passing its own sentence: the ranking of strengths is pronounced by the defeated party himself.
 ## 1.191.64–67 — Renunciation; Attainment of Brahminhood [Caitrarathaparva]
 
 Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
@@ -93,11 +96,14 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **Translation:** "Thus that royal sage of such prowess became a Brahmin-sage."
 
-**What happens:** Thus that royal sage of such prowess became a Brahmin-sage.
+**What happens:** The closing verdict of the arc: the king who commanded an army ends reborn in function as a Brahmin-sage.
 
 **Word-by-word:** एवंवीर्यः (nom. sg. m. — of such valor: एवम् thus + वीर्य valor) · तु (indecl. — indeed) · राजर्षिः (nom. sg. m. — royal sage: राजन् king + ऋषि sage) · विप्रर्षिः (printed विप्रषिः, read विप्रर्षिः — nom. sg. m. — brahmin sage: विप्र brahmin + ऋषि sage) · संबभूव (perfect 3 sg. of सम् + √भू — became) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The block's arc is a conversion narrative: shame (61) → verdict (62–63) → renunciation (64–65) → transformation (66–67). The king who called Brahmins weak (1.191.23) becomes one, and drinks Soma with Indra — the ultimate Brahminical privilege.
+
+**The human moment:** Renunciation is staged as an exchange of garments: kingdom and majesty cast behind, austerity taken up — ambition is swapped like clothing.
+**Significance:** That the beaten king, pervading the worlds with radiance, drinks Soma with Indra closes the conversion without remainder: the energy that scattered the army is re-aimed, not extinguished.
 
 ## Story Analysis
 
@@ -138,6 +144,8 @@ The Vāsiṣṭha Ākhyāna is complete. The Gandharva's tale has served its pur
 Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR artifacts included (e.g. भीडाढ्यो for bhītādhya? at 1.191.61, नि्िण्णो at 1.191.62, विप्रषिः for viprarṣiḥ at 1.191.67). No correction is applied inside quotes. KM page-boundary contamination: store191 cell for 1.191.66 carries a _†_ marker appending 1.191.67's text. Additionally, store191 cell for 1.191.62 carries only the second half of the verse's Devanāgarī, while its English gloss includes the opening clause. Both are disclosed above; verses quoted separately. No BORI divergence placards in this slice (Kumbhakonam Vulgate only / unmarked). No missing_sk in this range (1.191.61–67 all have store cells).
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.191.61–67)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 - Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
 - Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].

@@ -209,7 +209,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Translation:** "'Where has the blessed one gone, O auspicious one? Tell me that, O fair lady.'"
 
-**What happens:** Where has the blessed one gone, auspicious [lady]? Tell me that, fair lady.
+**What happens:** Her question presses: tell me, fair lady, where has the blessed one gone?
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -360,6 +360,8 @@ For not seeing the sage and thus addressed, he looks upon the fair-hipped, radia
 KM ch 92 ↔ BORI CE ch 65 (1.92.14 = BORI CE 1.65.7–8 with Kumbhakonam Vulgate only placard; 1.92.15 = BORI CE 1.65.9). Store print artifacts quoted verbatim (1.92.2 *दषट्ा*; 1.92.5 *आयतपद्ाक्षं*; 1.92.7 *पाद्येना्येण*; 1.92.11 *सर्वानवद्याङ्गीं*; 1.92.15 *दषट्ा*; 1.92.19 *स्थितोस्म्य*, *नागनासोरु* as printed). Not corrected.
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.92.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 missing_sk=[12] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[12] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 

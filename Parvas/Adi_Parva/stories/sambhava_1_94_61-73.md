@@ -119,7 +119,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **Translation:** "shall roll forever unobstructed, for he will be a universal emperor! I am indeed already pleased with him for your sake, O radiant beauty."
 
-**What happens:** shall roll forever unobstructed, for he will be a universal emperor! I am indeed already pleased with him for your sake, O radiant beauty.
+**What happens:** 'Unimpeded forever his course shall roll — emperor universal, indeed, he shall be! Pleased already am I with him, radiant beauty, for your sake.'
 
 **Word-by-word:** भविष्यति (fut. 3 sg. of √भू — will be) · अप्रतिहतम् (nom. sg. n. — unobstructed: अ + प्रतिहत) · सततम् (indecl. — always) · चक्रवर्तिनः (gen. sg. m. — of the wheel-roller/emperor: चक्र + वर्तिन्) · प्रसन्नः (pp. nom. sg. m. of प्र + √सद् — pleased) · एव (indecl. — indeed) · तस्य (gen. sg. m. of तद् — with him) · अहम् (nom. sg. of अस्मद् — I) · त्वत्कृते (indecl. — for your sake: त्वत् + कृते) · वरवर्णिनि (voc. sg. f. — O fair-complexioned one: वर + वर्णिनी)
 
@@ -169,7 +169,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **Translation:** "Vaiśampāyana said: Having spoken thus and reflected deeply in her noble mind, she chose steadfastness in dharma and unshakable security in kingship"
 
-**What happens:** Vaiśampāyana said: having spoken thus and reflected deeply in her noble mind, she chose steadfastness in dharma and unshakable security in kingship
+**What happens:** Vaiśampāyana: thus having spoken, in noble mind deeply reflecting, dharma-steadfastness she chooses, kingship-in unshakable security.
 
 **Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · मनसा (instr. sg. n. of मनस् — in mind) · प्रणिधाय (gerund of प्र + नि + √धा — reflecting) · मनस्विनी (nom. sg. f. — noble lady) · ततः (indecl. — then) · धर्मिष्ठताम् (acc. sg. f. — steadfastness in dharma) · वव्रे (printed वन्ने, read वव्रे; perf. 3 sg. middle of √वृ — chose) · राज्ये (loc. sg. n. — in kingship) · च (indecl. — and) · अस्खलनम् (printed चास्खलनं, read च अस्खलनम्; acc. sg. n. — unstumbling: अ + स्खलन) · तथा (indecl. — likewise)
 
@@ -219,7 +219,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **Translation:** "Kaṇva said: “From this day onward you are the queen of the great-souled Duṣyanta; uphold faithfully the conduct of devoted wives.”"
 
-**What happens:** Kaṇva said: 'From this day onward you are the queen of great-souled Duṣyanta; faithfully uphold the conduct of devoted wives.'
+**What happens:** Kaṇva: 'From today onward — great-souled Duṣyanta's queen you are; devoted wives' conduct uphold faithfully.'
 
 **Word-by-word:** अद्यप्रभृति (indecl. — from today: अद्य + प्रभृति) · देवी (nom. sg. f. — queen/goddess) · त्वम् (nom. sg. of त्वद् — you) · दुष्यन्तस्य (gen. sg. m. — of Duṣyanta) · महात्मनः (gen. sg. m. — of the great-souled) · पतिव्रतानाम् (printed पतिब्रतानां, read पतिव्रतानाम्; gen. pl. f. — of devoted wives: पति + व्रत) · या (nom. sg. f. of यद् — which) · वृत्तिः (nom. sg. f. — conduct) · ताम् (acc. sg. f. of तद् — that) · वृत्तिम् (acc. sg. f. — conduct) · अनुपालय (imper. 2 sg. of अनु + √पाल् — keep faithfully)
 
@@ -294,3 +294,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.94.65 (enjoy the whole ocean-rimmed earth) ↔ 1.65.13: the Kṣatriya order ruling the ocean-bordered earth — the son's prophesied extent matches the order's remembered extent.
 
 Bulk judge (2026-12-13, §8.2): PASS with nits — stale STOP-held production notes updated to past tense.
+Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens lines into distinct restatements.

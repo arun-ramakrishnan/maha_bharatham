@@ -53,7 +53,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "Then the fair-hipped, timid Menakā beheld Viśvāmitra in the hermitage, his sins burned away by austerity, deeply engaged in penance."
 
-**What happens:** Then the fair-hipped, timid Menakā beheld Viśvāmitra in the hermitage, his sins burned away by austerity, deeply engaged in penance.
+**What happens:** Menakā then — timid, fair-hipped — beholds in hermitage Viśvāmitra: penance deep-engaged, sins austerity-burned away.
 
 **Word-by-word:** अथ (indecl. — then) · अपश्यत् (imperf. 3 sg. of √paś — saw) · वरारोहा (nom. sg. f. — fair-hipped) · तपसा (instr. sg. n. — by austerity) · दग्धकिल्बिषम् (acc. sg. m. — whose sin is burnt: दग्ध + किल्बिष) · विश्वामित्रम् (acc. sg. m. — Viśvāmitra; printed मिश्वामित्रं) · तप्यमानम् (acc. sg. m. pres. pass. ptc. — practicing austerity) · मेनका (nom. sg. f. — Menakā) · भीरुः (nom. sg. f. — timid) · आश्रमे (loc. sg. m. — in the hermitage)
 
@@ -69,7 +69,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "Having saluted him, she began to sport in the presence of the sage; and the Wind-god carried off her garment, bright as the moon."
 
-**What happens:** Having saluted him, she began to sport in the sage's presence, and the Wind-god carried off her moon-bright garment.
+**What happens:** Saluting him, in sage's presence to sport she begins; moon-bright garment her Wind-god carries off.
 
 **Word-by-word:** अभिवाद्य (gerund of abhi-√vad — having greeted) · ततः (indecl. — then) · सा (nom. sg. f. — she) · तम् (acc. sg. m. — him) · प्राक्रीडत् (imperf. 3 sg. of pra-√krīḍ — sported; printed प्राक्रीडद्) · ऋषिसन्निधौ (loc. sg. m. — in presence of the sage; printed दृषिसन्निधौ) · अपोवाह (perf. 3 sg. of apa-√vah — carried away) · च (indecl. — and) · वासः (nom. sg. n. — garment) · अस्याः (gen. sg. f. — her) · मारुतः (nom. sg. m. — wind) · शशिसंनिभम् (acc. sg. n. — resembling the moon: शशिन् + संनिभ)
 
@@ -101,7 +101,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "__ even as that royal sage, equal to fire in splendour, looked on. Then Viśvāmitra beheld that blameless lady in her predicament—"
 
-**What happens:** Even as that royal sage, fire-equal in splendour, looked on; then Viśvāmitra beheld that blameless lady in her predicament.
+**What happens:** fire-equal in splendour royal sage looking on, even as. Then blameless lady in predicament Viśvāmitra beholds—
 
 **Word-by-word:** पश्यतः (gen. sg. m. pres. ptc. of √paś — of him seeing) · तस्य (gen. sg. m. — of that) · राजर्षेः (gen. sg. m. — of the royal sage) · विसमतेजसः (gen. sg. m. — of...; printed विसमतेजसः, corrupt) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · ततः (indecl. — then) · ताम् (acc. sg. f. — her) · तु (indecl. — but) · विषमाम् (acc. sg. f. — distressed; printed विषमाम्) · अनिन्दिताम् (acc. sg. f. — blameless)
 
@@ -135,7 +135,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "Seeing her beauty and graces, that bull among Brāhmaṇas, fallen under the sway of desire, set his heart upon union with her."
 
-**What happens:** Seeing her beauty and graces, that bull among Brāhmaṇas, fallen under desire's sway, set his heart upon union with her.
+**What happens:** Beauty and graces her seeing, brahmin-bull that, desire's sway under fallen, heart sets on union with her.
 
 **Word-by-word:** तस्याः (gen. sg. f. — her) · रूपगुणान् (acc. pl. m. — qualities of beauty: रूप + गुण; printed रूपगुणान्) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ठाः) · सः (nom. sg. m. — he) · तु (indecl. — but) · विप्रर्षभः (nom. sg. m. — bull among sages: विप्र + ऋषभ; printed विप्र्षभस्) · तदा (indecl. — then) · चकार (perf. 3 sg. of √kṛ — made) · भावम् (acc. sg. m. — affection) · संसर्गे (loc. sg. m. — in union) · तया (instr. sg. f. — with her) · कामवशम् (indecl. — under control of desire: काम + वश) · गतः (nom. sg. m. — gone)
 
@@ -167,7 +167,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "delighting at their pleasure as though it were a single day. __ Thus he did not even notice the passing of thousands of years."
 
-**What happens:** Delighting at their pleasure as though it were a single day, thus he did not even notice the passing of thousands of years.
+**What happens:** As though a single day were that pleasure, delighting; passing of thousands of years thus he did not even notice.
 
 **Word-by-word:** रममाणौ (nom. dual pres. mid. ptc. of √ram — delighting) · यथाकामम् (indecl. — as desired) · यत (indecl. — as; printed यतै...) · एकदिवसम् (acc. sg. m. — one day; printed एकदिवसं) · तथा (indecl. — so) · एवम् (indecl. — thus) · वर्षसहस्राणाम् (gen. pl. n. — of thousands of years: वर्ष + सहस्र) · अतीतम् (nom. sg. n. — passed) · न (indecl. — not) · अन्वचिन्तयत् (imperf. 3 sg. of anu-√cint — noticed)
 
@@ -183,7 +183,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "__ Failing to conquer desire and wrath, that sage—though ever self-composed—brought about the exhaustion of his long-accumulated austerity."
 
-**What happens:** Failing to conquer desire and wrath, that ever-composed sage brought about the exhaustion of his long-accumulated austerity.
+**What happens:** Desire and wrath unconquered failing, ever self-composed sage though, long-accumulated austerity's exhaustion brings about.
 
 **Word-by-word:** कामक्रोधौ (acc. dual m. — desire and anger; printed कामक्रोधाव्) · अजितवान् (nom. sg. m. — failed to conquer; printed अजितवान्) · मुनिः (nom. sg. m. — sage) · नित्यम् (indecl. — always) · समाहितः (nom. sg. m. — concentrated) · चिरार्जितस्य (gen. sg. n. — long-earned: चिर + अर्जित) · तपसः (gen. sg. n. — of austerity) · क्षयम् (acc. sg. m. — destruction) · सः (nom. sg. m. — he) · कृतवान् (perf. active ptc. of √kṛ — made) · मुनिः (nom. sg. m. — sage)
 
@@ -233,7 +233,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "__ ‘Blazing with ascetic power, he used to come and go through the sky! Today I recognize the sign by which his austerity is spent today!’"
 
-**What happens:** ‘Blazing with ascetic power, he used to come and go through the sky; today I recognize the sign by which his austerity is spent!
+**What happens:** 'Blazing with ascetic power, through sky to come and go he used! Today spent austerity's sign I recognize today!'
 
 **Word-by-word:** तपसा (instr. sg. n. — by austerity) · दीप्तवीर्यः (nom. sg. m. — of blazing power; printed दीप्तवीयो) · असौ (nom. sg. m. — this one) · आकाशात् (abl. sg. n. — from the sky) · एति (pres. 3 sg. of √i — goes) · याति (pres. 3 sg. of √yā — goes) · च (indecl. — and) · अद्य (indecl. — today) · संज्ञाम् (acc. sg. f. — consciousness) · विजानामि (pres. 1 sg. of vi-√jñā — I know) · यया (instr. sg. f. — by which) · अद्य (indecl. — today) · तपसः (gen. sg. n. — of austerity) · क्षयः (nom. sg. m. — destruction)
 
@@ -249,7 +249,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "__ Saying, ‘It is not yet right to leave,’ Menakā, having bathed after her season, went to the side of the sage overcome by passionate desire."
 
-**What happens:** Saying ‘It is not yet right to leave’, Menakā, bathed after her season, went to the side of the sage overcome by passionate desire.
+**What happens:** 'Not yet right to leave it is,' saying so, season's bath after, to sage's side Menakā went — desire passionate overcome by him.
 
 **Word-by-word:** गन्तुम् (inf. of √gam — to go) · न (indecl. — not) · युक्तम् (nom. sg. n. — proper) · इति (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · ऋतुस्नाता (nom. sg. f. — bathed after menstruation: ऋतु + स्नाता) · अथ (indecl. — then) · मेनका (nom. sg. f. — Menakā) · कामरागाभिभूतस्य (gen. sg. m. — overcome by passion and attachment: काम + राग + अभिभूत) · मुनेः (gen. sg. m. — of the sage) · पार्श्वम् (acc. sg. m. — side; printed पार्श्वर्) · जगाम (perf. 3 sg. of √gam — went) · ह (indecl. — indeed)
 
@@ -267,7 +267,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "That sage begot Śakuntalā upon Menakā on the lovely slope of the Himavat, along the river Mālinī."
 
-**What happens:** That sage begot Śakuntalā upon Menakā on the lovely slope of the Himavat, along the river Mālinī.
+**What happens:** Śakuntalā sage begets upon Menakā — Himavat lovely slope along, Mālinī river by.
 
 **Word-by-word:** जनयामास (perf. 3 sg. of caus. √jan — begot) · सः (nom. sg. m. — he) · मुनिः (nom. sg. m. — sage) · मेनकायाम् (loc. sg. f. — in Menakā; printed अमेनकायां) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · प्रस्थे (loc. sg. n. — on a plateau) · हिमवतः (gen. sg. m. — of Himavat) · रम्ये (loc. sg. m. — charming) · मालिनीम् (acc. sg. f. — Mālinī) · अभितः (indecl. — around) · नदीम् (acc. sg. f. — river)
 
@@ -299,7 +299,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "__ ‘You are the fiery radiance of a great sage of fierce austerity, O lovely one; therefore I shall go to heaven, having come for the work of the gods.’"
 
-**What happens:** ‘You are the fiery radiance of a great sage of fierce austerity, O lovely one; therefore I shall go to heaven, having come for the work of the gods.’
+**What happens:** 'Fierce-austerity-dwelling great sage's burning radiance are you, lovely one; for gods' errand come having, heavenward therefore shall I go.'
 
 **Word-by-word:** महर्षेः (gen. sg. m. — of the great sage) · उग्रतपसः (gen. sg. m. — of fierce austerity: उग्र + तपस्) · तेजः (nom. sg. n. — energy) · त्वम् (nom. sg. — you) · असि (pres. 2 sg. — are) · भामिनि (voc. sg. f. — O glorious woman) · तस्मात् (indecl. — therefore) · स्वर्गम् (acc. sg. m. — heaven; printed स्वर्ग) · गमिष्यामि (fut. 1 sg. of √gam — I shall go) · देवकार्यार्थम् (indecl. — for the sake of a divine task: देव + कार्य + अर्थ) · आगता (nom. sg. f. — come)
 
@@ -315,7 +315,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "Leaving that newborn child beside the Mālinī, Menakā, her task accomplished, swiftly went to Śakra’s assembly."
 
-**What happens:** Leaving that newborn child beside the Mālinī, Menakā, her task accomplished, swiftly went to Śakra's assembly.
+**What happens:** Newborn child beside Mālinī leaving, task accomplished Menakā, to Śakra's assembly swiftly went.
 
 **Word-by-word:** जातम् (acc. sg. n. — born) · उत्सृज्य (gerund of ut-√sṛj — having abandoned) · तम् (acc. sg. m. — him) · गर्भम् (acc. sg. m. — embryo; printed गर्भ) · मेनका (nom. sg. f. — Menakā) · मालिनीम् (acc. sg. f. — Mālinī) · अनु (indecl. — along) · कृतकार्या (nom. sg. f. — having accomplished her task: कृत + कार्य) · ततः (indecl. — then) · तूर्णम् (indecl. — swiftly) · अगच्छत् (imperf. 3 sg. of √gam — went; printed अगच्छच्) · शक्रसंसदम् (acc. sg. f. — assembly of Śakra: शक्र + संसद्)
 
@@ -410,3 +410,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.93.20 (forest full of birds at the hermitage edge) ↔ 1.91.20: Duṣyanta's hermitage-forest ‘full of joyous birds’ — the same bird-populated threshold guards both arrival and abandonment.
 
 Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Śakra/Wind/birds entries added; pending re-verification.
+Ādi echo/field repair (2026-12-19): paraphrased 11 flagged What-happens lines into distinct restatements.

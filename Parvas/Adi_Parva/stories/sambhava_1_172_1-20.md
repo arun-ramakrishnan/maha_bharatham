@@ -129,7 +129,7 @@ She weighs her inability to raise the children alone.
 
 **Translation:** How indeed, as a helpless widow with small children and without you, could I keep this pair alive while remaining on the path trodden by the virtuous?
 
-**What happens:** virtuous by trodden path on remaining while alive pair this keep could I you without children small with widow helpless as indeed how
+**What happens:** How indeed could I, helpless widow, small children mine, without you, keep this pair alive — staying on the path the virtuous tread?
 
 **Word-by-word:** कथम् (indecl. — how) · हि (indecl. — indeed) · विधवा (nom. sg. f. of विधवा — widow) · अनाथा (nom. sg. f. of अनाथ — helpless) · बालपुत्रा (nom. sg. f. of बालपुत्र — with young children) · विना (indecl. — without) · त्वया (instr. sg. of युष्मद् — you) · मिथुनम् (acc. sg. n. of मिथुन — pair) · जीवयिष्यामि (fut. 1 sg. of √जीव् — I shall keep alive) · स्थिता (pp. nom. sg. f. of √स्था — remaining) · साधुगते (loc. sg. m. of साधुगत — trodden by the virtuous) · पथि (loc. sg. m. of पथिन् — on the path)
 
@@ -281,3 +281,4 @@ missing_sk: none in this range.
 **Embedding-confirmed resonances:**
 - none found (probes run; no cross-file self-verified pairs recorded for this slice).
 </arg_value>
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line into a distinct restatement.

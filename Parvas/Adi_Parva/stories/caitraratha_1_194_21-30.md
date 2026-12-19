@@ -35,7 +35,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **Translation:** Cutting down the Bhṛgus even in the womb, they roamed over the entire earth. While the Bhṛgus were thus being exterminated, out of terror
 
-**What happens:** Cutting down the Bhṛgus even in the womb, they roamed over the entire earth. While the Bhṛgus were thus being exterminated, out of terror
+**What happens:** The extermination sweeps the whole earth: Bhṛgu children are cut down before birth by their pursuers, and while that slaughter runs its course, terror drives the survivors to flight.
 
 **Word-by-word:** आगर्भात् (abl. sg. m. — from the womb) · अवकृन्तन्तः (pres. part. nom. pl. m. of अव + √कृत् — cutting down) · चेरुः (perfect 3 pl. of √चर् — ranged) · सर्वाम् (acc. sg. f. — all) · वसुन्धराम् (acc. sg. f. — the earth; printed वसुन्धरां) · ततः (indecl. — then) · उच्छिद्यमानेषु (loc. pl. m. passive pres. part. of उद् + √छिद् — while [they] were being cut off) · भूगुहासु (printed भूगुषु, read भूगुहासु — loc. pl. f. — in the caves of the earth: भू earth + गुहा cave) · एवम् (indecl. — thus) · भयात् (abl. sg. n. — from fear; printed भयात्तदा) · तदा (indecl. — then)
 
@@ -43,7 +43,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **Translation:** the Bhṛgu women fled to the inaccessible Himavat mountain. One among them, out of fear, concealed an embryo of mighty splendour
 
-**What happens:** the Bhṛgu women fled to the inaccessible Himavat mountain. One among them, out of fear, concealed an embryo of mighty splendour
+**What happens:** The Bhṛgu women escape into the unreachable heights of the Himavat; one of them, in her fear, hides a foetus of mighty splendour inside herself.
 
 **Word-by-word:** भूगुहासु (printed भूगुपल्यो, read भूगुहासु — in the earth-caves) · गिरिदुर्गम् (acc. sg. n. — mountain fort: गिरि mountain + दुर्ग fort; printed गिरि दुर्ग) · हिमवन्तम् (acc. sg. m. of हिमवत् — Himavat) · प्रपेदिरे (perfect 3 pl. middle of प्र + √पद् — took refuge in) · तासाम् (gen. pl. f. of तद् — of them) · अन्यतमा (nom. sg. f. — one among them) · गर्भम् (acc. sg. m. — embryo; printed गर्भं) · भयात् (abl. sg. n. — from fear; printed भयाद्दघ्े) · दध्रे (printed दघ्े, read दध्रे — perfect 3 pl. middle of √धा — held, bore) · महौजसम् (acc. sg. m. — of great might: महा great + ओजस् might)
 
@@ -51,7 +51,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **Translation:** within one of her thighs, that lovely-thighed lady, for the continuance of her husband’s line. Discovering that embryo, another brahmin woman, overcome with dread,
 
-**What happens:** within one of her thighs, that lovely-thighed lady, for the continuance of her husband’s line. Discovering that embryo, another brahmin woman, overcome with dread,
+**What happens:** She conceals the embryo in one thigh — the lovely-thighed lady preserving her husband's line — until another Brahmin woman, seized by dread, discovers the secret.
 
 **Word-by-word:** ऊरुणा (instr. sg. m. — with the thigh) · एकेन (instr. sg. m. — one) · वामोरूः (nom./voc. sg. f. — fair-thighed woman: वाम fair + ऊरु thigh) · भर्तुः (gen. sg. m. — of the husband) · कुलविवृद्धये (dat. sg. f. — for the growth of the family: कुल family + विवृद्धि growth) · तम् (acc. sg. m. of तद् — that; printed तं) · गर्भम् (acc. sg. m. — embryo; printed गर्भमुपलभ्याशु) · उपलभ्य (gerund of उप + √लभ् — having obtained) · आशु (indecl. — swiftly) · ब्राह्मणी (nom. sg. f. — Brāhmaṇa woman; printed ब्राह्मण्येका) · एका (nom. sg. f. — one) · भयार्दिता (printed भयार्दिता, nom. sg. f. — afflicted by fear: भय fear + अर्दित afflicted)
 
@@ -59,7 +59,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **Translation:** went swiftly and informed the kṣatriyas in their presence. Thereupon those kṣatriyas set out, intent on slaying that unborn child.
 
-**What happens:** went swiftly and informed the kṣatriyas in their presence. Thereupon those kṣatriyas set out, intent on slaying that unborn child.
+**What happens:** That discoverer hurries straight to the Kṣatriyas and reports in their presence; at once the warriors set out resolved to kill the child before it is born.
 
 **Word-by-word:** गत्वा (gerund of √गम् — having gone; printed गत्वा) · वै (indecl. — indeed) · कथयामास (periphrastic perfect 3 sg. of √कथ् — told) · क्षत्रियाणाम् (gen. pl. m. — of the Kṣatriyas) · उपह्वरे (loc. sg. m./n. — in the presence, near) · ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · जग्मुः (perfect 3 pl. of √गम् — went) · तम् (acc. sg. m. of तद् — that; printed तं) · गर्भम् (acc. sg. m. — embryo; printed गर्भं) · हन्तुम् (infinitive of √हन् — to kill) · उद्यताः (pp. nom. pl. m. of उद् + √यम् — intent, prepared)
 
@@ -77,7 +77,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **Translation:** They beheld the brahmin woman blazing with her own splendour; and just then that embryo split open her thigh and emerged.
 
-**What happens:** They beheld the brahmin woman blazing with her own splendour; and just then that embryo split open her thigh and emerged.
+**What happens:** They find the Brahmin woman radiant with her own blaze — and at that very moment the hidden embryo tears her thigh open and comes forth.
 
 **Word-by-word:** ददृशुः (perfect 3 pl. of √दृश् — saw; printed ददृशुर्नराह्मणीं) · ब्राह्मणीम् (printed नराह्मणीं, read ब्राह्मणीम् — acc. sg. f. — the Brāhmaṇa woman) · ते (nom. pl. m. of तद् — those) · अथ (indecl. — then; printed तेऽथ) · दीप्यमानाम् (passive pres. part. acc. sg. f. of √दीप् — blazing) · स्वतेजसा (instr. sg. n. — with her own fiery energy: स्व own + तेजस् energy) · अथ (indecl. — then) · गर्भः (nom. sg. m. — embryo) · सः (nom. sg. m. of तद् — that) · भित्त्वा (gerund of √भिद् — having split) · ऊरुम् (acc. sg. m. — thigh; printed ऊरं) · ब्राह्मण्याः (gen. sg. f. — of the Brāhmaṇa woman) · निर्जगाम (perfect 3 sg. of निर् + √गम् — came forth) · ह (indecl. — indeed)
 
@@ -85,7 +85,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **Translation:** Stealing away the eyesight of the kṣatriyas like the midday sun, he emerged; deprived of vision, they wandered helplessly through the mountain passes.
 
-**What happens:** Stealing away the eyesight of the kṣatriyas like the midday sun, he emerged; deprived of vision, they wandered helplessly through the mountain passes.
+**What happens:** His emergence steals the Kṣatriyas' sight as noon sun does; blinded, they grope helplessly through the mountain passes.
 
 **Word-by-word:** मुष्णन् (pres. part. nom. sg. m. of √मुष् — stealing) · दृष्टीः (acc. pl. f. — sights, eyes) · क्षत्रियाणाम् (gen. pl. m. — of the Kṣatriyas) · मध्ये (printed मध्याह्, read मध्ये — indecl. — in the midst) · इव (indecl. — like) · भास्करः (nom. sg. m. — the sun) · ततः (indecl. — then) · चक्षुर्विहीनाः (nom. pl. m. — deprived of sight: चक्षुस् sight + विहीन deprived) · ते (nom. pl. m. of तद् — they) · गिरिदुर्गेषु (loc. pl. n. — in mountain forts: गिरि mountain + दुर्ग fort) · बभ्रमुः (perfect 3 pl. of √भ्रम् — wandered)
 
@@ -93,7 +93,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **Translation:** Their purpose foiled and struck with terror, those kṣatriyas then sought refuge with that blameless brahmin woman for the restoration of their sight.
 
-**What happens:** Their purpose foiled and struck with terror, those kṣatriyas then sought refuge with that blameless brahmin woman for the restoration of their sight.
+**What happens:** Foiled in their killing purpose and terrified, the Kṣatriyas now beg that same blameless Brahmin woman for the restoration of their eyes.
 
 **Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · मोघसङ्कल्पाः (nom. pl. m. — of foiled purpose: मोघ vain + सङ्कल्प resolve) · भयार्ताः (nom. pl. m. — afflicted by fear: भय fear + आर्त afflicted) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · पुनः (indecl. — again) · ब्राह्मणीम् (acc. sg. f. — the Brāhmaṇa woman; printed ब्राह्मणीं) · शरणम् (acc. sg. n. — refuge; printed शरणं) · जग्मुः (printed जम्मुर्, read जग्मुः — perfect 3 pl. of √गम् — went) · अर्थम् (printed ष्ट्र्थं, read अर्थम् — acc. sg. m. — for the sake) · ताम् (acc. sg. f. of तद् — to her) · अनिन्दिताम् (acc. sg. f. — blameless)
 
@@ -101,7 +101,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **Translation:** Bewildered, stripped of light, and racked with anguish, those kṣatriyas—like fires whose flames have died— spoke to that illustrious lady:
 
-**What happens:** Bewildered, stripped of light, and racked with anguish, those kṣatriyas—like fires whose flames have died— spoke to that illustrious lady:
+**What happens:** Lightless and bewildered, racked like fires gone out, the Kṣatriyas address the illustrious lady in their anguish.
 
 **Word-by-word:** ऊचुः (perfect 3 pl. of √वच् — said; printed ऊचुश्चैनां) · च (indecl. — and) · एनाम् (acc. sg. f. of एतद् — to her) · महाभागाम् (acc. sg. f. — greatly blessed: महा great + भागा fortunate) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · ते (nom. pl. m. of तद् — those) · विचेतसः (nom. pl. m. — bewildered: वि + चेतस् mind) · ज्योतिःप्रहीणाः (printed ज्योतिःप्रहीणा, nom. pl. m. — deprived of light: ज्योतिस् light + प्रहीण deprived) · दुःखार्ताः (nom. pl. m. — afflicted with sorrow: दुःख sorrow + आर्त afflicted) · शान्तार्चिषः (nom. pl. m. — whose flames are quenched: शान्त quenched + अर्चिस् flame) · इव (indecl. — like) · अग्नयः (printed अग्रयः, read अग्नयः — nom. pl. m. — fires)
 
@@ -119,7 +119,7 @@ Group of verses 29–30 of adhyāya 194.
 
 **Translation:** ‘By your gracious favour, O revered lady, may the kṣatriya order depart in wholeness; desisting from sinful deeds, let us all go forth together.
 
-**What happens:** ‘By your gracious favour, O revered lady, may the kṣatriya order depart in wholeness; desisting from sinful deeds, let us all go forth together.
+**What happens:** Their plea is for wholeness by her grace: may the whole Kṣatriya order depart intact, quitting sinful deeds, all going forth together.
 
 **Word-by-word:** भगवत्याः (gen. sg. f. of भगवती — of the Blessed Lady) · प्रसादेन (instr. sg. m. — by the grace) · गच्छेत् (opt. 3 sg. of √गम् — may go) · क्षत्रम् (printed षत्रम्, read क्षत्रम् — nom./acc. sg. n. — Kṣatriya order) · अनामयम् (nom./acc. sg. n. — free from disease, safety: अन् not + आमय illness) · उपारम्य (gerund of उप + आ + √रम् — having desisted) · च (indecl. — and) · गच्छेम (opt. 1 pl. of √गम् — may we go) · सहिताः (pp. nom. pl. m. of सह् — together) · पापकर्मणः (abl. sg. n. — evildoers: पाप evil + कर्मन् deed)
 
@@ -127,7 +127,7 @@ Group of verses 29–30 of adhyāya 194.
 
 **Translation:** Together with your son, O fair one, deign to show us grace; by restoring our sight, deign to rescue these kings!’
 
-**What happens:** Together with your son, O fair one, deign to show us grace; by restoring our sight, deign to rescue these kings!’
+**What happens:** With her son they beg her favour, O fair one: give back our sight and rescue these kings who now depend on her mercy.
 
 **Word-by-word:** सपुत्रा (nom. sg. f. — with son: स with + पुत्र son) · त्वम् (nom. sg. of त्वद् — thou) · प्रसादम् (acc. sg. m. — grace; printed प्रसादं) · नः (gen. pl. of अस्मद् — to us) · कर्तुम् (infinitive of √कृ — to do) · अर्हसि (printed अरहसि, read अर्हसि — pres. 2 sg. of √अर्ह् — thou oughtest) · शोभने (voc. sg. f. — O lovely one) · पुनः (indecl. — again) · दृष्टिप्रदानेन (instr. sg. n. — by the gift of sight: दृष्टि sight + प्रदान giving) · राज्ञः (gen. sg. m. of राजन् — of the king) · संत्रातुम् (infinitive of सम् + √त्रै — to save) · अर्हसि (pres. 2 sg. of √अर्ह् — thou oughtest)
 
@@ -172,6 +172,8 @@ The narrative continues into the following slice of adhyāya 194, carrying forwa
 Store cells quoted verbatim in blockquotes. The extract shows no BORI CE divergence placards in this range unless listed above. KM files the adhyāya under its standard division; chapter-title placards preserved where present in the extract.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.194.21–30)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.194.21–30 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)

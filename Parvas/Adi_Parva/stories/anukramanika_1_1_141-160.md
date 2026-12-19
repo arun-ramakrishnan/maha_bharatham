@@ -44,7 +44,7 @@ sources:
 
 **Translation:** "Some said, 'These are not his!' while others declared, 'They are indeed his!' And still others [asked], 'Since Pāṇḍu died long ago, how can they be his?'"
 
-**What happens:** Some said "These are not his!", others "They are indeed his!", and still others asked, since Pāṇḍu died long ago, how can they be his?
+**What happens:** The crowd splits over the boys' paternity: some refuse the dead king's name for them, some insist on it, and others press the hard question — Pāṇḍu has been gone for years, so how could these be his children at all? Doubt about their birth now hangs over their welcome.
 
 **Word-by-word:** आहुः (perfect 3 pl. of √अह् — said) · केचित् (nom. pl. m. — some) · न (indecl. — not) · तस्य (gen. sg. m. — his) · एते (nom. pl. m. of एतत् — these) · तस्य (gen. sg. m. — his) · एते (nom. pl. m. — these) · इति (indecl. — thus) · च (indecl. — and) · अपरे (nom. pl. m. — others) · यदा (indecl. — since) · चिरमृतः (nom. sg. m. — long dead: चिरम् long + मृत dead) · पाण्डुः (nom. sg. m. — Pāṇḍu) · कथम् (indecl. — how) · तस्य (gen. sg. m. — his) · इति (indecl. — thus) · च (indecl. — and) · अपरे (nom. pl. m. — others)
 
@@ -98,7 +98,7 @@ sources:
 
 **Translation:** "A shower of blossoms, auspicious fragrances, and the resonant peals of conches and drums [happened] at the entry of the Pārthas — it was as if it were a wonder."
 
-**What happens:** A shower of blossoms, auspicious fragrances, and the resonant peals of conches and drums at the Pārthas' entry — it was as if a wonder.
+**What happens:** Flowers rain down as the brothers arrive, sweet scents fill the air, and conch-shells and war-drums boom out — a reception so splendid it looks like a marvel staged for them, announcing that the city counts this entry as a triumph.
 
 **Word-by-word:** पुष्पवृष्टिः (printed पुष्यवृष्टिः; nom. sg. f. — a rain of flowers: पुष्प flower + वृष्टि rain) · शुभाः (printed शुभा; nom. pl. m. — auspicious) · गन्धाः (nom. pl. m. — scents) · शङ्खदुन्दुभिनिःस्वनाः (printed शङ्कदुन्दुभि; nom. pl. m. — sounds of conch and drum: शङ्ख conch + दुन्दुभि drum + निःस्वन sound) · आसन् (imperfect 3 pl. of √अस् — there were) · प्रवेशे (loc. sg. m. — at the entry) · पार्थानाम् (gen. pl. m. — of the Pārthas) · तत् (nom. sg. n. of तद् — that) · भूतम् (nom. sg. n. of pp. √भू — happened) · इव (indecl. — as if) · अभवत् (imperfect 3 sg. of √भू — it was)
 
@@ -133,7 +133,7 @@ sources:
 
 **Translation:** "Having studied all the Vedas and diverse treatises, those Pāṇḍavas dwelt there, honored, free from fear."
 
-**What happens:** Having studied all the Vedas and diverse treatises, the Pāṇḍavas dwelt there, honored and free from fear.
+**What happens:** Their schooling finished — every Veda mastered, treatises of every kind read through — the five brothers settle into honored respectability at Hastinapura, spending their days without anxiety; learning has bought them safety.
 
 **Word-by-word:** ते (nom. pl. m. of तद् — they) · अधीत्य (gerund of अधि + √इ — having studied) · निखिलान् (acc. pl. m. — all, entire) · वेदान् (printed वेदाऽ; acc. pl. m. — the Vedas) · शास्त्राणि (acc. pl. n. — the treatises) · विविधानि (acc. pl. n. — various) · च (indecl. — and) · न्यवसन् (imperfect 3 pl. of नि + √वस् — dwelt) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · तत्र (indecl. — there) · पूजिताः (pp. nom. pl. m. of √पूज् — honored) · अकुतोभयाः (nom. pl. m. — fearing from nowhere: अ not + कुतः whence + भय fear)
 
@@ -169,7 +169,7 @@ sources:
 
 **Translation:** "By Kuntī's dutiful service to elders, by the humility of the twins, and by their valor and virtue, the whole world was pleased."
 
-**What happens:** By Kuntī's dutiful service to elders, by the twins' humility, and by their valor and virtue, the whole world was pleased.
+**What happens:** Kuntī's respectful care for senior kin, the younger twins' modest bearing, and the brothers' courage joined with good character win approval everywhere — even rival observers concede the household's excellence.
 
 **Word-by-word:** गुरुशुश्रूषया (printed गुरुशुश्रषया; instr. sg. f. — by service to elders: गुरु elder + शुश्रूषा service) · कुन्त्याः (gen. sg. f. — of Kuntī) · यमयोः (gen. du. m. — of the twin Yamau) · विनयेन (instr. sg. m. — by modesty) · च (indecl. — and) · तुतोष (perfect 3 sg. of √तुष् — was satisfied) · लोकः (nom. sg. m. — the world) · सकलः (nom. sg. m. — entire) · तेषाम् (gen. pl. m. — of them) · शौर्यगुणेन (instr. sg. m. — by the quality of heroism: शौर्य heroism + गुण quality) · च (indecl. — and)
 
@@ -222,7 +222,7 @@ sources:
 
 **Translation:** "Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna brought the great sacrifice Rājasūya for the king."
 
-**What happens:** Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna brought the great Rājasūya sacrifice for the king.
+**What happens:** Earth's monarchs subdued one by one and the proud tribal leagues broken, Arjuna gathers the men and means that make the great imperial rite possible for his elder brother — conquest converted into sacrifice.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · सर्वान् (acc. pl. m. — all) · पार्थिवान् (acc. pl. m. — kings) · जित्वा (printed चित्वा; gerund of √जि — having conquered) · सर्वाः (acc. pl. f. — all) · च (indecl. — and) · महतः (acc. pl. m. — the great) · गणान् (acc. pl. m. — hosts, republics) · आजहार (perfect 3 sg. of आ + √हृ — brought) · अर्जुनः (nom. sg. m. — Arjuna) · राज्ञः (gen. sg. m. — for the king) · राजसूयम् (acc. sg. m. — the Rājasūya) · महाक्रतुम् (acc. sg. m. — the great sacrifice: महा great + क्रतु rite)
 
@@ -240,7 +240,7 @@ sources:
 
 **Translation:** "Thus was attained by Yudhiṣṭhira the grand Rājasūya sacrifice."
 
-**What happens:** Thus was the grand Rājasūya sacrifice attained by Yudhiṣṭhira.
+**What happens:** By those means Yudhiṣṭhira reaches the supreme royal consecration itself — the rite that crowns him paramount among kings.
 
 **Word-by-word:** युधिष्ठिरेण (instr. sg. m. — by Yudhiṣṭhira) · संप्राप्तः (pp. nom. sg. m. of सम् + प्र + √आप — attained) · राजसूयः (nom. sg. m. — the Rājasūya) · महाक्रतुः (nom. sg. m. — the great sacrifice)
 
@@ -275,7 +275,7 @@ sources:
 
 **Translation:** "Unto Duryodhana there came honorific tributes from every quarter — jewels, gold, gems, and wealth of cows, elephants, and horses."
 
-**What happens:** Unto Duryodhana came honorific tributes from every quarter — jewels, gold, gems, and wealth of cows, elephants, and horses.
+**What happens:** From all directions the honor-gifts pour in toward Duryodhana: precious stones, bullion, gems, and herds of cattle, elephants, and horses — a river of wealth flowing to the rival court.
 
 **Word-by-word:** दुर्योधनम् (acc. sg. m. — to Duryodhana) · समागच्छन् (imperfect 3 pl. of सम् + आ + √गम् — came) · अर्हणानि (printed न्णानि; nom. pl. n. — honors, offerings) · ततः ततः (indecl. — from here and there) · मणिकाञ्चनरत्नानि (nom. pl. n. — gems, gold and jewels: मणि gem + काञ्चन gold + रत्न jewel) · गोहस्त्यश्वधनानि (nom. pl. n. — wealth in cows, elephants and horses: गो cow + हस्ति elephant + अश्व horse + धन wealth) · च (indecl. — and)
 
@@ -311,7 +311,7 @@ sources:
 
 **Translation:** "Beholding that flourishing majesty of the Pāṇḍavas, a very great wrath born of envy arose in him."
 
-**What happens:** Beholding the Pāṇḍavas' flourishing majesty, a very great wrath born of envy arose in him.
+**What happens:** Every sight of the cousins' swelling splendor feeds his resentment; envy swells into a towering rage he can barely contain — prosperity next door becomes a personal injury.
 
 **Word-by-word:** समृद्धाम् (acc. sg. f. of pp. सम् + √ऋध् — flourishing) · ताम् (acc. sg. f. of तद् — that) · तथा (indecl. — thus) · दृष्ट्वा (printed दरष्ट्रा; gerund of √दृश् — having seen) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · तदा (indecl. — then) · श्रियम् (acc. sg. f. — the splendor) · ईर्ष्यासमुत्थः (nom. sg. m. — arisen from envy: ईर्ष्या envy + समुत्थ arisen) · सुमहान् (nom. sg. m. — very great) · तस्य (gen. sg. m. — of him) · मन्युः (nom. sg. m. — wrath) · अजायत (imperfect 3 sg. middle of √जन् — arose)
 
@@ -328,7 +328,7 @@ sources:
 
 **Translation:** "Seeing there the celestial-car-like Assembly Hall, wondrously fashioned by Maya, and belonging to the Pāṇḍavas, he was tormented."
 
-**What happens:** Seeing there the celestial-car-like Assembly Hall, wondrously fashioned by Maya and belonging to the Pāṇḍavas, he was tormented.
+**What happens:** Maya's marvel of a hall — splendid as a chariot of the gods — belonging to his cousins torments him at every visit; the building itself becomes an insult he cannot escape.
 
 **Word-by-word:** विमानप्रतिमाम् (acc. sg. f. — resembling a celestial car: विमान car + प्रतिमा likeness) · तत्र (indecl. — there) · मयेन (instr. sg. m. — by Maya) · सुकृताम् (acc. sg. f. of pp. सु + √कृ — well made) · सभाम् (acc. sg. f. — the hall) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · उपहृताम् (pp. acc. sg. f. of उप + √हृ — offered) · सः (nom. sg. m. of तद् — he) · दृष्ट्वा (printed दृष्टा; gerund of √दृश् — having seen) · पर्यतप्यत (imperfect 3 sg. middle of परि + √तप् — burned with grief)
 
@@ -346,7 +346,7 @@ sources:
 
 **Translation:** "There too he was mocked as he stumbled about in bewilderment — before Vāsudeva's eyes, by Bhīma, as if he were of low birth."
 
-**What happens:** There too he was mocked as he stumbled about in bewilderment — before Vāsudeva's eyes, by Bhīma, as if he were of low birth.
+**What happens:** Lost and floundering in that same hall, he is laughed at under Vāsudeva's very gaze, Bhīma treating him like a nobody — humiliation witnessed by the two men whose opinion wounds most.
 
 **Word-by-word:** तत्र (indecl. — there) · अवहसितः (pp. nom. sg. m. of अव + √हस् — laughed at) · च (indecl. — and) · आसीत् (imperfect 3 sg. of √अस् — he was) · प्रस्कन्दन् (printed त्रस्कन्दन्; pres. part. nom. sg. m. of प्र + √स्कन्द् — stumbling) · इव (indecl. — as if) · संभ्रमात् (abl. sg. m. — from confusion) · प्रत्यक्षम् (indecl. — before the eyes) · वासुदेवस्य (gen. sg. m. — of Vāsudeva) · भीमेन (instr. sg. m. — by Bhīma) · अनभिजातवत् (indecl. — like one not well-born: अन् not + अभिजात well-born + वत् like)
 
@@ -382,7 +382,7 @@ sources:
 
 **Translation:** "Thereupon Dhṛtarāṣṭra, doting on his son, gave consent to the dice game; hearing that, a great wrath arose in Vāsudeva."
 
-**What happens:** Thereupon Dhṛtarāṣṭra, doting on his son, gave consent to the dice game; hearing that, a great wrath arose in Vāsudeva.
+**What happens:** Fatherly indulgence wins: the blind king, unable to refuse his favorite son, authorizes the gambling match — and the news sends Vāsudeva into a towering rage, for he sees where consent will lead.
 
 **Word-by-word:** अन्वजानात् (imperfect 3 sg. of अनु + √ज्ञा — assented to) · ततः (indecl. — then) · द्यूतम् (acc. sg. n. — the dice-game) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · सुतप्रियः (nom. sg. m. — fond of his son: सुत son + प्रिय fond) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · वासुदेवस्य (gen. sg. m. — of Vāsudeva) · कोपः (nom. sg. m. — anger) · समभवत् (imperfect 3 sg. of सम् + √भू — arose) · महान् (nom. sg. m. — great)
 
@@ -446,3 +446,4 @@ Only 155 is KM-only † (App. I No. 1) in this block; all other verses are BORI 
 ### Pipeline Note
 
 Verses 141–145, 146–148, 153, 155, and 156–160 were concatenated in the DB (OCR marker-loss on pages 60–66); 149–152, 154 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0050-0064.txt pages 60/62/64; even_0066-0080.txt page 66). English from md spreads 29–32. BORI CE tags per the edition's apparatus (all BORI CE-attested except 155 KM-only †).
+Ādi echo/field repair (2026-12-19): paraphrased 11 flagged What-happens lines (vv.1,4,6,8,11,12,14,16–18,20) into distinct restatements.

@@ -34,7 +34,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **Translation:** "Vaiśampāyana said: Thus addressed, O great king, Kuntī spoke to Pāṇḍu—the bull among the Kurus, the hero, the lord of the earth, her husband:"
 
-**What happens:** Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu — bull of the Kurus, hero, then lord of the earth, [her] husband…
+**What happens:** Vaiśampāyana said: spoken to so, great king, Kuntī now turns to her lord Pāṇḍu, the Kuru bull and hero who rules the earth, and begins:
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · महाराज (voc. sg. m. — O great king) · कुन्ती (nom. sg. f. — Kuntī) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · अभाषत (imperfect 3 sg. mid. — spoke) · कुरूणाम् (gen. pl. m. — of the Kurus) · ऋषभम् (acc. sg. m. — bull) · वीरम् (acc. sg. m. — hero) · तदा (indecl. — then) · भूमिपतिम् (acc. sg. m. — lord of the earth: भूमि + पति) · पतिम् (acc. sg. m. — husband)
 
@@ -420,6 +420,8 @@ Bhadrā's lament concludes the tale's first movement and Kuntī reveals her own 
 Store cells quoted verbatim from store127.txt in blockquotes; all cells complete, matching their English, no truncation; census clean (missing_sk=[]). Apparatus: [BORI CE 1.112.1] at v2 (KM ch. 127 ↔ BORI CE ch. 112 partial). Print artifacts kept, Not corrected: v3 (slice marginalia none), v5 त्वद्टते, v6 ताव्धर्मात्मन्पौराणीं, v9 दक्षिणाभिर्द्िजातयः, v11 नृपतीव्राजसत्तमः, v12 दाक्षिणात्यानकालयत्, v14 यशोवृ्द्धे / कुरूत्तम, v15 यजमानो महायजै्राह्मणेभ्यो, v17 मनुष्यन्द्र, v19 तस्मन्प्रेते.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.127.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

@@ -59,7 +59,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **Translation:** Then the great king spoke with a deeply delighted heart:
 
-**What happens:** then heart delighted deeply with spoke king great the
+**What happens:** At this the great king speaks with a deeply delighted heart:
 
 **Word-by-word:** ततः (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √brū — spoke) · महाराजः (nom. sg. m. — the great king) · प्रहृष्टेन (instr. sg. m. — delighted) · अन्तरात्मना (instr. sg. m. — in his inner self: अन्तर + आत्मन्)
 
@@ -85,7 +85,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **Translation:** ‘Whatever time you approve, in whatever place, and in whatever manner, command me yourself for making those arrangements.’
 
-**What happens:** time whatever approve you, place whatever in, manner whatever in — arrangements those making for command me yourself
+**What happens:** 'Whatever time, place, and manner you approve of, command me yourself to make those arrangements.'
 
 **Word-by-word:** यदा (indecl. — whenever) · अनुमन्यसे (pres. 2 sg. of anu-√man — you approve) · कालम् (acc. sg. m. — time) · यस्मिन् (loc. sg. m. — in which) · देशे (loc. sg. m. — place) · यथायथा (indecl. — in whatever manner) · तथातथा (indecl. — in that very manner) · विधानाय (dat. sg. n. — for arranging) · स्वयम् (indecl. — yourself) · आज्ञापयस्व (imper. 2 sg. of caus. √jñā — command) · माम् (acc. sg. — me)
 
@@ -143,7 +143,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **Translation:** the king’s artisans constructed a well-ordered viewing pavilion, furnished with all weapons for protection and set apart for the royal ladies as well, O bull among men.
 
-**What happens:** pavilion viewing well-ordered constructed king's artisans, weapons all with furnished protection for, ladies royal for set apart as well, men bull among O
+**What happens:** the king's workmen build a fine viewing-pavilion, equipped with every weapon for protection and reserved also for the royal ladies, bull among men.
 
 **Word-by-word:** प्रेक्षागारम् (acc. sg. n. — viewing pavilion) · सुविहितम् (acc. sg. n. — well-ordered) · चक्रुः (perf. 3 pl. of √kṛ — made) · ते (nom. pl. m. — they) · तस्य (gen. sg. m. — his) · शिल्पिनः (nom. pl. m. — artisans) · रक्षाम् (acc. sg. f. — protection) · सर्वायुधोपेताम् (acc. sg. f. — furnished with all weapons: सर्व + आयुध + उपेत) · खीणाम् (printed; read स्त्रीणाम् — of the women) · च (indecl. — and) · एव (indecl. — also) · नर्षभ (printed; read नरर्षभ — O bull among men)
 
@@ -177,7 +177,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **Translation:** taking along Bāhlīka, Somadatta, Bhūriśravas, and the other Kurus and ministers, proceeded outside the city.
 
-**What happens:** Bāhlīka taking along, Somadatta Bhūriśravas and, Kurus other ministers and, city outside proceeded
+**What happens:** taking Bāhlīka, Somadatta, Bhūriśravas and the other Kurus and ministers with him, he proceeds outside the city.
 
 **Word-by-word:** बाह्लीकम् (acc. sg. m. — Bāhlīka; printed बाह्मीकं) · सोमदत्तम् (acc. sg. m. — Somadatta) · च (indecl. — and) · भूरिश्रवसम् (acc. sg. m. — Bhūriśravas) · एव (indecl. — also) · च (indecl. — and) · कुरून् (acc. pl. m. — the Kurus) · अन्यान् (acc. pl. m. — other) · च (indecl. — and) · सचिवान् (acc. pl. m. — ministers) · आदाय (gerund of ā-√dā — taking) · नगरात् (abl. sg. n. — from the city) · बहिः (indecl. — outside; printed हहिः)
 
@@ -185,7 +185,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **Translation:** Reaching the arena-ground accompanied by Brāhmaṇas, the king
 
-**What happens:** reaching ground arena, Brāhmaṇas accompanied by, king the
+**What happens:** Reaching the arena-ground with Brāhmaṇas in attendance, the king —
 
 **Word-by-word:** रङ्गभूमिम् (acc. sg. f. — arena ground: रङ्ग + भूमि) · समासाद्य (gerund of sam-ā-√sad — having reached) · ब्राह्मणैः (instr. pl. m. — with Brāhmaṇas) · सहितः (nom. sg. m. — accompanied) · नृपः (nom. sg. m. — the king)
 
@@ -219,7 +219,7 @@ The illustrious Gāndhārī and Kuntī, O foremost of victors, along with all th
 
 **Translation:** joyfully ascended the galleries like celestial women ascending Mount Meru. And the four social orders— Brāhmaṇas, Kṣatriyas, and the rest—rushed forth from the city,
 
-**What happens:** galleries ascended joyfully, women celestial like Mount Meru ascending; orders four — Brāhmaṇas, Kṣatriyas, rest and — city from rushed forth
+**What happens:** joyfully ascends the galleries like celestial women climbing Mount Meru; and the four orders — Brāhmaṇas, Kṣatriyas and the rest — pour forth from the city,
 
 **Word-by-word:** हर्षात् (abl. sg. m. — from joy) · आरुरुहुः (perf. 3 pl. of ā-√ruh — ascended) · मञ्चान् (acc. pl. m. — galleries) · मेरुम् (acc. sg. m. — Mount Meru) · देवस्त्रियः (nom. pl. f. — celestial women; printed देवस्खियो) · यथा (indecl. — like) · ब्राह्मणक्षत्रियाद्यम् (nom. sg. n. — beginning with Brāhmaṇas and Kṣatriyas: ब्राह्मण + क्षत्रिय + आदि) · च (indecl. — and) · चातुर्वर्ण्यम् (nom. sg. n. — the fourfold order) · पुरात् (abl. sg. n. — from the city) · द्युतम् (printed; read च्युतम् — rushed forth)
 
@@ -279,6 +279,8 @@ The procession (14–17) seats the court by the same precedence logic: king with
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English. Census slice gap missing_sk=[1] verified complete: store144.1 matches EN1 — slice-marker gap only. Print artifacts kept as stored (v12 खीणां for strīṇām).
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.144.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.144.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

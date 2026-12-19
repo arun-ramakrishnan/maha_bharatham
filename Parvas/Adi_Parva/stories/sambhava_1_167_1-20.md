@@ -145,7 +145,7 @@ Hiḍimbā bows to Kuntī and petitions her with love's anguish and her terms (8
 
 **Translation:** If rejected by this hero and by you, O illustrious lady, I shall not live—this truth I tell you.
 
-**What happens:** rejected by this hero and by you; illustrious lady; I shall not live; truth I tell you
+**What happens:** Hiḍimbā stakes her life on acceptance: turn me away, you and this hero both, illustrious lady, and I do not live — truth, I swear it.
 
 **Word-by-word:** वीरेण (instr. sg. m. of वीर — by this hero) · अहम् (nom. sg. of अस्मद् — I) · तथा (indecl. — thus) · अनेन (instr. sg. m. of इदम् — by this) · त्वया (instr. sg. of त्वद् — by you) · च (indecl. — and) · अपि (indecl. — also) · यशस्विनि (printed यशस्विनी, read यशस्विनि; voc. sg. f. — O illustrious lady) · प्रत्याख्याता (pp. nom. sg. f. of प्रति + आ + √ख्या — rejected) · न (indecl. — shall not) · जीवामि (pres. 1 sg. of √जीव् — I live) · सत्यम् (acc. sg. n. of सत्य — truth) · एतत् (acc. sg. n. of एतद् — this) · ब्रवीमि (printed सत्यमेतद्भवीमि, read ब्रवीमि; pres. 1 sg. of √ब्रू — I tell) · ते (dat. sg. of त्वद् — you)
 
@@ -265,6 +265,8 @@ Yudhiṣṭhira accepts and sets terms: daily rites, bathing, fair form, day-spo
 Store cells (store167.txt) give complete Sanskrit for verses 1–20, including 1.167.15 (missing_sk in extract). English from K. M. Ganguli. BORI CE placards at 1.167.8 (BORI CE 1.143.2–3); Kumbhakonam Vulgate-only markers at 3, 5. KM page-boundary caution: none noted for this slice. Verse 9's blockquote keeps the print artifact 'आये जानासि…' (for ārye) — both the extract (a167_1-20.txt:50) and the store cell (store167.txt:26) carry it as stored; it is not emended.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Rendered 2026-12-14 from extract a167_1-20.txt + store167.txt via helpers/render_extract.py (range 1.167.1–20). Census: 20/20 verses present in English; Sanskrit complete in store cells (1 missing_sk in extract recovered from store).
 - Fix (post-judge): verse 9's blockquote and Word-by-word had silently emended the stored artifact 'आये' to 'आर्ये' against both the extract (a167_1-20.txt:50) and the store cell (store167.txt:26); the stored spelling is now kept as stored and glossed in the WbW. The Storyline's self-correcting arc-forward cite '(1.167.15–? actually 27–30 in next slice)' is cleaned to a straight cite (1.167.27–30). A stray leaked-transcript fragment appended after the resonances line ('<|end|><|start|> buttonText to=shell… cd /home/arun/Research/sanathanam && sed -n …store167.txt') was removed — it was not render output.

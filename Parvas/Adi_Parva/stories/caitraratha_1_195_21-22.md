@@ -35,7 +35,7 @@ Group of verses 21–22 of adhyāya 195.
 
 **Translation:** Nor is this pleasing to us, dear son, which you now desire to do; restrain your mind from the sin of destroying all the worlds.
 
-**What happens:** Nor is this pleasing to us, dear son, which you now desire to do; restrain your mind from the sin of destroying all the worlds.
+**What happens:** The elders tell the impassioned sage that the wish now driving him gives them no pleasure at all: he must hold his mind back from the sin of unmaking every world.
 
 **Word-by-word:** न (indecl. — not) · च (indecl. — and) · एतत् (nom. sg. n. of एतद् — this) · नः (gen. pl. of अस्मद् — to us) · प्रियम् (nom. sg. n. — dear) · तात (voc. sg. m. — O dear one) · यत् (indecl. — that) · इदम् (nom. sg. n. of इदम् — this) · कर्तुम् (infinitive of √कृ — to do) · इच्छसि (pres. 2 sg. of √इष् — you wish) · नियच्छ (imper. 2 sg. of नि + √यम् — restrain) · इदम् (acc. sg. n. of इदम् — this) · मनः (acc. sg. n. of मनस् — mind) · पापात् (abl. sg. n. — from evil) · सर्वलोकपराभवात् (abl. sg. m. — from the overthrow of all worlds: सर्व all + लोक world + पराभव overthrow)
 
@@ -43,7 +43,7 @@ Group of verses 21–22 of adhyāya 195.
 
 **Translation:** Do not slay the kṣatriyas, O child, nor the seven worlds, my son! Slay instead this arisen anger that taints the radiance of your austerity!’
 
-**What happens:** Do not slay the kṣatriyas, O child, nor the seven worlds, my son! Slay instead this arisen anger that taints the radiance of your austerity!’
+**What happens:** They redirect the killing: spare Kṣatriyas and the seven worlds, child, and instead strike down the anger that has risen up and dimmed the radiance of his austerity.
 
 **Word-by-word:** मा (indecl. — do not) · वधीः (aor. 2 sg. of √हन् — slay) · क्षत्रियान् (acc. pl. m. — kṣatriyas) · तात (voc. sg. m. — O dear one) · न (indecl. — not) · लोकान् (acc. pl. m. — worlds) · सप्त (num. — seven) · पुत्रक (voc. sg. m. — O dear son) · दूषयन्तम् (caus. pres. part. acc. sg. m. of √दूष् — corrupting) · तपस्तेजः (acc. sg. n. — the fire of austerity: तपस् austerity + तेजस् fire) · क्रोधम् (acc. sg. m. — anger) · उत्पतितम् (pp. acc. sg. m. of उत् + √पत् — arisen) · जहि (imper. 2 sg. of √हन् — strike down)
 
@@ -88,6 +88,8 @@ The narrative continues into the following slice of adhyāya 195, carrying forwa
 Store cells quoted verbatim in blockquotes. The extract shows no BORI CE divergence placards in this range unless listed above. KM files the adhyāya under its standard division; chapter-title placards preserved where present in the extract.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.195.21–22)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.195.21–22 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)

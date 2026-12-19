@@ -85,7 +85,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **Translation:** "The mortal who ever fears sinful deeds—even while living comfortably—ever prospers in supreme happiness."
 
-**What happens:** The mortal who ever fears sinful deeds, even living comfortably, ever prospers in supreme happiness.
+**What happens:** Whoever lives in constant dread of sinful acts, though his comforts continue, prospers ever toward supreme happiness.
 
 **Word-by-word:** पापानाम् (gen. pl. n. — of sinful) · कर्मणाम् (gen. pl. n. — deeds) · नित्यम् (indecl. — always) · बिभीयात् (opt. 3 sg. of √bhī — should fear; printed बिभीयाद्) · यः (nom. sg. m. — who) · तु (indecl. — but) · मानवः (nom. sg. m. — man) · सुखम् (acc. sg. n. — happiness) · अपि (indecl. — even) · आचरन् (nom. sg. m. pres. ptc. of ā-√car — practicing) · नित्यम् (indecl. — always) · सः (nom. sg. m. — he) · अत्यन्तम् (indecl. — exceedingly) · सुखम् (acc. sg. n. — happiness) · एधते (pres. 3 sg. of √edh — prospers)
 
@@ -402,6 +402,8 @@ Vasumanas will speak (1.86.22), and the offers — and refusals — will continu
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.86.6 *sugvī* (for *sragvī*), 1.86.7 *praveṣṭrurvī*; 1.86.20 retains print daṇḍas mid-verse. Extract SKs at 11 and 15 still show old/displaced text (11 MISSING-IN-OCR in the slice; 15 carrying the Aṣṭaka-offer text that belongs to 11); blockquotes follow the repaired store. The repeated 'mā prapata prapātam … yady antarikṣe yadi vā divi śritāḥ' formula across 1.86.9–16 is genuine refrain structure, not duplication.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.86.1–20 (2026-12-13, helpers/render_extract.py). Store repairs landed before render: (1,86,5) truncated to tail line, (1,86,11) NULL sanskrit filled whole-cell from slice even_1474-1488 PDF p.1488 (marker १५ in slice = v11), and (1,86,15) dup of (1,86,11) replaced from slice even_1474-1488:248 — all via helpers/fix_sanskrit.py READING (embeddings nulled; arc-end re-embed). missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here.
 Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

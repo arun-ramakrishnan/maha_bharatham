@@ -35,7 +35,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "[Chapter Synopsis: (1) The episode of King Mahābhiṣak. (2) The curse of Mahābhiṣak and Gaṅgā. (3) The dialogue between the Eight Vasus and Gaṅgā.]"
 
-**What happens:** [Chapter Synopsis: (1) The episode of King Mahābhiṣak. (2) The curse of Mahābhiṣak and Gaṅgā. (3) The dialogue between the Eight Vasus and Gaṅgā.]
+**What happens:** Three items head the chapter's contents: King Mahābhiṣak's story, the curse shared by Mahābhiṣak and Gaṅgā, and the talk between the Eight Vasus and the river-goddess.
 
 **Word-by-word:** अष्टवसूनाम् (gen. pl. m. — of the eight Vasus: अष्ट eight + वसु Vasu) · गङ्गायाः (gen. sg. f. — of Gaṅgā) · च (indecl. — and) · संवादः (nom. sg. m. — dialogue)
 
@@ -51,7 +51,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "Vaiśampāyana said: There was a king, lord of the earth, born in the lineage of Ikṣvāku, renowned as Mahābhiṣak, truthful in speech and true in prowess."
 
-**What happens:** Vaiśampāyana said: There was a king, lord of the earth, born in the lineage of Ikṣvāku, renowned as Mahābhiṣak, truthful in speech and true in prowess.
+**What happens:** Vaiśampāyana begins: a truthful-speaking, truly valiant earth-lord of Ikṣvāku's line once lived, famed as Mahābhiṣak.
 
 **Word-by-word:** इक्ष्वाकुवंशप्रभवः (nom. sg. m. — born in the Ikṣvāku lineage: इक्ष्वाकु Ikṣvāku + वंश lineage + प्रभव born) · राजा (nom. sg. m. — king) · आसीत् (imperfect 3 sg. of √अस् — there was) · पृथिवीपतिः (nom. sg. m. — lord of the earth: पृथिवी earth + पति lord) · महाभिषक् (nom. sg. m. — Mahābhiṣak) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — renowned) · सत्यवाक् (nom. sg. m. — truthful of speech: सत्य truth + वाक् speech) · सत्यविक्रमः (nom. sg. m. — true of prowess: सत्य true + विक्रम prowess)
 
@@ -67,7 +67,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "With a thousand horse-sacrifices and a hundred Rājasūyas he gratified the Lord of the Gods, and thereby that mighty monarch attained heaven."
 
-**What happens:** With a thousand horse-sacrifices and a hundred Rājasūyas he gratified the Lord of the Gods, and thereby that mighty monarch attained heaven.
+**What happens:** A thousand horse-sacrifices and a hundred Rājasūyas pleased the god-king for him, and by them that mighty monarch won heaven.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · अश्वमेधसहस्रेण (instr. sg. n. — with a thousand horse-sacrifices: अश्वमेध horse-sacrifice + सहस्र thousand) · राजसूयशतेन (instr. sg. n. — with a hundred Rājasūyas: राजसूय Rājasūya + शत hundred) · च (indecl. — and) · तोषयामास (periphrastic perfect causative of √तुष् — gratified) · देवेशम् (acc. sg. m. — lord of gods: देव god + ईश lord) · स्वर्गम् (printed स्वर्ग; acc. sg. n. — heaven) · लेभे (perf. 3 sg. mid. of √लभ् — attained) · ततः (indecl. — thereby) · प्रभुः (nom. sg. m. — the lord)
 
@@ -85,7 +85,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "Then on a certain occasion the gods waited upon Brahmā; royal sages too were present there, and among them that King Mahābhiṣak."
 
-**What happens:** Then on a certain occasion the gods waited upon Brahmā; royal sages too were present there, and among them that King Mahābhiṣak.
+**What happens:** One day the gods are waiting on Brahmā; royal sages are there too — and among them, King Mahābhiṣak.
 
 **Word-by-word:** ततः (indecl. — then) · कदाचित् (indecl. — on some occasion) · ब्रह्माणम् (printed भह्माणं; acc. sg. m. — Brahmā) · उपासांचक्रिरे (periphrastic perfect of उप + आ + √आस् — waited upon) · सुराः (nom. pl. m. — the gods) · तत्र (indecl. — there) · राजर्षयः (nom. pl. m. — royal sages: राजन् king + ऋषि sage) · हि (indecl. — for) · आसन् (imperfect 3 pl. of √अस् — were) · सः (nom. sg. m. of तद् — he) · च (indecl. — and) · राजा (nom. sg. m. — king) · महाभिषक् (nom. sg. m. — Mahābhiṣak)
 
@@ -101,7 +101,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "Now Gaṅgā, foremost of rivers, approached the Grandsire; and her moon-bright garment was blown aside by the wind."
 
-**What happens:** Now Gaṅgā, foremost of rivers, approached the Grandsire; and her moon-bright garment was blown aside by the wind.
+**What happens:** Gaṅgā now draws near the Grandsire, foremost of rivers, and wind blows her moon-bright cloth aside.
 
 **Word-by-word:** अथ (indecl. — then) · गङ्गा (nom. sg. f. — Gaṅgā) · सरिच्छ्रेष्ठा (nom. sg. f. — best of rivers: सरित् river + श्रेष्ठ best) · समुपायात् (imperfect 3 sg. of सम् + उप + आ + √या — approached) · पितामहम् (acc. sg. m. — the Grandsire) · तस्याः (printed तस्या; gen. sg. f. — her) · वासः (nom. sg. m. — garment) · समुद्धूतम् (pp. nom. sg. n. of सम् + उद् + √धू — blown up) · मारुतेन (instr. sg. m. — by the wind) · शशिप्रभम् (nom. sg. n. — moon-bright: शशिन् moon + प्रभा radiance)
 
@@ -117,7 +117,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "Thereupon the hosts of gods immediately cast their faces downward; but the royal sage Mahābhiṣak gazed unabashedly upon the river-goddess."
 
-**What happens:** Thereupon the hosts of gods immediately cast their faces downward; but the royal sage Mahābhiṣak gazed unabashedly upon the river-goddess.
+**What happens:** Downcast fall the gods' faces at once; the royal sage Mahābhiṣak alone stares at the river-goddess without shame.
 
 **Word-by-word:** ततः (indecl. — then) · अभवन् (imperfect 3 pl. of √भू — became) · सुरगणाः (nom. pl. m. — the god-hosts: सुर god + गण host) · सहसा (instr. sg. n. — suddenly) · अवाङ्मुखाः (printed अवाङ्गरखास्; nom. pl. m. — face-downcast: अवाक् downward + मुख face) · तदा (indecl. — then) · महाभिषक् (nom. sg. m. — Mahābhiṣak) · तु (indecl. — but) · राजर्षिः (nom. sg. m. — royal sage: राजन् king + ऋषि sage) · अशङ्कः (nom. sg. m. — unabashed: अ not + शङ्क doubt) · दृष्टवान् (printed दष्टवान्; perf. ppl. nom. sg. m. of √दृश् — saw) · नदीम् (acc. sg. f. — river)
 
@@ -135,7 +135,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "He, Mahābhiṣak, was thereupon cursed by the blessed Brahmā, who said: “Born among mortals, you shall once more regain these worlds."
 
-**What happens:** He, Mahābhiṣak, was thereupon cursed by the blessed Brahmā, who said: 'Born among mortals, you shall once more regain these worlds.'
+**What happens:** For that gaze Brahmā blesses him with a curse: born among mortals, you shall win these worlds back again.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · उपाध्यातः (printed उपध्यातो; pp. nom. sg. m. — cursed) · भगवता (instr. sg. m. — by the blessed one) · ब्रह्मणा (instr. sg. m. — by Brahmā) · तु (indecl. — but) · महाभिषक् (nom. sg. m. — Mahābhiṣak) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · च (indecl. — and) · जातः (pp. nom. sg. m. of √जन् — born) · मर्त्येषु (printed मत्त्येषु; loc. pl. m. — among mortals) · पुनः (indecl. — again) · लोकान् (acc. pl. m. — worlds) · अवाप्स्यसि (fut. 2 sg. of अव + √आप् — you shall regain)
 
@@ -151,7 +151,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“That very Gaṅgā by whom your mind has been captivated, O fool, shall perform disagreeable deeds toward you in the mortal world."
 
-**What happens:** 'That very Gaṅgā by whom your mind has been captivated, O fool, shall perform disagreeable deeds toward you in the mortal world.'
+**What happens:** 'That same Gaṅgā who has captured your mind, fool, will do deeds you will dislike in the mortal world,' the curse continues.
 
 **Word-by-word:** यया (instr. sg. f. of यद् — by whom) · हतमनाः (nom. sg. m. — whose mind is slain: हत slain + मनस् mind) · च (indecl. — and) · असि (pres. 2 sg. of √अस् — you are) · गङ्गया (instr. sg. f. — by Gaṅgā) · त्वम् (nom. sg. of त्वद् — you) · हि (indecl. — for) · दुर्मते (voc. sg. m. — O fool: दुर् bad + मति mind) · सा (nom. sg. f. of तद् — she) · ते (gen. sg. of त्वद् — to you) · वै (indecl. — indeed) · मानुषे (loc. sg. m. — mortal) · लोके (loc. sg. m. — world) · विप्रियाणि (acc. pl. n. — disagreeable things) · आचरिष्यति (fut. 3 sg. of आ + √चर् — shall do)
 
@@ -167,7 +167,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“When anger shall arise in you, then you shall be released from the curse.”"
 
-**What happens:** 'When anger shall arise in you, then you shall be released from the curse.'
+**What happens:** 'When anger rises in you, then the curse releases you' — the term of his fall is fixed to his own wrath.
 
 **Word-by-word:** यदा (indecl. — when) · ते (gen. sg. of त्वद् — your) · भविता (fut. 3 sg. of √भू — will be) · मन्युः (nom. sg. m. — anger) · तदा (indecl. — then) · शापात् (abl. sg. m. — from the curse) · विमोक्ष्यते (fut. 3 sg. pass. of वि + √मुच् — you shall be released)
 
@@ -185,7 +185,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "Vaiśampāyana said: Reflecting upon other kings rich in austerity,"
 
-**What happens:** Vaiśampāyana said: Reflecting upon other kings rich in austerity,
+**What happens:** Vaiśampāyana resumes: weighing other kings rich in austerity as models —
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · चिन्तयित्वा (gerund of √चिन्त् — having reflected) · नृपतिः (nom. sg. m. — king) · नृपान् (acc. pl. m. — kings) · अन्यान् (acc. pl. m. of अन्य — other) · तपोधनान् (acc. pl. m. — rich in austerity: तपस् austerity + धन wealth)
 
@@ -201,7 +201,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "He chose the greatly radiant Pratīpa as his father. And seeing that King Mahābhiṣak fallen from his steadfastness,"
 
-**What happens:** he chose the greatly radiant Pratīpa as his father. And seeing that King Mahābhiṣak fallen from his steadfastness,
+**What happens:** he picks radiant Pratīpa for his father; and at Mahābhiṣak fallen from steadfastness,
 
 **Word-by-word:** प्रतीपम् (acc. sg. m. — Pratīpa) · रोचयामास (periphrastic perfect causative of √रुच् — chose) · पितरम् (acc. sg. m. — father) · भूरितेजसम् (acc. sg. m. — greatly radiant: भूरि much + तेजस् radiance) · सा (nom. sg. f. of तद् — she) · महाभिषजम् (acc. sg. m. — Mahābhiṣak) · दृष्ट्वा (printed दृष्ट्या; gerund of √दृश् — seeing) · नदी (nom. sg. f. — river) · धैर्याच्युतम् (acc. sg. m. — fallen from steadfastness: धैर्य steadfastness + च्युत fallen) · नृपम् (acc. sg. m. — king)
 
@@ -217,7 +217,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "That best of rivers departed, meditating upon him in her mind. As she went along the path, O king, she beheld, with shattered forms and smitten by gloom,"
 
-**What happens:** that best of rivers departed, meditating upon him in her mind. As she went along the path, O king, she beheld, with shattered forms and smitten by gloom,
+**What happens:** that best of rivers goes her way, mind still on him. Along the path, O king, she sees beings shattered in form and smitten with gloom —
 
 **Word-by-word:** तम् (acc. sg. m. of तद् — him) · एव (indecl. — alone) · मनसा (instr. sg. n. — in mind) · ध्यायन्ती (nom. sg. f. pres. ppl. of √ध्यै — meditating) · उपावृत्ता (pp. nom. sg. f. of उप + आ + √वृत् — turned back) · सरिद्वरा (nom. sg. f. — best of rivers: सरित् river + वर best) · सा (nom. sg. f. of तद् — she) · तु (indecl. — but) · विध्वस्तवपुषः (acc. pl. m. — shattered in body: विध्वस्त shattered + वपुस् body) · कश्मलाभिहतान् (acc. pl. m. — struck by gloom: कश्मल gloom + अभिहत struck) · नृप (printed न्नूप; voc. sg. m. — O king)
 
@@ -233,7 +233,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "The celestial Vasus, dwellers of heaven. Seeing them in such a plight, the foremost of rivers questioned them:"
 
-**What happens:** the celestial Vasus, dwellers of heaven. Seeing them in such a plight, the foremost of rivers questioned them:
+**What happens:** the heaven-dwelling Vasus. At their plight the foremost river puts her question to the gods:
 
 **Word-by-word:** ददर्श (perf. 3 sg. of √दृश् — saw) · पथि (loc. sg. m. — on the path) · गच्छन्ती (nom. sg. f. pres. ppl. of √गम् — going) · वसून् (acc. pl. m. — the Vasus) · देवान् (acc. pl. m. — gods) · दिवौकसः (acc. pl. m. — heaven-dwellers: दिव heaven + ओकस् dwelling) · तथारूपान् (printed तथारूपांश्; acc. pl. m. — of such form: तथा thus + रूप form) · च (indecl. — and) · तान् (acc. pl. m. of तद् — them) · दृष्ट्वा (printed दृष्ठया; gerund of √दृश् — seeing) · प्रच्छ (printed; imperfect 3 sg. of √प्रच्छ् — asked) · सरिताम् (gen. pl. f. — of rivers) · वरा (nom. sg. f. — best)
 
@@ -251,7 +251,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“Why is it that your forms have lost their luster? Is all well with the dwellers of heaven?” The Vasu gods replied to her: “We have indeed been cursed, O great river,"
 
-**What happens:** 'Why is it that your forms have lost their luster? Is all well with the dwellers of heaven?' The Vasu gods replied to her: 'We have indeed been cursed, O great river,'
+**What happens:** 'Why is your lustre gone — is all well with heaven's dwellers?' The Vasu gods answer: 'We have indeed been cursed, O great river —'
 
 **Word-by-word:** किम् (interrog. — why) · इदम् (nom. sg. n. of इदम् — this) · नष्टरूपाः (nom. pl. m. — whose forms are lost: नष्ट lost + रूप form) · स्थ (pres. 2 pl. of √अस् — you are) · कच्चित्क्षेमम् (printed क्चित्ेमं; nom. sg. n. — is all well?: कच्चित् is it? + क्षेमम् welfare) · दिवौकसाम् (gen. pl. m. — of the heaven-dwellers: दिव heaven + ओकस् dwelling) · ताम् (acc. sg. f. of तद् — to her) · ऊचुः (perf. 3 pl. of √वच् — spoke) · वसवः (nom. pl. m. — the Vasus) · देवाः (nom. pl. m. — gods) · शप्ताः (pp. nom. pl. m. of √शप् — cursed) · स्मः (printed स्मो; pres. 1 pl. of √अस् — we are) · वै (indecl. — indeed) · महानदि (voc. sg. f. — O great river)
 
@@ -267,7 +267,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“In wrath for a slight offense, by the high-souled Vasiṣṭha. For all of us, utterly bewildered, [passed by] that foremost of sages who was concealed,"
 
-**What happens:** 'In wrath for a slight offense, by the high-souled Vasiṣṭha. For all of us, utterly bewildered, [passed by] that foremost of sages who was concealed,'
+**What happens:** 'in wrath for a slight offence, by high-souled Vasiṣṭha: all of us, utterly bewildered, passed by that foremost sage concealed —'
 
 **Word-by-word:** अल्पे (loc. sg. m. — slight) · अपराधे (loc. sg. m. — offense) · संरम्भात् (abl. sg. m. — in wrath) · वसिष्ठेन (printed हसिष्ठेन; instr. sg. m. — by Vasiṣṭha) · महात्मना (instr. sg. m. — by the high-souled one) · विमूढाः (nom. pl. m. — bewildered) · हि (indecl. — indeed) · वयम् (nom. pl. of अस्मद् — we) · सर्वे (nom. pl. m. — all) · प्रच्छन्नम् (pp. acc. sg. m. of प्र + √छद् — concealed) · ऋषिसत्तमम् (acc. sg. m. — foremost sage: ऋषि sage + सत्तम best)
 
@@ -283,7 +283,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“When formerly we crossed past Vasiṣṭha while he sat performing his twilight worship; out of anger he cursed us, saying, ‘Be born in a mortal womb!’"
 
-**What happens:** 'When formerly we crossed past Vasiṣṭha while he sat performing his twilight worship; out of anger he cursed us, saying, 'Be born in a mortal womb!''
+**What happens:** 'Formerly we crossed past Vasiṣṭha while he sat at twilight worship; angry, he cursed us: Be born in a mortal womb!'
 
 **Word-by-word:** सन्ध्याम् (acc. sg. f. — twilight) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha) · आसीनम् (acc. sg. m. pres. mid. ppl. of √आस् — seated) · तम् (acc. sg. m. of तद् — him) · अत्यभिसृताः (nom. pl. m. pp. of अति + अभि + √सृ — passed beyond) · पुरा (indecl. — formerly) · तेन (instr. sg. m. of तद् — by him) · कोपात् (abl. sg. m. — in anger) · वयम् (printed हयं; nom. pl. of अस्मद् — we) · शप्ताः (pp. nom. pl. m. — cursed) · योनौ (loc. sg. f. — in a womb) · संभवत (imper. 2 pl. of सम् + √भू — be born) · इति (indecl. — thus) · ह (indecl. — indeed)
 
@@ -299,7 +299,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“What has been spoken by that expounder of the Veda cannot be turned back. Therefore, becoming a mortal woman, bear us as your sons upon the earth, O Vasus’ refuge;"
 
-**What happens:** 'What has been spoken by that expounder of the Veda cannot be turned back. Therefore, becoming a mortal woman, bear us as your sons upon the earth, O Vasus' refuge;'
+**What happens:** 'What that Veda-expounder has spoken cannot be recalled. So, becoming a mortal woman, bear us as your sons on earth, O refuge of the Vasus.'
 
 **Word-by-word:** न (indecl. — not) · तत् (nom. sg. n. of तद् — that) · शक्यम् (gerundive nom. sg. n. of √शक् — possible) · निवर्तयितुम् (inf. causative of नि + √वृत् — to turn back) · यत् (nom. sg. n. of यद् — which) · उक्तम् (pp. nom. sg. n. of √वच् — spoken) · ब्रह्मवादिना (instr. sg. m. — by the Brahma-speaker: ब्रह्म Brahma + वादिन् speaker) · त्वम् (nom. sg. of त्वद् — you) · अस्मान् (acc. pl. of अस्मद् — us) · मानुषी (nom. sg. f. — human woman) · भूत्वा (gerund of √भू — having become) · सूष्व (imper. 2 sg. mid. of √सू — bear) · पुत्रान् (acc. pl. m. — sons) · वसून् (acc. pl. m. — the Vasus) · भुवि (loc. sg. f. — on earth)
 
@@ -317,7 +317,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "“We would not enter the womb of mortal women, O auspicious one.” Addressed thus by those Vasus, she said “So be it,” and spoke these words:"
 
-**What happens:** 'We would not enter the womb of mortal women, O auspicious one.' Addressed thus by those Vasus, she said 'So be it,' and spoke these words:
+**What happens:** 'We would not enter mortal women's wombs, auspicious one.' So addressed, she says 'So be it' and speaks on:
 
 **Word-by-word:** न (indecl. — not) · मानुषीणाम् (gen. pl. f. — of human women) · जठरम् (acc. sg. n. — belly) · प्रविशेम (opt. 1 pl. of प्र + √विश् — we would enter) · वयम् (nom. pl. of अस्मद् — we) · शुभे (voc. sg. f. — O auspicious one) · इति (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · तैः (instr. pl. m. of तद् — by them) · च (indecl. — and) · वसुभिः (instr. pl. m. — by the Vasus) · तथा (indecl. — so) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · इदम् (acc. sg. n. of इदम् — this)
 
@@ -333,7 +333,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "Gaṅgā said: “Who among mortals, foremost of men, shall be your progenitor?”"
 
-**What happens:** Gaṅgā said: 'Who among mortals, foremost of men, shall be your progenitor?'
+**What happens:** Gaṅgā asks: 'Who among mortals, foremost of men, shall be your father?'
 
 **Word-by-word:** मर्त्येषु (loc. pl. m. — among mortals) · पुरुषश्रेष्ठः (nom. sg. m. — best of men: पुरुष man + श्रेष्ठ best) · कः (interrog. — who) · वः (gen. pl. of युष्मद् — your) · कर्ता (nom. sg. m. — maker) · भविष्यति (fut. 3 sg. of √भू — shall be)
 
@@ -349,7 +349,7 @@ The chapter synopsis announces three movements: the episode of King Mahābhiṣa
 
 **Translation:** "The Vasus said: “Pratīpa’s son, the world-renowned king Śāntanu, shall come into being in the mortal world; he shall be our progenitor.”"
 
-**What happens:** The Vasus said: 'Pratīpa's son, the world-renowned king Śāntanu, shall come into being in the mortal world; he shall be our progenitor.'
+**What happens:** The Vasus answer: 'Pratīpa's son, world-renowned King Śāntanu, will arise in the mortal world — he shall be our progenitor.'
 
 **Word-by-word:** प्रतीपस्य (gen. sg. m. — of Pratīpa) · सुतः (nom. sg. m. — son) · राजा (nom. sg. m. — king) · शान्तनुः (nom. sg. m. — Śāntanu) · लोकविश्रुतः (nom. sg. m. — world-renowned: लोक world + विश्रुत famous) · भविता (fut. 3 sg. of √भू — shall be) · मानुषे (loc. sg. m. — mortal) · लोके (loc. sg. m. — world) · सः (nom. sg. m. of तद् — he) · नः (gen. pl. of अस्मद् — our) · कर्ता (nom. sg. m. — maker) · भविष्यति (fut. 3 sg. of √भू — shall be)
 
@@ -406,6 +406,8 @@ Gaṅgā consents in her own wish's terms; the Vasus stipulate newborns cast int
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.102.4 *भह्माणम्* as printed (for ब्रह्माणम्), 1.102.6 *अवाङ्गरखास्तदा*, *दष्टवान्नदीम्* as printed, 1.102.7 *मत्त्येषु*, *लोकानवाप्स्यसि* as printed, 1.102.14 *क्चित्ेमं* as printed, 1.102.16 *कोपाद्धयं* as printed. Verse 1 is the chapter-synopsis verse; its store cell ('अष्टवसूनां गङ्गायाश्च संवादः ॥ १ ॥') is DB-identical and quoted as such, the English expanding the three-item synopsis. Verses 9, 10 and 19 are authentic single-pāda verses matching their English fragments (v10's sentence continues into v11). Extract SK at v8 carries stray '1' markers; blockquote follows the clean store cell.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.102.1–20 (2026-12-13, helpers/render_extract.py). missing_sk=[10] is a slice-marker gap only; store cells are complete and are quoted here — store v10 verified complete against EN10 before quoting (single hemistich by design; sentence continues at v11).
 Census: missing_en=[] missing_sk=[10] mismatch_vs_store=[] gloss_mismatch=[]

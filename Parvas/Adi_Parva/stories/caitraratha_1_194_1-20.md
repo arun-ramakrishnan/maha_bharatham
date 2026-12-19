@@ -53,6 +53,11 @@ The birth and naming of Parāśara (1.194.1–4).
 
 **Word-by-word:** आश्रमस्था (nom. sg. f. — dwelling in the hermitage) · ततः (indecl. — then) · पुत्रम् (acc. sg. m. — son) · अदृश्यन्ती (printed अद्ृश्यन्ती, read अदृश्यन्ती; nom. sg. f. — Adṛśyantī) · व्यजायत (imperf. 3 sg. of वि + √जन् — gave birth) · शक्तेः (gen. sg. m. — of Śakti) · कुलकरम् (acc. sg. m. — continuer of the lineage) · राजन् (voc. sg. m. — O king) · द्वितीयम् (printed द्धितीय, read द्वितीयम्; acc. sg. m. — second) · इव (indecl. — like) · शक्तिनम् (acc. sg. m. — Śakti) · जातकर्मादिकाः (nom. pl. f. — birth-rites and other rites) · तस्य (gen. sg. m. — his) · क्रियाः (nom. pl. f. — rites) · स (nom. sg. m. — he) · मुनिसत्तमः (nom. sg. m. — foremost of sages) · पौत्रस्य (gen. sg. m. — of his grandson) · भरतश्रेष्ठ (voc. sg. m. — O best of the Bharatas) · चकार (perfect 3 sg. of √कृ — performed) · भगवान् (nom. sg. m. — blessed one) · स्वयम् (indecl. — himself) · परासुः (nom. sg. m. — despondent) · स (nom. sg. m. — he) · यतः (indecl. — because) · तेन (instr. sg. n. of तद् — by that child) · वसिष्ठः (nom. sg. m. — Vasiṣṭha) · स्थापितः (printed स्थापितो, read स्थापितः; pp. nom. sg. m. of √स्था — steadied) · मुनिः (nom. sg. m. — sage) · गर्भस्थेन (instr. sg. m. — while in the womb) · ततः (indecl. — therefore) · लोके (loc. sg. m. — in the world) · पराशरः (printed पराशर, read पराशरः; nom. sg. m. — Parāśara) · इति (indecl. — as) · स्मृतः (pp. nom. sg. m. of √स्मृ — renowned) · अमन्यत (imperf. 3 sg. of √मन् — regarded) · स (nom. sg. m. — he) · धर्मात्मा (nom. sg. m. — righteous) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha) · पितरम् (acc. sg. m. — father) · मुनिः (nom. sg. m. — sage) · जन्मप्रभृति (indecl. — from birth) · तस्मिन् (loc. sg. m. of तद् — toward him) · तु (indecl. — and) · पितरि (loc. sg. m. — toward a father) · इव (indecl. — like) · अन्ववर्तत (imperf. 3 sg. of अनु + √वृत् — conducted himself)
 
+**Imagery, sound & craft:** Birth-rites in the hermitage performed by the grandfather: lineage restarted where it was broken.
+**The human moment:** The newborn 'steadies Vasiṣṭha's lineage' — an infant as answer to a father's grief.
+**Significance:** Śakti's line continues: losses of the vengeance-epic answered by birth, not killing.
+
+
 ## 1.194.5–8 — Adṛśyantī's correction [Caitrarathaparva]
 
 Parāśara learns his true father (1.194.5–8).
@@ -77,6 +82,11 @@ Parāśara learns his true father (1.194.5–8).
 
 **Word-by-word:** स (nom. sg. m. — he) · तात (voc. sg. m. — “Father”) · इति (indecl. — as) · विप्रर्षिम् (printed विप्र्षि, read विप्रर्षिम्; acc. sg. m. — brahmin-seer) · वसिष्ठं (acc. sg. m. — Vasiṣṭha) · प्रत्यभाषत (imperf. 3 sg. of प्रति + √भाष् — addressed) · मातुः (gen. sg. f. — of his mother) · समक्षं (indecl. — in the presence of) · कौन्तेय (voc. sg. m. — O son of Kuntī) · अदृश्यन्त्याः (gen. sg. f. — of Adṛśyantī) · परन्तप (voc. sg. m. — O scorcher of foes) · तात (voc. sg. m. — “Father”) · इति (indecl. — thus) · परिपूर्णार्थम् (printed परिपूर्णा्थं, read परिपूर्णार्थम्; acc. sg. n. — full of meaning) · तस्य (gen. sg. m. — his) · तत् (nom./acc. sg. n. of तद् — that) · मधुरं (nom./acc. sg. n. — sweet) · वचः (nom./acc. sg. n. — word) · अदृश्यन्ती (nom. sg. f. — Adṛśyantī) · अश्रुपूर्णाक्षी (nom. sg. f. — eyes brimming with tears) · शृण्वती (pres. part. nom. sg. f. of √श्रु — hearing) · तम् (acc. sg. m. of तद् — him) · उवाच (perfect 3 sg. of √वच् — spoke) · ह (indecl. — indeed) · मा (indecl. — do not) · तात (voc. sg. m. — O child) · तात (voc. sg. m. — “Father”) · तात (voc. sg. m. — “Father”) · इति (indecl. — thus) · ब्रूहि (imper. 2 sg. of √ब्रू — call) · एनं (acc. sg. m. of एनद् — him) · पितरं (acc. sg. m. — father) · पितुः (gen. sg. m. — of your father) · रक्षसा (instr. sg. n. — by a rākṣasa) · भक्षितः (pp. nom. sg. m. of √भक्ष् — devoured) · तात (voc. sg. m. — O child) · तव (gen. sg. of त्वम् — your) · तातः (printed तातो, read तातः; nom. sg. m. — father) · वनान्तरे (loc. sg. n. — in the depths of the forest) · मन्यसे (pres. 2 sg. of √मन् — you take) · यं (acc. sg. m. of यद् — whom) · तु (indecl. — indeed) · तात (voc. sg. m. — “Father”) · इति (indecl. — as) · न (indecl. — not) · एषः (nom. sg. m. — this one) · तातः (nom. sg. m. — father) · तव (gen. sg. of त्वम् — your) · अनघ (voc. sg. m. — O sinless one) · आर्यः (nom. sg. m. — venerable one) · एष (nom. sg. m. — this) · पिता (nom. sg. m. — father) · तस्य (gen. sg. m. of तद् — of his) · पितुः (gen. sg. m. — of the father) · तव (gen. sg. of त्वम् — your) · यशस्विनः (gen. sg. m. — illustrious)
 
+**Imagery, sound & craft:** Kinship term renegotiated in tears: 'father' corrected to 'grandfather' between weeping mother and child.
+**The human moment:** Truth as price of the name: told his father was devoured, the boy learns who Vasiṣṭha is.
+**Significance:** Misnaming exposes the wound — instinct reaching for the grandfather reveals the absence to fill.
+
+
 ## 1.194.9–11 — Parāśara's resolve; Vasiṣṭha restrains [Caitrarathaparva]
 
 The resolve to destroy the worlds (1.194.9–11).
@@ -96,6 +106,11 @@ The resolve to destroy the worlds (1.194.9–11).
 **What happens:** Stricken with grief, Parāśara resolves to destroy all worlds; Vasiṣṭha, mighty in austerity, restrains him and tells him to listen to the reason.
 
 **Word-by-word:** स (nom. sg. m. — he) · एवम् (indecl. — thus) · उक्तः (printed उक्तो, read उक्तः; pp. nom. sg. m. of √वच् — addressed) · दुःखार्तः (nom. sg. m. — stricken with grief) · सत्यवाक् (nom. sg. m. — truthful) · ऋषिसत्तमः (nom. sg. m. — foremost of seers) · सर्वलोकविनाशाय (dat. sg. m. — for the destruction of all worlds) · मतिं (acc. sg. f. — mind) · चक्रे (perfect 3 sg. of √कृ — set) · महामनाः (nom. sg. m. — great of spirit) · तम् (acc. sg. m. of तद् — him) · तथा (indecl. — thus) · निश्चितात्मानम् (acc. sg. m. — firmly resolved) · स (nom. sg. m. — he) · महात्मा (nom. sg. m. — great-souled) · महातपाः (nom. sg. m. — mighty austerity) · ऋषिः (nom. sg. m. — sage) · ब्रह्मविदां (printed ब्रह्मविदां, read ब्रह्मविदाम्; gen. pl. m. — of knowers of Brahman) · श्रेष्ठः (printed श्रेष्ठो, read श्रेष्ठः; nom. sg. m. — foremost) · मैत्रावरुणिः (nom. sg. m. — son of Mitra and Varuṇa) · अन्त्यधीः (nom. sg. m. — of ultimate wisdom) · वसिष्ठः (printed वसिष्ठो, read वसिष्ठः; nom. sg. m. — Vasiṣṭha) · वारयामास (perfect 3 sg. of √वृ — restrained) · हेतुना (instr. sg. m. — by the reason) · येन (instr. sg. n. of यद् — by which) · तत् (acc. sg. n. of तद् — that) · शृणु (printed शणु, read शृणु; imper. 2 sg. of √श्रु — listen)
+
+**Imagery, sound & craft:** One-line cosmic resolve — destroy all worlds — met by calm: 'listen to the reason.'
+**The human moment:** A grandfather restrains world-ending grief by instruction, not force.
+**Significance:** Revenge deferred into narration: the Bhṛgu tale ahead shows unchecked vengeance's end.
+
 
 ## 1.194.12–20 — Kṛtavīrya and the Bhṛgu massacre [Caitrarathaparva]
 
@@ -143,6 +158,11 @@ The origin of the Bhṛgu–kṣatriya feud (1.194.12–20).
 
 BORI CE: 1.194.15 = BORI CE 1.169.10; quoted verbatim from the extract.
 
+**Imagery, sound & craft:** Inventory of hoarded wealth: Bhṛgu gold buried, given, hidden — needy descendants hunting it down.
+**The human moment:** Patron dead, priests become treasure-hunters: poverty making prey of stored gold.
+**Significance:** Kṛtavīrya's aftermath justifies restraint: a holy line, patronless, killing for its wealth.
+
+
 ## Story Analysis
 
 The adhyāya opens a new causal chain: Parāśara, learning that his father was devoured by a Rākṣasa, resolves to destroy all worlds. His grief is not mere sorrow but a cosmic threat, and Vasiṣṭha's restraint takes the form of a story—the Bhṛgu massacre—rather than a command. The narrative thus counters one cycle of vengeance with the memory of another, older one.
@@ -184,3 +204,4 @@ KM page-boundary caution: verse 1 SK in the extract carries the KM placard; vers
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.

@@ -250,7 +250,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **Translation:** "Indeed, I am no master over Śāntanu’s son, that striker with mighty weapons; for among Kṣatriyas, dharma follows power."
 
-**What happens:** "For I am no master over Śāntanu's son, that striker with mighty weapons; among kṣatriyas, dharma follows power…"
+**What happens:** 'Master over Śantanu's mighty-weaponed son I am not, truly; among warriors, dharma walks behind power.'
 
 **Word-by-word:** न (indecl. — not) · हि (indecl. — for) · शान्तनवस्य (gen. sg. m. — of the son of Śantanu) · अहम् (nom. sg. of अस्मद् — I) · महास्त्रस्य (printed महास्तरस्य, read महास्त्रस्य; gen. sg. m. — of the mighty-weaponed: महा + अस्त्र) · प्रहारिणः (gen. sg. m. — of the striker) · ईश्वरः (nom. sg. m. — master) · क्षत्रियाणाम् (gen. pl. m. — among kṣatriyas) · हि (indecl. — indeed) · बलम् (acc. sg. n. — power) · धर्मः (printed धरमः, read धर्मः; nom. sg. m. — dharma) · अनुवर्तते (pres. 3 sg. middle of अनु + √वृत् — follows)
 
@@ -284,7 +284,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **Translation:** "For in no way am I able to grant you dharma against Bhīṣma.”"
 
-**What happens:** "For in no way am I able to grant you dharma against Bhīṣma."
+**What happens:** 'Against Bhīṣma, no way can I grant you dharma.'
 
 **Word-by-word:** न (indecl. — not) · हि (indecl. — for) · भीष्मात् (abl. sg. m. — against Bhīṣma) · अहम् (nom. sg. of अस्मद् — I) · धर्मम् (acc. sg. m. — dharma) · शक्तः (nom. sg. m. — able) · दातुम् (inf. of √दा — to grant) · कथंचन (indecl. — in any way)
 
@@ -318,7 +318,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **Translation:** "Drupada followed after her—cast off in all the worlds, her vows sharpened by austerity—speaking soothing words again and again:"
 
-**What happens:** Cast off in all the worlds, her vows sharpened by austerity — Drupada followed her, speaking soothing words again and again…
+**What happens:** Drupada follows after her — world-abandoned, vows whetted by austerity — soothing words again and again:
 
 **Word-by-word:** व्युदस्ताम् (pp. acc. sg. f. of वि + उद् + √अस् — cast off) · सर्वलोकेषु (loc. pl. m. — in all the worlds: सर्व + लोक) · तपसा (instr. sg. n. of तपस् — by austerity) · संशितव्रताम् (acc. sg. f. — her vows sharpened: संशित + व्रता) · ताम् (acc. sg. f. of तद् — her) · अन्वगच्छत् (imperf. 3 sg. of अनु + √गम् — followed) · द्रुपदः (printed द्युपदः, read द्रुपदः; nom. sg. m. — Drupada) · सान्त्वम् (acc. sg. n. — soothing words) · जल्पन् (pres. part. nom. sg. m. of √जल्प् — speaking) · पुनः (printed युनः, read पुनः; indecl. — again) · पुनः (indecl. — again)
 
@@ -334,7 +334,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **Translation:** "“Take back the garland, O blessed lady! Do not fasten enmity upon us!”"
 
-**What happens:** "Take back the garland, O blessed lady! Do not fasten enmity upon us!"
+**What happens:** 'Take back the garland, blessed lady! Upon us fasten no enmity!'
 
 **Word-by-word:** स्रजम् (acc. sg. f. — garland) · गृहाण (imper. 2 sg. middle of √ग्रह् — take back) · कल्याणि (voc. sg. f. — O blessed lady) · न (indecl. — not) · नः (gen. pl. of अस्मद् — upon us) · वैरम् (acc. sg. n. — enmity) · प्रसञ्जय (imper. 2 sg. causative of प्र + √सञ्ज् — fasten)
 
@@ -433,3 +433,4 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 - 1.110.4 (no kṣatriya became her refuge, for Bhīṣma-born fear) ↔ 1.200.8 (Yajñasena, knowing he had given offence to Bhīṣma and Droṇa, devising a fitting protection — the same fear, institutionalized).
 - 1.110.12–16 (Yajñasena's refusal: dharma follows power) ↔ 1.204.14 (Drupada, seeing kings charging with bows in hand, in alarm sought refuge among the Brāhmaṇas — the refuser become refugee).
 - 1.110.2 (this garland shall slay Bhīṣma) ↔ 1.109.89 (Ambā to Bhīṣma: wed me, who was conquered by you — the garland's claim first spoken face to face).
+Ādi echo/field repair (2026-12-19): paraphrased 4 flagged What-happens line(s) into distinct restatements.

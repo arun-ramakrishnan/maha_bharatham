@@ -150,7 +150,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **Translation:** "Vaiśampāyana said: Authorized thus by the illustrious Bhārata Pāṇḍu, she then set her mind upon invoking Dharma, O great king."
 
-**What happens:** Vaiśampāyana said: "Authorized by Pāṇḍu, the illustrious Bhārata, she set [her] mind then, O great king, upon invoking Dharma…"
+**What happens:** Vaiśampāyana: with illustrious Bhārata Pāṇḍu's leave thus obtained, her mind turns to invoking Dharma, great king.
 
 **Word-by-word:** पाण्डुना (instr. sg. m. — by Pāṇḍu) · समनुज्ञाता (pp. nom. sg. f. of सम् + अनु + √ज्ञा — authorized) · भारतेन (instr. sg. m. — by the Bhārata) · यशस्विना (instr. sg. m. — illustrious) · मतिम् (acc. sg. f. — mind) · चक्रे (perf. 3 sg. mid. of √कृ — set) · महाराज (voc. sg. m. — O great king) · धर्मस्य (gen. sg. m. — of Dharma) · आवाहने (loc. sg. n. — upon invoking) · तदा (indecl. — then)
 
@@ -433,3 +433,4 @@ missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are
 - 1.129.15 (rule-wise recited the recitation, Durvāsas-given of old) ↔ 1.120.7 (Durvāsas bestowed an unsurpassed mantra on Pṛthā, foreseeing a future crisis in dharma — the gift's origin).
 - 1.129.18 (smiling, "what shall I give you?" — "Give me a son") ↔ 1.63.65 (Kuntī begot sons: Yudhiṣṭhira from Dharma, Bhīmasena from Marut, Arjuna from Indra — the outcome summarized).
 - 1.129.6 (for son-gain and my continuance) ↔ 1.13.28 (strive for the continuation of our lineage, for your sake and ours — the ancestors' charge echoed).
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.

@@ -53,7 +53,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "Addressed thus, the sage hung his head and could not utter a word; out of human affection, even the ascetic Kaṇva shed tears."
 
-**What happens:** Addressed thus, the sage hung his head, could not utter a word; out of human affection even ascetic Kaṇva shed tears.
+**What happens:** Addressed thus, the sage's head hangs; not a word can he utter — human affection wrings even ascetic Kaṇva's tears.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्तः (printed एवमुक्तो, read एवम् उक्तः; pp. nom. sg. m. of √वच् — addressed) · नतशिराः (nom. sg. m. — bowed-headed: नत + शिरस्) · मुनिः (nom. sg. m. — sage) · न (printed नोवाच, split न उवाच; indecl. — not) · उवाच (perf. 3 sg. of √वच् — said) · किंचन (indecl. — anything) · मनुष्यभावात् (printed मनुष्यभावात्कण्वो, split मनुष्यभावात्; abl. sg. m. — from human nature: मनुष्य + भाव) · कण्वः (printed कण्वो, read कण्वः; nom. sg. m. — Kaṇva) · अपि (printed कण्वोऽपि, split अपि; indecl. — even) · मुनिः (nom. sg. m. — sage) · अश्रूणि (acc. pl. n. of अश्रु — tears) · अवर्तयत् (causative imperf. 3 sg. of √वृत् — caused to flow)
 
@@ -85,7 +85,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "observant of vows, matted-haired or shaven-headed, clad in bark garments and deerskins, the sage Kaṇva spoke these words out of tender compassion:"
 
-**What happens:** observant of vows, matted-haired or shaven-headed, clad in bark and deerskins, sage Kaṇva spoke these words out of tender compassion:
+**What happens:** Vow-observant, matted- or shaven-headed, bark- and deerskin-clad, the sage speaks from tender compassion:
 
 **Word-by-word:** व्रतिनः (printed ब्रतिनो, read व्रतिनः; acc. pl. m. — observers of vows) · जटिलान् (acc. pl. m. — matted-haired) · मुण्डान् (acc. pl. m. — shaven) · वल्कलाजिनसंवृतान् (acc. pl. m. — clad in bark and hides: वल्कल + अजिन + संवृता) · समाहूय (gerund of सम् + आ + √ह्वे — having summoned) · मुनिः (nom. sg. m. — sage) · कण्वः (nom. sg. m. — Kaṇva) · कारुण्यात् (abl. sg. n. — from compassion) · इदम् (printed इदमब्रवीत्, split इदम्; acc. sg. n. — this) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
@@ -101,7 +101,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "“This illustrious daughter of mine has ever been fondly cherished by me; born and raised in the forest, she knows nothing of the ways of the world."
 
-**What happens:** 'This illustrious daughter of mine has ever been fondly cherished by me; born and raised in the forest, she knows nothing of the ways of the world.'
+**What happens:** Kaṇva pleads her case: fondly cherished always by me, this illustrious daughter — forest born, forest raised, worldly ways wholly unknown to her.
 
 **Word-by-word:** मया (instr. sg. of अस्मद् — by me) · तु (indecl. — but) · लालिता (pp. nom. sg. f. of √लाल् — cherished) · नित्यम् (indecl. — always) · मम (gen. sg. of अस्मद् — my) · पुत्री (nom. sg. f. — daughter) · यशस्विनी (nom. sg. f. — glorious) · वने (loc. sg. n. — in the forest) · जाता (pp. nom. sg. f. of √जन् — born) · विवृद्धा (pp. nom. sg. f. of वि + √वृध् — grown up) · च (indecl. — and) · न (indecl. — not) · च (indecl. — and) · जानाति (pres. 3 sg. of √ज्ञा — knows) · किंचन (indecl. — anything)
 
@@ -119,7 +119,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "Let her be conducted by all of you along the path from the hermitage to the Kṣatriya’s abode. Two yojanas away, O Brahmins, stands the city of Pratiṣṭhāna."
 
-**What happens:** Let her be conducted by all of you along the path from the hermitage to the Kṣatriya's abode; two yojanas away, O Brahmins, stands Pratiṣṭhāna.'
+**What happens:** 'Conduct her by all of you from hermitage to the Kṣatriya's abode. Two yojanas off, Brahmins, Pratiṣṭhāna stands.'
 
 **Word-by-word:** आश्रमात् (printed आश्रमात्तु, split आश्रमात्; abl. sg. m. — from the hermitage) · तु (indecl. — but) · पथा (instr. sg. m. of पथिन् — by the path) · सर्वैः (instr. pl. m. of सर्व — by all) · नीयताम् (passive imper. 3 sg. of √नी — let her be led) · क्षत्रियालयम् (acc. sg. m. — royal abode: क्षत्रिय + आलय) · द्वितीययोजने (loc. sg. n. — at the second yojana: द्वितीय + योजन) · विप्राः (nom. pl. m. — brahmins) · प्रतिष्ठानम् (acc. sg. n. — Pratiṣṭhāna) · प्रतिष्ठितम् (pp. nom./acc. sg. n. of प्रति + √स्था — situated)
 
@@ -151,7 +151,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "Combining marshland and dry uplands, teeming with wealth and grain, that finest of cities stands at the confluence of the Gaṅgā and the Yamunā."
 
-**What happens:** Combining marshland and dry uplands, teeming with wealth and grain, that finest of cities stands at the Gaṅgā-Yamunā confluence.
+**What happens:** Marshland and dry upland combining, wealth- and grain-teeming, at Gaṅgā-Yamunā's confluence that finest of cities stands.
 
 **Word-by-word:** अनूपजाङ्गलयुतम् (pp. acc. sg. n. — joined with marsh and dry land: अनूप + जाङ्गल + युत) · धनधान्यसमाकुलम् (acc. sg. n. — filled with wealth and grain: धन + धान्य + समाकुल) · प्रतिष्ठितम् (pp. acc. sg. n. — situated) · पुरवरम् (acc. sg. n. — excellent city: पुर + वर) · गङ्गायमुनसङ्गमे (loc. sg. m. — at the confluence of Gaṅgā and Yamunā: गङ्गा + यमुना + सङ्गम)
 
@@ -183,7 +183,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "Saying “So be it,” all those sages of mighty energy set out, placing Śakuntalā at their head, toward the city of Duṣyanta."
 
-**What happens:** Saying 'So be it,' all those mighty-energy sages set out, placing Śakuntalā at their head, toward Duṣyanta's city.
+**What happens:** 'So be it' said, those mighty-energy sages all set out toward Duṣyanta's city, Śakuntalā placed at their head.
 
 **Word-by-word:** तथा (printed तथेत्युक्त्वा, read तथा इति उक्त्वा; indecl. — so be it) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · च (indecl. — and) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · प्रातिष्ठन्त (imperf. 3 pl. middle of प्रति + √स्था — set forth) · महौजसः (nom. pl. m. — of great might: महा + ओजस्) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · पुरस्कृत्य (gerund of पुरस् + √कृ — placing in front) · दुष्यन्तस्य (gen. sg. m. — of Duṣyanta) · पुरम् (acc. sg. n. — city) · प्रति (indecl. — toward)
 
@@ -217,7 +217,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "Conducting Śakuntalā, those sages devoted to righteousness passed through forests, rivers, mountains, and mountain streams,"
 
-**What happens:** Conducting Śakuntalā, those righteousness-devoted sages passed through forests, rivers, mountains, and mountain streams,
+**What happens:** Conducting Śakuntalā onward, those righteousness-devoted sages pass through forests, rivers, mountains and streams,
 
 **Word-by-word:** शकुन्तलाम् (acc. sg. f. — Śakuntalā) · समादाय (gerund of सम् + आ + √दा — taking along) · मुनयः (nom. pl. m. — sages) · धर्मवत्सलाः (nom. pl. m. — devoted to dharma: धर्म + वत्सल) · ते (nom. pl. m. of तद् — they) · वनानि (acc. pl. n. — forests) · नदीः (acc. pl. f. of नदी — rivers) · शैलान् (acc. pl. m. — mountains) · गिरिप्रस्रवणानि (acc. pl. n. — mountain streams: गिरि + प्रस्रवण) · च (indecl. — and)
 
@@ -233,7 +233,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "caves and slopes, kingdoms and towns, and sacred hermitages, free from all weariness,"
 
-**What happens:** caves and slopes, kingdoms and towns, and sacred hermitages — free from all weariness,
+**What happens:** caves and slopes, kingdoms and towns, sacred hermitages — weariness nowhere,
 
 **Word-by-word:** कन्दराणि (acc. pl. n. — caves) · नितम्बान् (printed नितम्बांश्, read नितम्बान्; acc. pl. m. — slopes) · च (indecl. — and) · राष्ट्राणि (acc. pl. n. — realms) · नगराणि (acc. pl. n. — cities) · च (indecl. — and) · आश्रमाणि (acc. pl. n. — hermitages) · च (indecl. — and) · पुण्यानि (acc. pl. n. — holy) · गत्वा (gerund of √गम् — having gone) · च (printed चैव, split च एव; indecl. — and) · एव (indecl. — indeed) · गतश्रमाः (nom. pl. m. — their fatigue gone: गत + श्रम)
 
@@ -249,7 +249,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "and gently at the midday hour they arrived at Pratiṣṭhāna—that city built by Indra for the sake of Aila (Purūravas),"
 
-**What happens:** and gently, at midday, they arrived at Pratiṣṭhāna — that city built by Indra for the sake of Aila (Purūravas),
+**What happens:** and gently, at midday, arrive at Pratiṣṭhāna — Indra-built for Aila (Purūravas)'s sake,
 
 **Word-by-word:** शनैः (indecl. — slowly) · मध्याह्नवेलायाम् (printed मध्याह्वेलायां, read मध्याह्नवेलायाम्; loc. sg. f. — at midday time: मध्याह्न + वेला) · प्रतिष्ठानम् (acc. sg. n. — Pratiṣṭhāna) · समाययुः (perf. 3 pl. of सम् + आ + √या — came to) · ताम् (acc. sg. f. of तद् — that) · पुरीम् (acc. sg. f. — city) · पुरुहूतेन (instr. sg. m. — by Puruhūta/Indra) · ऐलस्य (gen. sg. m. — of Aila) · अर्थे (loc. sg. m. — for the sake) · विनिर्मिताम् (pp. acc. sg. f. of वि + निर् + √मा — built)
 
@@ -267,7 +267,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "fortified with massive gate-bars and watchtowers, hundreds of auxiliary defenses, and śataghnī engines and wheel-mechanisms, unassailable by foes,"
 
-**What happens:** fortified with massive gate-bars and watchtowers, hundreds of auxiliary defenses, and śataghnī engines and wheel-mechanisms, unassailable by foes,
+**What happens:** gate-bars massive, watchtowers, hundreds of auxiliary defences, śataghnī engines and wheel-mechanisms fortifying it, foe-unassailable,
 
 **Word-by-word:** परिघाट्टालकैः (printed परिघाट्टालकैर्, read परिघाट्टालकैः; instr. pl. m. — with iron gate-towers: परिघ + अट्टालक) · मुख्यैः (instr. pl. m. — chief) · उपकल्पशतैः (instr. pl. m. — with hundreds of appliances: उपकल्प + शत) · अपि (printed शतैरपि, split अपि; indecl. — also) · शतघ्नीचक्रयन्त्रैः (printed शतघ्वीचक्रयन्त्रैश्, read शतघ्नीचक्रयन्त्रैः; instr. pl. n. — with hundred-killer wheel devices: शतघ्नी + चक्र + यन्त्र) · च (indecl. — and) · गुप्ताम् (pp. acc. sg. f. of √गुप् — guarded) · अन्यैः (printed अन्वैर्, read अन्यैः; instr. pl. m. — by others) · दुरासदाम् (acc. sg. f. — hard to approach: दुर् + आसद)
 
@@ -283,7 +283,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "thronged with mansions and palaces, adorned with varied markets, and filled with charming pavilions, assembly halls, and watering-stations;"
 
-**What happens:** thronged with mansions and palaces, adorned with varied markets, and filled with charming pavilions, assembly halls, and watering-stations;
+**What happens:** mansions and palaces thronging it, varied markets decking it, charming pavilions, assembly halls and watering-stations filling it;
 
 **Word-by-word:** हर्म्यप्रासादसंबाधाम् (acc. sg. f. — crowded with mansions and palaces: हर्म्य + प्रासाद + संबाधा) · नानापण्यविभूषिताम् (acc. sg. f. — adorned with various wares: नाना + पण्य + विभूषिता) · मण्टपैः (instr. pl. m. — with pavilions) · ससभैः (instr. pl. m. — with assembly halls: स + सभा) · रम्यैः (instr. pl. m. — delightful) · प्रपाभिः (instr. pl. f. — with water-sheds) · च (indecl. — and) · समावृताम् (pp. acc. sg. f. of सम् + आ + √वृ — surrounded)
 
@@ -315,7 +315,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "beautified with auspicious portals, arches, and pinnacles, endowed with pleasure-gardens and mango groves, vast and girdled by ramparts;"
 
-**What happens:** beautified with auspicious portals, arches, and pinnacles, endowed with pleasure-gardens and mango groves, vast, girdled by ramparts;
+**What happens:** auspicious portals, arches and pinnacles beautifying it, pleasure-gardens and mango groves endowing it, vast, rampart-girdled;
 
 **Word-by-word:** द्वारतोरणनिर्यूहर्क्रलैः (printed द्वारतोरणनिर्यूहर्क्रलैर्, OCR-damaged; instr. pl. m. — with rows of gate arches: द्वार + तोरण + निर्यूह, final member damaged) · उपशोभिताम् (pp. acc. sg. f. of उप + √शुभ् — beautified) · उद्यानाम्रवणोपेताम् (acc. sg. f. — furnished with gardens and mango groves: उद्यान + आम्र + वण/वन + उपेता) · महतीम् (acc. sg. f. of महत् — great) · सालमेखलाम् (acc. sg. f. — with a girdle of sal trees: साल + मेखला)
 
@@ -331,7 +331,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "surrounded by all manner of lotus-ponds and parks, and inhabited by people of all orders and stages of life abiding in their proper duties, absorbed in perpetual festivals,"
 
-**What happens:** surrounded by all manner of lotus-ponds and parks, and inhabited by people of all orders and stages abiding in proper duties, absorbed in perpetual festivals,
+**What happens:** lotus-ponds and parks of every manner surrounding it, people of all orders and life-stages dwelling in proper duties within, in perpetual festivals absorbed,
 
 **Word-by-word:** सर्वपुष्करिणीभिः (instr. pl. f. — with all lotus ponds: सर्व + पुष्करिणी) · च (indecl. — and) · उद्यानैः (instr. pl. n. — with gardens) · च (indecl. — and) · समावृताम् (pp. acc. sg. f. — surrounded) · वर्णाश्रमैः (instr. pl. m. — with classes and orders: वर्ण + आश्रम) · स्वधर्मस्थैः (instr. pl. m. — established in their own dharma: स्व + धर्म + स्थ) · नित्योत्सवसमाहितैः (instr. pl. m. — engaged in constant festivals: नित्य + उत्सव + समाहित)
 
@@ -347,7 +347,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "abounding in wealth and grain, contented, honored with gems, performers of sacrifices, learned, and ever devoted to the agnihotra fire-rites,"
 
-**What happens:** abounding in wealth and grain, contented, honored with gems, performers of sacrifices, learned, ever devoted to the agnihotra fire-rites,
+**What happens:** wealth- and grain-abounding, contented, gem-honoured, sacrifice-performing, learned, ever agnihotra-devoted — its people.
 
 **Word-by-word:** धनधान्यसमृद्धैः (printed धनधान्यसमृद्द्वैश्, read धनधान्यसमृद्धैः; instr. pl. m. — prosperous in wealth and grain: धन + धान्य + समृद्ध) · च (indecl. — and) · संतुष्टैः (instr. pl. m. — satisfied) · रत्नपूजितैः (instr. pl. m. — honored with jewels: रत्न + पूजित) · कृतयज्ञैः (printed कृतयजैश्, read कृतयज्ञैः; instr. pl. m. — performers of sacrifices: कृत + यज्ञ) · च (printed कृतयजैश्व, split च; indecl. — and) · विद्वद्भिः (printed विद्धद्भिर्, read विद्वद्भिः; instr. pl. m. of विद्वस् — learned) · अग्निहोत्रपरैः (instr. pl. m. — devoted to the sacred fire: अग्निहोत्र + पर) · सदा (indecl. — always)
 
@@ -396,6 +396,8 @@ The palace hall, the bird-omens, the Vardhamāna gate, the citizens' acclaim and
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.96.43 *abhakṣān* (for *abhakṣān*-type forms) as printed, 1.96.46 *dviti-grade* as printed (for *dvitīye*), 1.96.49 *huta-hutāśanāḥ* as printed, 1.96.54 *āylasya* as printed (for *ailasya*), 1.96.55 *śataghnī* as printed, 1.96.58 *niryūha-arkraiḥ* as printed. No truncations, duplications, or ellipses in this range; census clean.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.96.41–60 (2026-12-13, helpers/render_extract.py). No store repairs known for this range.
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

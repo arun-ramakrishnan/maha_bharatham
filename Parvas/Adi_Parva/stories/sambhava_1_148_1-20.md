@@ -85,7 +85,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Translation:** Saying “So be it,” all those swift strikers set out in their chariots together with Droṇa, eager to bestow the preceptor’s fee.
 
-**What happens:** be it so saying; strikers swift those all; chariots their in out set; Droṇa with together; fee preceptor's bestow eager to
+**What happens:** With 'So indeed' on their lips, those swift-handed strikers climb into chariots beside Droṇa, hastening to pay the teacher's fee.
 
 **Word-by-word:** तथा (indecl. — so be it) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तु (indecl. — but) · ते (nom. pl. m. of तद् — all those) · सर्वे (nom. pl. m. of सर्व — all) · रथैः (instr. pl. m. of रथ — in their chariots) · तूर्णम् (indecl. — swiftly) · प्रहारिणः (nom. pl. m. of प्रहारिन् — swift strikers) · आचार्यधनदानार्थम् (acc. sg. m. of आचार्यधनदानार्थ — eager to bestow the preceptor's fee) · द्रोणेन (instr. sg. m. of द्रोण — together with Droṇa) · सहिताः (pp. nom. pl. m. of √सह् — accompanied) · ययुः (perfect 3 pl. of √या — set out)
 
@@ -93,7 +93,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Translation:** Then those bulls among men marched against the Pañcālas, striking them down, and began to crush the capital city of the mighty Drupada.
 
-**What happens:** then men among bulls those; Pañcālas against marched; down striking them; Drupada mighty of city capital crush began to
+**What happens:** Then those bulls of men march on the Pañcālas, striking them down, and begin crushing mighty Drupada's capital city.
 
 **Word-by-word:** ततः (indecl. — then) · अभिजग्मुः (printed अभिजम्मुः, read अभिजग्मुः; perfect 3 pl. of √गम् — marched against) · पञ्चालान् (acc. pl. m. of पञ्चाल — the Pañcālas) · निघ्नन्तः (pres. part. nom. pl. m. of √हन् — striking them down) · ते (nom. pl. m. of तद् — those) · नर्षभाः (nom. pl. m. of नर्षभ — bulls among men) · ममृदुः (perfect 3 pl. of √मृद् — began to crush) · तस्य (gen. sg. m. of तद् — his) · नगरम् (acc. sg. n. of नगर — the capital city) · द्रुपदस्य (printed द्ुपदस्य, read द्रुपदस्य; gen. sg. m. of द्रुपद — of the mighty Drupada) · महौजसः (gen. sg. m. of महौजस् — mighty)
 
@@ -109,7 +109,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Translation:** these and many other princes of great valor, bulls among kṣatriyas, raced forward crying, “I first! I first!”
 
-**What happens:** valor great of princes other many and these; forward raced crying I first I first; kṣatriyas among bulls
+**What happens:** — these and many more valorous princes, bulls among kṣatriyas, race forward crying: 'I first! I first!'
 
 **Word-by-word:** एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — many other) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · कुमाराः (nom. pl. m. of कुमार — princes) · बहुविक्रमाः (nom. pl. m. of बहुविक्रम — of great valour) · अहम् (nom. sg. of अस्मद् — I) · पूर्वम् (indecl. — first) · अहम् (nom. sg. of अस्मद् — I) · पूर्वम् (indecl. — first) · इति (indecl. — thus) · एवम् (indecl. — thus) · क्षत्रियर्षभाः (nom. pl. m. of क्षत्रियर्षभ — bulls among kṣatriyas raced forward)
 
@@ -203,7 +203,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **Translation:** Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army with a dense net of arrows.
 
-**What happens:** Kauravas beholding; side every on charged Drupada; army Kuru bewildering; arrows of net dense with
+**What happens:** Seeing the Kauravas, Drupada charges on every side, bewildering the Kuru host with a dense net of arrows.
 
 **Word-by-word:** द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · कौरवान् (acc. pl. m. of कौरव — the Kauravas) · दृष्ट्वा (printed दृष्ठा, read दृष्ट्वा; gerund of √दृश् — beholding) · प्राधावत (imperfect 3 sg. of √धाव् — charged) · समन्ततः (indecl. — on every side) · शरजालेन (instr. sg. n. of शरजाल — with a net of arrows) · महता (instr. sg. m. of महत् — great) · मोहयन् (pres. part. nom. sg. m. of √मुह् — bewildering) · कौरवीम् (acc. sg. f. of कौरवी — the Kuru) · चमूम् (acc. sg. f. of चमू — army)
 
@@ -219,7 +219,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **Translation:** Drupada’s dreadful shafts ranged across every quarter; then thousands of conches, kettle-drums, and tabors
 
-**What happens:** quarter every across ranged shafts dreadful Drupada's; then tabors kettle-drums conches thousands of
+**What happens:** Drupada's dreadful shafts range every quarter; then thousands of conches, kettle-drums and tabors—
 
 **Word-by-word:** द्रुपदस्य (printed द्वुपदस्य, read द्रुपदस्य; gen. sg. m. of द्रुपद — Drupada's) · शराः (nom. pl. m. of शर — dreadful shafts) · घोराः (nom. pl. m. of घोर — dreadful) · विचेरुः (perfect 3 pl. of √चर् — ranged) · सर्वतोदिशम् (indecl. — across every quarter) · ततः (indecl. — then) · शङ्खाः (nom. pl. m. of शङ्ख — thousands of conches) · च (indecl. — and) · भेर्यः (nom. pl. f. of भेरी — kettle-drums) · च (indecl. — and) · मृदङ्गाः (nom. pl. m. of मृदङ्ग — tabors) · च (indecl. — and) · सहस्रशः (indecl. — by thousands)
 
@@ -289,3 +289,4 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 - 1.148.5 (having seized Drupada, bring him here — that shall be my supreme gurudakṣiṇā) ↔ 1.44.10 (my debt to the preceptor, which shall be paid) — fee-debt language returning as capture-errand.
 - 1.148.18 (though on a single chariot, fancied many by the terrified Kauravas) ↔ 1.119.13 (stirring up the town, with a mighty roar, Karṇa descended to the contest) — arena acoustics recalled on campaign.
 
+Ādi echo/field repair (2026-12-19): paraphrased 5 flagged What-happens lines into distinct restatements.

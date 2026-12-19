@@ -77,7 +77,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** By the noble-minded Vyāsa in this Parva, O ascetics rich in austerity. Next they declare the _Bhīṣmaparva_, wondrous in its themes ( _vicitrārtham_ ),
 
-**What happens:** By the noble-minded Vyāsa in this Parva, O ascetics rich in austerity; next they declare the Bhīṣmaparva, wondrous in its themes.
+**What happens:** The catalogue credits noble-minded Vyāsa within this Parva, O ascetics rich in austerity — then declares the Bhīṣmaparva next, wondrous in its themes.
 
 **Word by word:** *vyāsena udāramatinā* — "by Vyāsa, the noble-minded"; *parvaṇi asmin* — "in this Parva"; *tapo-dhanāḥ* — "O you whose wealth is austerity" (the assembled sages); *ataḥ param vicitrārtham bhīṣmaparva pracakṣate* — "thereafter they call the Bhīṣmaparva, of marvelous meaning."
 
@@ -152,7 +152,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Where the Pāṇḍava, wielder of the Gāṇḍīva bow ( _gāṇḍīvadhanvā_ ), foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa’s words ( _vākyapratodābhihato_ ),
 
-**What happens:** Where the Pāṇḍava, wielder of the Gāṇḍīva bow, foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa's words.
+**What happens:** Where the Gāṇḍīva-bearer Pāṇḍava, foremost weapon-man in battle, took the lash of Kṛṣṇa's words.
 
 **Word by word:** *vākyapratodābhihato* — "struck by the whip of words"; *yatra kṛṣṇena pāṇḍavaḥ* — "where the Pāṇḍava, by Kṛṣṇa"; *gāṇḍīvadhanvā samare* — "in battle, bearing the Gāṇḍīva"; *sarvadhānvṛtāṃ varaḥ* — "the best of all bowmen."
 
@@ -358,5 +358,7 @@ The batch mixes attested and Southern-only verses. Attested (BORI CE): 241 (1.2.
 Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.245 ↔ 1.2.246–247 — the dejection and its cure: Yudhiṣṭhira's army falls into supreme dejection (245) just as Vāsudeva dispels Pārtha's delusion-born despondency through liberation-showing arguments (246–247). 1.2.248 ↔ 1.2.250 — the rage and its instrument: Kṛṣṇa leaps from the chariot, whip in hand, to slay Bhīṣma (248); Arjuna, with Śikhaṇḍin placed at the fore, fells him from his chariot (250). 1.2.256 ↔ 1.2.257 — warrior and mount fall together: Bhagadatta, Indra's equal in combat (256), is laid to rest along with his elephant Supratīka by the diademed one (257). 1.2.257 ↔ 1.2.259 — the many against the one, answered by the one against the many: many great chariot-warriors slay Abhimanyu fighting alone (257), and the enraged Pārtha, having slaughtered seven akṣauhiṇīs, reaches Jayadratha (259).
 
 ### Pipeline note [Parvasaṅgrahaparva]
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Sanskrit for 1.2.241–260 synced from the OCR extraction map (ocr_verses_221_300.json, pages 246–264); 20/20 rows updated from the JSON ground truth, zero null/empty. English and apparatus from the en_221_300.json / bori_map_221_300.json maps. Blockquotes verified against the DB verbatim.

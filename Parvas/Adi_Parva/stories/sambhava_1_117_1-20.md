@@ -296,7 +296,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **Translation:** "Therefore, O Dharma, you shall be born as a mortal in a śūdra womb. Today I establish a boundary in the world regarding the ripening of karmic fruits:"
 
-**What happens:** "Therefore, O Dharma, as a mortal you shall be born in a śūdra womb. Today I establish in the world a boundary regarding the ripening of karmic fruit…"
+**What happens:** 'Therefore, Dharma, a mortal you shall be born, in a śūdra womb. Today I set a boundary in the world where karmic fruit ripens:'
 
 **Word-by-word:** शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अतः (indecl. — therefore) · धर्म (voc. sg. m. — O Dharma) · मानुषः (nom. sg. m. — mortal) · संभविष्यसि (fut. 2 sg. of sam-√bhū — you shall be born) · मर्यादाम् (acc. sg. f. — boundary) · स्थापयामि (pres. 1 sg. of caus. √sthā — I establish) · अद्य (indecl. — today) · लोके (loc. sg. m. — in the world) · कर्मफलोदयाम् (acc. sg. f. — concerning the rise of karmic fruit: कर्म deed + फल fruit + उदय rise)
 
@@ -435,3 +435,4 @@ Repair: (1,117,15) whole-cell restored from slice even_2082-2096 via helpers/fix
 - 1.117.12 (grass-stalks thrust into little insects' tails) ↔ 1.117.19 (Dharma born in a śūdra womb in Vidura's form — the sentence and its execution in one range).
 - 1.117.17–19 (born mortal in a śūdra womb; Dharma as Vidura) ↔ 1.2.100 (the birth of Dharma among mortals, born of the curse of Aṇīmāṇḍavya — the frame's own index entry).
 - 1.117.6–7 (stake cut at base; wandering with barb lodged) ↔ 1.116.17 (the great soul atop the stake's point, drawing sages near — the impalement this range relieves).
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.

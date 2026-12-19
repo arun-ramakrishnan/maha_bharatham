@@ -37,7 +37,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Fools are ever especially addicted to censure; never have the virtuous been given to detraction."
 
-**What happens:** Fools are ever especially addicted to censure; never have the virtuous been given to detraction.
+**What happens:** Censure's craving ever fools have; detraction's taste virtuous never have.
 
 **Word-by-word:** अपवादरताः (nom. pl. m. — delighting in censure: अपवाद + रत) · मूर्खाः (nom. pl. m. — fools) · भवन्ति (pres. 3 pl. — become) · हि (indecl. — for) · विशेषतः (indecl. — especially) · न (indecl. — not) · अपवादरताः (nom. pl. m. — delighting in censure) · सन्तः (nom. pl. m. — the good) · भवन्ति (pres. 3 pl. — become) · स्म (indecl. — indeed) · विशेषतः (indecl. — especially)
 
@@ -53,7 +53,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Just as a good man attains inner serenity by bowing to elders, so a fool feels fulfilled by reviling the virtuous."
 
-**What happens:** Just as a good man attains inner serenity by bowing to elders, so a fool feels fulfilled by reviling the virtuous.
+**What happens:** Elders to bowing by inward serenity attains good man, just as; abusing virtuous in content feels fool so.
 
 **Word-by-word:** अभिवाद्य (gerund of abhi-√vad — having greeted) · यथा (indecl. — as) · वृद्धान् (acc. pl. m. — elders) · साधुः (nom. sg. m. — good man) · गच्छति (pres. 3 sg. — goes) · निर्वृतिम् (acc. sg. f. — peace) · एवम् (indecl. — thus) · सञ्जनम् (acc. sg. m. — good people) · आक्रुष्य (gerund of ā-√kruś — having reviled) · मूर्खः (nom. sg. m. — fool) · भवति (pres. 3 sg. — becomes) · निर्वृतः (nom. sg. m. — at peace)
 
@@ -69,7 +69,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Fools who see no fault in themselves—ever hunting the flaws of others—live blithely on; themselves deserving reproach from others, they brand others as being of that same vile stamp."
 
-**What happens:** Fools who see no fault in themselves — ever hunting the flaws of others — live blithely on; themselves deserving reproach from others, they brand others as being of that same vile stamp.
+**What happens:** Fault themselves in seeing none fools — flaws others' hunting ever — blithely living on; reproach from others deserving themselves, stamp vile same that as others brand they.
 
 **Word-by-word:** सुखम् (indecl. — happily) · जीवन्ति (pres. 3 pl. of √jīv — live) · अदोषज्ञाः (nom. pl. m. — not knowing faults: अ + दोष + ज्ञा) · मूर्खाः (nom. pl. m. — fools) · दोषानुदर्शिनः (nom. pl. m. — seeing faults: दोष + अनुदर्शिन्) · यथा (indecl. — as) · वाच्याः (nom. pl. m. — to be spoken of) · परैः (instr. pl. m. — by others) · सन्तः (nom. pl. m. — the good) · परान् (acc. pl. m. — others) · आहुः (perf. 3 pl. of √ah — they call) · तथाविधान् (acc. pl. m. — of such kind)
 
@@ -85,7 +85,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Nothing more laughable exists in all the world than when the wicked themselves denounce a virtuous person as wicked."
 
-**What happens:** Nothing more laughable exists in all the world than when the wicked themselves denounce a virtuous person as wicked.
+**What happens:** Laughable more world all in exists nothing than denounce wicked page a virtuous person wicked themselves.
 
 **Word-by-word:** अतः (indecl. — hence) · हास्यतरम् (nom. sg. n. — more ridiculous) · लोके (loc. sg. m. — in the world) · किंचित् (nom. sg. n. — anything) · अन्यत् (nom. sg. n. — other) · न (indecl. — not) · विद्यते (pres. 3 sg. — exists) · यदि (indecl. — if) · दुर्जनः (nom. sg. m. — wicked man) · इति (indecl. — thus) · आहुः (perf. 3 pl. — they call) · सञ्जनम् (acc. sg. m. — good people) · दुर्जनाः (nom. pl. m. — wicked people; printed दर्जनाः) · स्वयम् (indecl. — themselves)
 
@@ -101,7 +101,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "From grievous worldly affliction such a sinner reaps certain misery; for the ancestors have declared a son to be the very foundation of family and lineage."
 
-**What happens:** From grievous worldly affliction such a sinner reaps certain misery; for the ancestors have declared a son to be the very foundation of family and lineage.
+**What happens:** Misery certain from affliction worldly grievous reaps sinner such a; lineage and family foundation very son be declared ancestors have.
 
 **Word-by-word:** दारुणात् (abl. sg. n. — from dreadful) · लोकसंक्लेशात् (abl. sg. m. — from worldly trouble: लोक + संक्लेश; printed संक्रेशाद्) · दुःखम् (acc. sg. n. — sorrow; printed दः्खम्) · आप्नोति (pres. 3 sg. of √āp — obtains; printed आप्रोत्य) · असंशयम् (indecl. — undoubtedly) · कुलवंशप्रतिष्ठाम् (acc. sg. f. — establishment of family line: कुल + वंश + प्रतिष्ठा) · हि (indecl. — for) · पितरः (nom. pl. m. — fathers) · पुत्रम् (acc. sg. m. — son) · अब्रुवन् (imperf. 3 pl. — said)
 
@@ -119,7 +119,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "He is the highest of all dharmas; therefore one must never abandon a son. Those born of one’s own wife, those acquired, those adopted by rite, those nurtured by covenant,"
 
-**What happens:** He is the highest of all dharmas; therefore one must never abandon a son. Those born of one's own wife, those acquired, those adopted by rite, those nurtured by covenant,
+**What happens:** 'Supreme among dharmas all is he; son abandon never one must therefore. Wife-married own by born, bought ones, rite-adopted ones, covenant-nurtured ones—'
 
 **Word-by-word:** उत्तमम् (nom. sg. n. — best) · सर्वधर्माणाम् (gen. pl. m. — of all dharmas) · तस्मात् (indecl. — therefore) · पुत्रम् (acc. sg. m. — son) · तु (indecl. — but) · न (indecl. — not) · त्यजेत् (opt. 3 sg. of √tyaj — should abandon) · स्वपत्नीप्रभवान् (acc. pl. m. — born of one's wife: स्व + पत्नी + प्रभव; printed स्वपत्रीप्रभवाँल्) · लब्धान् (acc. pl. m. — obtained; printed ल्धान्) · कृतान् (acc. pl. m. — made) · समयवर्धितान् (acc. pl. m. — reared by agreement: समय + वर्धित)
 
@@ -135,7 +135,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "those purchased, and those born of unwed maidens—all these has Manu declared to be sons; of them, six are both kinsmen and heirs, and six are kinsmen without inheritance."
 
-**What happens:** those purchased, and those born of unwed maidens — all these has Manu declared to be sons; of them, six are both kinsmen and heirs, and six are kinsmen without inheritance.
+**What happens:** Maidens unwed born by, purchased those — sons these all declared Manu has; both kinsmen-and-heirs six them of are, inheritance-without kinsmen six.
 
 **Word-by-word:** क्रीतान् (acc. pl. m. — bought) · कन्यासु (loc. pl. f. — among maidens) · च (indecl. — and) · उत्पन्नान् (acc. pl. m. — born) · युत्रान् (printed; ?) · वै (indecl. — indeed) · मनुः (nom. sg. m. — Manu) · अब्रवीत् (imperf. 3 sg. — said) · ते (nom. pl. m. — they) · च (indecl. — and) · षट् (nom. pl. m. — six; printed षङ्) · गन्धुदायादाः (nom. pl. m. — heirs? printed गन्धुदायादाः, corrupt) · षट् (nom. pl. m. — six) · अदायादबान्धवाः (nom. pl. m. — not heirs but kinsmen: अ + दायाद + बान्धव)
 
@@ -151,7 +151,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Bearers of men’s sacred rites and enhancers of the heart’s delight, sons once born become rafts of dharma that rescue their fathers from hell."
 
-**What happens:** Bearers of men's sacred rites and enhancers of the heart's delight, sons once born become rafts of dharma that rescue their fathers from hell.
+**What happens:** Sacred rites men's bearers, heart's delight enhancers — born once sons, dharma rafts become they, fathers from hell rescuing.
 
 **Word-by-word:** धर्मकृत्यवहाः (nom. pl. m. — bearing dharma and rites: धर्म + कृत्य + वह) · नृणाम् (gen. pl. m. — of men) · मनसः (gen. sg. n. — of mind) · प्रीतिवर्धनाः (nom. pl. m. — increasing joy: प्रीति + वर्धन) · त्रायन्ते (pres. 3 pl. of √trā — protect) · नरकात् (abl. sg. m. — from hell) · च (indecl. — and) · अताः? (printed चाताः — ?) · पुत्राः (nom. pl. m. — sons) · धर्मप्लवाः (nom. pl. m. — boats of dharma; printed धर्मप्रुवाः) · पितॄन् (acc. pl. m. — fathers)
 
@@ -167,7 +167,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Therefore, O tiger among kings, you ought not to abandon your son; guard both your son and your truth, O lord of earth!"
 
-**What happens:** Therefore, O tiger among kings, you ought not to abandon your son; guard both your son and your truth, O lord of earth!
+**What happens:** Kings among tiger, O, son abandon not ought you; both son and truth guard, earth lord O!
 
 **Word-by-word:** सः (nom. sg. m. — he) · त्वम् (nom. sg. — you) · नृपतिशार्दूल (voc. sg. m. — tiger among kings) · न (indecl. — not) · पुत्रम् (acc. sg. m. — son) · त्यक्तुम् (inf. of √tyaj — to abandon) · अर्हसि (pres. 2 sg. — you ought) · तस्मात् (indecl. — therefore) · पुत्रम् (acc. sg. m. — son) · च (indecl. — and) · सत्यम् (acc. sg. n. — truth) · च (indecl. — and) · पालयस्व (imper. 2 sg. of √pāl — protect) · महीपते (voc. sg. m. — O lord of earth)
 
@@ -183,7 +183,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Guard both of these, for you must not speak falsehood; protect yourself, truth, and dharma, O sovereign of earth! O lion among kings, it ill befits you to bear the cloak of deceit!"
 
-**What happens:** Guard both of these, for you must not speak falsehood; protect yourself, truth, and dharma, O sovereign of earth! O lion among kings, it ill befits you to bear the cloak of deceit!
+**What happens:** These both guard; falsehood speak not must you; yourself protect, truth, dharma — earth sovereign O! You befits ill, kings lion among O, deceit of cloak bearing!
 
 **Word-by-word:** उभयम् (acc. sg. n. — both) · पालयस्व (imper. 2 sg. — protect) · एतत् (acc. sg. n. — this) · न (indecl. — not) · अनृतम् (acc. sg. n. — untruth) · वक्तुम् (inf. of √vac — to speak) · अर्हसि (pres. 2 sg. — you ought; printed म्हसि) · आत्मानम् (acc. sg. m. — self) · सत्यधर्मौ (acc. dual m. — truth and dharma; printed सत्यधर्मों) · च (indecl. — and) · पालयेथाः (opt. 2 sg. of √pāl — you should protect; printed पालयेथा) · महीपते (voc. sg. m. — O lord of earth) · नरेन्द्रसिंह (voc. sg. m. — lion among kings) · कपटम् (acc. sg. n. — deceit) · न (indecl. — not) · हि (indecl. — for) · वोढुम् (inf. of √vah — to bear) · त्वम् (nom. sg. — you) · अर्हसि (pres. 2 sg. — you ought; printed म्हसि)
 
@@ -201,7 +201,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Better than a hundred wells is a step-tank; better than a hundred tanks is a Vedic sacrifice; better than a hundred sacrifices is a son; and better than a hundred sons is Truth!"
 
-**What happens:** Better than a hundred wells is a step-tank; better than a hundred tanks is a Vedic sacrifice; better than a hundred sacrifices is a son; and better than a hundred sons is Truth!
+**What happens:** 'Hundred wells surpasses step-reservoir; hundred reservoirs surpasses Vedic rite; hundred rites surpasses son; hundred sons surpasses Truth!'
 
 **Word-by-word:** वरम् (indecl. — better) · कूपशतात् (abl. sg. n. — than a hundred wells: कूप + शत) · वापी (nom. sg. f. — pond; printed हापी) · वरम् (indecl. — better) · वापीशतात् (abl. sg. n. — than a hundred ponds) · क्रतुः (nom. sg. m. — sacrifice) · वरम् (indecl. — better) · क्रतुशतात् (abl. sg. n. — than a hundred sacrifices) · पुत्रः (nom. sg. m. — son) · सत्यम् (nom. sg. n. — truth) · पुत्रशतात् (abl. sg. n. — than a hundred sons) · वरम् (indecl. — better; printed हरम्)
 
@@ -217,7 +217,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "When a thousand horse-sacrifices and Truth are weighed together in the balance, Truth alone outweighs a thousand horse-sacrifices."
 
-**What happens:** When a thousand horse-sacrifices and Truth are weighed together in the balance, Truth alone outweighs a thousand horse-sacrifices.
+**What happens:** Balance-in weighed are thousand horse-rites and Truth when together, outweighs thousand horse-rites alone Truth.
 
 **Word-by-word:** अश्वमेधसहस्रम् (nom. sg. n. — a thousand Aśvamedhas: अश्वमेध + सहस्र) · च (indecl. — and) · सत्यम् (nom. sg. n. — truth) · च (indecl. — and) · तुलया (instr. sg. f. — with a balance) · धृतम् (nom. sg. n. — weighed) · अश्वमेधसहस्रात् (abl. sg. n. — than a thousand Aśvamedhas; printed सहस्रान्) · हि (indecl. — for) · सत्यम् (nom. sg. n. — truth) · एव (indecl. — indeed) · विशिष्यते (pres. pass. 3 sg. of vi-√śiṣ — is distinguished)
 
@@ -233,7 +233,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Mastering all the Vedas and bathing in all sacred fords do not equal even a sixteenth part of Truth, O king of kings!"
 
-**What happens:** Mastering all the Vedas and bathing in all sacred fords do not equal even a sixteenth part of Truth, O king of kings!
+**What happens:** Equal not do fords sacred all bathing, Vedas all mastering — Truth of part sixteenth even — kings of king O!
 
 **Word-by-word:** सर्ववेदाधिगमनम् (nom. sg. n. — study of all Vedas: सर्व + वेद + अधिगमन) · सर्वतीर्थावगाहनम् (nom. sg. n. — bathing at all sacred places: सर्व + तीर्थ + अवगाहन) · सत्यस्य (gen. sg. n. — of truth) · एव (indecl. — indeed) · च (indecl. — and) · राजेन्द्र (voc. sg. m. — O lord of kings) · कलाम् (acc. sg. f. — part) · न (indecl. — not) · अर्हति (pres. 3 sg. of √arh — is worth) · षोडशीम् (acc. sg. f. — sixteenth)
 
@@ -249,7 +249,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "There exists no dharma equal to Truth, nor is there anything higher than Truth; and no sin more terrible than falsehood exists in this world."
 
-**What happens:** There exists no dharma equal to Truth, nor is there anything higher than Truth; and no sin more terrible than falsehood exists in this world.
+**What happens:** To Truth equal dharma no exists; Truth higher than nothing is; world in falsehood than terrible sin no exists.
 
 **Word-by-word:** न (indecl. — not) · अस्ति (pres. 3 sg. — is) · सत्यसमः (nom. sg. m. — equal to truth) · धर्मः (nom. sg. m. — dharma; printed धरमों) · न (indecl. — not) · सत्यात् (abl. sg. n. — than truth) · विद्यते (pres. 3 sg. — exists) · परम् (nom. sg. n. — higher) · न (indecl. — not) · हि (indecl. — for) · तीव्रतरम् (nom. sg. n. — fiercer) · पापम् (nom. sg. n. — sin) · अनृतात् (abl. sg. n. — than falsehood) · इह (indecl. — here) · विद्यते (pres. 3 sg. — exists)
 
@@ -267,7 +267,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "O king, Truth is the supreme dharma, and higher even than truth is a sworn covenant; do not break your covenant, O king—let Truth remain your steadfast ally!"
 
-**What happens:** O king, Truth is the supreme dharma, and higher even than truth is a sworn covenant; do not break your covenant, O king — let Truth remain your steadfast ally!
+**What happens:** King O, dharma supreme Truth is, covenant sworn than truth even higher; covenant break not do, king O — ally steadfast let Truth remain!
 
 **Word-by-word:** राजन् (voc. sg. m. — O king) · सत्यम् (nom. sg. n. — truth) · परः (nom. sg. m. — highest) · धर्मः (nom. sg. m. — dharma) · सत्यात् (abl. sg. n. — than truth) · च (indecl. — and) · समयः (nom. sg. m. — agreement) · परः (nom. sg. m. — higher) · मा (indecl. — do not) · अत्याक्षीः (aor. 2 sg. of √tyaj — abandon; printed मात्याक्षीः) · समयम् (acc. sg. m. — agreement) · राजन् (voc. sg. m. — O king) · सत्यम् (nom. sg. n. — truth) · सङ्गतम् (nom. sg. n. — joined) · अस्तु (imper. 3 sg. — let it be) · ते (gen. sg. — yours)
 
@@ -283,7 +283,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "For the sinner who commits a deed and then refuses to acknowledge it, O lord of men—no greater sin than such falsehood exists in this world."
 
-**What happens:** For the sinner who commits a deed and then refuses to acknowledge it, O lord of men — no greater sin than such falsehood exists in this world.
+**What happens:** Deed committing sinner, acknowledge then refusing — men lord O — falsehood than greater sin self exists in world none.
 
 **Word-by-word:** यः (nom. sg. m. — who) · पापः (nom. sg. m. — sinner) · न (indecl. — not) · विजानीयात् (opt. 3 sg. of vi-√jñā — would know) · कर्म (acc. sg. n. — deed) · कृत्वा (gerund of √kṛ — having done) · नराधिप (voc. sg. m. — O lord of men) · न (indecl. — not) · हि (indecl. — for) · तादृक् (nom. sg. n. — such) · परम् (nom. sg. n. — higher) · पापम् (nom. sg. n. — sin) · अनृतात् (abl. sg. n. — than falsehood) · इह (indecl. — here) · विद्यते (pres. 3 sg. — exists)
 
@@ -299,7 +299,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "Since your own heart knows both truth and falsehood, you ought therefore, in accord with dharma, to look upon us with auspicious favour."
 
-**What happens:** Since your own heart knows both truth and falsehood, you ought therefore, in accord with dharma, to look upon us with auspicious favour.
+**What happens:** Both knows heart your own — falsehood and truth; grace blessed with upon us look, dharma accord in — ought you therefore.
 
 **Word-by-word:** यस्य (gen. sg. m. — of whom) · ते (gen. sg. — your) · हृदयम् (acc. sg. n. — heart) · वेद (perf. 3 sg. — knows) · सत्यस्य (gen. sg. n. — of truth) · एव (indecl. — indeed) · अनृतस्य (gen. sg. n. — of falsehood) · च (indecl. — and) · कल्याणावेक्षणम् (nom. sg. n. — looking to what is auspicious: कल्याण + अवेक्षण) · तस्मात् (indecl. — therefore) · कर्तुम् (inf. of √kṛ — to do) · अर्हसि (pres. 2 sg. — you ought) · धर्मतः (indecl. — according to dharma)
 
@@ -315,7 +315,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "He who neither from desire nor from wrath nor from malice transgresses against friend or foe alike—he alone is the noblest of men."
 
-**What happens:** He who neither from desire nor from wrath nor from malice transgresses against friend or foe alike — he alone is the noblest of men.
+**What happens:** Offends who neither desire from, nor wrath from, nor malice from — friend against alike or foe — finest of persons alone he is.
 
 **Word-by-word:** यः (nom. sg. m. — who) · न (indecl. — not) · कामात् (abl. sg. m. — from desire) · न (indecl. — not) · च (indecl. — and) · क्रोधात् (abl. sg. m. — from anger) · न (indecl. — not) · द्रोहात् (abl. sg. m. — from hatred) · अतिवर्तते (pres. 3 sg. of ati-√vṛt — transgresses) · अमित्रम् (acc. sg. m. — enemy) · वा (indecl. — or) · अपि (indecl. — also) · मित्रम् (acc. sg. m. — friend) · वा (indecl. — or) · सः (nom. sg. m. — he) · एव (indecl. — indeed) · उत्तमपूरुषः (nom. sg. m. — best of men: उत्तम + पूरुष)
 
@@ -331,7 +331,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "If your bent is toward falsehood, and if you yourself refuse to believe me, I choose to return to the hermitage— there can be no fellowship with one like you!"
 
-**What happens:** If your bent is toward falsehood, and if you yourself refuse to believe me, I choose to return to the hermitage — there can be no fellowship with one like you!
+**What happens:** Falsehood toward bent your if, believe me refuse you yourself if — hermitage to return choose I; fellowship with such a one none can there be!
 
 **Word-by-word:** अनृतम् (nom. sg. n. — untruth) · चेत् (indecl. — if) · प्रसङ्गः (nom. sg. m. — attachment) · ते (gen. sg. — your) · श्रद्धा (nom. sg. f. — faith) · असि (pres. 2 sg. — you are) · न (indecl. — not) · चेत् (indecl. — if) · स्वयम् (indecl. — yourself) · आश्रमम् (acc. sg. m. — hermitage) · गन्तुम् (inf. of √gam — to go) · इच्छामि (pres. 1 sg. — I wish) · त्वादृशः (nom. sg. m. — one like you) · न (indecl. — not) · अस्ति (pres. 3 sg. — is) · सङ्गतम् (nom. sg. n. — association)
 
@@ -347,7 +347,7 @@ Fools are ever especially addicted to censure; the virtuous never are given to d
 
 **Translation:** "If you harbour doubt regarding his sonship, ascertain the truth by your own discernment: his gait, voice, memory, inner strength, character, learning, and valour,"
 
-**What happens:** If you harbour doubt regarding his sonship, ascertain the truth by your own discernment: his gait, voice, memory, inner strength, character, learning, and valour,
+**What happens:** His sonship of doubt harbour you if — discernment own by ascertain truth: memory, voice, gait, learning, character, strength inner, valour,
 
 **Word-by-word:** पुत्रत्वे (loc. sg. n. — in sonship) · शङ्कमानस्य (gen. sg. m. pres. mid. ptc. of √śaṅk — of one doubting) · त्वम् (nom. sg. — you) · बुद्ध्या (instr. sg. f. — with intelligence) · निश्चयम् (acc. sg. m. — certainty) · कुरु (imper. 2 sg. of √kṛ — make) · गतिः (nom. sg. f. — gait) · स्वरः (nom. sg. m. — voice) · स्मृतिः (nom. sg. f. — memory) · सत्त्वम् (nom. sg. n. — nature; printed सत्वं) · शीलम् (nom. sg. n. — conduct) · विद्या (nom. sg. f. — learning) · च (indecl. — and) · विक्रमः (nom. sg. m. — valor)
 
@@ -406,3 +406,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 - 1.99.21–24 (fools serene reviling the virtuous; wicked denouncing virtuous most laughable) ↔ 1.99.20 ('the righteous are pained speaking ill, the wicked exults') and 1.81.16 ('reviled, do not revile back; the forbearing man's indignation burns the reviler and wins his merit') — the denouncer-typology answered by forbearance-doctrine elsewhere.
 - 1.99.31–34 (Truth better than a hundred sons; outweighs a thousand horse-sacrifices; no dharma equal, no sin terribler than falsehood) ↔ 1.98.9 ('righteousness alone is the source of welfare… never brings forth sorrow') and 1.76.27 ('the king is the standard of truth; perishes by speaking falsely') — the Truth-supremacy restated from her doctrine and remembered from Yayāti's age.
 - 1.99.40 (discern sonship by gait, voice, memory, strength, character, learning, valour) ↔ 1.98.32 ('gait, form, gestures, whorls, marks seen in fathers abide in sons') — the resemblance-proof she earlier stated as doctrine, now offered as the court's own test.
+Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.

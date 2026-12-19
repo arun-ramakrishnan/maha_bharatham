@@ -35,7 +35,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **Translation:** Vaiśampāyana said: Then, at the proper season when her daughter-in-law had bathed after her monthly course, Satyavatī, seating her upon the couch, gently spoke these words:
 
-**What happens:** Vaiśampāyana said: Then, at the proper season when her daughter-in-law had bathed after her monthly course, Satyavatī, seating her upon the couch, gently spoke these words:
+**What happens:** Vaiśampāyana resumes at the ritually right moment: the daughter-in-law bathed after her monthly course, Satyavatī seats her on the couch and speaks gently.
 
 **Word-by-word:** ततः (indecl. — then) · सत्यवती (nom. sg. f. — Satyavatī) · काले (loc. sg. m. — at the proper season) · वधूम् (acc. sg. f. — daughter-in-law) · स्नाताम् (printed ्नाताम्; pp. acc. sg. f. of √स्ना — bathed) · ऋतौ (loc. sg. m. — after the monthly course) · तदा (indecl. — then) · संवेशयन्ती (nom. sg. f. pres. ppl. causative of सम् + √विश् — seating) · शयने (loc. sg. n. — upon the couch) · शनैः (indecl. — gently) · वचनम् (acc. sg. n. — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
@@ -43,7 +43,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **Translation:** ‘O Kausalyā (Ambikā), you have a brother-in-law; he will come unto you tonight. Await him vigilantly, for he will arrive at midnight.’
 
-**What happens:** ‘O Kausalyā (Ambikā), you have a brother-in-law; he will come unto you tonight. Await him vigilantly, for he will arrive at midnight.’
+**What happens:** 'Ambikā — a brother-in-law waits for you tonight. Keep vigil: at midnight he will come to you.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -51,7 +51,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **Translation:** Hearing those words of her mother-in-law, reclining upon her splendid couch, she thought then of Bhīṣma and the other bulls among the Kurus.
 
-**What happens:** Hearing those words of her mother-in-law, reclining upon her splendid couch, she thought then of Bhīṣma and the other bulls among the Kurus.
+**What happens:** Reclining on her splendid couch, Ambikā hears her mother-in-law out and thinks then of Bhīṣma and the other bulls of the Kurus.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -59,7 +59,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **Translation:** Then at midnight, when most of the household was asleep, the blessed sage entered the chamber while the lamps were burning brightly.
 
-**What happens:** Then at midnight, when most of the household was asleep, the blessed sage entered the chamber while the lamps were burning brightly.
+**What happens:** At midnight, household mostly asleep, the sage enters the lamp-lit chamber.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -77,7 +77,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **Translation:** First appointed to Ambikā, the truth-speaking sage, steadfast in vast austerity, approached her couch.
 
-**What happens:** First appointed to Ambikā, the truth-speaking sage, steadfast in vast austerity, approached her couch.
+**What happens:** Assigned first to Ambikā, the truth-telling sage of vast austerity comes to her couch.
 
 **Word-by-word:** ततः (indecl. — then) · अम्बिकायाम् (loc. sg. f. — to Ambikā) · प्रथमम् (indecl. — first) · नियुक्तः (pp. nom. sg. m. of नि + √युज् — appointed) · सत्यवाक् (nom. sg. m. — truth-speaking: सत्य + वाक्) · ऋषिः (nom. sg. m. — sage) · जगाम (perf. 3 sg. of √गम् — approached) · तस्याः (gen. sg. f. of तद् — her) · शयनम् (acc. sg. n. — couch) · विपुले (loc. sg. n. — vast) · तपसि (loc. sg. n. — austerity) · स्थितः (pp. nom. sg. m. of √स्था — steadfast)
 
@@ -85,7 +85,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **Translation:** Beholding him, difficult to look upon and unaccustomed to such a sight, Kausalyā trembled, thinking ‘He is hideous,’ shrank back, and kept her eyes tightly shut.
 
-**What happens:** Beholding him, difficult to look upon and unaccustomed to such a sight, Kausalyā trembled, thinking ‘He is hideous,’ shrank back, and kept her eyes tightly shut.
+**What happens:** At the unaccustomed, hard-to-face sight Kausalyā trembles — 'hideous,' she thinks — shrinks back, and squeezes her eyes shut.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -93,7 +93,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **Translation:** For he was uncomely, bearing matted locks, dark-hued, rough, emaciated, emitting an odor far from fragrant, and altogether terrifying to approach.
 
-**What happens:** For he was uncomely, bearing matted locks, dark-hued, rough, emaciated, emitting an odor far from fragrant, and altogether terrifying to approach.
+**What happens:** Matted locks, dark hue, roughness, emaciation, a far-from-fragrant odour: terrifying to approach, he is altogether uncomely.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -101,7 +101,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **Translation:** Seeing the tawny matted hair of that dark-complexioned sage, his two blazing eyes, and his reddish-brown beard, the queen closed her eyes.
 
-**What happens:** Seeing the tawny matted hair of that dark-complexioned sage, his two blazing eyes, and his reddish-brown beard, the queen closed her eyes.
+**What happens:** Tawny matted hair on a dark-complexioned sage, two blazing eyes, a reddish-brown beard — at these the queen closes her eyes.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -109,7 +109,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **Translation:** He united with her out of desire to please his mother; yet out of terror the daughter of Kāśī could not bring herself to look upon him.
 
-**What happens:** He united with her out of desire to please his mother; yet out of terror the daughter of Kāśī could not bring herself to look upon him.
+**What happens:** To please his mother he does his duty with her; in terror the Kāśī daughter cannot bring herself to look at him.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -127,7 +127,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **Translation:** Then, approaching her son as he came forth, the mother said to him: ‘O son, shall a virtuous royal prince be born unto her?’
 
-**What happens:** Then, approaching her son as he came forth, the mother said to him: ‘O son, shall a virtuous royal prince be born unto her?’
+**What happens:** As he comes out, the mother approaches her son: 'Shall a virtuous royal prince be born to her, son?'
 
 **Word-by-word:** ततः (indecl. — then) · निष्क्रान्तम् (pp. acc. sg. m. of निस् + √क्रम् — come forth) · आगम्य (gerund of आ + √गम् — having approached) · माता (nom. sg. f. — mother) · पुत्रम् (acc. sg. m. — son) · उवाच (perf. 3 sg. of √वच् — said) · ह (indecl. — indeed) · अपि (indecl. — shall) · अस्याम् (loc. sg. f. of इदम् — unto her) · गुणवान् (nom. sg. m. — virtuous) · पुत्रः (nom. sg. m. — son) · राजपुत्रः (nom. sg. m. — royal prince: राजन् + पुत्र) · भविष्यति (fut. 3 sg. of √भू — shall be born)
 
@@ -135,7 +135,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **Translation:** Hearing those words of his mother, Vyāsa, son of Satyavatī, whose knowledge transcends the senses, spoke, impelled by destiny:
 
-**What happens:** Hearing those words of his mother, Vyāsa, son of Satyavatī, whose knowledge transcends the senses, spoke, impelled by destiny:
+**What happens:** Vyāsa, Satyavatī's son, whose knowing passes beyond the senses and whom destiny impels, answers his mother's words.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -143,7 +143,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **Translation:** ‘He shall possess the strength of ten thousand elephants, a learned foremost of royal seers, greatly fortunate, mighty in prowess, and of great intellect.’
 
-**What happens:** ‘He shall possess the strength of ten thousand elephants, a learned foremost of royal seers, greatly fortunate, mighty in prowess, and of great intellect.’
+**What happens:** 'Ten thousand elephants' strength shall be his — a learned, foremost royal seer, greatly fortunate, mighty, of great intellect.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -151,7 +151,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **Translation:** ‘And that high-souled one shall have a hundred sons; yet through his mother’s fault, he shall surely be born blind.’
 
-**What happens:** ‘And that high-souled one shall have a hundred sons; yet through his mother’s fault, he shall surely be born blind.’
+**What happens:** 'A hundred sons shall that high-souled one have; yet by his mother's fault he will surely be born blind.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -159,7 +159,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **Translation:** Hearing those words of his, the mother then said to her son: ‘A blind man is not a fitting king for the Kurus, O wealth of austerity!’
 
-**What happens:** Hearing those words of his, the mother then said to her son: ‘A blind man is not a fitting king for the Kurus, O wealth of austerity!’
+**What happens:** At this the mother answers her son: 'A blind man is no fitting king for the Kurus, O wealth of austerity!'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -177,7 +177,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **Translation:** ‘A protector of his kinsmen’s lineage, an augmenter of the ancestors’ line—upon another (daughter-in-law) as well, a destroyer of my sorrow—’
 
-**What happens:** ‘A protector of his kinsmen’s lineage, an augmenter of the ancestors’ line—upon another (daughter-in-law) as well, a destroyer of my sorrow—’
+**What happens:** 'A kinsmen-lineage protector, an augmenter of the ancestors' line — upon another daughter-in-law too, a destroyer of my sorrow —'
 
 **Word-by-word:** ज्ञातिवंशस्य (gen. sg. m. — of the kinsmen's lineage: ज्ञाति + वंश) · गोप्तारम् (acc. sg. m. — protector) · पितॄणाम् (printed पितृणां; gen. pl. m. — of the ancestors) · वंशवर्धनम् (acc. sg. m. — augmenter of the line: वंश + वर्धन) · अपरस्याम् (loc. sg. f. of अपर — upon another) · अपि (indecl. — as well) · पुनः (indecl. — again) · मम (gen. sg. of अस्मद् — my) · शोकविनाशनम् (acc. sg. m. — destroyer of sorrow: शोक + विनाशन)
 
@@ -185,7 +185,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **Translation:** ‘Therefore beget another, younger son to be lord of men; for this younger wife of your brother is endowed with beauty and youth.’
 
-**What happens:** ‘Therefore beget another, younger son to be lord of men; for this younger wife of your brother is endowed with beauty and youth.’
+**What happens:** 'therefore beget a younger son, lord of men: your brother's younger wife is endowed with beauty and youth.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -193,7 +193,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **Translation:** ‘At my command, beget upon her an offspring superior in virtues; you ought to bestow a second king upon the Kuru lineage.’
 
-**What happens:** ‘At my command, beget upon her an offspring superior in virtues; you ought to bestow a second king upon the Kuru lineage.’
+**What happens:** 'On my command, beget on her an offspring superior in virtues — bestow a second king on the Kuru line.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -201,7 +201,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **Translation:** Having promised ‘So be it,’ that greatly famous sage departed; and in due time Kausalyā (Ambikā) gave birth to that blind son.
 
-**What happens:** Having promised ‘So be it,’ that greatly famous sage departed; and in due time Kausalyā (Ambikā) gave birth to that blind son.
+**What happens:** 'So be it' promised, the famed sage departs; in due time Ambikā bears the blind son.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -209,7 +209,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **Translation:** Once again, having spoken to and instructed her daughter-in-law, that queen Satyā (Satyavatī) invoked the sage just as before, O scorcher of foes.
 
-**What happens:** Once again, having spoken to and instructed her daughter-in-law, that queen Satyā (Satyavatī) invoked the sage just as before, O scorcher of foes.
+**What happens:** Once more Satyavatī instructs her daughter-in-law and invokes the sage exactly as before, scorcher of foes.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -217,7 +217,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **Translation:** Summoning Ambālikā, Satyavatī appointed her son (Vyāsa) to her once more for the continuation of the lineage.
 
-**What happens:** Summoning Ambālikā, Satyavatī appointed her son (Vyāsa) to her once more for the continuation of the lineage.
+**What happens:** Ambālikā summoned, Satyavatī appoints her son Vyāsa to her again, for the lineage's continuation.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -267,6 +267,8 @@ The second commission (16–20) escalates specification while repeating procedur
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English, no truncation or duplication in this range. Print artifacts kept, not corrected: v1 store वधूं ्नातामृतौ (for snātām ṛtau) kept; v4 store शरणं प्रविवेश (for śayanam) kept; v6 store दुष्परेक्षमतथोचिता (garbled print) kept; v7 store दुष्रधर्षणः (for duṣpradharṣaṇaḥ) kept; v9 store संबभूव तया सार्धथ/नाशक्रोदभिवीक्षितुम् sandhi kept; v12 store महावीयों (for mahāvīryaḥ) kept; v13 store वैगुण्यादन्ध (for vai guṇyāt andhaḥ) kept; v17 store द्धितीयं (for dvitīyam) kept. missing_sk=[10, 19] verified complete: store115 v10 अप्यस्यां गुणवान्पुत्र… matches EN10; v19 ऋषिमावाहयत्सत्या… matches EN19 — slice-marker gaps only, verified before quoting.
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.115.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.115.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[10, 19] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

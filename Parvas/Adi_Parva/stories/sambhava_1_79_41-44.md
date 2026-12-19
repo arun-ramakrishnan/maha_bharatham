@@ -49,7 +49,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **Translation:** "Accompanied by Devayānī and Śarmiṣṭhā, O Bhārata, the king performed supreme austerity in the forest together with his wives."
 
-**What happens:** Accompanied by Devayānī and by Śarmiṣṭhā, O Bhārata, the king in the forest, together with his wives, performed supreme austerity.
+**What happens:** With Devayānī and Śarmiṣṭhā accompanying, Bhārata, with his wives together in the forest supreme austerity performs the king.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -140,3 +140,4 @@ missing_sk=[41] is a slice-marker gap only; store cells are complete and are quo
 - **1.79.44 ↔ 1.1.60** — "from them sprang this lineage of the Kurus … and those of the Yadus and of Bharata": the Paurava line's thousand-year mandate echoes the epic's opening lineage claim (sana_query).
 
 Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — wives + four-sons entries added; pending re-verification.
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.

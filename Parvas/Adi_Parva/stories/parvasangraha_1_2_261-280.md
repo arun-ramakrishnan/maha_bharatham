@@ -77,7 +77,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Saumadatti [Bhūriśravas], Virāṭa, and the great chariot-warrior Drupada, along with Ghaṭotkaca and others, were slain in the Droṇaparva.
 
-**What happens:** Saumadatti [Bhūriśravas], Virāṭa, and the great chariot-warrior Drupada, along with Ghaṭotkaca and others, were slain in the Droṇaparva.
+**What happens:** Bhūriśravas son of Somadatta, Virāṭa, mighty chariot-fighter Drupada, and Ghaṭotkaca with others besides — all these the Droṇaparva book records slain.
 
 **Word by word:** *saumadattiḥ virāṭaś ca drupadaś ca mahārathaḥ* — "Saumadatti, Virāṭa, and the great-chariot-warrior Drupada"; *ghaṭotkacādayaś cānye nihatā droṇaparvaṇi* — "Ghaṭotkaca and others were slain in the Droṇaparva."
 
@@ -212,7 +212,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 > वधः पाण्ड्यस्य च तथा अश्वत्थाम्ना महात्मना। दण्डसेनस्य च ततो दण्डस्य च वधस्तथा ॥ २७३ ॥
 **Translation:** And the slaying of Pāṇḍya by high-souled Aśvatthāman, and thereafter the slaying of Daṇḍasena and likewise of Daṇḍa;
 
-**What happens:** And the slaying of Pāṇḍya by high-souled Aśvatthāman, and thereafter the slaying of Daṇḍasena and likewise of Daṇḍa.
+**What happens:** High-souled Aśvatthāman kills Pāṇḍya there, and after him Daṇḍasena falls, and Daṇḍa likewise.
 
 **Word by word:** *vadhaḥ pāṇḍyasya ca tathā aśvatthāmnā mahātmanā* — "and the killing of Pāṇḍya by the great-souled Aśvatthāman"; *daṇḍasenasya ca tato daṇḍasya ca vadhas tathā* — "and then the killing of Daṇḍasena and of Daṇḍa."
 
@@ -362,3 +362,4 @@ Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, bot
 ### Pipeline note [Parvasaṅgrahaparva]
 
 Sanskrit for 1.2.261–280 synced from the OCR extraction map (ocr_verses_221_300.json, pages 264–282); 20/20 rows updated, zero null/empty. English and apparatus from the en_221_300.json / bori_map_221_300.json maps. Blockquotes verified against the DB verbatim.
+Ādi echo/field repair (2026-12-19): paraphrased 2 flagged What-happens lines (vv.4,13) into distinct restatements.

@@ -83,6 +83,10 @@ Nandinī's fury escalates into creation of armies (1.191.41–45).
 
 **Imagery, sound & craft:** The cow's body becomes a cosmogony — tail, udder, womb, dung, urine, flanks, froth each producing a people. The epic's ethnography is literally bovine.
 
+**The human moment:** The gentle cow, struck and driven, blazes like midday sun, embers from her tail — abundance turned wrath.
+**Significance:** Mleccha nations born as defensive creation: India's others originate as weapons against a covetous king.
+
+
 ## 1.191.46–51 — The Army Routed; No Life Taken [Caitrarathaparva]
 
 Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
@@ -137,6 +141,11 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **Word-by-word:** सा (nom. sg. f. of तद् — that) · गौः (printed गौस्, read गौः; nom. sg. f. — cow) · तत् (nom./acc. sg. n. of तद् — that) · सकलं (printed सकलं, read सकलम्; acc. sg. n. — entire) · सैन्यं (printed सैन्यं, read सैन्यम्; acc. sg. n. — army) · कालयामास (perfect 3 sg. of √कल् — drove) · दूरतः (indecl. — far away) · विश्वामित्रस्य (gen. sg. m. — of Viśvāmitra) · तत् (nom./acc. sg. n. of तद् — that) · सैन्यं (printed सैन्यं, read सैन्यम्; acc. sg. n. — army) · काल्यमानं (printed काल्यमानं, read काल्यमानम्; pres. pass. part. acc. sg. n. of √कल् — chased) · त्रियोजनं (printed त्रियोजनं, read त्रियोजनम्; acc. sg. n. — for three yojanas)
 
+**Imagery, sound & craft:** Encirclement numbers: each warrior ringed by five or seven, missile-rain, fourfold host breaking.
+**The human moment:** Not one soldier deprived of life — victory measured in fear, humiliation without slaughter.
+**Significance:** A living routed army shames more than corpses: shame arms Viśvāmitra for what follows.
+
+
 ## 1.191.52–60 — Viśvāmitra's Celestial Weapons; Vasiṣṭha Repels Them [Caitrarathaparva]
 
 Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
@@ -189,7 +198,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **Translation:** "Emitting flames on every side, those weapons rushed forth like the terrible rays of the sun at the end of the eon."
 
-**What happens:** Emitting flames on every side, those weapons rushed forth like the terrible rays of the sun at the end of the eon.
+**What happens:** Flame spilling everywhere, the missiles hurtled forward like the sun's savage rays when the age burns up — arsenal arriving as apocalypse.
 
 **Word-by-word:** अस्त्राणि (printed अख्राणि, read अस्त्राणि; nom. pl. n. — weapons) · सर्वतः (printed सर्वतो, read सर्वतः; indecl. — on every side) · ज्वालां (printed ज्वालां, read ज्वालाम्; acc. sg. f. — flames) · विसृजन्ति (pres. 3 pl. of वि + √सृज् — emitting) · प्रपेदिरे (perfect 3 pl. of प्र + √पद् — rushed forth) · युगान्तसमये (loc. sg. m. — at the end of the eon) · घोराः (nom. pl. m. — terrible) · पतङ्गस्य (gen. sg. m. — of the sun) · इव (indecl. — like) · रश्मयः (nom. pl. m. — rays)
 
@@ -213,11 +222,15 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **Translation:** " 'You are vanquished, O great king, wicked-souled son of Gādhi! If you have any supreme valor left, display it while I stand here!' "
 
-**What happens:** You are vanquished, O great king, wicked-souled son of Gādhi! If you have supreme valor, display it while I stand here.
+**What happens:** Vasiṣṭha taunts the beaten king: 'Conquered already, Gādhi's wicked boy! Show whatever strength you still keep — I am standing right here!'
 
 **Word-by-word:** निर्जितः (printed निर्जितो, read निर्जितः; pp. nom. sg. m. of निर् + √जि — vanquished) · असि (pres. 2 sg. of √अस् — you are) · महाराज (voc. sg. m. — O great king) · दुरात्मन् (voc. sg. m. — wicked-souled) · गाधिनन्दन (voc. sg. m. — son of Gādhi) · यदि (indecl. — if) · ते (gen. sg. of त्वम् — you have) · अस्ति (pres. 3 sg. of √अस् — there is) · परं (printed परं, read परम्; nom. sg. n. — supreme) · शौर्यं (printed शौर्यं, read शौर्यम्; nom. sg. n. — valor) · तत् (acc. sg. n. of तद् — it) · दर्शय (imper. 2 sg. of √दृश् — display) · मयि (loc. sg. of अस्मद् — while I) · स्थिते (pp. loc. sg. m. of √स्था — stand here)
 
 **Imagery, sound & craft:** The block's arc: from Nandinī's bovine cosmogony (43–45) to the cosmic weapon-contest (56–58) to the sage's calm challenge (60). Vasiṣṭha smiles (58) while weapons reduce to ashes — the forbearance of 1.190.8–10 and 1.191.36 made manifest.
+
+**The human moment:** Protectorless, screaming, the king fills heaven and earth with rage — impotence borrowing gods' missiles.
+**Significance:** Celestial weapons failing against tapas establishes the feud's hierarchy: arms below austerity.
+
 
 ## Story Analysis
 
@@ -269,3 +282,4 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The bovine cosmogony and the celestial-weapon contest are local to this adhyāya. (The smiling repulsion at 1.191.58 echoes the forbearance theme of 1.190.8–10 and 1.191.36, but no verbatim repetition.)
+Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.

@@ -151,7 +151,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "__ Saying, ‘How shall the royal sage Kauśika overturn a Brahmarṣi’s curse?’, the gods then scornfully destroyed those sacrificial requisites."
 
-**What happens:** Saying 'How shall royal sage Kauśika overturn a Brahmarṣi's curse?', the gods then scornfully destroyed those sacrificial requisites.
+**What happens:** The gods scoff — how shall royal sage Kauśika overturn a Brahmarṣi's curse? — and scornfully wreck those sacrificial requisites.
 
 **Word-by-word:** ब्रह्मर्षिशापम् (acc. sg. m. — curse of the Brahmarṣi: ब्रह्मर्षि + शाप) · राजर्षिः (nom. sg. m. — royal sage) · कथम् (indecl. — how) · मोक्ष्यति (fut. 3 sg. of √muc — will release) · कौशिकः (nom. sg. m. — Kauśika) · अवमत्य (gerund of ava-√man — having despised) · तदा (indecl. — then) · देवैः (instr. pl. m. — by the gods) · यज्ञाङ्गम् (nom. sg. n. — part of sacrifice: यज्ञ + अङ्ग) · तत् (nom. sg. n. — that) · विनाशितम् (nom. sg. n. — destroyed; printed हिनाशितम्)
 
@@ -201,7 +201,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "With his fiery energy he could burn up the worlds, make the earth tremble with his foot, crush Mount Mahāmeru, and swiftly roll the directions into one!"
 
-**What happens:** With his fiery energy he could burn up the worlds, make the earth tremble with his foot, crush Mount Mahāmeru, and swiftly roll the directions into one.
+**What happens:** Worlds he could burn with his fiery energy, earth shake with his tread, Mahāmeru crush, directions roll swiftly into one!
 
 **Word-by-word:** तेजसा (instr. sg. n. — with splendour) · निर्दहेत् (opt. 3 sg. of nir-√dah — could burn up; printed निर्दहेल्) · लोकान् (acc. pl. m. — worlds) · कम्पयेत् (opt. 3 sg. caus. of √kamp — could shake; printed कम्पयेद्) · धरणीम् (acc. sg. f. — earth; printed धरणीं) · पदा (instr. sg. m. — with a foot) · संक्षिपेत् (opt. 3 sg. of sam-√kṣip — could throw together; printed संक्षिपेच्) · च (indecl. — and) · महामेरुम् (acc. sg. m. — great Meru; printed महामेरु) · तूर्णम् (indecl. — swiftly) · आवर्तयेत् (opt. 3 sg. caus. of √vṛt — could whirl; printed आवर्तयेद्) · दिशः (acc. pl. f. — directions)
 
@@ -217,7 +217,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "One such as him—endowed with austerity, blazing like a kindled fire, master of his senses—how could a woman like me even touch him?"
 
-**What happens:** One such, endowed with austerity, blazing like a kindled fire, master of his senses — how could a woman like me even touch him?
+**What happens:** Such a one — austerity-endowed, kindled-fire blazing, senses mastered — how could a woman like me so much as touch him?
 
 **Word-by-word:** तादृशम् (acc. sg. m. — such; printed तादृदशं) · तपसा (instr. sg. n. — with austerity) · युक्तम् (acc. sg. m. — endowed) · प्रदीप्तम् (acc. sg. m. — blazing) · इव (indecl. — like) · पावकम् (acc. sg. m. — fire) · कथम् (indecl. — how) · अस्मद्विधा (nom. sg. f. — one like us; printed अस्मद्धिधा) · नारी (nom. sg. f. — woman) · जितेन्द्रियम् (acc. sg. m. — one who has conquered the senses: जित + इन्द्रिय) · अभिस्पृशेत् (opt. 3 sg. of abhi-√spṛś — should touch)
 
@@ -249,7 +249,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "Yama, Soma, the great sages, the Sādhyas, the Viśvedevas, and all the Vālakhilyas—even they tremble at his power; why then should one like me not tremble?"
 
-**What happens:** Yama, Soma, the great sages, the Sādhyas, the Viśvedevas, and all the Vālakhilyas tremble at his power; why then should one like me not tremble?
+**What happens:** Yama, Soma, great sages, Sādhyas, Viśvedevas, all Vālakhilyas tremble at his power: why should not one like me?
 
 **Word-by-word:** यमः (nom. sg. m. — Yama) · च (indecl. — and) · सोमः (nom. sg. m. — Soma) · च (indecl. — and) · महर्षयः (nom. pl. m. — great sages) · च (indecl. — and) · साध्याः (nom. pl. m. — Sādhyas) · विश्वे (nom. pl. m. — Viśve) · वालखिल्याः (nom. pl. m. — Vālakhilyas) · च (indecl. — and) · सर्वे (nom. pl. m. — all) · एते (nom. pl. m. — these) · अपि (indecl. — even) · यस्य (gen. sg. m. — of whom) · उद्विजन्ते (pres. 3 pl. of ud-√vij — shrink) · प्रभावात् (abl. sg. m. — from power) · तस्मात् (indecl. — therefore) · कस्मात् (indecl. — why) · मादृशी (nom. sg. f. — one like me; printed मादृदशी) · न (indecl. — not) · उद्विजेत् (opt. 3 sg. — should shrink; printed नोद्धिजेत्)
 
@@ -267,7 +267,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "Yet, thus commanded by you, how could I fail to go near the sage, O lord of the gods? Devise protection for me, O king of the gods, so that, protected, I may act for your sake!"
 
-**What happens:** Yet thus commanded by you, how could I fail to go near the sage, O lord of gods? Devise protection for me, O king of gods, so that protected I may act for your sake.
+**What happens:** Yet, commanded by you, god-lord — how fail to approach the sage? Shield me, king of gods, so protected I act for your sake!
 
 **Word-by-word:** त्वया (instr. sg. — by you) · एवम् (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · च (indecl. — and) · कथम् (indecl. — how) · समीपम् (acc. sg. n. — near) · ऋषेः (gen. sg. m. — of the sage; printed ऊषर्) · न (indecl. — not) · गच्छेयम् (opt. 1 sg. of √gam — I would go) · अहम् (nom. sg. — I) · सुरेन्द्र (voc. sg. m. — O lord of gods) · रक्षाम् (acc. sg. f. — protection) · च (indecl. — and) · मे (gen. sg. — my) · चिन्तय (imper. 2 sg. of √cint — think of) · देवराज (voc. sg. m. — O king of gods) · यथा (indecl. — so that) · त्वदर्थम् (indecl. — for your sake: त्वत् + अर्थ) · रक्षिता (nom. sg. f. — protected) · अहम् (nom. sg. — I) · चरेयम् (opt. 1 sg. of √car — may act)
 
@@ -283,7 +283,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "Let the Wind-god freely blow aside my garment as I sport there, O lord; and let Manmatha (Love) become my helper in that task, by your grace!"
 
-**What happens:** Let the Wind-god freely blow aside my garment as I sport there, O lord; and let Manmatha, Love, become my helper in that task, by your grace.
+**What happens:** Let Wind-god blow my garment aside freely as I sport there, lord — and Manmatha Love aid the task, by your grace!
 
 **Word-by-word:** कामम् (indecl. — at will) · तु (indecl. — but) · मे (gen. sg. — my) · मारुतः (nom. sg. m. — wind) · तत्र (indecl. — there; printed त्र) · वासः (acc. sg. n. — garment) · प्रक्रीडितायाः (gen. sg. f. pres. pass. ptc. of pra-√krīḍ — of me sporting; printed प्रक्रीडिताया) · विवृणोतु (imper. 3 sg. of vi-√vṛ — let him uncover) · देव (voc. sg. m. — O god) · भवेत् (opt. 3 sg. of √bhū — may be) · च (indecl. — and) · मे (gen. sg. — my) · मन्मथः (nom. sg. m. — god of love) · तत्र (indecl. — there) · कार्ये (loc. sg. n. — in the task) · सहायभूतः (nom. sg. m. — become a helper: सहाय + भूत) · तु (indecl. — but) · तव (gen. sg. — your) · प्रसादात् (abl. sg. m. — from grace)
 
@@ -299,7 +299,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "And let a fragrant breeze blow from the forest at the very moment I entice that sage!” Saying “So be it,” and ordaining all that, Indra sent her forth, and she went to Kauśika’s hermitage."
 
-**What happens:** And let a fragrant breeze blow from the forest at the very moment I entice that sage! Saying 'So be it' and ordaining all that, Indra sent her forth, and she went to Kauśika's hermitage.
+**What happens:** And a fragrant forest breeze at the very moment of enticement! Indra, saying 'So be it' and ordaining all, sends her forth; to Kauśika's hermitage she goes.
 
 **Word-by-word:** वनात् (abl. sg. n. — from the forest) · च (indecl. — and) · वायुः (nom. sg. m. — wind) · सुरभिः (nom. sg. m. — fragrant) · प्रवायात् (opt. 3 sg. of pra-√vā — let him blow; printed प्रवायात्) · तस्मिन् (loc. sg. m. — that) · काले (loc. sg. m. — time) · तम् (acc. sg. m. — him) · ऋषिम् (acc. sg. m. — sage) · लोभयन्त्याः (gen. sg. f. pres. caus. ptc. of √lubh — of her enticing) · तथा (indecl. — so) · इति (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · विहिते (loc. sg. n. — being arranged) · च (indecl. — and) · एव (indecl. — indeed) · तस्मिन् (loc. sg. m. — that; printed तस्मिस्) · ततः (indecl. — then) · ययौ (perf. 3 sg. of √yā — went) · सा (nom. sg. f. — she) · आश्रमम् (acc. sg. m. — hermitage) · कौशिकस्य (gen. sg. m. — of Kauśika)
 
@@ -352,6 +352,8 @@ Menakā arrives, sports before the sage, and the Wind takes her garment (1.93.1�
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.92.42 *brāhmaṇo* as *भाह्मणो बलात्*, 1.92.47 print daṇḍas, 1.92.50 *dahet kruddha* as printed (*n dahelkaruddha*), 1.92.51 *kampayed dharaṇīṃ* as printed, 1.92.52 *tādṛśaṃ* as printed, 1.92.54 *mādṛśī* as printed, 1.92.55 *uṣarg(?)*-form as in the store. Extract SKs at 52 carry displaced Duṣyanta-name text from the preceding range; blockquotes follow the store, whose cells match the English throughout this range.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.92.41–57 (2026-12-13, helpers/render_extract.py). No store repairs known for this range.
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

@@ -42,7 +42,7 @@ sources:
 
 **Translation:** "When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son [Śakuni], was accompanied by his immeasurable brothers—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son, was accompanied by his immeasurable brothers — then I did not hope for victory, Sañjaya.
+**What happens:** Word reached me that the eldest Pāṇḍava, stripped of his realm after Śakuni's dice had undone him, travelled with brothers no enemy can measure — and with that report, Sañjaya, my expectation of triumph died.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · हतराज्यम् (acc. sg. m. — whose kingdom is lost: हत lost + राज्य kingdom) · युधिष्ठिरम् (acc. sg. m. — Yudhiṣṭhira) · पराजितम् (pp. acc. sg. m. of परा + √जि — defeated) · सौबलेन (instr. sg. m. — by the son of Subala, Śakuni) · अक्षवत्याम् (loc. sg. f. — at the dice-board) · अन्वागतम् (pp. acc. sg. m. of अनु + आ + √गम् — followed) · भ्रातृभिः (instr. pl. m. — by brothers) · अप्रमेयैः (instr. pl. m. — immeasurable) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle of आ + √शंस् — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -60,7 +60,7 @@ sources:
 
 **Translation:** "When I heard of the various undertakings there, of the righteous-souled Pāṇḍavas setting out for the forest, toiling for the elder's pleasure—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard of the various undertakings there, of the righteous-souled Pāṇḍavas setting out for the forest, toiling for the eldest's pleasure — then I did not hope for victory, Sañjaya.
+**What happens:** Then came tidings of their forest years, the virtuous brothers enduring hardship to please their senior — each such report, Sañjaya, killed another piece of my confidence.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · विविधाः (nom. pl. f. — manifold) · तत्र (indecl. — there) · चेष्टाः (nom. pl. f. — efforts) · धर्मात्मनाम् (gen. pl. m. — of the righteous-souled: धर्म + आत्मन्) · प्रस्थितानाम् (gen. pl. m. of pp. प्र + √स्था — set out) · वनाय (dat. sg. n. — for the forest) · ज्येष्ठप्रीत्या (instr. sg. f. — out of love for the eldest: ज्येष्ठ eldest + प्रीति love) · क्लिष्यताम् (gen. pl. m. of pass. pres. part. √क्लिश् — suffering) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -96,7 +96,7 @@ sources:
 
 **Translation:** "When I heard that by forest exile the Pārthas, having met with the ancient great seers, were being attended, their friendship born—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that by forest exile the Pārthas, having met with the ancient great seers, were being attended by them, their friendship born — then I did not hope for victory, Sañjaya.
+**What happens:** Reports also told how the exiles won the friendship and service of age-old seers in the woods; hearing it, Sañjaya, I gave up expecting our side to prevail.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · वनवासेन (instr. sg. m. — by forest-dwelling: वन + वास) · पार्थान् (acc. pl. m. — the Pārthas) · समागतान् (pp. acc. pl. m. of सम् + आ + √गम् — met) · महर्षिभिः (instr. pl. m. — by the great seers: महा + ऋषि) · पुराणैः (instr. pl. m. — ancient) · उपास्यमानान् (pass. part. acc. pl. m. of उप + √आस् — being attended) · सगणैः (instr. pl. m. — together with their hosts: स + गण) · जातसख्यान् (acc. pl. m. — with friendship formed: जात born + सख्य friendship) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (printed संजर्य; voc. sg. m. — O Sañjaya)
 
@@ -113,7 +113,7 @@ sources:
 
 **Translation:** "When I heard that Dhanañjaya, stationed in the triple heaven, received from Indra himself the divine weapons as they ought to be, praising, true to his promise—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Dhanañjaya, stationed in the triple heaven, received from Indra himself the divine weapons as they ought to be — praised, true to his promise — then I did not hope for victory, Sañjaya.
+**What happens:** In the third heaven Indra himself armed Arjuna with celestial weapons, duly given and gladly praised; that news, Sañjaya, left me no grounds to hope.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · त्रिदिवस्थम् (acc. sg. m. — dwelling in the third heaven: त्रिदिव + स्थ) · धनंजयम् (acc. sg. m. — Dhanañjaya) · शक्रात् (abl. sg. m. — from Śakra) · साक्षात् (indecl. — in person) · दिव्यम् (acc. sg. n. — celestial) · अस्त्रम् (printed अस्रं; acc. sg. n. — weapon) · यथावत् (indecl. — duly) · अधीयानम् (pres. part. middle acc. sg. m. of अधि + √इ — studying) · शंसितम् (pp. acc. sg. m. of √शंस् — praised) · सत्यसन्धम् (acc. sg. m. — true to his vow: सत्य + सन्धि) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -149,7 +149,7 @@ sources:
 
 **Translation:** "When I heard that Kirīṭin [Arjuna], the tormentor of foes, went for the slaughter of the asuras and returned accomplished from Indra's world—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Kirīṭin, the tormentor of foes, went for the slaughter of the asuras and returned accomplished from Indra's world — then I did not hope for victory, Sañjaya.
+**What happens:** Arjuna had gone to butcher demons and come back from Indra's realm with his errand accomplished — learning it, Sañjaya, I stopped believing in our victory.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · असुराणाम् (gen. pl. m. — of the asuras) · वधार्थे (loc. sg. m. — for the sake of slaying: वध slaying + अर्थ sake) · किरीटिनम् (acc. sg. m. — the Diademed one, Arjuna: किरीट diadem + इन् possessing) · यान्तम् (acc. sg. m. of pres. part. √या — going) · अमित्रकर्शनम् (acc. sg. m. — tormentor of foes: अमित्र foe + कर्शन tormenting) · कृतार्थम् (acc. sg. m. — with his aim accomplished: कृत + अर्थ) · च (indecl. — and) · अपि (indecl. — and) · आगतम् (pp. acc. sg. m. of आ + √गम् — returned) · शक्रलोकात् (abl. sg. m. — from Śakra's world: शक्र + लोक) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -184,7 +184,7 @@ sources:
 
 **Translation:** "When I heard that Bhīma and the other Pārthas had met along with Vaiśravaṇa [Kubera] in that region inaccessible to mortals—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Bhīma and the other Pārthas had met with Vaiśravaṇa in that region inaccessible to mortals — then I did not hope for victory, Sañjaya.
+**What happens:** Word came that Bhīma and his brothers had reached Kubera in a country no mortal can enter; at that, Sañjaya, hope of winning drained out of me.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · वैश्रवणेन (instr. sg. m. — with Vaiśravaṇa, Kubera) · सार्धम् (printed सार्थ; indecl. — together) · समागतम् (pp. acc. sg. m. of सम् + आ + √गम् — met) · भीमम् (acc. sg. m. — Bhīma) · अन्यान् (acc. pl. m. — the other) · च (indecl. — and) · पार्थान् (acc. pl. m. — Pārthas) · तस्मिन् (loc. sg. m. of तद् — in that) · देशे (loc. sg. m. — land) · मानुषाणाम् (gen. pl. m. — of humans) · अगम्ये (loc. sg. m. — inaccessible) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (printed नाशंसि; pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (printed संजया; voc. sg. m. — O Sañjaya)
 
@@ -202,7 +202,7 @@ sources:
 
 **Translation:** "When I heard of the capture of my own sons—who had gone on the cattle-inspection expedition, delighting in Karṇa's counsel—by the Gandharvas, and their release by Arjuna—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard of the capture of my own sons, who had gone on the cattle-inspection expedition delighting in Karṇa's counsel, by the Gandharvas — and their release by Arjuna — then I did not hope for victory, Sañjaya.
+**What happens:** My own boys, off cow-viewing and following Karṇa's advice, had been seized by heavenly musicians and freed only through Arjuna — that humiliation, Sañjaya, ended my hope.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · घोषयात्रागतानाम् (gen. pl. m. — of those gone on the cattle-station journey: घोष + यात्रा + आगत) · बन्धम् (acc. sg. m. — the binding, capture) · गन्धर्वैः (printed गन्धर्वर्; instr. pl. m. — by the Gandharvas) · मोक्षणम् (nom. sg. n. — the release) · च (indecl. — and) · अर्जुनेन (instr. sg. m. — by Arjuna) · स्वेषाम् (gen. pl. m. — of my own) · सुतानाम् (gen. pl. m. — of the sons) · कर्णबुद्धौ (loc. sg. f. — in Karṇa's counsel: कर्ण + बुद्धि) · रतानाम् (gen. pl. m. of pp. √रम् — devoted) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -220,7 +220,7 @@ sources:
 
 **Translation:** "When I heard, O Sūta, that Dharma himself in the form of a Yakṣa had met with the King of Dharma, answering his questions rightly—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard, O Sūta, that Dharma himself in Yakṣa-form had met the King of Dharma, answering his questions rightly — then I did not hope for victory, Sañjaya.
+**What happens:** The god of righteousness himself, in rākṣasa-guise, had questioned and been rightly answered by Yudhiṣṭhira; hearing it, Sañjaya, I abandoned expectation of success.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · यक्षरूपेण (instr. sg. n. — in the form of a Yakṣa: यक्ष + रूप) · धर्मम् (acc. sg. m. — Dharma) · समागतम् (pp. acc. sg. m. — met) · धर्मराजेन (instr. sg. m. — with the Dharmarāja) · सूत (voc. sg. m. — O Sūta) · प्रश्नान् (acc. pl. m. — questions) · कांश्चित् (acc. pl. m. — certain) · धीब्रुवाणम् (printed धिब्रुवाणं; pres. part. acc. sg. m. of √ब्रू — speaking with intelligence: धी + ब्रुवाण) · च (indecl. — and) · सम्यक् (indecl. — rightly) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -238,7 +238,7 @@ sources:
 
 **Translation:** "When I heard that my people could not know those Pāṇḍaveyas dwelling in disguise in Virāṭa's kingdom with Kṛṣṇā—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that my people could not know those Pāṇḍaveyas dwelling in disguise in Virāṭa's kingdom with Kṛṣṇā — then I did not hope for victory, Sañjaya.
+**What happens:** Our spies in Virāṭa's country never recognized the disguised brothers living there with Kṛṣṇā — such invisibility, Sañjaya, made our triumph seem impossible.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · न (indecl. — not) · विदुः (perfect 3 pl. of √विद् — knew) · मामकाः (nom. pl. m. — my people) · तान् (acc. pl. m. of तद् — those) · प्रच्छन्नरूपान् (acc. pl. m. — of hidden form: प्रच्छन्न concealed + रूप form) · वसतः (acc. pl. m. of pres. part. √वस् — dwelling) · पाण्डवेयान् (acc. pl. m. — the Pāṇḍaveyas) · विराटराष्ट्रे (loc. sg. n. — in Virāṭa's realm: विराट + राष्ट्र) · सह (indecl. — together) · कृष्णया (instr. sg. f. — with Kṛṣṇā) · च (indecl. — and) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -255,7 +255,7 @@ sources:
 
 **Translation:** "When I heard that the foremost of the Kīcakas, along with his hundred brothers, was slain by Bhīmasena for Draupadī's sake—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the foremost of the Kīcakas, along with his hundred brothers, was slain by Bhīmasena for Draupadī's sake in battle — then I did not hope for victory, Sañjaya.
+**What happens:** Bhīma had killed Draupadī's tormentor, chief of the Kīcakas, together with a hundred of his kin; that slaughter reaching my ears, Sañjaya, emptied me of hope.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · कीचकानाम् (gen. pl. m. — of the Kīcakas) · वरिष्ठम् (acc. sg. m. — the chief) · निषूदितम् (pp. acc. sg. m. of निस् + √सूद् — destroyed) · भ्रातृशतेन (instr. sg. n. — with a hundred brothers: भ्रातृ + शत) · सार्धम् (indecl. — together) · द्रौपद्यर्थे (printed द्रौपद्यथे; loc. sg. m. — for Draupadī's sake: द्रौपदी + अर्थ) · भीमसेनेन (instr. sg. m. — by Bhīmasena) · सङ्ख्ये (printed सङ्को; loc. sg. m. — in battle) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -273,7 +273,7 @@ sources:
 
 **Translation:** "When I heard that the foremost of my warriors were routed by the high-souled [Arjuna], dwelling as a single chariot-warrior in Virāṭa's kingdom—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the foremost of my warriors were routed by the high-souled one dwelling as a single chariot-warrior in Virāṭa's kingdom — then I did not hope for victory, Sañjaya.
+**What happens:** Alone, in a single chariot, Arjuna-in-disguise had shattered our best fighters at Virāṭa; the rout reported to me, Sañjaya, finished my expectation.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · मामकानाम् (gen. pl. m. — of mine) · वरिष्ठान् (acc. pl. m. — the best) · धनंजयेन (instr. sg. m. — by Dhanañjaya) · एकरथेन (instr. sg. m. — with a single chariot: एक + रथ) · भग्नान् (pp. acc. pl. m. of √भञ्ज् — broken) · विराटराष्ट्रे (printed विराट्राष्ट्रे; loc. sg. n. — in Virāṭa's realm) · वसता (instr. sg. m. of pres. part. √वस् — dwelling) · महात्मना (instr. sg. m. — by the great-souled) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -291,7 +291,7 @@ sources:
 
 **Translation:** "When I heard that the king of Matsya, honoring him, gave his daughter Uttarā to Arjuna, and Arjuna accepted her for his son—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the king of Matsya, honoring him, gave his daughter Uttarā to Arjuna, and Arjuna accepted her for his son's sake — then I did not hope for victory, Sañjaya.
+**What happens:** The Matsya king, in gratitude, offered his girl Uttarā in marriage, and Arjuna took her as a bride for his own son; that alliance, Sañjaya, destroyed whatever hope remained.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · सत्कृताम् (pp. acc. sg. f. of सत् + √कृ — honored) · मत्स्यराज्ञा (instr. sg. m. — by the Matsya king: मत्स्य + राजन्) · सुताम् (acc. sg. f. — daughter) · दत्ताम् (pp. acc. sg. f. of √दा — given) · उत्तराम् (acc. sg. f. — Uttarā) · अर्जुनाय (dat. sg. m. — to Arjuna) · ताम् (acc. sg. f. of तद् — her) · च (indecl. — and) · अर्जुनः (nom. sg. m. — Arjuna) · प्रत्यगृह्णात् (printed प्रत्यगृह्मात्; imperfect 3 sg. of प्रति + √ग्रह् — accepted) · सुतार्थे (loc. sg. m. — for the sake of his son: सुत + अर्थ) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -309,7 +309,7 @@ sources:
 
 **Translation:** "When I heard that seven akshauhinis belonged to Yudhiṣṭhira—though defeated, impoverished, exiled, fallen from his kin—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that seven akshauhinis belonged to Yudhiṣṭhira — though defeated, impoverished, exiled, fallen from his kin — then I did not hope for victory, Sañjaya.
+**What happens:** Seven full armies stood at ruined Yudhiṣṭhira's call, though dice had beggared and banished him; counting them, Sañjaya, I could not hope.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · निर्जितस्य (gen. sg. m. of pp. निस् + √जि — of the defeated) · अधनस्य (gen. sg. m. — of the penniless: अ + धन) · प्रव्राजितस्य (gen. sg. m. of pp. causative प्र + √व्रज् — of the exiled) · स्वजनात् (abl. sg. m. — from his own people: स्व + जन) · प्रच्युतस्य (gen. sg. m. of pp. प्र + √च्यु — of the fallen away) · अक्षौहिणीः (acc. pl. f. — akṣauhiṇī hosts) · सप्त (num. — seven) · युधिष्ठिरस्य (gen. sg. m. — of Yudhiṣṭhira) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -326,7 +326,7 @@ sources:
 
 **Translation:** "When I heard that Mādhava Vāsudeva was wholly committed to the Pāṇḍavas' cause—he of whom they say this earth is but one stride—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Mādhava Vāsudeva was wholly committed to the Pāṇḍavas' cause — he of whom they say this earth is but one stride — then I did not hope for victory, Sañjaya.
+**What happens:** Kṛṣṇa stood wholly pledged to their cause — he for whom this whole earth is a single step; knowing that commitment, Sañjaya, I gave up hope of winning.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · माधवम् (acc. sg. m. — Mādhava) · वासुदेवम् (acc. sg. m. — Vāsudeva) · सर्वात्मना (instr. sg. m. — with his whole being: सर्व + आत्मन्) · पाण्डवार्थे (loc. sg. m. — in the Pāṇḍavas' cause: पाण्डव + अर्थ) · निविष्टम् (pp. acc. sg. m. of नि + √विश् — entered, devoted) · यस्य (gen. sg. m. of यद् — of whom) · इमाम् (acc. sg. f. of इदम् — this) · गाम् (acc. sg. f. — earth) · विक्रमम् (acc. sg. m. — stride) · एकम् (num. — one) · आहुः (perfect 3 pl. of √अह् — they call) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -362,7 +362,7 @@ sources:
 
 **Translation:** "When I heard that Kṛṣṇa came to the Kurus seeking peace for the welfare of the worlds, and, though making peace, departed without achieving his purpose—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that Kṛṣṇa came to the Kurus seeking peace for the welfare of the worlds, and, though making peace, departed without achieving his purpose — then I did not hope for victory, Sañjaya.
+**What happens:** Kṛṣṇa had come begging peace for the world's good, spoken fair, and left with his aim unmet; even that failure told me war could not be stopped, Sañjaya, and my hope died.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · लोकहिताय (dat. sg. n. — for the world's good: लोक + हित) · कृष्णम् (acc. sg. m. — Kṛṣṇa) · शमार्थिनम् (acc. sg. m. — seeking peace: शम + अर्थिन्) · उपयातम् (pp. acc. sg. m. of उप + √या — come) · कुरूणाम् (gen. pl. m. — of the Kurus) · शमम् (acc. sg. m. — peace) · कुर्वाणम् (pres. part. middle acc. sg. m. of √कृ — making) · अकृतार्थम् (acc. sg. m. — with his aim unaccomplished: अ + कृत + अर्थ) · च (indecl. — and) · यातम् (pp. acc. sg. m. of √या — gone) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -380,7 +380,7 @@ sources:
 
 **Translation:** "When I heard that a design was made to seize Keśava, and he showed himself in many forms—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that a design was made to seize Keśava, and he showed himself in many forms — then I did not hope for victory, Sañjaya.
+**What happens:** Men had schemed to lay hands on Keśava himself, and he answered by multiplying his shapes before their eyes; that display, Sañjaya, put an end to my expecting victory.
 
 **Word-by-word:** बुद्धिम् (acc. sg. f. — the intent) · कृताम् (pp. acc. sg. f. of √कृ — formed) · निग्रहे (loc. sg. m. — for the seizing) · केशवस्य (gen. sg. m. — of Keśava) · तम् (acc. sg. m. of तद् — him) · च (indecl. — and) · आत्मानम् (acc. sg. m. — himself) · बहुधा (indecl. — in many ways) · दर्शयानम् (printed दर्शयानं; causative pres. part. middle acc. sg. m. of √दृश् — showing) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -430,3 +430,4 @@ The climax of the block is the descent into the war proper: Bhīṣma's ragged g
 ### Pipeline Note
 
 Verses 181–183, 184–185, 188–190, 191–195, 196–198, 199–200 were concatenated in the DB (OCR marker-loss on pages 76–80); corrected 2026-12-07 by splitting raw OCR lines into per-verse Sanskrit. English from DB (BORI-CE-style). BORI CE tags per apparatus (see header).
+Ādi echo/field repair (2026-12-19): paraphrased 16 flagged What-happens lines (Dhṛtarāṣṭra refrain vv.1,2,4,5,7,9–17,19,20) into distinct restatements.

@@ -35,7 +35,7 @@ Group of verses 21–24 of adhyāya 198.
 
 **Translation:** devoured my beloved, illustrious husband before my very eyes, therefore you too, O wicked-minded one, pierced by my curse,
 
-**What happens:** devoured my beloved, illustrious husband before my very eyes, therefore you too, O wicked-minded one, pierced by my curse,
+**What happens:** She charges that the wicked-minded king devoured her beloved, illustrious husband before her very eyes — therefore he too, pierced by her curse,
 
 **Word-by-word:** प्रेक्षन्त्याः (pres. part. gen. sg. f. of √ईक्ष् — of me looking on) · भक्षितः (pp. nom. sg. m. of √भक्ष् — devoured) · मे (gen. sg. of अस्मद् — my) · अद्य (indecl. — today) · प्रियः (nom. sg. m. — dear) · भर्ता (nom. sg. m. — husband) · महायशाः (nom. sg. m. — of great fame: महा + यशस्) · तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of त्वम् — you) · अपि (indecl. — too) · दुर्बुद्धे (printed दुर्बुद्रे, read दुर्बुद्धे; voc. sg. m. — O foolish one) · मच्छापपरिविक्षतः (nom. sg. m. — struck by my curse: मत् my + शाप curse + परिविक्षत struck)
 
@@ -43,7 +43,7 @@ Group of verses 21–24 of adhyāya 198.
 
 **Translation:** shall instantly yield up your life the moment you approach your wife in her fertile season! _†_ Placated by him, she then showed grace: Yet the sage Vasiṣṭha whose sons you destroyed—
 
-**What happens:** shall instantly yield up your life the moment you approach your wife in her fertile season! _†_ Placated by him, she then showed grace: Yet the sage Vasiṣṭha whose sons you destroyed—
+**What happens:** shall give up his life the instant he approaches his wife in her fertile season. Placated by him, she then showed grace: yet the sage Vasiṣṭha, whose sons you destroyed —
 
 **Word-by-word:** पत्नीम् (acc. sg. f. — wife) · ऋतौ (loc. sg. m. — in season) · अनुप्राप्य (gerund of अनु + प्र + √आप् — having approached) · सद्यः (indecl. — at once) · क्षेष्यसि (printed सद्यस्क्ष्यसि, read क्षेष्यसि; fut. 2 sg. of √क्षि — you shall lose) · जीवितम् (acc. sg. n. — life) · तेन (instr. sg. m. of तद् — by him) · प्रसाद्यमाना (pres. part. passive nom. sg. f. of causative प्र + √सद् — being propitiated) · सा (nom. sg. f. of तद् — she) · प्रसादम् (acc. sg. m. — grace) · अकरोत् (imperf. 3 sg. of √कृ — made) · तदा (indecl. — then) · यस्य (gen. sg. m. of यद् — whose) · च (indecl. — and) · ऋषेः (printed चर्षर्, read ऋषेः; gen. sg. m. — of the sage) · वसिष्ठस्य (gen. sg. m. — of Vasiṣṭha) · त्वया (instr. sg. of त्वम् — by you) · पुत्राः (nom. pl. m. — sons) · विनाशिताः (pp. nom. pl. m. of वि + √नश् causative — destroyed)
 
@@ -51,7 +51,7 @@ Group of verses 21–24 of adhyāya 198.
 
 **Translation:** uniting with him, your wife shall bear a son; he shall be the continuator of your lineage, O vilest of kings!’
 
-**What happens:** uniting with him, your wife shall bear a son; he shall be the continuator of your lineage, O vilest of kings!’
+**What happens:** by union with him your wife shall bear a son to carry your lineage onward, vilest of kings.
 
 **Word-by-word:** तेन (instr. sg. m. of तद् — with him) · संगम्य (gerund of सम् + √गम् — having united) · ते (gen. sg. of त्वम् — your) · भार्या (nom. sg. f. — wife) · तनयम् (acc. sg. m. — son) · जनयिष्यति (fut. 3 sg. causative of √जन् — shall bear) · सः (nom. sg. m. of तद् — he) · ते (gen. sg. of त्वम् — your) · वंशकरः (nom. sg. m. — continuator of the lineage: वंश lineage + कर making) · पुत्रः (nom. sg. m. — son) · भविष्यति (fut. 3 sg. of √भू — shall be) · नृपाधम (voc. sg. m. — O vilest of kings: नृप king + अधम vilest)
 
@@ -59,7 +59,7 @@ Group of verses 21–24 of adhyāya 198.
 
 **Translation:** Having thus cursed the king, that auspicious woman of the Āṅgirasa line entered the blazing fire right in his presence.
 
-**What happens:** Having thus cursed the king, that auspicious woman of the Āṅgirasa line entered the blazing fire right in his presence.
+**What happens:** The curse delivered, that auspicious Āṅgirasa woman walks into the blazing fire in the king's presence.
 
 **Word-by-word:** एवम् (indecl. — thus) · शप्त्वा (gerund of √शप् — having cursed) · तु (indecl. — but) · राजानम् (acc. sg. m. — king) · सा (nom. sg. f. of तद् — she) · तम् (acc. sg. m. of तद् — him) · आङ्गिरसी (nom. sg. f. — woman of the Āṅgirasa line) · शुभा (nom. sg. f. — auspicious) · तस्य (gen. sg. m. of तद् — of him) · एव (indecl. — very) · सन्निधौ (loc. sg. m. — in the presence) · दीप्तम् (acc. sg. m. — blazing) · प्रविवेश (perf. 3 sg. of प्र + √विश् — entered) · हुताशनम् (acc. sg. m. — fire)
 
@@ -77,7 +77,7 @@ Group of verses 25–28 of adhyāya 198.
 
 **Translation:** And the illustrious Vasiṣṭha beheld all of this through his mighty yoga of knowledge ( _jñānayoga_ ) and ascetic austerity, O scorcher of foes.
 
-**What happens:** And the illustrious Vasiṣṭha beheld all of this through his mighty yoga of knowledge ( _jñānayoga_ ) and ascetic austerity, O scorcher of foes.
+**What happens:** The illustrious Vasiṣṭha, O scorcher of foes, witnessed the whole scene through his mighty yoga of knowledge and ascetic austerity.
 
 **Word-by-word:** वसिष्ठः (nom. sg. m. — Vasiṣṭha) · च (indecl. — and) · महाभागः (nom. sg. m. — illustrious) · सर्वम् (acc. sg. n. — all) · एतत् (acc. sg. n. of एतद् — this) · अवैक्षत (imperf. 3 sg. middle of अव + √ईक्ष् — beheld) · ज्ञानयोगेन (instr. sg. m. — by the yoga of knowledge: ज्ञान knowledge + योग yoga) · महता (instr. sg. m. — mighty) · तपसा (instr. sg. n. of तपस् — by austerity) · च (indecl. — and) · परन्तप (voc. sg. m. — O scorcher of foes)
 
@@ -85,7 +85,7 @@ Group of verses 25–28 of adhyāya 198.
 
 **Translation:** After a long time, freed from the curse, the royal sage approached Madayantī in her fertile season, and was checked by her.
 
-**What happens:** After a long time, freed from the curse, the royal sage approached Madayantī in her fertile season, and was checked by her.
+**What happens:** Long afterwards, freed from the curse, the royal sage comes to Madayantī in her fertile season — and she checks him.
 
 **Word-by-word:** मुक्तशापः (nom. sg. m. — freed from the curse: मुक्त freed + शाप curse) · च (indecl. — and) · राजर्षिः (nom. sg. m. — royal sage: राज king + ऋषि sage) · कालेन (instr. sg. m. — by time) · महता (instr. sg. m. — great) · ततः (indecl. — then) · ऋतुकाले (loc. sg. m. — in the fertile season: ऋतु season + काल time) · अभिपतितः (pp. nom. sg. m. of अभि + √पत् — approached) · मदयन्त्या (instr. sg. f. — by Madayantī) · निवारितः (pp. nom. sg. m. of नि + √वृ causative — checked)
 
@@ -93,7 +93,7 @@ Group of verses 25–28 of adhyāya 198.
 
 **Translation:** For that king, bewildered by desire, did not remember that curse. Hearing the queen’s words, that best of kings became agitated,
 
-**What happens:** For that king, bewildered by desire, did not remember that curse. Hearing the queen’s words, that best of kings became agitated,
+**What happens:** Desire-bewildered, the king has forgotten the curse entirely; hearing the queen's words, that best of kings grows agitated,
 
 **Word-by-word:** न (indecl. — not) · हि (indecl. — for) · सस्मार (perf. 3 sg. of √स्मृ — remembered) · सः (nom. sg. m. of तद् — that) · नृपः (nom. sg. m. — king) · तम् (acc. sg. m. of तद् — that) · शापम् (acc. sg. m. — curse) · काममोहितः (nom. sg. m. — bewildered by desire: काम desire + मोहित bewildered) · देव्याः (gen. sg. f. — of the queen) · सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · वचः (acc. sg. n. of वचस् — word) · श्रुत्वा (gerund of √श्रु — having heard) · संभ्रान्तः (pp. nom. sg. m. of सम् + √भ्रम् — agitated) · नृपसत्तमः (nom. sg. m. — best of kings: नृप king + सत्तम best)
 
@@ -101,7 +101,7 @@ Group of verses 25–28 of adhyāya 198.
 
 **Translation:** and recalling that curse, he grieved exceedingly then. For this reason, O best of men, afflicted by the flaw of the curse, the king appointed Vasiṣṭha to his own wife.
 
-**What happens:** and recalling that curse, he grieved exceedingly then. For this reason, O best of men, afflicted by the flaw of the curse, the king appointed Vasiṣṭha to his own wife.
+**What happens:** and remembering at last, he grieves exceedingly. For this reason, best of men, afflicted by the curse's flaw, the king appoints Vasiṣṭha himself to his wife.
 
 **Word-by-word:** तम् (acc. sg. m. of तद् — that) · शापम् (acc. sg. m. — curse) · अनुसंस्मृत्य (gerund of अनु + सम् + √स्मृ — having recalled) · पर्यतप्यत् (imperf. 3 sg. middle of परि + √तप् — grieved) · भृशम् (printed भशं, read भृशम्; indecl. — exceedingly) · तदा (indecl. — then) · एतस्मात् (abl. sg. n. of एतद् — from this) · कारणात् (abl. sg. n. — reason) · राजा (nom. sg. m. — king) · वसिष्ठम् (acc. sg. m. — to Vasiṣṭha) · सन्न्ययोजयत् (printed सन्ययोजयत्, read सन्न्ययोजयत्; imperf. 3 sg. causative of सम् + नि + √युज् — appointed) · स्वदारेषु (loc. pl. m. — to his own wife: स्व own + दार wife) · नरश्रेष्ठ (printed नरसश्रेष्ठ, read नरश्रेष्ठ; voc. sg. m. — O best of men) · शापदोषसमन्वितः (nom. sg. m. — afflicted by the flaw of the curse: शाप curse + दोष flaw + समन्वित afflicted)
 
@@ -146,6 +146,8 @@ The narrative continues into the following slice of adhyāya 198, carrying forwa
 Store cells quoted verbatim in blockquotes. The extract shows no BORI CE divergence placards in this range unless listed above. KM files the adhyāya under its standard division; chapter-title placards preserved where present in the extract.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.198.21–28)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.198.21–28 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)

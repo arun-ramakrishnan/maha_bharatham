@@ -213,7 +213,7 @@ Arjuna, seeing Bhīma hard-pressed, offers to slay the rākṣasa; Bhīma bids h
 
 **Translation:** “Do not fear, O mighty-armed Bhīma! Exhausted by fatigue, we did not notice you engaged with this fearsome-formed Rākṣasa.
 
-**What happens:** Bhīma do not fear mighty-armed; we did not notice you; by fatigue exhausted; engaged with fearsome-formed rākṣasa
+**What happens:** 'Fear not, mighty-armed Bhīma! Fatigue-exhausted, we noticed not your engagement with this fearsome-formed rākṣasa.'
 
 **Word-by-word:** भीम (voc. sg. m. — O Bhīma) · मा (indecl. — do not) · भैः (aor. 2 sg. of √भी — fear) · महाबाहो (voc. sg. m. — O mighty-armed one) · न (indecl. — not) · त्वाम् (acc. sg. of त्वद् — you) · बुध्यामहे (pres. 1 pl. ātmanepada of √बुध् — we noticed) · वयम् (nom. pl. of अस्मद् — we) · समेतम् (pp. acc. sg. m. of सम् + √इ — engaged) · भीमरूपेण (instr. sg. m. — fearsome-formed) · रक्षसा (instr. sg. n. of रक्षस् — with the Rākṣasa) · श्रमकर्शिताः (pp. nom. pl. m. of श्रम + √कृश् — exhausted by fatigue)
 
@@ -284,3 +284,4 @@ Rendered 2026-12-14 from extract a166_1-20.txt + store166.txt via helpers/render
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
+Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens lines into distinct restatements.

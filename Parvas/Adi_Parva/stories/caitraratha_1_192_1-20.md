@@ -55,6 +55,11 @@ Arjuna's threefold question and the Gandharva's naming of the tale (1.192.1–4)
 
 KM page-boundary: the store cell for 1.192.5 carries verse 1's Sanskrit; verse 1 is missing_sk and is supplied from that store cell.
 
+**Imagery, sound & craft:** Frame inside frame: Arjuna asks cause and greatness; the Gandharva proclaims the Vāsiṣṭha-ākhyāna as remedy for curiosity.
+**The human moment:** 'Tell us all': hunger for origins opens a tale of hunger literalized.
+**Significance:** Enmity commissioned as explanation — traced eventually to a path, a whip, a curse.
+
+
 ## 1.192.5–8 — Kalmāṣapāda hunts; enters the forest [Caitrarathaparva]
 
 The Gandharva names the tale and introduces King Kalmāṣapāda (1.192.5–8).
@@ -79,6 +84,11 @@ The Gandharva names the tale and introduces King Kalmāṣapāda (1.192.5–8).
 
 **Word-by-word:** ऋष्योः (printed ऋष्योस्, read ऋष्योः; gen. dual m. — of the two sages) · तु (indecl. — indeed) · यत् (nom./acc. sg. n. of यद् — which) · कृते (loc. sg. n. of कृत — on account of) · वैरं (nom. sg. n. — enmity) · विश्वामित्रवसिष्ठयोः (gen. dual m. — of Viśvāmitra and Vasiṣṭha) · बभूव (perfect 3 sg. of √भू — arose) · गन्धर्वपते (voc. sg. m. — O lord of Gandharvas) · शंस (imper. 2 sg. of √शंस् — tell) · तत् (acc. sg. n. of तद् — that) · सर्वं (printed सर्वं, read सर्वम्; acc. sg. n. — all) · एव (indecl. — in full) · मे (gen. sg. of अस्मद् — to me) · कल्माषपाद (nom. sg. m. — Kalmāṣapāda) · इति (indecl. — thus) · एवं (printed एवं, read एवम्; indecl. — thus) · लोके (loc. sg. m. — in the world) · राजा (nom. sg. m. — king) · बभूव (perfect 3 sg. of √भू — there was) · ह (indecl. — indeed) · इक्ष्वाकुवंशजः (nom. sg. m. — born in the Ikṣvāku lineage) · पार्थ (voc. sg. m. — O Pārtha) · तेजसा (instr. sg. n. — in splendor) · असदृशः (printed असदृशो, read असदृशः; nom. sg. m. — matchless) · भुवि (loc. sg. f. — on earth) · स (nom. sg. m. of तद् — he) · कदाचित् (indecl. — once) · वनं (printed धनं, read वनम्; acc. sg. n. — forest) · राजा (nom. sg. m. — king) · मृगयां (acc. sg. f. — hunt) · निर्ययौ (perfect 3 sg. of निर् + √या — went forth) · पुरात् (abl. sg. n. — from his city) · मृगान् (acc. pl. m. — deer) · विध्यन् (pres. part. nom. sg. m. of √व्यध् — piercing) · वराहान् (printed वराहांश्, read वराहान्; acc. pl. m. — wild boars) · च (indecl. — and) · चचार (perfect 3 sg. of √चर् — roamed) · रिपुमर्दनः (nom. sg. m. — crusher of foes) · तस्मिन् (loc. sg. n. of तद् — in that) · वने (loc. sg. n. — forest) · महाघोरे (loc. sg. n. — dread) · खङ्गान् (printed खङ्गांश्, read खङ्गान्; acc. pl. m. — rhinoceroses) · च (indecl. — and) · बहुशः (printed बहुशो, read बहुशः; indecl. — in great numbers) · अहनत् (imperf. 3 sg. of √हन् — slew) · हत्वा (gerund of √हन् — having hunted) · च (indecl. — and) · सुचिरं (indecl. — for a long time) · श्रान्तः (printed श्रान्तो, read श्रान्तः; pp. nom. sg. m. of √श्रम् — weary) · राजा (nom. sg. m. — king) · निववृते (perfect 3 sg. of नि + √वृत् — turned back) · ततः (indecl. — then)
 
+**Imagery, sound & craft:** Hunt-list (deer, boar, rhinoceros) dissolving into weariness and homeward turn — sport's inventory fatigued.
+**The human moment:** The tired king returns toward a forest where a thirstier hunger waits.
+**Significance:** Appetite in motion enters the tale: hunting will become man-hunting.
+
+
 ## 1.192.9–11 — Viśvāmitra covets the king; Śakti on the path [Caitrarathaparva]
 
 Viśvāmitra's desire for a patron and the meeting on the path (1.192.9–11).
@@ -98,6 +108,11 @@ Viśvāmitra's desire for a patron and the meeting on the path (1.192.9–11).
 **What happens:** Viśvāmitra covets Kalmāṣapāda as sacrificial patron; the thirsty, hungry king meets Śakti, Vasiṣṭha's eldest son, on a narrow path.
 
 **Word-by-word:** अकामयत् (imperf. 3 sg. of √कम् — coveted) · तं (printed तं, read तम्; acc. sg. m. of तद् — that king) · याज्यार्थे (loc. sg. n. — for sacrificial patronage) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · प्रतापवान् (nom. sg. m. — mighty) · स (nom. sg. m. of तद् — he) · तु (indecl. — indeed) · राजा (nom. sg. m. — king) · महात्मानं (printed महात्मानं, read महात्मानम्; acc. sg. m. — high-souled) · वासिष्ठम् (acc. sg. m. — Vasiṣṭha's son) · ऋषिसत्तमम् (acc. sg. m. — foremost of sages) · तृषार्तः (printed तृषार्तश्, read तृषार्तः; nom. sg. m. — afflicted with thirst) · च (indecl. — and) · क्षुधार्तः (nom. sg. m. — afflicted with hunger) · च (indecl. — and) · एकायनगतः (nom. sg. m. — walking a single-file path) · पथि (loc. sg. m. — on the path) · अपश्यत् (imperf. 3 sg. of √दृश् — beheld) · अजितः (nom. sg. m. — unconquered) · सङ्खे (printed सङ्को, read सङ्खे; loc. sg. n. — in battle) · मुनिं (printed मुनिं, read मुनिम्; acc. sg. m. — sage) · प्रतिमुखागतम् (acc. sg. m. — coming straight toward him) · शक्तिं (printed शक्तिं, read शक्तिम्; acc. sg. m. — Śakti) · नाम (indecl. — by name) · महाभागं (printed महाभागं, read महाभागम्; acc. sg. m. — illustrious) · वसिष्ठकुलवर्धनम् (acc. sg. m. — increaser of Vasiṣṭha's line) · ज्येष्ठं (printed ज्येष्ठं, read ज्येष्ठम्; acc. sg. m. — eldest) · पुत्रं (printed पुत्रं, read पुत्रम्; acc. sg. m. — son) · पुत्रशतात् (abl. sg. n. — from among the hundred sons) · वसिष्ठस्य (printed हसिष्ठस्य, read वसिष्ठस्य; gen. sg. m. — of Vasiṣṭha) · महात्मनः (gen. sg. m. — high-souled)
+
+**Imagery, sound & craft:** Coveting dressed as sacrificial need: Viśvāmitra wants Kalmāṣapāda as patron (yajamāna).
+**The human moment:** Thirsty, hungry, the king meets Śakti on the narrow path — need framing insult.
+**Significance:** Patron-hunger and body-hunger converge: wanting a king, then a path.
+
 
 ## 1.192.12–15 — The right-of-way dispute [Caitrarathaparva]
 
@@ -122,6 +137,11 @@ The exchange of words over the path (1.192.12–15).
 **What happens:** The king commands Śakti to move aside; Śakti cites the eternal Dharma that the king must yield the path to a twice-born Brāhmaṇa; both refuse.
 
 **Word-by-word:** अपगच्छ (imper. 2 sg. of अप + √गम् — move out) · पथः (abl. sg. m. — from our path) · अस्माकं (printed अस्माकम्? read अस्माकम्; gen. pl. of अस्मद् — our) · इति (indecl. — thus) · एवं (printed एवं, read एवम्; indecl. — thus) · पार्थिवः (printed पार्थिवो, read पार्थिवः; nom. sg. m. — king) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · तथा (indecl. — thus) · ऋषिः (nom. sg. m. — sage) · उवाच (perfect 3 sg. of √वच् — replied) · एनं (printed एनं, read एनम्; acc. sg. m. of एनद् — to him) · सान्त्वयन् (pres. part. nom. sg. m. of √सान्त्व् — conciliating) · श्लक्ष्णया (instr. sg. f. — gentle) · गिरा (instr. sg. f. — words) · मम (gen. sg. of अस्मद् — my) · पन्थाः (printed पन्था, read पन्थाः; nom. sg. m. — path) · महाराज (voc. sg. m. — O great king) · धर्मः (nom. sg. m. — Dharma) · एषः (printed एष, read एषः; nom. sg. m. — this) · सनातनः (nom. sg. m. — eternal) · वृद्धभीरुनृपस्नातकस्त्रीरोगिवरचक्रिणाम् (gen. pl. m. — of the aged, timid, kings, snātakas, women, the sick, bridegrooms, and charioteers) · पन्थाः (printed पन्था, read पन्थाः; nom. sg. m. — road) · देयः (printed देयो, read देयः; gerundive nom. sg. m. of √दा — to be yielded) · नृपैः (printed नृपैस्, read नृपैः; instr. pl. m. — by kings) · तेषां (printed तेषां, read तेषाम्; gen. pl. m. of तद् — to them) · अन्यैः (printed अन्यैस्, read अन्यैः; instr. pl. m. — by others) · तैः (instr. pl. m. of तद् — by them) · तस्य (gen. sg. m. of तद् — to that) · भूपतेः (gen. sg. m. — of the king) · राज्ञा (instr. sg. m. — by the king) · सर्वेषु (loc. pl. m. — in all) · धर्मेषु (printed धरमेषु, read धर्मेषु; loc. pl. m. — codes of Dharma) · देयः (gerundive nom. sg. m. of √दा — to be yielded) · पन्थाः (printed पन्था, read पन्थाः; nom. sg. m. — path) · द्विजातये (dat. sg. m. — to a twice-born) · एवं (printed एवं, read एवम्; indecl. — thus) · परस्परं (indecl. — with each other) · तौ (nom. dual m. of तद् — the two) · तु (indecl. — indeed) · पथः (printed पथो, read पथः; gen. sg. m. — of the path) · अर्थं (printed अर्थं, read अर्थम्; acc. sg. m. — for the sake) · वाक्यं (printed वाक्यम्? read वाक्यम्; acc. sg. n. — words) · ऊचतुः (perfect 3 dual of √वच् — exchanged) · अपसर्प (imper. 2 sg. of अप + √सर्प् — step aside) · अपसर्प (imper. 2 sg. of अप + √सर्प् — step aside) · इति (indecl. — thus) · वागुत्तरं (printed वागुत्तरम्? read वागुत्तरम्; acc. sg. n. — sharp retort) · अकुर्वताम् (imperf. 3 dual of √कृ — exchanged)
+
+**Imagery, sound & craft:** Mirror refusals: king commands aside, Śakti cites eternal dharma that kings yield to twice-born — stillness of absolutes.
+**The human moment:** Neither will step aside on the narrow path: courtesy collapsing into jurisdiction.
+**Significance:** Who must yield, at walking pace, is the whole feud in miniature.
+
 
 ## 1.192.16–20 — The blow and the curse [Caitrarathaparva]
 
@@ -150,6 +170,11 @@ The whip-stroke and Śakti's curse (1.192.16–20).
 **What happens:** Śakti stands firm; the king, deluded, strikes him with a whip like a Rākṣasa; Śakti, enraged, curses him to become a devourer of men.
 
 **Word-by-word:** ऋषिः (printed ऋषिस्, read ऋषिः; nom. sg. m. — sage) · तु (indecl. — indeed) · न (indecl. — not) · अपचक्राम (perfect 3 sg. of अप + √क्रम् — stepped aside) · तस्मिन् (loc. sg. m. of तद् — upon that) · धर्मपथे (loc. sg. m. — path of Dharma) · स्थितः (pp. nom. sg. m. of √स्था — standing firm) · अपि (indecl. — nor) · राजा (nom. sg. m. — king) · मुनेः (printed मुनेर्, read मुनेः; gen. sg. m. — of the sage) · मार्गात् (abl. sg. m. — from the way) · क्रोधात् (printed क्रोधान्, read क्रोधात्; abl. sg. m. — by wrath) · न (indecl. — not) · अपजगाम (perfect 3 sg. of अप + √गम् — withdrew) · ह (indecl. — indeed) · अमुञ्चन्तं (printed अमुञ्चन्तं, read अमुञ्चन्तम्; pres. part. acc. sg. m. of √मुच् — not yielding) · तु (indecl. — indeed) · पन्थानं (printed पन्थानं, read पन्थानम्; acc. sg. m. — path) · तं (printed तं, read तम्; acc. sg. m. of तद् — that) · ऋषिं (printed ऋषिं, read ऋषिम्; acc. sg. m. — sage) · नृपसत्तमः (nom. sg. m. — foremost of kings) · जघान (perfect 3 sg. of √हन् — struck) · कशया (instr. sg. f. — with his whip) · मोहात् (abl. sg. m. — in delusion) · तदा (indecl. — then) · राक्षसवत् (indecl. — like a Rākṣasa) · मुनिं (printed मुनिं, read मुनिम्; acc. sg. m. — sage) · कशाप्रहाराभिहतः (nom. sg. m. — struck by the blow of the whip) · ततः (indecl. — then) · स (nom. sg. m. of तद् — he) · मुनिसत्तमः (nom. sg. m. — foremost of sages) · तं (printed तं, read तम्; acc. sg. m. of तद् — that) · शशाप (perfect 3 sg. of √शप् — cursed) · नृपश्रेष्ठं (printed नृपश्रेष्ठं, read नृपश्रेष्ठम्; acc. sg. m. — best of kings) · वासिष्ठः (nom. sg. m. — Vasiṣṭha's son) · क्रोधमूर्च्छितः (nom. sg. m. — overcome with rage) · हंसि (pres. 2 sg. of √हन् — you strike) · राक्षसवत् (indecl. — like a Rākṣasa) · यस्मात् (printed यस्माद्, read यस्मात्; abl. sg. n. of यद् — since) · राजापशद (voc. sg. m. — O vilest of kings) · तापसं (printed तापसं, read तापसम्; acc. sg. m. — ascetic) · तस्मात् (abl. sg. n. of तद् — therefore) · त्वं (printed त्वं, read त्वम्; nom. sg. of त्वम् — you) · अद्य (indecl. — today) · प्रभृति (indecl. — from this day onward) · पुरुषादः (printed पुरुषादो, read पुरुषादः; nom. sg. m. — devourer of men) · भविष्यसि (fut. 2 sg. of √भू — you shall become) · मनुष्यपिशिते (loc. sg. n. — to human flesh) · सक्तः (printed सक्तस्, read सक्तः; pp. nom. sg. m. of √सञ्ज् — addicted) · चरिष्यसि (fut. 2 sg. of √चर् — shall roam) · महीं (printed महीं, read महीम्; acc. sg. f. — earth) · इमां (printed इमां, read इमाम्; acc. sg. f. of इदम् — this) · गच्छ (imper. 2 sg. of √गम् — begone) · राजाधम (voc. sg. m. — O wretch of a king) · इति (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · शक्तिना (instr. sg. m. — by Śakti) · वीर्यशक्तिना (instr. sg. m. — of mighty power)
+
+**Imagery, sound & craft:** Whip falls 'like a rākṣasa's' on a sage standing firm; curse answers blow in the same register.
+**The human moment:** Struck, Śakti does not move — stillness cursing louder than shouting.
+**Significance:** Man-eater curse turns quarrel into destiny: appetite itself becomes the sentence.
+
 
 ## Story Analysis
 
@@ -193,3 +218,4 @@ KM page-boundary caution: store cell 1.192.5 carries verse 1's Sanskrit (KM page
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.

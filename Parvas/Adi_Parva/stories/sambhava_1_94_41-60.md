@@ -53,7 +53,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Having walked reverently around her, he embraced that queenly maiden once more; and fair-faced Śakuntalā fell at the king’s feet."
 
-**What happens:** Having reverently walked around her, he embraced the queenly maiden once more; fair-faced Śakuntalā fell at the king's feet.
+**What happens:** Reverently circling her, he draws the queenly maiden into his embrace again; fair-faced Śakuntalā falls at the king's feet.
 
 **Word-by-word:** प्रदक्षिणीकृताम् (pp. acc. sg. f. of प्रदक्षिणी + √कृ — circumambulated) · देवीम् (acc. sg. f. — goddess) · पुनः (indecl. — again) · ताम् (acc. sg. f. of तद् — her) · परिषस्वजे (perf. 3 sg. middle of परि + √स्वञ्ज् — embraced) · शकुन्तला (nom. sg. f. — Śakuntalā) · सा (nom. sg. f. of तद् — she) · सुमुखी (nom. sg. f. — fair-faced: सु + मुखी) · पपात (perf. 3 sg. of √पत् — fell) · नृपपादयोः (loc. du. m. — at the king's feet: नृप + पाद)
 
@@ -135,7 +135,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Apprehensive, she slowly approached the Brahmin-sage, took his burden from him, and prepared a seat for him."
 
-**What happens:** Apprehensive, she slowly approached the Brahmin-sage, took his burden from him, and prepared a seat for him.
+**What happens:** Apprehension slows her steps: the Brahmin-sage is approached, his burden lifted from him by her, a seat prepared.
 
 **Word-by-word:** शङ्किता (pp. nom. sg. f. of √शङ्क् — apprehensive) · इव (indecl. — as it were) · च (indecl. — and) · विप्रर्षिम् (printed विप्र्षिम्, read विप्रर्षिम्; acc. sg. m. — Brahmin-sage: विप्र + ऋषि) · उपचक्राम (perf. 3 sg. of उप + √क्रम् — approached) · सा (nom. sg. f. of तद् — she) · शनैः (indecl. — slowly) · ततः (indecl. — then) · अस्य (gen. sg. m. of इदम् — of him) · भारम् (acc. sg. m. — burden) · जग्राह (perf. 3 sg. of √ग्रह् — took) · आसनम् (acc. sg. n. — seat) · च (indecl. — and) · अपि (printed चाप्यकल्पयत्, split अपि; indecl. — also) · अकल्पयत् (imperf. 3 sg. causative of √कॢप् — arranged)
 
@@ -167,7 +167,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Bashful, Śakuntalā spoke not a word to the sage; feeling she had slipped from her maidenly duty, she stood afraid, O bull of the Bharatas."
 
-**What happens:** Bashful, Śakuntalā spoke not a word to the sage; feeling she had slipped from her maidenly duty, she stood afraid, O bull of the Bharatas.
+**What happens:** Śakuntalā stands wordless before the sage in bashfulness, bull of the Bharatas, fearing she has slipped her maidenly duty.
 
 **Word-by-word:** शकुन्तला (nom. sg. f. — Śakuntalā) · च (indecl. — and) · सव्रीडा (printed सत्रीडा, read सव्रीडा; nom. sg. f. — bashful: स + व्रीडा) · तम् (acc. sg. m. of तद् — him) · ऋषिम् (acc. sg. m. — sage) · न (indecl. — not) · अभ्यभाषत (imperf. 3 sg. middle of अभि + √भाष् — spoke to) · तस्मात् (abl. sg. n. of तद् — from that) · स्वधर्मात् (abl. sg. m. — from her own duty: स्व + धर्म) · स्खलिता (pp. nom. sg. f. of √स्खल् — slipped) · भीता (pp. nom. sg. f. of √भी — afraid) · सा (nom. sg. f. of तद् — she) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas: भरत + ऋषभ)
 
@@ -183,7 +183,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Perceiving fault in herself, the maiden—heretofore disciplined in celibate restraint—became unnerved; seeing her thus abashed, the sage spoke to her."
 
-**What happens:** Perceiving fault in herself, the maiden — heretofore disciplined in celibate restraint — became unnerved; seeing her thus abashed, the sage spoke to her.
+**What happens:** Fault sensed in herself, the celibate-disciplined maiden loses her nerve; abashed at the sight of her, the sage speaks.
 
 **Word-by-word:** अभवत् (imperf. 3 sg. of √भू — became) · दोषदर्शित्वात् (printed दोषदर्शित्वाद्; abl. sg. n. — from perceiving fault: दोष + दर्शित्व) · ब्रह्मचारिणी (printed भह्मचारिण्य, read ब्रह्मचारिणी; nom. sg. f. — celibate disciple) · अयन्त्रिता (printed अयन्त्रिता; nom. sg. f. — unrestrained/distraught) · सः (nom. sg. m. of तद् — he) · तदा (indecl. — then) · ब्रीडिताम् (printed ब्रीडितां, read ब्रीडिताम्; pp. acc. sg. f. — bashful) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — seeing) · ऋषिः (nom. sg. m. — sage) · ताम् (acc. sg. f. of तद् — her) · प्रत्यभाषत (imperf. 3 sg. middle of प्रति + √भाष् — spoke to)
 
@@ -233,7 +233,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Having massaged the feet of the rested sage, slender-waisted Śakuntalā—who had accepted Duṣyanta of the Pauravas as her husband—"
 
-**What happens:** Having massaged the feet of the rested sage, slender-waisted Śakuntalā — who had accepted Duṣyanta of the Pauravas as husband —
+**What happens:** Slender-waisted Śakuntalā, who accepted Paurava Duṣyanta as husband, massages the rested sage's feet —
 
 **Word-by-word:** ततः (indecl. — then) · संवाह्य (gerund of सम् + √वह् — having massaged) · पादौ (acc. du. m. — feet) · सा (nom. sg. f. of तद् — she) · विश्रान्तम् (pp. acc. sg. m. of वि + √श्रम् — rested) · वेदिमध्यमा (printed वेदिमध्यमा; nom. sg. f. — slender as an altar: वेदि + मध्यमा) · शकुन्तला (nom. sg. f. — Śakuntalā) · पौरवाणाम् (gen. pl. m. — of the Pauravas) · दुष्यन्तम् (acc. sg. m. — Duṣyanta) · जग्मुषी (perf. part. nom. sg. f. of √गम् — having gone) · पतिम् (acc. sg. m. — husband)
 
@@ -249,7 +249,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "with great difficulty, that exceedingly lovely, bashful, and distressed maiden of radiant smile spoke these words to Kāśyapa in a voice choked with emotion:"
 
-**What happens:** with great difficulty, that exceedingly lovely, bashful, distressed maiden of radiant smile spoke these words to Kāśyapa in a voice choked with emotion:
+**What happens:** Then that radiant-smiled maiden — exceedingly lovely, bashful, distressed — speaks to Kāśyapa with difficulty, emotion choking her voice:
 
 **Word-by-word:** ततः (indecl. — then) · कृच्छ्रात् (abl. sg. n. — with difficulty) · अतिशुभा (nom. sg. f. — exceedingly fair: अति + शुभा) · सव्रीडा (printed सब्रीडा, read सव्रीडा; nom. sg. f. — bashful) · श्रमती (pres. part. nom. sg. f. of √श्रम् — weary) · तदा (indecl. — then) · सगद्गदम् (indecl. — with faltering voice: स + गद्गद) · उवाच (printed उवाचेदं, split उवाच इदम्; perf. 3 sg. of √वच् — said) · इदम् (acc. sg. n. of इदम् — this) · काश्यपम् (acc. sg. m. — to Kāśyapa) · सा (nom. sg. f. of तद् — she) · शुचिस्मिता (nom. sg. f. — of pure smile: शुचि + स्मिता)
 
@@ -265,7 +265,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Śakuntalā said: “Father, King Duṣyanta, the son of Ilila, came here; arriving here by the turn of destiny, he has been chosen by me as my husband."
 
-**What happens:** Śakuntalā said: 'Father, King Duṣyanta, son of Ilila, came here; arriving by destiny's turn, he has been chosen by me as husband.'
+**What happens:** Śakuntalā said: 'Father, Ilila's son King Duṣyanta came here; destiny's turn brought him, and by me he was chosen husband.'
 
 **Word-by-word:** राजा (nom. sg. m. — king) · तात (voc. sg. m. — father) · आजगाम (printed ताताजगामेह, read तात आजगाम इह; perf. 3 sg. of आ + √गम् — came) · इह (indecl. — here) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · इलिलात्मजः (nom. sg. m. — son of Ilila: इलिला + आत्मज) · मया (instr. sg. of अस्मद् — by me) · पतिः (nom. sg. m. — husband) · वृतः (pp. nom. sg. m. of √वृ — chosen) · यः (nom. sg. m. of यद् — who) · असौ (nom. sg. m. of असौ — that one) · दैवयोगात् (abl. sg. m. — by divine dispensation: दैव + योग) · इह (indecl. — here) · आगतः (printed इहागतः, read इह आगतः; pp. nom. sg. m. of आ + √गम् — come)
 
@@ -283,7 +283,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Be gracious to him, O father—my husband is of exceedingly great renown! Moreover, you behold all that has occurred through your divine knowledge."
 
-**What happens:** 'Be gracious to him, O father — my husband is of exceedingly great renown! Moreover, you behold all that has occurred through your divine knowledge.'
+**What happens:** 'Be gracious to him, father — exceedingly famous is my husband! All that occurred your divine knowledge beholds besides.'
 
 **Word-by-word:** तस्य (gen. sg. m. of तद् — to him) · तात (voc. sg. m. — father) · प्रसीद (imper. 2 sg. of प्र + √सद् — be gracious) · त्वम् (nom. sg. of त्वद् — you) · भर्ता (nom. sg. m. of भर्तृ — husband) · मे (gen. sg. of अस्मद् — my) · सुमहायशाः (nom. sg. m. — of exceeding great fame: सु + महा + यशस्) · अतः (indecl. — hence) · सर्वम् (acc. sg. n. — all) · तु (indecl. — but) · यद्धत्तम् (printed यद्धत्तं, read यद्धत्तम्; acc. sg. n. — what happened) · दिव्यज्ञानेन (instr. sg. n. — by divine knowledge: दिव्य + ज्ञान) · पश्यसि (pres. 2 sg. of √दृश् — you see)
 
@@ -299,7 +299,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "You ought to grant safety and favor to the Kṣatriya house.”"
 
-**What happens:** 'You ought to grant safety and favor to the Kṣatriya house.'
+**What happens:** 'Safety and favour the Kṣatriya house ought to receive from you.'
 
 **Word-by-word:** अभयम् (acc. sg. n. — safety: अ + भय) · क्षत्रियकुले (loc. sg. n. — in the Kṣatriya house: क्षत्रिय + कुल) · प्रसादम् (acc. sg. m. — grace) · कर्तुम् (infinitive of √कृ — to show) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
@@ -315,7 +315,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Vaiśampāyana said: Having perceived all through his divine eye, Kāśyapa—"
 
-**What happens:** Vaiśampāyana said: having perceived all through his divine eye, Kāśyapa —
+**What happens:** Vaiśampāyana said: all perceived through his divine eye, Kāśyapa —
 
 **Word-by-word:** चक्षुषा (instr. sg. n. of चक्षुस् — with eye) · सः (nom. sg. m. of तद् — he) · तु (indecl. — but) · दिव्येन (instr. sg. n. — divine) · सर्वम् (acc. sg. n. — all) · विज्ञाय (gerund of वि + √ज्ञा — having perceived) · काश्यपः (nom. sg. m. — Kāśyapa)
 
@@ -331,7 +331,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "recognizing her adherence to dharma and her mind unswerving in righteousness—that illustrious sage of great austerity, well pleased, spoke regarding what had transpired."
 
-**What happens:** recognizing her adherence to dharma and her mind unswerving in righteousness — that illustrious sage of great austerity, well pleased, spoke regarding what had transpired.
+**What happens:** her dharma-adherence and righteousness-unswerving mind recognized, that greatly austere illustrious sage, well pleased, speaks of what transpired:
 
 **Word-by-word:** ततः (indecl. — then) · धर्मधृताम् (printed धर्मधृतां; acc. sg. f. — upholder of dharma: धर्म + धृत्) · मत्वा (gerund of √मन् — having considered) · धर्मे (loc. sg. m. — in dharma) · च (indecl. — and) · आसक्तम् (printed आसक्तलं, read आसक्तम्; pp. acc. sg. n. of आ + √सञ्ज् — attached) · मनः (acc. sg. n. of मनस् — mind) · उवाच (perf. 3 sg. of √वच् — said) · भगवान् (nom. sg. m. — the blessed one) · स्थिततुष्टः (printed स्थिततुष्टो, read स्थिततुष्टः; nom. sg. m. — firm and contented: स्थित + तुष्ट) · सुमहातपाः (nom. sg. m. — of very great austerity: सु + महा + तपस्)
 
@@ -347,7 +347,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Kaṇva said: “Just so has it been known by me and beheld with my divine eye! What you have done today, O daughter of a royal line, without consulting me—"
 
-**What happens:** Kaṇva said: 'Just so has it been known by me and beheld with my divine eye! What you have done today, O daughter of a royal line, without consulting me —'
+**What happens:** Kaṇva said: 'Just so have I known it, beheld it with divine eye! What you did today, royal-line daughter, unconsulting me —'
 
 **Word-by-word:** एवम् (indecl. — thus) · एतत् (printed एवमेतन्, read एवम् एतत्; acc. sg. n. of एतद् — this) · मया (instr. sg. of अस्मद् — by me) · ज्ञातम् (pp. nom. sg. n. of √ज्ञा — known) · दृष्टम् (pp. nom. sg. n. of √दृश् — seen) · दिव्येन (instr. sg. n. — divine) · चक्षुषा (instr. sg. n. of चक्षुस् — with eye) · त्वया (instr. sg. of त्वद् — by you) · अद्य (printed त्वयाऽद्य, read त्वया अद्य; indecl. — today) · राजान्वयया (printed राजान्वयया; nom. sg. f. — of royal lineage: राजन् + अन्वय?) · माम् (acc. sg. of अस्मद् — me) · अनादृत्य (printed अनाद्ृत्य, read अनादृत्य; gerund of अन् + आ + √दृ — disregarding) · यत् (nom. sg. n. of यद् — what) · कृतम् (pp. nom. sg. n. of √कृ — done)
 
@@ -396,6 +396,8 @@ Kaṇva's verdict: no dharma-violation, gāndharva highest, the emperor-son prop
 Store cells quoted verbatim in blockquotes, including print artifacts: 1.94.43 leading '1' in the slice, 1.94.48 *lañcayā* as printed, 1.94.49 *sa-vrīḍā* as printed, 1.94.50 *brahma-cāriṇī* as printed. Verses 57 and 58 are authentic single-pāda verses as numbered, matched by equally short English. Extract SK at 52 still shows the old duplicated text (dup of v.12); blockquote follows the repaired store, whose 52 (foot-washing) matches the English. Extract SK at 59 carried displaced v.19 text; store 59 matches EN 59 and is quoted.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.94.41–60 (2026-12-13, helpers/render_extract.py). Store repair landed before render: (1,94,52) dup of (1,94,12), replaced from slice even_1618-1632:36 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed).
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

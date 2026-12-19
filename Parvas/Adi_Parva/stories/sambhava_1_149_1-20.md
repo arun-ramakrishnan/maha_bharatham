@@ -43,7 +43,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Translation:** Knowing himself inferior even in brahminical power, the wrathful King Drupada sought out foremost twiceborn sages perfected in ritual action.
 
-**What happens:** sages twiceborn foremost out sought king wrathful Drupada; action ritual in perfected; power brahminical in even inferior himself knowing
+**What happens:** Knowing his own brahminical power inferior, wrathful King Drupada seeks out foremost twice-born sages perfected in ritual action.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -59,7 +59,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Translation:** He was given over to deep sighs in his longing to retaliate against Droṇa: “I have no true allies, nor is there any hero of sufficient valor in this world.”
 
-**What happens:** world this in valor sufficient of hero any is there nor; allies true no have I; Droṇa against retaliate to longing in sighs deep to given over he was
+**What happens:** Deep sighs claim him in his longing to retaliate against Droṇa: 'I have no true allies, nor any hero of sufficient valour in this world.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Translation:** Desiring the birth of a son, he roamed this earth, brooding over Droṇa’s splendor, martial training, discipline, and mastery of divine weapons.
 
-**What happens:** weapons divine of mastery and discipline training martial splendor Droṇa's over brooding; earth this roamed son a birth desiring he
+**What happens:** Desiring a son's birth, he roams the earth brooding over Droṇa's splendour, martial training, discipline and mastery of divine weapons.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -75,7 +75,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Translation:** Striving though he was, he could not bring about Droṇa’s defeat. Then, wandering along the bank of the Gaṅgā in the vicinity of Kalmāṣī,
 
-**What happens:** Kalmāṣī of vicinity in Gaṅgā the of bank along wandering then; defeat Droṇa's about bring could not was he striving though
+**What happens:** Striving as he is, he cannot bring Droṇa's defeat about. Then, wandering the Gaṅgā's bank near Kalmāṣī,
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -93,7 +93,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Translation:** the king reached a sacred settlement of Brahmins; there was not a single twice-born there who was not a Vedic graduate or who lacked strict vows.
 
-**What happens:** vows strict lacked who or graduate Vedic a not was there twice-born single a not was there; Brahmins of settlement sacred a reached king the
+**What happens:** the king reaches a sacred Brahmin settlement; not one twice-born there is not a Vedic graduate, none lacks strict vows.
 
 **Word-by-word:** ब्राह्मणावसथम् (acc. sg. m. — settlement of Brahmins: ब्राह्मण + आवसथ) · पुण्यम् (acc. sg. m. — sacred) · आससाद (perf. 3 sg. of आ + √सद् — reached) · महीपतिः (nom. sg. m. — king: मही + पति) · तत्र (indecl. — there) · न (indecl. — not) · आस्नातकः (printed नास्नातकः; nom. sg. m. — non-graduate) · कश्चित् (printed कश्चिन्; nom. sg. m. of कश्चित् — anyone) · न (indecl. — not) · च (indecl. — and) · आसीत् (printed आसीद्; imperfect 3 sg. of √अस् — was) · अव्रतः (nom. sg. m. — without vows) · द्विजः (nom. sg. m. — twice-born)
 
@@ -101,7 +101,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Translation:** There the son of Pṛṣata beheld two illustrious Brahmin seers of sharpened vows, the brothers Yāja and Upayāja.
 
-**What happens:** Upayāja and Yāja brothers; vows sharpened of seers Brahmin illustrious two beheld Pṛṣata of son the there
+**What happens:** There Pṛṣata's son beholds two illustrious Brahmin seers of sharpened vows, brothers Yāja and Upayāja.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -109,7 +109,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Translation:** Devoted to the study of the Vedic Saṃhitās and belonging by lineage to the Kaśyapa gotra, those two foremost Brahmin sages were fittingly poised in the forest.
 
-**What happens:** forest the in poised fittingly were sages Brahmin foremost two those; gotra Kaśyapa to lineage by belonging and Saṃhitās Vedic the of study to devoted
+**What happens:** Devoted to the Vedic Saṃhitās' study and Kaśyapa-gotra by lineage, those two foremost Brahmin sages sit fittingly poised in the forest.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -117,7 +117,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Translation:** Untiringly he courted them with every desirable gift; having discerned the strength and intellect of both, he sought out the younger brother in private.
 
-**What happens:** private in brother younger the out sought he; both of intellect and strength discerned having; gift desirable every with them courted untiringly
+**What happens:** Untiringly he courts them with every desirable gift; discerning both men's strength and intellect, he seeks the younger brother in private.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -125,7 +125,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Translation:** Tempting him with every desired object, he resorted to the steadfast Upayāja, devoted to serving him like a guru, doing what pleased him, to that granter of all wishes.
 
-**What happens:** wishes all of granter that to; him pleased what doing; guru a like serving him to devoted; steadfast Upayāja to resorted he; object desired every him tempting
+**What happens:** Tempting him with every desired object, he resorts to steadfast Upayāja — devoted to serving him like a guru, doing what pleases him, to that granter of all wishes.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -143,7 +143,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** Having honored him according to rule with water for the feet, a seat, an arghya offering, and fruits—Upayāja then spoke to him:
 
-**What happens:** him to spoke then Upayāja; fruits and offering arghya an seat a feet the for water with rule according honored having him
+**What happens:** Honoured duly with foot-water, seat, arghya offering and fruits, Upayāja then speaks to him:
 
 **Word-by-word:** पाद्येन (instr. sg. n. — with water for the feet) · आसनदानेन (instr. sg. n. — by giving a seat: आसन + दान) · तथा (indecl. — and) · अर्घ्येण (printed अ्येंण; instr. sg. n. — with arghya offering) · फलैः (instr. pl. n. — with fruits) · च (indecl. — and) · तम् (acc. sg. m. of तद् — him) · अर्हयित्वा (gerund causative of √अर्ह् — having honored) · यथान्यायम् (indecl. — according to rule: यथा + न्याय) · उपयाजः (nom. sg. m. — Upayāja) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · ततः (indecl. — then)
 
@@ -151,7 +151,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** “For what particular purpose do you seek us out, and why has this great endeavor been undertaken? Let your honor declare it.”
 
-**What happens:** it declare honor your let; undertaken been endeavor great this why and; out us seek you do purpose particular what for
+**What happens:** 'For what particular purpose do you seek us out, and why this great endeavour? Let your honour declare it.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -159,7 +159,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** Vaiśampāyana said: Perceiving that foremost of sages to be filled with affection, Drupada spoke to the ascetic, offering him every desirable gift:
 
-**What happens:** said Vaiśampāyana; gift desirable every offering ascetic the to spoke Drupada; affection with filled sages of foremost that perceiving
+**What happens:** Vaiśampāyana said: perceiving that foremost sage filled with affection, Drupada speaks to the ascetic, offering every desirable gift:
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -167,7 +167,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** “O Brahmin, perform for me that rite by which I may obtain a son for the death of Droṇa; O Upayāja, carry this out, and I shall give you vast wealth.”
 
-**What happens:** wealth vast you give shall I out this carry Upayāja O; Droṇa of death the for son a obtain may I by which rite that me for perform Brahmin O
+**What happens:** Drupada names his price and purchase together: Brahmin, work the rite that wins me a son destined to kill Droṇa — do this, Upayāja, and vast wealth is yours.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -175,7 +175,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** Upayāja said: “I am not a seeker of material fruits, O Drupada; go to one who desires them.”
 
-**What happens:** said Upayāja; them desires who to go; Drupada O; fruits material of seeker a not am I
+**What happens:** Upayāja said: 'I am no seeker of material fruits, Drupada; go to one who desires them.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -183,7 +183,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** Vaiśampāyana said: Though thus refused by him in the presence of virtuous men,
 
-**What happens:** said Vaiśampāyana; men virtuous of presence the in him by refused thus though
+**What happens:** Vaiśampāyana said: refused thus by him in virtuous men's presence,
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -201,7 +201,7 @@ Drupada continued to wait upon him, striving to win his favor. Then, at the end 
 
 **Translation:** Drupada continued to wait upon him, striving to win his favor. Then, at the end of a full year, that foremost of Brahmins,
 
-**What happens:** Brahmins of foremost that; year full a of end the at then; favor his win to striving; him upon wait continued Drupada
+**What happens:** Drupada keeps attending on him, striving to win his favour. Then, at a full year's end, that foremost of Brahmins,
 
 **Word-by-word:** ततः (indecl. — then) · संवत्सरस्य (gen. sg. m. — of the year) · अन्ते (loc. sg. m. — at the end) · द्रुपदम् (printed द्वुपदं; acc. sg. m. — Drupada) · द्विजसत्तमः (nom. sg. m. — foremost of twice-born: द्विज + सत्तम)
 
@@ -209,7 +209,7 @@ Drupada continued to wait upon him, striving to win his favor. Then, at the end 
 
 **Translation:** Upayāja, spoke a timely word in a gentle voice: “Once, while wandering in a lonely forest, my elder brother did not refrain from taking up
 
-**What happens:** up taking from refrain not did brother elder my; forest lonely a in wandering while once; voice gentle a in word timely a spoke Upayāja
+**What happens:** Upayāja, speaks a timely word in gentle voice: 'Once, wandering in a lonely forest, my elder brother did not refrain from taking up
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -217,7 +217,7 @@ Drupada continued to wait upon him, striving to win his favor. Then, at the end 
 
 **Translation:** a fruit that had fallen upon ground whose purity was unknown; following behind him, I witnessed that improper act of my brother.”
 
-**What happens:** brother my of act improper that witnessed I; him behind following; unknown was purity whose ground upon fallen that fruit a
+**What happens:** a fruit fallen on ground of unknown purity; following behind him, I beheld that improper act of my brother.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -267,6 +267,8 @@ Refusal is negotiated, not slammed. Honors run by rule — 'water for the feet, 
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English. Half-verse cells at vv18 (second-half: ततः संवत्सरस्यान्ते द्वुपदं द्विजसत्तमः) match EN18's latter clause — verse split across cells 18+19 in this extract; no dup/NULL/truncation remains (keeper clarification m02811; dup-scan clean, 78 cells). Print artifacts kept as stored (v18 द्वुपदं for drupadaṃ).
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.149.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.149.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)

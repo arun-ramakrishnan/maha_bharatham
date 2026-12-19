@@ -63,7 +63,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Translation:** "'Thus, questioned by the Brāhmaṇa maiden, he told her, “I was slain.” Again, told by Devayānī, “Bring me flowers, O twice-born,”'"
 
-**What happens:** "I was slain" — thus he told, questioned by the brāhmaṇa maiden. He again, told by Devayānī, "Bring me flowers, O twice-born —"
+**What happens:** The telling is telescoped: to the Brahmin maiden's question came the answer 'I was slain'; Devayānī's bidding came next — 'Bring flowers, twice-born.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -193,7 +193,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Translation:** "'Grieve not thus, weep not, O Devayānī! One like you does not mourn for a mortal — you before whom the Veda and Brāhmaṇas, the gods with Indra, the Vasus, and the Aśvins,'"
 
-**What happens:** "Grieve not thus, weep not, Devayānī. One like you does not mourn for a mortal — you, before whom the Veda and brāhmaṇas, the gods with Indra, the Vasus and the two Aśvins —"
+**What happens:** Consolation follows: weep not so, Devayānī — mourning for a mortal ill becomes one before whom Veda and Brahmins stand, gods with Indra, Vasus, Aśvins —
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -361,6 +361,8 @@ The cover story completes itself into truth (1.70.41–45): paste, ocean, ash �
 KM ch 70 ↔ BORI CE ch 63. Store print artifacts quoted verbatim (1.70.43 *द्धिज*; 1.70.47 *भूगृद्धहः* for भृगूद्वहः; 1.70.49 *कचं* after जीवेयं; 1.70.53 *सुरद्धिषश्चैव*; 1.70.56 hyphen-break *रौद्रास्ते* joined in repair). Not corrected.
 
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.70.41–60)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; gaps: none. Store repairs landed before render: (1,70,56) truncated to its final line and (1,70,58) missing its head line, both restored whole-cell from slice even_1250-1264.txt (PDF p.1262) via helpers/fix_sanskrit.py READING (embeddings nulled; arc-end re-embed). The 1.70.55 slice witness prints 1.70.15's text (marker mis-attach); the store cell is correct and is quoted here. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 

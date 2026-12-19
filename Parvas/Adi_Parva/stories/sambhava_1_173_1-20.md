@@ -53,7 +53,7 @@ The daughter offers herself as the means of deliverance.
 
 **Translation:** By Dharma I am destined to be given away by you both—of this there is no doubt. Therefore, give me up who must be given away, and save everyone through me alone.
 
-**What happens:** alone me through everyone save and away given must who me up give therefore; doubt no there of this both you by away given be destined am I Dharma by
+**What happens:** By Dharma I am destined to be given away by you both — no doubt of it. So give up me, the one who must be given, and save everything through me alone.
 
 **Word-by-word:** धर्मतः (indecl. — by Dharma) · अहम् (nom. sg. of अस्मद् — I) · परित्याज्या (gerundive nom. sg. f. of √त्यज् — destined to be given away) · युवयोः (gen. du. of युष्मद् — by you both) · न (indecl. — not) · अत्र (indecl. — in this) · संशयः (nom. sg. m. of संशय — doubt) · त्यक्तव्याम् (gerundive acc. sg. f. of √त्यज् — must be given away) · माम् (acc. sg. of अस्मद् — me) · परित्यज्य (gerund of √त्यज् — having given up) · त्राहि (imperative 2 sg. of √त्रै — save) · सर्वम् (acc. sg. n. of सर्व — everyone) · मया (instr. sg. of अस्मद् — through me) · एकया (instr. sg. f. of एक — alone)
 
@@ -61,7 +61,7 @@ The daughter offers herself as the means of deliverance.
 
 **Translation:** It is for this very reason that offspring are desired—with the thought, 'They will ferry me across.' Now that this hour has come, cross over by means of me as by a boat.
 
-**What happens:** boat a as me means by over cross hour this come now has; across ferry will they thought the with desired are offspring reason very this for it is
+**What happens:** Offspring are desired for just this reason — that they will ferry one across. Now the hour is here: cross over by me as by a boat.
 
 **Word-by-word:** इत्यर्थम् (indecl. — for this very reason) · इष्यते (pres. 3 sg. of √इष् — is desired) · अपत्यम् (nom. sg. n. of अपत्य — offspring) · तारयिष्यति (fut. 3 sg. of √तॄ — will ferry across) · माम् (acc. sg. of अस्मद् — me) · इति (indecl. — thus) · अस्मिन् (loc. sg. m. of इदम् — this) · उपस्थिते (pp. loc. sg. m. of √स्था — arrived) · काले (loc. sg. m. of काल — hour) · तरध्वम् (imperative 2 pl. of √तॄ — cross over) · प्लववत् (printed प्रववन्, read प्लववत्; indecl. — like a boat) · मया (instr. sg. of अस्मद् — by me)
 
@@ -69,7 +69,7 @@ The daughter offers herself as the means of deliverance.
 
 **Translation:** Whether one rescues a parent from peril in this world or in the hereafter, O Bhārata, a child who delivers in every way is called putra by the wise.
 
-**What happens:** wise by called putra is way every in delivers who child Bhārata O hereafter the in or world this in peril from parent rescues one whether
+**What happens:** Whether a child rescues a parent from peril in this world or the next, Bhārata, that child who delivers in every way the wise call putra.
 
 **Word-by-word:** इह (indecl. — in this world) · वा (indecl. — or) · तारयेत् (printed तारयेदु, read तारयेत्; opt. 3 sg. of √तॄ — rescues) · दुर्गात् (abl. sg. n. of दुर्ग — from peril) · उत (indecl. — or) · वा (indecl. — or) · प्रेत्य (gerund of √इ — after departing) · भारत (voc. sg. m. of भारत — O Bhārata) · सर्वथा (indecl. — in every way) · तारयेत् (opt. 3 sg. of √तॄ — delivers) · पुत्रः (nom. sg. m. of पुत्र — child) · पुत्रः (nom. sg. m. of पुत्र — son) · इति (indecl. — thus) · उच्यते (pres. 3 sg. of √वच् — is called) · बुधैः (instr. pl. m. of बुध — by the wise)
 
@@ -87,7 +87,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** "Our forefathers ever look to me in hope of a daughter's sons; I myself, by saving my father's life, shall rescue them directly.
 
-**What happens:** directly them rescue shall life father's saving by I myself; sons daughter's of hope in me to look ever forefathers our
+**What happens:** She presses the ancestors' stake: their hope fastens on me for a daughter's sons, and by rescuing father's life I rescue them straightway.
 
 **Word-by-word:** आकाङ्क्षन्ते (printed आकाङ्गन्ते, read आकाङ्क्षन्ते; pres. 3 pl. of √काङ्क्ष् — look forward to) · च (indecl. — and) · दौहित्रान् (acc. pl. m. of दौहित्र — daughter's sons) · मयि (loc. sg. of अस्मद् — in me) · नित्यम् (indecl. — ever) · पितामहाः (nom. pl. m. of पितामह — forefathers) · तत् (indecl. — therefore) · स्वयम् (indecl. — myself) · वै (indecl. — indeed) · परित्रास्ये (fut. 1 sg. of √त्रै — I shall rescue) · रक्षन्ती (pres. part. nom. sg. f. of √रक्ष् — protecting) · जीवितम् (acc. sg. n. of जीवित — life) · पितुः (gen. sg. m. of पितृ — of father)
 
@@ -95,7 +95,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** If you depart to the next world, this little brother of mine will undoubtedly perish within a very short time.
 
-**What happens:** time short very within perish undoubtedly will mine brother little this world next the to depart you if
+**What happens:** Once you have crossed to the next world, mark it: my little brother's end follows within a very short span, undoubtedly.
 
 **Word-by-word:** भ्राता (nom. sg. m. of भ्रातृ — brother) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · बालः (nom. sg. m. of बाल — little) · अयम् (nom. sg. m. of इदम् — this) · गते (pp. loc. sg. m. of √गम् — gone) · लोकम् (acc. sg. m. of लोक — world) · अमुम् (acc. sg. m. of अदस् — yonder) · त्वयि (loc. sg. of युष्मद् — when you) · अचिरेण (instr. sg. n. of अचिर — brief) · एव (indecl. — indeed) · कालेन (instr. sg. m. of काल — time) · विनश्येत् (printed विनझ्येत, read विनश्येत्; opt. 3 sg. of √नश् — would perish) · न (indecl. — not) · संशयः (nom. sg. m. of संशय — doubt)
 
@@ -103,7 +103,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** And when my father has gone to heaven and my younger brother has perished, the ancestral piṇḍa-offerings will be cut off—which would be deeply displeasing to the forefathers.
 
-**What happens:** forefathers to displeasing deeply would be which off cut be will offerings piṇḍa ancestral the perished has brother younger my and heaven to gone has father my when
+**What happens:** Father gone to heaven, younger brother perished — the ancestral piṇḍa-offerings will be cut off, deeply displeasing to the forefathers.
 
 **Word-by-word:** ताते (loc. sg. m. of तात — father) · अपि (indecl. — also) · हि (indecl. — indeed) · गते (pp. loc. sg. m. of √गम् — gone) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · विनष्टे (pp. loc. sg. m. of √नश् — perished) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · अनुजे (loc. sg. m. of अनुज — younger brother) · पिण्डः (nom. sg. m. of पिण्ड — ancestral piṇḍa-offering) · पितृणाम् (gen. pl. m. of पितृ — of the forefathers) · व्युच्छिद्येत् (printed व्युच्छिद्ये्त्, read व्युच्छिद्येत्; opt. 3 sg. of √छिद् — would be cut off) · तेषाम् (gen. pl. m. of तद् — to them) · विप्रियम् (nom. sg. n. of विप्रिय — displeasing) · भवेत् (opt. 3 sg. of √भू — would be)
 
@@ -111,7 +111,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** Bereft of father, mother, and brother, I too—unaccustomed to such hardship—would surely pass from sorrow to greater sorrow and die.
 
-**What happens:** die and sorrow greater to sorrow from pass surely would hardship such to unaccustomed I too brother and mother father of bereft
+**What happens:** Strip me of father, mother, brother at once, and sorrows compound: unpractised in hardship as I am, I pass grief to greater grief and die.
 
 **Word-by-word:** पित्रा (instr. sg. m. of पितृ — by father) · त्यक्ता (pp. nom. sg. f. of √त्यज् — abandoned) · तथा (indecl. — and) · मात्रा (instr. sg. f. of मातृ — by mother) · भ्रात्रा (instr. sg. m. of भ्रातृ — by brother) · च (indecl. — and) · अहम् (nom. sg. of अस्मद् — I) · असंशयम् (indecl. — without doubt) · दुःखात् (abl. sg. n. of दुःख — from sorrow) · दुःखतरम् (printed युः्खतरं, read दुःखतरम्; acc. sg. n. of दुःखतर — greater sorrow) · प्राप्य (gerund of √आप् — having reached) · म्रियेयम् (opt. 1 sg. of √मृ — I would die) · अतथोचिता (nom. sg. f. of अतथोचित — unaccustomed to such hardship)
 
@@ -119,7 +119,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** Whereas if you remain safe and delivered from this peril, my mother, my infant brother, our lineage, and the ancestral offerings will all stand secure without a doubt.
 
-**What happens:** doubt without secure stand will offerings ancestral and lineage our brother infant my mother peril this from delivered and safe remain you if whereas
+**What happens:** Whereas you safe and delivered from this peril, mother, infant brother, lineage and ancestral offerings all stand secure without doubt.
 
 **Word-by-word:** त्वयि (loc. sg. of युष्मद् — when you) · तु (indecl. — but) · अरोगे (loc. sg. m. of अरोग — healthy) · निर्मुक्ते (printed निर्मुक्तो, read निर्मुक्ते; pp. loc. sg. m. of √मुच् — delivered) · माता (nom. sg. f. of मातृ — mother) · भ्राता (nom. sg. m. of भ्रातृ — brother) · च (indecl. — and) · मे (gen. sg. of अस्मद् — my) · शिशुः (nom. sg. m. of शिशु — infant) · सन्तानः (nom. sg. m. of सन्तान — lineage) · च (indecl. — and) · एव (indecl. — also) · पिण्डः (nom. sg. m. of पिण्ड — ancestral offerings) · च (indecl. — and) · प्रतिष्ठास्यति (fut. 3 sg. of √स्था — will stand secure) · असंशयम् (indecl. — without doubt)
 
@@ -137,7 +137,7 @@ She presses her claim with proverb and pathos.
 
 **Translation:** "A son is one's own self, a wife is a friend, and a daughter, they say, is a source of sorrow; therefore, free yourself from sorrow and appoint me to this Dharma!
 
-**What happens:** Dharma this to me appoint and sorrow from yourself free therefore; sorrow of source a is daughter say they and friend a wife self own one's is son
+**What happens:** She names the old grading — son as self, wife as friend, daughter (so they say) as sorrow-source — and bids him shake off sorrow by appointing her to this Dharma.
 
 **Word-by-word:** आत्मा (nom. sg. m. of आत्मन् — one's own self) · पुत्रः (nom. sg. m. of पुत्र — son) · सखी (nom. sg. f. of सखी — friend) · भार्या (nom. sg. f. of भार्या — wife) · कृच्छ्रम् (printed कृचछईं, read कृच्छ्रम्; nom. sg. n. of कृच्छ्र — sorrow) · तु (indecl. — but) · दुहिता (nom. sg. f. of दुहितृ — daughter) · किल (indecl. — they say) · सः (nom. sg. m. of तद् — therefore) · कृच्छ्रात् (printed कृच्छ्रान्, read कृच्छ्रात्; abl. sg. n. of कृच्छ्र — from sorrow) · मोचय (imperative 2 sg. of √मुच् — free) · आत्मानम् (acc. sg. m. of आत्मन् — yourself) · माम् (acc. sg. of अस्मद् — me) · च (indecl. — and) · धर्मे (printed धरमे, read धर्मे; loc. sg. m. of धर्म — to this Dharma) · नियोजय (imperative 2 sg. of √युज् — appoint)
 
@@ -153,7 +153,7 @@ She presses her claim with proverb and pathos.
 
 **Translation:** On the other hand, if I effect the deliverance of this family, I shall attain a fruitful end, having performed a most difficult deed.
 
-**What happens:** deed difficult most a performed having end fruitful a attain shall I family this of deliverance the effect if other hand on
+**What happens:** On the other hand, effecting this family's deliverance, I shall attain a fruitful end, a most difficult deed performed.
 
 **Word-by-word:** अथवा (indecl. — on the other hand) · अहम् (nom. sg. of अस्मद् — I) · करिष्यामि (fut. 1 sg. of √कृ — shall effect) · कुलस्य (gen. sg. n. of कुल — of family) · अस्य (gen. sg. n. of इदम् — this) · विमोचनम् (acc. sg. n. of विमोचन — deliverance) · फलसंस्था (nom. sg. f. of फलसंस्थ — attaining a fruitful end) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · कृत्वा (gerund of √कृ — having performed) · कर्म (acc. sg. n. of कर्मन् — deed) · सुदुष्करम् (acc. sg. n. of सुदुष्कर — most difficult)
 
@@ -161,7 +161,7 @@ She presses her claim with proverb and pathos.
 
 **Translation:** Or if you go there leaving me behind, O best of the twice-born, I shall be plunged in torment—therefore, have regard for me too!
 
-**What happens:** me too for regard have therefore torment in plunged be shall I twice-born of best O behind me leaving there go you if or
+**What happens:** Or you go there leaving me behind, best of the twice-born, and I shall be plunged in torment — have regard for me too!
 
 **Word-by-word:** अथवा (indecl. — or) · यास्यसे (fut. 2 sg. of √या — you will go) · तत्र (indecl. — there) · त्यक्त्वा (gerund of √त्यज् — having left) · माम् (acc. sg. of अस्मद् — me) · द्विजसत्तम (voc. sg. m. of द्विजसत्तम — O best of the twice-born) · पीडिता (pp. nom. sg. f. of √पीड् — tormented) · अहम् (nom. sg. of अस्मद् — I) · भविष्यामि (fut. 1 sg. of √भू — I shall be) · तत् (indecl. — therefore) · अवेक्षस्व (imperative 2 sg. of √ईक्ष् — have regard for) · माम् (acc. sg. of अस्मद् — me) · अपि (indecl. — too)
 
@@ -169,7 +169,7 @@ She presses her claim with proverb and pathos.
 
 **Translation:** For our sake, for the sake of Dharma, and for the continuity of our lineage, O noblest one, preserve yourself and give up me, who am destined to be given away.
 
-**What happens:** away given be destined am who me up give and yourself preserve noblest O lineage our of continuity the for and Dharma of sake the for our sake for
+**What happens:** For our sake, Dharma's sake, lineage-continuity's sake, noblest one — preserve yourself and give up me, destined to be given away.
 
 **Word-by-word:** तत् (indecl. — therefore) · अस्मदर्थम् (printed अस्मदर्थ, read अस्मदर्थम्; acc. sg. m. of अस्मदर्थ — for our sake) · धर्मार्थम् (printed धर्मार्थ, read धर्मार्थम्; acc. sg. m. of धर्मार्थ — for the sake of Dharma) · प्रसवार्थम् (printed प्रसवार्थं, read प्रसवार्थम्; acc. sg. m. of प्रसवार्थ — for the continuity of our lineage) · च (indecl. — and) · सत्तम (voc. sg. m. of सत्तम — O noblest one) · आत्मानम् (acc. sg. m. of आत्मन् — yourself) · परिरक्षस्व (imperative 2 sg. of √रक्ष् — preserve) · त्यक्तव्याम् (gerundive acc. sg. f. of √त्यज् — who must be given away) · माम् (acc. sg. of अस्मद् — me) · च (indecl. — and) · संत्यज (imperative 2 sg. of √त्यज् — give up)
 
@@ -187,7 +187,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** "In a matter that must inevitably be done, let not the appointed hour slip past you! What greater misery could there be than if, after you have gone to heaven,
 
-**What happens:** heaven to gone you have after if than misery greater what be could there; you past slip hour appointed the let not done be must inevitably matter a in
+**What happens:** The act is unavoidable; let its appointed hour not slip you by! After heaven claims you, what misery could outmatch —
 
 **Word-by-word:** अवश्यकरणीये (loc. sg. n. of अवश्यकरणीय — in what must inevitably be done) · च (indecl. — and) · मा (indecl. — let not) · त्वाम् (acc. sg. of युष्मद् — you) · कालः (nom. sg. m. of काल — appointed hour) · अत्यगात् (aorist 3 sg. of √गा — slip past) · अयम् (nom. sg. m. of इदम् — this) · किम् (nom. sg. n. of किम् — what) · तु (indecl. — but) · अतः (indecl. — than this) · परमम् (nom. sg. n. of परम — greater) · दुःखम् (nom. sg. n. of दुःख — misery) · यत् (printed यद्, read यत्; indecl. — that) · वयम् (printed धयं, read वयम्; nom. pl. of अस्मद् — we) · स्वर्गते (loc. sg. m. of स्वर्गत — gone to heaven) · त्वयि (loc. sg. of युष्मद् — when you)
 
@@ -195,7 +195,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** we should roam about like dogs begging food from others? But if you are freed unscathed from this calamity along with your kin, I shall dwell in this world blessed with joy, as though immortal.
 
-**What happens:** immortal as though joy with blessed world this in dwell shall I kin your with calamity this from unscathed freed are you if but others from food begging dogs like about roam should we
+**What happens:** we roam like dogs begging food from others? But you freed unscathed from this calamity with your kin, I shall dwell in this world blessed with joy, as though immortal.'
 
 **Word-by-word:** याचमानाः (pres. part. nom. pl. m. of √याच् — begging) · परात् (abl. sg. m. of पर — from others) · अन्नम् (acc. sg. n. of अन्न — food) · परिधावेमहि (opt. 1 pl. of √धाव् — we should roam about) · श्ववत् (indecl. — like dogs) · त्वयि (loc. sg. of युष्मद् — when you) · तु (indecl. — but) · अरोगे (loc. sg. m. of अरोग — unscathed) · निर्मुक्ते (pp. loc. sg. m. of √मुच् — freed) · क्लेशात् (printed क्रेशात्, read क्लेशात्; abl. sg. m. of क्लेश — from calamity) · अस्मात् (abl. sg. m. of इदम् — this) · सबान्धवे (loc. sg. m. of सबान्धव — along with your kin) · अमृता (nom. sg. f. of अमृत — immortal) · इव (indecl. — as though) · सती (pres. part. nom. sg. f. of √अस् — being) · लोके (loc. sg. m. of लोक — in the world) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · सुखान्विता (nom. sg. f. of सुखान्वित — blessed with joy)
 
@@ -203,7 +203,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** Though we have heard that in such a giving, neither gods nor forefathers are pleased, yet through the water-libations you offer, they shall indeed turn to our good.
 
-**What happens:** good our to turn indeed shall they offer you libations water the through yet; pleased are forefathers nor gods neither giving such in heard we though
+**What happens:** Though heard that in such a giving neither gods nor forefathers are pleased, yet through your water-libations they shall indeed turn to our good.
 
 **Word-by-word:** इतः (indecl. — thus) · प्रदाने (loc. sg. n. of प्रदान — in giving) · देवाः (nom. pl. m. of देव — gods) · च (indecl. — and) · पितरः (nom. pl. m. of पितृ — forefathers) · च (indecl. — and) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard) · त्वया (instr. sg. of युष्मद् — by you) · दत्तेन (pp. instr. sg. n. of √दा — offered) · तोयेन (instr. sg. n. of तोय — water-libation) · भविष्यति (fut. 3 sg. of √भू — will turn) · हिताय (dat. sg. n. of हित — to good) · वै (indecl. — indeed)
 
@@ -211,7 +211,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** Weighing both sides, O father, resolve upon what is truly beneficial for you, for mother, for yourself, and for your little son.
 
-**What happens:** son little your and yourself for mother for you for beneficial truly what upon resolve father O sides both weighing
+**What happens:** Weighing both sides, father, resolve on what is truly beneficial for you, for mother, for yourself, and for your little son.
 
 **Word-by-word:** इति (indecl. — thus) · एतत् (acc. sg. n. of एतद् — this) · उभयम् (acc. sg. n. of उभय — both) · तात (voc. sg. m. of तात — O father) · निशाम्य (gerund of √शम् — having heard) · तव (gen. sg. of युष्मद् — for you) · यत् (nom. sg. n. of यद् — what) · हितम् (nom. sg. n. of हित — beneficial) · तत् (acc. sg. n. of तद् — that) · व्यवस्य (printed भ्यवस्य, read व्यवस्य; gerund of √सो — having resolved) · तथा (indecl. — as well) · अम्बायाः (printed अम्बाया, read अम्बायाः; gen. sg. f. of अम्बा — of mother) · हितम् (nom. sg. n. of हित — beneficial) · स्वस्य (gen. sg. m. of स्व — of yourself) · सुतस्य (gen. sg. m. of सुत — of son) · च (indecl. — and)
 
@@ -219,7 +219,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** For parents, virtuous children may yet be born again; but for a child, parents can never again come into being.
 
-**What happens:** being into come again never can parents child a for but again born yet may children virtuous parents for
+**What happens:** Parents may hope virtuous children be born to them again; a child, though, can never have parents come into being twice.
 
 **Word-by-word:** मातापित्रोः (gen. du. of मातापितृ — of parents) · च (indecl. — and) · पुत्राः (nom. pl. m. of पुत्र — children) · तु (indecl. — but) · भवितारः (nom. pl. m. of भवितृ — will be born) · गुणान्विताः (nom. pl. m. of गुणान्वित — virtuous) · न (indecl. — not) · तु (indecl. — but) · पुत्रस्य (gen. sg. m. of पुत्र — for a child) · पितरौ (nom. du. m. of पितृ — parents) · पुनः (indecl. — again) · जातु (indecl. — ever) · भविष्यतः (fut. 3 du. of √भू — will come into being)
 
@@ -261,6 +261,8 @@ The father answers his daughter, and the adhyāya turns to the Rākṣasa encoun
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English. Census slice gap missing_sk=[13] (OCR gap in extract); store173.13 cell complete and quoted verbatim (अथवाहं करिष्यामि...). Print artifacts kept as stored.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.173.1–20)
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.173.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[13] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)

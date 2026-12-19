@@ -65,6 +65,9 @@ The block opens with Arjuna's reaction and his request (1.190.1–4).
 
 **Word-by-word:** यः (printed य, read यः; nom. sg. m. of यद् — he who) · एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · गन्धर्वपते (voc. sg. m. — O lord of Gandharvas) · पूर्वेषां (printed पूर्वेषां, read पूर्वेषाम्; gen. pl. m. — of ancestors) · नः (gen. pl. of अस्मद् — our) · पुरोहितः (nom. sg. m. — family priest) · आसीत् (printed आसीद्, read आसीत्; imperf. 3 sg. of √अस् — was) · एतत् (printed एतन्, read एतत्; acc. sg. n. of एतद् — this) · मम (gen. sg. of अस्मद् — to me) · आचक्ष्व (imper. 2 sg. of आ + √चक्ष् — declare) · कः (printed क, read कः; nom. sg. m. of किम् — who) · एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · भगवान् (nom. sg. m. — blessed) · ऋषिः (nom. sg. m. — sage)
 
+**Imagery, sound & craft:** Arjuna shines 'like the full moon' on hearing the Gandharva: the simile measures devotional attention, not beauty alone — curiosity brightened into reverence.
+**The human moment:** The prince who questions is the ancestor's descendant asking about his own house-priest: Arjuna's inquiry turns epic genealogy into a personal search for the family's spiritual root.
+**Significance:** This question opens the Vasiṣṭha dossier inside the Śiśupāla quarrel: before Viśvāmitra's humiliation can be judged, the narrative establishes whose power the wronged sage actually holds.
 ## 1.190.5–7 — Vasiṣṭha's Identity: Conqueror of Desire and Wrath [Caitrarathaparva]
 
 The Gandharva declares Vasiṣṭha's origin and his conquest of the senses (1.190.5–7).
@@ -101,6 +104,8 @@ The Gandharva declares Vasiṣṭha's origin and his conquest of the senses (1.1
 
 **KM page-boundary contamination:** The store cell for 1.190.6 in store190.txt carries a _†_ marker appending 1.190.7's text. The two verses are quoted separately above; the contamination is disclosed, not corrected.
 
+**The human moment:** Desire and Wrath personified as foot-masseurs make self-mastery intimate: Vasiṣṭha's conquest is shown as daily service received, turning abstract control into a household scene.
+**Significance:** The etymology vaśa to Vasiṣṭha fixes the section's thesis before the story proves it: the Brahmin's might will be measured by what he refrains from doing.
 ## 1.190.8–10 — Forbearance: The Kuśikas Spared; Fate Not Transgressed [Caitrarathaparva]
 
 Vasiṣṭha's forbearance is his defining trait (1.190.8–10).
@@ -131,6 +136,9 @@ Vasiṣṭha's forbearance is his defining trait (1.190.8–10).
 
 **Imagery, sound & craft:** The ocean-shore simile (1.190.10) is the block's moral emblem: power held within limit is the sage's greatness.
 
+**Imagery, sound & craft:** The ocean that could cross its shore and does not gives contained power a coastal image: restraint figured as a boundary that holds by nature, not by weakness.
+**The human moment:** A father scorched by grief for his slaughtered sons, able to fetch them back from Yama, still does nothing: the section's quiet horror is competence refused.
+**Significance:** Forbearance toward the Kuśikas is the exhibit that will be quoted when Viśvāmitra next tests the sage: non-retaliation is documented in advance as character, not circumstance.
 ## 1.190.11–13 — The Ikṣvāku Kings; Vasiṣṭha as Family Priest [Caitrarathaparva]
 
 Vasiṣṭha's utility to kingship: earth won, sacrifices performed (1.190.11–13).
@@ -159,6 +167,9 @@ Vasiṣṭha's utility to kingship: earth won, sacrifices performed (1.190.11–
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · तान् (acc. pl. m. of तद् — those) · याजयामास (perfect 3 sg. of √यज् — officiated at sacrifices for) · सर्वान् (acc. pl. m. — all) · नृपतिसत्तमान् (printed नूपतिसत्तमान्, read नृपतिसत्तमान्; acc. pl. m. — foremost kings) · ब्रह्मर्षिः (nom. sg. m. — Brahmin-sage) · पाण्डवश्रेष्ठ (printed पाण्डवसश्रेष्ठ, read पाण्डवश्रेष्ठ; voc. sg. m. — O best of Pāṇḍavas) · बृहस्पतिः (printed बृहस्पतिर्, read बृहस्पतिः; nom. sg. m. — Bṛhaspati) · इव (indecl. — just as) · अमरान् (acc. pl. m. — for the immortals)
 
+**Imagery, sound & craft:** Vasiṣṭha officiating 'like Bṛhaspati for the gods' scales the court priesthood to heaven's own: the Ikṣvāku sacrifices borrow divine precedence by association.
+**The human moment:** Kings 'obtaining' the sage win the earth — the phrasing makes the priest sound like a prize carried home, and the kings' luck sound dependent on a person.
+**Significance:** The Ikṣvāku precedent converts biography into counsel: what follows is not praise for its own sake but a rule for any king who would conquer.
 ## 1.190.14–16 — The Counsel: Appoint a Family Priest [Caitrarathaparva]
 
 The block closes with counsel to appoint a virtuous Brahmin as family priest (1.190.14–16).
@@ -190,6 +201,10 @@ The block closes with counsel to appoint a virtuous Brahmin as family priest (1.
 **Word-by-word:** महीं (printed महीं, read महीम्; acc. sg. f. — earth) · जिगीषता (pres. part. instr. sg. m. of desid. √जि — wishing to conquer) · राज्ञा (instr. sg. m. — by a king) · ब्रह्म (nom./acc. sg. n. — spiritual power) · कार्यं (printed कार्य, read कार्यम्; nom. sg. n. — must be placed) · पुरःस्कृतं (printed पुरःस्कृतम्, read पुरःस्कृतम्; nom. sg. n. — at the forefront) · तस्मात् (abl. sg. n. of तद् — therefore) · पुरोहितः (nom. sg. m. — family priest) · कश्चित् (printed कश्चिद्, read कश्चित्; nom. sg. m. — some) · गुणवान् (nom. sg. m. — virtuous) · विजितेन्द्रियः (nom. sg. m. — sense-controlled) · विद्वान् (printed विद्धान्, read विद्वान्; nom. sg. m. — learned) · भवतु (imper. 3 sg. of √भू — let become) · वो (gen. pl. of युष्मद् — your) · विप्रः (printed विप्रो, read विप्रः; nom. sg. m. — Brahmin) · धर्मकामार्थतत्त्ववित् (printed धर्मकामार्थत्त्ववित्, read धर्मकामार्थतत्त्ववित्; nom. sg. m. — knower of the truth of dharma, kāma, and artha)
 
 **Imagery, sound & craft:** The counsel inverts the warrior's instinct: before conquest, appoint a priest; brahma (spiritual power) before kṣatra (martial power). The block is a miniature treatise on the hierarchy of powers.
+
+**Imagery, sound & craft:** Spiritual power placed 'at the forefront' gives the counsel a military image: brahma leads the army as a vanguard, ahead of swords.
+**The human moment:** The advice is practical to the point of staffing: find a virtuous, learned, self-controlled Brahmin and install him first — holiness presented as an appointment to be made.
+**Significance:** Closing the adhyāya on appointment-doctrine sets up the coming collision: a king who later sets his army against this very sage will be measured against the rule just stated.
 
 ## Story Analysis
 
@@ -231,6 +246,8 @@ Arjuna's question about Vasiṣṭha has opened the door to the Vāsiṣṭha Ā
 Devanāgarī quotes are the store cells verbatim (store190.txt), print and OCR artifacts included (e.g. भत्त्या for bhaktyā at 1.190.1, तपोबलात् at 1.190.2, अरषेर् for ṛṣeḥ at 1.190.3, अमरैरपि at 1.190.5, नूपतिसत्तमान् at 1.190.13, धर्मकामार्थत्त्ववित् at 1.190.16). No correction is applied inside quotes. BORI divergence placard in this range: 1.190.5 = BORI CE 1.164.1. KM page-boundary contamination: store190 cell for 1.190.6 carries a _†_ marker appending 1.190.7's text; store190 cell for 1.190.15 differs from the extract's SK line (extract repeats 1.190.11's verse; store cell is authoritative and matches EN). Both are disclosed above; verses quoted separately from their own cells. 1.190.11 was marked missing_sk in the extract but the store cell is present and quoted verbatim.
 
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.190.1–16)
+
+Ādi echo/field repair (2026-12-19): added missing verse-section Imagery/Human-moment/Significance fields.
 
 - Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
 - Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[].

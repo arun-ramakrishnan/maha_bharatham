@@ -35,7 +35,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **Translation:** "[Chapter Synopsis:] The marriage of Gaṅgā and Śantanu preceded by a binding agreement."
 
-**What happens:** Chapter synopsis: the marriage of Gaṅgā and Śantanu, preceded by a binding agreement.
+**What happens:** The chapter heading announces its matter in advance: Gaṅgā's marriage to Śantanu, and the binding pact that will precede it.
 
 **Word-by-word:** समयबन्धपूर्वकम् (nom. sg. n. — preceded by a binding agreement: समय agreement + बन्ध binding + पूर्वक preceded) · गङ्गाशान्तन्वोः (gen. dual — of Gaṅgā and Śantanu) · विवाहः (nom. sg. m. — marriage)
 
@@ -360,6 +360,8 @@ The previous range closed the Saṃbhavaparva genealogy (1.103) and positioned �
 Store cells quoted verbatim in blockquotes; all cells complete, matching their English, no truncation or duplication. Print artifacts in the store cells kept, Not corrected: v1 cell retains the chapter-heading form with double daṇḍa (।। ॥ १ ॥); v3 store दृष्ट्टा for दृष्ट्वा; v5 store ह्ादयन्ती (for ह्लादयन्ती) and the extract's stray '1 ' prefix dropped — blockquote follows the store cell; v7 store राजज्शुभं kept; v9 store यर्थेप्सितम् (for यथेप्सितम्) kept; v12 store साक्षा्मक्ष्मीरिवापरा kept; v14 store परमस्रीप्रलालितः kept; v17 store संभोगस्नेहचातुर्यैर्शावलास्यैः kept as printed.
 
 ### Pipeline Note
+
+Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Range 1.104.1–17 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[16] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)
