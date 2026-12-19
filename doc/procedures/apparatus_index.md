@@ -146,6 +146,30 @@ through its spread rows, which is why ±N adhyaya is the honest metric.
   and 598 Vana rows — the only surviving bge apparatus vectors, kept for
   A/B on the Adi subset.
 
+## Completeness gates (S2, 2026-12-19)
+
+`apparatus_fresh.py --parva N` (check mode, no writes) asserts: chapter
+rows == adhyaya count and contiguous; spread/commentary non-zero; valid
+verse ranges; `embedding_granite` NULL == 0 (skipped when the DB is
+locked); kind counts do not regress against `doc/apparatus_baseline.json`.
+Exit 1 on any failure. Wired into `make apparatus-check`, hence
+`make maint-check` and `make validate`. Expected counts (2026-12-19
+baseline): Adi 6,809 (260/2,000/4,549), Sabha 2,694 (103/795/1,796),
+Vana 7,321 (315/2,190/4,816). Refresh the baseline only after a reviewed
+parser change: `apparatus_fresh.py --parva N --update-baseline`.
+Orphan-line classification lives in
+`doc/improvements/apparatus_orphan_audit_20261219.md`.
+
+Metadata contract (S3/S4, 2026-12-19): the apparatus table is a derived
+search index, not an OKF source tree, and stays DuckDB-only — there is
+no per-chapter/per-note markdown export (it would duplicate 16,824 rows
+and drift from the single writer). The target metadata shape lives in
+`doc/okf/apparatus.v1.json` with generated keys in
+`doc/okf/apparatus_keys.md`; `helpers/validators/apparatus_schema.py
+--validate-store` checks every row, and `--check-doc` guards the keys
+doc. Both run inside `make apparatus-check`. See
+`doc/okf/validation_layer.md` for the DB-only policy.
+
 ## Backup + maintenance
 
 Active stores live in `Parvas/database/` (katha, shlokas, doc_index).

@@ -25,6 +25,7 @@ Usage:
   master_query.py "x" --flat --limit 20         # single ranked list
   master_query.py --stats                        # leg availability + row counts
   master_query.py --fresh                        # per-leg staleness report (exit 1 if stale)
+  master_query.py --citing 1.42.8                # reverse story citation lookup
 
 Exit codes: 0 ok, 1 missing/stale required leg, 2 usage.
 """
@@ -626,8 +627,13 @@ def main():
     ap.add_argument("--wlex", type=float, default=2.0,
                     help="sana lexical-leg RRF weight (default 2.0; 1.0 = equal vote)")
     ap.add_argument("--fuse", action="store_true", help="cross-leg RRF: one ranked list over all legs (k=60)")
+    ap.add_argument("--citing", metavar="P.A.V",
+                    help="reverse lookup: stories that cite/quote a verse")
     args = ap.parse_args()
 
+    if args.citing:
+        import katha_query
+        return katha_query.cmd_citing(args.citing)
     if args.stats:
         cmd_stats(all_legs())
         return 0

@@ -144,9 +144,11 @@ def build_ledger(
         "hash_basis": (
             "sha256_at_verdict values were recorded when this ledger was built "
             "from the final PASS verdict files on 2026-12-19, after the S2 "
-            "YAML/frontmatter, heading-marker, and duplicate-heading cleanup; "
-            "that cleanup changed metadata/markup, not the judged prose. A "
-            "verdict holds only while sha256_at_verdict matches the file on disk."
+            "YAML/frontmatter, heading-marker, and duplicate-heading cleanup and "
+            "the deterministic OKF metadata backfill (frontmatter model "
+            "provenance + structured citations); those changes altered "
+            "metadata/markup only, not judged prose. A verdict holds only while "
+            "sha256_at_verdict matches the file on disk."
         ),
         "summary": (
             f"{len(entries)}/{len(entries)} PASS. {len(fixed)} files had "

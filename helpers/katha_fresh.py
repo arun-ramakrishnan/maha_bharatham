@@ -38,6 +38,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import embed_cache as ec
 import parva_io
 import validators.frontmatter_schema as fs
+import validators.story_citations as story_cit
+from validators.ontology import classify_section_kind
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
@@ -76,12 +78,8 @@ def discover_stories():
         rel = p.relative_to(ROOT)
         parts = rel.parts
         parva = 0
-        try:
-            _short, _dir, _db = parva_io.parva_info(0)
-        except KeyError:
-            _short = None
-        # map dir name -> parva number
-        for n in (1, 2):
+        # map dir name -> parva number over the active ingested parvas
+        for n in sorted(parva_io.PARVA_MAP):
             try:
                 _short, _dir, _db = parva_io.parva_info(n)
             except KeyError:
@@ -253,6 +251,76 @@ def _ensure_meta_columns(con):
         con.execute("ALTER TABLE sections ADD COLUMN adhyaya INTEGER")
 
 
+def _ensure_kind_column(con):
+    """Add/backfill controlled section_kind derived from each section heading."""
+    cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
+    if "section_kind" not in cols:
+        con.execute("ALTER TABLE sections ADD COLUMN section_kind VARCHAR")
+        rows = con.execute("SELECT id, heading FROM sections").fetchall()
+        con.executemany(
+            "UPDATE sections SET section_kind = ? WHERE id = ?",
+            [(classify_section_kind(h), i) for i, h in rows],
+        )
+
+
+def _store_cells():
+    con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
+    try:
+        rows = con.execute(
+            "SELECT parva, adhyaya, verse, sanskrit FROM shlokas"
+        ).fetchall()
+    finally:
+        con.close()
+    return {
+        (int(p), int(a), int(v)): s
+        for p, a, v, s in rows
+        if s is not None
+    }
+
+
+def expected_citation_edges():
+    """Derived story_citations rows recomputed from source files + store."""
+    cells = _store_cells()
+    rows = []
+    for _parva, rel in discover_stories():
+        raw = (ROOT / rel).read_text(encoding="utf-8", errors="replace")
+        rows.extend(story_cit.derive_citation_edges(raw, rel, None, cells))
+    return sorted(
+        set(rows),
+        key=lambda r: (r[0], r[1] or "", r[2], r[3], r[4], r[5], r[6]),
+    )
+
+
+def rebuild_story_citations(con):
+    """Rebuild the derived story↔verse citation edges table (S6)."""
+    rows = expected_citation_edges()
+    con.execute("DROP TABLE IF EXISTS story_citations")
+    con.execute(
+        """CREATE TABLE story_citations (
+            story_file VARCHAR,
+            section_kind VARCHAR,
+            parva INTEGER,
+            adhyaya INTEGER,
+            verse_start INTEGER,
+            verse_end INTEGER,
+            relation VARCHAR
+        )"""
+    )
+    if rows:
+        con.executemany(
+            "INSERT INTO story_citations VALUES (?, ?, ?, ?, ?, ?, ?)", rows
+        )
+    con.execute(
+        "CREATE INDEX IF NOT EXISTS idx_story_citations_file "
+        "ON story_citations(story_file)"
+    )
+    con.execute(
+        "CREATE INDEX IF NOT EXISTS idx_story_citations_verse "
+        "ON story_citations(parva, adhyaya, verse_start, verse_end)"
+    )
+    return len(rows)
+
+
 def _embed_new(shas_texts, cache, model, label, source=None):
     """Embed the (sha, text) pairs not in cache; return sha -> vector."""
     have = ec.lookup(cache, {s for s, _t in shas_texts}, model)
@@ -299,6 +367,7 @@ def build(db_path, cache_path=None):
             parva INTEGER,
             file VARCHAR,
             heading VARCHAR,
+            section_kind VARCHAR,
             verse_range VARCHAR,
             text VARCHAR,
             text_hash VARCHAR,
@@ -309,10 +378,22 @@ def build(db_path, cache_path=None):
     )
     shas = [ec.text_sha(body) for _p, _r, _h, body in parsed]
     con.executemany(
-        "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash, "
-        "upaparva, adhyaya) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
-        [(i, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, shas[i], *meta[rel])
-         for i, (p, rel, h, body) in enumerate(parsed)],
+        "INSERT INTO sections (id, parva, file, heading, section_kind, verse_range, "
+        "text, text_hash, upaparva, adhyaya) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        [
+            (
+                i,
+                p,
+                rel,
+                h,
+                classify_section_kind(h),
+                parse_verse_range(h + "\n" + body[:240]),
+                body,
+                shas[i],
+                *meta[rel],
+            )
+            for i, (p, rel, h, body) in enumerate(parsed)
+        ],
     )
     have = _embed_new(list(zip(shas, [b for _p, _r, _h, b in parsed])), cache, model, "katha",
                       source="sections:embedding")
@@ -321,9 +402,10 @@ def build(db_path, cache_path=None):
         [(have[s], i) for i, s in enumerate(shas)],
     )
     con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
+    citation_count = rebuild_story_citations(con)
     cache.close()
     con.close()
-    print(f"rebuilt sections={len(parsed)}", flush=True)
+    print(f"rebuilt sections={len(parsed)} citations={citation_count}", flush=True)
     return 0
 
 
@@ -347,6 +429,7 @@ def update(db_path, cache_path=None):
     try:
         _ensure_text_hash(con)
         _ensure_meta_columns(con)
+        _ensure_kind_column(con)
         stored_list = con.execute(
             "SELECT id, parva, file, heading, verse_range, text, text_hash, embedding, "
             "upaparva, adhyaya FROM sections ORDER BY id"
@@ -387,17 +470,35 @@ def update(db_path, cache_path=None):
             changed.append((r[0], p, rel, h, body, sha))
     if changed:
         con.executemany(
-            "UPDATE sections SET parva = ?, verse_range = ?, text = ?, "
-            "text_hash = ?, embedding = NULL WHERE id = ?",
-            [(p, parse_verse_range(h + "\n" + body[:240]), body, sha, i)
-             for (i, p, rel, h, body, sha) in changed],
+            "UPDATE sections SET parva = ?, section_kind = ?, verse_range = ?, "
+            "text = ?, text_hash = ?, embedding = NULL WHERE id = ?",
+            [
+                (
+                    p,
+                    classify_section_kind(h),
+                    parse_verse_range(h + "\n" + body[:240]),
+                    body,
+                    sha,
+                    i,
+                )
+                for (i, p, rel, h, body, sha) in changed
+            ],
         )
     for j, (p, rel, h, body, sha) in enumerate(new):
         con.execute(
-            "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash, "
-            "upaparva, adhyaya) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
-            (next_id + j, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, sha,
-             *meta[rel]),
+            "INSERT INTO sections (id, parva, file, heading, section_kind, verse_range, "
+            "text, text_hash, upaparva, adhyaya) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                next_id + j,
+                p,
+                rel,
+                h,
+                classify_section_kind(h),
+                parse_verse_range(h + "\n" + body[:240]),
+                body,
+                sha,
+                *meta[rel],
+            ),
         )
 
     # embed only changed/new texts; unchanged rows already hold vectors
@@ -430,11 +531,12 @@ def update(db_path, cache_path=None):
         )
 
     con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
+    citation_count = rebuild_story_citations(con)
     cache.close()
     con.close()
     print(f"update: -{len(gone)} removed, {len(changed)} changed, {len(new)} new; "
           f"{len(want)} texts embedded; {len(meta_stale)} files meta-synced; "
-          f"sections={len(parsed)}", flush=True)
+          f"sections={len(parsed)} citations={citation_count}", flush=True)
     return 0
 
 
@@ -461,19 +563,31 @@ def check():
     try:
         cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
         has_meta = all(c in cols for c in META_COLS)
+        has_kind = "section_kind" in cols
         # a pre-header index has no meta columns: read NULLs so every file
         # reports as drifted instead of crashing the gate.  The vector
         # itself is never needed here — only whether it exists.
         meta_sql = ", upaparva, adhyaya" if has_meta else ", NULL, NULL"
+        kind_sql = ", section_kind" if has_kind else ", NULL"
         rows = con.execute(
-            f"SELECT file, heading, text, embedding IS NOT NULL{meta_sql} "
+            f"SELECT file, heading, text, embedding IS NOT NULL{meta_sql}{kind_sql} "
             "FROM sections ORDER BY id"
         ).fetchall()
+        try:
+            stored_cit = set(
+                con.execute("SELECT * FROM story_citations").fetchall()
+            )
+            has_citations = True
+        except duckdb.CatalogException:
+            stored_cit = set()
+            has_citations = False
     except duckdb.CatalogException:
         print("sections table missing")
         return 1
     finally:
         con.close()
+    expected_cit = set(expected_citation_edges())
+    citation_drift = len(expected_cit ^ stored_cit)
     # same key as update(): (file, heading, occurrence), document order
     stored = _with_ordinal(rows, 0, 1)
     live = _with_ordinal(parsed, 1, 2)
@@ -488,10 +602,26 @@ def check():
     meta_drift = sum(
         1 for rel in live_meta if rel in stored_meta and stored_meta[rel] != live_meta[rel]
     )
+    if has_kind:
+        kind_drift = sum(
+            1 for r in rows if r[6] != classify_section_kind(r[1])
+        )
+    else:
+        kind_drift = len(rows)
     print(f"sections: live={len(live)} stored={len(stored)} new={len(new)} "
           f"gone={len(gone)} changed={len(changed)} meta_drift={meta_drift} "
-          f"embedded={emb}")
-    stale = bool(new or gone or changed or meta_drift or emb < len(stored))
+          f"kind_drift={kind_drift} embedded={emb}")
+    print(f"story_citations: expected={len(expected_cit)} stored={len(stored_cit)} "
+          f"drift={citation_drift}")
+    stale = bool(
+        new
+        or gone
+        or changed
+        or meta_drift
+        or kind_drift
+        or citation_drift
+        or emb < len(stored)
+    )
     if stale:
         print("stale — run katha_fresh --update")
     return 1 if stale else 0

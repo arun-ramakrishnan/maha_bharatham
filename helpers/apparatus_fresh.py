@@ -73,7 +73,14 @@ CHAPTER_TITLE = re.compile(r"^PARVA [IVX]+: .+?\s*—\s*ADHYĀYA\s*(\d+)\s*\((.+
 RANGE = r"(\d+)\.(\d+)\.(\d+)(?:[–-](\d+))?"
 SPREAD_SUMMARY = re.compile(
     r"^Adhyāya\s*(\d+)\s*·\s*Spread\s*(\d+)\s*\(" + RANGE + r"\):\s*(.*)$")
-COMMENTARY = re.compile(r"^" + RANGE + r"\s*\(([^)]+)\):\s*(.*)$")
+COMMENTARY = re.compile(
+    r"^" + RANGE + r"(?:\s*(?:&|,|and)\s*(?:\d+\.\d+\.\d+(?:[–-]\d+)?|\d+(?:[–-]\d+)?))*"
+    r"\s*\(([^)]+)\):\s*(.*)$")
+# range-less titled commentary entry (title-colon prose block after a
+# COMMENTARY banner, e.g. the Nalopākhyāna essay in Vana) — S1 orphan audit
+TITLED_ENTRY = re.compile(r"^([A-Z][^:\n]{8,90}):\s+(.{40,}.*)$")
+RUBRIC = re.compile(r"\(?Nīlakaṇṭha[^)]*\)?$")
+VERSE_KEY = re.compile(r"^\s*†?\s*\[(\d+)\.(\d+)\.(\d+)\]")
 PAGE_NO = re.compile(r"^\d{1,4}\s*$")
 VERSE_BLOCK = re.compile(r"^\s*†?\s*\[\d+\.\d+\.\d+\]")
 COMMENT_BANNER = re.compile(r"^COMMENTARY")
@@ -98,7 +105,7 @@ def discover_raw(parva):
     return hits[0]
 
 
-def parse_raw(path, parva_no):
+def parse_raw(path, parva_no, orphan_lines=None):
     """Return apparatus rows in document order.
 
     Row kinds: chapter (adhyaya + upaparva + title + intro prose),
@@ -114,6 +121,9 @@ def parse_raw(path, parva_no):
     upaparva = None
     title_open = None     # chapter title accumulating wrapped lines
     orphans = []
+    expect_titled = False  # after COMMENTARY banner: titled entries may follow
+    last_verse = None      # (parva, adhyaya, verse) of last VERSE_BLOCK seen
+    last_banner_adh = None
 
     def flush():
         nonlocal cur
@@ -130,7 +140,7 @@ def parse_raw(path, parva_no):
             rows.append(pend_ch)
             pend_ch = None
 
-    for ln in lines:
+    for lineno, ln in enumerate(lines, 1):
         s = ln.strip()
         if PAGE_NO.match(s) or not s:
             continue
@@ -139,6 +149,8 @@ def parse_raw(path, parva_no):
             flush()
             close_chapter()
             upaparva, _adh = m.group(1), int(m.group(2))
+            last_banner_adh = _adh
+            expect_titled = False
             title_open = None
             continue
         m = CHAPTER_TITLE.match(s)
@@ -158,11 +170,13 @@ def parse_raw(path, parva_no):
             continue
         if COMMENT_BANNER.match(s):
             flush()
+            expect_titled = True
             continue
         m = SPREAD_SUMMARY.match(s)
         if m:
             flush()
             close_chapter()
+            expect_titled = False
             cur = {"parva": int(m.group(3)), "kind": "spread",
                    "adhyaya": int(m.group(4)), "verse_lo": int(m.group(5)),
                    "verse_hi": int(m.group(6) or m.group(5)),
@@ -178,10 +192,36 @@ def parse_raw(path, parva_no):
                    "verse_hi": int(m.group(4) or m.group(3)),
                    "upaparva": upaparva,
                    "title": m.group(5), "text": m.group(6)}
+            expect_titled = False
             continue
         if VERSE_BLOCK.match(s):
             flush()  # verses terminate any open apparatus entry
             close_chapter()  # chapter whose intro was empty
+            expect_titled = False
+            km = VERSE_KEY.match(s)
+            if km:
+                last_verse = (int(km.group(1)), int(km.group(2)), int(km.group(3)))
+            continue
+        # range-less titled commentary after a COMMENTARY banner (S1 fix):
+        # rubric lines (source attributions) are banner meta, consumed;
+        # titled prose lines open an entry keyed to the last verse seen.
+        if expect_titled and "·" in s and len(s) < 110 and RUBRIC.search(s):
+            continue
+        m = TITLED_ENTRY.match(s) if expect_titled else None
+        if m or (expect_titled and cur is None and pend_ch is None):
+            # titled entry (new paragraph), or untitled banner-block prose
+            # opening an entry when nothing is currently open
+            flush()
+            close_chapter()
+            if last_verse is not None:
+                pv, adh, vlo = last_verse
+            else:
+                pv, adh, vlo = parva_no, last_banner_adh or 1, 1
+            cur = {"parva": pv, "kind": "commentary",
+                   "adhyaya": adh, "verse_lo": vlo, "verse_hi": vlo,
+                   "upaparva": upaparva,
+                   "title": m.group(1) if m else "Untitled commentary",
+                   "text": m.group(2) if m else s}
             continue
         if cur is not None:            # wrapped prose continuation
             cur["text"] += " " + s
@@ -189,6 +229,8 @@ def parse_raw(path, parva_no):
             pend_ch["text"] += " " + s
         else:
             orphans.append(s)
+            if orphan_lines is not None:
+                orphan_lines.append((lineno, s))
     flush()
     close_chapter()
     return rows, orphans
@@ -227,6 +269,59 @@ def report(rows, orphans, label):
                   f"–{r['verse_hi']}] {r['title']}: {t}…")
     if orphans:
         print(f"  !! orphan prose (no entry header): {orphans[:2]}")
+
+
+DEFAULT_BASELINE = ROOT / "doc" / "apparatus_baseline.json"
+
+
+def check_gates(rows, parva):
+    """S2 completeness gates (check mode). Returns (failures, stats)."""
+    failures = []
+    by_kind = {}
+    for r in rows:
+        by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
+    stats = {"rows": len(rows), "by_kind": dict(sorted(by_kind.items()))}
+    ch_adhs = sorted({r["adhyaya"] for r in rows if r["kind"] == "chapter"})
+    if ch_adhs:
+        if ch_adhs != list(range(1, max(ch_adhs) + 1)):
+            failures.append(f"chapter adhyaya coverage gapped: {ch_adhs[:3]}…{ch_adhs[-3:]}")
+        if by_kind.get("chapter", 0) != max(ch_adhs):
+            failures.append(
+                f"chapter rows {by_kind.get('chapter', 0)} != adhyaya count {max(ch_adhs)}")
+    else:
+        failures.append("no chapter rows")
+    for kind in ("spread", "commentary"):
+        if not by_kind.get(kind):
+            failures.append(f"kind {kind}: 0 rows")
+    bad_ranges = sum(1 for r in rows
+                     if r["verse_lo"] is not None and r["verse_hi"] is not None
+                     and r["verse_lo"] > r["verse_hi"])
+    if bad_ranges:
+        failures.append(f"{bad_ranges} row(s) with verse_lo > verse_hi")
+    # granite NULL census (skip silently when the DB is locked/absent)
+    try:
+        con = duckdb.connect(str(KATHA_DB), read_only=True)
+        try:
+            if table_exists(con, "apparatus"):
+                n = con.execute(
+                    "SELECT count(*) FROM apparatus WHERE parva = ? "
+                    f"AND {COLUMN_GRANITE} IS NULL", [parva]).fetchone()[0]
+                stats["granite_null"] = n
+                if n:
+                    failures.append(f"embedding_granite NULL count = {n}")
+        finally:
+            con.close()
+    except Exception:
+        stats["granite_null"] = "skipped (db locked/absent)"
+    # baseline regression (kind counts must not decrease)
+    if DEFAULT_BASELINE.exists():
+        import json as _json
+        base = _json.loads(DEFAULT_BASELINE.read_text()).get(str(parva), {})
+        for kind, n in base.get("by_kind", {}).items():
+            if by_kind.get(kind, 0) < n:
+                failures.append(
+                    f"baseline regression {kind}: {n}→{by_kind.get(kind, 0)}")
+    return failures, stats
 
 
 def table_exists(con, name):
@@ -438,7 +533,7 @@ def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
                 nulled = null_count()
                 done_before = done
                 done = todo - nulled
-                misses += sum(len(rows) for _, rows, _ in pending) - (done - done_before)
+                misses += sum(len(rows) for rows, *_ in pending) - (done - done_before)
                 window_no = start // concurrency + 1
                 if misses and window_no % 5 == 0:
                     print(f"  WARN {misses} unmatched rows so far", flush=True)
@@ -483,6 +578,8 @@ def main():
                     help="per-POST timeout seconds (long texts need headroom)")
     ap.add_argument("--concurrency", type=int, default=1,
                     help="POSTs in flight to the shared server (DB stays single-writer)")
+    ap.add_argument("--update-baseline", action="store_true",
+                    help="record current kind counts as the regression baseline")
     args = ap.parse_args()
 
     raw = args.source or discover_raw(args.parva)
@@ -493,8 +590,26 @@ def main():
     if args.embed:
         embed_rows(args.port, args.batch, args.timeout,
                    concurrency=args.concurrency, parva=args.parva)
+    if args.update_baseline:
+        import json as _json
+        _, stats = check_gates(rows, args.parva)
+        base = {}
+        if DEFAULT_BASELINE.exists():
+            base = _json.loads(DEFAULT_BASELINE.read_text())
+        base[str(args.parva)] = stats
+        DEFAULT_BASELINE.write_text(_json.dumps(base, ensure_ascii=False, indent=1) + "\n")
+        print(f"baseline written: {DEFAULT_BASELINE.relative_to(ROOT)} parva {args.parva}: {stats}")
     if not args.apply and not args.embed:
+        failures, stats = check_gates(rows, args.parva)
         print("check mode: no writes (pass --apply / --embed)")
+        print(f"  gates: rows={stats['rows']} by_kind={stats['by_kind']} "
+              f"granite_null={stats.get('granite_null')}")
+        if failures:
+            for f in failures:
+                print(f"  ✗ {f}")
+            print(f"✗ apparatus gates failed for parva {args.parva}.", file=sys.stderr)
+            sys.exit(1)
+        print("✓ apparatus gates passed.")
 
 
 if __name__ == "__main__":

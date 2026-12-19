@@ -1,26 +1,26 @@
 ---
 title: "Apparatus/addenda quality — orphan-line audit, completeness gates, addendum export"
-status: proposed
+status: executed
 filed: "2026-12-19"
 area: "helpers/apparatus_fresh.py, Parvas/database/katha.duckdb apparatus, Parvas/*/*_pdftotext.txt, doc/okf"
 slices:
   - id: S1
     title: "Classify orphan prose lines and fix parser loss if any"
-    status: proposed
+    status: executed
   - id: S2
     title: "Add apparatus completeness and embedding gates"
-    status: proposed
+    status: executed
   - id: S3
     title: "Export apparatus/addenda as OKF notes or document DB-only policy"
-    status: proposed
+    status: executed
   - id: S4
     title: "Run apparatus eval and verify post-refresh store"
-    status: proposed
+    status: executed
 ---
 
 # Apparatus/addenda quality — orphan audit, completeness gates, export
 
-**Date:** 2026-12-19 · **Status:** PROPOSED · **Priority:** medium ·
+**Date:** 2026-12-19 · **Status:** EXECUTED · **Priority:** medium ·
 **Area:** `helpers/apparatus_fresh.py`, `Parvas/Apparatus` rows in
 `Parvas/database/katha.duckdb`, raw `*_parva_pdftotext.txt` files
 
@@ -100,6 +100,13 @@ check and the real three parvas pass after refresh.
 **Done when:** either export path + schema/validator is implemented and
 spot-checked, or policy is documented unambiguously.
 
+**Executed (2026-12-19):** DB-only serving policy documented in
+`doc/procedures/apparatus_index.md` and `doc/okf/validation_layer.md`
+(no per-chapter markdown export). Target metadata contract added as
+`doc/okf/apparatus.v1.json` + generated `doc/okf/apparatus_keys.md`;
+`helpers/validators/apparatus_schema.py` validates fixtures and all
+16,824 store rows (`--validate-store`), wired into `make apparatus-check`.
+
 ## S4 — Eval and post-refresh verification
 
 1. After `katha_fresh` releases the lock, run `apparatus_fresh --parva
@@ -113,3 +120,12 @@ spot-checked, or policy is documented unambiguously.
    a later decision changes serving defaults.
 
 **Done when:** post-refresh checks pass and eval numbers are recorded.
+
+**Executed (2026-12-19):** apparatus checks pass on all three parvas
+(granite NULL 0); `eval_golden.py --apparatus --dedup --golden
+Parvas/eval/katha_golden.json` MRR@10 0.038 (4/41 hit@10, hit@1 1/41)
+and `--rrf` MRR@10 0.167 (10/41, hit@1 5/41), matching the pre-S1
+backup for dedup (no regression). `fresh.py --check` is fresh after
+restamp except the katha section leg, which remains stale by the
+operator's earlier ruling. `embedding_white` stays
+experimental/non-serving.

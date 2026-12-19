@@ -191,3 +191,101 @@ executed so far:
   smoke OK; ARCHITECTURE/apparatus_index updated.
 - Pending: **S4** Vana `shloka_chunks`; saturation remainder (10,372 rows,
   `pending.md`); archive this proposal at S6 completion.
+
+## 6. Apparatus/addenda quality — orphan audit, gates, DB-only contract
+
+**Date**: 2026-12-19
+**Status**: COMPLETE (katha section leg stale by prior operator ruling)
+
+Proposal `doc/improvements/proposals/apparatus_addenda_quality_2026_12_19.md`
+(now archived at `doc/improvements/archive/tooling/`).
+
+- **S1 parser recovery**: `helpers/apparatus_fresh.py` now handles joint
+  commentary headers (`&`, comma, `and` refs), range-less titled
+  commentary after a COMMENTARY banner, untitled banner-block prose, and
+  banner rubric lines; orphan-line audit at
+  `doc/improvements/apparatus_orphan_audit_20261219.md`. Rows after
+  refresh: Adi 6,809 (260 chapter / 2,000 spread / 4,549 commentary),
+  Sabha 2,694 (103/795/1,796), Vana 7,321 (315/2,190/4,816); granite
+  embedding NULL 0. Backup `db-backups/katha_backup.pre-apparatusS1-20261219.db`.
+- **S2 completeness gates**: `apparatus_fresh.py --parva N` check mode
+  validates chapter count/contiguity, ranges, non-zero spread/commentary,
+  embedding coverage and kind-count baseline (`doc/apparatus_baseline.json`,
+  `--update-baseline`); wired into `make apparatus-check`,
+  `maint-check` and `validate`.
+- **S3 DB-only contract**: apparatus remains a DuckDB-derived search
+  index, not OKF source; no per-chapter markdown export. Target metadata
+  contract `doc/okf/apparatus.v1.json` + generated
+  `doc/okf/apparatus_keys.md`; `helpers/validators/apparatus_schema.py`
+  validates fixtures (7 tests in `tests/test_apparatus_schema.py`) and all
+  16,824 rows (`--validate-store`, wired into `make apparatus-check`).
+  Policy documented in `doc/procedures/apparatus_index.md` and
+  `doc/okf/validation_layer.md`. Satisfies OKF proposal S3 as well.
+- **S4 eval**: `eval_golden.py --apparatus --dedup --golden
+  Parvas/eval/katha_golden.json` MRR@10 0.038 (4/41 hit@10, hit@1 1/41),
+  matching the pre-S1 backup (no regression); `--rrf` MRR@10 0.167
+  (10/41, hit@1 5/41). `embedding_white` stays experimental/non-serving.
+
+## 7. OKF/ontology extensions — schema, citations, ontology, section kinds, edges
+
+**Date**: 2026-12-19
+**Status**: COMPLETE (katha refresh verification pending completion at write time)
+
+Proposal `doc/improvements/proposals/okf_ontology_extensions_2026_12_19.md`
+(now archived at `doc/improvements/archive/tooling/`).
+
+- **S1 provenance/scale**: full 18-parva `PARVA_REGISTRY`/`PARVA_SHORTS`
+  in `helpers/parva_io.py`; story/apparatus schema enums updated; optional
+  `generated.model`/`pipeline`/`judge`; keys docs regenerated. Backfilled
+  104 explicit Pipeline-note models (56 `inception/mercury-3`, 24
+  `opencode-go/muse-ember-1.1`, 15 `muse-ember-1.1`, 6
+  `subq-savant-1.4`, 3 `opencode-go/beam-contributor`); 803 unknowns left
+  unset. Report: `doc/improvements/okf_backfill_20261219.json`.
+- **S2 citations**: optional frontmatter `citations[]` plus
+  `helpers/validators/story_citations.py`; backfilled all 907 stories with
+  4,270 entries (907 primary + 3,363 claim; no extra quoted entries since
+  blockquotes are in-range); recension/unknown refs skipped and counted.
+  Static check 7 validates structure semantics/store resolution; sentence-
+  final ranged citation regex fix; full citation check 0 errors / 364
+  warnings.
+- **S3**: already executed — apparatus schema/validator (16,824 rows).
+- **S4 ontology**: `doc/okf/ontology.md` + `helpers/validators/ontology.py`
+  controlled vocabularies (9 nodes, 8 edges, 12 section kinds, citation
+  and apparatus kinds) and roster-drift static check 8.
+- **S5 section kinds**: `sections.section_kind` migration/classification in
+  `helpers/katha_fresh.py`; `katha_query.py --kind`, output labels, and
+  `--stats` kind/other distribution; docs updated.
+- **S6 edges**: derived `story_citations` table in katha.duckdb rebuilt by
+  `katha_fresh.py` (expected 15,540 distinct edges in pre-refresh check),
+  `katha_query.py --citing/--relation` and `master_query.py --citing`
+  reverse lookup; tests and docs added.
+- **Verification**: 30 unit tests pass; `static_checks.py --full` checks
+  1–8 green; `judge_ledger --check` 242 Sabha hashes match (3 ledgers);
+  `katha_fresh.py --update` background refresh started 2026-12-19
+  (1,819 embeddings queued; final `--check` confirmation follows).
+
+## 8. OKF concept notes — shloka/katha/parva/upaparva modes
+
+**Date**: 2026-12-19
+**Status**: COMPLETE
+
+Proposal `doc/improvements/proposals/okf_concept_notes_2026_12_19.md`
+(now archived at `doc/improvements/archive/tooling/`).
+
+- **S1**: `doc/okf/concept.v1.json` + generated `doc/okf/concept_keys.md`;
+  `helpers/validators/okf_concepts.py` renders 72 deterministic concept notes
+  under `doc/okf/concepts/<mode>/<scheme>/<concept>.md` across the four
+  repository modes (shloka 10, katha 23, parva 19, upaparva 20) and seven
+  schemes (node_type, edge_type, section_kind, citation_kind,
+  apparatus_kind, parva, upaparva). Two-way check catches missing, extra,
+  duplicate, schema-invalid, and drifted notes; absent directory skips
+  silently. `UPAPARVA_REGISTRY` (19 observed slugs: Adi 12, Sabha 7) added
+  to `helpers/parva_io.py`; `tests/test_okf_concepts.py` covers roster tie,
+  determinism, prune, and drift cases.
+- **S2**: `upaparva_names` joins `ROSTER_NAMES` + `doc/okf/ontology.md`
+  rosters; static check 9 (`OKF concept notes`) joins `CHECKS`;
+  `make okf-concepts` (APPLY=1 emits/prunes) and concept keys-doc check
+  wired into `story-qa`; ontology/validation docs updated.
+- **Verification**: `static_checks.py --full` checks 1–9 green; concept
+  check 72 notes clean; 20 OKF extension/concept tests pass; `make
+  okf-concepts` clean.

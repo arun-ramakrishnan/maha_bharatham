@@ -22,27 +22,63 @@ SRC_BOOKS = Path("/mnt/scratch/sync/Books/Sanskrit/MahaBharatha")
 # Per-parva <short>.duckdb files remain as frozen merge inputs.
 SHLOKAS_DB = PARVAS / "database" / "shlokas.duckdb"
 
-# parva number → (dir name, short db name)
-PARVA_MAP = {
+# full 18-parva registry: number → (dir name, short db name). The OKF story
+# and apparatus schemas derive their full parva enum from this table.
+PARVA_REGISTRY = {
     1: ("Adi Parva", "adi"),
     2: ("Sabha Parva", "sabha"),
     3: ("Vana Parva", "vana"),
-    # 4: ("Virata Parva", "virata"),
-    # 5: ("Udyoga Parva", "udyoga"),
-    # 6: ("Bhishma Parva", "bhishma"),
-    # 7: ("Drona Parva", "drona"),
-    # 8: ("Karna Parva", "karna"),
-    # 9: ("Shalya Parva", "shalya"),
-    # 10: ("Sauptika Parva", "sauptika"),
-    # 11: ("Stri Parva", "stri"),
-    # 12: ("Shanti Parva", "shanti"),
-    # 13: ("Anushasana Parva", "anushasana"),
-    # 14: ("Ashvamedhika Parva", "ashvamedhika"),
-    # 15: ("Ashramavasika Parva", "ashramavasika"),
-    # 16: ("Mausala Parva", "mausala"),
-    # 17: ("Mahaprasthanika Parva", "mahaprasthanika"),
-    # 18: ("Svargarohana Parva", "svargarohana"),
+    4: ("Virata Parva", "virata"),
+    5: ("Udyoga Parva", "udyoga"),
+    6: ("Bhishma Parva", "bhishma"),
+    7: ("Drona Parva", "drona"),
+    8: ("Karna Parva", "karna"),
+    9: ("Shalya Parva", "shalya"),
+    10: ("Sauptika Parva", "sauptika"),
+    11: ("Stri Parva", "stri"),
+    12: ("Shanti Parva", "shanti"),
+    13: ("Anushasana Parva", "anushasana"),
+    14: ("Ashvamedhika Parva", "ashvamedhika"),
+    15: ("Ashramavasika Parva", "ashramavasika"),
+    16: ("Mausala Parva", "mausala"),
+    17: ("Mahaprasthanika Parva", "mahaprasthanika"),
+    18: ("Svargarohana Parva", "svargarohana"),
 }
+PARVA_SHORTS = tuple(short for _name, short in PARVA_REGISTRY.values())
+
+# Observed upaparva slugs (story-frontmatter / filename prefix form) for the
+# currently ingested parvas. Extend when a new parva's story arc lands; the
+# OKF concept-note and ontology roster checks treat this as live truth.
+UPAPARVA_REGISTRY = {
+    "adi": (
+        "anukramanika",
+        "parvasangraha",
+        "pauloma",
+        "astika",
+        "sambhava",
+        "poushya",
+        "pancaka",
+        "svayamvara",
+        "caitraratha",
+        "viduragamanarajyalabha",
+        "arjunavanavasa",
+        "khandavadaha",
+    ),
+    "sabha": (
+        "anudyutaparva",
+        "dyutaparva",
+        "jarasandhavadhaparva",
+        "digvijayaparva",
+        "sisupalavadhaparva",
+        "arghaharanaparva",
+        "mantraparva",
+    ),
+}
+UPAPARVA_SLUGS = tuple(slug for slugs in UPAPARVA_REGISTRY.values() for slug in slugs)
+
+# parva number → (dir name, short db name) for the currently ingested parvas
+# (paths/DB loops use PARVA_MAP; schema/ontology checks use PARVA_REGISTRY).
+PARVA_MAP = {n: PARVA_REGISTRY[n] for n in (1, 2, 3)}
 
 
 def parva_info(parva: int) -> tuple[str, Path, Path]:

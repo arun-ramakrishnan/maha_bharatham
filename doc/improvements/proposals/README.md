@@ -16,11 +16,5 @@ Naming: lowercase snake_case, topical, optional `_YYYY_MM_DD` suffix
   `venv-ocr314`.
 - `shloka_store_quality_2026_12_19.md` — recover 73 missing Sanskrit
   cells, audit English noise, backfill/retire `bori_ce` and `page`,
-  complete Vana `shloka_chunks`, and add a store invariant gate.
-- `apparatus_addenda_quality_2026_12_19.md` — classify apparatus orphan
-  lines, add completeness/embedding gates, decide OKF addendum export,
-  and record post-refresh apparatus eval.
-- `okf_ontology_extensions_2026_12_19.md` — extend the parva enum,
-  record model provenance and structured citations, add an
-  apparatus/addendum schema and master ontology/roster doc, add
-  `section_kind`, and derive story-to-verse citation edges.
+  add a store invariant gate; S4 Vana `shloka_chunks` is deferred to a
+  fresh arc.

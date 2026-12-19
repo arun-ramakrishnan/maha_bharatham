@@ -82,4 +82,4 @@ Open items with their revisit triggers; executed work is recorded in
   now derives parva from the file's directory.
 - RESOLVED 2026-12-19 (gloss+dup cleanup): 3.215.1–5 held duplicated 3.211 text — the p.3468 heading `२१५` is a १↔५ misread of २११. True 3.215.1–5 restored from OCR p.3532; Vana dup_groups back to 0. See doc/improvements/store_gloss_dup_repair_20261219.json.
 - Vana English saturation remainder: 10,372 rows with len(english)>=120 are still strict first-line prefixes of the pdf_pipeline md full translation (S2 repaired only the 934 rows under 120 chars per operator scope, 2026-12-19). Batch re-ingest + re-embed when scheduled; see doc/improvements/store_english_repair_20261219.json.
-- Store-quality S4 (Vana shloka_chunks) PARKED by operator 2026-12-19; S6 final archive waits on it. store_check warns on parva-3 chunk coverage meanwhile.
+- Store-quality S4 (Vana shloka_chunks) DEFERRED by operator 2026-12-19 (fresh arc later); S6 final archive waits on it. store_check warns on parva-3 chunk coverage meanwhile.

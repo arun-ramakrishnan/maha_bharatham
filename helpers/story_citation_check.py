@@ -43,7 +43,7 @@ HEAD_RE = re.compile(r"^(#{2,4})\s+(.*)$")
 FULL_REF_RE = re.compile(
     r"(?<![\d.])(\d{1,2})\.(\d{1,3})\.(\d{1,3})"
     r"(?:\s*[–—-]\s*(?:(\d{1,2})\.(\d{1,3})\.)?(\d{1,3}))?"
-    r"(?![\d.])"
+    r"(?!\d|\.\d)"
 )
 PAREN_RE = re.compile(r"\(([^()\n]{1,240})\)")
 PLAIN_LOCAL_RE = re.compile(

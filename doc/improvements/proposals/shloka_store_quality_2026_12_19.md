@@ -15,7 +15,7 @@ slices:
     status: executed
   - id: S4
     title: "Complete shloka_chunks for Vana Parva and verify chunk embeddings"
-    status: proposed
+    status: deferred
   - id: S5
     title: "Add a store invariant gate and wire it into validation"
     status: executed
@@ -100,6 +100,12 @@ rows re-embedded; no unexplained truncations remain.
 spot-checked or columns clearly retired; exact lookup/status output
 matches the policy.
 
+**Executed (2026-12-19):** `page` backfilled on 27,555/27,555 rows from
+OCR marker pages; `bori_ce` backfilled best-effort (6,956 rows) then
+retired by operator decision (all values nulled, `ARCHITECTURE.md` §2
+marks it RETIRED, `store_check` hard-fails non-empty values). Log:
+`doc/improvements/store_metadata_backfill_20261219.json`.
+
 ## S4 — Complete `shloka_chunks` for Vana
 
 1. Reuse the existing chunking method from `helpers/` on Vana's 12,211
@@ -116,6 +122,10 @@ matches the policy.
 
 **Done when:** Vana has complete chunk coverage, embedding nulls = 0 on
 the serving column, smoke queries work, and the invariant is gated.
+
+**Status (2026-12-19):** DEFERRED by operator; a fresh arc will pick this
+up later. `store_check` reports parva-3 chunk coverage 0 as a warning
+meanwhile.
 
 ## S5 — Store invariant gate
 
@@ -137,6 +147,11 @@ Wire into `make maint-check` and `make validate` (or a documented
 
 **Done when:** `make store-qa` is green on the repaired store and fails
 on deliberate temp-test regressions.
+
+**Executed (2026-12-19):** `helpers/store_check.py` added and wired into
+`store-qa` (ingest_check + gloss review + invariant gate); a scratch-copy
+broken fixture (NULL embedding + boilerplate) exited 1 while the clean
+copy passed.
 
 ## S6 — Refresh state and docs
 

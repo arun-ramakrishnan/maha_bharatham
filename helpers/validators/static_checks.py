@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Fast static checks for sanathanam story renders (validation layer S2 v1).
 
-Checks (proposal validation_layer_2026_12_14 §2.2, checks 1–6):
+Checks (proposal validation_layer_2026_12_14 §2.2 + OKF ontology_extension
+checks 1–8):
   1. frontmatter contract — story files parse YAML frontmatter, pass
      doc/okf/story.v1.json, and agree with the filename stem.
   2. COVERAGE ↔ files sync — done rows (✅) point at existing files that
@@ -19,6 +20,14 @@ Checks (proposal validation_layer_2026_12_14 §2.2, checks 1–6):
      story_check/judge.
   6. reserved-file rules — COVERAGE.md ends with a newline, pipe-table
      column counts are consistent, and no stray files sit in stories/.
+  7. structured citations — frontmatter `citations[]` semantic checks
+     (range order, primary matches the file range, non-external refs resolve
+     in shlokas.duckdb, at most one primary).
+  8. ontology rosters — doc/okf/ontology.md `<!-- roster: ... -->` blocks,
+     JSON-schema enums, and code registries agree (validators/ontology.py).
+  9. OKF concept notes — generated doc/okf/concepts/<mode>/<scheme>/<concept>.md
+     files tie two-way to live registries (validators/okf_concepts.py);
+     skipped silently while the concepts directory is absent.
 
 Usage:
   static_checks.py [--dirty | --full] [--check] [--spot-sample N]
@@ -29,6 +38,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+import json
 import re
 import subprocess
 import sys
@@ -47,6 +57,9 @@ import parva_io  # noqa: E402
 import story_check  # noqa: E402
 import story_quotes  # noqa: E402
 import validators.frontmatter_schema as fs  # noqa: E402
+import validators.okf_concepts as okf_concepts  # noqa: E402
+import validators.ontology as ontology  # noqa: E402
+import validators.story_citations as story_citations  # noqa: E402
 from validators.normalize_headings import SPEAKER_H2_RE  # noqa: E402
 
 NAME_RE = re.compile(
@@ -490,6 +503,123 @@ def check_reserved_file_rules(
     return failures
 
 
+
+
+# --------------------------------------------------------------------------- #
+# 7. structured citations                                                     #
+# --------------------------------------------------------------------------- #
+def _load_shlokas_keys() -> set[tuple[int, int, int]]:
+    con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
+    try:
+        rows = con.execute("SELECT parva, adhyaya, verse FROM shlokas").fetchall()
+    finally:
+        con.close()
+    return {(int(p), int(a), int(v)) for p, a, v in rows}
+
+
+def check_structured_citations(scope: set[Path] | None = None) -> list[str]:
+    if scope is None:
+        scope = _SCOPE
+    files = _story_files(scope)
+    if not files:
+        return []
+    keys = _load_shlokas_keys()
+    failures: list[str] = []
+    for p in files:
+        text = p.read_text(encoding="utf-8", errors="replace")
+        fm = fs.parse_frontmatter(text)
+        if fm is None or "citations" not in fm:
+            continue
+        for err in story_citations.validate_citations(fm, p, keys):
+            failures.append(f"{_rel(p)}: {err}")
+    return failures
+
+
+# --------------------------------------------------------------------------- #
+# 8. ontology roster / schema / registry parity                              #
+# --------------------------------------------------------------------------- #
+def ontology_roster_failures(
+    ontology_text: str, schema_dir: Path | None = None
+) -> list[str]:
+    """Compare ontology.md rosters, schema enums, and code registries."""
+    sdir = schema_dir or fs.SCHEMA_DIR
+    failures: list[str] = []
+    rosters = ontology.parse_rosters(ontology_text)
+    expected = {
+        "parva_names": list(parva_io.PARVA_SHORTS),
+        "upaparva_names": list(parva_io.UPAPARVA_SLUGS),
+        "node_types": list(ontology.NODE_TYPES),
+        "edge_types": list(ontology.EDGE_TYPES),
+        "section_kinds": list(ontology.SECTION_KINDS),
+        "citation_kinds": list(ontology.CITATION_KINDS),
+        "apparatus_kinds": list(ontology.APPARATUS_KINDS),
+    }
+    for name in ontology.ROSTER_NAMES:
+        got = rosters.get(name)
+        if got is None:
+            failures.append(f"ontology.md: missing roster marker {name!r}")
+        elif got != expected[name]:
+            failures.append(
+                f"ontology.md roster {name!r} != code registry "
+                f"(doc={got!r} code={expected[name]!r})"
+            )
+    extra = sorted(set(rosters) - set(ontology.ROSTER_NAMES))
+    if extra:
+        failures.append(f"ontology.md: unknown roster marker(s) {extra!r}")
+    try:
+        story_schema = json.loads((sdir / "story.v1.json").read_text(encoding="utf-8"))
+        app_schema = json.loads((sdir / "apparatus.v1.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        failures.append(f"schema read failed under {sdir}: {exc}")
+        return failures
+    checks = [
+        (
+            "story.v1.json parva enum",
+            story_schema.get("properties", {}).get("parva", {}).get("enum"),
+            expected["parva_names"],
+        ),
+        (
+            "apparatus.v1.json parva enum",
+            app_schema.get("properties", {}).get("parva", {}).get("enum"),
+            expected["parva_names"],
+        ),
+        (
+            "story.v1.json citations[].kind enum",
+            story_schema.get("properties", {})
+            .get("citations", {})
+            .get("items", {})
+            .get("properties", {})
+            .get("kind", {})
+            .get("enum"),
+            expected["citation_kinds"],
+        ),
+        (
+            "apparatus.v1.json kind enum",
+            app_schema.get("properties", {}).get("kind", {}).get("enum"),
+            expected["apparatus_kinds"],
+        ),
+    ]
+    for label, got, want in checks:
+        if got != want:
+            failures.append(f"{label} != code registry (schema={got!r} code={want!r})")
+    return failures
+
+
+def check_ontology_rosters(scope: set[Path] | None = None) -> list[str]:
+    path = ROOT / "doc" / "okf" / "ontology.md"
+    if not path.exists():
+        return ["doc/okf/ontology.md: missing ontology document"]
+    return ontology_roster_failures(path.read_text(encoding="utf-8"))
+
+
+def check_okf_concept_notes(scope: set[Path] | None = None) -> list[str]:
+    failures = okf_concepts.check_concept_notes()
+    if not failures:
+        return []
+    rel_dir = okf_concepts.CONCEPT_DIR.relative_to(ROOT)
+    return [f"{rel_dir}: {failure}" for failure in failures]
+
+
 # --------------------------------------------------------------------------- #
 # driver                                                                      #
 # --------------------------------------------------------------------------- #
@@ -500,6 +630,9 @@ CHECKS = [
     ("heading discipline", check_heading_discipline),
     ("verbatim spot-audit", check_verbatim_spot_audit),
     ("reserved-file rules", check_reserved_file_rules),
+    ("structured citations", check_structured_citations),
+    ("ontology rosters", check_ontology_rosters),
+    ("OKF concept notes", check_okf_concept_notes),
 ]
 
 

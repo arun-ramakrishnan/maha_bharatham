@@ -1,0 +1,29 @@
+{
+ "1": {
+  "rows": 6809,
+  "by_kind": {
+   "chapter": 260,
+   "commentary": 4549,
+   "spread": 2000
+  },
+  "granite_null": 0
+ },
+ "2": {
+  "rows": 2694,
+  "by_kind": {
+   "chapter": 103,
+   "commentary": 1796,
+   "spread": 795
+  },
+  "granite_null": 0
+ },
+ "3": {
+  "rows": 7321,
+  "by_kind": {
+   "chapter": 315,
+   "commentary": 4816,
+   "spread": 2190
+  },
+  "granite_null": 0
+ }
+}

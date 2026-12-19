@@ -13,7 +13,11 @@ Modes:
   katha_query.py --list        list indexed files + sections (with a
                                 --upaparva/--adhyaya/--file scope: one line
                                 per story file)
-  katha_query.py --stats       index status: rows, embedded, header columns
+  katha_query.py --stats       index status: rows, embedded, header columns,
+                                section-kind and story_citations counts
+  katha_query.py --kind KIND   filter by controlled section_kind (e.g.
+                                storyline, translation, story_analysis)
+  katha_query.py --citing P.A.V  reverse lookup: stories citing/quoting a verse
   katha_query.py --topk N      semantic mode result count (default 8)
   katha_query.py --parva N     filter by parva (default all)
   katha_query.py --upaparva N  filter by the story header's upaparva
@@ -41,6 +45,7 @@ SESSION.trust_env = False  # localhost llama-server: never route via env http_pr
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io
 import name_aliases
+from validators.ontology import CITATION_KINDS, SECTION_KINDS
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
@@ -50,6 +55,9 @@ MISSING_HINT = "run `katha_fresh.py --apply` to build the index"
 # (doc/okf/story.v1.json); an index built before the headers lacks them
 META_COLS = ("upaparva", "adhyaya")
 META_HINT = ("this index predates the story-header columns — run "
+             "`katha_fresh.py --update` (or `make katha-fresh`), then retry")
+KIND_COL = "section_kind"
+KIND_HINT = ("this index predates the section_kind column — run "
              "`katha_fresh.py --update` (or `make katha-fresh`), then retry")
 
 # hybrid fusion constants — sana_query.py parity (RRF over a bge semantic
@@ -87,7 +95,7 @@ def embed_http(texts):
     return np.array([d["embedding"] for d in r.json()["data"]])
 
 
-def _scope(parva, upaparva=None, adhyaya=None, filesub=None):
+def _scope(parva, upaparva=None, adhyaya=None, filesub=None, kind=None):
     """Optional scope as (conditions, params); AND-join the conditions."""
     conds, params = [], []
     for cond, val in (
@@ -95,6 +103,7 @@ def _scope(parva, upaparva=None, adhyaya=None, filesub=None):
         ("upaparva = ?", upaparva),
         ("adhyaya = ?", adhyaya),
         ("file ILIKE ?", f"%{filesub}%" if filesub else None),
+        (f"{KIND_COL} = ?", kind),
     ):
         if val:
             conds.append(cond)
@@ -111,17 +120,38 @@ def _scope_label(conds, params):
     return ", ".join(out)
 
 
+def _section_cols(db):
+    return {r[0] for r in db.execute("DESCRIBE sections").fetchall()}
+
+
 def _has_meta_cols(db):
     """True once the index carries the story-header columns."""
-    cols = {r[0] for r in db.execute("DESCRIBE sections").fetchall()}
+    cols = _section_cols(db)
     return all(c in cols for c in META_COLS)
+
+
+def _has_kind_col(db):
+    return KIND_COL in _section_cols(db)
 
 
 def _meta_ready(db, conds):
     """False (after printing the hint) when a header filter meets an old index."""
-    if _has_meta_cols(db) or not any(c.startswith(META_COLS) for c in conds):
+    cols = _section_cols(db)
+    if not any(c.startswith(META_COLS) for c in conds):
+        return True
+    if all(c in cols for c in META_COLS):
         return True
     print(META_HINT)
+    return False
+
+
+def _kind_ready(db, conds):
+    """False (after printing the hint) when a --kind filter meets an old index."""
+    if not any(c.startswith(KIND_COL) for c in conds):
+        return True
+    if _has_kind_col(db):
+        return True
+    print(KIND_HINT)
     return False
 
 
@@ -157,18 +187,39 @@ def cmd_stats():
         print(f"header cols    : upaparva {ups} distinct, adhyaya {adhs} distinct")
     else:
         print(f"header cols    : missing ({META_HINT})")
+    if _has_kind_col(db):
+        krows = db.execute(
+            f"SELECT {KIND_COL}, COUNT(*) FROM sections GROUP BY 1 "
+            "ORDER BY 2 DESC, 1"
+        ).fetchall()
+        print("section kinds  : " + ", ".join(f"{k}={n}" for k, n in krows))
+        other = sum(n for k, n in krows if k == "other")
+        print(f"unclassified   : other={other}")
+    else:
+        print(f"section kinds  : missing ({KIND_HINT})")
+    try:
+        rows = db.execute(
+            "SELECT relation, COUNT(*), COUNT(DISTINCT story_file) "
+            "FROM story_citations GROUP BY 1 ORDER BY 1"
+        ).fetchall()
+        total = sum(n for _r, n, _f in rows)
+        print("story citations: " + f"{total} edges: " + ", ".join(
+            f"{r}={n} ({f} files)" for r, n, f in rows
+        ))
+    except duckdb.CatalogException:
+        print("story citations: missing (run katha_fresh.py --update)")
     db.close()
     return 0
 
 
-def cmd_list(parva, upaparva=None, adhyaya=None, filesub=None):
+def cmd_list(parva, upaparva=None, adhyaya=None, filesub=None, kind=None):
     db = db_connect()
-    conds, params = _scope(parva, upaparva, adhyaya, filesub)
-    if not _meta_ready(db, conds):
+    conds, params = _scope(parva, upaparva, adhyaya, filesub, kind)
+    if not _meta_ready(db, conds) or not _kind_ready(db, conds):
         db.close()
         return 1
     where = (" WHERE " + " AND ".join(conds)) if conds else ""
-    if upaparva or adhyaya or filesub:
+    if upaparva or adhyaya or filesub or kind:
         # a header/path scope is a browsing request: one line per story file
         rows = db.execute(
             f"SELECT file, COUNT(*) FROM sections{where} GROUP BY file ORDER BY file",
@@ -178,31 +229,35 @@ def cmd_list(parva, upaparva=None, adhyaya=None, filesub=None):
             print(f"{f}  ({n} sections)")
         _report_empty(db, conds, params)
     else:
+        kind_expr = KIND_COL if _has_kind_col(db) else "NULL"
         rows = db.execute(
-            f"SELECT file, heading, verse_range FROM sections{where} ORDER BY file, id",
+            f"SELECT file, heading, verse_range, {kind_expr} "
+            f"FROM sections{where} ORDER BY file, id",
             params,
         ).fetchall()
         cur = None
-        for f, h, vr in rows:
+        for f, h, vr, k in rows:
             if f != cur:
                 print(f"\n# {f}")
                 cur = f
-            print(f"  {h}  {vr or ''}")
+            label = f"[{k}] " if k else ""
+            print(f"  {label}{h}  {vr or ''}")
     db.close()
     return 0
 
 
-def cmd_exact(term, parva, upaparva=None, adhyaya=None, filesub=None):
+def cmd_exact(term, parva, upaparva=None, adhyaya=None, filesub=None, kind=None):
     db = db_connect()
-    conds, params = _scope(parva, upaparva, adhyaya, filesub)
-    if not _meta_ready(db, conds):
+    conds, params = _scope(parva, upaparva, adhyaya, filesub, kind)
+    if not _meta_ready(db, conds) or not _kind_ready(db, conds):
         db.close()
         return 1
     where = " WHERE text ILIKE ?" + "".join(f" AND {c}" for c in conds)
     params = [f"%{term}%", *params]
+    kind_expr = KIND_COL if _has_kind_col(db) else "NULL"
     n = db.execute(f"SELECT COUNT(*) FROM sections{where}", params).fetchone()[0]
     rows = db.execute(
-        f"SELECT file, heading, verse_range, text FROM sections{where} "
+        f"SELECT file, heading, verse_range, text, {kind_expr} FROM sections{where} "
         "ORDER BY file, id LIMIT 20",
         params,
     ).fetchall()
@@ -211,8 +266,9 @@ def cmd_exact(term, parva, upaparva=None, adhyaya=None, filesub=None):
         _report_empty(db, conds, params[1:])
         db.close()
         return 1
-    for f, h, vr, text in rows:
-        print(f"[{vr or ''}] {f} :: {h}")
+    for f, h, vr, text, k in rows:
+        ktag = f" [{k}]" if k else ""
+        print(f"[{vr or ''}]{ktag} {f} :: {h}")
         snippet = " ".join(text.split())[:180]
         print(f"  {snippet}")
     if n > len(rows):
@@ -247,20 +303,21 @@ def _rrf_topk(legs, k, wlex=WLEX):
     return sorted(fused.items(), key=lambda kv: (-kv[1], kv[0]))
 
 
-def cmd_semantic(q, k, parva, wlex, upaparva=None, adhyaya=None, filesub=None):
+def cmd_semantic(q, k, parva, wlex, upaparva=None, adhyaya=None, filesub=None, kind=None):
     db = db_connect()
-    conds, params = _scope(parva, upaparva, adhyaya, filesub)
-    if not _meta_ready(db, conds):
+    conds, params = _scope(parva, upaparva, adhyaya, filesub, kind)
+    if not _meta_ready(db, conds) or not _kind_ready(db, conds):
         db.close()
         return 1
     vec = embed_http([q])[0]
     ncut = max(k * 5, 40)
     tail = "".join(f" AND {c}" for c in conds)
-    base = ("SELECT parva, file, heading, verse_range, text "
+    kind_expr = KIND_COL if _has_kind_col(db) else "NULL"
+    base = (f"SELECT parva, file, heading, verse_range, text, {kind_expr} "
             f"FROM sections WHERE embedding IS NOT NULL{tail}")
 
     # semantic leg: SQL-side cosine cut over the same candidate space
-    cossql = ("SELECT parva, file, heading, verse_range, text, "
+    cossql = (f"SELECT parva, file, heading, verse_range, text, {kind_expr}, "
               "list_cosine_similarity(CAST(embedding AS FLOAT[]), ?) AS sim "
               f"FROM sections WHERE embedding IS NOT NULL{tail}"
               " ORDER BY sim DESC LIMIT ?")
@@ -269,13 +326,13 @@ def cmd_semantic(q, k, parva, wlex, upaparva=None, adhyaya=None, filesub=None):
 
     # hybrid fusion (sana_query parity): bge cosine leg + lexical leg
     cos_leg = [(r[1], r[2]) for r in cos_rows]
-    sim_by_key = {(r[1], r[2]): r[5] for r in cos_rows}
+    sim_by_key = {(r[1], r[2]): r[6] for r in cos_rows}
     terms = set(re.findall(r"\w+", name_aliases.fold(q)))
     lex_leg = _lexical_leg(lex_rows, terms)[:ncut]
     fused = _rrf_topk([cos_leg, lex_leg], k, wlex)
     meta = {}
     for r in cos_rows:
-        meta.setdefault((r[1], r[2]), r[:5])  # cos_rows carry the extra sim
+        meta.setdefault((r[1], r[2]), r[:6])
     for r in lex_rows:
         meta.setdefault((r[1], r[2]), r)
 
@@ -283,17 +340,76 @@ def cmd_semantic(q, k, parva, wlex, upaparva=None, adhyaya=None, filesub=None):
     print(f"query: {q}{scope}  "
           f"(hybrid: bge :8734 + lexical rrf over {len(lex_rows)} sections)\n")
     for kx, fscore in fused[:k]:
-        _pv, f, h, vr, text = meta[kx]
+        _pv, f, h, vr, text, sec_kind = meta[kx]
         sim = sim_by_key.get(kx)
         score = f"sim={sim:.3f}" if sim is not None else "lex"
         print(f"[{vr or ''}] {score} rrf={fscore:.4f}  {f}")
-        print(f"  {h}")
+        ktag = f"[{sec_kind}] " if sec_kind else ""
+        print(f"  {ktag}{h}")
         snippet = " ".join(text.split())[:240]
         print(f"  {snippet}")
         print()
     if not fused:
         _report_empty(db, conds, params)
     db.close()
+    return 0
+
+
+def parse_verse_spec(spec: str) -> tuple[int, int, int]:
+    m = re.fullmatch(r"\s*(\d{1,2})\.(\d{1,3})\.(\d{1,3})\s*", spec or "")
+    if not m:
+        raise ValueError(f"expected verse reference P.A.V, got {spec!r}")
+    return tuple(int(x) for x in m.groups())
+
+
+def query_citations(
+    parva: int,
+    adhyaya: int,
+    verse: int,
+    relation: str | None = None,
+    kind: str | None = None,
+) -> list[tuple]:
+    db = db_connect()
+    try:
+        try:
+            rows = db.execute(
+                "SELECT story_file, section_kind, parva, adhyaya, verse_start, "
+                "verse_end, relation FROM story_citations "
+                "WHERE parva = ? AND adhyaya = ? AND verse_start <= ? "
+                "AND verse_end >= ? ORDER BY story_file, relation, verse_start, verse_end",
+                [parva, adhyaya, verse, verse],
+            ).fetchall()
+        except duckdb.CatalogException:
+            print("story_citations table missing — run `katha_fresh.py --update`")
+            return []
+        out = [
+            r
+            for r in rows
+            if (relation is None or r[6] == relation)
+            and (kind is None or r[1] == kind)
+        ]
+        return out
+    finally:
+        db.close()
+
+
+def cmd_citing(spec: str, relation: str | None = None, kind: str | None = None) -> int:
+    try:
+        parva, adhyaya, verse = parse_verse_spec(spec)
+    except ValueError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 2
+    rows = query_citations(parva, adhyaya, verse, relation=relation, kind=kind)
+    if not rows:
+        print(f"no story citations for {parva}.{adhyaya}.{verse}")
+        return 0
+    files = {r[0] for r in rows}
+    print(f"{len(rows)} citation edge(s) across {len(files)} story file(s) for "
+          f"{parva}.{adhyaya}.{verse}:")
+    for file_, sec_kind, rp, ra, lo, hi, rel_ in rows:
+        rng = f"{rp}.{ra}.{lo}" if lo == hi else f"{rp}.{ra}.{lo}-{hi}"
+        label = f"{sec_kind or 'frontmatter'}/{rel_}"
+        print(f"  {file_}  [{label}]  {rng}")
     return 0
 
 
@@ -313,9 +429,17 @@ def main():
                     help="filter by the story header's adhyaya")
     ap.add_argument("--file", metavar="TEXT",
                     help="filter by a path fragment (e.g. svayamvara_1_217_41-45)")
+    ap.add_argument("--kind", choices=SECTION_KINDS,
+                    help="filter by controlled section_kind")
+    ap.add_argument("--citing", metavar="P.A.V",
+                    help="reverse lookup: stories that cite/quote a verse")
+    ap.add_argument("--relation", choices=CITATION_KINDS,
+                    help="with --citing: restrict to primary/quoted/claim")
     args = ap.parse_args()
-    scope = (args.upaparva, args.adhyaya, args.file)
+    scope = (args.upaparva, args.adhyaya, args.file, args.kind)
 
+    if args.citing:
+        sys.exit(cmd_citing(args.citing, relation=args.relation, kind=args.kind))
     if args.stats:
         sys.exit(cmd_stats())
     if args.list:

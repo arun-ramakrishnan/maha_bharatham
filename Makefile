@@ -9,6 +9,7 @@ PARVA ?= 0
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
         ingest-check preflight story-check story-qa story-citation-check \
+        okf-concepts \
         judge-check store-qa validate \
         maint maint-check snapshot db-backup
 
@@ -45,6 +46,7 @@ help:
 	@echo "  make store-qa               Store invariant checks (ingest + gloss review)"
 	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
 	@echo "  make story-check            Story-render structural gate: locked template blocks (PARVA=N renders)"
+	@echo "  make okf-concepts           Check generated OKF concept notes (APPLY=1 emits/prunes)"
 	@echo "  make story-qa               Fast validation layer: static checks + keys doc + md-lint (FULL=1 corpus)"
 	@echo "  make validate               Pre-commit gate: story-check --changed + katha-check + story-qa"
 	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
@@ -135,9 +137,14 @@ story-check:
 # validation layer (proposal validation_layer_2026_12_14): S1 schema/keys,
 # S2 static checks, S3 md-lint. FULL=1 runs the whole corpus instead of the
 # git dirty scope for static checks / uncached raw md-lint.
+okf-concepts:
+	$(PY) $(H)/validators/okf_concepts.py $(if $(APPLY),--apply,--check)
+	$(PY) $(H)/validators/okf_concepts.py --check-doc
+
 story-qa:
 	$(PY) $(H)/validators/static_checks.py $(if $(FULL),--full,)
 	$(PY) $(H)/validators/frontmatter_schema.py --check-doc
+	$(PY) $(H)/validators/okf_concepts.py --check-doc
 	$(PY) $(H)/misc/markdown_lint.py $(if $(FULL),--full,)
 
 # read-only; exits 1 on errors, 0 with warnings. CITATION_JSON=path writes a report.
@@ -158,6 +165,7 @@ store-qa:
 validate:
 	$(MAKE) story-check CHANGED=1
 	$(MAKE) katha-check
+	$(MAKE) apparatus-check
 	$(MAKE) story-qa
 	$(MAKE) story-citation-check
 	$(MAKE) judge-check
@@ -167,7 +175,11 @@ preflight:
 	$(PY) $(H)/render_extract.py --parva $(PARVA) --preflight-only
 
 apparatus-check:
-	$(PY) $(H)/apparatus_fresh.py
+	$(PY) $(H)/apparatus_fresh.py --parva 1
+	$(PY) $(H)/apparatus_fresh.py --parva 2
+	$(PY) $(H)/apparatus_fresh.py --parva 3
+	$(PY) $(H)/validators/apparatus_schema.py --check-doc
+	$(PY) $(H)/validators/apparatus_schema.py --validate-store
 
 db-backup:
 	$(PY) $(H)/backup_stores.py --keep 3 --verify
@@ -175,7 +187,7 @@ db-backup:
 snapshot:
 	$(PY) $(H)/backup_stores.py --out db-backups --keep 3 --verify
 
-maint-check: katha-check store-qa judge-check
+maint-check: katha-check store-qa judge-check apparatus-check
 	$(PY) $(H)/db_maint.py --check
 
 embed-gc:

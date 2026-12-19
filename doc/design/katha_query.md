@@ -38,6 +38,7 @@ Use cases:
   | parva | INTEGER | filename/heading parse (`[Anukramaṇikāparva]` etc.) |
   | file | VARCHAR | relative path under Parvas/ (== the story header's `sources[0].resource`) |
   | heading | VARCHAR | markdown heading text |
+  | section_kind | VARCHAR | controlled role derived from the heading (`storyline`, `translation`, `what_happens`, `word_by_word`, `imagery`, `human_moment`, `significance`, `story_analysis`, `recension`, `resonance`, `pipeline`, `other`) |
   | verse_range | VARCHAR | e.g. `1.1.261–280` parsed from first heading |
   | text | VARCHAR | full section body |
   | embedding | FLOAT[] | bge-m3 Q8_0 @ :8734 |
@@ -46,6 +47,13 @@ Use cases:
   | adhyaya | INTEGER | story header, copied onto every section row |
 
 - Skip: title-only headings, `![[]]` images, empty sections.
+- Derived table `story_citations`: `(story_file, section_kind, parva,
+  adhyaya, verse_start, verse_end, relation)` rebuilt by `katha_fresh.py`
+  from story frontmatter `citations[]` (`section_kind` NULL, relation is
+  `primary`/`quoted`/`claim`) and verse blockquotes (enclosing section kind,
+  relation `quoted`). It is a rebuildable projection, never hand-edited; see
+  `doc/okf/ontology.md`. `katha_fresh.py --check` reports `kind_drift=` and
+  `story_citations: expected=... stored=... drift=...`.
 
 ## 3. CLI
 
@@ -58,6 +66,9 @@ python3 helpers/katha_query.py --list                  # every indexed section, 
 python3 helpers/katha_query.py --stats                 # row counts, coverage, header columns
 python3 helpers/katha_query.py --parva 1 --upaparva sambhava --adhyaya 145 --file sambhava_1_145_1-20
                                                        # scope filters: valid in every mode, combinable
+python3 helpers/katha_query.py --kind story_analysis "Agni's curse"  # section_kind filter
+python3 helpers/katha_query.py --citing 2.1.20        # reverse citation lookup
+python3 helpers/katha_query.py --citing 2.1.20 --relation claim
 python3 helpers/katha_query.py --list --upaparva svayamvara   # scoped --list: one line per story file
 python3 helpers/katha_fresh.py --update                # incremental refresh (`make katha-fresh`)
 python3 helpers/katha_fresh.py --check                 # staleness check, exit 1 if stale
@@ -84,6 +95,20 @@ An index built before the headers lacks the two columns: a header filter then
 prints a hint and exits 1 rather than erroring, and `--stats` shows
 `header cols : missing`. `status`, `generated`, `verse_start` and `verse_end`
 are not indexed — `verse_range` already covers the verse bounds.
+
+`section_kind` (OKF S5) is classified from each `##` heading by
+`validators/ontology.py:classify_section_kind`. Verse headings (`p.a.v` or
+`N–M —`) classify as `translation` because there is no separate verse kind;
+`Story Analysis`, `Themes`, `The Arc`, `Characters`, `Character studies`,
+and `What Comes Next` classify as `story_analysis`; `Recension note` and
+`Pipeline note` map to `recension`/`pipeline`; headings containing
+`resonance` map to `resonance`; unknown headings are explicit `other`
+(reported in `--stats`). `--kind` filters in every mode, and an index
+predating the column prints a hint and exits 1. `--citing P.A.V` reads
+`story_citations` for reverse lookup ("which stories quote/analyse this
+verse?"); `master_query.py --citing P.A.V` delegates to the same lookup.
+`--stats` reports the section-kind distribution, `other` count, and
+`story_citations` edge counts.
 
 ## 4. Rebuild / freshness
 
