@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_68_21-39.md
   title: sisupalavadhaparva_2_68_21-39.md
+citations:
+- parva: sabha
+  adhyaya: 68
+  verse_start: 21
+  verse_end: 39
+  kind: primary
+- parva: sabha
+  adhyaya: 55
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.68.21–39 (The Karūṣa Alliance and the Hundred Forgiven Crimes; The Kings Condemn and Flee; Śiśupāla's Laugh, the Taunt About Rukmiṇī, and the Charge Like a Moth Into Fire)
 > **Chain:** [« 2.68.1–20](sisupalavadhaparva_2_68_1-20.md) · **2.68.21–39** · [2.69.1–20 »](sisupalavadhaparva_2_69_1-20.md) · thread: Sisupalavadhaparva

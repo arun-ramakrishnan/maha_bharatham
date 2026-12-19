@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_3_21-40.md
   title: mantraparva_2_3_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 3
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 1
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 6
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 62
+  verse_end: 62
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Mantraparva 2.3.21–40 (The Hall Fashioned; the Gifts Delivered; the Lotus Pool)

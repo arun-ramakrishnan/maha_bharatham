@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_113_1-20.md
   title: sambhava_1_113_1-20.md
+citations:
+- parva: adi
+  adhyaya: 113
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 112
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: adi
+  adhyaya: 113
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.113.1–20 (Rāma's Twenty-Onefold Purge; the Womb's Refusal)

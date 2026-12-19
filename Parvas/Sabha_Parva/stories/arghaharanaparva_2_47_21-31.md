@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_47_21-31.md
   title: arghaharanaparva_2_47_21-31.md
+citations:
+- parva: sabha
+  adhyaya: 47
+  verse_start: 21
+  verse_end: 31
+  kind: primary
+- parva: sabha
+  adhyaya: 11
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 45
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 16
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 6
+  verse_end: 6
+  kind: claim
 ---
 # Arghaharanaparva 2.47.21–31 (The Upward Foot Splits the Cosmic Egg; a River Streams from His Foot to the Sea; Janārdana Slaying the Dānavas Reclaims Earth, the Asuras' Sovereignty and the Three Worlds; Namuci, Śambara and Prahlāda Settled with Sons and Wives in Pātāla; Hari Shows the Great Elements and All of Time Within His Body; Gods, Dānavas and Men Dazed by His Radiance; Bali Bound in the Sacrificial Enclosure; All Dominion Given Back to Śakra; No Pride in the Doer — 'Now Hear of Viṣṇu among Men')
 

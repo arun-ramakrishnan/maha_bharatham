@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_86_21-27.md
   title: dyutaparva_2_86_21-27.md
+citations:
+- parva: sabha
+  adhyaya: 86
+  verse_start: 21
+  verse_end: 27
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Dyūtaparva 2.86.21–27 (The Ship with a Child at the Helm, and the Counsel to Win the Pārthas)

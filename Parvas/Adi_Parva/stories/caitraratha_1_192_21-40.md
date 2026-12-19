@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_192_21-40.md
   title: caitraratha_1_192_21-40.md
+citations:
+- parva: adi
+  adhyaya: 192
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 192
+  verse_start: 41
+  verse_end: 56
+  kind: claim
 ---
 
 # Caitrarathaparva 1.192.21–40 (The Rākṣasa Possesses the King; The Fatal Meal)

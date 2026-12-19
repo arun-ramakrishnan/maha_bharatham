@@ -9,10 +9,87 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_75_1-25.md
   title: dyutaparva_2_75_1-25.md
+citations:
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 25
+  kind: primary
+- parva: sabha
+  adhyaya: 22
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 83
+  verse_end: 83
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 18
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 6
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 9
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 21
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 83
+  verse_end: 83
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 44
+  verse_end: 44
+  kind: claim
 ---
 
 # Dyūtaparva 2.75.1–25 (Śakuni's Counsel and the Revelation of the Dice Plan)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_177_1-20.md
   title: sambhava_1_177_1-20.md
+citations:
+- parva: adi
+  adhyaya: 177
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.177.1–20 (The Feast of the Tribute and the Road to Baka)

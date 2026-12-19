@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_41_1-20.md
   title: arghaharanaparva_2_41_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 41
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 63
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 # Arghaharanaparva 2.41.1–20 (Yudhiṣṭhira Conciliates Śiśupāla: Such Words Are Grave Adharma and Needless Harshness; Bhīṣma Knows the Highest Dharma and Knows Kṛṣṇa in His Essence — Do Not Despise Him; Bhīṣma Refuses Appeasement: A Kṣatriya Defeated, Subdued and Spared Becomes the Victor's Pupil, and No King in This Assembly Is Unconquered by Kṛṣṇa; All Three Worlds Adore the Unfallen One; Bhīṣma's Grounds — What the Old Seers Told of Śauri, Neither Kinship Nor Favour; Among the Twice-Born Standing Is Wisdom, Among Kṣatriyas Strength, Among Vaiśyas Wealth, Among Śūdras Birth — Both Grounds Abide in Govinda; Who Else Stands Out Besides Keśava? Twelve Virtues Eternal in Acyuta)
 

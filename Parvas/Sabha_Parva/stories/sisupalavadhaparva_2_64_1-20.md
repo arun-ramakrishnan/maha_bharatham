@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_64_1-20.md
   title: sisupalavadhaparva_2_64_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 64
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 40
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 4
+  verse_end: 4
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.64.1–20 (Śiśupāla Opens the Quarrel: Hollow Threats and the Third Nature; The Cowherd's Boyish Deeds in Vraja; The Hilltop Meal, Kaṃsa's Slaying, and the Maxim on Women, Cows, and Brāhmaṇas; The Ballad Cannot Discipline Its Singer)
 > **Chain:** [« 2.63.1–15](sisupalavadhaparva_2_63_1-15.md) · **2.64.1–20** · [2.64.21–40 »](sisupalavadhaparva_2_64_21-40.md) · thread: Sisupalavadhaparva

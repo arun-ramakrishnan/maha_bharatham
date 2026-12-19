@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_92_1-20.md
   title: dyutaparva_2_92_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 92
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 25
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 87
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Dyūtaparva 2.92.1–20 (Duryodhana's Mocking Challenge and Bhīma's Rage)

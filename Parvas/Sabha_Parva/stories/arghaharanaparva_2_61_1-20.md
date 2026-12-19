@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_61_1-20.md
   title: arghaharanaparva_2_61_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 61
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 4
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 71
+  verse_end: 71
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 7
+  verse_end: 7
+  kind: claim
 ---
 # Arghaharaṇaparva 2.61.1–20 (The Gatekeepers Slain, Niśumbha and Naraka Killed, the Road to Prāgjyotiṣa Made Safe; Kings Terrified by the Twang of Śauri's Bow and the Blast of Pāñcajanya; Rukmin Terrified; the Bhoja Princess Borne Away; Śiśupāla Quelled, Vakra and Śatadhanvan Slain; Indradyumna, Kaśeruka and Śālva Killed; Mountains Split, Dyumatsena Crushed; Two Swift Apes Seized on Mahendra; Gopati and Tālaketu Slain on the Irāvatī; Two Scornful Princes Struck Down; Vārāṇasī Burned, the Pāṇḍya, Pauṇḍra, Matsya, Kaliṅga and Aṅga Kings Slain; Gāndhārī Carried Off; the Wielder of the Gāṇḍīva Vanquished in Sport; Droṇa's Son, Kṛpa, Karṇa, Bhīmasena and Suyodhana Vanquished; the Bride Chosen by Veṇudāri Crushed and the Whole Earth Conquered; Bāṇa Terrifies the Gods but Kṛṣṇa Overpowers Him and Severs His Thousand Arms)
 > **Chain:** [« 2.60.21–38](arghaharanaparva_2_60_21-38.md) · **2.61.1–20** · [2.61.21–34 »](arghaharanaparva_2_61_21-34.md) · thread: Arghaharanaparva

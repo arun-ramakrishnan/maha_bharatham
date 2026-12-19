@@ -9,10 +9,47 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_74_21-39.md
   title: dyutaparva_2_74_21-39.md
+citations:
+- parva: sabha
+  adhyaya: 74
+  verse_start: 21
+  verse_end: 39
+  kind: primary
+- parva: sabha
+  adhyaya: 65
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 4
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 19
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 93
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 94
+  verse_start: 13
+  verse_end: 13
+  kind: claim
 ---
 
 # Dyūtaparva 2.74.21–39 (Duryodhana's Confession to Śakuni: Envy, Lament, and the Fated Turn)

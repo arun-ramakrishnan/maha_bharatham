@@ -9,10 +9,52 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_90_1-20.md
   title: dyutaparva_2_90_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 90
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 73
+  verse_end: 73
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 13
+  verse_end: 13
+  kind: claim
 ---
 
 # Dyūtaparva 2.90.1–20 (Bhīma's Reproach, Arjuna's Restraint, and Vikarṇa's Appeal)

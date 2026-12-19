@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_209_1-18.md
   title: svayamvara_1_209_1-18.md
+citations:
+- parva: adi
+  adhyaya: 209
+  verse_start: 1
+  verse_end: 18
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.209.1–18 (Drupada’s feast and the Hall of Weapons)

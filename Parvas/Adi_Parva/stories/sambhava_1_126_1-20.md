@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_126_1-20.md
   title: sambhava_1_126_1-20.md
+citations:
+- parva: adi
+  adhyaya: 126
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 126
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: adi
+  adhyaya: 126
+  verse_start: 37
+  verse_end: 37
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.126.1–20 (Vidura's Bride; Janamejaya's Questions; the Four Debts)

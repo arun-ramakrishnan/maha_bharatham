@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_19_1-20.md
   title: mantraparva_2_19_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 19
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 20
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Mantraparva 2.19.1–20 (Jarāsandhaprabhāvakathanam: After Some Time the Mighty Ascetic Caṇḍakauśika Once More Journeyed to Magadha; Bṛhadratha, Overjoyed, Went Forth with Ministers, Chaplain, Queens and Son, Honored Him with Foot-Water, Guest-Offerings and Sipping Water, and Presented Son and Realm Alike; Accepting the Homage, the Gladdened Seer Spoke: All Known to Me by Divine Eye — Hear, O Lord of Kings, What Manner of Man This Son Shall Become; Beauty, Noble Spirit and Surging Vigor His; Endowed with Valor He Shall Bring All to Fulfillment, Other Kings Never Matching His Prowess; as Birds Cannot Follow Swooping Garuḍa, So Shall All in His Path Go to Destruction; Weapons Hurled even by Gods Shall Inflict No Wound, No More Than River-Torrents Harm a Mountain; He Shall Blaze Above the Crowns of All Anointed Monarchs as the Sun Eclipses Stars; Kings with Thriving Armies Shall Rush to Ruin like Moths into Fire; He Shall Absorb the Fortunes of Every Monarch as the River-Lord Draws in Rain-Swollen Floods; He Shall Uphold the Four Orders and Sustain the Rich Earth; All Rulers Shall Move at His Command's Bidding as Embodied Beings Bow to the Vital Wind; Exceeding All Worlds in Strength He Shall Behold Rudra Hara Face to Face; Speaking Thus the Sage Took Leave of Bṛhadratha; Returning to His Capital, Old Bṛhadratha Consecrated Jarāsandha, Attained Highest Peace, and Followed by His Two Wives Became a Forest Ascetic; Jarāsandha by His Own Prowess Brought Earth's Kings under His Sway; After Long Time Bṛhadratha, Having Practiced Severe Austerities, Ascended to Heaven with His Queens)

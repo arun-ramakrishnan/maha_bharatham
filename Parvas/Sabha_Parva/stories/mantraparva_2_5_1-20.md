@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_5_1-20.md
   title: mantraparva_2_5_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 5
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 83
+  verse_end: 83
+  kind: claim
+- parva: sabha
+  adhyaya: 15
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 87
+  verse_end: 87
+  kind: claim
 ---
 
 # Mantraparva 2.5.1–20 (Nārada Arrives in the Hall; Yudhiṣṭhira Rises to Greet Him)

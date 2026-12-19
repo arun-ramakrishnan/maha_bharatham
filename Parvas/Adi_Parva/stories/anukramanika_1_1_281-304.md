@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_281-304.md
   title: anukramanika_1_1_281-304.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 281
+  verse_end: 304
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 208
+  verse_end: 208
+  kind: claim
+- parva: adi
+  adhyaya: 5
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 5
+  verse_start: 31
+  verse_end: 36
+  kind: claim
+- parva: adi
+  adhyaya: 79
+  verse_start: 23
+  verse_end: 23
+  kind: claim
 ---
 
 # 1.1.281–304 — Anukramaṇikāparva: The Merits of the Chapter and the Etymology of Mahābhārata

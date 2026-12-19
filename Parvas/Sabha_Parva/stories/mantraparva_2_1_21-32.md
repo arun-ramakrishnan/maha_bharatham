@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_1_21-32.md
   title: mantraparva_2_1_21-32.md
+citations:
+- parva: sabha
+  adhyaya: 1
+  verse_start: 21
+  verse_end: 32
+  kind: primary
+- parva: sabha
+  adhyaya: 1
+  verse_start: 14
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 1
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 1
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 6
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 61
+  verse_end: 61
+  kind: claim
 ---
 
 # Mantraparva 2.1.21–32 (Kṛṣṇa Commissions the Hall; Yudhiṣṭhira Honors Maya)

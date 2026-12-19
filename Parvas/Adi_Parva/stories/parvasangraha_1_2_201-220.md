@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_201-220.md
   title: parvasangraha_1_2_201-220.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 201
+  verse_end: 220
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 221
+  verse_end: 240
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.201–220 — Sāvitrī, the Count, and the Choice of Armies

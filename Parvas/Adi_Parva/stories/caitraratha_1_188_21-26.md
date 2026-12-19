@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_188_21-26.md
   title: caitraratha_1_188_21-26.md
+citations:
+- parva: adi
+  adhyaya: 188
+  verse_start: 21
+  verse_end: 26
+  kind: primary
+- parva: adi
+  adhyaya: 189
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Caitrarathaparva 1.188.21–26 (Tapatī's Reciprocal Love and Self-Surrender)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_194_1-20.md
   title: caitraratha_1_194_1-20.md
+citations:
+- parva: adi
+  adhyaya: 194
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 194
+  verse_start: 21
+  verse_end: 30
+  kind: claim
 ---
 
 # Caitrarathaparva 1.194.1–20 (Parāśara's Birth; The Bhṛgu Massacre)

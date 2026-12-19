@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_98_1-20.md
   title: anudyutaparva_2_98_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 15
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 79
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 69
+  verse_end: 69
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 21
+  verse_end: 30
+  kind: claim
 ---
 
 # Anudyūtaparva 2.98.1–20 (Prātikāmin's Summons and the Pact of the Second Game)

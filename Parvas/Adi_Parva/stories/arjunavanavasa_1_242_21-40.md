@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_242_21-40.md
   title: arjunavanavasa_1_242_21-40.md
+citations:
+- parva: adi
+  adhyaya: 242
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 242
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.242.21–40 (Silence, Tears, and the Hand-Taking Joined to Her)

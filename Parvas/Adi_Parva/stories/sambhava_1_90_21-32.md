@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_90_21-32.md
   title: sambhava_1_90_21-32.md
+citations:
+- parva: adi
+  adhyaya: 90
+  verse_start: 21
+  verse_end: 32
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.90.21–32 (The Forest Churned; the Slaughter)

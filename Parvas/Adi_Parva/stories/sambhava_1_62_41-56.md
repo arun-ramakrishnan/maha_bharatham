@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_62_41-56.md
   title: sambhava_1_62_41-56.md
+citations:
+- parva: adi
+  adhyaya: 62
+  verse_start: 41
+  verse_end: 56
+  kind: primary
+- parva: adi
+  adhyaya: 63
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.62.41–56 (The Name Mahābhārata and the Final Blessing)

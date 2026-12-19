@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_11_1-19.md
   title: pauloma_1_11_1-19.md
+citations:
+- parva: adi
+  adhyaya: 11
+  verse_start: 1
+  verse_end: 19
+  kind: primary
+- parva: adi
+  adhyaya: 9
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 9
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: adi
+  adhyaya: 10
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 12
+  verse_start: 1
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 80
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 106
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 148
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Paulomaparva — 1.11.1–19 (The Ḍuṇḍubha's Tale: Khagama's Curse, the Prophecy, and *Ahiṃsā*)

@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_46_61-67.md
   title: arghaharanaparva_2_46_61-67.md
+citations:
+- parva: sabha
+  adhyaya: 46
+  verse_start: 61
+  verse_end: 67
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 35
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 63
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 43
+  verse_end: 43
+  kind: claim
 ---
 # Arghaharanaparva 2.46.61–67 (Blazing like a Lightning-Cloud, Swift as a Storm-Wind, against the Daitya of Proud Tiger-Like Prowess Fenced by His Throngs; at Twilight, on the Palace Threshold, the Daitya Lord Laid across His Thigh and Rent with His Claws; So Hari, Foremost of Gods, Slays the Foremost of Daityas — Vast in Power, Swollen with Pride by His Boon; Having Wrought the Welfare of Immortals and All Creatures, Hari Rejoices on Finding Dharma Re-Established on Earth; 'So Much for Narasiṃha — Now Hear Vāmana')
 

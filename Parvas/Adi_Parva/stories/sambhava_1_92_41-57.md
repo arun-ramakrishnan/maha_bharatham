@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_92_41-57.md
   title: sambhava_1_92_41-57.md
+citations:
+- parva: adi
+  adhyaya: 92
+  verse_start: 41
+  verse_end: 57
+  kind: primary
+- parva: adi
+  adhyaya: 92
+  verse_start: 34
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 93
+  verse_start: 1
+  verse_end: 5
+  kind: claim
+- parva: adi
+  adhyaya: 93
+  verse_start: 6
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.92.41–57 (Menakā's Catalogue of Terrors)

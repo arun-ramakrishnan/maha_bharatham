@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_13_41-60.md
   title: mantraparva_2_13_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 13
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 87
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 63
+  verse_end: 63
+  kind: claim
 ---
 
 # Mantraparva 2.13.41-60 — Not on One Judgment Alone: Kṛṣṇa Summoned to Indraprastha

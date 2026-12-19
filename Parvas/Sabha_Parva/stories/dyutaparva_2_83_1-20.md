@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_83_1-20.md
   title: dyutaparva_2_83_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 83
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 106
+  verse_end: 106
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 58
+  verse_end: 58
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 84
+  verse_end: 84
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 82
+  verse_end: 82
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Dyūtaparva 2.83.1–20 (Vidura's Mission and Diskudhiṣṭhira's Acceptance of the Summons)

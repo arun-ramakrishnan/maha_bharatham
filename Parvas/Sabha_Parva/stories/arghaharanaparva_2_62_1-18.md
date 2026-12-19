@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_62_1-18.md
   title: arghaharanaparva_2_62_1-18.md
+citations:
+- parva: sabha
+  adhyaya: 62
+  verse_start: 1
+  verse_end: 18
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 52
+  verse_end: 52
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 2
+  verse_end: 2
+  kind: claim
 ---
 # Arghaharaṇaparva 2.62.1–18 (Bhīṣma Falls Silent and Sahadeva Speaks: Whoever Cannot Endure the Worship of Keśava Will Be Slain; His Foot Is Planted on the Heads of All the Mighty; Flowers Fall on His Head and Bodiless Voices Cry Well Done; Nārada Declares Those Who Do Not Worship Lotus-Eyed Kṛṣṇa Dead While Living; Sahadeva Completes the Rite; Sunītha, Eyes Crimson with Rage, Declares Himself Commander and Rouses the Kings to Battle against the Vṛṣṇis and Pāṇḍavas; the Hosts, Wrathful and Pale, Resolve That Neither Yudhiṣṭhira's Consecration nor Vāsudeva's Honouring Shall Happen; Kṛṣṇa Perceives the Boundless Ocean of Kings Compacting for War)
 > **Chain:** [« 2.61.21–34](arghaharanaparva_2_61_21-34.md) · **2.62.1–18** · [2.63.1–15 »](sisupalavadhaparva_2_63_1-15.md) · thread: Arghaharanaparva

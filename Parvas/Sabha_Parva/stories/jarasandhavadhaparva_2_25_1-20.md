@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_1-20.md
   title: jarasandhavadhaparva_2_25_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 25
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.25.1-20 — Spare Him Not; the Reed Sign

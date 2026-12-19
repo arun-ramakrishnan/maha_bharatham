@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_53_1-20.md
   title: arghaharanaparva_2_53_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 53
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 9
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 23
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 58
+  verse_end: 58
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 47
+  verse_end: 47
+  kind: claim
 ---
 # Arghaharaṇaparva 2.53.1–20 (Govinda Alone in the Forest: Sidelocks, Śrīvatsa, Yellow Silk, Peacock Feather; Song, Dance, Flute; Bhāṇḍīra and the Cowherds' Chorus; The Plunge into the Pool and the Dance on the Serpent's Hoods — Kāliya Subdued; Dhenuka Slain by Baladeva; The Brothers Grazing the Kine)
 > **Chain:** [« 2.52.21–36](arghaharanaparva_2_52_21-36.md) · **2.53.1–20** · [2.53.21–34 »](arghaharanaparva_2_53_21-34.md) · thread: Arghaharanaparva

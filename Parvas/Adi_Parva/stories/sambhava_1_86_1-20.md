@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_86_1-20.md
   title: sambhava_1_86_1-20.md
+citations:
+- parva: adi
+  adhyaya: 86
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 86
+  verse_start: 22
+  verse_end: 22
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.86.1–20 (The Homeless Mendicant; the Refused Gift)

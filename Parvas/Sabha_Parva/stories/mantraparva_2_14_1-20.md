@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_14_1-20.md
   title: mantraparva_2_14_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 14
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 15
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 31
+  verse_start: 22
+  verse_end: 22
+  kind: claim
 ---
 
 # Mantraparva 2.14.1–20 (Kṛṣṇa's Analysis of Jarāsandha's Hegemony: After Jamadagni's Son Rāma, One Hundred and One Royal Houses of Aila and Ikṣvāku; Yayāti's Bhojas Wide toward All Quarters — Yet Now Jarāsandha Stands on the Heads of Kings; Śiśupāla His Commander, Vakra of Karūṣa, Haṃsa and Ḍimbika, Meghavāhana with the Wondrous Jewel, the Yavana King, Bhagadatta Bowed in Speech and Deed; Only Purujit, Father-Hearted Uncle, Stays Loyal — and Pauṇḍraka Vāsudeva, Who Calls Himself Puruṣottama and Takes Kṛṣṇa's Emblems, Gone Over to Jarāsandha)

@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_72_1-20.md
   title: sisupalavadhaparva_2_72_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 72
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 123
+  verse_end: 123
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 43
+  verse_end: 43
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 21
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 15
+  verse_end: 15
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.72.1–20 (The Rājasūya Completed and Its Guests Escorted; Vāsudeva Speaks)
 

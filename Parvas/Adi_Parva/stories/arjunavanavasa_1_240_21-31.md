@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_240_21-31.md
   title: arjunavanavasa_1_240_21-31.md
+citations:
+- parva: adi
+  adhyaya: 240
+  verse_start: 21
+  verse_end: 31
+  kind: primary
+- parva: adi
+  adhyaya: 241
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.240.21–31 (The Ascetic Guest Presented to Subhadrā)

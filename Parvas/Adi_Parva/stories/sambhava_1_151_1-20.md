@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_151_1-20.md
   title: sambhava_1_151_1-20.md
+citations:
+- parva: adi
+  adhyaya: 151
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 151
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.151.1–20 (Yudhiṣṭhira Installed; Droṇa Names His Fee)

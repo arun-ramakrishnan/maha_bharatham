@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_21-40.md
   title: arghaharanaparva_2_50_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 50
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 8
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 15
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 77
+  verse_end: 77
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 # Arghaharanaparva 2.50.21–40 (Rāvaṇa — Invulnerable to Gods, Serpents, Yakṣas, Rākṣasas and Birds, Unconquerable in Battle, Surrounded by Tens of Millions of Rākṣasas Dark as Crushed Collyrium, Puffed Up by His Boon — Slain with His Counsellors and Kin, Thorn of the Three Worlds; Vibhīṣaṇa Anointed in Laṅkā and Given Immortality; Puṣpaka Mounted, Sītā Taken, the Army Brought Home, a Kingdom of Dharma Guarded; Lavaṇa Son of Madhu Slain by Śatrughna at Rāma's Command; a Hundred Horse Sacrifices without Hindrance, No Ill Speech, No Untimely Death, No Brigand Fear, No Unrighteous Man, Prāṇa and Apāna in Even Balance; the Traditional Verse — Dark, Young, Red-Eyed, Arms to the Knees, Ten Thousand Years and Ten Hundred More; 'Rāma! Rāma! Rāma!' the People's Only Talk, the World Steeped in Rāma; Daṇḍaka Dwelt In, the Thirty Gods' Task Done; Pulastya's Scion, Enemy of Gods and Gandharvas and Nāgas, Slain; the All-Subduing Lord Ascends to Heaven)
 

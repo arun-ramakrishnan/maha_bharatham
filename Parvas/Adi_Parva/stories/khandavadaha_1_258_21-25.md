@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_258_21-25.md
   title: khandavadaha_1_258_21-25.md
+citations:
+- parva: adi
+  adhyaya: 258
+  verse_start: 21
+  verse_end: 25
+  kind: primary
+- parva: adi
+  adhyaya: 223
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: adi
+  adhyaya: 223
+  verse_start: 22
+  verse_end: 22
+  kind: claim
 ---
 
 # Khāṇḍavadāha 1.258.21–25 (Agni Honors Droṇa and Burns the Wild Cats)

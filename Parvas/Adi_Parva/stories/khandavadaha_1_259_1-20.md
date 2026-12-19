@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_259_1-20.md
   title: khandavadaha_1_259_1-20.md
+citations:
+- parva: adi
+  adhyaya: 259
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.259.1–20 (Mandapāla Anxious for His Sons; Jaritā's Tears at Finding Them)

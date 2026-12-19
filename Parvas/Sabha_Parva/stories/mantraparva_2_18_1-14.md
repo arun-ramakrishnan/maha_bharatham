@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_18_1-14.md
   title: mantraparva_2_18_1-14.md
+citations:
+- parva: sabha
+  adhyaya: 18
+  verse_start: 1
+  verse_end: 14
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Mantraparva 2.18.1-14 — Jarā Speaks: Joined by Jarā, Jarāsandha

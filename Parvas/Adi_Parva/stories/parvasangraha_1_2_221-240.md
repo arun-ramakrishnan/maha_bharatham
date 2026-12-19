@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_221-240.md
   title: parvasangraha_1_2_221-240.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 221
+  verse_end: 240
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 241
+  verse_end: 260
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.221–240 — Armies Chosen, Peace Refused

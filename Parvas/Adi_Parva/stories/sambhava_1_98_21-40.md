@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_98_21-40.md
   title: sambhava_1_98_21-40.md
+citations:
+- parva: adi
+  adhyaya: 98
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 41
+  verse_end: 60
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.98.21–40 (The Wife Defined; the Son as Self)

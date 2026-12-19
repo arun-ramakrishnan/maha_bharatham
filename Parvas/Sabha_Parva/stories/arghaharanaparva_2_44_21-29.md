@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_44_21-29.md
   title: arghaharanaparva_2_44_21-29.md
+citations:
+- parva: sabha
+  adhyaya: 44
+  verse_start: 21
+  verse_end: 29
+  kind: primary
+- parva: sabha
+  adhyaya: 44
+  verse_start: 16
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 50
+  verse_end: 50
+  kind: claim
 ---
 # Arghaharanaparva 2.44.21–29 (Tumultuous, the Battle Rages for Thousands of Reckoned Years and Neither Asura Wearies; Madhu and Kaiṭabha, Pleased with His Fighting, Ask to Be Slain on Dry Earth and to Become His Sons; Nārāyaṇa Laughs, Grips Them and Kills Them on His Thighs; Sinking, They Yield Their Marrow — the Flood Is Covered, the Earth Becomes Vasundharā, Remembered as Medinī)
 

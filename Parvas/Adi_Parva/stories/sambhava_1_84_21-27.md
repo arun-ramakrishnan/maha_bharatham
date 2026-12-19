@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_84_21-27.md
   title: sambhava_1_84_21-27.md
+citations:
+- parva: adi
+  adhyaya: 84
+  verse_start: 21
+  verse_end: 27
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.84.21–27 (Aṣṭaka Asks of the Highest Worlds; Yayāti on Pride and the Ancient Refuge)

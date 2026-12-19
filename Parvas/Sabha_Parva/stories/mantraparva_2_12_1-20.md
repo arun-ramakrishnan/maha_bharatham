@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_12_1-20.md
   title: mantraparva_2_12_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 12
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 4
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 21
+  verse_end: 39
+  kind: claim
 ---
 
 # Mantraparva 2.12.1–20 (Yudhiṣṭhira Summarizes the Five Halls and Asks Why Hariścandra Alone Dwells with Śakra, and What Pāṇḍu Said in the Pitṛ World; Hariścandra Son of Triśaṅku and Satyavatī, Emperor by One Gold Chariot over Seven Continents, Offerer of the Rājasūya with Kings Attending Brāhmaṇas and Fivefold Gifts to Suppliants)

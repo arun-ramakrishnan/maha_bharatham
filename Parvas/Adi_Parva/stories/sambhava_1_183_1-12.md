@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_183_1-12.md
   title: sambhava_1_183_1-12.md
+citations:
+- parva: adi
+  adhyaya: 183
+  verse_start: 1
+  verse_end: 12
+  kind: primary
+- parva: adi
+  adhyaya: 182
+  verse_start: 34
+  verse_end: 36
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.183.1–12 (Kuntī's Counsel and the Departure for Pañcāla)

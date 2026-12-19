@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_101_1-20.md
   title: sambhava_1_101_1-20.md
+citations:
+- parva: adi
+  adhyaya: 101
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 100
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: adi
+  adhyaya: 100
+  verse_start: 41
+  verse_end: 42
+  kind: claim
+- parva: adi
+  adhyaya: 101
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.101.1–20 (Bharata's Reign; the Sons Sent to Yama; Bhumanyu)

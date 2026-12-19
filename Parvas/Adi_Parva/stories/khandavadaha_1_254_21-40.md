@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_254_21-40.md
   title: khandavadaha_1_254_21-40.md
+citations:
+- parva: adi
+  adhyaya: 254
+  verse_start: 21
+  verse_end: 40
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.254.21–40 (Takṣaka's Wife Falls to the Fire and Aśvasena Flees)

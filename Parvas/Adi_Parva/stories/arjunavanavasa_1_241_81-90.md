@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_81-90.md
   title: arjunavanavasa_1_241_81-90.md
+citations:
+- parva: adi
+  adhyaya: 241
+  verse_start: 81
+  verse_end: 90
+  kind: primary
+- parva: adi
+  adhyaya: 242
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.241.81–90 (Duties Divided; Dance, Song, and Kṛṣṇa's Departure)

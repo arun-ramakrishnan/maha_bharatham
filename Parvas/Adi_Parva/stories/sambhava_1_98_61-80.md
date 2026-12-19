@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_98_61-80.md
   title: sambhava_1_98_61-80.md
+citations:
+- parva: adi
+  adhyaya: 98
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 98
+  verse_start: 81
+  verse_end: 82
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 83
+  verse_end: 83
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.98.61–80 (One Made Twofold; Her Birth Retold; Refuge Plea)

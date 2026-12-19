@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_81_21-22.md
   title: sambhava_1_81_21-22.md
+citations:
+- parva: adi
+  adhyaya: 81
+  verse_start: 21
+  verse_end: 22
+  kind: primary
+- parva: adi
+  adhyaya: 81
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 81
+  verse_start: 17
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 82
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 82
+  verse_start: 1
+  verse_end: 5
+  kind: claim
+- parva: adi
+  adhyaya: 82
+  verse_start: 2
+  verse_end: 13
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.81.21–22 (The Charm of Gentle Speech; Honour the Worthy)

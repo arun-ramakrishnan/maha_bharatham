@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_75_21-40.md
   title: sambhava_1_75_21-40.md
+citations:
+- parva: adi
+  adhyaya: 75
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 70
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 75
+  verse_start: 41
+  verse_end: 49
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.75.21–40 (The Proposal Debated; the Father Summoned)

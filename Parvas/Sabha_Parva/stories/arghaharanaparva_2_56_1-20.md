@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_56_1-20.md
   title: arghaharanaparva_2_56_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 56
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 48
+  verse_end: 48
+  kind: claim
 ---
 # Arghaharaṇaparva 2.56.1–20 (Having Slain Naraka, Kṛṣṇa Enters the Palace with Satyabhāmā and the World-Guardians; Inexhaustible Gems, Corals, Beryl, Sun-Stones, Crystals and Gold; Greater than Kubera's or Indra's Hoard; Vāsava's Offer of Warriors, Twenty Thousand Tuskers and Eight Hundred Thousand Steeds; the Jewels Loaded on Garuḍa; the Cloud-Like Jewel Mountain; the Captive Daughters of Gods and Gandharvas, Single-Braided and Ochre-Clad, and Nārada's Foretelling)
 > **Chain:** [« 2.55.21–42](arghaharanaparva_2_55_21-42.md) · **2.56.1–20** · [2.56.21–40 »](arghaharanaparva_2_56_21-40.md) · thread: Arghaharanaparva

@@ -9,10 +9,32 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_95_1-18.md
   title: dyutaparva_2_95_1-18.md
+citations:
+- parva: sabha
+  adhyaya: 95
+  verse_start: 1
+  verse_end: 18
+  kind: primary
+- parva: sabha
+  adhyaya: 84
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 94
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Dyūtaparva 2.95.1–18 (Dhṛtarāṣṭra's Leave and the Departure for Indraprastha)

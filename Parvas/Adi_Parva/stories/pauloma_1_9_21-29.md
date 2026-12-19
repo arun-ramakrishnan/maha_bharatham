@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_9_21-29.md
   title: pauloma_1_9_21-29.md
+citations:
+- parva: adi
+  adhyaya: 9
+  verse_start: 21
+  verse_end: 29
+  kind: primary
+- parva: adi
+  adhyaya: 8
+  verse_start: 18
+  verse_end: 19
+  kind: claim
+- parva: adi
+  adhyaya: 8
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: adi
+  adhyaya: 10
+  verse_start: 1
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 80
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 144
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 163
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: adi
+  adhyaya: 201
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 64
+  verse_end: 64
+  kind: claim
 ---
 
 # Paulomaparva — 1.9.21–29 (The Grant, the Rising, the Wedding, and the Vow)

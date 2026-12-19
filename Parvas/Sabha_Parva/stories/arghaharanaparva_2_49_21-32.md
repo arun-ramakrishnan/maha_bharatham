@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_49_21-32.md
   title: arghaharanaparva_2_49_21-32.md
+citations:
+- parva: sabha
+  adhyaya: 49
+  verse_start: 21
+  verse_end: 32
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 41
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 70
+  verse_end: 70
+  kind: claim
 ---
 # Arghaharanaparva 2.49.21–32 (Of the Deed Done in Due Season the Lore-Masters Sing: 'A Golden Altar Eighteen Measures High, Beyond Human Scale, Kaśyapa Received from Rāma Jāmadagnya'; Having Sacrificed with Rites Rich in Stipends, Rāma Battles Śālva in Saubha Another Hundred Years; From His Chariot He Overhears Young Girls Singing 'O Rāma, Enhancer of the Bhṛgus' Fame! Lay Aside Your Weapons — Saubha Is Not Yours to Destroy; He Who Bears Conch, Discus and Mace, Kṛṣṇa with Pradyumna and Sāmba, Will Destroy It'; He Goes at Once to the Forest; Bows Consigned to the Waters, Supreme Austerity; Modesty, Wisdom, Splendor, Renown, Fortune Fixed Within; Not from Lack of Power but Reverence — That Portion of Him Went Forth to Practise Austerity)
 

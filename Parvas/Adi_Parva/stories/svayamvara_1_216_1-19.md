@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_216_1-19.md
   title: svayamvara_1_216_1-19.md
+citations:
+- parva: adi
+  adhyaya: 216
+  verse_start: 1
+  verse_end: 19
+  kind: primary
+- parva: adi
+  adhyaya: 217
+  verse_start: 1
+  verse_end: 45
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.216.1–19 (Kuntī’s Blessing and Kṛṣṇa’s Gifts)

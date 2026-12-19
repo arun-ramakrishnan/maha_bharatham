@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_90_61-80.md
   title: dyutaparva_2_90_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 90
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 156
+  verse_end: 156
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 81
+  verse_end: 92
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 87
+  verse_end: 87
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 52
+  verse_end: 52
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 16
+  verse_end: 16
+  kind: claim
 ---
 
 # Dyūtaparva 2.90.61–80 (Vidura's Discourse on Dharma and the Prahlāda Legend)

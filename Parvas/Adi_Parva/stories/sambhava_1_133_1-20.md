@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_133_1-20.md
   title: sambhava_1_133_1-20.md
+citations:
+- parva: adi
+  adhyaya: 133
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 132
+  verse_start: 61
+  verse_end: 66
+  kind: claim
+- parva: adi
+  adhyaya: 133
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 133
+  verse_start: 24
+  verse_end: 27
+  kind: claim
+- parva: adi
+  adhyaya: 133
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: adi
+  adhyaya: 133
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.133.1–20 (Mādrī's Request; the Mantra Imparted; the Twins Born)

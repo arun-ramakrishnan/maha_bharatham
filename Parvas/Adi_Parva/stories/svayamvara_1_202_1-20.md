@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_202_1-20.md
   title: svayamvara_1_202_1-20.md
+citations:
+- parva: adi
+  adhyaya: 202
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.202.1–20 (Those youthful kings, decked with ornaments and earrings …)

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_93_21-29.md
   title: sambhava_1_93_21-29.md
+citations:
+- parva: adi
+  adhyaya: 93
+  verse_start: 21
+  verse_end: 29
+  kind: primary
+- parva: adi
+  adhyaya: 94
+  verse_start: 1
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 94
+  verse_start: 5
+  verse_end: 5
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.93.21–29 (The Birds Entrust Their Deposit; Śakuntalā Named)

@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_40_1-20.md
   title: digvijayaparva_2_40_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 40
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 81
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 95
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 # Digvijayaparva 2.40.1–20 (Śiśupāla's Indictment: He Rejects the Arghya to Kṛṣṇa — a Non-King Honored While Kings Sit Present; the Pāṇḍavas Are Boys and Bhīṣma Short-Sighted, Acting from Partiality; Four Excuses and Four Seniors Passed Over — Vasudeva, Drupada, Droṇa, Dvaipāyana; the Roll of the Slighted from Bhīṣma to Karṇa; No Priest, Teacher or King — the Honor Rests on Favoritism; the Kings' Tribute Was Paid from Dharma, Not Fear — and Now He Counts Them for Nothing; Insult in the Assembly, Jarāsandha's Killing, Yudhiṣṭhira's Meanness, and Kṛṣṇa Should Have Known His Due)
 

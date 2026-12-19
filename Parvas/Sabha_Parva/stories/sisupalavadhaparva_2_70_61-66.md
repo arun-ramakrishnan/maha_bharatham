@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_61-66.md
   title: sisupalavadhaparva_2_70_61-66.md
+citations:
+- parva: sabha
+  adhyaya: 70
+  verse_start: 61
+  verse_end: 66
+  kind: primary
+- parva: sabha
+  adhyaya: 1
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 57
+  verse_end: 57
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 60
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 63
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 4
+  verse_end: 4
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.70.61–66 (Prajāpatis, Brahmarṣis, Siddhas, Gandharvas, Nāgas and Cāraṇas Praise Govinda; Ṛṣis, Brāhmaṇas and Pāṇḍavas Praise Keśava; Funeral Rites for Śiśupāla and the Anointing of His Son as King of the Cedis)
 > **Chain:** [« 2.70.41–60](sisupalavadhaparva_2_70_41-60.md) · **2.70.61–66** · [2.71.1–20 »](sisupalavadhaparva_2_71_1-20.md) · thread: Sisupalavadhaparva

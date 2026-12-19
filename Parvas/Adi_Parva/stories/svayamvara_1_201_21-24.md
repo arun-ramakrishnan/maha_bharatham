@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_201_21-24.md
   title: svayamvara_1_201_21-24.md
+citations:
+- parva: adi
+  adhyaya: 201
+  verse_start: 21
+  verse_end: 24
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.201.21–24 (The Kings Assemble and the Princess Is Told to Choose the Archer)

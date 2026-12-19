@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_99_1-20.md
   title: sambhava_1_99_1-20.md
+citations:
+- parva: adi
+  adhyaya: 99
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 99
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.99.1–20 (Mustard Faults and Bilva Faults; Kali Enters the Son-Disowner)

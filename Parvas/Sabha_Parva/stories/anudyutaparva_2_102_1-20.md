@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_102_1-20.md
   title: anudyutaparva_2_102_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 102
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 143
+  verse_end: 143
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 61
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 67
+  verse_end: 67
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Anudyūtaparva 2.102.1–20 (How Did Each Depart? Vidura Reads the Gestures of Exile)

@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_7_21-31.md
   title: mantraparva_2_7_21-31.md
+citations:
+- parva: sabha
+  adhyaya: 7
+  verse_start: 21
+  verse_end: 31
+  kind: primary
+- parva: sabha
+  adhyaya: 6
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 60
+  verse_end: 60
+  kind: claim
 ---
 
 # Mantraparva 2.7.21–31 (Twenty-seven Fires and Dual Gods, Named Apsarases, Hymns to the Slayer of Bala and Vṛtra, Moon-bright Sages — Puṣkaramālinī Named and Yama's Hall Promised)

@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_81-100.md
   title: parvasangraha_1_2_81-100.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 81
+  verse_end: 100
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 72
+  verse_end: 73
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 74
+  verse_end: 75
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 75
+  verse_end: 76
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 76
+  verse_end: 77
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 78
+  verse_end: 78
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 101
+  verse_end: 120
+  kind: claim
+- parva: adi
+  adhyaya: 247
+  verse_start: 62
+  verse_end: 62
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.81–100 — Hermitage, Iron Clubs, and the Origins Retold

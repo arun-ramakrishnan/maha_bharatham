@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_21-40.md
   title: arghaharanaparva_2_51_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 51
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 29
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 26
+  verse_end: 26
+  kind: claim
 ---
 # Arghaharaṇaparva 2.51.21–40 (Kālanemi Rises — Hundred-Armed, Hundred-Faced, Hundred-Headed, a Mountain of a Hundred Peaks; The Gods Routed and the Offices of Indra, Yama, Varuṇa, Kubera Seized; A Hundred Arms Emptied on Viṣṇu's Chest — Hari Does Not Stir; The Mace Finds Garuḍa, the Discus Finds Kālanemi; The Gods Restored; Hari Goes to Brahmaloka and Sleeps, Thousand-Headed)
 > **Chain:** [« 2.51.1–20](arghaharanaparva_2_51_1-20.md) · **2.51.21–40** · [2.51.41–50 »](arghaharanaparva_2_51_41-50.md) · thread: Arghaharanaparva

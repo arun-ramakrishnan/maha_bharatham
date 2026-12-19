@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_61-80.md
   title: jarasandhavadhaparva_2_25_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 25
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: sabha
+  adhyaya: 22
+  verse_start: 43
+  verse_end: 43
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.25.61–80 (Sahadeva's Rites and Farewells: Swiftly Re-entered the City along with his Ministers, and Built a Funeral Pyre of Sandalwood, Yellow Kāleya, and Fragrant Pine †; Heaped with Sweet-Scented Black Aloe Wood, Manifold Perfumed Oils, Hundreds of Streams of Clarified Butter, and Garlands of Flowers, O Bhārata †; Strewing these Offerings all around, they Consigned the Lord of Magadha to the Flames; then Sahadeva, together with his Younger Brothers, Offered the Sacred Water-Libations for him †; Having Secured his Father's Passage to Heaven, he Came forth again to where Keśava Stood with the two Illustrious Pāṇḍavas, Bhīmasena and Arjuna †; Bowing Low with Palms Joined in Reverence, he Addressed Mādhava †; Sahadeva Said: 'Here are Abundant Jewels, along with Herds of Cattle, Goats, Sheep, Buffaloes, and More,' † 'And Elephants, Horses, and Garments of Many Kinds, O Govinda — Let all this be Given to the King of Dharma, or Disposed of as you Think Fit!' †; Vaiśampāyana Said: Having Granted Fearless Safety to that Frightened Prince, Janārdana then Consecrated Sahadeva as King; Having Anointed Jarāsandha's Son as Sovereign of Magadha right there, the Supreme Person Accepted those Priceless Jewels †; Entering into Full Alliance with Kṛṣṇa and Duly Honored by the two Pārthas, the Wise New King Rode back into the City of Bṛhadratha; Together with the two Pārthas, Kṛṣṇa Met each of those Lords of the Earth according to his Age and Station, and Bade the Kings Farewell †; As he Took Leave of all the Monarchs, he Said, 'You High-Souled Kings, Wishing the Pleasure of the King of Dharma, must Surely Attend the Rājasūya!' †; Thus Addressed by Mādhava, all those Lords of the Earth Replied, 'So be it!' and Rejoiced together in Surpassing Delight †; Taking Leave of Bhīma, Arjuna, and Hṛṣīkeśa, those Crushers of Foes Set out in High Spirits, Radiant as they Bore their Rich Treasures †; And Kṛṣṇa, Foremost of Men, Blazing with Supreme Splendor together with the two Pārthas, Gathered the Abundant Jewels and Set off on his Way; Arriving at Indraprastha together with the two Pāṇḍavas, Acyuta Met the King of Dharma and Spoke to him with Deep Delight; 'By Good Fortune, O Best of Kings, Mighty Jarāsandha has been Laid Low by Bhīma, and these Monarchs have been Liberated from their Bondage! By Good Fortune too, both Bhīmasena and Dhanañjaya have Returned Safely and Unscathed to their own City, O Bhārata!'; Thereupon Yudhiṣṭhira Worshiped Kṛṣṇa with all Due Honor, and Overflowing with Joy, Clasped Bhīmasena and Arjuna in his Arms; Knowing Jarāsandha Destroyed and Celebrating the Victory Won by his two Brothers, Ajātaśatru Rejoiced Warmly in the Company of all his Brothers)

@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_191_21-40.md
   title: caitraratha_1_191_21-40.md
+citations:
+- parva: adi
+  adhyaya: 191
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 191
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 43
+  verse_end: 45
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 46
+  verse_end: 49
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 50
+  verse_end: 59
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 61
+  verse_end: 67
+  kind: claim
 ---
 
 # Caitrarathaparva 1.191.21–40 (Nandinī's Flight and Vasiṣṭha's Forbearance)

@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_64_41-52.md
   title: sisupalavadhaparva_2_64_41-52.md
+citations:
+- parva: sabha
+  adhyaya: 64
+  verse_start: 41
+  verse_end: 52
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 1
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 66
+  verse_end: 66
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 82
+  verse_end: 82
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.64.41–52 (The Swan's Heavenly Promise and the Sea-Birds' Eggs; The Egg-Eating Swan Caught and Killed; Bhīṣma's Coming Death Foretold and the Old Gāthā)
 > **Chain:** [« 2.64.21–40](sisupalavadhaparva_2_64_21-40.md) · **2.64.41–52** · [2.65.1–21 »](sisupalavadhaparva_2_65_1-21.md) · thread: Sisupalavadhaparva

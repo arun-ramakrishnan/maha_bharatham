@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_9_21-34.md
   title: mantraparva_2_9_21-34.md
+citations:
+- parva: sabha
+  adhyaya: 9
+  verse_start: 21
+  verse_end: 34
+  kind: primary
+- parva: sabha
+  adhyaya: 6
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 9
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 1
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Mantraparva 2.9.21–34 (Rivers and Waters Embodied Wait upon Varuṇa: Four Oceans, Gaṅgā to Lauhitya, Lakes, Wells, Pools, Quarters, Earth and Mountains, Jewel Mountains and Water-essences Singing — Kubera's Hall Promised)

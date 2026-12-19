@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_61-80.md
   title: viduragamanarajyalabha_1_227_61-80.md
+citations:
+- parva: adi
+  adhyaya: 227
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 227
+  verse_start: 81
+  verse_end: 81
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.61–80 (Indraprastha Gleaming Like Bhogavatī)

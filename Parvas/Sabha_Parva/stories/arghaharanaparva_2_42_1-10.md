@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_42_1-10.md
   title: arghaharanaparva_2_42_1-10.md
+citations:
+- parva: sabha
+  adhyaya: 42
+  verse_start: 1
+  verse_end: 10
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 52
+  verse_end: 52
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 45
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 53
+  verse_end: 53
+  kind: claim
 ---
 # Arghaharanaparva 2.42.1–10 (Sahadeva's Pledge: Śiśupāla Enraged at Bhīṣma's Words; Sahadeva Declares All Was Done with Deliberation — Kṛṣṇa Alone Is Guru of All Kings; Whoever Cannot Endure It, Let Him Come Forth to Battle, Sahadeva's Foot Upon His Head; Not One of the Wise and Virtuous Answers; Śiśupāla's Naturally Red Eyes Redden Further; Bhīṣma, Perceiving His Wrath, Tells Yet Further Excellences of Kṛṣṇa — 'What Sahadeva Said Is Wholly True; Hear More from Me')
 

@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/beam-contributor
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_71_1-20.md
   title: sisupalavadhaparva_2_71_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 71
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 54
+  verse_end: 54
+  kind: claim
 ---
 
 # Śiśupālavadhaparva 2.71.1–20 (The Grand Splendor of the Rājasūya)

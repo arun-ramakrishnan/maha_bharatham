@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_61_41-58.md
   title: sambhava_1_61_41-58.md
+citations:
+- parva: adi
+  adhyaya: 61
+  verse_start: 41
+  verse_end: 58
+  kind: primary
 ---
 
 # Sambhavaparva — 1.61.41–58 (The Epitome's End: From Six Suns to Svarga)

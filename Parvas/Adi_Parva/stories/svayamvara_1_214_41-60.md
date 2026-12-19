@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_214_41-60.md
   title: svayamvara_1_214_41-60.md
+citations:
+- parva: adi
+  adhyaya: 214
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 214
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: adi
+  adhyaya: 214
+  verse_start: 61
+  verse_end: 67
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.214.41–60 (Drupada Sees the Marvel, and Vyāsa Cites the Five-Husband Precedents)

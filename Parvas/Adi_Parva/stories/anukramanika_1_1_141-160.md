@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_141-160.md
   title: anukramanika_1_1_141-160.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 141
+  verse_end: 160
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 129
+  verse_end: 130
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 161
+  verse_end: 180
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 304
+  verse_end: 304
+  kind: claim
+- parva: adi
+  adhyaya: 129
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: adi
+  adhyaya: 218
+  verse_start: 69
+  verse_end: 69
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.141–160 (The Pāṇḍavas in Hastināpura; Arjuna and Draupadī; the Rājasūya; the Seeds of the Dice Game)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_231_21-34.md
   title: viduragamanarajyalabha_1_231_21-34.md
+citations:
+- parva: adi
+  adhyaya: 231
+  verse_start: 21
+  verse_end: 34
+  kind: primary
+- parva: adi
+  adhyaya: 232
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.231.21–34 (Tilottamā Asks Her Task of the Creator)

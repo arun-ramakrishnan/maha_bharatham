@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_69_41-53.md
   title: sisupalavadhaparva_2_69_41-53.md
+citations:
+- parva: sabha
+  adhyaya: 69
+  verse_start: 41
+  verse_end: 53
+  kind: primary
+- parva: sabha
+  adhyaya: 41
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 24
+  verse_end: 24
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.69.41–53 (All Omens Arise from Keśava; The Earth Quakes and Rāhu Takes the Moon; Falling Meteors and the Midday Eclipse; The Vulture on the Cedi Banner; Beasts Cry Out as the Śārṅga-Bow Wielder Grows Wroth)
 > **Chain:** [« 2.69.21–40](sisupalavadhaparva_2_69_21-40.md) · **2.69.41–53** · [2.70.1–20 »](sisupalavadhaparva_2_70_1-20.md) · thread: Sisupalavadhaparva

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_85_21-22.md
   title: sambhava_1_85_21-22.md
+citations:
+- parva: adi
+  adhyaya: 85
+  verse_start: 21
+  verse_end: 22
+  kind: primary
+- parva: adi
+  adhyaya: 85
+  verse_start: 20
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.85.21–22 (The Measured Morsels; Good and Evil Understood)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_78_21-37.md
   title: sambhava_1_78_21-37.md
+citations:
+- parva: adi
+  adhyaya: 78
+  verse_start: 21
+  verse_end: 37
+  kind: primary
+- parva: adi
+  adhyaya: 79
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.78.21–37 (Druhyu's Riverless Land; Anu's Refusal; Pūru Takes the Old Age)

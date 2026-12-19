@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_206_21-29.md
   title: svayamvara_1_206_21-29.md
+citations:
+- parva: adi
+  adhyaya: 206
+  verse_start: 21
+  verse_end: 29
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.206.21–29 (Kṛṣṇa and Balarāma Find the Pāṇḍavas and Take Their Leave)

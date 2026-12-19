@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_238_21-40.md
   title: arjunavanavasa_1_238_21-40.md
+citations:
+- parva: adi
+  adhyaya: 238
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 238
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.238.21–40 (At Prabhāsa Kṛṣṇa Hears That Bībhatsu Is Near)

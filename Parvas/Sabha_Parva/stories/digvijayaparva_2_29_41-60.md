@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: 2026-12-16T13:14:43Z
+  model: subq-savant-1.4
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_29_41-60.md
   title: digvijayaparva_2_29_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 29
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 29
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 61
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 75
+  verse_end: 75
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 92
+  verse_end: 92
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
 ---
 
 

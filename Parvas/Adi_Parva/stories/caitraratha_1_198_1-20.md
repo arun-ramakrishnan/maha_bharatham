@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_198_1-20.md
   title: caitraratha_1_198_1-20.md
+citations:
+- parva: adi
+  adhyaya: 198
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Caitrarathaparva 1.198.1–20 (Verses 1–20)

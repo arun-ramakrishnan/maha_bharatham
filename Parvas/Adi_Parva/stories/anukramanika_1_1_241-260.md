@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_241-260.md
   title: anukramanika_1_1_241-260.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 241
+  verse_end: 260
+  kind: primary
+- parva: adi
+  adhyaya: 128
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 129
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 227
+  verse_start: 42
+  verse_end: 42
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.241–260 (The Ten Survivors and Sañjaya's Consolation)

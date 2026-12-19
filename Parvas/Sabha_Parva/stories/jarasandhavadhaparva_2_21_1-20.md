@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_21_1-20.md
   title: jarasandhavadhaparva_2_21_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 21
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 84
+  verse_end: 84
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 9
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 21
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 26
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 45
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 45
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 57
+  verse_start: 5
+  verse_end: 5
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.21.1–20 (Girivraja-praveśaḥ: Vāsudeva Describes the City — Behold, O Pārtha, How Splendidly Shines This Vast Auspicious Magadha-City, Rich in Cattle, Ever Abounding in Water, Free from Disease, Graced with Stately Mansions; Vaihāra the Vast Mountain, Vārāha, Vṛṣabha and Ṛṣigiri, O Dear Friend, with Auspicious Caityaka the Fifth; These Five Lofty-Peaked Mountains in Cool-Shaded Trees Stand Linked Shoulder to Shoulder, as though Clasping and Guarding Girivraja; Half-Veiled by Fragrant Enchanting Lodhra Groves, Dear to Lovers, their Branch-Tips Wreathed in Blossoms; Here Dīrghatamas of Supreme Sanctity Dwelt † line — Here Great-Souled Gautama of Strict Vows Begot Kakṣīvat and Other Sons upon Auśīnarī the Śūdra Maiden; Out of Affection for that Dwelling Gautama Still Favors the Magadhan Line, his Abiding Grace upon Kings; In Days of Old Mighty Aṅga-Vaṅga Monarchs Visited Gautama's Abode and Delighted There, O Arjuna; Look upon the Enchanting Pippala Lines and Fair Lodhra Groves near Gautama's Hermitage, O Pārtha; Here Abide the Foe-Scorching Serpents Arbuda and Śakravāpī, Here Stands the Noble Shrine of Svastika and Maṇināga; Magadha Ordained by Manu never Forsaken by Rain-Clouds — Kauśika and Maṇimat Bestowed their Grace upon this Land; Upon Pāṇḍara, Vipula, Vārāhaka, the Noble Caityaka Peak and Mātaṅga † — On All these Lordly Mountains Stand Siddha-Sanctuaries with Ascetic and Sage Hermitages †; Upon Vṛṣabha and Mighty Tamāla Rise Gandharva, Rākṣasa and Nāga Abodes †; By Kakṣīvat's Austerity-Power Sprang the Famed Tapodā Springs — all Holy Tīrthas of the Siddhas, and by Mere Sight of Maṇināga One Attains Auspicious Blessing †; Having Gained so Enchanting a Capital, Unassailable on Every Side † line, Jarāsandha Deems his Imperial Fortune Wholly Beyond Compare; 'Today, Confronting Him, We Shall Surely Strip Away His Pride!'; Vaiśampāyana: Having Spoken thus, All those Brothers of Boundless Luster — the Vārṣṇeya and the Two Pāṇḍavas — Pressed Onward toward the Magadhan Capital, Teeming with Joyous Citizens and Bustling with All Four Orders; They Reached Unconquerable Girivraja, Resonant with Festivals, and Shunning the City Gate Approached the Towering Mountain-Bastion; Venerated by Bārhadratha Descendants and Townsfolk Alike, They Rushed Straight toward the Fair Caityaka Sanctuary of the Magadhas)

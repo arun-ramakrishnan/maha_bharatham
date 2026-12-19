@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_250_21-21.md
   title: khandavadaha_1_250_21-21.md
+citations:
+- parva: adi
+  adhyaya: 250
+  verse_start: 21
+  verse_end: 21
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.250.21–21 (Arjuna Sets Terms with Agni: Human Valor for Divine Weapons)

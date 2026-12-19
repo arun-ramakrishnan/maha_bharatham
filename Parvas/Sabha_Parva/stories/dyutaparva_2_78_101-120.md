@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_101-120.md
   title: dyutaparva_2_78_101-120.md
+citations:
+- parva: sabha
+  adhyaya: 78
+  verse_start: 101
+  verse_end: 120
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 55
+  verse_end: 55
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 121
+  verse_end: 128
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 4
+  verse_end: 4
+  kind: claim
 ---
 
 # Dyūtaparva 2.78.101–120 (Siṃhala's Ocean Treasures, the Gandharva Steeds, and the Kṛṣṇa–Arjuna Soul-Bond)

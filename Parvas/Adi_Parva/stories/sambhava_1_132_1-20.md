@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_132_1-20.md
   title: sambhava_1_132_1-20.md
+citations:
+- parva: adi
+  adhyaya: 132
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 132
+  verse_start: 21
+  verse_end: 29
+  kind: claim
+- parva: adi
+  adhyaya: 132
+  verse_start: 30
+  verse_end: 66
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.132.1–20 (Pāṇḍu's Austerity; Arjuna Born as Phalguna)

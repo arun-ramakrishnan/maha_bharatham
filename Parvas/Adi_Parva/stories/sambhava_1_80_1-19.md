@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_80_1-19.md
   title: sambhava_1_80_1-19.md
+citations:
+- parva: adi
+  adhyaya: 80
+  verse_start: 1
+  verse_end: 19
+  kind: primary
+- parva: adi
+  adhyaya: 78
+  verse_start: 4
+  verse_end: 4
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.80.1–19 (Yayāti's Forest Life; Fall and Suspension; the Later Tale Promised)

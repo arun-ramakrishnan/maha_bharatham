@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_169_1-20.md
   title: sambhava_1_169_1-20.md
+citations:
+- parva: adi
+  adhyaya: 169
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 168
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: adi
+  adhyaya: 169
+  verse_start: 21
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 170
+  verse_start: 1
+  verse_end: 16
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.169.1–20 (Ghaṭotkaca Born; Hiḍimbā’s Departure Foretold)

@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_54_21-33.md
   title: arghaharanaparva_2_54_21-33.md
+citations:
+- parva: sabha
+  adhyaya: 54
+  verse_start: 21
+  verse_end: 33
+  kind: primary
+- parva: sabha
+  adhyaya: 27
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 30
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 54
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 54
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 28
+  verse_end: 28
+  kind: claim
 ---
 # Arghaharaṇaparva 2.54.21–33 (Golden Standards and Chariots; Elephants Just as Many; Sixteen Thousand Red Steeds and a Second Array of Young Stallions; Sunāman's Miśraka, Sixty Thousand Strong; the Battle-River of Kaṃsa's Wrath — Foam of Weapons, Flood of Horsemen, Eddies of Chariots; Who but Nārāyaṇa Could Cross It?; Standing on Indra's Chariot, Kṛṣṇa Scatters the Host as Wind Scatters Storm-Clouds; Kaṃsa Slain in the Assembly, Devakī Brought Out, Ugrasena Consecrated; Jarāsandha Vanquished on the Sarasvatī)
 > **Chain:** [« 2.54.1–20](arghaharanaparva_2_54_1-20.md) · **2.54.21–33** · [2.55.1–20 »](arghaharanaparva_2_55_1-20.md) · thread: Arghaharanaparva

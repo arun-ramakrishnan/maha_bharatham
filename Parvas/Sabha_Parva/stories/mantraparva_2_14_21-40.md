@@ -13,6 +13,77 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_14_21-40.md
   title: mantraparva_2_14_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 14
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 43
+  verse_end: 43
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 44
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 67
+  verse_end: 67
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 80
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 80
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 81
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Mantraparva 2.14.21-40 — Bhīṣmaka's Defection, the Great Exodus, Kaṃsa's Folly

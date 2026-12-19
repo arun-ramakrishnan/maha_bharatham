@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_43_1-20.md
   title: arghaharanaparva_2_43_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 43
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 41
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 20
+  verse_end: 20
+  kind: claim
 ---
 # Arghaharanaparva 2.43.1–20 (Yudhiṣṭhira Asks Bhīṣma to Tell in Full the Deeds of the Lord, with Vāsudeva Looking On, before the Kings and the Dharma-King and the King of Cedi; Listen, O King, to Things Present and Past: The Unmanifest Abiding in Manifest Form; In the Beginning Nārāyaṇa, Thousand-Headed, Thousand-Eyed, Thousand-Footed, Thousand-Armed, Thousand-Crowned; He Creates the Waters and Brahmā; When All Has Dissolved He Alone Abides — Heaven His Head, Sun and Moon His Eyes, All Things Strung on Him Like Gems on a Thread)
 

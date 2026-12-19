@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_8_21-41.md
   title: mantraparva_2_8_21-41.md
+citations:
+- parva: sabha
+  adhyaya: 8
+  verse_start: 21
+  verse_end: 41
+  kind: primary
+- parva: sabha
+  adhyaya: 6
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 9
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Mantraparva 2.8.21–41 (Hundreds of Recurrent Royal Titles, Śāntanu and Pāṇḍu, Thousands of the Śaśabindu Line, Time, Death and the Embodied Pitṛs in Yama's Spacious Hall, and Varuṇa's Hall Promised)

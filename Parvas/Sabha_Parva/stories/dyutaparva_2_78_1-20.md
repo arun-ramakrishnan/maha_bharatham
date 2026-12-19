@@ -9,10 +9,47 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_1-20.md
   title: dyutaparva_2_78_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 78
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 74
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Dyūtaparva 2.78.1–20 (Duryodhana's Catalogue of the Pāṇḍavas' Treasures: Kāmboja, Kuvinda's Conch, and Its Blast)

@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/poushya_1_3_21-40.md
   title: poushya_1_3_21-40.md
+citations:
+- parva: adi
+  adhyaya: 3
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 3
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 4
+  verse_end: 10
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 41
+  verse_end: 60
+  kind: claim
 ---
 
 # Pauṣyaparva 1.3.21–40 — The Dam, the New Name, and the Boy Who Ate Poison
@@ -184,7 +220,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.34 — Guarding the cows by day [Pauṣyaparva]
 
-> *[No Sanskrit block in the OCR slice — rendered from English.]*
+> स उपाध्यायवचनादरक्षद्ाः स चाहनि गा रक्षित्वा दिवसक्षये गुरुगृहमागम्योपाध्यायस्याग्रतः स्थित्वा नमश्चक्रे ॥ ३४ ॥
 
 **Translation:** At his preceptor's word he tended the cattle; having guarded the cows by day, at day's end he came to the guru's house, stood before his teacher and bowed.
 
@@ -318,6 +354,7 @@ KM **1.3.21** expands the opening before BORI CE **1.3.19**; the CE mapping for 
 
 ### Pipeline note
 
+*Store fix (2026-12-19): restored missing Sanskrit blockquotes at 1.3.34 from raw OCR (store-quality S1); render_resync --apply.*
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: helpers/render_extract.py (md → EN), OCR SK pages 294–302 (verse-marker drift noted), BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 294–302 (verse-marker drift noted), BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.*

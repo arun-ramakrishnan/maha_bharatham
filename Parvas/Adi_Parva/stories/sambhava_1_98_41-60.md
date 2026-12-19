@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_98_41-60.md
   title: sambhava_1_98_41-60.md
+citations:
+- parva: adi
+  adhyaya: 98
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 61
+  verse_end: 80
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.98.41–60 (Creation in Women; the Child's Embrace)

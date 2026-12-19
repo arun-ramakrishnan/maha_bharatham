@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_7_1-20.md
   title: pauloma_1_7_1-20.md
+citations:
+- parva: adi
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 7
+  verse_start: 21
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 76
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 
 # Paulomaparva — 1.7.1–20 (Agni's Defense; the Rites Fail; the Gods Appeal to Brahmā)

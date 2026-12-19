@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_253_41-52.md
   title: khandavadaha_1_253_41-52.md
+citations:
+- parva: adi
+  adhyaya: 253
+  verse_start: 41
+  verse_end: 52
+  kind: primary
+- parva: adi
+  adhyaya: 218
+  verse_start: 39
+  verse_end: 39
+  kind: claim
 ---
 
 # Khāṇḍavadāha 1.253.41–52 (The Gods Attack and a Shattered Crag Crashes into the Fire)

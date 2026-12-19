@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_24_21-39.md
   title: jarasandhavadhaparva_2_24_21-39.md
+citations:
+- parva: sabha
+  adhyaya: 24
+  verse_start: 21
+  verse_end: 39
+  kind: primary
+- parva: sabha
+  adhyaya: 22
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 77
+  verse_end: 77
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.24.21–39 (The Wrestling: Transgressing Every Ordinary Bound, they Executed the Back-Breaking Throw, Crushed the Breath to Utter Swooning with their Arms, and Wrought the 'Full-Jar' Lock †; Wielding at Will the 'Grass-Twist' Grip, the 'Full-Stratagem' Feint, and Clenched-Fist Blows, they Waged these and Manifold other Wrestling Bouts against One Another †; Then the Citizens of the City Flocked together to Behold their Duel — Brāhmaṇas, Merchants, and Kṣatriyas by the Thousands †; And Śūdras too, O Tiger among Men, along with Women and Elders on every Side, until the Whole Ground Stood Packed without a Gap by Surging Throngs of People †; Then from the Crashing of their Arms, their Locking Holds and Counter-Throws, there Arose a most Dreadful Impact, like the Collision of Thunderbolt and Mountain; Both Filled with Supreme Martial Ardour, Foremost of the Strong in Sheer Might, Watched Keenly for an Opening in the Other, each Eager for Mutual Victory; Like Two Rams Clashing with their Heads, like Two Night-Stalkers Battling with Trees, like Two Noble Steeds Kicking with Hooves, like Two Partridges Striking with Beaks! †; Driving Back the Crowd of Onlookers around the Arena, that Dread Combat Raged between those Two Mighty Heroes, O King, like the Ancient Battle of Vṛtra and Vāsava!; With Forward Hauls and Backward Tugs, with Swift Jerks and Wrenching Drags, they Pulled each other Back and Forth and Battered one another with their Knees!; Then Reviling one another with Tremendous Roars, they Pounded each other with Blows Resembling Crashing Masses of Rock!; Then Jarāsandha Struck Bhīma Full upon the Chest with his Fist, and Bhīma in turn Smote Jarāsandha upon the Breast! †; Broad-Chested, Long-Armed, both Master Wrestlers, they Clashed together with their Arms as though with Ironbound Clubs!; Commencing on the First Day of the Month of Kārtika, that Duel Raged on for Fifteen Days, Continuing Day and Night without Food and without Rest!; Reaching its Climax on the Thirteenth Day between those Two High-Souled Heroes, on the Night of the Fourteenth Day the Lord of Magadha Faltered from Exhaustion! †; Beholding that King thus Spent with Fatigue, O Sovereign, Janārdana Spoke unto Bhīma of Dread Deeds, as though Rousing him to the Truth; 'An Exhausted Foe, O Son of Kuntī, can indeed be Crushed in Battle; for Pressed Hard on every Side, he would Yield up his very Life!'; 'Therefore Today itself, O Son of Kuntī, must this Lord of Men be Pressed Hard by You; Wrestle with him on Equal Terms with your Bare Arms, O Bull of the Bharatas!'; Vaiśampāyana Speaks: Spoken to thus by Kṛṣṇa, that Pāṇḍava, Slayer of Hostile Heroes, Perceiving that Opening in Jarāsandha, Set his Mind upon Slaying him; Then, Filled with Fierce Ardour to Vanquish the Unconquered Jarāsandha, Vṛkodara — Foremost of the Strong, Delight of the Kurus — Seized hold of him!)

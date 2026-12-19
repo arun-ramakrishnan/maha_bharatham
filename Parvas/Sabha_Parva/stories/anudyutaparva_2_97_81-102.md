@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_97_81-102.md
   title: anudyutaparva_2_97_81-102.md
+citations:
+- parva: sabha
+  adhyaya: 97
+  verse_start: 81
+  verse_end: 102
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 113
+  verse_end: 113
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 221
+  verse_end: 221
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 
 # Anudyūtaparva 2.97.81–102 (The Fatal Rematch: Exile Terms, the Elders' Protest, and Gāndhārī's Warning)

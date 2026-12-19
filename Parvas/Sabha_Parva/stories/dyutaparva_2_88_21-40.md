@@ -9,10 +9,47 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_88_21-40.md
   title: dyutaparva_2_88_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 88
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 65
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 41
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 58
+  verse_end: 58
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 64
+  verse_end: 64
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Dyūtaparva 2.88.21–40 (Arjuna, Bhīma, and Draupadī Are Wagered)

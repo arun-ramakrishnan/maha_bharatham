@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_76_21-40.md
   title: dyutaparva_2_76_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 76
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 74
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 59
+  verse_end: 59
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 61
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 77
+  verse_end: 77
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 59
+  verse_end: 59
+  kind: claim
 ---
 
 # Dyūtaparva 2.76.21–40 (Duryodhana's Confession: The Base Man, the Brahmans, and the Unapproachable Fortune)

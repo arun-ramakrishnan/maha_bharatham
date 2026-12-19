@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_41-60.md
   title: sisupalavadhaparva_2_70_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 70
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 46
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 61
+  verse_end: 66
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.70.41–60 (Kṛṣṇa Bleeds Beneath Arrows; Dāruka's Plea; Hiraṇyakaśipu and Rāvaṇa Reborn; The Conch and Discus; The Radiance Enters Kṛṣṇa; Cloudless Rain and Quaking Earth; The Assembly Divides)
 > **Chain:** [« 2.70.21–40](sisupalavadhaparva_2_70_21-40.md) · **2.70.41–60** · [2.70.61–66 »](sisupalavadhaparva_2_70_61-66.md) · thread: Sisupalavadhaparva

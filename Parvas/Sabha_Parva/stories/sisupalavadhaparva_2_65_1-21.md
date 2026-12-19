@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_65_1-21.md
   title: sisupalavadhaparva_2_65_1-21.md
+citations:
+- parva: sabha
+  adhyaya: 65
+  verse_start: 1
+  verse_end: 21
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 20
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 1
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.65.1–21 (Jarāsandha's Disguised Death; Bhīma's Wrath and Bhīṣma's Restraint; Śiśupāla Unshaken)
 > **Chain:** [« 2.64.41–52](sisupalavadhaparva_2_64_41-52.md) · **2.65.1–21** · [2.66.1–25 »](sisupalavadhaparva_2_66_1-25.md) · thread: Sisupalavadhaparva

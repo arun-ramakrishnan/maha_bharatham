@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_79_21-26.md
   title: dyutaparva_2_79_21-26.md
+citations:
+- parva: sabha
+  adhyaya: 79
+  verse_start: 21
+  verse_end: 26
+  kind: primary
+- parva: sabha
+  adhyaya: 24
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 80
+  verse_start: 1
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 93
+  verse_start: 15
+  verse_end: 15
+  kind: claim
 ---
 
 # Dyūtaparva 2.79.21–26 (No King Like Yudhiṣṭhira; the Mis-Harnessed Yoke)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_230_1-20.md
   title: viduragamanarajyalabha_1_230_1-20.md
+citations:
+- parva: adi
+  adhyaya: 230
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 230
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.230.1–20 (The Two Brothers Covet the Three Worlds)

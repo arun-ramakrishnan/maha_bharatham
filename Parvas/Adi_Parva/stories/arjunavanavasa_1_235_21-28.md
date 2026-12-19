@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_235_21-28.md
   title: arjunavanavasa_1_235_21-28.md
+citations:
+- parva: adi
+  adhyaya: 235
+  verse_start: 21
+  verse_end: 28
+  kind: primary
+- parva: adi
+  adhyaya: 236
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.235.21–28 (Prabhañjana's Line; the Marriage with Citrāṅgadā)

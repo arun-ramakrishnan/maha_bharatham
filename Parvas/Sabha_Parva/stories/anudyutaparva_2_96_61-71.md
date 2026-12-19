@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_96_61-71.md
   title: anudyutaparva_2_96_61-71.md
+citations:
+- parva: sabha
+  adhyaya: 96
+  verse_start: 61
+  verse_end: 71
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 15
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 14
+  verse_end: 14
+  kind: claim
 ---
 
 # Anudyūtaparva 2.96.61–71 (Duties Lapse, the Bodiless Voice, and Rāma's Restraint)

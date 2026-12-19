@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_191_61-67.md
   title: caitraratha_1_191_61-67.md
+citations:
+- parva: adi
+  adhyaya: 191
+  verse_start: 61
+  verse_end: 67
+  kind: primary
+- parva: adi
+  adhyaya: 190
+  verse_start: 5
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 190
+  verse_start: 14
+  verse_end: 16
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 23
+  verse_end: 23
+  kind: claim
 ---
 
 # Caitrarathaparva 1.191.61–67 (Viśvāmitra's Renunciation and Attainment of Brahminhood)

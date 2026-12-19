@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_175_1-20.md
   title: sambhava_1_175_1-20.md
+citations:
+- parva: adi
+  adhyaya: 175
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.175.1–20 (Kuntī's Intervention; Bhīma Dispatched)

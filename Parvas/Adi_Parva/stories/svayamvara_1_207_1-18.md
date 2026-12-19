@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_207_1-18.md
   title: svayamvara_1_207_1-18.md
+citations:
+- parva: adi
+  adhyaya: 207
+  verse_start: 1
+  verse_end: 18
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.207.1–18 (Meanwhile, Dhṛṣṭadyumna the Pañcāla prince secretly followed behind …)

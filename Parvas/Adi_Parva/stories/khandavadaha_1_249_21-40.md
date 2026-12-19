@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_249_21-40.md
   title: khandavadaha_1_249_21-40.md
+citations:
+- parva: adi
+  adhyaya: 249
+  verse_start: 21
+  verse_end: 40
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.249.21–40 (Śvetakī's Unending Sacrifice and Agni's Failing Appetite)

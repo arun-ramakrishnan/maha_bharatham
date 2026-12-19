@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_229_1-20.md
   title: viduragamanarajyalabha_1_229_1-20.md
+citations:
+- parva: adi
+  adhyaya: 229
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 229
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.229.1–20 (Nārada Tells of Sunda and Upasunda)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_221_1-20.md
   title: viduragamanarajyalabha_1_221_1-20.md
+citations:
+- parva: adi
+  adhyaya: 221
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.221.1–20 (Karṇa rejects stratagem and demands valor)

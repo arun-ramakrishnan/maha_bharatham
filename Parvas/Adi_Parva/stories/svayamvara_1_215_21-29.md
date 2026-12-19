@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_215_21-29.md
   title: svayamvara_1_215_21-29.md
+citations:
+- parva: adi
+  adhyaya: 215
+  verse_start: 21
+  verse_end: 29
+  kind: primary
+- parva: adi
+  adhyaya: 216
+  verse_start: 1
+  verse_end: 19
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.215.21–29 (The Remaining Marriages and the Wedding Gifts)

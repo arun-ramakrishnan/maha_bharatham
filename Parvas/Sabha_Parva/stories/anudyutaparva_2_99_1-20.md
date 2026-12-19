@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_99_1-20.md
   title: anudyutaparva_2_99_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 99
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 106
+  verse_end: 106
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Anudyūtaparva 2.99.1–20 (Deerskins and Taunts: Duḥśāsana's Triumph and Bhīma's Vow)

@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_10_1-8.md
   title: pauloma_1_10_1-8.md
+citations:
+- parva: adi
+  adhyaya: 10
+  verse_start: 1
+  verse_end: 8
+  kind: primary
+- parva: adi
+  adhyaya: 9
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 9
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: adi
+  adhyaya: 11
+  verse_start: 1
+  verse_end: 19
+  kind: claim
+- parva: adi
+  adhyaya: 11
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 11
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 90
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 106
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 148
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Paulomaparva — 1.10.1–8 (Ruru and the Ḍuṇḍubha: The Vow Examined)

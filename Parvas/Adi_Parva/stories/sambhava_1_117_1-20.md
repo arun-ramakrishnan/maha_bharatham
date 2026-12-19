@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_117_1-20.md
   title: sambhava_1_117_1-20.md
+citations:
+- parva: adi
+  adhyaya: 117
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 118
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.117.1–20 (Aṇīmāṇḍavya's Curse: Dharma Born as Vidura)

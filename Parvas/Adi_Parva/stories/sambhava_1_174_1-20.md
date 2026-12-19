@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_174_1-20.md
   title: sambhava_1_174_1-20.md
+citations:
+- parva: adi
+  adhyaya: 174
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.174.1–20 (Bakāsura's Tribute)

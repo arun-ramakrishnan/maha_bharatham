@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_203_21-37.md
   title: svayamvara_1_203_21-37.md
+citations:
+- parva: adi
+  adhyaya: 203
+  verse_start: 21
+  verse_end: 37
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.203.21–37 (Whether Brāhmaṇa or Kṣatriya, Vaiśya or Śūdra)

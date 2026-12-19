@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_4_1-11.md
   title: pauloma_1_4_1-11.md
+citations:
+- parva: adi
+  adhyaya: 4
+  verse_start: 1
+  verse_end: 11
+  kind: primary
+- parva: adi
+  adhyaya: 5
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 5
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 7
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 11
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 13
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: adi
+  adhyaya: 16
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 20
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 56
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 60
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Paulomaparva — 1.4.1–11 (The Frame Opens: The Bard Offers, the Sages Defer to Śaunaka)

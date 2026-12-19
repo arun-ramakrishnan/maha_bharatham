@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_27_1-25.md
   title: digvijayaparva_2_27_1-25.md
+citations:
+- parva: sabha
+  adhyaya: 27
+  verse_start: 1
+  verse_end: 25
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 22
+  verse_end: 22
+  kind: claim
 ---
 
 # Digvijayaparva 2.27.1–25 (Arjuna's Conquest of the Quarters — Bhagadatta's Defeat: Janamejaya Asks for the Full Account, Never Wearying of His Ancestors' Deeds; Vaiśampāyana Tells First of Dhanañjaya's Triumph — the Earth Subdued at Once by the Sons of Pṛthā; Yudhiṣṭhira's Resolve and the Kings' League †; Pārtha Scatters the Kṣatriya Host Like Cotton in the Wind † and Turns North; Kuliṅga, Sālva †, Dyumatsena †, Kaṭa and Sunābha †, Śākaladvīpa and the Seven Islands; Prāgjyotiṣa: Bhagadatta Ringed by Kirātas and Cīnas, Eight Days of Battle; 'I Am Indra's Friend, No Whit Inferior to Śakra, Yet Cannot Stand Before You — Ask What You Will'; Arjuna: Let Tribute Be Offered to the King of Dharma — Not as Command but in Affection; Bhagadatta: 'As You Are Dear as Mother Kuntī's Own, So Is Yudhiṣṭhira — I Shall Do All This')

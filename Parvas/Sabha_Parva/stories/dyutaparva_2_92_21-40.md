@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_92_21-40.md
   title: dyutaparva_2_92_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 92
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 8
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 49
+  verse_end: 49
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 16
+  verse_end: 16
+  kind: claim
 ---
 
 # Dyūtaparva 2.92.21–40 (Karṇa's Counsel, the Thigh-Baring, and Vidura's Warning)

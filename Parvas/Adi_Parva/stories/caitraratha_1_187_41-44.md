@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_187_41-44.md
   title: caitraratha_1_187_41-44.md
+citations:
+- parva: adi
+  adhyaya: 187
+  verse_start: 41
+  verse_end: 44
+  kind: primary
+- parva: adi
+  adhyaya: 188
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Caitrarathaparva 1.187.41–44 (Tapatī's Silence and Vanishing)

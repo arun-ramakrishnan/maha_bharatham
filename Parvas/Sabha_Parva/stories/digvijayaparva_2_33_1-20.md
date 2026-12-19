@@ -9,10 +9,42 @@ status: draft
 generated:
   by: agent.render/v1
   at: 2026-12-16T16:34:53Z
+  model: muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_33_1-20.md
   title: digvijayaparva_2_33_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 33
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 9
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 76
+  verse_end: 82
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
 ---
 
 

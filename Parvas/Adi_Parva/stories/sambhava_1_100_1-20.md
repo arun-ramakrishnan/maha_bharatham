@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_100_1-20.md
   title: sambhava_1_100_1-20.md
+citations:
+- parva: adi
+  adhyaya: 100
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 99
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: adi
+  adhyaya: 100
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.100.1–20 (The Celestial Voice; the Name Bharata)

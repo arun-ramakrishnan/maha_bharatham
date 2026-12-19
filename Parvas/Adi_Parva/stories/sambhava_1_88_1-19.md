@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_88_1-19.md
   title: sambhava_1_88_1-19.md
+citations:
+- parva: adi
+  adhyaya: 88
+  verse_start: 1
+  verse_end: 19
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.88.1–19 (Recital of Pūru's Line Down to Bharata)

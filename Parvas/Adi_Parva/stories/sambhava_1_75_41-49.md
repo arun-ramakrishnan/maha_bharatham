@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_75_41-49.md
   title: sambhava_1_75_41-49.md
+citations:
+- parva: adi
+  adhyaya: 75
+  verse_start: 41
+  verse_end: 49
+  kind: primary
+- parva: adi
+  adhyaya: 75
+  verse_start: 24
+  verse_end: 24
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.75.41–49 (The Bestowal; the Terms for Śarmiṣṭhā; the Wedding)

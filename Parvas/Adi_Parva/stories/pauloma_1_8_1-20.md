@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_8_1-20.md
   title: pauloma_1_8_1-20.md
+citations:
+- parva: adi
+  adhyaya: 8
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 5
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 5
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 8
+  verse_start: 21
+  verse_end: 27
+  kind: claim
+- parva: adi
+  adhyaya: 95
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 66
+  verse_end: 66
+  kind: claim
+- parva: adi
+  adhyaya: 107
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: adi
+  adhyaya: 114
+  verse_start: 32
+  verse_end: 32
+  kind: claim
 ---
 
 # Paulomaparva — 1.8.1–20 (The Tale of Ruru: Pramadvarā's Betrothal and the Serpent's Bite)

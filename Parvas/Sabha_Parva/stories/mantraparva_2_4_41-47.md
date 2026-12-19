@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_4_41-47.md
   title: mantraparva_2_4_41-47.md
+citations:
+- parva: sabha
+  adhyaya: 4
+  verse_start: 41
+  verse_end: 47
+  kind: primary
+- parva: sabha
+  adhyaya: 4
+  verse_start: 33
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 37
+  verse_end: 37
+  kind: claim
 ---
 
 # Mantraparva 2.4.41–47 (Pradyumna and Sāmba Named; the Gandharva Hosts Sing)

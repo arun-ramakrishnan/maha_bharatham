@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_77_1-20.md
   title: dyutaparva_2_77_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 77
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 16
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 61
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 77
+  verse_end: 77
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 21
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 34
+  verse_end: 34
+  kind: claim
 ---
 
 # Dyūtaparva 2.77.1–20 (Janamejaya's Question; Dhṛtarāṣṭra Attempts to Forbid the Dice)

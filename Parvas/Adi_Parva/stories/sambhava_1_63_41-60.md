@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_63_41-60.md
   title: sambhava_1_63_41-60.md
+citations:
+- parva: adi
+  adhyaya: 63
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 63
+  verse_start: 61
+  verse_end: 80
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.63.41–60 (From Saṃvaraṇa to the Pāṇḍavas' Parents)

@@ -9,10 +9,42 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_86_1-20.md
   title: dyutaparva_2_86_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 86
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 76
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 21
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Dyūtaparva 2.86.1–20 (Vidura's Warning: the Jackal, the Honey, and the Root of Strife)

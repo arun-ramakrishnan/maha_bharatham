@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_191_41-60.md
   title: caitraratha_1_191_41-60.md
+citations:
+- parva: adi
+  adhyaya: 191
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 191
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 60
+  verse_end: 61
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 62
+  verse_end: 62
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 64
+  verse_end: 66
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 67
+  verse_end: 67
+  kind: claim
 ---
 
 # Caitrarathaparva 1.191.41–60 (The Cow's Vengeance; Celestial Weapons Repelled)

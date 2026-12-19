@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_116_1-19.md
   title: sambhava_1_116_1-19.md
+citations:
+- parva: adi
+  adhyaya: 116
+  verse_start: 1
+  verse_end: 19
+  kind: primary
+- parva: adi
+  adhyaya: 117
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.116.1–19 (Māṇḍavya Impaled: the Curse Explained)

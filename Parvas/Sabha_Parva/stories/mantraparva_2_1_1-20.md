@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_1_1-20.md
   title: mantraparva_2_1_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 1
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 1
+  verse_start: 21
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 57
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 95
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Mantraparva — 2.1.1–20 (Maya Spared Comes to Give Thanks; Arjuna Sends Him to Kṛṣṇa)

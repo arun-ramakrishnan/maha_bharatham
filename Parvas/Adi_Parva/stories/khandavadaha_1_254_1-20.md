@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_254_1-20.md
   title: khandavadaha_1_254_1-20.md
+citations:
+- parva: adi
+  adhyaya: 254
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.254.1–20 (Khāṇḍava's Dwellers Flee the Falling Crag as the Gods Intercede)

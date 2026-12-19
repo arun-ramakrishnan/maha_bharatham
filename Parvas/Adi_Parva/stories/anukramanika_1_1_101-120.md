@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_101-120.md
   title: anukramanika_1_1_101-120.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 101
+  verse_end: 120
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 79
+  verse_end: 83
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 129
+  verse_end: 129
+  kind: claim
+- parva: adi
+  adhyaya: 13
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.101–120 (Brahmā's Praise; the Addressingārata-Druma; the Gaṇeśa Scribe Pact)

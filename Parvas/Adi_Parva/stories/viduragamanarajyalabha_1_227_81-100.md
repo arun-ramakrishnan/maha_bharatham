@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_81-100.md
   title: viduragamanarajyalabha_1_227_81-100.md
+citations:
+- parva: adi
+  adhyaya: 227
+  verse_start: 81
+  verse_end: 100
+  kind: primary
+- parva: adi
+  adhyaya: 227
+  verse_start: 101
+  verse_end: 101
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.81–100 (A City Stocked with Every Kind of Goods)

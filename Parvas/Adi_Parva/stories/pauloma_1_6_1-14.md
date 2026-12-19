@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_6_1-14.md
   title: pauloma_1_6_1-14.md
+citations:
+- parva: adi
+  adhyaya: 6
+  verse_start: 1
+  verse_end: 14
+  kind: primary
+- parva: adi
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 67
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: adi
+  adhyaya: 214
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Paulomaparva — 1.6.1–14 (Cyavana's Birth; the Curse on Agni)

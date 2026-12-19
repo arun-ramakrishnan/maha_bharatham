@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_121-128.md
   title: dyutaparva_2_78_121-128.md
+citations:
+- parva: sabha
+  adhyaya: 78
+  verse_start: 121
+  verse_end: 128
+  kind: primary
+- parva: sabha
+  adhyaya: 4
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 96
+  verse_end: 96
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 64
+  verse_end: 64
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 79
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 79
+  verse_start: 21
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 28
+  verse_end: 28
+  kind: claim
 ---
 
 # Dyūtaparva 2.78.121–128 (The Pāṇḍavas' Dependents: Padmas of Riders, Snātakas, and Yājñasenī's Vigil)

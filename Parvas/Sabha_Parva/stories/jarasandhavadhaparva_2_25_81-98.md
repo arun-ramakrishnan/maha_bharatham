@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_81-98.md
   title: jarasandhavadhaparva_2_25_81-98.md
+citations:
+- parva: sabha
+  adhyaya: 25
+  verse_start: 81
+  verse_end: 98
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 1
+  verse_end: 13
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.25.81–98 (Yudhiṣṭhira's Hymn and the Chariot Gift †: Thrilled with Gladness, the King of Dharma Spoke to Janārdana: 'Only through your Presence, O Tiger among Men, has Bhīmasena Struck down that Mighty Magadhan Jarāsandha, Drunk with his own Power! Free of all Anxiety now, I shall Attain that Foremost of Sacrifices, the Rājasūya.' †; 'Relying on the Strength of your Intellect, O Janārdana, I am rendered Worthy of the Sacrifice; in your Wrath you have Drunk in the Glory of all the Earth, O Supreme Person.' †; 'Through Jarāsandha's Slaying Alone, Boundless Prosperity has been Won by you!' †; Vaiśampāyana Said: Having thus Spoken with him, the Son of Kuntī Presented that Supreme Chariot to the Lord †; Accepting that Chariot of Jarāsandha, Govinda † was Filled with Gladness and Rejoiced alongside Phalguna, O King, Deeply Pleased as he was Honored by the King of Dharma †; Meeting them in due Order of Seniority together with his Brothers, the Pāṇḍava Honored and Worshiped those Lords of Men and Bade them Farewell; Given Leave by Yudhiṣṭhira, those Joyful Monarchs Hastened back to their own Kingdoms in Vehicles of every Kind; Thus did Janārdana, Tiger among Men and Master of Vast Wisdom, bring about the Slaying of his Foe Jarāsandha through the Pāṇḍavas; Having Purposefully brought about Jarāsandha's Death, that Subduer of Foes took Leave of the King of Dharma, of Pṛthā, and of Kṛṣṇā, O Bhārata, and Bidding Farewell to Subhadrā, Bhīmasena, Phalguna, the Twin Brothers, and the Priest Dhaumya, he set forth toward his own City; Escorted by the Pāṇḍavas walking behind him with Yudhiṣṭhira at their Head, Brimming with Great Joy and having Won Peerless Renown, Kṛṣṇa journeyed Gladly back to the City of Dvāravatī † upon that very Foremost of Chariots — swift as Thought, Celestial, bestowed upon him by the King of Dharma — making all the Quarters resound with its Thunder; And the Pāṇḍavas, headed by Yudhiṣṭhira, O Bull of the Bharatas, reverently walked around Kṛṣṇa of Unwearied Deeds in Clockwise Homage; Then, when the Blessed Lord Kṛṣṇa, Son of Devakī, had Departed — having Won that Vast Victory and bestowed Fearlessness upon the Kings — their Renown redoubled by that Mighty Deed, O Bhārata, the Pāṇḍavas heightened Draupadī's Supreme Delight, O King; And whatever was Fitting in that Season — bound up with Righteousness, Pleasure, and Prosperity — King Yudhiṣṭhira performed according to Dharma, earning Fame as Protector of his People)

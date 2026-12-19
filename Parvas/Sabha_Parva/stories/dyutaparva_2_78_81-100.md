@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_81-100.md
   title: dyutaparva_2_78_81-100.md
+citations:
+- parva: sabha
+  adhyaya: 78
+  verse_start: 81
+  verse_end: 100
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 96
+  verse_end: 96
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 101
+  verse_end: 120
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 51
+  verse_end: 51
+  kind: claim
 ---
 
 # Dyūtaparva 2.78.81–100 (Himalayan Gifts, the Kirātas, and the Doorkeepers' Demand of a Thousand Elephants)

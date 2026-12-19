@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_84_1-21.md
   title: dyutaparva_2_84_1-21.md
+citations:
+- parva: sabha
+  adhyaya: 84
+  verse_start: 1
+  verse_end: 21
+  kind: primary
+- parva: sabha
+  adhyaya: 4
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Dyūtaparva 2.84.1–21 (The Dice Game Begins: Śakuni and Yudhiṣṭhira Debate Deceit)

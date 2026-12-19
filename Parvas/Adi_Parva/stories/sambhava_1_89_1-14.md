@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_89_1-14.md
   title: sambhava_1_89_1-14.md
+citations:
+- parva: adi
+  adhyaya: 89
+  verse_start: 1
+  verse_end: 14
+  kind: primary
+- parva: adi
+  adhyaya: 90
+  verse_start: 1
+  verse_end: 3
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.89.1–14 (Janamejaya Asks; Duṣyanta's Ideal Rule)

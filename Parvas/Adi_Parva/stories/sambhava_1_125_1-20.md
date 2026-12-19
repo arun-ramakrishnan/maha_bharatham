@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_125_1-20.md
   title: sambhava_1_125_1-20.md
+citations:
+- parva: adi
+  adhyaya: 125
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 124
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 124
+  verse_start: 27
+  verse_end: 30
+  kind: claim
+- parva: adi
+  adhyaya: 125
+  verse_start: 21
+  verse_end: 24
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.125.1–20 (Spotless Tapas; the Ascent Refused; No Doorway for the Childless)

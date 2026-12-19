@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_6_1-19.md
   title: mantraparva_2_6_1-19.md
+citations:
+- parva: sabha
+  adhyaya: 6
+  verse_start: 1
+  verse_end: 19
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 131
+  verse_end: 131
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 61
+  verse_end: 61
+  kind: claim
 ---
 
 # Mantraparva 2.6.1–19 (Yudhiṣṭhira Accepts the Counsel, Confesses the Ancient Kings Beyond Reach, and Asks After the Divine Halls)

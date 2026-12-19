@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_157_1-20.md
   title: sambhava_1_157_1-20.md
+citations:
+- parva: adi
+  adhyaya: 157
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 157
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 21
+  verse_end: 33
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 28
+  verse_end: 30
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.157.1–20 (The Departure; the Citizens Speak; the Enigma Opens)

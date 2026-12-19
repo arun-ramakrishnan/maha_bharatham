@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_11_21-40.md
   title: mantraparva_2_11_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 11
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 11
+  verse_start: 41
+  verse_end: 62
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 35
+  verse_end: 35
+  kind: claim
 ---
 
 # Mantraparva 2.11.21–40 (Sound, Touch, Form, Taste, Fragrance, Primordial Nature and Its Evolutes; Agastya to Sanatkumāra; Eightfold Āyurveda, Moon and Sun Embodied; Winds, Sacrifices, Resolve and Breath; Artha, Dharma, Kāma, Gandharvas, Lokapālas and Planets; the Four Vedas, Itihāsa, Vedāṅgas, Sevenfold Speech, Sāman, Gāthā and Reasoned Commentaries Embodied; Dramas and Poems; Moments to Seasons, the Wheels of Time and Dharma, and the Mothers Aditi to Gautamī)

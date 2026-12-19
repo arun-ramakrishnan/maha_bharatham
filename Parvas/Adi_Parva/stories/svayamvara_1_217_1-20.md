@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_217_1-20.md
   title: svayamvara_1_217_1-20.md
+citations:
+- parva: adi
+  adhyaya: 217
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 217
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.217.1–20 (The Kings Hear of the Pāṇḍavas, and Śakuni Urges War)

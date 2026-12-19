@@ -13,6 +13,77 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_37_1-20.md
   title: digvijayaparva_2_37_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 37
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 15
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 72
+  verse_end: 72
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 1
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 37
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 37
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 74
+  verse_end: 74
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 100
+  verse_end: 100
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 114
+  verse_end: 114
+  kind: claim
 ---
 # Digvijayaparva 2.37.1–20 (The Invited Kings Set Forth from Their Cities like Immortals Descending from Their Cars, Hundreds of Them Converging from Every Quarter with Priceless Jewels, Eager to Behold the Hall and the Dharma-King; Nakula Goes to Hāstinapura and Escorts Bhīṣma, Dhṛtarāṣṭra, Vidura and Duryodhana's Brothers; The Roll of the Guests — Subala, Śakuni, Karṇa, Śalya, Droṇa, Bhīṣma's Kin, Jayadratha, Drupada, Bhagadatta with the Mlecchas, Kings of the East and South, Virāṭa, Śiśupāla with His Son, and the Vṛṣṇi Heroes with Balarāma)
 

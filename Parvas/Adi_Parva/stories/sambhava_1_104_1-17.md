@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_104_1-17.md
   title: sambhava_1_104_1-17.md
+citations:
+- parva: adi
+  adhyaya: 104
+  verse_start: 1
+  verse_end: 17
+  kind: primary
+- parva: adi
+  adhyaya: 105
+  verse_start: 1
+  verse_end: 18
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.104.1–17 (Gaṅgā's Condition; the Pact Spoken)

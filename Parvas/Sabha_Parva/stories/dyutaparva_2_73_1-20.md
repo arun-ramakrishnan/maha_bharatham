@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_73_1-20.md
   title: dyutaparva_2_73_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 73
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 41
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 21
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 13
+  verse_end: 13
+  kind: claim
 ---
 
 # Dyūtaparva 2.73.1–20 (Yudhiṣṭhira's Vow Begun: Vyāsa Foretells Thirteen Years and the Dream of Śiva)

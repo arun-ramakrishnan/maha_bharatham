@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_217_41-45.md
   title: svayamvara_1_217_41-45.md
+citations:
+- parva: adi
+  adhyaya: 217
+  verse_start: 41
+  verse_end: 45
+  kind: primary
 ---
 
 # Svayaṃvarpara 1.217.41–45 (The Rampart Praised, and the Call to Make Peace)

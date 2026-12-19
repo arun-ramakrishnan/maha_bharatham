@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_39_1-20.md
   title: digvijayaparva_2_39_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 39
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 6
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 55
+  verse_end: 55
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 44
+  verse_end: 44
+  kind: claim
 ---
 # Digvijayaparva 2.39.1–20 (The Consecration Assembly: Sages and Kings Enter the Inner Precinct; Nārada Among the Royal Seers; Disputation in the Intervals of the Rite — Thin Points Made Weighty, Theses Torn Like Falcons on Meat; The Precinct Like the Starred Sky; Nārada's Delight at the King's Splendor and His Thought at the Massed Kṣatriyas; He Recalls Brahmā's Council and the Gods' Descent — Nārāyaṇa Born in Yadu's Line, the Moon Among the Vṛṣṇis, Sitting Here in Mortal Guise; the Self-Existent Will Withdraw the Host Again; Nārada Stands by in Reverence)
 

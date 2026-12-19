@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_223_21-28.md
   title: viduragamanarajyalabha_1_223_21-28.md
+citations:
+- parva: adi
+  adhyaya: 223
+  verse_start: 21
+  verse_end: 28
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.223.21–28 (Fate, ministers, and Droṇa’s warning)

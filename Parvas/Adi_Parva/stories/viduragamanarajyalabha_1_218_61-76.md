@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_61-76.md
   title: viduragamanarajyalabha_1_218_61-76.md
+citations:
+- parva: adi
+  adhyaya: 218
+  verse_start: 61
+  verse_end: 76
+  kind: primary
+- parva: adi
+  adhyaya: 218
+  verse_start: 60
+  verse_end: 60
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.61–76 (The battle ends and Yādavas come)

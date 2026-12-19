@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_41-60.md
   title: jarasandhavadhaparva_2_25_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 25
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 25
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 61
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 9
+  verse_end: 9
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.25.41-60 — The Chariot of Vasu; Sahadeva's Plea †

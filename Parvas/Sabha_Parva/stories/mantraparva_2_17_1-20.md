@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_17_1-20.md
   title: mantraparva_2_17_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 17
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 4
+  verse_end: 4
+  kind: claim
 ---
 
 # Mantraparva 2.17.1-20 — Sound Policy, Unrecognized Entry; Bṛhadratha of Girivraja

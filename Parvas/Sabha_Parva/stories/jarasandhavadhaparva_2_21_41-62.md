@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_21_41-62.md
   title: jarasandhavadhaparva_2_21_41-62.md
+citations:
+- parva: sabha
+  adhyaya: 21
+  verse_start: 41
+  verse_end: 62
+  kind: primary
+- parva: sabha
+  adhyaya: 21
+  verse_start: 39
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.21.41-62 — After Midnight: "Speak the Truth"

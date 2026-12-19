@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_7_1-20.md
   title: mantraparva_2_7_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 6
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 6
+  verse_start: 16
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 6
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 21
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Mantraparva 2.7.1–20 (Indra's Radiant Sky-borne Hall: a Hundred Yojanas Wide, Its Enthroned God-king, and the Long Roll of Seers Who Ever Wait Upon Śakra)

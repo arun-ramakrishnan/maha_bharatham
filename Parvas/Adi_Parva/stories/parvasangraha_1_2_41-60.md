@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_41-60.md
   title: parvasangraha_1_2_41-60.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 61
+  verse_end: 80
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.41–60 — The Catalogue Opens: From Pauṣya to the Embassy

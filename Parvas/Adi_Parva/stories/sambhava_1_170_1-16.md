@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_170_1-16.md
   title: sambhava_1_170_1-16.md
+citations:
+- parva: adi
+  adhyaya: 170
+  verse_start: 1
+  verse_end: 16
+  kind: primary
+- parva: adi
+  adhyaya: 171
+  verse_start: 1
+  verse_end: 66
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.170.1–16 (Journey to Ekacakrā; Vyāsa’s Counsel)

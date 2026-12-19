@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_184_1-17.md
   title: sambhava_1_184_1-17.md
+citations:
+- parva: adi
+  adhyaya: 184
+  verse_start: 1
+  verse_end: 17
+  kind: primary
+- parva: adi
+  adhyaya: 182
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: adi
+  adhyaya: 199
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 200
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.184.1–17 (Vyāsa's Counsel and Draupadī's Five-Husband Boon)

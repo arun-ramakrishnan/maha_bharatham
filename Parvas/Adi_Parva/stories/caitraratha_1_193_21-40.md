@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_193_21-40.md
   title: caitraratha_1_193_21-40.md
+citations:
+- parva: adi
+  adhyaya: 193
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 193
+  verse_start: 41
+  verse_end: 49
+  kind: claim
 ---
 
 # Caitrarathaparva 1.193.21–40 (Vasiṣṭha Frees Kalmāṣapāda; Madayantī's Conception)

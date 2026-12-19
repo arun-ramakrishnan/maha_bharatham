@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_123_1-20.md
   title: sambhava_1_123_1-20.md
+citations:
+- parva: adi
+  adhyaya: 123
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 122
+  verse_start: 41
+  verse_end: 45
+  kind: claim
+- parva: adi
+  adhyaya: 123
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.123.1–20 (Pāṇḍu's Forest Life; the Deer-Sage Struck)

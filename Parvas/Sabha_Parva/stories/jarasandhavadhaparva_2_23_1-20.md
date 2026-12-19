@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_23_1-20.md
   title: jarasandhavadhaparva_2_23_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 23
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 74
+  verse_end: 74
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 21
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.23.1-20 — Why Sworn Foes? The Eighth Child †

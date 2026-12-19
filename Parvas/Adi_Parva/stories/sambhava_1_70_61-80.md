@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_70_61-80.md
   title: sambhava_1_70_61-80.md
+citations:
+- parva: adi
+  adhyaya: 70
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 70
+  verse_start: 81
+  verse_end: 81
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.70.61–80 (The Lore Transferred; the Extraction; the Surā Curse)

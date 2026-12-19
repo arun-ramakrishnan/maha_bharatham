@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_101_1-20.md
   title: anudyutaparva_2_101_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 101
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 77
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 61
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Anudyūtaparva 2.101.1–20 (The City Climbs to Watch: Citizens' Laments for the Departing King)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_252_21-22.md
   title: khandavadaha_1_252_21-22.md
+citations:
+- parva: adi
+  adhyaya: 252
+  verse_start: 21
+  verse_end: 22
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.252.21–22 (Indra Storms the Fire and the Forest Turns Dreadful)

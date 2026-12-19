@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_5_121-132.md
   title: mantraparva_2_5_121-132.md
+citations:
+- parva: sabha
+  adhyaya: 5
+  verse_start: 121
+  verse_end: 132
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 114
+  verse_end: 114
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 115
+  verse_end: 115
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 116
+  verse_end: 116
+  kind: claim
 ---
 
 # Mantraparva 2.5.121–132 (Nārada's Questions: Bounty, Artisans, the Sciences of War, Refuge for the Helpless, the Six Calamities Cast Behind — the Audit Closes)

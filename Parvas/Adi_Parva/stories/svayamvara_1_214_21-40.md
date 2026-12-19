@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_214_21-40.md
   title: svayamvara_1_214_21-40.md
+citations:
+- parva: adi
+  adhyaya: 214
+  verse_start: 21
+  verse_end: 40
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.214.21–40 (The Former Indras Are the Pāṇḍavas, and Drupada Is Shown Their True Bodies)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_225_21-28.md
   title: viduragamanarajyalabha_1_225_21-28.md
+citations:
+- parva: adi
+  adhyaya: 225
+  verse_start: 21
+  verse_end: 28
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.225.21–28 (Vidura asks Drupada to grant leave)

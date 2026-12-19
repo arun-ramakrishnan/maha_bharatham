@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_213_1-20.md
   title: svayamvara_1_213_1-20.md
+citations:
+- parva: adi
+  adhyaya: 213
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.213.1–20 (The Curse of Maudgalya and Rudra’s Boon of Five Husbands)

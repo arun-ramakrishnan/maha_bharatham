@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_69_41-60.md
   title: sambhava_1_69_41-60.md
+citations:
+- parva: adi
+  adhyaya: 69
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 69
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 69
+  verse_start: 61
+  verse_end: 61
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.69.41–60 (Yayāti's Plea; Pūru Takes the Old Age; the Gāthā on Desire)

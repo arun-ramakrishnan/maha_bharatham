@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_206_1-20.md
   title: svayamvara_1_206_1-20.md
+citations:
+- parva: adi
+  adhyaya: 206
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.206.1–20 (Having gone to that potter’s workshop, those two …)

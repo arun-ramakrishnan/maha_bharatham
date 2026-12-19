@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_54_1-20.md
   title: arghaharanaparva_2_54_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 54
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 25
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 71
+  verse_end: 71
+  kind: claim
 ---
 # Arghaharaṇaparva 2.54.1–20 (To Sāndīpani in Avanti; the Vedas in Sixty-Four Days and Nights, Writing, Mathematics, Music, Medicine, Elephant- and Horse-Lore in Twelve Days, Archery with Its Secrets in Fifty; the Fee Demanded — the Son Taken by the Sea-Monster; the Impossible Deed Promised and Done, the Long-Dead Son Embodied Again; Who But Nārāyaṇa Could Mount Indra's Chariot?; Kaṃsa, Equal of Kārtavīrya, Before Whom Kings Trembled — Ten Million Foot-Soldiers)
 > **Chain:** [« 2.53.21–34](arghaharanaparva_2_53_21-34.md) · **2.54.1–20** · [2.54.21–33 »](arghaharanaparva_2_54_21-33.md) · thread: Arghaharanaparva

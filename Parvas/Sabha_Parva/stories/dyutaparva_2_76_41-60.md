@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_76_41-60.md
   title: dyutaparva_2_76_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 76
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 74
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 31
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 62
+  verse_end: 62
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 77
+  verse_end: 77
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 79
+  verse_start: 18
+  verse_end: 18
+  kind: claim
 ---
 
 # Dyūtaparva 2.76.41–60 (Duryodhana's Confession of Humiliation: The Pool, the Door, and the Laughing Women)

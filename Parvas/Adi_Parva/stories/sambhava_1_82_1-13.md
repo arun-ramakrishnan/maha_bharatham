@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_82_1-13.md
   title: sambhava_1_82_1-13.md
+citations:
+- parva: adi
+  adhyaya: 82
+  verse_start: 1
+  verse_end: 13
+  kind: primary
+- parva: adi
+  adhyaya: 83
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.82.1–13 (Yayāti Falls from Heaven; Aṣṭaka Welcomes Him)

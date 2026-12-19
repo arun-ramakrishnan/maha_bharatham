@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_149_1-20.md
   title: sambhava_1_149_1-20.md
+citations:
+- parva: adi
+  adhyaya: 149
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 149
+  verse_start: 21
+  verse_end: 26
+  kind: claim
+- parva: adi
+  adhyaya: 149
+  verse_start: 27
+  verse_end: 27
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.149.1–20 (Sleepless Drupada Hunts a Ritualist; the Younger Brother Refuses)

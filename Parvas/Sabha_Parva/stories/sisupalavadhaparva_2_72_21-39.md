@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_72_21-39.md
   title: sisupalavadhaparva_2_72_21-39.md
+citations:
+- parva: sabha
+  adhyaya: 72
+  verse_start: 21
+  verse_end: 39
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 20
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 16
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.72.21–39 (Kṛṣṇa's Farewell, His Counsel, and the Kaurava Remnant in the Celestial Hall)
 

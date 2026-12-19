@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_179_1-12.md
   title: sambhava_1_179_1-12.md
+citations:
+- parva: adi
+  adhyaya: 179
+  verse_start: 1
+  verse_end: 12
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.179.1–12 (The Guest Brāhmaṇa's Tale of Yājñasenī's Svayaṃvara)

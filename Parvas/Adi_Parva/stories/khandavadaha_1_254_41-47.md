@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_254_41-47.md
   title: khandavadaha_1_254_41-47.md
+citations:
+- parva: adi
+  adhyaya: 254
+  verse_start: 41
+  verse_end: 47
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.254.41–47 (Maya Recognised and Spared; Six Beings Survive the Burning)

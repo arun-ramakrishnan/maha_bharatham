@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_98_1-20.md
   title: sambhava_1_98_1-20.md
+citations:
+- parva: adi
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 32
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 98
+  verse_start: 41
+  verse_end: 60
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.98.1–20 (The Inner Witness; the Hundred-Piece Curse)

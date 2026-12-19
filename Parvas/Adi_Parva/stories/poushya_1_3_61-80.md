@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/poushya_1_3_61-80.md
   title: poushya_1_3_61-80.md
+citations:
+- parva: adi
+  adhyaya: 3
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 3
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 81
+  verse_end: 100
+  kind: claim
 ---
 
 # Pauṣyaparva 1.3.61–80 — The Aśvins Answer, and the Third Disciple

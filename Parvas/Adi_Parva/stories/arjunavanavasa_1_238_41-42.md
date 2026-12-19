@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_238_41-42.md
   title: arjunavanavasa_1_238_41-42.md
+citations:
+- parva: adi
+  adhyaya: 238
+  verse_start: 41
+  verse_end: 42
+  kind: primary
+- parva: adi
+  adhyaya: 239
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.238.41–42 (Embraces at Prabhāsa; the Queens Honour Kṛṣṇa)

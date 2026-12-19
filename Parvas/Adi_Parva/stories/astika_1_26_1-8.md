@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/astika_1_26_1-8.md
   title: astika_1_26_1-8.md
+citations:
+- parva: adi
+  adhyaya: 26
+  verse_start: 1
+  verse_end: 8
+  kind: primary
+- parva: adi
+  adhyaya: 25
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: adi
+  adhyaya: 27
+  verse_start: 1
+  verse_end: 16
+  kind: claim
 ---
 
 # 1.26.1–8 — Indra's Rain, and the Serpents' Arrival [Āstīkaparva]

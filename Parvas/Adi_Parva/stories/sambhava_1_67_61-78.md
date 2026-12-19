@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_67_61-78.md
   title: sambhava_1_67_61-78.md
+citations:
+- parva: adi
+  adhyaya: 67
+  verse_start: 61
+  verse_end: 78
+  kind: primary
+- parva: adi
+  adhyaya: 67
+  verse_start: 60
+  verse_end: 66
+  kind: claim
+- parva: adi
+  adhyaya: 68
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.67.61–78 (The Beasts' Families and the Chapter's Merit)

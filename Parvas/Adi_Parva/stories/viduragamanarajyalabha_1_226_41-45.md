@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_226_41-45.md
   title: viduragamanarajyalabha_1_226_41-45.md
+citations:
+- parva: adi
+  adhyaya: 226
+  verse_start: 41
+  verse_end: 45
+  kind: primary
+- parva: adi
+  adhyaya: 227
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.226.41–45 (Hastinapura Welcomes Pāṇḍu Returned, as it Were)

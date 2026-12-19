@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_41-60.md
   title: viduragamanarajyalabha_1_218_41-60.md
+citations:
+- parva: adi
+  adhyaya: 218
+  verse_start: 41
+  verse_end: 60
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.41–60 (Bhīma fights from foot and Arjuna breaks Karṇa)

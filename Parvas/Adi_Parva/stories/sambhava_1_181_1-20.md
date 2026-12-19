@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_181_1-20.md
   title: sambhava_1_181_1-20.md
+citations:
+- parva: adi
+  adhyaya: 181
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 180
+  verse_start: 32
+  verse_end: 32
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.181.1–20 (Drupada's Quest for a Slayer-Son: Yāja and Upayāja Found)

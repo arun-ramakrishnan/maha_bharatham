@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_161-180.md
   title: anukramanika_1_1_161-180.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 161
+  verse_end: 180
+  kind: primary
+- parva: adi
+  adhyaya: 129
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 227
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: adi
+  adhyaya: 247
+  verse_start: 62
+  verse_end: 62
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.161–180 (The Lament Begins: The Blind King's First Vow)

@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_10_1-20.md
   title: mantraparva_2_10_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 10
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 7
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 21
+  verse_end: 41
+  kind: claim
 ---
 
 # Mantraparva 2.10.1–20 (Kubera's Vaiśravaṇa Hall: a Hundred by Seventy Yojanas, Austerity-Won and Kailāsa-Crested, Sky-Borne and Gem-Rich; Enthroned with Ṛddhi, Fragrant Winds, Singing Gods; the Named Apsarasas and the Hundred-Thousand Yakṣas, with Lakṣmī, Nalakūbara, and Nārada Himself)

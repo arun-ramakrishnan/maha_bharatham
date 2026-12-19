@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_68_61-80.md
   title: sambhava_1_68_61-80.md
+citations:
+- parva: adi
+  adhyaya: 68
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 68
+  verse_start: 81
+  verse_end: 100
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.68.61–80 (The Krodhavaśa Names; Kaṃsa, Droṇa, Bhīṣma, and the Dvāpara Born)

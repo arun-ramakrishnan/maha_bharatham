@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_74_21-34.md
   title: sambhava_1_74_21-34.md
+citations:
+- parva: adi
+  adhyaya: 74
+  verse_start: 21
+  verse_end: 34
+  kind: primary
+- parva: adi
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.74.21–34 (The Terms Dictated; the Servitude Accepted)

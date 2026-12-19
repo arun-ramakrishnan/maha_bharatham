@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_121-140.md
   title: anukramanika_1_1_121-140.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 121
+  verse_end: 140
+  kind: primary
+- parva: adi
+  adhyaya: 13
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 129
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.121–140 (The Tree's Fruit; the Transmission; the Twin Trees of the Lineage)

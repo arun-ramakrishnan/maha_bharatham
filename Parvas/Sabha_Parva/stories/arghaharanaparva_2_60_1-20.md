@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_60_1-20.md
   title: arghaharanaparva_2_60_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 60
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 9
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 21
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 # Arghaharaṇaparva 2.60.1–20 (Kṛṣṇa Rejoices in Dvārakā among His Consorts; for His Grandson's Sake He Performs a Deed Impossible Even for the Gods; Bāṇa, Eldest Son of Bali, Thousand-Armed, Worships Rudra in Fierce Austerity and Wins Boons; He Rules Śoṇitapura and Terrifies the Gods, Conquering Indra; Aniruddha Comes Secretly to Uṣā, Is Discovered and Imprisoned; Nārada Brings Word to Dvārakā; Kṛṣṇa Summons Baladeva and Pradyumna, Mounts Garuḍa, and Reaches the Copper-Walled City; Its Gatekeepers Maheśvara, Guha, Bhadrakālī and Vināyaka Overcome by Force)
 > **Chain:** [« 2.59.1–18](arghaharanaparva_2_59_1-18.md) · **2.60.1–20** · [2.60.21–38 »](arghaharanaparva_2_60_21-38.md) · thread: Arghaharanaparva

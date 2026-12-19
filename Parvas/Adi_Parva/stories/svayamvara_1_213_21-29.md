@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_213_21-29.md
   title: svayamvara_1_213_21-29.md
+citations:
+- parva: adi
+  adhyaya: 213
+  verse_start: 21
+  verse_end: 29
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.213.21–29 (The Woman Argues with Rudra, Then Goes to the Gaṅgā)

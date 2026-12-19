@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_7_21-31.md
   title: pauloma_1_7_21-31.md
+citations:
+- parva: adi
+  adhyaya: 7
+  verse_start: 21
+  verse_end: 31
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 282
+  verse_end: 282
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 8
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 16
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: adi
+  adhyaya: 18
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: adi
+  adhyaya: 36
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: adi
+  adhyaya: 58
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 250
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: adi
+  adhyaya: 260
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Paulomaparva — 1.7.21–31 (Brahmā's Ruling: The Curse Refined, the Rites Restored)

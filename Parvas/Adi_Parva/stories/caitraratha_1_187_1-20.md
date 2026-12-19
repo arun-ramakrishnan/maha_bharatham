@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_187_1-20.md
   title: caitraratha_1_187_1-20.md
+citations:
+- parva: adi
+  adhyaya: 187
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 187
+  verse_start: 21
+  verse_end: 44
+  kind: claim
 ---
 
 # Caitrarathaparva 1.187.1–20 (Tapatī and Saṃvaraṇa: The Question and the Sun's Choice)

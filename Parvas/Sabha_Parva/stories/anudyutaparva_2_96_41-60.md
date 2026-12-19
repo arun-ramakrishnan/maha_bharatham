@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_96_41-60.md
   title: anudyutaparva_2_96_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 96
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 4
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 55
+  verse_end: 55
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 116
+  verse_end: 116
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 93
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 61
+  verse_end: 71
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 3
+  verse_end: 3
+  kind: claim
 ---
 
 # Anudyūtaparva 2.96.41–60 (Rāvaṇa Bound, the Ocean's Plea, and the Fall of Kārtavīrya)

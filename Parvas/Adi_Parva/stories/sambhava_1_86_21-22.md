@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_86_21-22.md
   title: sambhava_1_86_21-22.md
+citations:
+- parva: adi
+  adhyaya: 86
+  verse_start: 21
+  verse_end: 22
+  kind: primary
+- parva: adi
+  adhyaya: 87
+  verse_start: 14
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.86.21–22 (Dharma First; Vasumanas Speaks)

@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_191_1-20.md
   title: caitraratha_1_191_1-20.md
+citations:
+- parva: adi
+  adhyaya: 191
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 190
+  verse_start: 8
+  verse_end: 10
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 21
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 27
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 43
+  verse_end: 45
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 50
+  verse_end: 59
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 61
+  verse_end: 67
+  kind: claim
 ---
 
 # Caitrarathaparva 1.191.1–20 (Viśvāmitra's Royal Welcome and Nandinī)

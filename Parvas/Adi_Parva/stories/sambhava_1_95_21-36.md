@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_95_21-36.md
   title: sambhava_1_95_21-36.md
+citations:
+- parva: adi
+  adhyaya: 95
+  verse_start: 21
+  verse_end: 36
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.95.21–36 (Sarvadamana Tames All; Named for Taming)

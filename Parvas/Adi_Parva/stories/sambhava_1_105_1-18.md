@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_105_1-18.md
   title: sambhava_1_105_1-18.md
+citations:
+- parva: adi
+  adhyaya: 105
+  verse_start: 1
+  verse_end: 18
+  kind: primary
+- parva: adi
+  adhyaya: 104
+  verse_start: 1
+  verse_end: 17
+  kind: claim
+- parva: adi
+  adhyaya: 104
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 104
+  verse_start: 7
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 104
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 104
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: adi
+  adhyaya: 106
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.105.1–18 (Seven Sons Drowned; the Eighth Spared; Gaṅgā Revealed)

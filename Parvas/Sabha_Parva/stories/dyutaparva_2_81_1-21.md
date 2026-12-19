@@ -9,10 +9,47 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_81_1-21.md
   title: dyutaparva_2_81_1-21.md
+citations:
+- parva: sabha
+  adhyaya: 81
+  verse_start: 1
+  verse_end: 21
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 6
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Dyūtaparva 2.81.1–21 (Duryodhana's Defense of Kingly Policy: Discontent, Victory, and the Way of Kings)

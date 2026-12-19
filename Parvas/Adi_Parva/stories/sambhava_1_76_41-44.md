@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_76_41-44.md
   title: sambhava_1_76_41-44.md
+citations:
+- parva: adi
+  adhyaya: 76
+  verse_start: 41
+  verse_end: 44
+  kind: primary
+- parva: adi
+  adhyaya: 77
+  verse_start: 1
+  verse_end: 3
+  kind: claim
+- parva: adi
+  adhyaya: 77
+  verse_start: 4
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 77
+  verse_start: 4
+  verse_end: 11
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.76.41–44 (Yayāti Honours Śarmiṣṭhā; Her First Son Born)

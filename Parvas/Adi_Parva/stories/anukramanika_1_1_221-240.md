@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_221-240.md
   title: anukramanika_1_1_221-240.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 221
+  verse_end: 240
+  kind: primary
+- parva: adi
+  adhyaya: 128
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 227
+  verse_start: 42
+  verse_end: 42
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.221–240 (Karṇa, Droṇa, the Night, and the Curse)

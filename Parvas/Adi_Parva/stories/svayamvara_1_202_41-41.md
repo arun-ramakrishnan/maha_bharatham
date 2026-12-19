@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_202_41-41.md
   title: svayamvara_1_202_41-41.md
+citations:
+- parva: adi
+  adhyaya: 202
+  verse_start: 41
+  verse_end: 41
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.202.41–41 (Unseen: only the Yadu heroes and the Pāṇḍava circle know who stands among the kings)

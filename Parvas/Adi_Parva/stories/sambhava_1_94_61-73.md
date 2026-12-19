@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_94_61-73.md
   title: sambhava_1_94_61-73.md
+citations:
+- parva: adi
+  adhyaya: 94
+  verse_start: 61
+  verse_end: 73
+  kind: primary
+- parva: adi
+  adhyaya: 94
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: adi
+  adhyaya: 94
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: adi
+  adhyaya: 94
+  verse_start: 52
+  verse_end: 52
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.94.61–73 (Kaṇva's Blessing; the Queen Created)

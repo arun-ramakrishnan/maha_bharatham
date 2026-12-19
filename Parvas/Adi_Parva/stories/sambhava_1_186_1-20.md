@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_186_1-20.md
   title: sambhava_1_186_1-20.md
+citations:
+- parva: adi
+  adhyaya: 186
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 186
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.186.1–20 (The Gaṅgā Ford and Arjuna's Challenge to Aṅgāraparṇa)

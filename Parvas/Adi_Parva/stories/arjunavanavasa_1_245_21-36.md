@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_245_21-36.md
   title: arjunavanavasa_1_245_21-36.md
+citations:
+- parva: adi
+  adhyaya: 245
+  verse_start: 21
+  verse_end: 36
+  kind: primary
+- parva: adi
+  adhyaya: 246
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.245.21–36 (Pārtha Resolves; the Road to Indraprastha Decided)

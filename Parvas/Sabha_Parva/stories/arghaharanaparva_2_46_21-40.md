@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_46_21-40.md
   title: arghaharanaparva_2_46_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 46
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 6
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 71
+  verse_end: 71
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 43
+  verse_end: 43
+  kind: claim
 ---
 # Arghaharanaparva 2.46.21–40 (The Fruit of Austerity Must Be Reaped, but at Its End Kṛṣṇa Will Do the Slaying; the Gods Go Home Glad; Drunk on the Boon, Hiraṇyakaśipu Oppresses All Creatures, Subdues Seven Continents to the Lokāloka Range, Takes Every Pleasure in the Universe, and from Heaven Declares 'I Alone Will Be Indra, Soma, Agni, Marut, Sun, Waters, Sky, Stars, Quarters, Wrath, Desire, Varuṇa, Vasus, Aryaman, Kubera' — and Becomes Them by Force; Hell-Dwellers Seated in Heaven, Sages Outraged, Gods Made Priests of Daityas; Five Crore Years and More of Rule; the Gods Reach Brahmaloka and Beseech the Grandsire; Brahmā Confesses the Ruin Is Beyond Even Him — Nārāyaṇa)
 

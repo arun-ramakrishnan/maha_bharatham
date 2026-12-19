@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_5_61-80.md
   title: mantraparva_2_5_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 5
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 48
+  verse_end: 49
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 52
+  verse_end: 56
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 57
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 81
+  verse_end: 85
+  kind: claim
+- parva: sabha
+  adhyaya: 81
+  verse_start: 5
+  verse_end: 5
+  kind: claim
 ---
 
 # Mantraparva 2.5.61–80 (Nārada's Questions: The Campaign, the Army, the Treasury, the Officers)

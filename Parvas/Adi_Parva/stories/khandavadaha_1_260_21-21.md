@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_260_21-21.md
   title: khandavadaha_1_260_21-21.md
+citations:
+- parva: adi
+  adhyaya: 260
+  verse_start: 21
+  verse_end: 21
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.260.21–21 (Arjuna, Kṛṣṇa, and Maya Sit Down Together in the Hall)

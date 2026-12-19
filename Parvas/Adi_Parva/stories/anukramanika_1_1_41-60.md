@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_41-60.md
   title: anukramanika_1_1_41-60.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 29
+  verse_end: 31
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.41–60 (Vyāsa's Vision; the Cosmic Egg; the Wheel of Time; the Solar Lineages)

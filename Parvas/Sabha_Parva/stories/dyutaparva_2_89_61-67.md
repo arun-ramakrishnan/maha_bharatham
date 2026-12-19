@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_89_61-67.md
   title: dyutaparva_2_89_61-67.md
+citations:
+- parva: sabha
+  adhyaya: 89
+  verse_start: 61
+  verse_end: 67
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 156
+  verse_end: 156
+  kind: claim
+- parva: adi
+  adhyaya: 224
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 66
+  verse_end: 66
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 78
+  verse_end: 78
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 79
+  verse_end: 79
+  kind: claim
 ---
 
 # Dyūtaparva 2.89.61–67 (Draupadī's Answer on the Fraud and Bhīma's Wrath)

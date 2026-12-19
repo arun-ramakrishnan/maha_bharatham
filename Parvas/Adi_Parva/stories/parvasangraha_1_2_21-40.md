@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_21-40.md
   title: parvasangraha_1_2_21-40.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 240
+  verse_end: 240
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 241
+  verse_end: 241
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 381
+  verse_end: 381
+  kind: claim
+- parva: adi
+  adhyaya: 59
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 95
+  verse_start: 13
+  verse_end: 13
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.21–40 — The Completed Count and the Glory of the Tale

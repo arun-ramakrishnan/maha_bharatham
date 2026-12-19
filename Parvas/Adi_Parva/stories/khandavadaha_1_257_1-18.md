@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_257_1-18.md
   title: khandavadaha_1_257_1-18.md
+citations:
+- parva: adi
+  adhyaya: 257
+  verse_start: 1
+  verse_end: 18
+  kind: primary
+- parva: adi
+  adhyaya: 222
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 222
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 222
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Khāṇḍavadāha 1.257.1–18 (Jaritā Tells of Hawk and Mouse and the Children's Piteous Cry)

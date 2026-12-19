@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_172_1-20.md
   title: sambhava_1_172_1-20.md
+citations:
+- parva: adi
+  adhyaya: 172
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.172.1–20 (The Brāhmaṇī's Self-Offering)

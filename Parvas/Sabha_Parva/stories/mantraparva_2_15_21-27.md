@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_15_21-27.md
   title: mantraparva_2_15_21-27.md
+citations:
+- parva: sabha
+  adhyaya: 15
+  verse_start: 21
+  verse_end: 27
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 1
+  verse_end: 17
+  kind: claim
 ---
 
 # Mantraparva 2.15.21-27 — Unsated: Nearly a Hundred Kings in His Sway

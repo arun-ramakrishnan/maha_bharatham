@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_82_21-29.md
   title: dyutaparva_2_82_21-29.md
+citations:
+- parva: sabha
+  adhyaya: 82
+  verse_start: 21
+  verse_end: 29
+  kind: primary
+- parva: sabha
+  adhyaya: 82
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 16
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 62
+  verse_end: 62
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # Dyūtaparva 2.82.21–29 (The Hall Completed and Vidura Dispatched to Summon Yudhiṣṭhira)

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_96_41-60.md
   title: sambhava_1_96_41-60.md
+citations:
+- parva: adi
+  adhyaya: 96
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 96
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 61
+  verse_end: 83
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.96.41–60 (The Farewell; the Escort to Pratiṣṭhāna)

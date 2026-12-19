@@ -9,10 +9,47 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_82_1-20.md
   title: dyutaparva_2_82_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 82
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 82
+  verse_start: 21
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Dyūtaparva 2.82.1–20 (Śakuni's Vow, the Council, and the Commissioning of the Assembly Hall)

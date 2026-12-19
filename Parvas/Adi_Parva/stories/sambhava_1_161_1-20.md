@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_161_1-20.md
   title: sambhava_1_161_1-20.md
+citations:
+- parva: adi
+  adhyaya: 161
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 158
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: adi
+  adhyaya: 159
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 159
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: adi
+  adhyaya: 159
+  verse_start: 6
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 160
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: adi
+  adhyaya: 160
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 160
+  verse_start: 24
+  verse_end: 28
+  kind: claim
+- parva: adi
+  adhyaya: 161
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: adi
+  adhyaya: 161
+  verse_start: 21
+  verse_end: 28
+  kind: claim
+- parva: adi
+  adhyaya: 161
+  verse_start: 22
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 161
+  verse_start: 25
+  verse_end: 28
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.161.1–20 (The Ferryman Dispatched; the Password Repeated; the Gaṅgā Crossed)

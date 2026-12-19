@@ -9,10 +9,82 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_97_21-40.md
   title: anudyutaparva_2_97_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 112
+  verse_end: 112
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 196
+  verse_end: 196
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 221
+  verse_end: 221
+  kind: claim
+- parva: adi
+  adhyaya: 225
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 226
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 56
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 52
+  verse_end: 56
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 57
+  verse_end: 58
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 57
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 61
+  verse_end: 70
+  kind: claim
 ---
 
 # Anudyūtaparva 2.97.21–40 (Arjuna Gives the Khāṇḍava Forest to Agni and Turns Back Indra's Armies)

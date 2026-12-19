@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_201-220.md
   title: anukramanika_1_1_201-220.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 201
+  verse_end: 220
+  kind: primary
+- parva: adi
+  adhyaya: 163
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: adi
+  adhyaya: 247
+  verse_start: 62
+  verse_end: 62
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.201–220 (The War's Catalogue: Vows, Breaches, and the Grandsire)

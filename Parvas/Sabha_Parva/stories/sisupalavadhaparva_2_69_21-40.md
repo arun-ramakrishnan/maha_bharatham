@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_69_21-40.md
   title: sisupalavadhaparva_2_69_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 69
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 71
+  verse_end: 71
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 41
+  verse_end: 53
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 54
+  verse_end: 54
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.69.21–40 (Abandoning the Night-Rainbow Land; Animated Images and Weeping Stones; Bees in Temple and Treasury; Bleeding Trees, Elephants and Bulls; The Fallen Parasol; Deformed Shrines, Drought, Broken Icons, Monstrous Births and the Reversed River)
 > **Chain:** [« 2.69.1–20](sisupalavadhaparva_2_69_1-20.md) · **2.69.21–40** · [2.69.41–53 »](sisupalavadhaparva_2_69_41-53.md) · thread: Sisupalavadhaparva

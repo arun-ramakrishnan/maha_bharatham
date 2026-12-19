@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_244_21-40.md
   title: arjunavanavasa_1_244_21-40.md
+citations:
+- parva: adi
+  adhyaya: 244
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 244
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.244.21–40 (Golden Seats Arrayed in the Assembly Hall)

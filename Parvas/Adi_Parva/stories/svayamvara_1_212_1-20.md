@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_212_1-20.md
   title: svayamvara_1_212_1-20.md
+citations:
+- parva: adi
+  adhyaya: 212
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.212.1–20 (Nālāyanī and the Sage Maudgalya)

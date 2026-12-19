@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_22_41-48.md
   title: jarasandhavadhaparva_2_22_41-48.md
+citations:
+- parva: sabha
+  adhyaya: 22
+  verse_start: 41
+  verse_end: 48
+  kind: primary
+- parva: sabha
+  adhyaya: 24
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.22.41–48 (Refusing to Free the Kings out of Fear, Mindful of the Kṣatriya Vow — Gathered for the Deity's Sake without the Intervention of Another: 'Army against Arrayed Army, or One against One — or against Two, or All Three of You, Together or One by One — I Shall Fight!'; Vaiśampāyana Speaks: Having Spoken thus, King Jarāsandha, Eager to Do Battle with those Heroes of Dread Deeds, Commanded the Royal Consecration of Sahadeva; And as Combat Stood Imminent, O Bull of the Bharatas, the King Remembered his Two Great Generals, Kauśika and Citrasena — Whose Two Names, O King — Haṁsa and Ḍibhika — had Formerly been Celebrated by Men throughout the Mortal World, Honored among the People; Meanwhile, O King, the All-Pervading Śauri — that Tiger among Men — Contemplating that Foremost of Mighty Monarchs whose Valor Matched a Tiger's; Truth-Bound Acyuta, Knowing Jarāsandha of Dread Prowess upon this Earth to be the Appointed Portion of Another and Not to be Slain by the Yādavas in Battle; That Foremost of the Self-Possessed, Madhusūdana, Younger Brother of the Plough-Bearer, Did Not Wish to Slay him by His Own Hand, Honoring the Decree of Brahmā)

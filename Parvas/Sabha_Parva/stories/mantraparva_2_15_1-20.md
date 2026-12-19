@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_15_1-20.md
   title: mantraparva_2_15_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 15
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 1
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 6
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 20
+  verse_start: 9
+  verse_end: 9
+  kind: claim
 ---
 
 # Mantraparva 2.15.1–20 (Yudhiṣṭhira–Bhīma–Kṛṣṇa Dialogue: Spoken by You in Wisdom, None Besides You Unties Every Doubt; Kings in Every House Gratify Kin Yet Attain No Imperial Sway — the Emperor-Title Hard to Win; How Sing One's Own Praise? He Is Honored Who Is Praised Beside Another; Vast Earth Brimming with Treasures — Only by Going Far Does One Discern the Highest Good; Tranquility Alone Supreme, from It Welfare — by Launching a Great Enterprise Supreme Sovereignty Is Not Attained; High-Minded Men Believe One of Them Might Become Supreme; We Too, through Fear of Jarāsandha, Apprehensive at His Wicked Arrogance; I Lean on Your Arms' Might — When Even You Are Wary, I Count Myself Not Strong; Whether through You, Balarāma, Bhīma or Arjuna He Can Be Slain or Not, I Weigh Again and Again; You Are My Authority in Every Undertaking — Bhīma Replies; the Enterprise-Shunning King Crumbles Like an Anthill, the Untiring Weaker Man Vanquishes by Policy; Policy in Kṛṣṇa, Strength in Me, Victory in Dhanañjaya — Like Three Fires We Subdue the Magadhan; Kṛṣṇa Answers: the Fool Launches Ventures Unweighing the Sequel; Five Emperors by Single Virtues — Conquest, Cherishing, Austerity, Strength, Wealth; Such Sovereigns Not in Every Age; for You Who Aspire in Every Aspect, Attainment Rests on Dharma, Artha and Naya; Know Bārhadratha Jarāsandha Is That Rival — Therefore by Force Alone He Exercises Imperial Sovereignty Here)

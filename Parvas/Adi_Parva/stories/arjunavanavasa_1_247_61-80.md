@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_247_61-80.md
   title: arjunavanavasa_1_247_61-80.md
+citations:
+- parva: adi
+  adhyaya: 247
+  verse_start: 61
+  verse_end: 80
+  kind: primary
 ---
 
 # Arjunavanavāsaparva 1.247.61–80 (Abhimanyu’s Birth and the Five Draupadeyas)

@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_14_61-80.md
   title: mantraparva_2_14_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 14
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 15
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 44
+  verse_end: 44
+  kind: claim
 ---
 
 # Mantraparva 2.14.61-80 — The Roster Completed; Jarāsandha Alive, No Rājasūya

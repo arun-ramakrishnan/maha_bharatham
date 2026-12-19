@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_63_81-89.md
   title: sambhava_1_63_81-89.md
+citations:
+- parva: adi
+  adhyaya: 63
+  verse_start: 81
+  verse_end: 89
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.63.81–89 (The Thirteen Sons and the Line to Janamejaya)

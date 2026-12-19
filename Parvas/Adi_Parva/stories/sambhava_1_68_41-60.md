@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_68_41-60.md
   title: sambhava_1_68_41-60.md
+citations:
+- parva: adi
+  adhyaya: 68
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 68
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: adi
+  adhyaya: 68
+  verse_start: 61
+  verse_end: 80
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.68.41–60 (Danāyus' Sons, the Eight Kāleyas, the Krodhavaśa Host)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_253_1-20.md
   title: khandavadaha_1_253_1-20.md
+citations:
+- parva: adi
+  adhyaya: 253
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.253.1–20 (Arjuna Checks Indra's Waters as Garuḍa's Birds Mass Above)

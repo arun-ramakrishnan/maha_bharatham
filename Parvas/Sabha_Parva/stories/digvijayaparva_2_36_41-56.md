@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_36_41-56.md
   title: digvijayaparva_2_36_41-56.md
+citations:
+- parva: sabha
+  adhyaya: 36
+  verse_start: 41
+  verse_end: 56
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 38
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 3
+  verse_end: 3
+  kind: claim
 ---
 # Digvijayaparva 2.36.41–56 (The Envoys' Commission: Invite Brāhmaṇas, Lords of Earth, Vaiśyas and Honored Śūdras across All Kingdoms and Bring Them Hither; Nakula Sent to Hāstinapura for Bhīṣma, Droṇa, Dhṛtarāṣṭra, Vidura and Kṛpa; the Brāhmaṇas Consecrate Yudhiṣṭhira for the Rājasūya — Deerskin, Ruru Hide, Fresh Butter; the King Enters the Hall like Dharma Embodied amid Kinsmen, Counsellors and Kṣatriya Lords; Dwellings Built for the Sages, Brimming with Food and Raiment; Tales, Actors, the Unceasing Murmur, 'Give! Give!'; a Hundred Thousand Cows, Couches, Gold and Women Bestowed; the Sacrifice Proceeds like Śakra's in Heaven)
 

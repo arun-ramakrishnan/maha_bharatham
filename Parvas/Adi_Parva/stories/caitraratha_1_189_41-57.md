@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_189_41-57.md
   title: caitraratha_1_189_41-57.md
+citations:
+- parva: adi
+  adhyaya: 189
+  verse_start: 41
+  verse_end: 57
+  kind: primary
+- parva: adi
+  adhyaya: 190
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 190
+  verse_start: 2
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 190
+  verse_start: 5
+  verse_end: 10
+  kind: claim
+- parva: adi
+  adhyaya: 190
+  verse_start: 14
+  verse_end: 16
+  kind: claim
 ---
 
 # Caitrarathaparva 1.189.41–57 (Twelve Years of Drought and Return)

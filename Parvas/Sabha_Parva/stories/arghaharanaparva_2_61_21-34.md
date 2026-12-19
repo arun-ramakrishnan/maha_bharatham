@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_61_21-34.md
   title: arghaharanaparva_2_61_21-34.md
+citations:
+- parva: sabha
+  adhyaya: 61
+  verse_start: 21
+  verse_end: 34
+  kind: primary
+- parva: sabha
+  adhyaya: 11
+  verse_start: 53
+  verse_end: 53
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 15
+  verse_end: 15
+  kind: claim
 ---
 # Arghaharaṇaparva 2.61.21–34 (Madhusūdana Crushes Kaṃsa and Janārdana Sleys the Dreadful Kaiṭabha; the Lord Slays Jambu, Airāvata, Virūpa and Śambara; Descending to Bhogavatī He Vanquishes Vāsuki and Liberates Rukmiṇī's Son; Even in Boyhood He Accomplishes Many Deeds with Saṅkarṣaṇa; Kṛṣṇa Is Dread to Gods and Asuras and Will Accomplish the Gods' Purpose and Return to His Abode; He Absorbs Dvārakā and Causes the Ocean to Submerge It; No Other King Shall Dwell There; the Vṛṣṇi and Andhaka Warriors Shall Attain Heaven; Viṣṇu-Nārāyaṇa Shall Return to His Own Abode; the Self-Mastered Lord Sports like a Child; He Never Entered a Womb; Creatures Rise and Dissolve in Nārāyaṇa like a Bubble; Keśava Cannot Be Measured)
 > **Chain:** [« 2.61.1–20](arghaharanaparva_2_61_1-20.md) · **2.61.21–34** · [2.62.1–18 »](arghaharanaparva_2_62_1-18.md) · thread: Arghaharanaparva

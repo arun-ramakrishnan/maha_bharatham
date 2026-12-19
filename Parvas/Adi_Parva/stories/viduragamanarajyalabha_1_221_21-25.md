@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_221_21-25.md
   title: viduragamanarajyalabha_1_221_21-25.md
+citations:
+- parva: adi
+  adhyaya: 221
+  verse_start: 21
+  verse_end: 25
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.221.21–25 (Dhṛtarāṣṭra summons the elders)

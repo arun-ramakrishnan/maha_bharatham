@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_48_1-24.md
   title: arghaharanaparva_2_48_1-24.md
+citations:
+- parva: sabha
+  adhyaya: 48
+  verse_start: 1
+  verse_end: 24
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 21
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 20
+  verse_end: 20
+  kind: claim
 ---
 # Arghaharanaparva 2.48.1–24 (Dattātreya: When the Vedas, Rites and Sacrifices Had Perished, the Four Orders Were Confounded and Dharma Slack, Adharma Waxing, Truth Gone, the People Dwindling — the Great-Souled Viṣṇu Came Forth as a Sage of Mighty Renown; He Restored the Vedas and Purified the Fourfold Order; Kārtavīrya Arjuna Serves Him in the Forest and Receives Four Boons: Splendor, Strength, Truth, a Thousand Arms; Righteous Rule over All Creatures; Lavish Sacrifices and Whetted Arrows for His Foes; a Slayer Without Equal; He Conquers Earth and Isles, Shines like the Sun, Rules a Hundred Thousand Years)
 

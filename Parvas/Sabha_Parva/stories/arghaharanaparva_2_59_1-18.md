@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_59_1-18.md
   title: arghaharanaparva_2_59_1-18.md
+citations:
+- parva: sabha
+  adhyaya: 59
+  verse_start: 1
+  verse_end: 18
+  kind: primary
+- parva: sabha
+  adhyaya: 55
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 18
+  verse_end: 18
+  kind: claim
 ---
 # Arghaharaṇaparva 2.59.1–18 (The Women of the Dāśārhas and Āhuka with Yaśodā; Revatī, Rukmiṇī, Satyā, Jāmbavatī, Gāndhārī, Śiśumā, Viśokā, Lakṣaṇā, Sumitrā and Ketumā Enter the Assembly; Devakī and Rohiṇī Lead Them to Behold Kṛṣṇa with Balarāma; Rāma and Keśava Bow to Rohiṇī and Devakī — She Shines like Aditi between Mitra and Varuṇa; Yaśodā's Daughter Ekānaṅgā Arrives, for Whose Sake Kaṃsa Was Slain; Rāma Raises Her Head with His Left Hand, Mādhava Clasps Her with His Right Fingertips; She Shines between Them like the Lotus-Goddess Śrī; the Vṛṣṇis Shower Unbroken Rice, Parched Grain, Blossoms and Ghee; Kṛṣṇa Enters His Palace, Rejoices with Rukmiṇī, Satyā and Jāmbavatī, Visits Every Queen and Returns to Rukmiṇī's Abode; 'This Is the Triumph of the Śārṅga-Bow Wielder — for This He Was Born among Mortals')
 > **Chain:** [« 2.58.21–33](arghaharanaparva_2_58_21-33.md) · **2.59.1–18** · [2.60.1–20 »](arghaharanaparva_2_60_1-20.md) · thread: Arghaharanaparva

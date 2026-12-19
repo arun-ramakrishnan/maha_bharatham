@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_255_1-20.md
   title: khandavadaha_1_255_1-20.md
+citations:
+- parva: adi
+  adhyaya: 255
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.255.1–20 (Janamejaya Asks Why the Śārṅgakas Were Spared and Jaritā Grieves)

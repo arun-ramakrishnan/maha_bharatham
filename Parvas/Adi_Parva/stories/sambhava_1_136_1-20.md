@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_136_1-20.md
   title: sambhava_1_136_1-20.md
+citations:
+- parva: adi
+  adhyaya: 136
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 135
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 135
+  verse_start: 41
+  verse_end: 47
+  kind: claim
+- parva: adi
+  adhyaya: 136
+  verse_start: 21
+  verse_end: 35
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.136.1–20 (Royal Funerals Commanded; the Procession to the Gaṅgā)

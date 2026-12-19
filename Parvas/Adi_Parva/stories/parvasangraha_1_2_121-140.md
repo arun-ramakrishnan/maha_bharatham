@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_121-140.md
   title: parvasangraha_1_2_121-140.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 121
+  verse_end: 140
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 141
+  verse_end: 160
+  kind: claim
+- parva: adi
+  adhyaya: 247
+  verse_start: 62
+  verse_end: 62
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.121–140 — The Covenant's Price and the Sabhā's Dice

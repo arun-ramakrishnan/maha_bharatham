@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_41-60.md
   title: viduragamanarajyalabha_1_227_41-60.md
+citations:
+- parva: adi
+  adhyaya: 227
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 227
+  verse_start: 61
+  verse_end: 61
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.41–60 (The Kauravas Pay Homage to the Consecrated King)

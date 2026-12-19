@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_21-40.md
   title: viduragamanarajyalabha_1_228_21-40.md
+citations:
+- parva: adi
+  adhyaya: 228
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 228
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.228.21–40 (The Sage Enthroned Beside the King)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_361-380.md
   title: parvasangraha_1_2_361-380.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 361
+  verse_end: 380
+  kind: primary
 ---
 
 # Parvasaṅgrahaparva 1.2.361–380 — The Great Departure, the Dog, and the Close of the Eighteen Books

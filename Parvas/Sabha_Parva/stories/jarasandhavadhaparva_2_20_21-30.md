@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_20_21-30.md
   title: jarasandhavadhaparva_2_20_21-30.md
+citations:
+- parva: sabha
+  adhyaya: 20
+  verse_start: 21
+  verse_end: 30
+  kind: primary
+- parva: sabha
+  adhyaya: 21
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 49
+  verse_end: 49
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.20.21-30 — Set Forth, Blazing: Eastward to Magadha

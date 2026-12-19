@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_52_21-36.md
   title: arghaharanaparva_2_52_21-36.md
+citations:
+- parva: sabha
+  adhyaya: 52
+  verse_start: 21
+  verse_end: 36
+  kind: primary
+- parva: sabha
+  adhyaya: 53
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 47
+  verse_end: 47
+  kind: claim
 ---
 # Arghaharaṇaparva 2.52.21–36 (The People Marvel at the Split Cart; The Partisan of Kaṃsa Slain as the Infant Lies, Pūtanā Slain; The Two Crawl as Moon and Sun, Butter, the Mortar and the Twin Arjuna Trees; The Seventh Year: Calf-Herds with Leaf-Pipes, Peacock Feathers and Forest Garlands; The Two Sons of Vasudeva Go to Vṛndāvana)
 > **Chain:** [« 2.52.1–20](arghaharanaparva_2_52_1-20.md) · **2.52.21–36** · [2.53.1–20 »](arghaharanaparva_2_53_1-20.md) · thread: Arghaharanaparva

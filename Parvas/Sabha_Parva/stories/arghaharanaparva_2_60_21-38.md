@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_60_21-38.md
   title: arghaharanaparva_2_60_21-38.md
+citations:
+- parva: sabha
+  adhyaya: 60
+  verse_start: 21
+  verse_end: 38
+  kind: primary
+- parva: sabha
+  adhyaya: 19
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 # Arghaharaṇaparva 2.60.21–38 (At the Northern Gate Maheśvara Stands with Trident and Pināka Bow; Vāsudeva and Maheśvara Join Battle and Loose Celestial Missiles; Kṛṣṇa Conquers the Trident-Bearer and Enters the City; He Meets Bāṇa, Who Rains Weapons and Hurls a Thousand with All His Arms; Kṛṣṇa Cuts Them Apart, Raises His Divine Discus and Severs Bāṇa's Thousand Arms; Bāṇa Falls like a Tree Stripped of Branches; Aniruddha Freed and the Jewels, Cattle and Whole Treasure of Bāṇa's Palace Loaded on Garuḍa; Kṛṣṇa, with Baladeva, Pradyumna, Aniruddha, Uṣā and Her Attendants, Mounts Garuḍa like the Rising Sun)
 > **Chain:** [« 2.60.1–20](arghaharanaparva_2_60_1-20.md) · **2.60.21–38** · [2.61.1–20 »](arghaharanaparva_2_61_1-20.md) · thread: Arghaharanaparva

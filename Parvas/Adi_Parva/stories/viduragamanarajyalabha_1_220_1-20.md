@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_220_1-20.md
   title: viduragamanarajyalabha_1_220_1-20.md
+citations:
+- parva: adi
+  adhyaya: 220
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 220
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.220.1–20 (Duryodhana’s plot against Bhīma)

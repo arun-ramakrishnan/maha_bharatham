@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_23_21-36.md
   title: jarasandhavadhaparva_2_23_21-36.md
+citations:
+- parva: sabha
+  adhyaya: 23
+  verse_start: 21
+  verse_end: 36
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 60
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 47
+  verse_end: 48
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.23.21–36 (Kṛṣṇajarāsandhavairakathanam Continued: 'Drew forth that Peerless Embryo from Devakī's Womb and Placed it in Rohiṇī's Womb; from that Wondrous Drawing-forth is he Renowned as Saṅkarṣaṇa'; 'By his Pre-eminence in Strength is he Celebrated as Baladeva. Thereafter was Conceived in her Womb the Eighth Child, Madhusūdana!'; 'Over that Pregnancy the King kept an Even Stricter Guard; at the Appointed Season, to Watch closely over Vasudeva, a Fierce and Cruel-Deeded Minister was Posted by Kaṃsa'; 'Yet the Moment Vāsudeva was Born, his Father Bore Him Away and Brought Back in Exchange the Daughter of a Certain Cowherd'; 'Unable to Endure that Dread Word of the Heavenly Herald, the Lord Entrusted the High-Souled Vāsudeva unto Gokula!' — [whole adhyāya Kumbhakonam Vulgate only †]; 'And Vāsudeva Grew up among the Cowherds like a Lotus Blooming in the Waters, Unknown to Kaṃsa, like Fire Concealed within Wood'; 'Meanwhile the Lord of Mathurā Sorely Oppressed all the Cowherds; yet the Mighty-Armed Hero Waxed Strong, Endowed with Splendor and Immense Power'; 'Then those Afflicted Folk — some Moved by Fear and others by Longing Love — Rallied in Throngs around Lotus-Eyed Acyuta'; 'Having Gathered Strength, O King, and Honored with Ugrasena's Favor, the Son of Vasudeva, Accompanied by all his Brothers'; 'Vanquished the Bhoja Lord in Combat, Slew Kaṃsa of Mighty Power, and Consecrated Ugrasena once more upon the Throne, O Lord of the People!' †; 'Thereafter, Hearing that Kaṃsa had been Slain in Battle by Mādhava, Jarāsandha Made Kaṃsa's Son Ruler over the Śūrasenas, O King'; 'Raising a Vast Army against Vāsudeva, O Monarch, he Consecrated his Daughter's Son there, O Janamejaya!'; 'Endowed with Immense Might, that Valiant Jarāsandha Sorely Harassed Ugrasena and the Vṛṣṇis there'; 'Such was the Enmity of Jarāsandha toward Mādhava, O Scion of the Kurus; and Longing for the Fulfillment of his Desired End, O Foremost of Kings, he Imprisoned the Monarchs he had Vanquished —'; 'Intending, in his Opulence, to Sacrifice with those very Kings unto the Supreme Deity Mahādeva, the Hide-Clad Three-Eyed Lord'; 'All this has now been Recounted unto you Exactly as it Came to Pass, O Bull of the Bharatas; Listen now to how that King was Slain by Bhīmasena!' †)

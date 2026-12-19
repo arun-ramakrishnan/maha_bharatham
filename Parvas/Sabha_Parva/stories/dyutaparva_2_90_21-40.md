@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_90_21-40.md
   title: dyutaparva_2_90_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 90
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 179
+  verse_end: 179
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 180
+  verse_end: 180
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 78
+  verse_end: 78
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Dyūtaparva 2.90.21–40 (Vikarṇa's Defense and Karṇa's Rebuttal)

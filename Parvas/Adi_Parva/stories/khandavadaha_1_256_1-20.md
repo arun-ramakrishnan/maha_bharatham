@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_256_1-20.md
   title: khandavadaha_1_256_1-20.md
+citations:
+- parva: adi
+  adhyaya: 256
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 221
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Khāṇḍavadāha 1.256.1–20 (The Śārṅgaka Chicks Debate Fire, Mouse, and Hawk in Terror)

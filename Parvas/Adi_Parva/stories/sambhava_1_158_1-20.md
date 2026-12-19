@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_158_1-20.md
   title: sambhava_1_158_1-20.md
+citations:
+- parva: adi
+  adhyaya: 158
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 153
+  verse_start: 77
+  verse_end: 79
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 21
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 21
+  verse_end: 33
+  kind: claim
+- parva: adi
+  adhyaya: 157
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 21
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 27
+  verse_end: 28
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.158.1–20 (The Reception; the House Named Śiva; "This House Is Made of Fire")

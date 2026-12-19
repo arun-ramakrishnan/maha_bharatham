@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_162_1-20.md
   title: sambhava_1_162_1-20.md
+citations:
+- parva: adi
+  adhyaya: 162
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 162
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 162
+  verse_start: 78
+  verse_end: 79
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.162.1–20 (The False Funeral; Dhṛtarāṣṭra's Crocodile Tears)

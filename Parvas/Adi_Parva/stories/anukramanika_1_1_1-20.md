@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_1-20.md
   title: anukramanika_1_1_1-20.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 3
+  verse_start: 1
+  verse_end: 10
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 7
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 3
+  verse_start: 182
+  verse_end: 182
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.1–20 (The Maṅgala; Sauti Arrives at Naimiṣāraṇya)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_61_21-40.md
   title: sambhava_1_61_21-40.md
+citations:
+- parva: adi
+  adhyaya: 61
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 61
+  verse_start: 41
+  verse_end: 58
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.61.21–40 (Escape, Hiḍimba, Ekacakrā, Draupadī, and the Founding of Indraprastha)

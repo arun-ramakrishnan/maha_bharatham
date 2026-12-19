@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_79_41-44.md
   title: sambhava_1_79_41-44.md
+citations:
+- parva: adi
+  adhyaya: 79
+  verse_start: 41
+  verse_end: 44
+  kind: primary
+- parva: adi
+  adhyaya: 80
+  verse_start: 1
+  verse_end: 5
+  kind: claim
+- parva: adi
+  adhyaya: 80
+  verse_start: 5
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 80
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.79.41–44 (The Kingdom to Pūru; Forest Austerity; the Lineages of the Five Sons)

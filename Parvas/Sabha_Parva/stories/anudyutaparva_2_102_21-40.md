@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_102_21-40.md
   title: anudyutaparva_2_102_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 102
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 143
+  verse_end: 143
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 41
+  verse_end: 58
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 30
+  verse_end: 30
+  kind: claim
 ---
 
 # Anudyūtaparva 2.102.21–40 (Omens on the Road: Citizens' Complaints and Nārada's Prophecy)

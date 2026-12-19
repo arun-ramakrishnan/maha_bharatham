@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_91_1-20.md
   title: sambhava_1_91_1-20.md
+citations:
+- parva: adi
+  adhyaya: 91
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 90
+  verse_start: 21
+  verse_end: 32
+  kind: claim
+- parva: adi
+  adhyaya: 91
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.91.1–20 (The Chase; the Hermitage Forest)

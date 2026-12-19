@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_225_1-20.md
   title: viduragamanarajyalabha_1_225_1-20.md
+citations:
+- parva: adi
+  adhyaya: 225
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.225.1–20 (Dhṛtarāṣṭra sends Vidura to Pāñcāla)

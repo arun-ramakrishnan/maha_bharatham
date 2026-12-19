@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_22_1-20.md
   title: jarasandhavadhaparva_2_22_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 22
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 20
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 21
+  verse_end: 48
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.22.1–20 (Jarāsandha's Challenge: 'I Recall No Enmity Ever Wrought against You, nor on Reflection Behold any Offense by Me toward You; When There Is No Offense — or even If You Claim One — How Can You Deem Me, Guiltless, Your Foe? Speak Plainly, O Brāhmaṇas, for such Is the Righteous' Solemn Rule!; Through Injury to Wealth and Dharma the Heart Sore Afflicted; Whoever even a Kṣatriya Inflicts Wrong upon an Innocent Man, without Doubt; Acting otherwise in this World though Knowing Dharma and Being a Great Chariot-Warrior Meets a Woeful Destiny and Destroys His Highest Good as Well; Throughout the Three Worlds the Kṣatriya's Dharma Is Supreme among the Righteous — nor Do Dharma-Knowers Extol any Other Code [line 2 Kumbhakonam-only †]; Yet toward Me — Standing Self-Restrained in My Own Duty, Guiltless toward My Subjects — You Prattle as though out of Heedlessness! [line 1 Kumbhakonam-only †]; Kṛṣṇa Speaks: 'O Mighty-Armed One, Some Single Champion Who Upholds a Lineage Shoulders His Clan's Cause — at His Behest Have We Risen up against You!'; 'By You, O King, Have Kṣatriyas Earth-Dwelling Been Seized for Slaughter — Having Perpetrated so Cruel a Crime, How Can You Deem Yourself Guiltless?'; 'O Best of Monarchs, How Could a King Slay Virtuous Kings? Yet Having Imprisoned Kings, You Seek to Offer them in Sacrifice unto Rudra!'; 'That Sin Committed by You, O Son of Bṛhadratha, Would Fall upon Us as Well — We Are Upholders of Dharma, Possessing Power to Safeguard Dharma!'; 'Therefore Have We Come Today into Your Presence, O Son of Bṛhadratha — Never Has Ritual Immolation of Human Beings Been Witnessed: How Then Do You Desire to Worship Śaṅkara with Human Victims? [line 1 Kumbhakonam-only †]; Belonging to the Same Order, You Would Brand Men of Your Own Order as Sacrificial Beasts! Who Else Is so Deluded in Mind as You, O Jarāsandha?'; 'In Whatever State a Man Performs any Deed, in that Very State Shall He Surely Reap its Fruit!' †; 'Following the Afflicted's Cry, We Have Come here to Slay You — Destroyer of Our Kinsmen — for our Kindred's Flourishing!'; 'And that You Imagine "There Is No Other Hero among Kṣatriyas in this World" — that Too, O King, Is a Mighty Derangement of Your Intellect!'; 'For What Self-Possessed Kṣatriya, Mindful of Noble Lineage, O King, Would Not Enter Matchless, Imperishable Heaven Straightway after Battle?'; 'Fixing Hearts upon Heaven Alone and Consecrated in War's Sacrifice, Kṣatriyas Conquer the Worlds — Know This, O Bull among Men!'; 'Great Sacred Learning Is a Gateway to Heaven; Great Renown a Gateway to Heaven; Austerity Is a Gateway to Heaven — yet Death in Battle Is an Unfailing Pathway!'; 'For This Is Indra's Very Banner of Victory, Ever Endowed with Supreme Virtues, by Which Śatakratu Vanquished Asuras and Protects the Universe!'; 'Who Else Could Boast of such a Contest for the Path to Heaven as You — Intoxicated with Pride in Your Vast Multitude of Magadhan Armies?')

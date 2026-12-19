@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_65_41-57.md
   title: sambhava_1_65_41-57.md
+citations:
+- parva: adi
+  adhyaya: 65
+  verse_start: 41
+  verse_end: 57
+  kind: primary
+- parva: adi
+  adhyaya: 66
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.65.41–57 (The Gods Descend: Aṃśāvataraṇa)

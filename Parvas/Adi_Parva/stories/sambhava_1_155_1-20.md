@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_155_1-20.md
   title: sambhava_1_155_1-20.md
+citations:
+- parva: adi
+  adhyaya: 155
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 153
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 153
+  verse_start: 96
+  verse_end: 96
+  kind: claim
+- parva: adi
+  adhyaya: 153
+  verse_start: 99
+  verse_end: 99
+  kind: claim
+- parva: adi
+  adhyaya: 153
+  verse_start: 109
+  verse_end: 109
+  kind: claim
+- parva: adi
+  adhyaya: 153
+  verse_start: 110
+  verse_end: 110
+  kind: claim
+- parva: adi
+  adhyaya: 154
+  verse_start: 9
+  verse_end: 12
+  kind: claim
+- parva: adi
+  adhyaya: 155
+  verse_start: 21
+  verse_end: 22
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.155.1–20 (The Manufactured Festival: Vāraṇāvata Offered and Accepted)

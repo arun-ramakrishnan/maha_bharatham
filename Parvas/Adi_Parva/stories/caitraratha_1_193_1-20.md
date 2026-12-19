@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_193_1-20.md
   title: caitraratha_1_193_1-20.md
+citations:
+- parva: adi
+  adhyaya: 193
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 193
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Caitrarathaparva 1.193.1–20 (Vasiṣṭha's Wanderings; The Unborn Child)

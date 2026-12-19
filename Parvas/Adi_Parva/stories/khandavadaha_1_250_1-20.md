@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_250_1-20.md
   title: khandavadaha_1_250_1-20.md
+citations:
+- parva: adi
+  adhyaya: 250
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.250.1–20 (Agni in Despair and Wrath Asks How Indra May Be Checked)

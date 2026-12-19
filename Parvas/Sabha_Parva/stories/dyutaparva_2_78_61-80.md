@@ -9,10 +9,52 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_61-80.md
   title: dyutaparva_2_78_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 78
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 81
+  verse_end: 100
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 4
+  verse_end: 4
+  kind: claim
 ---
 
 # Dyūtaparva 2.78.61–80 (The Eastern King Enters; the Seven Varṣas and the Ant-Dug Gold)

@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_63_1-15.md
   title: sisupalavadhaparva_2_63_1-15.md
+citations:
+- parva: sabha
+  adhyaya: 63
+  verse_start: 1
+  verse_end: 15
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 67
+  verse_end: 67
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 5
+  verse_end: 5
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.63.1–15 (Bhīṣma Answers Yudhiṣṭhira: Fear Not the Sea of Kings; Hounds Bark at a Sleeping Lion; the Cedi Bull Leads All to Yama; Adhokṣaja's Splendor in Śiśupāla; Mādhava, Source and End of the Fourfold Beings)
 > **Chain:** [« 2.62.1–18](arghaharanaparva_2_62_1-18.md) · **2.63.1–15** · [2.64.1–20 »](sisupalavadhaparva_2_64_1-20.md) · thread: Sisupalavadhaparva

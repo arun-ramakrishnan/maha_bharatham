@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_55_21-42.md
   title: arghaharanaparva_2_55_21-42.md
+citations:
+- parva: sabha
+  adhyaya: 55
+  verse_start: 21
+  verse_end: 42
+  kind: primary
+- parva: sabha
+  adhyaya: 11
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 18
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 80
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 18
+  verse_end: 18
+  kind: claim
 ---
 # Arghaharaṇaparva 2.55.21–42 (Indra Embraces the Ministers and Accepts Their Worship; at Aditi's Behest, 'Slay the Earth-Born Naraka'; 'Having Slain Him, I Shall Bring Back the Earrings'; Mounting Suparṇa with Conch, Discus, Mace and Sword; the Gods Hymning Viṣṇu Behind Him; Mura's Six Thousand Nooses Severed, Mura, Niśumbha, Hayagrīva, Virūpākṣa Slain; Naraka Crushed by the Discus, His Head Falling like Vṛtra's; Earth Yields the Earrings — 'Created and Laid Low by You Alone'; Kṛṣṇa's Indictment and Absolution — 'The Burden Is Lifted')
 > **Chain:** [« 2.55.1–20](arghaharanaparva_2_55_1-20.md) · **2.55.21–42** · [2.56.1–20 »](arghaharanaparva_2_56_1-20.md) · thread: Arghaharanaparva

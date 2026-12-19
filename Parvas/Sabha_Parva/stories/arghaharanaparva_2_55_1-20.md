@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_55_1-20.md
   title: arghaharanaparva_2_55_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 55
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 54
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 57
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 57
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 58
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 # Arghaharaṇaparva 2.55.1–20 (Leaving Śūrasena for Dvārakā; Vehicles and Jewels from the Southwest Guardian; Daityas Work Hindrance, Naraka Dares Violence on Aditi for Her Earrings; Prāgjyotiṣa and Its Four Frontier-Wardens — Hayagrīva, Nikumbha, Pañcajana, Mura; For Their Destruction Was Janārdana Born; Dvārakā Fairer Than Indra's Abode, Sudharmā Hall a Yojana Broad; Fragrant Breezes, Blossom-Showers, a Radiance like a Thousand Suns; Indra Descends and Embraces the Whole Court Name by Name)
 > **Chain:** [« 2.54.21–33](arghaharanaparva_2_54_21-33.md) · **2.55.1–20** · [2.55.21–42 »](arghaharanaparva_2_55_21-42.md) · thread: Arghaharanaparva

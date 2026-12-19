@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_98_81-97.md
   title: sambhava_1_98_81-97.md
+citations:
+- parva: adi
+  adhyaya: 98
+  verse_start: 81
+  verse_end: 97
+  kind: primary
+- parva: adi
+  adhyaya: 99
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.98.81–97 (Double Abandonment; the King's Contempt)

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_5_1-20.md
   title: pauloma_1_5_1-20.md
+citations:
+- parva: adi
+  adhyaya: 5
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 36
+  kind: claim
+- parva: adi
+  adhyaya: 6
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Paulomaparva — 1.5.1–20 (The Bhṛgu Lineage; Pulomā and the Coming of Puloman)

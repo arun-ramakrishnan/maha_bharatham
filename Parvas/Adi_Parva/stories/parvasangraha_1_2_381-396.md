@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_381-396.md
   title: parvasangraha_1_2_381-396.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 381
+  verse_end: 396
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 319
+  verse_end: 319
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 345
+  verse_end: 349
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 361
+  verse_end: 361
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 378
+  verse_end: 378
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.381–396 — The Eighteen Days, the Praise of the Bhārata, and the Colophon

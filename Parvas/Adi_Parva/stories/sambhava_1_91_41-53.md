@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_91_41-53.md
   title: sambhava_1_91_41-53.md
+citations:
+- parva: adi
+  adhyaya: 91
+  verse_start: 41
+  verse_end: 53
+  kind: primary
+- parva: adi
+  adhyaya: 78
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 91
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: adi
+  adhyaya: 91
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: adi
+  adhyaya: 92
+  verse_start: 1
+  verse_end: 7
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.91.41–53 (The Hermitage Resounding; Seats and Shrines; Entry)

@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_14_41-60.md
   title: mantraparva_2_14_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 14
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 47
+  verse_end: 47
+  kind: claim
 ---
 
 # Mantraparva 2.14.41–60 (Kṛṣṇa Tells the Yādava Withdrawal: Not Our Judgment Alone; Eighteen Hair-Raising Battles Given, Jarāsandha Not Slain †; Haṃsa Slain in the Battle of Eighteen Divisions, Ḍimbika Drowns Himself in the Yamunā for Love of Haṃsa, Haṃsa Casts Himself In Too; Jarāsandha Returns Dejected, Mathurā Joyful Again; Kaṃsa's Widow Goads Her Father — Slay My Husband's Murderer!; the Old Counsel Recalled, Wealth Gathered, Sons and Kin Taken, Westward Flight; Kuśasthalī by Raivataka, Fortified beyond the Gods' Assault; Gomanta Three Yojanas, Hundred-Gated, Eighteen Thousand Kinsmen, Āhuka's Hundred Sons — Cārudeṣṇa, Cakradeva, Sātyaki, I and Balarāma, Sāmba, Pradyumna)

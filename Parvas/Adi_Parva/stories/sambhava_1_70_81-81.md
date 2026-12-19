@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_70_81-81.md
   title: sambhava_1_70_81-81.md
+citations:
+- parva: adi
+  adhyaya: 70
+  verse_start: 81
+  verse_end: 81
+  kind: primary
+- parva: adi
+  adhyaya: 70
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 70
+  verse_start: 21
+  verse_end: 80
+  kind: claim
+- parva: adi
+  adhyaya: 70
+  verse_start: 80
+  verse_end: 81
+  kind: claim
+- parva: adi
+  adhyaya: 71
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.70.81 (Colophon of Adhyāya 70)

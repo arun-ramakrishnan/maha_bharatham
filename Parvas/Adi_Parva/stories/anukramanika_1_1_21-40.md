@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_21-40.md
   title: anukramanika_1_1_21-40.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 16
+  verse_end: 18
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.21–40 (The Request for the Bhārata; the Invocation; Vyāsa's Composition)

@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_101_41-60.md
   title: anudyutaparva_2_101_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 101
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 143
+  verse_end: 143
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 61
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 61
+  verse_end: 67
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Anudyūtaparva 2.101.41–60 (Kuntī's Great Lament: Blessed Is Mādrī, Fie Upon My Life)

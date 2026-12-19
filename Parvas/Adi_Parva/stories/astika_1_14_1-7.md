@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/astika_1_14_1-7.md
   title: astika_1_14_1-7.md
+citations:
+- parva: adi
+  adhyaya: 14
+  verse_start: 1
+  verse_end: 7
+  kind: primary
+- parva: adi
+  adhyaya: 13
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: adi
+  adhyaya: 13
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 13
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: adi
+  adhyaya: 13
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: adi
+  adhyaya: 15
+  verse_start: 1
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 16
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # 1.14.1–7 — The wedding of Jaratkāru: a namesake bride from the Nāga king [Āstīkaparva]

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_1-20.md
   title: arjunavanavasa_1_241_1-20.md
+citations:
+- parva: adi
+  adhyaya: 241
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 241
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.241.1–20 (Kṛṣṇa's Pact with the Ascetic; Subhadrā Charged to Serve Him)

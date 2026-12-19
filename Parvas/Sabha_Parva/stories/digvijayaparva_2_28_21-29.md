@@ -9,10 +9,102 @@ status: draft
 generated:
   by: agent.render/v1
   at: 2026-12-16T12:35:00Z
+  model: subq-savant-1.4
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_28_21-29.md
   title: digvijayaparva_2_28_21-29.md
+citations:
+- parva: sabha
+  adhyaya: 28
+  verse_start: 21
+  verse_end: 29
+  kind: primary
+- parva: sabha
+  adhyaya: 24
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 1
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 8
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 11
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 73
+  verse_end: 73
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 31
+  verse_end: 31
+  kind: claim
 ---
 
 # Digvijayaparva 2.28.21–29 (The Northern Sweep Completed: Suhyas and Colas Crushed, the Formidable Bāhlīkas Subdued, Daradas with Kāmbojas Conquered by a Picked Force; the Northeastern and Forest Dasyus Vanquished; Lohas, Paramakāmbojas and Northern Ṛṣikas Defeated; the War Among the Ṛṣikas, Terrible as Tārakāmaya; Eight Parrot-Bellied Steeds, Peacock-Like and Swift Northern Horses Gathered as Tribute; Himavat with Niṣkuṭa Completely Conquered, Camp at the White Mountain)

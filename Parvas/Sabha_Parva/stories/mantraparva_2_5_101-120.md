@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_5_101-120.md
   title: mantraparva_2_5_101-120.md
+citations:
+- parva: sabha
+  adhyaya: 5
+  verse_start: 101
+  verse_end: 120
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 88
+  verse_end: 88
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 89
+  verse_end: 89
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 90
+  verse_end: 90
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 96
+  verse_end: 97
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 97
+  verse_end: 97
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 98
+  verse_end: 98
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 99
+  verse_end: 99
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 100
+  verse_end: 100
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 121
+  verse_end: 124
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 14
+  verse_end: 14
+  kind: claim
 ---
 
 # Mantraparva 2.5.101–120 (Nārada's Questions: Trayī Dharma, Sacrifices, the Fourteen Royal Vices, and the Fruit of All Things)

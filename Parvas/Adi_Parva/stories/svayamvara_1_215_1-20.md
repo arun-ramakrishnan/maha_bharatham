@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_215_1-20.md
   title: svayamvara_1_215_1-20.md
+citations:
+- parva: adi
+  adhyaya: 215
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 215
+  verse_start: 21
+  verse_end: 29
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.215.1–20 (Drupada Consents, and Yudhiṣṭhira Marries Kṛṣṇā)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_251_1-20.md
   title: khandavadaha_1_251_1-20.md
+citations:
+- parva: adi
+  adhyaya: 251
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.251.1–20 (Varuṇa's Gifts: the Gāṇḍīva Bow Bestowed on Arjuna)

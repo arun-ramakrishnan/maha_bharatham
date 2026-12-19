@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_64_21-40.md
   title: sisupalavadhaparva_2_64_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 64
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 41
+  verse_end: 52
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 59
+  verse_end: 59
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 66
+  verse_end: 66
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 82
+  verse_end: 82
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.64.21–40 (Bhīṣma's River-Born Fickleness and the Pāṇḍavas' Shame; Ambā, Vicitravīrya, and the Widows' Sons; Fruitless Vows of the Childless; The Old Swan Preaches and the Birds Ask the Highest Dharma)
 > **Chain:** [« 2.64.1–20](sisupalavadhaparva_2_64_1-20.md) · **2.64.21–40** · [2.64.41–52 »](sisupalavadhaparva_2_64_41-52.md) · thread: Sisupalavadhaparva

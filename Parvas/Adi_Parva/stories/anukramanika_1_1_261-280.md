@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_261-280.md
   title: anukramanika_1_1_261-280.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 261
+  verse_end: 280
+  kind: primary
+- parva: adi
+  adhyaya: 79
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 129
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 
 # 1.1.261–280 — Anukramaṇikāparva: The Roll-Call Concludes, and Time's Doctrine

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_219_21-38.md
   title: viduragamanarajyalabha_1_219_21-38.md
+citations:
+- parva: adi
+  adhyaya: 219
+  verse_start: 21
+  verse_end: 38
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.219.21–38 (Vidura reports; Dhṛtarāṣṭra conceals his mind)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_21-40.md
   title: viduragamanarajyalabha_1_218_21-40.md
+citations:
+- parva: adi
+  adhyaya: 218
+  verse_start: 21
+  verse_end: 40
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.21–40 (The armies meet; Arjuna answers losses)

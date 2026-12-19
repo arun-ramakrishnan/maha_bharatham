@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_193_41-49.md
   title: caitraratha_1_193_41-49.md
+citations:
+- parva: adi
+  adhyaya: 193
+  verse_start: 41
+  verse_end: 49
+  kind: primary
+- parva: adi
+  adhyaya: 194
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Caitrarathaparva 1.193.41–49 (Aśmaka Born)

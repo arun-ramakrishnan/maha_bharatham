@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_153_1-20.md
   title: sambhava_1_153_1-20.md
+citations:
+- parva: adi
+  adhyaya: 153
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 151
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: adi
+  adhyaya: 152
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 153
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.153.1–20 (Kaṇika Is Asked for a Policy; the Rod Is Raised)

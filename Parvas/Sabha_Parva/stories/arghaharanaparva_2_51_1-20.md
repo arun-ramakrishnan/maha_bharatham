@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_1-20.md
   title: arghaharanaparva_2_51_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 51
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 25
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 56
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 23
+  verse_end: 23
+  kind: claim
 ---
 # Arghaharaṇaparva 2.51.1–20 (Yudhiṣṭhira Asks for the Birth of Upendra Among the Vṛṣṇis; Bhīṣma Begins with the Reason — The Tārakāmaya War of the Kṛta Age: The Muster of Daityas and Gods; First Clash; The Gods Slaughtered and Turning in Mind to Nārāyaṇa; Hari Arrives on Garuḍa, Conch, Discus and Mace; Fear Cast Off, the Demons Break)
 > **Chain:** [« 2.50.41–47](arghaharanaparva_2_50_41-47.md) · **2.51.1–20** · [2.51.21–40 »](arghaharanaparva_2_51_21-40.md) · thread: Arghaharanaparva

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_208_21-30.md
   title: svayamvara_1_208_21-30.md
+citations:
+- parva: adi
+  adhyaya: 208
+  verse_start: 21
+  verse_end: 30
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.208.21–30 (’”That indeed would be my good fortune fulfilled)

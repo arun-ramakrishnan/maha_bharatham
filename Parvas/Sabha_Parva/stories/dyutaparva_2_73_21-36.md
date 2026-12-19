@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_73_21-36.md
   title: dyutaparva_2_73_21-36.md
+citations:
+- parva: sabha
+  adhyaya: 73
+  verse_start: 21
+  verse_end: 36
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 
 # Dyūtaparva 2.73.21–36 (The Thirteen-Year Vow of Mild Speech; Duryodhana Lingering in the Hall)

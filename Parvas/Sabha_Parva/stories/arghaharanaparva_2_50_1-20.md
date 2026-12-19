@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_1-20.md
   title: arghaharanaparva_2_50_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 50
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 43
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 22
+  verse_end: 22
+  kind: claim
 ---
 # Arghaharanaparva 2.50.1–20 (Dāśarathi Prādurbhāva: Viṣṇu in the Twenty-Eighth Age, Fourfold from Daśaratha, Known as Rāma; Subāhu Slain and Mārīca Struck Down at Viśvāmitra's Rite, Maheśvara's Bow Snapped in Play at Janaka's Sacrifice; Sītā Taken as Wife; Kaikeyī's Wish, Fourteen Years in the Forest with Lakṣmaṇa, Sītā at His Side; Janasthāna — Fourteen Thousand Rākṣasas, Virādha and Kabandha, the Cursed Gandharvas, Rāvaṇa's Sister's Nose Cut; Pampā Crossed to Ṛṣyamūka, Friendship with Sugrīva and Māruti, Vālin Slain and Sugrīva Anointed, Laṅkā Scouted by the Wind-God's Son, the Bridge Built and Rāma Enters Laṅkā)
 

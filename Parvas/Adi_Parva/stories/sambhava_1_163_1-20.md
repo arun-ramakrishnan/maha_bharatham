@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_163_1-20.md
   title: sambhava_1_163_1-20.md
+citations:
+- parva: adi
+  adhyaya: 163
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 161
+  verse_start: 28
+  verse_end: 28
+  kind: claim
+- parva: adi
+  adhyaya: 163
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.163.1–20 (The Night March; Kuntī's Thirst; The Banyan Tree)

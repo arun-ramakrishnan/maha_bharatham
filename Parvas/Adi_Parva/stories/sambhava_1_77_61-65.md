@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_77_61-65.md
   title: sambhava_1_77_61-65.md
+citations:
+- parva: adi
+  adhyaya: 77
+  verse_start: 61
+  verse_end: 65
+  kind: primary
+- parva: adi
+  adhyaya: 77
+  verse_start: 60
+  verse_end: 60
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.77.61–65 (Unsated Youth; the Transfer of Old Age)

@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_17_21-40.md
   title: mantraparva_2_17_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 17
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 41
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 41
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Mantraparva 2.17.21–40 (Bṛhadratha's Childlessness: No Son Born despite Countless Auspicious Rites, Fire-Oblations and Son-Longing Sacrifices; the Foremost King Gains No Race-Perpetuator, Falls with His Two Wives into Deep Despondency; Renouncing Even His Kingdom He Repairs to a Penance-Grove though Subjects Strive to Hold Him Back †; He Hears of Noble Caṇḍakauśika, Son of Kākṣīvān of Gautama's Lineage, Foremost in Austerity; Finding the Sage Come by Chance, Resting beneath a Tree, the King with His Two Wives Gratifies Him by Every Endeavor; the Sage Duly Welcomes Bṛhadratha and Permits Him His Seat †; 'What Brings You Hither, Attended by Brāhmaṇas with Your Two Queens?' †; 'Revered Sir, I Have No Son — of What Use a Kingdom in Old Age to the Childless? † Therefore I Shall Practice Austerity in the Forest with My Two Wives; for the Childless Man Has Neither Fame nor Imperishable Ancestral Offerings' †; Addressed Thus, the Sage Is Moved to Compassion; the Truth-Steadfast, True-Speaking Foremost Sage: 'I Am Well Pleased with You, O King of Kings — Choose a Boon, O Man of Noble Vows!'; Bowing Low with His Two Wives, Bṛhadratha Speaks in a Voice Faltering with Tears, in Despair of Ever Beholding a Son; 'O Revered One, Having Cast Aside My Kingdom and Set Forth for the Grove, What Use to an Ill-Fated Childless Man a Boon or a Kingdom?'; Hearing This, the Sage Enters Meditation, Senses Stirred with Pity, and Sits in the Shade of That Very Mango Tree; There Falls into His Lap a Single Mango Fruit, Fresh and Unshriveled, Untouched by Any Parrot's Beak; Taking It Up, the Foremost Sage Consecrates It in His Heart with Mantras and Gives It to the King as a Peerless Means to a Son; 'Go, O King — Your Purpose Is Fulfilled! Return Home, O Lord of Men. Here Is Your Son; Do Not Perform Austerities Here †. Protect Subjects by Dharma, Kings' True Duty †. Perform Manifold Sacrifices, Gladden Indra with Soma; having Established Your Son on the Throne, then Repair to the Hermitage †. Eight Boons I Bestow on Your Son, O Monarch †: Brāhmaṇa-Devotion, Invincibility, Keen Intellect in Battle †; Loving Hospitality, Compassion for the Distressed, Vast Strength, Eternal Renown in the World †')

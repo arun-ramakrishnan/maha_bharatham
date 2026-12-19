@@ -9,10 +9,47 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_92_41-60.md
   title: dyutaparva_2_92_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 92
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 90
+  verse_start: 43
+  verse_end: 43
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 61
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 76
+  verse_end: 76
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Dyūtaparva 2.92.41–60 (The Dragging, the Cry for Refuge, and Vidura's Counsel)

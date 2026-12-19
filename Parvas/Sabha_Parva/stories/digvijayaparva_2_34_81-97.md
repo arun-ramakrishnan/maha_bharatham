@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: 2026-12-16T16:41:17Z
+  model: muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_34_81-97.md
   title: digvijayaparva_2_34_81-97.md
+citations:
+- parva: sabha
+  adhyaya: 34
+  verse_start: 81
+  verse_end: 97
+  kind: primary
+- parva: sabha
+  adhyaya: 33
+  verse_start: 1
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 46
+  verse_end: 46
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 77
+  verse_end: 77
+  kind: claim
+- parva: sabha
+  adhyaya: 35
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 48
+  verse_end: 48
+  kind: claim
 ---
 
 

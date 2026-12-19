@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_138_1-20.md
   title: sambhava_1_138_1-20.md
+citations:
+- parva: adi
+  adhyaya: 138
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 137
+  verse_start: 41
+  verse_end: 52
+  kind: claim
+- parva: adi
+  adhyaya: 138
+  verse_start: 21
+  verse_end: 22
+  kind: claim
+- parva: adi
+  adhyaya: 138
+  verse_start: 23
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 138
+  verse_start: 41
+  verse_end: 42
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.138.1–20 (The Garden at Pramāṇakoṭi; Duryodhana Feeds the Poison)

@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_61-80.md
   title: anukramanika_1_1_61-80.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 16
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 60
+  verse_end: 60
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.61–80 (The Scope of the Work; the Threefold Bhārata; the Kuru Heirs)

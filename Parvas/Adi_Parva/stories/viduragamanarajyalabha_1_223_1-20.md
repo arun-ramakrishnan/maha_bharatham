@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_223_1-20.md
   title: viduragamanarajyalabha_1_223_1-20.md
+citations:
+- parva: adi
+  adhyaya: 223
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.223.1–20 (Droṇa’s peace embassy; Karṇa attacks the counselors)

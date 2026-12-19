@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_73_21-26.md
   title: sambhava_1_73_21-26.md
+citations:
+- parva: adi
+  adhyaya: 73
+  verse_start: 21
+  verse_end: 26
+  kind: primary
+- parva: adi
+  adhyaya: 74
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.73.21–26 (The Wound of Speech)

@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_5_21-40.md
   title: mantraparva_2_5_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 16
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Mantraparva 2.5.21–40 (Nārada's Questions: Forefathers' Conduct, the Seven Limbs, and Sealed Counsel)

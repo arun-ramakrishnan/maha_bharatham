@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_2_1-20.md
   title: mantraparva_2_2_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 2
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 71
+  verse_end: 71
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 92
+  verse_end: 92
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 20
+  verse_end: 20
+  kind: claim
 ---
 
 # Mantraparva 2.2.1–20 (Kṛṣṇa's Farewell: Kuntī, Subhadrā, and the Chariot)

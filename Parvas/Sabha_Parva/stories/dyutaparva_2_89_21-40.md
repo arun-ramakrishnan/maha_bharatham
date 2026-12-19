@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_89_21-40.md
   title: dyutaparva_2_89_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 89
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 60
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 55
+  verse_end: 55
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 80
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 94
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 19
+  verse_end: 19
+  kind: claim
 ---
 
 # Dyūtaparva 2.89.21–40 (The Summons: Silence in the Assembly and the Waiting of Draupadī)

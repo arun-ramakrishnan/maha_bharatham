@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_41-60.md
   title: arjunavanavasa_1_241_41-60.md
+citations:
+- parva: adi
+  adhyaya: 241
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 241
+  verse_start: 61
+  verse_end: 61
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.241.41–60 (The Disguised Arjuna Answers Subhadrā's Questions)

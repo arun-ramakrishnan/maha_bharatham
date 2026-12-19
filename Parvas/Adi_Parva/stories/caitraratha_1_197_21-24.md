@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_197_21-24.md
   title: caitraratha_1_197_21-24.md
+citations:
+- parva: adi
+  adhyaya: 197
+  verse_start: 21
+  verse_end: 24
+  kind: primary
 ---
 
 # Caitrarathaparva 1.197.21–24 (Verses 21–24)

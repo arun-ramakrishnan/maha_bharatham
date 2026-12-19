@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_210_21-34.md
   title: svayamvara_1_210_21-34.md
+citations:
+- parva: adi
+  adhyaya: 210
+  verse_start: 21
+  verse_end: 34
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.210.21–34 (Whose Hand Shall Take Kṛṣṇā’s? Yudhiṣṭhira Invokes the Shared Vow)

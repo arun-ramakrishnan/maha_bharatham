@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_52_1-20.md
   title: arghaharanaparva_2_52_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 52
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 58
+  verse_end: 58
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 62
+  verse_end: 62
+  kind: claim
 ---
 # Arghaharaṇaparva 2.52.1–20 (Bhīṣma Declares the Deeds of Vāsudeva's Son, Entire; The Lord Who No Longer Delights in Heaven Commands the Maruts, Vasus, Rudras, Ādityas and Aśvins: Be Born in the Mortal World; Hari Born in Yadu's Line; Oceans Tremble, Drums Sound, Flowers Rain, Sages and Gandharvas Sing, Indra Does Homage and Foretells the Return; The Infant Under the Cart Splits It with His Toe)
 > **Chain:** [« 2.51.41–50](arghaharanaparva_2_51_41-50.md) · **2.52.1–20** · [2.52.21–36 »](arghaharanaparva_2_52_21-36.md) · thread: Arghaharanaparva

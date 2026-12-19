@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_167_1-20.md
   title: sambhava_1_167_1-20.md
+citations:
+- parva: adi
+  adhyaya: 167
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 167
+  verse_start: 39
+  verse_end: 44
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.167.1–20 (Hiḍimbā's Petition)

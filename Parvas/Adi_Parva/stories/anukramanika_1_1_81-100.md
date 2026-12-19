@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_81-100.md
   title: anukramanika_1_1_81-100.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 81
+  verse_end: 100
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 70
+  verse_end: 70
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 116
+  verse_end: 116
+  kind: claim
+- parva: adi
+  adhyaya: 60
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: adi
+  adhyaya: 214
+  verse_start: 38
+  verse_end: 38
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.81–100 (Brahmā's Visit; the Inventory of the Epic; the Ratification)

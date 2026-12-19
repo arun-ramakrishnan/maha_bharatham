@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_173_1-20.md
   title: sambhava_1_173_1-20.md
+citations:
+- parva: adi
+  adhyaya: 173
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.173.1–20 (The Daughter's Plea)

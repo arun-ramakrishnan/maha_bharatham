@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_121_1-14.md
   title: sambhava_1_121_1-14.md
+citations:
+- parva: adi
+  adhyaya: 121
+  verse_start: 1
+  verse_end: 14
+  kind: primary
+- parva: adi
+  adhyaya: 68
+  verse_start: 132
+  verse_end: 132
+  kind: claim
+- parva: adi
+  adhyaya: 122
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.121.1–14 (Pāṇḍu's Marriage to Kuntī)

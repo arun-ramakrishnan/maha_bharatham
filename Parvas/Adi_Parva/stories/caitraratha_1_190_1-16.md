@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_190_1-16.md
   title: caitraratha_1_190_1-16.md
+citations:
+- parva: adi
+  adhyaya: 190
+  verse_start: 1
+  verse_end: 16
+  kind: primary
+- parva: adi
+  adhyaya: 191
+  verse_start: 1
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 3
+  verse_end: 4
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 5
+  verse_end: 9
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 31
+  verse_end: 36
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 61
+  verse_end: 67
+  kind: claim
 ---
 
 # Caitrarathaparva 1.190.1–16 (Vasiṣṭha's Glory and the Counsel to Appoint a Family Priest)

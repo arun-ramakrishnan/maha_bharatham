@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_217_21-40.md
   title: svayamvara_1_217_21-40.md
+citations:
+- parva: adi
+  adhyaya: 217
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 217
+  verse_start: 24
+  verse_end: 44
+  kind: claim
+- parva: adi
+  adhyaya: 217
+  verse_start: 37
+  verse_end: 43
+  kind: claim
+- parva: adi
+  adhyaya: 217
+  verse_start: 41
+  verse_end: 45
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.217.21–40 (Somadatta Counsels Peace)

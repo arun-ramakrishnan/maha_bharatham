@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_83_41-63.md
   title: dyutaparva_2_83_41-63.md
+citations:
+- parva: sabha
+  adhyaya: 83
+  verse_start: 41
+  verse_end: 63
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 38
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 84
+  verse_start: 1
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 94
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 67
+  verse_end: 67
+  kind: claim
 ---
 
 # Dyūtaparva 2.83.41–63 (Arrival in Hāstinapura and the Night of Reunion)

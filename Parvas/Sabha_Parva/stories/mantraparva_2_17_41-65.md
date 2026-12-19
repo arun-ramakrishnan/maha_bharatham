@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_17_41-65.md
   title: mantraparva_2_17_41-65.md
+citations:
+- parva: sabha
+  adhyaya: 17
+  verse_start: 41
+  verse_end: 65
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 17
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 18
+  verse_start: 1
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Mantraparva 2.17.41-65 — The Mango Halved: Jarā Joins the Halves

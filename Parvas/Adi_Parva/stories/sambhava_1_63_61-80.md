@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_63_61-80.md
   title: sambhava_1_63_61-80.md
+citations:
+- parva: adi
+  adhyaya: 63
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 63
+  verse_start: 81
+  verse_end: 89
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.63.61–80 (Pāṇḍu's Death, the Five Brothers' Births, and Their Sons)

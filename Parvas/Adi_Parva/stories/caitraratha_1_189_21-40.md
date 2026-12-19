@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_189_21-40.md
   title: caitraratha_1_189_21-40.md
+citations:
+- parva: adi
+  adhyaya: 189
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 189
+  verse_start: 41
+  verse_end: 44
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 45
+  verse_end: 49
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 50
+  verse_end: 53
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 55
+  verse_end: 57
+  kind: claim
+- parva: adi
+  adhyaya: 189
+  verse_start: 56
+  verse_end: 56
+  kind: claim
+- parva: adi
+  adhyaya: 191
+  verse_start: 36
+  verse_end: 36
+  kind: claim
 ---
 
 # Caitrarathaparva 1.189.21–40 (Vasiṣṭha's Hymn to the Sun; Tapatī Bestowed)

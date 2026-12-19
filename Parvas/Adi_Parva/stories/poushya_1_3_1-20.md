@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/poushya_1_3_1-20.md
   title: poushya_1_3_1-20.md
+citations:
+- parva: adi
+  adhyaya: 3
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 3
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 6
+  verse_start: 10
+  verse_end: 11
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 3
+  verse_end: 4
+  kind: claim
 ---
 
 # Pauṣyaparva — 1.3.1–20 (Saramā's Curse; Janamejaya's Chaplain)

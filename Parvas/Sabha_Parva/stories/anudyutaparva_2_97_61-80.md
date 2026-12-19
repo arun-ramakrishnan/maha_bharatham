@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_97_61-80.md
   title: anudyutaparva_2_97_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 97
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 113
+  verse_end: 113
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 221
+  verse_end: 221
+  kind: claim
+- parva: adi
+  adhyaya: 143
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: adi
+  adhyaya: 217
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 3
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 81
+  verse_end: 81
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 81
+  verse_end: 102
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 
 # Anudyūtaparva 2.97.61–80 (Duryodhana's Dread of Pārtha and Dhṛtarāṣṭra's Counsel of Peace)

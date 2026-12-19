@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_195_21-22.md
   title: caitraratha_1_195_21-22.md
+citations:
+- parva: adi
+  adhyaya: 195
+  verse_start: 21
+  verse_end: 22
+  kind: primary
 ---
 
 # Caitrarathaparva 1.195.21–22 (Verses 21–22)

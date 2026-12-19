@@ -9,10 +9,92 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_97_1-20.md
   title: anudyutaparva_2_97_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 97
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 112
+  verse_end: 112
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 113
+  verse_end: 113
+  kind: claim
+- parva: adi
+  adhyaya: 200
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: adi
+  adhyaya: 200
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 200
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: adi
+  adhyaya: 204
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 217
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 218
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 60
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 61
+  verse_end: 70
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 68
+  verse_end: 68
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 80
+  verse_end: 80
+  kind: claim
 ---
 
 # Anudyūtaparva 2.97.1–20 (Duryodhana Recounts Arjuna's Feats: Svayaṃvara, the Tīrtha-Yātrā, and Subhadrā)

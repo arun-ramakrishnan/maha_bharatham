@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_41-47.md
   title: arghaharanaparva_2_50_41-47.md
+citations:
+- parva: sabha
+  adhyaya: 50
+  verse_start: 41
+  verse_end: 47
+  kind: primary
+- parva: sabha
+  adhyaya: 20
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 8
+  verse_end: 8
+  kind: claim
 ---
 # Arghaharanaparva 2.50.41–47 (Kṛṣṇa in the Twenty-Eighth Age, Marked with the Śrīvatsa: Graceful and Munificent, Highly Honoured among Humans, Unfailing in Memory, Knowing Place and Time, Bearing Conch, Discus, Mace and Sword; Celebrated as Vāsudeva, Ever Working the Worlds' Welfare, Born in the Vṛṣṇi Line out of Desire to Please the Earth; Bestower of Gifts, Terror to Foes, Renowned as Madhu's Slayer, He Overthrew the Strongholds of Śakaṭa, the Arjuna Trees and the Foes of Rāma; Kaṃsa and Other Daityas in Human Form Slain in Battle, for the Good of All Worlds; Kalki Named Viṣṇuyaśas to Be Born Again When Kali's Age Ends and Dharma Slackens, for the Destruction of Heretic Hosts, Dharma's Growth and the Brāhmaṇas' Welfare; these and Many Other Manifestations of Viṣṇu, Attended by Hosts of Gods, are Sung in the Purāṇas)
 

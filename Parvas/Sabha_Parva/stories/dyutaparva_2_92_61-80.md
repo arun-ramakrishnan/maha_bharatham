@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_92_61-80.md
   title: dyutaparva_2_92_61-80.md
+citations:
+- parva: sabha
+  adhyaya: 92
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 180
+  verse_end: 180
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 59
+  verse_end: 59
+  kind: claim
+- parva: sabha
+  adhyaya: 93
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Dyūtaparva 2.92.61–80 (The Brothers' Vows and Draupadī's Prophecy)

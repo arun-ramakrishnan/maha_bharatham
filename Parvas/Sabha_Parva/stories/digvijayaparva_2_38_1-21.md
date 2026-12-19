@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_38_1-21.md
   title: digvijayaparva_2_38_1-21.md
+citations:
+- parva: sabha
+  adhyaya: 38
+  verse_start: 1
+  verse_end: 21
+  kind: primary
+- parva: sabha
+  adhyaya: 7
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 43
+  verse_end: 43
+  kind: claim
+- parva: sabha
+  adhyaya: 57
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 36
+  verse_end: 36
+  kind: claim
 ---
 # Digvijayaparva 2.38.1–21 (Yudhiṣṭhira Meets Bhīṣma and Droṇa, Bows, and Gives: 'All This Wealth Is Yours — Direct Me as You Wish'; the Consecrated Pāṇḍava Posts the Elders to Offices — Yuyutsu over the Feasting, Duḥśāsana over Foods, Aśvatthāman over the Brāhmaṇas, Sañjaya over Visiting Kings, Bhīṣma and Droṇa over Done and Undone, Kṛpa over Gold and Fees; Bāhlīka, Dhṛtarāṣṭra, Somadatta and Jayadratha Brought by Nakula; Vidura Pays, Duryodhana Receives; Kuntī and Gāndhārī over the Women, Arjuna by Kṛṣṇa, Kṛṣṇa at the Brāhmaṇas' Feet; Kings Vie in Gems; the Hall Shines; the Six-Fired Rājasūya Vies with Varuṇa's Splendour; Gods, Brāhmaṇas and All Four Orders Content)
 

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_97_21-32.md
   title: sambhava_1_97_21-32.md
+citations:
+- parva: adi
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 32
+  kind: primary
+- parva: adi
+  adhyaya: 98
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.97.21–32 (The Claim Stated; the King Denies)

@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_39_21-40.md
   title: digvijayaparva_2_39_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 39
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 55
+  verse_end: 55
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 53
+  verse_end: 53
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 53
+  verse_end: 53
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 29
+  verse_end: 29
+  kind: claim
 ---
 # Digvijayaparva 2.39.21–40 (Nārada Stands by in Reverence; Pāñcālas and Vṛṣṇis Gather with Wives and Heaps of Gems, Following the Blessed Lord; Ānakadundubhi Put over the Host; Kṛṣṇa Sets Out with a Flood of Wealth and Sees the Kings Like Rain-Clouds and Lions; He Enters Like the Sun into a Sunless Land; Sahadeva Sees to the Honors and Beholds the Lord of Beings Entering — the Infinite Refuge, Future, Sustainer and Past; Yudhiṣṭhira Weighs Precedence and Gives a Seat No One Has Sat In; Bhīṣma: Pay the Kings Each According to His Worth)
 

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_176_1-20.md
   title: sambhava_1_176_1-20.md
+citations:
+- parva: adi
+  adhyaya: 176
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 171
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: adi
+  adhyaya: 176
+  verse_start: 21
+  verse_end: 30
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.176.1–20 (Kuntī's Sanction; Yudhiṣṭhira's Objection)

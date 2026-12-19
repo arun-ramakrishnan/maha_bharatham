@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_341-360.md
   title: parvasangraha_1_2_341-360.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 341
+  verse_end: 360
+  kind: primary
 ---
 
 # Parvasaṅgrahaparva 1.2.341–360 — The Horse-Sacrifice, the Hermitage, and the Destruction of the Vṛṣṇis

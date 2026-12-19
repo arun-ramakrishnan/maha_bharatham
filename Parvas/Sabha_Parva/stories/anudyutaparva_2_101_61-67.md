@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_101_61-67.md
   title: anudyutaparva_2_101_61-67.md
+citations:
+- parva: sabha
+  adhyaya: 101
+  verse_start: 61
+  verse_end: 67
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 143
+  verse_end: 143
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 100
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Anudyūtaparva 2.101.61–67 (Joyless Departure; the Anxious King Summons Vidura)

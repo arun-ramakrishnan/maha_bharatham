@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_252_1-20.md
   title: khandavadaha_1_252_1-20.md
+citations:
+- parva: adi
+  adhyaya: 252
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.252.1–20 (The Two Kṛṣṇas Guard the Fire and Indra's Rain Evaporates)

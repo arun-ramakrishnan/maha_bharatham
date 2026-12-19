@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_237_21-38.md
   title: arjunavanavasa_1_237_21-38.md
+citations:
+- parva: adi
+  adhyaya: 237
+  verse_start: 21
+  verse_end: 38
+  kind: primary
+- parva: adi
+  adhyaya: 238
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.237.21–38 (The Crocodiles Freed; Paśupati's Liberating Seat)

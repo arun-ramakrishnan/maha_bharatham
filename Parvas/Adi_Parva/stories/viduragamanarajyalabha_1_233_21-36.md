@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_233_21-36.md
   title: viduragamanarajyalabha_1_233_21-36.md
+citations:
+- parva: adi
+  adhyaya: 233
+  verse_start: 21
+  verse_end: 36
+  kind: primary
+- parva: adi
+  adhyaya: 234
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.233.21–36 (Dhanañjaya's Vow and the Twelve Months in the Forest)

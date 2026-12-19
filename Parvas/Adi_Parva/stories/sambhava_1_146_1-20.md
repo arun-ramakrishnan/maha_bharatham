@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_146_1-20.md
   title: sambhava_1_146_1-20.md
+citations:
+- parva: adi
+  adhyaya: 146
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 126
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: adi
+  adhyaya: 145
+  verse_start: 21
+  verse_end: 33
+  kind: claim
+- parva: adi
+  adhyaya: 146
+  verse_start: 21
+  verse_end: 46
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.146.1–20 (Karṇa Enters the Arena; the Greater Feat Promised)

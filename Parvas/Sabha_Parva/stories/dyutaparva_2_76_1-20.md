@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_76_1-20.md
   title: dyutaparva_2_76_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 76
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 16
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 22
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 59
+  verse_end: 59
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 61
+  verse_end: 61
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 77
+  verse_end: 77
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 23
+  verse_end: 23
+  kind: claim
 ---
 
 # Dyūtaparva 2.76.1–20 (Śakuni Reports Duryodhana's Grief; Dhṛtarāṣṭra Questions His Son)

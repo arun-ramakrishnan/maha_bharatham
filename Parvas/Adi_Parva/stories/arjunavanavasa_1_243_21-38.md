@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_243_21-38.md
   title: arjunavanavasa_1_243_21-38.md
+citations:
+- parva: adi
+  adhyaya: 243
+  verse_start: 21
+  verse_end: 38
+  kind: primary
+- parva: adi
+  adhyaya: 244
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.243.21–38 (Churning the City Even as Garuḍa Churns the Ocean)

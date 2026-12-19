@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_140_1-20.md
   title: sambhava_1_140_1-20.md
+citations:
+- parva: adi
+  adhyaya: 140
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 120
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 139
+  verse_start: 41
+  verse_end: 43
+  kind: claim
+- parva: adi
+  adhyaya: 140
+  verse_start: 21
+  verse_end: 22
+  kind: claim
+- parva: adi
+  adhyaya: 140
+  verse_start: 23
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 140
+  verse_start: 26
+  verse_end: 34
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.140.1–20 (Kṛpa's Origin: Śaradvat, Jālavatī, the Reed-Clump Twins)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_301-320.md
   title: parvasangraha_1_2_301-320.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 301
+  verse_end: 320
+  kind: primary
 ---
 
 # Parvasaṅgrahaparva 1.2.301–320 — The Night-Slaughter, the Averted Brahmāstra, and the Opening of Strīparva

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_41-52.md
   title: viduragamanarajyalabha_1_228_41-52.md
+citations:
+- parva: adi
+  adhyaya: 228
+  verse_start: 41
+  verse_end: 52
+  kind: primary
+- parva: adi
+  adhyaya: 229
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Vidurāgamanarājyalābhaparva 1.228.41–52 (Draupadī Receives the Sage; the Full Tale Desired)

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_19_21-28.md
   title: mantraparva_2_19_21-28.md
+citations:
+- parva: sabha
+  adhyaya: 19
+  verse_start: 21
+  verse_end: 28
+  kind: primary
+- parva: sabha
+  adhyaya: 20
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 9
+  verse_end: 9
+  kind: claim
 ---
 
 # Mantraparva 2.19.21-28 — The Ninety-Ninefold Mace; A Match for the Three Worlds

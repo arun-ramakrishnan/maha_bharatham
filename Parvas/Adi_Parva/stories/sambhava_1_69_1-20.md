@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_69_1-20.md
   title: sambhava_1_69_1-20.md
+citations:
+- parva: adi
+  adhyaya: 69
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 69
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.69.1–20 (The Vaṃśa Begins: Dakṣa's Daughters; Manu and His Sons)

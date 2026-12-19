@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_77_41-60.md
   title: sambhava_1_77_41-60.md
+citations:
+- parva: adi
+  adhyaya: 77
+  verse_start: 41
+  verse_end: 60
+  kind: primary
 ---
 
 # Saṃbhavaparva 1.77.41–60 (Confrontation; Flight to Kāvya; the Curse of Old Age)

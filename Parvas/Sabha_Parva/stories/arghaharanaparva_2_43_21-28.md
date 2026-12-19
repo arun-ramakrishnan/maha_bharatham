@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_43_21-28.md
   title: arghaharanaparva_2_43_21-28.md
+citations:
+- parva: sabha
+  adhyaya: 43
+  verse_start: 21
+  verse_end: 28
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 44
+  verse_end: 44
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 38
+  verse_end: 38
+  kind: claim
 ---
 # Arghaharanaparva 2.43.21–28 (Nārāyaṇa, Supreme Yogin, Creates Brahmā Whose Nature Is Veda; the Unfallen Overlord of All Beings — Sanatkumāra, Rudra and the Seven Sages; Brahmā Brings Forth the Worlds and Creatures, They the Veda; Crores of Kalpas, Ages of Manus and Yugas Wheel Round Like a Wheel; the Sovereign Abides on the Ocean of Milk — Therefore Nārāyaṇa Is the Great-Grandsire of All)
 

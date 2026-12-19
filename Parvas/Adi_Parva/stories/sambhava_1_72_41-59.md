@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_72_41-59.md
   title: sambhava_1_72_41-59.md
+citations:
+- parva: adi
+  adhyaya: 72
+  verse_start: 41
+  verse_end: 59
+  kind: primary
+- parva: adi
+  adhyaya: 73
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.72.41–59 (Śukra's Search; the Report; the Vindication)

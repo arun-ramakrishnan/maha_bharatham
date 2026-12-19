@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_20_1-20.md
   title: jarasandhavadhaparva_2_20_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 20
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 19
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 20
+  verse_start: 21
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 37
+  verse_end: 37
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.20.1–20 (Vāsudeva's Proposal: Haṃsa and Ḍibhika Have Fallen, Kaṃsa Slain with His Retinue — Now the Hour for Jarāsandha's Destruction Has Come; He Cannot Be Conquered on the Open Battlefield even by All Gods and Asuras — We Hold He Must Be Overcome in Bare-Handed Personal Combat; Policy in Me, Might in Bhīma, Victory-Fortune Ours — Like Three Sacred Fires Completing an Oblation We Shall Accomplish the Magadhan [line 2 Kumbhakonam-only †]; Confronted in Secret by the Three of Us, that Lord of Men Will without Doubt Step Forth to Fight even One in Single Combat; Driven by Disdain, Greed and Arrogance over His Arms' Strength, He Will Surely Advance to Battle Bhīmasena; Mighty-Armed Bhīmasena of Immense Strength Is a Full Match for Him, even as Death Suffices to Destroy the Swollen World; 'If You Know Bhīma's Might and Trust in Me, Swiftly Entrust Bhīmasena and Arjuna to Me as a Sacred Deposit'; Vaiśampāyana: Addressed thus by the Blessed Lord, Yudhiṣṭhira Glances at Bhīma and Arjuna, Faces Radiant with Joy; Yudhiṣṭhira: 'O Acyuta, Unfailing One, Speak Not to Me in Such Formal Terms, O Scourge of Foes! You Are the Pāṇḍavas' Lord and Master, in You We Have Taken Sole Refuge; Everything You Declare, O Govinda, Is Wholly True and Fitting — Never Do You Stand at the Head of Those from Whom Fortune Has Turned Her Face Away; Indeed, O Kṛṣṇa, You Walk before Those toward Whom Fortune Turns Her Gracious Face — Jarāsandha Is Already Slain, the Captive Kings Already Freed, the Rājasūya Already Mine as I Abide by Your Command! [line 1 Kumbhakonam-only †]; Therefore, O Lord of the World, O Best of Men, Act with Unswerving Vigilance that This Enterprise Swiftly Come to Pass; Without the Three of You I Have No Heart to Live — Bereft of Dharma, Pleasure and Wealth, Afflicted like a Man Wasted by Disease; Not without Śauri Can Pārtha Stand, nor Śauri without the Son of Pāṇḍu; Nothing in All Worlds Is Unconquerable for these Two Kṛṣṇas — Such Is My Firm Belief; And Here Stands the Foremost of the Strong, the Glorious Vṛkodara — Joined with You Two, O Heroes, What Could this Greatly Famed Warrior Not Achieve?; A Flood of Strength, Rightly Directed, Achieves the Highest Goal — Unguided Strength Is Blind and Inert, Must Ever Be Steered by the Discerning; Where Ground Slopes Low, Men Channel Waters; Wherever There Is a Breach, Astute Guides Direct the Stream Thither; Therefore, Relying upon Govinda — Famed throughout the World as Master of Statecraft's Ordinances — Let Us Strive for the Enterprise's Fulfillment; Thus Should One Ever Place at the Forefront of Undertakings Him Who Unites Wisdom, Policy, Strength and Resourcefulness — Kṛṣṇa — for One's Aim's Accomplishment; 'Even So, O Foremost of the Yadus, Until This Purpose Is Fulfilled, Let Arjuna Follow Kṛṣṇa, and Let Bhīma Follow Dhanañjaya — Thus Policy, Victory and Strength Together Shall Reach Consummation in Prowess!')

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_96_61-80.md
   title: sambhava_1_96_61-80.md
+citations:
+- parva: adi
+  adhyaya: 96
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 96
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 81
+  verse_end: 83
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.96.61–80 (The City; the Omens; the Citizens' Voices)

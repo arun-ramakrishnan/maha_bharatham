@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_192_41-56.md
   title: caitraratha_1_192_41-56.md
+citations:
+- parva: adi
+  adhyaya: 192
+  verse_start: 41
+  verse_end: 56
+  kind: primary
+- parva: adi
+  adhyaya: 193
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Caitrarathaparva 1.192.41–56 (Śakti Slain; Vasiṣṭha's Failed Suicides)

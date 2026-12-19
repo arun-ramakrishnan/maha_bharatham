@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_93_1-20.md
   title: dyutaparva_2_93_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 93
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 35
+  verse_end: 35
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 66
+  verse_end: 66
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 82
+  verse_end: 82
+  kind: claim
+- parva: sabha
+  adhyaya: 93
+  verse_start: 21
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 94
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 29
+  verse_end: 29
+  kind: claim
 ---
 
 # Dyūtaparva 2.93.1–20 (Arjuna's Blazing Wrath and Yudhiṣṭhira's Restraint)

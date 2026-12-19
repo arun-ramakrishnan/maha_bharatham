@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_102_1-20.md
   title: sambhava_1_102_1-20.md
+citations:
+- parva: adi
+  adhyaya: 102
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 101
+  verse_start: 61
+  verse_end: 63
+  kind: claim
+- parva: adi
+  adhyaya: 101
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: adi
+  adhyaya: 102
+  verse_start: 21
+  verse_end: 26
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.102.1–20 (Mahābhiṣak's Curse; the Vasus Meet Gaṅgā)

@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_67_1-20.md
   title: sisupalavadhaparva_2_67_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 67
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 43
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 21
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 35
+  verse_end: 35
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.67.1–20 (Kṛṣṇa's Decree and the Borrowed Radiance; Śiśupāla's Courtly-Bard Taunt; The Roll-Call of Kings)
 > **Chain:** [« 2.66.1–25](sisupalavadhaparva_2_66_1-25.md) · **2.67.1–20** · [2.67.21–42 »](sisupalavadhaparva_2_67_21-42.md) · thread: Sisupalavadhaparva

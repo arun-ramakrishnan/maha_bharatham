@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_83_21-23.md
   title: sambhava_1_83_21-23.md
+citations:
+- parva: adi
+  adhyaya: 83
+  verse_start: 21
+  verse_end: 23
+  kind: primary
+- parva: adi
+  adhyaya: 83
+  verse_start: 15
+  verse_end: 19
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.83.21–23 (The Fall from Nandana; the Smoke-Guide to Aṣṭaka's Sacrifice)

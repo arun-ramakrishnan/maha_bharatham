@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_10_21-41.md
   title: mantraparva_2_10_21-41.md
+citations:
+- parva: sabha
+  adhyaya: 10
+  verse_start: 21
+  verse_end: 41
+  kind: primary
+- parva: sabha
+  adhyaya: 9
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 1
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 18
+  verse_end: 18
+  kind: claim
 ---
 
 # Mantraparva 2.10.21–41 (Brahmarṣis, Devarṣis, Rākṣasas and Gandharvas Wait upon Dhanada; Śiva with Umā Sits Beside His Friend; Gandharva Lords, Kinnaras, Bhagadatta-Headed Kings, Vibhīṣaṇa, Personified Mountains and Śiva's Attendants Assemble; Kubera Bows to Approaching Maheśvara; Śaṅkha and Padma with All Treasures — Such Is Kubera's Sky-Borne Hall, Brahmā's Promised)

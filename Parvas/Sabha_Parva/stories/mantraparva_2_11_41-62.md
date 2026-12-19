@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_11_41-62.md
   title: mantraparva_2_11_41-62.md
+citations:
+- parva: sabha
+  adhyaya: 11
+  verse_start: 41
+  verse_end: 62
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 3
+  verse_end: 3
+  kind: claim
 ---
 
 # Mantraparva 2.11.41–62 (The Goddesses and Personified Virtues, the Sevenfold Pitṛ Orders and All Creation Attending Prajāpati; the Lokapālas, Mahādeva with Umā, Mahāsena, Nārāyaṇa and the Triple World Beheld Therein; Brahmā's Boundless-Wisdom Hospitality, and Yudhiṣṭhira's Hall Supreme Among Mortals)

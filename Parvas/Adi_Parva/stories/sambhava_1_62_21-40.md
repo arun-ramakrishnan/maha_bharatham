@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_62_21-40.md
   title: sambhava_1_62_21-40.md
+citations:
+- parva: adi
+  adhyaya: 62
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 63
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.62.21–40 (The Merit of the Bhārata, Concluded)

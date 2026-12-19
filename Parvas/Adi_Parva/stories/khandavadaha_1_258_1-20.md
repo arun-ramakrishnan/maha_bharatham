@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_258_1-20.md
   title: khandavadaha_1_258_1-20.md
+citations:
+- parva: adi
+  adhyaya: 258
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 223
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: adi
+  adhyaya: 223
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: adi
+  adhyaya: 223
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: adi
+  adhyaya: 223
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: adi
+  adhyaya: 223
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Khāṇḍavadāha 1.258.1–20 (Jaritāri's Doctrine of Vigilance and Agni Addressed as Droṇa)

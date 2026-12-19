@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_1-20.md
   title: sisupalavadhaparva_2_70_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 70
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 22
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 66
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.70.1–20 (Śiśupāla Boasts of Sole Dominion; Heron-Plumed Arrows and the Arrow-Cloud; Kṛṣṇa Strings Śārṅga and Warns Sunītha; Vows Against Jarāsandha, Kaṃsa, Keśin and Naraka; Arrow-Canopies and the Cry 'Well Done!')
 > **Chain:** [« 2.69.41–53](sisupalavadhaparva_2_69_41-53.md) · **2.70.1–20** · [2.70.21–40 »](sisupalavadhaparva_2_70_21-40.md) · thread: Sisupalavadhaparva

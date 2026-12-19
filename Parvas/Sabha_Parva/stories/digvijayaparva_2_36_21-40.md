@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_36_21-40.md
   title: digvijayaparva_2_36_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 36
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 12
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 57
+  verse_end: 57
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 47
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 37
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 6
+  verse_end: 6
+  kind: claim
 ---
 # Digvijayaparva 2.36.21–40 (Kṛṣṇa's Consent: Yudhiṣṭhira Asks that Kṛṣṇa Consecrate Himself, or Be Allowed to Proceed with His Brothers; Kṛṣṇa, Praising the King's Virtues, Rules that He Alone Merits the Great Sacrifice and Offers to Take Any Task; the King Hails His Resolve as Fruitful; Permitted, the Pāṇḍava with His Brothers Gathers the Rājasūya's Means — Orders unto Sahadeva and All Ministers for Every Limb of the Rite, Every Implement, Dhaumya's Requisites, Food and Provisions, Delicacies for the Twice-Born; Sahadeva Reports All Done; Dvaipāyana Brings Forward the Priests — Vyāsa as Brahmā, Susāman as Sāmaveda Chanter, Yājñavalkya as Adhvaryu, Paila with Dhaumya as Hotṛ, Sons and Disciples as Hotrakas; the Day Proclaimed, the Ground Consecrated, Fragrant Pavilions Raised; Swift Envoys Dispatched)
 

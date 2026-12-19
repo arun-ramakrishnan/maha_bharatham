@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_98_21-30.md
   title: anudyutaparva_2_98_21-30.md
+citations:
+- parva: sabha
+  adhyaya: 98
+  verse_start: 21
+  verse_end: 30
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 221
+  verse_end: 221
+  kind: claim
+- parva: sabha
+  adhyaya: 74
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 81
+  verse_end: 81
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 87
+  verse_end: 87
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Anudyūtaparva 2.98.21–30 (Kali Enters Yudhiṣṭhira: The Single Cast for Forest Exile)

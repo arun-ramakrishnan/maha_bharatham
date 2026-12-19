@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_96_1-20.md
   title: sambhava_1_96_1-20.md
+citations:
+- parva: adi
+  adhyaya: 96
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 95
+  verse_start: 21
+  verse_end: 36
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 21
+  verse_end: 26
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 27
+  verse_end: 30
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: adi
+  adhyaya: 96
+  verse_start: 35
+  verse_end: 35
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.96.1–20 (Kaṇva Sends Mother and Son to Duṣyanta)

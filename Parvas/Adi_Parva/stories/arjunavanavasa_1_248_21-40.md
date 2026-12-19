@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_248_21-40.md
   title: arjunavanavasa_1_248_21-40.md
+citations:
+- parva: adi
+  adhyaya: 248
+  verse_start: 21
+  verse_end: 40
+  kind: primary
 ---
 
 # Arjunavanavāsaparva 1.248.21–40 (Inside Khāṇḍava: Beauty, Beasts, and a Foreseen Burning)

@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_4_1-20.md
   title: mantraparva_2_4_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 4
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 21
+  verse_end: 47
+  kind: claim
+- parva: sabha
+  adhyaya: 4
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 9
+  verse_end: 9
+  kind: claim
 ---
 
 # Mantraparva 2.4.1–20 (Maya's Banner Speeches; the Hall's Consecration; the Sages Assemble)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/poushya_1_3_41-60.md
   title: poushya_1_3_41-60.md
+citations:
+- parva: adi
+  adhyaya: 3
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 3
+  verse_start: 61
+  verse_end: 80
+  kind: claim
 ---
 
 # Pauṣyaparva 1.3.41–60 — The Forbidden Foods, the Well, and the Hymn to the Aśvins

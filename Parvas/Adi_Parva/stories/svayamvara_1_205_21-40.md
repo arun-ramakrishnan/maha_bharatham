@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_205_21-40.md
   title: svayamvara_1_205_21-40.md
+citations:
+- parva: adi
+  adhyaya: 205
+  verse_start: 21
+  verse_end: 40
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.205.21–40 (To him speaking thus, Phālguna replied)

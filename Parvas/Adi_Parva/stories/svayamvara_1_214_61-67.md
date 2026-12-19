@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_214_61-67.md
   title: svayamvara_1_214_61-67.md
+citations:
+- parva: adi
+  adhyaya: 214
+  verse_start: 61
+  verse_end: 67
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.214.61–67 (Five Husbands Explained, and the Divine Secret Enjoined to Silence)

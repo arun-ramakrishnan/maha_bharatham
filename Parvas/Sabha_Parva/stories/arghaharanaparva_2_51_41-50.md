@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_41-50.md
   title: arghaharanaparva_2_51_41-50.md
+citations:
+- parva: sabha
+  adhyaya: 51
+  verse_start: 41
+  verse_end: 50
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 45
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 42
+  verse_end: 42
+  kind: claim
 ---
 # Arghaharaṇaparva 2.51.41–50 (Three Million Six Hundred Thousand Years of Sleep; Viṣṇu Wakes at the End of Dvāpara, Hymned by Brahmā and the Gods; The Assembly Hall on Meru's Summit Falls Silent; Earth Laments — Crushed by the Armies of Kings, Without a Single Gap to Breathe; Hearing Her, Nārāyaṇa Sets His Mind on Dwelling on Earth)
 > **Chain:** [« 2.51.21–40](arghaharanaparva_2_51_21-40.md) · **2.51.41–50** · [2.52.1–20 »](arghaharanaparva_2_52_1-20.md) · thread: Arghaharanaparva

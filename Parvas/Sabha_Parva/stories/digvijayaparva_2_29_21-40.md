@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: 2026-12-16T12:52:00Z
+  model: subq-savant-1.4
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_29_21-40.md
   title: digvijayaparva_2_29_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 29
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 9
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 16
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 74
+  verse_end: 74
+  kind: claim
 ---
 
 # Digvijayaparva 2.29.21–40 (Around Meru: the Mountain Seen with Delight; Ilāvṛta Adorned on Every Side; the Jambū Tree of Meru's Southern Flank, Its Branches Rising to Heaven, the Continent Named Jambūdvīpa After It; Jambū and Meru Beheld Side by Side, the Seer Content Looking About; Jewels and Ornaments Received from the Siddhas and Divine Cāraṇas; Garments Grasped, the Seers Saluted in the Name of the Teacher's Sacrifice; the Lord Turns to Depart, Circumambulates Meru; the Jambū River with Its Golden Birds, Golden Lotuses, Golden Water, Golden Sand, Golden Flowers, Jewel Staircases, Dancing and Singing; the River Praised, the Men on Its Bank Taking Gifts; Rare Jewels and a Golden Jambū Fruit Taken, and the March Turns West; the Nāga-Guarded Land Conquered; Gandhamādana Reached and Conquered; Ketumāla Seen, the Region Rich in Gems, Served by Godlike Men and Lovely Women, Conquered and Taxed)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_205_61-69.md
   title: svayamvara_1_205_61-69.md
+citations:
+- parva: adi
+  adhyaya: 205
+  verse_start: 61
+  verse_end: 69
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.205.61–69 (The Arena Empties, the Heroes Slip Out, and a Mother Waits)

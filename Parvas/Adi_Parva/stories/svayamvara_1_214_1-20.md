@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_214_1-20.md
   title: svayamvara_1_214_1-20.md
+citations:
+- parva: adi
+  adhyaya: 214
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 214
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Svayaṃvaraparva 1.214.1–20 (Indra’s Arrogance and the Cavern of the Former Indras)

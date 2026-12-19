@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/anukramanika_1_1_181-200.md
   title: anukramanika_1_1_181-200.md
+citations:
+- parva: adi
+  adhyaya: 1
+  verse_start: 181
+  verse_end: 200
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 118
+  verse_end: 118
+  kind: claim
+- parva: adi
+  adhyaya: 79
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 227
+  verse_start: 42
+  verse_end: 42
+  kind: claim
 ---
 
 # Anukramaṇikāparva — 1.1.181–200 (The Refrain: Exile, Sacrifice, and the Coming War)

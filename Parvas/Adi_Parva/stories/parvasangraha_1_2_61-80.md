@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_61-80.md
   title: parvasangraha_1_2_61-80.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 81
+  verse_end: 100
+  kind: claim
+- parva: adi
+  adhyaya: 163
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: adi
+  adhyaya: 247
+  verse_start: 62
+  verse_end: 62
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.61–80 — Embassies, Commanders, and the Peace of Instruction

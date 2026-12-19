@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_2_21-40.md
   title: mantraparva_2_2_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 2
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 16
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 4
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 6
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 58
+  verse_start: 11
+  verse_end: 11
+  kind: claim
 ---
 
 # Mantraparva 2.2.21–40 (The Escort to the Krośa; Dvārakā; Maya Plans the Hall)

@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_141-160.md
   title: parvasangraha_1_2_141-160.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 141
+  verse_end: 160
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 161
+  verse_end: 180
+  kind: claim
+- parva: adi
+  adhyaya: 227
+  verse_start: 42
+  verse_end: 42
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.141–160 — The Forest Book Opens

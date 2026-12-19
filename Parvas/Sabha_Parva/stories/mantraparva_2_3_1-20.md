@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_3_1-20.md
   title: mantraparva_2_3_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 3
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 5
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 3
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 27
+  verse_end: 27
+  kind: claim
 ---
 
 # Mantraparva 2.3.1–20 (Maya Asks Leave; the Bindusaras Treasure; the Sacred Mountain)

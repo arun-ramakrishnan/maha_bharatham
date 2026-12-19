@@ -13,6 +13,77 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_45_1-17.md
   title: arghaharanaparva_2_45_1-17.md
+citations:
+- parva: sabha
+  adhyaya: 45
+  verse_start: 1
+  verse_end: 17
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 46
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 56
+  verse_end: 56
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 47
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 43
+  verse_end: 43
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 46
+  verse_end: 46
+  kind: claim
 ---
 # Arghaharaṇaparva 2.45.1–17 (Bhīṣma's Catalogue of Manifestations: Pauṣkarika Closed — Gods and Seers Born in the Cosmic Lotus; The Vārāha Announced; The Boar as the Walking Sacrifice — Feet the Vedas, Tusks the Posts, Tongue Agni, Eyes Day and Night, Body the Eastern Hall; Viṣṇu Enters the Primeval Sea and Lifts the Sinking Earth on His Tusk Before Mārkaṇḍeya; Earth Renewed and the Dānavas Slain; Now Hear of the Man-Lion)
 > **Chain:** [« 2.44.21–29](arghaharanaparva_2_44_21-29.md) · **2.45.1–17** · [2.46.1–20 »](arghaharanaparva_2_46_1-20.md) · thread: Arghaharanaparva

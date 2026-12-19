@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_1-20.md
   title: parvasangraha_1_2_1-20.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 381
+  verse_end: 381
+  kind: claim
+- parva: adi
+  adhyaya: 237
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.1–20 — Blood Lakes, a Boon, and the Arithmetic of Armies

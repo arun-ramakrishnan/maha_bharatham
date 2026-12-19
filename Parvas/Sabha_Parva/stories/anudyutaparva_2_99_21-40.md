@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_99_21-40.md
   title: anudyutaparva_2_99_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 99
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: adi
+  adhyaya: 2
+  verse_start: 143
+  verse_end: 143
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 68
+  verse_end: 68
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 17
+  verse_end: 17
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 41
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 46
+  verse_end: 46
+  kind: claim
 ---
 
 # Anudyūtaparva 2.99.21–40 (The Blood-Vows: Bhīma's Oath, Arjuna's Vow Against Karṇa, Sahadeva Rises)

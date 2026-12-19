@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_248_1-20.md
   title: arjunavanavasa_1_248_1-20.md
+citations:
+- parva: adi
+  adhyaya: 248
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Arjunavanavāsaparva 1.248.1–20 (Righteous Rule and a Summer Excursion to the Yamunā)

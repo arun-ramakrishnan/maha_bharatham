@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: opencode-go/muse-ember-1.1
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_96_1-20.md
   title: anudyutaparva_2_96_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 96
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 89
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 59
+  verse_end: 59
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 60
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Anudyūtaparva 2.96.1–20 (The Secret Counsel Against the Pāṇḍavas)

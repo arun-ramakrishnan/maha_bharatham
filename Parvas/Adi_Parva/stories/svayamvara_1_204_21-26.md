@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_204_21-26.md
   title: svayamvara_1_204_21-26.md
+citations:
+- parva: adi
+  adhyaya: 204
+  verse_start: 21
+  verse_end: 26
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.204.21–26 (Dāmodara Names the Disguised Pāṇḍavas for Halāyudha)

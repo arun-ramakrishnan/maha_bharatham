@@ -9,10 +9,72 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_90_41-60.md
   title: dyutaparva_2_90_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 90
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: adi
+  adhyaya: 1
+  verse_start: 179
+  verse_end: 179
+  kind: claim
+- parva: adi
+  adhyaya: 1
+  verse_start: 180
+  verse_end: 180
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 61
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 91
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 43
+  verse_end: 43
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 14
+  verse_end: 14
+  kind: claim
 ---
 
 # Dyūtaparva 2.90.41–60 (Draupadī's Refuge and Bhīma's Oath)

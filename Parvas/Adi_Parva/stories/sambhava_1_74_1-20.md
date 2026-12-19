@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_74_1-20.md
   title: sambhava_1_74_1-20.md
+citations:
+- parva: adi
+  adhyaya: 74
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 74
+  verse_start: 21
+  verse_end: 34
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.74.1–20 (The Ultimatum; the King's Surrender)

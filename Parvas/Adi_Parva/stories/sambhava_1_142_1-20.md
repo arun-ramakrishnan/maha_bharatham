@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_142_1-20.md
   title: sambhava_1_142_1-20.md
+citations:
+- parva: adi
+  adhyaya: 142
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 141
+  verse_start: 58
+  verse_end: 58
+  kind: claim
+- parva: adi
+  adhyaya: 142
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.142.1–20 (Disciples Offered; the Cherished Purpose Pledged)

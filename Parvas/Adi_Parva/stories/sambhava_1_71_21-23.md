@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_71_21-23.md
   title: sambhava_1_71_21-23.md
+citations:
+- parva: adi
+  adhyaya: 71
+  verse_start: 21
+  verse_end: 23
+  kind: primary
+- parva: adi
+  adhyaya: 70
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 70
+  verse_start: 78
+  verse_end: 78
+  kind: claim
+- parva: adi
+  adhyaya: 71
+  verse_start: 16
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 72
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.71.21–23 (Kaca Departs; the Gods' Honour)

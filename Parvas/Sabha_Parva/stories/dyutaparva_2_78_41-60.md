@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_41-60.md
   title: dyutaparva_2_78_41-60.md
+citations:
+- parva: sabha
+  adhyaya: 78
+  verse_start: 41
+  verse_end: 60
+  kind: primary
+- parva: sabha
+  adhyaya: 10
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 71
+  verse_end: 71
+  kind: claim
+- parva: sabha
+  adhyaya: 35
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 32
+  verse_end: 32
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 61
+  verse_end: 80
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 96
+  verse_end: 96
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 25
+  verse_end: 25
+  kind: claim
 ---
 
 # Dyūtaparva 2.78.41–60 (Bhagadatta Barred; the Strange Tribes and the Cīna-Hūṇa Steeds)

@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_97_1-20.md
   title: sambhava_1_97_1-20.md
+citations:
+- parva: adi
+  adhyaya: 97
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 97
+  verse_start: 21
+  verse_end: 27
+  kind: claim
+- parva: adi
+  adhyaya: 97
+  verse_start: 28
+  verse_end: 32
+  kind: claim
+- parva: adi
+  adhyaya: 97
+  verse_start: 30
+  verse_end: 30
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.97.1–20 (Alone Through the City; the Citizens' Praise; at the Gate)

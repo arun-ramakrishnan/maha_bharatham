@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_321-340.md
   title: parvasangraha_1_2_321-340.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 321
+  verse_end: 340
+  kind: primary
 ---
 
 # Parvasaṅgrahaparva 1.2.321–340 — The Water-Rites, the Book of Peace, and the Book of Precept

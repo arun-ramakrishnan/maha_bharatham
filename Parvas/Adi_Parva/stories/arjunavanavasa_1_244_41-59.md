@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_244_41-59.md
   title: arjunavanavasa_1_244_41-59.md
+citations:
+- parva: adi
+  adhyaya: 244
+  verse_start: 41
+  verse_end: 59
+  kind: primary
+- parva: adi
+  adhyaya: 245
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.244.41–59 (Balarāma's Thunder: the Theft Denounced Before the Assembly)

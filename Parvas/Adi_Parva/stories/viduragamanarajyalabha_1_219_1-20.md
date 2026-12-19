@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_219_1-20.md
   title: viduragamanarajyalabha_1_219_1-20.md
+citations:
+- parva: adi
+  adhyaya: 219
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.219.1–20 (Duryodhana’s party returns in defeat)

@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_66_1-25.md
   title: sisupalavadhaparva_2_66_1-25.md
+citations:
+- parva: sabha
+  adhyaya: 66
+  verse_start: 1
+  verse_end: 25
+  kind: primary
+- parva: sabha
+  adhyaya: 2
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 2
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 54
+  verse_end: 54
+  kind: claim
+- parva: sabha
+  adhyaya: 96
+  verse_start: 33
+  verse_end: 33
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.66.1–25 (The Three-Eyed Four-Armed Cedi Child; the Bodiless Prophecy; Kṛṣṇa's Lap and the Boon of a Hundred Offenses)
 > **Chain:** [« 2.65.1–21](sisupalavadhaparva_2_65_1-21.md) · **2.66.1–25** · [2.67.1–20 »](sisupalavadhaparva_2_67_1-20.md) · thread: Sisupalavadhaparva

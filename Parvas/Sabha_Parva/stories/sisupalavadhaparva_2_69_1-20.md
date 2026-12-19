@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_69_1-20.md
   title: sisupalavadhaparva_2_69_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 69
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 104
+  verse_end: 104
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 21
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 69
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 29
+  verse_end: 29
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.69.1–20 (Yudhiṣṭhira Asks Nārada for the Science of Omens; Planetary Signs; Shadows and Sacred Trees; Unseasonable Blossoms and River Surges; The Storm-Broken Tree and the Night Rainbow)
 > **Chain:** [« 2.68.21–39](sisupalavadhaparva_2_68_21-39.md) · **2.69.1–20** · [2.69.21–40 »](sisupalavadhaparva_2_69_21-40.md) · thread: Sisupalavadhaparva

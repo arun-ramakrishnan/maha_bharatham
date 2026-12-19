@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_159_1-20.md
   title: sambhava_1_159_1-20.md
+citations:
+- parva: adi
+  adhyaya: 159
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 157
+  verse_start: 6
+  verse_end: 13
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 158
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: adi
+  adhyaya: 160
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 160
+  verse_start: 7
+  verse_end: 7
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.159.1–20 (The Miner; the Date of the Fire; the Tunnel Dug)

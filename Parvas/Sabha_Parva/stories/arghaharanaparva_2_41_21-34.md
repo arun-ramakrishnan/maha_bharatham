@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_41_21-34.md
   title: arghaharanaparva_2_41_21-34.md
+citations:
+- parva: sabha
+  adhyaya: 41
+  verse_start: 21
+  verse_end: 34
+  kind: primary
+- parva: sabha
+  adhyaya: 39
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 42
+  verse_start: 1
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 42
+  verse_start: 6
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 42
+  verse_start: 8
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 13
+  verse_end: 13
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 58
+  verse_end: 58
+  kind: claim
 ---
 # Arghaharanaparva 2.41.21–34 (Him — Endowed with All Worlds, Preceptor, Father, Supreme Guru, Worthy of the Arghya — We Now Adore: Give Your Assent; Priest, Teacher, In-Law, Scholar, King, Friend — All Is Hṛṣīkeśa; Kṛṣṇa Alone Is the Origin and Dissolution of the Worlds; He Is Unmanifest Nature and Eternal Creator, Beyond All Beings; Intellect, Mind, Mahat, Wind, Fire, Water, Space, Earth, the Four Kinds of Beings, Sun, Moon, Stars, Directions — All Established in Kṛṣṇa; He Is Rudra, the Self of All, Brahmā, the Imperishable in Mortal Guise; the Head of Vedas, Metres, Men, Rivers, Luminaries, Mountains, Birds and All Worlds; Śiśupāla Is a Child in Understanding — If the Worship Was Wrong, Let Him Do What Is Fitting)
 

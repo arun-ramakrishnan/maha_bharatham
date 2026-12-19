@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_248_41-45.md
   title: arjunavanavasa_1_248_41-45.md
+citations:
+- parva: adi
+  adhyaya: 248
+  verse_start: 41
+  verse_end: 45
+  kind: primary
 ---
 
 # Arjunavanavāsaparva 1.248.41–45 (Two Heroes at Ease and the Fire-Bright Brāhmaṇa Who Comes to Burn Khāṇḍava)

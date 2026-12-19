@@ -13,6 +13,62 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_67_21-42.md
   title: sisupalavadhaparva_2_67_21-42.md
+citations:
+- parva: sabha
+  adhyaya: 67
+  verse_start: 21
+  verse_end: 42
+  kind: primary
+- parva: sabha
+  adhyaya: 41
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 42
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 42
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 22
+  verse_end: 22
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 50
+  verse_end: 50
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 32
+  verse_end: 32
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.67.21–42 (The Fourfold Rule and the Kuliṅga Bird; Bhīṣma Counts the Kings as Straw; The Foot on Their Heads and the Challenge to Fight Kṛṣṇa)
 > **Chain:** [« 2.67.1–20](sisupalavadhaparva_2_67_1-20.md) · **2.67.21–42** · [2.68.1–20 »](sisupalavadhaparva_2_68_1-20.md) · thread: Sisupalavadhaparva

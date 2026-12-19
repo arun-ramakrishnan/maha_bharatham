@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/svayamvara_1_204_1-20.md
   title: svayamvara_1_204_1-20.md
+citations:
+- parva: adi
+  adhyaya: 204
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Svayaṃvaraparva 1.204.1–20 (As the king was about to bestow his …)

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_66_41-57.md
   title: sambhava_1_66_41-57.md
+citations:
+- parva: adi
+  adhyaya: 66
+  verse_start: 41
+  verse_end: 57
+  kind: primary
+- parva: adi
+  adhyaya: 67
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.66.41–57 (Serpent, Gandharva, and Apsaras Lines; the Merit of Hearing)

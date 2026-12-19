@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_61-80.md
   title: arjunavanavasa_1_241_61-80.md
+citations:
+- parva: adi
+  adhyaya: 241
+  verse_start: 61
+  verse_end: 80
+  kind: primary
+- parva: adi
+  adhyaya: 241
+  verse_start: 81
+  verse_end: 81
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.241.61–80 (Take Courage, Fair One: Joy After Vasudeva Is Told)

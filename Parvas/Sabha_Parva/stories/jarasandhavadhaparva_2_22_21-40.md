@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_22_21-40.md
   title: jarasandhavadhaparva_2_22_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 22
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 15
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 22
+  verse_start: 41
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 59
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 68
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 6
+  verse_end: 6
+  kind: claim
 ---
 
 # Jarāsandhavadhaparva 2.22.21-40 — Despise Not Others; the Empty Autumn Cloud

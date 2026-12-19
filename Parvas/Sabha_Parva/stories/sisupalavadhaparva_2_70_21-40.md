@@ -13,6 +13,67 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_21-40.md
   title: sisupalavadhaparva_2_70_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 70
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 126
+  verse_end: 126
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 34
+  verse_start: 59
+  verse_end: 59
+  kind: claim
+- parva: sabha
+  adhyaya: 50
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 41
+  verse_end: 60
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 55
+  verse_end: 55
+  kind: claim
 ---
 # Śiśupālavadhaparva 2.70.21–40 (The Spectators Marvel; Iron Nārācas and Beast-Like Close Combat; Arrow Against Arrow; The Fire, Water, Kaubera, Yāmya and Other Missiles; Demonic Illusion and the Vajra; The Taunt of 'Non-Kṛṣṇa')
 > **Chain:** [« 2.70.1–20](sisupalavadhaparva_2_70_1-20.md) · **2.70.21–40** · [2.70.41–60 »](sisupalavadhaparva_2_70_41-60.md) · thread: Sisupalavadhaparva

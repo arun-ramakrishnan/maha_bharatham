@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_99_41-48.md
   title: sambhava_1_99_41-48.md
+citations:
+- parva: adi
+  adhyaya: 99
+  verse_start: 41
+  verse_end: 48
+  kind: primary
+- parva: adi
+  adhyaya: 100
+  verse_start: 2
+  verse_end: 2
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.99.41–48 (The Living Image; the Silent Witnesses; the Restrained Wrath-Fire)

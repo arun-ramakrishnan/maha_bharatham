@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_12_21-39.md
   title: mantraparva_2_12_21-39.md
+citations:
+- parva: sabha
+  adhyaya: 12
+  verse_start: 21
+  verse_end: 39
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 37
+  verse_start: 21
+  verse_end: 21
+  kind: claim
 ---
 
 # Mantraparva 2.12.21–39 (Hariścandra's Dispersal Feast and Imperial Shine, Fellowship with Indra Open to Rājasūya Kings, Unreturning Warriors and Fierce Ascetics; Pāṇḍu's Wonder-Struck Message to Yudhiṣṭhira — Offer the Rājasūya; the Many-Obstacled Sacrifice, Its Kṣatriya-Destroying War, Vigilance, and Nārada's Departure to the Dāśārha City)

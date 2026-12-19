@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_239_21-28.md
   title: arjunavanavasa_1_239_21-28.md
+citations:
+- parva: adi
+  adhyaya: 239
+  verse_start: 21
+  verse_end: 28
+  kind: primary
+- parva: adi
+  adhyaya: 240
+  verse_start: 1
+  verse_end: 1
+  kind: claim
 ---
 
 # Arjunavanavāsaparva 1.239.21–28 (What Mortal Means? Arjuna Confides in Janārdana)

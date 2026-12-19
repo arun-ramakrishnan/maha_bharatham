@@ -13,6 +13,57 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_53_21-34.md
   title: arghaharanaparva_2_53_21-34.md
+citations:
+- parva: sabha
+  adhyaya: 53
+  verse_start: 21
+  verse_end: 34
+  kind: primary
+- parva: sabha
+  adhyaya: 22
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 14
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 53
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 64
+  verse_start: 10
+  verse_end: 10
+  kind: claim
 ---
 # Arghaharaṇaparva 2.53.21–34 (The Mountain-Sacrifice at the Cowherd Camp; Śauri Eats the Offering; Govardhana Held Seven Days by the Child Vāsudeva; Indra Bows, Cries 'Govinda!' and Consecrates Him; Ariṣṭa, Keśin, Cāṇūra, Sudāman, Muṣṭika Slain; Kaṃsa Felled; Ugrasena Consecrated; The Bow to Father and Mother)
 > **Chain:** [« 2.53.1–20](arghaharanaparva_2_53_1-20.md) · **2.53.21–34** · [2.54.1–20 »](arghaharanaparva_2_54_1-20.md) · thread: Arghaharanaparva

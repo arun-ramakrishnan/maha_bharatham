@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_11_1-20.md
   title: mantraparva_2_11_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 11
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 8
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 21
+  verse_end: 40
+  kind: claim
 ---
 
 # Mantraparva 2.11.1–20 (Brahmā's Hall: Indescribable and Mind-Born, Seen by the Sun in Human Guise; Nārada's Thousand-Year Brahma-Vow on the Himālaya and His Escort Thither; the Instant-Shifting, Measureless, Pillarless, Eternal Hall, Self-Luminous Above Sun, Moon and Fire, the Grandsire Fashioning Alone, Attended by Prajāpatis, Ṛṣis, Mind and the Elements)

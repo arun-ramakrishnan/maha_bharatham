@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_8_1-20.md
   title: mantraparva_2_8_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 8
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 7
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 7
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 21
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 11
+  verse_start: 13
+  verse_end: 13
+  kind: claim
 ---
 
 # Mantraparva 2.8.1–20 (Yama's Hall Announced: Viśvakarman's Hundred-Yojana Hall, Free of Sorrow, Hunger and Age, and the Joyful Royal Sages from Yayāti to Uparicara Who Wait upon Vaivasvata)

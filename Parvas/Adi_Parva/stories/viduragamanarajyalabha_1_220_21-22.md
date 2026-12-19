@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_220_21-22.md
   title: viduragamanarajyalabha_1_220_21-22.md
+citations:
+- parva: adi
+  adhyaya: 220
+  verse_start: 21
+  verse_end: 22
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.220.21–22 (The conspiracy asks Karṇa’s judgment)

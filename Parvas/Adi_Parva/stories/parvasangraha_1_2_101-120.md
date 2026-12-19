@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_101-120.md
   title: parvasangraha_1_2_101-120.md
+citations:
+- parva: adi
+  adhyaya: 2
+  verse_start: 101
+  verse_end: 120
+  kind: primary
+- parva: adi
+  adhyaya: 2
+  verse_start: 121
+  verse_end: 140
+  kind: claim
 ---
 
 # Parvasaṅgrahaparva 1.2.101–120 — The Lac House to the Shared Wife

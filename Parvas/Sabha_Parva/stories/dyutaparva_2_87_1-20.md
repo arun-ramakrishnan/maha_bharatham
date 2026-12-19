@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_87_1-20.md
   title: dyutaparva_2_87_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 87
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 104
+  verse_end: 104
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 70
+  verse_end: 70
+  kind: claim
+- parva: sabha
+  adhyaya: 82
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 42
+  verse_end: 42
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 55
+  verse_end: 55
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 92
+  verse_end: 92
+  kind: claim
 ---
 
 # Dyūtaparva 2.87.1–20 (Duryodhana's Rebuke of Vidura: the Venomous Serpent and the One Controller)

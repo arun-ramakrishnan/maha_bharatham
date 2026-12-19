@@ -13,6 +13,72 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_5_81-100.md
   title: mantraparva_2_5_81-100.md
+citations:
+- parva: sabha
+  adhyaya: 5
+  verse_start: 81
+  verse_end: 100
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 63
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 72
+  verse_end: 76
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 77
+  verse_end: 81
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 101
+  verse_end: 104
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 35
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 18
+  verse_end: 18
+  kind: claim
+- parva: sabha
+  adhyaya: 54
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 35
+  verse_end: 35
+  kind: claim
 ---
 
 # Mantraparva 2.5.81–100 (Nārada's Questions: Reservoirs and Loans, Patrols and Plaintiffs, Merit and Dakṣiṇā)

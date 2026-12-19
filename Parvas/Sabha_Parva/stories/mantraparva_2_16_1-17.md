@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_16_1-17.md
   title: mantraparva_2_16_1-17.md
+citations:
+- parva: sabha
+  adhyaya: 16
+  verse_start: 1
+  verse_end: 17
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 3
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Mantraparva 2.16.1–17 (Yudhiṣṭhira–Arjuna Dialogue: Coveting Emperor's Rank, How Send You Out of Rashness? Bhīma and Arjuna My Two Eyes, Janārdana My Mind; Even Yama Could Not Triumph against That Impassable Army; Calamity Follows the Contrary Venture — Renunciation of the Enterprise I Favor; Vaiśampāyana: Pārtha Armed with Foremost Bow and Inexhaustible Quivers Addresses the King; Arjuna: Bow, Weapons, Prowess, Allies, Dominion Won — Nothing Rivals Strength, Valor Delights My Heart, Kṣatriya's Calling Is Vanquishing Foes; Victory's Cause Is Accomplishment, Action and Destiny — Negligence's Breach Wears Down Even the Strong Enemy; Both Abjectness and Delusion Must Be Cast Aside; Slay Jarāsandha and Free the Kings for the Sacrifice — What Higher? The Ochre Robe Is Easy Later, Empire Is in Our Grasp — We Shall Fight!)

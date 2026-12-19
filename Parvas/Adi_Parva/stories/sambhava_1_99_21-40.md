@@ -13,6 +13,32 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_99_21-40.md
   title: sambhava_1_99_21-40.md
+citations:
+- parva: adi
+  adhyaya: 99
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: adi
+  adhyaya: 98
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: adi
+  adhyaya: 99
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: adi
+  adhyaya: 99
+  verse_start: 41
+  verse_end: 44
+  kind: claim
+- parva: adi
+  adhyaya: 99
+  verse_start: 45
+  verse_end: 48
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.99.21–40 (Truth Above a Hundred Sons; the Hermitage Threat)

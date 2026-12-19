@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_108_1-18.md
   title: sambhava_1_108_1-18.md
+citations:
+- parva: adi
+  adhyaya: 108
+  verse_start: 1
+  verse_end: 18
+  kind: primary
+- parva: adi
+  adhyaya: 107
+  verse_start: 121
+  verse_end: 124
+  kind: claim
+- parva: adi
+  adhyaya: 109
+  verse_start: 1
+  verse_end: 65
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.108.1–18 (Śantanu Marries Satyavatī; Citrāṅgada Slain; Vicitravīrya Consecrated)

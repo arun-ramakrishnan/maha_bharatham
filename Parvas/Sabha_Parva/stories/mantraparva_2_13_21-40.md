@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_13_21-40.md
   title: mantraparva_2_13_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 13
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 20
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 78
+  verse_end: 78
+  kind: claim
+- parva: sabha
+  adhyaya: 72
+  verse_start: 3
+  verse_end: 3
+  kind: claim
 ---
 
 # Mantraparva 2.13.21–40 (The Ministers Urge the Rājasūya: Varuṇa's Sovereign Merit, Six Fires Piled with Sāman, Darvīhoma to Sarvajit; We Are All Subject to Your Command — Set Your Heart upon It; Yudhiṣṭhira Receives the Bold Words, Scrutiny Begun beside His Four Brothers; Again and Again toward the Rājasūya; the Wider Council of Dhaumya, Vyāsa, Virāṭa, Drupada, Sātyaki, Yudhāmanyu, Uttamaujas, Subhadrā's Son and Draupadī's Sons; How Shall I Attain It? — You Are Worthy; Weighing Strength, Place, Time, Expenditure and Revenue)

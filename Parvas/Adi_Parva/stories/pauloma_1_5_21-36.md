@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/pauloma_1_5_21-36.md
   title: pauloma_1_5_21-36.md
+citations:
+- parva: adi
+  adhyaya: 5
+  verse_start: 21
+  verse_end: 36
+  kind: primary
+- parva: adi
+  adhyaya: 6
+  verse_start: 1
+  verse_end: 14
+  kind: claim
+- parva: adi
+  adhyaya: 6
+  verse_start: 14
+  verse_end: 14
+  kind: claim
+- parva: adi
+  adhyaya: 7
+  verse_start: 2
+  verse_end: 5
+  kind: claim
 ---
 
 # Paulomaparva — 1.5.21–36 (The Interrogation of Agni: Truth Under Duress)

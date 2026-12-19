@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_9_1-20.md
   title: mantraparva_2_9_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 9
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 8
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 8
+  verse_start: 41
+  verse_end: 41
+  kind: claim
+- parva: sabha
+  adhyaya: 9
+  verse_start: 21
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 9
+  verse_start: 31
+  verse_end: 31
+  kind: claim
 ---
 
 # Mantraparva 2.9.1–20 (Varuṇa's Hall: Boundless, Viśvakarman-Built in the Waters, Jewel Trees and Bird-Song; Vāruṇī–Gaurī, the Ādityas and the Nāga Kings; Ananta Honored, Garuḍa Waiting, and the Boon-Winning Daitya–Dānava Heroes)

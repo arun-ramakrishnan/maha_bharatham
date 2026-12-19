@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_80_1-14.md
   title: dyutaparva_2_80_1-14.md
+citations:
+- parva: sabha
+  adhyaya: 80
+  verse_start: 1
+  verse_end: 14
+  kind: primary
+- parva: sabha
+  adhyaya: 9
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 56
+  verse_end: 56
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 67
+  verse_start: 8
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 75
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 31
+  verse_end: 31
+  kind: claim
+- parva: sabha
+  adhyaya: 81
+  verse_start: 1
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 73
+  verse_end: 73
+  kind: claim
+- parva: sabha
+  adhyaya: 103
+  verse_start: 3
+  verse_end: 3
+  kind: claim
 ---
 
 # Dyūtaparva 2.80.1–14 (Dhṛtarāṣṭra's Counsel: Don't Hate the Pāṇḍavas)

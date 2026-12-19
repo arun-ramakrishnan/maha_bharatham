@@ -9,10 +9,62 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_91_1-21.md
   title: dyutaparva_2_91_1-21.md
+citations:
+- parva: sabha
+  adhyaya: 91
+  verse_start: 1
+  verse_end: 21
+  kind: primary
+- parva: sabha
+  adhyaya: 10
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 15
+  verse_end: 15
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 72
+  verse_end: 72
+  kind: claim
+- parva: sabha
+  adhyaya: 26
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 12
+  verse_end: 12
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 34
+  verse_end: 34
+  kind: claim
+- parva: sabha
+  adhyaya: 92
+  verse_start: 1
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 98
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 99
+  verse_start: 47
+  verse_end: 47
+  kind: claim
 ---
 
 # Dyūtaparva 2.91.1–21 (Draupadī's Lament and Bhīṣma's Testimony on Dharma)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_222_1-19.md
   title: viduragamanarajyalabha_1_222_1-19.md
+citations:
+- parva: adi
+  adhyaya: 222
+  verse_start: 1
+  verse_end: 19
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.222.1–19 (Bhīṣma asks for half the kingdom)

@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_47_1-20.md
   title: arghaharanaparva_2_47_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 47
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 3
+  verse_start: 16
+  verse_end: 16
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 56
+  verse_end: 56
+  kind: claim
+- parva: sabha
+  adhyaya: 41
+  verse_start: 30
+  verse_end: 30
+  kind: claim
+- parva: sabha
+  adhyaya: 43
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 44
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 45
+  verse_end: 45
+  kind: claim
+- parva: sabha
+  adhyaya: 51
+  verse_start: 24
+  verse_end: 24
+  kind: claim
 ---
 # Arghaharanaparva 2.47.1–20 (Vāmana's Advent: in the Tretā Age Bali, Son of Virocana, Marches on Indra; the Terrified Gods Set Brahmā at Their Head and Go to the Ocean of Milk; They Hymn Nārāyaṇa and Hari Grants Them His Sight; Born of Aditi as Viṣṇu, Indra's Younger Brother; While Bali's Horse Sacrifice Is Under Way Viṣṇu Comes as a Tonsured Veda Student with a Palāśa Staff and Asks Three Paces of Ground; 'So Be It' — and the Child Straddles Heaven, Sky and Earth; the Asura Hosts under Vipracitti Rush on Him and Are Crushed by Feet and Palms; Standing in the Sun's Dwelling He Outshines the Sun, Moon and Sun at His Chest, Navel, Knees)
 

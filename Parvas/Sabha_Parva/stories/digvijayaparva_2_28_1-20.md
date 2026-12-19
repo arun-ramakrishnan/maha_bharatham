@@ -9,10 +9,87 @@ status: draft
 generated:
   by: agent.render/v1
   at: 2026-12-16T12:27:52Z
+  model: subq-savant-1.4
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_28_1-20.md
   title: digvijayaparva_2_28_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 28
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 5
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 5
+  verse_start: 107
+  verse_end: 107
+  kind: claim
+- parva: sabha
+  adhyaya: 14
+  verse_start: 76
+  verse_end: 76
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 5
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 10
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 24
+  verse_start: 15
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 28
+  verse_start: 21
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 30
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 3
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 65
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 80
+  verse_start: 10
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 81
+  verse_start: 12
+  verse_end: 12
+  kind: claim
 ---
 
 # Digvijayaparva 2.28.1–20 (Arjuna's Conquest of the Northern Himalayan Realms: Bhagadatta's Assent † and the Turn Toward Kubera's Quarter; Antargiri, Bahirgiri, Upagiri; the Mountain Kings Reconciled; Bṛhanta of Ulūka, His Drums Shaking the Earth, His Fourfold Host, His Defeat and Submission; Senābindu Driven from His Realm, Modāpura, Vāmadeva, Sudāman, Susaṅkula and the Northern Ulūkas Brought to Submission; the Five Confederacies Conquered by Emissaries at the Dharma-King's Command; Devaprastha's Camp, Viṣvagaśva the Paurava, the Mountain Chariot-Warriors and the Paurava-Guarded City; the Kāśmīra Kṣatriyas, Lohita and Its Ten Districts, the Trigartas and Dārvas Who Come to Submit; Abhisārī, Rocamāna of Uragā, Siṃhapura Defended by Citrāyudha)

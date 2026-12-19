@@ -13,6 +13,77 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_26_1-13.md
   title: digvijayaparva_2_26_1-13.md
+citations:
+- parva: sabha
+  adhyaya: 26
+  verse_start: 1
+  verse_end: 13
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 29
+  verse_end: 29
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 16
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 23
+  verse_start: 6
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 2
+  verse_end: 2
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 3
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 6
+  verse_end: 8
+  kind: claim
+- parva: sabha
+  adhyaya: 29
+  verse_start: 79
+  verse_end: 79
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 21
+  verse_end: 21
+  kind: claim
+- parva: sabha
+  adhyaya: 39
+  verse_start: 27
+  verse_end: 27
+  kind: claim
 ---
 
 # Digvijayaparva 2.26.1–13 (Digvijaya Announced: Remembering the Sage's Word, Yudhiṣṭhira Sighs †; Arjuna Reads His Brother's Unspoken Thought † — Bow, Celestial Weapons, Arrows, Valor, Allies, Domain, Fame, Strength Won by Me; Our Task Is the Treasury's Enlargement — I Shall Bring All Kings to Tribute; I March North, the Quarter Guarded by the Giver of Wealth; Yudhiṣṭhira's Blessing: Brahmins' Auspicious Words, March, O Bull of the Bharatas — Victory Is Surely Yours; Arjuna Rides the Chariot Given by Agni; Bhīma and the Twins Likewise; Honored by the King of Dharma All March with Armies — Arjuna Wins the North, Bhīma the East, Sahadeva the South, Nakula the West; Yudhiṣṭhira Dwells in Khāṇḍavaprastha in Supreme Royal Splendor, Ringed by Throngs of Friends †)

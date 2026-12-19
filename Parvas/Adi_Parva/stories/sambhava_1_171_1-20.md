@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_171_1-20.md
   title: sambhava_1_171_1-20.md
+citations:
+- parva: adi
+  adhyaya: 171
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 171
+  verse_start: 21
+  verse_end: 66
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.171.1–20 (Ekacakrā: Alms, the Potter, and the Brāhmaṇa’s Grief)

@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_69_61-61.md
   title: sambhava_1_69_61-61.md
+citations:
+- parva: adi
+  adhyaya: 69
+  verse_start: 61
+  verse_end: 61
+  kind: primary
+- parva: adi
+  adhyaya: 69
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 69
+  verse_start: 33
+  verse_end: 33
+  kind: claim
+- parva: adi
+  adhyaya: 69
+  verse_start: 47
+  verse_end: 49
+  kind: claim
+- parva: adi
+  adhyaya: 69
+  verse_start: 53
+  verse_end: 56
+  kind: claim
+- parva: adi
+  adhyaya: 69
+  verse_start: 57
+  verse_end: 59
+  kind: claim
+- parva: adi
+  adhyaya: 69
+  verse_start: 60
+  verse_end: 60
+  kind: claim
+- parva: adi
+  adhyaya: 70
+  verse_start: 1
+  verse_end: 20
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.69.61 (Yayāti's Death-Fast and Heaven)

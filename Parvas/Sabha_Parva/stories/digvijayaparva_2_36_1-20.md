@@ -13,6 +13,47 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_36_1-20.md
   title: digvijayaparva_2_36_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 36
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 13
+  verse_start: 11
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 30
+  verse_start: 6
+  verse_end: 10
+  kind: claim
+- parva: sabha
+  adhyaya: 30
+  verse_start: 11
+  verse_end: 14
+  kind: claim
+- parva: sabha
+  adhyaya: 46
+  verse_start: 64
+  verse_end: 64
+  kind: claim
+- parva: sabha
+  adhyaya: 48
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 7
+  verse_end: 7
+  kind: claim
+- parva: sabha
+  adhyaya: 60
+  verse_start: 38
+  verse_end: 38
+  kind: claim
 ---
 
 # Digvijayaparva 2.36.1–20 (Through the Dharma-King's Protection, Truth's Steadfast Guardianship and the Subduing of Foes, Subjects Devoted to Their Own Duties; Taxes Levied in Due Measure and Governance Followed Dharma — Rain-Clouds Poured to Heart's Content and the Realm Grew Rich; Every Enterprise Thrived — Cattle-Tending, Tillage, Trade — through the King's Righteous Conduct; No Words of Falsehood Heard from Robbers, Swindlers, One Another or Royal Favorites; Drought, Excess Rain, Pestilence and Fire's Raging All Absent while Yudhiṣṭhira Abode Steadfastly in Dharma; Kings Came Solely to Please and Wait upon Him, Presenting Their Rightful Tribute, Never Moved by Any Other Design; through Lawful Revenues the Vast Storehouse Waxed, Whose Exhaustion Could Not Be Wrought Even in a Hundred Years; the Full Measure of Granaries and Treasury Ascertained, the Kuntī-Son Set His Mind upon the Sacrifice; All His Friends, Severally and Together, Urged — the Sacrifice's Hour Has Come, Let It Be Undertaken Now; Even as They Spoke, Hari Arrived — the Ancient Seer, the Very Soul of the Vedas; Foremost of the Moving and the Unmoving, Source of Origination and Dissolution, Lord of What Was, Shall Be and Is — Keśava, Slayer of Keśin; Bulwark of All the Vṛṣṇis, Fearlessness-Giver in Peril, Foe-Destroyer, Supreme Army Command Entrusted to Ānakadundubhi; Bearing a Vast Flood of Diverse Wealth for the Dharma-King, the Tiger among Men Escorted by a Mighty Host; That Boundless Flood, an Inexhaustible Ocean of Gems, Brought into the Foremost of Cities, Resounding with Chariot-Rumble; Filling to Overflowing the Already Full, Grief-Bringer to Foes — as a Sunless Land at the Sun, a Windless Realm at the Breeze, the Bhārata City Rejoiced at Kṛṣṇa's Arrival; Advancing Gladly, Honoring Him in Due Order, Inquiring after His Welfare, Yudhiṣṭhira Approached Him Sitting at Ease; with Priests Led by Dhaumya and Dvaipāyana, with Bhīma, Arjuna and the Twins, the Bull among Men Spoke: for Your Sake the Entire Earth Stands under My Sway, the Abundant Wealth Won through Your Grace; Therefore I Desire to Devote All of It, in Due Ritual Order, unto Foremost Brāhmaṇas and the Sacrificial Fire; Thus I Wish to Offer Sacrifice with You and with My Younger Brothers — It Befits You to Grant Me Leave)

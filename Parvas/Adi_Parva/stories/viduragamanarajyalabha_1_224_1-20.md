@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_224_1-20.md
   title: viduragamanarajyalabha_1_224_1-20.md
+citations:
+- parva: adi
+  adhyaya: 224
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Vidurāgamanarājyalābhaparva 1.224.1–20 (Vidura defends the elders)

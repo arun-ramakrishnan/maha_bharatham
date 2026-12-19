@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_76_61-85.md
   title: dyutaparva_2_76_61-85.md
+citations:
+- parva: sabha
+  adhyaya: 76
+  verse_start: 61
+  verse_end: 85
+  kind: primary
+- parva: sabha
+  adhyaya: 14
+  verse_start: 75
+  verse_end: 75
+  kind: claim
+- parva: sabha
+  adhyaya: 32
+  verse_start: 66
+  verse_end: 66
+  kind: claim
+- parva: sabha
+  adhyaya: 36
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 73
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 2
+  verse_end: 3
+  kind: claim
+- parva: sabha
+  adhyaya: 77
+  verse_start: 4
+  verse_end: 20
+  kind: claim
+- parva: sabha
+  adhyaya: 88
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 101
+  verse_start: 65
+  verse_end: 65
+  kind: claim
 ---
 
 # Dyūtaparva 2.76.61–85 (Śakuni's Offer, Duryodhana's Plea, and Dhṛtarāṣṭra's Consent)

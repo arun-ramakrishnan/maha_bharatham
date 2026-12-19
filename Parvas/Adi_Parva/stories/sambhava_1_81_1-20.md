@@ -13,6 +13,22 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_81_1-20.md
   title: sambhava_1_81_1-20.md
+citations:
+- parva: adi
+  adhyaya: 81
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 81
+  verse_start: 21
+  verse_end: 22
+  kind: claim
+- parva: adi
+  adhyaya: 82
+  verse_start: 1
+  verse_end: 5
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.81.1–20 (Śakra Questions Yayāti in Heaven; on Forbearing Speech)

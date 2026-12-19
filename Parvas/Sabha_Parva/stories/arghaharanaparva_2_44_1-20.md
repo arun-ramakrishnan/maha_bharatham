@@ -13,6 +13,52 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_44_1-20.md
   title: arghaharanaparva_2_44_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 44
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 8
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 10
+  verse_start: 38
+  verse_end: 38
+  kind: claim
+- parva: sabha
+  adhyaya: 49
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 52
+  verse_start: 6
+  verse_end: 6
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 55
+  verse_start: 40
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 61
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: sabha
+  adhyaya: 102
+  verse_start: 41
+  verse_end: 41
+  kind: claim
 ---
 # Arghaharanaparva 2.44.1–20 (The Lord Becomes Nara and Nārāyaṇa — Hari Himself; After a Thousand Yugas of Sleep He Appears in Countless Thousands of Forms: Brahmā, Kapila, Parameṣṭhin, the Gods and Seven Sages, Śaṅkara, Sanatkumāra and Manu; Madhu and Kaiṭabha Slain after a Boon; Earth Shaped into Their Bodies, Born of Viṣṇu's Ear While He Slept on the Ocean — Vāyu Enters Them, Brahmā Feels Them and Names the Soft One Madhu and the Hard One Kaiṭabha; They Cover Heaven; Brahmā Withdraws into the Lotus of Padmanābha; Padmanābha Leaps from His Watery Bed — the Dreadful Battle)
 

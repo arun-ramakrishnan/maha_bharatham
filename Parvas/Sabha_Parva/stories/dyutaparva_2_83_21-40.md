@@ -9,10 +9,67 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_83_21-40.md
   title: dyutaparva_2_83_21-40.md
+citations:
+- parva: sabha
+  adhyaya: 83
+  verse_start: 21
+  verse_end: 40
+  kind: primary
+- parva: sabha
+  adhyaya: 17
+  verse_start: 19
+  verse_end: 19
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 94
+  verse_end: 94
+  kind: claim
+- parva: sabha
+  adhyaya: 27
+  verse_start: 5
+  verse_end: 5
+  kind: claim
+- parva: sabha
+  adhyaya: 33
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: sabha
+  adhyaya: 70
+  verse_start: 64
+  verse_end: 64
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 26
+  verse_end: 26
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 109
+  verse_end: 109
+  kind: claim
+- parva: sabha
+  adhyaya: 83
+  verse_start: 41
+  verse_end: 63
+  kind: claim
+- parva: sabha
+  adhyaya: 95
+  verse_start: 17
+  verse_end: 17
+  kind: claim
 ---
 
 # Dyūtaparva 2.83.21–40 (The Royal Procession of Yudhiṣṭhira)

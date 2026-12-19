@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/caitraratha_1_198_21-28.md
   title: caitraratha_1_198_21-28.md
+citations:
+- parva: adi
+  adhyaya: 198
+  verse_start: 21
+  verse_end: 28
+  kind: primary
 ---
 
 # Caitrarathaparva 1.198.21–28 (Verses 21–28)

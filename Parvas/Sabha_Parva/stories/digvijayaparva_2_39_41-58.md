@@ -13,6 +13,42 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_39_41-58.md
   title: digvijayaparva_2_39_41-58.md
+citations:
+- parva: sabha
+  adhyaya: 39
+  verse_start: 41
+  verse_end: 58
+  kind: primary
+- parva: sabha
+  adhyaya: 7
+  verse_start: 1
+  verse_end: 1
+  kind: claim
+- parva: sabha
+  adhyaya: 62
+  verse_start: 11
+  verse_end: 11
+  kind: claim
+- parva: sabha
+  adhyaya: 71
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 78
+  verse_start: 27
+  verse_end: 27
+  kind: claim
+- parva: sabha
+  adhyaya: 85
+  verse_start: 4
+  verse_end: 4
+  kind: claim
+- parva: sabha
+  adhyaya: 86
+  verse_start: 24
+  verse_end: 24
+  kind: claim
 ---
 # Digvijayaparva 2.39.41–58 (The Six Who Deserve the Arghya: Teacher, Priest, Kin by Marriage, Vedic Graduate, Dear Friend, Sovereign King — Let It Be Offered First to the Best; Yudhiṣṭhira Asks Bhīṣma: To Which One Man?; Bhīṣma Judges Kṛṣṇa the Vārṣṇeya Worthiest on Earth — He Alone Blazes as the Sun Among the Lights; Sanctioned by Bhīṣma, Sahadeva Presents the Arghya; the Kṣatriyas Resent It, Śiśupāla Reviles Bhīṣma, the King and Vāsudeva; Sahadeva's Foot Goes Forward and Flowers Fall on His Head; Śiśupāla Laughs at the Mute Assembly and at the Cowherd — Seeing Too Much or Not at All)
 

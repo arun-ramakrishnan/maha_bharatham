@@ -9,10 +9,57 @@ status: draft
 generated:
   by: agent.render/v1
   at: '2026-12-18T00:00:00Z'
+  model: inception/mercury-3
 sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/dyutaparva_2_88_41-46.md
   title: dyutaparva_2_88_41-46.md
+citations:
+- parva: sabha
+  adhyaya: 88
+  verse_start: 41
+  verse_end: 46
+  kind: primary
+- parva: sabha
+  adhyaya: 22
+  verse_start: 36
+  verse_end: 36
+  kind: claim
+- parva: sabha
+  adhyaya: 76
+  verse_start: 9
+  verse_end: 9
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 48
+  verse_end: 48
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 64
+  verse_end: 64
+  kind: claim
+- parva: sabha
+  adhyaya: 89
+  verse_start: 65
+  verse_end: 65
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 51
+  verse_end: 51
+  kind: claim
+- parva: sabha
+  adhyaya: 90
+  verse_start: 92
+  verse_end: 92
+  kind: claim
+- parva: sabha
+  adhyaya: 93
+  verse_start: 27
+  verse_end: 27
+  kind: claim
 ---
 
 # Dyūtaparva 2.88.41–46 (The Assembly Trembles; Dhṛtarāṣṭra Thrills; Śakuni's Triumph)

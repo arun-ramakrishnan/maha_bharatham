@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_178_1-20.md
   title: sambhava_1_178_1-20.md
+citations:
+- parva: adi
+  adhyaya: 178
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: adi
+  adhyaya: 178
+  verse_start: 21
+  verse_end: 22
+  kind: claim
+- parva: adi
+  adhyaya: 178
+  verse_start: 23
+  verse_end: 23
+  kind: claim
+- parva: adi
+  adhyaya: 178
+  verse_start: 24
+  verse_end: 24
+  kind: claim
+- parva: adi
+  adhyaya: 178
+  verse_start: 25
+  verse_end: 28
+  kind: claim
+- parva: adi
+  adhyaya: 178
+  verse_start: 29
+  verse_end: 30
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.178.1–20 (Baka's Death, the Compact, and the Cover Story)

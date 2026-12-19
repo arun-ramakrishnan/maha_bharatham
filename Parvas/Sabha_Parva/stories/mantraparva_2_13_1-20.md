@@ -13,6 +13,37 @@ sources:
 - id: story
   resource: Parvas/Sabha_Parva/stories/mantraparva_2_13_1-20.md
   title: mantraparva_2_13_1-20.md
+citations:
+- parva: sabha
+  adhyaya: 13
+  verse_start: 1
+  verse_end: 20
+  kind: primary
+- parva: sabha
+  adhyaya: 12
+  verse_start: 39
+  verse_end: 39
+  kind: claim
+- parva: sabha
+  adhyaya: 13
+  verse_start: 21
+  verse_end: 40
+  kind: claim
+- parva: sabha
+  adhyaya: 17
+  verse_start: 37
+  verse_end: 37
+  kind: claim
+- parva: sabha
+  adhyaya: 25
+  verse_start: 49
+  verse_end: 49
+  kind: claim
+- parva: sabha
+  adhyaya: 97
+  verse_start: 59
+  verse_end: 59
+  kind: claim
 ---
 
 # Mantraparva 2.13.1-20 — Yudhiṣṭhira's Heart Fixed on the Rājasūya

@@ -13,6 +13,17 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_131_1-19.md
   title: sambhava_1_131_1-19.md
+citations:
+- parva: adi
+  adhyaya: 131
+  verse_start: 1
+  verse_end: 19
+  kind: primary
+- parva: adi
+  adhyaya: 129
+  verse_start: 81
+  verse_end: 90
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.131.1–19 (The Hundred Names in Seniority; Duḥśalā to Jayadratha)

@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_247_1-20.md
   title: arjunavanavasa_1_247_1-20.md
+citations:
+- parva: adi
+  adhyaya: 247
+  verse_start: 1
+  verse_end: 20
+  kind: primary
 ---
 
 # Arjunavanavāsaparva 1.247.1–20 (The Vṛṣṇi Bridal Host Moves to Indraprastha)

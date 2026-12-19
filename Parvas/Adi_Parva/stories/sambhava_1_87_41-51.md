@@ -13,6 +13,27 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/sambhava_1_87_41-51.md
   title: sambhava_1_87_41-51.md
+citations:
+- parva: adi
+  adhyaya: 87
+  verse_start: 41
+  verse_end: 51
+  kind: primary
+- parva: adi
+  adhyaya: 87
+  verse_start: 25
+  verse_end: 25
+  kind: claim
+- parva: adi
+  adhyaya: 87
+  verse_start: 39
+  verse_end: 40
+  kind: claim
+- parva: adi
+  adhyaya: 88
+  verse_start: 1
+  verse_end: 2
+  kind: claim
 ---
 
 # Saṃbhavaparva 1.87.41–51 (Śibi's Virtues; Yayāti Reveals Himself; Truth)

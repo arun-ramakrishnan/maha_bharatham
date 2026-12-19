@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/khandavadaha_1_249_61-80.md
   title: khandavadaha_1_249_61-80.md
+citations:
+- parva: adi
+  adhyaya: 249
+  verse_start: 61
+  verse_end: 80
+  kind: primary
 ---
 
 # Khāṇḍavadāha 1.249.61–80 (The Sacrificial Session Proceeds and Agni Departs Swiftly)

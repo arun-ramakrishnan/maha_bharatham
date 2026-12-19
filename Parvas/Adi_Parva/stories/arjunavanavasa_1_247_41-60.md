@@ -13,6 +13,12 @@ sources:
 - id: story
   resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_247_41-60.md
   title: arjunavanavasa_1_247_41-60.md
+citations:
+- parva: adi
+  adhyaya: 247
+  verse_start: 41
+  verse_end: 60
+  kind: primary
 ---
 
 # Arjunavanavāsaparva 1.247.41–60 (A Dower like a River, Farewells, and Thirty-four Days of Companionship)
