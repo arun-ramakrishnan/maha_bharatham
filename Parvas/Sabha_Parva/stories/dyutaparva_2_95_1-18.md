@@ -8,10 +8,11 @@ verse_end: 18
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 95, verses 1-18; Parvas/database/shlokas.duckdb parva=2; prepared extract /mnt/data/tmp/opencode/subL_91_96/extract95.txt (clean, rc=0)"
-  - "English from /mnt/data/tmp/opencode/subL_91_96/extract95.txt; blockquotes from store cells verbatim"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_95_1-18.md
+  title: dyutaparva_2_95_1-18.md
 ---
 
 # Dyūtaparva 2.95.1–18 (Dhṛtarāṣṭra's Leave and the Departure for Indraprastha)

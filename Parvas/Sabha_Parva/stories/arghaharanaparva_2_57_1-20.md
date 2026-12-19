@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 57, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0962-0976.txt and even_0978-0992.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 57, pages 967–991)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_57_1-20.md
+  title: arghaharanaparva_2_57_1-20.md
 ---
 # Arghaharaṇaparva 2.57.1–20 (The Splendor of Dvārakā — Nārāyaṇa Hari Prepares to Enter; Flowering Groves, Viśvakarman's Sun-and-Moon Mansions, Meru-Like Peaks, Swan-Frequented Lotuses, the Sun-Bright White Rampart; Parks Rivaling Nandana and Miśraka; Golden and Jeweled Staircases; Cloud-Like Banners, Śātakumbha Gold, Crescent Balconies, Turrets, Latticed Windows, Mechanical Halls, Floors of Gems and Gold, Jāmbūnada Doors and Beryl Bolts; Five Hues Like Bhogavatī; Kṛṣṇa's Banners and Thousands of Fair Women; the Cloud-Covered-Heaven Simile; Vāsudeva's Four-Yojana Palace, the One-Yojana Palace of the Golden-Naveled Lord, and Rukmiṇī's Golden Mansion Like Meru)
 > **Chain:** [« 2.56.41–49](arghaharanaparva_2_56_41-49.md) · **2.57.1–20** · [2.57.21–40 »](arghaharanaparva_2_57_21-40.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Beholding Dvārakā, the all-pervading Lord Nārāyaṇa Hari, filled with joy and possessed of every blessing, prepared to enter (1). All around he saw enchanting groves teeming with many peoples and fruits and blossoms (2), and beheld fair Dvārakā exquisitely fashioned by Viśvakarman, ringed with sun-and-moon-like mansions and Meru-like peaks (3), with moats radiant as the Gaṅgā and Sindhu, crowded with lotuses and frequented by swans (4), and a white sun-bright rampart rising into the sky's zenith like heaven robed in clouds (5). Viśvakarman had fashioned the city directly, with parks rivaling Nandana and Miśraka (6), golden and jeweled staircases and noble palaces resounding with song (7). Within it the blessed chastiser of Pāka rejoiced to see the mansions of the Dāśārhas (8): crowned with cloud-like banners, golden, bright and Meru-peaked (9), with lime-white pinnacles draped in Śātakumbha gold, jewel-ridged summits and every gem (10). They had upper pavilions, crescent balconies, turrets and latticed enclosures, crowded with mechanical pleasure-chambers, like mineral-rich mountains (11), with floors of gems and gold, smooth lime, Jāmbūnada-gold portals and beryl bolts (12), comfortable in every season, hung with costly tapestries and terraced chambers like variegated peaks (13). Adorned in five hues, radiant as a blossom shower, echoing like rain-clouds, they shone like Bhogavatī (14); they bore Kṛṣṇa's banners, the Dāśārhas' weapons, proud peacock-like Vṛṣṇi heroes and thousands of fair women (15). With those cloud-like mansions of Vāsudeva and Indra, Dvārakā looked like the cloud-covered sky (16). They beheld Vāsudeva's palace, built by Viśvakarman, four yojanas long and as broad, full of immense wealth and hills (17–18), and the one-yojana palace of the golden-naveled Lord built by Tvaṣṭṛ at Vāsava's command (19), and Rukmiṇī's golden mansion like a peak of Meru (20).
 
-## 2.57.1-5 — Nārāyaṇa Hari Prepares to Enter Dvārakā; Groves of Blossoms and Fruit, Viśvakarman's Sun-and-Moon Mansions, Meru-Like Peaks, Moat Waters with Swans, Lotuses and Sun-Bright White Rampart [Arghaharanaparva]
+## 2.57.1-5 — Nārāyaṇa Hari Prepares to Enter Dvārakā; Groves of Blossoms and Fruit, Viśvakarman's Sun-and-Moon Mansions, Meru-Like Peaks, Moat Waters with Swans, Lotuses and Sun-Bright White Rampart[Arghaharaṇaparva]
 
 Kṛṣṇa beholds Dvārakā (1–5): groves, Viśvakarman's city, moats and rampart.
 
@@ -74,7 +75,7 @@ Kṛṣṇa beholds Dvārakā (1–5): groves, Viśvakarman's city, moats and ra
 
 **Significance:** The whole adhyāya is a city-description (Dvārakā-varṇana) and opens here with the five elements repeated later: groves, houses, moats, rampart, cloud simile.
 
-## 2.57.6-10 — The City Fashioned Directly by Viśvakarman; Parks Rivaling Nandana and Miśraka; Staircases of Gold and Jewels; Noble Palaces Resounding with Song; the Chastiser of Pāka Rejoices at the Dāśārhas' Mansions — Cloud-Like Banners, Gold Sheen, Lime-White Pinnacles and Śātakumbha Gold [Arghaharanaparva]
+## 2.57.6-10 — The City Fashioned Directly by Viśvakarman; Parks Rivaling Nandana and Miśraka; Staircases of Gold and Jewels; Noble Palaces Resounding with Song; the Chastiser of Pāka Rejoices at the Dāśārhas' Mansions — Cloud-Like Banners, Gold Sheen, Lime-White Pinnacles and Śātakumbha Gold[Arghaharaṇaparva]
 
 Viśvakarman's direct making (6), the city's stairs and palaces (7), Indra's delight at the Dāśārha mansions (8), and their banners, peaks and jewels (9–10).
 
@@ -124,7 +125,7 @@ Viśvakarman's direct making (6), the city's stairs and palaces (7), Indra's del
 
 **Significance:** Verses 6–8 complete the city's outer description; 9–16 dwell on the mansions. The stanza is entirely Vulgate-only and its proper names (Miśraka, Śātakumbha) belong to the later Dvārakā catalogue.
 
-## 2.57.11-15 — Upper Pavilions, Crescent Balconies, Turrets, Latticed Windows and Mechanical Halls Like Mineral-Rich Mountains; Floors of Gems and Gold, Doors of Jāmbūnada Gold, Beryl Bolts; Tapestries and Five Colours; Kṛṣṇa's Banners, the Dāśārhas' Weapons, Peacock-Like Vṛṣṇi Heroes and Thousands of Fair Women [Arghaharanaparva]
+## 2.57.11-15 — Upper Pavilions, Crescent Balconies, Turrets, Latticed Windows and Mechanical Halls Like Mineral-Rich Mountains; Floors of Gems and Gold, Doors of Jāmbūnada Gold, Beryl Bolts; Tapestries and Five Colours; Kṛṣṇa's Banners, the Dāśārhas' Weapons, Peacock-Like Vṛṣṇi Heroes and Thousands of Fair Women[Arghaharaṇaparva]
 
 Architectural detail of the mansions (11–13), their colour and sound (14), and the life within them (15).
 
@@ -174,7 +175,7 @@ Architectural detail of the mansions (11–13), their colour and sound (14), and
 
 **Significance:** The Vādirāja variant on 2.57.11 (स्वनिर्यूहैः सदन्तुरैः 'with lofty-tusked elephants' vs Kumbhakonam सनिर्यूहैः सपञ्जरैः) is the only additional witness noted for Adhyāya 57.
 
-## 2.57.16-20 — Dvārakā Appears Like the Sky Overspread with Clouds; Vāsudeva's Palace Built by Viśvakarman, Four Yojanas Long and Broad, with Hills Within; the Golden-Naveled Lord's Palace a Yojana Wide, Built by Tvaṣṭṛ at Vāsava's Command; Rukmiṇī's Golden Mansion Like a Peak of Meru [Arghaharanaparva]
+## 2.57.16-20 — Dvārakā Appears Like the Sky Overspread with Clouds; Vāsudeva's Palace Built by Viśvakarman, Four Yojanas Long and Broad, with Hills Within; the Golden-Naveled Lord's Palace a Yojana Wide, Built by Tvaṣṭṛ at Vāsava's Command; Rukmiṇī's Golden Mansion Like a Peak of Meru[Arghaharaṇaparva]
 
 The city as cloud-covered heaven (16), Vāsudeva's palace (17–18), the golden-naveled Lord's palace (19), and Rukmiṇī's mansion (20).
 

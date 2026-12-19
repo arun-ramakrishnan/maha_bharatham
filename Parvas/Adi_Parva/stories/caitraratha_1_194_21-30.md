@@ -47,7 +47,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **Word-by-word:** भूगुहासु (printed भूगुपल्यो, read भूगुहासु — in the earth-caves) · गिरिदुर्गम् (acc. sg. n. — mountain fort: गिरि mountain + दुर्ग fort; printed गिरि दुर्ग) · हिमवन्तम् (acc. sg. m. of हिमवत् — Himavat) · प्रपेदिरे (perfect 3 pl. middle of प्र + √पद् — took refuge in) · तासाम् (gen. pl. f. of तद् — of them) · अन्यतमा (nom. sg. f. — one among them) · गर्भम् (acc. sg. m. — embryo; printed गर्भं) · भयात् (abl. sg. n. — from fear; printed भयाद्दघ्े) · दध्रे (printed दघ्े, read दध्रे — perfect 3 pl. middle of √धा — held, bore) · महौजसम् (acc. sg. m. — of great might: महा great + ओजस् might)
 
-> ऊरुणैकेन वामोरूर्भर्तुः कुलविवृद्धये। । तं गर्भमुपलभ्याशु ब्राह्मण्येका भयार्दिता
+> ऊरुणैकेन वामोरूर्भर्तुः कुलविवृद्धये। तं गर्भमुपलभ्याशु ब्राह्मण्येका भयार्दिता ॥ २३ ॥
 
 **Translation:** within one of her thighs, that lovely-thighed lady, for the continuance of her husband’s line. Discovering that embryo, another brahmin woman, overcome with dread,
 
@@ -55,7 +55,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **Word-by-word:** ऊरुणा (instr. sg. m. — with the thigh) · एकेन (instr. sg. m. — one) · वामोरूः (nom./voc. sg. f. — fair-thighed woman: वाम fair + ऊरु thigh) · भर्तुः (gen. sg. m. — of the husband) · कुलविवृद्धये (dat. sg. f. — for the growth of the family: कुल family + विवृद्धि growth) · तम् (acc. sg. m. of तद् — that; printed तं) · गर्भम् (acc. sg. m. — embryo; printed गर्भमुपलभ्याशु) · उपलभ्य (gerund of उप + √लभ् — having obtained) · आशु (indecl. — swiftly) · ब्राह्मणी (nom. sg. f. — Brāhmaṇa woman; printed ब्राह्मण्येका) · एका (nom. sg. f. — one) · भयार्दिता (printed भयार्दिता, nom. sg. f. — afflicted by fear: भय fear + अर्दित afflicted)
 
-> | गत्वा वै कथयामास क्षत्रियाणामुपह्वरे। । ततस्ते क्षत्रिया जग्मुस्तं गर्भं हन्तुमुद्यताः
+> गत्वा वै कथयामास क्षत्रियाणामुपह्वरे। ततस्ते क्षत्रिया जग्मुस्तं गर्भं हन्तुमुद्यताः ॥ २४ ॥
 
 **Translation:** went swiftly and informed the kṣatriyas in their presence. Thereupon those kṣatriyas set out, intent on slaying that unborn child.
 
@@ -185,3 +185,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+
+- S1 blockquote repair (2026-12-19): restored 2 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

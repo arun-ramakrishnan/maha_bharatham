@@ -8,10 +8,11 @@ verse_end: 80
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 97, verses 61-80; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 97, ANUDYŪTAPARVA: DURYODHANA'S TERROR & THE PROPOSAL OF THE SECOND GAME)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 97; spreads of 2.97.61–80)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_97_61-80.md
+  title: anudyutaparva_2_97_61-80.md
 ---
 
 # Anudyūtaparva 2.97.61–80 (Duryodhana's Dread of Pārtha and Dhṛtarāṣṭra's Counsel of Peace)

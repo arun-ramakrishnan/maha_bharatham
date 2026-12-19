@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 49, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0818-0832.txt, even_0834-0848.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_49_1-20.md
+  title: arghaharanaparva_2_49_1-20.md
 ---
 # Arghaharanaparva 2.49.1–20 (Jāmadagnya: Rāma, Son of Jamadagni, Slays Kārtavīrya Treading a Crooked Path — Cast Down from His Chariot on the Field; Jambha's Sacrifice Destroyed with Its Priests, Śatadundubhi Slain; This Very Kṛṣṇa Govinda Born among the Bhṛgus to Uproot the Thousand-Armed; Sixty-Four Myriads on the Sarasvatī Vanquished with His Bow, Fourteen Thousand More; A Thousand Shattered, a Thousand Crushed with the Mace, a Thousand Hewed with the Axe; Fourteen Thousand Made to Breathe the Dust; 'Rāma! Rāma!' — Brāhmaṇas Oppressed by Kṣatriyas; Kāśmīras to Kārtikāvatas Sent to Vivasvat's Realm; Earth Made Empty of Kṣatriyas Seven Times Thrice; Rivers Filled with Blood, Libations to the Forefathers; Eighteen Islands, Thousands of Horse Sacrifices; the Sea-Girt Earth Given to Kaśyapa)
 

@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 51, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0866-0880.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 51, pages 867–878)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_1-20.md
+  title: arghaharanaparva_2_51_1-20.md
 ---
 # Arghaharaṇaparva 2.51.1–20 (Yudhiṣṭhira Asks for the Birth of Upendra Among the Vṛṣṇis; Bhīṣma Begins with the Reason — The Tārakāmaya War of the Kṛta Age: The Muster of Daityas and Gods; First Clash; The Gods Slaughtered and Turning in Mind to Nārāyaṇa; Hari Arrives on Garuḍa, Conch, Discus and Mace; Fear Cast Off, the Demons Break)
 > **Chain:** [« 2.50.41–47](arghaharanaparva_2_50_41-47.md) · **2.51.1–20** · [2.51.21–40 »](arghaharanaparva_2_51_21-40.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Yudhiṣṭhira addresses Bhīṣma again (1): he wants to hear the birth of the illustrious Upendra among the Vṛṣṇis (2) — how the blessed Janārdana came to be born here on earth among the Mādhavas (3). Bhīṣma begins the tale (4) and promises to tell truthfully the reason Nārāyaṇa took birth among the Vṛṣṇis (5). Long ago, in the Kṛta age, there was the battle famed in the three worlds, the Tārakāmaya (6). The demon host is named — Virocana, Maya, Tāra, Varāha, Śveta, Vipracitti, Pralamba, Vṛtra, Jambha, Bala (7), Namuci, Kālanemi, Prahlāda, Lamba, Kiśora, Svarbhānu, Ariṣṭa (8) — with thousands more hosts armed and adorned (9), standing facing the gods while the gods advance (10). The gods are named by companies — Ādityas, Vasus, Rudras, Sādhyas, Viśvedevas, Maruts, Indra, Yama, Varuṇa, the Moon, Kubera (11), the Aśvins and the rest (12) — and close with the demons (13); a tumultuous conflict erupts between the two armies (14). The demons strike down the gods with their Gandharvas, Yakṣas, Nāgas and Cāraṇas (15); in their minds the gods go to the Savior Nārāyaṇa, and in that interval Hari appears there (16), lighting the earth, bearing conch, discus and mace, seated on Garuḍa (17). At the sight the gods cast off fear and rejoin battle (18); dreadful and hair-raising, it ends with the gods led by Indra striking down the Daityas (19), who break and flee (20).
 
-## 2.51.1-5 — Yudhiṣṭhira Asks for the Birth of Upendra Among the Vṛṣṇis; How Janārdana Came to Be Born on Earth; Bhīṣma Begins: The Reason Nārāyaṇa Took Birth [Arghaharanaparva]
+## 2.51.1-5 — Yudhiṣṭhira Asks for the Birth of Upendra Among the Vṛṣṇis; How Janārdana Came to Be Born on Earth; Bhīṣma Begins: The Reason Nārāyaṇa Took Birth[Arghaharaṇaparva]
 
 The frame is reset after the Rāma story: Yudhiṣṭhira asks again (1–3), Bhīṣma consents (4–5). What is asked for is not a deed but a birth, and what is promised is not the birth but its reason.
 
@@ -74,7 +75,7 @@ The frame is reset after the Rāma story: Yudhiṣṭhira asks again (1–3), Bh
 
 **Significance:** Verse 5's यतः, 'the reason why', governs the next forty-five verses: everything that follows — the war, Kālanemi, the sleep, the Earth's lament — is the 'why' of Kṛṣṇa's birth.
 
-## 2.51.6-10 — The Tārakāmaya War of the Kṛta Age: The Demon Host Named — Virocana, Maya, Vipracitti, Vṛtra, Jambha, Namuci, Kālanemi, Prahlāda; Thousands More Armed and Adorned; Facing the Gods Across the Field [Arghaharanaparva]
+## 2.51.6-10 — The Tārakāmaya War of the Kṛta Age: The Demon Host Named — Virocana, Maya, Vipracitti, Vṛtra, Jambha, Namuci, Kālanemi, Prahlāda; Thousands More Armed and Adorned; Facing the Gods Across the Field[Arghaharaṇaparva]
 
 The story proper opens in the Kṛta age (6) with a battle famous in three worlds. Three verses name the demon side (7–9), and verse 10 sets the two lines face to face.
 
@@ -124,7 +125,7 @@ The story proper opens in the Kṛta age (6) with a battle famous in three world
 
 **Significance:** The Tārakāmaya — 'the battle for Tārā' — is placed in the Kṛta age, the age before any of the hall's kings. Bhīṣma is telling Yudhiṣṭhira that the debt which produced Kṛṣṇa is older than the yugas the hall knows.
 
-## 2.51.11-15 — The Divine Muster: Ādityas, Vasus, Rudras, Sādhyas, Viśvedevas, Maruts, Indra, Yama, Varuṇa, the Moon, Kubera, the Aśvins; First Clash and Tumult; The Gods Struck Down with Gandharvas, Yakṣas, Nāgas and Cāraṇas [Arghaharanaparva]
+## 2.51.11-15 — The Divine Muster: Ādityas, Vasus, Rudras, Sādhyas, Viśvedevas, Maruts, Indra, Yama, Varuṇa, the Moon, Kubera, the Aśvins; First Clash and Tumult; The Gods Struck Down with Gandharvas, Yakṣas, Nāgas and Cāraṇas[Arghaharaṇaparva]
 
 The gods are mustered by companies (11–12); the lines meet (13–14); and the first round goes to the demons (15).
 
@@ -174,7 +175,7 @@ The gods are mustered by companies (11–12); the lines meet (13–14); and the 
 
 **Significance:** The structure is deliberate: five verses of demon names, two of gods, one of battle, and the gods lose. Bhīṣma needs the gods helpless before he can introduce the one who comes when they are.
 
-## 2.51.16-20 — The Gods Go in Mind to the Savior Nārāyaṇa; Hari Appears on Garuḍa, Lighting the Earth, Bearing Conch, Discus and Mace; Fear Cast Off at the Sight; The Gods Led by Indra Strike Down the Daityas, Who Break [Arghaharanaparva]
+## 2.51.16-20 — The Gods Go in Mind to the Savior Nārāyaṇa; Hari Appears on Garuḍa, Lighting the Earth, Bearing Conch, Discus and Mace; Fear Cast Off at the Sight; The Gods Led by Indra Strike Down the Daityas, Who Break[Arghaharaṇaparva]
 
 The turn. The defeated gods reach Nārāyaṇa in their minds (16); Hari appears on Garuḍa (16–17); the sight restores them (18); the demons are broken (19–20).
 
@@ -258,7 +259,7 @@ Verse 16 is the hinge of the whole adhyāya and the reason it stands here. The d
 
 ### What comes next
 
-The same adhyāya continues in arghaharanaparva_2_51_21-40.md and _41-50.md: Kālanemi rises, hundred-armed and hundred-headed, routs the gods and usurps the offices of Indra and the Lokapālas; Viṣṇu unmoved, Garuḍa wearied by the mace, the discus severs Kālanemi's heads and arms; then Brahmaloka, the long sleep, the waking, and Earth's plea that Nārāyaṇa resolve to be born.
+The same adhyāya continues in arghaharanaparva_2_51_21-40.md and `arghaharanaparva_2_51_41-50.md`: Kālanemi rises, hundred-armed and hundred-headed, routs the gods and usurps the offices of Indra and the Lokapālas; Viṣṇu unmoved, Garuḍa wearied by the mace, the discus severs Kālanemi's heads and arms; then Brahmaloka, the long sleep, the waking, and Earth's plea that Nārāyaṇa resolve to be born.
 
 ### Recension note
 

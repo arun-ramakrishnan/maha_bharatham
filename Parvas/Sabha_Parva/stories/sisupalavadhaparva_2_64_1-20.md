@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 64, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1058-1072.txt and even_1074-1088.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 64, pages 1058–1079)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_64_1-20.md
+  title: sisupalavadhaparva_2_64_1-20.md
 ---
 # Śiśupālavadhaparva 2.64.1–20 (Śiśupāla Opens the Quarrel: Hollow Threats and the Third Nature; The Cowherd's Boyish Deeds in Vraja; The Hilltop Meal, Kaṃsa's Slaying, and the Maxim on Women, Cows, and Brāhmaṇas; The Ballad Cannot Discipline Its Singer)
 > **Chain:** [« 2.63.1–15](sisupalavadhaparva_2_63_1-15.md) · **2.64.1–20** · [2.64.21–40 »](sisupalavadhaparva_2_64_21-40.md) · thread: Sisupalavadhaparva

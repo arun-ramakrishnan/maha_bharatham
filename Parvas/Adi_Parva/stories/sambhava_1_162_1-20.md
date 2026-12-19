@@ -83,7 +83,7 @@ The crowd's anger turns to the city's great men, and then to action.
 
 **Word-by-word:** नूनम् (printed नूनं; indecl. — surely) · शान्तनवः (nom. sg. m. — son of Śantanu) · अपि (indecl. — even) · इह (printed शान्तनवोऽपीह; indecl. — here) · न (indecl. — not) · धर्मम् (acc. sg. m. — dharma) · अनुवर्तते (pres. 3 sg. middle of अनु + √वृत् — follows) · द्रोणः (nom. sg. m. — Droṇa) · च (indecl. — and) · विदुरः (nom. sg. m. — Vidura) · च (indecl. — and) · एव (indecl. — indeed) · कृपः (nom. sg. m. — Kṛpa) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · कौरवाः (nom. pl. m. — Kauravas)
 
-> । नावेक्षन्ते ह तं धर्मं धर्मात्मानोऽप्यहो विधेः। श्रुतवन्तोऽपि विद्धांसो धनवद्धशगा अहो ॥ ६ ॥
+> नावेक्षन्ते ह तं धर्मं धर्मात्मानोऽप्यहो विधेः। श्रुतवन्तोऽपि विद्धांसो धनवद्धशगा अहो ॥ ६ ॥
 
 **Translation:** "Alas for fate! Even righteous men no longer regard dharma; alas, even learned and well-versed elders have fallen under the sway of the wealthy!"
 
@@ -91,7 +91,7 @@ The crowd's anger turns to the city's great men, and then to action.
 
 **Word-by-word:** न (indecl. — not) · अवेक्षन्ते (printed नावेक्षन्ते; pres. 3 pl. middle of अव + √ईक्ष् — regard) · ह (indecl. — indeed) · तम् (acc. sg. m. of तद् — that) · धर्मम् (acc. sg. m. — dharma) · धर्मात्मानः (nom. pl. m. — righteous: धर्म + आत्मन्) · अपि (indecl. — even) · अहो (indecl. — alas) · विधेः (gen. sg. m. — of fate) · श्रुतवन्तः (nom. pl. m. perf. ppl. of √श्रु — learned) · अपि (indecl. — even) · विद्वांसः (printed विद्धांसो; nom. pl. m. — wise) · धनवद्-वशगाः (printed धनवद्धशगा; nom. pl. m. — subject to the wealthy: धनवत् wealthy + वशगा subject) · अहो (indecl. — alas)
 
-> । साधूननाथान्धर्मिष्ठान्सत्यव्रतपरायणान्। | नावेक्षन्ते महान्तोऽपि दैवं तेषां परायणम् ॥ ७ ॥
+> साधूननाथान्धर्मिष्ठान्सत्यव्रतपरायणान्। नावेक्षन्ते महान्तोऽपि दैवं तेषां परायणम् ॥ ७ ॥
 
 **Translation:** Even the great do not look after the virtuous, protectorless, righteous princes devoted to truth; destiny alone is their refuge!
 
@@ -125,7 +125,7 @@ The fire's one true victim is mistaken for a queen; the tunnel is hidden in plai
 
 **Word-by-word:** ततः (printed ततो; indecl. — then) · व्यपोहमानाः (nom. pl. m. pres. mid. ppl. of वि + अप + √वह् — clearing away) · ते (nom. pl. m. of तद् — they) · पाण्डवार्थे (loc. sg. m. — for the sake of the Pāṇḍavas: पाण्डव + अर्थ) · हुताशनम् (acc. sg. m. — fire: हुत + अशन) · निषादीम् (acc. sg. f. — Niṣāda woman) · ददृशुः (printed दद्शुः; perf. 3 pl. of √दृश् — saw) · दग्धाम् (acc. sg. f. — burned) · पञ्चपुत्राम् (acc. sg. f. — with five sons: पञ्च + पुत्र) · अनागसम् (acc. sg. f. — innocent)
 
-> १ इतः पश्यत कुन्तीयं दग्धा शेते तपस्विनी। । पुत्रैः सहैव वार्ष्येयी हन्तेत्याहुः स्म नागराः ॥ १० ॥
+> इतः पश्यत कुन्तीयं दग्धा शेते तपस्विनी। पुत्रैः सहैव वार्ष्येयी हन्तेत्याहुः स्म नागराः ॥ १० ॥
 
 **Translation:** "Look here! Here lies the poor, ascetic Kuntī, daughter of the Vṛṣṇis, burned together with her sons—alas!" thus cried the townsfolk.
 
@@ -167,7 +167,7 @@ The king performs sorrow over news he engineered.
 
 **Word-by-word:** श्रुत्वा (gerund of √श्रु — hearing) · तु (indecl. — but) · धृतराष्ट्रः (printed धृतराष्ट्रस्; nom. sg. m. — Dhṛtarāṣṭra) · तत् (acc. sg. n. of तद् — that) · राजा (nom. sg. m. — king) · सुमहत् (acc. sg. n. — very great) · अप्रियम् (acc. sg. n. — grievous) · विनाशम् (acc. sg. m. — destruction) · पाण्डुपुत्राणाम् (gen. pl. m. — of the sons of Pāṇḍu) · विललाप (perf. 3 sg. of वि + √लप् — lamented) · सुदुःखितः (nom. sg. m. — deeply grieved)
 
-> । अन्तर्रष्टमनाश्चासौ बहिर्दुःखसमन्वितः। । अन्तःशीतो बहिश्चोष्णो ग्रीष्मेऽगाधह्दो यथा ॥ १४ ॥
+> अन्तर्रष्टमनाश्चासौ बहिर्दुःखसमन्वितः। अन्तःशीतो बहिश्चोष्णो ग्रीष्मेऽगाधह्दो यथा ॥ १४ ॥
 
 **Translation:** Inwardly delighted at heart yet outwardly filled with grief, he was cool within and hot without, like a deep lake in the summer heat.
 
@@ -209,7 +209,7 @@ The king turns his performance into orders—funeral honors for the living.
 
 **Word-by-word:** ये (nom. pl. m. of यद् — those who) · च (indecl. — and) · तत्र (indecl. — there) · मृताः (nom. pl. m. — died) · तेषाम् (gen. pl. m. of तद् — of them) · सुहृदः (printed सुहदः; nom. pl. m. — friends) · सन्ति (pres. 3 pl. of √अस् — are) · तान् (acc. pl. m. of तद् — them) · अपि (indecl. — also) · कारयन्तु (imper. 3 pl. causative — let have made) · च (indecl. — and) · कुल्यानि (acc. pl. n. — bone-relics) · शुभ्राणि (acc. pl. n. — bright) · च (indecl. — and) · बृहन्ति (acc. pl. n. — great) · च (indecl. — and)
 
-> | मम दग्धा महात्मानः कुलवंशविवर्धनाः ॥ १८ ॥
+> मम दग्धा महात्मानः कुलवंशविवर्धनाः ॥ १८ ॥
 
 **Translation:** Alas, burned to death are my magnanimous youths, the upholders of our family's line!
 
@@ -309,3 +309,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *lake metaphor (cool within, hot without):* none found in top-k probes; arc-forward context ignored: 1.162.13–14 (Dhṛtarāṣṭra's performed grief), 1.162.77 (Bhīṣma and Vidura's secret rejoicing — the true cool within).
   - *citizens' indictment:* none found in top-k probes; arc-forward context ignored: 1.162.78–80 (Droṇa and the townsfolk knowing the Pāṇḍavas live).
   - *Niṣāda substitution:* none found in top-k probes; arc-forward context ignored: 1.162.9–11 (the fire's true victims), 1.162.16–19 (the funeral charge over strangers).
+
+- S1 blockquote repair (2026-12-19): restored 5 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

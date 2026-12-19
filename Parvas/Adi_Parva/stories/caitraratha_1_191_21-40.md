@@ -118,7 +118,7 @@ Nandinī is seized and driven, yet will not leave (1.191.27–30).
 
 **Word-by-word:** एवमुक्तः (printed एवमुक्तस्तथा, pp. nom. sg. m. of एवम् + √वच् — thus addressed) · तथा (indecl. — so) · पार्थ (voc. sg. m. — O Pārtha) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · बलात् (indecl./abl. — by force; printed बलादिव) · इव (indecl. — as if)
 
-> हंसचन्द्रप्रतीकाशां नन्दिनीं तां जहार गाम्। सा तदा हियमाना च विश्वामित्रबलै्बलात्। कशादण्डप्रणुदिता काल्यमाना इतस्ततः ॥ २८ ॥
+> हंसचन्द्रप्रतीकाशां नन्दिनीं तां जहार गाम्। सा तदा हियमाणा च विश्वामित्रबलै्बलात्। कशादण्डप्रणुदिता काल्यमाना इतस्ततः ॥ २८ ॥
 
 **Translation:** "—seized that cow Nandinī, bright as a swan and the moon; and as she was forcibly carried off by Viśvāmitra's troops, driven with whips and staves and herded to and fro,"
 
@@ -325,3 +325,5 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The tejas/kṣamā formula (1.191.36) is local to this adhyāya. (Note: a similar forbearance theme appears at 1.190.8–10, but no verbatim repetition.)
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

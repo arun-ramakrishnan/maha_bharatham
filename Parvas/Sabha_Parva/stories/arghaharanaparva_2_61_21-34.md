@@ -8,10 +8,11 @@ verse_end: 34
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 61, verses 21-34; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_1026-1040.txt and even_1042-1056.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 61, pages 1040–1042)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_61_21-34.md
+  title: arghaharanaparva_2_61_21-34.md
 ---
 # Arghaharaṇaparva 2.61.21–34 (Madhusūdana Crushes Kaṃsa and Janārdana Sleys the Dreadful Kaiṭabha; the Lord Slays Jambu, Airāvata, Virūpa and Śambara; Descending to Bhogavatī He Vanquishes Vāsuki and Liberates Rukmiṇī's Son; Even in Boyhood He Accomplishes Many Deeds with Saṅkarṣaṇa; Kṛṣṇa Is Dread to Gods and Asuras and Will Accomplish the Gods' Purpose and Return to His Abode; He Absorbs Dvārakā and Causes the Ocean to Submerge It; No Other King Shall Dwell There; the Vṛṣṇi and Andhaka Warriors Shall Attain Heaven; Viṣṇu-Nārāyaṇa Shall Return to His Own Abode; the Self-Mastered Lord Sports like a Child; He Never Entered a Womb; Creatures Rise and Dissolve in Nārāyaṇa like a Bubble; Keśava Cannot Be Measured)
 > **Chain:** [« 2.61.1–20](arghaharanaparva_2_61_1-20.md) · **2.61.21–34** · [2.62.1–18 »](arghaharanaparva_2_62_1-18.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Madhusūdana crushed Kaṃsa and Janārdana slew the dreadful Kaiṭabha (21); the Lord slew Jambu, Airāvata, Virūpa and Śambara (22); going to Bhogavatī he conquered Vāsuki and freed Rukmiṇī's son (23). All these many deeds lotus-eyed Janārdana did while still a boy, with Saṅkarṣaṇa as ally (24). Kṛṣṇa is the sovereign Lord of all worlds, a source of dread to Asuras and gods (25); the mighty-armed chastiser of the wicked shall fulfil the gods' immeasurable purpose and return to his own abode (26). Having absorbed sacred, sun-bright Dvārakā into himself, he shall cause the ocean to submerge it (27); no other king has dwelt or shall dwell there save Madhusūdana (28). The radiant Vṛṣṇi and Andhaka chariot-warriors shall reach the summit of heaven (29); Viṣṇu-Nārāyaṇa shall surely return to his own abode (30). Free and immeasurable, the Lord sports like a child with toys (31). He never entered an embryo nor dwelt in a womb; by his own splendour Kṛṣṇa orders the course of all (32). As a bubble rises and dissolves in water, all creatures arise and merge in Nārāyaṇa (33). Keśava cannot be measured; nothing is higher than that Supreme One of universal form (34).
 
-## 2.61.21-24 — Madhusūdana Crushes Kaṃsa, Who Had Attained Prowess by Austerity, and Janārdana Sleys the Dreadful Kaiṭabha; the Lord Sleys Jambu, Airāvata, Virūpa and Śambara; Descending to Bhogavatī and Vanquishing Vāsuki, Lotus-Eyed Kṛṣṇa Liberates Rukmiṇī's Son; Even in Boyhood Janārdana Performs Many Deeds with Saṅkarṣaṇa [Arghaharanaparva]
+## 2.61.21-24 — Madhusūdana Crushes Kaṃsa, Who Had Attained Prowess by Austerity, and Janārdana Sleys the Dreadful Kaiṭabha; the Lord Sleys Jambu, Airāvata, Virūpa and Śambara; Descending to Bhogavatī and Vanquishing Vāsuki, Lotus-Eyed Kṛṣṇa Liberates Rukmiṇī's Son; Even in Boyhood Janārdana Performs Many Deeds with Saṅkarṣaṇa[Arghaharaṇaparva]
 
 The last slain (21–23) and the summary of Kṛṣṇa's boyhood deeds (24).
 
@@ -66,7 +67,7 @@ The last slain (21–23) and the summary of Kṛṣṇa's boyhood deeds (24).
 
 **Significance:** Verse 23's ending — रौक्मिणेयममोचयत्, 'he liberated the son of Rukmiṇī' — places the rescue of a son inside the story of Kṛṣṇa's own family, like Aniruddha's rescue in 2.60.
 
-## 2.61.25-28 — Kṛṣṇa Is Dread to Asuras and Gods Alike, Sovereign of All Worlds; He Will Accomplish the Gods' Immeasurable Purpose and Return to His Own Abode; Absorbing Sacred Sun-Bright Dvārakā into Himself, He Will Cause the Ocean to Submerge It; No Other King Shall Dwell There Save Madhusūdana [Arghaharanaparva]
+## 2.61.25-28 — Kṛṣṇa Is Dread to Asuras and Gods Alike, Sovereign of All Worlds; He Will Accomplish the Gods' Immeasurable Purpose and Return to His Own Abode; Absorbing Sacred Sun-Bright Dvārakā into Himself, He Will Cause the Ocean to Submerge It; No Other King Shall Dwell There Save Madhusūdana[Arghaharaṇaparva]
 
 Kṛṣṇa's universal power (25), his return (26), the drowning of Dvārakā (27), and its uniqueness (28).
 
@@ -108,7 +109,7 @@ Kṛṣṇa's universal power (25), his return (26), the drowning of Dvārakā (
 
 **Significance:** Verse 28 uses a double negation — नाभून्न भविता क्वचित्, 'there has not been nor shall ever be' — and then a single exception, नान्यत्र मधुसूदनात्, 'not other than Madhusūdana'. The city belongs to him alone.
 
-## 2.61.29-31 — The Radiant Vṛṣṇi and Andhaka Great Chariot-Warriors Shall Attain the Most Effulgent Summit of Heaven; Viṣṇu-Nārāyaṇa Shall Surely Return to His Own Abode; Immeasurable, Subject to No Command, Moving at Will, the Self-Mastered Lord Sports like a Child with Toys [Arghaharanaparva]
+## 2.61.29-31 — The Radiant Vṛṣṇi and Andhaka Great Chariot-Warriors Shall Attain the Most Effulgent Summit of Heaven; Viṣṇu-Nārāyaṇa Shall Surely Return to His Own Abode; Immeasurable, Subject to No Command, Moving at Will, the Self-Mastered Lord Sports like a Child with Toys[Arghaharaṇaparva]
 
 The Vṛṣṇis' heaven (29), Viṣṇu's return (30), and the free Lord's play (31).
 
@@ -142,7 +143,7 @@ The Vṛṣṇis' heaven (29), Viṣṇu's return (30), and the free Lord's play
 
 **Significance:** Verse 31's four epithets — अप्रमेय, अनियोज्य, कामगम, वशी — describe a freedom that belongs to no one else in the poem; the simile of the child makes it intimate rather than awesome.
 
-## 2.61.32-34 — He Never Entered the State of an Embryo nor Dwelt in a Womb; by His Own Splendour Kṛṣṇa Ordains the Course of All Beings; as a Bubble Rises and Dissolves in Water, All Creatures Arise and Merge in Nārāyaṇa; Keśava Cannot Be Measured; Than That Supreme One of Universal Form Nothing Higher Exists [Arghaharanaparva]
+## 2.61.32-34 — He Never Entered the State of an Embryo nor Dwelt in a Womb; by His Own Splendour Kṛṣṇa Ordains the Course of All Beings; as a Bubble Rises and Dissolves in Water, All Creatures Arise and Merge in Nārāyaṇa; Keśava Cannot Be Measured; Than That Supreme One of Universal Form Nothing Higher Exists[Arghaharaṇaparva]
 
 The unborn Lord (32), the bubble simile (33), and the unmeasurable Supreme (34).
 
@@ -214,7 +215,7 @@ Adhyāya 62 (arghaharanparva_2_62_1-18.md) returns to the Arghya offering at Ind
 
 ### Recension note
 
-BORI/CE mapping (chunks even_1026-1040.txt and even_1042-1056.txt, English pages 1040–1042; md spread lines with _†_ at every verse): all verses 2.61.21–34 are preserved in the Kumbhakonam Southern Vulgate but omitted from the constituted text of the BORI Critical Edition (†); there is no CE verse correspondence and no variant apparatus beyond the omission, except the Vādiraja readings recorded at v. 15 (Vādiraja reading lost in OCR). Store repairs logged by the main session before this render (Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json, _danda_repair_20261216.json; backup db-backups/shlokas_backup.pre-2.59-62fix.db): 2.61.15 restored (old cell held 2.61.11) and its printed garbles kept verbatim (युद्द्धाय, सहितात्राजञ्चिगाय). Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=61, verses 21–34); blockquotes above are quoted from those cells. Other printed readings kept: v. 21 एषोऽपीडन्महाबाहुः, चातिलोमानि; v. 25 एवमेषोऽसुराणां; v. 27 रविकान्तिं; v. 30 भ्रुवम्; v. 31 भगवान्त्रीतो; v. 33 बुद्भद; v. 34 परतस्तस्माद्धिश्वरूपान्न.
+BORI/CE mapping (chunks even_1026-1040.txt and even_1042-1056.txt, English pages 1040–1042; md spread lines with _†_ at every verse): all verses 2.61.21–34 are preserved in the Kumbhakonam Southern Vulgate but omitted from the constituted text of the BORI Critical Edition (†); there is no CE verse correspondence and no variant apparatus beyond the omission, except the Vādiraja readings recorded at v. 15 (Vādiraja reading lost in OCR). Store repairs logged by the main session before this render (Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json`, `_danda_repair_20261216.json`; backup db-backups/shlokas_backup.pre-2.59-62fix.db): 2.61.15 restored (old cell held 2.61.11) and its printed garbles kept verbatim (युद्द्धाय, सहितात्राजञ्चिगाय). Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=61, verses 21–34); blockquotes above are quoted from those cells. Other printed readings kept: v. 21 एषोऽपीडन्महाबाहुः, चातिलोमानि; v. 25 एवमेषोऽसुराणां; v. 27 रविकान्तिं; v. 30 भ्रुवम्; v. 31 भगवान्त्रीतो; v. 33 बुद्भद; v. 34 परतस्तस्माद्धिश्वरूपान्न.
 
 ### Embedding-confirmed resonances
 

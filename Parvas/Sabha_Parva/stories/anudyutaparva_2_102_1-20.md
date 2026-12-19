@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 102, verses 1-20; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 102, ANUDYŪTAPARVA: DHṚTARĀṢṬRA ASKS; VIDURA DESCRIBES EACH DEPARTURE)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 102; spreads of 2.102.1–20)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_102_1-20.md
+  title: anudyutaparva_2_102_1-20.md
 ---
 
 # Anudyūtaparva 2.102.1–20 (How Did Each Depart? Vidura Reads the Gestures of Exile)

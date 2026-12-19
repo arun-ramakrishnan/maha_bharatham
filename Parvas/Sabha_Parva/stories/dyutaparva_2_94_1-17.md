@@ -8,10 +8,11 @@ verse_end: 17
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 94, verses 1-17; Parvas/database/shlokas.duckdb parva=2; prepared extract /mnt/data/tmp/opencode/subL_91_96/extract94.txt (clean, rc=0)"
-  - "English from /mnt/data/tmp/opencode/subL_91_96/extract94.txt; blockquotes from store cells verbatim"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_94_1-17.md
+  title: dyutaparva_2_94_1-17.md
 ---
 
 # Dyūtaparva 2.94.1–17 (Karṇa's Praise and Bhīma's Blazing Wrath)

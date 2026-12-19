@@ -219,7 +219,7 @@ Group of verses 17–20 of adhyāya 195.
 
 **Word-by-word:** निखातम् (pp. nom. sg. n. of नि + √खन् — buried) · यत् (nom. sg. n. of यद् — which) · च (indecl. — and) · वै (indecl. — indeed) · वित्तम् (nom. sg. n. — wealth) · केनचित् (instr. sg. n. of कश्चित् — by someone) · भृगुवेश्मनि (printed हगुवेश्मनि, read भृगुवेश्मनि; loc. sg. n. — in a Bhṛgu dwelling: भृगु + वेश्मन्) · वैराय (dat. sg. n. — for enmity) · एव (indecl. — indeed) · तदा (indecl. — then) · न्यस्तम् (pp. nom. sg. n. of नि + √अस् — placed) · क्षत्रियान् (acc. pl. m. — kṣatriyas) · कोपयिष्णुभिः (instr. pl. m. — by those wishing to provoke: कोपयिष्णु)
 
-> । किं हि वित्तेन नः कार्यं स्वर्गेप्सूनां द्विजोत्तम। | यदस्माकं धनाध्यक्षः प्रभूतं धनमाहरत्
+> किं हि वित्तेन नः कार्यं स्वर्गेप्सूनां द्विजोत्तम। यदस्माकं धनाध्यक्षः प्रभूतं धनमाहरत् ॥ १८ ॥
 
 **Translation:** For what need had we of riches, O best of brahmins, longing as we were for heaven—when the lord of wealth himself had brought us abundant treasure?
 
@@ -297,3 +297,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Aurva vv.1–20) into distinct restatements.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

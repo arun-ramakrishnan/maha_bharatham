@@ -8,10 +8,11 @@ verse_end: 42
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 55, verses 21-42; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0914-0928.txt and even_0930-0944.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 55, pages 937–945)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_55_21-42.md
+  title: arghaharanaparva_2_55_21-42.md
 ---
 # Arghaharaṇaparva 2.55.21–42 (Indra Embraces the Ministers and Accepts Their Worship; at Aditi's Behest, 'Slay the Earth-Born Naraka'; 'Having Slain Him, I Shall Bring Back the Earrings'; Mounting Suparṇa with Conch, Discus, Mace and Sword; the Gods Hymning Viṣṇu Behind Him; Mura's Six Thousand Nooses Severed, Mura, Niśumbha, Hayagrīva, Virūpākṣa Slain; Naraka Crushed by the Discus, His Head Falling like Vṛtra's; Earth Yields the Earrings — 'Created and Laid Low by You Alone'; Kṛṣṇa's Indictment and Absolution — 'The Burden Is Lifted')
 > **Chain:** [« 2.55.1–20](arghaharanaparva_2_55_1-20.md) · **2.55.21–42** · [2.56.1–20 »](arghaharanaparva_2_56_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Having embraced the great ministers too, Vāsava accepted the worship offered him (21–22) and, at Aditi's behest for her earrings, addressed Janārdana in supreme delight: 'Slay the earth-born Naraka, O lord of men' (22–23). 'Having slain Naraka, the son of Earth, I shall bring back the pair of earrings' (24). Having spoken thus to Balarāma, Pradyumna, Aniruddha and Sāmba (25), Vāsudeva mounted Suparṇa bearing conch, discus, mace and sword (26); Hṛṣīkeśa set forth desiring the gods' welfare, and the gods with Purandara hymned the imperishable Viṣṇu behind him (27–28). Beholding Mura's six thousand razor-edged nooses, he severed them and slew Mura with his kin (29), crossed the mountain ranges and crushed Niśumbha (30), slew Hayagrīva who alone had crushed all the gods (31), and slaughtered Virūpākṣa in Audakā amid the Lohitagaṅgā (32–33). Reaching Prāgjyotiṣa, he fought the fierce battle for the earrings (33–34) and, after sporting briefly, crushed Naraka with his discus (35): the head fell like Vṛtra's under the thunderbolt (36). Earth yielded the earrings and presented her grandson: 'Created by you alone, laid low by you alone — sport as you will and protect his progeny' (37–38). 'A tormentor of gods, sages and ancestors, hater of the sacred order — such was your son, who in arrogance stole the earrings and harassed Aditi; therefore has he been slain. Do not grieve' (39–41). 'Through your power he attained the highest goal. Depart now, O blessed goddess — the burden is lifted' (42).
 
-## 2.55.21-25 — Having Embraced the Ministers of the Vṛṣṇis and Andhakas; Indra Accepts Their Worship; at Aditi's Behest for Her Earrings, 'Slay the Earth-Born Naraka, O Lord of Men'; 'Having Slain Him, I Shall Bring Back the Pair of Earrings'; Govinda Addresses Balarāma, Pradyumna, Aniruddha and Sāmba [Arghaharanaparva]
+## 2.55.21-25 — Having Embraced the Ministers of the Vṛṣṇis and Andhakas; Indra Accepts Their Worship; at Aditi's Behest for Her Earrings, 'Slay the Earth-Born Naraka, O Lord of Men'; 'Having Slain Him, I Shall Bring Back the Pair of Earrings'; Govinda Addresses Balarāma, Pradyumna, Aniruddha and Sāmba[Arghaharaṇaparva]
 
 The embraces completed (21), the worship accepted and the errand spoken (22–23), the promise (24), and the address to the Yādava champions (25).
 
@@ -74,7 +75,7 @@ The embraces completed (21), the worship accepted and the errand spoken (22–23
 
 **Significance:** Verse 25's cell, formerly truncated to a garbled fragment, was restored in full by the main session from the OCR chunk (even_0930-0944.txt:66); the names addressed are parsed as printed, the name-pair garble kept verbatim and read transparently. Verse 24 likewise stands in the source as a single second half only — no first pāda is in the source (v. 23 is likewise one line; cf. 2.43.8–9). The promise of verse 24 is the file's contract, kept in its single surviving half.
 
-## 2.55.26-30 — 'Having Spoken Thus,' Vāsudeva Mounts Suparṇa, Bearing Conch, Discus, Mace and Sword; Hṛṣīkeśa Sets Forth Desiring the Gods' Welfare; the Gods with Purandara Hymn the Imperishable Viṣṇu Behind Him; Six Thousand Razor-Edged Nooses of Mura Severed, Mura Slain with His Kin; the Mountain Ranges Crossed, Niśumbha Crushed [Arghaharanaparva]
+## 2.55.26-30 — 'Having Spoken Thus,' Vāsudeva Mounts Suparṇa, Bearing Conch, Discus, Mace and Sword; Hṛṣīkeśa Sets Forth Desiring the Gods' Welfare; the Gods with Purandara Hymn the Imperishable Viṣṇu Behind Him; Six Thousand Razor-Edged Nooses of Mura Severed, Mura Slain with His Kin; the Mountain Ranges Crossed, Niśumbha Crushed[Arghaharaṇaparva]
 
 The departure armed (26–28) and the first two barriers broken (29–30).
 
@@ -124,7 +125,7 @@ The departure armed (26–28) and the first two barriers broken (29–30).
 
 **Significance:** Mura's nooses are the wardens' own weapon turned into a count (29). The file numbers the obstruction precisely so its removal can be measured, as it numbered Kaṃsa's host in the adhyāya before.
 
-## 2.55.31-35 — Hayagrīva, Who Alone Had Crushed All the Gods, Slain; in the Midst of the Lohitagaṅgā, Virūpākṣa Slaughtered in Audakā; Prāgjyotiṣa Reached, Blazing as Though with Royal Fortune; the Fierce Battle for the Earrings; After Sporting Briefly with Naraka, Madhusūdana Crushes Him with His Discus [Arghaharanaparva]
+## 2.55.31-35 — Hayagrīva, Who Alone Had Crushed All the Gods, Slain; in the Midst of the Lohitagaṅgā, Virūpākṣa Slaughtered in Audakā; Prāgjyotiṣa Reached, Blazing as Though with Royal Fortune; the Fierce Battle for the Earrings; After Sporting Briefly with Naraka, Madhusūdana Crushes Him with His Discus[Arghaharaṇaparva]
 
 The last warden (31), the river-fortress (32–33), the capital battle (34), and the killing (35).
 
@@ -174,7 +175,7 @@ The last warden (31), the river-fortress (32–33), the capital battle (34), and
 
 **Significance:** Naraka is given a मुहूर्तम् of sporting (35) before the discus. Even here the fight is play first — the adhyāyas' persistent word for what no one else could survive.
 
-## 2.55.36-40 — The Shattered Head Falls Suddenly to the Ground like Vṛtra's under the Thunderbolt; Earth, Beholding Her Fallen Son, Yields the Earrings and Presents Her Grandson; 'Created by You Alone, O Slayer of Madhu, and by You Alone Laid Low — Sport as You Will, Protect His Progeny'; 'A Tormentor of Gods, Sages and Ancestors, a Hater of the Sacred Order, the Vilest of Men'; 'Loathed by All the Worlds, a Thorn in Creation's Side, Who Dared to Harass Aditi' [Arghaharanaparva]
+## 2.55.36-40 — The Shattered Head Falls Suddenly to the Ground like Vṛtra's under the Thunderbolt; Earth, Beholding Her Fallen Son, Yields the Earrings and Presents Her Grandson; 'Created by You Alone, O Slayer of Madhu, and by You Alone Laid Low — Sport as You Will, Protect His Progeny'; 'A Tormentor of Gods, Sages and Ancestors, a Hater of the Sacred Order, the Vilest of Men'; 'Loathed by All the Worlds, a Thorn in Creation's Side, Who Dared to Harass Aditi'[Arghaharaṇaparva]
 
 The fall and its simile (36), Earth's speech (37–38), and the first half of Kṛṣṇa's indictment (39–40).
 
@@ -224,7 +225,7 @@ The fall and its simile (36), Earth's speech (37–38), and the first half of K�
 
 **Significance:** The charge-sheet (39–40) is theological, not military: gods, sages, ancestors troubled; the sacred order hated; Aditi harassed. Naraka is condemned for the same crime he committed at 2.55.4, now named in full.
 
-## 2.55.41-42 — 'In Arrogance He Stole the Earrings; Therefore Has Your Son Been Slain — Do Not Grieve or Be Angry over What I Have Done'; 'Through Your Power Your Son Attained the Highest Goal — Depart Now, O Blessed Goddess, the Burden Is Lifted' [Arghaharanaparva]
+## 2.55.41-42 — 'In Arrogance He Stole the Earrings; Therefore Has Your Son Been Slain — Do Not Grieve or Be Angry over What I Have Done'; 'Through Your Power Your Son Attained the Highest Goal — Depart Now, O Blessed Goddess, the Burden Is Lifted'[Arghaharaṇaparva]
 
 The verdict on the theft (41) and the dismissal (42).
 

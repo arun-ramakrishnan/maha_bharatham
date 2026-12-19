@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 71, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1170-1184.txt and even_1186-1200.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 71, pages 1181-1199)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_71_21-40.md
+  title: sisupalavadhaparva_2_71_21-40.md
 ---
 
 # Śiśupālavadhaparva 2.71.21–40 (The Grand Splendor of the Rājasūya)

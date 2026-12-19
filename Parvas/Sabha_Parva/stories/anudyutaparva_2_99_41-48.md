@@ -8,10 +8,11 @@ verse_end: 48
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 99, verses 41-48; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 99, ANUDYŪTAPARVA: SAHADEVA & NAKULA VOW; THE BROTHERS APPROACH DHṚTARĀṢṬRA)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 99; spreads of 2.99.41–48)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_99_41-48.md
+  title: anudyutaparva_2_99_41-48.md
 ---
 
 # Anudyūtaparva 2.99.41–48 (Sahadeva's Vow Concluded; Nakula Swears; All Approach the King)

@@ -8,7 +8,8 @@ PARVA ?= 0
         bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
-        ingest-check preflight story-check story-qa validate \
+        ingest-check preflight story-check story-qa story-citation-check \
+        judge-check store-qa validate \
         maint maint-check snapshot db-backup
 
 help:
@@ -39,6 +40,9 @@ help:
 	@echo '  make master-query Q="..." Federated search: sana+katha+doc+git legs'
 	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
+	@echo "  make story-citation-check   Read-only citation/prose consistency check (errors block)"
+	@echo "  make judge-check            sha256 freshness of bulk-judge verdict ledgers"
+	@echo "  make store-qa               Store invariant checks (ingest + gloss review)"
 	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
 	@echo "  make story-check            Story-render structural gate: locked template blocks (PARVA=N renders)"
 	@echo "  make story-qa               Fast validation layer: static checks + keys doc + md-lint (FULL=1 corpus)"
@@ -136,10 +140,26 @@ story-qa:
 	$(PY) $(H)/validators/frontmatter_schema.py --check-doc
 	$(PY) $(H)/misc/markdown_lint.py $(if $(FULL),--full,)
 
+# read-only; exits 1 on errors, 0 with warnings. CITATION_JSON=path writes a report.
+story-citation-check:
+	$(PY) $(H)/story_citation_check.py --parva 1 --parva 2 \
+		$(if $(CITATION_JSON),--json $(CITATION_JSON),) \
+		$(if $(CITATION_WARN_ONLY),--warn-only,)
+
+# hashes every ledger entry against the file on disk (latest entry wins).
+judge-check:
+	$(PY) $(H)/judge_ledger.py --check $(if $(JUDGE_WARN_ONLY),--warn-only,)
+
+# pre-store-quality-slice store gate; expanded by shloka_store_quality S5.
+store-qa:
+	$(PY) $(H)/ingest_check.py --check --gloss-review
+
 validate:
 	$(MAKE) story-check CHANGED=1
 	$(MAKE) katha-check
 	$(MAKE) story-qa
+	$(MAKE) story-citation-check
+	$(MAKE) judge-check
 
 # render-side gate: cheap store census (the GATED four), no OCR scan
 preflight:
@@ -154,7 +174,7 @@ db-backup:
 snapshot:
 	$(PY) $(H)/backup_stores.py --out db-backups --keep 3 --verify
 
-maint-check: ingest-check katha-check
+maint-check: katha-check store-qa judge-check
 	$(PY) $(H)/db_maint.py --check
 
 embed-gc:

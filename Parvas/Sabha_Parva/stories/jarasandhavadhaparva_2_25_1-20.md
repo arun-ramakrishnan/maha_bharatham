@@ -6,8 +6,13 @@ adhyaya: 25
 verse_start: 1
 verse_end: 20
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:15:08Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:15:08Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_1-20.md
+  title: jarasandhavadhaparva_2_25_1-20.md
 ---
 
 # Jarāsandhavadhaparva 2.25.1-20 — Spare Him Not; the Reed Sign

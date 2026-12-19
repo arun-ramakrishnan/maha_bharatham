@@ -8,9 +8,11 @@ verse_end: 29
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 44, verses 21-29; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt, even_0754-0768.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_44_21-29.md
+  title: arghaharanaparva_2_44_21-29.md
 ---
 # Arghaharanaparva 2.44.21–29 (Tumultuous, the Battle Rages for Thousands of Reckoned Years and Neither Asura Wearies; Madhu and Kaiṭabha, Pleased with His Fighting, Ask to Be Slain on Dry Earth and to Become His Sons; Nārāyaṇa Laughs, Grips Them and Kills Them on His Thighs; Sinking, They Yield Their Marrow — the Flood Is Covered, the Earth Becomes Vasundharā, Remembered as Medinī)
 
@@ -116,7 +118,6 @@ On his thighs he kills them; their bodies become one (26). Sinking, they yield t
 
 **Significance:** Bhīṣma's cosmogony has arrived at the earth itself: the audience sits on the product of the Lord's battle. The claim of the homage dispute is complete — the one to be honoured first is the one whose foes became the floor of the hall.
 
-## Story Analysis
 ## Story Analysis
 
 The tale closes in nine verses. The battle has lasted thousands of years without weariness (21); the two Asuras ask to be slain on dry land and to become the victor's sons (22–24); the Lord laughs, grips them, and kills them on his thighs (25–26); their marrow covers the flood (27), and the earth, overspread with it, is named Vasundharā and Medinī (28–29).

@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 69, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1122-1136.txt and even_1138-1152.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 69, pages 1141–1147)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_69_21-40.md
+  title: sisupalavadhaparva_2_69_21-40.md
 ---
 # Śiśupālavadhaparva 2.69.21–40 (Abandoning the Night-Rainbow Land; Animated Images and Weeping Stones; Bees in Temple and Treasury; Bleeding Trees, Elephants and Bulls; The Fallen Parasol; Deformed Shrines, Drought, Broken Icons, Monstrous Births and the Reversed River)
 > **Chain:** [« 2.69.1–20](sisupalavadhaparva_2_69_1-20.md) · **2.69.21–40** · [2.69.41–53 »](sisupalavadhaparva_2_69_41-53.md) · thread: Sisupalavadhaparva

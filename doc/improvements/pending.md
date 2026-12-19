@@ -3,6 +3,17 @@
 Open items with their revisit triggers; executed work is recorded in
 `completed.md` and, when a proposal existed, in `archive/<area>/`.
 
+- **Story-quality slices — katha leg deliberately stale (2026-12-19)**:
+  proposal `story_quality_checks_2026_12_19.md` is archived; S1–S5
+  (blockquote drift, static checks 5–6, citation checker, judge ledger,
+  Makefile/doc wiring) are complete. S6 closeout validations were run
+  except `katha-check`: `katha_fresh.py --check` reports new=101,
+  gone=101, changed=164. Operator chose (2026-12-19) to leave the katha
+  index stale rather than run `katha_fresh --update`, so `make validate`
+  and `make maint-check` still stop at `katha-check`. Revisit when the
+  operator asks for a katha refresh or the index must be query-fresh.
+  Judge verdicts are bound in
+  `doc/improvements/bulkjudge_sabha_20261219.json` (242 PASS).
 - **Sabha Parva story renders — parse layer complete (2026-12-16)**:
   the store has parva 2 fully ingested — 4,383 verses across 103
   adhyāyas, Sanskrit attached 4,383/4,383 (16 OCR stragglers fixed

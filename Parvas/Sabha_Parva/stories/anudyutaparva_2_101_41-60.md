@@ -8,10 +8,11 @@ verse_end: 60
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 101, verses 41-60; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 101, ANUDYŪTAPARVA: KUNTĪ'S LAMENT OVER HER DEPARTING SONS)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 101; spreads of 2.101.41–60)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_101_41-60.md
+  title: anudyutaparva_2_101_41-60.md
 ---
 
 # Anudyūtaparva 2.101.41–60 (Kuntī's Great Lament: Blessed Is Mādrī, Fie Upon My Life)

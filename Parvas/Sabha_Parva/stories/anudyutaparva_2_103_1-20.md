@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 103, verses 1-20; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 103, ANUDYŪTAPARVA: THE KING'S ANXIETY & SAÑJAYA ON STOLEN DISCERNMENT)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 103; spreads of 2.103.1–20)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_103_1-20.md
+  title: anudyutaparva_2_103_1-20.md
 ---
 
 # Anudyūtaparva 2.103.1–20 (The Gods Steal Discernment: Sañjaya's Audit of the Hall)

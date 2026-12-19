@@ -8,10 +8,11 @@ verse_end: 49
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 56, verses 41-49; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt and even_0962-0976.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 56, pages 947–965)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_56_41-49.md
+  title: arghaharanaparva_2_56_41-49.md
 ---
 # Arghaharaṇaparva 2.56.41–49 (Janārdana Bows at Aditi's Feet; the Heavenly Earrings and Priceless Jewels Restored with Balarāma; Aditi Honors the Dāśārha and Rāma; Śacī Presents Satyabhāmā; the Boon — 'No Old Age While Kṛṣṇa Abides on Earth, and Every Fragrance'; Leave-Taking; Kṛṣṇa Returns to Dvārakā's Vardhamāna Gate)
 > **Chain:** [« 2.56.21–40](arghaharanaparva_2_56_21-40.md) · **2.56.41–49** · [2.57.1–20 »](arghaharanaparva_2_57_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Reaching Śakra's abode and dismounting, Janārdana bows at Aditi's feet, himself worshipped by all the gods and the Prajāpatis headed by Brahmā and Dakṣa (41). Keśava, with Balarāma, presents Aditi her heavenly earrings and priceless jewels (42); her grief dispelled, Aditi honors the Dāśārha and Rāma (43). Śacī, queen of great Indra, takes Satyabhāmā by the hand and presents her to Aditi (44), and the mother of the gods, eager to please Kṛṣṇa, grants Satyabhāmā a boon (45): she shall never know old age while Kṛṣṇa abides on earth, and shall bear every fragrance and grace (46). Taking leave of Paulomī and permitted by Śacī, Satyabhāmā returns to Kṛṣṇa's side (47). Honored by the thirty-three gods and attended by great sages, Kṛṣṇa departs for Dvārakā (48) and swiftly reaches the Vardhamāna gate of his city (49).
 
-## 2.56.41-45 — Janārdana Bows at Aditi's Feet, Worshipped by Gods and Prajāpatis Headed by Brahmā and Dakṣa; the Heavenly Earrings and Priceless Jewels Presented with Balarāma; Aditi Honors the Dāśārha and Rāma; Śacī Presents Satyabhāmā to Aditi; the Mother of the Gods Grants a Boon [Arghaharanaparva]
+## 2.56.41-45 — Janārdana Bows at Aditi's Feet, Worshipped by Gods and Prajāpatis Headed by Brahmā and Dakṣa; the Heavenly Earrings and Priceless Jewels Presented with Balarāma; Aditi Honors the Dāśārha and Rāma; Śacī Presents Satyabhāmā to Aditi; the Mother of the Gods Grants a Boon[Arghaharaṇaparva]
 
 The arrival and worship (41), the return of the earrings (42), Aditi's honor (43), and Śacī's introduction of Satyabhāmā (44–45).
 
@@ -74,7 +75,7 @@ The arrival and worship (41), the return of the earrings (42), Aditi's honor (43
 
 **Significance:** The earrings return to Aditi exactly as promised at 2.55.24; the verses tie the public restoration to the private honor shown to Satyabhāmā. Verse 41's printed शक्रसन्न and ब्रह्यदक्षपुरोगैश्च are kept and glossed as printed.
 
-## 2.56.46-49 — 'You Shall Never Know Old Age So Long as Kṛṣṇa Abides on Earth; You Shall Bear Every Fragrance and Grace'; Satyabhāmā Takes Leave of Paulomī and Returns; Kṛṣṇa Honored by the Thirty-Three Gods and Great Sages Departs; He Reaches the Vardhamāna Gate of Dvārakā [Arghaharanaparva]
+## 2.56.46-49 — 'You Shall Never Know Old Age So Long as Kṛṣṇa Abides on Earth; You Shall Bear Every Fragrance and Grace'; Satyabhāmā Takes Leave of Paulomī and Returns; Kṛṣṇa Honored by the Thirty-Three Gods and Great Sages Departs; He Reaches the Vardhamāna Gate of Dvārakā[Arghaharaṇaparva]
 
 Aditi's boon (46), the leave-taking (47), the departure (48), and the arrival at Dvārakā's gate (49).
 
@@ -151,7 +152,7 @@ Adhyāya 57 (arghaharanaparva_2_57_1-20.md) begins the homecoming: Kṛṣṇa b
 
 ### Recension note
 
-BORI/CE mapping (OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt for pp. 946–960 and even_0962-0976.txt for pp. 962–964; English pages 947–965): every verse of Adhyāya 56 bears the dagger (†) and the block marker _[Kumbhakonam Vulgate only]_ in the md spread, and no BORI Critical Edition text or collation table is given — the whole adhyāya is preserved in the Kumbhakonam Southern Vulgate and omitted from the constituted CE, so there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission. Store repairs logged by the main session (logs Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json and _danda_repair_20261216.json; backups db-backups/shlokas_backup.pre-2.56-58fix.db and pre-2.56cfix.db; never edited here): 2.56.1 heading debris stripped from the cell; 2.56.5 restored from the chunk (the old cell held verse 1; the PDF p. 946 marker misprint ॥ ५ ॥ was corrected), the true verse's printed हिरण्यवर्ण kept word-for-word without supplying a visarga; 2.56.12 debris stripped and marker ॥ ५२ ॥ corrected to ॥ १२ ॥. Suspicious cells noted, not edited: 2.56.9 has a stray digit 1 fused before ते; 2.56.10 prints अष्टौी with an extra stroke; 2.56.48 fuses words across a lost space around the danda. Printed forms kept verbatim and glossed as printed: 2.56.3 दद्दशुः (v.15), 2.56.10 अष्टौी, 2.56.13 क्षिप्रमारोप्य, 2.56.17 परिव्र्महाबाहुम्, 2.56.19 चक्कुरस्याञ्चलिम्, 2.56.20 सुरकार्यार्थसिन्द्धये, 2.56.23 एवमुक्त्वागमन्द्धीरो / देवर्षिरनारदस्तथा, 2.56.28 सत्यन्रत, 2.56.29 शङ्कचक्रगदासिभृत्, 2.56.38 चक्ने / समुत्क्निपन्, 2.56.41 शक्रसन्न / ब्रह्यदक्षपुरोगैश्च, 2.56.42 परार्र्याणि, 2.56.45 प्रादाद्देवमाता. Blockquotes are injected programmatically from the Parvas/database/shlokas.duckdb cells (parva=2, adhyaya=56) and quoted verbatim.
+BORI/CE mapping (OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt for pp. 946–960 and even_0962-0976.txt for pp. 962–964; English pages 947–965): every verse of Adhyāya 56 bears the dagger (†) and the block marker _[Kumbhakonam Vulgate only]_ in the md spread, and no BORI Critical Edition text or collation table is given — the whole adhyāya is preserved in the Kumbhakonam Southern Vulgate and omitted from the constituted CE, so there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission. Store repairs logged by the main session (logs Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json` and `_danda_repair_20261216.json`; backups db-backups/shlokas_backup.pre-2.56-58fix.db and pre-2.56cfix.db; never edited here): 2.56.1 heading debris stripped from the cell; 2.56.5 restored from the chunk (the old cell held verse 1; the PDF p. 946 marker misprint ॥ ५ ॥ was corrected), the true verse's printed हिरण्यवर्ण kept word-for-word without supplying a visarga; 2.56.12 debris stripped and marker ॥ ५२ ॥ corrected to ॥ १२ ॥. Suspicious cells noted, not edited: 2.56.9 has a stray digit 1 fused before ते; 2.56.10 prints अष्टौी with an extra stroke; 2.56.48 fuses words across a lost space around the danda. Printed forms kept verbatim and glossed as printed: 2.56.3 दद्दशुः (v.15), 2.56.10 अष्टौी, 2.56.13 क्षिप्रमारोप्य, 2.56.17 परिव्र्महाबाहुम्, 2.56.19 चक्कुरस्याञ्चलिम्, 2.56.20 सुरकार्यार्थसिन्द्धये, 2.56.23 एवमुक्त्वागमन्द्धीरो / देवर्षिरनारदस्तथा, 2.56.28 सत्यन्रत, 2.56.29 शङ्कचक्रगदासिभृत्, 2.56.38 चक्ने / समुत्क्निपन्, 2.56.41 शक्रसन्न / ब्रह्यदक्षपुरोगैश्च, 2.56.42 परार्र्याणि, 2.56.45 प्रादाद्देवमाता. Blockquotes are injected programmatically from the Parvas/database/shlokas.duckdb cells (parva=2, adhyaya=56) and quoted verbatim.
 
 ### Embedding-confirmed resonances
 

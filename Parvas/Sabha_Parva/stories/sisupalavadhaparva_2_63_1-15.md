@@ -8,10 +8,11 @@ verse_end: 15
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 63, verses 1-15; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_1042-1056.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 63, pages 1052-1056)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_63_1-15.md
+  title: sisupalavadhaparva_2_63_1-15.md
 ---
 # Śiśupālavadhaparva 2.63.1–15 (Bhīṣma Answers Yudhiṣṭhira: Fear Not the Sea of Kings; Hounds Bark at a Sleeping Lion; the Cedi Bull Leads All to Yama; Adhokṣaja's Splendor in Śiśupāla; Mādhava, Source and End of the Fourfold Beings)
 > **Chain:** [« 2.62.1–18](arghaharanaparva_2_62_1-18.md) · **2.63.1–15** · [2.64.1–20 »](sisupalavadhaparva_2_64_1-20.md) · thread: Sisupalavadhaparva
@@ -204,7 +205,7 @@ The bitter speech of Śiśupāla (15) opens the direct quarrel with Bhīṣma an
 
 ### Recension note
 
-BORI/CE mapping (chunk even_1042-1056.txt, PDF pp. 1052–1056; English pages 1052–1056): Adhyāya 63 of the Kumbhakonam Southern Vulgate corresponds to BORI CE 2.37. Vv. 1–5 = CE 2.37.1–5, with v. 1 partial (line 2 K-only) and variants नृपतिमण्डलम् vs. नृपतिसागरम् (v. 1), मुख्यं (v. 2), and Arjunamisra's प्रतियक्तव्यम् for प्रतिपत्तब्यम् (v. 3); vv. 6–10 = CE 2.37.6–10, v. 9 partial (line 2 K-only) with variants यावत्सुप्तः vs. तावत्सुप्तः; vv. 11–15 = CE 2.37.11–15 with variants शिशुपालस्य vs. शिशुपालस्थं (v. 11), च vs. हि and तदा vs. यदा (v. 13); vv. 12, 14, 15 match CE verbatim. Store repairs by the main session (backup db-backups/shlokas_backup.pre-2.63fix.db; logged in Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json and _danda_repair_20261216.json): the OCR marker for v. 11 was printed as १५ in even_1042-1056.txt (p. 1056), which had caused the store cell for v. 15 to duplicate v. 11 — the true v. 15 was restored from the same page; the v. 2 cell, truncated to its last pāda, was restored in full from that page. Printed glyphs kept verbatim: v. 2 वृद्द्धं, बृह्तेजाः; v. 9 सङ्काद्धाः; v. 12 विप्युता, बुद्रिमतां; v. 13 विप्ुवते, बु्द्धिः. Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=63); blockquotes injected programmatically.
+BORI/CE mapping (chunk even_1042-1056.txt, PDF pp. 1052–1056; English pages 1052–1056): Adhyāya 63 of the Kumbhakonam Southern Vulgate corresponds to BORI CE 2.37. Vv. 1–5 = CE 2.37.1–5, with v. 1 partial (line 2 K-only) and variants नृपतिमण्डलम् vs. नृपतिसागरम् (v. 1), मुख्यं (v. 2), and Arjunamisra's प्रतियक्तव्यम् for प्रतिपत्तब्यम् (v. 3); vv. 6–10 = CE 2.37.6–10, v. 9 partial (line 2 K-only) with variants यावत्सुप्तः vs. तावत्सुप्तः; vv. 11–15 = CE 2.37.11–15 with variants शिशुपालस्य vs. शिशुपालस्थं (v. 11), च vs. हि and तदा vs. यदा (v. 13); vv. 12, 14, 15 match CE verbatim. Store repairs by the main session (backup db-backups/shlokas_backup.pre-2.63fix.db; logged in Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json` and `_danda_repair_20261216.json`): the OCR marker for v. 11 was printed as १५ in even_1042-1056.txt (p. 1056), which had caused the store cell for v. 15 to duplicate v. 11 — the true v. 15 was restored from the same page; the v. 2 cell, truncated to its last pāda, was restored in full from that page. Printed glyphs kept verbatim: v. 2 वृद्द्धं, बृह्तेजाः; v. 9 सङ्काद्धाः; v. 12 विप्युता, बुद्रिमतां; v. 13 विप्ुवते, बु्द्धिः. Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=63); blockquotes injected programmatically.
 
 ### Embedding-confirmed resonances
 

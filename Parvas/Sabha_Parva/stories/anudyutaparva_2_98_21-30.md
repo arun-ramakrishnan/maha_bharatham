@@ -8,10 +8,11 @@ verse_end: 30
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 98, verses 21-30; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 98, ANUDYŪTAPARVA: KALI ENTERS YUDHIṢṬHIRA & THE SECOND GAME IS LOST)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 98; spreads of 2.98.21–30)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_98_21-30.md
+  title: anudyutaparva_2_98_21-30.md
 ---
 
 # Anudyūtaparva 2.98.21–30 (Kali Enters Yudhiṣṭhira: The Single Cast for Forest Exile)

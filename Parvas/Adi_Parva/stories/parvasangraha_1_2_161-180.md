@@ -288,7 +288,7 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 
 ## Themes
 
-- Grief medicated — Nala for Yudhiṣṭhira (1.2.160–162).
+- Grief medicated — Nala for Yudhiṣṭhira (earlier 1.2.160–162).
 - Walking as worship — fords for the weaponless years (1.2.164–165).
 - Tales as curriculum — every ford a faculty (1.2.167–172).
 - Devotion as battle — flowers fetched by force (1.2.177–178).

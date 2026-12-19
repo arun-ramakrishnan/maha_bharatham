@@ -8,10 +8,11 @@ verse_end: 33
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 54, verses 21-33; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0914-0928.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 54, pages 923–927)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_54_21-33.md
+  title: arghaharanaparva_2_54_21-33.md
 ---
 # Arghaharaṇaparva 2.54.21–33 (Golden Standards and Chariots; Elephants Just as Many; Sixteen Thousand Red Steeds and a Second Array of Young Stallions; Sunāman's Miśraka, Sixty Thousand Strong; the Battle-River of Kaṃsa's Wrath — Foam of Weapons, Flood of Horsemen, Eddies of Chariots; Who but Nārāyaṇa Could Cross It?; Standing on Indra's Chariot, Kṛṣṇa Scatters the Host as Wind Scatters Storm-Clouds; Kaṃsa Slain in the Assembly, Devakī Brought Out, Ugrasena Consecrated; Jarāsandha Vanquished on the Sarasvatī)
 > **Chain:** [« 2.54.1–20](arghaharanaparva_2_54_1-20.md) · **2.54.21–33** · [2.55.1–20 »](arghaharanaparva_2_55_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 The Bhoja king's standards were of pure Jāmbūnada gold, his chariots with golden trappings (21); elephants just as many (22), sixteen thousand steeds red as kiṃśuka blossoms and another array of young stallions (23), a sixteen-thousand division led by Kaṃsa's brother (24), guarded by Sunāman with the Miśraka, sixty thousand strong (25). Then the host becomes a river: the current of Kaṃsa's wrath under Death's sway, elephants as crocodiles (26), foam of weapons, flood of horsemen, maces as fish, armour as moss (27), eddies of chariots, blood as mire, bows as waves (28). Who but Nārāyaṇa could cross that dreadful river and slay Kaṃsa (29)? Standing on Indra's chariot, Kṛṣṇa scattered the armies as wind scatters storm-clouds (30). Kaṃsa slain in the assembly with ministers and kin, Devakī was brought out with her dear ones (31); Yaśodā and Rohiṇī bowed to again and again, Ugrasena consecrated king (32), and Janārdana honoured by the foremost Yadus (33). Thereafter Jarāsandha, marching with all the monarchs, was vanquished by the Supreme Person on the Sarasvatī (33).
 
-## 2.54.21-25 — Standards of Jāmbūnada Gold; Chariots with Golden Trappings; Elephants Just as Many; Sixteen Thousand Steeds Red as Kiṃśuka Blossoms and a Second Array of Young Stallions; the Sixteen-Thousand Division Led by Kaṃsa's Brother; Sunāman's Guard, the Miśraka Sixty Thousand Strong [Arghaharanaparva]
+## 2.54.21-25 — Standards of Jāmbūnada Gold; Chariots with Golden Trappings; Elephants Just as Many; Sixteen Thousand Steeds Red as Kiṃśuka Blossoms and a Second Array of Young Stallions; the Sixteen-Thousand Division Led by Kaṃsa's Brother; Sunāman's Guard, the Miśraka Sixty Thousand Strong[Arghaharaṇaparva]
 
 The muster finished: equipment (21), elephants and warriors (22), horses (23), divisions and guard (24–25).
 
@@ -74,7 +75,7 @@ The muster finished: equipment (21), elephants and warriors (22), horses (23), d
 
 **Significance:** The officer named is the brother (24–25) — Sunāman guards 'on every side'. The muster ends with the guard closest to the king, which is where the battle-river image will place its current.
 
-## 2.54.26-28 — The Battle-River: the Current of Kaṃsa's Wrath under the Sway of Death; Rutting Elephants as Crocodiles; Foam of Weapon-Thickets, Flood of Horsemen; Maces and Iron Clubs as Fierce Fish, Armour as River-Moss; Eddies of Chariots and Elephants, Mire of Blood, Bows as Waves, Pools of Cars and Steeds [Arghaharanaparva]
+## 2.54.26-28 — The Battle-River: the Current of Kaṃsa's Wrath under the Sway of Death; Rutting Elephants as Crocodiles; Foam of Weapon-Thickets, Flood of Horsemen; Maces and Iron Clubs as Fierce Fish, Armour as River-Moss; Eddies of Chariots and Elephants, Mire of Blood, Bows as Waves, Pools of Cars and Steeds[Arghaharaṇaparva]
 
 Three verses of compounds turn the counted host into a river that cannot be crossed.
 
@@ -108,7 +109,7 @@ Three verses of compounds turn the counted host into a river that cannot be cros
 
 **Significance:** Verse 26 repeats वैवस्वतवशानुगाम् at the end of both halves, as the printed source itself gives it (even_0914-0928.txt, PDF p. 924). The effect on the page is a refrain: the river runs to Death twice over.
 
-## 2.54.29-31 — Who Other than Nārāyaṇa?; Standing on Indra's Chariot, Kṛṣṇa Scatters the Armies as the Wind Scatters Storm-Clouds; Kaṃsa Slain in the Assembly with Ministers and Kin; Devakī Brought Out with All Her Dear Ones [Arghaharanaparva]
+## 2.54.29-31 — Who Other than Nārāyaṇa?; Standing on Indra's Chariot, Kṛṣṇa Scatters the Armies as the Wind Scatters Storm-Clouds; Kaṃsa Slain in the Assembly with Ministers and Kin; Devakī Brought Out with All Her Dear Ones[Arghaharaṇaparva]
 
 The question (29), the scattering (30), and the liberation (31).
 
@@ -142,7 +143,7 @@ The question (29), the scattering (30), and the liberation (31).
 
 **Significance:** The liberation follows the killing without a pause: Devakī is आनयामास, 'brought forth', in the same verse as the slaying (31). In this adhyāya, battles are always followed immediately by the people they freed.
 
-## 2.54.32-33 — Yaśodā and Rohiṇī Bowed to Again and Again; Ugrasena Consecrated King; Janārdana Honoured by the Foremost Yadus, Younger Brother of Indra; Jarāsandha Marching with All the Monarchs Vanquished on the Sarasvatī [Arghaharanaparva]
+## 2.54.32-33 — Yaśodā and Rohiṇī Bowed to Again and Again; Ugrasena Consecrated King; Janārdana Honoured by the Foremost Yadus, Younger Brother of Indra; Jarāsandha Marching with All the Monarchs Vanquished on the Sarasvatī[Arghaharaṇaparva]
 
 The ceremony (32–33a) and the adhyāya's final compressed war (33b).
 

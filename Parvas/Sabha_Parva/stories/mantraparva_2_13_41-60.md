@@ -6,8 +6,13 @@ adhyaya: 13
 verse_start: 41
 verse_end: 60
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T08:57:46Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T08:57:46Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_13_41-60.md
+  title: mantraparva_2_13_41-60.md
 ---
 
 # Mantraparva 2.13.41-60 — Not on One Judgment Alone: Kṛṣṇa Summoned to Indraprastha

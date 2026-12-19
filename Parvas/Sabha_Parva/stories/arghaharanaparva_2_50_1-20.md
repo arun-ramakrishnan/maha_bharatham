@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 50, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0834-0848.txt, even_0850-0864.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_1-20.md
+  title: arghaharanaparva_2_50_1-20.md
 ---
 # Arghaharanaparva 2.50.1–20 (Dāśarathi Prādurbhāva: Viṣṇu in the Twenty-Eighth Age, Fourfold from Daśaratha, Known as Rāma; Subāhu Slain and Mārīca Struck Down at Viśvāmitra's Rite, Maheśvara's Bow Snapped in Play at Janaka's Sacrifice; Sītā Taken as Wife; Kaikeyī's Wish, Fourteen Years in the Forest with Lakṣmaṇa, Sītā at His Side; Janasthāna — Fourteen Thousand Rākṣasas, Virādha and Kabandha, the Cursed Gandharvas, Rāvaṇa's Sister's Nose Cut; Pampā Crossed to Ṛṣyamūka, Friendship with Sugrīva and Māruti, Vālin Slain and Sugrīva Anointed, Laṅkā Scouted by the Wind-God's Son, the Bridge Built and Rāma Enters Laṅkā)
 

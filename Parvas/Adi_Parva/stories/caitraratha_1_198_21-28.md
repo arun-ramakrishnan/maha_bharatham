@@ -39,7 +39,7 @@ Group of verses 21–24 of adhyāya 198.
 
 **Word-by-word:** प्रेक्षन्त्याः (pres. part. gen. sg. f. of √ईक्ष् — of me looking on) · भक्षितः (pp. nom. sg. m. of √भक्ष् — devoured) · मे (gen. sg. of अस्मद् — my) · अद्य (indecl. — today) · प्रियः (nom. sg. m. — dear) · भर्ता (nom. sg. m. — husband) · महायशाः (nom. sg. m. — of great fame: महा + यशस्) · तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of त्वम् — you) · अपि (indecl. — too) · दुर्बुद्धे (printed दुर्बुद्रे, read दुर्बुद्धे; voc. sg. m. — O foolish one) · मच्छापपरिविक्षतः (nom. sg. m. — struck by my curse: मत् my + शाप curse + परिविक्षत struck)
 
-> पत्नीमृतावनुप्राप्य सद्यस्क्ष्यसि जीवितम्। 1 तेन प्रसाद्यमाना सा प्रसादमकरोत्तदा। यस्य चर्षर्वसिष्ठस्य त्वया पुत्रा विनाशिताः
+> पत्नीमृतावनुप्राप्य सद्यस्क्ष्यसि जीवितम्। तेन प्रसाद्यमाना सा प्रसादमकरोत्तदा। यस्य चर्षर्वसिष्ठस्य त्वया पुत्रा विनाशिताः ॥ २२ ॥
 
 **Translation:** shall instantly yield up your life the moment you approach your wife in her fertile season! _†_ Placated by him, she then showed grace: Yet the sage Vasiṣṭha whose sons you destroyed—
 
@@ -159,3 +159,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

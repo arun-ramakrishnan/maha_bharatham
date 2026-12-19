@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 78, verses 21-40; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 78, UPAYANAVARṆANA — DURYODHANA ON THE GREAT GIFTS)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 78; spreads of 2.78.21–40)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_21-40.md
+  title: dyutaparva_2_78_21-40.md
 ---
 
 # Dyūtaparva 2.78.21–40 (The Tribute Catalogue Widens: Pāṇḍya, Cola, Kerala, Aśmaka, Sindhu, Kāśī, and the Gate-Threshold)

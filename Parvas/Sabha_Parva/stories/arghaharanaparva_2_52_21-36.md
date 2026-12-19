@@ -8,10 +8,11 @@ verse_end: 36
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 52, verses 21-36; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0882-0896.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 52, pages 895–899)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_52_21-36.md
+  title: arghaharanaparva_2_52_21-36.md
 ---
 # Arghaharaṇaparva 2.52.21–36 (The People Marvel at the Split Cart; The Partisan of Kaṃsa Slain as the Infant Lies, Pūtanā Slain; The Two Crawl as Moon and Sun, Butter, the Mortar and the Twin Arjuna Trees; The Seventh Year: Calf-Herds with Leaf-Pipes, Peacock Feathers and Forest Garlands; The Two Sons of Vasudeva Go to Vṛndāvana)
 > **Chain:** [« 2.52.1–20](arghaharanaparva_2_52_1-20.md) · **2.52.21–36** · [2.53.1–20 »](arghaharanaparva_2_53_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 The cart overturned with pots, baskets and jars smashed was seen, and the people felt supreme wonder at that child (21); before the Śūrasenas' eyes the fiercely radiant partisan of Kaṃsa was slain by the infant as he merely lay (22); Pūtanā, huge-bodied and monstrous-breasted, was slain too, and in time Rāma and Keśava grew inseparable (23). The two crawled, like moon and sun steeped in each other's rays (24), creeping everywhere with serpent arms, dust-smeared (25); moving on their knees, playing, drinking the curds at churning-time (26), and Govinda was caught gulping butter (27). Tied with a rope to a mortar, the child dragged it and pulled down the two Arjuna trees (28), breaking them with roots and boughs (29); infancy past, they reached their seventh year in the cowherd station, in blue and yellow cloths, anointed (30), and became calf-herds: sidelocks, leaf-pipes (31), peacock feathers and chaplets (32), forest garlands, lotus crowns and corded threads (33); with bags and lutes, laughing and playing (34), napping on leaves and tending the calves (35), the two sons of Vasudeva went to Vṛndāvana, grazed the kine and gave up Gokula (36).
 
-## 2.52.21-25 — The People Marvel at the Split Cart; The Partisan of Kaṃsa Slain as the Infant Lies; Pūtanā Slain; The Two Crawl as Moon and Sun, with Serpent Arms, Dust-Smeared [Arghaharanaparva]
+## 2.52.21-25 — The People Marvel at the Split Cart; The Partisan of Kaṃsa Slain as the Infant Lies; Pūtanā Slain; The Two Crawl as Moon and Sun, with Serpent Arms, Dust-Smeared[Arghaharaṇaparva]
 
 Witnesses (21–22), the second killing (23), and the crawlers (24–25).
 
@@ -74,7 +75,7 @@ Witnesses (21–22), the second killing (23), and the crawlers (24–25).
 
 **Significance:** The two killings are told in half-lines, as things already known: the partisan of Kaṃsa (22), Pūtanā (23). The adhyāya is a catalogue, and it trusts the hearer to know the stories it does not tell.
 
-## 2.52.26-30 — Knees, Play, Curds at Churning-Time; Govinda Caught Gobbling Butter; Bound to a Mortar, He Fells the Twin Arjuna Trees with Roots and Boughs; The Seventh Year, Blue and Yellow, Anointed [Arghaharanaparva]
+## 2.52.26-30 — Knees, Play, Curds at Churning-Time; Govinda Caught Gobbling Butter; Bound to a Mortar, He Fells the Twin Arjuna Trees with Roots and Boughs; The Seventh Year, Blue and Yellow, Anointed[Arghaharaṇaparva]
 
 Household mischief (26–27), the mortar (28–29), and the turn of age (29–30).
 
@@ -124,7 +125,7 @@ Household mischief (26–27), the mortar (28–29), and the turn of age (29–30
 
 **Significance:** Verse 30 is the only date in the childhood: the seventh year, in the cowherd station, in blue and yellow. Bhīṣma marks the end of infancy with clothes and unguents rather than with a deed.
 
-## 2.52.31-36 — Calf-Herds with Sidelocks and Leaf-Pipes; Like Three-Headed Serpents, with Peacock Feathers and Chaplets of Shoots; Forest Garlands, Lotus Crowns, Corded Threads; Bags and Lutes, Laughter, Naps on Leaves, the Calves Tended; The Two Go to Vṛndāvana and Give Up Gokula [Arghaharanaparva]
+## 2.52.31-36 — Calf-Herds with Sidelocks and Leaf-Pipes; Like Three-Headed Serpents, with Peacock Feathers and Chaplets of Shoots; Forest Garlands, Lotus Crowns, Corded Threads; Bags and Lutes, Laughter, Naps on Leaves, the Calves Tended; The Two Go to Vṛndāvana and Give Up Gokula[Arghaharaṇaparva]
 
 The calf-herd's dress in three verses (31–33), the forest life (34–35), and the departure (36).
 

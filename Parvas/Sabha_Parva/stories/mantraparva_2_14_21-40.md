@@ -6,8 +6,13 @@ adhyaya: 14
 verse_start: 21
 verse_end: 40
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T08:58:55Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T08:58:55Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_14_21-40.md
+  title: mantraparva_2_14_21-40.md
 ---
 
 # Mantraparva 2.14.21-40 — Bhīṣmaka's Defection, the Great Exodus, Kaṃsa's Folly

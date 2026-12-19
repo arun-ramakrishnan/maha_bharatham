@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 70, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1154-1168.txt and even_1170-1184.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 70, pages 1163–1169)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_21-40.md
+  title: sisupalavadhaparva_2_70_21-40.md
 ---
 # Śiśupālavadhaparva 2.70.21–40 (The Spectators Marvel; Iron Nārācas and Beast-Like Close Combat; Arrow Against Arrow; The Fire, Water, Kaubera, Yāmya and Other Missiles; Demonic Illusion and the Vajra; The Taunt of 'Non-Kṛṣṇa')
 > **Chain:** [« 2.70.1–20](sisupalavadhaparva_2_70_1-20.md) · **2.70.21–40** · [2.70.41–60 »](sisupalavadhaparva_2_70_41-60.md) · thread: Sisupalavadhaparva

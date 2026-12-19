@@ -8,10 +8,11 @@ verse_end: 25
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 100, verses 1-25; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 100, ANUDYŪTAPARVA: YUDHIṢṬHIRA'S FAREWELL & VIDURA'S COUNSEL)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 100; spreads of 2.100.1–25)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_100_1-25.md
+  title: anudyutaparva_2_100_1-25.md
 ---
 
 # Anudyūtaparva 2.100.1–25 (The Farewell: Vidura Keeps Kuntī and Blesses the Brothers)

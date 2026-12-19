@@ -8,14 +8,15 @@ verse_end: 39
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 72, verses 21-39; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_1202-1216.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 72, pages 1201–1215)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_72_21-39.md
+  title: sisupalavadhaparva_2_72_21-39.md
 ---
 # Śiśupālavadhaparva 2.72.21–39 (Kṛṣṇa's Farewell, His Counsel, and the Kaurava Remnant in the Celestial Hall)
 
-> **Chain:** [« 2.72.1–20](sisupalavadhaparva_2_72_1-20.md) · **2.72.21–39** · [2.73.1–20 »](sisupalavadhaparva_2_73_1-20.md) · thread: Sisupalavadhaparva
+> **Chain:** [« 2.72.1–20](sisupalavadhaparva_2_72_1-20.md) · **2.72.21–39** · [2.73.1–20 »](dyutaparva_2_73_1-20.md) · thread: Sisupalavadhaparva
 
 > **Source:** Sabha Parva, Kumbhakonam (Southern) recension, Adhyāya 72 (Śiśupālavadhaparva), verses 21–39.
 

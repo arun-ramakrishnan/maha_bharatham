@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 43, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt, even_0754-0768.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_43_1-20.md
+  title: arghaharanaparva_2_43_1-20.md
 ---
 # Arghaharanaparva 2.43.1–20 (Yudhiṣṭhira Asks Bhīṣma to Tell in Full the Deeds of the Lord, with Vāsudeva Looking On, before the Kings and the Dharma-King and the King of Cedi; Listen, O King, to Things Present and Past: The Unmanifest Abiding in Manifest Form; In the Beginning Nārāyaṇa, Thousand-Headed, Thousand-Eyed, Thousand-Footed, Thousand-Armed, Thousand-Crowned; He Creates the Waters and Brahmā; When All Has Dissolved He Alone Abides — Heaven His Head, Sun and Moon His Eyes, All Things Strung on Him Like Gems on a Thread)
 
@@ -224,7 +226,6 @@ When all dissolves and the deluge has come, the Great Principle merges into natu
 
 **Significance:** Bhīṣma's answer to 'who is Kṛṣṇa?' has reached its centre: the Lord is the one who remains when everything else has dissolved. The darkness at the end of 20 is the state from which the next file begins creation again.
 
-## Story Analysis
 ## Story Analysis
 
 The file moves from a question to a cosmogony. Yudhiṣṭhira asks three times over for the deeds of the Lord in order (1–3); Bhīṣma answers in the assembly with Vāsudeva present (4–8); the answer begins with a single thesis — the Unmanifest in a manifest form (10) — and then expands it: the thousand-headed Puruṣa (11–13), the creation of waters, Brahmā and the worlds (14–15), the dissolution in which he alone remains (16–17), and the cosmos as his body (18–20).

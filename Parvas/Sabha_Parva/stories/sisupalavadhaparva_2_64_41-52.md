@@ -8,10 +8,11 @@ verse_end: 52
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 64, verses 41-52; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1058-1072.txt and even_1074-1088.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 64, pages 1058–1079)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_64_41-52.md
+  title: sisupalavadhaparva_2_64_41-52.md
 ---
 # Śiśupālavadhaparva 2.64.41–52 (The Swan's Heavenly Promise and the Sea-Birds' Eggs; The Egg-Eating Swan Caught and Killed; Bhīṣma's Coming Death Foretold and the Old Gāthā)
 > **Chain:** [« 2.64.21–40](sisupalavadhaparva_2_64_21-40.md) · **2.64.41–52** · [2.65.1–21 »](sisupalavadhaparva_2_65_1-21.md) · thread: Sisupalavadhaparva
@@ -183,7 +184,7 @@ Adhyāya 65 (2.65.1–21) begins Śiśupāla's next attack, on Jarāsandha and K
 
 ### Recension note
 
-BORI/CE mapping (chunks even_1074-1088.txt; PDF pp. 1074–1079): Adhyāya 64 of the Kumbhakonam Southern Vulgate corresponds to BORI CE 2.38. Vv. 41–45: vv. 44–45 = CE 2.38.32–33; vv. 41–43 are Kumbhakonam-only (†) and vv. 41–42 are omitted from BORI CE. Vv. 46–48 = CE 2.38.34–36, with variants तेषु तेष्वण्डजोऽपरः vs. तेष्वण्डेष्वण्डजोऽपरः (v. 47), महाप्राज्ञः स vs. महाप्राज्ञस्तं (v. 47), and सङ्कथयामास vs. स कथयामास (v. 48). Vv. 49–52: vv. 49–51 = CE 2.38.37–39, with variants समीपगाः vs. समागताः (v. 49), एवं vs. ते and हंसधर्माणमपीमे vs. हंससधर्माणमपीमे (v. 50); v. 51 matches CE verbatim; v. 52 is Kumbhakonam-only (†), omitted from the constituted BORI CE text. Store repairs by the main session on 2026-12-18 (backup db-backups/shlokas_backup.pre-2.64fix.db; logged in Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json and _danda_repair_20261216.json): the v. 41 cell, truncated to its last pāda, was restored in full from even_1074-1088.txt p. 1074; the v. 51 duplicate of v. 11 was replaced with the true v. 51 from p. 1078. Printed glyphs kept verbatim: v. 46 सम्प्रमत्तानामप्रमत्तः; v. 47 प्रक्षीयमाणेषु, महाप्राज्ञः; v. 49 दष्ा, मिथ्यावृत्तं, कुरूद्धह; v. 50 सङ्कनद्धाः; v. 52 अन्तरात्मन्यभिहते, रौषि, पत्ररथाशुचि. Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=64); blockquotes injected programmatically.
+BORI/CE mapping (chunks even_1074-1088.txt; PDF pp. 1074–1079): Adhyāya 64 of the Kumbhakonam Southern Vulgate corresponds to BORI CE 2.38. Vv. 41–45: vv. 44–45 = CE 2.38.32–33; vv. 41–43 are Kumbhakonam-only (†) and vv. 41–42 are omitted from BORI CE. Vv. 46–48 = CE 2.38.34–36, with variants तेषु तेष्वण्डजोऽपरः vs. तेष्वण्डेष्वण्डजोऽपरः (v. 47), महाप्राज्ञः स vs. महाप्राज्ञस्तं (v. 47), and सङ्कथयामास vs. स कथयामास (v. 48). Vv. 49–52: vv. 49–51 = CE 2.38.37–39, with variants समीपगाः vs. समागताः (v. 49), एवं vs. ते and हंसधर्माणमपीमे vs. हंससधर्माणमपीमे (v. 50); v. 51 matches CE verbatim; v. 52 is Kumbhakonam-only (†), omitted from the constituted BORI CE text. Store repairs by the main session on 2026-12-18 (backup db-backups/shlokas_backup.pre-2.64fix.db; logged in Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json` and `_danda_repair_20261216.json`): the v. 41 cell, truncated to its last pāda, was restored in full from even_1074-1088.txt p. 1074; the v. 51 duplicate of v. 11 was replaced with the true v. 51 from p. 1078. Printed glyphs kept verbatim: v. 46 सम्प्रमत्तानामप्रमत्तः; v. 47 प्रक्षीयमाणेषु, महाप्राज्ञः; v. 49 दष्ा, मिथ्यावृत्तं, कुरूद्धह; v. 50 सङ्कनद्धाः; v. 52 अन्तरात्मन्यभिहते, रौषि, पत्ररथाशुचि. Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=64); blockquotes injected programmatically.
 
 ### Embedding-confirmed resonances
 

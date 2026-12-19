@@ -310,7 +310,7 @@ Aftermath turns victory into alliance. The battle’s rapid end lets both sides 
 
 ## Themes
 
-- **Victory with restraint** — the Pāṇḍavas neither pursue nor mock the wounded kṣatriyas (1.218.60).
+- **Victory with restraint** — the Pāṇḍavas neither pursue nor mock the wounded kṣatriyas (earlier 1.218.60).
 - **Alliance announced early** — messengers before the siege report the lac-house escape and Draupadī’s choice (1.218.66–68).
 - **Yādava support materialized** — Kṛṣṇa mobilizes a fourfold army and reaches Pāñcāla (1.218.70–72).
 

@@ -8,9 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 36, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0658-0672.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_36_21-40.md
+  title: digvijayaparva_2_36_21-40.md
 ---
 # Digvijayaparva 2.36.21–40 (Kṛṣṇa's Consent: Yudhiṣṭhira Asks that Kṛṣṇa Consecrate Himself, or Be Allowed to Proceed with His Brothers; Kṛṣṇa, Praising the King's Virtues, Rules that He Alone Merits the Great Sacrifice and Offers to Take Any Task; the King Hails His Resolve as Fruitful; Permitted, the Pāṇḍava with His Brothers Gathers the Rājasūya's Means — Orders unto Sahadeva and All Ministers for Every Limb of the Rite, Every Implement, Dhaumya's Requisites, Food and Provisions, Delicacies for the Twice-Born; Sahadeva Reports All Done; Dvaipāyana Brings Forward the Priests — Vyāsa as Brahmā, Susāman as Sāmaveda Chanter, Yājñavalkya as Adhvaryu, Paila with Dhaumya as Hotṛ, Sons and Disciples as Hotrakas; the Day Proclaimed, the Ground Consecrated, Fragrant Pavilions Raised; Swift Envoys Dispatched)
 

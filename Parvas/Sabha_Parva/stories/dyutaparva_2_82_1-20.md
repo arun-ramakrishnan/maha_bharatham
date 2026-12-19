@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 82, verses 1-20; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 82, THE DICE SCHEME)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 82; spreads of 2.82.1–20)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_82_1-20.md
+  title: dyutaparva_2_82_1-20.md
 ---
 
 # Dyūtaparva 2.82.1–20 (Śakuni's Vow, the Council, and the Commissioning of the Assembly Hall)

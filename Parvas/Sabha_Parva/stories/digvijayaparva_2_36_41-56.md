@@ -8,9 +8,11 @@ verse_end: 56
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 36, verses 41-56; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0658-0672.txt, even_0674-0688.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_36_41-56.md
+  title: digvijayaparva_2_36_41-56.md
 ---
 # Digvijayaparva 2.36.41–56 (The Envoys' Commission: Invite Brāhmaṇas, Lords of Earth, Vaiśyas and Honored Śūdras across All Kingdoms and Bring Them Hither; Nakula Sent to Hāstinapura for Bhīṣma, Droṇa, Dhṛtarāṣṭra, Vidura and Kṛpa; the Brāhmaṇas Consecrate Yudhiṣṭhira for the Rājasūya — Deerskin, Ruru Hide, Fresh Butter; the King Enters the Hall like Dharma Embodied amid Kinsmen, Counsellors and Kṣatriya Lords; Dwellings Built for the Sages, Brimming with Food and Raiment; Tales, Actors, the Unceasing Murmur, 'Give! Give!'; a Hundred Thousand Cows, Couches, Gold and Women Bestowed; the Sacrifice Proceeds like Śakra's in Heaven)
 

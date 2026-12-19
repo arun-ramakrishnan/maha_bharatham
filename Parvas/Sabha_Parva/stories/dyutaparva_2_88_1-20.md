@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 88, verses 1-20; Parvas/database/shlokas.duckdb parva=2"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_88_1-20.md
+  title: dyutaparva_2_88_1-20.md
 ---
 
 # Dyūtaparva 2.88.1–20 (The Stakes Turn to Persons: Nakula and Sahadeva Are Wagered)

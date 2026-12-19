@@ -8,10 +8,11 @@ verse_end: 39
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 74, verses 21-39; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 74, DURYODHANA'S HUMILIATION & TORMENT)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 74; spreads of 2.74.21–39)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_74_21-39.md
+  title: dyutaparva_2_74_21-39.md
 ---
 
 # Dyūtaparva 2.74.21–39 (Duryodhana's Confession to Śakuni: Envy, Lament, and the Fated Turn)

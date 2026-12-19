@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 61, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_1026-1040.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 61, pages 1030–1040)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_61_1-20.md
+  title: arghaharanaparva_2_61_1-20.md
 ---
 # Arghaharaṇaparva 2.61.1–20 (The Gatekeepers Slain, Niśumbha and Naraka Killed, the Road to Prāgjyotiṣa Made Safe; Kings Terrified by the Twang of Śauri's Bow and the Blast of Pāñcajanya; Rukmin Terrified; the Bhoja Princess Borne Away; Śiśupāla Quelled, Vakra and Śatadhanvan Slain; Indradyumna, Kaśeruka and Śālva Killed; Mountains Split, Dyumatsena Crushed; Two Swift Apes Seized on Mahendra; Gopati and Tālaketu Slain on the Irāvatī; Two Scornful Princes Struck Down; Vārāṇasī Burned, the Pāṇḍya, Pauṇḍra, Matsya, Kaliṅga and Aṅga Kings Slain; Gāndhārī Carried Off; the Wielder of the Gāṇḍīva Vanquished in Sport; Droṇa's Son, Kṛpa, Karṇa, Bhīmasena and Suyodhana Vanquished; the Bride Chosen by Veṇudāri Crushed and the Whole Earth Conquered; Bāṇa Terrifies the Gods but Kṛṣṇa Overpowers Him and Severs His Thousand Arms)
 > **Chain:** [« 2.60.21–38](arghaharanaparva_2_60_21-38.md) · **2.61.1–20** · [2.61.21–34 »](arghaharanaparva_2_61_21-34.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Bhīṣma said: the gatekeepers were slain, Niśumbha and Naraka killed, and the road to Prāgjyotiṣa made safe again (1). The kings of the earth were terrified by Śauri's bow-twanging and the blast of Pāñcajanya (2); Rukmin, surrounded by cloudlike southern hosts, was terrified (3), and Kṛṣṇa bore away the Bhoja princess on a sun-bright chariot (4). At Jārūthya he quelled Śiśupāla and killed Vakra and Śatadhanvan (5); Indradyumna and the Yavana Kaśeruka fell, and Śālva of Saubha was slain (6); he split a thousand mountains and crushed Dyumatsena (7); he seized two blink-swift apes on Mahendra (8); Gopati and Tālaketu were killed on the Irāvatī (9); and two scornful princes were struck down in their own realm (10). Vārāṇasī was burned by Keśava, and Janārdana killed the Pāṇḍya, Pauṇḍra, Matsya, Kaliṅga and Aṅga kings together (11–12). Kṛṣṇa killed a hundred foremost Kṣatriyas and carried off Gāndhārī (13); in sport he defeated the wielder of the Gāṇḍīva before Kuntī (14), and vanquished Droṇa's son, Kṛpa, Karṇa, Bhīmasena and Suyodhana together (15). For Babhru's pleasure he crushed the bride chosen by Veṇudāri (16), and conquered the whole earth under Veṇudāri's sway (17). By austerity Bāṇa terrified the lords of the gods (18); weapons could not kill him (19); yet Kṛṣṇa overpowered him and Govinda severed his thousand arms, not slaying him (20).
 
-## 2.61.1-5 — The Gatekeepers Slain, Niśumbha and Naraka Killed, the Road to Prāgjyotiṣa Made Safe; Kings Terrified by Śauri's Bow and Pāñcajanya; Rukmin Terrified despite Cloudlike Southern Hosts; the Bhoja Princess Borne Away on a Sun-Bright Chariot; Śiśupāla Quelled at Jārūthya and Vakra and Śatadhanvan Slain [Arghaharanaparva]
+## 2.61.1-5 — The Gatekeepers Slain, Niśumbha and Naraka Killed, the Road to Prāgjyotiṣa Made Safe; Kings Terrified by Śauri's Bow and Pāñcajanya; Rukmin Terrified despite Cloudlike Southern Hosts; the Bhoja Princess Borne Away on a Sun-Bright Chariot; Śiśupāla Quelled at Jārūthya and Vakra and Śatadhanvan Slain[Arghaharaṇaparva]
 
 The safe road and terror of kings (1–2), Rukmin and the Bhoja princess (3–4), and Jārūthya (5).
 
@@ -74,7 +75,7 @@ The safe road and terror of kings (1–2), Rukmin and the Bhoja princess (3–4)
 
 **Significance:** Rukmin's southern host is मेघप्रख्य, 'cloud-like' (3), a single adjective that swells the enemy before Kṛṣṇa terrifies him in one verb.
 
-## 2.61.6-10 — Indradyumna and the Yavana Kaśeruka Slain in Wrath; Śālva, Lord of Saubha, Slain by the Bow-master; a Thousand Mountains Split and Dyumatsena Crushed; Two Apes Swifter than a Blink Seized on Mahendra's Peak; Gopati and Tālaketu Slain on the Irāvatī; Two Scornful Princes Struck Down in Their Own Realm [Arghaharanaparva]
+## 2.61.6-10 — Indradyumna and the Yavana Kaśeruka Slain in Wrath; Śālva, Lord of Saubha, Slain by the Bow-master; a Thousand Mountains Split and Dyumatsena Crushed; Two Apes Swifter than a Blink Seized on Mahendra's Peak; Gopati and Tālaketu Slain on the Irāvatī; Two Scornful Princes Struck Down in Their Own Realm[Arghaharaṇaparva]
 
 The killing of Indradyumna, Kaśeruka and Śālva (6), the mountains and Dyumatsena (7), the apes (8), and the Irāvatī and Akṣaprapattana (9–10).
 
@@ -124,7 +125,7 @@ The killing of Indradyumna, Kaśeruka and Śālva (6), the mountains and Dyumats
 
 **Significance:** Verse 10's 'in their own realm' (स्वराष्ट्र) is an irony: the two princes who habitually scorned others at Akṣaprapattana are struck down on their own soil.
 
-## 2.61.11-15 — Vārāṇasī Consumed by Fire; the Pāṇḍya, Pauṇḍra, Matsya, Kaliṅga and Aṅga Kings Slain Together; a Hundred Foremost Kṣatriyas Killed and Gāndhārī Carried Off; the Wielder of the Gāṇḍīva Vanquished in Sport before Kuntī; Droṇa's Son, Kṛpa, Karṇa, Bhīmasena and Suyodhana Vanquished Together [Arghaharanaparva]
+## 2.61.11-15 — Vārāṇasī Consumed by Fire; the Pāṇḍya, Pauṇḍra, Matsya, Kaliṅga and Aṅga Kings Slain Together; a Hundred Foremost Kṣatriyas Killed and Gāndhārī Carried Off; the Wielder of the Gāṇḍīva Vanquished in Sport before Kuntī; Droṇa's Son, Kṛpa, Karṇa, Bhīmasena and Suyodhana Vanquished Together[Arghaharaṇaparva]
 
 The burning of Vārāṇasī and the kings (11–12), Gāndhārī (13), the sport against the Gāṇḍīva bow (14), and the five heroes (15).
 
@@ -174,7 +175,7 @@ The burning of Vārāṇasī and the kings (11–12), Gāndhārī (13), the spor
 
 **Significance:** The connection of these verses to the Arghaharaṇa is thematic rather than narrative: they demonstrate Kṛṣṇa's superiority over every armed peer, which is why the Argha is offered to him.
 
-## 2.61.16-20 — Kṛṣṇa Crushes for Babhru's Sake the Bride Chosen by Veṇudāri and Conquers the Entire Earth under Veṇudāri's Sway; Bāṇa, Having Gained Prowess by Austerity, Terrifies the Lords of the Gods; Weapons Cannot Kill Him in Battle; Yet Kṛṣṇa Overpowers Him and Govinda Severs His Thousand Arms without Slaying Him [Arghaharanaparva]
+## 2.61.16-20 — Kṛṣṇa Crushes for Babhru's Sake the Bride Chosen by Veṇudāri and Conquers the Entire Earth under Veṇudāri's Sway; Bāṇa, Having Gained Prowess by Austerity, Terrifies the Lords of the Gods; Weapons Cannot Kill Him in Battle; Yet Kṛṣṇa Overpowers Him and Govinda Severs His Thousand Arms without Slaying Him[Arghaharaṇaparva]
 
 The Veṇudāri bride and the earth (16–17), Bāṇa's terror (18), his immunity (19), and his disarming (20).
 
@@ -265,7 +266,7 @@ The second half of Adhyāya 61 (arghaharanparva_2_61_21-34.md) turns from Kṛ�
 
 ### Recension note
 
-BORI/CE mapping (chunks even_1026-1040.txt and even_1042-1056.txt, English pages 1030–1040; md spread lines with _†_ at every verse): all verses 2.61.1–20 are preserved in the Kumbhakonam Southern Vulgate but omitted from the constituted text of the BORI Critical Edition (†); there is no CE verse correspondence and no variant apparatus beyond the omission, except the Vādiraja readings recorded at v. 10 (Vādiraja नेमिहंसपदेषु च / सुराष्ट्री against K राजन्नवहेलनतत्परौ / स्वराष्ट्रं; Vādiraja's reading lost in OCR). Store repairs logged by the main session before this render (Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json, _danda_repair_20261216.json; backup db-backups/shlokas_backup.pre-2.59-62fix.db): 2.61.11 chunk marker ॥ १५ ॥→॥ ११ ॥ and 2.61.15 restored (old cell held 2.61.11); printed garbles in 2.61.15 kept verbatim (युद्द्धाय, सहितात्राजञ्चिगाय). Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=61, verses 1–20); blockquotes above are quoted from those cells. Other printed readings kept: v. 1 सूदिता; v. 2 पृथिवीपालास्रासिता; v. 3 मेघप्रख्यैरनेकैश्च, दाक्षिणात्याभिसंवृतम्; v. 4 रथेनादित्यवर्चसा, भोज्यामेष; v. 5 सङ्को; v. 6 इन्द्र्युम्रो, कोपाद्यवनश्च; v. 9 वह्विसूर्यसमो, शार्ज्गधन्वना; v. 10 राजन्नवहेलनतत्परौ, स्वराष्ट्र; v. 11 पौष्ट्रं; v. 13 गान्धारीमवहत्कृष्गो; v. 14 कुन्त्याश्च; v. 15 सहितात्राजञ्चिगाय; v. 16 प्रियमन्विच्छन्नेष, वेणुदारिवृतां; v. 19 वज्जाशनिगदाबामैस्ताडयद्धिरनेकशः, तस्य नासीद्रणे मृत्यर्देवैरपि.
+BORI/CE mapping (chunks even_1026-1040.txt and even_1042-1056.txt, English pages 1030–1040; md spread lines with _†_ at every verse): all verses 2.61.1–20 are preserved in the Kumbhakonam Southern Vulgate but omitted from the constituted text of the BORI Critical Edition (†); there is no CE verse correspondence and no variant apparatus beyond the omission, except the Vādiraja readings recorded at v. 10 (Vādiraja नेमिहंसपदेषु च / सुराष्ट्री against K राजन्नवहेलनतत्परौ / स्वराष्ट्रं; Vādiraja's reading lost in OCR). Store repairs logged by the main session before this render (Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json`, `_danda_repair_20261216.json`; backup db-backups/shlokas_backup.pre-2.59-62fix.db): 2.61.11 chunk marker ॥ १५ ॥→॥ ११ ॥ and 2.61.15 restored (old cell held 2.61.11); printed garbles in 2.61.15 kept verbatim (युद्द्धाय, सहितात्राजञ्चिगाय). Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=61, verses 1–20); blockquotes above are quoted from those cells. Other printed readings kept: v. 1 सूदिता; v. 2 पृथिवीपालास्रासिता; v. 3 मेघप्रख्यैरनेकैश्च, दाक्षिणात्याभिसंवृतम्; v. 4 रथेनादित्यवर्चसा, भोज्यामेष; v. 5 सङ्को; v. 6 इन्द्र्युम्रो, कोपाद्यवनश्च; v. 9 वह्विसूर्यसमो, शार्ज्गधन्वना; v. 10 राजन्नवहेलनतत्परौ, स्वराष्ट्र; v. 11 पौष्ट्रं; v. 13 गान्धारीमवहत्कृष्गो; v. 14 कुन्त्याश्च; v. 15 सहितात्राजञ्चिगाय; v. 16 प्रियमन्विच्छन्नेष, वेणुदारिवृतां; v. 19 वज्जाशनिगदाबामैस्ताडयद्धिरनेकशः, तस्य नासीद्रणे मृत्यर्देवैरपि.
 
 ### Embedding-confirmed resonances
 

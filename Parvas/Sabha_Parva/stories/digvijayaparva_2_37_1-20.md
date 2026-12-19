@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 37, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0674-0688.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_37_1-20.md
+  title: digvijayaparva_2_37_1-20.md
 ---
 # Digvijayaparva 2.37.1–20 (The Invited Kings Set Forth from Their Cities like Immortals Descending from Their Cars, Hundreds of Them Converging from Every Quarter with Priceless Jewels, Eager to Behold the Hall and the Dharma-King; Nakula Goes to Hāstinapura and Escorts Bhīṣma, Dhṛtarāṣṭra, Vidura and Duryodhana's Brothers; The Roll of the Guests — Subala, Śakuni, Karṇa, Śalya, Droṇa, Bhīṣma's Kin, Jayadratha, Drupada, Bhagadatta with the Mlecchas, Kings of the East and South, Virāṭa, Śiśupāla with His Son, and the Vṛṣṇi Heroes with Balarāma)
 

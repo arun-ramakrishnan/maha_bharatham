@@ -6,8 +6,13 @@ adhyaya: 23
 verse_start: 1
 verse_end: 20
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:11:19Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:11:19Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_23_1-20.md
+  title: jarasandhavadhaparva_2_23_1-20.md
 ---
 
 # Jarāsandhavadhaparva 2.23.1-20 — Why Sworn Foes? The Eighth Child †

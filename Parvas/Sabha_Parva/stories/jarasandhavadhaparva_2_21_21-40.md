@@ -6,8 +6,13 @@ adhyaya: 21
 verse_start: 21
 verse_end: 40
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:08:40Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:08:40Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_21_21-40.md
+  title: jarasandhavadhaparva_2_21_21-40.md
 ---
 
 # Jarāsandhavadhaparva 2.21.21-40 — The Caityaka Struck; "Bho!" and the Vow of Silence

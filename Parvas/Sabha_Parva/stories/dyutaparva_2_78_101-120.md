@@ -8,10 +8,11 @@ verse_end: 120
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 78, verses 101-120; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 78, UPAYANAVARṆANA — DURYODHANA ON THE GREAT GIFTS)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 78; spreads of 2.78.101–120)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_78_101-120.md
+  title: dyutaparva_2_78_101-120.md
 ---
 
 # Dyūtaparva 2.78.101–120 (Siṃhala's Ocean Treasures, the Gandharva Steeds, and the Kṛṣṇa–Arjuna Soul-Bond)

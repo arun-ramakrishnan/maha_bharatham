@@ -6,8 +6,13 @@ adhyaya: 17
 verse_start: 41
 verse_end: 65
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:04:11Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:04:11Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_17_41-65.md
+  title: mantraparva_2_17_41-65.md
 ---
 
 # Mantraparva 2.17.41-65 — The Mango Halved: Jarā Joins the Halves

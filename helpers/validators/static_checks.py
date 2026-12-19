@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fast static checks for sanathanam story renders (validation layer S2 v1).
 
-Checks (proposal validation_layer_2026_12_14 §2.2, checks 1–4):
+Checks (proposal validation_layer_2026_12_14 §2.2, checks 1–6):
   1. frontmatter contract — story files parse YAML frontmatter, pass
      doc/okf/story.v1.json, and agree with the filename stem.
   2. COVERAGE ↔ files sync — done rows (✅) point at existing files that
@@ -13,12 +13,15 @@ Checks (proposal validation_layer_2026_12_14 §2.2, checks 1–4):
      use the filename parva/adhyaya/range and matching [Parvan]; H3
      Recension/Pipeline notes are present; no H2 repeats within a file; a
      Sanskrit speaker line is never an H2.
-
-Checks 5 (verbatim spot-audit) and 6 (reserved-file rules) are deferred
-until the first gate run, per the proposal.
+  5. verbatim spot-audit — sample verse blockquote lines (default 200,
+     `--spot-sample 0` for all) against the shlokas store cells using the
+     shared story_quotes parser; full audits stay in render_resync/
+     story_check/judge.
+  6. reserved-file rules — COVERAGE.md ends with a newline, pipe-table
+     column counts are consistent, and no stray files sit in stories/.
 
 Usage:
-  static_checks.py [--dirty | --full] [--check]
+  static_checks.py [--dirty | --full] [--check] [--spot-sample N]
   --dirty is the default (git porcelain scope of dirty story files);
   --full checks the whole corpus; git failure degrades to full.
 """
@@ -32,6 +35,8 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+import duckdb
+
 HERE = Path(__file__).resolve().parent
 HELPERS = HERE.parent
 ROOT = HELPERS.parent
@@ -40,6 +45,7 @@ if str(HELPERS) not in sys.path:
 
 import parva_io  # noqa: E402
 import story_check  # noqa: E402
+import story_quotes  # noqa: E402
 import validators.frontmatter_schema as fs  # noqa: E402
 from validators.normalize_headings import SPEAKER_H2_RE  # noqa: E402
 
@@ -54,6 +60,7 @@ VERSE_HEAD_RE = re.compile(
     r"^(#{2,3}) (\d+)\.(\d+)\.(\d+)(?:[–-](\d+))?(?:\s+(.*)|$)", re.M
 )
 BRACKET_RE = re.compile(r"\[([^\]]+)\]\s*(?:†.*|\([^)]*\)\s*)*$")
+SPOT_AUDIT_LIMIT = 200  # 0 means audit every verse quote
 
 _SCOPE: set[Path] | None = None
 
@@ -372,6 +379,118 @@ def check_heading_discipline(scope: set[Path] | None = None) -> list[str]:
 
 
 # --------------------------------------------------------------------------- #
+# 5. verbatim spot-audit                                                      #
+# --------------------------------------------------------------------------- #
+def _load_sanskrit_cells(parvas: set[int]) -> dict[tuple[int, int, int], str]:
+    if not parvas:
+        return {}
+    con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
+    try:
+        placeholders = ",".join("?" for _ in parvas)
+        rows = con.execute(
+            f"SELECT parva, adhyaya, verse, sanskrit FROM shlokas "
+            f"WHERE parva IN ({placeholders})",
+            sorted(parvas),
+        ).fetchall()
+        return {(p, a, v): s for p, a, v, s in rows if s}
+    finally:
+        con.close()
+
+
+def _sample_evenly(items: list, limit: int) -> list:
+    if limit <= 0 or len(items) <= limit:
+        return list(items)
+    if limit == 1:
+        return [items[0]]
+    return [items[round(i * (len(items) - 1) / (limit - 1))] for i in range(limit)]
+
+
+def check_verbatim_spot_audit(scope: set[Path] | None = None) -> list[str]:
+    if scope is None:
+        scope = _SCOPE
+    bodies: list[tuple[Path, str]] = []
+    parvas: set[int] = set()
+    for p in _story_files(scope):
+        body = fs.strip_frontmatter(p.read_text(encoding="utf-8", errors="replace"))
+        bodies.append((p, body))
+        parvas.update(int(m) for m in re.findall(r"^## (\d+)\.\d+\.\d+", body, re.M))
+    cells = _load_sanskrit_cells(parvas)
+    entries: list[tuple[Path, story_quotes.VerseQuote]] = []
+    exceptions_by_dir: dict[Path, dict] = {}
+    for p, body in bodies:
+        if p.parent not in exceptions_by_dir:
+            exceptions_by_dir[p.parent] = story_quotes.load_story_quote_exceptions(
+                p.parent
+            )
+        for quote in story_quotes.parse_story_quotes(body, cells):
+            entries.append((p, quote))
+    sample = _sample_evenly(entries, SPOT_AUDIT_LIMIT)
+    failures: list[str] = []
+    for p, quote in sample:
+        store = (cells.get(quote.key) or "").strip()
+        if not store:
+            continue
+        if story_quotes.quote_matches_store(quote.text, store):
+            continue
+        if story_quotes.quote_exception_applies(
+            exceptions_by_dir.get(p.parent, {}), p.name, quote, store
+        ):
+            continue
+        failures.append(
+            f"{_rel(p)}:{quote.line_no + 1}: blockquote drift at "
+            f"{quote.parva}.{quote.adhyaya}.{quote.verse} "
+            f"(render={story_quotes.normalize_verse(quote.text)[:90]!r} "
+            f"store={story_quotes.normalize_verse(store)[:90]!r})"
+        )
+    return failures
+
+
+# --------------------------------------------------------------------------- #
+# 6. reserved-file rules                                                      #
+# --------------------------------------------------------------------------- #
+def check_reserved_file_rules(
+    scope: set[Path] | None = None, root: Path | None = None
+) -> list[str]:
+    base = root or ROOT
+    failures: list[str] = []
+    stories_dirs = sorted(p for p in base.glob("Parvas/*/stories") if p.is_dir())
+    for sdir in stories_dirs:
+        cov = sdir / "COVERAGE.md"
+        if cov.exists():
+            raw = cov.read_bytes()
+            if raw and not raw.endswith(b"\n"):
+                failures.append(
+                    f"{cov.relative_to(base).as_posix()}: file does not end with a newline"
+                )
+            # consecutive pipe-table blocks must keep a constant column count
+            block_cols: int | None = None
+            for lineno, line in enumerate(
+                cov.read_text(encoding="utf-8", errors="replace").splitlines(), 1
+            ):
+                if line.lstrip().startswith("|"):
+                    cols = line.count("|")
+                    if block_cols is None:
+                        block_cols = cols
+                    elif cols != block_cols:
+                        failures.append(
+                            f"{cov.relative_to(base).as_posix()}:{lineno}: "
+                            f"pipe-table column count {cols} != block header "
+                            f"count {block_cols}"
+                        )
+                else:
+                    block_cols = None
+        for p in sorted(sdir.iterdir(), key=lambda q: q.name):
+            if p.name == "COVERAGE.md":
+                continue
+            rel = p.relative_to(base).as_posix()
+            if p.is_dir():
+                failures.append(f"{rel}: unexpected directory in stories/")
+            elif not NAME_RE.match(p.name):
+                failures.append(f"{rel}: stray file in stories/")
+    return failures
+
+
+# --------------------------------------------------------------------------- #
 # driver                                                                      #
 # --------------------------------------------------------------------------- #
 CHECKS = [
@@ -379,11 +498,13 @@ CHECKS = [
     ("COVERAGE ↔ files sync", check_coverage_sync),
     ("chain-link integrity", check_chain_links),
     ("heading discipline", check_heading_discipline),
+    ("verbatim spot-audit", check_verbatim_spot_audit),
+    ("reserved-file rules", check_reserved_file_rules),
 ]
 
 
 def main(argv: list[str] | None = None) -> int:
-    global _SCOPE
+    global _SCOPE, SPOT_AUDIT_LIMIT
     ap = argparse.ArgumentParser(description="Fast static checks for sanathanam story renders")
     ap.add_argument(
         "--dirty",
@@ -400,7 +521,15 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="alias for the default check run",
     )
+    ap.add_argument(
+        "--spot-sample",
+        type=int,
+        default=SPOT_AUDIT_LIMIT,
+        metavar="N",
+        help="check5 verse-quote sample size (default 200; 0 = all quotes)",
+    )
     args = ap.parse_args(argv)
+    SPOT_AUDIT_LIMIT = args.spot_sample
     if args.full:
         _SCOPE = None
     else:

@@ -47,7 +47,7 @@ Group of verses 1–4 of adhyāya 198.
 
 1 पुनश्चैव महातेजा विश्वामित्रजिघांसया। । अग्निं संभृतवान्धोरं शाक्तेयः सुमहातपाः
 
-> । वासिष्ठसंभृतश्चाग्नर्विश्वामित्रहितैषिणा। 1 तेजसा वह्वितुल्येन ग्रस्तः स्कन्देन धीमता
+> वासिष्ठसंभृतश्चाग्नर्विश्वामित्रहितैषिणा। तेजसा वह्वितुल्येन ग्रस्तः स्कन्देन धीमता ॥ २ ॥
 
 **Translation:** That fire kindled by Vasiṣṭha’s grandson was swallowed by the wise Skanda, equal to fire in splendour, who wished well to Viśvāmitra.
 
@@ -312,3 +312,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (vv.1–20) into distinct restatements.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

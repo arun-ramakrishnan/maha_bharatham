@@ -209,7 +209,7 @@ The inspection ends in gratitude: the murder's method, its fool, and the uncle w
 
 **Word-by-word:** शिल्पिभिः (instr. pl. m. of शिल्पिन् — by artisans) · सुकृतम् (pp. nom. sg. n. of सुकृत — well-made) · हि (indecl. — indeed) · आप्तनिवृत्तैः (instr. pl. m. of आप्तनिवृत्त — trusted, skilled) · वेश्मकर्मणि (loc. sg. n. of वेश्मकर्मन् — in house-work) · विश्वस्तम् (pp. acc. sg. n. of विश्वस्त — made trusting) · माम् (acc. sg. of अस्मद् — me) · अयम् (nom. sg. m. of इदम् — this wicked one) · पापः (nom. sg. m. of पाप — wicked) · दग्धुकामः (nom. sg. m. of दग्धुकाम — desiring to burn) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana)
 
-> तथा हि वर्तते मन्दः सुयोधनवशे स्थितः। इमां तु तां महाबुद्द्धिविदुरो दष्टवांस्तथा ॥ १८ ॥
+> तथा हि वर्तते मन्दः सुयोधनवशे स्थितः। इमां तु तां महाबुद्धिविदुरो दष्टवांस्तथा ॥ १८ ॥
 
 **Translation:** 'For so does this fool conduct himself, standing wholly under Suyodhana's sway. Yet that very calamity the great-minded Vidura foresaw.
 
@@ -305,3 +305,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *smell-decode phrase:* moderate thematic echo — 1.2.32 (प्रसुप्तं निशि विश्वस्तम् — the trusting sleeping army slain at night: the trust the house was built to exploit returns as the war's night-raid blueprint); weak: 1.43.5 (serpent-poison makes the tree blaze — poison/fire merge lexeme); arc context noted: 1.137.48 (Bhīma digested the poisoned sweetmeat — the poison-clause's one immune brother).
   - *Śiva-named-house verse:* moderate-strong retrospective — 1.227.105 (Kuntī: "the affliction I suffered when we came upon the house of lac" — जातुगृहमासाद्य); moderate arc-forward-byword — 1.176.19 (Bhīma's prowess at the lac house cited as later counsel's ground of trust); arc-forward context ignored: 1.160.14–15 (the deed), 1.61.18 (the order for the lac house).
   - *trust-trigger verse:* moderate-strong retrospective — 1.160.22 (verbatim lexeme echo पापो पुरोचनः + viśvasta: "burned even as he burned them—he who incinerated those blameless, trusting, foremost of men" — the trust-clause of 1.158.17 returns as just-desert); moderate thematic — 1.2.32 (trust-exploitation pattern repeat).
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

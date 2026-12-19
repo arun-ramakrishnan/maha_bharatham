@@ -8,10 +8,11 @@ verse_end: 21
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 81, verses 1-21; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 81, DURYODHANA'S DEFENSE OF KINGLY POLICY)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 81; spreads of 2.81.1–21)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_81_1-21.md
+  title: dyutaparva_2_81_1-21.md
 ---
 
 # Dyūtaparva 2.81.1–21 (Duryodhana's Defense of Kingly Policy: Discontent, Victory, and the Way of Kings)

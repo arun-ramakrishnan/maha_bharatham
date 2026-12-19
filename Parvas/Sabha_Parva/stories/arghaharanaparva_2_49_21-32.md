@@ -8,9 +8,11 @@ verse_end: 32
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 49, verses 21-32; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0818-0832.txt, even_0834-0848.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_49_21-32.md
+  title: arghaharanaparva_2_49_21-32.md
 ---
 # Arghaharanaparva 2.49.21–32 (Of the Deed Done in Due Season the Lore-Masters Sing: 'A Golden Altar Eighteen Measures High, Beyond Human Scale, Kaśyapa Received from Rāma Jāmadagnya'; Having Sacrificed with Rites Rich in Stipends, Rāma Battles Śālva in Saubha Another Hundred Years; From His Chariot He Overhears Young Girls Singing 'O Rāma, Enhancer of the Bhṛgus' Fame! Lay Aside Your Weapons — Saubha Is Not Yours to Destroy; He Who Bears Conch, Discus and Mace, Kṛṣṇa with Pradyumna and Sāmba, Will Destroy It'; He Goes at Once to the Forest; Bows Consigned to the Waters, Supreme Austerity; Modesty, Wisdom, Splendor, Renown, Fortune Fixed Within; Not from Lack of Power but Reverence — That Portion of Him Went Forth to Practise Austerity)
 

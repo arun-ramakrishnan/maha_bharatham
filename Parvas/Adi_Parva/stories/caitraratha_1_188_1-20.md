@@ -99,7 +99,9 @@ Note: 1.188.11 is quoted verbatim from the store cell, since the extract marks i
 > प्रीतिसंयोगयुक्ताभिरद्धिः प्रह्मादयस्व मे। पुष्पायुधं दुराधर्ष प्रचण्डशरकार्मुकम् ॥ १७ ॥  
 > त्वद्दर्शनसमुद्धभूतं विध्यन्तं दुःुसहैः शरैः। उपशामय कल्याणि आत्मदानेन भामिनि ॥ १८ ॥  
 > गान्ध्वेण विवाहेन मामुपैहि वराङ्गने। विवाहानां हि रम्भोरु गान्धर्वः श्रेष्ठ उच्यते ॥ १९ ॥  
-> तपत्युवाच। नाहमीशाऽऽत्मनो राजन्कन्या पितृमती ह्यहम्। मयि चेदस्ति ते प्रीतिर्याचस्व पितरं मम ॥ २० ॥
+> तपत्युवाच।
+
+> नाहमीशाऽऽत्मनो राजन्कन्या पितृमती ह्यहम्। मयि चेदस्ति ते प्रीतिर्याचस्व पितरं मम ॥ २० ॥
 
 **Translation:** "has been piercing my innermost heart with his feathered shafts, O wide-eyed one. Quench this burning born of the fire of Manmatha, O lotus-eyed beauty, with the cooling waters of loving union! That flower-arrowed god, invincible, with his fierce bow and shafts, born of the very sight of you, piercing me with unbearable arrows—appease him, O auspicious, radiant maiden, by giving yourself to me! Unite with me by the Gāndharva rite of marriage, O lovely woman; for among all forms of marriage, O fair-thighed one, the Gāndharva is declared the highest." Tapatī said: "I am not mistress of myself, O king, for I am a maiden who has a father. If you truly bear affection for me, ask my father for my hand."
 
@@ -155,3 +157,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a188_1-20.txt` + `sto
 **Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
 **Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_188_1-20.md`.  
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

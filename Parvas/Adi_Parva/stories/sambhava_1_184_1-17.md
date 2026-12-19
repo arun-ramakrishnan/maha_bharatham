@@ -34,7 +34,7 @@ While the high-souled Pāṇḍavas are dwelling in disguise, Vyāsa, son of Sat
 > वसत्सु तेषु प्रच्छन्नं पाण्डवेषु महात्मसु। आजगामाथ तान्द्रष्ठं व्यासः सत्यवतीसुतः ॥ १ ॥  
 > तमागतमभिप्रेक्ष्य प्रत्युद्रम्य परन्तपाः। प्रणिपत्याभिवाद्यैनं तस्थुः प्राञ्जलयस्तदा ॥ २ ॥  
 > समनुज्ञाप्य तान्सर्वानासीनान्मुनिरब्रवीत्। प्रच्छन्नं पूजितः पार्थैः प्रीतिपूर्वमिदं वचः ॥ ३ ॥  
-> अपि धर्मेण वर्तध्वं शाख्रेण च परन्तपाः। अपि विप्रेषु पूजा वः पूजाहेषु न हीयते ॥ ४ ॥  
+> अपि धर्मेण वर्तध्वं शास्त्रेण च परन्तपाः। अपि विप्रेषु पूजा वः पूजाहेषु न हीयते ॥ ४ ॥
 > अथ धर्मर्थवद्धाक्यमुक्त्वा स भगवानृषिः। विचित्राश्च कथास्तास्ताः पुनरेवेदमब्रवीत् ॥ ५ ॥
 
 **Translation:** Vaiśampāyana said: While those high-souled Pāṇḍavas were dwelling in disguise, Vyāsa, the son of Satyavatī, came there to see them. Seeing him arrive, those scorchers of foes rose to greet him, bowed down in salutation, and stood before him with joined palms. Bidding them all be seated, the sage—honored in secret by the Pārthas—affectionately spoke these words to them: "Do you conduct yourselves in accordance with dharma and scripture, O scorchers of foes? And does your reverence toward worthy Brāhmaṇas never diminish?" Then, having spoken words rich in dharma and worldly wisdom along with diverse edifying tales, the blessed sage spoke again as follows:
@@ -179,3 +179,5 @@ The Pāṇḍavas, now knowing Draupadī is their ordained wife, set out for Pa�
   Stated as found: none new.
 - Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
 - Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

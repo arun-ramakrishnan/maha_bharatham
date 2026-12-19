@@ -67,7 +67,7 @@ The hymn is a trinity of addresses — to the Unborn, to Vivasvat, to Savitṛ �
 
 > वसिष्ठ उवाच।
 >
-> अजाय लोकत्रयपावनाय । भूतात्मने गोपतये वृषाय। सूर्याय सर्गप्रलयालयाय । नमो महाकारुणिकोत्तमाय ॥ २४ ॥
+> अजाय लोकत्रयपावनाय । भूतात्मने गोपतये वृषाय। सूर्याय सर्गप्रलयालयाय नमो महाकारुणिकोत्तमाय ॥ २४ ॥
 
 **Translation:** Vasiṣṭha said: "Obeisance to the Unborn, the Purifier of the three worlds, the Soul of all beings, the Lord of rays, the Bull of dharma, to Sūrya, the abode of creation and dissolution, supreme among the greatly compassionate!"
 
@@ -299,3 +299,5 @@ Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The hymn's trinity (aja/Vivasvat/Savitṛ) and the "foremost of kings/sages/women" superlative (1.189.31) are local to this adhyāya.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

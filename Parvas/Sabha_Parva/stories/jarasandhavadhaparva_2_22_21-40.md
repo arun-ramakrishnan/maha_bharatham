@@ -6,8 +6,13 @@ adhyaya: 22
 verse_start: 21
 verse_end: 40
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:10:33Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:10:33Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_22_21-40.md
+  title: jarasandhavadhaparva_2_22_21-40.md
 ---
 
 # Jarāsandhavadhaparva 2.22.21-40 — Despise Not Others; the Empty Autumn Cloud

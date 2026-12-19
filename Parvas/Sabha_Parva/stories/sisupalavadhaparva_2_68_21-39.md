@@ -8,10 +8,11 @@ verse_end: 39
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 68, verses 21-39; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1106-1120.txt and even_1122-1136.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 68, pages 1117–1131)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_68_21-39.md
+  title: sisupalavadhaparva_2_68_21-39.md
 ---
 # Śiśupālavadhaparva 2.68.21–39 (The Karūṣa Alliance and the Hundred Forgiven Crimes; The Kings Condemn and Flee; Śiśupāla's Laugh, the Taunt About Rukmiṇī, and the Charge Like a Moth Into Fire)
 > **Chain:** [« 2.68.1–20](sisupalavadhaparva_2_68_1-20.md) · **2.68.21–39** · [2.69.1–20 »](sisupalavadhaparva_2_69_1-20.md) · thread: Sisupalavadhaparva

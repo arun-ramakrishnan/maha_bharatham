@@ -8,9 +8,11 @@ verse_end: 28
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 37, verses 21-28; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0674-0688.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_37_21-28.md
+  title: digvijayaparva_2_37_21-28.md
 ---
 # Digvijayaparva 2.37.21–28 (Came to the Great Rājasūya of Pāṇḍu's Son; Guest-Mansions Given at the Dharma-King's Command, Stocked with Fare and Adorned with Ponds and Trees; The Kings Go to Their Allotted Palaces, Gleaming like Kailāsa's Peaks, White-Ramparted, Gold-Latticed, Gem-Floored, Garland-Draped, Aloeswood-Scented, Swan-and-Moon Bright from a Yojana; Rested, They Behold Yudhiṣṭhira Ringed by Ritual Assessors, and the Hall Shines like the Vault of Heaven Thronged with Immortals)
 

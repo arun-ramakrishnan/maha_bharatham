@@ -258,7 +258,7 @@ Drupada asks why Nālāyanī was born as Kṛṣṇā in his sacrifice, and Vyā
 
 ## 1.213.20 [Svayaṃvaraparva]
 
-> एको हि भर्ता नारीणां कौमार इति लौकिकः। आपत्सु च नियोगेन भर्तुरनार्याः परः स्मृतो ॥ २० ॥
+> एको हि भर्ता नारीणां कौमार इति लौकिकः। आपत्सु च नियोगेन भर्तुरनार्याः परः स्मृतः ॥ २० ॥
 
 **Translation:** In worldly usage, a woman has one husband from maidenhood; and in times of extremity, by _niyoga_, a second is sanctioned for a woman at her husband’s behest.
 
@@ -322,3 +322,5 @@ missing_sk=[11] is a slice-marker gap only; the store cell is complete and is qu
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
 
 **Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

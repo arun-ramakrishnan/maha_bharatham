@@ -8,10 +8,11 @@ verse_end: 21
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 84, verses 1-21; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 84, THE DICE GAME BEGINS)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 84; spreads of 2.84.1–21)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_84_1-21.md
+  title: dyutaparva_2_84_1-21.md
 ---
 
 # Dyūtaparva 2.84.1–21 (The Dice Game Begins: Śakuni and Yudhiṣṭhira Debate Deceit)

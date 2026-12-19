@@ -83,7 +83,7 @@ Bhīma warns of rākṣasa enmity; Yudhiṣṭhira forbids slaying a woman (5–
 
 **Word-by-word:** स्मरन्ति (pres. 3 pl. of √स्मृ — remember) · वैरम् (acc. sg. n. of वैर — enmity) · रक्षांसि (nom. pl. n. of रक्षस् — Rākṣasas) · मायाम् (acc. sg. f. of माया — magic) · आश्रित्य (gerund of आ + √श्रि — resorting to) · मोहिनीम् (acc. sg. f. — deluding) · हिडिम्बे (voc. sg. f. — O Hiḍimbā) · ब्रज (imper. 2 sg. of √व्रज् — walk) · पन्थानम् (acc. sg. m. of पन्थन् — the path) · त्वम् (nom. sg. of त्वद् — you) · इमम् (acc. sg. m. of इदम् — this) · भ्रातृसेवितम् (acc. sg. m. — trodden by your brother)
 
-> क्रुद्द्रोऽपि पुरुषव्याघ्र भीम मा स्म ख्रियं वधीः। शरीरगुप्यभ्यधिकं धर्मं गोपाय पाण्डव ॥ ६ ॥
+> क्रुद्धोऽपि पुरुषव्याघ्र भीम मा स्म ख्रियं वधीः। शरीरगुप्यभ्यधिकं धर्मं गोपाय पाण्डव ॥ ६ ॥
 
 **Translation:** Yudhiṣṭhira said: “Even in anger, O tiger among men, Bhīma, do not slay a woman! Guard dharma even above the protection of your own body, O Pāṇḍava.
 
@@ -274,3 +274,5 @@ Rendered 2026-12-14 from extract a167_1-20.txt + store167.txt via helpers/render
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (3 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
 **Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
+
+- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

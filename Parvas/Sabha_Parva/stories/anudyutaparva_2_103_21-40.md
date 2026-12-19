@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 103, verses 21-40; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 103, ANUDYŪTAPARVA: PORTENTS RECALLED, VIDURA'S WARNING REJECTED — END OF SABHA PARVA)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 103; spreads of 2.103.21–40)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_103_21-40.md
+  title: anudyutaparva_2_103_21-40.md
 ---
 
 # Anudyūtaparva 2.103.21–40 (This Marks the End of the Bharatas: Vidura's Rejected Peace)

@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "parva": 2,
+ "scope": "Documented printed glyph variants intentionally preserved in Sabha story blockquotes (per WBW); all other mismatch is drift.",
+ "exceptions": [
+  {
+   "file": "dyutaparva_2_92_61-80.md",
+   "verse": "2.92.64",
+   "printed_render": "कर्णं कर्णानुगांश्चैव रणे हन्ताऽस्मि पत्रिभिः। ये चान्ये विप्रयोत्स्यन्ति बुद्द्धिमोहेन मां नृपाः। तान्स्म सर्वाञ्छितैर्बाणैरनेताऽस्मि यमसादनम्",
+   "store": "कर्णं कर्णानुगांश्चैव रणे हन्ताऽस्मि पत्रिभिः। ये चान्ये विप्रयोत्स्यन्ति बुद्धिमोहेन मां नृपाः। तान्स्म सर्वाञ्छितैर्बाणैरनेताऽस्मि यमसादनम्",
+   "reason": "WBW: printed बुद्द्धिमोहेन, read बुद्धिमोहेन; also listed in the story's Recension note"
+  }
+ ]
+}

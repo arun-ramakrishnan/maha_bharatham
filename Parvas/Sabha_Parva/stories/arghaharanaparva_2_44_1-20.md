@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 44, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt, even_0754-0768.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_44_1-20.md
+  title: arghaharanaparva_2_44_1-20.md
 ---
 # Arghaharanaparva 2.44.1–20 (The Lord Becomes Nara and Nārāyaṇa — Hari Himself; After a Thousand Yugas of Sleep He Appears in Countless Thousands of Forms: Brahmā, Kapila, Parameṣṭhin, the Gods and Seven Sages, Śaṅkara, Sanatkumāra and Manu; Madhu and Kaiṭabha Slain after a Boon; Earth Shaped into Their Bodies, Born of Viṣṇu's Ear While He Slept on the Ocean — Vāyu Enters Them, Brahmā Feels Them and Names the Soft One Madhu and the Hard One Kaiṭabha; They Cover Heaven; Brahmā Withdraws into the Lotus of Padmanābha; Padmanābha Leaps from His Watery Bed — the Dreadful Battle)
 
@@ -224,7 +226,6 @@ Brahmā honours the lotus-dwelling (16); Nārāyaṇa and Brahmā lie unshaken i
 
 **Significance:** The battle takes place on एकार्णव, the single ocean, when the three worlds had turned to water (20): the fight belongs to the time before the world, and its outcome will make the world.
 
-## Story Analysis
 ## Story Analysis
 
 The file tells one story inside the cosmology. It opens by restating the thesis — the Unmanifest become manifest as Nara and Nārāyaṇa (1) — lists the Lord's forms as Brahmā, Śakra, Sūrya and Dharma (2–5), and then narrows to two Asuras: Madhu and Kaiṭabha, born from Viṣṇu's ear as he slept on the ocean (8), named by Brahmā's touch (11–12), grown to cover heaven (10, 13), and met at last by a Lord who leaps from his couch in wrath (19).

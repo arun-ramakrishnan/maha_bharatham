@@ -8,10 +8,11 @@ verse_end: 50
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 51, verses 41-50; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0866-0880.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 51, pages 883–885)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_41-50.md
+  title: arghaharanaparva_2_51_41-50.md
 ---
 # Arghaharaṇaparva 2.51.41–50 (Three Million Six Hundred Thousand Years of Sleep; Viṣṇu Wakes at the End of Dvāpara, Hymned by Brahmā and the Gods; The Assembly Hall on Meru's Summit Falls Silent; Earth Laments — Crushed by the Armies of Kings, Without a Single Gap to Breathe; Hearing Her, Nārāyaṇa Sets His Mind on Dwelling on Earth)
 > **Chain:** [« 2.51.21–40](arghaharanaparva_2_51_21-40.md) · **2.51.41–50** · [2.52.1–20 »](arghaharanaparva_2_52_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 While the Lord slept, three million six hundred thousand years passed by human count (41); the Kṛta and Tretā ages went by and at the end of Dvāpara he awoke, hymned by Brahmā, the gods and the sages (42). Rising from his couch, Viṣṇu went with Brahmā and the immortals to the gods' assembly hall for the gods' welfare (43); the gods with Brahmā entered the blazing, auspicious hall on the summit of Meru (44). Arriving and taking their seats, they fell silent, and Earth spoke out of grief in piteous tones (45): 'I am exhausted and sorely oppressed by the armies of mighty kings; ever wearied by this burden, I live in misery, O gods (46). In city after city a king with tens of millions of troops; in realm after realm hundreds of villages of a thousand households (47); by thousands of kings and their armies, by myriads of villages, cities and realms, I am left without a single gap to breathe (48). So I can no longer bear these peoples, nor the creatures ever tormented by wicked-souled Daityas' (49). Hearing Earth's words, Lord Nārāyaṇa instructed all the gods and set his mind on dwelling on earth (50).
 
-## 2.51.41-45 — Three Million Six Hundred Thousand Years of Sleep; Waking at the End of Dvāpara, Hymned by Brahmā and the Gods; Rising from His Couch to the Assembly Hall of the Gods; The Blazing Hall on Meru's Summit; The Assembly Falls Silent and Earth Speaks Out of Grief [Arghaharanaparva]
+## 2.51.41-45 — Three Million Six Hundred Thousand Years of Sleep; Waking at the End of Dvāpara, Hymned by Brahmā and the Gods; Rising from His Couch to the Assembly Hall of the Gods; The Blazing Hall on Meru's Summit; The Assembly Falls Silent and Earth Speaks Out of Grief[Arghaharaṇaparva]
 
 Time passes in one verse (41), the Lord wakes (42), travels (43–44), and sits (45). The file's action is all in its last half-line: Earth speaks.
 
@@ -74,7 +75,7 @@ Time passes in one verse (41), the Lord wakes (42), travels (43–44), and sits 
 
 **Significance:** The setting is deliberate: the gods' own assembly on Meru, the pattern of the hall Yudhiṣṭhira built. In the divine hall the agenda is the Earth's suffering; Bhīṣma lets the human hall overhear it.
 
-## 2.51.46-50 — Earth's Lament: Worn Out by the Armies of Mighty Kings, a King with Tens of Millions in Every City, Hundreds of Villages in Every Realm, Not a Single Gap to Breathe; She Can No Longer Bear the Peoples; Hearing Her, Nārāyaṇa Instructs the Gods and Sets His Mind on Earth [Arghaharanaparva]
+## 2.51.46-50 — Earth's Lament: Worn Out by the Armies of Mighty Kings, a King with Tens of Millions in Every City, Hundreds of Villages in Every Realm, Not a Single Gap to Breathe; She Can No Longer Bear the Peoples; Hearing Her, Nārāyaṇa Instructs the Gods and Sets His Mind on Earth[Arghaharaṇaparva]
 
 The lament in four verses (46–49), the resolve in one (50).
 
@@ -157,7 +158,7 @@ For the hall in which the story is told, the lament lands close to home. Yudhi�
 
 ### What comes next
 
-Adhyāya 52 (arghaharanaparva_2_52_1-20.md and _21-36.md) carries out the resolve: Bhīṣma declares he will tell all that Viṣṇu wrought as Vasudeva's son (2.52.1); the Lord commands the Maruts, Vasus, Rudras, Ādityas and celestial hosts to be born on earth; Kṛṣṇa is born in the Yadu line, the infant feats begin (cart, Pūtanā, the mortar and the Arjuna trees), and the two boys go to Vṛndāvana.
+Adhyāya 52 (arghaharanaparva_2_52_1-20.md and `arghaharanaparva_2_52_21-36.md`) carries out the resolve: Bhīṣma declares he will tell all that Viṣṇu wrought as Vasudeva's son (2.52.1); the Lord commands the Maruts, Vasus, Rudras, Ādityas and celestial hosts to be born on earth; Kṛṣṇa is born in the Yadu line, the infant feats begin (cart, Pūtanā, the mortar and the Arjuna trees), and the two boys go to Vṛndāvana.
 
 ### Recension note
 

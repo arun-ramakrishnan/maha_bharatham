@@ -8,9 +8,11 @@ verse_end: 27
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 86, verses 21-27; Parvas/database/shlokas.duckdb parva=2"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_86_21-27.md
+  title: dyutaparva_2_86_21-27.md
 ---
 
 # Dyūtaparva 2.86.21–27 (The Ship with a Child at the Helm, and the Counsel to Win the Pārthas)

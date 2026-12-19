@@ -8,9 +8,11 @@ verse_end: 28
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 43, verses 21-28; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt, even_0754-0768.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_43_21-28.md
+  title: arghaharanaparva_2_43_21-28.md
 ---
 # Arghaharanaparva 2.43.21–28 (Nārāyaṇa, Supreme Yogin, Creates Brahmā Whose Nature Is Veda; the Unfallen Overlord of All Beings — Sanatkumāra, Rudra and the Seven Sages; Brahmā Brings Forth the Worlds and Creatures, They the Veda; Crores of Kalpas, Ages of Manus and Yugas Wheel Round Like a Wheel; the Sovereign Abides on the Ocean of Milk — Therefore Nārāyaṇa Is the Great-Grandsire of All)
 
@@ -108,7 +110,6 @@ Like a wheel everything turns (26); for the welfare of the worlds the Sovereign 
 
 **Significance:** Bhīṣma's discourse closes on a title: प्रपितामहः, great-grandsire of everything (28). The Kṛṣṇa seated in the hall is the ancestor of Brahmā himself — the ground on which the first honour rests.
 
-## Story Analysis
 ## Story Analysis
 
 This short file completes the cosmogony. Nārāyaṇa creates Brahmā (21); through him the sages, worlds and creatures (22–23); the sages bring forth the Veda (23–24); time runs in kalpas and ages of Manus (24–25) and turns like a wheel (26); the Lord abides on the Ocean of Milk for the welfare of the worlds (27) and is therefore the great-grandsire of all (28).

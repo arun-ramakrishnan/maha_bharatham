@@ -8,9 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 46, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0786-0800.txt, even_0802-0816.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_46_21-40.md
+  title: arghaharanaparva_2_46_21-40.md
 ---
 # Arghaharanaparva 2.46.21–40 (The Fruit of Austerity Must Be Reaped, but at Its End Kṛṣṇa Will Do the Slaying; the Gods Go Home Glad; Drunk on the Boon, Hiraṇyakaśipu Oppresses All Creatures, Subdues Seven Continents to the Lokāloka Range, Takes Every Pleasure in the Universe, and from Heaven Declares 'I Alone Will Be Indra, Soma, Agni, Marut, Sun, Waters, Sky, Stars, Quarters, Wrath, Desire, Varuṇa, Vasus, Aryaman, Kubera' — and Becomes Them by Force; Hell-Dwellers Seated in Heaven, Sages Outraged, Gods Made Priests of Daityas; Five Crore Years and More of Rule; the Gods Reach Brahmaloka and Beseech the Grandsire; Brahmā Confesses the Ruin Is Beyond Even Him — Nārāyaṇa)
 

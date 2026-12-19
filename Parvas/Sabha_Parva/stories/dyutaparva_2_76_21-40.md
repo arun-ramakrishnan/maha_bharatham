@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 76, verses 21-40; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 76, DICE GAME SANCTIONED)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 76; spreads of 2.76.21–40)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_76_21-40.md
+  title: dyutaparva_2_76_21-40.md
 ---
 
 # Dyūtaparva 2.76.21–40 (Duryodhana's Confession: The Base Man, the Brahmans, and the Unapproachable Fortune)

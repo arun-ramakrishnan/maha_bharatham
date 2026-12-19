@@ -6,8 +6,13 @@ adhyaya: 18
 verse_start: 1
 verse_end: 14
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:05:15Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:05:15Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_18_1-14.md
+  title: mantraparva_2_18_1-14.md
 ---
 
 # Mantraparva 2.18.1-14 — Jarā Speaks: Joined by Jarā, Jarāsandha

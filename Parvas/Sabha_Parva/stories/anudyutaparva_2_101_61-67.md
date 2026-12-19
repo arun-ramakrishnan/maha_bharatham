@@ -8,10 +8,11 @@ verse_end: 67
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 101, verses 61-67; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 101, ANUDYŪTAPARVA: THE DEPARTURE & THE KING'S ANXIETY)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 101; spreads of 2.101.61–67)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_101_61-67.md
+  title: anudyutaparva_2_101_61-67.md
 ---
 
 # Anudyūtaparva 2.101.61–67 (Joyless Departure; the Anxious King Summons Vidura)

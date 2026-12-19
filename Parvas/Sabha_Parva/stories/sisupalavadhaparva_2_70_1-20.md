@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 70, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1154-1168.txt and even_1170-1184.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 70, pages 1155–1161)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_1-20.md
+  title: sisupalavadhaparva_2_70_1-20.md
 ---
 # Śiśupālavadhaparva 2.70.1–20 (Śiśupāla Boasts of Sole Dominion; Heron-Plumed Arrows and the Arrow-Cloud; Kṛṣṇa Strings Śārṅga and Warns Sunītha; Vows Against Jarāsandha, Kaṃsa, Keśin and Naraka; Arrow-Canopies and the Cry 'Well Done!')
 > **Chain:** [« 2.69.41–53](sisupalavadhaparva_2_69_41-53.md) · **2.70.1–20** · [2.70.21–40 »](sisupalavadhaparva_2_70_21-40.md) · thread: Sisupalavadhaparva

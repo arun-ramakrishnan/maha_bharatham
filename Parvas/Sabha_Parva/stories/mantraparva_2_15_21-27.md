@@ -6,8 +6,13 @@ adhyaya: 15
 verse_start: 21
 verse_end: 27
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:00:53Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:00:53Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_15_21-27.md
+  title: mantraparva_2_15_21-27.md
 ---
 
 # Mantraparva 2.15.21-27 — Unsated: Nearly a Hundred Kings in His Sway

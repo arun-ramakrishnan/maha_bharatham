@@ -8,10 +8,11 @@ verse_end: 53
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 69, verses 41-53; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1122-1136.txt and even_1138-1152.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 69, pages 1149–1153)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_69_41-53.md
+  title: sisupalavadhaparva_2_69_41-53.md
 ---
 # Śiśupālavadhaparva 2.69.41–53 (All Omens Arise from Keśava; The Earth Quakes and Rāhu Takes the Moon; Falling Meteors and the Midday Eclipse; The Vulture on the Cedi Banner; Beasts Cry Out as the Śārṅga-Bow Wielder Grows Wroth)
 > **Chain:** [« 2.69.21–40](sisupalavadhaparva_2_69_21-40.md) · **2.69.41–53** · [2.70.1–20 »](sisupalavadhaparva_2_70_1-20.md) · thread: Sisupalavadhaparva

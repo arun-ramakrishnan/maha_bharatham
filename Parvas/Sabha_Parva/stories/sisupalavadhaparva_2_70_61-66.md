@@ -8,10 +8,11 @@ verse_end: 66
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 70, verses 61-66; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1154-1168.txt and even_1170-1184.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 70, pages 1179)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_61-66.md
+  title: sisupalavadhaparva_2_70_61-66.md
 ---
 # Śiśupālavadhaparva 2.70.61–66 (Prajāpatis, Brahmarṣis, Siddhas, Gandharvas, Nāgas and Cāraṇas Praise Govinda; Ṛṣis, Brāhmaṇas and Pāṇḍavas Praise Keśava; Funeral Rites for Śiśupāla and the Anointing of His Son as King of the Cedis)
 > **Chain:** [« 2.70.41–60](sisupalavadhaparva_2_70_41-60.md) · **2.70.61–66** · [2.71.1–20 »](sisupalavadhaparva_2_71_1-20.md) · thread: Sisupalavadhaparva

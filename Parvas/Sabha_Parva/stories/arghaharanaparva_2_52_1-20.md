@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 52, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0882-0896.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 52, pages 886–894)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_52_1-20.md
+  title: arghaharanaparva_2_52_1-20.md
 ---
 # Arghaharaṇaparva 2.52.1–20 (Bhīṣma Declares the Deeds of Vāsudeva's Son, Entire; The Lord Who No Longer Delights in Heaven Commands the Maruts, Vasus, Rudras, Ādityas and Aśvins: Be Born in the Mortal World; Hari Born in Yadu's Line; Oceans Tremble, Drums Sound, Flowers Rain, Sages and Gandharvas Sing, Indra Does Homage and Foretells the Return; The Infant Under the Cart Splits It with His Toe)
 > **Chain:** [« 2.51.41–50](arghaharanaparva_2_51_41-50.md) · **2.52.1–20** · [2.52.21–36 »](arghaharanaparva_2_52_21-36.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Bhīṣma will tell, completely, all that the blessed Viṣṇu wrought as Vasudeva's son (1): the majesty and deeds of the great-souled Vāsudeva for the welfare of gods, men and worlds (2). When the Lord no longer delighted in heaven, he commanded all beings (3) — the Maruts, Vasus, Sun and Moon (4), Gandharvas, Apsarases, Rudras, Ādityas, Aśvins: 'Be born in the mortal world!' (5); he made moving creatures for his sake (6), and the all-knowing Hari, the Supreme Person, was born in Yadu's line and tended the cows (7). Bhīṣma calls Yudhiṣṭhira to hear how he was born at his own will (8): the oceans trembled, the mountains quaked, the fires blazed calm (9), auspicious winds blew, the dust stilled, the lights shone (10), drums sounded in the sky and the gods showered flowers (11); the great sages stood around Madhusūdana with hymns (12), and Gandharvas and Apsarases danced and sang before the sages with Nārada (13). Thousand-eyed Indra attended Govinda (14) and foretold that, having done the gods' work, the Lord would return by his radiance to his own abode (15); Indra went to heaven, the Lord concealing his supreme nature (16). Kṛṣṇa lived in Nanda's cowherd house (17); Yaśodā left him sleeping under a cart and went to the Yamunā (18); crying sweetly, kicking, he split the cart with his big toe (19) and lay face-down, crawling and crying for the breast (20).
 
-## 2.52.1-5 — Bhīṣma Declares the Deeds of Vāsudeva's Son, Entire; The Lord Who No Longer Delights in Heaven Commands All Beings; Maruts, Vasus, Sun and Moon, Gandharvas, Apsarases, Rudras, Ādityas, Aśvins: 'Be Born in the Mortal World!' [Arghaharanaparva]
+## 2.52.1-5 — Bhīṣma Declares the Deeds of Vāsudeva's Son, Entire; The Lord Who No Longer Delights in Heaven Commands All Beings; Maruts, Vasus, Sun and Moon, Gandharvas, Apsarases, Rudras, Ādityas, Aśvins: 'Be Born in the Mortal World!'[Arghaharaṇaparva]
 
 Announcement (1–2), command (3–4), and the roll of those ordered to be born (5).
 
@@ -74,7 +75,7 @@ Announcement (1–2), command (3–4), and the roll of those ordered to be born 
 
 **Significance:** The order names the same companies who mustered at the Tārakāmaya (2.51.11–12). The gods who were once saved by the Lord are now sent ahead of him into wombs: the birth among the Vṛṣṇis is a renewed arrangement of the world.
 
-## 2.52.6-10 — Moving Creatures Made for His Sake; The All-Knowing Hari Born in Yadu's Line; Oceans Tremble and Mountains Quake, Fires Blaze Calm; Auspicious Winds, the Dust Stilled, the Lights Shine — as Janārdana Is Born [Arghaharanaparva]
+## 2.52.6-10 — Moving Creatures Made for His Sake; The All-Knowing Hari Born in Yadu's Line; Oceans Tremble and Mountains Quake, Fires Blaze Calm; Auspicious Winds, the Dust Stilled, the Lights Shine — as Janārdana Is Born[Arghaharaṇaparva]
 
 The last of the command (6), the birth in Yadu's line (7), Bhīṣma's summons to hear (8), and nature's first response (9–10).
 
@@ -124,7 +125,7 @@ The last of the command (6), the birth in Yadu's line (7), Bhīṣma's summons t
 
 **Significance:** The paired verses make the birth a cosmic event registered in matter: water moves, earth shakes, fire flares, air gentles, dust settles, light brightens. Bhīṣma has Yudhiṣṭhira hear the five elements acknowledge the child.
 
-## 2.52.11-15 — Drums in the Sky and a Rain of Flowers; The Great Sages Stand Around Madhusūdana with Hymns; Gandharvas and Apsarases Dance Before Nārada's Sages; Thousand-Eyed Indra Attends Govinda and Foretells the Return to His Own Abode [Arghaharanaparva]
+## 2.52.11-15 — Drums in the Sky and a Rain of Flowers; The Great Sages Stand Around Madhusūdana with Hymns; Gandharvas and Apsarases Dance Before Nārada's Sages; Thousand-Eyed Indra Attends Govinda and Foretells the Return to His Own Abode[Arghaharaṇaparva]
 
 Sound and sight (11), the human chorus (12–13), and the king of the gods (14–15).
 
@@ -174,7 +175,7 @@ Sound and sight (11), the human chorus (12–13), and the king of the gods (14�
 
 **Significance:** Indra's prophecy is the file's licence: the birth has a term, the gods' work, and an end, the return (15). Bhīṣma can tell the childhood as childhood because the divinity is not at stake — it was settled in heaven.
 
-## 2.52.16-20 — Indra Departs; The Lord Conceals His Supreme Nature; Kṛṣṇa Dwells in Nanda's House; Yaśodā Goes to the Yamunā, Leaving the Infant Under a Cart; Crying, He Splits It with His Big Toe and Lies Face-Down, Crawling [Arghaharanaparva]
+## 2.52.16-20 — Indra Departs; The Lord Conceals His Supreme Nature; Kṛṣṇa Dwells in Nanda's House; Yaśodā Goes to the Yamunā, Leaving the Infant Under a Cart; Crying, He Splits It with His Big Toe and Lies Face-Down, Crawling[Arghaharaṇaparva]
 
 The withdrawal (16), the household (17–18), and the first feat (19–20).
 

@@ -8,10 +8,11 @@ verse_end: 18
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 59, verses 1-18; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0994-1008.txt and even_1010-1024.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 59, pages 1006–1012)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_59_1-18.md
+  title: arghaharanaparva_2_59_1-18.md
 ---
 # Arghaharaṇaparva 2.59.1–18 (The Women of the Dāśārhas and Āhuka with Yaśodā; Revatī, Rukmiṇī, Satyā, Jāmbavatī, Gāndhārī, Śiśumā, Viśokā, Lakṣaṇā, Sumitrā and Ketumā Enter the Assembly; Devakī and Rohiṇī Lead Them to Behold Kṛṣṇa with Balarāma; Rāma and Keśava Bow to Rohiṇī and Devakī — She Shines like Aditi between Mitra and Varuṇa; Yaśodā's Daughter Ekānaṅgā Arrives, for Whose Sake Kaṃsa Was Slain; Rāma Raises Her Head with His Left Hand, Mādhava Clasps Her with His Right Fingertips; She Shines between Them like the Lotus-Goddess Śrī; the Vṛṣṇis Shower Unbroken Rice, Parched Grain, Blossoms and Ghee; Kṛṣṇa Enters His Palace, Rejoices with Rukmiṇī, Satyā and Jāmbavatī, Visits Every Queen and Returns to Rukmiṇī's Abode; 'This Is the Triumph of the Śārṅga-Bow Wielder — for This He Was Born among Mortals')
 > **Chain:** [« 2.58.21–33](arghaharanaparva_2_58_21-33.md) · **2.59.1–18** · [2.60.1–20 »](arghaharanaparva_2_60_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Bhīṣma said: Then all the women of the Dāśārhas and of Āhuka's house, with Yaśodā the world-renowned consort of Nanda (1), the illustrious Revatī, devoted Rukmiṇī, Satyā and Jāmbavatī, Gāndhārī and Śiśumā (2), Viśokā, Lakṣaṇā, Sumitrā, Ketumā and the other queens of Vāsudeva went forth radiant with beauty (3). Eager to behold Keśava's glory, they entered the assembly hall joyfully to see Acyuta (4), led by Devakī — foremost of all noble ladies — and Rohiṇī, and beheld Kṛṣṇa seated with the plough-bearing Balarāma (5). Rāma and Keśava stepped forward first, paid homage to Rohiṇī and bowed before Devakī (6); flanked by her two bull-eyed sons, Devakī shone like Aditi between Mitra and Varuṇa (7). Then Yaśodā's daughter arrived in an instant, blazing in beauty (8) — the maiden called Ekānaṅgā, able to take any form, for whose sake the Supreme Person had slain Kaṃsa with his followers (9). Rāma smelled the crown of her head and clasped her with his left hand (10); Mādhava drew near as to a cherished companion and clasped her with his right fingertips (11). In the assembly all beheld the sister of Rāma and Kṛṣṇa shining like Śrī between those two lords of noble navel (12). The joyful Vṛṣṇis showered Saṅkarṣaṇa and Janārdana with unbroken rice, parched grain, blossoms and ghee (13); young and old, kinsmen and relatives, they sat around Madhusūdana (14). Honoured, the tiger among men entered his own palace (15), rejoiced with Queen Rukmiṇī, then with Satyā and Jāmbavatī (16), visited every queen's mansion in sport and returned to Rukmiṇī's abode (17). 'Such, O mighty-armed one, is the triumph of the Śārṅga-bow wielder; for this, they say, the great-souled one was born among mortals' (18).
 
-## 2.59.1-5 — The Women of the Dāśārhas and Āhuka with Yaśodā; Revatī, Rukmiṇī, Satyā, Jāmbavatī, Gāndhārī, Śiśumā, Viśokā, Lakṣaṇā, Sumitrā and Ketumā Go Forth Radiant; Eager to Behold Keśava's Glory, They Enter the Assembly; Led by Devakī and Rohiṇī, They Behold Kṛṣṇa Seated with the Plough-Bearing Balarāma [Arghaharanaparva]
+## 2.59.1-5 — The Women of the Dāśārhas and Āhuka with Yaśodā; Revatī, Rukmiṇī, Satyā, Jāmbavatī, Gāndhārī, Śiśumā, Viśokā, Lakṣaṇā, Sumitrā and Ketumā Go Forth Radiant; Eager to Behold Keśava's Glory, They Enter the Assembly; Led by Devakī and Rohiṇī, They Behold Kṛṣṇa Seated with the Plough-Bearing Balarāma[Arghaharaṇaparva]
 
 The roll-call of the women (1–3), their purpose and entry (4), and the first sight of Kṛṣṇa with Balarāma (5).
 
@@ -74,7 +75,7 @@ The roll-call of the women (1–3), their purpose and entry (4), and the first s
 
 **Significance:** The chapter's first verb is plural and feminine; the first sight is of Kṛṣṇa आसीनम्, 'seated' (5), with Balarāma beside him. Before any one person speaks, the whole Yadava household has been gathered and shown.
 
-## 2.59.6-10 — Rāma and Keśava Step Forward First, Pay Homage to Rohiṇī and Bow Before Devakī; She Shines between Her Two Bull-Eyed Sons like Aditi between Mitra and Varuṇa; Yaśodā's Daughter Arrives in an Instant, Blazing in Beauty; 'Ekānaṅgā' — Able to Assume Any Form, for Whose Sake the Supreme Person Slew Kaṃsa; Rāma Smells the Crown of Her Head and Clasps Her with His Left Hand [Arghaharanaparva]
+## 2.59.6-10 — Rāma and Keśava Step Forward First, Pay Homage to Rohiṇī and Bow Before Devakī; She Shines between Her Two Bull-Eyed Sons like Aditi between Mitra and Varuṇa; Yaśodā's Daughter Arrives in an Instant, Blazing in Beauty; 'Ekānaṅgā' — Able to Assume Any Form, for Whose Sake the Supreme Person Slew Kaṃsa; Rāma Smells the Crown of Her Head and Clasps Her with His Left Hand[Arghaharaṇaparva]
 
 The brothers honour the mothers (6–7), and Yaśodā's daughter arrives and is greeted by Rāma (8–10).
 
@@ -124,7 +125,7 @@ The brothers honour the mothers (6–7), and Yaśodā's daughter arrives and is 
 
 **Significance:** Ekānaṅgā is introduced by name and by what she is not given: no birth story, no husband, only 'able to assume any form at will' (9) and the fact that Kṛṣṇa's killing of Kaṃsa was for her sake. The girl who came to save Kṛṣṇa as a child now arrives after the killing she caused.
 
-## 2.59.11-15 — Mādhava Draws Near to Her as to a Cherished Companion and Clasps Her with the Fingertips of His Right Hand; All Behold the Sister of Rāma and Kṛṣṇa Shining like the Lotus-Goddess Śrī between Those Two Lords of Noble Navel; the Joyful Vṛṣṇis Shower Saṅkarṣaṇa and Janārdana with Unbroken Rice, Parched Grain, Blossoms and Clarified Butter; Young and Old Sit around Madhusūdana; Honoured, He Enters His Own Palace [Arghaharanaparva]
+## 2.59.11-15 — Mādhava Draws Near to Her as to a Cherished Companion and Clasps Her with the Fingertips of His Right Hand; All Behold the Sister of Rāma and Kṛṣṇa Shining like the Lotus-Goddess Śrī between Those Two Lords of Noble Navel; the Joyful Vṛṣṇis Shower Saṅkarṣaṇa and Janārdana with Unbroken Rice, Parched Grain, Blossoms and Clarified Butter; Young and Old Sit around Madhusūdana; Honoured, He Enters His Own Palace[Arghaharaṇaparva]
 
 The second welcome (11), the image of the sister between the brothers (12), the auspicious shower (13), the seated assembly (14), and Kṛṣṇa's departure for his palace (15).
 
@@ -174,7 +175,7 @@ The second welcome (11), the image of the sister between the brothers (12), the 
 
 **Significance:** Verse 12's simile gives Ekānaṅgā the place of Śrī between two manifestations of Viṣṇu: the sister becomes the goddess of fortune at the centre of the Yadava house. Verse 15 closes the public scene with a private destination — स्ववेश्म, 'his own palace'.
 
-## 2.59.16-18 — Kṛṣṇa Rejoices with Queen Rukmiṇī, Then with Satyā and Jāmbavatī; Sportively Visiting the Mansion of Each Queen, He Returns to Rukmiṇī's Abode; 'This Is the Triumph of the Śārṅga-Bow Wielder — for This He Was Born among Mortals' [Arghaharanaparva]
+## 2.59.16-18 — Kṛṣṇa Rejoices with Queen Rukmiṇī, Then with Satyā and Jāmbavatī; Sportively Visiting the Mansion of Each Queen, He Returns to Rukmiṇī's Abode; 'This Is the Triumph of the Śārṅga-Bow Wielder — for This He Was Born among Mortals'[Arghaharaṇaparva]
 
 The bridal rounds (16–17) and the closing verdict on the birth (18).
 
@@ -251,7 +252,7 @@ Adhyāya 60 (arghaharanparva_2_60_1-20.md) turns from the hall to Dvārakā: K�
 
 ### Recension note
 
-BORI/CE mapping (chunks even_0994-1008.txt and even_1010-1024.txt, English pages 1007–1013; md spread lines with _†_ at every verse): all eighteen verses of Adhyāya 59 are preserved in the Kumbhakonam Southern Vulgate but omitted from the constituted text of the BORI Critical Edition (†); there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission (the apparatus records a Vādiraja variant at v. 2, but the reading itself is lost in the OCR glyph stream). Store repairs by the main session before this render (logged in Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json and _danda_repair_20261216.json; backup db-backups/shlokas_backup.pre-2.59-62fix.db): 2.59.1 chunk marker ॥ ५ ॥ corrected to ॥ १ ॥, and 2.59.5 store cell restored to its true verse (the old cell held v. 1); the printed garble हलभूता सह in 2.59.5 is kept verbatim in the blockquote and noted in the Word-by-word. Printed-glyph readings kept verbatim and parsed as printed: v. 4 द्रष्ट्रमनसः (read द्रष्टुंमनसः), v. 6 पूर्वमतिक्रम् (read पूर्वमतिक्रम्य), v. 12 दद्ृशुस्तां (broken vowel mark), v. 18 शार्ज्गधन्वनः. Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=59, verses 1–18); blockquotes above are quoted from those cells, injected programmatically.
+BORI/CE mapping (chunks even_0994-1008.txt and even_1010-1024.txt, English pages 1007–1013; md spread lines with _†_ at every verse): all eighteen verses of Adhyāya 59 are preserved in the Kumbhakonam Southern Vulgate but omitted from the constituted text of the BORI Critical Edition (†); there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission (the apparatus records a Vādiraja variant at v. 2, but the reading itself is lost in the OCR glyph stream). Store repairs by the main session before this render (logged in Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json` and `_danda_repair_20261216.json`; backup db-backups/shlokas_backup.pre-2.59-62fix.db): 2.59.1 chunk marker ॥ ५ ॥ corrected to ॥ १ ॥, and 2.59.5 store cell restored to its true verse (the old cell held v. 1); the printed garble हलभूता सह in 2.59.5 is kept verbatim in the blockquote and noted in the Word-by-word. Printed-glyph readings kept verbatim and parsed as printed: v. 4 द्रष्ट्रमनसः (read द्रष्टुंमनसः), v. 6 पूर्वमतिक्रम् (read पूर्वमतिक्रम्य), v. 12 दद्ृशुस्तां (broken vowel mark), v. 18 शार्ज्गधन्वनः. Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=59, verses 1–18); blockquotes above are quoted from those cells, injected programmatically.
 
 ### Embedding-confirmed resonances
 

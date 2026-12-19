@@ -8,10 +8,11 @@ verse_end: 18
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 62, verses 1-18; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_1042-1056.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 62, pages 1044–1050)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_62_1-18.md
+  title: arghaharanaparva_2_62_1-18.md
 ---
 # Arghaharaṇaparva 2.62.1–18 (Bhīṣma Falls Silent and Sahadeva Speaks: Whoever Cannot Endure the Worship of Keśava Will Be Slain; His Foot Is Planted on the Heads of All the Mighty; Flowers Fall on His Head and Bodiless Voices Cry Well Done; Nārada Declares Those Who Do Not Worship Lotus-Eyed Kṛṣṇa Dead While Living; Sahadeva Completes the Rite; Sunītha, Eyes Crimson with Rage, Declares Himself Commander and Rouses the Kings to Battle against the Vṛṣṇis and Pāṇḍavas; the Hosts, Wrathful and Pale, Resolve That Neither Yudhiṣṭhira's Consecration nor Vāsudeva's Honouring Shall Happen; Kṛṣṇa Perceives the Boundless Ocean of Kings Compacting for War)
 > **Chain:** [« 2.61.21–34](arghaharanaparva_2_61_21-34.md) · **2.62.1–18** · [2.63.1–15 »](sisupalavadhaparva_2_63_1-15.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Vaiśampāyana spoke: having spoken thus, the mighty Bhīṣma fell silent, and Sahadeva uttered in reply these weighty words (1). Whoever among the kings cannot endure Kṛṣṇa — Keśava, slayer of Keśin — being worshipped by me (2): upon the heads of all the mighty he has planted his foot, and let that man answer when this has been said (3). That man shall be slain by him; and those who know Kṛṣṇa as preceptor, father and guru should approve the worship offered to the guest-worthy one (4–5). No one among the wise spoke (5). When the foot was displayed among the proud kings, flowers fell on Sahadeva's head (6), bodiless voices cried 'Well done!' (7), and Nārada, dispeller of all doubts, said that those who do not worship lotus-eyed Kṛṣṇa are dead while living and never to be spoken with (8–9). Sahadeva completed the rite (10). When Kṛṣṇa had been worshipped, Sunītha, eyes crimson with rage, spoke to the kings (11): 'I am your commander; let us don armour and stand against the united Vṛṣṇis and Pāṇḍavas' (12). Rousing the kings, the Cedi bull took counsel for the disruption of the sacrifice (13); the invited hosts under Sunītha appeared wrathful and pale (14), resolving that neither Yudhiṣṭhira's consecration nor Vāsudeva's honouring should happen (15). Driven to extremity and stunned with wrath, the kings spoke in bitter pride (16), their bearing like roaring lions dragged from their prey (17); and Kṛṣṇa perceived the boundless ocean of kings compacting for war (18).
 
-## 2.62.1-5 — Bhīṣma Falls Silent and Sahadeva Speaks: Whoever among You Kings Cannot Endure Keśava Being Worshipped by Me; His Foot Planted on the Heads of All the Mighty; Let Him Answer; That Man Shall Be Slain by Him; Those Who Know Kṛṣṇa as Preceptor, Father and Guru Should Approve the Worship Offered to the Guest-Worthy One; None of the Wise Utters a Word [Arghaharanaparva]
+## 2.62.1-5 — Bhīṣma Falls Silent and Sahadeva Speaks: Whoever among You Kings Cannot Endure Keśava Being Worshipped by Me; His Foot Planted on the Heads of All the Mighty; Let Him Answer; That Man Shall Be Slain by Him; Those Who Know Kṛṣṇa as Preceptor, Father and Guru Should Approve the Worship Offered to the Guest-Worthy One; None of the Wise Utters a Word[Arghaharaṇaparva]
 
 Sahadeva's challenge (1–3), his threat and the recognition of Kṛṣṇa (4), and the silence (5).
 
@@ -74,7 +75,7 @@ Sahadeva's challenge (1–3), his threat and the recognition of Kṛṣṇa (4),
 
 **Significance:** Verse 5's silence — न व्याजहारैषां कश्चिद् बुद्धिमतां सताम्, 'not one of the wise and good uttered a word' — is the turning point. The challenge is met not with an answer but with a sign.
 
-## 2.62.6-10 — When His Foot Was Displayed amid Proud and Mighty Kings, a Shower of Flowers Fell on Sahadeva's Head; Bodiless Voices Cried Well Done; Nārada, Dispeller of All Doubts, Declares Those Who Will Not Worship Lotus-Eyed Kṛṣṇa Dead While Alive and Never to Be Spoken With; Sahadeva, Discerning Brahmin and Kṣatriya Distinctions, Completes the Rite [Arghaharanaparva]
+## 2.62.6-10 — When His Foot Was Displayed amid Proud and Mighty Kings, a Shower of Flowers Fell on Sahadeva's Head; Bodiless Voices Cried Well Done; Nārada, Dispeller of All Doubts, Declares Those Who Will Not Worship Lotus-Eyed Kṛṣṇa Dead While Alive and Never to Be Spoken With; Sahadeva, Discerning Brahmin and Kṣatriya Distinctions, Completes the Rite[Arghaharaṇaparva]
 
 The heavenly signs (6–7), Nārada's judgement (8–9), and the completion of the rite (10).
 
@@ -124,7 +125,7 @@ The heavenly signs (6–7), Nārada's judgement (8–9), and the completion of t
 
 **Significance:** Verse 10 quietly completes the ritual: पूजयित्वा ... समापयत कर्म तत्. Sahadeva, who began with a threat, ends as the priest who finishes the sacrifice.
 
-## 2.62.11-15 — When Kṛṣṇa Had Been Worshipped, Sunītha, Eyes Burning Crimson with Rage, Addresses the Kings: 'Here Stand I as Your Commander; Let Us Don Armour and Fight the United Vṛṣṇis and Pāṇḍavas'; Rousing Them, the Cedi Bull Takes Counsel for the Disruption of the Sacrifice; the Invited Hosts Appear Wrathful and Pale, Resolving That Neither Yudhiṣṭhira's Consecration nor Vāsudeva's Honouring Shall Happen [Arghaharanaparva]
+## 2.62.11-15 — When Kṛṣṇa Had Been Worshipped, Sunītha, Eyes Burning Crimson with Rage, Addresses the Kings: 'Here Stand I as Your Commander; Let Us Don Armour and Fight the United Vṛṣṇis and Pāṇḍavas'; Rousing Them, the Cedi Bull Takes Counsel for the Disruption of the Sacrifice; the Invited Hosts Appear Wrathful and Pale, Resolving That Neither Yudhiṣṭhira's Consecration nor Vāsudeva's Honouring Shall Happen[Arghaharaṇaparva]
 
 Sunītha's speech (11–12), his rallying of the kings (13), the appearance of the hosts (14), and their resolution (15).
 
@@ -174,7 +175,7 @@ Sunītha's speech (11–12), his rallying of the kings (13), the appearance of t
 
 **Significance:** Verse 14's सङ्कुद्धा विवर्णवदनाः, 'enraged and pale of countenance', is the physical image of the transition: the same men who were invited guests are now the sacrifice's enemies, their faces drained with anger.
 
-## 2.62.16-18 — Driven to Extremity by Their Resolve, the Kings, Stunned with Wrath, Speak in Bitter Indignation and Pride; Though Friends Restrain Them, Their Bearing Shines like Roaring Lions Dragged from Their Prey; Kṛṣṇa Perceives the Boundless Torrent of Forces, the Inexhaustible Ocean of Kings, Compacting for War [Arghaharanaparva]
+## 2.62.16-18 — Driven to Extremity by Their Resolve, the Kings, Stunned with Wrath, Speak in Bitter Indignation and Pride; Though Friends Restrain Them, Their Bearing Shines like Roaring Lions Dragged from Their Prey; Kṛṣṇa Perceives the Boundless Torrent of Forces, the Inexhaustible Ocean of Kings, Compacting for War[Arghaharaṇaparva]
 
 The kings' bitter speech (16), the lion simile (17), and Kṛṣṇa's perception of the coming war (18).
 

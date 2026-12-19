@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 73, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1202-1216.txt (p.1216) and even_1218-1232.txt (pp.1218-1228)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 73, page 1217)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_73_1-20.md
+  title: dyutaparva_2_73_1-20.md
 ---
 
 # Dyūtaparva 2.73.1–20 (Yudhiṣṭhira's Vow Begun: Vyāsa Foretells Thirteen Years and the Dream of Śiva)

@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 96, verses 21-40; Parvas/database/shlokas.duckdb parva=2; prepared extract /mnt/data/tmp/opencode/subL_91_96/extract96.txt (clean, rc=0)"
-  - "English from /mnt/data/tmp/opencode/subL_91_96/extract96.txt; blockquotes from store cells verbatim"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/anudyutaparva_2_96_21-40.md
+  title: anudyutaparva_2_96_21-40.md
 ---
 
 # Anudyūtaparva 2.96.21–40 (The Lineage and Boons of Kārtavīrya Arjuna)

@@ -8,10 +8,11 @@ verse_end: 31
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 40, verses 21-31; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0706-0720.txt and even_0722-0736.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 40, pages 721-732)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_40_21-31.md
+  title: digvijayaparva_2_40_21-31.md
 ---
 # Digvijayaparva 2.40.21–31 (The Insult and the Walkout: An Unqualified Man Has Received the Arghya in the Royal Assembly; Dharma's Son's Fame Was Undeserved; Kṛṣṇa Killed a King by Crooked Means; Yudhiṣṭhira's Righteousness Falls Away and His Meanness Shows; Kṛṣṇa Should Have Known His Due and Should Not Have Consented; He Glories in an Unfitting Honor Like a Dog Lapping a Trickle of Offering; Homage to a Kingless Man Is Like Marriage for a Eunuch or Beauty Shown to the Blind; Yudhiṣṭhira, Bhīṣma and Vāsudeva Stand Seen — and Śiśupāla Leaves with the Kings)
 

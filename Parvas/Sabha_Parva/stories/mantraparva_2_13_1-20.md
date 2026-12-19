@@ -6,8 +6,13 @@ adhyaya: 13
 verse_start: 1
 verse_end: 20
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T08:55:53Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T08:55:53Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_13_1-20.md
+  title: mantraparva_2_13_1-20.md
 ---
 
 # Mantraparva 2.13.1-20 — Yudhiṣṭhira's Heart Fixed on the Rājasūya

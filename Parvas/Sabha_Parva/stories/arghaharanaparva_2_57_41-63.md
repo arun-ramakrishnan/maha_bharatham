@@ -8,10 +8,11 @@ verse_end: 63
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 57, verses 41-63; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0962-0976.txt and even_0978-0992.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 57, pages 967–991)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_57_41-63.md
+  title: arghaharanaparva_2_57_41-63.md
 ---
 # Arghaharaṇaparva 2.57.41–63 (The Pārijāta Planted Amid Plasterers and Golden Pavilions; Lotus Lakes with Gem-and-Pearl Sands; the Great Forest Catalogue — Sāla, Palmyra, Aśvakarṇa, Rohiṇa, Bhallātaka, Kapittha, Indravṛkṣa, Campaka, Khādira, Aśoka, Karṇikāra, Nāga, Jasmine, Saptaparṇa, Nīpa, Kuravaka, Ketaka, Hintāla, Tāla, Vakula, Āmalaka, Mango, Jackfruit, Likuca, Coconut, Banana, Pāṭalī, Priyāla, Bhallātaka, Śamī, Pīlu, Palāśa, Dhava, Pippala, Udumbara, Bilva, Pāribhadraka, Arjuna, Aśvattha, Betel, Cloves, Areca, Bamboo — Every Nandana and Caitraratha Tree Planted; Gem-Sanded Rivers, Peacock-and-Cuckoo Hills, Elephant, Cattle, Buffalo, Boar, Deer and Bird Parks; the Hundred-Cubit Nectar-Bright Viśvakarman Rampart Enclosing All Hills, Rivers, Lakes, Forests and Groves)
 > **Chain:** [« 2.57.21–40](arghaharanaparva_2_57_21-40.md) · **2.57.41–63** · [2.58.1–20 »](arghaharanaparva_2_58_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Keśava planted the Pārijāta there, graced by hundreds of plastering hands and golden palaces (41). Vāsudeva established great trees and lotus-filled ponds and lakes abounding in crimson saugandhika and blue water-lilies, their sands gems and pearls, with mighty trees along their banks (42–43): sāla, palmyra, aśvakarṇa, hundred-branched rohiṇa, bhallātaka, kapittha, indravṛkṣa, campaka, khādira and mṛtaka, all the Himalayan trees and those born in Nandana (44–45). The lion of the Yadus brought and planted trees shining with jewel-yellow-red hues and white blossoms, fruit-laden in every season by the forest streams, with thousand-petaled lotuses and mandāra trees in thousands (46–47): aśoka, karṇikāra, tilaka, nāga, jasmine, kuraka, nāgapuṣpa, campaka and grass-tufts (48); saptaparṇa, kabandha, nīpa, kuravaka, ketaka, kesara, marshy hintāla and tāla (49); palmyra, pralamba, vakula, piṇḍika, citron, swaying āmalaka, date and noble jambū (50); mango, jackfruit, campaka, tila, tinduka, likuca, amṛta, kṣīrikā and karṇikā (51); coconut, iṅguda, osprey-echoing groves, banana, jāti, mallikā, pāṭalī and white and blue lotuses (52); thousands of blue-lotus step-wells and cisterns with blooming aśoka, kapittha and crimson bandhujīvaka (53); priyāla, aśoka and ancient groves with priyaṅgu, jujube, barley, syandana and sandalwood (54); śamī, pīlu, palāśa, dhava, pippala, udumbara, bilva and pāribhadraka (55); indravṛkṣa, arjuna, sacred aśvattha, cirabilva, bhaumagañjana, bhallātaka and aśva-named trees (56); betel vines, cloves, areca and various bamboos (57); all Nandana trees and all Caitraratha trees planted everywhere by the lord of the Yadus (58). Great rivers flowed through the precinct with yellow-crimson sands of gems and sapphires (59), and all the hills resounded with peacocks and cuckoos (60). There were herds of elephants, kine and buffaloes, and shelters for boars, deer and birds (61); a rocky Viśvakarman rampart a hundred cubits high, nectar-bright, enclosed the dwelling (62), encircling all those hills, rivers, lakes, forests and pleasure-groves (63).
 
-## 2.57.41-45 — Keśava Plants the Pārijāta Amid Hundreds of Plastering Hands and Golden Aerial Pavilions; Great Trees, Lotus Ponds and Lakes of Crimson Saugandhika and Blue Utpala; Sand of Gems and Pearls; Sāla, Palmyra, Aśvakarṇa, Hundred-Branched Rohiṇa, Bhallātaka, Kapittha, Indravṛkṣa, Campaka, Khādira and Mṛtaka Trees Planted All Around — Himalayan and Nandana Trees Together [Arghaharanaparva]
+## 2.57.41-45 — Keśava Plants the Pārijāta Amid Hundreds of Plastering Hands and Golden Aerial Pavilions; Great Trees, Lotus Ponds and Lakes of Crimson Saugandhika and Blue Utpala; Sand of Gems and Pearls; Sāla, Palmyra, Aśvakarṇa, Hundred-Branched Rohiṇa, Bhallātaka, Kapittha, Indravṛkṣa, Campaka, Khādira and Mṛtaka Trees Planted All Around — Himalayan and Nandana Trees Together[Arghaharaṇaparva]
 
 The Pārijāta planted (41), the ponds (42–43), and the first tree-list (44–45).
 
@@ -74,7 +75,7 @@ The Pārijāta planted (41), the ponds (42–43), and the first tree-list (44–
 
 **Significance:** Verse 41 begins the garden section proper: trees brought from Indra's heaven (46) and Nandana/Caitraratha (58). Printed लेपहस्तशतैर्जुष्टो, singular विहिताः (42), खादिराः, हैमवताः (45) are kept.
 
-## 2.57.46-50 — The Lion of the Yadus Brings and Plants Trees of Jewel-Yellow and Crimson Hues and White Blossoms, Fruit-Laden in Every Season, with Thousand-Petaled Lotuses and Mandāra Trees by the Forest Streams; Aśoka, Karṇikāra, Tilaka, Nāga, Jasmine, Kuraka, Nāgapuṣpa, Campaka and Grass-Tufts; Saptaparṇa, Kabandha, Nīpa, Kuravaka, Ketaka, Kesara, Marshy Hintāla and Tāla; Palmyra, Pralamba, Vakula, Piṇḍika, Citron, Swaying Āmalaka, Date and Noble Jambū [Arghaharanaparva]
+## 2.57.46-50 — The Lion of the Yadus Brings and Plants Trees of Jewel-Yellow and Crimson Hues and White Blossoms, Fruit-Laden in Every Season, with Thousand-Petaled Lotuses and Mandāra Trees by the Forest Streams; Aśoka, Karṇikāra, Tilaka, Nāga, Jasmine, Kuraka, Nāgapuṣpa, Campaka and Grass-Tufts; Saptaparṇa, Kabandha, Nīpa, Kuravaka, Ketaka, Kesara, Marshy Hintāla and Tāla; Palmyra, Pralamba, Vakula, Piṇḍika, Citron, Swaying Āmalaka, Date and Noble Jambū[Arghaharaṇaparva]
 
 The tree-list continues (46–50), organized by flowers, fruit and water-side growth.
 
@@ -124,7 +125,7 @@ The tree-list continues (46–50), organized by flowers, fruit and water-side gr
 
 **Significance:** Botanical identification is uncertain in several items (mṛtaka, kabandha, pralamba, tila/tinduka); glosses follow the printed forms. Printed आहत्य, प्रलम्बाः singular (50) are kept.
 
-## 2.57.51-55 — Mango, Jackfruit, Campaka, Tila, Tinduka, Likuca, Amṛta, Kṣīrikā and Karṇikā; Coconut, Iṅguda and Osprey-Echoing Groves; Banana, Jāti and Mallikā, Pāṭalī, White and Blue Lotuses; Thousands of Lapis-Filled Step-Wells and Cisterns; Blooming Aśoka, Kapittha and Bandhujīvaka; Priyāla, Aśoka and Ancient Groves Spreading Everywhere; Priyaṅgu, Jujube, Barley, Syandana and Fragrant Sandalwood; Śamī, Pīlu, Palāśa, Dhava, Pippala, Udumbara, Sacred Bilva and Coral-Blossoming Pāribhadraka [Arghaharanaparva]
+## 2.57.51-55 — Mango, Jackfruit, Campaka, Tila, Tinduka, Likuca, Amṛta, Kṣīrikā and Karṇikā; Coconut, Iṅguda and Osprey-Echoing Groves; Banana, Jāti and Mallikā, Pāṭalī, White and Blue Lotuses; Thousands of Lapis-Filled Step-Wells and Cisterns; Blooming Aśoka, Kapittha and Bandhujīvaka; Priyāla, Aśoka and Ancient Groves Spreading Everywhere; Priyaṅgu, Jujube, Barley, Syandana and Fragrant Sandalwood; Śamī, Pīlu, Palāśa, Dhava, Pippala, Udumbara, Sacred Bilva and Coral-Blossoming Pāribhadraka[Arghaharaṇaparva]
 
 More trees, step-wells, cisterns and flowers (51–55).
 
@@ -174,7 +175,7 @@ More trees, step-wells, cisterns and flowers (51–55).
 
 **Significance:** The list blends edible, ritual and decorative species; the Vulgate text prints several skull-garbled forms kept here: तैस्तर्त्वा (53), प्रियालाशोकवादिर्याः (54), पालारैः, पारिभद्रकैः (55).
 
-## 2.57.56-60 — Indravṛkṣa, Arjuna, Sacred Aśvattha and Cirabilva, Bhaumagañjana, Bhallāta and Aśva-Named Trees; Betel Vines, Cloves, Areca Palms and Many Bamboos; All Nandana Trees and All Caitraratha Trees Planted Everywhere by the Lord of the Yadus; Great Rivers with Yellow-Crimson Sands, Gems and Sapphires Flowing Through the Precinct; Peacock Cries and Intoxicating Cuckoos — All the Hills Supremely Adorned [Arghaharanaparva]
+## 2.57.56-60 — Indravṛkṣa, Arjuna, Sacred Aśvattha and Cirabilva, Bhaumagañjana, Bhallāta and Aśva-Named Trees; Betel Vines, Cloves, Areca Palms and Many Bamboos; All Nandana Trees and All Caitraratha Trees Planted Everywhere by the Lord of the Yadus; Great Rivers with Yellow-Crimson Sands, Gems and Sapphires Flowing Through the Precinct; Peacock Cries and Intoxicating Cuckoos — All the Hills Supremely Adorned[Arghaharaṇaparva]
 
 The last tree names (56–58), the rivers (59), and the sound and hills (60).
 
@@ -224,7 +225,7 @@ The last tree names (56–58), the rivers (59), and the sound and hills (60).
 
 **Significance:** Printed forms kept: अश्वत्यैश्चिरबिल्वकैः, सञ्चैस्ताम्बूलवल्लीभिर्लवङ्गैः (56–57), समाहिताः singular (59).
 
-## 2.57.61-63 — Herds of Elephants, Kine and Buffaloes; Shelters for Wild Boars, Deer and Flocks of Birds; a Rocky Viśvakarman Rampart a Full Hundred Cubits High and Nectar-Bright Enclosing the Dwelling; All Great Hills, Rivers, Lakes and Forests Encircled by It [Arghaharanaparva]
+## 2.57.61-63 — Herds of Elephants, Kine and Buffaloes; Shelters for Wild Boars, Deer and Flocks of Birds; a Rocky Viśvakarman Rampart a Full Hundred Cubits High and Nectar-Bright Enclosing the Dwelling; All Great Hills, Rivers, Lakes and Forests Encircled by It[Arghaharaṇaparva]
 
 The parks' animals (61), the rampart (62), and the enclosure of the whole landscape (63).
 

@@ -8,9 +8,11 @@ verse_end: 60
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 46, verses 41-60; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0786-0800.txt, even_0802-0816.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_46_41-60.md
+  title: arghaharanaparva_2_46_41-60.md
 ---
 # Arghaharanaparva 2.46.41–60 (Nārāyaṇa, Unmanifest, All-Pervading, Imperishable, Is the Supreme Refuge for Brahmā and the Gods Alike — Higher than the Unmanifest, Great-Grandsire of the Grandsire; 'Go to Him at Once'; the Immortals Set Out with Brahmā for the Ocean of Milk and Come to Śvetadvīpa; 'Deliver Us from Hiraṇyakaśipu'; Viṣṇu Grants Fearlessness and Promises to Slay the Dānava Lord Himself; Brahmā Urges the Hour Has Come; the Blessed Lord Assumes a Body Half Man, Half Lion — Palm Clapped on Palm, Dreadful as Death)
 
@@ -136,13 +138,13 @@ Viṣṇu speaks: cast away fear, I grant fearlessness, return to your heaven (5
 
 **Word-by-word:** भयं (acc. sg. n. of भय, bhī = to fear; fear) · त्यजध्वम् (imperative 2 pl. of √त्यज्, tyaj = to abandon; cast away) · अमरा (nom. pl. m. of अमर, a + mṛ = to die; immortals, addressed in the vocative) · अभयं (acc. sg. n. of अभय; fearlessness) · वो (dat. pl. of युष्मद्; to you) · ददाम्यहम् (pres. 1 sg. of √दा, dā = to give + nom. sg. of अहम्; I grant; printed fused) · तदेव (acc. sg. n. of तद् + एव; that very; printed fused) · त्रिदिवं (acc. sg. n. of त्रिदिव, tri + div; heaven) · देवाः (nom. pl. m. of देव; O gods, addressed in the vocative) · प्रतिपद्यत (imperative 2 pl. ātm. of प्रति-√पद्, pad = to go; return) · माचिरम् (indecl. — without delay)
 
-> ऋषयो वा न मां शापैः क्रुद्धा लोकपितामह। शपेयुस्तपसा युक्ता वर एष वृतो मया ॥ ५२ ॥
+> एषोऽहं सगणं दैत्यं वरदानेन दर्पितम्। अवध्यममरेन्द्राणां दानवेन्द्रं निहन्म्यहम् ॥ ५२ ॥
 
 **Translation:** “Lo, I myself shall slay that lord of Dānavas together with his host—intoxicated with pride by his boon and unslayable by the chiefs of the immortals!”
 
-**What happens:** (The stored Sanskrit cell for this verse repeats verse 12; the English cell gives:) 'See, I myself shall kill that lord of Dānavas with his host — puffed up by his boon, unslayable by the chiefs of the immortals!'
+**What happens:** Viṣṇu answers: I myself shall slay that Dānava lord with his host — puffed up by his boon, unslayable by the chiefs of the immortals.
 
-**Word-by-word:** ऋषयो (nom. pl. m. of ऋषि; sages; printed fused with the following word — the stored cell repeats verse 12) · वा (indecl. — or) · न (indecl. — not) · मां (acc. sg. of अस्मद्; me) · शापैः (instr. pl. m. of शाप, śap = to curse; with curses) · क्रुद्धा (nom. pl. m. pp. of √क्रुध्, krudh = to be angry; angered; printed fused with the following word) · लोकपितामह (voc. sg. m. of लोकपितामह; O Grandsire of the world) · शपेयुः (optative 3 pl. of √शप्, śap = to curse; may curse) · तपसा (instr. sg. n. of तपस्; by austerity) · युक्ताः (nom. pl. m. pp. of √युज्, yuj = to join; armed) · वर (nom. sg. m. of वर; the boon) · एष (nom. sg. m. of एतद्; this; printed fused with the following word) · वृतो (nom. sg. m. pp. of √वृ, vṛ = to choose; chosen; printed fused with the following word) · मया (instr. sg. of अहम्; by me)
+**Word-by-word:** एषः (nom. sg. m. of एतद् — this one, behold) · अहम् (nom. sg. of अस्मद् — I) · सगणं (acc. sg. m. of सगण, स + गण — together with his host) · दैत्यं (acc. sg. m. of दैत्य — the Daitya) · वरदानेन (instr. sg. n. of वरदान — by the boon) · दर्पितम् (acc. sg. m. pp. of √दृप्, dṛp = to be proud — puffed up with pride) · अवध्यम् (acc. sg. m. of अवध्य, अ + √वध् — unslayable; printed fused with the following word) · अमरेन्द्राणां (gen. pl. m. of अमरेन्द्र, अमर + इन्द्र — of the chiefs of the immortals; printed fused with the preceding word) · दानवेन्द्रं (acc. sg. m. of दानवेन्द्र, दानव + इन्द्र — the lord of the Dānavas) · निहन्मि (pres. 1 sg. of नि-√हन्, han — I shall slay; printed fused with the following word) · अहम् (nom. sg. of अस्मद् — I; printed fused with the preceding word)
 
 > भगवन्देवदेवेश खिन्ना एते भृशं सुराः। तस्मात्त्वं जहि दैत्येन्द्रं क्षिप्रं कालोऽस्य माचिरम्। एष त्वं सगणं दैत्यं वरदानेन दर्पितम् ॥ ५३ ॥
 
@@ -282,3 +284,4 @@ Store cells verbatim from Parvas/database/shlokas.duckdb (parva=2, adhyaya=46, v
 ### Pipeline note
 
 Rendered 2026-12-17 (agent.render/v1, Lane 1 subagent) from shlokas.duckdb parva=2 adhyaya=46 verses 41–60 (store cells verbatim, blockquotes injected programmatically from the store; builder /mnt/data/tmp/opencode/lane1/build46.py + wb46.py) + md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 46, pages 795–803) + OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0786-0800.txt, even_0802-0816.txt. `render_extract --parva 2 --adhyaya 46 --lo 21 --hi 67` (saved /mnt/data/tmp/opencode/lane1/2_46_extract.txt) reported missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[], gaps: none (preflight at baseline, fragment=5). Blockquote-vs-store drift checked with `render_resync --parva 2` (expect drifted: 0). Resonances: filled 2026-12-17 — sana leg via `sana_query.py --parva 2 --topk 14` (three queries per file, saved under /mnt/data/tmp/opencode/lane1/q46/), katha leg via `katha_query.py --parva 2 --topk 14`; self-hits excluded; quoted text is verbatim from the returned cells. TIMING (adhyāya 46 as a whole, three files): extract 17 s; apparatus gathering 63 s; composition (word-by-word, prose) 551 s; build + grammar repair 99 s; resonance queries 44 s + bullet writing ~6 min; gate + close-out ~2 min; TOTAL ≈ 20 min for 47 verses.
+- S1 quote-drift repair (2026-12-19): 2.46.52 blockquote, What happens, and Word-by-word refreshed from the current store cell (एषोऽहं …); stale pre-store-repair verse-12 text removed; `render_resync --parva 2` drift=0.

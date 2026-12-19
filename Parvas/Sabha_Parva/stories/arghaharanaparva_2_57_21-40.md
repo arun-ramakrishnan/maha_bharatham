@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 57, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0962-0976.txt and even_0978-0992.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 57, pages 967–991)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_57_21-40.md
+  title: arghaharanaparva_2_57_21-40.md
 ---
 # Arghaharaṇaparva 2.57.21–40 (The Queens' Palaces — Satyabhāmā's White Śītavān with Jewel Staircases and Fourteen Standards; Jāmbavatī's Palace Illumining the Three Worlds; the White Kailāsa-Like Palace; Meru Blazing with Jāmbūnada Gold; Sukeśī of Gandhāra; Suprabhā's Padmakūṭa; Sūryaprabha for Lakṣaṇā; the Beryl Palace Called Hari of Sumitra and Vijaya; Ketumān and Viraja; Keśava's Yojana-Square Gem-Built Audience Hall; Golden Standards and Nets of Bells; Haṃsakūṭa, Lake Indradyumna and Kinnara Song; Meru's Uprooted Sun-Touching Gold Summit; the Pārijāta Taken from Indra's House)
 > **Chain:** [« 2.57.1–20](arghaharanaparva_2_57_1-20.md) · **2.57.21–40** · [2.57.41–63 »](arghaharanaparva_2_57_41-63.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Satyabhāmā dwells in the white palace Śītavān with wonderful jewel staircases, adorned with sun-bright banners and fourteen great standards (21–22). Jāmbavatī's is the chief palace, seeming to illumine the three worlds (23); between them stands a white palace rivaling Kailāsa's peak, made by Viśvakarman (24), and a Meru palace blazing with Jāmbūnada gold like fire, vast as the ocean (25). Keśava established the Gandhāra king's noble daughter Sukeśī there (26); Suprabhā's lofty lotus-hued Padmakūṭa (27), and Sūryaprabha given to Lakṣaṇā by the Śārṅga-bow wielder (28), and the beryl-hued palace with white lattices known to all creatures as Hari, abode of Sumitra and Vijaya honored by divine sages (29–30). The preeminent palace adorning all Vāsudeva's queens' residences was made by all craftsmen (31), as were Ketumān and the spotless Viraja (32); Keśava's audience hall, a yojana square and wrought of every gem, was built by Tvaṣṭṛ (33–34). All had golden-shafted banners, and in Vāsudeva's dwelling banners marked the approaches and bell-nets hung across every house (34–35). Brought by the lion of the Yadus, rivaling Indra's Vaijayanta, stood the great peak Haṃsakūṭa and vast Lake Indradyumna, sixty palm-trees high, half a yojana wide and echoing with Kinnara music (36–37). As all creatures watched, Meru's foremost, sun-touching, Jāmbūnada-gold summit was uprooted with effort and brought to his abode (38–39), and the celestial Pārijāta tree bright with all herbs was taken from Indra's house (40).
 
-## 2.57.21-25 — Satyabhāmā's White Palace Śītavān with Wondrous Jewel Staircases and Fourteen Standards Bright as the Sun; Jāmbavatī's Foremost Palace Illuminating the Three Worlds; the White Kailāsa-Like Palace Between Them; Meru, Blazing with Jāmbūnada Gold Like Fire, Vast as the Ocean [Arghaharanaparva]
+## 2.57.21-25 — Satyabhāmā's White Palace Śītavān with Wondrous Jewel Staircases and Fourteen Standards Bright as the Sun; Jāmbavatī's Foremost Palace Illuminating the Three Worlds; the White Kailāsa-Like Palace Between Them; Meru, Blazing with Jāmbūnada Gold Like Fire, Vast as the Ocean[Arghaharaṇaparva]
 
 The queens' palaces: Satyabhāmā's Śītavān (21–22), Jāmbavatī's (23), the white Kailāsa-like palace between (24), and Meru (25).
 
@@ -74,7 +75,7 @@ The queens' palaces: Satyabhāmā's Śītavān (21–22), Jāmbavatī's (23), th
 
 **Significance:** The names Śītavān and Meru typify the Kumbhakonam city-catalogue's ornate nomenclature; 23's instrumental जाम्बवत्या is glossed as printed for genitive जाम्बवत्याः.
 
-## 2.57.26-30 — Sukeśī, Noble Daughter of the King of Gandhāra, Established by Keśava; Suprabhā's Lofty Lotus-Hued Padmakūṭa; Sūryaprabha Bestowed on Lakṣaṇā by the Wielder of the Śārṅga Bow; the Beryl-Hued Palace with White Lattices Known to All Creatures as Hari — the Abode of Sumitra and Vijaya Honored by Divine Sages [Arghaharanaparva]
+## 2.57.26-30 — Sukeśī, Noble Daughter of the King of Gandhāra, Established by Keśava; Suprabhā's Lofty Lotus-Hued Padmakūṭa; Sūryaprabha Bestowed on Lakṣaṇā by the Wielder of the Śārṅga Bow; the Beryl-Hued Palace with White Lattices Known to All Creatures as Hari — the Abode of Sumitra and Vijaya Honored by Divine Sages[Arghaharaṇaparva]
 
 Four more named houses and their queens (26–30).
 
@@ -124,7 +125,7 @@ Four more named houses and their queens (26–30).
 
 **Significance:** Names and parents (Sukeśī of Gandhāra, Suprabhā, Lakṣaṇā, Sumitra, Vijaya) are unique to this Vulgate catalogue. Printed पद्रकूट, ख्यातः, पद्मवर्णों, शार्द्रधन्वना, and the feminine निवेशिता at 29 are kept and glossed.
 
-## 2.57.31-35 — The Preeminent Palace Adorning All Vāsudeva's Queens, Fashioned by All Master Craftsmen; Ketumān and the Spotless Viraja; Keśava's Audience Hall a Yojana Square and Wrought of Every Gem, Built by Tvaṣṭṛ; Golden-Shafted Standards and Banners for All the Mansions; Banners Marking the Approaches and Nets of Chiming Bells in Vāsudeva's Dwelling [Arghaharanaparva]
+## 2.57.31-35 — The Preeminent Palace Adorning All Vāsudeva's Queens, Fashioned by All Master Craftsmen; Ketumān and the Spotless Viraja; Keśava's Audience Hall a Yojana Square and Wrought of Every Gem, Built by Tvaṣṭṛ; Golden-Shafted Standards and Banners for All the Mansions; Banners Marking the Approaches and Nets of Chiming Bells in Vāsudeva's Dwelling[Arghaharaṇaparva]
 
 The queens' quarter completed (31–32), the assembly hall (33–34), and banners and bell-nets (34–35).
 
@@ -174,7 +175,7 @@ The queens' quarter completed (31–32), the assembly hall (33–34), and banner
 
 **Significance:** Verses 31–33 frame the hall as the centre of Dvārakā's royal life; this prepares for the assembly of 2.58. Verse 31/32's instrumental महिष्याः is glossed as printed for genitive महिष्याः.
 
-## 2.57.36-40 — Rival to Indra's Vaijayanta: the Great Peak Haṃsakūṭa and Vast Lake Indradyumna Brought by the Lion of the Yadus, Sixty Palm-Trees High and Half a Yojana Wide, Echoing with Kinnara Music; Meru's Sun-Touching Summit, Divine and of Jāmbūnada Gold, Uprooted with Effort and Brought to His Abode; the Celestial Pārijāta Tree Carried from Indra's House [Arghaharanaparva]
+## 2.57.36-40 — Rival to Indra's Vaijayanta: the Great Peak Haṃsakūṭa and Vast Lake Indradyumna Brought by the Lion of the Yadus, Sixty Palm-Trees High and Half a Yojana Wide, Echoing with Kinnara Music; Meru's Sun-Touching Summit, Divine and of Jāmbūnada Gold, Uprooted with Effort and Brought to His Abode; the Celestial Pārijāta Tree Carried from Indra's House[Arghaharaṇaparva]
 
 Haṃsakūṭa and Indradyumna (36–37), the uprooted Meru summit (38–40), and the Pārijāta brought from Indra (40–41).
 

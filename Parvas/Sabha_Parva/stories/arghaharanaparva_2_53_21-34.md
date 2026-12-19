@@ -8,10 +8,11 @@ verse_end: 34
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 53, verses 21-34; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0898-0912.txt, even_0914-0928.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 53, pages 909–913)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_53_21-34.md
+  title: arghaharanaparva_2_53_21-34.md
 ---
 # Arghaharaṇaparva 2.53.21–34 (The Mountain-Sacrifice at the Cowherd Camp; Śauri Eats the Offering; Govardhana Held Seven Days by the Child Vāsudeva; Indra Bows, Cries 'Govinda!' and Consecrates Him; Ariṣṭa, Keśin, Cāṇūra, Sudāman, Muṣṭika Slain; Kaṃsa Felled; Ugrasena Consecrated; The Bow to Father and Mother)
 > **Chain:** [« 2.53.1–20](arghaharanaparva_2_53_1-20.md) · **2.53.21–34** · [2.54.1–20 »](arghaharanaparva_2_54_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Even in childhood the brothers sported with the cowherds (21); Kṛṣṇa came to the cowherd camp where the mountain-sacrifice had been set in motion by the boys (22); Śauri, maker of all beings, ate the milk-rice offering, and all the cowherds worshipped him (23). Worshipped by the gods, he took a divine body, and Govardhana was lifted and held for seven days by the child Vāsudeva for the sake of the cows, in play (24–25). A marvel to the whole world: the God of gods went to earth, bowed to Kṛṣṇa, cried 'Govinda!' and consecrated him, embraced him and returned to heaven (26–27). Then Ariṣṭa the bull was slain (28); Keśin the horse, strong as ten thousand elephants, was slain by the lotus-hand, a thunderbolt, and Cāṇūra struck down (29–30); Sudāman at the head of the army (31); Muṣṭika by Baladeva effortlessly, and Kaṃsa with his ministers by Kṛṣṇa (32). Kaṃsa slain before all eyes, Ugrasena was consecrated and the victor bowed at his parents' feet (33): such, and other, deeds of Janārdana (34).
 
-## 2.53.21-25 — The Brothers Sport with the Cowherds; Kṛṣṇa Comes to the Cowherd Camp Where the Mountain-Sacrifice Is Underway; Śauri Eats the Milk-Rice; Worshipped by the Gods, He Takes a Divine Body; Govardhana Held Seven Days by the Child Vāsudeva, in Play [Arghaharanaparva]
+## 2.53.21-25 — The Brothers Sport with the Cowherds; Kṛṣṇa Comes to the Cowherd Camp Where the Mountain-Sacrifice Is Underway; Śauri Eats the Milk-Rice; Worshipped by the Gods, He Takes a Divine Body; Govardhana Held Seven Days by the Child Vāsudeva, in Play[Arghaharaṇaparva]
 
 Summary (21), the camp and the sacrifice (22–23), and the mountain (24–25).
 
@@ -74,7 +75,7 @@ Summary (21), the camp and the sacrifice (22–23), and the mountain (24–25).
 
 **Significance:** The child holds Govardhana क्रीडमानस्तदा, 'playing' (25). Bhīṣma uses the same participle here as for the games of verses 13 and 21: the feat is not a different kind of act from the play.
 
-## 2.53.26-30 — A Marvel to the Whole World; The God of Gods Bows, Cries 'Govinda!' and Consecrates Him; Embracing Govinda, He Returns to Heaven; Ariṣṭa the Bull Slain; Keśin the Horse Slain by the Lotus-Hand, a Thunderbolt; Cāṇūra Struck Down [Arghaharanaparva]
+## 2.53.26-30 — A Marvel to the Whole World; The God of Gods Bows, Cries 'Govinda!' and Consecrates Him; Embracing Govinda, He Returns to Heaven; Ariṣṭa the Bull Slain; Keśin the Horse Slain by the Lotus-Hand, a Thunderbolt; Cāṇūra Struck Down[Arghaharaṇaparva]
 
 Indra's homage (26–27), and the first three slayings (28–30).
 
@@ -124,7 +125,7 @@ Indra's homage (26–27), and the first three slayings (28–30).
 
 **Significance:** The demons are slain for the cattle's sake (28) with a hand compared to Indra's own weapon, the thunderbolt (30). The god who wields the bolt consecrates the child whose hand is one.
 
-## 2.53.31-34 — Sudāman Slain in the Form of a Mere Boy; Muṣṭika by Baladeva Effortlessly; Kaṃsa with His Ministers Felled by Kṛṣṇa; Ugrasena Consecrated; The Bow at the Feet of Father and Mother; Such, and Other, Deeds [Arghaharanaparva]
+## 2.53.31-34 — Sudāman Slain in the Form of a Mere Boy; Muṣṭika by Baladeva Effortlessly; Kaṃsa with His Ministers Felled by Kṛṣṇa; Ugrasena Consecrated; The Bow at the Feet of Father and Mother; Such, and Other, Deeds[Arghaharaṇaparva]
 
 The last slayings (31–32), the enthronement and the bow (33), and the close (34).
 

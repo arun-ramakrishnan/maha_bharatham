@@ -8,10 +8,11 @@ verse_end: 34
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 41, verses 21-34; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 41, pages 738-744)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_41_21-34.md
+  title: arghaharanaparva_2_41_21-34.md
 ---
 # Arghaharanaparva 2.41.21–34 (Him — Endowed with All Worlds, Preceptor, Father, Supreme Guru, Worthy of the Arghya — We Now Adore: Give Your Assent; Priest, Teacher, In-Law, Scholar, King, Friend — All Is Hṛṣīkeśa; Kṛṣṇa Alone Is the Origin and Dissolution of the Worlds; He Is Unmanifest Nature and Eternal Creator, Beyond All Beings; Intellect, Mind, Mahat, Wind, Fire, Water, Space, Earth, the Four Kinds of Beings, Sun, Moon, Stars, Directions — All Established in Kṛṣṇa; He Is Rudra, the Self of All, Brahmā, the Imperishable in Mortal Guise; the Head of Vedas, Metres, Men, Rivers, Luminaries, Mountains, Birds and All Worlds; Śiśupāla Is a Child in Understanding — If the Worship Was Wrong, Let Him Do What Is Fitting)
 

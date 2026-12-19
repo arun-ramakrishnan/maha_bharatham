@@ -8,10 +8,11 @@ verse_end: 38
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 60, verses 21-38; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_1026-1040.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 60, pages 1022–1028)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_60_21-38.md
+  title: arghaharanaparva_2_60_21-38.md
 ---
 # Arghaharaṇaparva 2.60.21–38 (At the Northern Gate Maheśvara Stands with Trident and Pināka Bow; Vāsudeva and Maheśvara Join Battle and Loose Celestial Missiles; Kṛṣṇa Conquers the Trident-Bearer and Enters the City; He Meets Bāṇa, Who Rains Weapons and Hurls a Thousand with All His Arms; Kṛṣṇa Cuts Them Apart, Raises His Divine Discus and Severs Bāṇa's Thousand Arms; Bāṇa Falls like a Tree Stripped of Branches; Aniruddha Freed and the Jewels, Cattle and Whole Treasure of Bāṇa's Palace Loaded on Garuḍa; Kṛṣṇa, with Baladeva, Pradyumna, Aniruddha, Uṣā and Her Attendants, Mounts Garuḍa like the Rising Sun)
 > **Chain:** [« 2.60.1–20](arghaharanaparva_2_60_1-20.md) · **2.60.21–38** · [2.61.1–20 »](arghaharanaparva_2_61_1-20.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 He reached the northern gate protected by Śaṅkara; there stood Maheśvara, trident in hand, Pināka bow grasped with arrows for Bāṇa's welfare, knowing Kṛṣṇa had come like Death with gaping jaws (21–22). Then Vāsudeva and Maheśvara joined battle, dreadful and hair-raising (23); seeking each other's victory they struck hard and loosed celestial missiles (24). Kṛṣṇa fought the trident-bearer for a moment, conquered him and the other gatekeepers, and entered the foremost city (25). Meeting Bāṇa within, Janārdana engaged him in battle (26); Bāṇa rained sharpened weapons (27) and hurled a thousand with all his arms (28). Kṛṣṇa sliced them all and fought briefly (29), then raised his divine discus and severed Bāṇa's thousand arms (30); he fell like a branchless tree (31). Having felled Bāṇa, Kṛṣṇa freed Pradyumna's son from the palace (32) with his bride, and carried off all Bāṇa's countless jewels (33), cattle and whole wealth by force (34), loading all on Garuḍa (35). With Baladeva, Pradyumna, Aniruddha, Uṣā and her attendants mounted on Garuḍa (36–37), the yellow-robed Kṛṣṇa, conch, discus, mace and sword in hand, mounted like the rising sun (38).
 
-## 2.60.21-25 — He Reaches the Northern Gate Protected by Śaṅkara; Maheśvara Stands There with Trident and Pināka Bow, Knowing Kṛṣṇa Has Come like Death with Gaping Jaws; Vāsudeva and Maheśvara Join Battle; Dreadful, Inconceivable, Hair-Raising; They Strike and Loose Celestial Missiles; Kṛṣṇa Conquers the Trident-Bearer and the Other Gatekeepers and Enters the City [Arghaharanaparva]
+## 2.60.21-25 — He Reaches the Northern Gate Protected by Śaṅkara; Maheśvara Stands There with Trident and Pināka Bow, Knowing Kṛṣṇa Has Come like Death with Gaping Jaws; Vāsudeva and Maheśvara Join Battle; Dreadful, Inconceivable, Hair-Raising; They Strike and Loose Celestial Missiles; Kṛṣṇa Conquers the Trident-Bearer and the Other Gatekeepers and Enters the City[Arghaharaṇaparva]
 
 The gate battle (21–24) and Kṛṣṇa's entry past the guardians (25).
 
@@ -74,7 +75,7 @@ The gate battle (21–24) and Kṛṣṇa's entry past the guardians (25).
 
 **Significance:** Verse 25 is unusually crowded — two trident-bearer clauses and an extra जित्वा — and it also foreshadows the next duel: the trident-bearer conquered here is Śiva, yet the foe who awaits inside is Bāṇa.
 
-## 2.60.26-30 — Entering, Janārdana Encounters Bāṇa and Engages Him in Battle; Bāṇa Rains All Manner of Sharpened Weapons, Then Raises a Thousand with All His Arms and Hurls Them at Kṛṣṇa; Kṛṣṇa Slices Them All Apart and Fights Briefly; Raising His Divine Discus, Foremost of Weapons, He Severs the Thousand Arms of Bāṇa of Immeasurable Prowess [Arghaharanaparva]
+## 2.60.26-30 — Entering, Janārdana Encounters Bāṇa and Engages Him in Battle; Bāṇa Rains All Manner of Sharpened Weapons, Then Raises a Thousand with All His Arms and Hurls Them at Kṛṣṇa; Kṛṣṇa Slices Them All Apart and Fights Briefly; Raising His Divine Discus, Foremost of Weapons, He Severs the Thousand Arms of Bāṇa of Immeasurable Prowess[Arghaharaṇaparva]
 
 The duel inside the city (26–29) and the severing of the thousand arms (30).
 
@@ -124,7 +125,7 @@ The duel inside the city (26–29) and the severing of the thousand arms (30).
 
 **Significance:** Verse 30's 'thousand arms' (सहस्रबाहून्) is the exact phrase from 2.60.3, the introduction of Bāṇa as बाहुसहस्रवान्. The trait named at his first appearance is the one taken from him.
 
-## 2.60.31-34 — Bāṇa Falls Swiftly with Severed Arms like a Tree Stripped of Its Branches; Kṛṣṇa Frees Pradyumna's Son from the Royal Palace; Govinda Frees Him with His Bride and Carries Off All Bāṇa's Countless Jewels; Hṛṣīkeśa Seizes by Force the Herds of Cattle and the Whole Wealth of Bāṇa's Palace [Arghaharanaparva]
+## 2.60.31-34 — Bāṇa Falls Swiftly with Severed Arms like a Tree Stripped of Its Branches; Kṛṣṇa Frees Pradyumna's Son from the Royal Palace; Govinda Frees Him with His Bride and Carries Off All Bāṇa's Countless Jewels; Hṛṣīkeśa Seizes by Force the Herds of Cattle and the Whole Wealth of Bāṇa's Palace[Arghaharaṇaparva]
 
 Bāṇa's fall (31), the liberation of Aniruddha (32), the taking of jewels (33), and the seizing of cattle and treasure (34).
 
@@ -166,7 +167,7 @@ Bāṇa's fall (31), the liberation of Aniruddha (32), the taking of jewels (33)
 
 **Significance:** Verse 34's 'by force' (बलात्) echoes 2.60.10's 'by force' (बलात्) — the force Bāṇa used to put Aniruddha in prison is returned on his own wealth.
 
-## 2.60.35-38 — Madhusūdana Loads the Whole Treasure on Garuḍa; Baladeva, Pradyumna and Aniruddha, with the Fair Uṣā and Her Attendants, Are Mounted on Garuḍa; Kṛṣṇa, Clad in Yellow Silk, Bearing Conch, Discus, Mace and Sword, Mounts Garuḍa like the Rising Sun [Arghaharanaparva]
+## 2.60.35-38 — Madhusūdana Loads the Whole Treasure on Garuḍa; Baladeva, Pradyumna and Aniruddha, with the Fair Uṣā and Her Attendants, Are Mounted on Garuḍa; Kṛṣṇa, Clad in Yellow Silk, Bearing Conch, Discus, Mace and Sword, Mounts Garuḍa like the Rising Sun[Arghaharaṇaparva]
 
 The loading (35), the embarkation of the family and Uṣā (36–37), and the sunrise ascent (38).
 

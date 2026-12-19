@@ -8,9 +8,11 @@ verse_end: 21
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 38, verses 1-21; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0674-0688.txt, even_0690-0704.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_38_1-21.md
+  title: digvijayaparva_2_38_1-21.md
 ---
 # Digvijayaparva 2.38.1–21 (Yudhiṣṭhira Meets Bhīṣma and Droṇa, Bows, and Gives: 'All This Wealth Is Yours — Direct Me as You Wish'; the Consecrated Pāṇḍava Posts the Elders to Offices — Yuyutsu over the Feasting, Duḥśāsana over Foods, Aśvatthāman over the Brāhmaṇas, Sañjaya over Visiting Kings, Bhīṣma and Droṇa over Done and Undone, Kṛpa over Gold and Fees; Bāhlīka, Dhṛtarāṣṭra, Somadatta and Jayadratha Brought by Nakula; Vidura Pays, Duryodhana Receives; Kuntī and Gāndhārī over the Women, Arjuna by Kṛṣṇa, Kṛṣṇa at the Brāhmaṇas' Feet; Kings Vie in Gems; the Hall Shines; the Six-Fired Rājasūya Vies with Varuṇa's Splendour; Gods, Brāhmaṇas and All Four Orders Content)
 

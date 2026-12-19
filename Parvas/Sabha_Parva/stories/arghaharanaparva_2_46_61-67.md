@@ -8,9 +8,11 @@ verse_end: 67
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 46, verses 61-67; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0786-0800.txt, even_0802-0816.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_46_61-67.md
+  title: arghaharanaparva_2_46_61-67.md
 ---
 # Arghaharanaparva 2.46.61–67 (Blazing like a Lightning-Cloud, Swift as a Storm-Wind, against the Daitya of Proud Tiger-Like Prowess Fenced by His Throngs; at Twilight, on the Palace Threshold, the Daitya Lord Laid across His Thigh and Rent with His Claws; So Hari, Foremost of Gods, Slays the Foremost of Daityas — Vast in Power, Swollen with Pride by His Boon; Having Wrought the Welfare of Immortals and All Creatures, Hari Rejoices on Finding Dharma Re-Established on Earth; 'So Much for Narasiṃha — Now Hear Vāmana')
 

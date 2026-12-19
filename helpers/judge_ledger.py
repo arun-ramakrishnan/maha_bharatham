@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""Build and freshness-check sha256-bound bulk-judge ledgers.
+
+Usage:
+  judge_ledger.py --build --stories-dir Parvas/Sabha_Parva/stories \
+      --verdict-dir /mnt/data/tmp/opencode/bulk_judge_sabha \
+      --date 2026-12-18 \
+      --out doc/improvements/bulkjudge_sabha_20261218.json
+  judge_ledger.py --check
+  judge_ledger.py --check --ledger doc/improvements/bulkjudge_sabha_20261218.json
+
+A verdict is bound to the sha256 of the story render at ledger generation.
+--check verifies every ledger's latest entry for a file against the file on
+disk; an older ledger entry is superseded when a newer ledger records a fresh
+sha256 for the same path. Changes without a newer entry fail the check.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_LEDGER_GLOB = "bulkjudge_*.json"
+JUDGE_NOTE_RE = re.compile(
+    r"^Bulk-judge(?:\s+re-judge)?\s+fix\s+\((\d{4}-\d{2}-\d{2})\):\s*(.+?)\s*$",
+    re.M,
+)
+VERDICT_RE = re.compile(r"^VERDICT:\s*(\w+)\s*$", re.M)
+
+
+def _utc_from_ts(ts: float) -> str:
+    return (
+        dt.datetime.fromtimestamp(ts, tz=dt.timezone.utc)
+        .isoformat(timespec="seconds")
+        .replace("+00:00", "Z")
+    )
+
+
+def _sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _read_verdict(path: Path) -> tuple[str, list[str], float]:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    m = VERDICT_RE.search(text)
+    if not m:
+        raise ValueError(f"{path}: missing VERDICT line")
+    verdict = m.group(1).strip()
+    findings: list[str] = []
+    for line in text.splitlines():
+        if line.startswith("FINDINGS:"):
+            rest = line[len("FINDINGS:") :].strip()
+            if rest and rest.lower() != "none":
+                findings.append(rest)
+    return verdict, findings, path.stat().st_mtime
+
+
+def _pipeline_fix_notes(text: str) -> list[tuple[str, str]]:
+    notes: list[tuple[str, int, str, str]] = []
+    for idx, m in enumerate(JUDGE_NOTE_RE.finditer(text)):
+        notes.append((m.group(1), idx, m.group(2).strip(), m.group(0).strip()))
+    notes.sort(key=lambda item: (item[0], item[1]))
+    return [(date, desc) for date, _idx, desc, _raw in notes]
+
+
+def build_ledger(
+    stories_dir: Path,
+    verdict_dir: Path,
+    date: str,
+    out_path: Path,
+) -> dict:
+    stories = sorted(
+        p for p in stories_dir.glob("*.md") if p.name != "COVERAGE.md"
+    )
+    if not stories:
+        raise SystemExit(f"no story files under {stories_dir}")
+
+    entries: list[dict] = []
+    missing: list[str] = []
+    nonpass: list[str] = []
+    for story in stories:
+        verdict_path = verdict_dir / f"{story.stem}.verdict.txt"
+        if not verdict_path.exists():
+            missing.append(story.name)
+            continue
+        verdict, findings, mtime = _read_verdict(verdict_path)
+        if verdict != "PASS":
+            nonpass.append(f"{story.name}: {verdict} ({'; '.join(findings) or 'no findings'})")
+        text = story.read_text(encoding="utf-8", errors="replace")
+        notes = _pipeline_fix_notes(text)
+        entry: dict = {
+            "file": str(story.relative_to(ROOT)),
+            "verdict": verdict,
+            "rounds": 1 + len(notes),
+            "sha256_at_verdict": _sha256(story),
+            "verdict_recorded_at": _utc_from_ts(mtime),
+        }
+        if findings:
+            entry["findings"] = findings
+        if notes:
+            entry["fail_history"] = [
+                f"R{i + 1} ({d}): {desc}"
+                for i, (d, desc) in enumerate(notes)
+            ]
+        entries.append(entry)
+
+    if missing:
+        raise SystemExit("missing verdict files: " + ", ".join(missing))
+    if nonpass:
+        raise SystemExit("non-PASS verdicts remain: " + "; ".join(nonpass))
+
+    fixed = [e for e in entries if e.get("fail_history")]
+    ledger = {
+        "date": date,
+        "generated_at": _utc_from_ts(dt.datetime.now(tz=dt.timezone.utc).timestamp()),
+        "what": (
+            f"bulk LLM judge pass over the {len(stories)} Sabha Parva story files "
+            "(Parvas/Sabha_Parva/stories/, 2.1–2.103)"
+        ),
+        "authorized": (
+            "user-directed Sabha story-render quality pass "
+            "(doc/procedures/story_render.md §8.2)"
+        ),
+        "tool": (
+            "helpers/bulk_judge.py --dry-run generated self-contained prompts "
+            "(rubric + store evidence + render); prompts judged by harness "
+            "reviewer sessions; verdict files in "
+            "/mnt/data/tmp/opencode/bulk_judge_sabha/"
+        ),
+        "tool_fix": (
+            "prompts regenerated for fixed files; failed files fixed, re-gated "
+            "PASS, and re-judged; ledger generated by "
+            "helpers/judge_ledger.py --build"
+        ),
+        "hash_basis": (
+            "sha256_at_verdict values were recorded when this ledger was built "
+            "from the final PASS verdict files on 2026-12-19, after the S2 "
+            "YAML/frontmatter, heading-marker, and duplicate-heading cleanup; "
+            "that cleanup changed metadata/markup, not the judged prose. A "
+            "verdict holds only while sha256_at_verdict matches the file on disk."
+        ),
+        "summary": (
+            f"{len(entries)}/{len(entries)} PASS. {len(fixed)} files had "
+            f"fix/re-judge notes ({len(entries) - len(fixed)} PASS first pass). "
+            "Verdicts are bound to the sha256 values below."
+        ),
+        "files": entries,
+    }
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(ledger, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return ledger
+
+
+def _ledger_sort_key(path: Path, data: dict) -> tuple[str, str]:
+    stamp = data.get("generated_at") or data.get("date") or ""
+    return (str(stamp), path.name)
+
+
+def check_ledgers(ledgers: list[Path], warn_only: bool = False) -> int:
+    if not ledgers:
+        print("judge ledger check: no ledger files found", file=sys.stderr)
+        return 1
+    latest: dict[str, tuple[tuple[str, str], Path, dict]] = {}
+    loaded = 0
+    for path in ledgers:
+        if not path.exists():
+            print(f"✗ ledger missing: {path}", file=sys.stderr)
+            return 1
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"✗ unreadable ledger {path}: {exc}", file=sys.stderr)
+            return 1
+        loaded += 1
+        key = _ledger_sort_key(path, data)
+        for entry in data.get("files", []):
+            file_rel = entry.get("file")
+            if not file_rel or not entry.get("sha256_at_verdict"):
+                print(f"✗ malformed entry in {path}: {entry!r}", file=sys.stderr)
+                return 1
+            current = latest.get(file_rel)
+            if current is None or key > current[0]:
+                latest[file_rel] = (key, path, entry)
+
+    failures: list[str] = []
+    superseded = 0
+    for file_rel, (_key, ledger_path, entry) in sorted(latest.items()):
+        full = ROOT / file_rel
+        if not full.exists():
+            failures.append(f"{file_rel}: story file missing (ledger {ledger_path.name})")
+            continue
+        if entry.get("verdict") != "PASS":
+            failures.append(
+                f"{file_rel}: latest verdict is {entry.get('verdict')!r}, expected PASS"
+            )
+        actual = _sha256(full)
+        expected = str(entry["sha256_at_verdict"])
+        if actual != expected:
+            failures.append(
+                f"{file_rel}: sha256 changed since verdict — "
+                f"disk {actual[:12]} != ledger {expected[:12]} "
+                f"({ledger_path.name}); re-judge and record a newer entry"
+            )
+    # Count ledger entries that are not the latest entry for their path.
+    total_entries = 0
+    for path in ledgers:
+        try:
+            total_entries += len(json.loads(path.read_text(encoding="utf-8")).get("files", []))
+        except (OSError, json.JSONDecodeError):
+            pass
+    superseded = max(0, total_entries - len(latest))
+
+    if failures:
+        prefix = "⚠" if warn_only else "✗"
+        print(f"{prefix} judge freshness: {len(failures)} issue(s) across {len(latest)} file(s)")
+        for failure in failures:
+            print(f"    {failure}")
+        return 0 if warn_only else 1
+    print(
+        f"✓ judge freshness: {len(latest)} current file hash(es) match "
+        f"({loaded} ledger(s), {superseded} superseded entries)"
+    )
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--build", action="store_true", help="build a ledger from verdict files")
+    ap.add_argument("--check", action="store_true", help="check current files against ledgers")
+    ap.add_argument("--stories-dir", type=Path, default=ROOT / "Parvas/Sabha_Parva/stories")
+    ap.add_argument("--verdict-dir", type=Path, required=False)
+    ap.add_argument("--date", default=dt.date.today().isoformat())
+    ap.add_argument("--out", type=Path)
+    ap.add_argument(
+        "--ledger",
+        action="append",
+        type=Path,
+        default=None,
+        help="ledger file for --check (repeatable; default all doc/improvements/bulkjudge_*.json)",
+    )
+    ap.add_argument("--warn-only", action="store_true")
+    args = ap.parse_args(argv)
+
+    if args.build:
+        if not args.verdict_dir or not args.out:
+            ap.error("--build requires --verdict-dir and --out")
+        ledger = build_ledger(
+            args.stories_dir.resolve(),
+            args.verdict_dir,
+            args.date,
+            args.out,
+        )
+        print(
+            f"✓ wrote {args.out}: {len(ledger['files'])} entries, "
+            f"{sum(1 for e in ledger['files'] if e.get('fail_history'))} with fail history"
+        )
+        return 0
+
+    if args.check or not args.build:
+        ledgers = args.ledger or sorted(
+            (ROOT / "doc/improvements").glob(DEFAULT_LEDGER_GLOB)
+        )
+        return check_ledgers([p if p.is_absolute() else ROOT / p for p in ledgers], args.warn_only)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

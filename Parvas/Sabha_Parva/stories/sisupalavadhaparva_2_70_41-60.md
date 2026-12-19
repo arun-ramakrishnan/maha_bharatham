@@ -8,10 +8,11 @@ verse_end: 60
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 70, verses 41-60; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1154-1168.txt and even_1170-1184.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 70, pages 1171–1177)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_70_41-60.md
+  title: sisupalavadhaparva_2_70_41-60.md
 ---
 # Śiśupālavadhaparva 2.70.41–60 (Kṛṣṇa Bleeds Beneath Arrows; Dāruka's Plea; Hiraṇyakaśipu and Rāvaṇa Reborn; The Conch and Discus; The Radiance Enters Kṛṣṇa; Cloudless Rain and Quaking Earth; The Assembly Divides)
 > **Chain:** [« 2.70.21–40](sisupalavadhaparva_2_70_21-40.md) · **2.70.41–60** · [2.70.61–66 »](sisupalavadhaparva_2_70_61-66.md) · thread: Sisupalavadhaparva

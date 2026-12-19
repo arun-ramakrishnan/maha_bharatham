@@ -6,8 +6,13 @@ adhyaya: 19
 verse_start: 21
 verse_end: 28
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:06:11Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:06:11Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_19_21-28.md
+  title: mantraparva_2_19_21-28.md
 ---
 
 # Mantraparva 2.19.21-28 — The Ninety-Ninefold Mace; A Match for the Three Worlds

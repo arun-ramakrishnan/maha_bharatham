@@ -6,8 +6,13 @@ adhyaya: 20
 verse_start: 21
 verse_end: 30
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:06:47Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:06:47Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_20_21-30.md
+  title: jarasandhavadhaparva_2_20_21-30.md
 ---
 
 # Jarāsandhavadhaparva 2.20.21-30 — Set Forth, Blazing: Eastward to Magadha

@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 56, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt and even_0962-0976.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 56, pages 947–965)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_56_21-40.md
+  title: arghaharanaparva_2_56_21-40.md
 ---
 # Arghaharaṇaparva 2.56.21–40 (Nārada's Prophecy Completed — Naraka, Niśumbha, Mura, Hayagrīva and Pañcajana Slain; the Women's Long Vigil and Vāyu's Promise; Gods and Gandharvas Behold Kṛṣṇa Among the Maidens Like a Herdsman Among Heifers; 'Be Our Husband'; Kṛṣṇa's Assent; the Women and Jewels Mounted on Garuḍa; Śauri Uproots the Jewel Mountain and Flies to the World of the Gods)
 > **Chain:** [« 2.56.1–20](arghaharanaparva_2_56_1-20.md) · **2.56.21–40** · [2.56.41–49 »](arghaharanaparva_2_56_41-49.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 The women continue Nārada's oracle: Kṛṣṇa will slay Naraka, Niśumbha, Mura, Bhauma's retinue, Hayagrīva and Pañcajana, take inexhaustible wealth, and become their deliverer (21–22). Nārada departed; meditating on Kṛṣṇa and keeping their vow, they practised fierce penance under Dānava guard (23–24), until Vāyu promised that all Nārada had foretold would come to pass ere long (25). Bhīṣma shows the gods and Gandharvas beholding the bull-eyed Lord among the choicest women like a herdsman among heifers (26); gazing at his moon-like face, delighted, they spoke to the mighty-armed Lord (27), recalling that Vāyu and Nārada had said Viṣṇu Nārāyaṇa, bearer of conch, discus, mace and sword, would slay Naraka Bhauma and become their husband (28–29), and asking him to be their lord (30). The maidens then say how sweet it is to see the beloved they had heard of, their lives fulfilled by the sight (31). Kṛṣṇa tells the wide-eyed women that all they have spoken will come to pass (32) and swiftly places them, with their heaps of jewels, on Garuḍa (33). The Jewel Mountain is described with its birds, elephants, beasts of prey, deer, serpents, monkeys, stone ledges, antelopes, boars, ruru deer, cliffs, waterfalls and peacocks (34–35). Śauri uproots it as all creatures watch and sets it on Garuḍa (36); bearing Upendra, Baladeva and Vāsava, Garuḍa roars through the quarters, shatters peaks and uproots trees (37–38), cleaves storm-clouds, climbs the solar path, outshines planets, stars, the Seven Sages and the Aśvins, and reaches the world of the gods (39–40).
 
-## 2.56.21-25 — 'Slaying Naraka, Niśumbha, Mura, Bhauma's Retinue, Hayagrīva and Pañcajana, He Will Claim Inexhaustible Wealth and Become Your Deliverer'; Nārada Departs; 'When Shall We Behold Mādhava?'; Vāyu's Promise [Arghaharanaparva]
+## 2.56.21-25 — 'Slaying Naraka, Niśumbha, Mura, Bhauma's Retinue, Hayagrīva and Pañcajana, He Will Claim Inexhaustible Wealth and Become Your Deliverer'; Nārada Departs; 'When Shall We Behold Mādhava?'; Vāyu's Promise[Arghaharaṇaparva]
 
 The women finish Nārada's oracle (21–22), tell of his departure and their penance (23–24), and quote Vāyu's reassurance (25).
 
@@ -74,7 +75,7 @@ The women finish Nārada's oracle (21–22), tell of his departure and their pen
 
 **Significance:** The women list the very adversaries Kṛṣṇa has just slain in 2.55 (compare 2.55.29–31), so the oracle doubles as a retrospective of the previous adhyāya. Verse 23's printed garbles एवमुक्त्वागमन्द्धीरो and देवर्षिरनारदस्तथा are kept verbatim and glossed.
 
-## 2.56.26-30 — Gods and Gandharvas Behold the Bull-Eyed Lord Among the Choicest Women Like a Herdsman Among Heifers; 'Vāyu and Nārada Said Viṣṇu Nārāyaṇa, Bearer of Conch, Discus, Mace and Sword, Will Slay Naraka Bhauma and Become Your Husband'; 'It Befits You to Be Our Lord' [Arghaharanaparva]
+## 2.56.26-30 — Gods and Gandharvas Behold the Bull-Eyed Lord Among the Choicest Women Like a Herdsman Among Heifers; 'Vāyu and Nārada Said Viṣṇu Nārāyaṇa, Bearer of Conch, Discus, Mace and Sword, Will Slay Naraka Bhauma and Become Your Husband'; 'It Befits You to Be Our Lord'[Arghaharaṇaparva]
 
 The divine onlookers (26–27), then the maidens' second speech (28–30).
 
@@ -124,7 +125,7 @@ The divine onlookers (26–27), then the maidens' second speech (28–30).
 
 **Significance:** The verse identifies the god of the coming marriage with Viṣṇu Nārāyaṇa, bearer of the four weapons — the same Kṛṣṇa who has just killed Naraka. Printed forms kept: सम्प्रहृष्टा (27), सत्यन्रत (28), शङ्कचक्रगदासिभृत् (29).
 
-## 2.56.31-35 — 'How Sweet to Behold the Beloved We Heard Of; by the Sight of This Great-Souled Lord Our Lives Are Fulfilled'; 'As You Have Spoken, So It Shall Be'; Kṛṣṇa Places the Women and Their Jewel-Heaps on Garuḍa; the Jewel Mountain's Birds, Elephants, Deer, Serpents, Monkeys, Cliffs and Peacocks [Arghaharanaparva]
+## 2.56.31-35 — 'How Sweet to Behold the Beloved We Heard Of; by the Sight of This Great-Souled Lord Our Lives Are Fulfilled'; 'As You Have Spoken, So It Shall Be'; Kṛṣṇa Places the Women and Their Jewel-Heaps on Garuḍa; the Jewel Mountain's Birds, Elephants, Deer, Serpents, Monkeys, Cliffs and Peacocks[Arghaharaṇaparva]
 
 The women's fulfillment (31), Kṛṣṇa's promise (32), their mounting (33), and the mountain's wildlife (34–35).
 
@@ -174,7 +175,7 @@ The women's fulfillment (31), Kṛṣṇa's promise (32), their mounting (33), a
 
 **Significance:** The mountain inventory (34–35) prepares for its uprooting at 36: everything named here is what Garuḍa will carry. 2.56.32's ब्रूत is imperative 2 plural ('as you speak') in the gloss.
 
-## 2.56.36-40 — Śauri Uproots the Jewel Mountain and Sets It on Garuḍa; Bearing Upendra, Baladeva and Vāsava, Garuḍa Roars and Shatters Peaks; Cleaving Storm-Clouds He Reaches the World of the Gods, Outshining Planets, Stars, the Seven Sages and the Aśvins [Arghaharanaparva]
+## 2.56.36-40 — Śauri Uproots the Jewel Mountain and Sets It on Garuḍa; Bearing Upendra, Baladeva and Vāsava, Garuḍa Roars and Shatters Peaks; Cleaving Storm-Clouds He Reaches the World of the Gods, Outshining Planets, Stars, the Seven Sages and the Aśvins[Arghaharaṇaparva]
 
 The uprooting (36), the flight with the three lords (37–39), and the arrival in the divine world (40).
 
@@ -261,7 +262,7 @@ The next file (arghaharanaparva_2_56_41-49.md) brings the flight to its end: Jan
 
 ### Recension note
 
-BORI/CE mapping (OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt for pp. 946–960 and even_0962-0976.txt for pp. 962–964; English pages 947–965): every verse of Adhyāya 56 bears the dagger (†) and the block marker _[Kumbhakonam Vulgate only]_ in the md spread, and no BORI Critical Edition text or collation table is given — the whole adhyāya is preserved in the Kumbhakonam Southern Vulgate and omitted from the constituted CE, so there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission. Store repairs logged by the main session (logs Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json and _danda_repair_20261216.json; backups db-backups/shlokas_backup.pre-2.56-58fix.db and pre-2.56cfix.db; never edited here): 2.56.1 heading debris stripped from the cell; 2.56.5 restored from the chunk (the old cell held verse 1; the PDF p. 946 marker misprint ॥ ५ ॥ was corrected), the true verse's printed हिरण्यवर्ण kept word-for-word without supplying a visarga; 2.56.12 debris stripped and marker ॥ ५२ ॥ corrected to ॥ १२ ॥. Suspicious cells noted, not edited: 2.56.9 has a stray digit 1 fused before ते; 2.56.10 prints अष्टौी with an extra stroke; 2.56.48 fuses words across a lost space around the danda. Printed forms kept verbatim and glossed as printed: 2.56.3 दद्दशुः (v.15), 2.56.10 अष्टौी, 2.56.13 क्षिप्रमारोप्य, 2.56.17 परिव्र्महाबाहुम्, 2.56.19 चक्कुरस्याञ्चलिम्, 2.56.20 सुरकार्यार्थसिन्द्धये, 2.56.23 एवमुक्त्वागमन्द्धीरो / देवर्षिरनारदस्तथा, 2.56.28 सत्यन्रत, 2.56.29 शङ्कचक्रगदासिभृत्, 2.56.38 चक्ने / समुत्क्निपन्, 2.56.41 शक्रसन्न / ब्रह्यदक्षपुरोगैश्च, 2.56.42 परार्र्याणि, 2.56.45 प्रादाद्देवमाता. Blockquotes are injected programmatically from the Parvas/database/shlokas.duckdb cells (parva=2, adhyaya=56) and quoted verbatim.
+BORI/CE mapping (OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt for pp. 946–960 and even_0962-0976.txt for pp. 962–964; English pages 947–965): every verse of Adhyāya 56 bears the dagger (†) and the block marker _[Kumbhakonam Vulgate only]_ in the md spread, and no BORI Critical Edition text or collation table is given — the whole adhyāya is preserved in the Kumbhakonam Southern Vulgate and omitted from the constituted CE, so there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission. Store repairs logged by the main session (logs Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json` and `_danda_repair_20261216.json`; backups db-backups/shlokas_backup.pre-2.56-58fix.db and pre-2.56cfix.db; never edited here): 2.56.1 heading debris stripped from the cell; 2.56.5 restored from the chunk (the old cell held verse 1; the PDF p. 946 marker misprint ॥ ५ ॥ was corrected), the true verse's printed हिरण्यवर्ण kept word-for-word without supplying a visarga; 2.56.12 debris stripped and marker ॥ ५२ ॥ corrected to ॥ १२ ॥. Suspicious cells noted, not edited: 2.56.9 has a stray digit 1 fused before ते; 2.56.10 prints अष्टौी with an extra stroke; 2.56.48 fuses words across a lost space around the danda. Printed forms kept verbatim and glossed as printed: 2.56.3 दद्दशुः (v.15), 2.56.10 अष्टौी, 2.56.13 क्षिप्रमारोप्य, 2.56.17 परिव्र्महाबाहुम्, 2.56.19 चक्कुरस्याञ्चलिम्, 2.56.20 सुरकार्यार्थसिन्द्धये, 2.56.23 एवमुक्त्वागमन्द्धीरो / देवर्षिरनारदस्तथा, 2.56.28 सत्यन्रत, 2.56.29 शङ्कचक्रगदासिभृत्, 2.56.38 चक्ने / समुत्क्निपन्, 2.56.41 शक्रसन्न / ब्रह्यदक्षपुरोगैश्च, 2.56.42 परार्र्याणि, 2.56.45 प्रादाद्देवमाता. Blockquotes are injected programmatically from the Parvas/database/shlokas.duckdb cells (parva=2, adhyaya=56) and quoted verbatim.
 
 ### Embedding-confirmed resonances
 

@@ -8,10 +8,11 @@ verse_end: 38
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 93, verses 21-38; Parvas/database/shlokas.duckdb parva=2; prepared extract /mnt/data/tmp/opencode/subL_91_96/extract93.txt (clean, rc=0)"
-  - "English from /mnt/data/tmp/opencode/subL_91_96/extract93.txt; blockquotes from store cells verbatim"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_93_21-38.md
+  title: dyutaparva_2_93_21-38.md
 ---
 
 # Dyūtaparva 2.93.21–38 (The Jackal Omen and Draupadī's Boons)

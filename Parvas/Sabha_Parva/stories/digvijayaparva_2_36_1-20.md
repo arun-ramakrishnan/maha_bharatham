@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 36, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0642-0656.txt, even_0658-0672.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_36_1-20.md
+  title: digvijayaparva_2_36_1-20.md
 ---
 
 # Digvijayaparva 2.36.1–20 (Through the Dharma-King's Protection, Truth's Steadfast Guardianship and the Subduing of Foes, Subjects Devoted to Their Own Duties; Taxes Levied in Due Measure and Governance Followed Dharma — Rain-Clouds Poured to Heart's Content and the Realm Grew Rich; Every Enterprise Thrived — Cattle-Tending, Tillage, Trade — through the King's Righteous Conduct; No Words of Falsehood Heard from Robbers, Swindlers, One Another or Royal Favorites; Drought, Excess Rain, Pestilence and Fire's Raging All Absent while Yudhiṣṭhira Abode Steadfastly in Dharma; Kings Came Solely to Please and Wait upon Him, Presenting Their Rightful Tribute, Never Moved by Any Other Design; through Lawful Revenues the Vast Storehouse Waxed, Whose Exhaustion Could Not Be Wrought Even in a Hundred Years; the Full Measure of Granaries and Treasury Ascertained, the Kuntī-Son Set His Mind upon the Sacrifice; All His Friends, Severally and Together, Urged — the Sacrifice's Hour Has Come, Let It Be Undertaken Now; Even as They Spoke, Hari Arrived — the Ancient Seer, the Very Soul of the Vedas; Foremost of the Moving and the Unmoving, Source of Origination and Dissolution, Lord of What Was, Shall Be and Is — Keśava, Slayer of Keśin; Bulwark of All the Vṛṣṇis, Fearlessness-Giver in Peril, Foe-Destroyer, Supreme Army Command Entrusted to Ānakadundubhi; Bearing a Vast Flood of Diverse Wealth for the Dharma-King, the Tiger among Men Escorted by a Mighty Host; That Boundless Flood, an Inexhaustible Ocean of Gems, Brought into the Foremost of Cities, Resounding with Chariot-Rumble; Filling to Overflowing the Already Full, Grief-Bringer to Foes — as a Sunless Land at the Sun, a Windless Realm at the Breeze, the Bhārata City Rejoiced at Kṛṣṇa's Arrival; Advancing Gladly, Honoring Him in Due Order, Inquiring after His Welfare, Yudhiṣṭhira Approached Him Sitting at Ease; with Priests Led by Dhaumya and Dvaipāyana, with Bhīma, Arjuna and the Twins, the Bull among Men Spoke: for Your Sake the Entire Earth Stands under My Sway, the Abundant Wealth Won through Your Grace; Therefore I Desire to Devote All of It, in Due Ritual Order, unto Foremost Brāhmaṇas and the Sacrificial Fire; Thus I Wish to Offer Sacrifice with You and with My Younger Brothers — It Befits You to Grant Me Leave)

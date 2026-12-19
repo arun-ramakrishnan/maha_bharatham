@@ -8,9 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 47, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0802-0816.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_47_1-20.md
+  title: arghaharanaparva_2_47_1-20.md
 ---
 # Arghaharanaparva 2.47.1–20 (Vāmana's Advent: in the Tretā Age Bali, Son of Virocana, Marches on Indra; the Terrified Gods Set Brahmā at Their Head and Go to the Ocean of Milk; They Hymn Nārāyaṇa and Hari Grants Them His Sight; Born of Aditi as Viṣṇu, Indra's Younger Brother; While Bali's Horse Sacrifice Is Under Way Viṣṇu Comes as a Tonsured Veda Student with a Palāśa Staff and Asks Three Paces of Ground; 'So Be It' — and the Child Straddles Heaven, Sky and Earth; the Asura Hosts under Vipracitti Rush on Him and Are Crushed by Feet and Palms; Standing in the Sun's Dwelling He Outshines the Sun, Moon and Sun at His Chest, Navel, Knees)
 

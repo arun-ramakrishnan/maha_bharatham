@@ -66,7 +66,7 @@ A messenger invites the Pāṇḍavas to the wedding feast Drupada has prepared,
 
 ## 1.209.4 [Svayaṃvaraparva]
 
-> ख्ीभिः सुगन्धाम्बरमाल्यदानै- र्विभूषिता आभरणैर्विचित्रैः। माङ्गल्यगीतध्वनिवाद्यघोषै- ्मनोहरैः पुण्यकृतां वरिष्ठैः
+> ख्ीभिः सुगन्धाम्बरमाल्यदानैर्विभूषिता आभरणैर्विचित्रैः। माङ्गल्यगीतध्वनिवाद्यघोषै्मनोहरैः पुण्यकृतां वरिष्ठैः ॥ ४ ॥
 
 **Translation:** Adorned by women with fragrant garments, garlands, gifts, and varied ornaments, amid captivating sounds of auspicious songs, music, and instruments played by the foremost of the meritorious,
 
@@ -114,7 +114,7 @@ A messenger invites the Pāṇḍavas to the wedding feast Drupada has prepared,
 
 ## 1.209.8 [Svayaṃvaraparva]
 
-> फलानि माल्यानि च संस्कृतानि वर्माणि चर्माणि तथाऽऽसनानि। गाश्चैव राजन्नथ चैव रज्जू- र्बीजानि चान्यानि कृषीनिमित्तम्
+> फलानि माल्यानि च संस्कृतानि वर्माणि चर्माणि तथाऽऽसनानि। गाश्चैव राजन्नथ चैव रज्जूर्बीजानि चान्यानि कृषीनिमित्तम् ॥ ८ ॥
 
 **Translation:** prepared fruits and garlands, armor, shields, and seats, and also cows, O king, as well as ropes, seeds, and other implements for agriculture;
 
@@ -174,7 +174,7 @@ A messenger invites the Pāṇḍavas to the wedding feast Drupada has prepared,
 
 ## 1.209.13 [Svayaṃvaraparva]
 
-> तान्सिंहविक्रान्तगतीन्निरीक्ष्य महर्षभाक्षानजिनोत्तरीयान्। गूढोत्तरांसान्भुजगेन्द्रभोग- प्रलम्बबाहून्पुरुषप्रवीरान्
+> तान्सिंहविक्रान्तगतीन्निरीक्ष्य महर्षभाक्षानजिनोत्तरीयान्। गूढोत्तरांसान्भुजगेन्द्रभोगप्रलम्बबाहून्पुरुषप्रवीरान् ॥ १३ ॥
 
 **Translation:** Beholding those heroes among men—moving with the stride of lions, large-eyed like mighty bulls, wearing deerskins as upper garments, with deep-set collarbones and long arms like the coils of serpent-kings—
 
@@ -297,3 +297,5 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
 
 **Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.
+
+- S1 blockquote repair (2026-12-19): restored 3 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

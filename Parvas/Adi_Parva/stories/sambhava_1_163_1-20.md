@@ -35,11 +35,7 @@ Bhīma's body becomes weather.
 
 $$[ B O R I \, C E \ 1 . 1 3 8 . 1 ]$$
 
-> तेन विक्रममाणेन ऊरुवेगसमीरितम्।
-> 
-> [BORI CE 1.138.1]
-> 
-> । वनं सवृक्षविटपं व्याघूर्णितमिवाभवत् ॥ १ ॥
+> तेन विक्रममाणेन ऊरुवेगसमीरितम्। वनं सवृक्षविटपं व्याघूर्णितमिवाभवत् ॥ १ ॥
 
 **Translation:** Vaiśampāyana said: As Bhīma strode forth, the forest with all its trees and branches seemed to reel and whirl, driven by the rush of wind from his thighs.
 
@@ -47,7 +43,7 @@ $$[ B O R I \, C E \ 1 . 1 3 8 . 1 ]$$
 
 **Word-by-word:** तेन (instr. sg. m. of तद् — by him, Bhīma) · विक्रममाणेन (pres. part. instr. sg. m. of वि + √क्रम् — striding forth) · ऊरुवेगसमीरितम् (acc. sg. n. — impelled by the rush of wind from his thighs) · वनम् (acc. sg. n. of वन — the forest) · सवृक्षविटपम् (acc. sg. n. — with its trees and branches) · व्याघूर्णितम् (pp. acc. sg. n. of वि + आ + √घूर्ण् — reeling, whirling) · इव (indecl. — as if) · अभवत् (imperfect 3 sg. of √भू — became, seemed)
 
-> । जङ्कावातो ववौ चास्य शुचिशुक्रागमे यथा। | आवर्जितालतावृक्षं मार्गं चक्रे महाबलः ॥ २ ॥
+> जङ्कावातो ववौ चास्य शुचिशुक्रागमे यथा। आवर्जितालतावृक्षं मार्गं चक्रे महाबलः ॥ २ ॥
 
 **Translation:** A gale rose from his striding shanks like the tempest at the advent of the summer months Jyeṣṭha and Āṣāḍha; the mighty hero cleared a path by flattening creepers and trees alike.
 
@@ -73,7 +69,7 @@ The march's violence and its cost.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · मृद्नन् (printed मृद्रन्, read मृद्नन्; pres. part. nom. sg. m. of √मृद् — trampling) · पुष्पितान् (acc. pl. m. — flowering ones) · च (indecl. — and) · एव (indecl. — indeed) · फलितान् (acc. pl. m. — fruit-bearing ones) · वनस्पतीन् (acc. pl. m. of वनस्पति — forest giants, trees) · अवरुज्य (gerund of अव + √रुज् — snapping) · ययौ (perf. 3 sg. of √या — pressed onward) · गुल्मान् (acc. pl. m. of गुल्म — the thickets) · पथः (gen. sg. m. of पथिन् — of his path) · तस्य (gen. sg. m. of तद् — his) · समीपजान् (acc. pl. m. — grown near, along)
 
-> । स रोषित इव क्रुद्रो वने भञ्जन्महाद्रुमान्। । त्रिप्रसुतमदः शुष्मी षष्टिवर्षों मतङ्गराट् ॥ ४ ॥
+> स रोषित इव क्रुद्रो वने भञ्जन्महाद्रुमान्। त्रिप्रसुतमदः शुष्मी षष्टिवर्षों मतङ्गराट् ॥ ४ ॥
 
 **Translation:** Like a sixty-year-old lord of elephants provoked to wrath, blazing with vigor and streaming rut from three points, he crashed through the woods shattering great trees.
 
@@ -141,7 +137,7 @@ The march ends in a hostile landscape.
 
 **Word-by-word:** घोरा (nom. sg. f. — dreadful) · समभवत् (imperfect 3 sg. of सम् + √भू — arose, fell) · सन्ध्या (nom. sg. f. — twilight) · दारुणाः (nom. pl. m. — ferocious) · मृगपक्षिणः (nom. pl. m. — beasts and birds) · अप्रकाशाः (nom. pl. f. — unlit) · दिशः (nom. pl. f. of दिश् — the quarters) · सर्वाः (nom. pl. f. of सर्व — every) · वातैः (instr. pl. m. of वात — by gales) · आसन्ननार्तवैः (instr. pl. m. — violent, unseasonal)
 
-> । शीर्णपर्णफलै राजन्बहुगुल्मक्षुपद्रुमैः। । भग्रावभुग्रभूयिष्टर्नानाद्रुमसमाकुलैः ॥ १० ॥
+> शीर्णपर्णफलै राजन्बहुगुल्मक्षुपद्रुमैः। भग्रावभुग्रभूयिष्टर्नानाद्रुमसमाकुलैः ॥ १० ॥
 
 **Translation:** That wilderness, O king, was strewn with fallen leaves and fruit, choked with dense thickets, shrubs, and trees—most of them snapped, bent, and tangled together.
 
@@ -167,7 +163,7 @@ Thirst stops the family; the mother speaks.
 
 **Word-by-word:** ते (nom. pl. m. of तद् — those) · श्रमेण (instr. sg. m. of श्रम — by exhaustion) · च (indecl. — and) · कौरव्याः (nom. pl. m. — scions of Kuru) · तृष्णया (instr. sg. f. of तृष्णा — by thirst) · च (indecl. — and) · प्रपीडिताः (pp. nom. pl. m. causative of प्र + √पीड् — tormented) · न (indecl. — not) · अशक्रुवन् (imperfect 3 pl. of √शक् — could) · तदा (indecl. — then) · गन्तुम् (infinitive of √गम् — to go) · निद्रया (instr. sg. f. of निद्रा — by sleep) · च (indecl. — and) · प्रवृद्धया (instr. sg. f. — heavy, grown great)
 
-> | न्यविशन्त हि ते सर्वें निरास्वादे महावने। । रात्र्यामेव गतास्तूर्णं चतुर्विंशतियोजनम्। । ततस्तृषा परिक्कुन्ता कुन्ती वचनमब्रवीत् ॥ १२ ॥
+> न्यविशन्त हि ते सर्वें निरास्वादे महावने। रात्र्यामेव गतास्तूर्णं चतुर्विंशतियोजनम्। ततस्तृषा परिक्कुन्ता कुन्ती वचनमब्रवीत् ॥ १२ ॥
 
 **Translation:** They paused within that dreary, inhospitable forest, having swiftly covered twenty-four yojanas in a single night; then Kuntī, parched and worn out with thirst, spoke these words:
 
@@ -175,7 +171,7 @@ Thirst stops the family; the mother speaks.
 
 **Word-by-word:** न्यविशन्त (imperfect 3 pl. of नि + √विश् — paused, settled) · हि (indecl. — indeed) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · निरास्वादे (loc. sg. n. — dreary, inhospitable) · महावने (loc. sg. n. — in the great forest) · रात्र्याम् (loc. sg. f. of रात्रि — in a single night) · एव (indecl. — indeed) · गताः (pp. nom. pl. m. of √गम् — gone, covered) · तूर्णम् (indecl. — swiftly) · चतुर्विंशतियोजनम् (acc. sg. n. — twenty-four yojanas) · ततः (indecl. — then) · तृषया (printed तृषा, read तृषया; instr. sg. f. of तृषा — by thirst) · परिक्लान्ता (printed परिक्कुन्ता, read परिक्लान्ता; pp. nom. sg. f. of परि + √क्लम् — worn out) · कुन्ती (nom. sg. f. — Kuntī) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
-> 1 माता सती पाण्डवानां पञ्चानां मध्यतः स्थिता। | तृष्णया हि परीताऽहमनाथेव महावने ॥ १३ ॥
+> माता सती पाण्डवानां पञ्चानां मध्यतः स्थिता। तृष्णया हि परीताऽहमनाथेव महावने ॥ १३ ॥
 
 **Translation:** "Though I am the mother of the five Pāṇḍavas and stand right in their midst, I am overcome by thirst in this great forest like a woman without protectors."
 
@@ -183,7 +179,7 @@ Thirst stops the family; the mother speaks.
 
 **Word-by-word:** माता (nom. sg. f. — mother) · सती (pres. part. nom. sg. f. of √अस् — being) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · पञ्चानाम् (gen. pl. m. of पञ्चन् — of the five) · मध्यतः (indecl. — in the midst) · स्थिता (pp. nom. sg. f. of √स्था — standing) · तृष्णया (instr. sg. f. of तृष्णा — by thirst) · हि (indecl. — indeed) · परीता (pp. nom. sg. f. of परि + √इ — overcome) · अहम् (nom. sg. of अस्मद् — I) · अनाथा (nom. sg. f. — without protectors) · इव (indecl. — like) · महावने (loc. sg. n. — in this great forest)
 
-> । इतः परं तु शक्ताहं गन्तुं च न पदात्पदम्। | शयिष्ये वृक्षमूलेऽत्र धार्तराष्ट्रा हरन्तु माम् ॥ १४ ॥
+> इतः परं तु शक्ताहं गन्तुं च न पदात्पदम्। शयिष्ये वृक्षमूलेऽत्र धार्तराष्ट्रा हरन्तु माम् ॥ १४ ॥
 
 **Translation:** "I have no strength to take even one more step from here. I will lie down beneath this tree—let the sons of Dhṛtarāṣṭra take me if they will!"
 
@@ -191,7 +187,7 @@ Thirst stops the family; the mother speaks.
 
 **Word-by-word:** इतः (indecl. — from here) · परम् (acc. sg. n. — further) · तु (indecl. — indeed) · शक्ता (nom. sg. f. — able) · अहम् (nom. sg. of अस्मद् — I) · न (indecl. — not) · गन्तुम् (infinitive of √गम् — to go) · च (indecl. — and) · न (indecl. — not) · पदात् (abl. sg. n. of पाद — from step) · पदम् (acc. sg. n. of पाद — a step) · शयिष्ये (fut. 1 sg. of √शी — I will lie down) · वृक्षमूले (loc. sg. n. — beneath this tree) · अत्र (indecl. — here) · धार्तराष्ट्राः (nom. pl. m. — the sons of Dhṛtarāṣṭra) · हरन्तु (imper. 3 pl. of √हृ — let them take) · माम् (acc. sg. of अस्मद् — me)
 
-> । शृणु भीम वचो मह्यं तव बाहुबलात्पुरः। । स्थातुं न शक्ताः कौरव्याः किं बिभेषि पृथासुत ॥ १५ ॥
+> शृणु भीम वचो मह्यं तव बाहुबलात्पुरः। स्थातुं न शक्ताः कौरव्याः किं बिभेषि पृथासुत ॥ १५ ॥
 
 **Translation:** "Listen to my words, Bhīma: before the might of your arms, the Kauravas cannot stand. Why, O son of Pṛthā, are you afraid?"
 
@@ -199,7 +195,7 @@ Thirst stops the family; the mother speaks.
 
 **Word-by-word:** शृणु (imper. 2 sg. of √श्रु — listen) · भीम (voc. sg. m. — O Bhīma) · वचः (acc. sg. n. of वचस् — my words) · मह्यम् (dat. sg. of अस्मद् — my) · तव (gen. sg. of त्वद् — your) · बाहुबलात् (abl. sg. n. — before the might of your arms) · पुरः (indecl. — in front) · स्थातुम् (infinitive of √स्था — to stand) · न (indecl. — not) · शक्ताः (nom. pl. m. — able) · कौरव्याः (nom. pl. m. — the Kauravas) · किम् (indecl. — why) · बिभेषि (pres. 2 sg. of √भी — are you afraid) · पृथासुत (voc. sg. m. — O son of Pṛthā)
 
-> | अन्यो रथो न मेऽस्तीह भीमसेनादृते भुवि। 1 धार्तराष्ट्राद्क्था भीरुर्न मां स्वप्तुमिहेच्छसि ॥ १६ ॥
+> अन्यो रथो न मेऽस्तीह भीमसेनादृते भुवि। धार्तराष्ट्राद्क्था भीरुर्न मां स्वप्तुमिहेच्छसि ॥ १६ ॥
 
 **Translation:** "I have no other chariot on earth besides Bhīmasena; you fear Dhṛtarāṣṭra's son in vain and will not let me sleep here."
 
@@ -219,7 +215,7 @@ The wind's son becomes the watcher.
 
 > वैशंपायन उवाच।
 > 
-> । भीमपृष्ठस्थिता चेत्थं दूयमानेन चेतसा। १ निश्यध्वनि रुदन्ती सा निद्रावशमुपागता ॥ १७ ॥
+> भीमपृष्ठस्थिता चेत्थं दूयमानेन चेतसा। निश्यध्वनि रुदन्ती सा निद्रावशमुपागता ॥ १७ ॥
 
 **Translation:** Vaiśampāyana said: Perched upon Bhīma's back, weeping along the forest road with an anguished heart, she fell under the sway of sleep.
 
@@ -227,7 +223,7 @@ The wind's son becomes the watcher.
 
 **Word-by-word:** भीमपृष्ठस्थिता (nom. sg. f. — perched upon Bhīma's back) · च (indecl. — and) · एत्थम् (indecl. — thus) · दूयमानेन (pres. part. instr. sg. n. causative of √दू — by anguished) · चेतसा (instr. sg. n. of चेतस् — with heart) · निशि (loc. sg. n. of निश् — at night) · अध्वनि (loc. sg. m. of अध्वन् — along the road) · रुदन्ती (pres. part. nom. sg. f. of √रुद् — weeping) · सा (nom. sg. f. of तद् — she) · निद्रावशम् (acc. sg. m. — under the sway of sleep) · उपागता (pp. nom. sg. f. of उप + आ + √गम् — fallen, come to)
 
-> । तच्छुत्वा भीमसेनस्य मातृस्नेहातप्रजल्पितम्। 1 कारुण्येन मनस्तप्तं गमनायोपचक्रमे ॥ १८ ॥
+> तच्छुत्वा भीमसेनस्य मातृस्नेहातप्रजल्पितम्। कारुण्येन मनस्तप्तं गमनायोपचक्रमे ॥ १८ ॥
 
 **Translation:** Hearing her piteous murmurings, Bhīmasena's heart burned with compassion and filial love, and he set about finding a resting place.
 
@@ -312,3 +308,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *thigh-gale march:* none found in top-k probes; arc-forward context ignored: 1.163.1–5 (the superhuman march), 1.166.x (Hidimba flight-night — the Vāyu-line's next service).
   - *Kuntī's "protectorless" speech:* none found in top-k probes; arc-forward context ignored: 1.163.13–16 (the mother's voice), 1.162.49 (Bhīṣma's "lodged grief" — the same mother).
   - *the banyan shelter:* none found in top-k probes; arc-forward context ignored: 1.163.19–20 (shade found), 1.163.26–28 (the sleepers and the ghosts).
+
+- S1 blockquote repair (2026-12-19): restored 10 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 77, verses 1-20; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 77, DHṚTARĀṢṬRA FORBIDS DICING)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 77; spreads of 2.77.1–20)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_77_1-20.md
+  title: dyutaparva_2_77_1-20.md
 ---
 
 # Dyūtaparva 2.77.1–20 (Janamejaya's Question; Dhṛtarāṣṭra Attempts to Forbid the Dice)

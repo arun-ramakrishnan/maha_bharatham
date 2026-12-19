@@ -6,8 +6,13 @@ adhyaya: 14
 verse_start: 61
 verse_end: 80
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T08:59:50Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T08:59:50Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_14_61-80.md
+  title: mantraparva_2_14_61-80.md
 ---
 
 # Mantraparva 2.14.61-80 — The Roster Completed; Jarāsandha Alive, No Rājasūya

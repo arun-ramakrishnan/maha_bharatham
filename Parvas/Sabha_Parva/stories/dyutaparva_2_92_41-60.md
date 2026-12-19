@@ -8,10 +8,11 @@ verse_end: 60
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 92, verses 41-60; Parvas/database/shlokas.duckdb parva=2; prepared extract /mnt/data/tmp/opencode/subL_91_96/extract92.txt (clean, rc=0)"
-  - "English from /mnt/data/tmp/opencode/subL_91_96/extract92.txt; blockquotes from store cells verbatim"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_92_41-60.md
+  title: dyutaparva_2_92_41-60.md
 ---
 
 # Dyūtaparva 2.92.41–60 (The Dragging, the Cry for Refuge, and Vidura's Counsel)

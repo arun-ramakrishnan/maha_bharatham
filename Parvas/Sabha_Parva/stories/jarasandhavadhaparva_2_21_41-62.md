@@ -6,8 +6,13 @@ adhyaya: 21
 verse_start: 41
 verse_end: 62
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:09:42Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:09:42Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_21_41-62.md
+  title: jarasandhavadhaparva_2_21_41-62.md
 ---
 
 # Jarāsandhavadhaparva 2.21.41-62 — After Midnight: "Speak the Truth"

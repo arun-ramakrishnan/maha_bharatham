@@ -147,7 +147,7 @@ Group of verses 9–12 of adhyāya 197.
 
 **Word-by-word:** कच्चित् (indecl. — I hope) · तात (voc. sg. m. — O dear one) · अपविघ्नम् (nom. sg. n. — free from obstacle: अप without + विघ्न obstacle) · ते (gen. sg. of त्वम् — your) · कश्चित् (nom. sg. m. of कश्चित् — any) · नन्दसि (pres. 2 sg. of √नन्द् — you rejoice) · पुत्रक (voc. sg. m. — O son) · अजानताम् (gen. pl. m. — of those not knowing: अ + जानत्) · अदोषाणाम् (gen. pl. m. — faultless: अ + दोष) · सर्वेषाम् (gen. pl. m. of सर्व — of all) · रक्षसाम् (gen. pl. m. — of the rākṣasas) · वधात् (abl. sg. m. — from slaughter)
 
-> प्रजोच्छेदमिमं मह्यं न हि कर्तु त्वमर्हसि। | नैष तात द्विजातीनां धर्मों दृष्टस्तपस्विनाम्
+> प्रजोच्छेदमिमं मह्यं न हि कर्तु त्वमर्हसि। नैष तात द्विजातीनां धर्मों दृष्टस्तपस्विनाम् ॥ १२ ॥
 
 **Translation:** You ought not to bring about this extinction of my lineage. _†_ This, O dear one, is not seen to be the dharma of twice-born ascetics.
 
@@ -165,7 +165,7 @@ Group of verses 9–12 of adhyāya 197.
 
 Group of verses 13–16 of adhyāya 197.
 
-> | शम एव परो धर्मस्तमाचर पराशर। अधर्मिष्ठं वरिष्ठः सन्कुरुषे त्वं पराशर
+> शम एव परो धर्मस्तमाचर पराशर। अधर्मिष्ठं वरिष्ठः सन्कुरुषे त्वं पराशर ॥ १३ ॥
 
 **Translation:** Tranquillity alone is the supreme dharma—practise that, O Parāśara! Though foremost among the virtuous, you are committing a most unrighteous act, O Parāśara.
 
@@ -173,7 +173,7 @@ Group of verses 13–16 of adhyāya 197.
 
 **Word-by-word:** शमः (nom. sg. m. — peace) · एव (indecl. — only) · परः (nom. sg. m. — highest) · धर्मः (nom. sg. m. — dharma) · तम् (acc. sg. m. of तद् — that) · आचर (imper. 2 sg. of आ + √चर् — practise) · पराशर (voc. sg. m. — O Parāśara) · अधर्मिष्ठम् (acc. sg. n. — most unrighteous: अधर्म + इष्ठ) · वरिष्ठः (nom. sg. m. — best) · सन् (pres. part. nom. sg. m. of √अस् — being) · कुरुषे (pres. 2 sg. middle of √कृ — you do) · त्वम् (nom. sg. of त्वम् — you) · पराशर (voc. sg. m. — O Parāśara)
 
-> । शक्तिं चापि हि धर्मज्ञं नातिक्रान्तुमिहार्हसि। 1 प्रजायाश्च ममोच्छेदं न चैवं कर्तुमर्हसि
+> शक्तिं चापि हि धर्मज्ञं नातिक्रान्तुमिहार्हसि। प्रजायाश्च ममोच्छेदं न चैवं कर्तुमर्हसि ॥ १४ ॥
 
 **Translation:** You ought not to transgress even the righteous Śakti himself, nor ought you thus to cause the extinction of my progeny.
 
@@ -181,7 +181,7 @@ Group of verses 13–16 of adhyāya 197.
 
 **Word-by-word:** शक्तिम् (acc. sg. m. — Śakti) · च (indecl. — and) · अपि (indecl. — also) · हि (indecl. — for) · धर्मज्ञम् (acc. sg. m. — knower of dharma: धर्म dharma + ज्ञ knowing) · न (indecl. — not) · अतिक्रान्तुम् (infinitive of अति + √क्रम् — to transgress) · इह (indecl. — here) · अर्हसि (pres. 2 sg. of √अर्ह् — ought) · प्रजायाः (gen. sg. f. — of progeny) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · उच्छेदम् (acc. sg. m. — destruction) · न (indecl. — not) · च (indecl. — and) · एवम् (indecl. — thus) · कर्तुम् (infinitive of √कृ — to do) · अर्हसि (pres. 2 sg. — ought)
 
-> । शापान्द्धि शक्तर्वासिष्ठ तदा तदुपपादितम्। | आत्मजेन स दोषेण शक्तिर्नीत इतो दिवम्
+> शापान्द्धि शक्तर्वासिष्ठ तदा तदुपपादितम्। आत्मजेन स दोषेण शक्तिर्नीत इतो दिवम् ॥ १५ ॥
 
 **Translation:** For it was through Śakti’s own curse, O scion of Vasiṣṭha, that this was brought about then; by his own fault was Śakti led from here to heaven.
 
@@ -189,7 +189,7 @@ Group of verses 13–16 of adhyāya 197.
 
 **Word-by-word:** शापात् (abl. sg. m. — from the curse) · हि (indecl. — for) · शक्तिः (printed शक्तर्, read शक्तिः; nom. sg. m. — Śakti) · वासिष्ठ (voc. sg. m. — O son of Vasiṣṭha) · तदा (indecl. — then) · तत् (nom. sg. n. of तद् — that) · उपपादितम् (pp. nom. sg. n. of उप + √पद् — brought about) · आत्मजेन (instr. sg. m. — by his own son: आत्म self + ज born) · सः (nom. sg. m. of तद् — he) · दोषेण (instr. sg. m. — by fault) · शक्तिः (nom. sg. m. — Śakti) · नीतः (pp. nom. sg. m. of √नी — led) · इतः (indecl. — from here) · दिवम् (acc. sg. n. — to heaven)
 
-> । न हि तं राक्षसः कश्चिच्छक्तो भक्षयितुं मुने। । वासिष्ठो भक्षितश्चासीत्कौशिकोत्सृष्टरक्षसा। | शापं न कुर्वन्ति तदा न च त्राणपरायणाः
+> न हि तं राक्षसः कश्चिच्छक्तो भक्षयितुं मुने। वासिष्ठो भक्षितश्चासीत्कौशिकोत्सृष्टरक्षसा। शापं न कुर्वन्ति तदा न च त्राणपरायणाः ॥ १६ ॥
 
 **Translation:** For no Rākṣasa, O sage, was capable of devouring him; Vasiṣṭha’s son was devoured by a Rākṣasa loosed by Kauśika, yet they uttered no curse then nor sought to save themselves.
 
@@ -207,7 +207,7 @@ Group of verses 13–16 of adhyāya 197.
 
 Group of verses 17–20 of adhyāya 197.
 
-> । क्षमावन्तोऽदहन्देहं देहमन्यद्भवत्विति। । आत्मनैवात्मनस्तेन दृष्टो मृत्युस्तदाऽभवत्
+> क्षमावन्तोऽदहन्देहं देहमन्यद्भवत्विति। आत्मनैवात्मनस्तेन दृष्टो मृत्युस्तदाऽभवत् ॥ १७ ॥
 
 **Translation:** Full of forbearance, they burned away their bodies, thinking “Let another body arise”; thus by himself was his own death foreseen and met then.
 
@@ -223,7 +223,8 @@ Group of verses 17–20 of adhyāya 197.
 
 **Word-by-word:** निमित्तभूतः (nom. sg. m. — become an instrument: निमित्त instrument + भूत become) · तत्र (indecl. — there) · आसीत् (imperf. 3 sg. of √अस् — was) · विश्वामित्रः (printed हिश्वामित्रः, read विश्वामित्रः; nom. sg. m. — Viśvāmitra) · पराशर (voc. sg. m. — O Parāśara) · राजा (nom. sg. m. — king) · कल्माषपादः (nom. sg. m. — Kalmāṣapāda) · च (indecl. — and) · दिवम् (acc. sg. n. — to heaven) · आरुह्य (gerund of आ + √रुह् — having ascended) · मोदते (pres. 3 sg. middle of √मुद् — rejoices)
 
-> 1 निमित्तभूतस्त्रासीद्धिश्वामित्रः पराशर। राजा कल्माषपादश्च दिवमारुह्य मोदते ॥ १८ ये च शक्त्यवराः पुत्रा वसिष्ठस्य महामुने। ते च सर्वे मुदा युक्ता मोदन्ते सहिताः सुरैः
+> निमित्तभूतस्तत्रासीद्धिश्वामित्रः पराशर। राजा कल्माषपादश्च दिवमारुह्य मोदते ॥ १८ ॥
+> ये च शक्त्यवराः पुत्रा वसिष्ठस्य महामुने। ते च सर्वे मुदा युक्ता मोदन्ते सहिताः सुरैः ॥ १९ ॥
 
 **Translation:** And those sons of Vasiṣṭha younger than Śakti, O great sage—all of them, filled with joy, rejoice together with the gods.
 
@@ -293,3 +294,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Parāśara satra vv.1–20) into distinct restatements.
+
+- S1 blockquote repair (2026-12-19): restored 6 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.

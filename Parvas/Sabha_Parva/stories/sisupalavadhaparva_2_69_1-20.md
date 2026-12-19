@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 69, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1122-1136.txt and even_1138-1152.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 69, pages 1133–1139)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_69_1-20.md
+  title: sisupalavadhaparva_2_69_1-20.md
 ---
 # Śiśupālavadhaparva 2.69.1–20 (Yudhiṣṭhira Asks Nārada for the Science of Omens; Planetary Signs; Shadows and Sacred Trees; Unseasonable Blossoms and River Surges; The Storm-Broken Tree and the Night Rainbow)
 > **Chain:** [« 2.68.21–39](sisupalavadhaparva_2_68_21-39.md) · **2.69.1–20** · [2.69.21–40 »](sisupalavadhaparva_2_69_21-40.md) · thread: Sisupalavadhaparva

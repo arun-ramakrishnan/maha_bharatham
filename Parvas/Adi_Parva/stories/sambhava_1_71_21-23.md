@@ -96,7 +96,7 @@ Three verses discharge the embassy: departure (1.71.21), reception (1.71.22), ra
 ## Themes
 
 - **Contract kept** — the embassy's wage paid exactly as promised (1.71.23).
-- **Triumph with armed curses** — celebration over unrevoked sentences (1.71.16–20, 23).
+- **Triumph with armed curses** — celebration over unrevoked sentences (earlier 1.71.16–20, 23).
 - **Honour reflected upward** — father's share of the son's deed (1.71.22).
 
 ## What Comes Next

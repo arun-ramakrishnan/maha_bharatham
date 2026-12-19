@@ -47,7 +47,7 @@ def strip_frontmatter(text: str) -> str:
     if end is None:
         return text
     body = text[end:]
-    return body[1:] if body.startswith("\n") else body
+    return body.lstrip("\r\n")
 
 
 def parse_frontmatter(text: str) -> dict | None:

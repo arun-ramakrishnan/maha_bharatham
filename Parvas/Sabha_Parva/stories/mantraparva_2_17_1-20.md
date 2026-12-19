@@ -6,8 +6,13 @@ adhyaya: 17
 verse_start: 1
 verse_end: 20
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:03:06Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:03:06Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/mantraparva_2_17_1-20.md
+  title: mantraparva_2_17_1-20.md
 ---
 
 # Mantraparva 2.17.1-20 — Sound Policy, Unrecognized Entry; Bṛhadratha of Girivraja

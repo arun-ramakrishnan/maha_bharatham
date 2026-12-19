@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 55, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0914-0928.txt and even_0930-0944.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 55, pages 929–935)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_55_1-20.md
+  title: arghaharanaparva_2_55_1-20.md
 ---
 # Arghaharaṇaparva 2.55.1–20 (Leaving Śūrasena for Dvārakā; Vehicles and Jewels from the Southwest Guardian; Daityas Work Hindrance, Naraka Dares Violence on Aditi for Her Earrings; Prāgjyotiṣa and Its Four Frontier-Wardens — Hayagrīva, Nikumbha, Pañcajana, Mura; For Their Destruction Was Janārdana Born; Dvārakā Fairer Than Indra's Abode, Sudharmā Hall a Yojana Broad; Fragrant Breezes, Blossom-Showers, a Radiance like a Thousand Suns; Indra Descends and Embraces the Whole Court Name by Name)
 > **Chain:** [« 2.54.21–33](arghaharanaparva_2_54_21-33.md) · **2.55.1–20** · [2.55.21–42 »](arghaharanaparva_2_55_21-42.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Having left Śūrasena, the blessed Lord Kṛṣṇa betook himself to Dvārakā (1) and received splendid vehicles and manifold jewels there from the guardian of the southwest quarter (2). Daityas with Dānavas worked hindrance (3): Naraka caused grave obstruction and, for her earrings, dared violence upon Aditi (4) — a deed no host of Asuras had ever done (5). Earth-born, with Prāgjyotiṣa his capital and four battle-arrogant wardens blocking the gods' highway (6–7) — Hayagrīva, Nikumbha, Pañcajana, Mura with his thousand sons (8) — for their destruction was Vāsudeva Janārdana born among the Vṛṣṇis (9). His dwelling in Dvārakā is well known above all (10), fairer than Indra's abode, surpassing even the subterranean realms before Yudhiṣṭhira's own eyes (11); Sudharmā hall stands there, a yojana broad (12), where Vṛṣṇis and Andhakas under Balarāma and Kṛṣṇa safeguard the world's course (13). Once, as they sat, fragrant breezes blew and blossoms fell (14); a radiance like a thousand suns appeared, and amid it Vāsava on his white elephant (15–16). Balarāma, Kṛṣṇa and the king sprang up and saluted him (16–17); descending swiftly, Indra embraced Janārdana, Baladeva, King Āhuka, Vasudeva, Uddhava, Vikadru (17–18), Pradyumna, Sāmba, Niśaṭha, Aniruddha, Sātyaki, Gada, Sāraṇa, Akrūra, Bhānu, Jhalli, Viḍūratha, Kṛtavarman and Cārudeṣṇa (19–20).
 
-## 2.55.1-5 — Leaving Śūrasena for Dvārakā; Vehicles and Jewels from the Guardian of the Southwest Quarter; Daityas and Dānavas Work Hindrance; Naraka Dares Violence on Aditi for Her Earrings; No Asura Host Ever Did Such a Deed [Arghaharanaparva]
+## 2.55.1-5 — Leaving Śūrasena for Dvārakā; Vehicles and Jewels from the Guardian of the Southwest Quarter; Daityas and Dānavas Work Hindrance; Naraka Dares Violence on Aditi for Her Earrings; No Asura Host Ever Did Such a Deed[Arghaharaṇaparva]
 
 The journey and the gifts (1–2), the hindrance (3), the crime (4), and its measure (5).
 
@@ -74,7 +75,7 @@ The journey and the gifts (1–2), the hindrance (3), the crime (4), and its mea
 
 **Significance:** Verse 2's gifts come from नैर्ऋत, the southwest guardian — the quarter of Nirṛti. Dvārakā is stocked by the directions themselves before its enemies are introduced.
 
-## 2.55.6-10 — Earth-Born Naraka, His Capital Prāgjyotiṣa; Four Frontier-Wardens, Fiercely Arrogant in Battle, Blocking the Gods' Highway; Hayagrīva, Nikumbha, Pañcajana, Mura with His Thousand Sons; For Their Destruction Was Janārdana Born [Arghaharanaparva]
+## 2.55.6-10 — Earth-Born Naraka, His Capital Prāgjyotiṣa; Four Frontier-Wardens, Fiercely Arrogant in Battle, Blocking the Gods' Highway; Hayagrīva, Nikumbha, Pañcajana, Mura with His Thousand Sons; For Their Destruction Was Janārdana Born[Arghaharaṇaparva]
 
 The enemy stationed (6–8) and the answer named (9–10).
 
@@ -124,7 +125,7 @@ The enemy stationed (6–8) and the answer named (9–10).
 
 **Significance:** The file's two births mirror each other: Earth brings forth Naraka (6), Devakī brings forth Janārdana (9). The war is framed as a contest of mothers before it is a contest of arms.
 
-## 2.55.11-15 — Dvārakā Fairer Than Indra's Abode Before Yudhiṣṭhira's Own Eyes; Sudharmā Hall, a Yojana Broad; the Vṛṣṇis and Andhakas Safeguarding the World's Course; Fragrant Breezes and Blossom-Showers; a Radiance like a Thousand Suns, Indra on His White Elephant Amid It [Arghaharanaparva]
+## 2.55.11-15 — Dvārakā Fairer Than Indra's Abode Before Yudhiṣṭhira's Own Eyes; Sudharmā Hall, a Yojana Broad; the Vṛṣṇis and Andhakas Safeguarding the World's Course; Fragrant Breezes and Blossom-Showers; a Radiance like a Thousand Suns, Indra on His White Elephant Amid It[Arghaharaṇaparva]
 
 The city praised (11), its hall (12), its guardians (13), and the signs of the arrival (14–15).
 
@@ -174,7 +175,7 @@ The city praised (11), its hall (12), its guardians (13), and the signs of the a
 
 **Significance:** The arrival is announced by weather before it is seen: scented wind and falling blossoms (14), then light (15). The court is seated, watchful — and then the sky performs.
 
-## 2.55.16-20 — Surrounded by All the Hosts of the Gods, Vāsava Comes into View; the Court Springs Up and Salutes Him; Swiftly Descending, Indra Embraces Janārdana, Baladeva, King Āhuka, Vasudeva, Uddhava, Vikadru; Pradyumna, Sāmba, Niśaṭha, Aniruddha, Sātyaki, Gada, Sāraṇa, Akrūra, Bhānu, Jhalli, Viḍūratha; Kṛtavarman and Cārudeṣṇa [Arghaharanaparva]
+## 2.55.16-20 — Surrounded by All the Hosts of the Gods, Vāsava Comes into View; the Court Springs Up and Salutes Him; Swiftly Descending, Indra Embraces Janārdana, Baladeva, King Āhuka, Vasudeva, Uddhava, Vikadru; Pradyumna, Sāmba, Niśaṭha, Aniruddha, Sātyaki, Gada, Sāraṇa, Akrūra, Bhānu, Jhalli, Viḍūratha; Kṛtavarman and Cārudeṣṇa[Arghaharaṇaparva]
 
 The appearance and salutation (16–17), and the embrace-roll (17–20).
 

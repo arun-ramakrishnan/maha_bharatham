@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 54, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0914-0928.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 54, pages 915–921)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_54_1-20.md
+  title: arghaharanaparva_2_54_1-20.md
 ---
 # Arghaharaṇaparva 2.54.1–20 (To Sāndīpani in Avanti; the Vedas in Sixty-Four Days and Nights, Writing, Mathematics, Music, Medicine, Elephant- and Horse-Lore in Twelve Days, Archery with Its Secrets in Fifty; the Fee Demanded — the Son Taken by the Sea-Monster; the Impossible Deed Promised and Done, the Long-Dead Son Embodied Again; Who But Nārāyaṇa Could Mount Indra's Chariot?; Kaṃsa, Equal of Kārtavīrya, Before Whom Kings Trembled — Ten Million Foot-Soldiers)
 > **Chain:** [« 2.53.21–34](arghaharanaparva_2_53_21-34.md) · **2.54.1–20** · [2.54.21–33 »](arghaharanaparva_2_54_21-33.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Thereafter those two, devoted to their preceptor's service, knowers and observers of dharma, repaired to Sāndīpani (1). In Avanti, observing a rigorous vow, in sixty-four days and nights they mastered the Vedas with all their limbs (2), writing and mathematics, music and medicine in full (3), elephant- and horse-lore in twelve days (4); desiring archery, they bowed before the foremost master of weapons (5) and, honored, in fifty days and nights mastered the ten-fold science with its secrets (6–7). Satisfied, the Brāhmaṇa asked his fee: his son, carried away in the ocean by a sea-monster (8) — bring him back, blessed be you (9). Kṛṣṇa promised the impossible deed (9–10); the Asura was struck down in the ocean by the two (11), and the long-dead son stood embodied again, to the astonishment of all beings (12–13). Seats, kine, horses, wealth — all they presented to their guru (14); in mace-fight and every weapon Keśava attained preeminence (14–15). Who but Nārāyaṇa could mount Indra's all-jeweled chariot, and for whom but the Supreme Person would Mātali hold the reins (15–17)? Think too of Kaṃsa, equal of Kārtavīrya in weaponry, strength and valor (17–18): kings trembled before him as serpents before Garuḍa (19), and ten million foot-soldiers served him with eight hundred thousand unyielding heroes (20).
 
-## 2.54.1-5 — To Sāndīpani in Avanti; the Vedas with All Their Limbs in Sixty-Four Days and Nights; Writing, Mathematics, Music, Medicine; Elephant- and Horse-Lore in Twelve Days; Desiring Archery, They Bow Before the Master of Weapons [Arghaharanaparva]
+## 2.54.1-5 — To Sāndīpani in Avanti; the Vedas with All Their Limbs in Sixty-Four Days and Nights; Writing, Mathematics, Music, Medicine; Elephant- and Horse-Lore in Twelve Days; Desiring Archery, They Bow Before the Master of Weapons[Arghaharaṇaparva]
 
 The journey (1), the first catalogue of durations (2–4), and the approach to the archery-master (5).
 
@@ -74,7 +75,7 @@ The journey (1), the first catalogue of durations (2–4), and the approach to t
 
 **Significance:** Every verb of learning in 1–5 is dual — जग्मतुः, अवापतुः, प्राप्नुताम्, चाप्नुताम्. The pair learns as one body; the singular Keśava of verse 14 is still to come.
 
-## 2.54.6-10 — Honoured, in Fifty Days and Nights the Ten-Fold Archery Science with Its Secrets; the Teacher Fulfilled Asks His Fee — His Son Taken by a Sea-Monster; Bring Him Back, Blessed Be You; the Impossible Deed Promised [Arghaharanaparva]
+## 2.54.6-10 — Honoured, in Fifty Days and Nights the Ten-Fold Archery Science with Its Secrets; the Teacher Fulfilled Asks His Fee — His Son Taken by a Sea-Monster; Bring Him Back, Blessed Be You; the Impossible Deed Promised[Arghaharaṇaparva]
 
 Archery mastered (6–7), the fee named (8), the promise given (9), its impossibility stated (10).
 
@@ -124,7 +125,7 @@ Archery mastered (6–7), the fee named (8), the promise given (9), its impossib
 
 **Significance:** Verse 10 measures the deed against the whole world — अशक्यं सर्वभूतेषु कर्तुमन्येन केनचित्, 'impossible for any other creature among all beings to do'. The schooling catalogue ends by pricing one rescue above all the learning.
 
-## 2.54.11-15 — The Asura Struck Down in the Ocean by the Two; the Long-Dead Son Embodied Again; Astonishment in All Beings; Everything Presented to the Guru; Keśava Preeminent in Every Weapon; Who But Nārāyaṇa? [Arghaharanaparva]
+## 2.54.11-15 — The Asura Struck Down in the Ocean by the Two; the Long-Dead Son Embodied Again; Astonishment in All Beings; Everything Presented to the Guru; Keśava Preeminent in Every Weapon; Who But Nārāyaṇa?[Arghaharaṇaparva]
 
 The deed (11–12), the wonder and the payment (13–14), and the theological verdict (15).
 
@@ -174,7 +175,7 @@ The deed (11–12), the wonder and the payment (13–14), and the theological ve
 
 **Significance:** With verse 14's केशवः the dual ends. What the pair learned together, the single god now holds alone, and verse 15 asks who else could — the school chapter becomes a proof of identity.
 
-## 2.54.16-20 — Indra's Sun-Like Chariot; for Whom but the Supreme Person Would Mātali Hold the Reins?; Think Too of Kaṃsa, Equal of Kārtavīrya Arjuna; Kings Trembling as Serpents Before Garuḍa; Ten Million Foot-Soldiers, Eight Hundred Thousand Who Never Turn Back [Arghaharanaparva]
+## 2.54.16-20 — Indra's Sun-Like Chariot; for Whom but the Supreme Person Would Mātali Hold the Reins?; Think Too of Kaṃsa, Equal of Kārtavīrya Arjuna; Kings Trembling as Serpents Before Garuḍa; Ten Million Foot-Soldiers, Eight Hundred Thousand Who Never Turn Back[Arghaharaṇaparva]
 
 The chariot questions (16–17), and the portrait of Kaṃsa they pivot to (17–20).
 

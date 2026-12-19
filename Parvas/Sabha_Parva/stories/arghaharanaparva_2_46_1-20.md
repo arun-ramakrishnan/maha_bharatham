@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 46, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0786-0800.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 46, pages 783–790)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_46_1-20.md
+  title: arghaharanaparva_2_46_1-20.md
 ---
 # Arghaharaṇaparva 2.46.1–20 (Hiraṇyakaśipu, Thorn of the Three Worlds, Stands Eleven Thousand Years in the Ocean; Brahmā Comes in State on a Swan-Yoked Car and Grants a Boon; The Daitya Closes Every Door — No God, Man, Beast, Weapon, Place or Hour May Kill Him; The Gods, Hearing of It, Beg Brahmā for the Means of His Death)
 > **Chain:** [« 2.45.1–17](arghaharanaparva_2_45_1-17.md) · **2.46.1–20** · [2.46.21–40 »](arghaharanaparva_2_46_21-40.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Bhīṣma speaks (1): there was a mighty king of the Daityas, enemy of the gods and proud of his strength, named Hiraṇyakaśipu, a thorn to the three worlds. He, the first of the Daityas, entered the ocean and performed the supreme austerity (2), standing eleven and a half thousand years through vows and fasts, still as a post and silent (3). Pleased by his calm, self-restraint, chastity, penance and discipline, Brahmā (4) — the blessed Self-Existent — came in person on a radiant, sun-coloured car yoked with swans (5), attended by Ādityas, Vasus, Sādhyas, Maruts, Rudras, Viśvedevas, Yakṣas, Rākṣasas and Kinnaras (6), by quarters, rivers, oceans, lunar mansions, hours and planets (7), by divine sages, Siddhas, the Seven Seers, royal sages, Gandharvas and Apsarases (8); surrounded by all the gods he approached the Daitya and spoke (9). Pleased with his devotee's penance, he bids him choose a boon (10). Hiraṇyakaśipu asks that no god, Gandharva, Yakṣa, serpent, Rākṣasa, man or Piśāca slay him (11), nor sages curse him (12); not by weapon, missile, mountain, tree, anything dry or wet, or anything else (13); not in sky or on earth, by night or day, within or without (14); not by beast, wild animal, bird or creeping thing (15). Brahmā grants the wondrous boons (16) and ascends to shine in Brahmaloka (17). Gods, Nāgas, Gandharvas and sages, hearing of the grant, come to him at once (18): armed with this boon that Asura will torment us — be gracious and devise the means of his slaying (19). Hearing these words for the world's good, the blessed Prajāpati addressed all the assembled gods (20).
 
-## 2.46.1-5 — Hiraṇyakaśipu, Enemy of the Gods, a Thorn to the Three Worlds; The First of the Daityas Enters the Ocean; Eleven Thousand Years Standing Like a Post; Pleased by His Penance, Brahmā — Comes in Person on a Sun-Coloured, Swan-Yoked Car [Arghaharanaparva]
+## 2.46.1-5 — Hiraṇyakaśipu, Enemy of the Gods, a Thorn to the Three Worlds; The First of the Daityas Enters the Ocean; Eleven Thousand Years Standing Like a Post; Pleased by His Penance, Brahmā — Comes in Person on a Sun-Coloured, Swan-Yoked Car[Arghaharaṇaparva]
 
 The opening. Hiraṇyakaśipu is named with three epithets and no ancestry (1); the next two verses put him in the ocean, in austerity, for a count of years given exactly (2–3). Verse 4 begins Brahmā's arrival with a list of the virtues that pleased him, breaks off at the name, and verse 5 completes the sentence in a new pāda — the Self-Existent in person, on a car.
 
@@ -74,7 +75,7 @@ The opening. Hiraṇyakaśipu is named with three epithets and no ancestry (1); 
 
 **Significance:** The file needs its audience to respect the penance before it hates the man. Verses 2–3 grant him a genuine austerity; verse 4 has Brahmā himself certify it. The boon that follows is thus credible — granted by a god who was truly pleased.
 
-## 2.46.6-10 — With Brahmā Come Ādityas, Vasus, Rudras, Yakṣas and Kinnaras; Quarters, Rivers, Oceans, Lunar Mansions and Planets; Divine Sages, Siddhas, the Seven Seers and Apsarases; He Approaches the Daitya: Choose a Boon, O Faithful Keeper of Vows [Arghaharanaparva]
+## 2.46.6-10 — With Brahmā Come Ādityas, Vasus, Rudras, Yakṣas and Kinnaras; Quarters, Rivers, Oceans, Lunar Mansions and Planets; Divine Sages, Siddhas, the Seven Seers and Apsarases; He Approaches the Daitya: Choose a Boon, O Faithful Keeper of Vows[Arghaharaṇaparva]
 
 The procession and the offer. Four classes of beings attend the car (6); the parts of the cosmos follow (7); sages and celestial dancers close the train (8). Surrounded by all of them, Brahmā goes up to the Daitya and speaks (9); his speech is a single verse of unqualified approval and an open choice (10).
 
@@ -124,7 +125,7 @@ The procession and the offer. Four classes of beings attend the car (6); the par
 
 **Significance:** The size of the procession is the point: a boon granted before every order of being is a boon the whole cosmos will have to live with. Verse 10's open-endedness — whatever your heart desires — hands the next five verses to the Daitya.
 
-## 2.46.11-15 — Let No God, Gandharva, Yakṣa, Serpent, Rākṣasa, Man or Piśāca Slay Me; No Sage's Curse; Not by Weapon, Missile, Mountain, Tree, the Dry or the Wet; Not in Sky or Earth, Night or Day, Within or Without; Not by Beast, Bird or Creeping Thing [Arghaharanaparva]
+## 2.46.11-15 — Let No God, Gandharva, Yakṣa, Serpent, Rākṣasa, Man or Piśāca Slay Me; No Sage's Curse; Not by Weapon, Missile, Mountain, Tree, the Dry or the Wet; Not in Sky or Earth, Night or Day, Within or Without; Not by Beast, Bird or Creeping Thing[Arghaharaṇaparva]
 
 The request, in five verses of refusal. Each verse names a class of killer or circumstance and shuts it: beings (11), curses (12), instruments and substances (13), places and times (14), animals (15). Only verse 12 states positively that this is his chosen boon.
 
@@ -174,7 +175,7 @@ The request, in five verses of refusal. Each verse names a class of killer or ci
 
 **Significance:** The catalogue is deliberately exhaustive in the wrong direction. It covers every kind of being the speaker can name and every place and time, but each pair of opposites — day and night, inside and outside, man and beast — leaves a seam between them. The Man-Lion of the later verses will be found in exactly those seams.
 
-## 2.46.16-20 — Brahmā Grants the Wondrous Boons and Ascends to Shine in Brahmaloka; Gods, Nāgas, Gandharvas and Sages Hear of It and Come to Him at Once; 'That Asura Will Torment Us — Devise the Means of His Death'; Prajāpati Answers the Assembled Gods [Arghaharanaparva]
+## 2.46.16-20 — Brahmā Grants the Wondrous Boons and Ascends to Shine in Brahmaloka; Gods, Nāgas, Gandharvas and Sages Hear of It and Come to Him at Once; 'That Asura Will Torment Us — Devise the Means of His Death'; Prajāpati Answers the Assembled Gods[Arghaharaṇaparva]
 
 The grant and the alarm. Brahmā gives more than was asked and promises the rest (16), then goes up to Brahmaloka (17). The gods hear of it immediately (18), come to Brahmā and state their fear in two lines (19); the Lord Prajāpati replies to all the assembled gods (20), and the content of the reply is left to the next file.
 

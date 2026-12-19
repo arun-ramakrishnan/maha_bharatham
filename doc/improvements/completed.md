@@ -111,3 +111,59 @@ verse-proven parser-lexicon gaps (स्त्रिया/तस्या Epic 
 `grammar_audit_limitations.json` v2 entries (12
 dictionary_paradigm_homograph, 1 parser_tag_gap; record now 197 keys /
 673 tokens). Final triage: 0 mismatches, 0 label-edit candidates.
+
+---
+
+## 5. Story-quality checks — drift, static gates, citations, judge ledger
+
+**Date**: 2026-12-19
+**Status**: COMPLETE (S6 katha leg deliberately stale — see `pending.md`)
+
+Proposal `doc/improvements/proposals/story_quality_checks_2026_12_19.md`
+(now archived at `doc/improvements/archive/stories/`) closed with S1–S5
+complete and S6 closeout run with one operator-chosen residual.
+
+- **S1 blockquote drift**: shared parser `helpers/story_quotes.py` now
+  drives both `helpers/render_resync.py` and static check 5. Repaired 32
+  Adi files (139 line-level rewrites plus 3 documented print readings)
+  and 2 Sabha files (2.22.18 joined quote; 2.46.52 restored to the
+  current store cell with fresh What happens / word-by-word). Eighteen
+  raw-OCR store cells were fixed from printed evidence with JSON backups
+  in `/mnt/data/tmp/opencode/ad_store_cell_fixes3_20261219.json` and
+  logged in `doc/improvements/story_quote_repair_20261219.json`.
+  `render_resync` reports Adi exact=9,353 / drifted=0 and Sabha
+  exact=4,366 / drifted=0. Documented-print exceptions live in
+  `Parvas/<Name>_Parva/story_quote_exceptions.json`.
+- **S2 static checks 5–6**: full corpus passes checks 1–6; 9 unit tests
+  in `tests/test_story_checks.py` cover good/bad fixtures, marked and
+  unmarked quotes, speaker prefixes, exceptions, reserved-file rules and
+  spot-audit drift. `make story-qa FULL=1` is green (md-lint included).
+- **S3 citations**: `helpers/story_citation_check.py` (read-only) audits
+  Story Analysis / Themes / What comes next / character-study citations
+  across 907 Adi+Sabha files: 31,656 citations, 1,475 Sanskrit snippets,
+  0 errors (~363 advisory warnings). Wired as `make story-citation-check`;
+  errors block, warnings do not.
+- **S4 judge ledger**: `helpers/judge_ledger.py` and
+  `doc/improvements/bulkjudge_sabha_20261219.json` record 242/242 PASS
+  verdicts with sha256-at-verdict (35 files with fix/re-judge history).
+  `make judge-check` verifies hash freshness; the two S1-repaired Sabha
+  files were re-judged PASS and superseded by the newer ledger.
+- **S5 wiring**: `make validate` runs story-check --changed, katha-check,
+  story-qa, citation-check and judge-check; `make maint-check` runs
+  katha-check, store-qa, judge-check and `db_maint --check`. Documented
+  in `doc/okf/validation_layer.md` §S4 and `doc/procedures/story_render.md`
+  §8. `FULL=1` forces full static/md-lint scope.
+- **S6 closeout**: final sweep in
+  `/mnt/data/tmp/opencode/story_quality_closeout.log` — grammar
+  `story_check` Adi 665/665 PASS and Sabha 242/242 PASS (0 low-coverage
+  files), `render_resync` Adi exact 9,353 / drifted 0 and Sabha exact
+  4,366 / drifted 0, `story_nav --check` 0 missing / 0 wrong links on
+  both parvas, `static_checks --full` all checks pass, citation check exit
+  0 (0 errors), `judge_ledger --check` 242 hashes match, `ingest_check`
+  no regressions, `db_maint --check` healthy. `katha_fresh.py --check`
+  reports new=101, gone=101, changed=164 and the operator chose
+  (2026-12-19) to leave the katha index stale, so `make validate` and
+  `make maint-check` still stop at `katha-check`. `fresh.py --check`
+  also flags sana/doc/git stamps stale (no rebuild needed for sana;
+  doc/git restamps pending). Residual details in
+  `doc/improvements/pending.md`.

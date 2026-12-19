@@ -418,7 +418,7 @@ The final irony is that rescue is not recovery. The bargain buys back a wife; it
 
 - **Grief as argument** — the lament escalates through body, ritual, merit, truth, devotion (1–9).
 - **Dharma by arithmetic** — no life created; a span transferred by consent (15–18).
-- **Determinism's loophole** — even the cure was foreseen (15, and 1.9.23).
+- **Determinism's loophole** — even the cure was foreseen (15, and later 1.9.23).
 - **Beauty as the ground of identity** — the clause in 18 insists she rise *adorned*, because death-beauty has defined her.
 - **Rescue is not recovery** — the bargain buys a wife back, not peace (see 1.9.25–29).
 

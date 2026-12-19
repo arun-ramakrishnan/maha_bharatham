@@ -8,9 +8,11 @@ verse_end: 24
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 48, verses 1-24; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0818-0832.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_48_1-24.md
+  title: arghaharanaparva_2_48_1-24.md
 ---
 # Arghaharanaparva 2.48.1–24 (Dattātreya: When the Vedas, Rites and Sacrifices Had Perished, the Four Orders Were Confounded and Dharma Slack, Adharma Waxing, Truth Gone, the People Dwindling — the Great-Souled Viṣṇu Came Forth as a Sage of Mighty Renown; He Restored the Vedas and Purified the Fourfold Order; Kārtavīrya Arjuna Serves Him in the Forest and Receives Four Boons: Splendor, Strength, Truth, a Thousand Arms; Righteous Rule over All Creatures; Lavish Sacrifices and Whetted Arrows for His Foes; a Slayer Without Equal; He Conquers Earth and Isles, Shines like the Sun, Rules a Hundred Thousand Years)
 

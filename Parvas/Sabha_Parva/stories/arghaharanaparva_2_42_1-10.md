@@ -8,10 +8,11 @@ verse_end: 10
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 42, verses 1-10; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0738-0752.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 42, pages 747-749)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_42_1-10.md
+  title: arghaharanaparva_2_42_1-10.md
 ---
 # Arghaharanaparva 2.42.1–10 (Sahadeva's Pledge: Śiśupāla Enraged at Bhīṣma's Words; Sahadeva Declares All Was Done with Deliberation — Kṛṣṇa Alone Is Guru of All Kings; Whoever Cannot Endure It, Let Him Come Forth to Battle, Sahadeva's Foot Upon His Head; Not One of the Wise and Virtuous Answers; Śiśupāla's Naturally Red Eyes Redden Further; Bhīṣma, Perceiving His Wrath, Tells Yet Further Excellences of Kṛṣṇa — 'What Sahadeva Said Is Wholly True; Hear More from Me')
 

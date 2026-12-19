@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-19",
+ "proposal": "doc/improvements/proposals/story_quality_checks_2026_12_19.md#S1",
+ "what": "Adi blockquote drift cleanup + documented printed-reading exceptions + adjacent Sabha drift regressions exposed by shared parser",
+ "method": {
+  "parser": "helpers/story_quotes.py (shared parse/compare; whitespace-collapsed after marker trim, no OCR glyph normalization)",
+  "resync": "helpers/render_resync.py --apply (writes store-verbatim quote lines; splits attached speaker prefix; flattens internal line breaks)",
+  "exceptions": [
+   "Parvas/Adi_Parva/story_quote_exceptions.json (18 entries)",
+   "Parvas/Sabha_Parva/story_quote_exceptions.json (1 entry)"
+  ]
+ },
+ "store_cell_repairs": [
+  {
+   "manifest": "/mnt/data/tmp/opencode/ad_store_cell_fixes_20261219.json",
+   "cells": 18,
+   "keys": [
+    [
+     1,
+     189,
+     26
+    ],
+    [
+     1,
+     191,
+     28
+    ],
+    [
+     1,
+     191,
+     32
+    ],
+    [
+     1,
+     200,
+     7
+    ],
+    [
+     1,
+     200,
+     8
+    ],
+    [
+     1,
+     200,
+     39
+    ],
+    [
+     1,
+     153,
+     50
+    ],
+    [
+     1,
+     153,
+     64
+    ],
+    [
+     1,
+     154,
+     37
+    ],
+    [
+     1,
+     163,
+     1
+    ],
+    [
+     1,
+     164,
+     24
+    ],
+    [
+     1,
+     184,
+     16
+    ],
+    [
+     1,
+     185,
+     2
+    ],
+    [
+     1,
+     168,
+     1
+    ],
+    [
+     1,
+     168,
+     2
+    ],
+    [
+     1,
+     177,
+     34
+    ],
+    [
+     1,
+     177,
+     39
+    ],
+    [
+     1,
+     217,
+     45
+    ]
+   ]
+  },
+  {
+   "manifest": "/mnt/data/tmp/opencode/ad_store_cell_fixes3_20261219.json",
+   "cells": 22,
+   "keys": [
+    [
+     1,
+     153,
+     94
+    ],
+    [
+     1,
+     162,
+     41
+    ],
+    [
+     1,
+     162,
+     43
+    ],
+    [
+     1,
+     162,
+     45
+    ],
+    [
+     1,
+     167,
+     8
+    ],
+    [
+     1,
+     167,
+     25
+    ],
+    [
+     1,
+     178,
+     1
+    ],
+    [
+     1,
+     191,
+     49
+    ],
+    [
+     1,
+     200,
+     16
+    ],
+    [
+     1,
+     158,
+     35
+    ],
+    [
+     1,
+     162,
+     10
+    ],
+    [
+     1,
+     162,
+     34
+    ],
+    [
+     1,
+     163,
+     17
+    ],
+    [
+     1,
+     168,
+     4
+    ],
+    [
+     1,
+     168,
+     15
+    ],
+    [
+     1,
+     168,
+     33
+    ],
+    [
+     1,
+     172,
+     39
+    ],
+    [
+     1,
+     174,
+     7
+    ],
+    [
+     1,
+     174,
+     17
+    ],
+    [
+     1,
+     181,
+     43
+    ],
+    [
+     1,
+     182,
+     1
+    ],
+    [
+     1,
+     182,
+     36
+    ]
+   ]
+  }
+ ],
+ "adi_files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_188_1-20.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_189_21-40.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_21-40.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_194_21-30.md",
+   "repaired_blockquotes": 2
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_195_1-20.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_197_1-20.md",
+   "repaired_blockquotes": 6
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_198_1-20.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_198_21-28.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_199_1-16.md",
+   "repaired_blockquotes": 2
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_1-20.md",
+   "repaired_blockquotes": 4
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_21-40.md",
+   "repaired_blockquotes": 5
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_41-60.md",
+   "repaired_blockquotes": 17
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_61-62.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_151_41-55.md",
+   "repaired_blockquotes": 2
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_153_41-60.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_158_1-20.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_160_21-28.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_1-20.md",
+   "repaired_blockquotes": 5
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_21-40.md",
+   "repaired_blockquotes": 17
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_41-60.md",
+   "repaired_blockquotes": 20
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_61-80.md",
+   "repaired_blockquotes": 20
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_163_1-20.md",
+   "repaired_blockquotes": 10
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_163_21-40.md",
+   "repaired_blockquotes": 7
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_164_41-50.md",
+   "repaired_blockquotes": 5
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_165_61-62.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_167_1-20.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_171_41-60.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_177_41-60.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_181_41-60.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_184_1-17.md",
+   "repaired_blockquotes": 1
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_209_1-18.md",
+   "repaired_blockquotes": 3
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_213_1-20.md",
+   "repaired_blockquotes": 1
+  }
+ ],
+ "adi_repaired_blockquotes": 142,
+ "sabha_adjacent_fixes": [
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanparva_2_46_41-60.md",
+   "verses": [
+    "2.46.52"
+   ],
+   "change": "blockquote/What happens/Word-by-word refreshed from current store cell after stale pre-repair verse-12 text"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_22_1-20.md",
+   "verses": [
+    "2.22.18"
+   ],
+   "change": "blockquote reflowed onto one blockquote line (store cell internal line break flattened)"
+  }
+ ],
+ "verification": {
+  "render_resync_parva_1": {
+   "exact": 9353,
+   "drifted": 0
+  },
+  "render_resync_parva_2": {
+   "exact": 4366,
+   "drifted": 0
+  }
+ }
+}

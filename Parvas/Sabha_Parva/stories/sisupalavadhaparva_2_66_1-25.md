@@ -8,10 +8,11 @@ verse_end: 25
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 66, verses 1-25; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1074-1088.txt and even_1090-1104.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 66, pages 1089–1097)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_66_1-25.md
+  title: sisupalavadhaparva_2_66_1-25.md
 ---
 # Śiśupālavadhaparva 2.66.1–25 (The Three-Eyed Four-Armed Cedi Child; the Bodiless Prophecy; Kṛṣṇa's Lap and the Boon of a Hundred Offenses)
 > **Chain:** [« 2.65.1–21](sisupalavadhaparva_2_65_1-21.md) · **2.66.1–25** · [2.67.1–20 »](sisupalavadhaparva_2_67_1-20.md) · thread: Sisupalavadhaparva

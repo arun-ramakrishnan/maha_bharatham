@@ -8,9 +8,11 @@ verse_end: 31
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 47, verses 21-31; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0818-0832.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_47_21-31.md
+  title: arghaharanaparva_2_47_21-31.md
 ---
 # Arghaharanaparva 2.47.21–31 (The Upward Foot Splits the Cosmic Egg; a River Streams from His Foot to the Sea; Janārdana Slaying the Dānavas Reclaims Earth, the Asuras' Sovereignty and the Three Worlds; Namuci, Śambara and Prahlāda Settled with Sons and Wives in Pātāla; Hari Shows the Great Elements and All of Time Within His Body; Gods, Dānavas and Men Dazed by His Radiance; Bali Bound in the Sacrificial Enclosure; All Dominion Given Back to Śakra; No Pride in the Doer — 'Now Hear of Viṣṇu among Men')
 

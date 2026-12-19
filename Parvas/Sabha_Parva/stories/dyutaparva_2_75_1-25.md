@@ -8,10 +8,11 @@ verse_end: 25
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 75, verses 1-25; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 75, ŚAKUNI'S COUNSEL & THE DICE PLAN)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 75; spreads of 2.75.1–25)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_75_1-25.md
+  title: dyutaparva_2_75_1-25.md
 ---
 
 # Dyūtaparva 2.75.1–25 (Śakuni's Counsel and the Revelation of the Dice Plan)

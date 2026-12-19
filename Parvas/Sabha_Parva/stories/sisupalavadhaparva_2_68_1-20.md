@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 68, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1106-1120.txt and even_1122-1136.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 68, pages 1117–1131)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_68_1-20.md
+  title: sisupalavadhaparva_2_68_1-20.md
 ---
 # Śiśupālavadhaparva 2.68.1–20 (Śiśupāla Challenges Vāsudeva; Kṛṣṇa's Radiant Chariot; The Kings Withdraw and the Indictment Begins)
 > **Chain:** [« 2.67.21–42](sisupalavadhaparva_2_67_21-42.md) · **2.68.1–20** · [2.68.21–39 »](sisupalavadhaparva_2_68_21-39.md) · thread: Sisupalavadhaparva

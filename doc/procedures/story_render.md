@@ -257,6 +257,16 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
       in chat.
 - [ ] No commits/pushes (user owns stgit).
 
+**Validation targets (2026-12-19).** `make validate` runs the per-file
+`story-check --changed`, katha drift, `story-qa`, `story-citation-check`,
+and `judge-check`. `story-qa` stays dirty-scoped by default; `FULL=1`
+forces the full static spot-audit and raw md-lint. Citation and judge
+checks are read-only: citation errors block, warnings are advisory; judge
+freshness fails on any story edit without a newer verdict entry. `make
+maint-check` adds `store-qa` (store invariants) and `judge-check` to the
+katha/db checks. See `doc/okf/validation_layer.md` §S4 for flags and ledger
+regeneration.
+
 ### 8.1 Inline judging (mechanical gate + self-review rubric)
 
 The render is judged twice, inline, before it is marked done:

@@ -8,9 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 50, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0834-0848.txt, even_0850-0864.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_21-40.md
+  title: arghaharanaparva_2_50_21-40.md
 ---
 # Arghaharanaparva 2.50.21–40 (Rāvaṇa — Invulnerable to Gods, Serpents, Yakṣas, Rākṣasas and Birds, Unconquerable in Battle, Surrounded by Tens of Millions of Rākṣasas Dark as Crushed Collyrium, Puffed Up by His Boon — Slain with His Counsellors and Kin, Thorn of the Three Worlds; Vibhīṣaṇa Anointed in Laṅkā and Given Immortality; Puṣpaka Mounted, Sītā Taken, the Army Brought Home, a Kingdom of Dharma Guarded; Lavaṇa Son of Madhu Slain by Śatrughna at Rāma's Command; a Hundred Horse Sacrifices without Hindrance, No Ill Speech, No Untimely Death, No Brigand Fear, No Unrighteous Man, Prāṇa and Apāna in Even Balance; the Traditional Verse — Dark, Young, Red-Eyed, Arms to the Knees, Ten Thousand Years and Ten Hundred More; 'Rāma! Rāma! Rāma!' the People's Only Talk, the World Steeped in Rāma; Daṇḍaka Dwelt In, the Thirty Gods' Task Done; Pulastya's Scion, Enemy of Gods and Gandharvas and Nāgas, Slain; the All-Subduing Lord Ascends to Heaven)
 

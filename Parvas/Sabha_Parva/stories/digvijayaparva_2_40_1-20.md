@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 40, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0706-0720.txt and even_0722-0736.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 40, pages 721-732)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/digvijayaparva_2_40_1-20.md
+  title: digvijayaparva_2_40_1-20.md
 ---
 # Digvijayaparva 2.40.1–20 (Śiśupāla's Indictment: He Rejects the Arghya to Kṛṣṇa — a Non-King Honored While Kings Sit Present; the Pāṇḍavas Are Boys and Bhīṣma Short-Sighted, Acting from Partiality; Four Excuses and Four Seniors Passed Over — Vasudeva, Drupada, Droṇa, Dvaipāyana; the Roll of the Slighted from Bhīṣma to Karṇa; No Priest, Teacher or King — the Honor Rests on Favoritism; the Kings' Tribute Was Paid from Dharma, Not Fear — and Now He Counts Them for Nothing; Insult in the Assembly, Jarāsandha's Killing, Yudhiṣṭhira's Meanness, and Kṛṣṇa Should Have Known His Due)
 

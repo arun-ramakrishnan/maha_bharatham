@@ -8,10 +8,11 @@ verse_end: 40
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 51, verses 21-40; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0866-0880.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 51, pages 879–883)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_21-40.md
+  title: arghaharanaparva_2_51_21-40.md
 ---
 # Arghaharaṇaparva 2.51.21–40 (Kālanemi Rises — Hundred-Armed, Hundred-Faced, Hundred-Headed, a Mountain of a Hundred Peaks; The Gods Routed and the Offices of Indra, Yama, Varuṇa, Kubera Seized; A Hundred Arms Emptied on Viṣṇu's Chest — Hari Does Not Stir; The Mace Finds Garuḍa, the Discus Finds Kālanemi; The Gods Restored; Hari Goes to Brahmaloka and Sleeps, Thousand-Headed)
 > **Chain:** [« 2.51.1–20](arghaharanaparva_2_51_1-20.md) · **2.51.21–40** · [2.51.41–50 »](arghaharanaparva_2_51_41-50.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 With the Dānavas in flight, a Dānava named Kālanemi manifests himself, O Bhārata (21): terrible at striking, hundred-armed, hundred-faced, hundred-headed, standing like a hundred-peaked mountain (22), diademed like the sun, with tinkling armlets, comet-bannered, tawny-bearded, lip-bitten in fury (23), his body spanning the three worlds and covering the ten quarters (24). He rushes like Death with gaping jaws and overwhelms the gods with showers of weapons (25); the demons charge again and afflict the gods (26); cut down by Kālanemi, the immortals flee to the ten quarters (27). Seeing them scattered, Kālanemi conquers Indra, Yama, Varuṇa, Vāyu, Kubera and the Sun (28) and seizes their offices (29). He beholds Viṣṇu on Garuḍa in the sky and charges, eyes red (30); he hurls every weapon from his hundred arms at Viṣṇu's chest (31), and the demons behind Maya charge in a body (32). Struck, Hari does not stir, like an unshakable mountain (33); Kālanemi raises a mace and strikes Viṣṇu and Garuḍa (34). Seeing Garuḍa weary, Hari raises his discus and severs Kālanemi's hundred heads and arms (35); he slays the other demons and gives gods and sages back their places (36). Granting the gods their fitting offices, Hari goes with Brahmā to Brahmaloka (37), enters the ancient abode of Brahmā (38), becomes thousand-headed, praised by the sages, and prepares to sleep (39): the Primeval Deity, overcome by sleep, rests ever in bliss — the imperishable Viṣṇu (40).
 
-## 2.51.21-25 — Kālanemi Manifests: Hundred-Armed, Hundred-Faced, Hundred-Headed, Like a Mountain of a Hundred Peaks; Diadem Bright as the Sun, Comet Banner, Lips Bitten in Fury; His Body Spans the Three Worlds; He Rushes Like Death with Gaping Jaws [Arghaharanaparva]
+## 2.51.21-25 — Kālanemi Manifests: Hundred-Armed, Hundred-Faced, Hundred-Headed, Like a Mountain of a Hundred Peaks; Diadem Bright as the Sun, Comet Banner, Lips Bitten in Fury; His Body Spans the Three Worlds; He Rushes Like Death with Gaping Jaws[Arghaharaṇaparva]
 
 The demon who would not stay beaten. Kālanemi appears (21) and is built up in three verses of portrait (22–24) before his first rush (25).
 
@@ -74,7 +75,7 @@ The demon who would not stay beaten. Kālanemi appears (21) and is built up in t
 
 **Significance:** Verse 24's तर्जयन्, 'menacing', and छादयन्, 'overshadowing', are both present participles: Kālanemi's power is to threaten and to cover, to take light away from ten quarters. The discus of verse 35 will answer a shadow.
 
-## 2.51.26-30 — The Gods Routed and Fleeing to the Ten Quarters; Kālanemi Conquers Indra, Yama, Varuṇa, Vāyu, Kubera and the Sun and Seizes Their Offices; He Beholds Viṣṇu on Garuḍa and Charges, Eyes Red with Wrath [Arghaharanaparva]
+## 2.51.26-30 — The Gods Routed and Fleeing to the Ten Quarters; Kālanemi Conquers Indra, Yama, Varuṇa, Vāyu, Kubera and the Sun and Seizes Their Offices; He Beholds Viṣṇu on Garuḍa and Charges, Eyes Red with Wrath[Arghaharaṇaparva]
 
 Second rout (26–27), then the usurpation by name (28–29), and the turn upward: Kālanemi sees Viṣṇu in the sky (30).
 
@@ -124,7 +125,7 @@ Second rout (26–27), then the usurpation by name (28–29), and the turn upwar
 
 **Significance:** Bhīṣma names the Lokapālas one by one so that Yudhiṣṭhira hears the world's government change hands. It makes the next file's restoration, योग्यकर्माणि (37), a restoration of order, not only a victory.
 
-## 2.51.31-35 — A Hundred Arms Laden with Every Weapon Emptied on Viṣṇu's Chest; The Demons Charge Behind Maya; Struck, Hari Does Not Stir — Firm as an Unshakable Mountain; The Mace Strikes Viṣṇu and Garuḍa; Seeing Garuḍa Weary, Hari Raises the Discus and Severs the Hundred Heads and Arms [Arghaharanaparva]
+## 2.51.31-35 — A Hundred Arms Laden with Every Weapon Emptied on Viṣṇu's Chest; The Demons Charge Behind Maya; Struck, Hari Does Not Stir — Firm as an Unshakable Mountain; The Mace Strikes Viṣṇu and Garuḍa; Seeing Garuḍa Weary, Hari Raises the Discus and Severs the Hundred Heads and Arms[Arghaharaṇaparva]
 
 The assault (31–32), the stillness (33), the blow that lands (34), and the answer (35).
 
@@ -174,7 +175,7 @@ The assault (31–32), the stillness (33), the blow that lands (34), and the ans
 
 **Significance:** The contrast is the point. A hundred arms against no movement; then one arm with a discus against a hundred heads and a hundred arms. Bhīṣma has the victory cost the demons exactly what they brought.
 
-## 2.51.36-40 — The Other Demons Slain; Gods and Sages Restored to Their Places; Hari Departs with Brahmā to Brahmaloka; Entering the Ancient Abode He Becomes Thousand-Headed and Prepares to Sleep; The Primeval Deity Rests Ever in Bliss [Arghaharanaparva]
+## 2.51.36-40 — The Other Demons Slain; Gods and Sages Restored to Their Places; Hari Departs with Brahmā to Brahmaloka; Entering the Ancient Abode He Becomes Thousand-Headed and Prepares to Sleep; The Primeval Deity Rests Ever in Bliss[Arghaharaṇaparva]
 
 Restitution (36–37), the journey (37–38), the sleep (39–40). The war ends in a bedroom, not on a field.
 

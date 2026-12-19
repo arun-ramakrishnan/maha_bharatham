@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 67, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1090-1104.txt and even_1106-1120.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 67, pages 1099–1115)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_67_1-20.md
+  title: sisupalavadhaparva_2_67_1-20.md
 ---
 # Śiśupālavadhaparva 2.67.1–20 (Kṛṣṇa's Decree and the Borrowed Radiance; Śiśupāla's Courtly-Bard Taunt; The Roll-Call of Kings)
 > **Chain:** [« 2.66.1–25](sisupalavadhaparva_2_66_1-25.md) · **2.67.1–20** · [2.67.21–42 »](sisupalavadhaparva_2_67_21-42.md) · thread: Sisupalavadhaparva

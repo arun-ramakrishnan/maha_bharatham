@@ -6,8 +6,13 @@ adhyaya: 24
 verse_start: 1
 verse_end: 20
 status: draft
-generated_by: agent.render/v1
-generated_at: 2026-12-16T09:12:34Z
+generated:
+  by: agent.render/v1
+  at: '2026-12-16T09:12:34Z'
+sources:
+- id: story
+  resource: Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_24_1-20.md
+  title: jarasandhavadhaparva_2_24_1-20.md
 ---
 
 # Jarāsandhavadhaparva 2.24.1-20 — Choose Your Opponent; the Wrestling Begins

@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 53, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0898-0912.txt, even_0914-0928.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 53, pages 901–908)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_53_1-20.md
+  title: arghaharanaparva_2_53_1-20.md
 ---
 # Arghaharaṇaparva 2.53.1–20 (Govinda Alone in the Forest: Sidelocks, Śrīvatsa, Yellow Silk, Peacock Feather; Song, Dance, Flute; Bhāṇḍīra and the Cowherds' Chorus; The Plunge into the Pool and the Dance on the Serpent's Hoods — Kāliya Subdued; Dhenuka Slain by Baladeva; The Brothers Grazing the Kine)
 > **Chain:** [« 2.52.21–36](arghaharanaparva_2_52_21-36.md) · **2.53.1–20** · [2.53.21–34 »](arghaharanaparva_2_53_21-34.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Once Govinda wandered the enchanting forest without his elder brother Saṅkarṣaṇa (1): sidelocks, dark, lotus-eyed, the Śrīvatsa on his chest like the moon's mark (2); a cord for his sacred thread, yellow silk, white sandal, curling hair (3), a peacock feather in the breeze — now singing, now playing, now dancing, now laughing (4), sounding the sweet cowherd flute to gladden the cows (5). In the rains he roamed Gokula (6); he played in the glades (7) and set his mind on the banyan Bhāṇḍīra (8); a day with boys of his own age, as once in heaven (9); cowherds brought playthings (10), some sang around him, others sang Gopāla Kṛṣṇa (11), and Keśava played flute and gourd-lute between their strains (12). Thus sporting, the boy did a deed for the world's welfare (13): Vāsudeva plunged into the pool and danced on the serpent's hoods before all beings (14) — Kāliya chastised, he roamed on with Baladeva (15). Dhenuka the ass-daitya was slain by Baladeva in the palm-grove (16); Rāma and Kṛṣṇa went into the forest grazing the kine (17), roaming joyful, singing, gathering blossoms (18), calling cows and calves by name (19) — two gods keeping the vow of mortal form in cowherd pastimes (20).
 
-## 2.53.1-5 — Govinda Alone in the Forest, Without His Elder Brother; Sidelocks, Śrīvatsa, Cord, Yellow Silk, Sandal, Peacock Feather; Now Singing, Now Playing, Now Dancing, Now Laughing; The Sweet Cowherd Flute [Arghaharanaparva]
+## 2.53.1-5 — Govinda Alone in the Forest, Without His Elder Brother; Sidelocks, Śrīvatsa, Cord, Yellow Silk, Sandal, Peacock Feather; Now Singing, Now Playing, Now Dancing, Now Laughing; The Sweet Cowherd Flute[Arghaharaṇaparva]
 
 The solitary wanderer (1) and his adornment in three verses of compounds (2–4), then his pastimes (4–5).
 
@@ -74,7 +75,7 @@ The solitary wanderer (1) and his adornment in three verses of compounds (2–4)
 
 **Significance:** The elder brother is named only to be excluded (1). After the dual verbs that closed 2.52, the solitude is the news; the adhyāya will restore the pair at verse 15.
 
-## 2.53.6-10 — The Rains in Gokula; Play in the Glades; The Banyan Bhāṇḍīra; A Day with Boys of His Own Age, as Once in Heaven; Cowherds Bring Playthings [Arghaharanaparva]
+## 2.53.6-10 — The Rains in Gokula; Play in the Glades; The Banyan Bhāṇḍīra; A Day with Boys of His Own Age, as Once in Heaven; Cowherds Bring Playthings[Arghaharaṇaparva]
 
 The season and place (6–7), the tree (8), the company (9), and the first gifts (10).
 
@@ -124,7 +125,7 @@ The season and place (6–7), the tree (8), the company (9), and the first gifts
 
 **Significance:** Verse 9 compares the day under Bhāṇḍīra to heaven itself — the Lord who 'no longer delighted in heaven' (2.52.3) delights in a cowherd's picnic.
 
-## 2.53.11-15 — Some Sing Around Him, Others Sing Gopāla Kṛṣṇa; Keśava Plays Flute and Gourd-Lute Between Their Strains; In Play the Boy Does a Deed for the World's Welfare; The Plunge into the Pool, the Dance on the Serpent's Hoods — Kāliya Subdued [Arghaharanaparva]
+## 2.53.11-15 — Some Sing Around Him, Others Sing Gopāla Kṛṣṇa; Keśava Plays Flute and Gourd-Lute Between Their Strains; In Play the Boy Does a Deed for the World's Welfare; The Plunge into the Pool, the Dance on the Serpent's Hoods — Kāliya Subdued[Arghaharaṇaparva]
 
 The chorus (11–12), the turn (13), and the feat (14–15).
 
@@ -174,7 +175,7 @@ The chorus (11–12), the turn (13), and the feat (14–15).
 
 **Significance:** Verse 13's लोकहितम्, 'for the world's welfare', recalls the welfare of worlds announced at 2.52.2. The childhood is not decoration: Bhīṣma marks each feat as the public good it does.
 
-## 2.53.16-20 — Dhenuka the Ass-Daitya Slain by Baladeva in the Palm-Grove; Rāma and Kṛṣṇa Go into the Forest, Fair of Face, Grazing the Kine; Calling Cows and Calves by Name; Two Gods Keeping the Vow of Mortal Form [Arghaharanaparva]
+## 2.53.16-20 — Dhenuka the Ass-Daitya Slain by Baladeva in the Palm-Grove; Rāma and Kṛṣṇa Go into the Forest, Fair of Face, Grazing the Kine; Calling Cows and Calves by Name; Two Gods Keeping the Vow of Mortal Form[Arghaharaṇaparva]
 
 Dhenuka (16), the pair again (17–19), and the closing gloss (20).
 

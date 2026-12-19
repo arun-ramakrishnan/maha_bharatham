@@ -8,10 +8,11 @@ verse_end: 21
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 65, verses 1-21; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_1074-1088.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 65, pages 1081–1088)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_65_1-21.md
+  title: sisupalavadhaparva_2_65_1-21.md
 ---
 # Śiśupālavadhaparva 2.65.1–21 (Jarāsandha's Disguised Death; Bhīma's Wrath and Bhīṣma's Restraint; Śiśupāla Unshaken)
 > **Chain:** [« 2.64.41–52](sisupalavadhaparva_2_64_41-52.md) · **2.65.1–21** · [2.66.1–25 »](sisupalavadhaparva_2_66_1-25.md) · thread: Sisupalavadhaparva

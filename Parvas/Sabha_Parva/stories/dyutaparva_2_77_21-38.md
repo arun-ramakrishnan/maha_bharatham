@@ -8,10 +8,11 @@ verse_end: 38
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 77, verses 21-38; Parvas/database/shlokas.duckdb parva=2; md spread Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 77, DHṚTARĀṢṬRA FORBIDS DICING)"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYĀYA 77; spreads of 2.77.21–38)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_77_21-38.md
+  title: dyutaparva_2_77_21-38.md
 ---
 
 # Dyūtaparva 2.77.21–38 (Duryodhana's Confession of the Banished Kings and the Illusions of the Hall)

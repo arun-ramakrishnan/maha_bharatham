@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 41, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0722-0736.txt, even_0738-0752.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 41, pages 733-738)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_41_1-20.md
+  title: arghaharanaparva_2_41_1-20.md
 ---
 # Arghaharanaparva 2.41.1–20 (Yudhiṣṭhira Conciliates Śiśupāla: Such Words Are Grave Adharma and Needless Harshness; Bhīṣma Knows the Highest Dharma and Knows Kṛṣṇa in His Essence — Do Not Despise Him; Bhīṣma Refuses Appeasement: A Kṣatriya Defeated, Subdued and Spared Becomes the Victor's Pupil, and No King in This Assembly Is Unconquered by Kṛṣṇa; All Three Worlds Adore the Unfallen One; Bhīṣma's Grounds — What the Old Seers Told of Śauri, Neither Kinship Nor Favour; Among the Twice-Born Standing Is Wisdom, Among Kṣatriyas Strength, Among Vaiśyas Wealth, Among Śūdras Birth — Both Grounds Abide in Govinda; Who Else Stands Out Besides Keśava? Twelve Virtues Eternal in Acyuta)
 

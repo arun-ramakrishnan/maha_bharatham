@@ -8,10 +8,11 @@ verse_end: 20
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 56, verses 1-20; Parvas/database/shlokas.duckdb parva=2; OCR chunk Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt and even_0962-0976.txt"
-  - "Parvas/Sabha_Parva/pdf_pipeline/Adhyayas_1_103.md (ADHYAYA 56, pages 947–965)"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_56_1-20.md
+  title: arghaharanaparva_2_56_1-20.md
 ---
 # Arghaharaṇaparva 2.56.1–20 (Having Slain Naraka, Kṛṣṇa Enters the Palace with Satyabhāmā and the World-Guardians; Inexhaustible Gems, Corals, Beryl, Sun-Stones, Crystals and Gold; Greater than Kubera's or Indra's Hoard; Vāsava's Offer of Warriors, Twenty Thousand Tuskers and Eight Hundred Thousand Steeds; the Jewels Loaded on Garuḍa; the Cloud-Like Jewel Mountain; the Captive Daughters of Gods and Gandharvas, Single-Braided and Ochre-Clad, and Nārada's Foretelling)
 > **Chain:** [« 2.55.21–42](arghaharanaparva_2_55_21-42.md) · **2.56.1–20** · [2.56.21–40 »](arghaharanaparva_2_56_21-40.md) · thread: Arghaharanaparva
@@ -24,7 +25,7 @@ sources:
 
 Having slain Naraka, Kṛṣṇa enters his palace with Satyabhāmā and the guardians of the worlds (1). Inside he sees a treasury beyond counting — gems, pearls, corals, beryl, sun-stones, crystals, and gold like fire and moonlight (2–5) — a hoard greater than Kubera's or Indra's own (6). Indra, with his celestial retinue, speaks to the lord of the Dāśārhas seated with the earrings in hand and offers him warriors, banners, twenty thousand tuskers with twice as many cow-elephants, and eight hundred thousand horses (7–10), promising to convey all he has won by dharma to the Vṛṣṇi capital (11). All the jewels of gods, Gandharvas, Daityas and Asuras are loaded swiftly onto Garuḍa, and Vāsava goes with Kṛṣṇa to the Jewel Mountain (12–13) — a peak shining like woven clouds, crowned with gold-inlaid mansions and gem staircases, from whose halls fair maidens look out at Madhusūdana (14–15). They are the beloved daughters of gods and foremost Gandharvas, standing in a paradise-like place (16); single-braided, ochre-clad, senses restrained, they throng about the mighty-armed hero (17), unmolested though worn by austere vows (18). Joining their palms before the lion of the Yadus, they tell Hṛṣīkeśa that Nārada foretold Govinda's coming to accomplish the gods' purpose (19–20).
 
-## 2.56.1-5 — Having Slain Naraka, Kṛṣṇa Enters His Palace with Satyabhāmā and the World-Guardians; Inexhaustible Gems, Pearls, Corals, Beryl, Sun-Stones, Crystals, Jāmbūnada and Śātakumbha Gold; the Golden Inner Chamber [Arghaharanaparva]
+## 2.56.1-5 — Having Slain Naraka, Kṛṣṇa Enters His Palace with Satyabhāmā and the World-Guardians; Inexhaustible Gems, Pearls, Corals, Beryl, Sun-Stones, Crystals, Jāmbūnada and Śātakumbha Gold; the Golden Inner Chamber[Arghaharaṇaparva]
 
 The entry into Naraka's palace (1–2) opens onto a five-verse inventory of the hoard (3–5).
 
@@ -74,7 +75,7 @@ The entry into Naraka's palace (1–2) opens onto a five-verse inventory of the 
 
 **Significance:** The palace and its treasury are the spoils of the Naraka campaign of 2.55; verse 5's हिरण्यवर्ण is printed without final visarga in the cell and kept as printed.
 
-## 2.56.6-10 — A Hoard Greater than Kubera's or Indra's Own; Vāsava Offers Kṛṣṇa Twenty Thousand Tuskers, Twice as Many Cow-Elephants, and Eight Hundred Thousand Steeds with Spotless Banners and Golden Girdles [Arghaharanaparva]
+## 2.56.6-10 — A Hoard Greater than Kubera's or Indra's Own; Vāsava Offers Kṛṣṇa Twenty Thousand Tuskers, Twice as Many Cow-Elephants, and Eight Hundred Thousand Steeds with Spotless Banners and Golden Girdles[Arghaharaṇaparva]
 
 Indra's comparison (6) leads into his gift-list (7–10).
 
@@ -124,7 +125,7 @@ Indra's comparison (6) leads into his gift-list (7–10).
 
 **Significance:** The numbers are formulaic epic largesse; the simile and the list make the Naraka treasury a cosmic standard. Verse 9 carries a stray printed digit 1 before ते; verse 10 prints अष्टौी for अष्टौ.
 
-## 2.56.11-15 — 'All This Wealth You Have Won by Dharma I Shall Convey to the Abode of the Vṛṣṇis'; All the Jewels of Gods, Gandharvas, Daityas and Asuras Loaded upon Garuḍa; the Jewel Mountain, Like a Bank of Woven Clouds, and Maidens Beholding Madhusūdana [Arghaharanaparva]
+## 2.56.11-15 — 'All This Wealth You Have Won by Dharma I Shall Convey to the Abode of the Vṛṣṇis'; All the Jewels of Gods, Gandharvas, Daityas and Asuras Loaded upon Garuḍa; the Jewel Mountain, Like a Bank of Woven Clouds, and Maidens Beholding Madhusūdana[Arghaharaṇaparva]
 
 The promise of transport (11), the loading (12–13), and the first sight of the Jewel Mountain (14–15).
 
@@ -174,7 +175,7 @@ The promise of transport (11), the loading (12–13), and the first sight of the
 
 **Significance:** The Jewel Mountain is both treasure and prison-palace; its captive women (15–16) are the human core of Naraka's hoard. Store note: 2.56.12 was repaired and its marker corrected to ॥ १२ ॥.
 
-## 2.56.16-20 — The Captive Daughters of Gods and Gandharvas, Single-Braided and Ochre-Clad, Throng About the Lord; 'O Supreme Person, Nārada Foretold Govinda Would Come for the Gods' Purpose' [Arghaharanaparva]
+## 2.56.16-20 — The Captive Daughters of Gods and Gandharvas, Single-Braided and Ochre-Clad, Throng About the Lord; 'O Supreme Person, Nārada Foretold Govinda Would Come for the Gods' Purpose'[Arghaharaṇaparva]
 
 The women's condition (16–18) and their first words (19–20).
 
@@ -260,7 +261,7 @@ The next file (arghaharanaparva_2_56_21-40.md) continues the women's speech: Nā
 
 ### Recension note
 
-BORI/CE mapping (OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt for pp. 946–960 and even_0962-0976.txt for pp. 962–964; English pages 947–965): every verse of Adhyāya 56 bears the dagger (†) and the block marker _[Kumbhakonam Vulgate only]_ in the md spread, and no BORI Critical Edition text or collation table is given — the whole adhyāya is preserved in the Kumbhakonam Southern Vulgate and omitted from the constituted CE, so there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission. Store repairs logged by the main session (logs Parvas/Sabha_Parva/ocr_sanskrit/_store_repairs_20261216.json and _danda_repair_20261216.json; backups db-backups/shlokas_backup.pre-2.56-58fix.db and pre-2.56cfix.db; never edited here): 2.56.1 heading debris stripped from the cell; 2.56.5 restored from the chunk (the old cell held verse 1; the PDF p. 946 marker misprint ॥ ५ ॥ was corrected), the true verse's printed हिरण्यवर्ण kept word-for-word without supplying a visarga; 2.56.12 debris stripped and marker ॥ ५२ ॥ corrected to ॥ १२ ॥. Suspicious cells noted, not edited: 2.56.9 has a stray digit 1 fused before ते; 2.56.10 prints अष्टौी with an extra stroke; 2.56.48 fuses words across a lost space around the danda. Printed forms kept verbatim and glossed as printed: 2.56.3 दद्दशुः (v.15), 2.56.10 अष्टौी, 2.56.13 क्षिप्रमारोप्य, 2.56.17 परिव्र्महाबाहुम्, 2.56.19 चक्कुरस्याञ्चलिम्, 2.56.20 सुरकार्यार्थसिन्द्धये, 2.56.23 एवमुक्त्वागमन्द्धीरो / देवर्षिरनारदस्तथा, 2.56.28 सत्यन्रत, 2.56.29 शङ्कचक्रगदासिभृत्, 2.56.38 चक्ने / समुत्क्निपन्, 2.56.41 शक्रसन्न / ब्रह्यदक्षपुरोगैश्च, 2.56.42 परार्र्याणि, 2.56.45 प्रादाद्देवमाता. Blockquotes are injected programmatically from the Parvas/database/shlokas.duckdb cells (parva=2, adhyaya=56) and quoted verbatim.
+BORI/CE mapping (OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0946-0960.txt for pp. 946–960 and even_0962-0976.txt for pp. 962–964; English pages 947–965): every verse of Adhyāya 56 bears the dagger (†) and the block marker _[Kumbhakonam Vulgate only]_ in the md spread, and no BORI Critical Edition text or collation table is given — the whole adhyāya is preserved in the Kumbhakonam Southern Vulgate and omitted from the constituted CE, so there is no CE verse-to-verse correspondence and no variant apparatus beyond the omission. Store repairs logged by the main session (logs Parvas/Sabha_Parva/ocr_sanskrit/`_store_repairs_20261216.json` and `_danda_repair_20261216.json`; backups db-backups/shlokas_backup.pre-2.56-58fix.db and pre-2.56cfix.db; never edited here): 2.56.1 heading debris stripped from the cell; 2.56.5 restored from the chunk (the old cell held verse 1; the PDF p. 946 marker misprint ॥ ५ ॥ was corrected), the true verse's printed हिरण्यवर्ण kept word-for-word without supplying a visarga; 2.56.12 debris stripped and marker ॥ ५२ ॥ corrected to ॥ १२ ॥. Suspicious cells noted, not edited: 2.56.9 has a stray digit 1 fused before ते; 2.56.10 prints अष्टौी with an extra stroke; 2.56.48 fuses words across a lost space around the danda. Printed forms kept verbatim and glossed as printed: 2.56.3 दद्दशुः (v.15), 2.56.10 अष्टौी, 2.56.13 क्षिप्रमारोप्य, 2.56.17 परिव्र्महाबाहुम्, 2.56.19 चक्कुरस्याञ्चलिम्, 2.56.20 सुरकार्यार्थसिन्द्धये, 2.56.23 एवमुक्त्वागमन्द्धीरो / देवर्षिरनारदस्तथा, 2.56.28 सत्यन्रत, 2.56.29 शङ्कचक्रगदासिभृत्, 2.56.38 चक्ने / समुत्क्निपन्, 2.56.41 शक्रसन्न / ब्रह्यदक्षपुरोगैश्च, 2.56.42 परार्र्याणि, 2.56.45 प्रादाद्देवमाता. Blockquotes are injected programmatically from the Parvas/database/shlokas.duckdb cells (parva=2, adhyaya=56) and quoted verbatim.
 
 ### Embedding-confirmed resonances
 

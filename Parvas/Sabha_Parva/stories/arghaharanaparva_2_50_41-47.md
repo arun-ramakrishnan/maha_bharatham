@@ -8,9 +8,11 @@ verse_end: 47
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-17
+  at: '2026-12-17T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 50, verses 41-47; Parvas/database/shlokas.duckdb parva=2; OCR chunks Parvas/Sabha_Parva/ocr_sanskrit/even_0834-0848.txt, even_0850-0864.txt"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_41-47.md
+  title: arghaharanaparva_2_50_41-47.md
 ---
 # Arghaharanaparva 2.50.41–47 (Kṛṣṇa in the Twenty-Eighth Age, Marked with the Śrīvatsa: Graceful and Munificent, Highly Honoured among Humans, Unfailing in Memory, Knowing Place and Time, Bearing Conch, Discus, Mace and Sword; Celebrated as Vāsudeva, Ever Working the Worlds' Welfare, Born in the Vṛṣṇi Line out of Desire to Please the Earth; Bestower of Gifts, Terror to Foes, Renowned as Madhu's Slayer, He Overthrew the Strongholds of Śakaṭa, the Arjuna Trees and the Foes of Rāma; Kaṃsa and Other Daityas in Human Form Slain in Battle, for the Good of All Worlds; Kalki Named Viṣṇuyaśas to Be Born Again When Kali's Age Ends and Dharma Slackens, for the Destruction of Heretic Hosts, Dharma's Growth and the Brāhmaṇas' Welfare; these and Many Other Manifestations of Viṣṇu, Attended by Hosts of Gods, are Sung in the Purāṇas)
 

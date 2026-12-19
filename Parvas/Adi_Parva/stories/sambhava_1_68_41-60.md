@@ -348,7 +348,7 @@ The ranges' middle movement turns the list into litters. Danāyus' sons (1.68.41
 - **Litters of descent** — souls arrive in brotherhoods, numbered like a muster (1.68.41, 47–55).
 - **Epithet as character** — Indra-equal, great-illusion, fearless, welfare-devoted: each verse is a capsule biography (1.68.49–55).
 - **The rod and wrath enthroned** — governance imagined as punishment drawn from temper (1.68.45–46).
-- **Names repeated** — the golden mountain twice, the worm and ear-ring in one brotherhood: heirloom titles (1.68.30/56, 60).
+- **Names repeated** — the golden mountain twice, the worm and ear-ring in one brotherhood: heirloom titles (earlier 1.68.30/56, 60).
 
 ## What Comes Next
 

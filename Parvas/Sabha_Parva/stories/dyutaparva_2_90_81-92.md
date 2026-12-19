@@ -8,15 +8,16 @@ verse_end: 92
 status: draft
 generated:
   by: agent.render/v1
-  date: 2026-12-18
+  at: '2026-12-18T00:00:00Z'
 sources:
-  - "Sabha Parva (Kumbhakonam), Adhyaya 90, verses 81-92; Parvas/database/shlokas.duckdb parva=2; prepared extract /mnt/data/tmp/opencode/subK_89_90/extract90.txt (clean, rc=0)"
-  - "English from /mnt/data/tmp/opencode/subK_89_90/extract90.txt; blockquotes from store cells verbatim"
+- id: story
+  resource: Parvas/Sabha_Parva/stories/dyutaparva_2_90_81-92.md
+  title: dyutaparva_2_90_81-92.md
 ---
 
 # Dyūtaparva 2.90.81–92 (The Verdict on Falsehood and the Re-dragging)
 
-> **Chain:** [« 2.90.61–80](dyutaparva_2_90_61-80.md) · **2.90.81–92** · [2.91.1–20 »](dyutaparva_2_91_1-20.md) · thread: Dyutaparva
+> **Chain:** [« 2.90.61–80](dyutaparva_2_90_61-80.md) · **2.90.81–92** · [2.91.1–21 »](dyutaparva_2_91_1-21.md) · thread: Dyutaparva
 
 > **Source:** Sabha Parva, Kumbhakonam (Southern) recension, Adhyāya 90 (Dyūtaparva), verses 81–92.
 > **Sanskrit:** store cells verbatim, Parvas/database/shlokas.duckdb (parva=2, adhyaya=90; blockquotes injected programmatically).
