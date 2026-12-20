@@ -36,7 +36,7 @@ separate one-off step.
 
 ## S2 — static checks
 
-`helpers/validators/static_checks.py` implements v1 checks 1–6:
+`helpers/validators/static_checks.py` implements checks 1–9:
 
 1. frontmatter contract + filename agreement
 2. COVERAGE ↔ files sync (✅ file exists + passes `story_check`; pending
@@ -59,6 +59,16 @@ separate one-off step.
 6. reserved-file rules — every `COVERAGE.md` ends with a newline and has
    consistent pipe-table column counts; no stray files or directories in
    `stories/`; non-`COVERAGE` markdown only.
+7. structured citations — semantic checks for story frontmatter
+   `citations[]` (OKF S2): range order, one primary matching the file range,
+   non-external refs resolve in `shlokas.duckdb`. Schema shape is covered by
+   check 1 / `story.v1.json`.
+8. ontology rosters — `doc/okf/ontology.md` `<!-- roster: ... -->` blocks,
+   story/apparatus schema enums, and the code registries in
+   `helpers/validators/ontology.py` + `helpers/parva_io.py` must agree.
+9. OKF concept notes — generated `doc/okf/concepts/<mode>/<scheme>/<concept>.md`
+   notes tie two-way to the live registries (missing, extra, duplicate,
+   schema-invalid or drifted notes fail; absent directory is a silent skip).
 
 Default run is git-dirty scoped; `--full` checks the whole corpus; `--check`
 is an alias for the default mode. Unit tests and temp fixtures live in
@@ -117,6 +127,48 @@ is re-judged and a newer ledger is recorded. Regenerate with
 `helpers/judge_ledger.py --build --stories-dir ... --verdict-dir ... --date ... --out doc/improvements/bulkjudge_<parva>_<date>.json`.
 `JUDGE_WARN_ONLY=1` downgrades to advisory output.
 
-`store-qa` currently runs `ingest_check --check --gloss-review`; the fuller
-store invariant gate is tracked separately in
-`doc/improvements/proposals/shloka_store_quality_2026_12_19.md` (S5).
+`store-qa` runs `ingest_check --check --gloss-review` plus
+`helpers/store_check.py` (the store invariant gate from the store-quality
+proposal S5): duplicate keys, adhyaya/verse gaps, required text/embedding/
+`page` fields, retired `bori_ce` stays NULL, colophon boilerplate, and
+report-only baselines for glued multi-verse cells and remaining short English.
+
+## OKF ontology extensions (2026-12-19)
+
+- `doc/okf/story.v1.json` now carries the full 18-parva enum derived from
+  `helpers/parva_io.py:PARVA_REGISTRY` and optional `generated.model`/
+  `pipeline`/`judge` provenance plus optional `citations[]` entries
+  (`primary|quoted|claim`, optional `recension`/`bori_ce`/`external`).
+  `doc/okf/frontmatter_keys.md` was regenerated.
+- `helpers/validators/okf_backfill.py` backfilled deterministic metadata
+  (no guessed unknowns): 104 story headers got an explicit Pipeline-note
+  model slug; 907 got citations (907 primary + 3,363 claim entries,
+  preserving ranges; reports in `doc/improvements/okf_backfill_20261219.json`).
+  Existing timestamps and all other bytes are preserved.
+- `helpers/validators/ontology.py` holds the controlled vocabularies and
+  section classifier; `doc/okf/ontology.md` documents nodes, edges, derived
+  `story_citations` ownership, and the gated rosters checked by static
+  check 8 (`parva_names` + `upaparva_names` from `helpers/parva_io.py`).
+  `helpers/katha_fresh.py` adds `sections.section_kind` and the derived
+  `story_citations` table; `katha_query.py --kind/--citing` and
+  `master_query.py --citing` expose the filters/lookup.
+- **Concept notes** (concept-notes S1/S2): `doc/okf/concept.v1.json` and
+  generated `doc/okf/concept_keys.md` define the note contract;
+  `helpers/validators/okf_concepts.py` emits 72 deterministic notes under
+  `doc/okf/concepts/<mode>/<scheme>/<concept>.md` in the four modes
+  `shloka` / `katha` / `parva` / `upaparva` (7 schemes: node/edge/section/
+  citation/apparatus/parva/upaparva). `make okf-concepts` checks (APPLY=1
+  emits/prunes); static check 9 and `story-qa` gate two-way drift. Notes
+  are a rendering; edit the code registries, never the generated files.
+
+## Chapter apparatus metadata contract (DB-only, 2026-12-19)
+
+Chapter apparatus rows (`apparatus` table in `Parvas/database/katha.duckdb`)
+are a **DB-derived search index, not OKF source**, and remain DuckDB-only;
+there is no per-chapter/per-note markdown export. The target metadata
+shape is `doc/okf/apparatus.v1.json` (Draft 2020-12) with generated keys
+in `doc/okf/apparatus_keys.md`. `helpers/validators/apparatus_schema.py`
+validates JSON records (`--validate-store` checks all 16,824 rows and
+`--check-doc` guards the generated keys doc); both are wired into
+`make apparatus-check`. The DB stays the serving source of truth under
+the single-writer rule.

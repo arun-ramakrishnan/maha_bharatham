@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "concept.v1.json",
+  "title": "sanathanam OKF ontology concept note (OKF v0.2)",
+  "description": "Metadata contract for one generated ontology concept note under doc/okf/concepts/<mode>/<scheme>/<concept>.md. Concept notes render live code registries in shloka/katha/parva/upaparva modes; doc/okf/ontology.md and the registries remain the normative truth.",
+  "type": "object",
+  "required": [
+    "type",
+    "mode",
+    "scheme",
+    "concept",
+    "normalized_name",
+    "permalink",
+    "tags",
+    "source_ref",
+    "mapped_store",
+    "generated"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "const": "concept",
+      "description": "Document type; always 'concept' for ontology concept notes."
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "shloka",
+        "katha",
+        "parva",
+        "upaparva"
+      ],
+      "description": "Repository mode: shloka (canonical verse/store structure), katha (story render/index), parva (book level), or upaparva (sub-book level)."
+    },
+    "scheme": {
+      "type": "string",
+      "enum": [
+        "node_type",
+        "edge_type",
+        "section_kind",
+        "citation_kind",
+        "apparatus_kind",
+        "parva",
+        "upaparva"
+      ],
+      "description": "Controlled vocabulary scheme the concept belongs to."
+    },
+    "concept": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "minLength": 1,
+      "description": "Canonical concept value as listed in the live code registry."
+    },
+    "normalized_name": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "minLength": 1,
+      "description": "Normalized concept key used for stable lookup (v1: same as concept)."
+    },
+    "permalink": {
+      "type": "string",
+      "pattern": "^/concepts/(shloka|katha|parva|upaparva)/(node_type|edge_type|section_kind|citation_kind|apparatus_kind|parva|upaparva)/[a-z][a-z0-9_]*$",
+      "minLength": 1,
+      "description": "Mode/scheme-scoped permalink /concepts/<mode>/<scheme>/<concept>."
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_/-]+$"
+      },
+      "description": "Fixed tags ontology/concept, mode/<mode>, scheme/<scheme>."
+    },
+    "source_ref": {
+      "type": "string",
+      "pattern": "^helpers/[A-Za-z0-9_/]+\\.py::[A-Z][A-Z0-9_]*$",
+      "minLength": 1,
+      "description": "Live code registry anchor <repo-relative module>::<symbol>."
+    },
+    "mapped_store": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Store, schema, or pipeline surface where the concept is realized."
+    },
+    "broader": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "description": "Optional SKOS-shaped broader concept keys."
+    },
+    "narrower": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "description": "Optional SKOS-shaped narrower concept keys."
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "description": "Optional related concept keys."
+    },
+    "synonyms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Optional controlled synonyms; omit unless curated."
+    },
+    "generated": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "by"
+      ],
+      "description": "Deterministic generator provenance; no timestamp so repeated emits are byte-identical.",
+      "properties": {
+        "by": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/v[0-9]+$",
+          "minLength": 1,
+          "description": "Terse producer id, e.g. 'okf_concepts.py/v1'."
+        }
+      }
+    }
+  }
+}

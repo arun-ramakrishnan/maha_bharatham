@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-19",
+  "mode": "apply",
+  "files_scanned": 907,
+  "models": {
+    "backfilled": 104,
+    "already_present": 0,
+    "unknown": 803,
+    "by_model": {
+      "opencode-go/muse-ember-1.1": 24,
+      "inception/mercury-3": 56,
+      "subq-savant-1.4": 6,
+      "muse-ember-1.1": 15,
+      "opencode-go/beam-contributor": 3
+    },
+    "unknown_reasons": {
+      "no_pipeline_note": 637,
+      "no_explicit_model": 166
+    },
+    "ambiguous_examples": []
+  },
+  "citations": {
+    "backfilled": 907,
+    "already_present": 0,
+    "total_entries": 4270,
+    "kinds": {
+      "primary": 907,
+      "claim": 3363
+    },
+    "parvas": {
+      "adi": 665,
+      "sabha": 242
+    },
+    "files_with_claims": 776,
+    "blockquote_quotes": 13746,
+    "recension_skipped": 1708,
+    "in_range_skipped": 15913,
+    "unresolved_skipped": 34
+  }
+}

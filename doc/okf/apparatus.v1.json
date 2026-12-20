@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "apparatus.v1.json",
+  "title": "sanathanam chapter apparatus metadata (OKF v0.2)",
+  "description": "Metadata contract for chapter apparatus addenda (chapter/spread/commentary rows in the Parvas/database/katha.duckdb apparatus table). The table is a DB-derived search index and remains the serving source of truth; no per-chapter OKF note export is required.",
+  "type": "object",
+  "required": [
+    "type",
+    "kind",
+    "parva",
+    "upaparva",
+    "adhyaya",
+    "verse_start",
+    "verse_end",
+    "title",
+    "status"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "chapter"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "verse_start": {
+            "type": "null"
+          },
+          "verse_end": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "spread",
+              "commentary"
+            ]
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "verse_start": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "verse_end": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "addendum",
+      "description": "Document type; always 'addendum' for apparatus notes."
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "chapter",
+        "spread",
+        "commentary"
+      ],
+      "description": "Apparatus row granularity: chapter (chapter-level note, no verse range), spread (verse spread), or commentary (single-verse commentary)."
+    },
+    "parva": {
+      "type": "string",
+      "enum": [
+        "adi",
+        "sabha",
+        "vana",
+        "virata",
+        "udyoga",
+        "bhishma",
+        "drona",
+        "karna",
+        "shalya",
+        "sauptika",
+        "stri",
+        "shanti",
+        "anushasana",
+        "ashvamedhika",
+        "ashramavasika",
+        "mausala",
+        "mahaprasthanika",
+        "svargarohana"
+      ],
+      "description": "Lowercase parva short name (full 18-parva PARVA_REGISTRY in helpers/parva_io.py)."
+    },
+    "upaparva": {
+      "type": "string",
+      "pattern": "^[^\\s]+$",
+      "minLength": 1,
+      "description": "Upaparva name as printed in the chapter banner (raw uppercase form in the apparatus table)."
+    },
+    "adhyaya": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Adhyaya number."
+    },
+    "verse_start": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "First verse number in the range; null for kind 'chapter'."
+    },
+    "verse_end": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "Last verse number in the range; null for kind 'chapter'."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Apparatus note heading."
+    },
+    "recension": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Optional printed-recension witness note (e.g. 'Kumbhakonam'); omit when not recorded."
+    },
+    "bori_ce_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\d+\\.\\d+\\.\\d+$"
+      },
+      "default": [],
+      "description": "Optional structured BORI CE references if attested; omit or leave empty under the retired bori_ce policy."
+    },
+    "source_page": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "Optional scan/PDF page number for the apparatus source."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "stable",
+        "deprecated"
+      ],
+      "description": "OKF lifecycle status; DB-derived rows validate as 'stable'."
+    },
+    "generated": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "by",
+        "at"
+      ],
+      "description": "Export-time producer metadata; optional while apparatus is served directly from DuckDB.",
+      "properties": {
+        "by": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/v[0-9]+$",
+          "minLength": 1,
+          "description": "Terse producer id, e.g. 'apparatus_fresh.py/v1' (no prose)."
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$",
+          "minLength": 1,
+          "description": "ISO-8601 generation timestamp in UTC ('Z' suffix)."
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Export-time source anchor; optional while apparatus is served directly from DuckDB.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "resource"
+        ],
+        "properties": {
+          "id": {
+            "const": "raw",
+            "description": "Stable source id for the raw pdftotext apparatus source."
+          },
+          "resource": {
+            "type": "string",
+            "pattern": "^Parvas/[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+\\.txt$",
+            "minLength": 1,
+            "description": "Repo-relative path to the raw pdftotext file (Parvas/<Parva>_Parva/<file>.txt)."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Human-readable title for the source."
+          }
+        }
+      }
+    }
+  }
+}

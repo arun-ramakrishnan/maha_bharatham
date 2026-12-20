@@ -12,8 +12,9 @@ Schema title: sanathanam story frontmatter (OKF v0.2)
 | key | required | type | constraint | description |
 |---|---|---|---|---|
 | `adhyaya` | yes | integer | minimum 1 | Adhyaya number; must equal the third filename field. |
+| `citations` | no | array<object> | — | Optional structured verse citations derived from blockquote verse tags, Chain ranges, and explicit prose references (Story Analysis/Recension notes). Primary range is stored in the top-level fields; unknowns are omitted, never guessed. |
 | `generated` | yes | object | — | Producer of the prose layer (render/extract helper and model id, timestamp). |
-| `parva` | yes | enum | enum: `adi`, `sabha`, `vana` | Lowercase parva short name (PARVA_MAP in helpers/parva_io.py). |
+| `parva` | yes | enum | enum: `adi`, `sabha`, `vana`, `virata`, `udyoga`, `bhishma`, `drona`, `karna`, `shalya`, `sauptika`, `stri`, `shanti`, `anushasana`, `ashvamedhika`, `ashramavasika`, `mausala`, `mahaprasthanika`, `svargarohana` | Lowercase parva short name (full 18-parva PARVA_REGISTRY in helpers/parva_io.py; PARVA_MAP is the ingested subset). |
 | `sources` | yes | array<object> | minItems 1 | Source anchor for this story render; exactly the story markdown itself (never scratch/store artifacts). |
 | `status` | yes | enum | enum: `draft`, `stable`, `deprecated` | OKF lifecycle status (proposal §2.1; explicit key required in v1). |
 | `type` | yes | `story` | — | Document type; always 'story' for renders under stories/. |
@@ -21,12 +22,28 @@ Schema title: sanathanam story frontmatter (OKF v0.2)
 | `verse_end` | yes | integer | minimum 1 | Last verse number in the range; must equal the upper filename bound. |
 | `verse_start` | yes | integer | minimum 1 | First verse number in the range; must equal the lower filename bound. |
 
+## `citations[]` items
+
+| key | required | type | constraint | description |
+|---|---|---|---|---|
+| `adhyaya` | yes | integer | minimum 1 | Adhyaya number. |
+| `bori_ce` | no | string \| null | minLength 1 | Optional BORI CE reference string when explicitly attested. |
+| `external` | no | `True` | — | Mark an intentional external/unknown reference that is not expected to resolve in shlokas.duckdb. |
+| `kind` | yes | enum | enum: `primary`, `quoted`, `claim` | primary = this file's rendered range; quoted = blockquote cross-reference; claim = explicit prose claim/reference. |
+| `parva` | yes | enum | enum: `adi`, `sabha`, `vana`, `virata`, `udyoga`, `bhishma`, `drona`, `karna`, `shalya`, `sauptika`, `stri`, `shanti`, `anushasana`, `ashvamedhika`, `ashramavasika`, `mausala`, `mahaprasthanika`, `svargarohana` | Lowercase parva short name (PARVA_REGISTRY). |
+| `recension` | no | string \| null | minLength 1 | Optional recension witness label when the citation is edition-specific. |
+| `verse_end` | yes | integer | minimum 1 | Last verse number in the cited range; must be >= verse_start. |
+| `verse_start` | yes | integer | minimum 1 | First verse number in the cited range. |
+
 ## `generated` object
 
 | key | required | type | constraint | description |
 |---|---|---|---|---|
 | `at` | yes | string | pattern `^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$`; format `date-time`; minLength 1 | ISO-8601 generation timestamp in UTC ('Z' suffix). |
 | `by` | yes | string | pattern `^[A-Za-z0-9_.-]+/v[0-9]+$`; minLength 1 | Terse producer id, e.g. 'render_extract.py/v1' (no prose). |
+| `judge` | no | string \| null | minLength 1 | Optional judging provenance reference (verdict ledger/record id); omit or null when not recorded. |
+| `model` | no | string \| null | pattern `^[A-Za-z0-9][A-Za-z0-9._/-]*$`; minLength 1 | Authoring model free slug recorded in the Pipeline note (e.g. 'inception/mercury-3'); omit or null when unknown or mixed/ambiguous (never guessed). |
+| `pipeline` | no | string \| null | minLength 1 | Optional pipeline/render lane reference; omit or null when not recorded. |
 
 ## `sources[]` items
 

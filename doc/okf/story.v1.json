@@ -23,8 +23,27 @@
     },
     "parva": {
       "type": "string",
-      "enum": ["adi", "sabha", "vana"],
-      "description": "Lowercase parva short name (PARVA_MAP in helpers/parva_io.py)."
+      "enum": [
+        "adi",
+        "sabha",
+        "vana",
+        "virata",
+        "udyoga",
+        "bhishma",
+        "drona",
+        "karna",
+        "shalya",
+        "sauptika",
+        "stri",
+        "shanti",
+        "anushasana",
+        "ashvamedhika",
+        "ashramavasika",
+        "mausala",
+        "mahaprasthanika",
+        "svargarohana"
+      ],
+      "description": "Lowercase parva short name (full 18-parva PARVA_REGISTRY in helpers/parva_io.py; PARVA_MAP is the ingested subset)."
     },
     "upaparva": {
       "type": "string",
@@ -49,13 +68,20 @@
     },
     "status": {
       "type": "string",
-      "enum": ["draft", "stable", "deprecated"],
+      "enum": [
+        "draft",
+        "stable",
+        "deprecated"
+      ],
       "description": "OKF lifecycle status (proposal §2.1; explicit key required in v1)."
     },
     "generated": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["by", "at"],
+      "required": [
+        "by",
+        "at"
+      ],
       "description": "Producer of the prose layer (render/extract helper and model id, timestamp).",
       "properties": {
         "by": {
@@ -70,6 +96,31 @@
           "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$",
           "minLength": 1,
           "description": "ISO-8601 generation timestamp in UTC ('Z' suffix)."
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._/-]*$",
+          "minLength": 1,
+          "description": "Authoring model free slug recorded in the Pipeline note (e.g. 'inception/mercury-3'); omit or null when unknown or mixed/ambiguous (never guessed)."
+        },
+        "pipeline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Optional pipeline/render lane reference; omit or null when not recorded."
+        },
+        "judge": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Optional judging provenance reference (verdict ledger/record id); omit or null when not recorded."
         }
       }
     },
@@ -80,7 +131,10 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "resource"],
+        "required": [
+          "id",
+          "resource"
+        ],
         "properties": {
           "id": {
             "const": "story",
@@ -96,6 +150,91 @@
             "type": "string",
             "minLength": 1,
             "description": "Human-readable title for the source."
+          }
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "description": "Optional structured verse citations derived from blockquote verse tags, Chain ranges, and explicit prose references (Story Analysis/Recension notes). Primary range is stored in the top-level fields; unknowns are omitted, never guessed.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "parva",
+          "adhyaya",
+          "verse_start",
+          "verse_end",
+          "kind"
+        ],
+        "properties": {
+          "parva": {
+            "type": "string",
+            "enum": [
+              "adi",
+              "sabha",
+              "vana",
+              "virata",
+              "udyoga",
+              "bhishma",
+              "drona",
+              "karna",
+              "shalya",
+              "sauptika",
+              "stri",
+              "shanti",
+              "anushasana",
+              "ashvamedhika",
+              "ashramavasika",
+              "mausala",
+              "mahaprasthanika",
+              "svargarohana"
+            ],
+            "description": "Lowercase parva short name (PARVA_REGISTRY)."
+          },
+          "adhyaya": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Adhyaya number."
+          },
+          "verse_start": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "First verse number in the cited range."
+          },
+          "verse_end": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Last verse number in the cited range; must be >= verse_start."
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "quoted",
+              "claim"
+            ],
+            "description": "primary = this file's rendered range; quoted = blockquote cross-reference; claim = explicit prose claim/reference."
+          },
+          "recension": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "description": "Optional recension witness label when the citation is edition-specific."
+          },
+          "bori_ce": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "description": "Optional BORI CE reference string when explicitly attested."
+          },
+          "external": {
+            "const": true,
+            "description": "Mark an intentional external/unknown reference that is not expected to resolve in shlokas.duckdb."
           }
         }
       }

@@ -1,27 +1,27 @@
 ---
 title: "OKF/ontology extensions — full parva enum, model provenance, structured citations, addendum schema, section kinds"
-status: proposed
+status: executed
 filed: "2026-12-19"
 area: "doc/okf/, helpers/validators/frontmatter_schema.py, helpers/validators/backfill_frontmatter.py, helpers/katha_fresh.py, helpers/katha_query.py"
 slices:
   - id: S1
     title: "Scale story frontmatter: full parva enum and model provenance"
-    status: proposed
+    status: executed
   - id: S2
     title: "Add structured verse/BORI citations to story frontmatter"
-    status: proposed
+    status: executed
   - id: S3
     title: "Add apparatus/addendum OKF schema"
-    status: proposed
+    status: executed
   - id: S4
     title: "Create master OKF ontology doc with gated node/edge rosters"
-    status: proposed
+    status: executed
   - id: S5
     title: "Add section_kind to the katha section index and query surface"
-    status: proposed
+    status: executed
   - id: S6
     title: "Derive story-to-verse citation edges for lookup/joins"
-    status: proposed
+    status: executed
 ---
 
 # OKF/ontology extensions — provenance, citations, addenda, section kinds
@@ -67,6 +67,17 @@ slices:
 **Done when:** schema validates Adi/Sabha/Vana and a synthetic future
 parva; `frontmatter_keys.md` regenerated and current corpus passes.
 
+**Executed (2026-12-19):** `helpers/parva_io.py` now has full
+`PARVA_REGISTRY`/`PARVA_SHORTS` (18 parvas; active `PARVA_MAP` stays
+`{1,2,3}`); story and apparatus schema parva enums cover all 18;
+optional `generated.model`/`pipeline`/`judge` added; keys doc
+regenerated. `helpers/validators/okf_backfill.py` backfilled 104 story
+headers with a unique explicit Pipeline-note model (56
+`inception/mercury-3`, 24 `opencode-go/muse-ember-1.1`, 15
+`muse-ember-1.1`, 6 `subq-savant-1.4`, 3 `opencode-go/beam-contributor`)
+and omitted 803 unknowns (637 no Pipeline note, 166 no explicit model);
+coverage report `doc/improvements/okf_backfill_20261219.json`.
+
 ## S2 — Structured verse and BORI citations
 
 1. Define optional `citations` (or `verse_refs`) on story frontmatter:
@@ -84,6 +95,17 @@ parva; `frontmatter_keys.md` regenerated and current corpus passes.
 **Done when:** backfilled coverage measured, all valid citations resolve,
 and schema/validator tests pass.
 
+**Executed (2026-12-19):** optional frontmatter `citations[]` (primary /
+quoted / claim, optional recension/bori_ce/external) added to schema;
+`helpers/validators/story_citations.py` derives/validates; backfill filled
+all 907 story files with 4,270 entries (907 primary, 3,363 claim, 0 quoted
+because all blockquotes are inside their own primary range) while
+excluding recension-labelled, in-range and unresolved refs (counts in
+report); static check 7 validates range order, primary↔file-range match,
+and store resolution (`external: true` for documented exceptions).
+`story_citation_check.py` now parses sentence-final ranged citations;
+checker run: 907 files, 31,708 citations, 0 errors, 364 warnings.
+
 ## S3 — Apparatus/addendum OKF schema
 
 1. Add `doc/okf/apparatus.v1.json` (or `addendum.v1.json`) covering:
@@ -99,6 +121,14 @@ and schema/validator tests pass.
 
 **Done when:** schema validates fixtures and docs are generated; either
 export path consumes it or the schema is archived as the target contract.
+
+**Executed (2026-12-19):** `doc/okf/apparatus.v1.json` + generated
+`doc/okf/apparatus_keys.md`; `helpers/validators/apparatus_schema.py`
+validates chapter (null verse ranges), spread/commentary (integer
+ranges), and all 16,824 katha.duckdb apparatus rows. The paired
+apparatus proposal chose DB-only serving (no note export), so the schema
+is the target contract and `--validate-store` enforces it. Seven fixture
+tests in `tests/test_apparatus_schema.py`.
 
 ## S4 — Master ontology doc and gated rosters
 
@@ -120,6 +150,12 @@ export path consumes it or the schema is archived as the target contract.
 **Done when:** ontology doc exists, rosters match registries, and the
 new check passes/fails on a fixture.
 
+**Executed (2026-12-19):** `doc/okf/ontology.md` documents nodes, edges,
+derived ownership, and gated rosters; `helpers/validators/ontology.py`
+holds the live vocabularies and section classifier; static check 8
+compares rosters, schema enums and code registries; fixture tests in
+`tests/test_okf_extensions.py`.
+
 ## S5 — `section_kind` for katha sections
 
 1. Extend `katha_fresh.py` to classify each section heading into a
@@ -139,6 +175,14 @@ new check passes/fails on a fixture.
 **Done when:** all sections have a kind (or explicit `other` with
 report), filters work, and `katha_check`/queries pass.
 
+**Executed (2026-12-19):** `katha_fresh.py` adds/migrates
+`section_kind`, classifies headings via the ontology vocabulary, reports
+`kind_drift`, and `katha_query.py` exposes `--kind`, output labels,
+`--stats` distribution/`other` count; docs updated in
+`doc/design/katha_query.md`. `katha_fresh.py --update` index refresh was
+run on 2026-12-19 (background embedding refresh; final `--check` pending
+completion at write time).
+
 ## S6 — Derived story↔verse citation edges
 
 1. Build a read-only derived table/view (e.g. `story_citations`) from
@@ -151,3 +195,11 @@ report), filters work, and `katha_check`/queries pass.
 
 **Done when:** derived edge counts reconcile with blockquote/citation
 counts and reverse lookup returns expected stories for sample verses.
+
+**Executed (2026-12-19):** derived `story_citations` table rebuilt by
+`katha_fresh.py` build/update and checked for drift (`expected=15540`
+distinct edges in the pre-refresh check); frontmatter rows use
+`section_kind=NULL` + citation relation, blockquote rows use enclosing
+section kind + `quoted`. `katha_query.py --citing/--relation` and
+`master_query.py --citing` expose reverse lookup; ontology ownership and
+query docs updated; count/edge tests added.
