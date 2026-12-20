@@ -168,9 +168,9 @@ complete and S6 closeout run with one operator-chosen residual.
   doc/git restamps pending). Residual details in
   `doc/improvements/pending.md`.
 
-## Shloka store quality — partial execution (2026-12-19)
+## Shloka store quality (2026-12-19 – 2026-12-20)
 
-Proposal `shloka_store_quality_2026_12_19.md` remains open (S4/S6 pending);
+Proposal `shloka_store_quality_2026_12_19.md` remains open (S6 pending; S4 executed 2026-12-20);
 executed so far:
 - **S1** — 73 missing Sanskrit cells recovered from raw OCR (backup
   `db-backups/shlokas_backup.pre-s1-20261219.db`; log
@@ -184,13 +184,20 @@ executed so far:
   backfilled then **retired** by operator decision (unverifiable
   assignments); `store_check` gates both (log
   `store_metadata_backfill_20261219.json`).
+- **S4 (executed 2026-12-20)** — Vana `shloka_chunks`: 12,211 verses ->
+  12,301 chunk rows, 0 NULL serving embeddings; `store_check` passes and
+  Vana chunk smoke query works.
 - **S5** — `helpers/store_check.py` invariant gate wired into
   `make store-qa` (scratch-copy regression verified).
 - **S6 (partial)** — freshness restamped; `eval_golden` Adi MRR@10 0.718
   (25/30), Sabha 0.692 (27/30); `sana_query --exact 3.215.1 --parva 3`
   smoke OK; ARCHITECTURE/apparatus_index updated.
-- Pending: **S4** Vana `shloka_chunks`; saturation remainder (10,372 rows,
-  `pending.md`); archive this proposal at S6 completion.
+- **S6 (executed 2026-12-20)** — freshness ALL FRESH after doc-index rebuild
+  and git restamp; `make validate` gates green; golden evals Adi MRR@10
+  0.718 (25/30), Sabha 0.692 (27/30). Proposal archived at
+  `doc/improvements/archive/tooling/`.
+- Follow-up: English saturation remainder (strict census 10,367 prefix
+  rows) stays tracked in `pending.md`.
 
 ## 6. Apparatus/addenda quality — orphan audit, gates, DB-only contract
 
@@ -229,7 +236,7 @@ Proposal `doc/improvements/proposals/apparatus_addenda_quality_2026_12_19.md`
 ## 7. OKF/ontology extensions — schema, citations, ontology, section kinds, edges
 
 **Date**: 2026-12-19
-**Status**: COMPLETE (katha refresh verification pending completion at write time)
+**Status**: COMPLETE (katha refresh completed 2026-12-20: 0 drift, 15,540 citations)
 
 Proposal `doc/improvements/proposals/okf_ontology_extensions_2026_12_19.md`
 (now archived at `doc/improvements/archive/tooling/`).

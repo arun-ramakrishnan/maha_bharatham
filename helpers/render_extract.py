@@ -32,18 +32,15 @@ sys.path.insert(0, str(Path(__file__).parent))
 import duckdb
 import ingest_check
 import parva_io
+import verse_md
 
-_DEV_RE = re.compile(r"[\u0900-\u097F]")
-_SKIP_RE = re.compile(
-    r"^(!\[\[|_\[BORI|\*\*\d+\*\*$|पाठ्यान्तराणि|Textual|Spread|COMMENTARY|"
-    r"ADHYĀYA|PARVA I|श्रीम|\*\*_Thus ends)"
-)
+_DEV_RE = verse_md.DEVANAGARI
 # verse key may carry speaker attribution inside the bold:
 #   **[1.85.10] Aṣṭaka said:** text...   or   **[1.85.9]** text...
-_VERSERE = re.compile(r"\*\*\[(\d+)\.(\d+)\.(\d+)\]\s*[^*]*\*\* ?(.*)")
+_VERSERE = verse_md.VERSE_KEY
 # verse keys can carry a footnote-junk prefix (_†_ ) from the previous verse's
 # apparatus spilling onto the line — strip it; the key is still the anchor
-_DAGGER = re.compile(r"^(?:_†_\s*)+")
+_DAGGER = verse_md.DAGGER
 _PAGESPLIT = re.compile(r"===== PDF page (\d+) =====\n(.*?)(?====== PDF page|\Z)", re.DOTALL)
 _MARK = re.compile(r"॥\s*([०-९\d]+)\s*॥")
 _DEV2INT = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -61,19 +58,7 @@ def parse_md(parva: int) -> dict[tuple[int, int], str]:
     _short, pdir, _ = parva_io.parva_info(parva)
     out: dict[tuple[int, int], str] = {}
     for path in sorted((pdir / "pdf_pipeline").glob("*.md")):
-        cur = None
-        for ln in Path(path).read_text().split("\n"):
-            m = _VERSERE.search(ln)
-            if m:
-                cur = (int(m.group(2)), int(m.group(3)))
-                out[cur] = _DAGGER.sub("", m.group(4)).strip()
-                continue
-            if cur is None or not ln.strip():
-                continue
-            if _DEV_RE.search(ln) or _SKIP_RE.search(ln):
-                cur = None  # any apparatus/page marker terminates the verse block
-                continue
-            out[cur] = (out[cur] + " " + ln.strip()).strip()
+        out.update(verse_md.parse_verse_md(path.read_text(encoding="utf-8")))
     return out
 
 
@@ -147,6 +132,12 @@ def preflight(parva: int) -> int:
                 print(f"preflight: parva {p} has no baseline entry — skipped", file=sys.stderr)
                 continue
             out = ingest_check.store_counts(ingest_check.fetch_rows(con, p))
+            if "english_prefix" in b:
+                fid, _sample = ingest_check.english_fidelity(
+                    ingest_check.fetch_english_rows(con, p),
+                    ingest_check.md_english(p),
+                )
+                out.update(fid)
             worse = ingest_check.regressed(b, out)
             if worse:
                 rc = 1
@@ -154,7 +145,7 @@ def preflight(parva: int) -> int:
                       file=sys.stderr)
             else:
                 print(f"preflight: parva {p} at/under baseline ("
-                      + " ".join(f"{k}={out[k]}" for k in ingest_check.GATED) + ")")
+                      + " ".join(f"{k}={out[k]}" for k in ingest_check.GATED if k in out) + ")")
     finally:
         con.close()
     if rc:

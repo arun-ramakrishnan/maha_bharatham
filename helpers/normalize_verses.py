@@ -31,12 +31,13 @@ import duckdb
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import name_aliases
 import parva_io
+import verse_md
 
 # [P.A.V] or [P.A.V–W] or [P.A.V-W] or †-marked, P = parva number
-VERSE_TAG = re.compile(r"\[(\d+)\.(\d+)\.(\d+)(?:[–\-](\d+))?\]")
+VERSE_TAG = verse_md.VERSE_TAG
 
 # inline BORI CE refs: [BORI CE 1.148.3] or [BORI CE 1.148.3–4]
-BORI_TAG = re.compile(r"\[BORI CE (\d+)\.(\d+)\.(\d+)(?:[–\-](\d+))?\]")
+BORI_TAG = verse_md.BORI_TAG
 
 
 def clean_lines(text):
@@ -53,6 +54,27 @@ def parse(md_path, parva):
     cur_adhyaya = None
     rows = []
     page = None
+    block: list[str] | None = None
+    block_page = None
+
+    def flush():
+        nonlocal block
+        if block is None:
+            return
+        joined = " ".join(block).strip()
+        m = VERSE_TAG.search(joined)
+        if m and int(m.group(1)) == parva:
+            adh = int(m.group(2))
+            v = int(m.group(3))
+            v_end = int(m.group(4)) if m.group(4) else v
+            boris = BORI_TAG.findall(joined)
+            bori = ";".join(
+                f"{a}.{b}.{c}" + (f"–{d}" if d else "")
+                for a, b, c, d in boris
+            )
+            rows.append((parva, adh, v, v_end, joined, bori, block_page))
+        block = None
+
     for ln in clean_lines(text):
         m = re.search(r"_p(\d+)_img", ln)
         if m:
@@ -60,22 +82,24 @@ def parse(md_path, parva):
             continue
         m = re.search(r"ADHYĀYA (\d+)\b", ln)
         if m:
+            flush()
             cur_adhyaya = int(m.group(1))
             continue
         m = VERSE_TAG.search(ln)
-        if not m or cur_adhyaya is None:
+        if m:
+            flush()
+            if cur_adhyaya is None:
+                continue
+            block = [ln]
+            block_page = page
             continue
-        if int(m.group(1)) != parva:
-            continue  # only rows of this parva
-        adh = int(m.group(2))
-        v = int(m.group(3))
-        v_end = int(m.group(4)) if m.group(4) else v
-        boris = BORI_TAG.findall(ln)
-        bori = ";".join(
-            f"{a}.{b}.{c}" + (f"–{d}" if d else "")
-            for a, b, c, d in boris
-        )
-        rows.append((parva, adh, v, v_end, ln, bori, page))
+        if block is None:
+            continue
+        if verse_md.stops_continuation(ln):
+            flush()
+            continue
+        block.append(ln)
+    flush()
     return rows
 
 

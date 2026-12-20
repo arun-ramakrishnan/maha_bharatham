@@ -74,12 +74,15 @@ For the next agent session: follow this file top to bottom.
 .venv/bin/python3 helpers/normalize_verses.py --parva 2          # run: --dry-run first
 ```
 
-- `helpers/normalize_verses.py` replaces the legacy per-parva
-  `Parvas/<X>_Parva/normalize_verses.py` (those are frozen; their DBs live
-  in `Parvas/legacy/`). It parses the md `[P.A.V]` tags and REPLACES the
-  parva's rows in `Parvas/database/shlokas.duckdb` (guard refuses the rewrite when
-  the parva already has embedded rows unless `--force`), filling
-  `english_folded` inline; `sanskrit` + `embedding` start NULL.
+- `helpers/normalize_verses.py` parses the md `[P.A.V]` tags and REPLACES
+  the parva's rows in `Parvas/database/shlokas.duckdb` (guard refuses the
+  rewrite when the parva already has embedded rows unless `--force`),
+  filling `english_folded` inline; `sanskrit` + `embedding` start NULL.
+- A verse's English translation can wrap over several printed lines. Ingest
+  joins continuation lines until the next verse/heading/page marker or an
+  apparatus/Sanskrit line, using the shared `helpers/verse_md.py` rules that
+  `render_extract.parse_md()` also uses. Never store only the line carrying
+  the `[P.A.V]` tag.
 - Verify row count against the edition's claim:
 
   ```bash
@@ -572,6 +575,7 @@ the plan for review.
 | OCR glyph error inside a well-formed cell, or an EN↔SK shift (`गोपुच्छक्षेषु`/gopuccharkṣeṣu, `पद्िनी`/padminī) | **Gloss witness, report-only**: the `english` cell usually quotes the Sanskrit phrase (`_gloss_`, IAST); `ingest_check` transliterates the cell and reports `gloss hit/near/mismatch/no_english` per parva, and `--gloss-review DIR` writes per-parva mismatch lists to `Parvas/database/gloss_review/`. `render_extract` runs the same check per rendered verse and **fails the render** on `gloss_mismatch` (like the other gaps; `--allow-gaps '<reason>'` overrides). Coverage is bounded by the translation: near-full for Vana, partial for Adi, near-blind for Sabha |
 | A reading-tier fix silently skipped because an earlier phase had already rewritten the cell | Phase D matches `old` against the original cell too and overrides the earlier proposal |
 | Regressions going unnoticed | `make ingest-check` (`ingest_check.py --check`) exits 1 when any gated metric is worse than `doc/ingest_baseline.json` (tracked, unlike the store); `--update-baseline` after a deliberate repair |
+| English cell silently truncated to the first printed md line (Vana saturation, 2026-12-20) | `ingest_check` compares every store English body to the joined md translation: `english_prefix` counts store-is-strict-prefix-of-md rows (saturation), while `md_prefix` is the legitimate multi-verse cell. Length alone is report-only. `render_extract` preflight runs the same census once a baseline entry adopts `english_prefix`; adopt only after the repair. |
 | Story renders built from a regressed store — the gap becomes a quiet line in a Pipeline note | `helpers/render_extract.py` runs the census preflight (same `ingest_check.store_counts` + `regressed`) before extracting anything: `--no-preflight` skips it, and a regressed parva exits 1 |
 | `missing_en` / `missing_sk` / `mismatch_vs_store` printed but never failing (the exit code was 0 by construction) | same tool exits 1 on gaps; `--allow-gaps '<reason>'` exits 0 and the reason belongs in the Pipeline note. The store `english` cell carries the `**[1.1.1]**` key prefix the md spread does not — `_store_body()` strips it, else every verse is a false mismatch |
 | A stale katha index or a regressed store hiding behind "green" tooling | `make maint-check` = `ingest-check` + `katha-check` + `db_maint.py --check`: one read-only health command, any leg red fails it |
@@ -601,7 +605,7 @@ make preflight PARVA=N       # cheap census (no OCR scan), PARVA=0 = all parvas
 
 `make katha-fresh` depends on `preflight`, so the story index cannot be rebuilt
 from a regressed store. The deep census (`marker_lost` classification, OCR page
-scan) stays in `make ingest-check` — the preflight is the fast four-metric gate.
+scan) stays in `make ingest-check` — the preflight is the fast census gate (the four structural metrics plus `english_prefix` once baselined).
 
 If the census shows `marker_present` rows, the OCR has the text and the
 attach/parse path is at fault — fix the matcher, do not re-OCR. If

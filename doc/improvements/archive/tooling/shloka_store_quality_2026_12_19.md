@@ -1,6 +1,6 @@
 ---
 title: "Shloka store quality — missing Sanskrit, BORI/page metadata, Vana chunks, invariant gate"
-status: proposed
+status: executed
 filed: "2026-12-19"
 area: "Parvas/database/shlokas.duckdb, helpers/ingest_check.py, helpers/sana_fresh.py"
 slices:
@@ -15,18 +15,18 @@ slices:
     status: executed
   - id: S4
     title: "Complete shloka_chunks for Vana Parva and verify chunk embeddings"
-    status: deferred
+    status: executed
   - id: S5
     title: "Add a store invariant gate and wire it into validation"
     status: executed
   - id: S6
     title: "Refresh derived freshness state and re-baseline eval/docs"
-    status: proposed
+    status: executed
 ---
 
 # Shloka store quality — recovered text, metadata, Vana chunks, invariant gate
 
-**Date:** 2026-12-19 · **Status:** PROPOSED · **Priority:** high ·
+**Date:** 2026-12-19 · **Status:** EXECUTED · **Priority:** high ·
 **Area:** `Parvas/database/shlokas.duckdb`, `helpers/ingest_check.py`,
 `helpers/sana_fresh.py`, `helpers/embed_verses.py`
 
@@ -123,9 +123,10 @@ marks it RETIRED, `store_check` hard-fails non-empty values). Log:
 **Done when:** Vana has complete chunk coverage, embedding nulls = 0 on
 the serving column, smoke queries work, and the invariant is gated.
 
-**Status (2026-12-19):** DEFERRED by operator; a fresh arc will pick this
-up later. `store_check` reports parva-3 chunk coverage 0 as a warning
-meanwhile.
+**Status (2026-12-20):** EXECUTED. `helpers/chunk_shlokas.py --parva 3
+--column embedding` completed: 12,211 verses -> 12,301 chunk rows,
+0 NULL serving embeddings. `store_check` now reports Vana chunk coverage
+without the S4 warning; Vana chunk smoke query works. S6 remains open.
 
 ## S5 — Store invariant gate
 
@@ -154,6 +155,14 @@ broken fixture (NULL embedding + boilerplate) exited 1 while the clean
 copy passed.
 
 ## S6 — Refresh state and docs
+
+**Executed 2026-12-20:** `fresh.py --check` ALL FRESH after rebuilding the
+doc index and restamping git; `make validate` gates green (apparatus,
+story-qa, citation 0 errors, judge 242 hashes); golden evals Adi MRR@10
+0.718 (25/30), Sabha 0.692 (27/30); Vana chunks completed (12,301 rows).
+Archived with the saturation remainder tracked separately in
+`pending.md`.
+
 
 1. Run `sana_fresh --apply` to clear content-hash staleness; re-run
    `fresh.py --check`, `make maint-check`, `sana_query --exact` smoke,

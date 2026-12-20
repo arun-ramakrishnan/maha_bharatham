@@ -158,7 +158,29 @@ def _snippet_in_store(snippet: str, store: str) -> bool:
     parts = [p.strip() for p in ELLIPSIS_RE.split(sn) if p.strip()]
     if not parts:
         return True
-    return all(_seg_matches(p, st_compact) for p in parts)
+    if all(_seg_matches(p, st_compact) for p in parts):
+        return True
+    # An ellipsis can span several cited verses: each fragment may occur in
+    # a different store cell, so also test the concatenated cited cells.
+    return _seg_sequence_in(parts, st_compact)
+
+
+def _seg_sequence_in(parts: list[str], hay: str) -> bool:
+    pos = 0
+    for part in parts:
+        pc = part.replace(" ", "")
+        idx = hay.find(pc, pos)
+        if idx < 0:
+            return False
+        pos = idx + len(pc)
+    return True
+
+
+def _snippet_in_cells(snippet: str, stores: list[str]) -> bool:
+    if any(_snippet_in_store(snippet, sv) for sv in stores):
+        return True
+    joined = " ".join(stores)
+    return bool(stores) and _snippet_in_store(snippet, joined)
 
 
 def _refs_full(text: str, line_no: int) -> list[Ref]:
@@ -351,7 +373,7 @@ def check_story(
                 )
             # range (only meaningful when cited parva/adhyaya is this file's)
             if not _in_range(ref, own_p, own_a, lo, hi) and (
-                ref.parva == own_p and ref.adhyaya == own_a
+                ref.parva == own_p and ref.adhyaya == own_a and ref.local
             ):
                 if kind in {"what_next", "pipeline", "resonance"}:
                     stats["outside_allowed_section"] += 1
@@ -434,7 +456,7 @@ def check_story(
                         vals = list(range(r.verse_start, r.verse_end + 1))
                     candidate_keys.extend((r.parva, r.adhyaya, v) for v in vals)
                 stores = [cells[k] for k in candidate_keys if k in cells and cells[k]]
-                if stores and not any(_snippet_in_store(snip, sv) for sv in stores):
+                if stores and not _snippet_in_cells(snip, stores):
                     findings.append(
                         Finding(
                             rel,
@@ -477,11 +499,17 @@ def main(argv: list[str] | None = None) -> int:
 
     con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
     try:
-        rows = con.execute("SELECT parva, adhyaya, verse, sanskrit FROM shlokas").fetchall()
+        rows = con.execute(
+            "SELECT parva, adhyaya, verse, verse_end, sanskrit FROM shlokas"
+        ).fetchall()
     finally:
         con.close()
-    keys = {(p, a, v) for p, a, v, _s in rows}
-    cells = {(p, a, v): (s or "") for p, a, v, s in rows}
+    keys: set[tuple[int, int, int]] = set()
+    cells: dict[tuple[int, int, int], str] = {}
+    for p, a, v, ve, s in rows:
+        for vv in range(v, (ve or v) + 1):
+            keys.add((p, a, vv))
+        cells[(p, a, v)] = s or ""
     paths = _story_paths(args.parva)
     all_findings: list[Finding] = []
     totals: collections.Counter = collections.Counter()

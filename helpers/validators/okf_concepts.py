@@ -211,7 +211,12 @@ def _records_for_scheme(scheme: str) -> list[dict]:
                 scheme,
                 concept,
                 "helpers/parva_io.py::UPAPARVA_REGISTRY",
-                "story frontmatter upaparva + shlokas.duckdb.upaparva",
+                "story frontmatter upaparva + shlokas.duckdb.upaparva"
+                + (
+                    f" (parva: {owner})"
+                    if (owner := parva_io.upaparva_parva(concept))
+                    else ""
+                ),
             )
             for concept in parva_io.UPAPARVA_SLUGS
         ]

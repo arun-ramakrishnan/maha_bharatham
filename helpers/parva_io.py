@@ -76,6 +76,38 @@ UPAPARVA_REGISTRY = {
 }
 UPAPARVA_SLUGS = tuple(slug for slugs in UPAPARVA_REGISTRY.values() for slug in slugs)
 
+
+def upaparva_parva(slug: str) -> str | None:
+    """Parva short name owning an observed upaparva slug (registry truth)."""
+    for parva, slugs in UPAPARVA_REGISTRY.items():
+        if slug in slugs:
+            return parva
+    return None
+
+
+def observed_upaparvas() -> dict[str, set[str]]:
+    """parva short -> upaparva slugs actually present in story frontmatter."""
+    import yaml
+
+    out: dict[str, set[str]] = {}
+    for path in sorted((PARVAS).glob("*/stories/*.md")):
+        if path.name == "COVERAGE.md":
+            continue
+        text = path.read_text(encoding="utf-8")
+        if not text.startswith("---"):
+            continue
+        end = text.find("\n---", 3)
+        if end == -1:
+            continue
+        try:
+            meta = yaml.safe_load(text[3:end]) or {}
+        except yaml.YAMLError:
+            continue
+        parva, slug = meta.get("parva"), meta.get("upaparva")
+        if parva and slug:
+            out.setdefault(str(parva), set()).add(str(slug))
+    return out
+
 # parva number → (dir name, short db name) for the currently ingested parvas
 # (paths/DB loops use PARVA_MAP; schema/ontology checks use PARVA_REGISTRY).
 PARVA_MAP = {n: PARVA_REGISTRY[n] for n in (1, 2, 3)}

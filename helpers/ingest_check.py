@@ -36,6 +36,7 @@ import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io
+import verse_md
 from attach_sanskrit import build_page_map, chapter_seeds, parse_slice
 
 MARK = re.compile(r"॥\s*([०-९]+)\s*॥")
@@ -44,7 +45,7 @@ DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 
 DEFAULT_BASELINE = parva_io.ROOT / "doc" / "ingest_baseline.json"
 # metrics compared against the baseline (monotonic: higher = worse)
-GATED = ("null", "fragment", "multi_marker", "dup_groups")
+GATED = ("null", "fragment", "multi_marker", "dup_groups", "english_prefix")
 DEFAULT_GLOSS_REVIEW = parva_io.ROOT / "Parvas" / "database" / "gloss_review"
 
 
@@ -66,6 +67,15 @@ def fetch_rows(db, parva):
     """Store rows for one parva: (adhyaya, verse, verse_end, sanskrit)."""
     return db.execute(
         "SELECT adhyaya, verse, verse_end, sanskrit FROM shlokas WHERE parva=? ORDER BY adhyaya, verse",
+        [parva],
+    ).fetchall()
+
+
+def fetch_english_rows(db, parva):
+    """Store rows for the English-fidelity census: (adhyaya, verse, en, sk)."""
+    return db.execute(
+        "SELECT adhyaya, verse, english, sanskrit FROM shlokas "
+        "WHERE parva=? ORDER BY adhyaya, verse",
         [parva],
     ).fetchall()
 
@@ -94,8 +104,86 @@ def store_counts(rows):
 
 
 def regressed(base_entry, out):
-    """Gated metrics worse than the baseline entry (empty list = fine)."""
-    return [f"{k} {base_entry[k]}→{out[k]}" for k in GATED if out[k] > base_entry[k]]
+    """Gated metrics worse than the baseline entry (empty list = fine).
+
+    A metric absent from the baseline is not yet adopted (e.g.
+    english_prefix before its post-repair baseline), so it stays
+    report-only until `--update-baseline` records it.
+    """
+    return [
+        f"{k} {base_entry[k]}→{out[k]}"
+        for k in GATED
+        if k in base_entry and out.get(k, 0) > base_entry[k]
+    ]
+
+
+# ---- English fidelity (store vs pdf_pipeline md) ----
+# Length is not a truncation signal: complete short dialogue tags and lists
+# are legitimate. A store body that is a strict prefix of the md full
+# translation is the Vana saturation defect (2026-12-20).
+_STORE_KEY = re.compile(r"^\s*(?:_†_\s*)*\*\*\[\d+\.\d+\.\d+\]\*\*\s*")
+_KEY_MARK = re.compile(r"\*\*\[\d+\.\d+\.\d+\]")
+_BOILER = re.compile(r"thus ends|thus concludes|\[colophon:\]", re.I)
+_COLOPHON_SK = re.compile(r"इति.*ध्याय|समाप्त|ध्यायः[^॥]{0,4}॥", re.S)
+_PREFIX_TOL = 10
+
+
+def _norm_en(s: str) -> str:
+    return re.sub(r"\s+", " ", (s or "").strip())
+
+
+def store_english_body(s: str | None) -> str:
+    return _STORE_KEY.sub("", _norm_en(s or ""))
+
+
+def md_english(parva: int) -> dict[tuple[int, int], str]:
+    """(adhyaya, verse) -> full joined English from the md spreads."""
+    _short, pdir, _ = parva_io.parva_info(parva)
+    out: dict[tuple[int, int], str] = {}
+    for path in sorted((pdir / "pdf_pipeline").glob("*.md")):
+        out.update(verse_md.parse_verse_md(path.read_text(encoding="utf-8")))
+    return out
+
+
+def english_fidelity(rows, md: dict[tuple[int, int], str]):
+    """Compare store English bodies with md full translations.
+
+    rows = (adhyaya, verse, english, sanskrit). Strict-prefix rows are the
+    saturation signal; genuine short rows are exact and count as fine.
+    """
+    out = {
+        "md_verses": len(md),
+        "store_verses": len(rows),
+        "english_exact": 0,
+        "english_prefix": 0,
+        "english_md_prefix": 0,
+        "english_divergent": 0,
+        "english_missing_md": 0,
+        "english_multi_marker": 0,
+        "english_colophon_mismatch": 0,
+    }
+    sample = []
+    for a, v, en, sk in rows:
+        if len(_KEY_MARK.findall(en or "")) > 1:
+            out["english_multi_marker"] += 1
+        if en and _BOILER.search(en) and not (sk and _COLOPHON_SK.search(sk)):
+            out["english_colophon_mismatch"] += 1
+        full = md.get((a, v))
+        if full is None:
+            out["english_missing_md"] += 1
+            continue
+        sb, mb = store_english_body(en), _norm_en(full)
+        if sb == mb:
+            out["english_exact"] += 1
+        elif mb.startswith(sb) and len(mb) > len(sb) + _PREFIX_TOL:
+            out["english_prefix"] += 1
+            if len(sample) < 5:
+                sample.append((a, v, len(sb), len(mb)))
+        elif sb.startswith(mb) and len(sb) > len(mb) + _PREFIX_TOL:
+            out["english_md_prefix"] += 1
+        else:
+            out["english_divergent"] += 1
+    return out, sample
 
 
 # ---- gloss witness (report-only; parva_parse §4.6 residue review) ----
@@ -635,6 +723,9 @@ def census_parva(db, parva):
 
     gloss, flagged = gloss_census(db, parva)
     out.update(gloss)
+    fid, fid_sample = english_fidelity(fetch_english_rows(db, parva), md_english(parva))
+    out.update(fid)
+    out["_english_prefix_sample"] = fid_sample
     return short, out, flagged
 
 
@@ -686,6 +777,14 @@ def main():
             print(f"  gloss (report-only): hit={out['gloss_hit']} "
                   f"near={out['gloss_near']} mismatch={out['gloss_mismatch']} "
                   f"no_english={out['gloss_no_english']} (detector {fp})")
+            print(f"  english fidelity: md={out['md_verses']} store={out['store_verses']} "
+                  f"exact={out['english_exact']} prefix={out['english_prefix']} "
+                  f"md_prefix={out['english_md_prefix']} divergent={out['english_divergent']} "
+                  f"missing_md={out['english_missing_md']} "
+                  f"multi_marker={out['english_multi_marker']} "
+                  f"colophon_mismatch={out['english_colophon_mismatch']}")
+            for a, v, sl, ml in out.get("_english_prefix_sample", []):
+                print(f"    prefix sample {p}.{a}.{v}: store {sl} chars < md {ml}")
             if out["seed_issue"]:
                 print(f"  SEED MAP BROKEN: {out['seed_issue']}")
             if review_dir:

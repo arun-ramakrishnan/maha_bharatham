@@ -167,13 +167,19 @@ def leg_ingest():
     con = duckdb.connect(str(SHLOKAS_DB), read_only=True)
     try:
         rows = ingest_check.fetch_rows(con, 1)
+        out = ingest_check.store_counts(rows)
+        if "english_prefix" in (base.get("1") or {}):
+            fid, _sample = ingest_check.english_fidelity(
+                ingest_check.fetch_english_rows(con, 1),
+                ingest_check.md_english(1),
+            )
+            out.update(fid)
     finally:
         con.close()
-    out = ingest_check.store_counts(rows)
     worse = ingest_check.regressed(base.get("1"), out)
     if worse:
         return True, "regressed: " + ", ".join(worse), "fix via fix_sanskrit batches"
-    return False, " ".join(f"{k}={out[k]}" for k in ingest_check.GATED), ""
+    return False, " ".join(f"{k}={out[k]}" for k in ingest_check.GATED if k in out), ""
 
 
 def leg_git():

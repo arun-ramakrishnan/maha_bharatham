@@ -35,6 +35,17 @@ class ConceptNotesTests(unittest.TestCase):
         )
         self.assertEqual(len(records), want)
         self.assertEqual(len(records), 72)
+        self.assertEqual(
+            {r["mode"] for r in records if r["scheme"] == "upaparva"},
+            {"upaparva"},
+        )
+        self.assertTrue(
+            all(
+                "parva: " in r["mapped_store"]
+                for r in records
+                if r["scheme"] == "upaparva"
+            )
+        )
         self.assertEqual({r["mode"] for r in records}, set(oc.MODE_ORDER))
         paths = {oc.concept_relpath(r).as_posix() for r in records}
         self.assertEqual(len(paths), len(records))

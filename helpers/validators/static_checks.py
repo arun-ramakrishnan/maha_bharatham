@@ -545,6 +545,21 @@ def ontology_roster_failures(
     sdir = schema_dir or fs.SCHEMA_DIR
     failures: list[str] = []
     rosters = ontology.parse_rosters(ontology_text)
+    observed = parva_io.observed_upaparvas()
+    registered = {
+        parva: set(slugs) for parva, slugs in parva_io.UPAPARVA_REGISTRY.items()
+    }
+    for parva in sorted(set(observed) | set(registered)):
+        extra = sorted(observed.get(parva, set()) - registered.get(parva, set()))
+        stale = sorted(registered.get(parva, set()) - observed.get(parva, set()))
+        if extra:
+            failures.append(
+                f"UPAPARVA_REGISTRY parva {parva}: missing observed slug(s) {extra!r}"
+            )
+        if stale:
+            failures.append(
+                f"UPAPARVA_REGISTRY parva {parva}: registered slug(s) not in stories {stale!r}"
+            )
     expected = {
         "parva_names": list(parva_io.PARVA_SHORTS),
         "upaparva_names": list(parva_io.UPAPARVA_SLUGS),
