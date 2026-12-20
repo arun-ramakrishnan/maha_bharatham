@@ -5,9 +5,9 @@ Usage:
   judge_ledger.py --build --stories-dir Parvas/Sabha_Parva/stories \
       --verdict-dir /mnt/data/tmp/opencode/bulk_judge_sabha \
       --date 2026-12-18 \
-      --out doc/improvements/bulkjudge_sabha_20261218.json
+      --out doc/improvements/bulk_judge/bulkjudge_sabha_20261218.json
   judge_ledger.py --check
-  judge_ledger.py --check --ledger doc/improvements/bulkjudge_sabha_20261218.json
+  judge_ledger.py --check --ledger doc/improvements/bulk_judge/bulkjudge_sabha_20261218.json
 
 A verdict is bound to the sha256 of the story render at ledger generation.
 --check verifies every ledger's latest entry for a file against the file on
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_LEDGER_GLOB = "bulkjudge_*.json"
+DEFAULT_LEDGER_GLOB = "bulk_judge/bulkjudge_*.json"
 JUDGE_NOTE_RE = re.compile(
     r"^Bulk-judge(?:\s+re-judge)?\s+fix\s+\((\d{4}-\d{2}-\d{2})\):\s*(.+?)\s*$",
     re.M,
@@ -247,7 +247,7 @@ def main(argv: list[str] | None = None) -> int:
         action="append",
         type=Path,
         default=None,
-        help="ledger file for --check (repeatable; default all doc/improvements/bulkjudge_*.json)",
+        help="ledger file for --check (repeatable; default all doc/improvements/bulk_judge/bulkjudge_*.json)",
     )
     ap.add_argument("--warn-only", action="store_true")
     args = ap.parse_args(argv)

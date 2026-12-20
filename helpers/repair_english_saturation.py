@@ -15,7 +15,7 @@ tool is conservative and prefix-only:
 Usage:
   .venv/bin/python3 helpers/repair_english_saturation.py --parva 3
   .venv/bin/python3 helpers/repair_english_saturation.py --parva 3 --apply \
-      --report doc/improvements/store_english_saturation_repair_20261220.json
+      --report doc/improvements/store/store_english_saturation_repair_20261220.json
 """
 from __future__ import annotations
 

@@ -124,7 +124,7 @@ target. Use `CITATION_JSON=path` to write a dry-run report, or
 to every bulk-judge verdict against the current story render; the newest
 ledger entry for a path wins. An edit after a verdict fails until the file
 is re-judged and a newer ledger is recorded. Regenerate with
-`helpers/judge_ledger.py --build --stories-dir ... --verdict-dir ... --date ... --out doc/improvements/bulkjudge_<parva>_<date>.json`.
+`helpers/judge_ledger.py --build --stories-dir ... --verdict-dir ... --date ... --out doc/improvements/bulk_judge/bulkjudge_<parva>_<date>.json`.
 `JUDGE_WARN_ONLY=1` downgrades to advisory output.
 
 `store-qa` runs `ingest_check --check --gloss-review` plus
@@ -143,7 +143,7 @@ report-only baselines for glued multi-verse cells and remaining short English.
 - `helpers/validators/okf_backfill.py` backfilled deterministic metadata
   (no guessed unknowns): 104 story headers got an explicit Pipeline-note
   model slug; 907 got citations (907 primary + 3,363 claim entries,
-  preserving ranges; reports in `doc/improvements/okf_backfill_20261219.json`).
+  preserving ranges; reports in `doc/improvements/ingest/okf_backfill_20261219.json`).
   Existing timestamps and all other bytes are preserved.
 - `helpers/validators/ontology.py` holds the controlled vocabularies and
   section classifier; `doc/okf/ontology.md` documents nodes, edges, derived

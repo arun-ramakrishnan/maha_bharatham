@@ -92,7 +92,7 @@ _NODE_META = {
     ),
     "judge_verdict": (
         "katha",
-        "doc/improvements/bulkjudge_*.json",
+        "doc/improvements/bulk_judge/bulkjudge_*.json",
     ),
 }
 _EDGE_META = {
@@ -126,7 +126,7 @@ _EDGE_META = {
     ),
     "reviewed_by": (
         "katha",
-        "doc/improvements/bulkjudge_*.json + judge_ledger.py",
+        "doc/improvements/bulk_judge/bulkjudge_*.json + judge_ledger.py",
     ),
 }
 

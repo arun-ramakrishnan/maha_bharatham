@@ -10,7 +10,7 @@ tags:
 - mode/katha
 - scheme/edge_type
 source_ref: helpers/validators/ontology.py::EDGE_TYPES
-mapped_store: doc/improvements/bulkjudge_*.json + judge_ledger.py
+mapped_store: doc/improvements/bulk_judge/bulkjudge_*.json + judge_ledger.py
 generated:
   by: okf_concepts.py/v1
 ---
@@ -20,7 +20,7 @@ generated:
 OKF ontology concept `reviewed_by` — scheme `edge_type`, mode `katha`.
 
 - Source registry: `helpers/validators/ontology.py::EDGE_TYPES`
-- Mapped store: `doc/improvements/bulkjudge_*.json + judge_ledger.py`
+- Mapped store: `doc/improvements/bulk_judge/bulkjudge_*.json + judge_ledger.py`
 
 Generated from live code registries; edit the registry and rerun
 `python3 helpers/validators/okf_concepts.py --apply`.

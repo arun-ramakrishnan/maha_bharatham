@@ -19,7 +19,7 @@
 | `story` | A rendered story markdown file with frontmatter | `Parvas/*/stories/*.md`; `doc/okf/story.v1.json` |
 | `story_section` | One `##`-headed section of a story file | `sections` table in `katha.duckdb`; `section_kind` column |
 | `apparatus_note` | Chapter/spread/commentary note from the critical apparatus | `apparatus` table in `katha.duckdb`; `doc/okf/apparatus.v1.json` |
-| `judge_verdict` | Recorded bulk-judge verdict with content hash | `doc/improvements/bulkjudge_*.json`; verdict files in scratch dirs |
+| `judge_verdict` | Recorded bulk-judge verdict with content hash | `doc/improvements/bulk_judge/bulkjudge_*.json`; verdict files in scratch dirs |
 
 ## Edges
 
@@ -66,7 +66,7 @@ Live truth is in code, not in this document:
 <!-- /roster: parva_names -->
 
 <!-- roster: upaparva_names -->
-`anukramanika`, `parvasangraha`, `pauloma`, `astika`, `sambhava`, `poushya`, `pancaka`, `svayamvara`, `caitraratha`, `viduragamanarajyalabha`, `arjunavanavasa`, `khandavadaha`, `anudyutaparva`, `dyutaparva`, `jarasandhavadhaparva`, `digvijayaparva`, `sisupalavadhaparva`, `arghaharanaparva`, `mantraparva`, `kirmiravadhaparva`
+`anukramanika`, `parvasangraha`, `pauloma`, `astika`, `sambhava`, `poushya`, `pancaka`, `svayamvara`, `caitraratha`, `viduragamanarajyalabha`, `arjunavanavasa`, `khandavadaha`, `anudyutaparva`, `dyutaparva`, `jarasandhavadhaparva`, `digvijayaparva`, `sisupalavadhaparva`, `arghaharanaparva`, `mantraparva`, `kirmiravadhaparva`, `arjunabhigamanaparva`
 <!-- /roster: upaparva_names -->
 
 <!-- roster: node_types -->
