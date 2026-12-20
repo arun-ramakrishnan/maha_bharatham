@@ -296,3 +296,28 @@ Proposal `doc/improvements/proposals/okf_concept_notes_2026_12_19.md`
 - **Verification**: `static_checks.py --full` checks 1–9 green; concept
   check 72 notes clean; 20 OKF extension/concept tests pass; `make
   okf-concepts` clean.
+
+## 9. Ingest English fidelity and Vana saturation repair (2026-12-20)
+
+Proposal `ingest_english_fidelity_2026_12_20.md` (archived at
+`doc/improvements/archive/tooling/`).
+
+- **S1**: `helpers/verse_md.py` owns the shared verse-block join rules;
+  `normalize_verses` joins wrapped English continuation lines and
+  `render_extract` reuses the same parser. Tests: `test_verse_md.py`.
+- **S2**: `ingest_check.english_fidelity` reports exact / prefix /
+  md_prefix / divergent / missing_md / multi_marker / colophon_mismatch;
+  `english_prefix` is gated once baselined and runs in render preflight and
+  the `fresh.py` ingest leg. Tests: `test_ingest_fidelity.py`.
+- **S3**: repaired 10,367 Vana prefix rows from the md
+  (`store_english_saturation_repair_20261220.json`), regenerated
+  `english_folded`, re-embedded, and rebuilt Vana chunks: 13,031 rows,
+  0 NULL serving embeddings, store total 29,959. Vana fidelity now
+  exact=12,149, prefix=0, divergent=62. `store_check` passes.
+- **S4**: adopted `english_prefix=0` in `doc/ingest_baseline.json`;
+  `ingest_check --check`, preflight, freshness and `make story-qa` green.
+- **Citation checker**: local refs only are range-checked; ellipsis
+  snippets may span multiple cited cells. Warnings 364 -> 313; tests
+  `test_story_citation.py`.
+- **OKF**: upaparva concept notes name their owning parva;
+  `UPAPARVA_REGISTRY` is checked against story frontmatter.

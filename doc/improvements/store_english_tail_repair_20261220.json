@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-20",
+ "parva": 3,
+ "rows": 12211,
+ "md_verses": 12211,
+ "repairs": 25,
+ "skipped": 12186,
+ "skipped_by_reason": {
+  "not_prefix": 12186
+ },
+ "updated": [
+  {
+   "key": "3.12.83",
+   "old_len": 120,
+   "new_len": 129
+  },
+  {
+   "key": "3.12.127",
+   "old_len": 112,
+   "new_len": 122
+  },
+  {
+   "key": "3.19.14",
+   "old_len": 108,
+   "new_len": 116
+  },
+  {
+   "key": "3.20.18",
+   "old_len": 107,
+   "new_len": 113
+  },
+  {
+   "key": "3.33.37",
+   "old_len": 121,
+   "new_len": 130
+  },
+  {
+   "key": "3.33.69",
+   "old_len": 114,
+   "new_len": 124
+  },
+  {
+   "key": "3.37.16",
+   "old_len": 110,
+   "new_len": 116
+  },
+  {
+   "key": "3.49.56",
+   "old_len": 113,
+   "new_len": 122
+  },
+  {
+   "key": "3.74.10",
+   "old_len": 115,
+   "new_len": 120
+  },
+  {
+   "key": "3.74.33",
+   "old_len": 111,
+   "new_len": 121
+  },
+  {
+   "key": "3.88.26",
+   "old_len": 111,
+   "new_len": 121
+  },
+  {
+   "key": "3.128.6",
+   "old_len": 121,
+   "new_len": 129
+  },
+  {
+   "key": "3.134.7",
+   "old_len": 110,
+   "new_len": 118
+  },
+  {
+   "key": "3.144.33",
+   "old_len": 121,
+   "new_len": 128
+  },
+  {
+   "key": "3.150.21",
+   "old_len": 114,
+   "new_len": 124
+  },
+  {
+   "key": "3.175.58",
+   "old_len": 112,
+   "new_len": 122
+  },
+  {
+   "key": "3.190.35",
+   "old_len": 110,
+   "new_len": 115
+  },
+  {
+   "key": "3.193.26",
+   "old_len": 239,
+   "new_len": 249
+  },
+  {
+   "key": "3.219.13",
+   "old_len": 107,
+   "new_len": 114
+  },
+  {
+   "key": "3.222.11",
+   "old_len": 109,
+   "new_len": 115
+  },
+  {
+   "key": "3.231.14",
+   "old_len": 110,
+   "new_len": 120
+  },
+  {
+   "key": "3.241.23",
+   "old_len": 106,
+   "new_len": 111
+  },
+  {
+   "key": "3.246.27",
+   "old_len": 113,
+   "new_len": 118
+  },
+  {
+   "key": "3.255.9",
+   "old_len": 105,
+   "new_len": 114
+  },
+  {
+   "key": "3.279.23",
+   "old_len": 109,
+   "new_len": 114
+  }
+ ]
+}

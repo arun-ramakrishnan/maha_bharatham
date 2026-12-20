@@ -76507,5 +76507,536 @@
 }
 ]
 }
+},
+"/home/arun/Research/sanathanam/Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_1-20.md": {
+"sha": "9a39fb5a8fbe9fd89b44589cb5d4c1701700e32725a37f4094ea4cd845bd620d",
+"ver": "5",
+"audited_at": "2026-12-20T17:34:14",
+"report": {
+"file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_1-20.md",
+"scored_tokens": 229,
+"coverage_pct": 98.3,
+"verdicts": {
+"agree": 185,
+"no_parse": 38,
+"lacuna": 3,
+"mismatch": 2,
+"skipped": 4,
+"limitation": 1
+},
+"agree_rate_pct": 80.8,
+"agree_of_parsed_pct": 98.4,
+"by_kind": {
+"nominal": {
+"agree": 124,
+"no_parse": 20,
+"limitation": 1,
+"mismatch": 1
+},
+"verb-nonfinite": {
+"no_parse": 5,
+"agree": 4,
+"lacuna": 1
+},
+"indecl": {
+"agree": 44,
+"lacuna": 2
+},
+"verb": {
+"no_parse": 13,
+"agree": 7
+},
+"participle": {
+"agree": 6,
+"mismatch": 1
+}
+},
+"top_mismatch_labels": [
+[
+"nom. pl. m. perf. part. of √इ",
+1
+],
+[
+"nom. pl. m.",
+1
+]
+],
+"mismatch_examples": [
+{
+"token": "ईयुषः",
+"label": "nom. pl. m. perf. part. of √इ",
+"reason": "expected participle tags",
+"parser": [
+[
+"Iyivas",
+[
+"ekavacanam",
+"kartari",
+"kfdantaH",
+"kvasu",
+"napuMsakaliNgam",
+"paYcamIviBaktiH",
+"parasmEpadam",
+"prATamikaH"
+]
+],
+[
+"Iyivas",
+[
+"ekavacanam",
+"kartari",
+"kfdantaH",
+"kvasu",
+"paYcamIviBaktiH",
+"parasmEpadam",
+"prATamikaH",
+"puMlliNgam"
+]
+],
+[
+"Iyivas",
+[
+"ekavacanam",
+"kartari",
+"kfdantaH",
+"kvasu",
+"parasmEpadam",
+"prATamikaH",
+"puMlliNgam",
+"zazWIviBaktiH"
+]
+]
+]
+},
+{
+"token": "मृत्याः",
+"label": "nom. pl. m.",
+"reason": "expected ['praTamAviBaktiH'] bahuvacanam puMlliNgam",
+"parser": [
+[
+"mfta",
+[
+"ekavacanam",
+"strIliNgam",
+"zazWIviBaktiH"
+]
+],
+[
+"mfta",
+[
+"ekavacanam",
+"paYcamIviBaktiH",
+"strIliNgam"
+]
+],
+[
+"mfti",
+[
+"ekavacanam",
+"strIliNgam",
+"zazWIviBaktiH"
+]
+]
+]
+}
+],
+"limitation_examples": [
+{
+"token": "गजसाह्वयात्",
+"label": "abl. sg. m.",
+"reason": "parser has case/number but not the stated gender (gender variant)"
+}
+],
+"no_parse_examples": [
+{
+"token": "नमस्कृत्य",
+"label": "gerund of √नमस् + कृ"
+},
+{
+"token": "उदीरयेत्",
+"label": "optative 3 sg. of √उद् + ईर्"
+},
+{
+"token": "ऐश्वर्यभूयिष्ठाः",
+"label": "nom. pl. m."
+},
+{
+"token": "विजहिरे",
+"label": "perfect 3 pl. of वि-√हर्"
+},
+{
+"token": "शक्रप्रतिमतेजसः",
+"label": "nom. pl. m."
+},
+{
+"token": "अन्ववर्तन्त",
+"label": "imperfect 3 pl. of अनु-√वृत्"
+},
+{
+"token": "व्यतीयुः",
+"label": "perfect 3 pl. of वि-√इ"
+},
+{
+"token": "नराह्मणश्रेष्ठ",
+"label": "voc. sg. m."
+},
+{
+"token": "अदुःखार्हा",
+"label": "nom. sg. f."
+},
+{
+"token": "प्रत्यपद्यत",
+"label": "imperfect 3 sg. of प्रति-√पद्"
+},
+{
+"token": "आचक्ष्व",
+"label": "imperative 2 sg. of आ-√चक्ष्"
+},
+{
+"token": "भूरिद्रविणतेजसाम्",
+"label": "gen. pl. m."
+},
+{
+"token": "निर्युः",
+"label": "perfect 3 pl. of निर्-√इ"
+},
+{
+"token": "अभिनिष्क्रम्य",
+"label": "gerund of अभि-निस्-√क्रम्"
+},
+{
+"token": "प्रययुः",
+"label": "perfect 3 pl. of प्र-√यु"
+}
+]
+}
+},
+"/home/arun/Research/sanathanam/Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_21-40.md": {
+"sha": "514d73f9911ef23bfb7aa43d841aaeecbb3aa50a02ca6c54e02ac6ce493649f6",
+"ver": "5",
+"audited_at": "2026-12-20T18:01:20",
+"report": {
+"file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_21-40.md",
+"scored_tokens": 250,
+"coverage_pct": 99.6,
+"verdicts": {
+"agree": 216,
+"no_parse": 29,
+"lacuna": 2,
+"limitation": 3,
+"skipped": 1
+},
+"agree_rate_pct": 86.4,
+"agree_of_parsed_pct": 98.6,
+"by_kind": {
+"indecl": {
+"agree": 55,
+"lacuna": 1,
+"no_parse": 1
+},
+"verb": {
+"agree": 13,
+"no_parse": 8,
+"lacuna": 1
+},
+"nominal": {
+"agree": 137,
+"no_parse": 18,
+"limitation": 3
+},
+"verb-nonfinite": {
+"agree": 4
+},
+"participle": {
+"agree": 7,
+"no_parse": 2
+}
+},
+"top_mismatch_labels": [],
+"mismatch_examples": [],
+"limitation_examples": [
+{
+"token": "आपः",
+"label": "acc. pl. f.",
+"reason": "recorded parser limitation (dictionary_paradigm_homograph): āp 'waters' acc. pl. f. not in parser paradigm (parser gives finite √āp and voc/nom forms only)"
+},
+{
+"token": "अस्मत्",
+"label": "abl. sg. of अस्मद्",
+"reason": "parser has no case/number/gender tags for numeral or compound stem"
+},
+{
+"token": "अस्मत्",
+"label": "abl. sg. of अस्मद्",
+"reason": "parser has no case/number/gender tags for numeral or compound stem"
+}
+],
+"no_parse_examples": [
+{
+"token": "अनुयास्यामः",
+"label": "fut. 1 pl. of अनु-√या"
+},
+{
+"token": "त्यक्तधर्मैः",
+"label": "instr. pl. m."
+},
+{
+"token": "कुराजाधिष्ठिते",
+"label": "loc. sg. m. pp. of √स्था caus."
+},
+{
+"token": "विनश्येम",
+"label": "optative 1 pl. of वि-√नश्"
+},
+{
+"token": "अभिधास्यामः",
+"label": "fut. 1 pl. of अभि-√धा"
+},
+{
+"token": "नर्षभाः",
+"label": "voc. pl. m."
+},
+{
+"token": "शुभाशुभाधिवासेन",
+"label": "instr. sg. m."
+},
+{
+"token": "साधुसमागमः",
+"label": "nom. sg. m."
+},
+{
+"token": "शमपरायणैः",
+"label": "instr. pl. m."
+},
+{
+"token": "पापोपसेवनात्",
+"label": "abl. sg. n."
+},
+{
+"token": "धर्माचाराः",
+"label": "nom. pl. m."
+},
+{
+"token": "प्रहीयन्ते",
+"label": "pres. pass. 3 pl. of प्र-√हा"
+},
+{
+"token": "आप्नुयुः",
+"label": "optative 3 pl. of √आप्"
+},
+{
+"token": "धर्मकामार्थसंभवाः",
+"label": "nom. pl. m."
+},
+{
+"token": "संभूताः",
+"label": "nom. pl. m. pp. of सम्-√भू"
+}
+]
+}
+},
+"/home/arun/Research/sanathanam/Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_41-49.md": {
+"sha": "689d10f5e8c99b5bce849c8fcae31023c8547ecb1fb1dba876dd08d3d933f745",
+"ver": "5",
+"audited_at": "2026-12-20T17:39:54",
+"report": {
+"file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_41-49.md",
+"scored_tokens": 94,
+"coverage_pct": 98.9,
+"verdicts": {
+"agree": 69,
+"no_parse": 25,
+"skipped": 1
+},
+"agree_rate_pct": 73.4,
+"agree_of_parsed_pct": 100.0,
+"by_kind": {
+"nominal": {
+"agree": 51,
+"no_parse": 13
+},
+"verb-nonfinite": {
+"no_parse": 4,
+"agree": 1
+},
+"verb": {
+"no_parse": 7,
+"agree": 2
+},
+"indecl": {
+"agree": 13
+},
+"participle": {
+"agree": 2,
+"no_parse": 1
+}
+},
+"top_mismatch_labels": [],
+"mismatch_examples": [],
+"limitation_examples": [],
+"no_parse_examples": [
+{
+"token": "संस्मृत्य",
+"label": "gerund of सम्-√स्मृ"
+},
+{
+"token": "परमातुराः",
+"label": "nom. pl. m."
+},
+{
+"token": "संन्यवर्तन्त",
+"label": "imperfect 3 pl. of सम्-नि-√वृत्"
+},
+{
+"token": "समागम्य",
+"label": "gerund of सम्-आ-√गम्"
+},
+{
+"token": "आस्थाय",
+"label": "gerund of आ-√स्था"
+},
+{
+"token": "आजग्मुः",
+"label": "perfect 3 pl. of आ-√गम्"
+},
+{
+"token": "जाह्नवीतीरे",
+"label": "loc. sg. n."
+},
+{
+"token": "प्रमाणाख्यम्",
+"label": "acc. sg. m."
+},
+{
+"token": "महावटम्",
+"label": "acc. sg. m."
+},
+{
+"token": "दिवसशेषेण",
+"label": "instr. sg. m."
+},
+{
+"token": "ऊषुः",
+"label": "perfect 3 pl. of √वस्"
+},
+{
+"token": "संस्पृश्य",
+"label": "gerund of सम्-√स्पृश्"
+},
+{
+"token": "ऊषुः",
+"label": "perfect 3 pl. of √वस्"
+},
+{
+"token": "दुःखकर्शिताः",
+"label": "nom. pl. m."
+},
+{
+"token": "अनुजग्मुः",
+"label": "perfect 3 pl. of अनु-√गम्"
+}
+]
+}
+},
+"/home/arun/Research/sanathanam/Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_21-40.md": {
+"sha": "fce1a8127f33f22ceb0ad7595308650928d4dd8ad223597f4c488bd99bdeb9dc",
+"ver": "5",
+"audited_at": "2026-12-20T18:11:12",
+"report": {
+"file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_21-40.md",
+"scored_tokens": 209,
+"coverage_pct": 100.0,
+"verdicts": {
+"agree": 160,
+"no_parse": 45,
+"lacuna": 4
+},
+"agree_rate_pct": 76.6,
+"agree_of_parsed_pct": 100.0,
+"by_kind": {
+"verb": {
+"agree": 8,
+"no_parse": 14,
+"lacuna": 2
+},
+"indecl": {
+"agree": 36,
+"lacuna": 1
+},
+"nominal": {
+"agree": 108,
+"no_parse": 31,
+"lacuna": 1
+},
+"participle": {
+"agree": 8
+}
+},
+"top_mismatch_labels": [],
+"mismatch_examples": [],
+"limitation_examples": [],
+"no_parse_examples": [
+{
+"token": "अभिधास्यामि",
+"label": "fut. 1 sg. of अभि-√धा"
+},
+{
+"token": "आत्मव्यवस्थानकराः",
+"label": "nom. pl. m. comp. of आत्मव्यवस्थान + कर"
+},
+{
+"token": "मनोदेहसमुत्थाभ्याम्",
+"label": "instr. du. n. comp. of मनस् + देह + समुत्था"
+},
+{
+"token": "याससमासाभ्याम्",
+"label": "instr. du. n."
+},
+{
+"token": "शमोपायम्",
+"label": "acc. sg. m. comp. of शम + उपाय"
+},
+{
+"token": "अनिष्टसंस्पर्शात्",
+"label": "abl. sg. m. comp. of अनिष्ट + संस्पर्श"
+},
+{
+"token": "इष्टविवर्जनात्",
+"label": "abl. sg. n. comp. of इष्ट + विवर्जन"
+},
+{
+"token": "संप्रवर्तते",
+"label": "pres. 3 sg. Ā. of सम्-प्र-√वृत्"
+},
+{
+"token": "तत्प्रतिकारात्",
+"label": "abl. sg. m. comp. of तद् + प्रतिकार"
+},
+{
+"token": "आधिव्याधिप्रशमनम्",
+"label": "nom. sg. n. comp. of आधि + व्याधि + प्रशमन"
+},
+{
+"token": "क्रियायोगबलेन",
+"label": "instr. sg. n. comp. of क्रियायोग + बल"
+},
+{
+"token": "व्यथोपेताः",
+"label": "nom. pl. m. comp. of व्यथा + उपेत"
+},
+{
+"token": "संभोगोपनयैः",
+"label": "instr. pl. n. comp. of संभोग + उपनय"
+},
+{
+"token": "उपतप्यते",
+"label": "pres. pass. 3 sg. of उप-√तप्"
+},
+{
+"token": "कुम्भसंस्थम्",
+"label": "nom. sg. n. comp. of कुम्भ + संस्था"
+}
+]
+}
 }
 }

@@ -63,7 +63,7 @@ import validators.story_citations as story_citations  # noqa: E402
 from validators.normalize_headings import SPEAKER_H2_RE  # noqa: E402
 
 NAME_RE = re.compile(
-    r"^([a-z][a-z0-9]*)_(\d+)_(\d+)_(\d+)-(\d+)\.md$"
+    r"^([a-z][a-z0-9-]*)_(\d+)_(\d+)_(\d+)-(\d+)\.md$"
 )
 COVERAGE_ROW_RE = re.compile(
     r"^\|\s*([0-9.]+[–-][0-9.]+)\s*\|\s*([✅⏳⚠️])\s*\|\s*(\S+\.md)\s*\|$"

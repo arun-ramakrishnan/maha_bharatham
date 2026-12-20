@@ -125,7 +125,8 @@ _STORE_KEY = re.compile(r"^\s*(?:_†_\s*)*\*\*\[\d+\.\d+\.\d+\]\*\*\s*")
 _KEY_MARK = re.compile(r"\*\*\[\d+\.\d+\.\d+\]")
 _BOILER = re.compile(r"thus ends|thus concludes|\[colophon:\]", re.I)
 _COLOPHON_SK = re.compile(r"इति.*ध्याय|समाप्त|ध्यायः[^॥]{0,4}॥", re.S)
-_PREFIX_TOL = 10
+_PREFIX_TOL = 0
+_PAGE_MARK = re.compile(r"(?:\s+\*\*\d+\*\*)+$")
 
 
 def _norm_en(s: str) -> str:
@@ -134,6 +135,11 @@ def _norm_en(s: str) -> str:
 
 def store_english_body(s: str | None) -> str:
     return _STORE_KEY.sub("", _norm_en(s or ""))
+
+
+def clean_md_english(s: str | None) -> str:
+    """md translation without trailing page-number markers (e.g. **3386**)."""
+    return _norm_en(_PAGE_MARK.sub("", s or ""))
 
 
 def md_english(parva: int) -> dict[tuple[int, int], str]:
@@ -172,7 +178,7 @@ def english_fidelity(rows, md: dict[tuple[int, int], str]):
         if full is None:
             out["english_missing_md"] += 1
             continue
-        sb, mb = store_english_body(en), _norm_en(full)
+        sb, mb = store_english_body(en), clean_md_english(full)
         if sb == mb:
             out["english_exact"] += 1
         elif mb.startswith(sb) and len(mb) > len(sb) + _PREFIX_TOL:

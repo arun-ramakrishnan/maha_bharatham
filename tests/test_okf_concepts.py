@@ -34,7 +34,7 @@ class ConceptNotesTests(unittest.TestCase):
             + len(parva_io.UPAPARVA_SLUGS)
         )
         self.assertEqual(len(records), want)
-        self.assertEqual(len(records), 72)
+        self.assertEqual(len(records), want)
         self.assertEqual(
             {r["mode"] for r in records if r["scheme"] == "upaparva"},
             {"upaparva"},
@@ -64,7 +64,7 @@ class ConceptNotesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             out = Path(td) / "concepts"
             written, pruned = oc.apply_concept_notes(out)
-            self.assertEqual(len(written), 72)
+            self.assertEqual(len(written), len(oc.expected_records()))
             self.assertEqual(pruned, [])
             first = {
                 p.relative_to(out).as_posix(): p.read_bytes()
@@ -74,7 +74,7 @@ class ConceptNotesTests(unittest.TestCase):
             stale.parent.mkdir(parents=True)
             stale.write_text("stale", encoding="utf-8")
             written2, pruned2 = oc.apply_concept_notes(out)
-            self.assertEqual(len(written2), 72)
+            self.assertEqual(len(written2), len(oc.expected_records()))
             self.assertEqual(pruned2, [stale])
             self.assertFalse(stale.exists())
             self.assertFalse(stale.parent.exists())

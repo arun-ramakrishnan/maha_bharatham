@@ -18,7 +18,7 @@ Schema title: sanathanam story frontmatter (OKF v0.2)
 | `sources` | yes | array<object> | minItems 1 | Source anchor for this story render; exactly the story markdown itself (never scratch/store artifacts). |
 | `status` | yes | enum | enum: `draft`, `stable`, `deprecated` | OKF lifecycle status (proposal §2.1; explicit key required in v1). |
 | `type` | yes | `story` | — | Document type; always 'story' for renders under stories/. |
-| `upaparva` | yes | string | pattern `^[a-z][a-z0-9]*$`; minLength 1 | Upaparva slug; must equal the filename prefix. |
+| `upaparva` | yes | string | pattern `^[a-z][a-z0-9-]*$`; minLength 1 | Upaparva slug; must equal the filename prefix (hyphens allowed for multi-word names). |
 | `verse_end` | yes | integer | minimum 1 | Last verse number in the range; must equal the upper filename bound. |
 | `verse_start` | yes | integer | minimum 1 | First verse number in the range; must equal the lower filename bound. |
 

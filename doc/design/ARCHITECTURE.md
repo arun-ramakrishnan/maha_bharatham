@@ -57,7 +57,7 @@ Store QA (2026-12-19): `helpers/ingest_check.py` (baseline-gated census,
 unique keys, contiguous numbering, required fields incl. `page`, embeddings,
 single-cell colophon boilerplate; `bori_ce` must stay empty) run via
 `make store-qa`. Chunk coverage: `shloka_chunks` covers parvas 1–3
-(29,229 rows; Vana S4 completed 2026-12-20).
+(29,959 rows; Vana S4 completed 2026-12-20, rebuilt after the English saturation repair).
 
 ## 3. Embedding backend (the 2026-12-06 pivot)
 

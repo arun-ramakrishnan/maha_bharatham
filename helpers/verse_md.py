@@ -21,7 +21,7 @@ DAGGER = re.compile(r"^(?:_†_\s*)+")
 # structural marker, apparatus/Sanskrit line, or page/image runner.
 CONTINUATION_STOP = re.compile(
     r"^(?:!\[\[|_?\s*\[BORI|Textual|Spread|COMMENTARY|ADHYĀYA|PARVA I|श्रीम|"
-    r"\*\*_Thus ends|पाठ्यान्तराणि|#|\d+$)"
+    r"\*\*_Thus ends|पाठ्यान्तराणि|#|\d+$|\*\*\d+\*\*$)"
 )
 
 

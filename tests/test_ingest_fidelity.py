@@ -83,6 +83,21 @@ class EnglishFidelityTests(unittest.TestCase):
             {"3.1.2": "multi_marker", "3.1.4": "not_prefix"},
         )
 
+    def test_trailing_page_marker_is_not_saturation(self):
+        rows = [(1, 1, "**[1.1.1]** complete sentence.", "श्लोकः")]
+        md = {(1, 1): "complete sentence. **3386**"}
+        out, _ = ingest_check.english_fidelity(rows, md)
+        self.assertEqual(out["english_exact"], 1)
+        self.assertEqual(out["english_prefix"], 0)
+
+    def test_prefix_tolerance_is_zero(self):
+        rows = [(1, 1, "**[1.1.1]** ending", "श्लोकः")]
+        md = {(1, 1): "ending."}
+        out, _ = ingest_check.english_fidelity(rows, md)
+        self.assertEqual(out["english_prefix"], 1)
+        updates, _ = repair.plan_repairs([(1, 1, 1, "**[1.1.1]** ending", "श्लोकः")], md)
+        self.assertEqual(updates, [(1, 1, 1, "**[1.1.1]** ending.")])
+
     def test_store_body_strips_key_and_dagger(self):
         self.assertEqual(
             ingest_check.store_english_body("_†_ **[3.1.1]** hello  world"),

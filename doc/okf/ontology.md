@@ -66,7 +66,7 @@ Live truth is in code, not in this document:
 <!-- /roster: parva_names -->
 
 <!-- roster: upaparva_names -->
-`anukramanika`, `parvasangraha`, `pauloma`, `astika`, `sambhava`, `poushya`, `pancaka`, `svayamvara`, `caitraratha`, `viduragamanarajyalabha`, `arjunavanavasa`, `khandavadaha`, `anudyutaparva`, `dyutaparva`, `jarasandhavadhaparva`, `digvijayaparva`, `sisupalavadhaparva`, `arghaharanaparva`, `mantraparva`
+`anukramanika`, `parvasangraha`, `pauloma`, `astika`, `sambhava`, `poushya`, `pancaka`, `svayamvara`, `caitraratha`, `viduragamanarajyalabha`, `arjunavanavasa`, `khandavadaha`, `anudyutaparva`, `dyutaparva`, `jarasandhavadhaparva`, `digvijayaparva`, `sisupalavadhaparva`, `arghaharanaparva`, `mantraparva`, `kirmiravadhaparva`
 <!-- /roster: upaparva_names -->
 
 <!-- roster: node_types -->

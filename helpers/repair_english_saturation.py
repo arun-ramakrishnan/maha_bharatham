@@ -35,7 +35,7 @@ import parva_io
 
 _KEY = re.compile(r"^\s*(?:_†_\s*)*\*\*\[\d+\.\d+\.\d+\]\*\*\s*")
 _KEY_MARK = re.compile(r"\*\*\[\d+\.\d+\.\d+\]")
-_TOL = 10
+_TOL = 0
 
 
 def _norm(s: str) -> str:
@@ -66,7 +66,7 @@ def plan_repairs(rows, md: dict[tuple[int, int], str]):
             skipped.append((f"{p}.{a}.{v}", "multi_marker"))
             continue
         sb = ingest_check.store_english_body(en)
-        mb = _norm(full)
+        mb = ingest_check.clean_md_english(full)
         if not sb or not mb.startswith(sb) or len(mb) <= len(sb) + _TOL:
             skipped.append((f"{p}.{a}.{v}", "not_prefix"))
             continue

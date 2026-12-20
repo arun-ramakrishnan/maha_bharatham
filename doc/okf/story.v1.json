@@ -47,9 +47,9 @@
     },
     "upaparva": {
       "type": "string",
-      "pattern": "^[a-z][a-z0-9]*$",
+      "pattern": "^[a-z][a-z0-9-]*$",
       "minLength": 1,
-      "description": "Upaparva slug; must equal the filename prefix."
+      "description": "Upaparva slug; must equal the filename prefix (hyphens allowed for multi-word names)."
     },
     "adhyaya": {
       "type": "integer",

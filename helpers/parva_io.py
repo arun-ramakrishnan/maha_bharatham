@@ -73,8 +73,16 @@ UPAPARVA_REGISTRY = {
         "arghaharanaparva",
         "mantraparva",
     ),
+    "vana": ("kirmiravadhaparva",),
 }
 UPAPARVA_SLUGS = tuple(slug for slugs in UPAPARVA_REGISTRY.values() for slug in slugs)
+
+
+def upaparva_slug(name: str) -> str:
+    """Canonical story slug: lowercase alphanumerics, any other run -> '-'."""
+    import re
+
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
 def upaparva_parva(slug: str) -> str | None:

@@ -1,6 +1,6 @@
 ---
 title: "Ingest English fidelity — join wrapped verse lines and gate store-vs-md saturation"
-status: proposed
+status: executed
 filed: "2026-12-20"
 area: "helpers/normalize_verses.py, helpers/ingest_check.py, helpers/render_extract.py, doc/procedures/parva_parse.md"
 slices:
@@ -12,16 +12,15 @@ slices:
     status: executed
   - id: S3
     title: "Repair the Vana saturation rows, re-embed, rebuild Vana chunks"
-    status: proposed
+    status: executed
   - id: S4
     title: "Procedure/docs update and closeout"
-    status: proposed
+    status: executed
 ---
 
 # Ingest English fidelity — join wrapped verse lines and gate saturation
 
-**Date:** 2026-12-20 · **Status:** PARTIALLY EXECUTED (S1/S2 done;
-S3/S4 pending) · **Priority:** high ·
+**Date:** 2026-12-20 · **Status:** EXECUTED · **Priority:** high ·
 **Area:** `helpers/normalize_verses.py`, `helpers/ingest_check.py`,
 `helpers/render_extract.py`, `doc/procedures/parva_parse.md`
 
@@ -153,8 +152,19 @@ estimate 10,372; strict census 10,367).
   `render_extract` preflight runs the census when the baseline has the key.
   `tests/test_ingest_fidelity.py` pins prefix-fails / genuine-short-passes /
   multi-verse-md-prefix-passes.
-- Current census: Adi prefix=0, Sabha prefix=0, Vana prefix=10,367
-  (exact=1,782, divergent=62). S3 repair and baseline adoption are next.
+- Current census: Adi prefix=0, Sabha prefix=0, Vana prefix=0
+  (exact=12,149, divergent=62). S3/S4 executed below.
+
+- **S3 executed:** `helpers/repair_english_saturation.py` repaired 10,367
+  Vana prefix rows from the md (report
+  `doc/improvements/store_english_saturation_repair_20261220.json`),
+  regenerated `english_folded`, NULLed stale embeddings and re-embedded
+  them. Vana `shloka_chunks` was rebuilt for the changed text: 13,031
+  rows, 0 NULL serving embeddings; store total 29,959 chunks.
+  `store_check` passes.
+- **S4 executed:** `english_prefix=0` is adopted in
+  `doc/ingest_baseline.json`; `ingest_check --check`, preflight,
+  `fresh.py` and `make story-qa` are green. Proposal archived.
 
 ## 6. Non-goals
 
