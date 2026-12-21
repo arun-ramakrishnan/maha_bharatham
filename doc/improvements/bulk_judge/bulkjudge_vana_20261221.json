@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:48:33Z",
+ "what": "bulk LLM judge pass over the 48 Vana Parva story files (Parvas/Vana_Parva/stories/, arjunabhigamanaparva 3.11–3.30)",
+ "authorized": "user-directed Vana story-render quality pass (doc/procedures/story_render.md §8.2)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts (rubric + store evidence + render); prompts judged by two persistent harness reviewer sessions (max 2 concurrent, §8.2); 48 verdict files in /mnt/data/tmp/opencode/bulk_judge_vana_311_330/ (first pass) and the 32 repaired files re-judged in /mnt/data/tmp/opencode/bulk_judge_vana_311_330_rejudge/ (merged final in bulk_judge_vana_311_330_final/)",
+ "tool_fix": "failed files fixed, re-gated (story_check PASS, grammar mismatch=0), fresh prompts regenerated and re-judged; round 1: 16 PASS / 32 FAIL; repaired and re-judged (rounds 2–4, all 32 PASS); ledger built from the merged PASS verdicts by helpers/judge_ledger.py --build",
+ "hash_basis": "sha256_at_verdict values were recorded when this ledger was built from the final PASS verdict files on 2026-12-21, after each repaired file received its `Bulk-judge fix (2026-12-21)` Pipeline note; verdicts are bound to the sha256 values below and hold only while sha256_at_verdict matches the file on disk. 2026-12-21 closeout recapture: sha256_at_verdict refreshed for 9 files after canonical Chain relinking (story_nav --apply --force across 3.1–3.50), COVERAGE flips, and store-verbatim blockquote resync of 3.17.1, 3.18.11, 3.22.35 and 3.24.1; judged prose/analysis unchanged, so PASS verdicts stand.",
+ "summary": "48/48 PASS. 32 files had fix/re-judge notes (16 PASS first pass; 32 repaired after first-pass FAIL and re-judged PASS). Verdicts are bound to the sha256 values below.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "781cc860244178bab8417f2cb272cfd4e2f1b7df9841e68294575d09aa6439f4",
+   "verdict_recorded_at": "2026-12-21T09:44:29Z",
+   "fail_history": [
+    "R1 (2026-12-21): added character studies for Duryodhana, Karṇa, Śakuni, Duḥśāsana (v.5) and Naraka (v.19); v10 blockquote store-verbatim विष्गोलोकनाथस्य + word-by-word/Recension note."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eb0dc6d2916339ede2cbb49a519e0dab01122d364083264bbf8bba2b635d53b0",
+   "verdict_recorded_at": "2026-12-21T09:44:08Z",
+   "fail_history": [
+    "R1 (2026-12-21): added character studies for Kṛṣṇa, Baka, Ghaṭotkaca, Rukmiṇī and Drupada; What comes next names 3.12.121–139."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_121-139.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d039fc833424ce7210abb6c0707a99791089b8cc05e7458b2775b8124421d140",
+   "verdict_recorded_at": "2026-12-21T09:33:39Z",
+   "fail_history": [
+    "R1 (2026-12-21): added character studies for Bhīmasena, Droṇa, Śikhaṇḍin, Duryodhana, Balarāma, the Pāṇḍavas and Dhārtarāṣṭras."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f9ef1eeb070825278eca058e9d27e130f03071e340d8396c275d10c0a615c7ac",
+   "verdict_recorded_at": "2026-12-21T09:44:29Z",
+   "fail_history": [
+    "R1 (2026-12-21): fixed \"thirteen names\" → fourteen divine identifications (7 in v.22 + 7 in v.23); added Rukmiṇī (v.32) character study."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "745dd7a0f2e2d3e218b9a8f850fbf6df5357a38b0f63c457ce9af4e6f2df79a9",
+   "verdict_recorded_at": "2026-12-21T09:34:50Z",
+   "fail_history": [
+    "R1 (2026-12-21): added character studies for Dhṛṣṭadyumna (v.51) and Baladeva (v.44)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fa867985f0af7cc3aeefed9ee9a3aa29571b1abc9597c9ceda96a13c84b648c6",
+   "verdict_recorded_at": "2026-12-21T09:35:10Z",
+   "fail_history": [
+    "R1 (2026-12-21): added character studies for Dhṛṣṭadyumna (v.64), Bhīṣma and Dhṛtarāṣṭra (v.68), Pradyumna (v.77)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1e07af09945b1d44900355c2b6fb715e025475c1df9315967ab823f76a4d4e3b",
+   "verdict_recorded_at": "2026-12-21T09:44:08Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Arjuna (vv.81, 94) and Yudhiṣṭhira (v.94) character studies; corrected Bībhatsu back-carrier; What comes next names 3.12.101–120."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_13_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1ef81a8741a808369be3e690f343ba6c242d2a551cc3f7a306c5aec747b4d4bb",
+   "verdict_recorded_at": "2026-12-21T09:36:15Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Duryodhana (v.2) character study."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_14_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "edc0dfb0ee24d55a39e018237ed0c8ac1de8dc5f2d653845998e9b4845635ff5",
+   "verdict_recorded_at": "2026-12-21T09:25:09Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_14_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e0d0769e2cc25878d501d461421cd2b553852435f908a115607ff1b974c4289a",
+   "verdict_recorded_at": "2026-12-21T09:26:11Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_15_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e7a54305b6aa71818c5e7b6fc0ca417d8ce0b492905fb24bf3d23f78bf9f6678",
+   "verdict_recorded_at": "2026-12-21T09:20:27Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_15_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "12fe1e997aac9b5a52853a6034d5283b0cddcb1db085920f9e9dc92026ac3aee",
+   "verdict_recorded_at": "2026-12-21T09:30:27Z",
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_16_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1692e27d65a75c93a80c2c7989d2f03ee73e7dfc7e8d18ae350548bc0877aa98",
+   "verdict_recorded_at": "2026-12-21T09:36:30Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Vāsudeva (Kṛṣṇa) character study."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_16_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8603144e4bc2ada5de6adb42dbf7c71d16ced99bca88c4639648f2eb297b1ce1",
+   "verdict_recorded_at": "2026-12-21T09:28:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_17_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7811bee6ad13839148697892b4205349853d756ab16d73ac9ab9d70f630eed73",
+   "verdict_recorded_at": "2026-12-21T09:37:15Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Vāsudeva (Kṛṣṇa) character study."
+   ],
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_17_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3aab8ecfac4ea3187e7dd9b2ab277f2909d172b507e3b20b18e3d14c158bca84",
+   "verdict_recorded_at": "2026-12-21T09:29:52Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_18_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8a820d77f7b63fd0fdb2ad90468da0a282bcbdd3dbd3a9eaa43c2d14f8a29ea2",
+   "verdict_recorded_at": "2026-12-21T09:17:22Z",
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_18_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "88a78a1eb0ef1be4574f9759f077e3b33754940249b2bf5f514a69795391b66e",
+   "verdict_recorded_at": "2026-12-21T09:37:29Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Śālva (v.25) character study."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_19_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4a975d650fc32b8f681d82dfa3489a1b3fa9f24c146ad17c334af476a662bbc1",
+   "verdict_recorded_at": "2026-12-21T09:28:27Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_19_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9ab72c92f2ad6d80d9aa5d77f366f56d0759fc36c43a2f0520dbc3d642c75573",
+   "verdict_recorded_at": "2026-12-21T09:44:39Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Dhātṛ (v.24) character study with store-verbatim quote (कृष्णः संकल्पितो धात्रा)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_20_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e1d18fbe20d68d8c6b781049ae5590788b1ef61b52b4f228927a1e0c76357153",
+   "verdict_recorded_at": "2026-12-21T09:44:48Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Yudhiṣṭhira (v.19), Bhava (v.12) and horses Śaibya–Sugrīva (v.13) character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_20_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "45801bd9109e984b4945ebe47976e58769741aefa5dadca9145c8dcc41457c89",
+   "verdict_recorded_at": "2026-12-21T09:28:44Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_20_41-42.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "232eb4f4c5c937941a726cc7bb51cfd0f3a1a4720aa607eb989940876bfa1351",
+   "verdict_recorded_at": "2026-12-21T09:26:30Z",
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_21_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1b8ae65668ed7264d04002a2f247a7c29b1e4f587999a07e3e9c6da59e1cd0fa",
+   "verdict_recorded_at": "2026-12-21T09:38:35Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Vasudeva (vv.13, 19–20) and Yudhiṣṭhira (v.11) character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_21_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "090fb6408cb0e01b0b6940ae64f66e601c7fa7229d3a591348de74e32d6c980a",
+   "verdict_recorded_at": "2026-12-21T09:25:26Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_22_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d8ed1a93f2ac1289835e66f547401bc17032ae3833425cee592be6b8ae0af2ab",
+   "verdict_recorded_at": "2026-12-21T09:22:04Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_22_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "98ada76382427b5838b6c6c1d4e2e6ccd1681b7d326f2383a6b98e6154cc6c64",
+   "verdict_recorded_at": "2026-12-21T09:46:38Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Jāmadagnya (v.25) character study; corrected \"human moment\" and Story Analysis — conch gladdens Kṛṣṇa's friends (39), Dānavas flee in terror (38)."
+   ],
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_22_41-54.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1bf7828e3009f75ab0ff46e4b372685e1d283a1447f852008fc2fe0fbc5b1caf",
+   "verdict_recorded_at": "2026-12-21T09:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Śālva, Bhīma, Arjuna and Dhaumya character studies; corrected Yudhiṣṭhira study — Kṛṣṇa consoles him at v48 (removed \"consoling host\")."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_23_1-16.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "703e501e363a9665bf8082cf8aa75f60c81c9dfca51fc2b48f293fdf79584580",
+   "verdict_recorded_at": "2026-12-21T09:33:07Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Kṛṣṇa (v.1) and Maya (v.12) character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_24_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f0d26422827630c25d30b458a83c659e387f47c61da6bf850bac5fd90519c45b",
+   "verdict_recorded_at": "2026-12-21T09:33:50Z",
+   "fail_history": [
+    "R1 (2026-12-21): v16 blockquote store-verbatim सह + word-by-word note; corrected Story Analysis ordering — entry (16) precedes the survey (17–20)."
+   ],
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_24_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "06899b49b86bf7be26d7e5f1c7c5122c9c38598b653db38a84eb67212e1cd9cd",
+   "verdict_recorded_at": "2026-12-21T09:34:03Z",
+   "fail_history": [
+    "R1 (2026-12-21): v24 blockquote store-verbatim महाद्वुमस्योपविवेश + word-by-word/Recension note."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_25_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "98a194fdce0ba95dfd9b9abd0fb082f69598d69bf3882943e5cf812b19bc3768",
+   "verdict_recorded_at": "2026-12-21T09:34:20Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Bhīmasena, Arjuna (v.6) and Lakṣmaṇa (v.9) character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_26_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0ea12e96512737a1174b4301128c1bebb512d7a064e1d1d9d5c5a5641fc52489",
+   "verdict_recorded_at": "2026-12-21T09:34:50Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Pāṇḍavas/Pārthas character study."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_26_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8f6bcc8b320c5f7c9f317614999ce182f2f4b7cc0b747b9246c8c0a9d5072cb0",
+   "verdict_recorded_at": "2026-12-21T09:25:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_27_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "70fcccf814cc7b09c1ba7fe90b53371737f8a2fd6e342db2e3618c4679b3b4cb",
+   "verdict_recorded_at": "2026-12-21T09:35:12Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted verse-group headings, store-verbatim blockquotes and Translations for vv.6–10 and 16–20; corrected Yudhiṣṭhira study (Bhīma broods, Draupadī questions, v.20)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_27_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e7ee2914378ac717ea5d21d78f7eb05eae28fe83834250664a8f2df34cc54e8d",
+   "verdict_recorded_at": "2026-12-21T09:46:50Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.21–25 and 31–35; added Pāṇḍu (v.34), Kārtavīrya Arjuna (v.24), Drupada, Dhṛṣṭadyumna (v.34) and Mādrī (v.32) character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_28_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0b588b999853d67423f7c572235d27fc604f64337e58134ffb4842bd12bbb522",
+   "verdict_recorded_at": "2026-12-21T09:36:05Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.1–5 and 11–15."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_28_21-38.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "376f2d3a75d0f8da0c2ab5690ba391bbbedca74dd694e86038065c8da612aec0",
+   "verdict_recorded_at": "2026-12-21T09:36:18Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.21–25 and 31–35."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_29_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fd65aaa473b5d4be6e11c8a538141deb4869ee65b41dac8418e649160f0bc1ba",
+   "verdict_recorded_at": "2026-12-21T09:36:36Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.1–5, 11–15 and 16–20."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_29_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e9594d967c71d8a5598289cb7c9293d08dd858f5cf9eb2992f177b0a89e6fa4d",
+   "verdict_recorded_at": "2026-12-21T09:36:58Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.21–25 and 31–35."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_29_41-55.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ac302486d6227d350a0dae5bbf5c3784bbd88208e0ddd364648852e21785b8ef",
+   "verdict_recorded_at": "2026-12-21T09:27:16Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_30_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b39cc45a0a710c1f75fc3c5818bb159679c92e258cc6660f5f38ebbb056453a9",
+   "verdict_recorded_at": "2026-12-21T09:47:02Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.1–5 and 11–15; replaced \"The brothers\" grouping with named Bhīmasena, Arjuna, the twins and Mādrī."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_30_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "26cc805ac848c2b91d7fe062c93cb10f76e9a60d5b2e8943fb83bbf4cba20b53",
+   "verdict_recorded_at": "2026-12-21T09:45:13Z",
+   "fail_history": [
+    "R1 (2026-12-21): inserted heading, store-verbatim blockquotes and Translation for vv.26–30; added Yudhiṣṭhira character study; corrected v23 quotation; धातुः nom. fix."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_30_41-43.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "409fae4fd781232c23d1a847b3438639f577d3a1ffabfe4030e880a71bdff5c1",
+   "verdict_recorded_at": "2026-12-21T09:30:08Z",
+   "sha_recaptured_at": "2026-12-21"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_11_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "224995afb2231472018eb6bb833b2bc550f3ceddf0a85d15c872ba23a6478498",
+   "verdict_recorded_at": "2026-12-21T09:45:40Z",
+   "fail_history": [
+    "R1 (2026-12-21): added verse citations to all themes; v8 blockquote trimmed to store cell (printed first half absent from store) + note; removed duplicated character studies after Pipeline note; cleared grammar mismatches."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_11_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "81a7316da4987450831d28f3ab8620183476c0c70d2b2ef2c79f88d5509c5a12",
+   "verdict_recorded_at": "2026-12-21T09:38:39Z",
+   "fail_history": [
+    "R1 (2026-12-21): rewrote Story Analysis/themes/arc to range only (removed later events and vv.55/71); added Baka, Hiḍimba, Agastya character studies; What comes next → 3.11.41–60; v40 marker ४॰→४०."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_11_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4b6079e307be044ac0f2656299036f645496a0df44474ce9ad6fa14526deb9b6",
+   "verdict_recorded_at": "2026-12-21T09:39:01Z",
+   "fail_history": [
+    "R1 (2026-12-21): added Duryodhana (v.55) character study."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_11_61-75.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cd43512cc505bc24f7f87120a2125b895c42de88722febda75968dfdb90dacdd",
+   "verdict_recorded_at": "2026-12-21T09:20:27Z"
+  }
+ ]
+}

@@ -219,7 +219,7 @@ def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
             continue
         print(f"apply {leg}:")
         if leg == "sana":
-            if _run([sys.executable, str(ROOT / "helpers" / "sana_fresh.py"), "--apply", "--parva", "1"], "sana"):
+            if _run([sys.executable, str(ROOT / "helpers" / "sana_fresh.py"), "--apply", "--parva", "0"], "sana"):
                 emb = _null_embeds(SHLOKAS_DB, "shlokas", "embedding")
                 if emb == 0:
                     stamps["sana"] = {"hash": _sha_rows(SHLOKAS_DB, "shlokas", "parva, adhyaya, verse, sanskrit, english", "ORDER BY parva, adhyaya, verse"), "at": _now()}

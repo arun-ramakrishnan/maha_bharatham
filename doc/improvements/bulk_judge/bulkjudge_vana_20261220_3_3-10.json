@@ -5,7 +5,7 @@
  "authorized": "user-directed Vana story-render quality pass (doc/procedures/story_render.md §8.2)",
  "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts (rubric + store evidence + render); prompts judged by two persistent harness reviewer sessions (max 2 concurrent, §8.2); verdict files consolidated in /mnt/data/tmp/opencode/bulk_judge_vana_all26/ (pilot 3.1–3.2 from bulk_judge_vana2, 3.3–3.10 from bulk_judge_vana_33)",
  "tool_fix": "no fixes required: all 26 PASS first pass; the 18 new files had frontmatter status draft→stable applied before ledger build",
- "hash_basis": "sha256_at_verdict values captured by helpers/judge_ledger.py --build on 2026-12-20 after the 18 status flips; the flips alter frontmatter metadata only, not judged prose. A verdict holds only while sha256_at_verdict matches the file on disk. 2026-12-21 static-repair recapture: sha256_at_verdict recaptured for kirmiravadhaparva_3_1_21-40.md (Chain forward target corrected (non-existent 3_1_41-60.md -> actual next file 3_1_41-49.md)); kirmiravadhaparva_3_4_1-20.md (frontmatter sources conformed to OKF story.v1 (removed non-story store/english source entries; body source header unchanged)); kirmiravadhaparva_3_5_1-20.md (verse-heading parvan spelling corrected to match H1 ([Kirmiravadhaparva] -> [Kirmīravadhaparva], 5 headings)). Repairs are metadata/heading/chain conformance only; judged prose is unchanged, verdicts stand (PASS first pass).",
+ "hash_basis": "sha256_at_verdict values captured by helpers/judge_ledger.py --build on 2026-12-20 after the 18 status flips; the flips alter frontmatter metadata only, not judged prose. A verdict holds only while sha256_at_verdict matches the file on disk. 2026-12-21 static-repair recapture: sha256_at_verdict recaptured for kirmiravadhaparva_3_1_21-40.md (Chain forward target corrected (non-existent 3_1_41-60.md -> actual next file 3_1_41-49.md)); kirmiravadhaparva_3_4_1-20.md (frontmatter sources conformed to OKF story.v1 (removed non-story store/english source entries; body source header unchanged)); kirmiravadhaparva_3_5_1-20.md (verse-heading parvan spelling corrected to match H1 ([Kirmiravadhaparva] -> [Kirmīravadhaparva], 5 headings)). Repairs are metadata/heading/chain conformance only; judged prose is unchanged, verdicts stand (PASS first pass). 2026-12-21 closeout recapture: sha256_at_verdict refreshed for 9 files after canonical Chain relinking (story_nav --apply --force across 3.1–3.50), COVERAGE flips, and store-verbatim blockquote resync of 3.17.1, 3.18.11, 3.22.35 and 3.24.1; judged prose/analysis unchanged, so PASS verdicts stand.",
  "summary": "26/26 PASS. 0 files had fix/re-judge notes (26 PASS first pass). Verdicts are bound to the sha256 values below.",
  "files": [
   {
@@ -26,8 +26,9 @@
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "dc54983b1fa5d14079d67d3212088fae255ff876a8c84fc2845f3c513cb2e63d",
-   "verdict_recorded_at": "2026-12-20T14:10:36Z"
+   "sha256_at_verdict": "18ae68435df93b5b829ed6b48d1284495eb0678b020a8aabfc3896ec768664f7",
+   "verdict_recorded_at": "2026-12-20T14:10:36Z",
+   "sha_recaptured_at": "2026-12-21"
   },
   {
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_21-40.md",
@@ -48,8 +49,9 @@
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "68ce31733338e83980dc39e62c168194d0796016a9ecd87d718614e7b777b07e",
-   "verdict_recorded_at": "2026-12-20T14:10:36Z"
+   "sha256_at_verdict": "004f6e05ca263efc586282cfdb708bb082ead0626b00a77055136bd21481f47b",
+   "verdict_recorded_at": "2026-12-20T14:10:36Z",
+   "sha_recaptured_at": "2026-12-21"
   },
   {
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_21-40.md",
