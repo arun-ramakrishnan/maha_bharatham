@@ -23,6 +23,7 @@ Usage:
   .venv/bin/python3 helpers/render_extract.py --parva 3 --preflight-only
 """
 import argparse
+import contextlib
 import json
 import re
 import sys
@@ -154,6 +155,25 @@ def preflight(parva: int) -> int:
     return rc
 
 
+def _tee(path: Path):
+    """Tee stdout into `path` (lane staging keeps the console output)."""
+    class _Tee:
+        def __init__(self, *streams):
+            self.streams = streams
+
+        def write(self, s):
+            for st in self.streams:
+                st.write(s)
+            return len(s)
+
+        def flush(self):
+            for st in self.streams:
+                st.flush()
+
+    fh = path.open("w", encoding="utf-8")
+    return fh, contextlib.redirect_stdout(_Tee(sys.stdout, fh))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--parva", type=int, required=True)
@@ -166,7 +186,24 @@ def main() -> int:
                     help="skip the store census gate (diagnostics only)")
     ap.add_argument("--allow-gaps", metavar="REASON",
                     help="exit 0 despite gaps; record REASON in the Pipeline note")
+    ap.add_argument("--outdir", type=Path, metavar="DIR",
+                    help="also write the extract to DIR/<parva>_<adhyaya>_<lo>-<hi>.txt "
+                         "(lane staging: hand lanes self-contained extracts)")
     args = ap.parse_args()
+
+    if args.outdir:
+        args.outdir.mkdir(parents=True, exist_ok=True)
+        out = args.outdir / f"{args.parva}_{args.adhyaya or 'x'}_{args.lo or 0}-{args.hi or 0}.txt"
+        fh, ctx = _tee(out)
+        with ctx:
+            rc = _run(ap, args)
+        fh.close()
+        print(f"extract: {out}")
+        return rc
+    return _run(ap, args)
+
+
+def _run(ap, args) -> int:
 
     if args.preflight_only:
         return preflight(args.parva)

@@ -151,7 +151,11 @@ def leg_doc():
 def leg_story():
     sys.path.insert(0, str(ROOT / "helpers"))
     import render_resync
-    exact, drift, _files = render_resync.audit(1)
+    exact = drift = 0
+    for parva in sorted(parva_io.PARVA_MAP):
+        e, d, _files = render_resync.audit(parva)
+        exact += e
+        drift += d
     if drift:
         return True, f"blockquote drift={drift}", "render_resync --apply"
     return False, f"blockquotes verbatim ({exact})", ""
@@ -166,20 +170,27 @@ def leg_ingest():
     base = json.loads(base_path.read_text())
     con = duckdb.connect(str(SHLOKAS_DB), read_only=True)
     try:
-        rows = ingest_check.fetch_rows(con, 1)
-        out = ingest_check.store_counts(rows)
-        if "english_prefix" in (base.get("1") or {}):
-            fid, _sample = ingest_check.english_fidelity(
-                ingest_check.fetch_english_rows(con, 1),
-                ingest_check.md_english(1),
-            )
-            out.update(fid)
+        worse = []
+        summaries = []
+        for parva in sorted(parva_io.PARVA_MAP):
+            rows = ingest_check.fetch_rows(con, parva)
+            out = ingest_check.store_counts(rows)
+            entry = base.get(str(parva)) or {}
+            if "english_prefix" in entry:
+                fid, _sample = ingest_check.english_fidelity(
+                    ingest_check.fetch_english_rows(con, parva),
+                    ingest_check.md_english(parva),
+                )
+                out.update(fid)
+            bad = ingest_check.regressed(entry, out)
+            if bad:
+                worse.append(f"parva{parva}: " + ", ".join(bad))
+            summaries.append(f"p{parva} " + " ".join(f"{k}={out[k]}" for k in ingest_check.GATED if k in out))
     finally:
         con.close()
-    worse = ingest_check.regressed(base.get("1"), out)
     if worse:
-        return True, "regressed: " + ", ".join(worse), "fix via fix_sanskrit batches"
-    return False, " ".join(f"{k}={out[k]}" for k in ingest_check.GATED if k in out), ""
+        return True, "regressed: " + "; ".join(worse), "fix via fix_sanskrit batches"
+    return False, " ".join(summaries), ""
 
 
 def leg_git():

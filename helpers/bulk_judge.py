@@ -37,6 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "helpers"))
+import name_aliases  # noqa: E402
 import parva_io  # noqa: E402
 
 STORIES = ROOT / "Parvas"
@@ -74,13 +75,19 @@ Score it against this rubric; be terse and evidence-based.
    not a paraphrase of the per-verse sections.
 3. ARC COMPLETENESS: every scene beat in the Storyline appears in the arc list.
 4. CHARACTER COVERAGE: every named character appears in the character studies
-   (or the grouping is explained).
+   (or the grouping is explained). The NAME CHECKLIST below is a floor (it is
+   built from the alias registry, not exhaustive): every listed name present
+   in the evidence must appear in the studies.
 5. THEME EVIDENCE: each theme cites at least one verse.
-6. WHAT-COMES-NEXT: points to a real next range or says the chapter/parva ends.
+6. WHAT-COMES-NEXT: points to the exact next range and filename given
+   below (or says the chapter/parva ends when it is the last row).
 7. VERBATIM DISCIPLINE: Devanagari blockquotes match the store cells exactly
    (differences listed in the Pipeline note are allowed).
 8. RESONANCES: every resonance pair is a real store verse pair with a
    plausible similarity claim (check the pairs against the evidence list).
+9. SPAN DISCIPLINE: Storyline, Story Analysis, Themes and What-comes-next
+   must not quote or paraphrase verses outside the judged file's span (the
+   next range is given below; importing its verses is a fail).
 
 OUTPUT (exactly this shape, nothing else):
 VERDICT: PASS or FAIL
@@ -152,6 +159,31 @@ def parva_for(path: Path, default: int) -> int:
     return default
 
 
+def coverage_next(path: Path) -> str:
+    """The COVERAGE.md row after this file's row, verbatim (rule 6 anchor)."""
+    cov = path.parent / "COVERAGE.md"
+    try:
+        lines = cov.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return "(COVERAGE.md not found next to the stories)"
+    for i, ln in enumerate(lines):
+        if path.name in ln:
+            for nxt in lines[i + 1:]:
+                s = nxt.strip()
+                if s.startswith("|") and "---" not in s and "Range" not in s:
+                    return s
+            return "(last row in COVERAGE.md — say the parva/chapter ends)"
+    return "(file not listed in COVERAGE.md)"
+
+
+def name_checklist(evidence: str) -> list[str]:
+    """Canonical-name groups present in the evidence (alias-registry floor)."""
+    out = []
+    for g in name_aliases.detected_groups(evidence):
+        out.append("/".join(sorted(g)))
+    return out
+
+
 def build_prompt(path: Path, parva: int = 1, max_evidence_chars: int = 12000) -> str:
     text = path.read_text(encoding="utf-8")
     span = file_span(path)
@@ -171,9 +203,14 @@ def build_prompt(path: Path, parva: int = 1, max_evidence_chars: int = 12000) ->
             ev = ev[:max_evidence_chars] + "\n…(truncated)"
     else:
         ev = "(no verse span parsed from filename)"
+    names = name_checklist(ev)
+    name_block = ("\n".join(f"  - {n}" for n in names)
+                  if names else "  (no registry names detected in the evidence)")
     return (
         RUBRIC
         + f"\nFILE: {path.name}\n"
+        + f"\nNEXT COVERAGE ROW (rule 6 must match this exactly):\n{coverage_next(path)}\n"
+        + f"\nNAME CHECKLIST (registry floor; each must appear in the character studies):\n{name_block}\n"
         + f"\nSTORE EVIDENCE (verse cells, trimmed):\n{ev}\n"
         + f"\nRENDER TO JUDGE:\n{text}\n"
     )

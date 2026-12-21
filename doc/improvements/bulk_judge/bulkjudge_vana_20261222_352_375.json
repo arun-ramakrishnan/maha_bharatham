@@ -1,0 +1,539 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T05:44:50Z",
+ "what": "bulk LLM judge pass over 53 Vana Parva story files (Nalopākhyānaparva 3.52.21–3.75.20, render arc 3.52–3.75)",
+ "authorized": "user-directed Vana story-render bulk-judge pass (doc/procedures/story_render.md §8.2)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts (rubric + store evidence + render); prompts judged by 2 fresh persistent harness reviewer sessions (Muse Ember, operator-selected at launch; no model pinned in procedure); verdict files in /mnt/data/tmp/opencode/bulk_judge_vana_352_375/ (round-1 verdicts backed up in round1/)",
+ "tool_fix": "Round 1: A 1 PASS/25 FAIL (Rule 6 pre-closeout COVERAGE-row quotes), B 23 PASS/4 FAIL (missing Nala studies). Host synced What-comes-next to current COVERAGE rows in 52 files, added 8 missing character studies, corrected 3.54.21-40 boon wording; re-gated PASS; prompts regenerated; re-judged round 2 by same 2 sessions: 52/52 PASS. Entries hand-built in judge_ledger.py --build format (build requires a verdict for every file in stories-dir; this pass covers a 53-file subset), sha256 captured from final files on 2026-12-22.",
+ "hash_basis": "sha256_at_verdict values captured from the final PASS files on 2026-12-22, after the round-2 re-judge. Each verdict holds only while sha256_at_verdict matches the file on disk.",
+ "summary": "53/53 PASS. 52 files carry dated Bulk-judge fix notes (round-1 fixes + COVERAGE-row sync); 3.52.21-26 PASS first pass unchanged. Verdicts are bound to the sha256 values below.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_52_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2fcc2a9bac5d320d3d662f59c0662d8b2e79102d4763978ba7c3971115a756d4",
+   "verdict_recorded_at": "2026-12-22T05:39:42Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_53_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d72079e4bb19c6cb74507e3617c81f911b56bc8be1e14023f0f729337e6894f7",
+   "verdict_recorded_at": "2026-12-22T05:43:28Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.54.1–20 | ✅ | nalopakhyanaparva_3_54_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_54_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "55f37adfc3754b87891de9fc8642f63c51eaf106be3056a456b695dc1f0b9482",
+   "verdict_recorded_at": "2026-12-22T05:43:28Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.54.21–40 | ✅ | nalopakhyanaparva_3_54_21-40.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_54_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f657d44286f49be611ec9ff777dc68dce9841dbc3b5ca7a03bc4d6e51c6e4c9b",
+   "verdict_recorded_at": "2026-12-22T05:43:28Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.54.41–50 | ✅ | nalopakhyanaparva_3_54_41-50.md |` (the pre-closeout pending row quoted at render time); corrected the boon wording to the verse (lokapālāḥ give eight boons, aṣṭau varān daduḥ)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_54_41-50.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed9cd7efadac85f9d03ba57842d6e43f9532df5761c1ee50020d70ef92f20d67",
+   "verdict_recorded_at": "2026-12-22T05:43:28Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.55.1–15 | ✅ | nalopakhyanaparva_3_55_1-15.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_55_1-15.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f2974eedd1969dee61c73002f40fa9fccb04039e64fca23e578583fc573b9fc8",
+   "verdict_recorded_at": "2026-12-22T05:43:28Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.56.1–20 | ✅ | nalopakhyanaparva_3_56_1-20.md |` (the pre-closeout pending row quoted at render time); added the missing Bhīma character study (named via Bhaimī, v.1)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_56_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2e68b091ad4cd47e2700eabf53ad2a90d4a6628b5caa41e4c645ec07cf96b19d",
+   "verdict_recorded_at": "2026-12-22T05:43:34Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.57.1–20 | ✅ | nalopakhyanaparva_3_57_1-20.md |` (the pre-closeout pending row quoted at render time); added the missing Bhīma character study (named via Bhaimī, v.15)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_57_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "19f3416fcfd453144c4a0a9e21ccf8fcc9bba2f18084447eb11d8741347ff87d",
+   "verdict_recorded_at": "2026-12-22T05:43:34Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.57.21–26 | ✅ | nalopakhyanaparva_3_57_21-26.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_57_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d3185a770a229e7a918c0cc1cf8ebad1a007c85bc00ad29e3d83f82fd289896c",
+   "verdict_recorded_at": "2026-12-22T05:43:34Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.58.1–20 | ✅ | nalopakhyanaparva_3_58_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_58_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d78ae429b890062a5c93e35c326c270cb66430ac17b2bf39fff85d849954df4",
+   "verdict_recorded_at": "2026-12-22T05:43:34Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.58.21–37 | ✅ | nalopakhyanaparva_3_58_21-37.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_58_21-37.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "deb21feb454eda71ec0fa356642bb22881663359eb447bbe227e5dbabf96e16d",
+   "verdict_recorded_at": "2026-12-22T05:43:34Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.59.1–20 | ✅ | nalopakhyanaparva_3_59_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_59_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a7b36a46356f0d444504f79fc7c9ae8783032ac7bf022170460ae26e24610c7",
+   "verdict_recorded_at": "2026-12-22T05:43:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.59.21–30 | ✅ | nalopakhyanaparva_3_59_21-30.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_59_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "facc0432bc7e9c0b835ae0e1dcf03e4f765ce22a8c9624d3b3b4e6c88d73635d",
+   "verdict_recorded_at": "2026-12-22T05:43:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.60.1–20 | ✅ | nalopakhyanaparva_3_60_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_60_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "aa6cb4b6120c09190f5052ca7a023ebc35705c83d7f21f7f53ed7771542f08be",
+   "verdict_recorded_at": "2026-12-22T05:43:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.60.21–39 | ✅ | nalopakhyanaparva_3_60_21-39.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_60_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "745613d042306ea717911bd4d3ff6495a03a30da0a79ab7cccdf5a44b1f3ec21",
+   "verdict_recorded_at": "2026-12-22T05:43:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.1–20 | ✅ | nalopakhyanaparva_3_61_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ac7c78592780c84921130a821b309fc320742bb518922a28cd5f7d2165b95ccc",
+   "verdict_recorded_at": "2026-12-22T05:43:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.21–40 | ✅ | nalopakhyanaparva_3_61_21-40.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "df985942e64430df375cfaaaf1d88249b2a5e133bb1cf70ae34b65f573ffe1c2",
+   "verdict_recorded_at": "2026-12-22T05:43:55Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.41–60 | ✅ | nalopakhyanaparva_3_61_41-60.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "72c17ccb0493ceb0a620ef8f93d79f1c45238e2a27ddd5d26455c26e83f695ab",
+   "verdict_recorded_at": "2026-12-22T05:43:55Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.61–80 | ✅ | nalopakhyanaparva_3_61_61-80.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6bae04ee0703183e4e79e16fc5ac7d3b850ab0fb5b9995ed82eb131c65558f76",
+   "verdict_recorded_at": "2026-12-22T05:43:55Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.81–100 | ✅ | nalopakhyanaparva_3_61_81-100.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a5a1edbaaa6a3080d2d9416a7531fa087adc176bb5e956b6c637a44ab57e9c6d",
+   "verdict_recorded_at": "2026-12-22T05:43:55Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.101–120 | ✅ | nalopakhyanaparva_3_61_101-120.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b97b27c6ae2f180909f34c25ff6e7713de37a75adfe4dd8de24648bf33c72c0d",
+   "verdict_recorded_at": "2026-12-22T05:43:55Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.61.121–132 | ✅ | nalopakhyanaparva_3_61_121-132.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_61_121-132.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "95f6ac2a2450083628487e5ab30d7f3850a1a7150c854904727b75a62b1df32d",
+   "verdict_recorded_at": "2026-12-22T05:44:01Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.62.1–20 | ✅ | nalopakhyanaparva_3_62_1-20.md |` (the pre-closeout pending row quoted at render time); added the missing Nala character study (vv.125–126, 128)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_62_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5f532521d7630ee032cec88126819afcf7df959083b3d38b3ebae0a06dc11af6",
+   "verdict_recorded_at": "2026-12-22T05:44:01Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.62.21–40 | ✅ | nalopakhyanaparva_3_62_21-40.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_62_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "24afbedb84288dd6e6376cc114cf9d18b79b3627274187d5ddf791595a7269df",
+   "verdict_recorded_at": "2026-12-22T05:44:01Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.62.41–60 | ✅ | nalopakhyanaparva_3_62_41-60.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_62_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2b3c666140d159ddc16c8d4a21f714d0c333bf04f1775f5454597adc82af0d6c",
+   "verdict_recorded_at": "2026-12-22T05:44:01Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.62.61–76 | ✅ | nalopakhyanaparva_3_62_61-76.md |` (the pre-closeout pending row quoted at render time); added the missing Bhīma character study (named via Bhaimī, v.55)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_62_61-76.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a762dd5a84441e07b6e3a0253d1c9b699f8743e53767606087c53063d982b6bc",
+   "verdict_recorded_at": "2026-12-22T05:44:01Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.63.1–20 | ✅ | nalopakhyanaparva_3_63_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_63_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "add9c07538e96ecbc4265603a6c692db9f4c736f6eddbb7330ae7dffd152ee75",
+   "verdict_recorded_at": "2026-12-22T05:43:20Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.63.21–26 | ✅ | nalopakhyanaparva_3_63_21-26.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_63_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "95ca58175c005c85c70c0b5f3022ec41ec18bceed73c5640d5c2a2dca48c7785",
+   "verdict_recorded_at": "2026-12-22T05:43:20Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.64.1–20 | ✅ | nalopakhyanaparva_3_64_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_64_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e4ac34374d1dc661c25be90c8e42f27528ece833bdf81583d0644194266e739f",
+   "verdict_recorded_at": "2026-12-22T05:43:35Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.65.1–20 | ✅ | nalopakhyanaparva_3_65_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_65_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cc85f41fcdadb42b766603e10118a3c0eb8fa5fb2e58456cc1eaaf4a796d9c67",
+   "verdict_recorded_at": "2026-12-22T05:43:35Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.65.21–40 | ✅ | nalopakhyanaparva_3_65_21-40.md |` (the pre-closeout pending row quoted at render time); added the missing Nala character study (vv.1–9)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_65_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4bc43324685737ae6c2d2e1a0a9c3ddaef4dc6bdad36f3fa4921f21e465c4171",
+   "verdict_recorded_at": "2026-12-22T05:43:35Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.65.41–44 | ✅ | nalopakhyanaparva_3_65_41-44.md |` (the pre-closeout pending row quoted at render time); added the missing Nala character study (vv.25, 28–29)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_65_41-44.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8810822ff85c1ccf7f4b5a29fe8d0fb2a9741d80131c99038832068fee73ccd0",
+   "verdict_recorded_at": "2026-12-22T05:43:35Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.66.1–20 | ✅ | nalopakhyanaparva_3_66_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_66_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c8934080041696f09101b4f7bfaba40ab0f7e7350b8b94a4e6c2db0e95bc62c9",
+   "verdict_recorded_at": "2026-12-22T05:43:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.66.21–28 | ✅ | nalopakhyanaparva_3_66_21-28.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_66_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4773b54fd1f2b76d97331f8a8bb5d344fc1d6e2bb70d18c3d101f48bc592c9db",
+   "verdict_recorded_at": "2026-12-22T05:43:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.67.1–20 | ✅ | nalopakhyanaparva_3_67_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_67_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4513a98e95724f72a82b1a0d9f4cc05f64d28c26e3070a358427527f57286bf0",
+   "verdict_recorded_at": "2026-12-22T05:43:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.67.21–22 | ✅ | nalopakhyanaparva_3_67_21-22.md |` (the pre-closeout pending row quoted at render time); added the missing Nala/Puṇyaśloka character study (vv.1, 5–6, 20)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_67_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c51915fcd98398d529e7785b17a9f202d0ca2eddf56b7ea44b03311c60875e5a",
+   "verdict_recorded_at": "2026-12-22T05:43:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.68.1–20 | ✅ | nalopakhyanaparva_3_68_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_68_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "128edb6ffd11f81f3b957af386e8488c0b7c463f0bc475bc8d99fd356a3aa423",
+   "verdict_recorded_at": "2026-12-22T05:43:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.68.21–28 | ✅ | nalopakhyanaparva_3_68_21-28.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_68_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a2e0678139014e2a1c7fd359bae7e10d58d4caea283dba7e9e3e22c4f3d92b79",
+   "verdict_recorded_at": "2026-12-22T05:43:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.69.1–20 | ✅ | nalopakhyanaparva_3_69_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_69_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed19d37ad49e6bd2812cb8b75f6367e681fbafad7a04811ebf4cb4669ce49a7e",
+   "verdict_recorded_at": "2026-12-22T05:44:02Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.69.21–39 | ✅ | nalopakhyanaparva_3_69_21-39.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_69_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5a3e67288b3c1ad7e9b5ecdf3bab13b48e66cef5128d02a8e16139caf0a06fb4",
+   "verdict_recorded_at": "2026-12-22T05:44:02Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.70.1–20 | ✅ | nalopakhyanaparva_3_70_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_70_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "313cb9bae3cd91b9f1ba3b308093f85d791adc835efa1fc19b772b61c2105598",
+   "verdict_recorded_at": "2026-12-22T05:44:02Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.70.21–40 | ✅ | nalopakhyanaparva_3_70_21-40.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_70_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e907d8e65e9659ae680a57dc7e5d1e246a67ff84bc45f005e1ba10e166d8baea",
+   "verdict_recorded_at": "2026-12-22T05:44:02Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.70.41–45 | ✅ | nalopakhyanaparva_3_70_41-45.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_70_41-45.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0ab1fb1f40179063f8e8853b7639fa34e38cbed6c14dbe2c209689ed84a90cd4",
+   "verdict_recorded_at": "2026-12-22T05:44:02Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.71.1–20 | ✅ | nalopakhyanaparva_3_71_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_71_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c9e296438bfc53ad0f97fc1a213ecdd2a6538188f72102492db5987d01c4b1c3",
+   "verdict_recorded_at": "2026-12-22T05:44:02Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.71.21–36 | ✅ | nalopakhyanaparva_3_71_21-36.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_71_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "563cc6989006975be72ceeee5e4456409d6245eb4335fbc7621994f4f1bf593c",
+   "verdict_recorded_at": "2026-12-22T05:44:10Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.72.1–20 | ✅ | nalopakhyanaparva_3_72_1-20.md |` (the pre-closeout pending row quoted at render time); added the missing Nala-as-Bāhuka character study (vv.33–35)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_72_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4d4154d855ddbb70a409be7864f9d1db63ab866d020608d6d0b3610cdcff08c6",
+   "verdict_recorded_at": "2026-12-22T05:44:10Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.72.21–31 | ✅ | nalopakhyanaparva_3_72_21-31.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_72_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "722d87cadd0cc77698ee04b26be0ef7f13ac6a597be401353a2cfbc7099de545",
+   "verdict_recorded_at": "2026-12-22T05:44:10Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.73.1–20 | ✅ | nalopakhyanaparva_3_73_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_73_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a75cdc2c0486fb43238802a3c196e8a95f687ece4611efe553699c6d291ffd8e",
+   "verdict_recorded_at": "2026-12-22T05:44:10Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.73.21–28 | ✅ | nalopakhyanaparva_3_73_21-28.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_73_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d04cc3dbc9bc42fa9ded4656237c99395315b05605389efe41151198ae1372b8",
+   "verdict_recorded_at": "2026-12-22T05:44:10Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.74.1–20 | ✅ | nalopakhyanaparva_3_74_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_74_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e1f7aa644560041083a24846cdae4257453ae9f692131fd6455d8386d6855a38",
+   "verdict_recorded_at": "2026-12-22T05:44:10Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.74.21–40 | ✅ | nalopakhyanaparva_3_74_21-40.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_74_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7583cc59f1026702adf59d17ec1d9032896844ca7c30d38fa42682880ab3f76c",
+   "verdict_recorded_at": "2026-12-22T05:44:23Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.74.41–59 | ✅ | nalopakhyanaparva_3_74_41-59.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_74_41-59.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5a19c4e1cae8f3544520b0788c150c07cf9f57c80ff7924a06dd8fdd5da55e7f",
+   "verdict_recorded_at": "2026-12-22T05:44:23Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.75.1–20 | ✅ | nalopakhyanaparva_3_75_1-20.md |` (the pre-closeout pending row quoted at render time)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_75_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8f3db8baf7c54dd59078c5565ef60d7c8a0a36cc0fe66aa0325bb5be8599e669",
+   "verdict_recorded_at": "2026-12-22T05:44:23Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.76.1–20 | ⏳ | |` (the pre-closeout pending row quoted at render time)."
+   ]
+  }
+ ]
+}

@@ -412,6 +412,17 @@ phase the operator asks for, never a step of a render.
   the per-word grammar audit + coverage gate (§8.1) and hand its per-file
   `GRAMMAR`/`COVERAGE`/`MISMATCH` lines to the reviewer as evidence
   (`LOW-COVERAGE` files fail this half unless `--grammar-advisory`).
+- **Grammar limitations front-loaded (proposal
+  `doc/improvements/archive/stories/render_lane_throughput_2026_12_22.md` S3):** record known parser-gap keys in
+  `Parvas/database/grammar_audit_limitations.json` BEFORE the arc, then run
+  `story_check.py <file> --grammar --no-cache` exactly once per file. The
+  grammar report is cached by file SHA
+  (`Parvas/database/grammar_audit_cache.json`), so any later limitations
+  change requires `--no-cache`; inline triage loops are the expensive path.
+- **Model-agnostic:** this procedure pins no model. Delegated
+  lanes/reviewers run on whatever model the operator has selected at
+  launch time; to change model, end the old sessions and launch fresh
+  ones (a resumed session keeps its launch model).
 - **Judgment half (default):** at most **2 concurrent reviewer
   subagents**, each fed files **in batches** (small groups, not one
   session per file), running the §8.1 rubric; collect PASS / findings;
@@ -431,9 +442,27 @@ phase the operator asks for, never a step of a render.
   session re-pays its full context (rubric/format, orientation, prior
   findings) in tokens; per-batch spawns are prohibited. A replacement
   session starts only after a predecessor has ended.
+- **STRICT — no lane fan-out (operator ruling 2026-12-22, m08628):** the
+  max-2 cap counts **all** live delegated sessions, including any child
+  subagents a lane spawns. A render lane processes its assigned prompt
+  list **sequentially inside its own session**; it must never create
+  workers/children, whatever model they run on. The host
+  launches at most two lanes and adds no further subagents while they run.
+  If a lane does fan out, interrupt its children immediately, then continue
+  the lane via follow-up (sessionID) after re-running gates on any files
+  the interrupted children already wrote. On 2026-12-22 a batch briefly ran
+  two lanes plus six children (8 sessions) before the host interrupted the
+  children — this is the failure this rule prevents.
 - **Record:** the batch's findings go into the affected files' Pipeline
   notes (or a single dated `bulk_judge` note per file), so the extra
   pass leaves the same trail as the inline one.
+- **Host-side staging and closeout (S1/S5):** before lanes, run
+  `render_extract.py --parva P --adhyaya A --lo L --hi H --outdir DIR` per
+  file and finish OCR/store repairs on the host; lanes get self-contained
+  extracts and never touch OCR, stores, COVERAGE.md or nav. After the
+  lanes, run the gates once on the host: `make render-closeout PARVA=N`
+  (story-check `--grammar --no-cache`, render_resync apply + audit,
+  story_nav apply + check, judge ledger check).
 - **COVERAGE:** flipping is governed by the mechanical gate, not by the
   bulk judge: a file that passes `story_check` is ✅ even if the bulk
   judge has not run on it. A bulk-judge finding is a defect report to

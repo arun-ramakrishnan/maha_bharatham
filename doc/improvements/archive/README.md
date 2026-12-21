@@ -4,6 +4,11 @@ Executed or closed proposals moved out of `../proposals/`, grouped by
 area (`<area>/<name>.md`). Add one index line per archived proposal:
 name, date executed, and a one-line outcome.
 
+- `stories/render_lane_throughput_2026_12_22.md` — executed 2026-12-22;
+  S1–S5 landed (`render_extract --outdir`, explicit Hy4-flash pin + max-2
+  lane cap, front-loaded grammar limits, hardened bulk-judge prompts,
+  `make render-closeout`); four 20-verse trials logged, mismatch 0 in all,
+  SubQ shelved, Hy4-flash retained as operator's default render model.
 - `stories/wbw_uniform_rewrite_2026_12_14.md` — executed 2026-12-15;
   S1/S2 as the v2 rewrite (328 files), S3 as the v3 rewrite (314 files /
   3,981 Word-by-word pairs). Post-rewrite grammar-tag coverage 96.4%,

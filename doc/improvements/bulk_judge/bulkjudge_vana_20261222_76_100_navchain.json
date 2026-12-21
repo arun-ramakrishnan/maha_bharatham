@@ -1,0 +1,815 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:24:09Z",
+ "what": "supplemental sha256 recapture for 76 Vana Parva story files after story_nav chain write (75 files of render arc 3.76–3.100 + forward Chain link in 3.75.1-20)",
+ "authorized": "host closeout of user-directed Vana 3.76–3.100 render arc (make render-closeout PARVA=3)",
+ "tool": "helpers/story_nav.py --apply --force --parva 3 wrote Chain lines in all 75 files (chain lines written: 268 parva-wide) during closeout, after verdicts; original PASS verdicts in doc/improvements/bulk_judge/bulkjudge_vana_20261222_76_100.json",
+ "tool_fix": "Chain metadata lines only; story_check pass=268/268 parva grammar mismatch=0, render_resync drift=0 (exact=4318), story_nav --check clean",
+ "hash_basis": "sha256_at_verdict recaptured from files on disk on 2026-12-22 after story_nav --apply wrote Chain lines. The edit changed only Chain metadata lines, not judged prose; the PASS verdicts still apply. Supersedes entries in doc/improvements/bulk_judge/bulkjudge_vana_20261222_76_100.json (same basis as bulkjudge_vana_20261222_nav_chain.json).",
+ "summary": "76/76 PASS; metadata-only sha256 recapture.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_76_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d0a009e9d9f3de70f92ef4b0ace690526b5bf14d1d1beb3bfa88d53eb9d85ef9",
+   "verdict_recorded_at": "2026-12-22T06:46:12Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.76.21–34 | ✅ | nalopakhyanaparva_3_76_21-34.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_76_21-34.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "120115f690f5ab31fa5b77c1996558f84b499843fcd6c2255b3c12b60ce7b838",
+   "verdict_recorded_at": "2026-12-22T06:48:03Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.77.1–20 | ✅ | nalopakhyanaparva_3_77_1-20.md |`.",
+    "R2 (2026-12-22): corrected Storyline blessing attribution to the verses — Nala wishes Puṣkara a hundred autumns (v.25), Puṣkara wishes Nala imperishable renown and ten thousand years (v.28, varṣāyutam)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_77_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "0778bcb9df4e6235515d8356f279a6fbc4d7a2155ef03c8b6ecfc42bfc01b6b5",
+   "verdict_recorded_at": "2026-12-22T06:48:03Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.77.21–40 | ✅ | nalopakhyanaparva_3_77_21-40.md |`.",
+    "R2 (2026-12-22): added missing Acyuta character study (vocative epithet of Yudhiṣṭhira, v.13) per round-1 Rule 4 finding."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_77_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2141f91b9d273d0d9c043ea149b5b4ad959c0004a1feb11e5ddf2f3fdd9e7956",
+   "verdict_recorded_at": "2026-12-22T06:46:12Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.77.41–53 | ✅ | nalopakhyanaparva_3_77_41-53.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_77_41-53.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0bba9fd038b50e68e9a260124ef8b084aa82088422bd19f4721db15196eb1e65",
+   "verdict_recorded_at": "2026-12-22T06:46:12Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.78.1–20 | ✅ | tirthayatratparva_3_78_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_100_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "61eecf59603891eb3b895048eb9b90ee26cb8ac9931b3bdb5a0e72bdae221fb3",
+   "verdict_recorded_at": "2026-12-22T06:39:44Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.100.21–23 | ✅ | tirthayatratparva_3_100_21-23.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_100_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c8f0d2aba20b7ccd79c258a192415c2d2c81324d1f2965dedd0359637e428ee6",
+   "verdict_recorded_at": "2026-12-22T06:37:34Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_78_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "50eaf33d07b6860756be7a0083ef122d8a1ded1dfe5b59d6a3f35209cc8aab19",
+   "verdict_recorded_at": "2026-12-22T06:46:39Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.78.21–31 | ✅ | tirthayatratparva_3_78_21-31.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_78_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "38d0c76a792256e38391b182218fea685dbd2fafc9e3ffe3a03615c6a42e22b0",
+   "verdict_recorded_at": "2026-12-22T06:46:39Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.79.1–20 | ✅ | tirthayatratparva_3_79_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_79_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "173483d3a9c01fc208ea5b53b739bb90a99292a72797add7f987bb928f2040d1",
+   "verdict_recorded_at": "2026-12-22T06:46:39Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.79.21–27 | ✅ | tirthayatratparva_3_79_21-27.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_79_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9fdec3aeb118bf73f6b11a0a1173eecbd7f8337e06155392d6b39de816c18ac4",
+   "verdict_recorded_at": "2026-12-22T06:46:39Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.80.1–20 | ✅ | tirthayatratparva_3_80_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d157e0f59f3e8066b26d1517c15d04f2b47e7d5fc5025aaa70d1ffa5b0f8bd73",
+   "verdict_recorded_at": "2026-12-22T06:47:04Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.80.21–40 | ✅ | tirthayatratparva_3_80_21-40.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c0cc002f5f88c0994f978e3a82afe0c5b9a4ded23e6c7e0f30f1cf45ae687472",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.80.121–128 | ✅ | tirthayatratparva_3_80_121-128.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_121-128.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cd4542e349fdb3345b6858d79144076d88f5396b3b627f7a9925ac3314e172b5",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.1–20 | ✅ | tirthayatratparva_3_81_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b32468732d2ca8a32d9c145b054c0b24a9ea73c5b3b31b189586fd9870ad20c8",
+   "verdict_recorded_at": "2026-12-22T06:47:04Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.80.41–60 | ✅ | tirthayatratparva_3_80_41-60.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d9e93bbd3930b4aeafa29b912a304520ee3f6e3d9bb4f4ba32e1b1f42ac4d7ae",
+   "verdict_recorded_at": "2026-12-22T06:47:04Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.80.61–80 | ✅ | tirthayatratparva_3_80_61-80.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7c159a3d418136c4f3caa43a10a8505410a5890703942a1b33d7207513f16941",
+   "verdict_recorded_at": "2026-12-22T06:47:04Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.80.81–100 | ✅ | tirthayatratparva_3_80_81-100.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_80_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "92738b59d107d26ed41b099e408a433fae06122124f005d7b54c33a31a8c00ea",
+   "verdict_recorded_at": "2026-12-22T06:48:03Z",
+   "fail_history": [
+    "R1 (2026-12-22): corrected Story Analysis BORI claim — vv.95-99 are Kumbhakonam-only, but v.100 (śreyān Saptārciṣe caruḥ) is BORI CE 3.80.107, per the spread apparatus."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5f95ae8548100a83f92fa42f01c83a35e420750a7ad3f2045512eb3b787cc70f",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.21–40 | ✅ | tirthayatratparva_3_81_21-40.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "61bbb4086903c701293e70a93f67899532b0bbacd07adbbfe28659602a473257",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.121–140 | ✅ | tirthayatratparva_3_81_121-140.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cce3f2c636e4fb64d773cb707408db1ff8238b1602aeac627bb6780a63b89484",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.141–160 | ✅ | tirthayatratparva_3_81_141-160.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_141-160.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8bc7f5e329953d321c0ec49e5aa62caeeb5c26ae7e49cf3d9ccf05b6d071f675",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.161–180 | ✅ | tirthayatratparva_3_81_161-180.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_161-180.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "072fc770de75d1930d0859b56eaea956af96361192759780c4da1e68b02fdbba",
+   "verdict_recorded_at": "2026-12-22T07:18:33Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Sthāṇu/Varuṇa/Nārāyaṇa-Viṣṇu studies; corrected v.175 blockquote to the store Gaṅgāhrada cell (prompt extract duplicated v.171); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.181–200 | ✅ | tirthayatratparva_3_81_181-200.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_181-200.md",
+   "verdict": "PASS",
+   "rounds": 4,
+   "sha256_at_verdict": "878a70dbd93dbfad0d4029b0cc50e35046484c27e85bf136d2c994b9e3a649fa",
+   "verdict_recorded_at": "2026-12-22T07:18:33Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Āṅgirasa/Macakruka studies; corrected v.195 blockquote to the store cell (prompt extract duplicated v.191); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.201–206 | ✅ | tirthayatratparva_3_81_201-206.md |`.",
+    "R3 (2026-12-22): removed/re-wrote invented out-of-span material per round-2 Rule 1/9 findings (evidence-only synthesis); Rule 6 host-synced."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_201-206.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "c3a08262e0bddbc1a0bbe9a45d005577adcd9cdacc67c1d43ae3ebbd212a7144",
+   "verdict_recorded_at": "2026-12-22T07:18:33Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Macakruka study; repaired Ablution/Ascetics themes with vv.204–205 citations (no snāna prescription in this doxology; dwelling/speech and brahmarṣi-sevitam are the evidence); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.1–20 | ✅ | tirthayatratparva_3_82_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2c35eeb00ec525c43f0d525d9673ca7654b137a9e01196496aacd04e42dabd17",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.41–60 | ✅ | tirthayatratparva_3_81_41-60.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e98bba101e3cf3eb9ded1e6ff2b35964a0d1c4c70764638edbcb62903db10543",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.61–80 | ✅ | tirthayatratparva_3_81_61-80.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "756ec73d7575f3301f553f0e6cd32ba338cac2a013dc93e7b7a176633d930c6d",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.81–100 | ✅ | tirthayatratparva_3_81_81-100.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "107cefceaee1dd8f8df574ad10ccd85d1c55a1b4cb88b512d9a22780735fab30",
+   "verdict_recorded_at": "2026-12-22T07:09:48Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.81.101–120 | ✅ | tirthayatratparva_3_81_101-120.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "07c49f011743c2af386f52b2afb9a86a81835fe590e3dc8bffc48be14cfbb24d",
+   "verdict_recorded_at": "2026-12-22T07:18:33Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Śākambharī/Viṣṇu/Kṛṣṇa studies; corrected vv.1/3/15 blockquotes to store cells (v.1 store stub quoted verbatim); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.21–40 | ✅ | tirthayatratparva_3_82_21-40.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_101-120.md",
+   "verdict": "PASS",
+   "rounds": 4,
+   "sha256_at_verdict": "34b3034c3c5372236516c682f398866a5e267f83fd4742c6eeb84a382533a382",
+   "verdict_recorded_at": "2026-12-22T07:18:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Yakṣiṇī/Maṇināga/Ahalyā/Janaka studies; corrected v.110 blockquote to the store cell (prompt extract carried a BORI-marker stub); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.121–140 | ✅ | tirthayatratparva_3_82_121-140.md |`.",
+    "R3 (2026-12-22): removed/re-wrote invented out-of-span material per round-2 Rule 1/9 findings (evidence-only synthesis); Rule 6 host-synced."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_121-140.md",
+   "verdict": "PASS",
+   "rounds": 5,
+   "sha256_at_verdict": "44f54f48ac0e01955e62532bdfe22cb547a859ac6b6835745422f1135595194b",
+   "verdict_recorded_at": "2026-12-22T07:19:14Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Viṣṇu-Nārāyaṇa/Mitra-Varuṇa/Manu Prajāpati studies; cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.141–160 | ✅ | tirthayatratparva_3_82_141-160.md |`.",
+    "R3 (2026-12-22): removed/re-wrote invented out-of-span material per round-2 Rule 1/9 findings (evidence-only synthesis); Rule 6 host-synced.",
+    "R4 (2026-12-22): corrected Śālagrāma v.123→v.124 and imperishable-gift v.136→v.137 verse citations per round-3 Rule 1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_141-160.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "58f8d7c679c14f331e3eba6e933d39bc2744f74c6c83128cf361b79aa911e80e",
+   "verdict_recorded_at": "2026-12-22T06:35:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.161–163 | ✅ | tirthayatratparva_3_82_161-163.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_161-163.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2a2bb77fb9d8a8e9ce866ecf5fb7b6fe51eed9b556aa5e1172b2b0e949405294",
+   "verdict_recorded_at": "2026-12-22T06:35:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.1–20 | ✅ | tirthayatratparva_3_83_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_21-40.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "7f703636b1aeee445dc5a5f1c14a734551ed323c17499b1cfbaecfe9cb9e5577",
+   "verdict_recorded_at": "2026-12-22T07:18:33Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Kapila/Śantanu studies; corrected v.27 blockquote to the store cell (prompt extract duplicated v.26); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.41–60 | ✅ | tirthayatratparva_3_82_41-60.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_41-60.md",
+   "verdict": "PASS",
+   "rounds": 4,
+   "sha256_at_verdict": "818cd459275af8ceecda16ef02c9dd3b03dba7c35f14506bfef40ab575027fc0",
+   "verdict_recorded_at": "2026-12-22T07:18:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Uśanas study; corrected vv.50/53 blockquotes to store cells (prompt extract quoted 3.82.10/13 texts); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.61–80 | ✅ | tirthayatratparva_3_82_61-80.md |`.",
+    "R3 (2026-12-22): removed/re-wrote invented out-of-span material per round-2 Rule 1/9 findings (evidence-only synthesis); Rule 6 host-synced."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_61-80.md",
+   "verdict": "PASS",
+   "rounds": 4,
+   "sha256_at_verdict": "b30b61adbdd2e4f1bee39a8e90667dd969a45b0590cb23064fd4c56dbc943601",
+   "verdict_recorded_at": "2026-12-22T07:18:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Vṛṣadhvaja/Mārkaṇḍeya studies; cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.81–100 | ✅ | tirthayatratparva_3_82_81-100.md |`.",
+    "R3 (2026-12-22): removed/re-wrote invented out-of-span material per round-2 Rule 1/9 findings (evidence-only synthesis); Rule 6 host-synced."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_81-100.md",
+   "verdict": "PASS",
+   "rounds": 5,
+   "sha256_at_verdict": "dc48a264182df44189df307c0a5dd542d4b0d4c970da50074ab5dbb682da3672",
+   "verdict_recorded_at": "2026-12-22T07:19:14Z",
+   "fail_history": [
+    "R1 (2026-12-22): rewrote Story Analysis as whole-range synthesis; added Sāvitrī/Vṛṣadhvaja studies; corrected v.95 blockquote to the store cell (prompt extract duplicated v.91); cross-rejudge pending.",
+    "R2 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.82.101–120 | ✅ | tirthayatratparva_3_82_101-120.md |`.",
+    "R3 (2026-12-22): removed/re-wrote invented out-of-span material per round-2 Rule 1/9 findings (evidence-only synthesis); Rule 6 host-synced.",
+    "R4 (2026-12-22): corrected Yonidvāra verse citation v.93→v.94 per round-3 Rule 1 finding."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "214f401400f259842663136270590785e61a7d9b4572480df0b42e77f54a65db",
+   "verdict_recorded_at": "2026-12-22T06:35:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.21–40 | ✅ | tirthayatratparva_3_83_21-40.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d741a1cbcae825808b98dd66485eed6a06ac881aeb0150be5e58933378a61bf1",
+   "verdict_recorded_at": "2026-12-22T06:35:59Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.121–131 | ✅ | tirthayatratparva_3_83_121-131.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_121-131.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2feb0c6f5ce7c48b05f177decdea1ddb6f0b61988b66ebaedc1e34492b4a80f3",
+   "verdict_recorded_at": "2026-12-22T06:35:59Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.84.1–20 | ✅ | tirthayatratparva_3_84_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e44897e617bd49ed3d557a19ba3f2b58b0420fab30d651d9dd4b1f423d0db213",
+   "verdict_recorded_at": "2026-12-22T06:35:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.41–60 | ✅ | tirthayatratparva_3_83_41-60.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9df2aa3b10664106a8d9612cd7509d82b7cd0b70ec5d0998388b2c43b0f4f38b",
+   "verdict_recorded_at": "2026-12-22T06:35:40Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.61–80 | ✅ | tirthayatratparva_3_83_61-80.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "659203fdad4070d1d82fa3cc473ddca31b4b14c09809c68b7d792d86026a37df",
+   "verdict_recorded_at": "2026-12-22T06:35:59Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.81–100 | ✅ | tirthayatratparva_3_83_81-100.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_81-100.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "2f78843b2ce94cf947f5644350152ccfc62230b709fd60d93709aa081b413db4",
+   "verdict_recorded_at": "2026-12-22T06:39:19Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.83.101–120 | ✅ | tirthayatratparva_3_83_101-120.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_84_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "5cd85aca1b31637e07299b220055692d6908b513645d2d32c8c523b690d0bcb3",
+   "verdict_recorded_at": "2026-12-22T06:39:19Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.84.21–21 | ✅ | tirthayatratparva_3_84_21-21.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_84_21-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "32b23ce5b0929bcc1e7276f8770c25d2f2521dc317a4ee5dfdcd2a935f02e997",
+   "verdict_recorded_at": "2026-12-22T06:36:21Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.85.1–20 | ✅ | tirthayatratparva_3_85_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_85_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "b904054efa57f17cae2129abb2bececea4c7ecc87f2f632009109a5d8ac75bfb",
+   "verdict_recorded_at": "2026-12-22T06:39:19Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.85.21–28 | ✅ | tirthayatratparva_3_85_21-28.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_85_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0aaab973cfd6b910d73aa66e9df003aa4a1caba1adece87758e24082f5aa792a",
+   "verdict_recorded_at": "2026-12-22T06:36:21Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.86.1–20 | ✅ | tirthayatratparva_3_86_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_86_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "3ac4f402397fa2b1083109e25fcc0a89374e0a0fc2df46023bcd651310221f81",
+   "verdict_recorded_at": "2026-12-22T06:39:19Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.86.21–28 | ✅ | tirthayatratparva_3_86_21-28.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_86_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e913bab74b744386f1edb1115b5e26c8e51fb54a9b75efea2a2271c403998aab",
+   "verdict_recorded_at": "2026-12-22T06:36:21Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.87.1–17 | ✅ | tirthayatratparva_3_87_1-17.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_87_1-17.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "cedc40b20148a6d573a3e93dbff1f1b9cdf11ece81dc799e4a8c7c504c052791",
+   "verdict_recorded_at": "2026-12-22T06:39:19Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.88.1–20 | ✅ | tirthayatratparva_3_88_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_88_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "d0ef8cd669f980f8ddb3824e2d898479536cd245692abe16c5c50e0988e7921e",
+   "verdict_recorded_at": "2026-12-22T06:39:19Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.88.21–33 | ✅ | tirthayatratparva_3_88_21-33.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_88_21-33.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "9a5e532abf0959bdcf5d7fd0249a99e605d439437969e372f30bd2caacad43a1",
+   "verdict_recorded_at": "2026-12-22T06:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.89.1–20 | ✅ | tirthayatratparva_3_89_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_89_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "65428b5b398431d5319f6e7d6021daafd073b64359043692692075a134890a7b",
+   "verdict_recorded_at": "2026-12-22T06:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.89.21–26 | ✅ | tirthayatratparva_3_89_21-26.md |`.",
+    "R2 (2026-12-22): added missing character studies (, , ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_89_21-26.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "256e0b06f5df7b7ba7fb9b724a42602e72d311f27ac845ac756842bb8e7e47a4",
+   "verdict_recorded_at": "2026-12-22T06:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.90.1–20 | ✅ | tirthayatratparva_3_90_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_90_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "34d1ffaf094d2aefb40f42c34171f6a3ba93afd9b197be6048c59661a48b23d1",
+   "verdict_recorded_at": "2026-12-22T06:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.90.21–26 | ✅ | tirthayatratparva_3_90_21-26.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_90_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "615d76043bcc558b1ecba8bb52e6aeebba1e4bca511a6fc9b578274c98375253",
+   "verdict_recorded_at": "2026-12-22T06:36:49Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.91.1–20 | ✅ | tirthayatratparva_3_91_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_91_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "163121c53e0d8ff820ed36ebb4e668784495ac4d6ea7d9064965134ae9470a01",
+   "verdict_recorded_at": "2026-12-22T06:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.91.21–30 | ✅ | tirthayatratparva_3_91_21-30.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_91_21-30.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "98d02418dba27eb8df66abf2180a069f5eb9de6020191c994d4722c31aa04928",
+   "verdict_recorded_at": "2026-12-22T06:39:25Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.92.1–20 | ✅ | tirthayatratparva_3_92_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_92_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "c6d1097fd8f15034720f34ff692b5a777fcfcf51fedd55708d7c4a2dc2493d51",
+   "verdict_recorded_at": "2026-12-22T06:39:32Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.92.21–24 | ✅ | tirthayatratparva_3_92_21-24.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_92_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "860a1ed2b7ecf079953160772860964a199d687465df99e8bb68e4b5c4ae16fe",
+   "verdict_recorded_at": "2026-12-22T06:36:59Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.93.1–20 | ✅ | tirthayatratparva_3_93_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_93_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "1bd10a1f717f42cb562d2c368d48f254b0b3af8a8db8b1b84c82eab6e33fa5d3",
+   "verdict_recorded_at": "2026-12-22T06:39:32Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.93.21–31 | ✅ | tirthayatratparva_3_93_21-31.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_93_21-31.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "1308fc1ae163387c91c583541d0783be3cbf1f215814a531fb342472246b32f0",
+   "verdict_recorded_at": "2026-12-22T06:39:32Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.94.1–20 | ✅ | tirthayatratparva_3_94_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_94_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "89f6beb938d397c31ae47c15760b6b3b415030c2f6137d85bacb1a2e825ac178",
+   "verdict_recorded_at": "2026-12-22T06:39:32Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.94.21–30 | ✅ | tirthayatratparva_3_94_21-30.md |`.",
+    "R2 (2026-12-22): added missing character studies (, , ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_94_21-30.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "e04fc777b1d2cef37ab277cfb3dceb2d82517e9fdf76aa131469dc4352f689af",
+   "verdict_recorded_at": "2026-12-22T06:39:32Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.95.1–20 | ✅ | tirthayatratparva_3_95_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_95_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "758cd968d87d5ad11d7d1dd234b1a5e81f5e3ff8ce59f3bfcadd425cefe9c19a",
+   "verdict_recorded_at": "2026-12-22T06:39:32Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.95.21–25 | ✅ | tirthayatratparva_3_95_21-25.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_95_21-25.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "dc490789aaf7d71e93247e0af15e1f2cded208bf843d2de0473bd93dd2b586c6",
+   "verdict_recorded_at": "2026-12-22T06:39:38Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.96.1–20 | ✅ | tirthayatratparva_3_96_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_96_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "e5a78e7e28638fb8528b6e295a0194203a55d913dc9e6b553acbdb8417ac8bd5",
+   "verdict_recorded_at": "2026-12-22T06:39:38Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.97.1–20 | ✅ | tirthayatratparva_3_97_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies () per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_97_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "0b2e8f3f7c1d46b2ed641e257e733cc13b14e22031b6727a44c461a223a34a3e",
+   "verdict_recorded_at": "2026-12-22T06:39:38Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.97.21–39 | ✅ | tirthayatratparva_3_97_21-39.md |`.",
+    "R2 (2026-12-22): added missing character studies (, , ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_97_21-39.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "eab2fa0cf917766b081d6520483ab317f3e68aced844c9c0146b3ab4e249f6f3",
+   "verdict_recorded_at": "2026-12-22T06:39:38Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.98.1–20 | ✅ | tirthayatratparva_3_98_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies (, , , ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_98_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "6fa6f08ed21df2b20ff9049759a1e16e12b814b7e7f377b5742b0e58dd5b26ec",
+   "verdict_recorded_at": "2026-12-22T06:39:44Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.98.21–36 | ✅ | tirthayatratparva_3_98_21-36.md |`.",
+    "R2 (2026-12-22): added missing character studies (, , ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_98_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f61148144c81db6eb204b38bb66c90b8374b790a746335d6adb11bc16fdd8599",
+   "verdict_recorded_at": "2026-12-22T06:37:34Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.99.1–20 | ✅ | tirthayatratparva_3_99_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_99_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "403c6eaedfc5d7171a7245f8ea3c50ae95c9b1488a633546276d146a4ba38e95",
+   "verdict_recorded_at": "2026-12-22T06:39:44Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.99.21–25 | ✅ | tirthayatratparva_3_99_21-25.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_99_21-25.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "58573560f36ad1a75eb8c2eafd4d1b78d04b9a49058fd3f7f65330ce878a53ec",
+   "verdict_recorded_at": "2026-12-22T06:39:44Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.100.1–20 | ✅ | tirthayatratparva_3_100_1-20.md |`.",
+    "R2 (2026-12-22): added missing character studies (, ) per round-1 Rule 4 findings; re-judge pending."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nalopakhyanaparva_3_75_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f82818989ca032b29df8713db9be844e60728d03a214632d730358faddf7f66f",
+   "verdict_recorded_at": "2026-12-22T05:44:23Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.76.1–20 | ⏳ | |` (the pre-closeout pending row quoted at render time)."
+   ]
+  }
+ ]
+}

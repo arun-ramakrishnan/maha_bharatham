@@ -9,6 +9,7 @@ PARVA ?= 0
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
         ingest-check preflight story-check story-qa story-citation-check \
+        render-closeout \
         okf-concepts \
         judge-check store-qa validate \
         maint maint-check snapshot db-backup
@@ -46,6 +47,7 @@ help:
 	@echo "  make store-qa               Store invariant checks (ingest + gloss review)"
 	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
 	@echo "  make story-check            Story-render structural gate: locked template blocks (PARVA=N renders)"
+	@echo "  make render-closeout        Host-side closeout after lanes: story-check --grammar --no-cache + resync + nav + judge ledger (PARVA=N)"
 	@echo "  make okf-concepts           Check generated OKF concept notes (APPLY=1 emits/prunes)"
 	@echo "  make story-qa               Fast validation layer: static checks + keys doc + md-lint (FULL=1 corpus)"
 	@echo "  make validate               Pre-commit gate: story-check --changed + katha-check + story-qa"
@@ -169,6 +171,18 @@ validate:
 	$(MAKE) story-qa
 	$(MAKE) story-citation-check
 	$(MAKE) judge-check
+
+# host-side closeout for a rendered arc (proposal
+# render_lane_throughput_2026_12_22 S5): every gate once, on the host, after
+# the lanes finish. PARVA is required (e.g. make render-closeout PARVA=3).
+render-closeout:
+	@test "$(PARVA)" != "0" || (echo "render-closeout needs PARVA=N" && exit 1)
+	$(PY) $(H)/story_check.py --parva $(PARVA) --grammar --no-cache
+	$(PY) $(H)/render_resync.py --parva $(PARVA) --apply
+	$(PY) $(H)/render_resync.py --parva $(PARVA)
+	$(PY) $(H)/story_nav.py --apply --force --parva $(PARVA)
+	$(PY) $(H)/story_nav.py --check
+	$(PY) $(H)/judge_ledger.py --check
 
 # render-side gate: cheap store census (the GATED four), no OCR scan
 preflight:
