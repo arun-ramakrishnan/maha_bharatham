@@ -141,6 +141,8 @@ In my mind I reproached Sātyaki, Baladeva, and the mighty chariot-warrior Prady
 - **The phantom attendant** — a seeming Dvārakā resident who boards hastily, feigns Āhuka's attendant and affection, and delivers the fatal report (3.21.10–15).
 - **Āhuka** — named only through the forged message as lord of Dvārakā and Kṛṣṇa's father's friend (3.21.11–12).
 - **Baladeva, Sātyaki, Pradyumna, Cārudeṣṇa, Sāmba** — the charged guardians roll-called in Kṛṣṇa's mind and presumed dead (3.21.16–20).
+- **Vasudeva (Śūrasuta, Śauri)** — Kṛṣṇa's father, named at 13, 19 and 20 as reported slain at Śālva's hand in Dvārakā; the phantom's message turns his death into the proof that all the Vṛṣṇi guardians have perished.
+- **Yudhiṣṭhira** — named at 11 as the addressee of the phantom's message ("hear it, O hero Yudhiṣṭhira"); the king of the Pāṇḍavas is the audience of Kṛṣṇa's account of the Saubha war.
 
 ### Themes
 
@@ -162,5 +164,7 @@ Vulgate adhyāya 21 = BORI CE adhyāya 22 (one ahead), markers on Sanskrit pp. 3
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Vasudeva (vv.13, 19–20) and Yudhiṣṭhira (v.11) character studies.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=21, verses 1–20; Sanskrit pp. 350, 352, 354, 356, English md spreads pp. 351, 353, 355, 357 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0338-0352.txt, even_0354-0368.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim except v.5, repaired as recorded in the Recension note (duplicate of v.1 replaced from OCR p.350). BORI CE: 3.22.1–3.22.20 (v.5 third line Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

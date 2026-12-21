@@ -95,6 +95,7 @@ Pradyumna's speech is a study in honour accounting: every verse prices the retre
 **Kṛtavarman** appears only in Pradyumna's memory: the hero held back on Pradyumna's assurance that he would check Śālva himself (3.18.25), whose obedience now binds Pradyumna to return.
 **Kṛṣṇa (Hari, Madhunihā, Puruṣa)** is invoked twice — as the trusted giver of the burden who departed for the sacrifice (3.18.24), and as the returning lotus-eyed bearer of conch, discus and mace before whom Pradyumna dreads to stand (3.18.27).
 **Sātyaki and Baladeva** are named with the other Andhakas and Vṛṣṇis as the ever-competing peers whose judgement Pradyumna cannot bear (3.18.28).
+**Śālva** is the absent antagonist — the one Pradyumna promised Kṛtavarman to check and now the target of his resolve to return to battle (3.18.25, 33).
 
 ### Themes
 
@@ -116,5 +117,7 @@ Vulgate 3.18.21–33 = BORI CE 3.19.21–33 (chapter +1, verse numbers unchanged
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Śālva (v.25) character study.
 
 Sources: store `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyaya 18, vv. 21–33; Sanskrit pp. 314, 316, 318); English/BORI spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pp. 315, 317, 319; Sanskrit OCR chunk `Parvas/Vana_Parva/ocr_sanskrit/even_0306-0320.txt`. Census: 13 verses in 3 groups; story_check and grammar gates run on this draft before stabilising. Bulk judge not run.

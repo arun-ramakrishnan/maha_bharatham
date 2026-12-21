@@ -139,6 +139,7 @@ Adhyāya 26 first makes Dvaitavana audible — brahma-chant on every side, Yajus
 - **Yudhiṣṭhira** — the twilight-seated king among seers: protector of the vow-holding families, possessor of supreme devotion to Brahmins, his fame blazing in all worlds (3.26.5–8, 20).
 - **Bali (Vairochani)** — the exemplum: subject-protecting, desire-sated, fortune-imperishable, earth won by Brahmin-union, perished by wickedness toward them (3.26.12–13).
 - **The seer-families** — Bhṛgus, Aṅgirases, Vāsiṣṭhas, Kāśyapas, Āgastyas, Ātreyas: the world's best Brahmins gathered with the king in the sacred wood (3.26.7–8).
+- **The Pāṇḍavas (Pārthas)** — named at 3.26.1 and 4: dwelling in Dvaitavana they fill the forest with Brahmins, and their bowstrings' twang joins the Vedic chant to make kṣatra commingled with brahma shine more brightly. They are the silent exemplars behind Baka Dālbhya's discourse.
 
 ### Themes
 
@@ -161,5 +162,7 @@ Vulgate adhyāya 26 = BORI CE adhyāya 27 (one ahead), markers on Sanskrit pp. 4
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Pāṇḍavas/Pārthas character study.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=26, verses 1–20; Sanskrit pp. 408, 410, 412, 414, English md spreads pp. 409, 411, 413, 415 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0402-0416.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.27.1–3.27.20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

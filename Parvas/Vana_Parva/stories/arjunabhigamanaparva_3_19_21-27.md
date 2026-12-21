@@ -80,6 +80,7 @@ A stayed arrow can be a defeat disguised as mercy, or a victory disguised as res
 **Indra and Kubera**, lord of wealth, head the divine despatch (3.19.21 in the company *sa-indraḥ saha-dhana-īśvarāḥ*).
 **Śālva** rises dejected and arrow-afflicted, withdraws with his army, abandons Dvārakā and ascends in Saubha (3.19.26–27).
 **Kṛṣṇa** (Devakī's son) is named only as the decreed death: ordained by the Creator to be Śālva's death in battle (3.19.24).
+**Dhātṛ (the Creator)** is the ordaining deity: named at 3.19.24 as the one who fixed Kṛṣṇa as Śālva's death in battle, the decree that stays Pradyumna's arrow (कृष्णः संकल्पितो धात्रा, v.24).
 
 ### Themes
 
@@ -101,5 +102,7 @@ Vulgate 3.19.21–27 = BORI CE 3.20.21–27 (chapter +1, verse numbers unchanged
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Dhātṛ (v.24) character study with store-verbatim quote (कृष्णः संकल्पितो धात्रा).
 
 Sources: store `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyaya 19, vv. 21–27; Sanskrit pp. 328, 330); English/BORI spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pp. 329, 331; Sanskrit OCR chunk `Parvas/Vana_Parva/ocr_sanskrit/even_0322-0336.txt`. Census: 7 verses in 2 groups; story_check and grammar gates run on this draft before stabilising. Bulk judge not run.

@@ -22,7 +22,7 @@ citations:
 ---
 
 # Kirmīravadhaparva — 3.1.1–20 (The Pāṇḍavas Set Out for the Forest; the Citizens Follow)
-> **Chain:** **3.1.1–20** · thread: Kirmiravadhaparva
+> **Chain:** **3.1.1–20** · [3.1.21–40 »](kirmiravadhaparva_3_1_21-40.md) · thread: Kirmiravadhaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Kirmīravadhaparva), verses 1–20.
 > **Sanskrit:** Indra OCR, pages 4–10 (chunks even_0002-0016.txt; store cells verbatim).

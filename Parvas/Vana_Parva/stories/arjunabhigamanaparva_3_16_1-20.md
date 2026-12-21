@@ -140,6 +140,7 @@ Pierced by Sāmba and sorely distressed by Sāmba's shafts, commander Kṣemadh�
 - **Cārudeṣṇa and Pradyumna** — the other princes who sally with Sāmba: Cārudeṣṇa takes the next duel (in the following range), Pradyumna the king himself; here both are named among the armoured responders.
 - **Kṣemadhūrti** — Śālva's counsellor and commander: mountain-unshaken under Sāmba's first storm, maker of the illusion-net, finally pierced and fled behind his horses.
 - **Vegavān** — the mighty Daitya named for speed: charges straight at Sāmba, is checked standing, and is uprooted by the mace like a wind-broken tree.
+- **Vāsudeva (Kṛṣṇa)** — the narrator of the whole range ("Vāsudeva said", 3.16.1) and the father who calls Pradyumna/Sāmba "my son" (vv. 1, 17): a watching father whose voice frames the battle.
 
 ### Themes
 
@@ -161,5 +162,7 @@ Vulgate adhyāya 16 = BORI CE adhyāya 17 (one ahead), markers on Sanskrit pp. 2
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Vāsudeva (Kṛṣṇa) character study.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=16, verses 1–20; Sanskrit pp. 282, 284, 286, 288, English md spreads pp. 283, 285, 287, 289 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0274-0288.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.17.1–3.17.20 (v.5 second line Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

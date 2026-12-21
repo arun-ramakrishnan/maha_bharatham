@@ -23,7 +23,7 @@ citations:
 
 # Arjunābhigamanaparva — 3.30.41–43 (What Fruit Does the Ordainer Enjoy?)
 
-> **Chain:** [« 3.30.21–40](arjunabhigamanaparva_3_30_21-40.md) · **3.30.41–43** · thread: Arjunabhigamanaparva
+> **Chain:** [« 3.30.21–40](arjunabhigamanaparva_3_30_21-40.md) · **3.30.41–43** · [3.31.1–20 »](arjunabhigamanaparva_3_31_1-20.md) · thread: Arjunabhigamanaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 30 (Arjunābhigamanaparva; त्रिंशोऽध्यायः), verses 41–43.
 > **Sanskrit:** Indra OCR, page 488 (chunk even_0482-0496.txt; store cells verbatim).

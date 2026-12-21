@@ -137,6 +137,8 @@ Mārkaṇḍeya's visit turns the forest settlement into a school of restraint. 
 - **Mārkaṇḍeya** — ancient seer, intense-lustre-rich guest: smiles remembering Rāma, denies scorn, teaches the refrain doctrine, promises reclaimed fortune, and departs north (3.25.4–19).
 - **Yudhiṣṭhira** — host who feeds ascetics and honours the blazing guest, asks downcast why the sage smiles, and receives the promise of blazing fame and reclaimed *śrī* (3.25.2, 5–7, 17–18).
 - **Draupadī** — beheld in distress, the sight that triggers the sage's Rāma-memory (3.25.6).
+- **Bhīmasena and Arjuna** — named at 3.25.6 alongside Yudhiṣṭhira as the witnesses whose presence with the distressed Draupadī turns the sage's sight into the Rāma-memory; they neither speak nor act in this range, serving as the audience the simile is cast before.
+- **Lakṣmaṇa** — named only in the Rāma exhibit (3.25.9): the brother who shared Rāma's forest exile at their father's command, the human parallel to the Pāṇḍavas' own fraternal exile.
 - **Dhaumya** — father-like purohita keeping offerings and ancestral rites in the great forest, farewelled by the departing sage (3.25.3, 19).
 - **Rāma (Dāśarathi), Nābhāga, Bhagīratha, Alarka, the Seven Seers** — the doctrine's exhibits: strong renouncers and ordinance-honourers who never practised adharma for might (3.25.8–16).
 
@@ -161,5 +163,7 @@ Vulgate adhyāya 25 = BORI CE adhyāya 26 (one ahead), markers on Sanskrit pp. 4
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Bhīmasena, Arjuna (v.6) and Lakṣmaṇa (v.9) character studies.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=25, verses 1–19; Sanskrit pp. 400, 402, 404, 406, English md spreads pp. 401, 403, 405, 407 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0386-0400.txt, even_0402-0416.txt). Census: 19 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.26.1–3.26.18 with recombination (v.2 first line Kumbhakonam-only †; v.5 Kumbhakonam-only †; v.16 third line Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

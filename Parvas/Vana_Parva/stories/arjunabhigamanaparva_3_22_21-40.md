@@ -86,7 +86,7 @@ Consecrating with mantras my peerless, spotless, razor-rimmed discus, like Time 
 > जहि सौभं स्ववीर्येण ये चात्र रिपवो मम। इत्युक्त्वा भुजवीर्येण तस्मै प्राहिणवं रुषा ॥ ३२ ॥
 > रूपं सुदर्शनस्यासीदाकाशे पततस्तदा। द्धितीयस्येव सूर्यस्य युगान्ते प्रतपिष्यतः ॥ ३३ ॥
 > तत्समासाद्य नगरं सौभं व्यपगतत्विषम्। मध्येन पाटयामास क्रकचो दार्विवोच्छ्रितम् ॥ ३४ ॥
-> द्विधा कृतं ततः सौभं सुदर्शनबलाद्ध्धतम्। महेश्वरशरो्द्धूतं पपात त्रिपुरं यथा ॥ ३५ ॥
+> द्विधा कृतं ततः सौभं सुदर्शनबलाद्द्धतम्। महेश्वरशरो्द्धूतं पपात त्रिपुरं यथा ॥ ३५ ॥
 
 **Translation:** Consecrating with mantras (_anumantrya_) my peerless, spotless, razor-rimmed discus (_kṣurāntam cakram_), like Time the Destroyer and Yama, the annihilator of foes, saying, 'Destroy Saubha by your own might (_svavīryeṇa_), and all my enemies within it!' — I hurled it at Saubha in wrath with the strength of my arm. The form of Sudarśana as it sped through the sky was like that of a second sun (_dvitīyasyeva sūryasya_) blazing at the dissolution of an age (_yugānte_). Reaching that city Saubha, now stripped of its splendor (_vyapagatatviṣam_), it clove it right down the middle as a saw (_krakacaḥ_) splits a tall timber. Cleft in two and shattered by the force of Sudarśana, Saubha plunged down like Tripura (_Tripuraṃ yathā_) blasted by the arrow of Maheśvara.
 
@@ -118,13 +118,13 @@ When Saubha had fallen, the discus returned to my hand; seizing it swiftly once 
 
 **Imagery, sound & craft:** The discus's biography in four verses: hurled, sawing, returning (*āgāt karam mama*, it came to my hand), seized again with a cry — “now for Śālva” — and blazing as it cleaves the mace-whirling king *dvidhā*, in two: the saw's verb from the city now applied to the man. The conch then converts slaughter into announcement: *śaṅkham pradh māpya*, having blown the conch, Kṛṣṇa gladdens his friends — sound, which the enemy used for clamor, now used for tidings. Last image: the Meru-shaped fortress burning, turrets shattered, its women fleeing — a mountain-city ending as a mountain on fire.
 
-**The human moment:** “Now for Śālva!” is spoken to the returning weapon as to a colleague called back into service — the same second-person address as the first throw. And the conch is blown not at the enemy but for the friends: *suhṛdaḥ paryaharṣayam*, I gladdened my friends all round. Victory's first use is consolation of the bereaved host that had fled and wept.
+**The human moment:** “Now for Śālva!” is spoken to the returning weapon as to a colleague called back into service — the same second-person address as the first throw. And the conch is blown not at the enemy but for the friends: *suhṛdaḥ paryaharṣayam*, I gladdened my friends all round. Victory's first use is the gladdening of his friends (सुहृदः पर्यहर्षयम्, 39), while the Dānavas who fled in terror (दानवाक्षस्तचेतसः, 38) are the enemy left scattering in the same breath.
 
 **Significance:** With city cleft and king cleft, the Śālva war that fills adhyāyas 16–22 is decided. The women's flight from the burning Meru-fortress closes the sorcery-world's human side — the city was a polity, not only a machine — and the following verses (3.22.41–54) turn to what the victory means for the war the Pāṇḍavas must still fight, as Kṛṣṇa's telling turns homeward.
 
 ## Story Analysis
 
-The chariot's command structure, broken by the burial, is restored by speech before it is restored by weapons. Dāruka, freshly rescued, delivers a scolding that is also a doctrine: a foe is not to be despised, however weak, however seated; gentleness toward Śālva was the error the burial punished; time, not met again, is the real enemy. Kṛṣṇa's ratification — “knowing this to be truth, I held my mind on the battle” — makes the ensuing slaughter a reasoned act, and the weapons that follow are catalogued like temperaments being released in order: the beloved fire-weapon fitted, the razor discus consecrated and instructed, the second sun at the age's end sawing the wish-city in two like timber, Tripura falling again. The discus returns, is addressed a second time, and cleaves the mace-whirling king himself; the conch then speaks what clamor could not, glad tidings to a host that had scattered in terror. What dies last is not a combatant but a city's women fleeing a burning mountain of a fortress — the war's human remainder.
+The chariot's command structure, broken by the burial, is restored by speech before it is restored by weapons. Dāruka, freshly rescued, delivers a scolding that is also a doctrine: a foe is not to be despised, however weak, however seated; gentleness toward Śālva was the error the burial punished; time, not met again, is the real enemy. Kṛṣṇa's ratification — “knowing this to be truth, I held my mind on the battle” — makes the ensuing slaughter a reasoned act, and the weapons that follow are catalogued like temperaments being released in order: the beloved fire-weapon fitted, the razor discus consecrated and instructed, the second sun at the age's end sawing the wish-city in two like timber, Tripura falling again. The discus returns, is addressed a second time, and cleaves the mace-whirling king himself; the conch then speaks what clamor could not: it gladdens Kṛṣṇa's friends (सुहृदः पर्यहर्षयम्, 39) while the terror-struck Dānavas flee in all directions (38). What dies last is not a combatant but a city's women fleeing a burning mountain of a fortress — the war's human remainder.
 
 ### The arc, scene by scene
 
@@ -140,6 +140,7 @@ The chariot's command structure, broken by the burial, is restored by speech bef
 - **Śālva, lord of Saubha** — standing before Kṛṣṇa, whirling his heavy mace in the great battle, cleft in two by the returning discus (3.22.21, 37).
 - **Sudarśana (the cakra)** — razor-rimmed, stainless, peerless, like Time and Yama: instructed, hurled, sawing the city, returning to the hand, blazing (3.22.31–37).
 - **The Dānavas and the city's women** — alas-crying fleeing troops, and finally the fortress's women fleeing its burning Meru-shape (3.22.38, 40).
+- **Jāmadagnya (Paraśurāma)** — named at 3.22.25 († Kumbhakonam-only line): the warrior Kṛṣṇa vanquished over countless spans of years, cited as proof that none but Kṛṣṇa can slay Śālva.
 
 ### Themes
 
@@ -162,5 +163,7 @@ Vulgate adhyāya 22 = BORI CE adhyāya 23 (one ahead), markers on Sanskrit pp. 3
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Jāmadagnya (v.25) character study; corrected "human moment" and Story Analysis — conch gladdens Kṛṣṇa's friends (39), Dānavas flee in terror (38).
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=22, verses 21–40; Sanskrit pp. 370, 372, 374, 376, English md spreads pp. 371, 373, 375, 377 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0370-0384.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.23.20–3.23.39 with recombination at vv.21–23 (v.25 Kumbhakonam-only †; v.29 third line Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

@@ -140,6 +140,10 @@ Draupadī's tears are the most articulate speech in the block. She inventories h
 - **Arjuna** — the middle husband summoned by a glance: his whole speech is a guarantee borrowed from Kṛṣṇa's (“whatever Madhusūdana has spoken, so shall it be”), tender in vocatives, absolute in content.
 - **Dhṛṣṭadyumna** — the vow-assigner: in his own voice he distributes the four great killings, taking Droṇa for himself and posting Śikhaṇḍin, Bhīma and Dhanañjaya to their victims.
 - **Karṇa** — present only as a remembered laugh (129) and a promised corpse (137): the sound that still unquiets Draupadī becomes Arjuna's assigned future.
+- **Bhīmasena, Droṇa and Śikhaṇḍin** — named at 3.12.137: Bhīmasena in Draupadī's vow (with Droṇa and Śikhaṇḍin) as the appointed slayer-figures for the coming war.
+- **Duryodhana (and the Dhārtarāṣṭras)** — named at 3.12.137 as the doomed one of the vow, and at 123 and 138 as the party of the enemy against the Pāṇḍavas; he is the unspoken addressee of the whole vindication.
+- **Balarāma (Baladeva)** — named at 3.12.138 as the revered elder of the Yādava house.
+- **The Pāṇḍavas** — named at 3.12.123, 133 and 137–138: the aggrieved five whose restoration Draupadī's vindication promises.
 
 ### Themes
 
@@ -162,5 +166,7 @@ Vulgate adhyāya 12 = BORI CE adhyāya 13, verified from the md [BORI CE …] ma
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added character studies for Bhīmasena, Droṇa, Śikhaṇḍin, Duryodhana, Balarāma, the Pāṇḍavas and Dhārtarāṣṭras.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=12, verses 121–139; Sanskrit pp. 246–252, English md spreads pp. 247–253 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0242-0256.txt). Census: 19 verses, 4 groups (5+5+5+4). Store repairs to vv.132 and 135 from raw OCR p.250 per §4.2 (see Recension note); all other blockquotes are store cells verbatim. BORI CE: 3.13.105–120 with vv.130, 135, 136 KM-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

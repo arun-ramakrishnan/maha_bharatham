@@ -112,6 +112,9 @@ Kṛṣṇa's first-person narration turns the siege into a debt called due. The
 **Āhuka** the king and **Ānakadundubhi** are comforted by Kṛṣṇa before departure (3.20.7).
 **Śālva** is tracked, beheld, and taunting: smiling challenger from Saubha in the sea's navel (3.20.17–20).
 **The Vṛṣṇi heroes and chief brāhmaṇas** supply the charge "Go forth and slay the foe!" and the auspicious prayers (3.20.11–12).
+**Bhava (Śiva)** is honoured at 3.20.12: Kṛṣṇa bows his head to Bhava before mounting the chariot.
+**Śaibya and Sugrīva** are the two named horses yoked to Kṛṣṇa's chariot at 3.20.13 (शैव्यसुग्रीवयुक्तेन रथेन).
+**Yudhiṣṭhira** is the named auditor of Kṛṣṇa's narration ("O Yudhiṣṭhira", 3.20.19) — the listening king to whom the Śālva war is told, not an actor in the range.
 
 ### Themes
 
@@ -133,5 +136,7 @@ Vulgate 3.20.1–20 ↔ BORI CE 3.21.1–18 with recombined verses: verified fro
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Yudhiṣṭhira (v.19), Bhava (v.12) and horses Śaibya–Sugrīva (v.13) character studies.
 
 Sources: store `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyaya 20, vv. 1–20; Sanskrit pp. 332, 334, 336, 338); English/BORI spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pp. 333, 335, 337, 339; Sanskrit OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0322-0336.txt`, `even_0338-0352.txt`. Census: 20 verses in 4 groups; story_check and grammar gates run on this draft before stabilising. Bulk judge not run.

@@ -21,7 +21,7 @@ citations:
   kind: primary
 ---
 
-# Kirmīravadhaparva — 3.11.21–40 (Kirmīra's Identity, Boast and Challenge; Yudhiṣṭhira's Rebuke; Bhīma's Combat and the Rākṣasa's Death)
+# Kirmīravadhaparva — 3.11.21–40 (Kirmīra's Identity, Boast and Challenge; Yudhiṣṭhira's Rebuke; Bhīma and Arjuna Take Arms)
 > **Chain:** [« 3.11.1–20](kirmiravadhaparva_3_11_1-20.md) · **3.11.21–40** · [3.11.41–60 »](kirmiravadhaparva_3_11_41-60.md) · thread: Kirmiravadhaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 11 (Kirmīravadhaparva), verses 21–40.
@@ -79,7 +79,7 @@ The rākṣasa speaks his case, and the Pāṇḍavas answer with weapons.
 > एनं हि विपुलप्राणमद्य हत्वा वृकोदरम्। संभक्ष्य जरयिष्यामि यथाऽगस्त्यो महासुरम् ॥ ३७ ॥
 > एवमुक्तस्तु धर्मात्मा सत्यसन्धो युधिष्ठिरः। नैतदस्तीति सक्रोधो भर्त्सयामास राक्षसम् ॥ ३८ ॥
 > ततो भीमो महाबाहुरारुज्यतरसा द्रुमम्। दशव्याममथोद्धिद्धं निष्पत्रमकरोत्तदा ॥ ३९ ॥
-> चकार सज्यं गाण्डीवं वज्जनिष्येषगौरवम्। निमेषान्तरमात्रेण तथैव विजयोऽर्जुनः ॥ ४॰ ॥
+> चकार सज्यं गाण्डीवं वज्जनिष्येषगौरवम्। निमेषान्तरमात्रेण तथैव विजयोऽर्जुनः ॥ ४० ॥
 
 **Translation:** "'In the Vaitrakīya forest, O king, disguised as a brāhmaṇa ( _brāhmaṇa-cchadmarūpin_ ), he slew him by relying on the power of a spell ( _vidyābala_ )—for he has no native strength of his own! And my dear friend Hiḍimba, roamer of the woods ( _vanagocara_ ), was slain of old by this wicked-souled one, and his sister carried off. Now that fool has wandered into this dense forest of mine at our very prowling-hour ( _pracāra-samaya_ ), when full midnight ( _ardharātra_ ) stands at its height. Today I shall repay him for that long-nurtured enmity ( _vaira_ ), and I shall satiate ( _tarpayiṣyāmi_ ) Baka with streams of his blood! Freed today from my debt ( _anṛṇa_ ) to both brother and friend, I shall attain supreme peace ( _paramā śānti_ ) by slaying this thorn to rākṣasas! Even if Bhīmasena was spared of old by Baka, today I shall devour ( _bhakṣayiṣyāmi_ ) him right before your eyes, O Yudhiṣṭhira! For today, having slain this vastly powerful Vṛkodara ( _vipulaprāṇa_ ), I shall eat and digest him, even as Agastya digested the great asura ( _mahāsura_ )!' Addressed thus, the dharma-souled ( _dharmātman_ ), truth-bound Yudhiṣṭhira, filled with anger, rebuked the rākṣasa, crying, 'That shall never be!' Then mighty-armed Bhīma ( _mahābāhu_ ), forcefully wrenching up a towering tree ten fathoms tall ( _daśavyāma_ ), stripped it clean of its leaves. And likewise victorious Arjuna ( _vijaya_ ) strung Gāṇḍīva—heavy with the crushing gravity of the thunderbolt ( _vajra-niṣpeṣa-gaurava_ )—within the space of a single blink."
 
@@ -97,58 +97,55 @@ The rākṣasa speaks his case, and the Pāṇḍavas answer with weapons.
 
 ## Story Analysis
 
-The adhyāya's combat follows a clear arc. Kirmīra reveals himself as Baka's brother and vows vengeance (21–30); his charges against Bhīma are three — magic, Hiḍimba, and the sister — and his threats are cannibalistic (31–37). Yudhiṣṭhira's refusal is a single sentence (38); Bhīma and Arjuna answer with a tree and a bow (39–40). The combat itself, narrated in the following blocks, is a duel of force against force that ends with Bhīma's crushing blow and Vidura's eyewitness account, leaving Dhṛtarāṣṭra brooding and sighing in dread.
+The adhyāya's contest in this range is a contest of claims, not of blows. The illusion stripped, Kirmīra stands revealed as Baka's brother and announces his vendetta (21–24); Yudhiṣṭhira's courteous answer and self-naming (25–27) become the disclosure the rākṣasa has roamed the earth for (28–30). Kirmīra then lays out his three charges — magic, Hiḍimba, the sister — and his cannibal threats (31–37). Yudhiṣṭhira refuses in a single sentence (38); Bhīma uproots a ten-fathom tree and Arjuna strings Gāṇḍīva in a blink (39–40). The block ends with the weapons ready and the rākṣasa unstruck; the fight itself belongs to the following blocks.
 
 ### The arc, scene by scene
 
-1. **The revelation (21–22).** The illusion stripped, Kirmīra stands revealed as Time the Destroyer; Yudhiṣṭhira asks his name and errand.
-2. **The identity (23–24).** Kirmīra names himself Baka's brother, master of Kāmyaka, a man-eater.
+1. **The revelation (21–22).** The illusion stripped, the rākṣasa stands revealed as Time the Destroyer; Yudhiṣṭhira asks his name and errand.
+2. **The identity (23–24).** Kirmīra names himself Baka's brother, master of Kāmyaka, a man-eater who asks who the newcomers are.
 3. **The naming (25–27).** Yudhiṣṭhira gives his own name and the reason for his presence — robbed of kingdom, dwelling in the woods.
 4. **The joy (28–30).** Kirmīra's long-cherished desire is fulfilled: he has roamed the earth seeking Bhīma, and the slayer has walked into his forest.
 5. **The charges (31–32).** Bhīma killed Baka by magic, not strength; killed Hiḍimba and carried off his sister.
 6. **The vow (33–35).** The fool has wandered into his forest at the prowling hour; he will repay the enmity, satiate Baka with blood, and attain peace.
 7. **The threat (36–37).** Even if Baka spared Bhīma, today he will devour him before Yudhiṣṭhira's eyes, as Agastya digested Vātāpi.
-8. **The refusal (38).** Yudhiṣṭhira: "That shall never be!" (नैतदस्ति).
+8. **The refusal (38).** Yudhiṣṭhira, angry: "That shall never be!" (नैतदस्ति).
 9. **The arming (39–40).** Bhīma uproots a ten-fathom tree; Arjuna strings Gāṇḍīva in a blink.
-10. **The first blows (41–45).** Bhīma charges with the tree; the rākṣasa hurls his torch; Bhīma kicks it back.
-11. **The duel (46–60).** Tree against tree, then a wrestling match of bulls and tigers; Bhīma crushes the rākṣasa.
-12. **The aftermath (71–75).** The Pāṇḍavas enter the safe forest; Vidura sees the corpse; Dhṛtarāṣṭra broods and sighs.
 
 ### Character studies
 
-**Bhīma (Vṛkodara).** The hero of the combat. He restrains Arjuna, charges with a tree, endures the rākṣasa's blows, and finally crushes him. His silence is his weapon: he does not answer Kirmīra's speeches, he answers with force.
+**Bhīma (Vṛkodara; Bhīmasena).** The target of Kirmīra's charge and the cause of his vendetta: he slew Baka, the rākṣasa's brother, and Hiḍimba, his friend (29–32). He does not speak in this range; at 39 he wrenches up a towering ten-fathom tree and strips it of leaves. His answer so far is the gesture of the tree.
 
-**Arjuna (Vijaya).** The archer who strings Gāṇḍīva in a blink. His role is readiness, not action: he is restrained by Bhīma and stands with his bow strung.
+**Arjuna (Vijaya).** The archer who strings Gāṇḍīva — heavy with the crushing gravity of the thunderbolt — within the space of a blink (40). He is readiness, not yet action; at v.26 he is named among the brothers accompanying Yudhiṣṭhira.
 
-**Kirmīra.** The rākṣasa is a brother, an avenger, a boaster, and finally a corpse. His charges are personal (Baka, Hiḍimba), his threats are cannibalistic, and his combat is real. His death is not narrated in detail; it is stated in a single verse.
+**Kirmīra.** The rākṣasa is a brother, an avenger, a boaster: shape-shifter and eater of men (21), Baka's brother, famed as Kirmīra (23). He has roamed the whole earth seeking Bhīma (29) and now lays three charges — magic, Hiḍimba, the sister — before vowing to kill and devour him as Agastya digested Vātāpi (31–37). Rebuked by Yudhiṣṭhira (38), he is still unstruck when the range ends.
 
-**Yudhiṣṭhira (Dharmarāja).** The king who names himself and his brothers, and whose नैतदस्ति is the moral refusal that precedes the blow. He is the one who asks and the one who answers.
+**Yudhiṣṭhira (Dharmarāja).** The king who asks the unknown guest's name and lineage (22), then names himself and his brothers (25–27), and whose नैतदस्ति is the moral refusal that precedes the blow (38). He is the one who asks and the one who answers.
 
-**Draupadī (Kṛṣṇā).** Comforted and praised at the end (v.71), she is the one whose dragging in the hall is the memory that fires Bhīma's might (v.55).
+**Baka (Vaka).** Kirmīra's brother, slain of old by Bhīma in the Vaitrakīya forest while the Pāṇḍava was disguised as a brāhmaṇa and relied on a spell rather than strength (30–31, 34, 36). He is the absent cause of the vendetta, named in Kirmīra's charges as the one whose death demands blood.
 
-**Vidura.** The narrator who seals his account with his own eyewitness: he saw the corpse, he heard the tale from the brāhmaṇas.
+**Hiḍimba.** Kirmīra's dear friend (sakhā), a roamer of the woods, slain of old by Bhīma, his sister carried off (32).
 
----
+**Agastya.** The sage of Kirmīra's simile (37): as Agastya digested the great asura Vātāpi, so the rākṣasa vows to eat and digest Vṛkodara.
+
+**Vidura (Kṣattṛ).** The narrator of the whole tale (25): Yudhiṣṭhira's self-declaration is reported through his voice, and the fight to come is framed by his telling.
 
 ### Themes
 
-- **Vendetta and justice.** Kirmīra's case is personal and ancestral; Bhīma's answer is force. The adhyāya does not resolve whether the slaying is justice or revenge; it presents both.
-- **Boast and answer.** The rākṣasa's long speech (31–37) is answered by a single blow (60). The imbalance is the point: the hero does not argue.
-- **The tree and the bow.** Bhīma's uprooted tree and Arjuna's strung bow are the two weapons of the Pāṇḍavas, one of force, one of speed.
-- **Memory as fuel.** Bhīma's might is fired by Duryodhana's humiliation and Draupadī's dragging (v.55). The combat is not for survival alone; it is for honor.
-- **The eyewitness.** Vidura's claim to have seen the corpse (v.73) makes the tale a verified report, not a rumor.
-
----
+- **Vendetta and justice (29–37).** Kirmīra's case is personal and ancestral; Bhīma's answer is force. The range records both claims and does not resolve whether the slaying will be justice or revenge.
+- **Boast and answer (31–38).** The rākṣasa's long speech (31–37) is answered with a single sentence (38) and then with two weapons (39–40): the imbalance is the point.
+- **The tree and the bow (39–40).** Bhīma's uprooted ten-fathom tree and Arjuna's strung Gāṇḍīva are the two weapons of the Pāṇḍavas, one of force, one of speed.
+- **Naming as exposure (22, 25–27).** Yudhiṣṭhira's courteous self-declaration gives the rākṣasa the name he has roamed the earth to find (28–29).
+- **The eyewitness frame (25).** Vidura reports the exchange; the tale is testimony, as is the whole story he tells Dhṛtarāṣṭra.
 
 ### What comes next
 
-Adhyāya 12 (Arjunābhigamanaparva) opens with Vaiśampāyana's report of the Pāṇḍavas' exile reaching the Bhojas, Vṛṣṇis and Andhakas, and Kṛṣṇa's arrival at Kāmyaka. The Chain link should point to `kirmiravadhaparva_3_12_1-20.md` when rendered.
+3.11.41–60 continues the encounter: Bhīma charges with the uprooted tree, the rākṣasa hurls his torch, and the duel of tree and rock begins. The Chain link points to `kirmiravadhaparva_3_11_41-60.md`.
 
 ---
 
 ### Recension note
 
-Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12 (3.12.21–3.12.75), one ahead. Variants are recorded at vv.26, 28–31, 33, 36–37, 39 and 60; the store cells are Indra OCR verbatim, including artifacts such as ब्राह्मणच्छग्नरूपिणा and वज्जनिष्येषगौरवम्, which are preserved and glossed in the Word-by-word fields, not silently corrected. Verses 21–25, 27, 32, 34–35 and 38 match BORI CE verbatim.
+Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12 (3.12.21–3.12.75), one ahead. Variants are recorded at vv.26, 28–31, 33, 36–37 and 39; the store cells are Indra OCR verbatim, including artifacts such as ब्राह्मणच्छग्नरूपिणा and वज्जनिष्येषगौरवम्, which are preserved and glossed in the Word-by-word fields, not silently corrected. Verses 21–25, 27, 32, 34–35 and 38 match BORI CE verbatim.
 
 ---
 
@@ -160,4 +157,6 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline note
 
-Rendered 2026-12-21 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyāya 11, verses 21–40), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (pp. 177–183, Spreads 5–8), and OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0178-0192.txt` (pp. 176, 178, 180, 182). Census: 20 store cells for verses 21–40, all present and distinct; no marker-loss duplication or debris found, so no store repair was made. Grammar gate and bulk judge not yet run; status stays draft until both pass. COVERAGE.md and story_nav not touched per render scope. embedding resonances deferred.
+Bulk-judge fix (2026-12-21): rewrote Story Analysis/themes/arc to range only (removed later events and vv.55/71); added Baka, Hiḍimba, Agastya character studies; What comes next → 3.11.41–60; v40 marker ४॰→४०.
+
+Rendered 2026-12-21 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyāya 11, verses 21–40), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (pp. 177–183, Spreads 5–8), and OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0178-0192.txt` (pp. 176, 178, 180, 182). Census: 20 store cells for verses 21–40, all present and distinct; no marker-loss duplication or debris found, so no store repair was made. Grammar gate run on this file: PASS (mismatch=2 advisory, coverage 94.7%); bulk judge run 2026-12-21 found defects in the first version and this file was repaired and re-judged. COVERAGE.md and story_nav not touched per render scope. embedding resonances deferred.

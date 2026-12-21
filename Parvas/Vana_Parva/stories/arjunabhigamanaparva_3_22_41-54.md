@@ -112,12 +112,15 @@ Victory, in this closing range, is immediately translated into absence explained
 ### Character studies
 
 - **Kṛṣṇa (Vāsudeva)** — explains the counterfactual of Hastināpura, laments the broken dam, takes leave, receives the crown-kiss and each honour in turn, seats Subhadrā and Abhimanyu, consoles Yudhiṣṭhira, and departs for Dvārakā (3.22.41–48).
-- **Yudhiṣṭhira** — the Kuru king kissed and consoling host, who at the end honours the lingering Brahmins and commands the chariots yoked (3.22.41–45, 54).
+- **Yudhiṣṭhira** — the Kuru king kissed on the crown by him (45) and consoled by Kṛṣṇa at 48 (samāśvāsya yudhiṣṭhiram), who at the end honours the lingering Brahmins and commands the chariots yoked (54).
 - **Suyodhana** — named only in the counterfactual: alive because Kṛṣṇa was elsewhere (3.22.42).
 - **Draupadī** — worships the departing guest with tears, the rite peculiar to her (3.22.46).
 - **Subhadrā and Abhimanyu** — seated first on the golden chariot by Kṛṣṇa before he mounts himself (3.22.47).
 - **Dhṛṣṭadyumna, Dhṛṣṭaketu, the Kekayas** — the departing kings, each taking kin and going to his city (3.22.49–51).
 - **The Brahmins, Vaiśyas and countryside dwellers** — the undismissable remainder who will not forsake the Pāṇḍavas (3.22.52).
+- **Śālva** — named at 41 only as the foe felled in battle before the return to Ānarta.
+- **Bhīma and Arjuna** — present in the homage of 3.22.45–46: Bhīma kisses the crown of Kṛṣṇa's head, Arjuna embraces him.
+- **Dhaumya** — honours the departing Kṛṣṇa at 3.22.46, the priest's share of the farewell.
 
 ### Themes
 
@@ -140,5 +143,7 @@ Vulgate adhyāya 22 = BORI CE adhyāya 23 (one ahead), markers on Sanskrit pp. 3
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Śālva, Bhīma, Arjuna and Dhaumya character studies; corrected Yudhiṣṭhira study — Kṛṣṇa consoles him at v48 (removed "consoling host").
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=22, verses 41–54; Sanskrit pp. 378, 380, 382, English md spreads pp. 379, 381, 383 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0370-0384.txt). Census: 14 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.23.40–3.23.51 with recombination and Kumbhakonam-only vv.43, 46 (†). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

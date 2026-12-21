@@ -171,6 +171,8 @@ This range contains the adhyāya's two great speeches and the hinge between them
 
 **The aroused kings.** Still standing saṁrabdha (50) in the hero-concourse — the council's wrath neither spent by Arjuna's hymn nor endorsed by Kṛṣṇa's identity-speech, waiting in the sentence's suspended locative for Draupadī to take the floor.
 
+**Dhṛṣṭadyumna and Baladeva.** Dhṛṣṭadyumna heads the heroic brothers who surround Pāñcālī as she comes to seek refuge (51); Baladeva is named as Kṛṣṇa's companion in the Vairāja hall with Brahmā (44).
+
 ### Themes
 
 - **Identity as answer.** Mutual possession (ममैव त्वं तवैवाहम्, 46), hatred-transfer (यस्त्वां द्वेष्टि स मां द्वेष्टि, 46), and non-difference (नावयोरन्तरं शक्यं वेदितुम्, 48) replace argument with ontology.
@@ -193,5 +195,7 @@ Kumbhakonam (Southern) adhyāya 12 corresponds to BORI CE adhyāya 13 with the o
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added character studies for Dhṛṣṭadyumna (v.51) and Baladeva (v.44).
 
 Rendered 2026-12-21 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyāya 12, verses 41–60), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (pp. 215–221, Spreads 9–12), and OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0210-0224.txt` (Sanskrit pp. 214, 216, 218, 220). Census: 20 store cells, all present and distinct; no NULLs and no duplication across verses, so no store repair was made. Bulk judge not run. COVERAGE.md and story_nav not touched per render scope.

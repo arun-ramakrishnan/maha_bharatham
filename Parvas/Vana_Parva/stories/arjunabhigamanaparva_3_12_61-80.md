@@ -167,6 +167,10 @@ Draupadī's speech in this range moves in one unbroken arc from cosmology to cou
 
 **The five sons.** Exhibits, not actors: named father by father (76–77) and measured against Pradyumna, they convert a wife's claim into a lineage's — the rescue owed "even out of regard for them" (75).
 
+**Dhṛṣṭadyumna, Bhīṣma and Dhṛtarāṣṭra.** Dhṛṣṭadyumna is Draupadī's brother (64); Bhīṣma and Dhṛtarāṣṭra are the elders whose daughter-in-law she is by law (68) — named as the kin by whose law her marriage and therefore her claim stand.
+
+**Pradyumna.** The standard of chariot-warrior valor against whom the five sons are measured (77).
+
 ### Themes
 
 - **Premise into jurisdiction.** त्वयि सर्वं प्रतिष्ठितम् (61–62) → सा तेऽहं दुःखमाख्यास्ये (63): cosmology is retained as the legal ground of complaint.
@@ -191,5 +195,7 @@ Kumbhakonam (Southern) adhyāya 12 corresponds to BORI CE adhyāya 13 with the o
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added character studies for Dhṛṣṭadyumna (v.64), Bhīṣma and Dhṛtarāṣṭra (v.68), Pradyumna (v.77).
 
 Rendered 2026-12-21 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyāya 12, verses 61–80), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (pp. 223–229, Spreads 13–16), and OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0210-0224.txt` and `Parvas/Vana_Parva/ocr_sanskrit/even_0226-0240.txt` (Sanskrit pp. 222, 224, 226, 228). Census: 20 store cells, all present and distinct; no NULLs and no duplication across verses, so no store repair was made. Bulk judge not run. COVERAGE.md and story_nav not touched per render scope.

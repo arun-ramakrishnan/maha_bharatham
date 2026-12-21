@@ -23,7 +23,7 @@ citations:
 
 # Kirmīravadhaparva — 3.2.1–20 (At Dawn in the Forest: The Brahmins Refuse to Leave, Yudhiṣṭhira Sinks Down, and Śaunaka Begins His Counsel on Grief)
 
-> **Chain:** [« 3.1.41–49](kirmiravadhaparva_3_1_41-49.md) · **3.2.1–20** · [3.2.21–40](kirmiravadhaparva_3_2_21-40.md) » · thread: Kirmiravadhaparva
+> **Chain:** [« 3.1.41–49](kirmiravadhaparva_3_1_41-49.md) · **3.2.1–20** · [3.2.21–40 »](kirmiravadhaparva_3_2_21-40.md) · thread: Kirmiravadhaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Kirmīravadhaparva, Śaunakopadeśa), verses 1–20.
 > **Sanskrit:** Indra OCR, pages 24, 26, 28 and 30 (chunk even_0018-0032.txt; store cells verbatim).

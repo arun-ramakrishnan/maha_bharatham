@@ -142,6 +142,12 @@ Hiḍimbā's five verses of warning and refusal are the hinge of Draupadī's who
 - **Draupadī** — narrator turning witness for herself: from cataloguing attempts on Bhīma she arrives at her own winning by Arjuna, likened to Kṛṣṇa's winning of Rukmiṇī, and closes in affliction.
 - **Arjuna (Savyasācin, Pārtha)** — present only inside Draupadī's retrospect: the ambidextrous winner of the svayaṃvara whose feat no other could do, paired with Kṛṣṇa as bride-winner.
 - **Vyāsa and Dhaumya** — counsel at the departure (115) and precedence in exile (120): the family's priestly frame, first Vyāsa's counsel, then Dhaumya walking ahead.
+- **Kṛṣṇa (Madhusūdana)** — addressed at 3.12.118–120 and named in the Rukmiṇī comparison; a silent addressee of Draupadī's catalogue.
+- **Baka** — named at 3.12.116 as the mighty man-eater whom Bhīma met and killed; his story is antecedents in Draupadī's catalogue.
+- **Ghaṭotkaca** — named at 3.12.113 as born of Bhīma and Hiḍimbā.
+
+- **Rukmiṇī** — named at 3.12.118, daughter of Bhīṣmaka, won by Kṛṣṇa.
+- **Drupada** — named at 3.12.117 ("Drupada's city") as the Pāñcāla king whose capital Bhīma reaches after slaying the rākṣasa Baka.
 
 ### Themes
 
@@ -153,7 +159,7 @@ Hiḍimbā's five verses of warning and refusal are the hinge of Draupadī's who
 
 ### What comes next
 
-Draupadī's retrospect is nearly spent: having reached her own winning and the present affliction, her speech to Kṛṣṇa turns toward the demand it has been building — the repaying of these injuries — in the verses that follow. In story terms the wanderings she has compressed (Ekacakrā, Baka, Drupada's city) point back to the fuller tellings elsewhere, and Ghaṭotkaca named at his birth-verse awaits his forest household's story.
+Draupadī's retrospect is nearly spent: having reached her own winning and the present affliction, her speech to Kṛṣṇa turns toward the demand it has been building — the repaying of these injuries — in the next range, 3.12.121–139 (the chapter ends at v.139). In story terms the wanderings she has compressed (Ekacakrā, Baka, Drupada's city) point back to the fuller tellings elsewhere, and Ghaṭotkaca named at his birth-verse awaits his forest household's story.
 
 ### Recension note
 
@@ -164,5 +170,7 @@ Vulgate adhyāya 12 = BORI CE adhyāya 13, verified from the [BORI CE 3.13.101]�
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added character studies for Kṛṣṇa, Baka, Ghaṭotkaca, Rukmiṇī and Drupada; What comes next names 3.12.121–139.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=12, verses 101–120; Sanskrit pp. 236–244, English md spreads pp. 237–245 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0226-0240.txt and even_0242-0256.txt). Census: 20 verses, 4 groups of 5. Sanskrit blockquotes are store cells verbatim, OCR artifacts glossed not corrected. BORI CE: 3.13.101–3.13.120. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

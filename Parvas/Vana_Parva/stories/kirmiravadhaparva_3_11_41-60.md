@@ -168,6 +168,8 @@ The duel proper begins where the preparation ended, and its first movement is a 
 
 **The narrator (Vidura, continuing).** The address भरतर्षभ (50) and the similes' pastoral tenderness (lotus petals, shining bark-cloth) keep the hall's listener inside a tale that is already turning into lament for the wrecked wood.
 
+**Duryodhana.** Named at 55 as the source of Bhīma's humiliation (nikāra): his degradation of Draupadī is the memory that fires Bhīma's swelling might. He does not appear in person; he is the absent cause that makes the combat personal.
+
 ### Themes
 
 - **Proprietorship of the exploit.** The restraint of Arjuna (निवार्य भीमो जिष्णुं तम्, 41) frames the whole duel as Bhīma's claimed-and-kept task, not a five-brother enterprise.
@@ -190,5 +192,7 @@ Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12. Every ver
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Duryodhana (v.55) character study.
 
 Rendered 2026-12-21 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyāya 11, verses 41–60), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (pp. 185–191, Spreads 9–12), and OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0178-0192.txt` (Sanskrit pp. 184, 186, 188, 190). Census: 20 store cells, all present and distinct; no NULLs and no duplication across verses, so no store repair was made. Bulk judge not run. COVERAGE.md and story_nav not touched per render scope.

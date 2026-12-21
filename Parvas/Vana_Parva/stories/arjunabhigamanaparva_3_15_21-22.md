@@ -22,7 +22,7 @@ citations:
 ---
 
 # Arjunābhigamanaparva — 3.15.21–22 (None Paid in Base Metal; Āhuka's Guarded City)
-> **Chain:** [« 3.15.1–20](arjunabhigamanaparva_3_15_1-20.md) · **3.15.21–22** · thread: Arjunabhigamanaparva
+> **Chain:** [« 3.15.1–20](arjunabhigamanaparva_3_15_1-20.md) · **3.15.21–22** · [3.16.1–20 »](arjunabhigamanaparva_3_16_1-20.md) · thread: Arjunabhigamanaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 15 (Arjunābhigamanaparva; पञ्चदशोऽध्यायः), verses 21–22 (adhyāya close).
 > **Sanskrit:** Indra OCR, page 280 (chunk even_0274-0288.txt; store cells verbatim).

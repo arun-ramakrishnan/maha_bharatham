@@ -142,6 +142,8 @@ Draupadī's speech to Kṛṣṇa is a prosecution that keeps turning into prais
 - **Duryodhana** — never present, everywhere effective: his hands are other people's (poisoner, river, snakes, fire-setters, charioteer), which is exactly Draupadī's point about a king who kills by arrangement.
 - **Kṛṣṇa** — addressed throughout by a string of names and given no reply in this block; his silence is the space Draupadī's indictment fills.
 - **Hiḍimbā** — the rākṣasī who enters as predator-kind and behaves as devotee: she finds the sleepers, desires Bhīma, and tends his feet with a soft hand before any word is exchanged.
+- **Arjuna (Pārtha, Bībhatsu)** — named at 81 as the Pārtha whose manhood Draupadī curses beside Bhīmasena's strength, and at 94 as Bībhatsu, whom Bhīma carries on his own back in the escape from the lac-house fire — the object of Draupadī's indictment rather than a speaker in the range.
+- **Yudhiṣṭhira (Dharmarāja)** — named at 94 as the king Bhīma lifts onto his right flank in the lac-house flight (आर्यामङ्केन वामेन राजानं दक्षिणेन च), carried at the heart-side as the party's head.
 
 ### Themes
 
@@ -153,7 +155,7 @@ Draupadī's speech to Kṛṣṇa is a prosecution that keeps turning into prais
 
 ### What comes next
 
-Bhīma's question — “What is it you desire here, O blameless one?” (3.12.100) — opens the Hiḍimbā episode proper in the following verses: her proposal, its conditions, Kuntī's sanction, and the birth that will give the Pāṇḍavas their forest-born champion. Draupadī's catalogue of survivals likewise sets up its own reversal: the same Bhīma who carried everyone out of fire will now be asked by his mother to grant a rākṣasī's suit.
+Bhīma's question — “What is it you desire here, O blameless one?” (3.12.100) — opens the Hiḍimbā episode proper in the next range, 3.12.101–120 (the chapter ends at v.139): her proposal, its conditions, Kuntī's sanction, and the birth that will give the Pāṇḍavas their forest-born champion. Draupadī's catalogue of survivals likewise sets up its own reversal: the same Bhīma who carried everyone out of fire will now be asked by his mother to grant a rākṣasī's suit.
 
 ### Recension note
 
@@ -164,5 +166,7 @@ Vulgate adhyāya 12 = BORI CE adhyāya 13, verified from the [BORI CE 3.13.81]�
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Arjuna (vv.81, 94) and Yudhiṣṭhira (v.94) character studies; corrected Bībhatsu back-carrier; What comes next names 3.12.101–120.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=12, verses 81–100; Sanskrit pp. 230–236, English md spreads pp. 229–237 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0226-0240.txt). Census: 20 verses, 4 groups of 5. Sanskrit blockquotes are store cells verbatim, OCR artifacts glossed not corrected. BORI CE: 3.13.81–3.13.100. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

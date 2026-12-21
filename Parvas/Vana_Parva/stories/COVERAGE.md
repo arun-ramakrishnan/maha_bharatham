@@ -232,144 +232,144 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 31 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.31.1–20 | ⏳ | |
-| 3.31.21–40 | ⏳ | |
-| 3.31.41–42 | ⏳ | |
+| 3.31.1–20 | ✅ | arjunabhigamanaparva_3_31_1-20.md |
+| 3.31.21–40 | ✅ | arjunabhigamanaparva_3_31_21-40.md |
+| 3.31.41–42 | ✅ | arjunabhigamanaparva_3_31_41-42.md |
 
 ## Adhyay 32 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.32.1–20 | ⏳ | |
-| 3.32.21–40 | ⏳ | |
-| 3.32.41–60 | ⏳ | |
-| 3.32.61–62 | ⏳ | |
+| 3.32.1–20 | ✅ | arjunabhigamanaparva_3_32_1-20.md |
+| 3.32.21–40 | ✅ | arjunabhigamanaparva_3_32_21-40.md |
+| 3.32.41–60 | ✅ | arjunabhigamanaparva_3_32_41-60.md |
+| 3.32.61–62 | ✅ | arjunabhigamanaparva_3_32_61-62.md |
 
 ## Adhyay 33 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.33.1–20 | ⏳ | |
-| 3.33.21–40 | ⏳ | |
-| 3.33.41–60 | ⏳ | |
-| 3.33.61–80 | ⏳ | |
-| 3.33.81–91 | ⏳ | |
+| 3.33.1–20 | ✅ | arjunabhigamanaparva_3_33_1-20.md |
+| 3.33.21–40 | ✅ | arjunabhigamanaparva_3_33_21-40.md |
+| 3.33.41–60 | ✅ | arjunabhigamanaparva_3_33_41-60.md |
+| 3.33.61–80 | ✅ | arjunabhigamanaparva_3_33_61-80.md |
+| 3.33.81–91 | ✅ | arjunabhigamanaparva_3_33_81-91.md |
 
 ## Adhyay 34 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.34.1–20 | ⏳ | |
-| 3.34.21–22 | ⏳ | |
+| 3.34.1–20 | ✅ | arjunabhigamanaparva_3_34_1-20.md |
+| 3.34.21–22 | ✅ | arjunabhigamanaparva_3_34_21-22.md |
 
 ## Adhyay 35 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.35.1–20 | ⏳ | |
-| 3.35.21–36 | ⏳ | |
+| 3.35.1–20 | ✅ | arjunabhigamanaparva_3_35_1-20.md |
+| 3.35.21–36 | ✅ | arjunabhigamanaparva_3_35_21-36.md |
 
 ## Adhyay 36 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.36.1–20 | ⏳ | |
-| 3.36.21–40 | ⏳ | |
-| 3.36.41–45 | ⏳ | |
+| 3.36.1–20 | ✅ | arjunabhigamanaparva_3_36_1-20.md |
+| 3.36.21–40 | ✅ | arjunabhigamanaparva_3_36_21-40.md |
+| 3.36.41–45 | ✅ | arjunabhigamanaparva_3_36_41-45.md |
 
 ## Adhyay 37 Arjunābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.37.1–20 | ⏳ | |
-| 3.37.21–40 | ⏳ | |
-| 3.37.41–60 | ⏳ | |
-| 3.37.61–80 | ⏳ | |
-| 3.37.81–94 | ⏳ | |
+| 3.37.1–20 | ✅ | arjunabhigamanaparva_3_37_1-20.md |
+| 3.37.21–40 | ✅ | arjunabhigamanaparva_3_37_21-40.md |
+| 3.37.41–60 | ✅ | arjunabhigamanaparva_3_37_41-60.md |
+| 3.37.61–80 | ✅ | arjunabhigamanaparva_3_37_61-80.md |
+| 3.37.81–94 | ✅ | arjunabhigamanaparva_3_37_81-94.md |
 
 ## Adhyay 38 Kairātaparva
 | Range | Status | File |
 |---|---|---|
-| 3.38.1–20 | ⏳ | |
-| 3.38.21–35 | ⏳ | |
+| 3.38.1–20 | ✅ | kairataparva_3_38_1-20.md |
+| 3.38.21–35 | ✅ | kairataparva_3_38_21-35.md |
 
 ## Adhyay 39 Kairātaparva
 | Range | Status | File |
 |---|---|---|
-| 3.39.1–20 | ⏳ | |
-| 3.39.21–40 | ⏳ | |
-| 3.39.41–60 | ⏳ | |
-| 3.39.61–80 | ⏳ | |
-| 3.39.81–85 | ⏳ | |
+| 3.39.1–20 | ✅ | kairataparva_3_39_1-20.md |
+| 3.39.21–40 | ✅ | kairataparva_3_39_21-40.md |
+| 3.39.41–60 | ✅ | kairataparva_3_39_41-60.md |
+| 3.39.61–80 | ✅ | kairataparva_3_39_61-80.md |
+| 3.39.81–85 | ✅ | kairataparva_3_39_81-85.md |
 
 ## Adhyay 40 Kairātaparva
 | Range | Status | File |
 |---|---|---|
-| 3.40.1–20 | ⏳ | |
-| 3.40.21–28 | ⏳ | |
+| 3.40.1–20 | ✅ | kairataparva_3_40_1-20.md |
+| 3.40.21–28 | ✅ | kairataparva_3_40_21-28.md |
 
 ## Adhyay 41 Kairātaparva
 | Range | Status | File |
 |---|---|---|
-| 3.41.1–20 | ⏳ | |
-| 3.41.21–40 | ⏳ | |
-| 3.41.41–50 | ⏳ | |
+| 3.41.1–20 | ✅ | kairataparva_3_41_1-20.md |
+| 3.41.21–40 | ✅ | kairataparva_3_41_21-40.md |
+| 3.41.41–50 | ✅ | kairataparva_3_41_41-50.md |
 
 ## Adhyay 42 Kairātaparva
 | Range | Status | File |
 |---|---|---|
-| 3.42.1–20 | ⏳ | |
-| 3.42.21–40 | ⏳ | |
-| 3.42.41–43 | ⏳ | |
+| 3.42.1–20 | ✅ | kairataparva_3_42_1-20.md |
+| 3.42.21–40 | ✅ | kairataparva_3_42_21-40.md |
+| 3.42.41–43 | ✅ | kairataparva_3_42_41-43.md |
 
 ## Adhyay 43 Indralokābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.43.1–20 | ⏳ | |
-| 3.43.21–40 | ⏳ | |
-| 3.43.41–43 | ⏳ | |
+| 3.43.1–20 | ✅ | indralokabhigamanparva_3_43_1-20.md |
+| 3.43.21–40 | ✅ | indralokabhigamanparva_3_43_21-40.md |
+| 3.43.41–43 | ✅ | indralokabhigamanparva_3_43_41-43.md |
 
 ## Adhyay 44 Indralokābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.44.1–20 | ⏳ | |
-| 3.44.21–40 | ⏳ | |
-| 3.44.41–60 | ⏳ | |
-| 3.44.61–79 | ⏳ | |
+| 3.44.1–20 | ✅ | indralokabhigamanparva_3_44_1-20.md |
+| 3.44.21–40 | ✅ | indralokabhigamanparva_3_44_21-40.md |
+| 3.44.41–60 | ✅ | indralokabhigamanparva_3_44_41-60.md |
+| 3.44.61–79 | ✅ | indralokabhigamanparva_3_44_61-79.md |
 
 ## Adhyay 45 Indralokābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.45.1–20 | ⏳ | |
-| 3.45.21–40 | ⏳ | |
-| 3.45.41–43 | ⏳ | |
+| 3.45.1–20 | ✅ | indralokabhigamanparva_3_45_1-20.md |
+| 3.45.21–40 | ✅ | indralokabhigamanparva_3_45_21-40.md |
+| 3.45.41–43 | ✅ | indralokabhigamanparva_3_45_41-43.md |
 
 ## Adhyay 46 Indralokābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.46.1–20 | ⏳ | |
-| 3.46.21–40 | ⏳ | |
-| 3.46.41–41 | ⏳ | |
+| 3.46.1–20 | ✅ | indralokabhigamanparva_3_46_1-20.md |
+| 3.46.21–40 | ✅ | indralokabhigamanparva_3_46_21-40.md |
+| 3.46.41–41 | ✅ | indralokabhigamanparva_3_46_41-41.md |
 
 ## Adhyay 47 Indralokābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.47.1–12 | ⏳ | |
+| 3.47.1–12 | ✅ | indralokabhigamanparva_3_47_1-12.md |
 
 ## Adhyay 48 Indralokābhigamanaparva
 | Range | Status | File |
 |---|---|---|
-| 3.48.1–20 | ⏳ | |
-| 3.48.21–40 | ⏳ | |
-| 3.48.41–46 | ⏳ | |
+| 3.48.1–20 | ✅ | indralokabhigamanparva_3_48_1-20.md |
+| 3.48.21–40 | ✅ | indralokabhigamanparva_3_48_21-40.md |
+| 3.48.41–46 | ✅ | indralokabhigamanparva_3_48_41-46.md |
 
 ## Adhyay 49 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.49.1–20 | ⏳ | |
-| 3.49.21–40 | ⏳ | |
-| 3.49.41–60 | ⏳ | |
-| 3.49.61–64 | ⏳ | |
+| 3.49.1–20 | ✅ | nalopakhyanaparva_3_49_1-20.md |
+| 3.49.21–40 | ✅ | nalopakhyanaparva_3_49_21-40.md |
+| 3.49.41–60 | ✅ | nalopakhyanaparva_3_49_41-60.md |
+| 3.49.61–64 | ✅ | nalopakhyanaparva_3_49_61-64.md |
 
 ## Adhyay 50 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.50.1–20 | ⏳ | |
-| 3.50.21–33 | ⏳ | |
+| 3.50.1–20 | ✅ | nalopakhyanaparva_3_50_1-20.md |
+| 3.50.21–33 | ✅ | nalopakhyanaparva_3_50_21-33.md |
 
 ## Adhyay 51 Nalopākhyānaparva
 | Range | Status | File |

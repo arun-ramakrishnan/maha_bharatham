@@ -40,7 +40,7 @@ Vāsudeva said: Having thus addressed the Yādavas, O bull among the Yādavas, R
 
 > वासुदेव उवाच।
 >
-> एवमुक्त्वा रौक्मिणेयो यादवान्यादवर्षभ। दंशितैर्हरिभिर्युक्तं रथमास्थाय काञ्चनम् ॥ १ ॥
+> ## वासुदेव उवाच। एवमुक्त्वा रौक्मिणेयो यादवान्यादवर्षभ। दंशितैर्हरिभिर्युक्तं रथमास्थाय काञ्चनम् ॥ १ ॥
 > उच्छरित्य मकरं केतुं व्यात्ताननमलङ्कूतम्। उत्पताद्धिरिवाकाशं तैर्हयैरन्वयात्परान् ॥ २ ॥
 > विक्षिपन्नादयंश्चापि धनुः श्रेष्ठ महाबलैः। तूणखङ्गधरः शूरो ब्द्धरगोधाङ्गुलित्रवान् ॥ ३ ॥
 > सविद्युच्छुरितं चापं विहरन्वै तलात्तलम्। मोहयामास दैतेयान्सर्वान्सौभनिवासिनः ॥ ४ ॥
@@ -139,6 +139,7 @@ The adhyāya fulfils the previous vow at full ceremony before it breaks it. Prad
 ### Character studies
 
 - **Pradyumna (Rukmiṇī's son)** — the composed duellist: face unaltered, limbs unmoving, roar lion-towering; he bewilders by movement, withstands by raining, and kills halfway by the vital-piercing shaft.
+- **Vāsudeva (Kṛṣṇa)** — the narrator of the duel: he opens with "Vāsudeva said" (1) and speaks throughout as father, calling Pradyumna "my son" (vv. 15–18) and naming the fatal shaft as sped by his son — a spectator-participant whose possessive frames the combat as a father's anxiety over the field.
 - **Śālva** — the pride-drunk king: he cannot brook the onset, descends from his aerial car in wrath-pride, fights from an illusion-wrought golden chariot, and falls senseless with armour split and heart entered.
 - **The Makara standard** — the gaping sea-creature on its golden staff: perched, crushing, terrifying — the banner as a fighting beast at the duel's head.
 - **The assembled worlds** — witnesses of the duel, summoned like a cosmic court to behold Bali-and-Vāsava combat.
@@ -165,5 +166,7 @@ Vulgate adhyāya 17 = BORI CE adhyāya 18 (one ahead), markers on Sanskrit pp. 2
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Vāsudeva (Kṛṣṇa) character study.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=17, verses 1–20; Sanskrit pp. 296, 298, 300, 302, English md spreads pp. 297, 299, 301, 303 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0290-0304.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.18.1–3.18.19 with v.16 Kumbhakonam-only †. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

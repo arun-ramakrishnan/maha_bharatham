@@ -119,6 +119,8 @@ The departure from Kāmyaka is staged as a court going into exile in full court 
 - **The citizens, Brahmins and Kurujāṅgala chiefs** — circumambulators and greeters turned mourners and cursers, finally Arjuna's errand-runners for blessings (3.23.5–16).
 - **Arjuna (Bībhatsu/Dhanañjaya)** — the speaker of the assurance: aloud, to all together, promising regained glories (3.23.13–15).
 - **Dhṛtarāṣṭra's son, Subala's son, Karṇa** — named by the crowd as the cruel, evil-minded cause of the calamity (3.23.10).
+- **Kṛṣṇa (lord of the Daśārhas)** — named at 3.23.1 as the guest whose departure sets the Pāṇḍavas' own departure in motion; he does not act within the range.
+- **Maya** — named at 3.23.12 as the great-souled builder of the matchless assembly hall, recalled among the lost splendours of Indraprastha.
 
 ### Themes
 
@@ -141,5 +143,7 @@ Vulgate adhyāya 23 = BORI CE adhyāya 24 (one ahead), markers on Sanskrit pp. 3
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Kṛṣṇa (v.1) and Maya (v.12) character studies.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=23, verses 1–16; Sanskrit pp. 384, 386, 388, English md spreads pp. 385, 387, 389 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0370-0384.txt, even_0386-0400.txt). Census: 16 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store text repairs in this range (v.1 page-field anomaly noted in Recension note). BORI CE: 3.24.1–3.24.16. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

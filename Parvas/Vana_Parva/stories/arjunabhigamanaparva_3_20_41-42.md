@@ -22,7 +22,7 @@ citations:
 ---
 
 # Arjunābhigamanaparva — 3.20.41–42 (The Prajñāstra Scatters the Hundred Suns and Light Returns)
-> **Chain:** [« 3.20.21–40](arjunabhigamanaparva_3_20_21-40.md) · **3.20.41–42** · thread: Arjunabhigamanaparva
+> **Chain:** [« 3.20.21–40](arjunabhigamanaparva_3_20_21-40.md) · **3.20.41–42** · [3.21.1–20 »](arjunabhigamanaparva_3_21_1-20.md) · thread: Arjunabhigamanaparva
 
 > **Source:** Kumbhakonam (Southern) recension, Vana Parva, Arjunābhigamanaparva, adhyāya 20, verses 41–42.
 > **Sanskrit:** store cells verbatim, p. 348 (Indra OCR `even_0338-0352.txt`).

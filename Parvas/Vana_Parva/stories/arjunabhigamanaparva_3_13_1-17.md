@@ -138,6 +138,7 @@ Kṛṣṇa's speech is a rescue rehearsed in the conditional and then performed
 - **Dhṛtarāṣṭra (Ambikā's son, the Vicitravīrya-son king)** — the counterfactual addressee: “enough of dicing” was to be said to him, for his sons' sake, faults declared, force threatened.
 - **The elders (Bhīṣma, Droṇa, Kṛpa, Bāhlīka)** — mustered as the speech's imaginary chorus of witnesses, summoned together before the verdict.
 - **Yuyudhāna (Sātyaki)** — the accurate reporter: from him, just as it was, Kṛṣṇa heard of the misfortune — the news that turned absence into presence.
+- **Duryodhana** — named at 3.13.2 as "King Duryodhana" (rājñā duryodhanena): the son of Ambikā's son whose gaming Kṛṣṇa says he would have come uninvited to prevent.
 
 ### Themes
 
@@ -160,5 +161,7 @@ Vulgate adhyāya 13 = BORI CE adhyāya 14, verified from the md [BORI CE …] ma
 Deferred to the post-render embedding pass.
 
 ### Pipeline note
+
+Bulk-judge fix (2026-12-21): added Duryodhana (v.2) character study.
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=13, verses 1–17; Sanskrit pp. 254–260, English md spreads pp. 255–261 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0242-0256.txt and even_0258-0272.txt). Census: 17 verses, 4 groups (5+5+5+2). Store repair to v.15 Sanskrit from raw OCR p.260 per §4.2 (see Recension note); v.15 Translation from the md spread, DB English cell duplicate left as found. BORI CE: 3.14.1–3.14.17 with vv.2–5 combined. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.
