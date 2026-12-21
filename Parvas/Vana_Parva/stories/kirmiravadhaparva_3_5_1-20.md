@@ -37,7 +37,7 @@ Adhyāya 4 ended with Dhṛtarāṣṭra rising and withdrawing into the inner c
 
 ---
 
-## 3.5.1–5 — From the Gaṅgā to Kāmyaka [Kirmiravadhaparva]
+## 3.5.1–5 — From the Gaṅgā to Kāmyaka [Kirmīravadhaparva]
 
 Vaiśampāyana takes up the thread on the road: the exiles move west, and Vidura sets out alone to join them.
 
@@ -61,7 +61,7 @@ Vaiśampāyana takes up the thread on the road: the exiles move west, and Vidura
 
 ---
 
-## 3.5.6–10 — A Chariot from the West: Yudhiṣṭhira's Dice-Board Dread [Kirmiravadhaparva]
+## 3.5.6–10 — A Chariot from the West: Yudhiṣṭhira's Dice-Board Dread [Kirmīravadhaparva]
 
 The arrival of one chariot sends Yudhiṣṭhira straight back to the game that ruined him.
 
@@ -85,7 +85,7 @@ The arrival of one chariot sends Yudhiṣṭhira straight back to the game that 
 
 ---
 
-## 3.5.11–15 — Vidura's Report: Wholesome Counsel Spurned [Kirmiravadhaparva]
+## 3.5.11–15 — Vidura's Report: Wholesome Counsel Spurned [Kirmīravadhaparva]
 
 Asked why he came, Vidura recounts the counsel Dhṛtarāṣṭra sought and then refused.
 
@@ -109,7 +109,7 @@ Asked why he came, Vidura recounts the counsel Dhṛtarāṣṭra sought and the
 
 ---
 
-## 3.5.16–18 — Water on a Lotus Leaf; the King Dismisses Vidura [Kirmiravadhaparva]
+## 3.5.16–18 — Water on a Lotus Leaf; the King Dismisses Vidura [Kirmīravadhaparva]
 
 Vidura pronounces the Kuru ruin sealed, then relates how the enraged king sent him away.
 
@@ -131,7 +131,7 @@ Vidura pronounces the Kuru ruin sealed, then relates how the enraged king sent h
 
 ---
 
-## 3.5.19–20 — The Spark and the Undivided Hoard [Kirmiravadhaparva]
+## 3.5.19–20 — The Spark and the Undivided Hoard [Kirmīravadhaparva]
 
 Vidura begins the positive instruction with two maxims: patient forbearance and wealth shared with allies.
 

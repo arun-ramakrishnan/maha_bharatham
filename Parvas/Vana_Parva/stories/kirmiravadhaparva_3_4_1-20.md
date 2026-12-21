@@ -13,12 +13,6 @@ sources:
 - id: story
   resource: Parvas/Vana_Parva/stories/kirmiravadhaparva_3_4_1-20.md
   title: kirmiravadhaparva_3_4_1-20.md
-- id: store
-  resource: Parvas/database/shlokas.duckdb
-  title: shlokas.duckdb (parva=3, adhyaya=4, verses 1–20)
-- id: english
-  resource: Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md
-  title: Adhyayas_1_315.md (3.4.1–20, pages 95–101)
 citations:
 - parva: vana
   adhyaya: 4

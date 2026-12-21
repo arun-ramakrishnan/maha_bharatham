@@ -22,7 +22,7 @@ citations:
 ---
 
 # Kirmīravadhaparva — 3.1.21–40 (The Citizens Plead to Accompany the Exiles; Yudhiṣṭhira Bids Them Return)
-> **Chain:** [« 3.1.1–20](kirmiravadhaparva_3_1_1-20.md) · **3.1.21–40** · [3.1.41–60 »](kirmiravadhaparva_3_1_41-60.md) · thread: Kirmiravadhaparva
+> **Chain:** [« 3.1.1–20](kirmiravadhaparva_3_1_1-20.md) · **3.1.21–40** · [3.1.41–49 »](kirmiravadhaparva_3_1_41-49.md) · thread: Kirmiravadhaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Kirmīravadhaparva), verses 21–40.
 > **Sanskrit:** Indra OCR, pages 12, 14, 16 and 18 (chunks even_0002-0016.txt and even_0018-0032.txt; store cells verbatim).
