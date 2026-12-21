@@ -130,7 +130,7 @@ complete and S6 closeout run with one operator-chosen residual.
   current store cell with fresh What happens / word-by-word). Eighteen
   raw-OCR store cells were fixed from printed evidence with JSON backups
   in `/mnt/data/tmp/opencode/ad_store_cell_fixes3_20261219.json` and
-  logged in `doc/improvements/story_quote_repair_20261219.json`.
+  logged in `doc/improvements/store/story_quote_repair_20261219.json`.
   `render_resync` reports Adi exact=9,353 / drifted=0 and Sabha
   exact=4,366 / drifted=0. Documented-print exceptions live in
   `Parvas/<Name>_Parva/story_quote_exceptions.json`.
@@ -144,7 +144,7 @@ complete and S6 closeout run with one operator-chosen residual.
   0 errors (~363 advisory warnings). Wired as `make story-citation-check`;
   errors block, warnings do not.
 - **S4 judge ledger**: `helpers/judge_ledger.py` and
-  `doc/improvements/bulkjudge_sabha_20261219.json` record 242/242 PASS
+  `doc/improvements/bulk_judge/bulkjudge_sabha_20261219.json` record 242/242 PASS
   verdicts with sha256-at-verdict (35 files with fix/re-judge history).
   `make judge-check` verifies hash freshness; the two S1-repaired Sabha
   files were re-judged PASS and superseded by the newer ledger.
@@ -247,7 +247,7 @@ Proposal `doc/improvements/proposals/okf_ontology_extensions_2026_12_19.md`
   104 explicit Pipeline-note models (56 `inception/mercury-3`, 24
   `opencode-go/muse-ember-1.1`, 15 `muse-ember-1.1`, 6
   `subq-savant-1.4`, 3 `opencode-go/beam-contributor`); 803 unknowns left
-  unset. Report: `doc/improvements/okf_backfill_20261219.json`.
+  unset. Report: `doc/improvements/ingest/okf_backfill_20261219.json`.
 - **S2 citations**: optional frontmatter `citations[]` plus
   `helpers/validators/story_citations.py`; backfilled all 907 stories with
   4,270 entries (907 primary + 3,363 claim; no extra quoted entries since

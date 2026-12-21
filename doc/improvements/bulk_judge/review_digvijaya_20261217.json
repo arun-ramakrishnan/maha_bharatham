@@ -508,7 +508,7 @@
   {
    "date": "2026-12-17",
    "trigger": "judge pass (user: \"go\")",
-   "what": "bulk LLM judge pass over the 23 digvijaya arc files: 23/23 PASS (verdicts + sha256-at-verdict in doc/improvements/bulkjudge_digvijaya_20261217.json). Two files failed first pass and were fixed and re-judged: 2_32_1-20 (invented king 'Karada' for करदम् 'tribute-payer'; missing character-studies grouping; broken 2.32.19 fragment) and 2_29_21-40 (three successive prose inventions: 'Seven-Limbed Peaks' in title, 'Keturāla' ×17 vs केतुमालम्, invented 'north-and-south' Jambū river direction). bulk_judge.py bug fixed en route: evidence fetch hardcoded parva=1 → now derives parva from the file directory. NOTE: the sha256 values in the rubric-review judge_entries below are pre-judge-pass hashes; use bulkjudge_digvijaya_20261217.json for current hashes."
+   "what": "bulk LLM judge pass over the 23 digvijaya arc files: 23/23 PASS (verdicts + sha256-at-verdict in doc/improvements/bulk_judge/bulkjudge_digvijaya_20261217.json). Two files failed first pass and were fixed and re-judged: 2_32_1-20 (invented king 'Karada' for करदम् 'tribute-payer'; missing character-studies grouping; broken 2.32.19 fragment) and 2_29_21-40 (three successive prose inventions: 'Seven-Limbed Peaks' in title, 'Keturāla' ×17 vs केतुमालम्, invented 'north-and-south' Jambū river direction). bulk_judge.py bug fixed en route: evidence fetch hardcoded parva=1 → now derives parva from the file directory. NOTE: the sha256 values in the rubric-review judge_entries below are pre-judge-pass hashes; use bulkjudge_digvijaya_20261217.json for current hashes."
   }
  ]
 }

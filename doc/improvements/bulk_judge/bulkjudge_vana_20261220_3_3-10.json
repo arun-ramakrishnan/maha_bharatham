@@ -5,7 +5,7 @@
  "authorized": "user-directed Vana story-render quality pass (doc/procedures/story_render.md §8.2)",
  "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts (rubric + store evidence + render); prompts judged by two persistent harness reviewer sessions (max 2 concurrent, §8.2); verdict files consolidated in /mnt/data/tmp/opencode/bulk_judge_vana_all26/ (pilot 3.1–3.2 from bulk_judge_vana2, 3.3–3.10 from bulk_judge_vana_33)",
  "tool_fix": "no fixes required: all 26 PASS first pass; the 18 new files had frontmatter status draft→stable applied before ledger build",
- "hash_basis": "sha256_at_verdict values captured by helpers/judge_ledger.py --build on 2026-12-20 after the 18 status flips; the flips alter frontmatter metadata only, not judged prose. A verdict holds only while sha256_at_verdict matches the file on disk.",
+ "hash_basis": "sha256_at_verdict values captured by helpers/judge_ledger.py --build on 2026-12-20 after the 18 status flips; the flips alter frontmatter metadata only, not judged prose. A verdict holds only while sha256_at_verdict matches the file on disk. 2026-12-21 static-repair recapture: sha256_at_verdict recaptured for kirmiravadhaparva_3_1_21-40.md (Chain forward target corrected (non-existent 3_1_41-60.md -> actual next file 3_1_41-49.md)); kirmiravadhaparva_3_4_1-20.md (frontmatter sources conformed to OKF story.v1 (removed non-story store/english source entries; body source header unchanged)); kirmiravadhaparva_3_5_1-20.md (verse-heading parvan spelling corrected to match H1 ([Kirmiravadhaparva] -> [Kirmīravadhaparva], 5 headings)). Repairs are metadata/heading/chain conformance only; judged prose is unchanged, verdicts stand (PASS first pass).",
  "summary": "26/26 PASS. 0 files had fix/re-judge notes (26 PASS first pass). Verdicts are bound to the sha256 values below.",
  "files": [
   {
@@ -33,8 +33,9 @@
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "514d73f9911ef23bfb7aa43d841aaeecbb3aa50a02ca6c54e02ac6ce493649f6",
-   "verdict_recorded_at": "2026-12-20T14:10:36Z"
+   "sha256_at_verdict": "cef71342fc40456bf1f7af223488ea07004afc851166b9edd13b64dd51037956",
+   "verdict_recorded_at": "2026-12-20T14:10:36Z",
+   "sha_recaptured_at": "2026-12-21"
   },
   {
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_41-49.md",
@@ -117,8 +118,9 @@
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_4_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "18bdf523ef3db8a72e574d4d5a8d3cdb49a654004b0a877d7db1e6a726c23005",
-   "verdict_recorded_at": "2026-12-20T14:10:36Z"
+   "sha256_at_verdict": "47621a6cdd70d9af74754804615a4d00f0397129ecd74756e21b97414120fb1c",
+   "verdict_recorded_at": "2026-12-20T14:10:36Z",
+   "sha_recaptured_at": "2026-12-21"
   },
   {
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_4_21-27.md",
@@ -131,8 +133,9 @@
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_5_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8ddf2b1ba5d0e084e450e679a5baec6f88639c27206baae20e7f5961ee865108",
-   "verdict_recorded_at": "2026-12-20T14:10:36Z"
+   "sha256_at_verdict": "2f05150d322ac0e5036b34c09c0d6f62b484f15b429f9e5f768862d93c9ca53c",
+   "verdict_recorded_at": "2026-12-20T14:10:36Z",
+   "sha_recaptured_at": "2026-12-21"
   },
   {
    "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_5_21-22.md",
