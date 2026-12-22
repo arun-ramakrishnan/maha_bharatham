@@ -23,7 +23,7 @@ citations:
 
 # Nalopākhyānparva — 3.50.21–33 (The Swan's Message to Damayantī)
 
-> **Chain:** [« 3.50.1–20](nalopakhyanaparva_3_50_1-20.md) · **3.50.21–33** · thread: Nalopakhyanaparva
+> **Chain:** [« 3.50.1–20](nalopakhyanaparva_3_50_1-20.md) · **3.50.21–33** · [3.51.1–20 »](nalopakhyanaparva_3_51_1-20.md) · thread: Nalopakhyanaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 50 (Haṃsadautya), verses 21–33.
 > **Sanskrit:** Indra OCR, pages 890–894 (chunk even_0882-0896.txt; store cells verbatim).

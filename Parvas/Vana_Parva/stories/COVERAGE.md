@@ -374,334 +374,334 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 51 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.51.1–20 | ⏳ | |
-| 3.51.21–31 | ⏳ | |
+| 3.51.1–20 | ✅ | nalopakhyanaparva_3_51_1-20.md |
+| 3.51.21–31 | ✅ | nalopakhyanaparva_3_51_21-31.md |
 
 ## Adhyay 52 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.52.1–20 | ⏳ | |
-| 3.52.21–26 | ⏳ | |
+| 3.52.1–20 | ✅ | nalopakhyanaparva_3_52_1-20.md |
+| 3.52.21–26 | ✅ | nalopakhyanaparva_3_52_21-26.md |
 
 ## Adhyay 53 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.53.1–20 | ⏳ | |
-| 3.53.21–31 | ⏳ | |
+| 3.53.1–20 | ✅ | nalopakhyanaparva_3_53_1-20.md |
+| 3.53.21–31 | ✅ | nalopakhyanaparva_3_53_21-31.md |
 
 ## Adhyay 54 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.54.1–20 | ⏳ | |
-| 3.54.21–40 | ⏳ | |
-| 3.54.41–50 | ⏳ | |
+| 3.54.1–20 | ✅ | nalopakhyanaparva_3_54_1-20.md |
+| 3.54.21–40 | ✅ | nalopakhyanaparva_3_54_21-40.md |
+| 3.54.41–50 | ✅ | nalopakhyanaparva_3_54_41-50.md |
 
 ## Adhyay 55 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.55.1–15 | ⏳ | |
+| 3.55.1–15 | ✅ | nalopakhyanaparva_3_55_1-15.md |
 
 ## Adhyay 56 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.56.1–20 | ⏳ | |
+| 3.56.1–20 | ✅ | nalopakhyanaparva_3_56_1-20.md |
 
 ## Adhyay 57 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.57.1–20 | ⏳ | |
-| 3.57.21–26 | ⏳ | |
+| 3.57.1–20 | ✅ | nalopakhyanaparva_3_57_1-20.md |
+| 3.57.21–26 | ✅ | nalopakhyanaparva_3_57_21-26.md |
 
 ## Adhyay 58 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.58.1–20 | ⏳ | |
-| 3.58.21–37 | ⏳ | |
+| 3.58.1–20 | ✅ | nalopakhyanaparva_3_58_1-20.md |
+| 3.58.21–37 | ✅ | nalopakhyanaparva_3_58_21-37.md |
 
 ## Adhyay 59 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.59.1–20 | ⏳ | |
-| 3.59.21–30 | ⏳ | |
+| 3.59.1–20 | ✅ | nalopakhyanaparva_3_59_1-20.md |
+| 3.59.21–30 | ✅ | nalopakhyanaparva_3_59_21-30.md |
 
 ## Adhyay 60 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.60.1–20 | ⏳ | |
-| 3.60.21–39 | ⏳ | |
+| 3.60.1–20 | ✅ | nalopakhyanaparva_3_60_1-20.md |
+| 3.60.21–39 | ✅ | nalopakhyanaparva_3_60_21-39.md |
 
 ## Adhyay 61 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.61.1–20 | ⏳ | |
-| 3.61.21–40 | ⏳ | |
-| 3.61.41–60 | ⏳ | |
-| 3.61.61–80 | ⏳ | |
-| 3.61.81–100 | ⏳ | |
-| 3.61.101–120 | ⏳ | |
-| 3.61.121–132 | ⏳ | |
+| 3.61.1–20 | ✅ | nalopakhyanaparva_3_61_1-20.md |
+| 3.61.21–40 | ✅ | nalopakhyanaparva_3_61_21-40.md |
+| 3.61.41–60 | ✅ | nalopakhyanaparva_3_61_41-60.md |
+| 3.61.61–80 | ✅ | nalopakhyanaparva_3_61_61-80.md |
+| 3.61.81–100 | ✅ | nalopakhyanaparva_3_61_81-100.md |
+| 3.61.101–120 | ✅ | nalopakhyanaparva_3_61_101-120.md |
+| 3.61.121–132 | ✅ | nalopakhyanaparva_3_61_121-132.md |
 
 ## Adhyay 62 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.62.1–20 | ⏳ | |
-| 3.62.21–40 | ⏳ | |
-| 3.62.41–60 | ⏳ | |
-| 3.62.61–76 | ⏳ | |
+| 3.62.1–20 | ✅ | nalopakhyanaparva_3_62_1-20.md |
+| 3.62.21–40 | ✅ | nalopakhyanaparva_3_62_21-40.md |
+| 3.62.41–60 | ✅ | nalopakhyanaparva_3_62_41-60.md |
+| 3.62.61–76 | ✅ | nalopakhyanaparva_3_62_61-76.md |
 
 ## Adhyay 63 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.63.1–20 | ⏳ | |
-| 3.63.21–26 | ⏳ | |
+| 3.63.1–20 | ✅ | nalopakhyanaparva_3_63_1-20.md |
+| 3.63.21–26 | ✅ | nalopakhyanaparva_3_63_21-26.md |
 
 ## Adhyay 64 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.64.1–20 | ⏳ | |
+| 3.64.1–20 | ✅ | nalopakhyanaparva_3_64_1-20.md |
 
 ## Adhyay 65 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.65.1–20 | ⏳ | |
-| 3.65.21–40 | ⏳ | |
-| 3.65.41–44 | ⏳ | |
+| 3.65.1–20 | ✅ | nalopakhyanaparva_3_65_1-20.md |
+| 3.65.21–40 | ✅ | nalopakhyanaparva_3_65_21-40.md |
+| 3.65.41–44 | ✅ | nalopakhyanaparva_3_65_41-44.md |
 
 ## Adhyay 66 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.66.1–20 | ⏳ | |
-| 3.66.21–28 | ⏳ | |
+| 3.66.1–20 | ✅ | nalopakhyanaparva_3_66_1-20.md |
+| 3.66.21–28 | ✅ | nalopakhyanaparva_3_66_21-28.md |
 
 ## Adhyay 67 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.67.1–20 | ⏳ | |
-| 3.67.21–22 | ⏳ | |
+| 3.67.1–20 | ✅ | nalopakhyanaparva_3_67_1-20.md |
+| 3.67.21–22 | ✅ | nalopakhyanaparva_3_67_21-22.md |
 
 ## Adhyay 68 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.68.1–20 | ⏳ | |
-| 3.68.21–28 | ⏳ | |
+| 3.68.1–20 | ✅ | nalopakhyanaparva_3_68_1-20.md |
+| 3.68.21–28 | ✅ | nalopakhyanaparva_3_68_21-28.md |
 
 ## Adhyay 69 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.69.1–20 | ⏳ | |
-| 3.69.21–39 | ⏳ | |
+| 3.69.1–20 | ✅ | nalopakhyanaparva_3_69_1-20.md |
+| 3.69.21–39 | ✅ | nalopakhyanaparva_3_69_21-39.md |
 
 ## Adhyay 70 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.70.1–20 | ⏳ | |
-| 3.70.21–40 | ⏳ | |
-| 3.70.41–45 | ⏳ | |
+| 3.70.1–20 | ✅ | nalopakhyanaparva_3_70_1-20.md |
+| 3.70.21–40 | ✅ | nalopakhyanaparva_3_70_21-40.md |
+| 3.70.41–45 | ✅ | nalopakhyanaparva_3_70_41-45.md |
 
 ## Adhyay 71 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.71.1–20 | ⏳ | |
-| 3.71.21–36 | ⏳ | |
+| 3.71.1–20 | ✅ | nalopakhyanaparva_3_71_1-20.md |
+| 3.71.21–36 | ✅ | nalopakhyanaparva_3_71_21-36.md |
 
 ## Adhyay 72 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.72.1–20 | ⏳ | |
-| 3.72.21–31 | ⏳ | |
+| 3.72.1–20 | ✅ | nalopakhyanaparva_3_72_1-20.md |
+| 3.72.21–31 | ✅ | nalopakhyanaparva_3_72_21-31.md |
 
 ## Adhyay 73 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.73.1–20 | ⏳ | |
-| 3.73.21–28 | ⏳ | |
+| 3.73.1–20 | ✅ | nalopakhyanaparva_3_73_1-20.md |
+| 3.73.21–28 | ✅ | nalopakhyanaparva_3_73_21-28.md |
 
 ## Adhyay 74 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.74.1–20 | ⏳ | |
-| 3.74.21–40 | ⏳ | |
-| 3.74.41–59 | ⏳ | |
+| 3.74.1–20 | ✅ | nalopakhyanaparva_3_74_1-20.md |
+| 3.74.21–40 | ✅ | nalopakhyanaparva_3_74_21-40.md |
+| 3.74.41–59 | ✅ | nalopakhyanaparva_3_74_41-59.md |
 
 ## Adhyay 75 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.75.1–20 | ⏳ | |
+| 3.75.1–20 | ✅ | nalopakhyanaparva_3_75_1-20.md |
 
 ## Adhyay 76 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.76.1–20 | ⏳ | |
-| 3.76.21–34 | ⏳ | |
+| 3.76.1–20 | ✅ | nalopakhyanaparva_3_76_1-20.md |
+| 3.76.21–34 | ✅ | nalopakhyanaparva_3_76_21-34.md |
 
 ## Adhyay 77 Nalopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.77.1–20 | ⏳ | |
-| 3.77.21–40 | ⏳ | |
-| 3.77.41–53 | ⏳ | |
+| 3.77.1–20 | ✅ | nalopakhyanaparva_3_77_1-20.md |
+| 3.77.21–40 | ✅ | nalopakhyanaparva_3_77_21-40.md |
+| 3.77.41–53 | ✅ | nalopakhyanaparva_3_77_41-53.md |
 
 ## Adhyay 78 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.78.1–20 | ⏳ | |
-| 3.78.21–31 | ⏳ | |
+| 3.78.1–20 | ✅ | tirthayatratparva_3_78_1-20.md |
+| 3.78.21–31 | ✅ | tirthayatratparva_3_78_21-31.md |
 
 ## Adhyay 79 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.79.1–20 | ⏳ | |
-| 3.79.21–27 | ⏳ | |
+| 3.79.1–20 | ✅ | tirthayatratparva_3_79_1-20.md |
+| 3.79.21–27 | ✅ | tirthayatratparva_3_79_21-27.md |
 
 ## Adhyay 80 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.80.1–20 | ⏳ | |
-| 3.80.21–40 | ⏳ | |
-| 3.80.41–60 | ⏳ | |
-| 3.80.61–80 | ⏳ | |
-| 3.80.81–100 | ⏳ | |
-| 3.80.101–120 | ⏳ | |
-| 3.80.121–128 | ⏳ | |
+| 3.80.1–20 | ✅ | tirthayatratparva_3_80_1-20.md |
+| 3.80.21–40 | ✅ | tirthayatratparva_3_80_21-40.md |
+| 3.80.41–60 | ✅ | tirthayatratparva_3_80_41-60.md |
+| 3.80.61–80 | ✅ | tirthayatratparva_3_80_61-80.md |
+| 3.80.81–100 | ✅ | tirthayatratparva_3_80_81-100.md |
+| 3.80.101–120 | ✅ | tirthayatratparva_3_80_101-120.md |
+| 3.80.121–128 | ✅ | tirthayatratparva_3_80_121-128.md |
 
 ## Adhyay 81 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.81.1–20 | ⏳ | |
-| 3.81.21–40 | ⏳ | |
-| 3.81.41–60 | ⏳ | |
-| 3.81.61–80 | ⏳ | |
-| 3.81.81–100 | ⏳ | |
-| 3.81.101–120 | ⏳ | |
-| 3.81.121–140 | ⏳ | |
-| 3.81.141–160 | ⏳ | |
-| 3.81.161–180 | ⏳ | |
-| 3.81.181–200 | ⏳ | |
-| 3.81.201–206 | ⏳ | |
+| 3.81.1–20 | ✅ | tirthayatratparva_3_81_1-20.md |
+| 3.81.21–40 | ✅ | tirthayatratparva_3_81_21-40.md |
+| 3.81.41–60 | ✅ | tirthayatratparva_3_81_41-60.md |
+| 3.81.61–80 | ✅ | tirthayatratparva_3_81_61-80.md |
+| 3.81.81–100 | ✅ | tirthayatratparva_3_81_81-100.md |
+| 3.81.101–120 | ✅ | tirthayatratparva_3_81_101-120.md |
+| 3.81.121–140 | ✅ | tirthayatratparva_3_81_121-140.md |
+| 3.81.141–160 | ✅ | tirthayatratparva_3_81_141-160.md |
+| 3.81.161–180 | ✅ | tirthayatratparva_3_81_161-180.md |
+| 3.81.181–200 | ✅ | tirthayatratparva_3_81_181-200.md |
+| 3.81.201–206 | ✅ | tirthayatratparva_3_81_201-206.md |
 
 ## Adhyay 82 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.82.1–20 | ⏳ | |
-| 3.82.21–40 | ⏳ | |
-| 3.82.41–60 | ⏳ | |
-| 3.82.61–80 | ⏳ | |
-| 3.82.81–100 | ⏳ | |
-| 3.82.101–120 | ⏳ | |
-| 3.82.121–140 | ⏳ | |
-| 3.82.141–160 | ⏳ | |
-| 3.82.161–163 | ⏳ | |
+| 3.82.1–20 | ✅ | tirthayatratparva_3_82_1-20.md |
+| 3.82.21–40 | ✅ | tirthayatratparva_3_82_21-40.md |
+| 3.82.41–60 | ✅ | tirthayatratparva_3_82_41-60.md |
+| 3.82.61–80 | ✅ | tirthayatratparva_3_82_61-80.md |
+| 3.82.81–100 | ✅ | tirthayatratparva_3_82_81-100.md |
+| 3.82.101–120 | ✅ | tirthayatratparva_3_82_101-120.md |
+| 3.82.121–140 | ✅ | tirthayatratparva_3_82_121-140.md |
+| 3.82.141–160 | ✅ | tirthayatratparva_3_82_141-160.md |
+| 3.82.161–163 | ✅ | tirthayatratparva_3_82_161-163.md |
 
 ## Adhyay 83 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.83.1–20 | ⏳ | |
-| 3.83.21–40 | ⏳ | |
-| 3.83.41–60 | ⏳ | |
-| 3.83.61–80 | ⏳ | |
-| 3.83.81–100 | ⏳ | |
-| 3.83.101–120 | ⏳ | |
-| 3.83.121–131 | ⏳ | |
+| 3.83.1–20 | ✅ | tirthayatratparva_3_83_1-20.md |
+| 3.83.21–40 | ✅ | tirthayatratparva_3_83_21-40.md |
+| 3.83.41–60 | ✅ | tirthayatratparva_3_83_41-60.md |
+| 3.83.61–80 | ✅ | tirthayatratparva_3_83_61-80.md |
+| 3.83.81–100 | ✅ | tirthayatratparva_3_83_81-100.md |
+| 3.83.101–120 | ✅ | tirthayatratparva_3_83_101-120.md |
+| 3.83.121–131 | ✅ | tirthayatratparva_3_83_121-131.md |
 
 ## Adhyay 84 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.84.1–20 | ⏳ | |
-| 3.84.21–21 | ⏳ | |
+| 3.84.1–20 | ✅ | tirthayatratparva_3_84_1-20.md |
+| 3.84.21–21 | ✅ | tirthayatratparva_3_84_21-21.md |
 
 ## Adhyay 85 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.85.1–20 | ⏳ | |
-| 3.85.21–28 | ⏳ | |
+| 3.85.1–20 | ✅ | tirthayatratparva_3_85_1-20.md |
+| 3.85.21–28 | ✅ | tirthayatratparva_3_85_21-28.md |
 
 ## Adhyay 86 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.86.1–20 | ⏳ | |
-| 3.86.21–28 | ⏳ | |
+| 3.86.1–20 | ✅ | tirthayatratparva_3_86_1-20.md |
+| 3.86.21–28 | ✅ | tirthayatratparva_3_86_21-28.md |
 
 ## Adhyay 87 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.87.1–17 | ⏳ | |
+| 3.87.1–17 | ✅ | tirthayatratparva_3_87_1-17.md |
 
 ## Adhyay 88 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.88.1–20 | ⏳ | |
-| 3.88.21–33 | ⏳ | |
+| 3.88.1–20 | ✅ | tirthayatratparva_3_88_1-20.md |
+| 3.88.21–33 | ✅ | tirthayatratparva_3_88_21-33.md |
 
 ## Adhyay 89 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.89.1–20 | ⏳ | |
-| 3.89.21–26 | ⏳ | |
+| 3.89.1–20 | ✅ | tirthayatratparva_3_89_1-20.md |
+| 3.89.21–26 | ✅ | tirthayatratparva_3_89_21-26.md |
 
 ## Adhyay 90 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.90.1–20 | ⏳ | |
-| 3.90.21–26 | ⏳ | |
+| 3.90.1–20 | ✅ | tirthayatratparva_3_90_1-20.md |
+| 3.90.21–26 | ✅ | tirthayatratparva_3_90_21-26.md |
 
 ## Adhyay 91 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.91.1–20 | ⏳ | |
-| 3.91.21–30 | ⏳ | |
+| 3.91.1–20 | ✅ | tirthayatratparva_3_91_1-20.md |
+| 3.91.21–30 | ✅ | tirthayatratparva_3_91_21-30.md |
 
 ## Adhyay 92 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.92.1–20 | ⏳ | |
-| 3.92.21–24 | ⏳ | |
+| 3.92.1–20 | ✅ | tirthayatratparva_3_92_1-20.md |
+| 3.92.21–24 | ✅ | tirthayatratparva_3_92_21-24.md |
 
 ## Adhyay 93 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.93.1–20 | ⏳ | |
-| 3.93.21–31 | ⏳ | |
+| 3.93.1–20 | ✅ | tirthayatratparva_3_93_1-20.md |
+| 3.93.21–31 | ✅ | tirthayatratparva_3_93_21-31.md |
 
 ## Adhyay 94 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.94.1–20 | ⏳ | |
-| 3.94.21–30 | ⏳ | |
+| 3.94.1–20 | ✅ | tirthayatratparva_3_94_1-20.md |
+| 3.94.21–30 | ✅ | tirthayatratparva_3_94_21-30.md |
 
 ## Adhyay 95 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.95.1–20 | ⏳ | |
-| 3.95.21–25 | ⏳ | |
+| 3.95.1–20 | ✅ | tirthayatratparva_3_95_1-20.md |
+| 3.95.21–25 | ✅ | tirthayatratparva_3_95_21-25.md |
 
 ## Adhyay 96 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.96.1–20 | ⏳ | |
+| 3.96.1–20 | ✅ | tirthayatratparva_3_96_1-20.md |
 
 ## Adhyay 97 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.97.1–20 | ⏳ | |
-| 3.97.21–39 | ⏳ | |
+| 3.97.1–20 | ✅ | tirthayatratparva_3_97_1-20.md |
+| 3.97.21–39 | ✅ | tirthayatratparva_3_97_21-39.md |
 
 ## Adhyay 98 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.98.1–20 | ⏳ | |
-| 3.98.21–36 | ⏳ | |
+| 3.98.1–20 | ✅ | tirthayatratparva_3_98_1-20.md |
+| 3.98.21–36 | ✅ | tirthayatratparva_3_98_21-36.md |
 
 ## Adhyay 99 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.99.1–20 | ⏳ | |
-| 3.99.21–25 | ⏳ | |
+| 3.99.1–20 | ✅ | tirthayatratparva_3_99_1-20.md |
+| 3.99.21–25 | ✅ | tirthayatratparva_3_99_21-25.md |
 
 ## Adhyay 100 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.100.1–20 | ⏳ | |
-| 3.100.21–23 | ⏳ | |
+| 3.100.1–20 | ✅ | tirthayatratparva_3_100_1-20.md |
+| 3.100.21–23 | ✅ | tirthayatratparva_3_100_21-23.md |
 
 ## Adhyay 101 Tīrthayātrāparva
 | Range | Status | File |

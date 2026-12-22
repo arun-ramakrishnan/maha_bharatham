@@ -422,7 +422,10 @@ phase the operator asks for, never a step of a render.
 - **STRICT — sessions stay alive (operator ruling 2026-12-13,
   generalized same day):** the same (max 2) subagent sessions are kept
   alive across ALL batches and fix rounds — for reviewer/judge work
-  AND for render delegation alike. Continue them via follow-up
+  AND for render delegation alike. The **same set** of (max 2) sessions
+  serves both phases: render lanes and judge lanes are the same
+  subagents; never maintain separate render and judge pools (operator
+  ruling 2026-12-22). Continue them via follow-up
   (sessionID); never spawn a fresh subagent per batch or per file,
   and never run more than 2 live delegated sessions at once. A new
   session re-pays its full context (rubric/format, orientation, prior

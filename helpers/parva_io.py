@@ -79,6 +79,7 @@ UPAPARVA_REGISTRY = {
         "kairataparva",
         "indralokabhigamanparva",
         "nalopakhyanaparva",
+        "tirthayatratparva",
     ),
 }
 UPAPARVA_SLUGS = tuple(slug for slugs in UPAPARVA_REGISTRY.values() for slug in slugs)
