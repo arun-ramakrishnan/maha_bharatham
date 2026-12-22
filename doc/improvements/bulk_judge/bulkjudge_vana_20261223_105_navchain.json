@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T04:46:24Z",
+ "what": "supplemental sha256 recapture for one Vana Parva story file after story_nav chain write (3.105.21–25 forward link to 3.106.1–20)",
+ "authorized": "host closeout of user-directed Vana 3.106–3.115 render arc (make render-closeout PARVA=3); bulk judge for this arc parked by operator to the end",
+ "tool": "helpers/story_nav.py --apply --force --parva 3 added the forward Chain link to 3.106.1–20; original PASS verdict in doc/improvements/bulk_judge/bulkjudge_vana_20261223_101_105.json",
+ "tool_fix": "Chain metadata line only; story_check pass=298/298 grammar mismatch=0, render_resync exact=4724 drift=0, story_nav --check clean",
+ "hash_basis": "sha256_at_verdict recaptured from the file on disk on 2026-12-23 after story_nav --apply. The edit changed only the Chain metadata line, not judged prose; the PASS verdict still applies. Supersedes that entry in bulkjudge_vana_20261223_101_105.json.",
+ "summary": "1/1 PASS; metadata-only sha256 recapture.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_105_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5e69db5a9d2c8d732926d3bdd49013f3adee585633766d0c450f299a4482e5d4",
+   "verdict_recorded_at": "2026-12-23T04:04:43Z"
+  }
+ ]
+}

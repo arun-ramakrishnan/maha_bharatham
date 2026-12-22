@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:12:27Z",
+ "what": "bulk LLM judge pass over final 40 parked Vana Parva story files (Tīrthayātrāparvan 3.106.1–3.125.21–25)",
+ "authorized": "user-directed final Vana bulk-judge wrap with 2 of the 4 standing lanes (other 2 cleaned up; one-round rule per doc/procedures/story_render.md §8.2)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; one-round judgment by standing lane sessions A (20) and B (20), elapsed 2m56s and 2m31s; verdict files in /mnt/data/tmp/opencode/bulk_judge_vana40_A/ and _B/",
+ "tool_fix": "40/40 PASS on first round; no fixes required. Host pre-gated What-comes-next (1 row synced to exact ✅ COVERAGE), story_check+grammar 40/40 mismatch=0, render_resync drift=0. Flagged store duplications/fallbacks in these files are quoted verbatim and disclosed in-file. 39 files carry earlier-dated (2026-12-22) dated What-comes-next COVERAGE-row sync notes from render closeout; fail_history records those notes, not judge findings.",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after first-pass verdicts. Each verdict holds only while sha256_at_verdict matches disk.",
+ "summary": "40/40 PASS first pass; no judge-driven fixes in this batch. 39 files carry earlier-dated (2026-12-22) What-comes-next COVERAGE-row sync notes from render closeout.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_106_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "491ed0e72c467828575be55e30053f82ca0f05fb98554abebe2a53f02d97728b",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.106.21–31 | ✅ | tirthayatratparva_3_106_21-31.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_106_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed8bfdb1d5a04e1e2fd61a516c194e4739d79f012f6d03b71498411d01bd8f8c",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.107.1–20 | ✅ | tirthayatratparva_3_107_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_107_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e578b9709ac5cd25a63bd20483c50a2af8abe78f30108c955f30301b35863382",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.107.21–40 | ✅ | tirthayatratparva_3_107_21-40.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_107_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f91727625a5757b217f7adb11cfed5ce159d9c0ac4c9714b9143d11c8ccebdf5",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.107.41–44 | ✅ | tirthayatratparva_3_107_41-44.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_107_41-44.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d51c9e9a7f01f0da3a8f5c9037545fb7b18f92411b93a24eae74f96ad68bf8ab",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.108.1–20 | ✅ | tirthayatratparva_3_108_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_108_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e28cd98a848f1273bbbfcb38d3449212a9a4688de58bbc91da5f0fc0ee946c75",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.108.21–28 | ✅ | tirthayatratparva_3_108_21-28.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_108_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f61efe797a9dec01342ba9aad83140618800bdf2286e21caa4cbce60ebb896a5",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.109.1–20 | ✅ | tirthayatratparva_3_109_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_109_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "26bc6777def7ba7ca206b606e805a752c114cd4ce5b1520317cfafc846ef0d2f",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.109.21–23 | ✅ | tirthayatratparva_3_109_21-23.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_109_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5b6f557070758458a9e17a11eac0af6f77290545ae99a677d232bbd1347123f8",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.110.1–20 | ✅ | tirthayatratparva_3_110_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_110_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9de1e3138252b2b59de24bab84210bbad7255c7a2e55d6c9a5f38b5c56b37e7c",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.110.21–23 | ✅ | tirthayatratparva_3_110_21-23.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_110_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d2dbc7725c5f7b80c00645d70b4e801b723c1537432d5f5a6be9b6c91a05286a",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.111.1–20 | ✅ | tirthayatratparva_3_111_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_111_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4ced92f2d31ad46e58e8028afb1d6935d2f5ec62c1a3275379f716a89baa1ca1",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.111.21–37 | ✅ | tirthayatratparva_3_111_21-37.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_111_21-37.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5122818b99e0285e32310ced8a9126b3538cae94bdaa1c1a3fa8a3d4fc272c93",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.112.1–20 | ✅ | tirthayatratparva_3_112_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_112_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8087a1de975ae24f27eb4d38e1500cb61034685db92e27953c47d3d69d74b10b",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.112.21–24 | ✅ | tirthayatratparva_3_112_21-24.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_112_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "664e1e0e620f71bd1c325c004fc43f3ccd3db7ef2c7160bed11d04b8dbdf6a97",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.113.1–19 | ✅ | tirthayatratparva_3_113_1-19.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_113_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "616fa2cc443bcdd20d43064af35d5fb48e7c4ab6e30abd466ab561b451ddf40d",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.114.1–20 | ✅ | tirthayatratparva_3_114_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_114_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d8c556a43dff928ee9496edb44a42818bf4d0c5fc5b0907529ea27b5b6a43491",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.114.21–25 | ✅ | tirthayatratparva_3_114_21-25.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_114_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fb9c1f768b1dd14f70ae4d4a2f4a067ca77cc8e7c28939ea59a5bfbf648f4788",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.115.1–20 | ✅ | tirthayatratparva_3_115_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_115_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c70636e9ca170d3535868ba5c31f7f4f34c14cc6214eea091a257e336c7ff95d",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.115.21–31 | ✅ | tirthayatratparva_3_115_21-31.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_115_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e7da3665bc225fc5bb1865f159bfdffaeba3390be421e487cbff7414444eb4fb",
+   "verdict_recorded_at": "2026-12-23T12:12:07Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.116.1–20 | ✅ | tirthayatratparva_3_116_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_116_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "370bdd33413396d58486608981806030364d3fe344cd2725207bfbc794ad7d40",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.116.21–40 | ✅ | tirthayatratparva_3_116_21-40.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_116_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b57abd7dfe65451ed13466efb5892bab4d253a4ff6b4110f419e2af9dbf68ce2",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.116.41–47 | ✅ | tirthayatratparva_3_116_41-47.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_116_41-47.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6b8c2fb295857d676b266129c87123616ebd389a2812396c994cbf456b29d42e",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.117.1–20 | ✅ | tirthayatratparva_3_117_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_117_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed969ecde67f6196f6ba06d1bcdd559ceaf573d298cffccdff7a16cdaba25176",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.117.21–30 | ✅ | tirthayatratparva_3_117_21-30.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_117_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d13489b53170a116f4cd3543396855f217f60cb097064703c5a21e90a9860269",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.118.1–18 | ✅ | tirthayatratparva_3_118_1-18.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_118_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1e489b7f6825d34348eaf85f28c118fe053a4c57f46bb92744d307936eba3218",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.119.1–20 | ✅ | tirthayatratparva_3_119_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_119_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0b1dc42a9b6bd865df1ffbec7483f8e11c4fda94df54e78f531248c4516450c3",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.119.21–23 | ✅ | tirthayatratparva_3_119_21-23.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_119_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b308da8e99580ed0bbea754604e8746057688022868d5e498fbd1ea2ab3e0c82",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.120.1–20 | ✅ | tirthayatratparva_3_120_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_120_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "66d74376dff40fab7e9fc6296b12e00a46cbfda3be4704a95b12ef9648bbebf2",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.120.21–22 | ✅ | tirthayatratparva_3_120_21-22.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_120_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "482d16a0e5ee732a17f212588a6727f2b39bf2463e88fbda8348e1f5ffa92ae6",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.121.1–20 | ✅ | tirthayatratparva_3_121_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_121_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "10c5c5fc41c25fc54a2e45afef817578dc6b543643e98b3e42bd3e1bbe0914eb",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.121.21–33 | ✅ | tirthayatratparva_3_121_21-33.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_121_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "11dfe0f34904c8f218a4ff0d1523e61a293c9701cf83c6bc7aab5f8445471c69",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.122.1–20 | ✅ | tirthayatratparva_3_122_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_122_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c45a0c2e614dea3315dc3541f3800365df86a7102b81df8c6c1e35dc801f8c47",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.122.21–26 | ✅ | tirthayatratparva_3_122_21-26.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_122_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b41d4a2d8d413b825f8a141d5e4eca458a0a2dfa00019394569c90c234e67d28",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.123.1–20 | ✅ | tirthayatratparva_3_123_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_123_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "16b01456b4531a279189a7f22cfe3c5686e4ab4ed9a4a82d08f93015d17be20c",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.123.21–27 | ✅ | tirthayatratparva_3_123_21-27.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_123_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "646233451324d04cda55fbb7e55ca1c567b577b7482576222b7d0f1bf4163fd5",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.124.1–20 | ✅ | tirthayatratparva_3_124_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_124_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8614e862b2cb9422d711d99a176011b57f1fca733036e9785f54faf6f05075c0",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.124.21–26 | ✅ | tirthayatratparva_3_124_21-26.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_124_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3ecac6b523f47f93e34881ae147f1ce60158216befe61163c6dc4f6c70aa10ae",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.125.1–20 | ✅ | tirthayatratparva_3_125_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0529728cd2399b0be342ab89e634d1dab1f1fe3aea30b7ea59284b4e43f3ce82",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.125.21–25 | ✅ | tirthayatratparva_3_125_21-25.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3d902f91ea2d5203b72ebe2896c7fb482fbc4675c6fd37aea1339883dbfb088e",
+   "verdict_recorded_at": "2026-12-23T12:11:41Z"
+  }
+ ]
+}

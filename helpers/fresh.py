@@ -6,11 +6,6 @@
 rebuild.  Legs (v2, 2026-12-12 — replaces the v1 three-leg NULL-embed-only
 gate, which could not see content drift):
 
-  sana       verse store embeds (shlokas.duckdb) — NULL-embed count AND a
-             sha256 over (parva, adhyaya, verse, sanskrit, english) compared
-             against the stamp in fresh_stamps.json
-  katha      story-render sections (katha.duckdb `sections`) — delegated to
-             katha_fresh.py --check (per-section text_hash vs live re-parse)
   apparatus  katha.duckdb `apparatus` — NULL embedding_granite count AND a
              sha256 over (id, text) against the stamp
   doc        doc_index over doc/design/** + doc/procedures/** — sha256 of the
@@ -21,6 +16,14 @@ gate, which could not see content drift):
              regression vs baseline = stale — no stamp
   git        HEAD stamp — stale when HEAD moved since the last apply
              (surfaces "new git content"; the git-log leg itself is live)
+  sana       verse store embeds (shlokas.duckdb) — NULL-embed count AND a
+             sha256 over (parva, adhyaya, verse, sanskrit, english) compared
+             against the stamp in fresh_stamps.json
+  katha      story-render sections (katha.duckdb `sections`) — delegated to
+             katha_fresh.py --check (per-section text_hash vs live re-parse)
+
+The two long-running legs (sana, katha) come last in LEGS so a slow apply
+never blocks the short legs.
 
 `--apply` rebuilds: sana (sana_fresh --apply), katha (katha_fresh --update),
 apparatus (apparatus_fresh --apply --embed), doc (in-process rebuild), git
@@ -54,7 +57,9 @@ STAMPS = ROOT / "Parvas" / "database" / "fresh_stamps.json"
 DOC_GLOBS = ("doc/design/**/*.md", "doc/procedures/**/*.md")
 STORIES_DIR = ROOT / "Parvas" / "Adi_Parva" / "stories"
 
-LEGS = ("sana", "katha", "apparatus", "doc", "story", "ingest", "git")
+# Check/apply order. The slow legs (sana: whole-store embed; katha: full
+# story re-parse) run last so they never block the short legs.
+LEGS = ("apparatus", "doc", "story", "ingest", "git", "sana", "katha")
 
 
 def _load_stamps() -> dict:

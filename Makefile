@@ -42,6 +42,7 @@ help:
 	@echo '  make master-query Q="..." Federated search: sana+katha+doc+git legs'
 	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
+	@echo "  make search-fresh LEGS=katha[,sana]   Restrict check/apply to named legs"
 	@echo "  make story-citation-check   Read-only citation/prose consistency check (errors block)"
 	@echo "  make judge-check            sha256 freshness of bulk-judge verdict ledgers"
 	@echo "  make store-qa               Store invariant checks (ingest + gloss review)"
@@ -128,7 +129,7 @@ master-query:
 	$(PY) $(H)/master_query.py "$(Q)"
 
 search-fresh:
-	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply)
+	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply) $(if $(LEGS),--legs $(LEGS))
 
 ingest-check:
 	$(PY) $(H)/ingest_check.py --check --gloss-review

@@ -23,7 +23,7 @@ citations:
 
 # Tīrthayātrāparva — 3.100.21–23 (Varuṇasyālayam)
 
-> **Chain:** [« 3.100.1–20](tirthayatratparva_3_100_1-20.md) · **3.100.21–23** · thread: Tirthayatratparva
+> **Chain:** [« 3.100.1–20](tirthayatratparva_3_100_1-20.md) · **3.100.21–23** · [3.101.1–20 »](tirthayatratparva_3_101_1-20.md) · thread: Tirthayatratparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 100 (Tīrthayātrāparva), verses 21–23.
 > **Sanskrit:** Indra OCR, store cells verbatim; stray OCR marks and garbles preserved and glossed.

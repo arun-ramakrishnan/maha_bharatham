@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T04:06:34Z",
+ "what": "bulk LLM judge pass over 10 Vana Parva story files (Tīrthayātrāparvan 3.101.1–3.105.25, render arc 3.101–3.105)",
+ "authorized": "user-directed Vana story-render arc 3.101-3.105 (doc/procedures/story_render.md §8.2; same-set render/judge lanes)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; judged by the 2 standing persistent lane sessions (Muse Ember) in both render and judge roles; verdict files in /mnt/data/tmp/opencode/bulk_judge_vana_101_105_A/ (5 B-rendered files, judged by A) and /mnt/data/tmp/opencode/bulk_judge_vana_101_105_B/ (4 A-rendered + inline 3.101.1–20, judged by B), round-1 FAIL verdicts backed up in round1/",
+ "tool_fix": "Cross-judge round 1: 8 PASS, 2 FAIL. tirthayatratparva_3_101_1-20 (inline): Rule 6 row re-synced to exact ✅ COVERAGE row, Rule 1 v.12 translation/word-by-word corrected (vv.12–13 separated) — host fix, round 2 PASS by Judge B. tirthayatratparva_3_104_21-21: Rule 9 previous-range paraphrase clause deleted by renderer lane B, round 2 PASS by Judge A. Entries hand-built in judge_ledger.py --build format (subset pass).",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after round-2 re-judge and host render_resync (27 blockquotes in 6 files synced to store cells before judging; drift=0). Each verdict holds only while sha256_at_verdict matches the file on disk.",
+ "summary": "10/10 PASS. 9 files carry dated Bulk-judge fix notes. Verdicts are bound to the sha256 values below.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_101_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "66b4f10f9da7c324c53216d6e428f3f253e4389629ebf6f4e0167f182ebb61c6",
+   "verdict_recorded_at": "2026-12-23T04:05:58Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.101.21–27 | ✅ | tirthayatratparva_3_101_21-27.md |`.",
+    "R2 (2026-12-23): corrected v.12 translation conflation (now kalasha/sruc/agnihotra earth overspread, vv.12-13 separated) and its word-by-word tokens; synced What comes next to the ✅ COVERAGE row for 3.101.21–27."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_101_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "92caaf566f03caa49a31d538c65b527b0658991f771c62b526116a50f3ec5a48",
+   "verdict_recorded_at": "2026-12-23T04:04:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.102.1–20 | ✅ | tirthayatratparva_3_102_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_102_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4bdf187e9385a6d5aca2fc66318835e248d42b363ce77fdc567ce46c89214b98",
+   "verdict_recorded_at": "2026-12-23T04:04:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.102.21–25 | ✅ | tirthayatratparva_3_102_21-25.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_102_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1ae0aec98cad4ee218f90227865b101777f39dcfff72040b571af372ead4fad0",
+   "verdict_recorded_at": "2026-12-23T04:04:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.103.1–20 | ✅ | tirthayatratparva_3_103_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_103_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8021217d9a0fe38a611a5cf710affd4594f644bef884f53bea919085e8354a62",
+   "verdict_recorded_at": "2026-12-23T04:04:41Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.103.21–25 | ✅ | tirthayatratparva_3_103_21-25.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_103_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5ca2414b711f0f5d63e16da9f9d85c832ae6e6c2166705ad52ccecb32f3a72f0",
+   "verdict_recorded_at": "2026-12-23T04:04:43Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.104.1–20 | ✅ | tirthayatratparva_3_104_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_104_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "47b2dc0737a826078d9bb341bef4051b54546a2c1f33c05e47712e47acbaed9a",
+   "verdict_recorded_at": "2026-12-23T04:04:43Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.104.21–21 | ✅ | tirthayatratparva_3_104_21-21.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_104_21-21.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "4a2c1a80da694b6b365b8d14b894f0bf0471f211f339b8171c39aeb101323d70",
+   "verdict_recorded_at": "2026-12-23T04:06:24Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.105.1–20 | ✅ | tirthayatratparva_3_105_1-20.md |`.",
+    "R2 (2026-12-23): removed previous-range paraphrase clause per Rule 9 finding; analysis now from v.21 evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_105_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e332c9bf8c8662401a9e7c5247ca3860abdeac09e2c6fdcbd872771829fbf995",
+   "verdict_recorded_at": "2026-12-23T04:04:43Z",
+   "fail_history": [
+    "R1 (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.105.21–25 | ✅ | tirthayatratparva_3_105_21-25.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_105_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b1a33677b6058dbf4d86001bbb315ee3ca30a38563703156ee6b880ee7c3f313",
+   "verdict_recorded_at": "2026-12-23T04:04:43Z"
+  }
+ ]
+}
