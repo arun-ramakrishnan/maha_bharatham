@@ -1014,167 +1014,167 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 151 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.151.1–20 | ⏳ | |
-| 3.151.21–40 | ⏳ | |
-| 3.151.41–41 | ⏳ | |
+| 3.151.1–20 | ✅ | tirthayatratparva_3_151_1-20.md |
+| 3.151.21–40 | ✅ | tirthayatratparva_3_151_21-40.md |
+| 3.151.41–41 | ✅ | tirthayatratparva_3_151_41-41.md |
 
 ## Adhyay 152 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.152.1–20 | ⏳ | |
-| 3.152.21–40 | ⏳ | |
-| 3.152.41–54 | ⏳ | |
+| 3.152.1–20 | ✅ | tirthayatratparva_3_152_1-20.md |
+| 3.152.21–40 | ✅ | tirthayatratparva_3_152_21-40.md |
+| 3.152.41–54 | ✅ | tirthayatratparva_3_152_41-54.md |
 
 ## Adhyay 153 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.153.1–20 | ⏳ | |
-| 3.153.21–33 | ⏳ | |
+| 3.153.1–20 | ✅ | tirthayatratparva_3_153_1-20.md |
+| 3.153.21–33 | ✅ | tirthayatratparva_3_153_21-33.md |
 
 ## Adhyay 154 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.154.1–16 | ⏳ | |
+| 3.154.1–16 | ✅ | tirthayatratparva_3_154_1-16.md |
 
 ## Adhyay 155 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.155.1–20 | ⏳ | |
-| 3.155.21–28 | ⏳ | |
+| 3.155.1–20 | ✅ | tirthayatratparva_3_155_1-20.md |
+| 3.155.21–28 | ✅ | tirthayatratparva_3_155_21-28.md |
 
 ## Adhyay 156 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.156.1–20 | ⏳ | |
-| 3.156.21–33 | ⏳ | |
+| 3.156.1–20 | ✅ | tirthayatratparva_3_156_1-20.md |
+| 3.156.21–33 | ✅ | tirthayatratparva_3_156_21-33.md |
 
 ## Adhyay 157 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.157.1–20 | ⏳ | |
-| 3.157.21–21 | ⏳ | |
+| 3.157.1–20 | ✅ | tirthayatratparva_3_157_1-20.md |
+| 3.157.21–21 | ✅ | tirthayatratparva_3_157_21-21.md |
 
 ## Adhyay 158 Jaṭāsuravadhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.158.1–20 | ⏳ | |
-| 3.158.21–40 | ⏳ | |
-| 3.158.41–60 | ⏳ | |
-| 3.158.61–72 | ⏳ | |
+| 3.158.1–20 | ✅ | jatasuravadhaparva_3_158_1-20.md |
+| 3.158.21–40 | ✅ | jatasuravadhaparva_3_158_21-40.md |
+| 3.158.41–60 | ✅ | jatasuravadhaparva_3_158_41-60.md |
+| 3.158.61–72 | ✅ | jatasuravadhaparva_3_158_61-72.md |
 
 ## Adhyay 159 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.159.1–20 | ⏳ | |
-| 3.159.21–40 | ⏳ | |
-| 3.159.41–60 | ⏳ | |
-| 3.159.61–80 | ⏳ | |
-| 3.159.81–100 | ⏳ | |
-| 3.159.101–102 | ⏳ | |
+| 3.159.1–20 | ✅ | yaksayuddhaparva_3_159_1-20.md |
+| 3.159.21–40 | ✅ | yaksayuddhaparva_3_159_21-40.md |
+| 3.159.41–60 | ✅ | yaksayuddhaparva_3_159_41-60.md |
+| 3.159.61–80 | ✅ | yaksayuddhaparva_3_159_61-80.md |
+| 3.159.81–100 | ✅ | yaksayuddhaparva_3_159_81-100.md |
+| 3.159.101–102 | ✅ | yaksayuddhaparva_3_159_101-102.md |
 
 ## Adhyay 160 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.160.1–20 | ⏳ | |
-| 3.160.21–33 | ⏳ | |
+| 3.160.1–20 | ✅ | yaksayuddhaparva_3_160_1-20.md |
+| 3.160.21–33 | ✅ | yaksayuddhaparva_3_160_21-33.md |
 
 ## Adhyay 161 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.161.1–20 | ⏳ | |
-| 3.161.21–40 | ⏳ | |
-| 3.161.41–60 | ⏳ | |
-| 3.161.61–80 | ⏳ | |
-| 3.161.81–84 | ⏳ | |
+| 3.161.1–20 | ✅ | yaksayuddhaparva_3_161_1-20.md |
+| 3.161.21–40 | ✅ | yaksayuddhaparva_3_161_21-40.md |
+| 3.161.41–60 | ✅ | yaksayuddhaparva_3_161_41-60.md |
+| 3.161.61–80 | ✅ | yaksayuddhaparva_3_161_61-80.md |
+| 3.161.81–84 | ✅ | yaksayuddhaparva_3_161_81-84.md |
 
 ## Adhyay 162 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.162.1–20 | ⏳ | |
-| 3.162.21–40 | ⏳ | |
-| 3.162.41–60 | ⏳ | |
-| 3.162.61–66 | ⏳ | |
+| 3.162.1–20 | ✅ | yaksayuddhaparva_3_162_1-20.md |
+| 3.162.21–40 | ✅ | yaksayuddhaparva_3_162_21-40.md |
+| 3.162.41–60 | ✅ | yaksayuddhaparva_3_162_41-60.md |
+| 3.162.61–66 | ✅ | yaksayuddhaparva_3_162_61-66.md |
 
 ## Adhyay 163 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.163.1–20 | ⏳ | |
-| 3.163.21–40 | ⏳ | |
+| 3.163.1–20 | ✅ | yaksayuddhaparva_3_163_1-20.md |
+| 3.163.21–40 | ✅ | yaksayuddhaparva_3_163_21-40.md |
 
 ## Adhyay 164 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.164.1–20 | ⏳ | |
-| 3.164.21–40 | ⏳ | |
-| 3.164.41–41 | ⏳ | |
+| 3.164.1–20 | ✅ | yaksayuddhaparva_3_164_1-20.md |
+| 3.164.21–40 | ✅ | yaksayuddhaparva_3_164_21-40.md |
+| 3.164.41–41 | ✅ | yaksayuddhaparva_3_164_41-41.md |
 
 ## Adhyay 165 Yakṣayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.165.1–20 | ⏳ | |
+| 3.165.1–20 | ✅ | yaksayuddhaparva_3_165_1-20.md |
 
 ## Adhyay 166 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.166.1–14 | ⏳ | |
+| 3.166.1–14 | ✅ | nivatakavacayuddhaparva_3_166_1-14.md |
 
 ## Adhyay 167 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.167.1–18 | ⏳ | |
+| 3.167.1–18 | ✅ | nivatakavacayuddhaparva_3_167_1-18.md |
 
 ## Adhyay 168 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.168.1–20 | ⏳ | |
-| 3.168.21–40 | ⏳ | |
-| 3.168.41–56 | ⏳ | |
+| 3.168.1–20 | ✅ | nivatakavacayuddhaparva_3_168_1-20.md |
+| 3.168.21–40 | ✅ | nivatakavacayuddhaparva_3_168_21-40.md |
+| 3.168.41–56 | ✅ | nivatakavacayuddhaparva_3_168_41-56.md |
 
 ## Adhyay 169 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.169.1–20 | ⏳ | |
-| 3.169.21–40 | ⏳ | |
-| 3.169.41–60 | ⏳ | |
-| 3.169.61–61 | ⏳ | |
+| 3.169.1–20 | ✅ | nivatakavacayuddhaparva_3_169_1-20.md |
+| 3.169.21–40 | ✅ | nivatakavacayuddhaparva_3_169_21-40.md |
+| 3.169.41–60 | ✅ | nivatakavacayuddhaparva_3_169_41-60.md |
+| 3.169.61–61 | ✅ | nivatakavacayuddhaparva_3_169_61-61.md |
 
 ## Adhyay 170 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.170.1–20 | ⏳ | |
-| 3.170.21–26 | ⏳ | |
+| 3.170.1–20 | ✅ | nivatakavacayuddhaparva_3_170_1-20.md |
+| 3.170.21–26 | ✅ | nivatakavacayuddhaparva_3_170_21-26.md |
 
 ## Adhyay 171 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.171.1–20 | ⏳ | |
+| 3.171.1–20 | ✅ | nivatakavacayuddhaparva_3_171_1-20.md |
 
 ## Adhyay 172 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.172.1–20 | ⏳ | |
-| 3.172.21–29 | ⏳ | |
+| 3.172.1–20 | ✅ | nivatakavacayuddhaparva_3_172_1-20.md |
+| 3.172.21–29 | ✅ | nivatakavacayuddhaparva_3_172_21-29.md |
 
 ## Adhyay 173 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.173.1–20 | ⏳ | |
-| 3.173.21–30 | ⏳ | |
+| 3.173.1–20 | ✅ | nivatakavacayuddhaparva_3_173_1-20.md |
+| 3.173.21–30 | ✅ | nivatakavacayuddhaparva_3_173_21-30.md |
 
 ## Adhyay 174 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.174.1–20 | ⏳ | |
-| 3.174.21–35 | ⏳ | |
+| 3.174.1–20 | ✅ | nivatakavacayuddhaparva_3_174_1-20.md |
+| 3.174.21–35 | ✅ | nivatakavacayuddhaparva_3_174_21-35.md |
 
 ## Adhyay 175 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.175.1–20 | ⏳ | |
-| 3.175.21–40 | ⏳ | |
-| 3.175.41–60 | ⏳ | |
-| 3.175.61–80 | ⏳ | |
-| 3.175.81–84 | ⏳ | |
+| 3.175.1–20 | ✅ | nivatakavacayuddhaparva_3_175_1-20.md |
+| 3.175.21–40 | ✅ | nivatakavacayuddhaparva_3_175_21-40.md |
+| 3.175.41–60 | ✅ | nivatakavacayuddhaparva_3_175_41-60.md |
+| 3.175.61–80 | ✅ | nivatakavacayuddhaparva_3_175_61-80.md |
+| 3.175.81–84 | ✅ | nivatakavacayuddhaparva_3_175_81-84.md |
 
 ## Adhyay 176 Nivātakavacayuddhaparva
 | Range | Status | File |

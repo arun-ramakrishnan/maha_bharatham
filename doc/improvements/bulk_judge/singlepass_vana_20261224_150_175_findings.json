@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T13:26:10Z",
+ "what": "single-pass 3-lane judge FAIL findings, Vana Parva 3.150.21-22 -> 3.175.81-84",
+ "total_judged": 66,
+ "pass": 61,
+ "fail": 5,
+ "rule": "one pass only — no fixes or re-judges performed",
+ "findings": [
+  {
+   "file": "Parvas/Vana_Parva/stories/jatasuravadhaparva_3_158_1-20.md",
+   "verdict": "FAIL",
+   "lane": "B",
+   "sha256_at_verdict": "7139eccd5590bb46ef8a23a06033fb21fd0308e7b1562196736fc5bd16db77ea",
+   "verdict_recorded_at": "2026-12-24T13:16:17Z",
+   "rounds": 1,
+   "findings": [
+    "4 character coverage: Character studies -- Arjuna, named in 3.158.1 EN (\"longing for Arjuna's return\") and required by the NAME CHECKLIST (arjuna/dhananjaya/gudakesa/jishnu/phalguna), is absent from Character studies with no grouping explained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_166_1-14.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "f7dd63c4cd842c312baaf5af7bc4e9d38ca76ab71022ad1c33397c3c5cad6e96",
+   "verdict_recorded_at": "2026-12-24T13:19:34Z",
+   "rounds": 1,
+   "findings": [
+    "9: SPAN DISCIPLINE: Themes (Reunion after long absence) -- quotes \"kṛcchreṇa mahān kālaḥ\" from 3.165.16, outside 3.166.1-14"
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/yaksayuddhaparva_3_159_101-102.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "f2812d3640d218e3abd6d87b72ae7c6eb09c92ef6fe727bddf0a967cf02b88d0",
+   "verdict_recorded_at": "2026-12-24T13:19:34Z",
+   "rounds": 1,
+   "findings": [
+    "9: SPAN DISCIPLINE: Storyline / Story Analysis -- \"unsated by the wonders of Gandhamādana\" and \"could not take their fill of the lord of mountains\" paraphrase pre-101 verses outside span"
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/yaksayuddhaparva_3_160_1-20.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "304364b7ea8e166ff88fe98988e104a91b8eab7de8356d3a916a4d6b96fa9261",
+   "verdict_recorded_at": "2026-12-24T13:19:34Z",
+   "rounds": 1,
+   "findings": [
+    "7: VERBATIM DISCIPLINE: 3.160.1 blockquote -- store cell is \"## वैशंपायन उवाच।\" + blank line + verse; render duplicates the header separately and joins it inline (\"## वैशंपायन उवाच। युधिष्ठिरस्तमासाद्य...\"), not listed in Pipeline note."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/yaksayuddhaparva_3_162_1-20.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "3b9b4c31d11daac388c9384b5d9e6814226f41d4007a21e1dc6b28a303cc8e72",
+   "verdict_recorded_at": "2026-12-24T13:19:34Z",
+   "rounds": 1,
+   "findings": [
+    "7: VERBATIM DISCIPLINE: 3.162.1 blockquote -- store cell is \"## वैशंपायन उवाच।\" + blank line + verse; render duplicates the header separately and joins it inline (\"## वैशंपायन उवाच। श्रुत्वा...\"), not listed in Pipeline note."
+   ]
+  }
+ ]
+}

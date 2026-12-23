@@ -23,7 +23,7 @@ citations:
 
 # Tīrthayātrāparva — 3.150.21–22 (Hanumān Explains the Guarded Divine Road and the Lake Nearby)
 
-> **Chain:** [« 3.150.1–20](tirthayatratparva_3_150_1-20.md) · **3.150.21–22** · thread: Tirthayatratparva
+> **Chain:** [« 3.150.1–20](tirthayatratparva_3_150_1-20.md) · **3.150.21–22** · [3.151.1–20 »](tirthayatratparva_3_151_1-20.md) · thread: Tirthayatratparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 150 (Tīrthayātrāparva), verses 21–22.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.
@@ -79,7 +79,7 @@ The two verses complete the conversation that began with Bhīma's failed attempt
 
 ### What comes next
 
-`| 3.151.1–20 | ⏳ | |`
+`| 3.151.1–20 | ✅ | tirthayatratparva_3_151_1-20.md |`
 
 ### Recension note
 
