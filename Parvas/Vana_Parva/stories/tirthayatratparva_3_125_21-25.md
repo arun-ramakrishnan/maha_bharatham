@@ -23,7 +23,7 @@ citations:
 
 # Tīrthayātrāparva — 3.125.21–25 (Mada's Cosmic Form; the Charge at Śatakratu)
 
-> **Chain:** [« 3.125.1–20](tirthayatratparva_3_125_1-20.md) · **3.125.21–25** · thread: Tirthayatratparva
+> **Chain:** [« 3.125.1–20](tirthayatratparva_3_125_1-20.md) · **3.125.21–25** · [3.126.1–20 »](tirthayatratparva_3_126_1-20.md) · thread: Tirthayatratparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 125 (Tīrthayātrāparva), verses 21–25.
 > **Sanskrit:** Indra OCR, store cells verbatim; stray OCR marks and garbles preserved and glossed.
@@ -80,7 +80,7 @@ Enraged and bent on devouring him, Mada charges at Śatakratu, making all worlds
 
 ### What comes next
 
-COVERAGE's next row is `| 3.126.1–20 | ⏳ | |`: the narrative continues in the next range.
+COVERAGE's next row is `| 3.126.1–20 | ✅ | tirthayatratparva_3_126_1-20.md |`: the narrative continues in the next range.
 
 ### Recension note
 
@@ -96,3 +96,5 @@ Deferred to the post-render embedding pass.
 - Census: 5 verses, 1 groups (21–25). No store-cell fallbacks in this range.
 - Gate result: see render report (story_check PASS + grammar). Grammar parser-gap tokens omitted from word-by-word (correct labels conflict with parser tags): दशना, बाहू, समौ.
 
+
+Bulk-judge fix (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.126.1–20 | ✅ | tirthayatratparva_3_126_1-20.md |`.

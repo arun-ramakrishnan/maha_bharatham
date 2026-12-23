@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T15:35:41Z",
+ "what": "bulk LLM judge pass over Vana Parva Tīrthayātrāparva 3.125.1–20 through 3.150.21–22 (60 files: 2 refreshed 3.125 files, the 3.126.1–20 MiMo trial, and the 57 DeepSeek-lane renders 3.126.21–3.150.22)",
+ "authorized": "user-directed bulk judge starting from 3.125 (after DeepSeek render of 3.126.21–3.150.22); one-round rule per doc/procedures/story_render.md §8.2",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; judgment by the 2 persistent DeepSeek lane sessions A (3.125.1–3.137.61, 30 files) and B (3.138.1–3.150.21–22, 30 files); verdict files in /mnt/data/tmp/opencode/bulk_judge_vana_125_150_A2/ and _B2/",
+ "tool_fix": "helpers/bulk_judge.py parva_for() fixed to compare the full <Name>_Parva path part so Vana/Sabha story paths resolve to their real parva (was defaulting to parva 1, filling judge prompts with Adi evidence/NAME CHECKLIST). First-pass verdicts (23/30 A, 27/30 B PASS) were re-run on corrected Vana-evidence prompts: final 60/60 PASS. 10 files had judge-driven fixes (rule 6 WCN sync on 3.125.21-25 and 3.126.1-20; rule 4 character-studies additions; rule 5 theme citations; rule 7 duplicate header removal), all re-gated PASS mismatch=0; 2 re-judge rounds for two files after a host bullet-splice was corrected.",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after judge-driven fixes and Bulk-judge fix notes were written and gates re-run. Each verdict holds only while sha256_at_verdict matches disk.",
+ "summary": "60/60 PASS; 10 files needed fixes then passed; 50 passed first pass. Earlier 3.125 ledger entries superseded by this ledger.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0529728cd2399b0be342ab89e634d1dab1f1fe3aea30b7ea59284b4e43f3ce82",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c78c05eb0f84192de6c6af8196cb31a337369d0193bd9f3ef3303646bf9a4dca",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z",
+   "fail_history": [
+    "R1 rule 6: What-comes-next synced to `| 3.126.1–20 | ✅ | tirthayatratparva_3_126_1-20.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_126_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e72a05992117b23911562acab4367a856620b78f5a8d22b271207706fba7c0d8",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z",
+   "fail_history": [
+    "R1 rule 6: What-comes-next synced to `| 3.126.21–26 | ✅ | tirthayatratparva_3_126_21-26.md |`."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_126_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "23212bd891030ec8c23fc60e70e557d0eba0deede2175433f1a440d5aeb5413c",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_127_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bcd72c088061410d8b86de25bc93c477bceaf963cb511f09b326e75310b599de",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_127_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c8f98cfeb60da3e913099f612d487d3f925773011e026aefcbc4fdfde279ed44",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_127_41-48.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9ba4827fd28514a2d25a48d05819fffcf040d4ab31acae5e3b7e91fd6e0de953",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_128_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "05513bc9992c36ce2adaa27791f7c0766778f96f1f9715fbd4c29d60ca56b129",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_128_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9f9d5c720733c53104176cc2080f8245bb1d5b8533487d9ada2751cb7acf94fa",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_129_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fb65bb07ca330584d0611ab82fc391b45e9a1076d016b31778e1f1a4aac13bd7",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_129_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c0358643589a884406944c72b674bff6e5b1f22afc880a4a1a0b3640e4789bc3",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_130_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8d53420323556da77b964da3ed20ca9144e642f9751b658761fde265dc051e2e",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_130_21-34.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a3ae1c7ac139fbd5bbfaa5dcb4ad7513e5dc02d197650169858c0c3932b7a142",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_131_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fcdbd50cd83e298c68c5024146193f81ae21632d0686fd8eedbf47d53709fbbb",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_131_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bd2f679ab804ed6b67d0905845864148151c3107ecc9328889c803c3be86ee10",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_132_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c5b5a5932d52e6c9dda5f10494f864682bb5e45bf2df8caaf7e12b618e24a172",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_132_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e63e74e07d0c713a2788acba8cf478339ae97e9a1b444a83b070a8f76896950c",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_133_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ea944519ad3930c512b8dd5813051f511a02490b0de4dff633d59057a2f34bfe",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_133_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5979684d93f3dafd805b558ff9bb4a25b9b2edd912eb91257bf7017f9bcb9c94",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z",
+   "fail_history": [
+    "R1 rule 4: added Yudhiṣṭhira (Kaunteya) to Character studies (v.27, vv.33/35–36)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_134_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "685b50320237b9a473bc61a3a4c01dd9575e70353cac871234c9bf0056aa9e79",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_134_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0c416335e55a4415d67a55d9cb168d56b33444dcd5f2279f4fb59610b5348861",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_135_1-20.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "e0a73fc7243270c4b4b0995660db7b97376e432ef9f254f2ca9dadb75ee9864d",
+   "verdict_recorded_at": "2026-12-23T15:34:40Z",
+   "fail_history": [
+    "R1 rule 4: added Lomaśa and Indra to Character studies; R2 host bullet-splice corrected before final PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_135_21-32.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6f84888257bf8375dbfa49d5f2c10306766be47bd42ec7498cef4b81e6bfa4b4",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_136_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "22f3891a014e4d817fc12b228005bc25510ae7571ac2a27baf206e3b6cd6dfd7",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_136_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b562d599ce984f50e69e9052d2b86540da39d430921a3dd965d13777b5313200",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_136_41-43.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3056df9cf63b8412e7bdf948fec2ffdad2d3f1a69775f5772d88de67c2bb548f",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_137_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "803436e8fec5d8e3d4bd0bcf165abefc739b7be01980c82ec317f54bcfa5c6cf",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_137_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "164250b1ed6ebaff8e739022b380180adffb6ade3b9b6dbd7ce28b671cff3887",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z",
+   "fail_history": [
+    "R1 rule 4: added Yudhiṣṭhira (Bhārata) to Character studies (v.23, v.24)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_137_41-60.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "379268b83f9996ed13ed7792db0085eb9612f6b8d2a2593c7edbe923b91f591f",
+   "verdict_recorded_at": "2026-12-23T15:34:40Z",
+   "fail_history": [
+    "R1 rule 4: added Lomaśa to Character studies (v.41); R2 host bullet-splice corrected before final PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_137_61-61.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e98e052d8b076ae512a72ddf85cdcc477abe94a31b7a69a980c1e8edb3ef571d",
+   "verdict_recorded_at": "2026-12-23T15:33:39Z",
+   "fail_history": [
+    "R1 rule 5: added (3.137.61) citation to the \"Foreshadowed ruin\" theme."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_138_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "83b1ebcb3af8d63e81e424aa65a8ff9abdcb6c597bc707de516c295ed9a4d388",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_139_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2a1a0d8cfadc6d221cf4931a17a7daac3262253a7d7de3b49849e8f681d204f0",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z",
+   "fail_history": [
+    "R1 rule 5: added (3.139.9–19) citation to the final \"Ascetic power and its limits\" theme bullet."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_140_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "369615e5f763f2e74eae89ea6cd31cecd51d0d9c8390f957db0edb9a525f0b35",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z",
+   "fail_history": [
+    "R1 rule 7: removed duplicated `## लोमश उवाच।` header line in the v.11 blockquote; corrected quote-audit note."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_140_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4fac6fb95d612fb836d2fce8c0e9562332ff11cc52e3131ca9fba387d283600a",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_141_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ec06d5449aae9b99adc99a561a0b25358822a6c7ca88576a780ee318a43a6bd7",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_142_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4928f54275e78fdeda9b5ef487c570f372279e7fd6ec91fc7ba8877887e96059",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_142_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "abbb786497082521e52dc8244cdb9b10d6eff8ecc2cd7fedb2086a4d34686ff9",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_143_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "53ae1a0b67cfada63e5d999435687e823b9a72cf1fdb8cbe3302ca502dfbdda8",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_143_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "24ffc18f0f0a05d72283931d6c8b8674a2ce086130d3a1a9ea92dabefbc42b15",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_144_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "045642fa8281c9033724534b08062a0dc19161a51795c5b116e1007479d257fd",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_144_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5a57f5f8848388bdccd62b7e360da68fd6c1cfd8390e37588df2909a7d89bbab",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_144_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9ed4114a6437458a7c596c5502208fb51b030302dbe01d0601f993cf41f9b13b",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_144_61-63.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9cbb4f098dc476ae9af4435b06ad792f42a2847e7de22f06cb4275ed5c7d7490",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_145_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cc39b4597c21e2e3496f7488c7c6de43e535ddf4f229e9afc6808fe724d03153",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_145_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9f50da9bc21b5c2542c2f1d3648d85600a47b91756dd6c298949e45640ea9558",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_146_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4a09468828f0d4972b5aa5373627b155270bbcb07cab52ec7bea42521476e14e",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_146_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "04cbf4ccacb478ec0559fed32be860b0166e46ef5a13f1d049e08b928063f26c",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_147_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e06eca8195d8dc6a2d19908a74f2ca3665dcb6408bfc18d8b8fe98e22e6a230f",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z",
+   "fail_history": [
+    "R1 rule 4: added Vaiśampāyana to Character studies (3.147.3, 3.147.13)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_147_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7debbc130669fd0a080e09e640510f3fc559b990e4d05a8b3a2f5cade8d7d62c",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_147_41-50.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e43c4e6203144a26af2a382da9bf5f78711de0dde035869993b705fbb5b3592f",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "23c20baf233dbce9adb93c6b3c7a0696e44f3b7c9f6b66ae234427071d0ba8ca",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d4242e1bd79d8b40723dc8fb958b8689bfa0528446b146bd99ee54e8db832dfc",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e2d1e32ca4acec547d5277bbcc46374db1a01b4d23df9ff2030eda223071723c",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "213fd64c8c0888b681ba8391a73dd8ae3dcc10dce4aa3a636103d341281c5f60",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4053db54490a5f4b381eb36f1b50ad54f28231be31c2b1d4a607a6671d9bed4f",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_101-103.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cdcea16f99fdff49cb0545767dce7a747216e8b182075a6e779ae16d4de1433c",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_149_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0b3e5944fc79a91722df4566cc818e58d72520002a763440eb98675bbf56d0d5",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_149_21-34.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ef2331b8a8ee949e23bfb384f69406d13530fabe39e468173d4b834cf6ac95ac",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_150_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0f3bf032044c0e3c2147c8a9a12877550ad90483b4380d63ace2e63a915f8ab9",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_150_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b2d9e8528b6999c08e77a6edbe95d1d9ffc8904d2d8040b653375dd57b252285",
+   "verdict_recorded_at": "2026-12-23T15:27:59Z"
+  }
+ ]
+}

@@ -154,7 +154,7 @@ def parva_for(path: Path, default: int) -> int:
         m = re.match(r"^(.+)_Parva$", part)
         if m:
             for num, names in parva_io.PARVA_MAP.items():
-                if any(n.replace(" ", "_") == m.group(1) for n in names):
+                if any(n.replace(" ", "_") == part for n in names):
                     return num
     return default
 

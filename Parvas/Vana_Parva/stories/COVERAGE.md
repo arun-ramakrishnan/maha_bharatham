@@ -856,160 +856,160 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 126 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.126.1–20 | ⏳ | |
-| 3.126.21–26 | ⏳ | |
+| 3.126.1–20 | ✅ | tirthayatratparva_3_126_1-20.md |
+| 3.126.21–26 | ✅ | tirthayatratparva_3_126_21-26.md |
 
 ## Adhyay 127 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.127.1–20 | ⏳ | |
-| 3.127.21–40 | ⏳ | |
-| 3.127.41–48 | ⏳ | |
+| 3.127.1–20 | ✅ | tirthayatratparva_3_127_1-20.md |
+| 3.127.21–40 | ✅ | tirthayatratparva_3_127_21-40.md |
+| 3.127.41–48 | ✅ | tirthayatratparva_3_127_41-48.md |
 
 ## Adhyay 128 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.128.1–20 | ⏳ | |
-| 3.128.21–21 | ⏳ | |
+| 3.128.1–20 | ✅ | tirthayatratparva_3_128_1-20.md |
+| 3.128.21–21 | ✅ | tirthayatratparva_3_128_21-21.md |
 
 ## Adhyay 129 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.129.1–20 | ⏳ | |
-| 3.129.21–22 | ⏳ | |
+| 3.129.1–20 | ✅ | tirthayatratparva_3_129_1-20.md |
+| 3.129.21–22 | ✅ | tirthayatratparva_3_129_21-22.md |
 
 ## Adhyay 130 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.130.1–20 | ⏳ | |
-| 3.130.21–34 | ⏳ | |
+| 3.130.1–20 | ✅ | tirthayatratparva_3_130_1-20.md |
+| 3.130.21–34 | ✅ | tirthayatratparva_3_130_21-34.md |
 
 ## Adhyay 131 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.131.1–20 | ⏳ | |
-| 3.131.21–23 | ⏳ | |
+| 3.131.1–20 | ✅ | tirthayatratparva_3_131_1-20.md |
+| 3.131.21–23 | ✅ | tirthayatratparva_3_131_21-23.md |
 
 ## Adhyay 132 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.132.1–20 | ⏳ | |
-| 3.132.21–24 | ⏳ | |
+| 3.132.1–20 | ✅ | tirthayatratparva_3_132_1-20.md |
+| 3.132.21–24 | ✅ | tirthayatratparva_3_132_21-24.md |
 
 ## Adhyay 133 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.133.1–20 | ⏳ | |
-| 3.133.21–36 | ⏳ | |
+| 3.133.1–20 | ✅ | tirthayatratparva_3_133_1-20.md |
+| 3.133.21–36 | ✅ | tirthayatratparva_3_133_21-36.md |
 
 ## Adhyay 134 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.134.1–20 | ⏳ | |
-| 3.134.21–23 | ⏳ | |
+| 3.134.1–20 | ✅ | tirthayatratparva_3_134_1-20.md |
+| 3.134.21–23 | ✅ | tirthayatratparva_3_134_21-23.md |
 
 ## Adhyay 135 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.135.1–20 | ⏳ | |
-| 3.135.21–32 | ⏳ | |
+| 3.135.1–20 | ✅ | tirthayatratparva_3_135_1-20.md |
+| 3.135.21–32 | ✅ | tirthayatratparva_3_135_21-32.md |
 
 ## Adhyay 136 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.136.1–20 | ⏳ | |
-| 3.136.21–40 | ⏳ | |
-| 3.136.41–43 | ⏳ | |
+| 3.136.1–20 | ✅ | tirthayatratparva_3_136_1-20.md |
+| 3.136.21–40 | ✅ | tirthayatratparva_3_136_21-40.md |
+| 3.136.41–43 | ✅ | tirthayatratparva_3_136_41-43.md |
 
 ## Adhyay 137 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.137.1–20 | ⏳ | |
-| 3.137.21–40 | ⏳ | |
-| 3.137.41–60 | ⏳ | |
-| 3.137.61–61 | ⏳ | |
+| 3.137.1–20 | ✅ | tirthayatratparva_3_137_1-20.md |
+| 3.137.21–40 | ✅ | tirthayatratparva_3_137_21-40.md |
+| 3.137.41–60 | ✅ | tirthayatratparva_3_137_41-60.md |
+| 3.137.61–61 | ✅ | tirthayatratparva_3_137_61-61.md |
 
 ## Adhyay 138 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.138.1–20 | ⏳ | |
+| 3.138.1–20 | ✅ | tirthayatratparva_3_138_1-20.md |
 
 ## Adhyay 139 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.139.1–19 | ⏳ | |
+| 3.139.1–19 | ✅ | tirthayatratparva_3_139_1-19.md |
 
 ## Adhyay 140 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.140.1–20 | ⏳ | |
-| 3.140.21–30 | ⏳ | |
+| 3.140.1–20 | ✅ | tirthayatratparva_3_140_1-20.md |
+| 3.140.21–30 | ✅ | tirthayatratparva_3_140_21-30.md |
 
 ## Adhyay 141 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.141.1–20 | ⏳ | |
+| 3.141.1–20 | ✅ | tirthayatratparva_3_141_1-20.md |
 
 ## Adhyay 142 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.142.1–20 | ⏳ | |
-| 3.142.21–29 | ⏳ | |
+| 3.142.1–20 | ✅ | tirthayatratparva_3_142_1-20.md |
+| 3.142.21–29 | ✅ | tirthayatratparva_3_142_21-29.md |
 
 ## Adhyay 143 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.143.1–20 | ⏳ | |
-| 3.143.21–29 | ⏳ | |
+| 3.143.1–20 | ✅ | tirthayatratparva_3_143_1-20.md |
+| 3.143.21–29 | ✅ | tirthayatratparva_3_143_21-29.md |
 
 ## Adhyay 144 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.144.1–20 | ⏳ | |
-| 3.144.21–40 | ⏳ | |
-| 3.144.41–60 | ⏳ | |
-| 3.144.61–63 | ⏳ | |
+| 3.144.1–20 | ✅ | tirthayatratparva_3_144_1-20.md |
+| 3.144.21–40 | ✅ | tirthayatratparva_3_144_21-40.md |
+| 3.144.41–60 | ✅ | tirthayatratparva_3_144_41-60.md |
+| 3.144.61–63 | ✅ | tirthayatratparva_3_144_61-63.md |
 
 ## Adhyay 145 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.145.1–20 | ⏳ | |
-| 3.145.21–23 | ⏳ | |
+| 3.145.1–20 | ✅ | tirthayatratparva_3_145_1-20.md |
+| 3.145.21–23 | ✅ | tirthayatratparva_3_145_21-23.md |
 
 ## Adhyay 146 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.146.1–20 | ⏳ | |
-| 3.146.21–24 | ⏳ | |
+| 3.146.1–20 | ✅ | tirthayatratparva_3_146_1-20.md |
+| 3.146.21–24 | ✅ | tirthayatratparva_3_146_21-24.md |
 
 ## Adhyay 147 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.147.1–20 | ⏳ | |
-| 3.147.21–40 | ⏳ | |
-| 3.147.41–50 | ⏳ | |
+| 3.147.1–20 | ✅ | tirthayatratparva_3_147_1-20.md |
+| 3.147.21–40 | ✅ | tirthayatratparva_3_147_21-40.md |
+| 3.147.41–50 | ✅ | tirthayatratparva_3_147_41-50.md |
 
 ## Adhyay 148 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.148.1–20 | ⏳ | |
-| 3.148.21–40 | ⏳ | |
-| 3.148.41–60 | ⏳ | |
-| 3.148.61–80 | ⏳ | |
-| 3.148.81–100 | ⏳ | |
-| 3.148.101–103 | ⏳ | |
+| 3.148.1–20 | ✅ | tirthayatratparva_3_148_1-20.md |
+| 3.148.21–40 | ✅ | tirthayatratparva_3_148_21-40.md |
+| 3.148.41–60 | ✅ | tirthayatratparva_3_148_41-60.md |
+| 3.148.61–80 | ✅ | tirthayatratparva_3_148_61-80.md |
+| 3.148.81–100 | ✅ | tirthayatratparva_3_148_81-100.md |
+| 3.148.101–103 | ✅ | tirthayatratparva_3_148_101-103.md |
 
 ## Adhyay 149 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.149.1–20 | ⏳ | |
-| 3.149.21–34 | ⏳ | |
+| 3.149.1–20 | ✅ | tirthayatratparva_3_149_1-20.md |
+| 3.149.21–34 | ✅ | tirthayatratparva_3_149_21-34.md |
 
 ## Adhyay 150 Tīrthayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.150.1–20 | ⏳ | |
-| 3.150.21–22 | ⏳ | |
+| 3.150.1–20 | ✅ | tirthayatratparva_3_150_1-20.md |
+| 3.150.21–22 | ✅ | tirthayatratparva_3_150_21-22.md |
 
 ## Adhyay 151 Tīrthayātrāparva
 | Range | Status | File |
