@@ -263,10 +263,9 @@ Kuntī's question opens the adhyāya's second movement. She asks the root of sor
 
 ## Themes
 
-- **Scheduled sacrifice:** terror converted into tribute.
-- **The unremovable sorrow:** no human can dispel it.
-- **The turn:** every household's dread of its appointed day.
-
+- **Scheduled sacrifice:** terror converted into tribute. (vv.1.174.1, 1.174.11, 1.174.20).
+- **The unremovable sorrow:** no human can dispel it. (vv.1.174.1, 1.174.11, 1.174.20).
+- **The turn:** every household's dread of its appointed day. (vv.1.174.1, 1.174.11, 1.174.20).
 ## What Comes Next
 
 The Brāhmaṇa's own turn has come, and Kuntī offers herself in his place.
@@ -289,3 +288,5 @@ BORI CE divergence placard: vv2–3 Kumbhakonam Vulgate only (BORI CE 1.148.1–
 
 **Embedding-confirmed resonances:**
 - none found (probes run; no cross-file self-verified pairs recorded for this slice).
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

@@ -443,6 +443,7 @@ The block closes with the epic's theory of its own transmission. Poets past, pre
 - **The sages** — the audience as connoisseurs and seekers: they want the best tale, precisely specified, and they want it for its sin-dispelling power (1.1.28).
 - **Vyāsa / Dvaipāyana** — the absent author, worshipped as Bhagavat: his composition is an act of tapas in a Himalayan cave; his grace empowers every telling downstream.
 - **Janamejaya / Vaiśampāyana** — the authorized occasion: command, exact recitation, royal hearing (1.1.27) — the chain the sages demand and Sauti will honor.
+- **Hṛṣīkeśa / Viṣṇu (Hari)** — the auspicious, sinless, pure Lord bowed to in invocation, preceptor of all moving and unmoving beings (1.1.31).
 
 ### Themes
 
@@ -469,3 +470,5 @@ The block closes with the epic's theory of its own transmission. Poets past, pre
 ### Pipeline Note
 
 Verses 21–23, 26–28, 31–35, 36–40 were concatenated in the DB (OCR marker-loss on pages 12–18); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 5–8. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.
+
+Bulk-judge fix (2026-12-23): added Hrsikesa/Vishnu study at 1.1.31 per round-1 findings.

@@ -286,9 +286,9 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 These eleven verses are a piece of pure stage-management, and their art is in the deferrals. Sauti offers to speak (1.4.1); the sages accept but redirect him to a higher authority (1.4.2–3); they build Śaunaka up as a knower of every narrative class (1.4.4), as their ritual preceptor (1.4.5), as the very portrait of the ideal sage (1.4.6); they tell Sauti to wait until he sits and then answer whatever he asks (1.4.7); Sauti assents (1.4.8); only then does Śaunaka finish his rites and come in (1.4.9–10), sit, and speak (1.4.11). The storytelling is delayed for ten verses so that when it begins it will be an answer to an enthroned question — not a bard's performance but a preceptor's commission.
 
-The ritual vocabulary is doing double work. The *dīrgha-satra* (long sacrificial session) supplies the epic's time-frame — there is "time to hear all the tales" (1.4.3), which is the condition of possibility for a 100,000-verse recitation. The *tarpaṇa* of gods by Vedic speech and ancestors by water (1.4.9) is the same divine economy Agni will describe in 1.7.7–11: words and water reach the unseen through the fire. And the *agni-śaraṇam* where Śaunaka sits (1.4.3) is the same sanctuary into which Puloman will bring his question (1.5.21). The frame and the tale share one ritual world.
+The ritual vocabulary is doing double work. The *dīrgha-satra* (long sacrificial session) supplies the frame's time: "there is ample time to hear all the narratives" (1.4.3). The *tarpaṇa* of gods by Vedic recitations and ancestors by water-offerings (1.4.9) locates the bard's duty inside the sacrifice, while the *agni-śaraṇam* where Śaunaka abides (1.4.3) and the *yajñāyatanam* where the Brahmarṣis sit with Sauti at their front (1.4.10) fix the stage. The frame and the recitation share one ritual world, and no recitation begins until the rites are done.
 
-The chapter's deepest claim is about authority. The bard is "deeply schooled in the Purāṇas" (1.4.1), the sages are "perfected" (1.4.10) — and yet both defer to the one who asks. Knowledge in this epic is not self-authorizing; it becomes valid when a worthy questioner solicits it. That is why chapter 5 opens with a question from Śaunaka about a lineage, and why the entire Adi Parva is structured as dialogue. The frame is not a preface to the story — it is its epistemology.
+The chapter's deepest claim is about authority. The bard is "deeply schooled in the Purāṇas" (1.4.1), the sages are "perfected" (1.4.10) — and yet both defer to the one who asks. The sages tell Sauti that when the preceptor has taken his supremely honoured seat he must "recount whatever that foremost of the twice-born asks of you" (1.4.7), and Sauti answers "So be it!" (1.4.8). Knowledge is not self-authorizing within this frame; it is commissioned by a worthy questioner, and the chapter closes with Śaunaka seated among the officiating priests and assembly members and speaking (1.4.11).
 
 ### The arc, scene by scene
 
@@ -302,18 +302,18 @@ The chapter's deepest claim is about authority. The bard is "deeply schooled in 
 
 - **Sauti** — the professional Paurāṇika: learned, humble, ready to serve. His "what shall I proclaim?" is the epic's invitation to its audience.
 - **The sages** — eager but disciplined: they want tales and yet defer to their preceptor. Their question "what do you wish?" becomes "wait for him."
-- **Śaunaka** — the absent center: described entirely through others' praise until he finally sits. His first words will open chapter 5.
+- **Śaunaka** — the absent center: described entirely through others' praise (1.4.3–6) until he completes his rites, enters, takes his seat, and speaks (1.4.9–11).
 - **Uttaṅka** — the preceding tale, named as a *nimittāntara* of the snake-sacrifice; the bridge from the Āstīka story to this frame.
 
 ### Themes
 
 - **Narrative as dialogue** — the bard offers, the sages question, the preceptor commissions (1.4.1–8).
-- **Authority through the question** — truth is spoken when a worthy listener asks (1.4.7 ⇒ 1.5.1).
-- **The long satra as time-frame** — the sacrifice's duration makes the whole recitation possible (1.4.3).
-- **Words and water** — gods and ancestors gratified by recitation and libation (1.4.9, anticipating 1.7).
-- **Ritual order precedes story** — duties finished, seats taken, then speech (1.4.9–11).
+- **Authority through the question** — "then you shall recount whatever that foremost of the twice-born asks of you" (1.4.7), and Sauti assents (1.4.8).
+- **The long satra as time-frame** — "Because this is a long sacrificial session, there is ample time to hear all the narratives" (1.4.3).
+- **Words and water** — "having satiated the gods with Vedic recitations and the ancestors with water-offerings" (1.4.9).
+- **Ritual order precedes story** — "having performed all his duties in due ordinance" (1.4.9), seats are taken and then Śaunaka "spoke these words" (1.4.10–11).
 
-**What comes next:** [1.5.1–20](pauloma_1_5_1-20.md) — Śaunaka asks for the whole Purāṇa and the Bhārgava lineage first; Sauti recites the genealogy that leads to Pulomā.
+**What comes next:** `| 1.5.1–20 | ✅ | pauloma_1_5_1-20.md |` — [1.5.1–20](pauloma_1_5_1-20.md), the exact next COVERAGE row, where the seated Śaunaka opens the exchange.
 
 ### Recension note
 
@@ -330,3 +330,5 @@ KM verse 1 is a vulgate expansion (†) preceding BORI CE 1.4.2; the collation m
 ### Pipeline Note
 
 Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 4 --lo 1 --hi 11` (missing_en=0; missing_sk=[11]; `mismatch_vs_store=[1..11]` — the store's Sanskrit for ch. 4 was corrected from OCR pages 376/378 and re-applied on 2026-12-07, so translations here follow the md spread and SK follows the raw OCR slice; store compare skipped because the Vana embed chain holds the shlokas write lock). Verse 11's shloka recovered manually from the prior render. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old Translation/Analysis/Significance schema. No commits (operator owns stgit).
+
+Bulk-judge fix (2026-12-23): deleted invented 100,000-verse claim and outside-span 1.7.7-11/1.5.21 references per round-1 findings.

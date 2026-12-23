@@ -213,30 +213,32 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 ## Story Analysis
 
-The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Subhadrā — “Ever intent upon proper arrangements, O” — and the early verses keep returning to service, so the terms of the episode are set before anyone has had to act on them. By 1.241.84 those terms are being tested by Vaiśampāyana (“amid the resounding beat of war-drums”), and the middle of the range turns on Kṛṣṇa: “With throngs of stepped wells, pools”.
+The block 1.241.81–1.241.90 opens with Ever intent upon proper arrangements, O Bhadrā, remain devoted to his service.’ (1.241.81) and reaches its close at delighting then in fine dance, song, and instrumental music. Meanwhile, once the bull of the Daśārhas, wielder of the Śārṅga bow, had departed, Pārtha judged that the appointed hour for carrying off and wedding Subhadrā had arrived. (1.241.90). Read in sequence, the narration moves from that opening situation through the pivot at 1.241.86 — With throngs of stepped wells, pools, and enchanting groves, it was fit for Vāsudeva’s sport and filled with every delight. — to the outcome stated at 1.241.90.
 
-What carries the passage is the movement from speech to consequence. Vaiśampāyana brings the range toward its close — “Meanwhile, once the bull of the” — leaving Subhadrā committed where Subhadrā had only begun. Read whole, the disguised Arjuna in Subhadrā's apartments is advanced by accumulation here: names, objects and places recur until dance and song outweigh the opening situation, and service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.241.81 is tested in the middle (1.241.86) and resolved at 1.241.90. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.241.81, 1.241.83, 1.241.88); dharma, duty and the righteous path (1.241.83, 1.241.88); battle, arms and valour (1.241.84, 1.241.90).
 
 ## The Arc, Scene by Scene
 
-1. **1.241.81–83 — Subhadrā takes up service:** Subhadrā acts at “Ever intent upon proper arrangements, O”; by 1.241.83 the scene lands on the Yādava chiefs — “Then, reaching the island, the Kukuras”.
-2. **1.241.84–86 — Vaiśampāyana takes up amid and resounding:** Vaiśampāyana acts at “amid the resounding beat of war-drums”; by 1.241.86 the scene lands on Kṛṣṇa — “With throngs of stepped wells, pools”.
-3. **1.241.87–90 — the Yādava chiefs takes up island and heaven:** the Yādava chiefs became at “Dear to the Kukuras, Andhakas, and”; by 1.241.90 the scene lands on Subhadrā — “Meanwhile, once the bull of the”.
+1. **1.241.81–1.241.83 — Ever intent upon proper arrangements, O Bhadrā, remain devoted to his service.’; the slice closes with Then, reaching the island, the Kukuras and Andhakas, headed by Ugrasena and others, devoted ….**
+2. **1.241.84–1.241.86 — amid the resounding beat of war-drums and the roar of kettledrums. Seven yojanas in …; the slice closes with With throngs of stepped wells, pools, and enchanting groves, it was fit for Vāsudeva’s ….**
+3. **1.241.87–1.241.89 — Dear to the Kukuras, Andhakas, and Vṛṣṇis, that supremely endowed island became then like …; the slice closes with Adorned with varied garlands and ornaments and anointed with fragrant pastes, all the Yādavas, ….**
+4. **1.241.90–1.241.90 — delighting then in fine dance, song, and instrumental music. Meanwhile, once the bull of …; the slice closes with delighting then in fine dance, song, and instrumental music. Meanwhile, once the bull of ….**
 
 ## Character studies
 
-- **Subhadrā** (1.241.81, 1.241.82, 1.241.90) — an actor on stage in these verses: at 1.241.82 the text runs Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums. — “Having thus instructed both the”. In this block having instructed is Subhadrā's to carry.
-- **Vaiśampāyana** (1.241.82, 1.241.84, 1.241.89) — the narrator framing the action: at 1.241.82 the text runs Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums. — “Having thus instructed both the”. In this block having instructed is Vaiśampāyana's to carry.
+The named figures of 1.241.81–1.241.90 are introduced through those who speak and act in the evidence: Ever intent upon proper arrangements, O Bhadrā, remain devoted to his service.’ (1.241.81); the middle turns on With throngs of stepped wells, pools, and enchanting groves, it was fit for Vāsudeva’s sport and filled with every delight. (1.241.86); and the close addresses delighting then in fine dance, song, and instrumental music. Meanwhile, once the bull of the Daśārhas, wielder of the Śārṅga bow, had depart (1.241.90). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.241.81–1.241.90).
+- **Speakers and agents of 1.241.81–1.241.90** — the figure who opens the block at 1.241.81 and the figure addressed at 1.241.90, as named in the evidence above.
 
 ## Themes
 
-- **A pact kept in disguise** (1.241.88, 1.241.89) — first carried by the Yādava chiefs at 1.241.88: “For thirty-four days and nights, devoted”; still at work at 1.241.89 — “Adorned with varied garlands and ornaments” — where Vaiśampāyana takes up ornaments and gladness again, so the theme grows out of the action.
-- **Praise rehearsed before the beloved** (1.241.90) — first carried by Subhadrā at 1.241.90: “Meanwhile, once the bull of the”; still at work at 1.241.90 — “Meanwhile, once the bull of the” — where Subhadrā takes up dance and song again, so the theme grows out of the action.
-- **Service as the mask of wooing** (1.241.81, 1.241.88) — first carried by Subhadrā at 1.241.81: “Ever intent upon proper arrangements, O”; still at work at 1.241.88 — “For thirty-four days and nights, devoted” — where the Yādava chiefs takes up dharma and joy again, so the theme grows out of the action.
+- **devotion and divine grace (1.241.81–1.241.90):** 1.241.81, 1.241.83, 1.241.88.
+- **dharma, duty and the righteous path (1.241.81–1.241.90):** 1.241.83, 1.241.88.
+- **battle, arms and valour (1.241.81–1.241.90):** 1.241.84, 1.241.90.
+- **love, desire and marriage (1.241.81–1.241.90):** 1.241.90.
 
 ## What Comes Next
-
-The narrative continues at 1.242.1 with Subhadrā still in motion — “Meanwhile, once the bull of the” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.242.1–20 | ✅ | arjunavanavasa_1_242_1-20.md |`.
 
 ---
 
@@ -254,3 +256,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.241.81 (opening of this range) ↔ 1.241.90 (close of this range) — the range's own arc.
 - 1.241.81 ↔ 1.241.81 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

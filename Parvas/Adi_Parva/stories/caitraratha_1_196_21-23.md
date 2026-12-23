@@ -73,27 +73,24 @@ Group of verses 21–23 of adhyāya 196.
 
 ## Story Analysis
 
-The range 1.196.21–23 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+Vasiṣṭha concludes the Aurva lesson with its concrete outcome: at the Pitṛs' bidding, Aurva casts the fire born of his wrath into Varuṇa's abode, where it continually consumes the waters in the vast mare's-head form recognized by knowers of the Veda (21–22). The vow of wrath is neither falsified nor allowed to annihilate the worlds; it is housed in the ocean instead. Vasiṣṭha then turns the lesson directly on Parāśara, who knows the higher worlds and therefore must not destroy them (23). Mythic aetiology becomes ethical instruction, moving from the containment of an ancient curse to a present warning against world-destroying anger.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.196.21)** — the range opens and sets the scene.
-2. **Development (1.196.22–22)** — the action develops through dialogue.
-3. **Close (1.196.23)** — the range closes, handing forward to the next slice.
+1. **1.196.21–22 — The fire's abode:** Aurva casts the wrath-fire into Varuṇa's realm; it takes the form of a vast mare's head and consumes the waters.
+2. **1.196.23 — The admonition:** Vasiṣṭha tells Parāśara not to destroy the worlds, since he knows the higher worlds.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **Vasiṣṭha** (1.196.21–23) — narrates the fire's disposal and warns Parāśara against world-destruction.
+- **Aurva** (1.196.21) — casts the fire born of his wrath into Varuṇa's abode.
+- **Parāśara** (1.196.23) — the addressee warned by Vasiṣṭha not to emulate world-destroying rage.
+- **Varuṇa** (1.196.21) — lord of the waters whose abode receives the fire.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **The fire redirected, not extinguished:** the wrath-fire abides in Varuṇa's waters as the mare's-mouth fire (1.196.21–22).
+- **Knowledge as restraint:** knowing the higher worlds is a reason not to destroy them (1.196.23).
 
 ## What Comes Next
 
@@ -119,3 +116,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

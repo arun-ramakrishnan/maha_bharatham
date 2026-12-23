@@ -424,6 +424,8 @@ The previous range (1.146.41–46) ended with friendship sealed in embrace. Here
 - **1.147.20** — Then Duryodhana Karṇa having-taken-by-hand king; torches-by light-made that-arena-from went-out.
 
 ## Character studies
+- **Drona** — named in the block’s evidence (vv.1.147.15).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Adhiratha** — Garment-slipped sweat-tremor staff-life enters calling (v1); garment-hem feet-covered flustered fulfilled-desire Son! cries (v3); embraces, tears re-bathes anointed head (v4).
 
@@ -467,3 +469,5 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.147.2 (consecration-wet head bowed) ↔ 1.146.41 (consecrated with golden pitchers — the wetting moments apart, ritual then filial).
 - 1.147.17 (worthy of whole earth) ↔ 1.146.38 (consecrated in Aṅga realm — the gift outbid by its giver's praise).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: drona.

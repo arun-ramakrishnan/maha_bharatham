@@ -357,6 +357,8 @@ The Aṃśāvataraṇa — the "descent of the shares" — opens with a question
 
 - **The transitional king-roll** — Amitaujas, Ugrasena, Aśoka, Aśvapati, Hārdikya renowned as Vṛṣaparvan, Dīrghaprajña, Rocamāna, Bṛhadratha, Senābindu: the pairings of vv.12–19 that carry the descent formula from the great Asuras toward the Kekaya brothers (1.68.12–19).
 
+- **Droṇa, Duryodhana, and Yudhiṣṭhira (Ajātaśatru)** — named among the births announced in 1.68.1's Kumbhakonam topical index (Droṇa and others, Duryodhana and others, Yudhiṣṭhira and others); their descents lie beyond this range, so they are grouped here as the index's future roll rather than actors in vv.3–20.
+
 ## Themes
 
 - **Descent of the shares** — gods and demons take mortal birth as portions of themselves (1.68.3–20).
@@ -377,6 +379,8 @@ KM ch 68 ↔ BORI CE ch 61. Store print artifacts quoted verbatim (1.68.1 leadin
 ### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.68.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. missing_sk=[12, 18] is a slice-witness gap only: OCR page markers on PDF pp. 1152/1154 (slices `ocr_sanskrit/even_1138-1152.txt`, `even_1154-1168.txt`) read ५२/५८ for १२/१८, so the marker-attach pass skipped them; the store cells carry recovered text with correct markers (repaired in an earlier pass; BORI apparatus on p. 1152 notes the KM/BORI split at 1.68.12). 1.68.1's store cell carries the descent's topical-index lines before the verse — page-boundary smear kept verbatim. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+Bulk-judge fix (2026-12-23): added Droṇa, Duryodhana, and Yudhiṣṭhira (topical index) to character studies.
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (4 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 

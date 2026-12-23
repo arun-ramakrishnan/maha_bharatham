@@ -357,7 +357,7 @@ The block 1.207.1–8 moves from “Vaiśaṃpāyana said: Meanwhile, Dhṛṣ�
 
 ## What Comes Next
 
-The parva continues beyond 1.207.18 in the next range of the parva.
+COVERAGE's next row is `| 1.208.1–20 | ✅ | svayamvara_1_208_1-20.md |`.
 
 ---
 
@@ -375,3 +375,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.207.1 (opening of this range) ↔ 1.207.18 (close of this range) — the range's own arc.
 - 1.207.1 ↔ 1.207.1 — internal echo within Svayaṃvaraparva.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).

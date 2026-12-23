@@ -344,6 +344,10 @@ This short chapter is pure frame and colophon: no events, only the king's hunger
 - **Janamejaya** — the eager heir who wants the full story of his line (1.62.1–11).
 - **Vaiśampāyana** — the bard-disciple who weighs the telling and praises the source (1.62.12–20).
 - **Vyāsa (Kṛṣṇa Dvaipāyana)** — the unseen author, son of Satyavatī, extolled as universal (1.62.13–14).
+- **Bhīma (Vṛkodara)** — the mighty-armed brother of ten-thousand-elephant strength who restrains his wrath under torment (1.62.6).
+- **Draupadī (Kṛṣṇā)** — the wronged queen who, though able to burn the Dhārtarāṣṭras with anger-glancing eyes, refrains (1.62.7).
+- **Yudhiṣṭhira** — foremost of dharma's upholders, son of Dharma, who endures the utmost undeserved distress (1.62.9).
+- **Arjuna (Dhanañjaya)** — the Pāṇḍava archer with Kṛṣṇa as charioteer, who alone sends vast armies to the world of the ancestors (1.62.10).
 
 ## Themes
 
@@ -365,6 +369,8 @@ KM ch 62 ↔ BORI CE ch 56. 1.62.3 in the store carries BORI CE markers (1.56.1�
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.62.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). Verse 3 store cell carries BORI CE markers; the BORI cell follows inside the same store cell.
+
+Bulk-judge fix (2026-12-23): added Bhīma, Draupadī, Yudhiṣṭhira, and Arjuna to character studies.
 
 ### Embedding-Confirmed Resonances
 

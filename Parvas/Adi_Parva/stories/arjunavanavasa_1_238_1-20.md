@@ -373,35 +373,34 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 ## Story Analysis
 
-The block belongs to the western tīrthas and the meeting at Prabhāsa. It opens with Vaiśampāyana — “Then that hero of boundless prowess” — and the early verses keep returning to hero and boundless, so the terms of the episode are set before anyone has had to act on them. By 1.238.7 those terms are being tested by Kṛṣṇa (“and having learned Vāsudeva’s mind, I”), and the middle of the range turns on Kṛṣṇa: “Suddenly, O king, Keśava laughed aloud”.
+The block 1.238.1–1.238.20 opens with Vaiśampāyana said: Then that hero of boundless prowess visited in due order all the sacred tīrthas and shrines along the western coast. (1.238.1) and reaches its close at Saying ‘Go see your brother,’ he dismissed Satyabhāmā; then, rising from his couch, Madhusūdana set forth. (1.238.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.238.11 — Suddenly, O king, Keśava laughed aloud and rejoiced again and again; thereupon Satyabhāmā addressed the Supreme Person: — to the outcome stated at 1.238.20.
 
-What carries the passage is the movement from speech to consequence. The Blessed Lord brings the range toward its close — “Saying ‘Go see your brother,’ he” — leaving Satyabhāmā committed where Vaiśampāyana had only begun. Read whole, the western tīrthas and the meeting at Prabhāsa is advanced by accumulation here: names, objects and places recur until brother outweigh the opening situation, and the pilgrim's road bends homeward through kinship: Kṛṣṇa comes out to meet the brother he has missed.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.238.1 is tested in the middle (1.238.11) and resolved at 1.238.20. Its recurring concerns, grounded in the evidence, are austerity and asceticism (1.238.4, 1.238.7, 1.238.8); love, desire and marriage (1.238.2, 1.238.3, 1.238.15); ablution and the sacred river (1.238.1, 1.238.2, 1.238.8).
 
 ## The Arc, Scene by Scene
 
-1. **1.238.1–6 — Vaiśampāyana takes up hero and boundless:** Vaiśampāyana acts at “Then that hero of boundless prowess”; by 1.238.6 the scene lands on Kṛṣṇa — “‘By whatever stratagem I can, I”.
-2. **1.238.7–13 — Kṛṣṇa takes up mind:** Kṛṣṇa took at “and having learned Vāsudeva’s mind, I”; by 1.238.13 the scene lands on Kṛṣṇa — “If it is fit to be”.
-3. **1.238.14–20 — The Blessed Lord takes up father and sister:** The Blessed Lord went at “‘My father’s sister’s son, Arjuna, the”; by 1.238.20 the scene lands on Satyabhāmā — “then, rising from his couch, Madhusūdana”.
+1. **1.238.1–1.238.5 — Vaiśampāyana said: Then that hero of boundless prowess visited in due order all the …; the slice closes with so that, unrecognized by the Kukuras, Andhakas, and Vṛṣṇis because of his disguise, he ….**
+2. **1.238.6–1.238.10 — ‘By whatever stratagem I can, I shall enter that great mansion and behold Subhadrā, …; the slice closes with Perceiving his thought, Keśava beheld him through divine knowledge while reclining on his celestial ….**
+3. **1.238.11–1.238.15 — Suddenly, O king, Keśava laughed aloud and rejoiced again and again; thereupon Satyabhāmā addressed …; the slice closes with At the close of his pilgrimage, that Bharata returned at night and began thinking ….**
+4. **1.238.16–1.238.20 — ‘Thinking only of that auspicious maiden, Arjuna has assumed the guise of an ascetic, …; the slice closes with Saying ‘Go see your brother,’ he dismissed Satyabhāmā; then, rising from his couch, Madhusūdana ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.238.1, 1.238.2, 1.238.4, 1.238.12) — the narrator framing the action: at 1.238.1 the text runs then that hero of boundless prowess visited in due order all the sacred tīrthas and shrines along the western coast. — “Then that hero of boundless prowess”. In this block hero boundless is Vaiśampāyana's to carry.
-- **Subhadrā** (1.238.3, 1.238.6, 1.238.15) — an actor on stage in these verses: at 1.238.6 the text runs ‘By whatever stratagem I can, I shall enter that great mansion and behold Subhadrā, Kṛṣṇa’s peerlessly lovely sister; — “‘By whatever stratagem I can, I”. In this block sister is Subhadrā's to carry.
-- **Gada** (1.238.3) — an actor on stage in these verses: at 1.238.3 the text runs there at night he recalled what Gada had formerly told him—the sweetness, consummate beauty, and noble virtues of Subhadrā. — “There at night he recalled what”. In this block beauty is Gada's to carry.
-- **Kṛṣṇa** (1.238.6, 1.238.7, 1.238.9, 1.238.10) — an actor on stage in these verses: at 1.238.11 the text runs suddenly, O king, Keśava laughed aloud and rejoiced again and again; — “thereupon Satyabhāmā addressed the Supreme Person:”. In this block king laughed is Kṛṣṇa's to carry.
-- **Arjuna** (1.238.8, 1.238.9, 1.238.14, 1.238.16) — an actor on stage in these verses: at 1.238.14 the text runs ‘My father’s sister’s son, Arjuna, the younger brother of Bhīmasena, went forth on pilgrimage by reason of a solemn compact. — “‘My father’s sister’s son, Arjuna, the”. In this block father sister is Arjuna's to carry.
-- **Satyabhāmā** (1.238.10, 1.238.11, 1.238.20) — an actor on stage in these verses: at 1.238.11 the text runs thereupon Satyabhāmā addressed the Supreme Person: — “thereupon Satyabhāmā addressed the Supreme Person:”. In this block king laughed is Satyabhāmā's to carry.
-- **Bhīma** (1.238.14) — an actor on stage in these verses: at 1.238.14 the text runs ‘My father’s sister’s son, Arjuna, the younger brother of Bhīmasena, went forth on pilgrimage by reason of a solemn compact. — “‘My father’s sister’s son, Arjuna, the”. In this block father sister is Bhīma's to carry.
+The named figures of 1.238.1–1.238.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Then that hero of boundless prowess visited in due order all the sacred tīrthas and shrines along the western coast. (1.238.1); the middle turns on Suddenly, O king, Keśava laughed aloud and rejoiced again and again; thereupon Satyabhāmā addressed the Supreme Person (1.238.11); and the close addresses Saying ‘Go see your brother,’ he dismissed Satyabhāmā; then, rising from his couch, Madhusūdana set forth. (1.238.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.238.1–1.238.20).
+- **arjuna** — named in the block’s evidence (vv.1.238.14, 1.238.16).
+- **bheema** — named in the block’s evidence (vv.1.238.1–1.238.20).
+- **Speakers and agents of 1.238.1–1.238.20** — the figure who opens the block at 1.238.1 and the figure addressed at 1.238.20, as named in the evidence above.
 
 ## Themes
 
-- **The coast walked in due order** (1.238.1, 1.238.2) — first carried by Vaiśampāyana at 1.238.1: “Then that hero of boundless prowess”; still at work at 1.238.2 — “Having visited all the tīrthas and” — where Vaiśampāyana takes up ocean again, so the theme grows out of the action.
-- **A brother comes out to meet him** (1.238.2, 1.238.20) — first carried by Vaiśampāyana at 1.238.2: “Having visited all the tīrthas and”; still at work at 1.238.20 — “then, rising from his couch, Madhusūdana” — where Satyabhāmā takes up brother again, so the theme grows out of the action.
-- **Honours exchanged among peers** (1.238.1, 1.238.11) — first carried by Vaiśampāyana at 1.238.1: “Then that hero of boundless prowess”; still at work at 1.238.11 — “Suddenly, O king, Keśava laughed aloud” — where Kṛṣṇa takes up king and laughed again, so the theme grows out of the action.
+- **austerity and asceticism (1.238.1–1.238.20):** 1.238.4, 1.238.7, 1.238.8.
+- **love, desire and marriage (1.238.1–1.238.20):** 1.238.2, 1.238.3, 1.238.15.
+- **ablution and the sacred river (1.238.1–1.238.20):** 1.238.1, 1.238.2, 1.238.8.
+- **speech, counsel and narration (1.238.1–1.238.20):** 1.238.1, 1.238.11, 1.238.14.
 
 ## What Comes Next
-
-The narrative continues at 1.238.21 with Satyabhāmā still in motion — “then, rising from his couch, Madhusūdana” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.238.21–40 | ✅ | arjunavanavasa_1_238_21-40.md |`.
 
 ---
 
@@ -422,3 +421,5 @@ missing_sk=[10] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.238.1 (opening of this range) ↔ 1.238.20 (close of this range) — the range's own arc.
 - 1.238.1 ↔ 1.238.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

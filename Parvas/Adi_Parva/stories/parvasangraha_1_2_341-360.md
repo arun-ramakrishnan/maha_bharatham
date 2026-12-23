@@ -319,7 +319,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 
 **The human moment:** One man buries a whole clan. The scale is unbearable, so the verse keeps to procedure.
 
-**Significance:** **Drift note:** the Sanskrit here belongs with the funeral-rites verse; the English column carries the Gāndhārī-appeasement text (see Recension note). Both are recorded.
+**Significance:** **Drift note:** the Sanskrit here belongs with the funeral-rites verse; the English column in the store carries different material (see Recension note). Both are recorded.
 
 ## 1.2.360 — The exodus and the bow's defeat [Parvasaṅgrahaparva]
 > सवृद्धबालमादाय द्वारवत्यास्ततो जनम्। ददर्शापदि कष्टायां गाण्डीवस्य पराभवम्
@@ -352,7 +352,7 @@ The argument is that the epic's ending is subtraction, not triumph. Every agency
 - **Arjuna:** the campaigner who fights his own son, then buries a civilization; his bow fails him at the last.
 - **Babhruvāhana:** the son who nearly kills his father and proves that Arjuna's invincibility was always conditional.
 - **Dhṛtarāṣṭra:** renounces the kingdom and is granted one vision of his dead; grief released into perfection.
-- **Gāndhārī:** leaves with him; her curse on the Vṛṣṇis is fulfilled offstage.
+- **Gāndhārī:** leaves with Dhṛtarāṣṭra when he renounces the kingdom and enters the hermitage (1.2.345).
 - **Kuntī:** abandons her sons' kingdom to serve the elders she wronged.
 - **Vidura:** the dharma-minded counsellor who attains *sugati*.
 - **Kṛṣṇa and Balarāma:** die as men do — by not resisting Time.
@@ -370,8 +370,9 @@ The argument is that the epic's ending is subtraction, not triumph. Every agency
 - **The instrument fails:** the Gāṇḍīva's defeat marks the end of heroic agency (1.2.360).
 
 ### What comes next (361 onward)
-- The Mahāprasthāna and Svargārohaṇa close the eighteen books: the Pāṇḍavas' final journey and Yudhiṣṭhira's test.
-- The frame returns to Janamejaya's sacrifice and the completion of the recitation.
+COVERAGE's next row is `| 1.2.361–380 | ✅ | parvasangraha_1_2_361-380.md |`.
+
+Bulk-judge fix (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration).
 
 ### Recension Note
 This stretch carries the batch's worst catalogue drift: the Sanskrit and English columns in the store are not aligned at 353–355 and 359 (the Sanskrit carries the iron-statue and funeral-rite passages, the English carries the count, Mausala and Gāndhārī material). The render records both rather than inventing a smooth reading. Chapter and verse counts (103/3,320 Āśvamedhika; 42/1,506 Āśramavāsa) follow the Kumbhakonam tradition and differ from BORI CE.
@@ -385,3 +386,5 @@ _Provenance: Parvasaṅgrahaparva 1.2.341–360 — Kumbhakonam/Southern recensi
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.
 
+
+Bulk-judge fix (2026-12-23): removed Gandhari curse on Vrshnis absent from 1.2.341-360 evidence (v1.2.354 names only the Brahmana curse-staff) per round-1 findings.

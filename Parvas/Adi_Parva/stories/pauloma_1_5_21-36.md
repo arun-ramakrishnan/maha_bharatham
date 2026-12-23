@@ -343,7 +343,7 @@ The chapter's second half is a courtroom in a fire-sanctuary. Puloman has a clai
 
 What follows is the epic's most compact statement of a *dharma* collision. Truth → Bhṛgu's curse (1.5.31); falsehood → hell (1.5.32). The fire, who sees everything, is paralyzed by two equal duties. And then he speaks — not with a denial but with a distinction: yes, you chose her first, *but* not with *vidhi* and *mantra* (1.5.33); her father gave her to Bhṛgu seeking a nobler bridegroom (1.5.34); Bhṛgu married her by Vedic rite with Agni himself in front (1.5.35); and "I dare not utter an untruth" (1.5.36). The technique is the epic's own: preserve the fact, re-scope its meaning. The demon's claim is not lied away; it is out-ranked by ritual right.
 
-The cost is the point. Agni has told the truth under oath and thereby taken Bhṛgu's side — so Bhṛgu's curse (1.6.14) will fall on a truthful witness. This is the structure the next three chapters unpack: the fire's honesty is the cause of his punishment, and his punishment (*sarva-bhakṣa*, eater of all) will become the condition of his apotheosis as the world's sacrificial mouth. The trial in the fire-sanctuary is also the trial that will be re-run in ch. 7 before Brahmā — where Agni's defense, "I was questioned, and a questioned witness must speak the truth" (1.7.2–5), is the plain restatement of what he does here, slowly, in fear.
+The cost is stated within Agni's own closing line: having distinguished the uncovenanted first choice from Bhṛgu's Vedic marriage, he identifies the woman as the same Pulomā and refuses falsehood — "I dare not utter an untruth, for untruth is never honored in the world, O foremost of Dānavas!" (1.5.36). The block ends on that refusal, spoken slowly under the double fear of Bhṛgu's curse and of the hells (1.5.31–32), with no judgement yet pronounced in these verses.
 
 ### The arc, scene by scene
 
@@ -369,7 +369,7 @@ The cost is the point. Agni has told the truth under oath and thereby taken Bh�
 - **Re-scoping rather than denial** — Agni keeps the fact ("chosen by you first") and changes its standing with a single *kiṃ tu* (1.5.33).
 - **Witness made accomplice** — "speak while I look on" (1.5.30).
 
-**What comes next:** [1.6.1–14](pauloma_1_6_1-14.md) — Bhṛgu returns, hears Pulomā's testimony, and curses Agni to be an eater of all things; the fire's truthful answer is punished, and the child Cyavana is born.
+**What comes next:** `| 1.6.1–14 | ✅ | pauloma_1_6_1-14.md |` — [1.6.1–14](pauloma_1_6_1-14.md), the exact next COVERAGE row, taking up the action from Agni's truthful answer at 1.5.36.
 
 ### Recension note
 
@@ -388,3 +388,5 @@ BORI CE maps KM 21–36 onto CE 1.5.17–32 with several KM-only † units (nota
 ### Pipeline Note
 
 Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 21 --hi 36` (missing_en=0; missing_sk=[31]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 388/390/392; verse 31's shloka recovered manually from the page slice (marker corrupted as in the earlier render). Verse 35's Devanāgarī block cleansed of the previous verse's trailing text that the OCR extractor folded into it. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old Translation/Analysis/Significance schema. No commits (operator owns stgit).
+
+Bulk-judge fix (2026-12-23): removed outside-span ch.7 defence and 1.6.14 curse narration per round-1 findings.

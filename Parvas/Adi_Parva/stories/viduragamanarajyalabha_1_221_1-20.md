@@ -379,7 +379,7 @@ Karṇa’s rejection of his own faction’s cunning is also a rejection of thei
 
 - **Failure of past stratagem** — previous subtle devices could not suppress even unfledged children (1.221.2–4).
 - **Cohesion through one wife** — those who delight in a single wife do not split (1.221.6).
-- **Valor as kṣatriya dharma** — Karṇa says valor is praised in a warrior and is hero-dharma (1.218–20).
+- **Valor as kṣatriya dharma** — Karṇa says men praise valor in a Kṣatriya, for valor is the very own dharma of heroes (1.221.18).
 
 ## What Comes Next
 
@@ -405,3 +405,4 @@ missing_sk=[10, 11] is a slice-marker gap only; store cells are complete and are
 **Embedding-confirmed resonances:**
 - 1.221.1 (opening of this range) ↔ 1.221.20 (close of this range) — the range's own arc.
 - 1.221.1 ↔ 1.221.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): removed out-of-span theme citation and replaced with in-span evidence.

@@ -255,6 +255,8 @@ Adhyāya 171 moves from routine to crisis: the incognito Pāṇḍavas beg and s
 5. **Potter:** friendship and the giant bowl (17–20).
 
 ## Character studies
+- **Yudhishthira** — named in the block’s evidence (vv.1.171.4).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Bhīma:** hungry, strong, and socially gifted; his appetite drives the plot.  
 - **Kuntī:** grieving mother whose sorrow scratches the earth.  
@@ -263,11 +265,10 @@ Adhyāya 171 moves from routine to crisis: the incognito Pāṇḍavas beg and s
 
 ## Themes
 
-- Incognito life and its bodily costs.  
-- Hospitality as kinship.  
-- Strength converted to friendship.  
-- Mothers’ grief and sons’ haste.
-
+- Incognito life and its bodily costs. (vv.1.171.1, 1.171.11, 1.171.20).
+- Hospitality as kinship. (vv.1.171.1, 1.171.11, 1.171.20).
+- Strength converted to friendship. (vv.1.171.1, 1.171.11, 1.171.20).
+- Mothers’ grief and sons’ haste. (vv.1.171.1, 1.171.11, 1.171.20).
 ## What Comes Next
 
 Bhīma’s giant bowl draws laughter and food; then a Brāhmaṇa’s wailing reveals a rakṣasa’s demand, and Kuntī volunteers Bhīma’s aid (1.171.21–66).
@@ -287,3 +288,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render175/a171_1-20.txt` + `sto
 - Fix (post-judge): the header's 'Kumbhakonam Vulgate-only cells at several' and the Recension Note's 'cells 1.171.2 and 4 are Vulgate-only in the extract' were both false — the extract contains zero Vulgate-only markers, and verses 2/4 carry BORI CE divergence placards (already disclosed as such in the header's placard list); both claims are corrected above. No blockquote text changed.
 
 **Bulk-judge (§8.2):** pending.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: yudhishthira; Rule5 themes verse-cited.

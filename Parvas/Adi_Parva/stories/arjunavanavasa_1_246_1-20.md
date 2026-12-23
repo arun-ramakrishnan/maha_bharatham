@@ -373,33 +373,33 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 ## Story Analysis
 
-The block belongs to the return to Indraprastha. It opens with Arjuna — “going there, Bībhatsu halted with the” — and the early verses keep returning to city and maiden, so the terms of the episode are set before anyone has had to act on them. By 1.246.7 those terms are being tested by Subhadrā (“Summoning the cowherds without delay, he”), and the middle of the range turns on Subhadrā: “Shining all the more radiantly in”.
+The block 1.246.1–1.246.20 opens with Vaiśampāyana said: At a distance of one krośa from the city lay a lovely cowherd station belonging to Pārtha; going there, Bībhatsu halted with the Yadu maiden. (1.246.1) and reaches its close at Resembling sons of the gods, with banners of pure gold, they followed behind Pārtha as the immortals follow Puruhūta [Indra]. (1.246.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.246.11 — Shining all the more radiantly in that humble attire, the illustrious lady walked amid the cowherdesses into the city [Indraprastha]. — to the outcome stated at 1.246.20.
 
-What carries the passage is the movement from speech to consequence. Subhadrā brings the range toward its close — “Resembling sons of the gods, with” — leaving the gods committed where Arjuna had only begun. Read whole, the return to Indraprastha is advanced by accumulation here: names, objects and places recur until sons and gods outweigh the opening situation, and the road closes where the exile began: the stolen bride arrives as honoured kin before Kuntī and Draupadī.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.246.1 is tested in the middle (1.246.11) and resolved at 1.246.20. Its recurring concerns, grounded in the evidence, are speech, counsel and narration (1.246.1, 1.246.2, 1.246.3); love, desire and marriage (1.246.1, 1.246.9, 1.246.13); kingship and lineage (1.246.6, 1.246.17, 1.246.18).
 
 ## The Arc, Scene by Scene
 
-1. **1.246.1–6 — Arjuna takes up city and maiden at the city:** Arjuna acts at “going there, Bībhatsu halted with the”; by 1.246.6 the scene lands on Subhadrā — “I shall do exactly as you”.
-2. **1.246.7–13 — Subhadrā takes up women:** Subhadrā spoke at “Summoning the cowherds without delay, he”; by 1.246.13 the scene lands on Subhadrā — “and Kuntī kissed the head of”.
-3. **1.246.14–20 — Subhadrā takes up face:** Subhadrā acts at “and filled with supreme affection, showered”; by 1.246.20 the scene lands on the gods — “Resembling sons of the gods, with”.
+1. **1.246.1–1.246.5 — Vaiśampāyana said: At a distance of one krośa from the city lay a lovely …; the slice closes with Therefore cast aside all pride and haughtiness and go forth by yourself.” Hearing those ….**
+2. **1.246.6–1.246.10 — “I shall do exactly as you say, O Pārtha!” Hearing Subhadrā’s willing reply, the …; the slice closes with Pārtha hastily sent forth Subhadrā—clad in red silk, having assumed the guise of a ….**
+3. **1.246.11–1.246.15 — Shining all the more radiantly in that humble attire, the illustrious lady walked amid …; the slice closes with Bhadrā bowed low before Draupadī and said, “I am your handmaid!” Rising at once ….**
+4. **1.246.16–1.246.20 — and embracing her, spoke affectionately: “May your husband be without a rival! Become the …; the slice closes with Resembling sons of the gods, with banners of pure gold, they followed behind Pārtha ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.246.1) — the narrator framing the action: at 1.246.1 the text runs at a distance of one _krośa_ from the city lay a lovely cowherd station belonging to Pārtha; — “going there, Bībhatsu halted with the”. In this block city maiden is Vaiśampāyana's to carry.
-- **Subhadrā** (1.246.2, 1.246.5, 1.246.6, 1.246.7) — the speaker who carries this range's dialogue: at 1.246.17 the text runs she uttered many supreme blessings, full of spiritual potency; — “and the delighted Bhadrā replied to”. In this block uttered many is Subhadrā's to carry.
-- **Draupadī** (1.246.3, 1.246.8, 1.246.15, 1.246.18) — an actor on stage in these verses: at 1.246.15 the text runs bhadrā bowed low before Draupadī and said, “I am your handmaid!” Rising at once to greet her, Kṛṣṇā approached Mādhava’s sister— — “Bhadrā bowed low before Draupadī and”. In this block sister is Draupadī's to carry.
-- **Kuntī** (1.246.13) — an actor on stage in these verses: at 1.246.13 the text runs and Kuntī kissed the head of that maiden lovely in every limb, — “and Kuntī kissed the head of”. In this block eyes father is Kuntī's to carry.
-- **Vasudeva** (1.246.18) — an actor on stage in these verses: at 1.246.18 the text runs then Draupadī embraced the fair-faced daughter of the Vṛṣṇis, seated her joyfully upon her own lap, and spoke words of praise for Vasudeva. — “Then Draupadī embraced the fair-faced daughter”. In this block words praise is Vasudeva's to carry.
+The named figures of 1.246.1–1.246.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: At a distance of one krośa from the city lay a lovely cowherd station belonging to Pārtha; going there, Bībhatsu halted w (1.246.1); the middle turns on Shining all the more radiantly in that humble attire, the illustrious lady walked amid the cowherdesses into the city [Indraprastha]. (1.246.11); and the close addresses Resembling sons of the gods, with banners of pure gold, they followed behind Pārtha as the immortals follow Puruhūta [Indra]. (1.246.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.246.18).
+- **draupadi** — named in the block’s evidence (vv.1.246.1–1.246.20).
+- **Speakers and agents of 1.246.1–1.246.20** — the figure who opens the block at 1.246.1 and the figure addressed at 1.246.20, as named in the evidence above.
 
 ## Themes
 
-- **A halt one krośa from the city** (1.246.1, 1.246.11) — first carried by Arjuna at 1.246.1: “going there, Bībhatsu halted with the”; still at work at 1.246.11 — “Shining all the more radiantly in” — where Subhadrā takes up city again, so the theme grows out of the action.
-- **Glad hearts to close the exile** (1.246.3, 1.246.18) — first carried by Draupadī at 1.246.3: “Kṛṣṇā [Draupadī] is outspoken in her”; still at work at 1.246.18 — “Then Draupadī embraced the fair-faced daughter” — where Vṛṣṇis takes up words and praise again, so the theme grows out of the action.
-- **Oxen, camels and noble steeds in procession** (1.246.1, 1.246.11) — first carried by Arjuna at 1.246.1: “going there, Bībhatsu halted with the”; still at work at 1.246.11 — “Shining all the more radiantly in” — where Subhadrā takes up city again, so the theme grows out of the action.
+- **speech, counsel and narration (1.246.1–1.246.20):** 1.246.1, 1.246.2, 1.246.3.
+- **love, desire and marriage (1.246.1–1.246.20):** 1.246.1, 1.246.9, 1.246.13.
+- **kingship and lineage (1.246.1–1.246.20):** 1.246.6, 1.246.17, 1.246.18.
+- **devotion and divine grace (1.246.1–1.246.20):** 1.246.14, 1.246.17.
 
 ## What Comes Next
-
-The narrative continues at 1.246.21 with the gods still in motion — “Resembling sons of the gods, with” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.246.21–33 | ✅ | arjunavanavasa_1_246_21-33.md |`.
 
 ---
 
@@ -417,3 +417,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.246.1 (opening of this range) ↔ 1.246.20 (close of this range) — the range's own arc.
 - 1.246.1 ↔ 1.246.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

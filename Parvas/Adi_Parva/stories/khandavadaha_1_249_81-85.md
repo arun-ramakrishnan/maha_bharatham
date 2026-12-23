@@ -118,7 +118,7 @@ The first step, at 1.249.81, is the narration — “all the creatures who dwelt
 
 ## Story Analysis
 
-The movement of 1.249.81–85 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Seeing Khāṇḍava ablaze”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.249.81, 1.249.82, 1.249.84); ‘water’ (1.249.82, 1.249.83); ‘flame’ (1.249.83). They are not decorative repeats — each recurrence changes the stakes, from “hastily poured continuous torrents of water from their hoods near the flames” at the midpoint to “though blazing up again and again” at the close. Structurally the range does one thing: it moves from “Seeing Khāṇḍava ablaze” to “though blazing up again and again”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “the fire-god (bearer of oblations) approached the Grandfather”.
+The movement of 1.249.81–85 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Seeing Khāṇḍava ablaze”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.249.81, 1.249.82, 1.249.84); ‘water’ (1.249.82, 1.249.83); ‘flame’ (1.249.83). They are not decorative repeats — each recurrence changes the stakes, from “hastily poured continuous torrents of water from their hoods near the flames” at the midpoint to “though blazing up again and again” at the close. Structurally the range does one thing: it moves from “Seeing Khāṇḍava ablaze” to “though blazing up again and again”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -158,3 +158,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - No repeated phrase across verses in this range.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

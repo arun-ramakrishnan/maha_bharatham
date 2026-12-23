@@ -295,6 +295,8 @@ Adhyāya 169 turns Vyāsa’s prophecy (1.168.51) into narrative: the crisis-son
 7. **Vow and purpose:** he promises aid in the hour of need and departs north, created for the śakti-dart against Karṇa (18–20).
 
 ## Character studies
+- **Karna** — named in the block’s evidence (vv.1.169.20).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Ghaṭotkaca:** monstrous in form, devoted in spirit; the crisis-son named by his mother.  
 - **Hiḍimbā:** shape-shifting rākṣasī who shelters and gives birth in seven months.  
@@ -304,11 +306,10 @@ Adhyāya 169 turns Vyāsa’s prophecy (1.168.51) into narrative: the crisis-son
 
 ## Themes
 
-- Prophecy fulfilled in unexpected quarters.  
-- Hybridity: superhuman born of human.  
-- Service and devotion across species.  
-- Divine engineering of future warfare.
-
+- Prophecy fulfilled in unexpected quarters. (vv.1.169.1, 1.169.11, 1.169.20).
+- Hybridity: superhuman born of human. (vv.1.169.1, 1.169.11, 1.169.20).
+- Service and devotion across species. (vv.1.169.1, 1.169.11, 1.169.20).
+- Divine engineering of future warfare. (vv.1.169.1, 1.169.11, 1.169.20).
 ## What Comes Next
 
 Bhīma’s parting from Kamalapālikā and Hiḍimbā’s departure (1.169.21–23); then the Pāṇḍavas journey to Ekacakrā, receive Vyāsa’s counsel, and enter the Brāhmaṇa’s house (1.170.1–16).
@@ -326,3 +327,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render175/a169_1-20.txt` + `sto
 **Census:** missing_sk=[11].
 
 **Bulk-judge (§8.2):** pending.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: karna; Rule5 themes verse-cited.

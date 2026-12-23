@@ -389,7 +389,7 @@ The block 1.205.1–8 moves from “Vaiśampāyana said: Waving their deerskins 
 
 ## What Comes Next
 
-The parva continues beyond 1.205.20 in the next range of the parva.
+COVERAGE's next row is `| 1.205.21–40 | ✅ | svayamvara_1_205_21-40.md |`.
 
 ---
 
@@ -412,3 +412,5 @@ missing_sk=[1, 11] is a slice-marker gap only; store cells are complete and are 
 **Embedding-confirmed resonances:**
 - 1.205.1 (opening of this range) ↔ 1.205.20 (close of this range) — the range's own arc.
 - 1.205.1 ↔ 1.205.1 — internal echo within Svayaṃvaraparva.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).

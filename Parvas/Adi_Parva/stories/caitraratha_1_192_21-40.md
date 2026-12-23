@@ -188,9 +188,9 @@ The fatal meal is staged with terrible domestic realism. A Brāhmaṇa asks for 
 
 ## Themes
 
-- **Possession and double agency:** the king acts, yet is not fully his own.
-- **The curse made flesh:** Śakti's śāpa works through ordinary domestic acts.
-- **Brāhmaṇa-bhojana:** the offering of food to a Brāhmaṇa as a sacred act, here inverted into horror.
+- **Possession and double agency:** the king acts, yet is not fully his own. (1.192.26–29, 38)
+- **The curse made flesh:** Śakti's śāpa works through ordinary domestic acts. (1.192.25, 27, 38–40)
+- **Brāhmaṇa-bhojana:** the offering of food to a Brāhmaṇa as a sacred act, here inverted into horror. (1.192.30–40)
 
 ## What Comes Next
 
@@ -209,3 +209,5 @@ KM page-boundary caution: verse 33 SK opens with a danda in the extract (KM page
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

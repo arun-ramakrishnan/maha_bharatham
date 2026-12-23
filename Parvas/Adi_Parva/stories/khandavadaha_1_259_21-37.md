@@ -315,7 +315,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 ## Story Analysis
 
-The movement of 1.259.21–37 can be followed in its speakers. Mandapāla carries 2 of the season's utterances, so the range is heard largely through that voice — “yearning for her sons” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.259.21, 1.259.23, 1.259.25, 1.259.27…); ‘wife’ (1.259.31, 1.259.36); ‘fire’ (1.259.32). They are not decorative repeats — each recurrence changes the stakes, from “What concern have you with the eldest” at the midpoint to “Thereupon all those sons duly waited upon him with reverence” at the close. Structurally the range does one thing: it moves from “yearning for her sons” to “Thereupon all those sons duly waited upon him with reverence”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “I myself petitioned the Fire-god for your deliverance”.
+The movement of 1.259.21–37 can be followed in its speakers. Mandapāla carries 2 of the season's utterances, so the range is heard largely through that voice — “yearning for her sons” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.259.21, 1.259.23, 1.259.25, 1.259.27…); ‘wife’ (1.259.31, 1.259.36); ‘fire’ (1.259.32). They are not decorative repeats — each recurrence changes the stakes, from “What concern have you with the eldest” at the midpoint to “Thereupon all those sons duly waited upon him with reverence” at the close. Structurally the range does one thing: it moves from “yearning for her sons” to “Thereupon all those sons duly waited upon him with reverence”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -360,3 +360,5 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - No repeated phrase across verses in this range.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

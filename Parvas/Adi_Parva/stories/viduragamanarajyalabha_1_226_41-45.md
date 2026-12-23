@@ -145,6 +145,7 @@ What carries the passage is the movement from speech to consequence. Dhṛtarā�
 
 - **Kuntī** (1.226.43) — an actor on stage in these verses: at 1.226.43 the text runs that our heroic protectors, the sons of Kuntī, have returned! If we have ever given alms, offered sacrifice, or practiced austerity, by that merit may the Pāṇḍavas dwell in this city for a hundred autumns! — “that our heroic protectors, the sons”. In this block sons austerity is Kuntī's to carry.
 - **Dhṛtarāṣṭra** (1.226.44, 1.226.45) — an actor on stage in these verses: at 1.226.45 the text runs asked after their welfare by the entire city, they entered their appointed mansions at Dhṛtarāṣṭra’s command. — “Asked after their welfare by the”. In this block city is Dhṛtarāṣṭra's to carry.
+- **Bhīṣma (1.226.44)** — the great-souled elder at whose feet the returning Pāṇḍavas bow together with Dhṛtarāṣṭra.
 
 ## Themes
 
@@ -172,3 +173,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.226.41 (opening of this range) ↔ 1.226.45 (close of this range) — the range's own arc.
 - 1.226.41 ↔ 1.226.41 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

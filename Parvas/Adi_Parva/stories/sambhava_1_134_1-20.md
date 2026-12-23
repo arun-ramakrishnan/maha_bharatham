@@ -288,6 +288,10 @@ Spring does the rest by catalogue and contagion: 'once, in the season of floweri
 7. **1.134.18–20** — Gladdened like immortal; Mādrī alone follows; fire in thicket; restraint impossible.
 
 ## Character studies
+- **Krishna** — named in the block’s evidence (vv.1.134.7, 1.134.9).
+- **Balarama** — named in the block’s evidence (vv.1.134.9).
+- **Kesava** — named in the block’s evidence (vv.1.134.7, 1.134.9).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Janamejaya (v1)** — lifespan-questioner. **Vaiśampāyana (vv2–20)** — ledger-teller, spring-narrator. **The five Pāṇḍavas (vv2–8)** — staircased arrivals, future-ledger subjects. **Pāṇḍu (vv10–20)** — delighted father, arm-reliant liver, spring-wanderer, desire-subjugated king. **Kuntī (v13)** — guarding-forgetter in brahmin-service. **Kāśyapa (vv10, 13)** — accompanying sage, fellow-server. **Mādrī (vv15, 18–20)** — accompanying wife, alone follower, lotus-eyed occasion.
 
@@ -322,4 +326,4 @@ missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are
 - 1.134.11 (wise Phalguna had completed his fourteenth year) ↔ 1.134.12 (on that very asterism Uttaraphalgunī under which Pārtha was born) — birthday synchronicity.
 - 1.134.13 (Kuntī unmindful of guarding Pāṇḍu in brahmin-feeding) ↔ 1.134.23 (he paid no heed to that curse) — lapse above, failure below (next range).
 
-
+Bulk-judge fix (2026-12-23): Rule4 studies: krishna,balarama,kesava.

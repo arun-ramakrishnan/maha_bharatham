@@ -341,32 +341,33 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 ## Story Analysis
 
-The block belongs to the departure from Dvārakā. It opens with Arjuna — “thereupon a tumultuous uproar arose within” — and the early verses keep returning to ornaments and maidens, so the terms of the episode are set before anyone has had to act on them. By 1.243.27 those terms are being tested by Subhadrā (“Thus addressed and cheered by her”), and the middle of the range turns on Arjuna: “Standing upon that supreme chariot driven”.
+The block 1.243.21–1.243.38 opens with Having arrayed himself in ornaments, Kaunteya prepared to set out; thereupon a tumultuous uproar arose within the maidens’ quarters ( kanyāpura ). (1.243.21) and reaches its close at Having churned that foremost of cities even as Garuḍa churns the ocean, that bull of the Bharatas sallied forth, gazing toward the Raivataka gate. (1.243.38). Read in sequence, the narration moves from that opening situation through the pivot at 1.243.30 — like the rolling of rain-clouds in the sky. Standing upon that supreme chariot driven skillfully by Subhadrā, Arjuna — to the outcome stated at 1.243.38.
 
-What carries the passage is the movement from speech to consequence. Vaiśampāyana brings the range toward its close — “Having churned that foremost of cities” — leaving Vaiśampāyana committed where Arjuna had only begun. Read whole, the departure from Dvārakā is advanced by accumulation here: names, objects and places recur until ocean and gate outweigh the opening situation, and the elopement is staged as a procession, silk and chariot turning flight into a triumphal exit.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.243.21 is tested in the middle (1.243.30) and resolved at 1.243.38. Its recurring concerns, grounded in the evidence, are battle, arms and valour (1.243.22, 1.243.29, 1.243.35); love, desire and marriage (1.243.21, 1.243.23, 1.243.24); devotion and divine grace (1.243.23, 1.243.24).
 
 ## The Arc, Scene by Scene
 
-1. **1.243.21–26 — Arjuna takes up ornaments and maidens at the quarters:** Arjuna acts at “thereupon a tumultuous uproar arose within”; by 1.243.26 the scene lands on Subhadrā — “go forth, O Bhadrā, to your”.
-2. **1.243.27–32 — Subhadrā takes up addressed and cheered:** Subhadrā acts at “Thus addressed and cheered by her”; by 1.243.32 the scene lands on Subhadrā — “Seeing the illustrious Subhadrā being carried”.
-3. **1.243.33–38 — Subhadrā takes up people and glory at the ocean:** Subhadrā acts at “many people rushed up raising joyful”; by 1.243.38 the scene lands on Vaiśampāyana — “Having churned that foremost of cities”.
+1. **1.243.21–1.243.25 — Having arrayed himself in ornaments, Kaunteya prepared to set out; thereupon a tumultuous uproar …; the slice closes with O greatly fortunate, sweetly speaking Subhadrā—because your husband Arjuna is the foremost of all ….**
+2. **1.243.26–1.243.30 — “This heroic great chariot-warrior of all the worlds is a worthy match for you; …; the slice closes with like the rolling of rain-clouds in the sky. Standing upon that supreme chariot driven ….**
+3. **1.243.31–1.243.35 — shone resplendent with her, like Mount Kailāsa adorned by the Gaṅgā; the great chariot-warrior …; the slice closes with And thus, brandishing their weapons, they showered missiles from every direction; and from those ….**
+4. **1.243.36–1.243.38 — Roused by that clamor of the crowd like a heroic elephant goaded to battle, …; the slice closes with Having churned that foremost of cities even as Garuḍa churns the ocean, that bull ….**
 
 ## Character studies
 
-- **Arjuna** (1.243.21, 1.243.22, 1.243.24, 1.243.25) — an actor on stage in these verses: at 1.243.30 the text runs standing upon that supreme chariot driven skillfully by Subhadrā, Arjuna — “Standing upon that supreme chariot driven”. In this block chariot is Arjuna's to carry.
-- **Subhadrā** (1.243.22, 1.243.23, 1.243.25, 1.243.26) — an actor on stage in these verses: at 1.243.29 the text runs the people beheld that supreme chariot roaring like a thundercloud, and the citizens heard the mighty rumble of that chariot guided by Subhadrā — “the people beheld that supreme chariot”. In this block people chariot is Subhadrā's to carry.
-- **Kṛṣṇa** (1.243.23, 1.243.24, 1.243.33) — an actor on stage in these verses: at 1.243.24 the text runs having won as your husband the heroic Arjuna, beloved of Vāsudeva, we deem you, O sister of Kṛṣṇa, foremost among all wedded women, — “Having won as your husband the”. In this block sister women is Kṛṣṇa's to carry.
-- **Vaiśampāyana** (1.243.27, 1.243.28, 1.243.35, 1.243.36) — the narrator framing the action: at 1.243.27 the text runs thus addressed and cheered by her delighted companions, Bhadrā again urged onward the steeds endowed with auspicious speed. — “Thus addressed and cheered by her”. In this block addressed cheered is Vaiśampāyana's to carry.
+The named figures of 1.243.21–1.243.38 are introduced through those who speak and act in the evidence: Having arrayed himself in ornaments, Kaunteya prepared to set out; thereupon a tumultuous uproar arose within the maidens’ quarters ( kanyāp (1.243.21); the middle turns on like the rolling of rain-clouds in the sky. Standing upon that supreme chariot driven skillfully by Subhadrā, Arjuna (1.243.30); and the close addresses Having churned that foremost of cities even as Garuḍa churns the ocean, that bull of the Bharatas sallied forth, gazing toward the Raivataka (1.243.38). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.243.21–1.243.38).
+- **arjuna** — named in the block’s evidence (vv.1.243.22, 1.243.24, 1.243.25).
+- **Speakers and agents of 1.243.21–1.243.38** — the figure who opens the block at 1.243.21 and the figure addressed at 1.243.38, as named in the evidence above.
 
 ## Themes
 
-- **Tumult inside the maidens' quarters** (1.243.21, 1.243.35) — first carried by Arjuna at 1.243.21: “thereupon a tumultuous uproar arose within”; still at work at 1.243.35 — “And thus, brandishing their weapons, they” — where Vaiśampāyana takes up weapons again, so the theme grows out of the action.
-- **Garuḍa over the ocean, chariot over the city** (1.243.22, 1.243.38) — first carried by Arjuna at 1.243.22: “Beholding the newlywed groom Pārtha bearing”; still at work at 1.243.38 — “Having churned that foremost of cities” — where Vaiśampāyana takes up ocean and gate again, so the theme grows out of the action.
-- **White garments, a borrowed diadem** (1.243.21, 1.243.30) — first carried by Arjuna at 1.243.21: “thereupon a tumultuous uproar arose within”; still at work at 1.243.30 — “Standing upon that supreme chariot driven” — where Arjuna takes up chariot again, so the theme grows out of the action.
+- **battle, arms and valour (1.243.21–1.243.38):** 1.243.22, 1.243.29, 1.243.35.
+- **love, desire and marriage (1.243.21–1.243.38):** 1.243.21, 1.243.23, 1.243.24.
+- **devotion and divine grace (1.243.21–1.243.38):** 1.243.23, 1.243.24.
+- **kingship and lineage (1.243.21–1.243.38):** 1.243.32, 1.243.33.
 
 ## What Comes Next
-
-The narrative continues at 1.244.1 with Vaiśampāyana still in motion — “Having churned that foremost of cities” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.244.1–20 | ✅ | arjunavanavasa_1_244_1-20.md |`.
 
 ---
 
@@ -384,3 +385,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.243.21 (opening of this range) ↔ 1.243.38 (close of this range) — the range's own arc.
 - 1.243.21 ↔ 1.243.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

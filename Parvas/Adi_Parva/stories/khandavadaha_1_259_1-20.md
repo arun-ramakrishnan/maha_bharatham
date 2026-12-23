@@ -358,7 +358,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 ## Story Analysis
 
-The movement of 1.259.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “even though he had spoken to the fierce-rayed Agni” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.259.1, 1.259.2, 1.259.3, 1.259.4…); ‘fire’ (1.259.3, 1.259.8, 1.259.9, 1.259.16…); ‘forest’ (1.259.7, 1.259.16, 1.259.19). They are not decorative repeats — each recurrence changes the stakes, from “It is only thinking of her” at the midpoint to “for seeing them alive seemed scarcely believable to her” at the close. Structurally the range does one thing: it moves from “even though he had spoken to the fierce-rayed Agni” to “for seeing them alive seemed scarcely believable to her”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “yearning for her sons”.
+The movement of 1.259.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “even though he had spoken to the fierce-rayed Agni” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.259.1, 1.259.2, 1.259.3, 1.259.4…); ‘fire’ (1.259.3, 1.259.8, 1.259.9, 1.259.16…); ‘forest’ (1.259.7, 1.259.16, 1.259.19). They are not decorative repeats — each recurrence changes the stakes, from “It is only thinking of her” at the midpoint to “for seeing them alive seemed scarcely believable to her” at the close. Structurally the range does one thing: it moves from “even though he had spoken to the fierce-rayed Agni” to “for seeing them alive seemed scarcely believable to her”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -403,3 +403,5 @@ missing_sk=[11, 19] is a slice-marker gap only; store cells are complete and are
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.259.2 ↔ 1.259.14 — shared phrase “for the sake of”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

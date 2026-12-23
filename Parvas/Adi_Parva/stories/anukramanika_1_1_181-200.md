@@ -47,13 +47,12 @@ citations:
 
 ## Storyline
 
-[Anukramaṇikāparva]: the blind king's refrain — "then I did not hope for victory, Sañjaya" — marches through the Pāṇḍavas' exile and the war's prelude. Each verse is a report: Yudhiṣṭhira stripped of his kingdom; the Pāṇḍavas' forest sojourn attended by sages; Arjuna's climb to Indra's heaven for the divine weapons; the slaughter of the Kālakeyas and Paulomas, the pilgrimage, Kubera's encounter; the capture of the Kurus by the Gandharvas; Dharma's riddle at the lake; the incognito year in Virāṭa; the Kīcakas' slaughter; Uttarā bestowed on Arjuna; the seven akshauhinis raised by Yudhiṣṭhira; Kṛṣṇa's all-in commitment; Nara–Nārāyaṇa identity; the futile peace mission; Karṇa's vow not to fight while Bhīṣma fights; the trio of Gāṇḍīva and the two charioteers; the cosmic form shown to Arjuna; Bhīṣma's slaughter of ten thousand, the fall of the grandsire upon Śikhaṇḍin's shield, the bed of arrows, the water raised from the earth; the favorable planets; Droṇa's display and restraint; the annihilation of the Saṃśaptakas; Abhimanyu's breach of the vyūha; the boy's death and Arjuna's vow against Jayadratha; the Saindhava slain; the horses rested and reharnessed; the single hero Yuyudhāna's path to Kṛṣṇa; Karṇa sparing Bhīma; the warriors who would not suffer Jayadratha; the spear from Indra spent on Ghaṭotkaca; Droṇa slaying at the preceptor's yogic fast; Nakula's chariot-duel with Aśvatthāman; the Nārāyaṇa missile unleashed and baffled; the blood-drinking of Duḥśāsana; Karṇa slain; Duryodhana's fall; the night raid; the Brahmaśiras pacified; the curse on Aśvatthāman; Gāndhārī's grief; the ten survivors; the king's faint.
+[Anukramaṇikāparva]: the blind king's refrain — "then I did not hope for victory, Sañjaya" — marches through the Pāṇḍavas' exile and the war's prelude. Each verse is a report: Yudhiṣṭhira stripped of his kingdom; the Pāṇḍavas' forest sojourn attended by sages; Arjuna's climb to Indra's heaven for the divine weapons; the slaughter of the Kālakeyas and Paulomas, the pilgrimage, Kubera's encounter; the capture of the Kurus by the Gandharvas; Dharma's riddle at the lake; the incognito year in Virāṭa; the Kīcakas' slaughter; Uttarā bestowed on Arjuna; the seven akshauhinis raised by Yudhiṣṭhira; Kṛṣṇa's all-in commitment; Nara–Nārāyaṇa identity; the futile peace mission; Karṇa and Duryodhana's plot to seize Keśava, and his manifold cosmic form (1.1.200).
 
 **Scene 1 — the exile reports (181–195):** kingdom lost; forest with sages; Arjuna in heaven; Kālakeyas and Paulomas slain; pilgrimage with Lomasha; Bṛhadaśva's gift; Kubera; Gandharva capture; Dharma-as-Yakṣa riddles; incognito; Kīcakas; Matsya's daughter.
 
-**Scene 2 — the war signs (196–205):** seven akshauhinis; Kṛṣṇa; Nara–Nārāyaṇa; peace mission; Karṇa's vow; Gāṇḍīva; cosmic form.
+**Scene 2 — the war signs (196–200):** seven akṣauhiṇīs; Kṛṣṇa's commitment; Nara–Nārāyaṇa; peace mission; Karṇa and Duryodhana's plot to seize Keśava; cosmic form.
 
-**Scene 3 — the war itself (206–210):** Bhīṣma's carnage; his fall; the bed of arrows; water from earth.
 
 ---
 
@@ -417,26 +416,32 @@ citations:
 
 This block is the second surge of the refrain. The reports now roll past the exile into the war's run-up. The king's catalogue is a shape of grief: each verse is an item on a list of things that should not have been, and yet were—the Pāṇḍavas honored in exile, blessed by sages, armed by Indra, redeemed by Dharma's riddle, allied by royal marriages, backed by seven armies, accompanied by the Lord himself. The narrative logic is inverse: the more glorious the Pāṇḍavas, the deeper the Kurus' defeat. The refrain becomes an anti-triumphal psalm—the enemy's annals read by the one who let them become the enemy.
 
-The climax of the block is the descent into the war proper: Bhīṣma's ragged glory, his fall, his bed of arrows, the single arrow-water. Here the refrain narrows to the personal: the grandfather whom the king loved lies slain by the very side the king opposes. The fall of Bhīṣma is the fall of the house's pillar.
+The block closes at the war's threshold: Kṛṣṇa's peace mission among the Kurus (1.1.199), and Karṇa and Duryodhana's plot to seize Keśava, answered by his manifold cosmic forms (1.1.200). The refrain narrows to the personal: even the ally who came for peace is marked for seizure.
 
 **The arc, scene by scene:**
 
 1. **Exile and grace (181–195):** defeat at dice; forest life; sages; Arjuna's heaven; asuras slain; pilgrimage; Lomasha; Bṛhadaśva's gift; Kubera; Gandharva capture and release; Dharma's riddle; incognito; Kīcakas; Uttarā.
-2. **War's auguries (196–200):** seven akshauhinis; Kṛṣṇa's commitment; Nara–Nārāyaṇa; peace mission refused; Keśava seized, cosmic form.
+2. **War's auguries (196–200):** seven akshauhinis; Kṛṣṇa's commitment; Nara–Nārāyaṇa; peace mission refused; plot to seize Keśava, cosmic form.
 
 **Character studies:**
 
 - **Yudhiṣṭhira** — the defeated king who becomes a sage-king, taught by Bṛhadaśva, tested by Dharma.
 - **Arjuna** — the single chariot-warrior, the heaven-traveler, Nara to Kṛṣṇa's Nārāyaṇa.
-- **Bhīṣma** — the grandsire whose fall is the turning of the house.
 - **Kṛṣṇa** — the all-in ally, the peacemaker spurned, the cosmic revealer.
+- **Dhṛtarāṣṭra** — the blind king whose refrain ("then I did not hope for victory, Sañjaya") frames every report (1.1.181); his sons are the Gandharva captives (1.1.190).
+- **Sañjaya** — the addressed hearer of every report, invoked in the refrain (1.1.181).
+- **Śakuni (Subala's son)** — who defeated Yudhiṣṭhira at dice and stripped his kingdom (1.1.181).
+- **Bhīma (Bhīmasena)** — who met Kubera with the Pārthas (1.1.189) and slew Kīcaka and his hundred brothers on Draupadī's behalf (1.1.193).
+- **Draupadī (Kṛṣṇā)** — dwelling disguised with the Pāṇḍavas in the king's realm (1.1.192), the cause of Kīcaka's slaughter (1.1.193).
+- **Karṇa** — whose counsel bent Dhṛtarāṣṭra's sons on the cattle expedition (1.1.190) and who joins the plot to seize Keśava (1.1.200).
+- **Duryodhana** — co-plotter with Karṇa to seize Keśava (1.1.200).
 
 **Themes:**
 
-- **The refrain as a ledger:** each victory of the rivals is a defeat of hope.
-- **The grace of exile:** the forest sanctifies what the court stripped.
-- **The divine arithmetic:** one chariot, one stride, one God outweigh armies.
-- **The failed peace:** refusal of śama guarantees destruction.
+- **The refrain as a ledger:** each victory of the rivals is a defeat of hope (1.1.181–200).
+- **The grace of exile:** the forest sanctifies what the court stripped — thousands of snātaka brāhmaṇas follow the exiled king (1.1.183), and ancient sages join the Pārthas in friendship (1.1.184).
+- **The divine arithmetic:** one chariot routs the foremost warriors (1.1.194), seven akṣauhiṇīs are raised (1.1.196), and the earth is but a single stride of Mādhava (1.1.197) — one God outweighs armies.
+- **The failed peace:** Kṛṣṇa comes seeking peace for all worlds (1.1.199), and the answer is a plot to seize him (1.1.200).
 
 **What comes next:** the war's full catalogue — Karṇa's battles, the night raid, Brahmaśiras, the curse, Gāndhārī's lament, the ten survivors, and Sañjaya's consolation with the roll of ancient kings.
 
@@ -452,3 +457,5 @@ The climax of the block is the descent into the war proper: Bhīṣma's ragged g
 
 Verses 181–183, 184–185, 188–190, 191–195, 196–198, 199–200 were concatenated in the DB (OCR marker-loss on pages 76–80); corrected 2026-12-07 by splitting raw OCR lines into per-verse Sanskrit. English from DB (BORI-CE-style). BORI CE tags per apparatus (see header).
 Ādi echo/field repair (2026-12-19): paraphrased 16 flagged What-happens lines (Dhṛtarāṣṭra refrain vv.1,2,4,5,7,9–17,19,20) into distinct restatements.
+
+Bulk-judge fix (2026-12-23): themes verse-cited; removed out-of-span Bhishma-fall/war narration from Storyline/Analysis; added studies for Dhrtarashtra, Sanjaya, Sakuni, Bhima, Draupadi, Karna, Duryodhana per round-1 findings.

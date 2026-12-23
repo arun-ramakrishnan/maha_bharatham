@@ -145,27 +145,26 @@ Group of verses 29–30 of adhyāya 194.
 
 ## Story Analysis
 
-The range 1.194.21–30 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+The Bhṛgu massacre turns from annihilation to an unlooked-for survivor. A pregnant Bhṛgu woman hides an embryo in her thigh (22); when kṣatriyas hunt it down, the child splits open the thigh and blinds them with midday-sun radiance (25–26). Their terror converts aggression into supplication: stripped of sight, they beg the very woman they meant to despoil to restore it and let the kṣatriya order depart whole (27–30). The block's argument is that Brahminical continuity survives through a body the hunters never imagined, and that their powerlessness becomes the ground of mercy.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.194.21)** — the range opens and sets the scene.
-2. **Development (1.194.22–29)** — the action develops through dialogue.
-3. **Close (1.194.30)** — the range closes, handing forward to the next slice.
+1. **1.194.21–24 — Hidden embryo:** kṣatriyas hunting the last Bhṛgus; a woman conceals the child in her thigh and another Brahmin woman betrays it to the kings.
+2. **1.194.25–26 — Thigh-birth and blinding:** the embryo emerges and steals the kṣatriyas' sight like the midday sun.
+3. **1.194.27–30 — Supplication:** the blind, terror-stricken kings implore the Bhṛgu woman and her son for restoration of sight.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **The Bhṛgu woman (mother of Aurva)** (1.194.21–22, 25, 28–30) — hides the embryo in her thigh, blazes with splendour, and is entreated to restore the kings' sight.
+- **The unnamed informant** (1.194.23–24) — a Brahmin woman who reveals the hidden embryo to the kṣatriyas.
+- **The thigh-born child (Aurva)** (1.194.25–26, 30) — splits open her thigh and blinds the hunters by his radiance.
+- **The kṣatriyas** (1.194.21, 24–30) — pursuers reduced to blind suppliants who renounce sin and beg grace.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **Continuity through concealment:** the last Bhṛgu embryo survives in a thigh (1.194.21–25).
+- **Power inverted into supplication:** the hunters' blinding turns them into petitioners for sight (1.194.26–30).
+- **Mercy asked of the wronged:** grace, not vengeance, ends the block's immediate action (1.194.27–30).
 
 ## What Comes Next
 
@@ -193,3 +192,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
 
 - S1 blockquote repair (2026-12-19): restored 2 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

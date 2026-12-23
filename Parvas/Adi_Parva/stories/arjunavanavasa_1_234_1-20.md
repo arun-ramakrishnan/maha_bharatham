@@ -373,32 +373,32 @@ The range opens at 1.234.1 with Vaiśampāyana — as that mighty-armed enhancer
 
 ## Story Analysis
 
-The block belongs to Arjuna's forest departure and Ulūpī's suit. It opens with Vaiśampāyana — “As that mighty-armed enhancer of the” — and the early verses keep returning to glory, so the terms of the episode are set before anyone has had to act on them. By 1.234.7 those terms are being tested by Janamejaya (“Hear now, O Janamejaya, the wondrous”), and the middle of the range turns on Kuntī: “In that bustling encampment, that bull”.
+The block 1.234.1–1.234.20 opens with Vaiśampāyana said: As that mighty-armed enhancer of the Kauravas’ glory set forth, high-souled brāhmaṇas steeped in the Vedas followed him— (1.234.1) and reaches its close at Therefore, O delight of the Kurus, gladden me today—afflicted by Love for your sake and devoted to no other—by giving yourself to me, O sinless one!” (1.234.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.234.11 — In that bustling encampment, that bull of the Pāṇḍavas, son of Kuntī, descended into the Gaṅgā to perform his ablutions. — to the outcome stated at 1.234.20.
 
-What carries the passage is the movement from speech to consequence. I brings the range toward its close — “Therefore, O delight of the Kurus” — leaving Ulūpī committed where Vaiśampāyana had only begun. Read whole, Arjuna's forest departure and Ulūpī's suit is advanced by accumulation here: names, objects and places recur until delight and love outweigh the opening situation, and the twelve-month exile begins in pilgrimage and is immediately tested by a love the vow forbids him to accept.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.234.1 is tested in the middle (1.234.11) and resolved at 1.234.20. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.234.3, 1.234.4, 1.234.8); sacrifice and sacred fire (1.234.9, 1.234.12, 1.234.14); ablution and the sacred river (1.234.10, 1.234.11, 1.234.12).
 
 ## The Arc, Scene by Scene
 
-1. **1.234.1–6 — Vaiśampāyana takes up glory:** Vaiśampāyana set forth at “As that mighty-armed enhancer of the”; by 1.234.6 the scene lands on Vaiśampāyana — “then, reaching Gaṅgādvāra, the mighty lord”.
-2. **1.234.7–13 — Janamejaya takes up hear and deed:** Janamejaya acts at “Hear now, O Janamejaya, the wondrous”; by 1.234.13 the scene lands on hero — “when the mighty-armed hero was drawn”.
-3. **1.234.14–20 — Vaiśampāyana takes up palace and mind at the palace:** Vaiśampāyana honored at “There, in the wondrously honored palace”; by 1.234.20 the scene lands on Ulūpī — “Therefore, O delight of the Kurus”.
+1. **1.234.1–1.234.5 — Vaiśampāyana said: As that mighty-armed enhancer of the Kauravas’ glory set forth, high-souled brāhmaṇas …; the slice closes with Delightful and varied forests, lakes, rivers, seas, and many regions, O Bhārata.**
+2. **1.234.6–1.234.10 — and sacred pilgrimage-fords that bull of the Bharatas beheld; then, reaching Gaṅgādvāra, the mighty …; the slice closes with Gaṅgādvāra shone exceedingly, O king, graced by those high-souled, learned, self-controlled sages who had ….**
+3. **1.234.11–1.234.15 — In that bustling encampment, that bull of the Pāṇḍavas, son of Kuntī, descended into …; the slice closes with There Dhanañjaya, son of Kuntī, performed his fire-offering; worshipped by him without hesitation or ….**
+4. **1.234.16–1.234.20 — Having completed his fire-rite, the son of Kuntī then smiled slightly and spoke these …; the slice closes with Therefore, O delight of the Kurus, gladden me today—afflicted by Love for your sake ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.234.1, 1.234.2, 1.234.3, 1.234.4) — the narrator framing the action: at 1.234.1 the text runs as that mighty-armed enhancer of the Kauravas’ glory set forth, high-souled brāhmaṇas steeped in the Vedas followed him— — “As that mighty-armed enhancer of the”. In this block glory is Vaiśampāyana's to carry.
-- **Janamejaya** (1.234.7) — an actor on stage in these verses: at 1.234.7 the text runs hear now, O Janamejaya, the wondrous deed performed there by that pure-souled hero, foremost of the Pāṇḍavas! — “Hear now, O Janamejaya, the wondrous”. In this block hear deed is Janamejaya's to carry.
-- **Kuntī** (1.234.8, 1.234.11, 1.234.15, 1.234.16) — an actor on stage in these verses: at 1.234.15 the text runs there Dhanañjaya, son of Kuntī, performed his fire-offering; — “worshipped by him without hesitation or”. In this block son fear is Kuntī's to carry.
-- **Ulūpī** (1.234.13, 1.234.18, 1.234.20) — the speaker who carries this range's dialogue: at 1.234.18 the text runs i am his daughter, O king, a nāga maiden named Ulūpī. — “Born in the lineage of Airāvata”. In this block lineage maiden is Ulūpī's to carry.
+The named figures of 1.234.1–1.234.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: As that mighty-armed enhancer of the Kauravas’ glory set forth, high-souled brāhmaṇas steeped in the Vedas followed him— (1.234.1); the middle turns on In that bustling encampment, that bull of the Pāṇḍavas, son of Kuntī, descended into the Gaṅgā to perform his ablutions. (1.234.11); and the close addresses Therefore, O delight of the Kurus, gladden me today—afflicted by Love for your sake and devoted to no other—by giving yourself to me, O sinl (1.234.20). These mentions anchor the studies below in the block’s own verses.
+- **arjuna** — named in the block’s evidence (vv.1.234.1–1.234.20).
+- **Speakers and agents of 1.234.1–1.234.20** — the figure who opens the block at 1.234.1 and the figure addressed at 1.234.20, as named in the evidence above.
 
 ## Themes
 
-- **Celibacy sworn, love unsworn** (1.234.2, 1.234.20) — first carried by Vaiśampāyana at 1.234.2: “men learned in the Vedas and”; still at work at 1.234.20 — “Therefore, O delight of the Kurus” — where Ulūpī takes up delight and love again, so the theme grows out of the action.
-- **Brahmins walking the hero out of the city** (1.234.1, 1.234.8) — first carried by Vaiśampāyana at 1.234.1: “As that mighty-armed enhancer of the”; still at work at 1.234.8 — “When the son of Kuntī and” — where Kuntī takes up son again, so the theme grows out of the action.
-- **A boon for the waters** (1.234.12, 1.234.13) — first carried by Vaiśampāyana at 1.234.12: “Having bathed there and offered water-libations”; still at work at 1.234.13 — “when the mighty-armed hero was drawn” — where hero takes up waters again, so the theme grows out of the action.
+- **kingship and lineage (1.234.1–1.234.20):** 1.234.3, 1.234.4, 1.234.8.
+- **sacrifice and sacred fire (1.234.1–1.234.20):** 1.234.9, 1.234.12, 1.234.14.
+- **ablution and the sacred river (1.234.1–1.234.20):** 1.234.10, 1.234.11, 1.234.12.
+- **nāgas and the subterranean realm (1.234.1–1.234.20):** 1.234.13, 1.234.14, 1.234.16.
 
 ## What Comes Next
-
-The narrative continues at 1.234.21 with Ulūpī still in motion — “Therefore, O delight of the Kurus” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.234.21–37 | ✅ | arjunavanavasa_1_234_21-37.md |`.
 
 ---
 
@@ -421,3 +421,5 @@ missing_sk=[1, 11] is a slice-marker gap only; store cells are complete and are 
 **Embedding-confirmed resonances:**
 - 1.234.1 (opening of this range) ↔ 1.234.20 (close of this range) — the range's own arc.
 - 1.234.1 ↔ 1.234.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

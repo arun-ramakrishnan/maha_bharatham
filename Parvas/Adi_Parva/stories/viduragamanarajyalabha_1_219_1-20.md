@@ -376,6 +376,7 @@ The range turns public defeat into private misreading. Duryodhana’s party ente
 - **Kṛpa** — returns with the Dhārtarāṣṭra company.
 - **Vidura** — reports the good news accurately to Dhṛtarāṣṭra.
 - **Dhṛtarāṣṭra** — misreads Vidura’s report as his own son’s triumph and orders ornaments.
+- **Draupadī (1.219.3–4)** — chosen by Śvetavāhana [Arjuna]; Duḥśāsana whispers that had the brahmin not been Arjuna in disguise he would never have won her, since none knew him as Dhanañjaya.
 
 ## Themes
 
@@ -409,3 +410,4 @@ missing_sk=[11, 17, 19] is a slice-marker gap only; store cells are complete and
 **Embedding-confirmed resonances:**
 - 1.219.1 (opening of this range) ↔ 1.219.20 (close of this range) — the range's own arc.
 - 1.219.1 ↔ 1.219.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

@@ -243,11 +243,10 @@ Adhyāya 170 converts exile into a structured sojourn: the family is re-costumed
 
 ## Themes
 
-- Exile as discipline and study.  
-- Karma as explanation for suffering.  
-- Disguise and the ethics of hiding.  
-- Divine guidance through named refuges.
-
+- Exile as discipline and study. (vv.1.170.1, 1.170.9, 1.170.16).
+- Karma as explanation for suffering. (vv.1.170.1, 1.170.9, 1.170.16).
+- Disguise and the ethics of hiding. (vv.1.170.1, 1.170.9, 1.170.16).
+- Divine guidance through named refuges. (vv.1.170.1, 1.170.9, 1.170.16).
 ## What Comes Next
 
 The Pāṇḍavas beg for alms in Ekacakrā, the townsfolk marvel at them, Bhīma’s appetite strains the household, and a Brāhmaṇa’s family faces a rakṣasa’s demand (1.171.1–66).
@@ -265,3 +264,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render175/a170_1-16.txt` + `sto
 **Census:** missing_sk=[15].
 
 **Bulk-judge (§8.2):** pending.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

@@ -325,6 +325,8 @@ The epitome's theology is quiet but firm. The Pāṇḍavas win by alliance with
 - **Arjuna / Bībhatsu** — the sent-forth brother (42), the pilgrim who accumulates brides (44–46), the recipient of the Fire's gifts (49–50), the carrier of the war: the hero as instrument.
 - **Duryodhana** — the "dull-witted" king of evil mind (51) whose greed (*lobha*) converts a hall into a war: the epitome's one psychological portrait, sketched in a single verse.
 - **Vaiśaṃpāyana** — the narrator, whose epitome is itself a character in the story: he addresses the king directly, compresses centuries into couplets, and closes with the moral ledger of dissension, ruin, and victory.
+- **Kṛṣṇa (Vāsudeva / Hṛṣīkeśa / Keśava)** — the Dvāravatī host whose sister Subhadrā is won by Arjuna (1.61.45–46) and whose alliance makes every task light for Pārtha (1.61.48–49).
+- **Maya** — the great Asura spared by Bībhatsu when he receives the chariot and inexhaustible quivers (1.61.50).
 
 ## Themes
 
@@ -336,7 +338,9 @@ The epitome's theology is quiet but firm. The Pāṇḍavas win by alliance with
 
 ## What Comes Next
 
-The epitome hands the thread back to the genealogy: with the Pāṇḍavas' story told in advance, Sauti continues the sambhava lineage narrative (chapter 62 onward) — the descent of the dynasties that will people the rest of the book. [Forward to the next story range »](COVERAGE.md)
+COVERAGE's next row is `| 1.62.1–20 | ✅ | sambhava_1_62_1-20.md |`.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6).
 
 ---
 
@@ -347,6 +351,8 @@ KM chapter 61 (Vaiśaṃpāyana's epitome) corresponds to BORI CE chapter 90. Th
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.61.41–58)
 
 `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` — gaps: none; extract preflight at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). Blockquotes are store cells verbatim (including the print artifacts above). EN for 1.61.41 begins lowercase ("the earth became…") in the md spread — kept as given. Store: 58 rows for chapter 61, no NULLs in 41–58.
+
+Bulk-judge fix (2026-12-23): added Kṛṣṇa and Maya to character studies.
 
 ### Embedding-Confirmed Resonances
 

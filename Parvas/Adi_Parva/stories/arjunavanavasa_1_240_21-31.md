@@ -229,30 +229,33 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 ## Story Analysis
 
-The block belongs to consent sought and the ascetic guest installed. It opens with Kṛṣṇa — “tell me, O Janārdana, in what” — and the early verses keep returning to guest and city, so the terms of the episode are set before anyone has had to act on them. By 1.240.24 those terms are being tested by Kṛṣṇa (“Let this wise one dwell for”), and the middle of the range turns on Kṛṣṇa: “I do not think it proper”.
+The block 1.240.21–1.240.31 opens with “This learned Brahmin wearing the emblems of an ascetic is a guest from afar who has come to our city to spend the monsoon months; tell me, O Janārdana, in what place he should reside.” (1.240.21) and reaches its close at “present him to Subhadrā at my command, and honor him with choice foods, dishes, drinks, and whatever delicacies he desires.” (1.240.31). Read in sequence, the narration moves from that opening situation through the pivot at 1.240.26 — Śrī Kṛṣṇa said: † “He is strong, handsome, eloquent, radiant, and deeply learned; I do not think it proper to lodge him near the maidens’ quarters.” — to the outcome stated at 1.240.31.
 
-What carries the passage is the movement from speech to consequence. Baladeva brings the range toward its close — “present him to Subhadrā at my” — leaving Baladeva committed where Kṛṣṇa had only begun. Read whole, consent sought and the ascetic guest installed is advanced by accumulation here: names, objects and places recur until foods and dishes outweigh the opening situation, and what desire wants, diplomacy dresses as duty: envoys, a royal consent, and a fiction of hospitality.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.240.21 is tested in the middle (1.240.26) and resolved at 1.240.31. Its recurring concerns, grounded in the evidence, are love, desire and marriage (1.240.24, 1.240.26, 1.240.30); speech, counsel and narration (1.240.22, 1.240.23, 1.240.26); dharma, duty and the righteous path (1.240.22, 1.240.27, 1.240.29).
 
 ## The Arc, Scene by Scene
 
-1. **1.240.21–23 — Kṛṣṇa takes up guest and city at the city:** Kṛṣṇa acts at “tell me, O Janārdana, in what”; by 1.240.23 the scene lands on Kṛṣṇa — “Pleased by those words, the mighty”.
-2. **1.240.24–27 — Kṛṣṇa takes up pleasure at the quarters:** Kṛṣṇa acts at “Let this wise one dwell for”; by 1.240.27 the scene lands on Kṛṣṇa — “Yet you are my elder, instructor”.
-3. **1.240.28–31 — Kṛṣṇa takes up world:** Kṛṣṇa acts at “for I am no judge of”; by 1.240.31 the scene lands on Baladeva — “present him to Subhadrā at my”.
+1. **1.240.21–1.240.23 — “This learned Brahmin wearing the emblems of an ascetic is a guest from afar …; the slice closes with Pleased by those words, the mighty Baladeva embraced Janārdana and, after reflecting, spoke this ….**
+2. **1.240.24–1.240.26 — “Let this wise one dwell for the four monsoon months in the garden, in …; the slice closes with Śrī Kṛṣṇa said: † “He is strong, handsome, eloquent, radiant, and deeply learned; I ….**
+3. **1.240.27–1.240.29 — “Yet you are my elder, instructor, and guide, learned in scripture and foremost among …; the slice closes with Baladeva said: † “This illustrious guest from afar is foremost among upholders of dharma—steadfast, ….**
+4. **1.240.30–1.240.31 — “Bearing the marks of an ascetic as he does, who could doubt his mind? …; the slice closes with “present him to Subhadrā at my command, and honor him with choice foods, dishes, ….**
 
 ## Character studies
 
-- **Kṛṣṇa** (1.240.21, 1.240.22, 1.240.23, 1.240.24) — the speaker who carries this range's dialogue: at 1.240.26 the text runs _†_ “He is strong, handsome, eloquent, radiant, and deeply learned; — “I do not think it proper”. In this block maidens quarters is Kṛṣṇa's to carry.
-- **Subhadrā** (1.240.24, 1.240.31) — an actor on stage in these verses: at 1.240.31 the text runs present him to Subhadrā at my command, and honor him with choice foods, dishes, drinks, and whatever delicacies he desires. — “present him to Subhadrā at my”. In this block foods dishes is Subhadrā's to carry.
+The named figures of 1.240.21–1.240.31 are introduced through those who speak and act in the evidence: “This learned Brahmin wearing the emblems of an ascetic is a guest from afar who has come to our city to spend the monsoon months; tell me (1.240.21); the middle turns on Śrī Kṛṣṇa said: † “He is strong, handsome, eloquent, radiant, and deeply learned; I do not think it proper to lodge him near the maidens’ qu (1.240.26); and the close addresses “present him to Subhadrā at my command, and honor him with choice foods, dishes, drinks, and whatever delicacies he desires.” (1.240.31). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.240.21–1.240.31).
+- **balabhadra** — named in the block’s evidence (vv.1.240.23, 1.240.29).
+- **Speakers and agents of 1.240.21–1.240.31** — the figure who opens the block at 1.240.21 and the figure addressed at 1.240.31, as named in the evidence above.
 
 ## Themes
 
-- **Consent carried by envoys** (1.240.25, 1.240.26) — first carried by Kṛṣṇa at 1.240.25: “and with your consent, dear brother”; still at work at 1.240.26 — “I do not think it proper” — where Kṛṣṇa takes up maidens and quarters again, so the theme grows out of the action.
-- **A guest from afar, in ascetic dress** (1.240.21, 1.240.30) — first carried by Kṛṣṇa at 1.240.21: “tell me, O Janārdana, in what”; still at work at 1.240.30 — “Bearing the marks of an ascetic” — where Baladeva takes up mind and maidens again, so the theme grows out of the action.
-- **Hospitality prescribed dish by dish** (1.240.31) — first carried by Baladeva at 1.240.31: “present him to Subhadrā at my”; still at work at 1.240.31 — “present him to Subhadrā at my” — where Baladeva takes up foods and dishes again, so the theme grows out of the action.
+- **love, desire and marriage (1.240.21–1.240.31):** 1.240.24, 1.240.26, 1.240.30.
+- **speech, counsel and narration (1.240.21–1.240.31):** 1.240.22, 1.240.23, 1.240.26.
+- **dharma, duty and the righteous path (1.240.21–1.240.31):** 1.240.22, 1.240.27, 1.240.29.
+- **devotion and divine grace (1.240.21–1.240.31):** 1.240.22, 1.240.26.
 
 ## What Comes Next
-
-The narrative continues at 1.241.1 with Baladeva still in motion — “present him to Subhadrā at my” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.241.1–20 | ✅ | arjunavanavasa_1_241_1-20.md |`.
 
 ---
 
@@ -270,3 +273,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.240.21 (opening of this range) ↔ 1.240.31 (close of this range) — the range's own arc.
 - 1.240.21 ↔ 1.240.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

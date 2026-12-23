@@ -295,6 +295,7 @@ This range turns the genealogy toward the fierce and the fecund. Bhṛgu's line 
 - **Adharma and Nirṛti** — parents of fear and death (1.67.53–55).
 - **Mṛtyu (Death)** — the Ender with no wife or son (1.67.55).
 - **Tāmrā and Krodhavaśā** — mothers of birds and beasts (1.67.56–60).
+- **Cyavana** — Bhṛgu's blazing austerity-filled son who fell from his mother's womb in wrath to liberate her (1.67.45).
 
 ## Themes
 
@@ -317,6 +318,8 @@ KM ch 67 ↔ BORI CE ch 60. Store print artifacts quoted verbatim (1.67.42 *भ�
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.67.41–60)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The OCR text was absent for 1.67.41; its Sanskrit blockquote is the store cell. The store cell at 1.67.59 repeats the Dhūmrā-Vasu verse (1.67.19) and is offset; the English is from the md spread and the blockquote is the store cell.
+
+Bulk-judge fix (2026-12-23): added Cyavana to character studies.
 
 ### Embedding-Confirmed Resonances
 

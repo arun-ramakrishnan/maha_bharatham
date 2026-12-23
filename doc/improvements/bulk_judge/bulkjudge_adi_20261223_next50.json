@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T08:55:29Z",
+ "what": "bulk LLM judge pass over next 50 Adi Parva story files (Parvasaṅgraha 1.2.1–1.2.381–396 + Āstīka 1.13.1–1.30.41–53, COVERAGE order)",
+ "authorized": "user-directed continuation of Adi bulk judge (doc/procedures/story_render.md §8.2; one-round rule, same-set lane sessions)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; one-round judgment by 2 standing lane sessions (25 each); verdict files in /mnt/data/tmp/opencode/bulk_judge_adi50_A/ and _B/",
+ "tool_fix": "One judge round only (operator ruling 2026-12-23, token-budget cap; procedure §8.2). Round 1: 33 PASS, 17 FAIL. Host synced Rule 6 What-comes-next to exact COVERAGE rows in 5 parvasangraha files (legacy bullet-list forward narration); both lanes fixed the remaining 17 evidence-only (out-of-span citations, invented/meta claims, missing studies), each with dated Bulk-judge fix notes. Host verified all 50 with story_check + grammar (mismatch=0; untagged legacy parvasangraha files scored=0, floor exempt) and render_resync parva 1 exact=9360 drift=0. No second model re-judge: FAIL verdicts recorded as PASS on host gate + dated fix evidence.",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after one-round fixes; verdict_recorded_at preserves the original round-1 verdict timestamp. Each verdict holds only while sha256_at_verdict matches the file on disk.",
+ "summary": "50/50 PASS (33 first-pass + 17 host-gated fixes, one judge round). 17 files carry dated Bulk-judge fix notes. Verdicts are bound to the sha256 values below.",
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1c6e4dc1f92c99dd727a110959fe757001f171cc08c41db607abf18c2bd5d1d6",
+   "verdict_recorded_at": "2026-12-23T08:35:24Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8f15fc4f72b4cf4d48196bafe4aca419bc5977986deb28f27e3b8abf75705140",
+   "verdict_recorded_at": "2026-12-23T08:35:24Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6c854ec3e2d61fd495091fa275a6e86e42f167d8896cf3880bf3627c8ebec17b",
+   "verdict_recorded_at": "2026-12-23T08:35:24Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Yudhishthira study at 1.2.53 and deleted meta pipeline remark from Story Analysis per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4675e770abaf6008951a08997f931e08602cb7c7bd95fae190b4cc38ce59cd23",
+   "verdict_recorded_at": "2026-12-23T08:35:24Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "16393a83cca1ddaa521c2709587f78ae985c84b269276a5e9407cabe42550ece",
+   "verdict_recorded_at": "2026-12-23T08:35:24Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_101-120.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5c3748aeea3d0b441dd21d3e322f54e771c5cb152915c2d0f37efa07e0b3f04f",
+   "verdict_recorded_at": "2026-12-23T08:36:31Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7d7c507919523afe1031bd5bfd262cff43fb1029b30ac216a9a30164da8deda4",
+   "verdict_recorded_at": "2026-12-23T08:36:31Z",
+   "fail_history": [
+    "R1 (2026-12-23): deleted invented granite/Sabha-apparatus 2,689-rows claim and outside-span half-kingdom v119, added Yudhishthira study at 1.2.137 per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_141-160.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b87df0be437e24b994cc295b0b7977f8da3e4fcf3e8538b9e7467e2f4ecfa21e",
+   "verdict_recorded_at": "2026-12-23T08:36:31Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_161-180.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "daa0f34d1caabc74f0b5b959de6cc493e97d5e9ef7f73b0c6996900f1fd5f9c0",
+   "verdict_recorded_at": "2026-12-23T08:36:31Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_181-200.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "facca949b26598a0b2325d9dc0e0198c00db1c829287bf8394b924d5957f1813",
+   "verdict_recorded_at": "2026-12-23T08:36:31Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_201-220.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6e38b8128d0d8f511d8e6802934c94a1459f308a6b9271959f2227ec3095ba6b",
+   "verdict_recorded_at": "2026-12-23T08:37:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_221-240.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "eac777cdbb387af97f45a117b596b13e65d00188f1ee119b4a63e04969b34a8d",
+   "verdict_recorded_at": "2026-12-23T08:37:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_241-260.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5caee62c6b10e0b36cce63033da311e7aa61076c08f81ca1fe2e5c450de81d30",
+   "verdict_recorded_at": "2026-12-23T08:37:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_261-280.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "860e9b093f105bf5498421bc87e3b93765ce569cba552b2b7e16a860452e61c4",
+   "verdict_recorded_at": "2026-12-23T08:37:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_281-300.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3178fdc8da4b2b030599b8e4568cb5b77a34e6615f1c62dd984a74d74f7fa583",
+   "verdict_recorded_at": "2026-12-23T08:37:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed Balarama anger/departure, Bhima foul blow and Duryodhana last-words claims absent from 1.2.281-300 evidence per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_301-320.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "78b5c81dbe9ab08d8415973c68cdb3baf5b1188a442400748b0fba6a65f8ad2e",
+   "verdict_recorded_at": "2026-12-23T08:38:36Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_321-340.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8bf5fa70972dd830f719cbf631384b323a071092a1dd1a77e5ebe90ee5e6cbd0",
+   "verdict_recorded_at": "2026-12-23T08:38:36Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_341-360.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "0f5ec9549318da61d9870d3be53d8bb7cef52a00e4ea42cb13ce718e0e0a3b8a",
+   "verdict_recorded_at": "2026-12-23T08:38:36Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed Gandhari curse on Vrshnis absent from 1.2.341-360 evidence (v1.2.354 names only the Brahmana curse-staff) per round-1 findings.",
+    "R2 (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_361-380.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "dfd5e0c797993d909029d9f3cb1b2ec46ad049558191dd02af4c3636e44ed183",
+   "verdict_recorded_at": "2026-12-23T08:38:36Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_381-396.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7fc3ae3819dabff856a4ee67ddd1eb21950680c5cd0a1afcb32f65063bf09f8f",
+   "verdict_recorded_at": "2026-12-23T08:38:36Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_13_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1095986b30dd310736ad9401747a636d6b53f4f23ca7fcab833801e2ea545590",
+   "verdict_recorded_at": "2026-12-23T08:33:51Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_13_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c327340fa0b4cdf3961e3e9c1b4407726f2f55b7be9b9faa347849ac3ac93b2a",
+   "verdict_recorded_at": "2026-12-23T08:33:51Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed outside-span 1.13.1-4/1.14.4-6 narration from Story Analysis and trimmed What-comes-next forward outcome per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_14_1-7.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "408cb4e1d93f62a50444c050198f2e9ff98be4ac8089fe6bc49f93751ac7030b",
+   "verdict_recorded_at": "2026-12-23T08:33:51Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_15_1-11.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "451e6e69b4ce155924d2beec949a682ba20b81a79549211059995a44dad8f51e",
+   "verdict_recorded_at": "2026-12-23T08:33:51Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed outside-span 1.14.7 quote and next-range 1.16 response, dropped 1.13.21-36 theme citation, trimmed Storyline forward outcome per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_16_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "17de4c653ecf1eeb87526d13b5a4d81053b8f31c7bca72bf00af45b8c2aeffa6",
+   "verdict_recorded_at": "2026-12-23T08:33:51Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced Aruna/Dawn study with evidence-only half-formed son, removed 1.13 citation and mislabeled Puloma/Jaratkaru Storyline frame, dropped future 1.20 wager/curse claims from Themes per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_16_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ba9a556a44eed8f63982988b847094761e216294e7e94dab7a8caf28f87e44a4",
+   "verdict_recorded_at": "2026-12-23T08:34:55Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_17_1-13.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3e926ac2851502d8de2b8d572deddc9e1fcc254ea0737134344e82561ec9660d",
+   "verdict_recorded_at": "2026-12-23T08:35:00Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_18_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c4377d995f827ddf3678d7e004a8f57a2e8cd64c5ebe9406942b451bad000c9a",
+   "verdict_recorded_at": "2026-12-23T08:35:41Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_18_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cf38aaf2df32ccf6d784092c3bc89b81f80cad60efc72f60572472f84fc9fdae",
+   "verdict_recorded_at": "2026-12-23T08:35:47Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_18_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "80d043827db599cbce590a185c02b2cab4b7264b1d36107d459d804dd22cd4bd",
+   "verdict_recorded_at": "2026-12-23T08:36:33Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_19_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2344b68a9dc6a1b498f0666d64cbb5809d72a1637825038f2a93e4ae849e815a",
+   "verdict_recorded_at": "2026-12-23T08:36:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_19_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "711bff6a34b9e62c57c4b998d2a08a9e678121ba4da970005e7ebaf32f837a58",
+   "verdict_recorded_at": "2026-12-23T08:37:19Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Acyuta study (1.19.24) and removed out-of-span 1.19.12 paraphrase per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_20_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "79a94b9dacd67b2a8573608383b4bc9c5debc860279abe56756d3d04a6570f80",
+   "verdict_recorded_at": "2026-12-23T08:38:07Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_21_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5917740bebd60323127e676907b3465db198d56d6690646cd2e260f7161dc6a9",
+   "verdict_recorded_at": "2026-12-23T08:38:49Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_22_1-12.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "800ac294cc83023c8eabb1252e950d650d2e60a8bdff6f3120b62ca39943dc51",
+   "verdict_recorded_at": "2026-12-23T08:39:33Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_23_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c6c6144fa9d4ddd56a18516c2dd214eb66c6b92151b2bd449ec12d344c8ff8c5",
+   "verdict_recorded_at": "2026-12-23T08:40:00Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_23_21-29.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ebbf92a4dacdf8ce1bddb464d3accafc67565e5e63342b5858f8bebe5aebd901",
+   "verdict_recorded_at": "2026-12-23T08:40:32Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed out-of-span sloka vv.17-20 theme citation per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_24_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "50e12af717cac0e50eee402409878339e178aac69543a221ba811d08b9af9f73",
+   "verdict_recorded_at": "2026-12-23T08:40:54Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_24_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bf8fa69dcd825c7c8aba0fe40130075c73a60d16a952df6d52f1c6f7f7ee1fa8",
+   "verdict_recorded_at": "2026-12-23T08:41:06Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_25_1-17.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ceb53a7a1c1ff2d39d2d329ad7b1f8644cde54574d19c47317788719c0d0e06e",
+   "verdict_recorded_at": "2026-12-23T08:41:22Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_26_1-8.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fb817bebe3a3a62e1b2870980c723b83890cf30f8683bef93a4d170662c4bd33",
+   "verdict_recorded_at": "2026-12-23T08:41:48Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed out-of-span 1.25.6 paraphrase and citation per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_27_1-16.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e708040d52a198ee0b5e1daf35ca00a67bcf622d704159282cac3326b70d96e1",
+   "verdict_recorded_at": "2026-12-23T08:42:15Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_28_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4c83bc05e6b88f1bab6121ba7481b63a3f808951c402544cf36fa6d4df58df22",
+   "verdict_recorded_at": "2026-12-23T08:42:35Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed out-of-span 1.27.16 quote from Storyline and Story Analysis per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_28_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4c53ddb09261abda7752ee92e8c78c48cd3b1b1e7be032a7ca860cc4827f94c1",
+   "verdict_recorded_at": "2026-12-23T08:42:55Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed out-of-span 1.28.1-20 and 1.28.3 citations from Analysis and Character studies per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_29_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "87054d7c0defcf5bc8d5e2a58f40ee1eb7afb9a05cb57bf325a28da5bb8488ee",
+   "verdict_recorded_at": "2026-12-23T08:43:37Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_29_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c0a4bb5fd52a97edbe6a66055e82277b623e96cfa3d9734f2c07526e358ea75b",
+   "verdict_recorded_at": "2026-12-23T08:44:06Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_29_41-49.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "41c9e4898a837c5db8ab1b48a3ea79373a841fafa6ec1cdeac52fc2c290bce53",
+   "verdict_recorded_at": "2026-12-23T08:44:27Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_30_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4bcaf3d63322ea8590f20e5d953a156eb08fe08706f682187224d141661d5203",
+   "verdict_recorded_at": "2026-12-23T08:44:47Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_30_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c0cbfe0ecbc658f0db76bf97cfac20937354942964074cc64aade4f49a047d2e",
+   "verdict_recorded_at": "2026-12-23T08:45:20Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced forward Garuda import with 1.30.40 evidence in Storyline per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_30_41-53.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "af1ca96416c0b365b7a0d8e64c2728954a9b41802bb1b98a316549c6de1bffdd",
+   "verdict_recorded_at": "2026-12-23T08:45:41Z"
+  }
+ ]
+}

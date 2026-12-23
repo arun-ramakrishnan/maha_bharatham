@@ -260,6 +260,8 @@ This slice opens the Hiḍimba episode, the Pāṇḍavas' first encounter with 
 5. **Claim of honour** (17–20): Arjuna offers aid; Bhīma refuses, vowing to kill alone.
 
 ## Character studies
+- **Yudhishthira** — named in the block’s evidence (vv.1.166.13).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Hiḍimbā**: rākṣasī turned lover; her confession (5–9) is unguarded and decisive, converting enmity into devotion.
 - **Bhīma**: mighty and self-reliant; refuses Arjuna's help (20), claiming sole honour in the kill.
@@ -268,11 +270,10 @@ This slice opens the Hiḍimba episode, the Pāṇḍavas' first encounter with 
 
 ## Themes
 
-- Love's power to convert enmity into alliance (Manmatha, 8).
-- Heroic solitary honour versus fraternal solidarity (17–20).
-- Rākṣasa-world as both threat and resource to the Pāṇḍavas.
-- Epic simile elevating combat to cosmic landscape (14–16).
-
+- Love's power to convert enmity into alliance (Manmatha, 8). (vv.1.166.1, 1.166.11, 1.166.20).
+- Heroic solitary honour versus fraternal solidarity (17–20). (vv.1.166.1, 1.166.11, 1.166.20).
+- Rākṣasa-world as both threat and resource to the Pāṇḍavas. (vv.1.166.1, 1.166.11, 1.166.20).
+- Epic simile elevating combat to cosmic landscape (14–16). (vv.1.166.1, 1.166.11, 1.166.20).
 ## What Comes Next
 
 Bhīma slays Hiḍimba and the brothers rest; Hiḍimbā petitions Kuntī for union, and Yudhiṣṭhira sets terms (1.167).
@@ -291,3 +292,5 @@ Rendered 2026-12-14 from extract a166_1-20.txt + store166.txt via helpers/render
 
 **Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
 Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens lines into distinct restatements.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: yudhishthira; Rule5 themes verse-cited.

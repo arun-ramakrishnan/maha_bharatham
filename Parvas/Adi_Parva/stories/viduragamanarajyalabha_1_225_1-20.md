@@ -31,7 +31,7 @@ citations:
 
 ## Storyline
 
-Dhṛtarāṣṭra accepts Bhīṣma, Droṣa, and Vidura’s words, says the Pāṇḍavas are his sons by dharma, grants them an equal claim to the kingdom, and commands Vidura to bring them with Kuntī and Kṛṣṇā. Vidura mounts a swift chariot, reaches the Pañcālas, takes gems and treasures, exchanges courtesies with Drupada, embraces the Pāṇḍavas and Vāsudeva, and delivers the gifts.
+Dhṛtarāṣṭra accepts Bhīṣma, Droṇa, and Vidura’s words, says the Pāṇḍavas are his sons by dharma, grants them an equal claim to the kingdom, and commands Vidura to bring them with Kuntī and Kṛṣṇā. Vidura mounts a swift chariot, reaches the Pañcālas, takes gems and treasures, exchanges courtesies with Drupada, embraces the Pāṇḍavas and Vāsudeva, and delivers the gifts.
 
 ## 1.225.1 [Vidurāgamanarājyalābhaparva]
 
@@ -370,11 +370,12 @@ The council finally produces motion. Dhṛtarāṣṭra’s public acceptance in
 - **Dhṛtarāṣṭra** — accepts the elders’ truth, recognizes Pāṇḍu’s sons as his own, and sends Vidura.
 - **Vidura** — goes to the Pañcālas with treasures, greets Drupada, embraces the Pāṇḍavas, and delivers gifts.
 - **Bhīṣma** — is praised for wholesome supreme truth.
-- **Droṣa** — is likewise praised for excellent speech.
+- **Droṇa** — is likewise praised for excellent speech.
 - **Drupada/Yajñasena** — receives Vidura according to dharma and exchanges courteous inquiries.
 - **the Pāṇḍavas** — are embraced, asked after, and given gems.
 - **Kṛṣṇā/Draupadī** — is named with Kuntī as one to be brought home and receives treasures.
 - **Vāsudeva/Kṛṣṇa** — is present when Vidura embraces the Pāṇḍavas.
+- **Droṇa (1.225.1)** — the blessed sage whose wholesome, supreme truth Dhṛtarāṣṭra acknowledges alongside Bhīṣma and Vidura.
 
 ## Themes
 
@@ -404,3 +405,4 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.225.1 (opening of this range) ↔ 1.225.20 (close of this range) — the range's own arc.
 - 1.225.1 ↔ 1.225.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

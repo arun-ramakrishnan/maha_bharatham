@@ -358,7 +358,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 ## Story Analysis
 
-The movement of 1.253.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “checked Indra’s downpour of water with a shower of arrows”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘arrow’ (1.253.1, 1.253.2, 1.253.3, 1.253.6…); ‘fire’ (1.253.5, 1.253.18, 1.253.19, 1.253.20); ‘serpent’ (1.253.6, 1.253.7, 1.253.10, 1.253.11). They are not decorative repeats — each recurrence changes the stakes, from “and Vāsudeva cursed that crooked-moving serpent: “You shall never find a resting” at the midpoint to “the winged creatures headed by Suparṇa soared proudly into the sky” at the close. Structurally the range does one thing: it moves from “checked Indra’s downpour of water with a shower of arrows” to “the winged creatures headed by Suparṇa soared proudly into the sky”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Garutmat swooped down from the sky upon Kṛṣṇa and Pāṇḍava”.
+The movement of 1.253.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “checked Indra’s downpour of water with a shower of arrows”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘arrow’ (1.253.1, 1.253.2, 1.253.3, 1.253.6…); ‘fire’ (1.253.5, 1.253.18, 1.253.19, 1.253.20); ‘serpent’ (1.253.6, 1.253.7, 1.253.10, 1.253.11). They are not decorative repeats — each recurrence changes the stakes, from “and Vāsudeva cursed that crooked-moving serpent: “You shall never find a resting” at the midpoint to “the winged creatures headed by Suparṇa soared proudly into the sky” at the close. Structurally the range does one thing: it moves from “checked Indra’s downpour of water with a shower of arrows” to “the winged creatures headed by Suparṇa soared proudly into the sky”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -403,3 +403,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - No repeated phrase across verses in this range.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

@@ -300,6 +300,7 @@ This range turns the private wedding into public alarm. The spies’ report is a
 - **The twins (Yamau)** (1.217.6) — those who fought Duryodhana’s younger brothers like Pratīpa, endowed with conduct, strength and valour.
 - **Śakuni / Saubala** (1.217.12–20) — the corrupted counsellor who argues for the Pāṇḍavas’ uprooting and calls them a serpent that has escaped its trap.
 - **Karṇa** (1.217.12) — named with Śakuni as corrupting the Dhārtarāṣṭras, though silent.
+- **Śiśupāla (Caidya)** (1.217.17) — the mighty Cedi king whose knowledge of the Pāṇḍavas' survival the counsellors fear; named as a power whose alarm must be prevented.
 - **Dhṛtarāṣṭra and Bhīṣma** (1.217.10) — publicly blamed for Purocana’s deed.
 - **Purocana** (1.217.10–11) — the agent of the lac-house cruelty.
 - **Kuntī and Draupadī** (1.217.1, 1.217.8) — the mother believed burned, and the bride whose winning begins it all.
@@ -333,3 +334,5 @@ missing_sk=[10, 11] is a slice-marker gap only; store cells are complete and are
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
 
 **Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.
+
+Bulk-judge fix (2026-12-23): added evidenced character study per round-1 findings.

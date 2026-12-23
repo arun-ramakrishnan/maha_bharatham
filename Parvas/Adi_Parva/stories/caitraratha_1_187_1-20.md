@@ -161,10 +161,10 @@ This slice (1.187.1–20) opens the Caitrarathaparva's Tapatī-Saṃvaraṇa tal
 
 ## Themes
 
-- **Matchmaking by merit:** Divine selection rewards devotion and virtue.
-- **Solar lineage:** The Pāṇḍavas' "Tāpatya" name derives from the Sun's daughter.
-- **Beauty and tapas:** Tapatī combines physical perfection with ascetic power.
-- **Devotion rewarded:** Saṃvaraṇa's worship earns a divine bride.
+- **Matchmaking by merit:** Divine selection rewards devotion and virtue. (1.187.15–16)
+- **Solar lineage:** The Pāṇḍavas' "Tāpatya" name derives from the Sun's daughter. (1.187.1–2, 6–7)
+- **Beauty and tapas:** Tapatī combines physical perfection with ascetic power. (1.187.8–10, 13)
+- **Devotion rewarded:** Saṃvaraṇa's worship earns a divine bride. (1.187.12–16, 20)
 
 ## What Comes Next
 
@@ -183,3 +183,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_1-20.txt` + `sto
 **Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
 **Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_1-20.md`.  
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

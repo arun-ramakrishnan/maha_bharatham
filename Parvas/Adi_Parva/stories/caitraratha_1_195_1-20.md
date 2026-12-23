@@ -257,27 +257,27 @@ Group of verses 17–20 of adhyāya 195.
 
 ## Story Analysis
 
-The range 1.195.1–20 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+Aurva's birth explains the kings' blindness and discloses a deeper design: the Bhṛgus themselves chose extinction through kṣatriya hands, placing buried wealth as the bait (15–19). The Bhṛgu woman names her thigh-born son and sends the kings to entreat him; he restores their sight (1–7). Yet Aurva's austerity then threatens all three worlds, until the Pitṛs descend to restrain him by revealing that their slaughter was desired, since suicide would forfeit heaven (9–20). The block thus replaces vengeance with the ancestors' own renunciation as the reason for the massacre.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.195.1)** — the range opens and sets the scene.
-2. **Development (1.195.2–19)** — the action develops through dialogue.
-3. **Close (1.195.20)** — the range closes, handing forward to the next slice.
+1. **1.195.1–6 — The mother's explanation:** the blindness is Aurva's wrath at the slaughter of his kin; the kings are sent to implore him.
+2. **1.195.7–9 — Sight restored, wrath unspent:** Aurva shows grace, yet resolves to destroy the worlds to repay his debt to the Bhṛgus.
+3. **1.195.10–14 — Ancestral intervention:** his penance scorches gods, asuras and men; the Pitṛs arrive and bid him restrain his anger.
+4. **1.195.15–20 — The ancestors' motive:** the Bhṛgus longed for heaven and used kṣatriya weapons because self-slaughter brings no auspicious worlds.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **The Bhṛgu woman** (1.195.1–6) — denies taking the kings' sight herself, explains her hundred-year thigh-bearing of Aurva, and directs them to him.
+- **Aurva** (1.195.1–2, 7–14) — thigh-born Bhārgava seer; blinded the kṣatriyas, restored their sight, then threatened the worlds with austerity.
+- **The kṣatriya kings** (1.195.6–9) — humbled suppliants who regain their sight and return home.
+- **The Pitṛs (Aurva's ancestors)** (1.195.13–20) — descend from the Pitṛ-loka to reveal that the Bhṛgus willed their own death at kṣatriya hands.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **Wrath and its costly restraint:** Aurva's divine radiance blinds and his penance threatens the worlds (1.195.1–2, 9–14).
+- **Ancestral choice over victimhood:** the Bhṛgus desired death to reach heaven (1.195.15–20).
+- **Grace shown to the aggressors:** the wronged mother and son restore the kings' sight (1.195.1–7).
 
 ## What Comes Next
 
@@ -305,3 +305,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Aurva vv.1–20) into distinct restatements.
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

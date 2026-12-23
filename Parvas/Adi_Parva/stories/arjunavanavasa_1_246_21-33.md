@@ -256,35 +256,36 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 ## Story Analysis
 
-The block belongs to the return to Indraprastha. It opens with the citizens — “Multitudes of citizens beheld the stately” — and the early verses keep returning to citizens and city, so the terms of the episode are set before anyone has had to act on them. By 1.246.25 those terms are being tested by Yudhiṣṭhira (“and Dhanañjaya likewise touched the feet”), and the middle of the range turns on the citizens: “and duly honoured the citizens and”.
+The block 1.246.21–1.246.33 opens with Multitudes of citizens beheld the stately vehicles of the residents of the Daśārha city, drawn by oxen, camels, and noble steeds. (1.246.21) and reaches its close at Thereupon those great chariot-warriors, the sons of Pāṇḍu, became glad of heart, and Kuntī and Kṛṣṇā [Draupadī] too were filled with supreme and constant delight. (1.246.33). Read in sequence, the narration moves from that opening situation through the pivot at 1.246.27 — and duly honoured the citizens and country-folk as befitted each. All the sacred fords and sanctuaries he had visited there, — to the outcome stated at 1.246.33.
 
-What carries the passage is the movement from speech to consequence. Subhadrā brings the range toward its close — “Thereupon those great chariot-warriors, the sons” — leaving Pāṇḍu committed where the citizens had only begun. Read whole, the return to Indraprastha is advanced by accumulation here: names, objects and places recur until sons and heart outweigh the opening situation, and the road closes where the exile began: the stolen bride arrives as honoured kin before Kuntī and Draupadī.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.246.21 is tested in the middle (1.246.27) and resolved at 1.246.33. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.246.25, 1.246.28, 1.246.29); devotion and divine grace (1.246.31); dharma, duty and the righteous path (1.246.29).
 
 ## The Arc, Scene by Scene
 
-1. **1.246.21–24 — the citizens takes up citizens and city at the city:** the citizens acts at “Multitudes of citizens beheld the stately”; by 1.246.24 the scene lands on the citizens — “and reaching the gate of the”.
-2. **1.246.25–28 — Yudhiṣṭhira takes up family and mother:** Yudhiṣṭhira acts at “and Dhanañjaya likewise touched the feet”; by 1.246.28 the scene lands on the brothers — “and everything he had duly accomplished”.
-3. **1.246.29–33 — Yudhiṣṭhira takes up dharma- and honour at the chariot:** Yudhiṣṭhira acts at “Hearing all of it, the great-souled”; by 1.246.33 the scene lands on Pāṇḍu — “Thereupon those great chariot-warriors, the sons”.
+1. **1.246.21–1.246.24 — Multitudes of citizens beheld the stately vehicles of the residents of the Daśārha city, …; the slice closes with was welcomed with supreme affection by the citizens throughout the noble capital; and reaching ….**
+2. **1.246.25–1.246.28 — Approaching the family priest Dhaumya and his mother, Dhanañjaya bowed low to them; and …; the slice closes with and everything he had duly accomplished, he reported to the King and recounted to ….**
+3. **1.246.29–1.246.32 — Hearing all of it, the great-souled Dharma-King Yudhiṣṭhira paid honour to Arjuna in the …; the slice closes with Through her own gracious conduct, Subhadrā became supremely dear to her elders, her parents-in-law, ….**
+4. **1.246.33–1.246.33 — Thereupon those great chariot-warriors, the sons of Pāṇḍu, became glad of heart, and Kuntī …; the slice closes with Thereupon those great chariot-warriors, the sons of Pāṇḍu, became glad of heart, and Kuntī ….**
 
 ## Character studies
 
-- **Arjuna** (1.246.22, 1.246.23, 1.246.25, 1.246.29) — an actor on stage in these verses: at 1.246.25 the text runs approaching the family priest Dhaumya and his mother, Dhanañjaya bowed low to them; — “and Dhanañjaya likewise touched the feet”. In this block family mother is Arjuna's to carry.
-- **Yudhiṣṭhira** (1.246.25, 1.246.29) — an actor on stage in these verses: at 1.246.29 the text runs hearing all of it, the great-souled Dharma-King Yudhiṣṭhira paid honour to Arjuna in the presence of all those assembled. — “Hearing all of it, the great-souled”. In this block dharma- honour is Yudhiṣṭhira's to carry.
-- **Bhīma** (1.246.25) — an actor on stage in these verses: at 1.246.25 the text runs and Dhanañjaya likewise touched the feet of King Yudhiṣṭhira and of Bhīma. — “and Dhanañjaya likewise touched the feet”. In this block family mother is Bhīma's to carry.
-- **Nakula** (1.246.26) — an actor on stage in these verses: at 1.246.26 the text runs greeted with reverence by the twins [Nakula and Sahadeva], the delighted hero embraced them and rejoiced; — “Greeted with reverence by the twins”. In this block brothers is Nakula's to carry.
-- **Sahadeva** (1.246.26) — an actor on stage in these verses: at 1.246.26 the text runs greeted with reverence by the twins [Nakula and Sahadeva], the delighted hero embraced them and rejoiced; — “Greeted with reverence by the twins”. In this block brothers is Sahadeva's to carry.
-- **Kṛṣṇa** (1.246.31) — an actor on stage in these verses: at 1.246.31 the text runs that serene, ever-honourable Subhadrā, enhancer of joy and sister of Kṛṣṇa, the Pāṇḍavas regarded as the goddess Śrī herself in visible form. — “That serene, ever-honourable Subhadrā, enhancer of”. In this block joy sister is Kṛṣṇa's to carry.
-- **Subhadrā** (1.246.31, 1.246.32) — an actor on stage in these verses: at 1.246.32 the text runs through her own gracious conduct, Subhadrā became supremely dear to her elders, her parents-in-law, and her brothers-in-law alike. — “Through her own gracious conduct, Subhadrā”. In this block conduct is Subhadrā's to carry.
+The named figures of 1.246.21–1.246.33 are introduced through those who speak and act in the evidence: Multitudes of citizens beheld the stately vehicles of the residents of the Daśārha city, drawn by oxen, camels, and noble steeds. (1.246.21); the middle turns on and duly honoured the citizens and country-folk as befitted each. All the sacred fords and sanctuaries he had visited there (1.246.27); and the close addresses Thereupon those great chariot-warriors, the sons of Pāṇḍu, became glad of heart, and Kuntī and Kṛṣṇā [Draupadī] too were filled with supreme (1.246.33). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.246.21–1.246.33).
+- **arjuna** — named in the block’s evidence (vv.1.246.22, 1.246.29, 1.246.30).
+- **bheema** — named in the block’s evidence (vv.1.246.21–1.246.33).
+- **ajatasatru** — named in the block’s evidence (vv.1.246.21–1.246.33).
+- **draupadi** — named in the block’s evidence (vv.1.246.21–1.246.33).
+- **Speakers and agents of 1.246.21–1.246.33** — the figure who opens the block at 1.246.21 and the figure addressed at 1.246.33, as named in the evidence above.
 
 ## Themes
 
-- **Oxen, camels and noble steeds in procession** (1.246.21, 1.246.22) — first carried by the citizens at 1.246.21: “Multitudes of citizens beheld the stately”; still at work at 1.246.22 — “Then throughout the great city, joyful” — where Arjuna takes up city and men again, so the theme grows out of the action.
-- **Glad hearts to close the exile** (1.246.33) — first carried by Pāṇḍu at 1.246.33: “Thereupon those great chariot-warriors, the sons”; still at work at 1.246.33 — “Thereupon those great chariot-warriors, the sons” — where Pāṇḍu takes up sons and heart again, so the theme grows out of the action.
-- **A halt one krośa from the city** (1.246.21, 1.246.27) — first carried by the citizens at 1.246.21: “Multitudes of citizens beheld the stately”; still at work at 1.246.27 — “and duly honoured the citizens and” — where the citizens takes up citizens again, so the theme grows out of the action.
+- **kingship and lineage (1.246.21–1.246.33):** 1.246.25, 1.246.28, 1.246.29.
+- **devotion and divine grace (1.246.21–1.246.33):** 1.246.31.
+- **dharma, duty and the righteous path (1.246.21–1.246.33):** 1.246.29.
+- **austerity and asceticism (1.246.21–1.246.33):** 1.246.26.
 
 ## What Comes Next
-
-With 1.246.33 Pāṇḍu is left sons heart — “Thereupon those great chariot-warriors, the sons” — and the return to Indraprastha passes to its next movement, the road closes where the exile began: the stolen bride arrives as honoured kin before Kuntī and Draupadī.
+COVERAGE's next row is `| 1.247.1–20 | ✅ | arjunavanavasa_1_247_1-20.md |`.
 
 ---
 
@@ -302,3 +303,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.246.21 (opening of this range) ↔ 1.246.33 (close of this range) — the range's own arc.
 - 1.246.21 ↔ 1.246.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

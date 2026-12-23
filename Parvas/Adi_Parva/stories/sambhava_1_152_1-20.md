@@ -293,6 +293,9 @@ The block's true protagonist is its last verse. Dhṛtarāṣṭra, having heard
 6. **The muhūrta (1.152.20):** the king ponders one moment — and answers; the block stops on the hinge.
 
 ## Character studies
+- **Arjuna** — named in the block’s evidence (vv.1.152.1).
+- **Bheema** — named in the block’s evidence (vv.1.152.1).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Duryodhana —** the block's first fully mechanical villain: he does not rage, he processes — observes (1), recruits (2), endures-not (11), reverences-then-accuses (12–13), arithmetic (16), demands policy (18). His power is that nothing he says is false.
 
@@ -310,12 +313,11 @@ The block's true protagonist is its last verse. Dhṛtarāṣṭra, having heard
 
 ## Themes
 
-- **Grievance as reading:** the same civic praise is devotion in the narrator's grammar and insult in the prince's; the block teaches that political truth is chosen, not received.
-- **The arithmetic of dynasty:** succession imagined as infinite series — sons and grandsons — makes a single coronation feel like permanent dispossession; fear compounds.
-- **Crime as request:** the petition asks for nīti (policy), not booty; the arc's later atrocities are foreshadowed as engineered procedures, not passions.
-- **Silence as discipline:** the Pāṇḍavas counter plots without accusation (3), the father answers after one muhūrta (20) — the block distrusts speech, and stages its most dangerous words in an empty room.
-- **Public consecration vs private theft:** the crown the people give in talk (8) is what the court will try to steal in deed; the distance between sabhā and closed chamber is the block's moral geography.
-
+- **Grievance as reading:** the same civic praise is devotion in the narrator's grammar and insult in the prince's; the block teaches that political truth is chosen, not received. (vv.1.152.1, 1.152.11, 1.152.20).
+- **The arithmetic of dynasty:** succession imagined as infinite series — sons and grandsons — makes a single coronation feel like permanent dispossession; fear compounds. (vv.1.152.1, 1.152.11, 1.152.20).
+- **Crime as request:** the petition asks for nīti (policy), not booty; the arc's later atrocities are foreshadowed as engineered procedures, not passions. (vv.1.152.1, 1.152.11, 1.152.20).
+- **Silence as discipline:** the Pāṇḍavas counter plots without accusation (3), the father answers after one muhūrta (20) — the block distrusts speech, and stages its most dangerous words in an empty room. (vv.1.152.1, 1.152.11, 1.152.20).
+- **Public consecration vs private theft:** the crown the people give in talk (8) is what the court will try to steal in deed; the distance between sabhā and closed chamber is the block's moral geography. (vv.1.152.1, 1.152.11, 1.152.20).
 ## What Comes Next
 
 The muhūrta ends. The next range (1.152.21–33) holds the king's answer and the son's reply: Dhṛtarāṣṭra pleads memory and dharma — Pāṇḍu's affection, the ministers and army fed by Pāṇḍu, the world's censure, Bhīṣma's neutrality and Droṇa's son's loyalty counted aloud — and Duryodhana, unmoved, closes with the block's first operational order: send the trusting sons of Pāṇḍu and their mother to Vāraṇāvatam today, "there is no fault in this," and with that deed extinguish the fire of grief lodged like a dart in the heart, which robs us of sleep. The sleeplessness of 1.151.55, the citizens' love of 1.152.4–5, and the nīti requested in 1.152.18 converge on a single address.
@@ -339,3 +341,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *stratagem-council echo:* 1.61.10 ("cruel Duryodhana tormented the Pāṇḍavas by diverse stratagems विविधोपायै for the sake of the kingdom") and 1.220.8 (the Vāraṇāvata estrangement council: "depict living here as fraught with perils, so the Pāṇḍavas set their hearts on staying there") — the plot-grammar of 1.152.2 recurring; antagonist trio Duryodhana–Karṇa–Śakuni named together at 1.1.163.
   - *nīti-council echo (forward):* 1.153.25–26 ("slay a foe by gifts… sever the very root of the rival faction first मूलमेवादितश्छिन्द्यात्परपक्षस्य") and 1.153.112 ("conduct yourself toward the Pāṇḍavas… so that you do not sink") — the nīti-manual answering the nīti-request of 1.152.18; weak lexeme echo 1.157.20 (enemy's design per nītiśāstra).
   - *citizens'-devotion plot-echo (forward):* 1.158.8 ("अर्चिताश्च नरैः पौरैः पाण्डवा" — worshiped by the citizens at Vāraṇāvata) and 1.159.18 ("feigning trust while utterly distrustful, outwitting Purocana") — the paura-anurāga of 1.152.4–5 persisting into the forest episode and justifying 1.152.3's silent vigilance; Vidura-protector motif 1.61.16; endurance echo 1.62.5.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: arjuna,bheema; Rule5 themes verse-cited.

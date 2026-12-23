@@ -408,6 +408,8 @@ The previous range (1.142.81–90) closed Droṇa installed as preceptor. Here t
 - **1.143.20** — Eyes cloth-by and having-bound gave bow; porpoise pierce this indeed water-standing blindfolded-eyed.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.1.143.17, 1.143.18).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Droṇa** — Smiling sets target (v1); word-simultaneous release ordered (v2); triple-question testing (v4); pleased, rejoicing hairs, release commanded (vv6–8); embraces, deems Drupada defeated (v10); bathes, crocodile-seized, urges pupils (vv11–13); esteems Arjuna above all, affection-filled (vv15–16); assembles pupils, casts clay porpoise, blindfolds (vv17–20).
 
@@ -451,3 +453,5 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 **Embedding-confirmed resonances:**
 - 1.143.7 (head of vulture, not body) ↔ sana hit 1.143.7 (self-echo: joy-haired release follows the head-only report) and 1.208.2 (youth stringing foremost bow, target crashing — the later tournament rhyming the vulture test).
 - 1.143.19–20 (clay porpoise, blindfolded) ↔ 1.143.21 (ten swift shafts in two volleys of five — executed first by Bībhatsu).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana.

@@ -326,7 +326,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 ## Story Analysis
 
-The movement of 1.251.21–38 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “exerting his strength” at the opening gives its register.  Three recurrent pressures shape the telling: ‘forest’ (1.251.33, 1.251.35, 1.251.36, 1.251.37…); ‘battle’ (1.251.25, 1.251.27, 1.251.31, 1.251.32); ‘burn’ (1.251.35, 1.251.36, 1.251.38). They are not decorative repeats — each recurrence changes the stakes, from “what then of the thunderbolt-wielder alone” at the midpoint to “And the form of that burning forest shone forth” at the close. Structurally the range does one thing: it moves from “exerting his strength” to “And the form of that burning forest shone forth”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “those two foremost of chariot-warriors wrought a mighty slaughter of creatures”.
+The movement of 1.251.21–38 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “exerting his strength” at the opening gives its register.  Three recurrent pressures shape the telling: ‘forest’ (1.251.33, 1.251.35, 1.251.36, 1.251.37…); ‘battle’ (1.251.25, 1.251.27, 1.251.31, 1.251.32); ‘burn’ (1.251.35, 1.251.36, 1.251.38). They are not decorative repeats — each recurrence changes the stakes, from “what then of the thunderbolt-wielder alone” at the midpoint to “And the form of that burning forest shone forth” at the close. Structurally the range does one thing: it moves from “exerting his strength” to “And the form of that burning forest shone forth”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -369,3 +369,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.251.22 ↔ 1.251.32 — shared phrase “and the two inexhaustible great quivers,”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

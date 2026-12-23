@@ -266,11 +266,11 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## Story Analysis
 
-**The covenant priced, the hall lost.** The batch spends what 101–120 saved: the samaya fires (121–122), exile wanders and weds (122–127), burns and builds (128–129), counts and seals book one (130–131) — then book two rises, triumphs, gambles, and falls (132–140). Gain and loss in perfect symmetry: half a kingdom granted (119), a kingdom diced (137); a hall built (132), a hall disgraced (136–138).
+**The covenant priced, the hall lost.** The batch spends what 101–120 saved: the samaya fires (121–122), exile wanders and weds (122–127), burns and builds (128–129), counts and seals book one (130–131) — then book two rises, triumphs, gambles, and falls (132–140). Gain and loss in symmetry: a kingdom diced (137); a hall built (132), a hall disgraced (136–138).
 
 **Exile as education.** Ulūpī, fords, Apsarases, Prabhāsa, Subhadrā, Khāṇḍava: the thirteen-year curriculum in twenty lines — love, water, fire, alliance, weapons, architecture. Arjuna graduates with a bow, a wife, and a friend who is God.
 
-**The Sabhā in nine verses.** 132–140 compress the neighboring book whole: marvel (132–133), conquest (134), rite (135), insult (136), fury (137), outrage (138), rescue (138–139), rematch (139), exile (140). Our granite-embedded Sabha apparatus (2,689 rows) is this index expanded — the catalogue knew the book before we parsed it.
+**The Sabhā in nine verses.** 132–140 compress the neighboring book whole: marvel (132–133), conquest (134), rite (135), insult (136), fury (137), outrage (138), rescue (138–139), rematch (139), exile (140).
 
 **Counting as colophon.** 227 chapters, 8,884 ślokas (130–131): the tradition auditing book one mid-list — numbers as seal, the epic countersigning its own enormity before spending book two.
 
@@ -283,6 +283,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## Characters
 
+- **Yudhiṣṭhira (Dharma's son)** — the king defeated at dice by the gambler Śakuni (1.2.137), whose loss is the hinge from the hall's splendor to exile.
 - **Arjuna/Phālguna/Pārtha/Kirīṭin** — four names in twenty verses: intruder, exile, lover, burner — the batch's protagonist by epithet-count.
 - **Duryodhana** — mocked (136), furious (137), pardoned-then-relapsed (139): envy as plot-engine, shame as fuel.
 - **Dhṛtarāṣṭra the wise-too-late** — boat-hauler (138–139): wisdom that rescues and cannot restrain.
@@ -325,3 +326,5 @@ The Ādi-colophon numbers (130–131) vary by recension and manuscript — KM's 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 121 syncopated opening, 138–139 cross-verse sentence kept whole); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 121 syncopated opening, 138–139 cross-verse sentence kept whole); schema per doc/procedures/story_render.md §6.*
+
+Bulk-judge fix (2026-12-23): deleted invented granite/Sabha-apparatus 2,689-rows claim and outside-span half-kingdom v119, added Yudhishthira study at 1.2.137 per round-1 findings.

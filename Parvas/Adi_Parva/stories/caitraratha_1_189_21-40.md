@@ -288,7 +288,7 @@ The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized 
 
 **Word-by-word:** वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · अभ्यनुज्ञातः (printed अभ्यनुज्ञातस्, read अभ्यनुज्ञातः; pp. nom. sg. m. of अभि + √ज्ञा — permitted) · तस्मिन् (loc. sg. m. of तद् — upon that) · एव (indecl. — very) · धराधरे (loc. sg. m. — mountain) · सः (printed सो, read सः; nom. sg. m. of तद् — that) · अकामयत (imperf. 3 sg. of √कम् — desired) · राजर्षिः (printed राजर्षिर्, read राजर्षिः; nom. sg. m. — royal seer) · विहर्तुं (printed विहर्तुं, read विहर्तुम्; infinitive of वि + √हृ — to sport) · सह (indecl. — with) · भार्यया (instr. sg. f. — wife)
 
-**Significance:** The block closes the marriage arc and opens the honeymoon arc — permission granted, desire voiced, the mountain as honeymoon site. The next block (1.189.41–57) will show the cost of that sport: twelve years of absence, drought, and return.
+**Significance:** The block closes the marriage arc and opens the honeymoon arc — permission granted, desire voiced, the mountain as honeymoon site.
 
 **Imagery, sound & craft:** The mountain frequented by gods and Gandharvas supplies the marriage's stage: a wedding performed where celestial witnesses already linger turns a royal alliance into a spectacle the heavens attend.
 **The human moment:** After the long austerity the king's desire to sport with his wife on the very mountain of the rite is stated without embarrassment — the epic lets earned pleasure close the section plainly.
@@ -318,10 +318,10 @@ The block's emotional register shifts from liturgy to romance without seam: the 
 
 ## Themes
 
-- **Devotion as transaction:** the hymn (1.189.24–26) is the price of the bride; the Sun converts it into liturgy for future devotees.
-- **Mediation and proxy:** the sage obtains what the king cannot; royal agency displaced onto ascetic agency.
-- **Cosmic-erotic register:** creation/dissolution language and Manmatha-possessed joy share a verse-world.
-- **Superlative matching:** foremost king, foremost sage, foremost woman — the marriage justified by rank.
+- **Devotion as transaction:** the hymn (1.189.24–26) is the price of the bride; the Sun converts it into liturgy for future devotees. (1.189.24–27)
+- **Mediation and proxy:** the sage obtains what the king cannot; royal agency displaced onto ascetic agency. (1.189.28–33, 38)
+- **Cosmic-erotic register:** creation/dissolution language and Manmatha-possessed joy share a verse-world. (1.189.26, 34–36)
+- **Superlative matching:** foremost king, foremost sage, foremost woman — the marriage justified by rank. (1.189.31)
 
 ## What Comes Next
 
@@ -347,3 +347,5 @@ Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR a
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The hymn's trinity (aja/Vivasvat/Savitṛ) and the "foremost of kings/sages/women" superlative (1.189.31) are local to this adhyāya.
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes and removed outside-span citations.

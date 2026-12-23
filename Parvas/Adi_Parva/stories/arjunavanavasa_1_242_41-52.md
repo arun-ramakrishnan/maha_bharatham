@@ -245,30 +245,33 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 ## Story Analysis
 
-The block belongs to Arjuna's declaration and the marriage within the maidens' quarters. It opens with Subhadrā — “Bhadrā was a fitting match for” — and the early verses keep returning to beauty and youth, so the terms of the episode are set before anyone has had to act on them. By 1.242.45 those terms are being tested by Having (“Having dwelt here for twenty-two days”), and the middle of the range turns on Kṛṣṇa: “Having completed his marriage, Pārtha then”.
+The block 1.242.41–1.242.52 opens with That lovely Subhadrā devoted herself exceedingly to Jiṣṇu; Bhadrā was a fitting match for Pārtha in beauty and in youth. (1.242.41) and reaches its close at And that illustrious lady, deeply enamored of that tiger among men, remained within the maidens’ quarters wholly devoted to him. (1.242.52). Read in sequence, the narration moves from that opening situation through the pivot at 1.242.47 — Vaiśampāyana said: Having spoken thus, Janārdana set out for Antardvīpa. Having completed his marriage, Pārtha then felt his purpose wholly fulfilled. — to the outcome stated at 1.242.52.
 
-What carries the passage is the movement from speech to consequence. Vaiśampāyana brings the range toward its close — “And that illustrious lady, deeply enamored” — leaving Vaiśampāyana committed where Subhadrā had only begun. Read whole, Arjuna's declaration and the marriage within the maidens' quarters is advanced by accumulation here: names, objects and places recur until men and maidens outweigh the opening situation, and private resolution passes into rite: silence, tears and at last the hand-taking bind Bhadrā to the disguised ascetic.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.242.41 is tested in the middle (1.242.47) and resolved at 1.242.52. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.242.41, 1.242.50, 1.242.51); love, desire and marriage (1.242.41, 1.242.47, 1.242.50); speech, counsel and narration (1.242.42, 1.242.44, 1.242.47).
 
 ## The Arc, Scene by Scene
 
-1. **1.242.41–44 — Subhadrā takes up beauty and youth:** Subhadrā acts at “Bhadrā was a fitting match for”; by 1.242.44 the scene lands on Arjuna — “Thereupon Vāsudeva, delight of the Yadus”.
-2. **1.242.45–48 — Having takes up chariot at the chariot:** Having dwelt at “Having dwelt here for twenty-two days”; by 1.242.48 the scene lands on Arjuna — “The affection of high-souled Pārtha became”.
-3. **1.242.49–52 — Bharatas takes up bull and bharatas at the quarters:** Bharatas was at “Thus that heroic bull of the”; by 1.242.52 the scene lands on Vaiśampāyana — “And that illustrious lady, deeply enamored”.
+1. **1.242.41–1.242.43 — That lovely Subhadrā devoted herself exceedingly to Jiṣṇu; Bhadrā was a fitting match for …; the slice closes with Having thus established them in matrimony, those gods, together with the Gandharvas and hosts ….**
+2. **1.242.44–1.242.46 — The Yādavas too, having taken leave of Pārtha, returned then to Antardvīpa. Thereupon Vāsudeva, …; the slice closes with and happily enter Khāṇḍavaprastha with Subhadrā, O Pārtha; afterward I shall come there with ….**
+3. **1.242.47–1.242.49 — Vaiśampāyana said: Having spoken thus, Janārdana set out for Antardvīpa. Having completed his marriage, …; the slice closes with Thus that heroic bull of the Bharatas was united with the accomplished Bhadrā, even ….**
+4. **1.242.50–1.242.52 — Moreover, Jiṣṇu recognized her to be the very embodiment of Modesty ( Hrī ), …; the slice closes with And that illustrious lady, deeply enamored of that tiger among men, remained within the ….**
 
 ## Character studies
 
-- **Subhadrā** (1.242.41, 1.242.42, 1.242.46, 1.242.48) — an actor on stage in these verses: at 1.242.46 the text runs and happily enter Khāṇḍavaprastha with Subhadrā, O Pārtha; — “Meanwhile, dwell self-restrained in the guise”. In this block palace is Subhadrā's to carry.
-- **Vaiśampāyana** (1.242.47, 1.242.51, 1.242.52) — the narrator framing the action: at 1.242.47 the text runs having spoken thus, Janārdana set out for Antardvīpa. — “Having completed his marriage, Pārtha then”. In this block having antardvīpa is Vaiśampāyana's to carry.
+The named figures of 1.242.41–1.242.52 are introduced through those who speak and act in the evidence: That lovely Subhadrā devoted herself exceedingly to Jiṣṇu; Bhadrā was a fitting match for Pārtha in beauty and in youth. (1.242.41); the middle turns on Vaiśampāyana said: Having spoken thus, Janārdana set out for Antardvīpa. Having completed his marriage, Pārtha then felt his purpose wholly (1.242.47); and the close addresses And that illustrious lady, deeply enamored of that tiger among men, remained within the maidens’ quarters wholly devoted to him. (1.242.52). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.242.41–1.242.52).
+- **arjuna** — named in the block’s evidence (vv.1.242.41–1.242.52).
+- **Speakers and agents of 1.242.41–1.242.52** — the figure who opens the block at 1.242.41 and the figure addressed at 1.242.52, as named in the evidence above.
 
 ## Themes
 
-- **A fitting match in beauty and youth** (1.242.41, 1.242.52) — first carried by Subhadrā at 1.242.41: “Bhadrā was a fitting match for”; still at work at 1.242.52 — “And that illustrious lady, deeply enamored” — where Vaiśampāyana takes up men and maidens again, so the theme grows out of the action.
-- **Love spoken, silence answered** (1.242.41, 1.242.47) — first carried by Subhadrā at 1.242.41: “Bhadrā was a fitting match for”; still at work at 1.242.47 — “Having completed his marriage, Pārtha then” — where Kṛṣṇa takes up having and antardvīpa again, so the theme grows out of the action.
-- **The hand taken with mantras and fire** (1.242.41, 1.242.47) — first carried by Subhadrā at 1.242.41: “Bhadrā was a fitting match for”; still at work at 1.242.47 — “Having completed his marriage, Pārtha then” — where Kṛṣṇa takes up having and antardvīpa again, so the theme grows out of the action.
+- **devotion and divine grace (1.242.41–1.242.52):** 1.242.41, 1.242.50, 1.242.51.
+- **love, desire and marriage (1.242.41–1.242.52):** 1.242.41, 1.242.47, 1.242.50.
+- **speech, counsel and narration (1.242.41–1.242.52):** 1.242.42, 1.242.44, 1.242.47.
+- **austerity and asceticism (1.242.41–1.242.52):** 1.242.46.
 
 ## What Comes Next
-
-The narrative continues at 1.243.1 with Vaiśampāyana still in motion — “And that illustrious lady, deeply enamored” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.243.1–20 | ✅ | arjunavanavasa_1_243_1-20.md |`.
 
 ---
 
@@ -286,3 +289,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.242.41 (opening of this range) ↔ 1.242.52 (close of this range) — the range's own arc.
 - 1.242.41 ↔ 1.242.41 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

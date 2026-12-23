@@ -358,7 +358,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 ## Story Analysis
 
-The movement of 1.254.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Terrified by that falling mountain crag”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘forest’ (1.254.1, 1.254.3, 1.254.4, 1.254.13); ‘serpent’ (1.254.9, 1.254.11, 1.254.16); ‘fire’ (1.254.5, 1.254.8). They are not decorative repeats — each recurrence changes the stakes, from “cut down countless beings and returned again and again to his hand.” at the midpoint to “In all the worlds they are the ancient and foremost among sages” at the close. Structurally the range does one thing: it moves from “Terrified by that falling mountain crag” to “most worthy of veneration even by all gods and Asuras”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “and serpents. Therefore”.
+The movement of 1.254.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Terrified by that falling mountain crag”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘forest’ (1.254.1, 1.254.3, 1.254.4, 1.254.13); ‘serpent’ (1.254.9, 1.254.11, 1.254.16); ‘fire’ (1.254.5, 1.254.8). They are not decorative repeats — each recurrence changes the stakes, from “cut down countless beings and returned again and again to his hand.” at the midpoint to “In all the worlds they are the ancient and foremost among sages” at the close. Structurally the range does one thing: it moves from “Terrified by that falling mountain crag” to “most worthy of veneration even by all gods and Asuras”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -400,3 +400,5 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - No repeated phrase across verses in this range.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

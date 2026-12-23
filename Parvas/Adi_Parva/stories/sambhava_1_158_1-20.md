@@ -316,6 +316,8 @@ The block also sets the arc's cruellest dramatic contract. The brothers now know
 9. **The gratitude (1.158.19–20):** forewarned of old by him who ever desires our welfare — the younger father's affection named inside the murder-house.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.1.158.20).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Yudhiṣṭhira —** the inspector: he walks the circuit, accepts the honors, and then reads the house in a single look and a single smell; his decode is delivered to Bhīma, the one brother whose job will be strength — the dharma-king assigns the deed's future instrument before any plan exists; and his summary is not of enemies but of debts: Vidura's forewarning as the family's real patrimony.
 
@@ -363,3 +365,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *trust-trigger verse:* moderate-strong retrospective — 1.160.22 (verbatim lexeme echo पापो पुरोचनः + viśvasta: "burned even as he burned them—he who incinerated those blameless, trusting, foremost of men" — the trust-clause of 1.158.17 returns as just-desert); moderate thematic — 1.2.32 (trust-exploitation pattern repeat).
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana.

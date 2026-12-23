@@ -358,7 +358,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 ## Story Analysis
 
-The movement of 1.249.41–60 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “King Śvetakī remained deeply concentrated for six months”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘king’ (1.249.41, 1.249.42, 1.249.44, 1.249.46…); ‘bow’ (1.249.45); ‘sacrifice’ (1.249.53). They are not decorative repeats — each recurrence changes the stakes, from “Maheśvara came again” at the midpoint to “O chief of Brāhmaṇas.’ And the sage replied to Rudra” at the close. Structurally the range does one thing: it moves from “King Śvetakī remained deeply concentrated for six months” to “O chief of Brāhmaṇas.’ And the sage replied to Rudra”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “according to scriptural rule”.
+The movement of 1.249.41–60 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “King Śvetakī remained deeply concentrated for six months”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘king’ (1.249.41, 1.249.42, 1.249.44, 1.249.46…); ‘bow’ (1.249.45); ‘sacrifice’ (1.249.53). They are not decorative repeats — each recurrence changes the stakes, from “Maheśvara came again” at the midpoint to “O chief of Brāhmaṇas.’ And the sage replied to Rudra” at the close. Structurally the range does one thing: it moves from “King Śvetakī remained deeply concentrated for six months” to “O chief of Brāhmaṇas.’ And the sage replied to Rudra”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -399,3 +399,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.249.43 ↔ 1.249.48 — shared phrase “O scorcher of”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

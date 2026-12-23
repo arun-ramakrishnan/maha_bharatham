@@ -338,34 +338,33 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 
 ## Story Analysis
 
-The movement begins as news rather than battle: “a surmise had arisen among the citizens” (2), and Vipṛthu’s earlier mediation is invoked as public knowledge (3). What could be a scandal is recast as settled policy—“wishing to bestow his own long-eyed sister” (4).
-Kṛṣṇa’s consultation (8–10) makes the bridal expedition a corporate act of the Vṛṣṇi order, not a private rescue. The roster of Akrūra, Uddhava, Sātyaki, Pradyumna, Sāmba and others (15–18) turns the road itself into a display of lineage.
+The block 1.247.1–1.247.20 opens with Vaiśampāyana said: Then, when the great festival of the Vṛṣṇis had concluded, the wielder of conch, discus, and mace heard that Bhadrā had been carried off by Arjuna. (1.247.1) and reaches its close at They marched forth with lion-roars, eager to behold Subhadrā; and in no long time those Yādavas, accompanied by Kṛṣṇa, reached the city of the Pārthas and attained supreme delight. (1.247.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.247.11 — Then, ascending their vehicles, the illustrious Dāśārhas, filled with joy, raised a lion’s roar in an instant. — to the outcome stated at 1.247.20.
+
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.247.1 is tested in the middle (1.247.11) and resolved at 1.247.20. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.247.7, 1.247.8, 1.247.10); battle, arms and valour (1.247.15, 1.247.18); speech, counsel and narration (1.247.1, 1.247.7).
 
 ## The Arc, Scene by Scene
 
-1. **1.247.1–5 — News and settled gift.** The festival ends; citizens recall Vipṛthu’s mediation and Kṛṣṇa’s decision to give Bhadrā to Arjuna.
-2. **1.247.6–10 — Keśava’s council.** Kṛṣṇa honors Āhuka and consults Akrūra, Saṅkarṣaṇa and Viḍūratha before ordering the host.
-3. **1.247.11–15 — The host moves.** Vehicles, steeds, elephants and a guarded army set out with Śauri and Dānapati.
-4. **1.247.16–20 — Lineage on the road.** Uddhava, Sātyaki, Kṛtavarman, Pradyumna, Sāmba and the younger Vṛṣṇis march to see Subhadrā.
+1. **1.247.1–1.247.5 — Vaiśampāyana said: Then, when the great festival of the Vṛṣṇis had concluded, the wielder …; the slice closes with had honored that foremost of the Pāṇḍavas and sent him forth, so that Bībhatsu ….**
+2. **1.247.6–1.247.10 — Thus did all the citizens speak on every side. Meanwhile, the lotus-eyed Lord heard …; the slice closes with Well pleased by the delighted Vṛṣṇi king, Janārdana took his leave with formal permission ….**
+3. **1.247.11–1.247.15 — Then, ascending their vehicles, the illustrious Dāśārhas, filled with joy, raised a lion’s roar …; the slice closes with Akrūra, foe-subduing commander of the Vṛṣṇi heroes, along with the mighty-splendored Anādhṛṣṭi and the ….**
+4. **1.247.16–1.247.20 — the very disciple of Bṛhaspati, great in intellect and noble-minded; Satyaka and Sātyaki, and …; the slice closes with They marched forth with lion-roars, eager to behold Subhadrā; and in no long time ….**
 
 ## Character studies
 
-- Kṛṣṇa/Keśava (vv1–10) — hears the report, honors elders, converts family decision into public policy.
-- Bhadrā/Subhadrā (vv1–4) — the bride whose union is recognized and publicly sponsored.
-- Vipṛthu (vv3, 8, 17) — earlier mediator, now part of the escort.
-- Akrūra (vv8, 15) — senior counsellor and commander in the Vṛṣṇi column.
-- Saṅkarṣaṇa/Balarāma (vv8, 13) — consulted and placed among the moving chiefs.
-- Uddhava (v15) — Bṛhaspati-trained intellectual voice in the host.
+The named figures of 1.247.1–1.247.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Then, when the great festival of the Vṛṣṇis had concluded, the wielder of conch, discus, and mace heard that Bhadrā had b (1.247.1); the middle turns on Then, ascending their vehicles, the illustrious Dāśārhas, filled with joy, raised a lion’s roar in an instant. (1.247.11); and the close addresses They marched forth with lion-roars, eager to behold Subhadrā; and in no long time those Yādavas, accompanied by Kṛṣṇa, reached the city of t (1.247.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.247.1–1.247.20).
+- **arjuna** — named in the block’s evidence (vv.1.247.1, 1.247.3, 1.247.6).
+- **Speakers and agents of 1.247.1–1.247.20** — the figure who opens the block at 1.247.1 and the figure addressed at 1.247.20, as named in the evidence above.
 
 ## Themes
 
-- **Public recognition of a contested marriage:** rumor becomes acknowledged fact—“a surmise had arisen among the citizens” (2), followed by the remembered gift (4).
-- **Counsel before spectacle:** Kṛṣṇa first “honored King Āhuka” and consulted elders (8–10), so ceremony rests on consent.
-- **Alliance as public display:** “ascending their vehicles” (11) and the catalog of chiefs (15–18) make kinship visibly political.
+- **kingship and lineage (1.247.1–1.247.20):** 1.247.7, 1.247.8, 1.247.10.
+- **battle, arms and valour (1.247.1–1.247.20):** 1.247.15, 1.247.18.
+- **speech, counsel and narration (1.247.1–1.247.20):** 1.247.1, 1.247.7.
+- **devotion and divine grace (1.247.1–1.247.20):** 1.247.20.
 
 ## What Comes Next
-
-The host arrives at Khāṇḍavaprastha, where Yudhiṣṭhira’s reception and the wedding gifts begin.
+COVERAGE's next row is `| 1.247.21–40 | ✅ | arjunavanavasa_1_247_21-40.md |`.
 
 ### Recension Note
 
@@ -380,3 +379,5 @@ missing_sk=[10, 11] is a slice-marker gap only; store cells are complete and are
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.247.5 ↔ 1.247.18 — shared phrase “foremost of the”.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

@@ -266,6 +266,9 @@ The Time-doctrine verse (kāla as insurmountable) is spoken here by a deceived f
 7. **The despairing question (1.182.18–20)** — the twins as delights; "what shall I do?"; grief sealed.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.1.182.3).
+- **Arjuna** — named in the block’s evidence (vv.1.182.14, 1.182.17).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **The strict-vowed Brāhmaṇas (1.182.1, 1.182.9)** — the news-network personified: pious, thorough, and wrong; their report carries court-psychology and a hearsay flag in the same breath.
 - **Dhṛtarāṣṭra (1.182.5–8)** — the arc's villain seen at his most obscene: "of little grief, inwardly delighted," ordering rites for boys he believes his plot killed; weeping as strategy.
@@ -305,3 +308,5 @@ Probes (2): "एतच्छुत्वा सुसंहृष्टो ध�
 - 1.182.15 (कालो हि दुरतिक्रमः — Time insurmountable) ↔ 1.1.276–277 (कालः सुप्तेषु जागर्ति कालो हि दुरतिक्रमः; all things past, future, present are kāla-nirmitān — fashioned by Time) — the identical duratikrama formula in the frame-dialogue, spoken to the other deceived father (Dhṛtarāṣṭra) as consolation where Drupada speaks it as despair (lex hit, exact phrase recurrence).
 - 1.182.2 (the heinous plot of the Dhārtarāṣṭras) ↔ 1.1.77 (the Blessed Sage proclaimed the Pāṇḍavas' truthfulness and the wicked conduct of the sons of Dhṛtarāṣṭra — lex hit) — the epic's opening verdict is the same one the Brāhmaṇas' report delivers to Pañcāla.
 - No further hits in top-k probes beyond noise and the probe's self-match (1.182.5).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,arjuna.

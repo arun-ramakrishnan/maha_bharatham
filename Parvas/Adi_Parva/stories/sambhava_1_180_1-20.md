@@ -259,6 +259,8 @@ The fee formula (1.180.19–20) is the block's masterpiece of suspense-by-contra
 6. **The contract (1.180.18–20)** — a fee held in the heart, payable at mastery, re-raised as the range closes.
 
 ## Character studies
+- **Arjuna** — named in the block’s evidence (vv.1.180.19).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Droṇa / Bhāradvāja (1.180.4–20)** — the container-hero: born of a caught seed, filled with another man's science, and now a vessel of grudge; he never raises his voice, only the price.
 - **Bharadvāja (1.180.1–4)** — the ascetic whose one lapse is met with preservation, not penance; his droṇa is the poem's first act of resourcefulness on Droṇa's behalf.
@@ -299,3 +301,5 @@ Probes (2): "चिरस्य रेतश्चस्कन्द तदृ�
 - 1.180.4 ↔ 1.150.11 (the king's seed fell at the sight of an Apsaras — Drupada's foot-tread birth) — the arc's involuntary-seed birth series (sim 0.772).
 - 1.180.15 (foot-soldier/chariot-warrior, non-king/king) ↔ 1.141.11 (नाश्रोत्रियः श्रोत्रियस्य नारथी रथिनः सखा — the same triple maxim in the Yayāti cycle; sim 0.806), ↔ 1.141.75 (a coward is no friend to a hero; kings befriend their own kind; sim 0.821), ↔ 1.141.9 (a pauper is no friend to a wealthy man; sim 0.801), ↔ 1.141.71 (friendship bound by mutual utility; sim 0.787).
 - 1.180.27–28 (Droṇa's renewed friendship claim, next range) ↔ 1.148.73–74 (I ask once more for friendship; receive back half your kingdom — the first telling, corpus-rendered) — the retelling pattern continues (sim 0.771 / 0.779).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: arjuna.

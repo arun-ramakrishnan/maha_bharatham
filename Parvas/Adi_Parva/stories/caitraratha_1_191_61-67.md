@@ -154,9 +154,9 @@ The block also closes the Vāsiṣṭha Ākhyāna. The tale began with a questio
 
 ## Themes
 
-- **Conversion as achievement:** Brahminhood is earned, not born — Viśvāmitra's transformation validates the path of austerity.
-- **The reversal of values:** Kṣatriya strength → Brahma-splendor strength; arms → austerity.
-- **Enmity dissolved by transformation:** the antagonist becomes a peer.
+- **Conversion as achievement:** Brahminhood is earned, not born — Viśvāmitra's transformation validates the path of austerity. (1.191.64–67)
+- **The reversal of values:** Kṣatriya strength → Brahma-splendor strength; arms → austerity. (1.191.62–66)
+- **Enmity dissolved by transformation:** the antagonist becomes a peer. (1.191.61, 67)
 - **Shame as catalyst:** silence (61) precedes the verdict (62–63) and the renunciation (64–65).
 
 ## What Comes Next
@@ -181,3 +181,5 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The conversion formula (Kṣatriya strength → Brahma-splendor strength; austerity as supreme strength) is local to this adhyāya. (The forbearance theme echoes 1.190.8–10 and 1.191.36, but no verbatim repetition.)
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

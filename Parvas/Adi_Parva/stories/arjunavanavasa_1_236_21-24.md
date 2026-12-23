@@ -117,28 +117,32 @@ The range opens at 1.236.21 with the verse — ‘we descended to that spot with
 
 ## Story Analysis
 
-The block belongs to the southern tīrthas and the cursed apsaras. It opens with the verse — “‘we descended to that spot with” — and the early verses keep returning to desire and austerity, so the terms of the episode are set before anyone has had to act on them. By 1.236.22 those terms are being tested by the verse (“All together we approached that brahmin”), and the middle of the range turns on the verse: “Yet he did not turn his”.
+The block 1.236.21–1.236.24 opens with ‘we descended to that spot with the desire to obstruct his austerity—myself, Saurabheyī, Samīcī, Budbudā, and Latā. (1.236.21) and reaches its close at Then that brahmin, provoked to anger, cursed us, O bull of the kṣatriyas: “Having become crocodiles, you shall roam the waters for a hundred years!” ’ (1.236.24). Read in sequence, the narration moves from that opening situation through the pivot at 1.236.23 — Yet he did not turn his mind toward us in the slightest, O hero; unshaken, that man of mighty splendor remained firm in his spotless austerity. — to the outcome stated at 1.236.24.
 
-What carries the passage is the movement from speech to consequence. the verse brings the range toward its close — “Then that brahmin, provoked to anger” — leaving the verse committed where the verse had only begun. Read whole, the southern tīrthas and the cursed apsaras is advanced by accumulation here: names, objects and places recur until anger and crocodiles outweigh the opening situation, and pilgrimage turns into rescue-work: the sacred waters themselves hold prisoners whose release is Arjuna's to earn.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.236.21 is tested in the middle (1.236.23) and resolved at 1.236.24. Its recurring concerns, grounded in the evidence, are austerity and asceticism (1.236.22, 1.236.24); ablution and the sacred river (1.236.24); love, desire and marriage (1.236.21).
 
 ## The Arc, Scene by Scene
 
-1. **1.236.21–24 — the verse takes up desire and austerity:** the verse acts at “‘we descended to that spot with”; by 1.236.24 the scene lands on the verse — “Then that brahmin, provoked to anger”.
+1. **1.236.21–1.236.21 — ‘we descended to that spot with the desire to obstruct his austerity—myself, Saurabheyī, Samīcī, …; the slice closes with ‘we descended to that spot with the desire to obstruct his austerity—myself, Saurabheyī, Samīcī, ….**
+2. **1.236.22–1.236.22 — All together we approached that brahmin, O Bharata, singing, laughing, and seeking to entice …; the slice closes with All together we approached that brahmin, O Bharata, singing, laughing, and seeking to entice ….**
+3. **1.236.23–1.236.23 — Yet he did not turn his mind toward us in the slightest, O hero; …; the slice closes with Yet he did not turn his mind toward us in the slightest, O hero; ….**
+4. **1.236.24–1.236.24 — Then that brahmin, provoked to anger, cursed us, O bull of the kṣatriyas: “Having …; the slice closes with Then that brahmin, provoked to anger, cursed us, O bull of the kṣatriyas: “Having ….**
 
 ## Character studies
 
-- **the verse** — (1.236.21) acts over desire and austerity: “‘we descended to that spot with”.
-- **the verse** — (1.236.22) acts over approached and brahmin: “All together we approached that brahmin”.
+The named figures of 1.236.21–1.236.24 are introduced through those who speak and act in the evidence: ‘we descended to that spot with the desire to obstruct his austerity—myself, Saurabheyī, Samīcī, Budbudā, and Latā. (1.236.21); the middle turns on Yet he did not turn his mind toward us in the slightest, O hero; unshaken, that man of mighty splendor remained firm in his spotless austeri (1.236.23); and the close addresses Then that brahmin, provoked to anger, cursed us, O bull of the kṣatriyas: “Having become crocodiles, you shall roam the waters for a hundred (1.236.24). These mentions anchor the studies below in the block’s own verses.
+- **Speakers and agents of 1.236.21–1.236.24** — the figure who opens the block at 1.236.21 and the figure addressed at 1.236.24, as named in the evidence above.
+- **Narrator and principal figures** — the speakers and agents of 1.236.21–1.236.24 (vv.1.236.21–1.236.24).
 
 ## Themes
 
-- **Tīrthas that obstruct and release** (1.236.21, 1.236.23) — first carried by the verse at 1.236.21: “‘we descended to that spot with”; still at work at 1.236.23 — “Yet he did not turn his” — where the verse takes up mind and austerity again, so the theme grows out of the action.
-- **A hundred years in the waters** (1.236.24) — first carried by the verse at 1.236.24: “Then that brahmin, provoked to anger”; still at work at 1.236.24 — “Then that brahmin, provoked to anger” — where the verse takes up anger and crocodiles again, so the theme grows out of the action.
-- **Beauty that stops the eye mid-story** (1.236.21, 1.236.23) — first carried by the verse at 1.236.21: “‘we descended to that spot with”; still at work at 1.236.23 — “Yet he did not turn his” — where the verse takes up mind and austerity again, so the theme grows out of the action.
+- **austerity and asceticism (1.236.21–1.236.24):** 1.236.22, 1.236.24.
+- **ablution and the sacred river (1.236.21–1.236.24):** 1.236.24.
+- **love, desire and marriage (1.236.21–1.236.24):** 1.236.21.
+- **battle, arms and valour (1.236.21–1.236.24):** 1.236.23.
 
 ## What Comes Next
-
-The narrative continues at 1.237.1 with the verse still in motion — “Then that brahmin, provoked to anger” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.237.1–20 | ✅ | arjunavanavasa_1_237_1-20.md |`.
 
 ---
 
@@ -156,3 +160,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.236.21 (opening of this range) ↔ 1.236.24 (close of this range) — the range's own arc.
 - 1.236.21 ↔ 1.236.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

@@ -352,7 +352,9 @@ The settlement of 1.75 is executed with bureaucratic completeness: bride install
 
 ## What Comes Next
 
-The plea is stated but unanswered: verses 21–44 continue Śarmiṣṭhā's address and bring the king to the secret union the chapter title announces.
+COVERAGE's next row is `| 1.76.21–40 | ✅ | sambhava_1_76_21-40.md |`.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (Rule 6).
 
 ---
 

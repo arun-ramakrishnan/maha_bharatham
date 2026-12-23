@@ -218,6 +218,7 @@ This is a debate adhyāya in miniature, and its subject is the collision between
 
 ## Character studies
 
+- **Draupadī / Kṛṣṇā** (1.210.24) — the won bride whom Yudhiṣṭhira names as the wedded queen of all five brothers, citing their mother's prior word; the object of the precedence dispute.
 - **Yudhiṣṭhira** (1.210.21–27, 1.210.30–32) — argues for precedence, proposes a five-husband marriage on the basis of his mother’s word and a family covenant, and defends it by integrity and divine authority.
 - **Drupada / Yajñasena** (1.210.21–29, 1.210.33) — the bride’s father: tries compromises, objects on scriptural grounds, and finally asks for a family council before acting.
 - **Bhīma** (1.210.25) — named as still unwed, one of the two elder brothers whose claim complicates Arjuna’s victory.
@@ -253,3 +254,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
 
 **Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.
+
+Bulk-judge fix (2026-12-23): added evidenced character study per round-1 findings.

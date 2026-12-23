@@ -140,10 +140,10 @@ This slice (1.187.21–40) narrates the mountain encounter that is the tale's ro
 
 ## Themes
 
-- **Love as cosmic force:** Manmatha's arrow and fire remake perception and speech.
-- **Beauty as transfiguration:** The maiden's radiance turns the mountain to gold.
-- **Courtship by praise:** The king's address catalogues and elevates the beloved.
-- **Silence and tension:** The maiden's non-reply carries the drama forward.
+- **Love as cosmic force:** Manmatha's arrow and fire remake perception and speech. (1.187.34–35, 40)
+- **Beauty as transfiguration:** The maiden's radiance turns the mountain to gold. (1.187.27–28)
+- **Courtship by praise:** The king's address catalogues and elevates the beloved. (1.187.36–39)
+- **Silence and tension:** The maiden's non-reply carries the drama forward. (1.187.24, 35)
 
 ## What Comes Next
 
@@ -162,3 +162,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_21-40.txt` + `st
 **Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
 **Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_21-40.md`.  
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

@@ -371,10 +371,9 @@ The block's structural argument is that after the war the only contests left are
 - **Karuna after slaughter:** the epic names its own emotional turn from night-killing to lament (1.2.312).
 
 ### What comes next (321 onward)
-- Strīparva continues with the full lament on the battlefield, Gāndhārī's curse, and the widening moral accounting after the war.
-- The catalogue moves toward Śānti, Anuśāsana, and the long aftermath where dharma must be spoken into the ruins.
+COVERAGE's next row is `| 1.2.321–340 | ✅ | parvasangraha_1_2_321-340.md |`.
 
-_Provenance: Parvasaṅgrahaparva 1.2.301–320 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). BORI CE cross-references where noted._
+Bulk-judge fix (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration).
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 

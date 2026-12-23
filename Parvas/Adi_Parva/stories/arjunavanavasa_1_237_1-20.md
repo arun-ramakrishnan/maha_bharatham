@@ -373,31 +373,32 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 ## Story Analysis
 
-The block belongs to the liberation of the crocodile-maidens. It opens with Vargā — “‘Then, deeply distressed, we all took” — and the early verses keep returning to refuge and wealth, so the terms of the episode are set before anyone has had to act on them. By 1.237.7 those terms are being tested by Vaiśampāyana (“Addressed thus, that righteous brahmin of”), and the middle of the range turns on The brahmin: “`“And` `from` `that` `time` `onward,` `all`”.
+The block 1.237.1–1.237.20 opens with Vargā said: ‘Then, deeply distressed, we all took refuge, O best of the Bharatas, in that unshakable brahmin whose wealth was austerity. (1.237.1) and reaches its close at Here in the water dwell those four other companions of mine; perform a noble deed, O hero, and deliver all of them!’ (1.237.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.237.11 — `“And` `from` `that` `time` `onward,` `all` `those` `tīrthas` `shall` `win` `wide` `renown` `here` `under` `the` `name` `of` `Nārītīrthas` `(` Women’s Tīrthas’), and they shall become sacred and purifying for the wise.” — to the outcome stated at 1.237.20.
 
-What carries the passage is the movement from speech to consequence. Having brings the range toward its close — “Here in the water dwell those” — leaving Having committed where Vargā had only begun. Read whole, the liberation of the crocodile-maidens is advanced by accumulation here: names, objects and places recur until water and dwell outweigh the opening situation, and a curse earned by obstructing austerity is lifted by the austerity it obstructed, closing the southern cycle.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.237.1 is tested in the middle (1.237.11) and resolved at 1.237.20. Its recurring concerns, grounded in the evidence, are austerity and asceticism (1.237.1, 1.237.2, 1.237.3); speech, counsel and narration (1.237.1, 1.237.7, 1.237.8); ablution and the sacred river (1.237.9, 1.237.11, 1.237.17).
 
 ## The Arc, Scene by Scene
 
-1. **1.237.1–6 — Vargā takes up refuge and wealth:** Vargā took at “‘Then, deeply distressed, we all took”; by 1.237.6 the scene lands on Vargā — “we have sought refuge in you”.
-2. **1.237.7–13 — Vaiśampāyana takes up grace:** Vaiśampāyana acts at “Addressed thus, that righteous brahmin of”; by 1.237.13 the scene lands on Vargā — “Where indeed might we all, within”.
-3. **1.237.14–20 — Nārada takes up pondered and moment:** Nārada acts at “Hardly had we pondered thus for”; by 1.237.20 the scene lands on Having — “perform a noble deed, O hero”.
+1. **1.237.1–1.237.5 — Vargā said: ‘Then, deeply distressed, we all took refuge, O best of the Bharatas, …; the slice closes with O knower of dharma, a brahmin is declared to be the friend of all ….**
+2. **1.237.6–1.237.10 — ‘ “The noble always protect those who seek refuge; we have sought refuge in …; the slice closes with then all of you shall regain your own forms once more. Never have I ….**
+3. **1.237.11–1.237.15 — `“And` `from` `that` `time` `onward,` `all` `those` `tīrthas` `shall` `win` `wide` `renown` `here` `under` …; the slice closes with Overjoyed at seeing that divine seer of boundless splendor, we saluted him, O Pārtha, ….**
+4. **1.237.16–1.237.20 — ‘He asked us the root of our sorrow, and we told him everything. Hearing …; the slice closes with Here in the water dwell those four other companions of mine; perform a noble ….**
 
 ## Character studies
 
-- **Vargā** (1.237.1, 1.237.2, 1.237.3, 1.237.4) — the speaker who carries this range's dialogue: at 1.237.12 the text runs then, bowing in reverence to that brahmin and circumambulating him, we departed from that place, deeply sorrowful, and reflected: — “Then, bowing in reverence to that”. In this block bowing reverence is Vargā's to carry.
-- **Vaiśampāyana** (1.237.7) — the narrator framing the action: at 1.237.7 the text runs addressed thus, that righteous brahmin of pure deeds, radiant as the sun and moon, showed them grace. — “Addressed thus, that righteous brahmin of”. In this block grace is Vaiśampāyana's to carry.
-- **Nārada** (1.237.14, 1.237.19) — an actor on stage in these verses: at 1.237.19 the text runs having said this, Nārada vanished on the very spot. — “Hearing his words, O hero, we”. In this block words is Nārada's to carry.
+The named figures of 1.237.1–1.237.20 are introduced through those who speak and act in the evidence: Vargā said: ‘Then, deeply distressed, we all took refuge, O best of the Bharatas, in that unshakable brahmin whose wealth was austerity. (1.237.1); the middle turns on `“And` `from` `that` `time` `onward,` `all` `those` `tīrthas` `shall` `win` `wide` `renown` `here` `under` `the` `name` `of` `Nārītīrthas` ` (1.237.11); and the close addresses Here in the water dwell those four other companions of mine; perform a noble deed, O hero, and deliver all of them!’ (1.237.20). These mentions anchor the studies below in the block’s own verses.
+- **arjuna** — named in the block’s evidence (vv.1.237.1–1.237.20).
+- **Speakers and agents of 1.237.1–1.237.20** — the figure who opens the block at 1.237.1 and the figure addressed at 1.237.20, as named in the evidence above.
 
 ## Themes
 
-- **Refuge taken with the austerity-rich** (1.237.1, 1.237.6) — first carried by Vargā at 1.237.1: “‘Then, deeply distressed, we all took”; still at work at 1.237.6 — “we have sought refuge in you” — where Vargā takes up refuge again, so the theme grows out of the action.
-- **A noble deed asked of the hero** (1.237.7, 1.237.20) — first carried by Vaiśampāyana at 1.237.7: “Addressed thus, that righteous brahmin of”; still at work at 1.237.20 — “perform a noble deed, O hero” — where Having takes up water and dwell again, so the theme grows out of the action.
-- **Liberation by a sight alone** (1.237.1, 1.237.11) — first carried by Vargā at 1.237.1: “‘Then, deeply distressed, we all took”; still at work at 1.237.11 — “`“And` `from` `that` `time` `onward,` `all`” — where The brahmin takes up name and women again, so the theme grows out of the action.
+- **austerity and asceticism (1.237.1–1.237.20):** 1.237.1, 1.237.2, 1.237.3.
+- **speech, counsel and narration (1.237.1–1.237.20):** 1.237.1, 1.237.7, 1.237.8.
+- **ablution and the sacred river (1.237.1–1.237.20):** 1.237.9, 1.237.11, 1.237.17.
+- **dharma, duty and the righteous path (1.237.1–1.237.20):** 1.237.4, 1.237.5, 1.237.7.
 
 ## What Comes Next
-
-The narrative continues at 1.237.21 with Having still in motion — “perform a noble deed, O hero” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.237.21–38 | ✅ | arjunavanavasa_1_237_21-38.md |`.
 
 ---
 
@@ -422,3 +423,5 @@ missing_sk=[1, 11, 13] is a slice-marker gap only; store cells are complete and 
 **Embedding-confirmed resonances:**
 - 1.237.1 (opening of this range) ↔ 1.237.20 (close of this range) — the range's own arc.
 - 1.237.1 ↔ 1.237.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

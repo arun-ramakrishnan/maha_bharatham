@@ -275,7 +275,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 ## Story Analysis
 
-The block is a demonstration of the futility of force against a sacred trust. Viśvāmitra's theory — Brahmins have no martial prowess (1.191.23) — is tested three times: by Nandinī's army (46–51), by his own arrows (53–54), and by celestial weapons (55–59). Each fails. The cow scatters his army without killing (50), the arrows are warded off with a bamboo staff (54), and the celestial weapons reduce to ashes (59). Vasiṣṭha's smiling repulsion (58) is the visual thesis: the sage does not rage, does not strain, does not even rise — he smiles and wards. The contrast with Viśvāmitra's escalating fury (52, 55) is the block's dramatic engine.
+The block is a demonstration of the futility of force against a sacred trust. Viśvāmitra's theory that Brahmins have no martial prowess is tested three times: by Nandinī's army (46–51), by his own arrows (53–54), and by celestial weapons (55–59). Each fails. The cow scatters his army without killing (50), the arrows are warded off with a bamboo staff (54), and the celestial weapons reduce to ashes (59). Vasiṣṭha's smiling repulsion (58) is the visual thesis: the sage does not rage, does not strain, does not even rise — he smiles and wards. The contrast with Viśvāmitra's escalating fury (52, 55) is the block's dramatic engine.
 
 The block also contains the epic's strangest ethnography: Nandinī's body produces the peoples of the world (43–45). Tail, udder, womb, dung, urine, flanks, froth — each part generates a people. The epic is not offering a literal genealogy but a mythic account of how the known world (Pahlavas, Drāviḍas, Śakas, Yavanas, Śabaras, Mlecchas) derives from a single sacred source. The point is that all these peoples, however foreign, originate from Vasiṣṭha's cow — i.e., from Brahminical sacred power. The cow is not merely property; she is the mother of nations.
 
@@ -298,10 +298,10 @@ The block also contains the epic's strangest ethnography: Nandinī's body produc
 
 ## Themes
 
-- **The futility of force against sacred power:** tejas (fiery might) fails three times against kṣamā and Brahma-power.
-- **Bovine cosmogony:** the known world derives from Vasiṣṭha's cow — a mythic ethnography.
-- **Restraint in victory:** no soldier killed; the sage's forbearance governs even the cow's rage.
-- **Smiling repulsion:** Vasiṣṭha's smile (58) is the visual thesis — power without strain.
+- **The futility of force against sacred power:** tejas (fiery might) fails three times against kṣamā and Brahma-power. (1.191.48–50, 53–59)
+- **Bovine cosmogony:** the known world derives from Vasiṣṭha's cow — a mythic ethnography. (1.191.43–45)
+- **Restraint in victory:** no soldier killed; the sage's forbearance governs even the cow's rage. (1.191.50)
+- **Smiling repulsion:** Vasiṣṭha's smile (58) is the visual thesis — power without strain. (1.191.58)
 
 ## What Comes Next
 
@@ -324,3 +324,5 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The bovine cosmogony and the celestial-weapon contest are local to this adhyāya. (The smiling repulsion at 1.191.58 echoes the forbearance theme of 1.190.8–10 and 1.191.36, but no verbatim repetition.)
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes and removed outside-span citations.

@@ -427,12 +427,19 @@ phase the operator asks for, never a step of a render.
   subagents**, each fed files **in batches** (small groups, not one
   session per file), running the §8.1 rubric; collect PASS / findings;
   apply findings; fix any file that fails, then re-run
-  `story_nav --apply`. The `helpers/bulk_judge.py --workers` CLI route
-  is opt-in only (operator asks, or harness subagents unavailable);
-  when used, cap `--workers 2` likewise.
+  `story_nav --apply`. **One judge round only (operator ruling
+  2026-12-23, token-budget cap):** no round-2 re-judge of fixed files.
+  The host gates each fixed file (`story_check --grammar --no-cache`,
+  mismatch 0), records the dated `Bulk-judge fix` note in the file,
+  and binds the PASS verdict to the final sha256 with the fix-note
+  trail disclosed in the ledger's `hash_basis`/`tool_fix`. Re-judging
+  is only allowed on explicit operator approval. The
+  `helpers/bulk_judge.py --workers` CLI route is opt-in only (operator
+  asks, or harness subagents unavailable); when used, cap `--workers 2`
+  likewise.
 - **STRICT — sessions stay alive (operator ruling 2026-12-13,
   generalized same day):** the same (max 2) subagent sessions are kept
-  alive across ALL batches and fix rounds — for reviewer/judge work
+  alive across ALL batches and fix passes — for reviewer/judge work
   AND for render delegation alike. The **same set** of (max 2) sessions
   serves both phases: render lanes and judge lanes are the same
   subagents; never maintain separate render and judge pools (operator
@@ -442,6 +449,11 @@ phase the operator asks for, never a step of a render.
   session re-pays its full context (rubric/format, orientation, prior
   findings) in tokens; per-batch spawns are prohibited. A replacement
   session starts only after a predecessor has ended.
+  **Operator override (2026-12-23):** for bulk-judge passes only, the
+  operator may explicitly request 2 *additional* concurrent lanes (4
+  total) on disjoint file slices. Do not retire existing idle sessions
+  to make room for the additional pair; launch the additional pair
+  alongside them without interrupting anyone.
 - **STRICT — no lane fan-out (operator ruling 2026-12-22, m08628):** the
   max-2 cap counts **all** live delegated sessions, including any child
   subagents a lane spawns. A render lane processes its assigned prompt

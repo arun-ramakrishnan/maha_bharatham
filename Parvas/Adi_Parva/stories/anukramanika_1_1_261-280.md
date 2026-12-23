@@ -437,8 +437,9 @@ BORI CE attests 261–269, 271–275, 277, and (partially) 270; the despairing c
 
 **Embedding-confirmed resonances:**
 - 1.1.266 ("Abandoning vast enjoyments… went to destruction") ↔ 1.79.23 (Bhīṣma's bed of arrows: the *śaratalpa* waits for the *uttarāyaṇa* — the same logic of kings who must let go).
-- 1.1.277 (Time fashions past/present/future) ↔ 1.129.8 (Dhṛtarāṣṭra's lament near the *gambhīrā* scene: "fate is supreme" — the same *daiva* refrain echoes).
 
 ### Pipeline Note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed)
 
 Sanskrit for 261–280 recovered from OCR pages 108–114 (even_0098-0112.txt, even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len) — all 20 verses re-split and updated. BORI CE mapping per apparatus above; KM-only † flagged.
+
+Bulk-judge fix (2026-12-23): removed unverified resonance pair 1.1.277<->1.129.8 per round-1 findings.

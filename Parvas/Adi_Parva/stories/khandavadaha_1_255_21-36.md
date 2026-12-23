@@ -299,7 +299,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 ## Story Analysis
 
-The movement of 1.255.21–36 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “beheld Agni approaching to burn down Khāṇḍava”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘son’ (1.255.22, 1.255.23, 1.255.28, 1.255.35…); ‘burn’ (1.255.21, 1.255.31, 1.255.35, 1.255.36); ‘forest’ (1.255.21, 1.255.35). They are not decorative repeats — each recurrence changes the stakes, from “by you alone was this universe brought forth” at the midpoint to “he did not blaze up with any desire to burn them” at the close. Structurally the range does one thing: it moves from “beheld Agni approaching to burn down Khāṇḍava” to “he did not blaze up with any desire to burn them”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “those Śārṅgaka chicks were plunged into deep distress”.
+The movement of 1.255.21–36 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “beheld Agni approaching to burn down Khāṇḍava”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘son’ (1.255.22, 1.255.23, 1.255.28, 1.255.35…); ‘burn’ (1.255.21, 1.255.31, 1.255.35, 1.255.36); ‘forest’ (1.255.21, 1.255.35). They are not decorative repeats — each recurrence changes the stakes, from “by you alone was this universe brought forth” at the midpoint to “he did not blaze up with any desire to burn them” at the close. Structurally the range does one thing: it moves from “beheld Agni approaching to burn down Khāṇḍava” to “he did not blaze up with any desire to burn them”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -340,3 +340,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.255.24 ↔ 1.255.32 — shared phrase “you are the”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

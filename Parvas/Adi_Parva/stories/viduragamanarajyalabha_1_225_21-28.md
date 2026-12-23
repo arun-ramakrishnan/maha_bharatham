@@ -31,7 +31,7 @@ citations:
 
 ## Storyline
 
-Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dhṛtarāṣṭra and the Kauravas feel fulfilled by the marital alliance, more than by a kingdom. He asks Drupada to send the Pāṇḍavas home, notes the longing of their city, Pṛthā, the Kuru ladies, and the realms for Kṛṣṇā Pāñcālī, and promises to send messengers once leave is granted.
+Vidura reports that Droṇa also asks after Drupada’s well-being. He says Dhṛtarāṣṭra and the Kauravas feel fulfilled by the marital alliance, more than by a kingdom. He asks Drupada to send the Pāṇḍavas home, notes the longing of their city, Pṛthā, the Kuru ladies, and the realms for Kṛṣṇā Pāñcālī, and promises to send messengers once leave is granted.
 
 ## 1.225.21 [Vidurāgamanarājyalābhaparva]
 
@@ -177,11 +177,12 @@ The range ends with the politics of longing. Vidura does not demand the Pāṇ�
 
 - **Vidura** — relays greetings, praises the alliance, asks Drupada to grant leave, and promises further messengers.
 - **Drupada/Yajñasena** — is asked to send the Pāṇḍavas with their wife.
-- **Droṣa** — is said to embrace Drupada in spirit and ask after his well-being.
+- **Droṇa** — is said to embrace Drupada in spirit and ask after his well-being.
 - **Dhṛtarāṣṭra** — is said to be fulfilled by the alliance and eager for the Pāṇḍavas.
 - **the Pāṇḍavas** — are represented as longing for home after long residence abroad.
 - **Pṛthā/Kuntī** — is represented as eager to see the city.
 - **Kṛṣṇā/Draupadī** — is awaited by the Kuru ladies, city, and realms.
+- **Droṇa (1.225.21)** — the greatly wise son of Bharadvāja and dear friend who embraces Drupada in spirit and asks after his well-being.
 
 ## Themes
 
@@ -208,3 +209,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.225.21 (opening of this range) ↔ 1.225.28 (close of this range) — the range's own arc.
 - 1.225.21 ↔ 1.225.21 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

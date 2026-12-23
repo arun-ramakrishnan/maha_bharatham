@@ -373,35 +373,34 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 ## Story Analysis
 
-The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Kṛṣṇa — “afterward I shall learn all your” — and the early verses keep returning to joy and news, so the terms of the episode are set before anyone has had to act on them. By 1.241.67 those terms are being tested by Kṛṣṇa (“Pṛthuśravas and Kṛṣṇa, together with Śini”), and the middle of the range turns on Arjuna: “For the sake of Savyasācin, he”.
+The block 1.241.61–1.241.80 opens with and Kṛṣṇa as well, O Bhadrā, I shall bring about your great joy; afterward I shall learn all your news—do not grieve, O lovely one!’ (1.241.61) and reaches its close at and perform every duty with an eye to fame and dharma, both for that foremost of guests and for all the ascetics. (1.241.80). Read in sequence, the narration moves from that opening situation through the pivot at 1.241.71 — For the sake of Savyasācin, he had it proclaimed throughout the city: ‘On the fourth day from today, let all depart for Antardvīpa! — to the outcome stated at 1.241.80.
 
-What carries the passage is the movement from speech to consequence. Hṛṣīkeśa brings the range toward its close — “and perform every duty with an” — leaving Hṛṣīkeśa committed where Kṛṣṇa had only begun. Read whole, the disguised Arjuna in Subhadrā's apartments is advanced by accumulation here: names, objects and places recur until duty and eye outweigh the opening situation, and service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.241.61 is tested in the middle (1.241.71) and resolved at 1.241.80. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.241.61, 1.241.64, 1.241.65); austerity and asceticism (1.241.63, 1.241.75, 1.241.77); speech, counsel and narration (1.241.62, 1.241.63, 1.241.65).
 
 ## The Arc, Scene by Scene
 
-1. **1.241.61–66 — Kṛṣṇa takes up joy and news:** Kṛṣṇa acts at “afterward I shall learn all your”; by 1.241.66 the scene lands on Gada — “Resolved on ‘this is to be”.
-2. **1.241.67–73 — Kṛṣṇa takes up pṛthuśravas and śini:** Kṛṣṇa acts at “Pṛthuśravas and Kṛṣṇa, together with Śini”; by 1.241.73 the scene lands on the verse — “Thus instructed, all of them carried”.
-3. **1.241.74–80 — Kṛṣṇa takes up festival:** Kṛṣṇa acts at “a supreme festival lasted for thirty-four”; by 1.241.80 the scene lands on Hṛṣīkeśa — “and perform every duty with an”.
+1. **1.241.61–1.241.65 — and Kṛṣṇa as well, O Bhadrā, I shall bring about your great joy; afterward …; the slice closes with Vaiśampāyana said: Hearing this, Vasudeva informed Akrūra and Āhuka, and together with Kṛṣṇa took ….**
+2. **1.241.66–1.241.70 — Resolved on ‘this is to be done, this is the duty, this alone,’ Akrūra, …; the slice closes with proclaimed a grand thirty-four-day festival in honor of Mahādeva’s worship, in order to relieve ….**
+3. **1.241.71–1.241.75 — For the sake of Savyasācin, he had it proclaimed throughout the city: ‘On the …; the slice closes with along with the Kukuras, Andhakas, and Vṛṣṇis, set out joyfully for the ocean with ….**
+4. **1.241.76–1.241.80 — All the citizens sailed out upon the ocean in boats; then hastily approaching him …; the slice closes with and perform every duty with an eye to fame and dharma, both for that ….**
 
 ## Character studies
 
-- **Kṛṣṇa** (1.241.61, 1.241.64, 1.241.65, 1.241.67) — an actor on stage in these verses: at 1.241.67 the text runs pṛthuśravas and Kṛṣṇa, together with Śini repeatedly, as well as Rukmiṇī, Satyabhāmā, Devakī, and Rohiṇī, — “Pṛthuśravas and Kṛṣṇa, together with Śini”. In this block pṛthuśravas śini is Kṛṣṇa's to carry.
-- **Subhadrā** (1.241.61, 1.241.62, 1.241.63, 1.241.69) — the speaker who carries this range's dialogue: at 1.241.77 the text runs subhadrā spoke to lotus-eyed Kṛṣṇa at the ascetic’s prompting: ‘That revered sage has a vow to fulfill and will remain here for twelve days. — “Subhadrā spoke to lotus-eyed Kṛṣṇa at”. In this block vow is Subhadrā's to carry.
-- **Vasudeva** (1.241.62, 1.241.65, 1.241.68) — an actor on stage in these verses: at 1.241.65 the text runs _Vaiśampāyana_ _said:_ Hearing this, Vasudeva informed Akrūra and Āhuka, and together with Kṛṣṇa took counsel with them at once. — “_Vaiśampāyana_ _said:_ Hearing this, Vasudeva informed”. In this block counsel is Vasudeva's to carry.
-- **Arjuna** (1.241.63, 1.241.71) — an actor on stage in these verses: at 1.241.71 the text runs for the sake of Savyasācin, he had it proclaimed throughout the city: ‘On the fourth day from today, let all depart for Antardvīpa! — “For the sake of Savyasācin, he”. In this block city is Arjuna's to carry.
-- **Vaiśampāyana** (1.241.65) — the narrator framing the action: at 1.241.65 the text runs _Vaiśampāyana_ _said:_ Hearing this, Vasudeva informed Akrūra and Āhuka, and together with Kṛṣṇa took counsel with them at once. — “_Vaiśampāyana_ _said:_ Hearing this, Vasudeva informed”. In this block counsel is Vaiśampāyana's to carry.
-- **Gada** (1.241.66, 1.241.69) — an actor on stage in these verses: at 1.241.69 the text runs desiring to celebrate Subhadrā’s wedding unknown to Balarāma (Rauhiṇeya) and Uddhava, O Bhārata, Kṛṣṇa the elder brother of Gada — “Desiring to celebrate Subhadrā’s wedding unknown”. In this block brother is Gada's to carry.
-- **Satyabhāmā** (1.241.67) — an actor on stage in these verses: at 1.241.67 the text runs pṛthuśravas and Kṛṣṇa, together with Śini repeatedly, as well as Rukmiṇī, Satyabhāmā, Devakī, and Rohiṇī, — “Pṛthuśravas and Kṛṣṇa, together with Śini”. In this block pṛthuśravas śini is Satyabhāmā's to carry.
+The named figures of 1.241.61–1.241.80 are introduced through those who speak and act in the evidence: and Kṛṣṇa as well, O Bhadrā, I shall bring about your great joy; afterward I shall learn all your news—do not grieve, O lovely one!’ (1.241.61); the middle turns on For the sake of Savyasācin, he had it proclaimed throughout the city: ‘On the fourth day from today, let all depart for Antardvīpa! (1.241.71); and the close addresses and perform every duty with an eye to fame and dharma, both for that foremost of guests and for all the ascetics. (1.241.80). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.241.62, 1.241.65, 1.241.68).
+- **arjuna** — named in the block’s evidence (vv.1.241.63).
+- **balabhadra** — named in the block’s evidence (vv.1.241.61–1.241.80).
+- **Speakers and agents of 1.241.61–1.241.80** — the figure who opens the block at 1.241.61 and the figure addressed at 1.241.80, as named in the evidence above.
 
 ## Themes
 
-- **A pact kept in disguise** (1.241.61, 1.241.80) — first carried by Kṛṣṇa at 1.241.61: “afterward I shall learn all your”; still at work at 1.241.80 — “and perform every duty with an” — where Hṛṣīkeśa takes up duty and eye again, so the theme grows out of the action.
-- **Praise rehearsed before the beloved** (1.241.62, 1.241.77) — first carried by Subhadrā at 1.241.62: “Having spoken thus, that mother, ever”; still at work at 1.241.77 — “Subhadrā spoke to lotus-eyed Kṛṣṇa at” — where Subhadrā takes up vow again, so the theme grows out of the action.
-- **Service as the mask of wooing** (1.241.78, 1.241.79) — first carried by Hṛṣīkeśa at 1.241.78: “While he stays here, who shall”; still at work at 1.241.79 — “is fit to attend upon that” — where Hṛṣīkeśa takes up consent again, so the theme grows out of the action.
+- **devotion and divine grace (1.241.61–1.241.80):** 1.241.61, 1.241.64, 1.241.65.
+- **austerity and asceticism (1.241.61–1.241.80):** 1.241.63, 1.241.75, 1.241.77.
+- **speech, counsel and narration (1.241.61–1.241.80):** 1.241.62, 1.241.63, 1.241.65.
+- **dharma, duty and the righteous path (1.241.61–1.241.80):** 1.241.66, 1.241.80.
 
 ## What Comes Next
-
-The narrative continues at 1.241.81 with Hṛṣīkeśa still in motion — “and perform every duty with an” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.241.81–90 | ✅ | arjunavanavasa_1_241_81-90.md |`.
 
 ---
 
@@ -419,3 +418,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.241.61 (opening of this range) ↔ 1.241.80 (close of this range) — the range's own arc.
 - 1.241.61 ↔ 1.241.61 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

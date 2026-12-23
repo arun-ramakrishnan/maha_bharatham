@@ -360,6 +360,8 @@ This range completes the epic's genealogical spine and lands, finally, on the ge
 - **Vyāsa (Dvaipāyana)** — the half-divine brother who fathers the next generation (1.63.52, 56–57).
 - **Dhṛtarāṣṭra, Pāṇḍu, Vidura** — the three sons whose families will divide the epic (1.63.57–58).
 - **Pāṇḍu** — the hunter whose arrow brings doom (1.63.59–60).
+- **Bhīmasena** — the ancient Paurava king, son of Parikṣit and Suveṣā, who marries Sukumārī of Kekaya and begets Pariśravas/Pratīpa (1.63.45–46).
+- **Duryodhana** — the foremost of Dhṛtarāṣṭra's hundred sons born to Gāndhārī through Vyāsa's boon, named with Duḥśāsana, Vikarṇa, and Citrasena (1.63.58).
 
 ## Themes
 
@@ -382,6 +384,8 @@ KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses (47–5
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.41–60)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+Bulk-judge fix (2026-12-23): added Bhīmasena and Duryodhana to character studies.
 
 ### Embedding-Confirmed Resonances
 

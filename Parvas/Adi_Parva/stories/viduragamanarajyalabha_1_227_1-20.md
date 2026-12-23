@@ -392,6 +392,8 @@ What carries the passage is the movement from speech to consequence. Kṛṣṇa
 - **Vidura** (1.227.5, 1.227.7, 1.227.10) — an actor on stage in these verses: at 1.227.7 the text runs thus Kuntī will dwell happily with her sons in her own house.’ Saying ‘So be it,’ Vidura immediately arranged everything accordingly. — “Thus Kuntī will dwell happily with”. In this block sons house is Vidura's to carry.
 - **Arjuna** (1.227.12, 1.227.13, 1.227.14, 1.227.17) — an actor on stage in these verses: at 1.227.14 the text runs therefore you too, O son of Kuntī, carry out my command without delay. — “Therefore you too, O son of”. In this block son sons is Arjuna's to carry.
 - **Yudhiṣṭhira** (1.227.15) — an actor on stage in these verses: at 1.227.15 the text runs they will never obey my commands, O Yudhiṣṭhira—ever bent on their own selfish ends, haughty and evil-minded as they are.’ — “they will never obey my commands”. In this block never obey is Yudhiṣṭhira's to carry.
+- **Draupadī / Pāñcālī (1.227.2)** — welcomed like a second Goddess Śrī and honoured as though Śacī herself had arrived.
+- **Bhīṣma, Droṇa and Karṇa (1.227.9)** — named with Kṛpa and Bāhlīka and his son as performing the rites of hospitality at Dhṛtarāṣṭra’s command.
 
 ## Themes
 
@@ -419,3 +421,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.227.1 (opening of this range) ↔ 1.227.20 (close of this range) — the range's own arc.
 - 1.227.1 ↔ 1.227.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

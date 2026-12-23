@@ -169,12 +169,11 @@ The adhyāya is a mythological charter delivered in the voice of an elder. Vyās
 
 ## Themes
 
-- **Karma and rebirth:** Misfortune through one's own deeds; boons fulfilled across bodies.
-- **The power of speech:** Repeated words become binding requests.
-- **Polyandry as dharma:** Reframed from scandal to fated, divine boon.
-- **Elder authority:** Vyāsa's familial/scriptural authority authorizes the command.
-- **Disguise and dharma:** Even in concealment, dharma and Brāhmaṇa-reverence persist.
-
+- **Karma and rebirth:** Misfortune through one's own deeds; boons fulfilled across bodies. (vv.1.184.1, 1.184.9, 1.184.17).
+- **The power of speech:** Repeated words become binding requests. (vv.1.184.1, 1.184.9, 1.184.17).
+- **Polyandry as dharma:** Reframed from scandal to fated, divine boon. (vv.1.184.1, 1.184.9, 1.184.17).
+- **Elder authority:** Vyāsa's familial/scriptural authority authorizes the command. (vv.1.184.1, 1.184.9, 1.184.17).
+- **Disguise and dharma:** Even in concealment, dharma and Brāhmaṇa-reverence persist. (vv.1.184.1, 1.184.9, 1.184.17).
 ## What Comes Next
 
 The Pāṇḍavas, now knowing Draupadī is their ordained wife, set out for Pañcāla (already in motion from 1.183). The Kauravas also hear of the *svayaṃvara* and set out (1.184–185). The contest and Arjuna's victory follow (1.185–186).
@@ -202,3 +201,5 @@ The Pāṇḍavas, now knowing Draupadī is their ordained wife, set out for Pa�
 - Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

@@ -313,6 +313,7 @@ The chapter's second half completes the census with softer families: serpents (1
 - **Ariṣṭā** — Apsaras-mother by Kaśyapa (1.66.49).
 - **Kapilā** — mother of nectar, cows, Brāhmaṇas, and the celestial artists (1.66.52).
 - **The reciter** — the unseen reader promised reward (1.66.56).
+- **Bhīmasena and Bhīma** — the first and the tenth of the sixteen Mauneya Devagandharvas, famed, all-knowing, and self-controlled (1.66.42–43); homonyms of the Pāṇḍava, not the war-hero.
 
 ## Themes
 
@@ -334,6 +335,8 @@ KM ch 66 ↔ BORI CE ch 59. Store print artifacts quoted verbatim (1.66.42 *ध�
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.66.41–57)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The store cells at 1.66.52 and 1.66.53 are offset (they repeat the Dakṣa-daughters and Kadrū verses from the chapter's opening, with BORI markers); the English is translated from the md spread and the blockquotes are the store cells.
+
+Bulk-judge fix (2026-12-23): added Bhīmasena/Bhīma (Devagandharvas) to character studies.
 
 ### Embedding-Confirmed Resonances
 

@@ -473,9 +473,9 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 Ruru's lament is structured as an escalating series of claims, and the epic lets each one fail before the next begins. He starts with the body — the moon-faced girl on the ground, stealing his breath (1–4). He moves to the ritual consequence — the lapsed *piṇḍa*, the broken line of ancestors (5). He offers his merit — charity, austerity, service to gurus (6); then his truthfulness (7); then his devotion to the triple-named Viṣṇu (9). None of these is answered directly. The gods send a messenger (8, 10–12), and the first thing the messenger says is a refusal: what you say is not false, but there is no further life for one whose span is spent (13). That single *tu* — "but" — is the wall against which all the accumulated merit, truth and devotion break.
 
-What follows is not an overruling but a transfer. A remedy was ordained beforehand (15): give half your own life. Ruru consents before hearing the price (16), and the terms are stated (17) — give half, she rises. He accepts with a clause about beauty (18). The gandharva king and the messenger carry the petition to Yama (19–20), and the grant will answer in the next verse. The theology is exact: no life is created, no span is extended beyond what exists; a life that was going to be lived by Ruru is rerouted to Pramadvarā. Dharma is preserved by arithmetic. This is why the Ruru tale is the Ādiparvan's purest study of *kāla* — determinism so complete that even the rescue was scheduled — and why the grant requires consent: the transfer must be authored by the donor, not imposed.
+What follows is not an overruling but a transfer. A remedy was ordained beforehand (15): give half your own life. Ruru consents before hearing the price (16), and the terms are stated (17) — give half, she rises. He accepts with a clause about beauty (18). The gandharva king and the messenger carry the petition to Dharmarāja [Yama] (19–20), asking that "through half of Ruru's lifespan let his auspicious wife Pramadvarā, though dead, rise up again—if indeed you deem it right" (1.9.20). The terms are exact: no life is created, no span is extended beyond what exists; a life that was going to be lived by Ruru is offered for Pramadvarā, and the transfer must be authored by the donor's consent (1.9.17–18).
 
-The final irony is that rescue is not recovery. The bargain buys back a wife; it does not buy back peace. Ruru's first act with his restored, beautified wife is a vow to destroy every crooked-moving serpent (1.9.25), and the last image of the chapter is a staff raised like Death's rod against a blameless old snake (1.9.27–29). The half-life he gave was not returned to the world as living; it was rewritten around a wound. The epic's psychology is exact, and the next chapters will make the wound speak dharma back to him.
+The block ends with the petition still pending, so the final emphasis falls on the stern limit the messenger has announced: "What you declare in speech out of grief, O Ruru, is not false; yet, O righteous-souled one, there is no further lifespan for a mortal whose allotted span is spent" (1.9.13). Grief, merit, truth and devotion are all heard, but only a remedy "ordained in this matter aforetime by the high-souled gods" (1.9.15) gives the lament an actionable turn.
 
 ### The arc, scene by scene
 
@@ -490,20 +490,20 @@ The final irony is that rescue is not recovery. The bargain buys back a wife; it
 - **Ruru** — lover as litigant: his grief builds a case, and his consent before hearing the price is both noble and reckless.
 - **Pramadvarā** — the absent center: she is named, described, and bargained for, but never speaks or acts. Her restoration is entirely others' advocacy.
 - **The messenger** — pure, swift, unnamed; the conduit of a verdict that is half refusal and half remedy.
-- **Dharmarāja (Yama)** — the supreme bench; his grant (21) will be one sentence, like his law (13).
-- **Viśvāvasu** — the celestial father re-enters as advocate, completing the abandonment motif from 1.8.
-- **Kāla** — still the silent framework: the remedy was *pūrvam vihita*, pre-arranged, so even the rescue was scheduled.
+- **Dharmarāja (Yama)** — the deity to whom the Gandharva king and the divine messenger appeal with their petition that Pramadvarā rise again through half of Ruru's lifespan, "if indeed you deem it right" (1.9.19–20); he does not reply within this range.
+- **Viśvāvasu** — the Gandharva king named at 1.9.19 as one of the two petitioners who approach Dharmarāja on Ruru's behalf.
+- **Kāla** — the limit announced by the messenger: "there is no further lifespan for a mortal whose allotted span is spent" (1.9.13), even though "a remedy has been ordained in this matter aforetime by the high-souled gods" (1.9.15).
 - **Kṛṣṇa / Viṣṇu / Hṛṣīkeśa (grouping note: one Lord, three names)** — the triple-named deity of Ruru's devotion-appeal (1.9.9): the lament's final lever, invoked without a merged theology.
 
 ### Themes
 
-- **Grief as argument** — the lament escalates through body, ritual, merit, truth, devotion (1–9).
-- **Dharma by arithmetic** — no life created; a span transferred by consent (15–18).
-- **Determinism's loophole** — even the cure was foreseen (15, and later 1.9.23).
-- **Beauty as the ground of identity** — the clause in 18 insists she rise *adorned*, because death-beauty has defined her.
-- **Rescue is not recovery** — the bargain buys a wife back, not peace (see 1.9.25–29).
+- **Grief as argument** — the lament escalates through body, ritual, merit, truth and devotion (1.9.1–9).
+- **Dharma by arithmetic** — "What you declare in speech out of grief, O Ruru, is not false; yet... there is no further lifespan for a mortal whose allotted span is spent" (1.9.13), followed by the transfer of half a lifespan by consent (1.9.17–18).
+- **A remedy ordained beforehand** — "Yet a remedy has been ordained in this matter aforetime by the high-souled gods; if you are willing to perform it, you shall regain Pramadvarā right here!" (1.9.15).
+- **Consent as the donor's act** — "Bestow half of your own lifespan upon the maiden" (1.9.17), and "I bestow half of my lifespan upon the maiden" (1.9.18).
+- **Beauty in the request** — "Let my beloved rise up, adorned with beauty and loveliness!" (1.9.18), after the lament's portrait of the moon-faced, lotus-eyed maiden (1.9.3–4).
 
-**What comes next:** [1.9.21–29](pauloma_1_9_21-29.md) — Yama's grant, the rising, the wedding, and Ruru's terrible vow.
+**What comes next:** `| 1.9.21–29 | ✅ | pauloma_1_9_21-29.md |` — [1.9.21–29](pauloma_1_9_21-29.md), the exact next COVERAGE row, taking up the petition laid before Dharmarāja at 1.9.20.
 
 ### Recension note
 
@@ -529,3 +529,5 @@ KM 1.9.13 (the "not false, but no span remains" ruling) is vulgate-only † — 
 ### Pipeline Note
 
 Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 9 --lo 1 --hi 20` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 424–435. Verse 8 is the edition's bracketed narrative bridge, preserved as such. OCR corruptions normalized where evident (*tvanddhitaṃ* → *tvad-hitaṃ* in 12; *pramaddharā* → *pramadvarā* in the SK of 17/20/22). Duplicated chain header removed. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).
+
+Bulk-judge fix (2026-12-23): removed next-range 1.9.25-29 serpent-vow claims and citations per round-1 findings.

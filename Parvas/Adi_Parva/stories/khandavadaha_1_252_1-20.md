@@ -358,7 +358,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 ## Story Analysis
 
-The movement of 1.252.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “Stationed in their two chariots on either side of the forest fire” at the opening gives its register.  Three recurrent pressures shape the telling: ‘fire’ (1.252.1, 1.252.7, 1.252.9, 1.252.10…); ‘burn’ (1.252.4, 1.252.8, 1.252.16); ‘arrow’ (1.252.11, 1.252.12, 1.252.13). They are not decorative repeats — each recurrence changes the stakes, from “Some birds that soared upward Pārtha sliced to pieces with his arrows” at the midpoint to “and not a drop reached the fire” at the close. Structurally the range does one thing: it moves from “those two foremost of chariot-warriors wrought a mighty slaughter of creatures” to “and not a drop reached the fire”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “once more poured forth abundant waters from huge storm-clouds”.
+The movement of 1.252.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “Stationed in their two chariots on either side of the forest fire” at the opening gives its register.  Three recurrent pressures shape the telling: ‘fire’ (1.252.1, 1.252.7, 1.252.9, 1.252.10…); ‘burn’ (1.252.4, 1.252.8, 1.252.16); ‘arrow’ (1.252.11, 1.252.12, 1.252.13). They are not decorative repeats — each recurrence changes the stakes, from “Some birds that soared upward Pārtha sliced to pieces with his arrows” at the midpoint to “and not a drop reached the fire” at the close. Structurally the range does one thing: it moves from “those two foremost of chariot-warriors wrought a mighty slaughter of creatures” to “and not a drop reached the fire”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -400,3 +400,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.252.1 ↔ 1.252.3 — shared phrase “those two foremost”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

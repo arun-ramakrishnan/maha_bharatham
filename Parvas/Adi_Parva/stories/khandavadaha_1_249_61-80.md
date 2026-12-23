@@ -358,7 +358,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 ## Story Analysis
 
-The movement of 1.249.61–80 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “according to scriptural rule”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.249.66, 1.249.67, 1.249.69, 1.249.74…); ‘king’ (1.249.61, 1.249.63, 1.249.65); ‘forest’ (1.249.77, 1.249.80). They are not decorative repeats — each recurrence changes the stakes, from “supreme gratification was rendered to me by Śvetakī” at the midpoint to “reaching the Khāṇḍava forest and summoning his highest vigor” at the close. Structurally the range does one thing: it moves from “according to scriptural rule” to “reaching the Khāṇḍava forest and summoning his highest vigor”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Seeing Khāṇḍava ablaze”.
+The movement of 1.249.61–80 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “according to scriptural rule”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.249.66, 1.249.67, 1.249.69, 1.249.74…); ‘king’ (1.249.61, 1.249.63, 1.249.65); ‘forest’ (1.249.77, 1.249.80). They are not decorative repeats — each recurrence changes the stakes, from “supreme gratification was rendered to me by Śvetakī” at the midpoint to “reaching the Khāṇḍava forest and summoning his highest vigor” at the close. Structurally the range does one thing: it moves from “according to scriptural rule” to “reaching the Khāṇḍava forest and summoning his highest vigor”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -398,3 +398,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.249.62 ↔ 1.249.66 — shared phrase “the officiating priests”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

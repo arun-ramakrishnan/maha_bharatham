@@ -373,30 +373,32 @@ The range opens at 1.242.1 with Arjuna — having ascertained the departure of t
 
 ## Story Analysis
 
-The block belongs to Arjuna's declaration and the marriage within the maidens' quarters. It opens with Arjuna — “Having ascertained the departure of the” — and the early verses keep returning to words, so the terms of the episode are set before anyone has had to act on them. By 1.242.7 those terms are being tested by Vaiśampāyana (“She who is given by her”), and the middle of the range turns on Vaiśampāyana: “She who gives birth to her”.
+The block 1.242.1–1.242.20 opens with Vaiśampāyana said: Having ascertained the departure of the Kukuras, Andhakas, and Vṛṣṇis, the Pāṇḍava Pārtha then spoke these words to Subhadrā: (1.242.1) and reaches its close at Why, O goddess Mādhavī, do you not utter even a word in reply to me, who am bewildered by mind-born Kāma and speaking deliriously? (1.242.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.242.11 — She who gives birth to her husband anew [as a son] is known by the name jāyā . Thus patnī, bhāryā, dārāḥ, and jāyā are the fourfold classes. — to the outcome stated at 1.242.20.
 
-What carries the passage is the movement from speech to consequence. Vaiśampāyana brings the range toward its close — “Why, O goddess Mādhavī, do you” — leaving Subhadrā committed where Arjuna had only begun. Read whole, Arjuna's declaration and the marriage within the maidens' quarters is advanced by accumulation here: names, objects and places recur until reply outweigh the opening situation, and private resolution passes into rite: silence, tears and at last the hand-taking bind Bhadrā to the disguised ascetic.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.242.1 is tested in the middle (1.242.11) and resolved at 1.242.20. Its recurring concerns, grounded in the evidence, are love, desire and marriage (1.242.2, 1.242.3, 1.242.5); dharma, duty and the righteous path (1.242.2, 1.242.6, 1.242.9); devotion and divine grace (1.242.7, 1.242.10, 1.242.19).
 
 ## The Arc, Scene by Scene
 
-1. **1.242.1–6 — Arjuna takes up words:** Arjuna spoke at “Having ascertained the departure of the”; by 1.242.6 the scene lands on Subhadrā — “hear from me, O Mādhavī, how”.
-2. **1.242.7–13 — Vaiśampāyana takes up father and wife:** Vaiśampāyana acts at “She who is given by her”; by 1.242.13 the scene lands on Subhadrā — “The union in secret, without mantras”.
-3. **1.242.14–20 — Vaiśampāyana takes up solar and course:** Vaiśampāyana acts at “The solar course ( _ayana_ )”; by 1.242.20 the scene lands on Subhadrā — “Why, O goddess Mādhavī, do you”.
+1. **1.242.1–1.242.5 — Vaiśampāyana said: Having ascertained the departure of the Kukuras, Andhakas, and Vṛṣṇis, the Pāṇḍava …; the slice closes with My own kinsmen, too, O wide-eyed one, reside in a distant land; therefore, O ….**
+2. **1.242.6–1.242.10 — In the union with a maiden, four kinds of rites have been declared; hear …; the slice closes with She who, through the gāndharva marriage, out of love and for the sake of ….**
+3. **1.242.11–1.242.15 — She who gives birth to her husband anew [as a son] is known by …; the slice closes with for marriage, O wide-eyed one, the northern course of the sun ( uttarāyaṇa ) ….**
+4. **1.242.16–1.242.20 — Among lunar mansions, Hasta; among lunar days, the third ( Tṛtīyā ); Makara is …; the slice closes with Why, O goddess Mādhavī, do you not utter even a word in reply to ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.242.1, 1.242.3, 1.242.4, 1.242.7) — the narrator framing the action: at 1.242.1 the text runs having ascertained the departure of the Kukuras, Andhakas, and Vṛṣṇis, the Pāṇḍava Pārtha then spoke these words to Subhadrā: — “Having ascertained the departure of the”. In this block words is Vaiśampāyana's to carry.
-- **Subhadrā** (1.242.1, 1.242.5, 1.242.6, 1.242.13) — an actor on stage in these verses: at 1.242.6 the text runs in the union with a maiden, four kinds of rites have been declared; — “In the union with a maiden”. In this block maiden is Subhadrā's to carry.
+The named figures of 1.242.1–1.242.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Having ascertained the departure of the Kukuras, Andhakas, and Vṛṣṇis, the Pāṇḍava Pārtha then spoke these words to Subha (1.242.1); the middle turns on She who gives birth to her husband anew [as a son] is known by the name jāyā . Thus patnī, bhāryā, dārāḥ, and jāyā are the fourfold classes. (1.242.11); and the close addresses Why, O goddess Mādhavī, do you not utter even a word in reply to me, who am bewildered by mind-born Kāma and speaking deliriously? (1.242.20). These mentions anchor the studies below in the block’s own verses.
+- **Speakers and agents of 1.242.1–1.242.20** — the figure who opens the block at 1.242.1 and the figure addressed at 1.242.20, as named in the evidence above.
+- **Narrator and principal figures** — the speakers and agents of 1.242.1–1.242.20 (vv.1.242.1–1.242.20).
 
 ## Themes
 
-- **Love spoken, silence answered** (1.242.20) — first carried by Subhadrā at 1.242.20: “Why, O goddess Mādhavī, do you”; still at work at 1.242.20 — “Why, O goddess Mādhavī, do you” — where Subhadrā takes up reply again, so the theme grows out of the action.
-- **The hand taken with mantras and fire** (1.242.12, 1.242.13) — first carried by Vaiśampāyana at 1.242.12: “These four alone have the sacred”; still at work at 1.242.13 — “The union in secret, without mantras” — where Subhadrā takes up maiden again, so the theme grows out of the action.
-- **A fitting match in beauty and youth** (1.242.7, 1.242.10) — first carried by Vaiśampāyana at 1.242.7: “She who is given by her”; still at work at 1.242.10 — “She who, through the _gāndharva_ marriage” — where Vaiśampāyana takes up love and wife again, so the theme grows out of the action.
+- **love, desire and marriage (1.242.1–1.242.20):** 1.242.2, 1.242.3, 1.242.5.
+- **dharma, duty and the righteous path (1.242.1–1.242.20):** 1.242.2, 1.242.6, 1.242.9.
+- **devotion and divine grace (1.242.1–1.242.20):** 1.242.7, 1.242.10, 1.242.19.
+- **speech, counsel and narration (1.242.1–1.242.20):** 1.242.1, 1.242.13.
 
 ## What Comes Next
-
-The narrative continues at 1.242.21 with Subhadrā still in motion — “Why, O goddess Mādhavī, do you” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.242.21–40 | ✅ | arjunavanavasa_1_242_21-40.md |`.
 
 ---
 
@@ -414,3 +416,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.242.1 (opening of this range) ↔ 1.242.20 (close of this range) — the range's own arc.
 - 1.242.1 ↔ 1.242.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

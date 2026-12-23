@@ -161,10 +161,10 @@ This slice (1.189.1–20) moves from the encounter's emotional aftermath to the 
 
 ## Themes
 
-- **Devotion as instrument:** The king's worship summons his purohita and moves the Sun.
-- **Purohita as bridge:** Vasiṣṭha mediates between mortal and divine realms.
-- **Tapas transcending space:** A million yojanas in an instant.
-- **Loyalty and care:** The minister's tender, practical service.
+- **Devotion as instrument:** The king's worship summons his purohita and moves the Sun. (1.189.13–14, 18)
+- **Purohita as bridge:** Vasiṣṭha mediates between mortal and divine realms. (1.189.14–20)
+- **Tapas transcending space:** A million yojanas in an instant. (1.189.19)
+- **Loyalty and care:** The minister's tender, practical service. (1.189.3–10)
 
 ## What Comes Next
 
@@ -183,3 +183,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a189_1-20.txt` + `sto
 **Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
 **Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_189_1-20.md`.  
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

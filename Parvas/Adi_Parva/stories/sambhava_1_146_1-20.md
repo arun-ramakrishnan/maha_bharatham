@@ -452,8 +452,7 @@ The previous range (1.145.21–33) closed Arjuna's display. Here the stranger en
 - **Dharma follows strength:** the outsider's gospel (1.146.20).
 
 ## What Comes Next
-
-Arrows-for-taunts is Arjuna's answer; the sky clouds, Indra watches, the Sun disperses — the arena divides, Kuntī swoons knowing, Kṛpa demands lineage, and Duryodhana answers by consecrating Karṇa king of Aṅga (1.146.21–46).
+COVERAGE's next row is `| 1.146.21–40 | ✅ | sambhava_1_146_21-40.md |`.
 
 ---
 
@@ -472,3 +471,5 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.146.14 (enjoy me and the Kuru kingdom) ↔ 1.146.41 (consecrated instantly on golden throne — the offer cashed as coronation).
 - 1.146.1 (Karṇa entered vast arena) ↔ sana hit 1.146.41 (great chariot-warrior Karṇa consecrated — entrance crowned by investiture).
+
+Bulk-judge fix (2026-12-23): Rule6 WCN synced.

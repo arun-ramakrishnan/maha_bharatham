@@ -122,9 +122,9 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Word by word:** *samavāye ca yuddhasya rāmasyāgamanaṃ smṛtam* — "and at the gathering of the battle, Rāma's arrival is remembered"; *sarasvatyāś ca tīrthānāṃ puṇyatā parikīrtitā* — "and the sacredness of the Sarasvatī's fords is proclaimed."
 
-**Imagery, sound & craft:** The verse brackets the mace-duel with Balarāma's pilgrimage: the speaker of the *Balarāma-Gītā* arrives only to watch — and to be angered by Bhīma's foul blow.
+**Imagery, sound & craft:** The verse brackets the mace-duel with the recollection of Rāma's arrival and the sanctity of the Sarasvatī's fords — the catalogue sets pilgrimage beside combat without narrating either.
 
-**The human moment:** Balarāma's rage at the thigh-stroke — and his raising of the plow against his own student's killer — is the duel's moral echo.
+**The human moment:** At the juncture of the duel, the memory of Balarāma's coming and of holy waters frames a battle whose outcome the verse leaves to the next.
 
 **Significance:** BORI CE 1.2.175.
 
@@ -152,9 +152,9 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Word by word:** *ūrū bhagnau prasahyājau gadayā bhīmavegayā* — "both thighs were broken violently in the arena by the mace of Bhīma's speed"; *navamaṃ parva nirdiṣṭam etad bhutam arthavat* — "this is pointed out as the ninth Parva, wondrous, meaningful."
 
-**Imagery, sound & craft:** The verse names the blow that ends the war — the thigh-stroke, forbidden by the rules of mace-fighting — and lets the book's title carry the controversy: *bhutam arthavat*, "wondrous and significant."
+**Imagery, sound & craft:** The verse names the blow that ends the war — both thighs violently shattered by Bhīma's swift mace — and marks the book *bhutam arthavat*, "wondrous and significant."
 
-**The human moment:** The foul blow satisfies Yudhiṣṭhira's vow (to break the thighs) and stains Bhīma's victory; the epic lets both stand.
+**The human moment:** The combat's issue is recorded in one stark line: a king's thighs broken in the arena, and the ninth book closed upon the deed.
 
 **Significance:** BORI CE 1.2.176.
 
@@ -350,7 +350,7 @@ First, the Śalya book (281–290): the battles and the destruction of the Kurus
 
 ### Character studies [Parvasaṅgrahaparva]
 
-Duryodhana passes through the batch as the lake-hider and the thigh-broken king whose last words launch the night. Aśvatthāman is the book's dark center: the grieving son whose vow becomes massacre, whose propitiation of Rudra sanctifies it. Yudhiṣṭhira and Bhīma carry the mace-duel's moral weight — the taunts, the foul blow, the vow fulfilled. Śalya and Śakuni fall as the war's last score. Balarāma's brief arrival — the witness who leaves in anger — frames the duel's ethics. Sahadeva takes Śakuni in battle — the dice-player paid by the youngest of the five (1.2.282). Kṛtavarman and Kṛpa complete the three chariot-warriors who approach the blood-drenched king at evening (1.2.292). Dhṛṣṭadyumna is twice named — the leader of the Pāñcālas in Aśvatthāman's oath (1.2.294) and first among the sleeping slain (1.2.300). Rudra, three-eyed Virūpākṣa, is the god swiftly propitiated once the camp-gate Rākṣasa neutralizes the weapons (1.2.298–299).
+Duryodhana passes through the batch as the wrathful king who rises from the lake for the mace-duel and has both thighs shattered (1.2.285–288). Aśvatthāman is the book's dark center: the grieving son whose vow becomes massacre, whose propitiation of Rudra sanctifies it. Yudhiṣṭhira and Bhīma are named in the catalogue's score of the war — Yudhiṣṭhira as Śalya's slayer, Bhīma as Duryodhana's mace-opponent (1.2.281, 285, 287). Śalya and Śakuni fall as the war's last score. Balarāma's arrival is recalled at the juncture of the duel, alongside the sanctity of the Sarasvatī's fords (1.2.286). Sahadeva takes Śakuni in battle — the dice-player paid by the youngest of the five (1.2.282). Kṛtavarman and Kṛpa complete the three chariot-warriors who approach the blood-drenched king at evening (1.2.292). Dhṛṣṭadyumna is twice named — the leader of the Pāñcālas in Aśvatthāman's oath (1.2.294) and first among the sleeping slain (1.2.300). Rudra, three-eyed Virūpākṣa, is the god swiftly propitiated once the camp-gate Rākṣasa neutralizes the weapons (1.2.298–299).
 
 ### Themes [Parvasaṅgrahaparva]
 
@@ -371,3 +371,5 @@ Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, bot
 ### Pipeline note [Parvasaṅgrahaparva]
 
 Sanskrit for 1.2.281–300 synced from the OCR extraction map (ocr_verses_221_300.json, pages 282–302); 20/20 rows updated, zero null/empty. English and apparatus from the en_221_300.json / bori_map_221_300.json maps. Blockquotes verified against the DB verbatim.
+
+Bulk-judge fix (2026-12-23): removed Balarama anger/departure, Bhima foul blow and Duryodhana last-words claims absent from 1.2.281-300 evidence per round-1 findings.

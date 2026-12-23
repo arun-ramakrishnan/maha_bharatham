@@ -373,32 +373,33 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 ## Story Analysis
 
-The block belongs to the western tīrthas and the meeting at Prabhāsa. It opens with Kṛṣṇa — “Madhusūdana heard that the unconquered Bībhatsu” — and the early verses keep returning to region, so the terms of the episode are set before anyone has had to act on them. By 1.238.27 those terms are being tested by Kṛṣṇa (“Having sported at Prabhāsa as they”), and the middle of the range turns on Vārṣṇeya: “Then, reclining there upon that splendid”.
+The block 1.238.21–1.238.40 opens with Madhusūdana heard that the unconquered Bībhatsu had reached the region of Prabhāsa while wandering among the sacred tīrthas. (1.238.21) and reaches its close at Honored thus by all the sons of the Bhojas, Vṛṣṇis, and Andhakas, he saluted those worthy of salutation and was warmly welcomed by all. (1.238.40). Read in sequence, the narration moves from that opening situation through the pivot at 1.238.31 — Then, reclining there upon that splendid couch, the mighty-armed hero told the Sātvata of all the tīrthas, pools, mountains, rivers, and forests he had seen. — to the outcome stated at 1.238.40.
 
-What carries the passage is the movement from speech to consequence. the Yādava chiefs brings the range toward its close — “Honored thus by all the sons” — leaving Andhakas committed where Kṛṣṇa had only begun. Read whole, the western tīrthas and the meeting at Prabhāsa is advanced by accumulation here: names, objects and places recur until sons and salutation outweigh the opening situation, and the pilgrim's road bends homeward through kinship: Kṛṣṇa comes out to meet the brother he has missed.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.238.21 is tested in the middle (1.238.31) and resolved at 1.238.40. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.238.23, 1.238.24, 1.238.27); ablution and the sacred river (1.238.21, 1.238.25, 1.238.31); battle, arms and valour (1.238.26, 1.238.31).
 
 ## The Arc, Scene by Scene
 
-1. **1.238.21–26 — Kṛṣṇa takes up region:** Kṛṣṇa heard at “Madhusūdana heard that the unconquered Bībhatsu”; by 1.238.26 the scene lands on Vārṣṇeya — “hearing it, the mighty Vārṣṇeya replied”.
-2. **1.238.27–33 — Kṛṣṇa takes up having and sported:** Kṛṣṇa pleased at “Having sported at Prabhāsa as they”; by 1.238.33 the scene lands on Vārṣṇeya — “Awakened at dawn by sweet singing”.
-3. **1.238.34–40 — Kṛṣṇa takes up having and performed:** Kṛṣṇa asked at “Having performed his morning duties and”; by 1.238.40 the scene lands on Andhakas — “Honored thus by all the sons”.
+1. **1.238.21–1.238.25 — Madhusūdana heard that the unconquered Bībhatsu had reached the region of Prabhāsa while wandering …; the slice closes with Then Vāsudeva questioned Arjuna closely about his wandering: ‘For what reason, O Pāṇḍava, are ….**
+2. **1.238.26–1.238.30 — Then Arjuna recounted everything exactly as it had happened; hearing it, the mighty Vārṣṇeya …; the slice closes with Having honored and dismissed them all, that high-minded Pāṇḍava retired to a richly appointed, ….**
+3. **1.238.31–1.238.35 — Then, reclining there upon that splendid couch, the mighty-armed hero told the Sātvata of …; the slice closes with Saying ‘So be it,’ Vāsudeva gave orders for his meals; then, swiftly taking leave ….**
+4. **1.238.36–1.238.40 — Meanwhile, Dvārakā had been splendidly adorned, O Janamejaya; the slice closes with Honored thus by all the sons of the Bhojas, Vṛṣṇis, and Andhakas, he saluted ….**
 
 ## Character studies
 
-- **Kṛṣṇa** (1.238.21, 1.238.22, 1.238.23, 1.238.25) — an actor on stage in these verses: at 1.238.27 the text runs having sported at Prabhāsa as they pleased, Kṛṣṇa and the Pāṇḍava proceeded to Mount Raivataka to spend the night. — “Having sported at Prabhāsa as they”. In this block having sported is Kṛṣṇa's to carry.
-- **Arjuna** (1.238.21, 1.238.25, 1.238.26, 1.238.29) — an actor on stage in these verses: at 1.238.26 the text runs then Arjuna recounted everything exactly as it had happened; — “hearing it, the mighty Vārṣṇeya replied”. In this block recounted everything is Arjuna's to carry.
-- **Kuntī** (1.238.22, 1.238.32) — an actor on stage in these verses: at 1.238.32 the text runs even as he was speaking thus, O Janamejaya, Kuntī’s son was overcome by sleep upon that heaven-like bed. — “Even as he was speaking thus”. In this block son is Kuntī's to carry.
-- **Janamejaya** (1.238.32, 1.238.36) — an actor on stage in these verses: at 1.238.36 the text runs meanwhile, Dvārakā had been splendidly adorned, O Janamejaya; — “Meanwhile, Dvārakā had been splendidly adorned”. In this block meanwhile dvārakā is Janamejaya's to carry.
+The named figures of 1.238.21–1.238.40 are introduced through those who speak and act in the evidence: Madhusūdana heard that the unconquered Bībhatsu had reached the region of Prabhāsa while wandering among the sacred tīrthas. (1.238.21); the middle turns on Then, reclining there upon that splendid couch, the mighty-armed hero told the Sātvata of all the tīrthas, pools, mountains, rivers, and for (1.238.31); and the close addresses Honored thus by all the sons of the Bhojas, Vṛṣṇis, and Andhakas, he saluted those worthy of salutation and was warmly welcomed by all. (1.238.40). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.238.37, 1.238.38).
+- **arjuna** — named in the block’s evidence (vv.1.238.25, 1.238.26, 1.238.29).
+- **Speakers and agents of 1.238.21–1.238.40** — the figure who opens the block at 1.238.21 and the figure addressed at 1.238.40, as named in the evidence above.
 
 ## Themes
 
-- **The coast walked in due order** (1.238.21, 1.238.31) — first carried by Kṛṣṇa at 1.238.21: “Madhusūdana heard that the unconquered Bībhatsu”; still at work at 1.238.31 — “Then, reclining there upon that splendid” — where Vārṣṇeya takes up mountains and forests again, so the theme grows out of the action.
-- **A brother comes out to meet him** (1.238.21, 1.238.27) — first carried by Kṛṣṇa at 1.238.21: “Madhusūdana heard that the unconquered Bībhatsu”; still at work at 1.238.27 — “Having sported at Prabhāsa as they” — where Kṛṣṇa takes up having and sported again, so the theme grows out of the action.
-- **Honours exchanged among peers** (1.238.40) — first carried by Andhakas at 1.238.40: “Honored thus by all the sons”; still at work at 1.238.40 — “Honored thus by all the sons” — where Andhakas takes up sons and salutation again, so the theme grows out of the action.
+- **devotion and divine grace (1.238.21–1.238.40):** 1.238.23, 1.238.24, 1.238.27.
+- **ablution and the sacred river (1.238.21–1.238.40):** 1.238.21, 1.238.25, 1.238.31.
+- **battle, arms and valour (1.238.21–1.238.40):** 1.238.26, 1.238.31.
+- **austerity and asceticism (1.238.21–1.238.40):** 1.238.35.
 
 ## What Comes Next
-
-The narrative continues at 1.238.41 with Andhakas still in motion — “Honored thus by all the sons” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.238.41–42 | ✅ | arjunavanavasa_1_238_41-42.md |`.
 
 ---
 
@@ -416,3 +417,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.238.21 (opening of this range) ↔ 1.238.40 (close of this range) — the range's own arc.
 - 1.238.21 ↔ 1.238.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

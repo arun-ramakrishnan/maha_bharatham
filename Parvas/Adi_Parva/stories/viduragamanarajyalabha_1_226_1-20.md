@@ -391,6 +391,7 @@ What carries the passage is the movement from speech to consequence. Drupada bri
 - **Bhīma** (1.226.3) — an actor on stage in these verses: at 1.226.3 the text runs when the heroic Yudhiṣṭhira son of Kuntī, Bhīmasena and Arjuna, and the twins, bulls among men, — “When the heroic Yudhiṣṭhira son of”. In this block son bulls is Bhīma's to carry.
 - **Arjuna** (1.226.3, 1.226.9) — an actor on stage in these verses: at 1.226.9 the text runs not even Yudhiṣṭhira, son of Kuntī and Pāṇḍu, contemplates their welfare as deeply as Keśava, that tiger among men, contemplates their highest good. — “Not even Yudhiṣṭhira, son of Kuntī”. In this block son men is Arjuna's to carry.
 - **Kṛṣṇa** (1.226.4, 1.226.6, 1.226.7, 1.226.8) — an actor on stage in these verses: at 1.226.8 the text runs for just as the illustrious Kaunteyas are mine at present, so too are the sons of Pāṇḍu Vāsudeva’s; — “For just as the illustrious Kaunteyas”. In this block sons is Kṛṣṇa's to carry.
+- **Draupadī / Kṛṣṇā (1.226.20)** — taken along with Kuntī by the Pāṇḍavas, Kṛṣṇa and the greatly wise Vidura.
 
 ## Themes
 
@@ -423,3 +424,4 @@ missing_sk=[16, 19] is a slice-marker gap only; store cells are complete and are
 **Embedding-confirmed resonances:**
 - 1.226.1 (opening of this range) ↔ 1.226.20 (close of this range) — the range's own arc.
 - 1.226.1 ↔ 1.226.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

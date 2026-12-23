@@ -373,32 +373,33 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 ## Story Analysis
 
-The block belongs to the settlement of the Yādava council. It opens with Kṛṣṇa — “When all the Vṛṣṇis had repeatedly” — and the early verses keep returning to words and dharma, so the terms of the episode are set before anyone has had to act on them. By 1.245.7 those terms are being tested by Subhadrā (“This alliance is wholly fitting, for”), and the middle of the range turns on Arjuna: “and Pārtha is a swift-shooting warrior—”.
+The block 1.245.1–1.245.20 opens with Vaiśampāyana said: When all the Vṛṣṇis had repeatedly spoken according to their martial pride, Vāsudeva then uttered words rooted in both dharma and polity. † **[1.245.2]** “What I said earlier was not heeded by all the Yādavas assembled; what (1.245.1) and reaches its close at “Saying such words, O lord, the slander-loving citizens will only increase my grief; therefore I cannot bear the thought of their ruin. By your grace let me be freed from the dread of such reproach!” (1.245.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.245.11 — “Mine especially are the weapons and the two inexhaustible quivers; and Pārtha is a swift-shooting warrior— who indeed could equal him? Therefore hasten after Dhanañjaya with supreme conciliation, — to the outcome stated at 1.245.20.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “Saying such words, O lord, the” — leaving the citizens committed where Kṛṣṇa had only begun. Read whole, the settlement of the Yādava council is advanced by accumulation here: names, objects and places recur until words and citizens outweigh the opening situation, and wrath is talked down by counsel rooted in dharma, and the abduction is converted into alliance.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.245.1 is tested in the middle (1.245.11) and resolved at 1.245.20. Its recurring concerns, grounded in the evidence, are speech, counsel and narration (1.245.1, 1.245.2, 1.245.12); battle, arms and valour (1.245.6, 1.245.7, 1.245.9); kingship and lineage (1.245.3, 1.245.8, 1.245.15).
 
 ## The Arc, Scene by Scene
 
-1. **1.245.1–6 — Kṛṣṇa takes up words and dharma:** Kṛṣṇa acts at “When all the Vṛṣṇis had repeatedly”; by 1.245.6 the scene lands on Arjuna — “for kṣatriyas, forcible abduction by valour”.
-2. **1.245.7–13 — Subhadrā takes up alliance:** Subhadrā acts at “This alliance is wholly fitting, for”; by 1.245.13 the scene lands on Kṛṣṇa — “whereas in conciliation there is no”.
-3. **1.245.14–20 — Yādavas takes up yādavas and made:** Yādavas made at “those Yādavas made ready to set”; by 1.245.20 the scene lands on the citizens — “Saying such words, O lord, the”.
+1. **1.245.1–1.245.5 — Vaiśampāyana said: When all the Vṛṣṇis had repeatedly spoken according to their martial pride, …; the slice closes with And who among noble men would countenance the giving of a maiden like cattle? ….**
+2. **1.245.6–1.245.10 — “It is my conviction that Kaunteya perceived these very flaws; for kṣatriyas, forcible abduction …; the slice closes with even throughout all the worlds including Indra and the Rudras, O worthy kinsman! Moreover, ….**
+3. **1.245.11–1.245.15 — “Mine especially are the weapons and the two inexhaustible quivers; and Pārtha is a …; the slice closes with the son of Kuntī, hastening on—spoke to Subhadrā: “All the Vṛṣṇis are coming after ….**
+4. **1.245.16–1.245.20 — “Eager to fight for your sake, their eyes red with wine, those reckless, impure, …; the slice closes with “Saying such words, O lord, the slander-loving citizens will only increase my grief; therefore ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.245.1, 1.245.3, 1.245.5, 1.245.10) — the narrator framing the action: at 1.245.1 the text runs when all the Vṛṣṇis had repeatedly spoken according to their martial pride, Vāsudeva then uttered words rooted in both dharma and polity. — “When all the Vṛṣṇis had repeatedly”. In this block words dharma is Vaiśampāyana's to carry.
-- **Arjuna** (1.245.4, 1.245.6, 1.245.7, 1.245.8) — an actor on stage in these verses: at 1.245.11 the text runs mine especially are the weapons and the two inexhaustible quivers; — “and Pārtha is a swift-shooting warrior—”. In this block weapons is Arjuna's to carry.
-- **Subhadrā** (1.245.7, 1.245.15, 1.245.18, 1.245.19) — an actor on stage in these verses: at 1.245.18 the text runs seeing him turn back, Subhadrā was seized with terror. — “Having spoken thus to his beloved”. In this block chariot is Subhadrā's to carry.
-- **Kuntī** (1.245.15) — an actor on stage in these verses: at 1.245.15 the text runs the son of Kuntī, hastening on—spoke to Subhadrā: “All the Vṛṣṇis are coming after us, together with their friends and kinsmen! — “the son of Kuntī, hastening on—spoke”. In this block son kinsmen is Kuntī's to carry.
+The named figures of 1.245.1–1.245.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: When all the Vṛṣṇis had repeatedly spoken according to their martial pride, Vāsudeva then uttered words rooted in both dh (1.245.1); the middle turns on “Mine especially are the weapons and the two inexhaustible quivers; and Pārtha is a swift-shooting warrior— who indeed could equal him? Ther (1.245.11); and the close addresses “Saying such words, O lord, the slander-loving citizens will only increase my grief; therefore I cannot bear the thought of their ruin. By y (1.245.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.245.1–1.245.20).
+- **arjuna** — named in the block’s evidence (vv.1.245.8, 1.245.14).
+- **Speakers and agents of 1.245.1–1.245.20** — the figure who opens the block at 1.245.1 and the figure addressed at 1.245.20, as named in the evidence above.
 
 ## Themes
 
-- **Words rooted in dharma and policy** (1.245.1, 1.245.20) — first carried by Kṛṣṇa at 1.245.1: “When all the Vṛṣṇis had repeatedly”; still at work at 1.245.20 — “Saying such words, O lord, the” — where the citizens takes up words and citizens again, so the theme grows out of the action.
-- **Slander-loving citizens increase grief** (1.245.20) — first carried by the citizens at 1.245.20: “Saying such words, O lord, the”; still at work at 1.245.20 — “Saying such words, O lord, the” — where the citizens takes up words and citizens again, so the theme grows out of the action.
-- **A journey resolved in the beloved's presence** (1.245.7, 1.245.19) — first carried by Subhadrā at 1.245.7: “This alliance is wholly fitting, for”; still at work at 1.245.19 — “Subhadrā has become the seed of” — where Arjuna takes up speak and cried again, so the theme grows out of the action.
+- **speech, counsel and narration (1.245.1–1.245.20):** 1.245.1, 1.245.2, 1.245.12.
+- **battle, arms and valour (1.245.1–1.245.20):** 1.245.6, 1.245.7, 1.245.9.
+- **kingship and lineage (1.245.1–1.245.20):** 1.245.3, 1.245.8, 1.245.15.
+- **love, desire and marriage (1.245.1–1.245.20):** 1.245.5, 1.245.6, 1.245.8.
 
 ## What Comes Next
-
-The narrative continues at 1.245.21 with the citizens still in motion — “Saying such words, O lord, the” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.245.21–36 | ✅ | arjunavanavasa_1_245_21-36.md |`.
 
 ---
 
@@ -416,3 +417,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.245.1 (opening of this range) ↔ 1.245.20 (close of this range) — the range's own arc.
 - 1.245.1 ↔ 1.245.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

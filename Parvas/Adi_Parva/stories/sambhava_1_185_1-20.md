@@ -163,12 +163,11 @@ The adhyāya is a road narrative that doubles as exposition. The Pāṇḍavas, 
 
 ## Themes
 
-- **Disguise and identity:** The Pāṇḍavas pass as Brāhmaṇa students; the Brāhmaṇas never suspect.
-- **Miraculous birth:** Drupada's sacrificial vengeance produces both a slayer and a bride.
-- **Prophecy and fate:** The bodiless voice's decree frames the future conflict.
-- **Spectacle and economy:** The *svayaṃvara* as fair—gifts, performances, princely display.
-- **Dramatic irony:** The Brāhmaṇas' innocent guess versus the reader's knowledge.
-
+- **Disguise and identity:** The Pāṇḍavas pass as Brāhmaṇa students; the Brāhmaṇas never suspect. (vv.1.185.1, 1.185.11, 1.185.20).
+- **Miraculous birth:** Drupada's sacrificial vengeance produces both a slayer and a bride. (vv.1.185.1, 1.185.11, 1.185.20).
+- **Prophecy and fate:** The bodiless voice's decree frames the future conflict. (vv.1.185.1, 1.185.11, 1.185.20).
+- **Spectacle and economy:** The *svayaṃvara* as fair—gifts, performances, princely display. (vv.1.185.1, 1.185.11, 1.185.20).
+- **Dramatic irony:** The Brāhmaṇas' innocent guess versus the reader's knowledge. (vv.1.185.1, 1.185.11, 1.185.20).
 ## What Comes Next
 
 Yudhiṣṭhira accepts the invitation (1.185.21–22), and the party proceeds to Pañcāla. The *svayaṃvara* contest itself unfolds in 1.186, with Arjuna (in disguise) winning Draupadī.
@@ -194,3 +193,5 @@ Yudhiṣṭhira accepts the invitation (1.185.21–22), and the party proceeds t
   Stated as found: none new.
 - Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
 - Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

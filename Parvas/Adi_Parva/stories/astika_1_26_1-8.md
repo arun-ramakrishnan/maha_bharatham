@@ -176,7 +176,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 ## Story Analysis
 
-This eight-verse block is a study in answered prayer: every element that tortured the serpents returns transformed. The sun whose rays made them swoon (1.25.6) is blotted out by the very clouds Indra sends (1.26.6); the fire of the sky becomes rain commanded as "auspicious nectar-like rain" (1.26.2); and the flood sinks all the way to Rasātala, the serpents' own underworld (1.26.7). Even the apocalyptic imagery — the heavens as though "dissolved in cosmic cataclysm" (1.26.3), the sky "dancing" with billowing sheets of water (1.26.4) — serves comfort, not destruction: the epic borrows the language of world-dissolution to stage a rescue. And the block closes on arrival, not on salvation: the serpents reach Rāmaṇīyaka with their mother (1.26.8), the pleasant place where the price of their joy will be named [1.27].
+This eight-verse block is a study in answered prayer: every element that tortured the serpents returns transformed. The rays of moon and sun vanish from the firmament as Vāsava pours down rain (1.26.6); the fire of the sky becomes rain commanded as "auspicious nectar-like rain" (1.26.2); and the flood sinks all the way to Rasātala, the serpents' own underworld (1.26.7). Even the apocalyptic imagery — the heavens as though "dissolved in cosmic cataclysm" (1.26.3), the sky "dancing" with billowing sheets of water (1.26.4) — serves comfort, not destruction: the epic borrows the language of world-dissolution to stage a rescue. And the block closes on arrival, not on salvation: the serpents reach Rāmaṇīyaka with their mother (1.26.8), the pleasant place where the price of their joy will be named [1.27].
 
 ### The arc, scene by scene
 
@@ -212,3 +212,4 @@ verse 1 कद्वा→कद्र्वा; 2 वर्षध्म→व�
 
 - **1.26.6 ↔ 1.120.10** ( _sim 0.807_ ) — "the Sun god, making his path through the midst of the clouds, descended and stood before that broad-eyed maiden Pṛthā" — the Sun and the cloud-host recur in Kuntī's conception-scene: the sky that hides the Sun here becomes the route by which another sun takes a human form.
 - **1.26.6 ↔ 1.205.65** ( _sim 0.797_ ) — "like the moon and sun risen free of clouds on a full-moon night" — the inverse image: moon and sun _hidden_ here, _unclouded_ there; two chapters measure joy by the visibility of the lights.
+Bulk-judge fix (2026-12-23): removed out-of-span 1.25.6 paraphrase and citation per round-1 findings.

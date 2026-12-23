@@ -235,7 +235,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 ## Story Analysis
 
-The movement of 1.253.41–52 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Fearless and invincible in battle”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘arrow’ (1.253.42, 1.253.46, 1.253.48, 1.253.50); ‘fire’ (1.253.50, 1.253.52); ‘battle’ (1.253.41, 1.253.43). They are not decorative repeats — each recurrence changes the stakes, from “Seeing that downpour rendered futile” at the midpoint to “that massive shattered crag slew countless creatures dwelling in Khāṇḍava” at the close. Structurally the range does one thing: it moves from “Fearless and invincible in battle” to “that massive shattered crag slew countless creatures dwelling in Khāṇḍava”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Terrified by that falling mountain crag”.
+The movement of 1.253.41–52 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Fearless and invincible in battle”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘arrow’ (1.253.42, 1.253.46, 1.253.48, 1.253.50); ‘fire’ (1.253.50, 1.253.52); ‘battle’ (1.253.41, 1.253.43). They are not decorative repeats — each recurrence changes the stakes, from “Seeing that downpour rendered futile” at the midpoint to “that massive shattered crag slew countless creatures dwelling in Khāṇḍava” at the close. Structurally the range does one thing: it moves from “Fearless and invincible in battle” to “that massive shattered crag slew countless creatures dwelling in Khāṇḍava”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -275,3 +275,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.253.45 ↔ 1.253.47 — shared phrase “shower of stones.”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

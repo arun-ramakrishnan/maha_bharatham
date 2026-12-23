@@ -185,6 +185,7 @@ The chapter's final range is where genealogy becomes myth and frame at once. Its
 - **Vāsudeva (Kṛṣṇa)** — the reviver by foot-touch (1.63.83–84).
 - **Subhadrā** — the namer of Parikṣit (1.63.84–85).
 - **Parikṣit** and **Janamejaya** — the chain from survival to the listener (1.63.85–87).
+- **Arjuna** — the father, by Citrāṅgadā of Maṇalūru, of Babhruvāhana, counted among the thirteen sons of the Pāṇḍavas (1.63.81).
 
 ## Themes
 
@@ -196,7 +197,9 @@ The chapter's final range is where genealogy becomes myth and frame at once. Its
 
 ## What Comes Next
 
-[1.64.1–20](sambhava_1_64_1-20.md) — the next chapter of the Saṃbhavaparva.
+COVERAGE's next row is `| 1.65.1–20 | ✅ | sambhava_1_65_1-20.md |`.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6).
 
 ---
 
@@ -207,6 +210,8 @@ KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses carry B
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.81–89)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+Bulk-judge fix (2026-12-23): added Arjuna to character studies.
 
 ### Embedding-Confirmed Resonances
 

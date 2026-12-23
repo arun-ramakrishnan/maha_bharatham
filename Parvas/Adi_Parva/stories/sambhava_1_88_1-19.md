@@ -338,7 +338,8 @@ The last movement quickens. Matināra's four boundless sons (1.88.13) narrow to 
 
 - **Bharata** — the chapter's telos: son of Duṣyanta by Śakuntalā (vv18–19), from whom the Bhārata dynasty's renown spreads far and wide.
 - **Śakuntalā** — named at v18 as Bharata's mother.
-- **Lakṣaṇā** — named at v18 as Bharata's mother.
+- **Lakṣaṇā** — named at v18 as Janamejaya's mother.
+- **Bhīma** — one of Īlina's five element-like royal sons, named with Duṣyanta, Śūra, Pravasu and Vasu (1.88.17).
 - **Pravīra** — "became the perpetuator of the line" (v4).
 - **Śūrasenī, Sauvīrī, Miśrakeśī, Anvagbhānu, Mahān, Atiratha, Druhyu and Rathantarī** — other named wives and sons of the pedigree (vv5–7, 13, 16, 18–19) — grouped here rather than entered singly.
 
@@ -371,3 +372,4 @@ missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: pa
 - **1.88.18 ↔ 1.2.96** — "Unto Śakuntalā by Duṣyanta was born Bharata, by whose name this Bhārata dynasty became renowned": the birth that names the people (sana_query).
 
 Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Bharata/Śakuntalā/Lakṣaṇā/Pravīra entries + grouped line added; pending re-verification.
+Bulk-judge fix (2026-12-23): added Bhīma study (1.88.17); corrected Lakṣaṇā to Janamejaya's mother (v18).

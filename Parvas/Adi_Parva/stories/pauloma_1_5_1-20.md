@@ -408,11 +408,11 @@ citations:
 
 ## Story Analysis
 
-The chapter opens with a chain of transmission and closes with a demon at the doors of the fire. Between those two frames sits the whole charter of the Bhṛgus: born of Brahmā, and — in the KM vulgate — born specifically from the fire of Varuṇa's sacrifice. That single verse (1.5.8, omitted by BORI CE) is the mythic heart of the Adi Parva's first movement: the priestly line is ritual fire made human, which is why the later conflict with Agni is not a fight between strangers but a family quarrel among flames. The genealogy is then run down to Śaunaka himself — "your ancient forebear" (1.5.10) — so the frame is sealed before the story begins.
+The chapter opens with a chain of transmission and closes with a demon at the doors of the fire. Between those two frames sits the charter of the Bhṛgus: "The blessed great sage Bhṛgu, by Brahmā the Self-Existent" (1.5.7) "was born from the fire at the sacrifice of Varuṇa" (1.5.8). The priestly line is thus born of ritual fire, and the genealogy is run down to Śaunaka himself — "your ancient forebear" (1.5.10) — so the frame is sealed before the story begins.
 
 The story proper starts with a question about a name: how did Cyavana, "the fallen one," get his name? (1.5.12). The answer is not yet given — it is deferred through the pregnancy of Pulomā (1.5.13–14) to the moment Bhṛgu leaves for his ablutions and Puloman arrives (1.5.15). From that instant, the chapter is a study in competing claims. The demon's desire is described as *hṛcchaya* — heart-born, a madness (1.5.16) — yet he immediately recruits a legal argument: Pulomā was first chosen by him, and the grievance still rankles (1.5.19–20). Pulomā, for her part, is characterized entirely by courtesy and blamelessness: she welcomes him as a guest with forest fare (1.5.17), and the narrator calls her *aninditā* twice. The moral asymmetry is installed before either side speaks to Agni.
 
-The demon's elation completes the setup: he exclaims that his purpose is accomplished, eager to carry her off (1.5.18–19), because of old the sweetly smiling maiden had been chosen by him — a claim the KM text lets rankle in his heart without end (1.5.19–20). The trial of that claim — the demon's interrogation of Agni in the fire-sanctuary and the fire's verdict — belongs to the next render (1.5.21–36); what this block plants is the litigation itself, a grievance that will be argued by truth in the presence of fire.
+The demon's elation completes the setup: he exclaims that his purpose is accomplished, eager to carry her off (1.5.18–19), because of old the sweetly smiling maiden had been chosen by him, and "that grievance ever rankled within his heart" (1.5.20). What this block plants is the litigation itself: a prior claim set against Bhṛgu's marriage, with a grievance that burns in the would-be abductor's breast.
 
 ### The arc, scene by scene
 
@@ -420,17 +420,15 @@ The demon's elation completes the setup: he exclaims that his purpose is accompl
 2. **1.5.7–10 — The genealogy.** Bhṛgu from Brahmā (and from Varuṇa's fire in KM); Cyavana, Pramati, Ruru, and Śunaka — the listener's forebear.
 3. **1.5.11–12 — The pivot.** The ideal sage's eight virtues, crowned by *satya-vādī*; Śaunaka asks for Cyavana's name-story.
 4. **1.5.13–18 — The intrusion.** Pulomā's pregnancy; Bhṛgu's absence; Puloman's arrival, desire, and welcome.
-5. **1.5.19–20 — The grievance.** KM-only verses give the demon a prior claim — and the epic a litigant.
-6. **1.5.21–36 (next render) — The trial at the fire.** Agni is questioned under *ṛta* and must choose.
+5. **1.5.19–20 — The grievance.** Puloman exults that his purpose is accomplished, recalling that Pulomā was chosen by him of old, and the grievance ever rankles in his heart.
 
 ### Character studies
 
 - **Śaunaka** — the listener who certifies the transmission and chooses the subject; his own ancestry is the answer to his first question.
 - **Sauti** — the bard who names his authorities before he speaks; the human link in a chain that begins with Vyāsa.
-- **Bhṛgu** — fire-born sage, progenitor of the line, absent from the scene at the moment of danger; his ritual authority is the source of the conflict to come.
-- **Pulomā** — beloved wife, pregnant, courteous, blameless; the object of competing claims who will later be the decisive witness (1.6.12).
-- **Puloman** — the former suitor: desire disguised as a legal claim; the KM recension makes him tragic, BORI CE leaves him merely criminal.
-- **Agni** — not yet speaking, already the requested witness; his dilemma is prepared by every invocation of him as truth's mouth.
+- **Bhṛgu** — the great sage born from the fire at Varuṇa's sacrifice (1.5.7–8), progenitor of Cyavana (1.5.8), husband of Pulomā and father of the embryo she carries (1.5.13–14); he has gone forth for his ritual ablution when Puloman arrives (1.5.15).
+- **Pulomā** — Bhṛgu's dearly beloved wife, pregnant with an embryo "sprung from Bhṛgu's vital seed" (1.5.13–14), characterized by even temper, righteousness and blamelessness, and courteous to the arriving Rākṣasa, whom she welcomes with forest fare (1.5.15–17).
+- **Puloman** — the Rākṣasa whose heart-born desire makes him "bereft of reason" on seeing Bhṛgu's wife (1.5.15–16); rejoicing at the sight, he is eager to abduct her and claims she was chosen by him of old (1.5.18–20).
 - **The Bhārgava line (grouping: Cyavana, Pramati, Ruru, Śunaka)** — the genealogy of 1.5.8–11: Bhṛgu's beloved son Cyavana — the very name whose story Śaunaka requests (1.5.12) — then Cyavana's heir Pramati, Pramati's son Ruru by the Apsaras Ghṛtācī (1.5.9), and Ruru's son Śunaka by Pramadvarā, veda-pāragaḥ, "your ancient forebear" (1.5.10–11).
 - **The transmission chain (grouping: Vyāsa, Vaiśampāyana, Romaharṣaṇa)** — the authorities named in 1.5.1 and 1.5.4: Kṛṣṇa Dvaipāyana (Vyāsa), from whom Romaharṣaṇa studied the whole Purāṇa and Bhārata; the eminent Brāhmaṇas headed by Vaiśampāyana who recited it; and Romaharṣaṇa, Sauti's father.
 - **Brahmā and Varuṇa (grouping: the fire-charter)** — the Self-Existent from whom Bhṛgu is born (1.5.7) and the lord in whose sacrifice's fire that birth takes place (1.5.7–8, † KM-only).
@@ -439,11 +437,11 @@ The demon's elation completes the setup: he exclaims that his purpose is accompl
 
 - **Transmission and authority** — the text is certified before it is told (1.5.1–6).
 - **Fire-born lineage** — Bhṛgu from Varuṇa's sacrifice; the Bhārgavas as fire made human (1.5.8, † KM-only).
-- **Truth as character** — *satya-vādī* heads the ideal sage's portrait, the very virtue the fire-trial will test (1.5.11).
+- **Truth as character** — "Truth-speaking" (*satya-vādī*) heads the portrait of the ideal sage (1.5.11).
 - **Prior claim as grievance** — the demon's *pūrvam vṛtā*, an old choice remembered without end (1.5.19–20).
 - **Guest-right violated** — Pulomā welcomes the *abhyāgata* with forest fare; the predator repays hospitality with abduction (1.5.17–18).
 
-**What comes next:** [1.5.21–36](pauloma_1_5_21-36.md) — the demon questions Agni in the fire-sanctuary; the god, fearing both hell and Bhṛgu's curse, tells the truth and seals his fate.
+**What comes next:** `| 1.5.21–36 | ✅ | pauloma_1_5_21-36.md |` — [1.5.21–36](pauloma_1_5_21-36.md), the exact next COVERAGE row, taking up the grievance that rankled in Puloman's heart at 1.5.20.
 
 ### Recension note
 
@@ -462,3 +460,5 @@ KM 1.5.1 is a six-quarter verse whose middle line is vulgate-only (†); BORI CE
 ### Pipeline Note
 
 Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 380–386 sliced by the tool; leading BORI apparatus labels stripped from the verse blocks. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used a mixed Translation/Analysis schema with a stray mid-file Storyline heading. No commits (operator owns stgit).
+
+Bulk-judge fix (2026-12-23): removed next-range 1.5.21-36 outcome and outside-span 1.6.12 citation per round-1 findings.

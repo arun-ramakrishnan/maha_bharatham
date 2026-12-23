@@ -389,6 +389,7 @@ What carries the passage is the movement from speech to consequence. Vaiśampāy
 - **Dhṛtarāṣṭra** (1.227.42, 1.227.43, 1.227.44, 1.227.45) — the speaker who carries this range's dialogue: at 1.227.42 the text runs perceiving his sons’ distress, Dhṛtarāṣṭra spoke these words: — “Gāndhārī’s sons, however, were all plunged”. In this block sons grief is Dhṛtarāṣṭra's to carry.
 - **Kṛṣṇa** (1.227.43, 1.227.52, 1.227.53, 1.227.55) — the speaker who carries this range's dialogue: at 1.227.56 the text runs and bowing down to him who is worthy of all homage, asked, ‘What shall I do?’ Hearing this, Vāsudeva spoke to Viśvakarman: — “and bowing down to him who”. In this block bowing down is Kṛṣṇa's to carry.
 - **Vaiśampāyana** (1.227.49, 1.227.54, 1.227.58, 1.227.59) — the narrator framing the action: at 1.227.58 the text runs then, on a sacred and auspicious site, those great chariot-warriors performed propitiatory peace rites and pronounced the traditional benediction, ‘May it be Indraprastha!’ — “Then, on a sacred and auspicious”. In this block auspicious site is Vaiśampāyana's to carry.
+- **Śakuni (1.227.51)** — Subala’s son who, with Dhṛtarāṣṭra’s son, has it proclaimed throughout the city as the townsfolk depart with the Pāṇḍavas.
 
 ## Themes
 
@@ -416,3 +417,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.227.41 (opening of this range) ↔ 1.227.60 (close of this range) — the range's own arc.
 - 1.227.41 ↔ 1.227.41 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

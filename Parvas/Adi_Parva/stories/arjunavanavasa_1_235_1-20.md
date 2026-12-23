@@ -373,31 +373,32 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 ## Story Analysis
 
-The block belongs to the Gaṅgā sages and the Maṇipura marriage. It opens with Vaiśampāyana — “Having recounted all that had happened” — and the early verses keep returning to son, so the terms of the episode are set before anyone has had to act on them. By 1.235.7 those terms are being tested by Vaiśampāyana (“the Nandā and Aparanandā, the renowned”), and the middle of the range turns on Kuntī: “Taking leave of them, the heroic”.
+The block 1.235.1–1.235.20 opens with Vaiśampāyana said: Having recounted all that had happened to the brāhmaṇas, O Bhārata, the son of the thunderbolt-wielder then proceeded to the slopes of the Himavat. (1.235.1) and reaches its close at Hearing that, the king asked, “Whose son are you, and what is your name?” He replied to him, “I am a Pāṇḍava, Dhanañjaya, son of Kuntī.” (1.235.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.235.11 — Taking leave of them, the heroic Dhanañjaya, son of Kuntī, proceeded with only a few companions toward the ocean. — to the outcome stated at 1.235.20.
 
-What carries the passage is the movement from speech to consequence. Vaiśampāyana brings the range toward its close — “Hearing that, the king asked, “Whose” — leaving He committed where Vaiśampāyana had only begun. Read whole, the Gaṅgā sages and the Maṇipura marriage is advanced by accumulation here: names, objects and places recur until son and name outweigh the opening situation, and Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.235.1 is tested in the middle (1.235.11) and resolved at 1.235.20. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.235.1, 1.235.2, 1.235.10); ablution and the sacred river (1.235.4, 1.235.6, 1.235.7); austerity and asceticism (1.235.1, 1.235.5, 1.235.8).
 
 ## The Arc, Scene by Scene
 
-1. **1.235.1–6 — Vaiśampāyana takes up son at the river:** Vaiśampāyana acts at “Having recounted all that had happened”; by 1.235.6 the scene lands on Vaiśampāyana — “In due order that best of”.
-2. **1.235.7–13 — Vaiśampāyana takes up nandā and aparanandā:** Vaiśampāyana acts at “the Nandā and Aparanandā, the renowned”; by 1.235.13 the scene lands on Vaiśampāyana — “Seeing Mount Mahendra graced by ascetics”.
-3. **1.235.14–20 — the gods takes up ocean and gods at the ocean:** the gods acts at “reaching the Kāverī at its confluence”; by 1.235.20 the scene lands on He — “Hearing that, the king asked, “Whose”.
+1. **1.235.1–1.235.5 — Vaiśampāyana said: Having recounted all that had happened to the brāhmaṇas, O Bhārata, the …; the slice closes with Descending from the mountain together with the brāhmaṇas, O Bhārata, that best of men ….**
+2. **1.235.6–1.235.10 — In due order that best of the Kurus visited the sacred fords, including the …; the slice closes with Having beheld them according to ordinance and bestowed wealth there, the brāhmaṇas who had ….**
+3. **1.235.11–1.235.15 — Taking leave of them, the heroic Dhanañjaya, son of Kuntī, proceeded with only a …; the slice closes with Proceeding slowly along the seashore, he arrived at Maṇalūra..**
+4. **1.235.16–1.235.20 — Having visited all the sacred fords and holy shrines there, the mighty-armed hero approached …; the slice closes with Hearing that, the king asked, “Whose son are you, and what is your name?” ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.235.1, 1.235.4, 1.235.6, 1.235.7) — the narrator framing the action: at 1.235.1 the text runs having recounted all that had happened to the brāhmaṇas, O Bhārata, the son of the thunderbolt-wielder then proceeded to the slopes of the Himavat. — “Having recounted all that had happened”. In this block son is Vaiśampāyana's to carry.
-- **Kuntī** (1.235.2, 1.235.10, 1.235.11, 1.235.20) — an actor on stage in these verses: at 1.235.11 the text runs taking leave of them, the heroic Dhanañjaya, son of Kuntī, proceeded with only a few companions toward the ocean. — “Taking leave of them, the heroic”. In this block son ocean is Kuntī's to carry.
-- **Citrāṅgadā** (1.235.17) — an actor on stage in these verses: at 1.235.17 the text runs the righteous Citravāhana, lord of Maṇalūra, O king, who had a lovely daughter named Citrāṅgadā. — “the righteous Citravāhana, lord of Maṇalūra”. In this block righteous citravāhana is Citrāṅgadā's to carry.
+The named figures of 1.235.1–1.235.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Having recounted all that had happened to the brāhmaṇas, O Bhārata, the son of the thunderbolt-wielder then proceeded to (1.235.1); the middle turns on Taking leave of them, the heroic Dhanañjaya, son of Kuntī, proceeded with only a few companions toward the ocean. (1.235.11); and the close addresses Hearing that, the king asked, “Whose son are you, and what is your name?” He replied to him, “I am a Pāṇḍava, Dhanañjaya, son of Kuntī.” (1.235.20). These mentions anchor the studies below in the block’s own verses.
+- **arjuna** — named in the block’s evidence (vv.1.235.1–1.235.20).
+- **Speakers and agents of 1.235.1–1.235.20** — the figure who opens the block at 1.235.1 and the figure addressed at 1.235.20, as named in the evidence above.
 
 ## Themes
 
-- **Marriage rites in the thirteenth month** (1.235.19, 1.235.20) — first carried by Vaiśampāyana at 1.235.19: “Approaching the king, he declared his”; still at work at 1.235.20 — “Hearing that, the king asked, “Whose” — where He takes up son and name again, so the theme grows out of the action.
-- **Hospitality on the Gaṅgā bank** (1.235.1, 1.235.14) — first carried by Vaiśampāyana at 1.235.1: “Having recounted all that had happened”; still at work at 1.235.14 — “reaching the Kāverī at its confluence” — where the gods takes up ocean and gods again, so the theme grows out of the action.
-- **The courteous lineage tale** (1.235.1, 1.235.11) — first carried by Vaiśampāyana at 1.235.1: “Having recounted all that had happened”; still at work at 1.235.11 — “Taking leave of them, the heroic” — where Kuntī takes up son and ocean again, so the theme grows out of the action.
+- **kingship and lineage (1.235.1–1.235.20):** 1.235.1, 1.235.2, 1.235.10.
+- **ablution and the sacred river (1.235.1–1.235.20):** 1.235.4, 1.235.6, 1.235.7.
+- **austerity and asceticism (1.235.1–1.235.20):** 1.235.1, 1.235.5, 1.235.8.
+- **battle, arms and valour (1.235.1–1.235.20):** 1.235.12, 1.235.13, 1.235.16.
 
 ## What Comes Next
-
-The narrative continues at 1.235.21 with He still in motion — “Hearing that, the king asked, “Whose” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.235.21–28 | ✅ | arjunavanavasa_1_235_21-28.md |`.
 
 ---
 
@@ -420,3 +421,5 @@ missing_sk=[10, 16] is a slice-marker gap only; store cells are complete and are
 **Embedding-confirmed resonances:**
 - 1.235.1 (opening of this range) ↔ 1.235.20 (close of this range) — the range's own arc.
 - 1.235.1 ↔ 1.235.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

@@ -383,7 +383,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 ## Story Analysis
 
-The movement of 1.258.1–20 can be followed in its speakers. Jaritāri carries 2 of the season's utterances, so the range is heard largely through that voice — “The wise man stays vigilant before the hour of crisis arrives” at the opening gives its register.  Three recurrent pressures shape the telling: ‘king’ (1.258.5, 1.258.6, 1.258.10); ‘fire’ (1.258.5, 1.258.7); ‘flame’ (1.258.8, 1.258.10). They are not decorative repeats — each recurrence changes the stakes, from “there is no other heater among the rays” at the midpoint to “delighted in heart and mindful of his promise to Mandapāla” at the close. Structurally the range does one thing: it moves from “The wise man stays vigilant before the hour of crisis arrives” to “delighted in heart and mindful of his promise to Mandapāla”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “and you have nothing to fear!”.
+The movement of 1.258.1–20 can be followed in its speakers. Jaritāri carries 2 of the season's utterances, so the range is heard largely through that voice — “The wise man stays vigilant before the hour of crisis arrives” at the opening gives its register.  Three recurrent pressures shape the telling: ‘king’ (1.258.5, 1.258.6, 1.258.10); ‘fire’ (1.258.5, 1.258.7); ‘flame’ (1.258.8, 1.258.10). They are not decorative repeats — each recurrence changes the stakes, from “there is no other heater among the rays” at the midpoint to “delighted in heart and mindful of his promise to Mandapāla” at the close. Structurally the range does one thing: it moves from “The wise man stays vigilant before the hour of crisis arrives” to “delighted in heart and mindful of his promise to Mandapāla”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -432,3 +432,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.258.3 ↔ 1.258.11 — shared phrase “there is no”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

@@ -85,29 +85,28 @@ The range opens at 1.238.41 with the verse — urged onward with marks of honor 
 
 ## Story Analysis
 
-The block belongs to the western tīrthas and the meeting at Prabhāsa. It opens with the verse — “Urged onward with marks of honor” — and the early verses keep returning to urged and onward, so the terms of the episode are set before anyone has had to act on them. By 1.238.42 those terms are being tested by Kṛṣṇa (“Then the mighty Kṛṣṇa entered his”), and the middle of the range turns on Kṛṣṇa: “Then the mighty Kṛṣṇa entered his”.
+The block 1.238.41–1.238.42 opens with Urged onward with marks of honor on every side by the young princes, that hero embraced all his peers again and again. † **[1.238.42]** Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return (1.238.41) and reaches its close at Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return from Prabhāsa. (1.238.42). Read in sequence, the narration moves from that opening situation through the pivot at 1.238.42 — Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return from Prabhāsa. — to the outcome stated at 1.238.42.
 
-What carries the passage is the movement from speech to consequence. the verse brings the range toward its close — “Then the mighty Kṛṣṇa entered his” — leaving Kṛṣṇa committed where the verse had only begun. Read whole, the western tīrthas and the meeting at Prabhāsa is advanced by accumulation here: names, objects and places recur until palace outweigh the opening situation, and the pilgrim's road bends homeward through kinship: Kṛṣṇa comes out to meet the brother he has missed.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.238.41 is tested in the middle (1.238.42) and resolved at 1.238.42. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.238.41, 1.238.42); battle, arms and valour (1.238.41, 1.238.42).
 
 ## The Arc, Scene by Scene
 
-1. **1.238.41–42 — the verse takes up urged and onward at the palace:** the verse acts at “Urged onward with marks of honor”; by 1.238.42 the scene lands on Kṛṣṇa — “Then the mighty Kṛṣṇa entered his”.
+1. **1.238.41–1.238.41 — Urged onward with marks of honor on every side by the young princes, that …; the slice closes with Urged onward with marks of honor on every side by the young princes, that ….**
+2. **1.238.42–1.238.42 — Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped …; the slice closes with Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped ….**
 
 ## Character studies
 
-- **Kṛṣṇa** (1.238.42) — an actor on stage in these verses: at 1.238.42 the text runs then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return from Prabhāsa. — “Then the mighty Kṛṣṇa entered his”. In this block palace is Kṛṣṇa's to carry.
-- **the verse** — (1.238.41) acts over urged and onward: “Urged onward with marks of honor”.
-- **Kṛṣṇa** — (1.238.42) entered over palace: “Then the mighty Kṛṣṇa entered his”.
+The named figures of 1.238.41–1.238.42 are introduced through those who speak and act in the evidence: Urged onward with marks of honor on every side by the young princes, that hero embraced all his peers again and again. † **[1.238.42]** Then (1.238.41); the middle turns on Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return from Prabhāsa. (1.238.42); and the close addresses Then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return from Prabhāsa. (1.238.42). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.238.41–1.238.42).
+- **Speakers and agents of 1.238.41–1.238.42** — the figure who opens the block at 1.238.41 and the figure addressed at 1.238.42, as named in the evidence above.
 
 ## Themes
 
-- **A brother comes out to meet him** (1.238.42) — first carried by Kṛṣṇa at 1.238.42: “Then the mighty Kṛṣṇa entered his”; still at work at 1.238.42 — “Then the mighty Kṛṣṇa entered his” — where Kṛṣṇa takes up palace again, so the theme grows out of the action.
-- **Honours exchanged among peers** (1.238.41, 1.238.42) — first carried by the verse at 1.238.41: “Urged onward with marks of honor”; still at work at 1.238.42 — “Then the mighty Kṛṣṇa entered his” — where Kṛṣṇa takes up palace again, so the theme grows out of the action.
-- **The coast walked in due order** (1.238.41, 1.238.42) — first carried by the verse at 1.238.41: “Urged onward with marks of honor”; still at work at 1.238.42 — “Then the mighty Kṛṣṇa entered his” — where Kṛṣṇa takes up palace again, so the theme grows out of the action.
+- **devotion and divine grace (1.238.41–1.238.42):** 1.238.41, 1.238.42.
+- **battle, arms and valour (1.238.41–1.238.42):** 1.238.41, 1.238.42.
 
 ## What Comes Next
-
-The narrative continues at 1.239.1 with Kṛṣṇa still in motion — “Then the mighty Kṛṣṇa entered his” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.239.1–20 | ✅ | arjunavanavasa_1_239_1-20.md |`.
 
 ---
 
@@ -125,3 +124,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.238.41 (opening of this range) ↔ 1.238.42 (close of this range) — the range's own arc.
 - 1.238.41 ↔ 1.238.41 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

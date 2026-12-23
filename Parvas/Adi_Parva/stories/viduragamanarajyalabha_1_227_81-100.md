@@ -388,6 +388,7 @@ What carries the passage is the movement from speech to consequence. the verse b
 - **Kuntī** (1.227.83) — an actor on stage in these verses: at 1.227.83 the text runs then Yudhiṣṭhira, son of Kuntī and sovereign of the Pauravas, accompanied by Vedic Brahmins who had performed auspicious welcome rites, — “Then Yudhiṣṭhira, son of Kuntī and”. In this block son brahmins is Kuntī's to carry.
 - **Yudhiṣṭhira** (1.227.83) — an actor on stage in these verses: at 1.227.83 the text runs then Yudhiṣṭhira, son of Kuntī and sovereign of the Pauravas, accompanied by Vedic Brahmins who had performed auspicious welcome rites, — “Then Yudhiṣṭhira, son of Kuntī and”. In this block son brahmins is Yudhiṣṭhira's to carry.
 - **Dhṛtarāṣṭra** (1.227.93) — an actor on stage in these verses: at 1.227.93 the text runs even as Śakuni, Karṇa, Dhṛtarāṣṭra’s sons, and Kṛpa stood aside, with Bhīṣma and the king ever upholding _dharma_, — “Even as Śakuni, Karṇa, Dhṛtarāṣṭra’s sons”. In this block sons dharma is Dhṛtarāṣṭra's to carry.
+- **Keśava / Kṛṣṇa (1.227.85, 1.227.90)** — the invincible one beside whom the king rides a state elephant to the arched gateway, and with whom he worships the foremost Brāhmaṇas.
 
 ## Themes
 
@@ -415,3 +416,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.227.81 (opening of this range) ↔ 1.227.100 (close of this range) — the range's own arc.
 - 1.227.81 ↔ 1.227.81 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

@@ -31,7 +31,7 @@ citations:
 
 ## Storyline
 
-Vidura says kinsmen must speak the highest good, yet good speech does not stay with one who refuses to listen. He calls Bhīṣma’s and Droṣa’s words pleasant and salutary, ranks them with Rāma and Gaya in righteousness, and says they are impartial. He then insists that Pāṇḍu’s sons are also Dhṛtarāṣṭra’s sons and begins counting Pāṇḍava invincibility.
+Vidura says kinsmen must speak the highest good, yet good speech does not stay with one who refuses to listen. He calls Bhīṣma’s and Droṇa’s words pleasant and salutary, ranks them with Rāma and Gaya in righteousness, and says they are impartial. He then insists that Pāṇḍu’s sons are also Dhṛtarāṣṭra’s sons and begins counting Pāṇḍava invincibility.
 
 ## 1.224.1 [Vidurāgamanarājyalābhaparva]
 
@@ -47,7 +47,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** Vidura and the assembly share the space in which “O King, without doubt your kinsmen must tell” becomes consequential.
 
-**Significance:** The verse matters because it advances “Vidura defends the rejected counsel of Bhīṣma and Droṣa.” at 1.224.1.
+**Significance:** The verse matters because it advances “Vidura defends the rejected counsel of Bhīṣma and Droṇa.” at 1.224.1.
 
 ## 1.224.2 [Vidurāgamanarājyalābhaparva]
 
@@ -63,7 +63,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** Bhīṣma addresses or confronts the assembly in a moment where posture matters.
 
-**Significance:** The range needs this beat—“Vidura defends the rejected counsel of Bhīṣma and Droṣa.”—and 1.224.2 is where the verse turns it into action.
+**Significance:** The range needs this beat—“Vidura defends the rejected counsel of Bhīṣma and Droṇa.”—and 1.224.2 is where the verse turns it into action.
 
 ## 1.224.3 [Vidurāgamanarājyalābhaparva]
 
@@ -79,7 +79,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** Karṇa’s gesture and Droṇa’s attention make the episode human rather than abstract.
 
-**Significance:** The verse’s significance lies in changing “Vidura defends the rejected counsel of Bhīṣma and Droṣa.” from claim into event (1.224.3).
+**Significance:** The verse’s significance lies in changing “Vidura defends the rejected counsel of Bhīṣma and Droṇa.” from claim into event (1.224.3).
 
 ## 1.224.4 [Vidurāgamanarājyalābhaparva]
 
@@ -95,7 +95,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** Drupada’s court carries the human weight of the court’s recognition of royal birth, while the assembly registers it.
 
-**Significance:** At 1.224.4, “Vidura defends the rejected counsel of Bhīṣma and Droṣa.” gains its own visible evidence.
+**Significance:** At 1.224.4, “Vidura defends the rejected counsel of Bhīṣma and Droṇa.” gains its own visible evidence.
 
 ## 1.224.5 [Vidurāgamanarājyalābhaparva]
 
@@ -111,7 +111,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** The verse’s power lies in Drupada’s court acting where the assembly cannot remain neutral.
 
-**Significance:** Its contribution to the range is the transition from setup into “Vidura defends the rejected counsel of Bhīṣma and Droṣa.” (1.224.5).
+**Significance:** Its contribution to the range is the transition from setup into “Vidura defends the rejected counsel of Bhīṣma and Droṇa.” (1.224.5).
 
 ## 1.224.6 [Vidurāgamanarājyalābhaparva]
 
@@ -127,7 +127,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** The verse asks Drupada’s court to act, and the assembly to judge the action.
 
-**Significance:** This beat—“Vidura defends the rejected counsel of Bhīṣma and Droṣa.”—takes shape through the action at 1.224.6.
+**Significance:** This beat—“Vidura defends the rejected counsel of Bhīṣma and Droṇa.”—takes shape through the action at 1.224.6.
 
 ## 1.224.7 [Vidurāgamanarājyalābhaparva]
 
@@ -143,7 +143,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **The human moment:** Drupada’s court acts visibly toward the assembly; the gesture is not left as mere policy.
 
-**Significance:** The range’s momentum depends on this verse’s contribution to “Vidura defends the rejected counsel of Bhīṣma and Droṣa.” (1.224.7).
+**Significance:** The range’s momentum depends on this verse’s contribution to “Vidura defends the rejected counsel of Bhīṣma and Droṇa.” (1.224.7).
 
 ## 1.224.8 [Vidurāgamanarājyalābhaparva]
 
@@ -357,30 +357,32 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 ## Story Analysis
 
-Vidura diagnoses the council’s failure as reception, not eloquence. Bhīṣma and Droṣa have given both pleasant and salutary speech; Karṇa rejects it because it is not factional. Vidura’s defense is ethical and political: age, learning, impartiality, truth, and absence of past harm make them reliable. His equal-son claim undercuts partiality, and his inventory of Arjuna, Bhīma, and the twins makes peace a recognition of force, not mercy.
+Vidura diagnoses the council’s failure as reception, not eloquence. Bhīṣma and Droṇa have given both pleasant and salutary speech; Karṇa rejects it because it is not factional. Vidura’s defense is ethical and political: age, learning, impartiality, truth, and absence of past harm make them reliable. His equal-son claim undercuts partiality, and his inventory of Arjuna, Bhīma, and the twins makes peace a recognition of force, not mercy.
 
 ## The Arc, Scene by Scene
 
-1. **1.224.1–7** — Vidura defends the rejected counsel of Bhīṣma and Droṣa.
+1. **1.224.1–7** — Vidura defends the rejected counsel of Bhīṣma and Droṇa.
 2. **1.224.8–13** — he affirms the elders’ impartiality and the Pāṇḍavas’ equal sonship.
 3. **1.224.14–17** — he explains why the elders spoke indirectly and confirms their warning.
 4. **1.224.18–20** — Arjuna, Bhīma, and the twins are shown to be unconquerable.
 
 ## Character studies
 
-- **Vidura** — defends Bhīṣma and Droṣa as impartial well-wishers and affirms the Pāṇḍavas’ equal sonship.
+- **Vidura** — defends Bhīṣma and Droṇa as impartial well-wishers and affirms the Pāṇḍavas’ equal sonship.
 - **Bhīṣma** — is named as the speaker whose pleasant and salutary words are rejected.
-- **Droṣa** — is likewise said to have spoken the highest good.
-- **Karṇa** — is named as rejecting Droṣa’s counsel.
+- **Droṇa** — is likewise said to have spoken the highest good.
+- **Karṇa** — is named as rejecting Droṇa’s counsel.
 - **Dhṛtarāṣṭra** — is told that refusing good speech prevents its benefit.
 - **Arjuna** — is described as unconquerable even by Indra.
 - **Bhīma** — is said to have strength of ten thousand elephants and to have slain Hiḍimba and Baka.
 - **the twins** — are likened to Yama’s sons and called unconquerable.
+- **Duryodhana (1.224.11)** — named with the rest as Dhṛtarāṣṭra’s sons in Vidura’s plea for the Pāṇḍavas’ equal sonship.
+- **Droṇa (1.224.3)** — said to have spoken the highest good in many ways, though Karṇa, son of Rādhā, holds it not to be for Dhṛtarāṣṭra’s good.
 
 ## Themes
 
 - **Good words require listening** — good speech does not abide in one who refuses to hear (1.224.1).
-- **Impartial elders** — Bhīṣma and Droṣa are venerable, learned, and impartial toward both parties (1.224.3–7).
+- **Impartial elders** — Bhīṣma and Droṇa are venerable, learned, and impartial toward both parties (1.224.3–7).
 - **Equal sonship** — Pāṇḍu’s sons are Dhṛtarāṣṭra’s sons too (1.224.11–12).
 
 ## What Comes Next
@@ -402,3 +404,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.224.1 (opening of this range) ↔ 1.224.20 (close of this range) — the range's own arc.
 - 1.224.1 ↔ 1.224.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

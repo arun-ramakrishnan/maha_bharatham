@@ -122,9 +122,9 @@ Madayantī's delayed conception and the birth of Aśmaka after twelve years answ
 
 ## Themes
 
-- **Restoration and reconciliation:** king and Brāhmaṇa side by side.
-- **Delayed fruitfulness:** twelve years of waiting, then birth.
-- **Name as destiny:** Aśmaka born from the stone.
+- **Restoration and reconciliation:** king and Brāhmaṇa side by side. (1.193.41–45)
+- **Delayed fruitfulness:** twelve years of waiting, then birth. (1.193.47–49)
+- **Name as destiny:** Aśmaka born from the stone. (1.193.48–49)
 
 ## What Comes Next
 
@@ -144,3 +144,5 @@ KM page-boundary caution: extract verse 45 SK is verse 41's Sanskrit (KM page-bo
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

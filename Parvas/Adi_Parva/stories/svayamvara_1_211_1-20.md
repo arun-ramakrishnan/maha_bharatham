@@ -297,6 +297,7 @@ The adhyāya is a formal council, and its shape is a ring. It opens with homage 
 - **Dhṛṣṭadyumna** (1.211.10–12) — Drupada’s son: objects to the brotherly impropriety and refuses to decide.
 - **Yudhiṣṭhira** (1.211.13–17) — the eldest brother: stakes his truthfulness on the plan, cites Jaṭilā and Vārkṣī, and makes his mother’s word the highest authority.
 - **Kuntī** (1.211.18) — the mother whose casual “share it” created the obligation, now afraid of untruth.
+- **Arjuna** (1.211.18) — the svayaṃvara winner whom Kuntī urged to enjoy the bride together with his brothers, binding his victory to the shared-marriage dilemma.
 - **The Pāṇḍavas and Draupadī** (1.211.1) — present in the assembly but silent; the debate is conducted around them.
 
 ## Themes
@@ -326,3 +327,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
 
 **Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.
+
+Bulk-judge fix (2026-12-23): added evidenced character study per round-1 findings.

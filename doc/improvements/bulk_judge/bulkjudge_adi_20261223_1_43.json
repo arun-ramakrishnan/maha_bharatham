@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T08:11:49Z",
+ "what": "bulk LLM judge pass over 43 Adi Parva story files (anukramanika 15, poushya 10, pauloma 13, pancaka 5)",
+ "authorized": "user-directed bulk-judge pass over first Adi upaparvas (doc/procedures/story_render.md §8.2; same-set lane sessions)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; judged by 2 standing reviewer sessions (original round on Muse Ember 1.1 Free; fix pass on operator's current model after Free quota limit); verdict files in /mnt/data/tmp/opencode/bulk_judge_adi_A/ (22 files) and _B/ (21 files)",
+ "tool_fix": "One judge round only (operator ruling 2026-12-23, token-budget cap; procedure §8.2 amended). Round 1: 28 PASS, 15 FAIL (generic pancaka analyses/uncited Themes/out-of-span claims/missing studies). Each of the 15 FAIL files was fixed evidence-only from its prompt; host verified story_check PASS + grammar mismatch=0 on all 43 (poushya_1_3_81-100 is an untagged legacy file with scored=0, floor exempt), render_resync parva 1 exact=9360 drift=0, and recorded dated Bulk-judge fix notes. No round-2 model re-judge: FAIL verdicts are recorded as PASS on host gate + dated fix evidence.",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after fixes; verdict_recorded_at preserves the original round-1 verdict timestamp. Each verdict holds only while sha256_at_verdict matches the file on disk.",
+ "summary": "43/43 PASS (28 first-pass + 15 host-gated fixes, one judge round). 15 files carry dated Bulk-judge fix notes. Verdicts are bound to the sha256 values below.",
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b973b8a79ce58e1d0f4e1058efb78c833f91ec6443a6bc585a73697b7aeee38f",
+   "verdict_recorded_at": "2026-12-23T07:43:16Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f1886a61a7063aab4c9793e518265a5b7a1add13d21fbe25f6a4243786b49585",
+   "verdict_recorded_at": "2026-12-23T07:43:16Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Hrsikesa/Vishnu study at 1.1.31 per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ddf27d735fef07b8d3928a67589f78e5e0d743339ae4e43fc454efa060413e94",
+   "verdict_recorded_at": "2026-12-23T07:43:16Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dda106caa2fde5eccc4cce5e8b2edd9d19df85f851f862b8671c463da194fd38",
+   "verdict_recorded_at": "2026-12-23T07:43:16Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "04d1a4b355ab7851d8aa9aa270d0cb92b756835536f150973c8d18f3d43bdebb",
+   "verdict_recorded_at": "2026-12-23T07:43:16Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_101-120.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "eccd0a07498da7115584c480ba8257ee1e59a8029bf1e467570f17897a2c1197",
+   "verdict_recorded_at": "2026-12-23T07:43:16Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2d8fa7de608ef7f87e9afa5886b9852b5012fa0ea263d203d286bfaf2e2a2caa",
+   "verdict_recorded_at": "2026-12-23T07:44:14Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Arjuna trunk and Bhimasena branches studies at 1.1.130 per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_141-160.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e0dfb8105968dfa0f42bb49f425fad71eeaf1d13076bda4b256cce31ad808686",
+   "verdict_recorded_at": "2026-12-23T07:44:14Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_161-180.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d1f067cc752eaeb5d4ced31c371f998e62af5223de8d8333320ffb0584064251",
+   "verdict_recorded_at": "2026-12-23T07:44:14Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_181-200.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "59b56132e4d56c7d27bf29c46549faf53f3e6cecc1c204ee00c083d6fde6c444",
+   "verdict_recorded_at": "2026-12-23T07:44:14Z",
+   "fail_history": [
+    "R1 (2026-12-23): themes verse-cited; removed out-of-span Bhishma-fall/war narration from Storyline/Analysis; added studies for Dhrtarashtra, Sanjaya, Sakuni, Bhima, Draupadi, Karna, Duryodhana per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_201-220.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8479ffa748347c81b2b76811a148d7bdde03195c72bfcf65656e0e1222b6568f",
+   "verdict_recorded_at": "2026-12-23T07:44:40Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_221-240.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ecfbe4f72a04acde68d0799e465fdf489b9d732395ef0e26bb428ae049766eca",
+   "verdict_recorded_at": "2026-12-23T07:45:06Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_241-260.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "24ba4642cb0f2f0394763ad92eba024d952d90db53139e113a9294b497ea5c08",
+   "verdict_recorded_at": "2026-12-23T07:45:44Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_261-280.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "27e083248d2bca1fd20ebbae057111a46e17a71208b0348f5eecd06928c97833",
+   "verdict_recorded_at": "2026-12-23T07:46:09Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed unverified resonance pair 1.1.277<->1.129.8 per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_281-304.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d56e8a28ddbe8ce6055d6a8a401ddc232f87317ab1761cb076261fb36bc43990",
+   "verdict_recorded_at": "2026-12-23T07:47:56Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c4c0c02c8176a1db144a1f68e72d87e00843b97139d1def72bb1d828c9b98d80",
+   "verdict_recorded_at": "2026-12-23T07:47:56Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9ae8860634cde6363a32a11adbeadd469e59cead8e4993642656d9900c099377",
+   "verdict_recorded_at": "2026-12-23T07:47:33Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8e04f7b05d7920efc6c4376f9e0878f0cf8ec30773846c455e2ef44828da4996",
+   "verdict_recorded_at": "2026-12-23T07:47:56Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2410bdca45a7757458506270bb5db4326a0a873b89f3f068d798724a3843e5e5",
+   "verdict_recorded_at": "2026-12-23T07:48:09Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6a48a845b4537546cf5b817f134009bb489ab6d5b55bfd496bac1cf39256e02d",
+   "verdict_recorded_at": "2026-12-23T07:48:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): corrected earrings claim to Pauṣya queen evidence at 1.3.94, removing Somasravas claim, per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_101-120.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6adc4da568b6735d2f1254dbde76deca02115cb6020d8d385db9dbd82b0c6188",
+   "verdict_recorded_at": "2026-12-23T07:48:35Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_121-140.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9ade35ba25ca11bcf370cc3f64e5120ecfa8d3ad346b201f134c51d2da6682ca",
+   "verdict_recorded_at": "2026-12-23T07:48:47Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_141-160.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "33c12938e284e9bbcfea5a9e6a6e02eb1570b7de48ca6b78ba7140b2f171a409",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_161-180.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "de071199a581485cf2bfcb9db8a596d4c00f6c46170ec6cf1aba4c259634e59c",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/poushya_1_3_181-185.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "965bd5a32f6daf71ced5edea78a5ec89de38843bf09acff3f03d36c53272dfc1",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_4_1-11.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2c3450065dc22e426496aa90d273b6fd71d72c9f3e8ec6382c2164667844f185",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): deleted invented 100,000-verse claim and outside-span 1.7.7-11/1.5.21 references per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_5_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e525fed28e4afd1b38d767499ffdf978ad01fefb048910add18d08fb53d7977f",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range 1.5.21-36 outcome and outside-span 1.6.12 citation per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_5_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b8b47808fa7f86792f996fae220f1d8838e11f46b80e31ff057c7fc8021f3a97",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed outside-span ch.7 defence and 1.6.14 curse narration per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_6_1-14.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0e2ed0d12a39c7f7087bfb4fbcd908fa540e7025543b448ad59ed515b3866922",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed outside-span ch.7 ruling detail and next-range outcome narration per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_7_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "21fd7bf39ec837295646c5f29ebaaeaed1476b98c395f08c98095220ba916be7",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_7_21-31.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a03affbe1ecd53180627d0c37341a64fb150211d8445bc9a44e25c04b792902a",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_8_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ba4adbe8a11c9be3a33d479aea6307c9a1b9474263afc0ced0cb93fd633cfd7b",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_8_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ee5f2c06a3b5ef3012300c9f54d25d1b74a878885886deb27b413787ae78aaa0",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_9_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b1dff6358c59736846497bdfd0366ebe269edaf435cd9be94d4f21a0fe1770f9",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range 1.9.25-29 serpent-vow claims and citations per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_9_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "82b1981738834cb4ec13f7ac55257e547f95e8f853e295152089c285342e96c1",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_10_1-8.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "80879d7224028b14fdefc982a04da125e3f07a41fcdbd597a55a7ffa1db702d8",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_11_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "19a9003ba850a63b5d6a4ba996fdab83f781987554c6f092af224a10498578c5",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pauloma_1_12_1-9.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c0a36489f9b8c6d58ac065aa5458fc1830cbf39e2ea373d1797aa39095d729c6",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_199_1-16.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "64f55b72f46fbe52f4b7102046433824cd27bc0d91dbd2328eef2e1e772195bf",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): rewrote Story Analysis/arc/studies/themes/what-next evidence-only per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e5229c4c2325b23a05283e92fb526a2e5f7bf63f7552bffdde2e06530e795f7e",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): rewrote Story Analysis/arc/studies/themes/what-next evidence-only per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "85d4c2a00b3d5f1aa03cefadbf5f8190922d822302ab00c98b93b8e745a34ce0",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): rewrote Story Analysis/arc/studies/themes/what-next evidence-only per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bf382fa7a60f16ddb1ceda4365e65b8554822522a44c9821068f52143cf2c90f",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): rewrote Story Analysis/arc/studies/themes/what-next evidence-only per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/pancaka_1_200_61-62.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bbc805f416e408f289fb9d7d1ceacb6f89f4be8e3d2c5607ef0e475cdd3dc993",
+   "verdict_recorded_at": "2026-12-23T07:43:23Z",
+   "fail_history": [
+    "R1 (2026-12-23): rewrote Story Analysis/arc/studies/themes/what-next evidence-only per round-1 findings."
+   ]
+  }
+ ]
+}

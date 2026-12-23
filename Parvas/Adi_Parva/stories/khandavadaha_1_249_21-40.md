@@ -358,7 +358,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 ## Story Analysis
 
-The movement of 1.249.21–40 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “his mind knew no other thought than the sacrificial session”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘king’ (1.249.21, 1.249.23, 1.249.24, 1.249.26…); ‘gift’ (1.249.21, 1.249.27, 1.249.32); ‘sacrifice’ (1.249.22, 1.249.35). They are not decorative repeats — each recurrence changes the stakes, from “to forsake me without cause” at the midpoint to “Sometimes only at the twelfth mealtime and sometimes at the sixteenth did” at the close. Structurally the range does one thing: it moves from “his mind knew no other thought than the sacrificial session” to “Sometimes only at the twelfth mealtime and sometimes at the sixteenth”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “King Śvetakī remained deeply concentrated for six months”.
+The movement of 1.249.21–40 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “his mind knew no other thought than the sacrificial session”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘king’ (1.249.21, 1.249.23, 1.249.24, 1.249.26…); ‘gift’ (1.249.21, 1.249.27, 1.249.32); ‘sacrifice’ (1.249.22, 1.249.35). They are not decorative repeats — each recurrence changes the stakes, from “to forsake me without cause” at the midpoint to “Sometimes only at the twelfth mealtime and sometimes at the sixteenth did” at the close. Structurally the range does one thing: it moves from “his mind knew no other thought than the sacrificial session” to “Sometimes only at the twelfth mealtime and sometimes at the sixteenth”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -398,3 +398,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.249.22 ↔ 1.249.27 — shared phrase “Together with his”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

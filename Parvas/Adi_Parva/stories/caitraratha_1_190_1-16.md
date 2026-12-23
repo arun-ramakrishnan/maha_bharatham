@@ -261,10 +261,10 @@ The block also quietly establishes Vasiṣṭha's credentials for the next adhy�
 
 ## Themes
 
-- **Forbearance as greatness:** the sage's power is defined by what he does not do (destroy, transgress).
-- **Spiritual before martial power:** brahma before kṣatra; the priest precedes the conqueror.
-- **Etymology as theory:** vaśa → Vasiṣṭha; mastery of senses = mastery of all.
-- **Family priest as institution:** the purohita is the king's indispensable instrument.
+- **Forbearance as greatness:** the sage's power is defined by what he does not do (destroy, transgress). (1.190.8–10)
+- **Spiritual before martial power:** brahma before kṣatra; the priest precedes the conqueror. (1.190.14–16)
+- **Etymology as theory:** vaśa → Vasiṣṭha; mastery of senses = mastery of all. (1.190.5–7)
+- **Family priest as institution:** the purohita is the king's indispensable instrument. (1.190.11–15)
 
 ## What Comes Next
 
@@ -288,3 +288,5 @@ Devanāgarī quotes are the store cells verbatim (store190.txt), print and OCR a
 
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The forbearance formulas (Kuśikas spared, Fate not transgressed) are local to this adhyāya.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

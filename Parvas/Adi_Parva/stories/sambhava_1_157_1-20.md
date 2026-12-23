@@ -297,6 +297,10 @@ Into this stalemate walks the third science: Vidura's. His speech is framed as a
 7. **The enigma opens (1.157.19–20):** citizens gone, Vidura enlightens Yudhiṣṭhira — wise to wise, enigma to enigma: know the foe's treaty-conforming design and act to escape the calamity.
 
 ## Character studies
+- **Drona** — named in the block’s evidence (vv.1.157.2).
+- **Arjuna** — named in the block’s evidence (vv.1.157.8).
+- **Bheema** — named in the block’s evidence (vv.1.157.8).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Yudhiṣṭhira —** the arc's obedient victim: he hears the city offer itself and answers with the most dangerous sentence he will ever speak — obedience "without entertaining suspicion" as a vow (1.157.15); the narrator's dharmarājaḥ (dharma-king) and the deliberation frame (manasā dhyātvā) insist this is chosen, not naive; he also, in one verse (1.157.17), quietly invents the exile's politics — the city's loyalty deferred, not discarded.
 
@@ -340,3 +344,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *enigma formula:* none found in top-k probes; nearest contextual echo is arc-internal (1.220.8 — the plotters' perception-shaping clause, already recorded in the 1.152.1–20 note).
   - *suspicionless vow:* weak-moderate — 1.73.7/1.73.8 (the non-angry supreme; for the wrathful, dāna-yajña-tapas utterly fruitless — the doctrine underwriting suspicionless obedience as krodha-proof piety); weak — 1.42.2 (Takṣaka's vow-declaration template "iti naḥ vratam"-structure).
   - *citizens' pledge:* weak-moderate structural mirror — 1.219.38 ("let us deliberate… so that they do not swallow us up together with our sons, armies and kinsmen" — the enemy's devour-us vow answering the city's follow-him pledge).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: drona,arjuna,bheema.

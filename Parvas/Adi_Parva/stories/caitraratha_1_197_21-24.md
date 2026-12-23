@@ -81,27 +81,23 @@ Group of verses 21–24 of adhyāya 197.
 
 ## Story Analysis
 
-The range 1.197.21–24 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+Pulastya's argument lands: Parāśara, called an instrument in the sacrifice, ends it at Pulastya's and Vasiṣṭha's bidding (21–22). The sacrificial fire is cast onto the northern slope of the Himavat, where it still devours Rākṣasas, trees and rocks at each sacred lunar change (23–24). The block closes the vendetta by transforming its fire into an abiding, local aetiology rather than a continuing massacre.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.197.21)** — the range opens and sets the scene.
-2. **Development (1.197.22–23)** — the action develops through dialogue.
-3. **Close (1.197.24)** — the range closes, handing forward to the next slice.
+1. **1.197.21–22 — The sacrifice abandoned:** Pulastya names Parāśara an instrument and, with Vasiṣṭha's counsel, persuades him to stop.
+2. **1.197.23–24 — The fire's fate:** the fire is cast into the northern Himavat forest, where it consumes Rākṣasas, trees and rocks at every parvan.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **Parāśara** (1.197.21–22) — Śakti's son who heeds Pulastya and Vasiṣṭha and ends the Rākṣasa-sacrifice.
+- **Pulastya** (1.197.21) — tells Parāśara he is merely an instrument and bids him abandon the sacrifice.
+- **Vasiṣṭha** (1.197.22) — joins Pulastya in persuading Parāśara to desist.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **An instrument, not an avenger:** Parāśara's role in the sacrifice is redefined as instrumental (1.197.21).
+- **Fire turned to sacred aetiology:** the discarded fire endures on the Himavat at every lunar change (1.197.23–24).
 
 ## What Comes Next
 
@@ -127,3 +123,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

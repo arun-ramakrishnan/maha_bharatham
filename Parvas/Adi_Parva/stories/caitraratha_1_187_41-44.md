@@ -77,9 +77,9 @@ This short slice (1.187.41–44) is the encounter's coda: Tapatī's refusal to s
 
 ## Themes
 
-- **Silence as power:** The maiden's non-reply governs the encounter.
-- **Vanishing and longing:** Sudden loss intensifies desire.
-- **Love's madness:** The king's search "like one bereft of reason."
+- **Silence as power:** The maiden's non-reply governs the encounter. (1.187.41)
+- **Vanishing and longing:** Sudden loss intensifies desire. (1.187.42, 44)
+- **Love's madness:** The king's search "like one bereft of reason." (1.187.43)
 
 ## What Comes Next
 
@@ -97,3 +97,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_41-44.txt` + `st
 **Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
 **Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_41-44.md`.  
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

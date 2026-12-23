@@ -333,6 +333,9 @@ The block's second achievement is prophecy. For nine adhyāyas the family's spee
 13. **The crossing (1.161.20):** the Vidura-commissioned man ferries the heroic bulls across the Gaṅgā.
 
 ## Character studies
+- **Karna** — named in the block’s evidence (vv.1.161.10).
+- **Sakuni** — named in the block’s evidence (vv.1.161.10).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Vidura —** the arc's offstage sovereign: he plans by prior agreement (1.161.1), pays generously (1.161.14), fixes posts and dates (1.161.15), foreknows through spies (1.161.4), and signs his messages with kisses (1.161.19); the block confirms the audit of 1.158.45 — what the enemy has in treasury, Vidura matches in payroll, and what the enemy has in spies, Vidura out-reads.
 
@@ -377,3 +380,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *riddle-restated verse:* strong in-arc — 1.157.22 (the ORIGINAL arka/bila riddle-verse: here restated verbatim as the boatman's password — same śloka re-functioned as credential); lex-noise: 1.3.126 (Takṣaka's mahābilam), 1.45.26, 1.13.18; arc-forward context ignored: 1.161.25 (weary-thirsty-hungry, same adhyāya), 1.162.20 (Kauravas to the Gaṅgā), 1.162.62/73/77 (Vidura's report to Bhīṣma; the two secretly rejoicing over the lac-fire deliverance).
   - *fourteenth-night-search verse:* none found in top-k probes (self-hit 1.161.15; caturdaśī-lex noise: 1.66.44, 1.127.34, 1.241.71; arc lex: 1.156.9).
   - *kiss-farewell verse:* none found in top-k probes (self-hit 1.161.19; frame/genealogy sim-noise: 1.24.3, 1.58.1, 1.101.38, 1.132.57, 1.192.22; arc-forward context ignored: 1.166.13, 1.169.19).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: karna,sakuni.

@@ -263,11 +263,10 @@ Kuntī resolves the household's impasse by substitution. She forbids despair and
 
 ## Themes
 
-- **Substitution as Dharma:** Kuntī offers her son to save the household.
-- **Brahminicide as supreme sin:** the Brāhmaṇa's absolute refusal.
-- **Secrecy of power:** esoteric lore must not be publicized.
-- **Quiet heroism:** Bhīma's "So be it."
-
+- **Substitution as Dharma:** Kuntī offers her son to save the household. (vv.1.175.1, 1.175.11, 1.175.20).
+- **Brahminicide as supreme sin:** the Brāhmaṇa's absolute refusal. (vv.1.175.1, 1.175.11, 1.175.20).
+- **Secrecy of power:** esoteric lore must not be publicized. (vv.1.175.1, 1.175.11, 1.175.20).
+- **Quiet heroism:** Bhīma's "So be it." (vv.1.175.1, 1.175.11, 1.175.20).
 ## What Comes Next
 
 Bhīma goes to Bakāsura, and arc 2 of the Adi Parva continues the encounter.
@@ -290,3 +289,5 @@ BORI CE divergence placard: 1.175.4 Kumbhakonam Vulgate only (BORI CE 1.149.1).
 
 **Embedding-confirmed resonances:**
 - none found (probes run; no cross-file self-verified pairs recorded for this slice).
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

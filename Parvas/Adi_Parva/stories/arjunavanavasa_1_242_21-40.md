@@ -373,35 +373,34 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 ## Story Analysis
 
-The block belongs to Arjuna's declaration and the marriage within the maidens' quarters. It opens with Arjuna — “Hearing Arjuna’s words, Subhadrā silently thought” — and the early verses keep returning to words and eyes, so the terms of the episode are set before anyone has had to act on them. By 1.242.27 those terms are being tested by [Kṛṣṇa] (“Having honored Nārada and the other”), and the middle of the range turns on the sages: “Having thus spoken, propitiated him, and”.
+The block 1.242.21–1.242.40 opens with Vaiśampāyana said: Hearing Arjuna’s words, Subhadrā silently thought of Janārdana and spoke not a single word, her eyes clouded with tears. (1.242.21) and reaches its close at Having taken her hand ( pāṇigrahaṇa ) with Vedic mantras preceded by fire-offerings ( homa ), Jiṣṇu shone resplendent beside Subhadrā like Śacī’s lord beside Śacī. (1.242.40). Read in sequence, the narration moves from that opening situation through the pivot at 1.242.31 — Vaiśampāyana said: Having thus spoken, propitiated him, and worshipped him with great care, all of them, joined with the sages at Mahendra’s command, — to the outcome stated at 1.242.40.
 
-What carries the passage is the movement from speech to consequence. Subhadrā brings the range toward its close — “Having taken her hand ( _pāṇigrahaṇa_” — leaving Arjuna committed where Arjuna had only begun. Read whole, Arjuna's declaration and the marriage within the maidens' quarters is advanced by accumulation here: names, objects and places recur until having and hand outweigh the opening situation, and private resolution passes into rite: silence, tears and at last the hand-taking bind Bhadrā to the disguised ascetic.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.242.21 is tested in the middle (1.242.31) and resolved at 1.242.40. Its recurring concerns, grounded in the evidence, are love, desire and marriage (1.242.28, 1.242.32, 1.242.38); speech, counsel and narration (1.242.21, 1.242.29, 1.242.30); devotion and divine grace (1.242.27, 1.242.28, 1.242.30).
 
 ## The Arc, Scene by Scene
 
-1. **1.242.21–26 — Arjuna takes up words and eyes:** Arjuna spoke at “Hearing Arjuna’s words, Subhadrā silently thought”; by 1.242.26 the scene lands on Vasudeva — “Accompanied by Akrūra, Śini, Satyaka, and”.
-2. **1.242.27–33 — [Kṛṣṇa] takes up gods and city at the city:** [Kṛṣṇa] came at “Having honored Nārada and the other”; by 1.242.33 the scene lands on Arjuna — “together with celestial women, performed all”.
-3. **1.242.34–40 — Nārada takes up sage and kāśyapa:** Nārada acts at “The great sage Kāśyapa served as”; by 1.242.40 the scene lands on Arjuna — “Having taken her hand ( _pāṇigrahaṇa_”.
+1. **1.242.21–1.242.25 — Vaiśampāyana said: Hearing Arjuna’s words, Subhadrā silently thought of Janārdana and spoke not a …; the slice closes with And Janārdana, perceiving what Subhadrā had thought in her heart, departed then without Rauhiṇeya ….**
+2. **1.242.26–1.242.30 — Accompanied by Akrūra, Śini, Satyaka, and Gada, and by Vasudeva, Devakī, and the wise …; the slice closes with We are blessed, O Lord, united together with our kinsmen; we have been shown ….**
+3. **1.242.31–1.242.35 — Vaiśampāyana said: Having thus spoken, propitiated him, and worshipped him with great care, all …; the slice closes with Then Mahendra, accompanied by the guardians of the worlds and praised by all the ….**
+4. **1.242.36–1.242.40 — Having adorned Pārtha with diadem, armlets, necklaces, bracelets, and earrings, making him shine like …; the slice closes with Having taken her hand ( pāṇigrahaṇa ) with Vedic mantras preceded by fire-offerings ( ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.242.21, 1.242.24, 1.242.30, 1.242.31) — the narrator framing the action: at 1.242.31 the text runs having thus spoken, propitiated him, and worshipped him with great care, all of them, joined with the sages at Mahendra’s command, — “Having thus spoken, propitiated him, and”. In this block sages is Vaiśampāyana's to carry.
-- **Arjuna** (1.242.21, 1.242.22, 1.242.23, 1.242.33) — an actor on stage in these verses: at 1.242.34 the text runs the great sage Kāśyapa served as the _hotṛ_ priest, while Nārada and the others were the officiating _sadasyas_, all of them pronouncing sacred benedictions upon Arjuna. — “The great sage Kāśyapa served as”. In this block sage kāśyapa is Arjuna's to carry.
-- **Subhadrā** (1.242.21, 1.242.25, 1.242.33, 1.242.38) — an actor on stage in these verses: at 1.242.38 the text runs and the Yādava women, accompanied by joyful Apsarases, performed the auspicious wedding rites for Bhadrā and adorned her with her own ornaments. — “and the Yādava women, accompanied by”. In this block women ornaments is Subhadrā's to carry.
-- **Kṛṣṇa** (1.242.21, 1.242.25, 1.242.27, 1.242.28) — an actor on stage in these verses: at 1.242.27 the text runs the greatly renowned Lord of the Gods [Kṛṣṇa] came by night to the city of Dvārakā surrounded by his kinsmen. — “Having honored Nārada and the other”. In this block gods city is Kṛṣṇa's to carry.
-- **Nārada** (1.242.23, 1.242.27, 1.242.34) — an actor on stage in these verses: at 1.242.27 the text runs having honored Nārada and the other sages, — “Having honored Nārada and the other”. In this block gods city is Nārada's to carry.
-- **Balarāma** (1.242.25) — an actor on stage in these verses: at 1.242.25 the text runs and Janārdana, perceiving what Subhadrā had thought in her heart, departed then without Rauhiṇeya [Balarāma], whose awareness had been carried off by sleep. — “And Janārdana, perceiving what Subhadrā had”. In this block heart is Balarāma's to carry.
-- **Vasudeva** (1.242.26, 1.242.29) — an actor on stage in these verses: at 1.242.29 the text runs āhuka and Vasudeva, together with Akrūra and Sātyaki, bowing low with their heads to the Chastiser of Pāka [Indra], spoke: “O God of gods, salutations to you, O Lord of the worlds, Master of the universe! — “Āhuka and Vasudeva, together with Akrūra”. In this block gods worlds is Vasudeva's to carry.
+The named figures of 1.242.21–1.242.40 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Hearing Arjuna’s words, Subhadrā silently thought of Janārdana and spoke not a single word, her eyes clouded with tears. (1.242.21); the middle turns on Vaiśampāyana said: Having thus spoken, propitiated him, and worshipped him with great care, all of them, joined with the sages at Mahendra’s (1.242.31); and the close addresses Having taken her hand ( pāṇigrahaṇa ) with Vedic mantras preceded by fire-offerings ( homa ), Jiṣṇu shone resplendent beside Subhadrā like Ś (1.242.40). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.242.26, 1.242.29).
+- **arjuna** — named in the block’s evidence (vv.1.242.21, 1.242.22, 1.242.33).
+- **balabhadra** — named in the block’s evidence (vv.1.242.21–1.242.40).
+- **Speakers and agents of 1.242.21–1.242.40** — the figure who opens the block at 1.242.21 and the figure addressed at 1.242.40, as named in the evidence above.
 
 ## Themes
 
-- **Love spoken, silence answered** (1.242.21, 1.242.22) — first carried by Arjuna at 1.242.21: “Hearing Arjuna’s words, Subhadrā silently thought”; still at work at 1.242.22 — “Raving in the delirium of passion” — where Arjuna takes up father again, so the theme grows out of the action.
-- **The hand taken with mantras and fire** (1.242.40) — first carried by Arjuna at 1.242.40: “Having taken her hand ( _pāṇigrahaṇa_”; still at work at 1.242.40 — “Having taken her hand ( _pāṇigrahaṇa_” — where Arjuna takes up having and hand again, so the theme grows out of the action.
-- **A fitting match in beauty and youth** (1.242.21, 1.242.31) — first carried by Arjuna at 1.242.21: “Hearing Arjuna’s words, Subhadrā silently thought”; still at work at 1.242.31 — “Having thus spoken, propitiated him, and” — where the sages takes up sages again, so the theme grows out of the action.
+- **love, desire and marriage (1.242.21–1.242.40):** 1.242.28, 1.242.32, 1.242.38.
+- **speech, counsel and narration (1.242.21–1.242.40):** 1.242.21, 1.242.29, 1.242.30.
+- **devotion and divine grace (1.242.21–1.242.40):** 1.242.27, 1.242.28, 1.242.30.
+- **sacrifice and sacred fire (1.242.21–1.242.40):** 1.242.40.
 
 ## What Comes Next
-
-The narrative continues at 1.242.41 with Arjuna still in motion — “Having taken her hand ( _pāṇigrahaṇa_” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.242.41–52 | ✅ | arjunavanavasa_1_242_41-52.md |`.
 
 ---
 
@@ -419,3 +418,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.242.21 (opening of this range) ↔ 1.242.40 (close of this range) — the range's own arc.
 - 1.242.21 ↔ 1.242.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

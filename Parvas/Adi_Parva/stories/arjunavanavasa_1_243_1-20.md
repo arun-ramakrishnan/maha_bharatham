@@ -373,32 +373,33 @@ The range opens at 1.243.1 with Arjuna — having resolved to depart with her fr
 
 ## Story Analysis
 
-The block belongs to the departure from Dvārakā. It opens with Arjuna — “Having resolved to depart with her” — and the early verses keep returning to city and words, so the terms of the episode are set before anyone has had to act on them. By 1.243.7 those terms are being tested by Vaiśampāyana (“having placed all of them, along”), and the middle of the range turns on Subhadrā: “When Subhadrā had spoken thus, the”.
+The block 1.243.1–1.243.20 opens with Vaiśampāyana said: Having resolved to depart with her from that city of the Vṛṣṇis and Andhakas, Dhanañjaya then spoke these words to Subhadrā: (1.243.1) and reaches its close at clad in white garments, wearing the diadem bestowed by Mahendra as well as his ornaments, Dhanañjaya ascended that best of chariots. (1.243.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.243.11 — When Subhadrā had spoken thus, the attendants stood with joined palms; having yoked that supreme chariot, they addressed her with auspicious words. — to the outcome stated at 1.243.20.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “clad in white garments, wearing the” — leaving Arjuna committed where Arjuna had only begun. Read whole, the departure from Dvārakā is advanced by accumulation here: names, objects and places recur until garments and diadem outweigh the opening situation, and the elopement is staged as a procession, silk and chariot turning flight into a triumphal exit.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.243.1 is tested in the middle (1.243.11) and resolved at 1.243.20. Its recurring concerns, grounded in the evidence, are austerity and asceticism (1.243.2, 1.243.3, 1.243.5); speech, counsel and narration (1.243.1, 1.243.8, 1.243.9); battle, arms and valour (1.243.6, 1.243.12, 1.243.19).
 
 ## The Arc, Scene by Scene
 
-1. **1.243.1–6 — Arjuna takes up city and words at the city:** Arjuna spoke at “Having resolved to depart with her”; by 1.243.6 the scene lands on Vaiśampāyana — “Return swiftly, bringing it together with”.
-2. **1.243.7–13 — Vaiśampāyana takes up having and placed at the chariot:** Vaiśampāyana acts at “having placed all of them, along”; by 1.243.13 the scene lands on Vaiśampāyana — “therefore, O delight of the Kurus”.
-3. **1.243.14–20 — Subhadrā takes up chariot and wealth at the chariot:** Subhadrā acts at “Having presented the chariot to her”; by 1.243.20 the scene lands on Arjuna — “clad in white garments, wearing the”.
+1. **1.243.1–1.243.5 — Vaiśampāyana said: Having resolved to depart with her from that city of the Vṛṣṇis …; the slice closes with bring swiftly hither that supreme, well-honored chariot, saying to your companions, O fortunate one, ….**
+2. **1.243.6–1.243.10 — Return swiftly, bringing it together with all weapons—spare under-axles ( anukarṣas ), banners, quivers, …; the slice closes with desirous of fulfilling my vow, I shall set forth in this splendid armed chariot ….**
+3. **1.243.11–1.243.15 — When Subhadrā had spoken thus, the attendants stood with joined palms; having yoked that …; the slice closes with and gave them rich, savory foods, whatever they desired, and varied garments according to ….**
+4. **1.243.16–1.243.20 — Gratified by those varied foods and having received those treasures, the Brahmins departed for …; the slice closes with clad in white garments, wearing the diadem bestowed by Mahendra as well as his ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.243.1, 1.243.2, 1.243.4, 1.243.5) — the narrator framing the action: at 1.243.8 the text runs thus addressed by Arjuna, that sweetly speaking Subhadrā went to the king’s palace accompanied by her companions. — “Thus addressed by Arjuna, that sweetly”. In this block palace is Vaiśampāyana's to carry.
-- **Subhadrā** (1.243.1, 1.243.3, 1.243.8, 1.243.11) — an actor on stage in these verses: at 1.243.12 the text runs having loaded everything as instructed, along with the weapons, that fair lady, the auspicious Subhadrā, swiftly brought it and spoke to Arjuna: — “Having loaded everything as instructed, along”. In this block weapons is Subhadrā's to carry.
-- **Arjuna** (1.243.1, 1.243.8, 1.243.12, 1.243.17) — an actor on stage in these verses: at 1.243.17 the text runs now Dhanañjaya had already been informed by Subhadrā beforehand: “In handling the reins, O Pārtha, there is no one on earth equal to me. — “Now Dhanañjaya had already been informed”. In this block earth is Arjuna's to carry.
-- **Kṛṣṇa** (1.243.10, 1.243.18) — an actor on stage in these verses: at 1.243.18 the text runs therefore, mounting first after performing auspicious rites, Mādhavī, full sister of Vāsudeva, took hold of the reins and guided the steeds. — “Therefore, mounting first after performing auspicious”. In this block sister is Kṛṣṇa's to carry.
+The named figures of 1.243.1–1.243.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Having resolved to depart with her from that city of the Vṛṣṇis and Andhakas, Dhanañjaya then spoke these words to Subhad (1.243.1); the middle turns on When Subhadrā had spoken thus, the attendants stood with joined palms; having yoked that supreme chariot, they addressed her with auspicious (1.243.11); and the close addresses clad in white garments, wearing the diadem bestowed by Mahendra as well as his ornaments, Dhanañjaya ascended that best of chariots. (1.243.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.243.1–1.243.20).
+- **arjuna** — named in the block’s evidence (vv.1.243.8, 1.243.12).
+- **Speakers and agents of 1.243.1–1.243.20** — the figure who opens the block at 1.243.1 and the figure addressed at 1.243.20, as named in the evidence above.
 
 ## Themes
 
-- **White garments, a borrowed diadem** (1.243.4, 1.243.20) — first carried by Vaiśampāyana at 1.243.4: “Yoked with those finest white steeds”; still at work at 1.243.20 — “clad in white garments, wearing the” — where Arjuna takes up garments and diadem again, so the theme grows out of the action.
-- **Garuḍa over the ocean, chariot over the city** (1.243.5, 1.243.20) — first carried by Vaiśampāyana at 1.243.5: “bring swiftly hither that supreme, well-honored”; still at work at 1.243.20 — “clad in white garments, wearing the” — where Arjuna takes up garments and diadem again, so the theme grows out of the action.
-- **Tumult inside the maidens' quarters** (1.243.1, 1.243.11) — first carried by Arjuna at 1.243.1: “Having resolved to depart with her”; still at work at 1.243.11 — “When Subhadrā had spoken thus, the” — where Subhadrā takes up chariot and words again, so the theme grows out of the action.
+- **austerity and asceticism (1.243.1–1.243.20):** 1.243.2, 1.243.3, 1.243.5.
+- **speech, counsel and narration (1.243.1–1.243.20):** 1.243.1, 1.243.8, 1.243.9.
+- **battle, arms and valour (1.243.1–1.243.20):** 1.243.6, 1.243.12, 1.243.19.
+- **devotion and divine grace (1.243.1–1.243.20):** 1.243.10, 1.243.15.
 
 ## What Comes Next
-
-The narrative continues at 1.243.21 with Arjuna still in motion — “clad in white garments, wearing the” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.243.21–38 | ✅ | arjunavanavasa_1_243_21-38.md |`.
 
 ---
 
@@ -419,3 +420,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.243.1 (opening of this range) ↔ 1.243.20 (close of this range) — the range's own arc.
 - 1.243.1 ↔ 1.243.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

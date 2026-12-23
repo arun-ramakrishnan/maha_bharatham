@@ -443,6 +443,8 @@ The third movement is the Pāṇḍavas' origin: Pāṇḍu's conquests, his lov
 - **Śakuni** — a branch of the wrath-tree (1.1.129).
 - **Duḥśāsana** — the wrath-tree's flourishing flowers and fruit (1.1.129).
 - **Yudhiṣṭhira** — the dharma-tree itself, *dharma-maya*, rooted in Kṛṣṇa, Brahmā, and the Brāhmaṇas (1.1.130).
+- **Arjuna** — the trunk (*skandha*) of Yudhiṣṭhira's dharma-tree (1.1.130).
+- **Bhīmasena** — the branches (*śākhāḥ*) of the dharma-tree (1.1.130).
 
 **Themes:**
 
@@ -470,3 +472,5 @@ Mixed attestation: 122, 125, 129–132, 138–140 are BORI CE-attested (with par
 Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).
 
 Verses 121–125, 126–127, 132–133, 135, and 136–139 were concatenated in the DB (OCR marker-loss on pages 52–58); verse 131 was missing entirely; 128, 129, 130, 134, 140 clean. Corrected 2026-12-07 by splitting/backfilling from raw OCR (even_0050-0064.txt pages 52/54/56/58). English from md spreads 25–28. BORI CE tags per the edition's apparatus (mixed; see header).
+
+Bulk-judge fix (2026-12-23): added Arjuna trunk and Bhimasena branches studies at 1.1.130 per round-1 findings.

@@ -315,11 +315,11 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 ## Story Analysis
 
-This short chapter completes the name-story Śaunaka asked for and opens the arc that will occupy the next two chapters. The birth of Cyavana is the epic's most violent nativity: a pregnant woman is seized in a boar-shaped abduction, the shock makes the child fall from her womb in anger, and the infant's sun-like splendor reduces the abductor to ashes. The name is the event — *cyavana*, "the fallen one" — and the etymology is given in the verse itself (1.6.2). The passage from terror to deliverance is compressed into three lines; what lingers is the image of the mother fleeing with a newborn, and the river that springs from her tears (1.6.6–8). Vadhūsarā is the epic's gentlest etiological myth: grief made into a watercourse that flows toward the child's hermitage.
+This short chapter completes the name-story of Cyavana. The birth of Cyavana is the epic's most violent nativity: a pregnant woman is seized in a boar-shaped abduction, the shock makes the child fall from her womb in anger, and the infant's sun-like splendor reduces the abductor to ashes. The name is the event — *cyavana*, "the fallen one" — and the etymology is given in the verse itself (1.6.2). The passage from terror to deliverance is compressed into three lines; what lingers is the image of the mother fleeing with a newborn, and the river that springs from her tears (1.6.6–8). Vadhūsarā is the epic's gentlest etiological myth: grief made into a watercourse that flows toward the child's hermitage.
 
-Then the mood turns. Bhṛgu returns and sees only what he needs to see: a wife, a son, an absent demon, and a leak. His question is forensic — "By whom were you disclosed?" (1.6.10) — and his demand for truth is backed by the implicit threat of his curse (1.6.11). Pulomā's answer is the moral hinge of the whole Adi Parva's first movement: *agninā ... niveditā* — "by Agni I was pointed out" (1.6.12). The fire that spoke truth under oath in chapter 5 is now named as the agent of the abduction — not because he lied, but because he told the truth. The epic's great paradox of truth is installed: a virtue can be the instrument of punishment.
+Then the mood turns. Bhṛgu returns and sees only what he needs to see: a wife, a son, an absent demon, and a leak. His question is forensic — "By whom were you disclosed?" (1.6.10) — and his demand for truth is backed by the implicit threat of his curse (1.6.11). Pulomā's answer is the hinge of the chapter: *agninā ... niveditā* — "by Agni was I pointed out to that Rākṣasa" (1.6.12), followed by her deliverance through her son's fiery splendor and the Rākṣasa's reduction to ashes (1.6.13). The fire is thus named as the agent of the abduction, and Bhṛgu's curse falls on Agni in the verse that closes the block (1.6.14).
 
-The curse itself (1.6.14) is a transformation rather than an annihilation: Agni becomes *sarva-bhakṣa*, the eater of all. It will be unpacked in chapter 7, where the fire's defense — that he is the gods' mouth and cannot remain so while eating everything — leads Brahmā not to revoke the curse but to *refine* it (only the downward *apāna* flames consume all). This is the epic's characteristic resolution of dharma-trouble: the past cannot be deleted, only re-scoped. The chapter ends with a fire condemned for honesty — which is why the next chapter can argue his case rather than merely mourning it.
+The curse itself (1.6.14) is a transformation rather than an annihilation: "Hearing these words from Pulomā, Bhṛgu, filled with supreme wrath and exceedingly incensed, cursed Agni: 'You shall become an eater of all things (*sarva-bhakṣo bhaviṣyasi*)!'" The block ends there, with the charge answered and sentence pronounced; no defence or modification of the curse appears within 1.6.1–14.
 
 ### The arc, scene by scene
 
@@ -335,18 +335,18 @@ The curse itself (1.6.14) is a transformation rather than an annihilation: Agni 
 - **Pulomā** — abducted, delivered, fleeing, weeping, then questioned; her one sentence of testimony decides a god's fate. The osprey simile is her only outcry.
 - **Bhṛgu** — the wronged husband and father; his curses are legal instruments, and he demands truth before he fires one. The *cāru-hāsinīm* address shows the rage is directed outward.
 - **Brahmā** — the consoling Grandsire; he turns tears into a river and gives the landscape a memorial.
-- **Agni** — absent, named, condemned; his truthfulness is both his virtue and his crime. The curse will make him the world's mouth.
-- **Puloman** — the demon whose desire became an abduction and whose end is ashes; his role is to set the curse in motion.
+- **Agni** — absent from the scene, named by Pulomā as the one who pointed her out to the Rākṣasa (1.6.12) and directly cursed by Bhṛgu: "You shall become an eater of all things" (1.6.14).
+- **Puloman** — the Rākṣasa who seizes Pulomā in the form of a boar with the swiftness of mind and wind (1.6.1) and is reduced to ashes by the radiance of the fallen infant, dropping her to fall dead (1.6.3, 13).
 
 ### Themes
 
-- **Name as compressed story** — *Cyavana* is the fall from the womb in wrath (1.6.2, echoed at 1.67.45).
-- **Fire within the family** — the son's *tejas* burns the demon; Bhṛgu's curse will turn on the cosmic fire (1.6.3, 14).
-- **Grief made landscape** — tears become Vadhūsarā, flowing toward the child (1.6.6–8; cf. 1.214.11).
-- **Truth as the agent of punishment** — Agni is condemned for telling the truth (1.6.12, 14).
-- **Judgment before curse** — Bhṛgu demands the facts before sentencing (1.6.10–11).
+- **Name as compressed story** — "that embryo dwelling within the womb slipped forth from the mother's belly in wrath; therefore he became known as Cyavana" (1.6.2).
+- **Fire within the family** — "blazing with the splendor of the sun, that Rākṣasa was reduced to ashes" (1.6.3), and Bhṛgu curses Agni "You shall become an eater of all things" (1.6.14).
+- **Grief made landscape** — "born from the drops of her tears, a great river began to flow forth" (1.6.6), named Vadhūsarā, flowing toward Cyavana's hermitage (1.6.8).
+- **Truth as the agent of punishment** — "by Agni was I pointed out to that Rākṣasa" (1.6.12), and Agni is cursed (1.6.14).
+- **Judgment before curse** — "Declare to me the truth today, for in wrath I wish to curse him!" (1.6.11).
 
-**What comes next:** [1.7.1–20](pauloma_1_7_1-20.md) — Agni argues his case, withdraws from the world's rites, and the gods and sages carry his defense to Brahmā.
+**What comes next:** `| 1.7.1–20 | ✅ | pauloma_1_7_1-20.md |` — [1.7.1–20](pauloma_1_7_1-20.md), the exact next COVERAGE row, following Bhṛgu's curse at 1.6.14.
 
 ### Recension note
 
@@ -366,3 +366,5 @@ KM 1–4 match BORI CE closely; at verse 5 the KM four-quarter text expands into
 ### Pipeline Note
 
 Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 6 --lo 1 --hi 14` (missing_en=0; missing_sk=[13]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 394/396/398; verse 13's shloka recovered manually from the prior render (OCR marker corrupted). The two earlier merged files (`1.6.1–10`, `1.6.11–14`) had duplicate Recension/resonance blocks and a partial second Story Analysis — consolidated here into one combined section. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis). No commits (operator owns stgit).
+
+Bulk-judge fix (2026-12-23): removed outside-span ch.7 ruling detail and next-range outcome narration per round-1 findings.

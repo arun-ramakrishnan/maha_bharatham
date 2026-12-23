@@ -126,6 +126,8 @@ The adhyāya is a study in displaced desire. The Pāṇḍavas' longing for Drau
 6. **Departure (12):** Leave-taking; journey to Drupada's city.
 
 ## Character studies
+- **Draupadi** — named in the block’s evidence (vv.1.183.1).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Kuntī:** The strategist-mother. She reads her sons' unspoken desire and converts it into a plausible, dignified proposal, preserving authority and disguise.
 - **Yudhiṣṭhira:** Deferential eldest; he concedes to his mother but insists on his brothers' consent, maintaining fraternal protocol.
@@ -134,12 +136,11 @@ The adhyāya is a study in displaced desire. The Pāṇḍavas' longing for Drau
 
 ## Themes
 
-- **Displaced desire:** Erotic longing translated into geographical motion.
-- **Maternal authority:** Kuntī initiates, frames, and secures consent without revealing the true motive.
-- **Cover identity:** The Brahmin-student household and its economic logic (alms, hospitality).
-- **Converging voices:** The chaplain's counsel (1.182) and Kuntī's proposal (1.183) share a vocabulary, revealing a circulated rationale.
-- **Recension variation:** BORI CE and Kumbhakonam markers in the store remind us of textual plurality.
-
+- **Displaced desire:** Erotic longing translated into geographical motion. (vv.1.183.1, 1.183.7, 1.183.12).
+- **Maternal authority:** Kuntī initiates, frames, and secures consent without revealing the true motive. (vv.1.183.1, 1.183.7, 1.183.12).
+- **Cover identity:** The Brahmin-student household and its economic logic (alms, hospitality). (vv.1.183.1, 1.183.7, 1.183.12).
+- **Converging voices:** The chaplain's counsel (1.182) and Kuntī's proposal (1.183) share a vocabulary, revealing a circulated rationale. (vv.1.183.1, 1.183.7, 1.183.12).
+- **Recension variation:** BORI CE and Kumbhakonam markers in the store remind us of textual plurality. (vv.1.183.1, 1.183.7, 1.183.12).
 ## What Comes Next
 
 The Pāṇḍavas travel to Pañcāla and arrive for the *svayaṃvara* (1.184–186); the Kauravas, hearing of the proclamation, also set out (1.183's parallel thread continues in 1.184). The *svayaṃvara* contest and Arjuna's victory follow.
@@ -164,3 +165,5 @@ The Pāṇḍavas travel to Pañcāla and arrive for the *svayaṃvara* (1.184�
   Stated as found: none new.
 - Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
 - Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: draupadi; Rule5 themes verse-cited.

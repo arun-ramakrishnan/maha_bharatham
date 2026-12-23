@@ -254,27 +254,27 @@ Group of verses 17–20 of adhyāya 197.
 
 ## Story Analysis
 
-The range 1.197.1–20 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+Parāśara turns from world-destruction to a Rākṣasa-sacrifice, burning Rākṣasas young and old in grief for Śakti (1–3); Vasiṣṭha does not stop him, unwilling to break his second vow (4). The sages then arrive to plead for the Rākṣasas, and Pulastya argues that tranquillity is the supreme dharma: Śakti's death was foreseen by his own curse, Viśvāmitra was only an instrument, and the Rākṣasas are not the authors of the deed (10–20). The block reframes revenge as a misdirected impulse against mere instruments.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.197.1)** — the range opens and sets the scene.
-2. **Development (1.197.2–19)** — the action develops through dialogue.
-3. **Close (1.197.20)** — the range closes, handing forward to the next slice.
+1. **1.197.1–7 — The sacrifice:** Parāśara restrains his world-wrath, performs a Rākṣasa-sacrifice, and blazes like a fourth fire beside the three sacrificial fires.
+2. **1.197.8–9 — The intercessors:** Atri, Pulastya, Pulaha and Kratu arrive to save the Rākṣasas' lives.
+3. **1.197.10–20 — Pulastya's plea:** tranquillity is supreme dharma; Śakti foresaw his death, Viśvāmitra was an instrument, and the Rākṣasas are blameless.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **Parāśara** (1.197.1–3, 10–20) — Śakti's son who burns Rākṣasas in sacrifice, then hears Pulastya's plea for tranquillity.
+- **Vasiṣṭha** (1.197.4, 7, 20) — refuses to break Parāśara's second vow and witnesses the blazing sacrifice.
+- **Pulastya** (1.197.9–20) — the sage who argues that the Rākṣasas are not guilty and that tranquillity is the highest dharma.
+- **Atri, Pulaha and Kratu** (1.197.8–9) — the sages who come with Pulastya to save the Rākṣasas.
+- **Śakti and Viśvāmitra** (1.197.15–18) — recalled in Pulastya's argument: Śakti foresaw his death by curse, Viśvāmitra was only its instrument.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **Grief displaced onto instruments:** Parāśara's vengeance against Rākṣasas ignores who actually caused Śakti's death (1.197.2–3, 15–18).
+- **Tranquillity as supreme dharma:** Pulastya opposes the slaughter with the case for forbearance (1.197.12–14).
+- **Vow kept by non-interference:** Vasiṣṭha lets the sacrifice proceed so as not to break Parāśara's second vow (1.197.4).
 
 ## What Comes Next
 
@@ -302,3 +302,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Parāśara satra vv.1–20) into distinct restatements.
 
 - S1 blockquote repair (2026-12-19): restored 6 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

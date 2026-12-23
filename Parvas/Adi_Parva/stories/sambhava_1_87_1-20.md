@@ -399,6 +399,7 @@ The offers continue and refine: blade-of-grass purchase (1.87.3) tries to launde
 
 **Yayāti** — refuser-in-chief of vv1–13: refuses the blade-of-grass purchase, the surrender, Śibi's offer, and the shared descent — the rule-keeper every offer tests.
 **Brahmā/Svayambhū** — named originator of the Aśvamedha (v14); named, not acting, grouped here.
+**Aṣṭaka** — spokesman for the grandsons: proposes shared descent and descent to the mortal world if Yayāti refuses (1.87.10), then asks whose are the five golden chariots (1.87.12).
 
 ## Themes
 
@@ -430,3 +431,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 
 Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yayāti/Brahmā entries added; pending re-verification.
 Ādi echo/field repair (2026-12-19): paraphrased 2 flagged What-happens lines into distinct restatements.
+Bulk-judge fix (2026-12-23): added Aṣṭaka study (1.87.10, 1.87.12).

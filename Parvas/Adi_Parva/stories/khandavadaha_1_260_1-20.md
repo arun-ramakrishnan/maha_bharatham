@@ -358,7 +358,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 ## Story Analysis
 
-The movement of 1.260.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “I myself petitioned the Fire-god for your deliverance”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘burn’ (1.260.5, 1.260.15); ‘bow’ (1.260.18, 1.260.19); ‘forest’ (1.260.5, 1.260.15). They are not decorative repeats — each recurrence changes the stakes, from “I myself shall know that appointed time” at the midpoint to “Thus given leave by the great-souled Agni” at the close. Structurally the range does one thing: it moves from “I myself petitioned the Fire-god for your deliverance” to “Thus given leave by the great-souled Agni”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “O bull of the Bharatas”.
+The movement of 1.260.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “I myself petitioned the Fire-god for your deliverance”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘burn’ (1.260.5, 1.260.15); ‘bow’ (1.260.18, 1.260.19); ‘forest’ (1.260.5, 1.260.15). They are not decorative repeats — each recurrence changes the stakes, from “I myself shall know that appointed time” at the midpoint to “Thus given leave by the great-souled Agni” at the close. Structurally the range does one thing: it moves from “I myself petitioned the Fire-god for your deliverance” to “Thus given leave by the great-souled Agni”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -403,3 +403,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.260.13 ↔ 1.260.14 — shared phrase “the Lord of the”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

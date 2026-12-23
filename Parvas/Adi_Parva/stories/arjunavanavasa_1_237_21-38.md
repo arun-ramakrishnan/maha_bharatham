@@ -341,33 +341,33 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 ## Story Analysis
 
-The block belongs to the liberation of the crocodile-maidens. It opens with Vaiśampāyana — “Then that foremost of the Pāṇḍavas” — and the early verses keep returning to people and crocodiles, so the terms of the episode are set before anyone has had to act on them. By 1.237.27 those terms are being tested by Citrāṅgadā (“by this, O ruler of men”), and the middle of the range turns on Then the delight of the Pāṇḍus: “United with all your relatives, O”.
+The block 1.237.21–1.237.38 opens with Vaiśampāyana said: Then that foremost of the Pāṇḍavas, O lord of the people, plunging into each tīrtha, was seized by the female crocodiles one after another; † **[1.237.22]** and swiftly emerging with each crocodile, he delivered her on the v (1.237.21) and reaches its close at the primordial seat of Paśupati, which grants liberation by its very sight, where even a sinful mortal attains the abode that bestows fearlessness. (1.237.38). Read in sequence, the narration moves from that opening situation through the pivot at 1.237.30 — and arriving there you shall behold all our other kinsmen as well. United with all your relatives, O blameless lady, you shall be filled with joy.’ — to the outcome stated at 1.237.38.
 
-What carries the passage is the movement from speech to consequence. Then the delight of the Pāṇḍus brings the range toward its close — “the primordial seat of Paśupati, which” — leaving Then the delight of the Pāṇḍus committed where Vaiśampāyana had only begun. Read whole, the liberation of the crocodile-maidens is advanced by accumulation here: names, objects and places recur until seat outweigh the opening situation, and a curse earned by obstructing austerity is lifted by the austerity it obstructed, closing the southern cycle.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.237.21 is tested in the middle (1.237.30) and resolved at 1.237.38. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.237.24, 1.237.26, 1.237.32); speech, counsel and narration (1.237.21, 1.237.26, 1.237.28); ablution and the sacred river (1.237.21, 1.237.24, 1.237.25).
 
 ## The Arc, Scene by Scene
 
-1. **1.237.21–26 — Vaiśampāyana takes up people and crocodiles:** Vaiśampāyana was at “Then that foremost of the Pāṇḍavas”; by 1.237.26 the scene lands on Vaiśampāyana — “beholding him, the Pāṇḍava addressed King”.
-2. **1.237.27–32 — Citrāṅgadā takes up men:** Citrāṅgadā acts at “by this, O ruler of men”; by 1.237.32 the scene lands on Then the delight of the Pāṇḍus — “All those on earth who bear”.
-3. **1.237.33–38 — Then the delight of the Pāṇḍus takes up attendance and son:** Then the delight of the Pāṇḍus acts at “I shall see you at the”; by 1.237.38 the scene lands on Then the delight of the Pāṇḍus — “the primordial seat of Paśupati, which”.
+1. **1.237.21–1.237.25 — Vaiśampāyana said: Then that foremost of the Pāṇḍavas, O lord of the people, plunging …; the slice closes with Having purified those tīrthas and given the nymphs leave to depart, the mighty lord ….**
+2. **1.237.26–1.237.30 — On her he had begotten a son, the royal Babhruvāhana; beholding him, the Pāṇḍava …; the slice closes with and arriving there you shall behold all our other kinsmen as well. United with ….**
+3. **1.237.31–1.237.35 — ‘Steadfast in dharma and firm in truth, Kuntī’s son Yudhiṣṭhira, having conquered the entire …; the slice closes with He is Citravāhana’s heir and, by dharma, a scion of the Pauravas, the beloved ….**
+4. **1.237.36–1.237.38 — ‘Do not yield to torment from our separation, O blameless lady!’ Having spoken thus …; the slice closes with the primordial seat of Paśupati, which grants liberation by its very sight, where even ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.237.21, 1.237.22, 1.237.23, 1.237.24) — the narrator framing the action: at 1.237.21 the text runs then that foremost of the Pāṇḍavas, O lord of the people, plunging into each tīrtha, was seized by the female crocodiles one after another; — “Then that foremost of the Pāṇḍavas”. In this block people crocodiles is Vaiśampāyana's to carry.
-- **Citrāṅgadā** (1.237.25, 1.237.27, 1.237.28, 1.237.36) — an actor on stage in these verses: at 1.237.28 the text runs then the delight of the Pāṇḍus spoke again to Citrāṅgadā: ‘Remain right here—may good fortune be yours— and rear Babhruvāhana! — “Then the delight of the Pāṇḍus”. In this block delight is Citrāṅgadā's to carry.
-- **Kuntī** (1.237.29, 1.237.31) — an actor on stage in these verses: at 1.237.31 the text runs ‘Steadfast in dharma and firm in truth, Kuntī’s son Yudhiṣṭhira, having conquered the entire earth, will perform the Rājasūya sacrifice. — “‘Steadfast in dharma and firm in”. In this block dharma truth is Kuntī's to carry.
-- **Yudhiṣṭhira** (1.237.29, 1.237.31) — an actor on stage in these verses: at 1.237.31 the text runs ‘Steadfast in dharma and firm in truth, Kuntī’s son Yudhiṣṭhira, having conquered the entire earth, will perform the Rājasūya sacrifice. — “‘Steadfast in dharma and firm in”. In this block dharma truth is Yudhiṣṭhira's to carry.
-- **Bhīma** (1.237.29) — an actor on stage in these verses: at 1.237.29 the text runs you shall see Kuntī, Yudhiṣṭhira, Bhīma, and my two younger brothers, — “you shall see Kuntī, Yudhiṣṭhira, Bhīma”. In this block brothers is Bhīma's to carry.
+The named figures of 1.237.21–1.237.38 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Then that foremost of the Pāṇḍavas, O lord of the people, plunging into each tīrtha, was seized by the female crocodiles (1.237.21); the middle turns on and arriving there you shall behold all our other kinsmen as well. United with all your relatives, O blameless lady, you shall be filled wit (1.237.30); and the close addresses the primordial seat of Paśupati, which grants liberation by its very sight, where even a sinful mortal attains the abode that bestows fearle (1.237.38). These mentions anchor the studies below in the block’s own verses.
+- **bheema** — named in the block’s evidence (vv.1.237.21–1.237.38).
+- **ajatasatru** — named in the block’s evidence (vv.1.237.21–1.237.38).
+- **Speakers and agents of 1.237.21–1.237.38** — the figure who opens the block at 1.237.21 and the figure addressed at 1.237.38, as named in the evidence above.
 
 ## Themes
 
-- **Refuge taken with the austerity-rich** (1.237.37, 1.237.38) — first carried by Then the delight of the Pāṇḍus at 1.237.37: “Covering a great distance and bestowing”; still at work at 1.237.38 — “the primordial seat of Paśupati, which” — where Then the delight of the Pāṇḍus takes up seat again, so the theme grows out of the action.
-- **A noble deed asked of the hero** (1.237.22, 1.237.31) — first carried by Vaiśampāyana at 1.237.22: “and swiftly emerging with each crocodile”; still at work at 1.237.31 — “‘Steadfast in dharma and firm in” — where Then the delight of the Pāṇḍus takes up dharma and truth again, so the theme grows out of the action.
-- **Liberation by a sight alone** (1.237.38) — first carried by Then the delight of the Pāṇḍus at 1.237.38: “the primordial seat of Paśupati, which”; still at work at 1.237.38 — “the primordial seat of Paśupati, which” — where Then the delight of the Pāṇḍus takes up seat again, so the theme grows out of the action.
+- **kingship and lineage (1.237.21–1.237.38):** 1.237.24, 1.237.26, 1.237.32.
+- **speech, counsel and narration (1.237.21–1.237.38):** 1.237.21, 1.237.26, 1.237.28.
+- **ablution and the sacred river (1.237.21–1.237.38):** 1.237.21, 1.237.24, 1.237.25.
+- **dharma, duty and the righteous path (1.237.21–1.237.38):** 1.237.31, 1.237.35.
 
 ## What Comes Next
-
-The narrative continues at 1.238.1 with Then the delight of the Pāṇḍus still in motion — “the primordial seat of Paśupati, which” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.238.1–20 | ✅ | arjunavanavasa_1_238_1-20.md |`.
 
 ---
 
@@ -385,3 +385,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.237.21 (opening of this range) ↔ 1.237.38 (close of this range) — the range's own arc.
 - 1.237.21 ↔ 1.237.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

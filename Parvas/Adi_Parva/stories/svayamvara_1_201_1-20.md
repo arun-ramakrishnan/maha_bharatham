@@ -387,7 +387,7 @@ The block 1.201.1–8 moves from “**Dhṛṣṭadyumna** **said:** Duryodhana,
 
 ## What Comes Next
 
-The parva continues beyond 1.201.20 in the next range of the parva.
+COVERAGE's next row is `| 1.201.21–24 | ✅ | svayamvara_1_201_21-24.md |`.
 
 ---
 
@@ -405,3 +405,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.201.1 (opening of this range) ↔ 1.201.20 (close of this range) — the range's own arc.
 - 1.201.1 ↔ 1.201.1 — internal echo within Svayaṃvaraparva.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).

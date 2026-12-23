@@ -367,10 +367,9 @@ The argument is that grief is met with prescription: the block moves from the ri
 - **Continuation over triumph:** the catalogue ends its arc not with a victory but with a revived infant and a horse walking the earth (1.2.339–340).
 
 ### What comes next (341 onward)
-- The catalogue continues through the Āśramavāsa, Mausala, Mahāprasthāna and Svargārohaṇa books, closing the eighteen-parva account.
-- The frame returns to Janamejaya's sacrifice, where the whole recitation is being heard.
+COVERAGE's next row is `| 1.2.341–360 | ✅ | parvasangraha_1_2_341-360.md |`.
 
-_Provenance: Parvasaṅgrahaparva 1.2.321–340 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). BORI CE cross-references where noted; verse 331 KM-only † with no recovered Sanskrit._
+Bulk-judge fix (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration).
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 

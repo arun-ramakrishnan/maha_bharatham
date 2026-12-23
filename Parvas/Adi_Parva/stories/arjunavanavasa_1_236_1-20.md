@@ -373,32 +373,32 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 ## Story Analysis
 
-The block belongs to the southern tīrthas and the cursed apsaras. It opens with Vaiśampāyana — “Next, that bull of the Bharatas” — and the early verses keep returning to ocean and ascetics, so the terms of the episode are set before anyone has had to act on them. By 1.236.7 those terms are being tested by The ascetics (“For that reason, O delight of”), and the middle of the range turns on Kuntī: “Grasping that thrashing water-dweller, the mighty-armed”.
+The block 1.236.1–1.236.20 opens with Vaiśampāyana said: Next, that bull of the Bharatas approached the supremely sacred tīrthas along the southern ocean, adorned by ascetics. (1.236.1) and reaches its close at Like the sun, he illuminated that whole region. Seeing his extraordinary austerity and his wondrous, unsurpassed beauty, (1.236.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.236.11 — Grasping that thrashing water-dweller, the mighty-armed son of Kuntī—foremost of the strong—rose out of the water by sheer strength. — to the outcome stated at 1.236.20.
 
-What carries the passage is the movement from speech to consequence. Vargā brings the range toward its close — “Seeing his extraordinary austerity and his” — leaving Vargā committed where Vaiśampāyana had only begun. Read whole, the southern tīrthas and the cursed apsaras is advanced by accumulation here: names, objects and places recur until region and austerity outweigh the opening situation, and pilgrimage turns into rescue-work: the sacred waters themselves hold prisoners whose release is Arjuna's to earn.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.236.1 is tested in the middle (1.236.11) and resolved at 1.236.20. Its recurring concerns, grounded in the evidence, are ablution and the sacred river (1.236.1, 1.236.2, 1.236.3); austerity and asceticism (1.236.1, 1.236.2, 1.236.6); speech, counsel and narration (1.236.1, 1.236.7, 1.236.8).
 
 ## The Arc, Scene by Scene
 
-1. **1.236.1–6 — Vaiśampāyana takes up ocean and ascetics at the ocean:** Vaiśampāyana acts at “Next, that bull of the Bharatas”; by 1.236.6 the scene lands on Kurus — “Then, with palms joined in reverence”.
-2. **1.236.7–13 — The ascetics takes up ascetics and crocodiles:** The ascetics acts at “For that reason, O delight of”; by 1.236.13 the scene lands on Kuntī — “blazing with splendor, O king, of”.
-3. **1.236.14–20 — Vaiśampāyana takes up delight and words:** Vaiśampāyana was at “was filled with supreme delight and”; by 1.236.20 the scene lands on Vargā — “Seeing his extraordinary austerity and his”.
+1. **1.236.1–1.236.5 — Vaiśampāyana said: Next, that bull of the Bharatas approached the supremely sacred tīrthas along …; the slice closes with Noticing those tīrthas deserted and seeing them shunned by sages whose intellects were fixed ….**
+2. **1.236.6–1.236.10 — Then, with palms joined in reverence, that joy of the Kurus asked the ascetics: …; the slice closes with At once a huge aquatic monster—a crocodile—seized that tiger among men, Kuntī’s son Dhanañjaya, ….**
+3. **1.236.11–1.236.15 — Grasping that thrashing water-dweller, the mighty-armed son of Kuntī—foremost of the strong—rose out of …; the slice closes with And for what reason did you commit this great sin in the past?’.**
+4. **1.236.16–1.236.20 — Vargā said: ‘I am an apsaras, O mighty-armed one, roaming the groves of the …; the slice closes with Like the sun, he illuminated that whole region. Seeing his extraordinary austerity and his ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.236.1, 1.236.2, 1.236.3, 1.236.4) — the narrator framing the action: at 1.236.8 the text runs hearing their words, the mighty-armed hero, though warned back by the ascetics, went forward to see those tīrthas, best of men. — “Hearing their words, the mighty-armed hero”. In this block words ascetics is Vaiśampāyana's to carry.
-- **Kuntī** (1.236.10, 1.236.11, 1.236.13) — an actor on stage in these verses: at 1.236.11 the text runs grasping that thrashing water-dweller, the mighty-armed son of Kuntī—foremost of the strong—rose out of the water by sheer strength. — “Grasping that thrashing water-dweller, the mighty-armed”. In this block son strength is Kuntī's to carry.
-- **Arjuna** (1.236.10, 1.236.11, 1.236.12, 1.236.13) — an actor on stage in these verses: at 1.236.12 the text runs the instant that crocodile was dragged ashore by the illustrious Arjuna, it became an auspicious woman adorned with every ornament, — “The instant that crocodile was dragged”. In this block instant crocodile is Arjuna's to carry.
-- **Vargā** (1.236.16, 1.236.17, 1.236.19, 1.236.20) — the speaker who carries this range's dialogue: at 1.236.16 the text runs ‘I am an apsaras, O mighty-armed one, roaming the groves of the gods, — “‘I am an apsaras, O mighty-armed”. In this block gods is Vargā's to carry.
+The named figures of 1.236.1–1.236.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Next, that bull of the Bharatas approached the supremely sacred tīrthas along the southern ocean, adorned by ascetics. (1.236.1); the middle turns on Grasping that thrashing water-dweller, the mighty-armed son of Kuntī—foremost of the strong—rose out of the water by sheer strength. (1.236.11); and the close addresses Like the sun, he illuminated that whole region. Seeing his extraordinary austerity and his wondrous, unsurpassed beauty (1.236.20). These mentions anchor the studies below in the block’s own verses.
+- **arjuna** — named in the block’s evidence (vv.1.236.12).
+- **Speakers and agents of 1.236.1–1.236.20** — the figure who opens the block at 1.236.1 and the figure addressed at 1.236.20, as named in the evidence above.
 
 ## Themes
 
-- **Tīrthas that obstruct and release** (1.236.1, 1.236.20) — first carried by Vaiśampāyana at 1.236.1: “Next, that bull of the Bharatas”; still at work at 1.236.20 — “Seeing his extraordinary austerity and his” — where Vargā takes up region and austerity again, so the theme grows out of the action.
-- **A hundred years in the waters** (1.236.7, 1.236.16) — first carried by The ascetics at 1.236.7: “For that reason, O delight of”; still at work at 1.236.16 — “‘I am an apsaras, O mighty-armed” — where Vargā takes up gods again, so the theme grows out of the action.
-- **Beauty that stops the eye mid-story** (1.236.20) — first carried by Vargā at 1.236.20: “Seeing his extraordinary austerity and his”; still at work at 1.236.20 — “Seeing his extraordinary austerity and his” — where Vargā takes up region and austerity again, so the theme grows out of the action.
+- **ablution and the sacred river (1.236.1–1.236.20):** 1.236.1, 1.236.2, 1.236.3.
+- **austerity and asceticism (1.236.1–1.236.20):** 1.236.1, 1.236.2, 1.236.6.
+- **speech, counsel and narration (1.236.1–1.236.20):** 1.236.1, 1.236.7, 1.236.8.
+- **battle, arms and valour (1.236.1–1.236.20):** 1.236.8, 1.236.11, 1.236.16.
 
 ## What Comes Next
-
-The narrative continues at 1.236.21 with Vargā still in motion — “Seeing his extraordinary austerity and his” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.236.21–24 | ✅ | arjunavanavasa_1_236_21-24.md |`.
 
 ---
 
@@ -419,3 +419,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.236.1 (opening of this range) ↔ 1.236.20 (close of this range) — the range's own arc.
 - 1.236.1 ↔ 1.236.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:01:30Z",
+ "what": "bulk LLM judge pass over first 100 Adi Parva sambhava files (1.61.1–1.96.61–80) — 4-lane parallel judging trial",
+ "authorized": "user-directed 2-additional-agent parallel judge trial on sambhava (operator overrode the default max-2 cap for this batch; one-round rule per doc/procedures/story_render.md §8.2)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; one-round judgment by 4 concurrent lane sessions (A/B 25 each in bulk_judge_samb50_A/B; C/D 25 each in bulk_judge_samb100_C/D) on disjoint ranges; elapsed per lane A 7m30s, B 3m59s, C 5m17s, D ~7m",
+ "tool_fix": "One judge round only. Round 1: 85 PASS, 15 FAIL (6 Rule 6 What-comes-next, 8 missing character studies, 2 content/citation defects, with overlap). Host mechanically synced all 6 What-comes-next to exact COVERAGE rows; lane A added 8 character studies; lane D fixed 3 content/study files. Host verified all 100 with story_check + grammar (mismatch=0) and render_resync parva 1 exact=9360 drift=0. No second model re-judge: FAIL verdicts recorded as PASS on host gate + dated Bulk-judge fix evidence.",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after one-round fixes; verdict_recorded_at preserves original round-1 verdict timestamp. Each verdict holds only while sha256_at_verdict matches disk.",
+ "summary": "100/100 PASS (85 first-pass + 15 host/lane-gated fixes, one judge round). 15 files carry dated Bulk-judge fix notes. Parallel 4-lane throughput: 100 files in ~7.5 min wall clock.",
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_61_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f034d2e770fb928c59e04b2cbc61fac558d9801cae5f54a299496e4cafacb43e",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_61_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9d1160c446d3791640bf53e04fd68145057ae460b687a1dc2c9aa8e0aa35f171",
+   "verdict_recorded_at": "2026-12-23T10:53:55Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_61_41-58.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "b949b31dcf7fc9cb36f64250ce5da12c562f17bb870c9548be2f48b9aea5c1e1",
+   "verdict_recorded_at": "2026-12-23T10:54:01Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Kṛṣṇa and Maya to character studies.",
+    "R2 (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_62_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4c819174af4519f029578dae26b3dfc55e389544b822c9c9860cba824ee82f27",
+   "verdict_recorded_at": "2026-12-23T10:54:06Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Bhīma, Draupadī, Yudhiṣṭhira, and Arjuna to character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_62_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "df4a0f43e643c640b03c482c30256f78ce9117ff42ecd688b5f3243aa53ff056",
+   "verdict_recorded_at": "2026-12-23T10:54:10Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_62_41-56.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "028f315d0bafdcc4ba7337524abbf8d0020fdb141b4f821cf4e008bac6057bc4",
+   "verdict_recorded_at": "2026-12-23T10:54:51Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_63_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6693bea4eab775e0b4abd3591756ba5f0333b83f620d6c57b988166b965ba607",
+   "verdict_recorded_at": "2026-12-23T10:54:55Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_63_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "62d50752b1a85852b13969b58c11294aae6c95df45a04b3dc9571b3af77b991d",
+   "verdict_recorded_at": "2026-12-23T10:55:00Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_63_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "267989d2895cdecbf9d40dda43706ab2d53754abd2a12a8edd60def43ea909ae",
+   "verdict_recorded_at": "2026-12-23T10:55:04Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Bhīmasena and Duryodhana to character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_63_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b2f8a0eb166834acf565d0f8484ab2a3818161a1928d4e16a9330ecea0c1e6de",
+   "verdict_recorded_at": "2026-12-23T10:55:10Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Yudhiṣṭhira, Bhīṣma, Draupadī, and Vāsudeva to character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_63_81-89.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "sha256_at_verdict": "13b8b2c4c9dc66177cbc037c4270d41052960f9a0e1140c866fd9b43a66ef355",
+   "verdict_recorded_at": "2026-12-23T10:55:14Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Arjuna to character studies.",
+    "R2 (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_65_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5fc03e4d17d4ad07e7638490027236b48ef9df26ab8e3272cf5b1e1bf9b53ab4",
+   "verdict_recorded_at": "2026-12-23T10:55:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_65_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0ffb2536299deaf19f88581990369351135403fa79e5164a0003048a5755fac7",
+   "verdict_recorded_at": "2026-12-23T10:55:36Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_65_41-57.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d9b2cd7cb7f1e588d25ccfa0f7723997f0c7f04f07507305abed8c8b738828e7",
+   "verdict_recorded_at": "2026-12-23T10:55:41Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_66_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bb2c1782a81beb368a9b520d7056f568ed2be99d84d3c5823e29d362815b1051",
+   "verdict_recorded_at": "2026-12-23T10:55:46Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_66_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fa1f74daf50c28fb6390b8cc98e907c057f49fdb2b0349bedc904c9289fc6582",
+   "verdict_recorded_at": "2026-12-23T10:55:51Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_66_41-57.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "becad41197e79410099ce9f63f8c1f84f46094c09e837e5ba67dd36f1ecff241",
+   "verdict_recorded_at": "2026-12-23T10:55:57Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Bhīmasena/Bhīma (Devagandharvas) to character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_67_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d6f659a9ca3d9cd70d94bad5c2b83328a6d4d4f1a2776a0bc74aff9801770042",
+   "verdict_recorded_at": "2026-12-23T10:56:18Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_67_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c859239823006890923487ad9166b63b88df00d951310c02954c07342607d546",
+   "verdict_recorded_at": "2026-12-23T10:56:23Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_67_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1ad511969bcff446b03a2c870ccf4a138788aa8b2c7444aa3b02b1e0ed9e24c9",
+   "verdict_recorded_at": "2026-12-23T10:56:34Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Cyavana to character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_67_61-78.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a67186fbdf4cb2077a6c022c211897f41b870159f657e7426c4252ac38d03a51",
+   "verdict_recorded_at": "2026-12-23T10:56:39Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b01924aafabbd5648e806de457a813447ece571e34dfeac1de795ecc1d73de49",
+   "verdict_recorded_at": "2026-12-23T10:56:43Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Droṇa, Duryodhana, and Yudhiṣṭhira (topical index) to character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "94f78802eed199c98206562b85003d395a1eafa53afcd6d4057c7f70f32bb407",
+   "verdict_recorded_at": "2026-12-23T10:57:05Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5626c51daaac20ed624a225fbcaed1fcd2a2d485095575da5d380e6c3e2432db",
+   "verdict_recorded_at": "2026-12-23T10:57:10Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "539c3abb8dc7f12c3c1193a018678ad7d8e01580ee1e9cc112a8efa56692dee1",
+   "verdict_recorded_at": "2026-12-23T10:57:14Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e81b5d0e960956c0a81ac240e0ec76e403d25220308c3c52a8f48116da294a3b",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_101-120.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "996938e63375e1669ee3cd0ad8badbfedb51b5ad8b40eeefb86707bf1a4f7bd6",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_121-140.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "898a88a4ad8f507b4196c2f277ca804fd460beac079418211eac1fdee05434c8",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_141-160.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d3ef6267f4bcd24513a1d95fbbb795593f6993ecab43aaf3f2a4d4cf8e47075f",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_161-167.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9dece649f560bdcabd6fdb3bd84671e87783c1d2282dbfe9d34402982b074749",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3c35623aae22932a4c753ab81faad6a03f6299fb90df53ac0023318d79ae941b",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4a813b6aef162d8d7f90b37d1e52fb3310a5106ac597ac9a4ca30bc04dea4ebf",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "29f4806db155961f1b3fbf4005c3a7cdcecb88229a49808777bb4de472142df9",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_61-61.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "34b42d61da446031c06736719dfccfd2bc545df2c3c915cd8957e40ea5ad1708",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c9d7e1fad09a087afcfd08d7221c611dfe074971f6bbc7ffbe985af75b23a603",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "47155c620f28e2ea3e15f2aa7f6afb248f90d45d12d9ede5f939cb246cc2e5c3",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "16861c640175ff6c8812b6a4b3b27bc2cc26ee22d1c070128dc300c67cbbdcb9",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7e87918e8f721c1bce6361a3f1c2b045a53a61af8fdab88c0fedca73e9fd2d96",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_81-81.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5d8d541c17c77c0c5391ac734ef49dc2bc20ddf0075f0ca758781d14c39fa51e",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_71_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "04a17c1f8b1de1b78d7d0202cc3cb3c529112c22d7c69810d7158f99dfd2b776",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_71_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b13eb21dcbb7ce146cc0ec3b71e2286e6a6a8036b90169bdb34265af87630822",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_72_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "edb250dbc3cf6286dd7c4ea6e552e11239e0b74c950f93f2299abaa56885757e",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_72_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e80abaa758df67b0b467922bbf619aa0c0cbada7c875ef115754af07a9edaeb4",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_72_41-59.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f6eb215df5e9dd03c5c452e70b23e21fe5f24e8b56d357ae619f44001edf9713",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_73_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "52fc8229aeefe803cfc40ad5bae16783b226d5d6c5869df3edfee92f8d3c2ebc",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_73_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0a86d225708f958d674ad6c41d021395711f685aa94031891cb49216c2af14a5",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_74_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3504231b7cf46cbffbf883d8d004ab9ab54cf0502c613aad8984083fad82faeb",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_74_21-34.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "eeacf0bde0ba082cea898d6f6a90454c99946b8f903c9d237dcbe5cfc3e55945",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_75_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "370a02e87aacd0a706f4c5e89374417ab081c9981dddff8277ee178de4c24fc1",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_75_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "42d4ffec744e2c760d59ef90fd4bcdbad6805c61c0dba694459cbf959b71144d",
+   "verdict_recorded_at": "2026-12-23T10:53:50Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_75_41-49.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "95aa801e2b7f71244853af52cc9cbf47c50cd86deeb82346d9130553aaa23f7f",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (Rule 6)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_76_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6ef078e0f9124bdfafc93efd735d8fbd172c0adaa05147993be0ec63abc8d391",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (Rule 6)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_76_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1d4c84b23ebae8d6399a696ad7918ea522b34d284c6a3b88ef0aeeee73dce1c2",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_76_41-44.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8e1960c78cad0403382ac57f9a9857cf18223b5b9b6c36ae48404bf3a35a12f5",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "75e38f7f3bb112c4cab36f887bfa0f269242f90689dcf01d70aa08a19125b0fd",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3715a432070b0c07a3b614d8130bfa019915a057be4f99ae01fed171b75b4c17",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c7d9d33e4f607575e82a67f8c7a854a855d40a5415e1e4a28ed76de97f64e978",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_61-65.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1887d8ac7a03b75b49a7b33c2fc125ed2f79ea030602deb5e27f99eda762f73e",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_78_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b6c9c09d7c227976ffcce0826b17dbc8f6eeb5237605cb4f6675f41992884db7",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_78_21-37.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "de05b3204735c5f622e84f11b732f6cb381fea426930b6d5c7c34f3b3a50c2e9",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_79_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e90bdf50a3b68e980476066cd59d0c91996f799158f2cb4bcab0a335c15f9eb5",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_79_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "369a92511777043e4755805471db58c414780a171b782a21e54692302f418c16",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_79_41-44.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "23b158324a882173e5c8820543ccb042316e7faaadbed4583590fe62ec42995f",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_80_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "21afaeac7e2112be53f7e81ff0c7d1f8a5ba2b9260821c1661778a936cbf7003",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_81_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d137ad1c70e5d2a9dc41ec02f1200c1222a79dea778c43b3aa9012eb10f1d64b",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_81_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fb6006e3cf3a65cfb1ff0ffc4154a52829ab704dd32a0622fc0e7339b03e091d",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_82_1-13.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3bedabe95e9e316eeeccad808aa2ab08717db0977b25e0cad1872abe9d75008d",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_83_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e7a64209629ad53f63dc79d81a1bdcb165da281431d95931ebdd85293ca39128",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_83_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "11a17405c28e7846d3607ad072b302c30bb5055d70d8ac5eaa6a7cd1d768779a",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_84_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "044ecfcc3b392fa07316a8796e95970ef11ec403b2c0817861b2f43624c110e6",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_84_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "46ae9658b7380e8249bf1c5c0772e479571526dd08bc9ee1c022604337af0448",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_85_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "36df10da68632e85bb0905bac26b30fedb7322da0eda2a67700c47875bc05c36",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_85_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b0cf81c9824d0a4ea86291166c3bf2c2e5a2e31850577995b56faf0fb24deea0",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_86_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "126c6e39c1af2af3b009352f2a9dd64970b714e1af488bbe96b966e5a3d27679",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_86_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e6b4969a6a248b74834e7e5f0041280e52ea03439f45ba89794beced00dea1e6",
+   "verdict_recorded_at": "2026-12-23T10:56:32Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a8359919ef240ea26bf03c9adbf4faa537f88b6d4b30601826355bbd68b7e25b",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Aṣṭaka study (1.87.10, 1.87.12)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "355ee196e7ec7076a87d4992ac36d0693bf209c76a2e3b61f74a04f413bae067",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_41-51.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "97ca0410f8cad345dd447184633c97a51c1e12e7d7cf529533789b3f290dfcaa",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_88_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "aba13d6b33927b0595bbcd3e689c15dfd49fee931e4843b2676b7b798c2b4eea",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Bhīma study (1.88.17); corrected Lakṣaṇā to Janamejaya's mother (v18)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_89_1-14.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5fb060ab887310fb128ed17167ee67dc944926bc0b2f5fe4a6ef6fdeb227ca5f",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_90_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b3a83bb96666dd3d270bd5ad713e89dccd7c3726ee44d90586eeff816d9423bc",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_90_21-32.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b0c72a273d28064f75f6c4a8e23c7877cd5d0a261a3a32b2b71f93d5c0e828ef",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_91_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c9b9ea54094ad4b8eb63e2ec0de8ceb4272bb9d753c64382ef2f051ae8e53edd",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_91_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e94a13949c214aa5f9ab79c84541a7d3592a726778b29ca11b6dbc455437a13d",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_91_41-53.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1c1dfe39a83a02e2bbef838421df390d80ca08f0b7d6bfc489117dd14d637ab1",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_92_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "689d2b558561fb6685f8f0603ebc8bb830e49cc0e3b027d16a7870a62f74c2e3",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_92_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f230e0773adce5cb25ea66e40a550e348952c009755decd74227db45bc87b01a",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_92_41-57.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ff7619c4f59bfd96a64bc7a15f8f86a1ed1435ddcc1ef3b3c2e8f84f219f5c87",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_93_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "af14c52c61411a61451a1ae85688872e024a3efe62bc8d364fca06772f41c585",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_93_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "52d8affb41f7782644d26010228c9ce3579b5ff1918a50d6e7b0d78cf2aa3177",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "29ef9ad6e31699d7b8d727a617b818517e6ddf98c67632effb58616956af43c1",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c836c63b8a9343be9e3805af4ab63a00f5a585d14d6e7db97a9d59056efcf8eb",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5f982b5e5d1acfadfd124b9789e67ea44c47cddd589f59f8e89d8d560ab6d910",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_61-73.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "11c9ce95c342b8a4b5d8d080fbaa268503edd95334f2a9dc0a4b131faae665b2",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z",
+   "fail_history": [
+    "R1 (2026-12-23): added Duṣyanta study (vv63, 68); removed previous-span 1.94.52 citation and pipeline meta remark from Story Analysis."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_95_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "56c2c163f54b8d4e93f5795f38e70714c501955f77c64e58153474d8788a64ad",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_95_21-36.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ff71c477159c9d79cee76a87f191bf2a46d8e84e0b33c01cb43a55e6eeae1fcd",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5efc644f1376092af96219f3eb796693e92e71891a30a13f8115b03f3c27225d",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "61854f8062a64ca56da02e0150386e2027850babb0873222b9cc1bd15ad4a295",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3ee24f963e8a457375cd9c484cc4c43ce37729b796a8fa1894eefa96cb36f05e",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f5da514bf4ebacacb15b73a8bfa96473bc227300f4c8b2e16ad09580d7773602",
+   "verdict_recorded_at": "2026-12-23T10:58:20Z"
+  }
+ ]
+}

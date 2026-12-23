@@ -363,7 +363,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 ## Story Analysis
 
-The movement of 1.256.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “those Śārṅgaka chicks were plunged into deep distress” at the opening gives its register.  Three recurrent pressures shape the telling: ‘fire’ (1.256.1, 1.256.3, 1.256.11, 1.256.12…); ‘son’ (1.256.2, 1.256.5, 1.256.6, 1.256.7…); ‘king’ (1.256.5, 1.256.10, 1.256.12). They are not decorative repeats — each recurrence changes the stakes, from “most agonizing calamity! What act could I perform that would be truly” at the midpoint to “how might our father’s effort not go in vain” at the close. Structurally the range does one thing: it moves from “those Śārṅgaka chicks were plunged into deep distress” to “how might our father’s effort not go in vain”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “In the burrow lies destruction from the mouse”.
+The movement of 1.256.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “those Śārṅgaka chicks were plunged into deep distress” at the opening gives its register.  Three recurrent pressures shape the telling: ‘fire’ (1.256.1, 1.256.3, 1.256.11, 1.256.12…); ‘son’ (1.256.2, 1.256.5, 1.256.6, 1.256.7…); ‘king’ (1.256.5, 1.256.10, 1.256.12). They are not decorative repeats — each recurrence changes the stakes, from “most agonizing calamity! What act could I perform that would be truly” at the midpoint to “how might our father’s effort not go in vain” at the close. Structurally the range does one thing: it moves from “those Śārṅgaka chicks were plunged into deep distress” to “how might our father’s effort not go in vain”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -406,3 +406,5 @@ missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.256.1 ↔ 1.256.12 — shared phrase “those Śārṅgaka chicks”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

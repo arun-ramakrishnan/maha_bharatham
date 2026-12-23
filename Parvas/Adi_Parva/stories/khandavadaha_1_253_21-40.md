@@ -358,7 +358,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 ## Story Analysis
 
-The movement of 1.253.21–40 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Garutmat swooped down from the sky upon Kṛṣṇa and Pāṇḍava”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘battle’ (1.253.24, 1.253.35, 1.253.39); ‘arrow’ (1.253.23, 1.253.26, 1.253.28); ‘bow’ (1.253.34, 1.253.37). They are not decorative repeats — each recurrence changes the stakes, from “beholding the great thunderbolt upraised by the king of the gods” at the midpoint to “Resembling the end of the age and bewildering all beings” at the close. Structurally the range does one thing: it moves from “Garutmat swooped down from the sky upon Kṛṣṇa and Pāṇḍava” to “Resembling the end of the age and bewildering all beings”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Fearless and invincible in battle”.
+The movement of 1.253.21–40 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Garutmat swooped down from the sky upon Kṛṣṇa and Pāṇḍava”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘battle’ (1.253.24, 1.253.35, 1.253.39); ‘arrow’ (1.253.23, 1.253.26, 1.253.28); ‘bow’ (1.253.34, 1.253.37). They are not decorative repeats — each recurrence changes the stakes, from “beholding the great thunderbolt upraised by the king of the gods” at the midpoint to “Resembling the end of the age and bewildering all beings” at the close. Structurally the range does one thing: it moves from “Garutmat swooped down from the sky upon Kṛṣṇa and Pāṇḍava” to “Resembling the end of the age and bewildering all beings”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -401,3 +401,5 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.253.21 ↔ 1.253.37 — shared phrase “upon Kṛṣṇa and”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

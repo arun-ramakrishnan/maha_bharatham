@@ -358,7 +358,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 ## Story Analysis
 
-The movement of 1.254.21–40 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “it is fitting that you depart from here together with the gods”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘king’ (1.254.24, 1.254.25, 1.254.38); ‘fire’ (1.254.30, 1.254.36); ‘burn’ (1.254.26, 1.254.40). They are not decorative repeats — each recurrence changes the stakes, from “Torment arose even in the abodes of the Pitṛs and the gods” at the midpoint to “suddenly fleeing out of Takṣaka’s dwelling” at the close. Structurally the range does one thing: it moves from “and serpents. Therefore” to “suddenly fleeing out of Takṣaka’s dwelling”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “recognizing Maya as the foremost artisan among the Dānava lords”.
+The movement of 1.254.21–40 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “it is fitting that you depart from here together with the gods”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘king’ (1.254.24, 1.254.25, 1.254.38); ‘fire’ (1.254.30, 1.254.36); ‘burn’ (1.254.26, 1.254.40). They are not decorative repeats — each recurrence changes the stakes, from “Torment arose even in the abodes of the Pitṛs and the gods” at the midpoint to “suddenly fleeing out of Takṣaka’s dwelling” at the close. Structurally the range does one thing: it moves from “and serpents. Therefore” to “suddenly fleeing out of Takṣaka’s dwelling”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -402,3 +402,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.254.24 ↔ 1.254.25 — shared phrase “the king of the gods”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

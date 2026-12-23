@@ -373,33 +373,35 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 ## Story Analysis
 
-The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Subhadrā — “Long before, in Subhadrā’s presence, the” — and the early verses keep returning to majesty, so the terms of the episode are set before anyone has had to act on them. By 1.241.27 those terms are being tested by Subhadrā (“Hearing of him from throngs of”), and the middle of the range turns on Subhadrā: “Just as she had heard that”.
+The block 1.241.21–1.241.40 opens with Long before, in Subhadrā’s presence, the birth and majesty of the illustrious Pāṇḍava had been recounted by Gada. (1.241.21) and reaches its close at Where indeed does Pārtha wander today, dwelling in lodgings abroad—that long-armed subduer of foes, accustomed to comfort and undeserving of hardship?’ (1.241.40). Read in sequence, the narration moves from that opening situation through the pivot at 1.241.31 — Just as she had heard that bull of the Bharatas described, seeing him to be of that very form, Subhadrā attained supreme delight. — to the outcome stated at 1.241.40.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “Where indeed does Pārtha wander today” — leaving Arjuna committed where Subhadrā had only begun. Read whole, the disguised Arjuna in Subhadrā's apartments is advanced by accumulation here: names, objects and places recur until hardship outweigh the opening situation, and service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.241.21 is tested in the middle (1.241.31) and resolved at 1.241.40. Its recurring concerns, grounded in the evidence, are speech, counsel and narration (1.241.22, 1.241.28, 1.241.32); devotion and divine grace (1.241.25, 1.241.38); dharma, duty and the righteous path (1.241.26, 1.241.38).
 
 ## The Arc, Scene by Scene
 
-1. **1.241.21–26 — Subhadrā takes up majesty:** Subhadrā acts at “Long before, in Subhadrā’s presence, the”; by 1.241.26 the scene lands on Subhadrā — “Therefore Subhadrā loved that bull of”.
-2. **1.241.27–33 — Subhadrā takes up guests and heart at the quarters:** Subhadrā acts at “Hearing of him from throngs of”; by 1.241.33 the scene lands on the verse — “How were the lakes, the rivers”.
-3. **1.241.34–40 — Thus takes up delight:** Thus acts at “Thus addressed by her, speaking much”; by 1.241.40 the scene lands on Arjuna — “Where indeed does Pārtha wander today”.
+1. **1.241.21–1.241.25 — Long before, in Subhadrā’s presence, the birth and majesty of the illustrious Pāṇḍava had …; the slice closes with And taking their newborn sons in their arms, the Vṛṣṇis would pronounce this blessing: ….**
+2. **1.241.26–1.241.30 — Therefore Subhadrā loved that bull of the Bharatas for his heroism, captivated by the …; the slice closes with Beholding his serpent-like arms scarred with calluses from the bowstring’s strike, she became certain ….**
+3. **1.241.31–1.241.35 — Just as she had heard that bull of the Bharatas described, seeing him to …; the slice closes with Hearing his diverse accounts of his own deeds throughout the world, the maiden’s heart ….**
+4. **1.241.36–1.241.40 — Then on a certain festival juncture, finding that bull of the Bharatas alone in …; the slice closes with Where indeed does Pārtha wander today, dwelling in lodgings abroad—that long-armed subduer of foes, ….**
 
 ## Character studies
 
-- **Subhadrā** (1.241.21, 1.241.26, 1.241.27, 1.241.28) — an actor on stage in these verses: at 1.241.29 the text runs through such continual hearing and continual inquiry, the Pāṇḍava became as though vividly present before Bhadrā’s eyes. — “Through such continual hearing and continual”. In this block eyes is Subhadrā's to carry.
-- **Gada** (1.241.21, 1.241.27) — an actor on stage in these verses: at 1.241.27 the text runs hearing of him from throngs of bards and guests and from Gada, Subhadrā had fixed her heart upon that bull of the Bharatas even before seeing him. — “Hearing of him from throngs of”. In this block guests heart is Gada's to carry.
-- **Arjuna** (1.241.22, 1.241.23, 1.241.24, 1.241.25) — an actor on stage in these verses: at 1.241.28 the text runs whoever was seen mentioning Kurujāṅgala in any way, him Bhadrā would eagerly question about Bībhatsu. — “Whoever was seen mentioning Kurujāṅgala in”. In this block question is Arjuna's to carry.
-- **Yudhiṣṭhira** (1.241.38) — an actor on stage in these verses: at 1.241.38 the text runs was Yudhiṣṭhira seen rejoicing with all his brothers? And is Bhīma devoted to the dharma of the wise King of Dharma? — “Was Yudhiṣṭhira seen rejoicing with all”. In this block rejoicing brothers is Yudhiṣṭhira's to carry.
-- **Bhīma** (1.241.38) — an actor on stage in these verses: at 1.241.38 the text runs was Yudhiṣṭhira seen rejoicing with all his brothers? And is Bhīma devoted to the dharma of the wise King of Dharma? — “Was Yudhiṣṭhira seen rejoicing with all”. In this block rejoicing brothers is Bhīma's to carry.
+The named figures of 1.241.21–1.241.40 are introduced through those who speak and act in the evidence: Long before, in Subhadrā’s presence, the birth and majesty of the illustrious Pāṇḍava had been recounted by Gada. (1.241.21); the middle turns on Just as she had heard that bull of the Bharatas described, seeing him to be of that very form, Subhadrā attained supreme delight. (1.241.31); and the close addresses Where indeed does Pārtha wander today, dwelling in lodgings abroad—that long-armed subduer of foes, accustomed to comfort and undeserving of (1.241.40). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.241.21–1.241.40).
+- **arjuna** — named in the block’s evidence (vv.1.241.22, 1.241.23, 1.241.24).
+- **bheema** — named in the block’s evidence (vv.1.241.21–1.241.40).
+- **ajatasatru** — named in the block’s evidence (vv.1.241.21–1.241.40).
+- **Speakers and agents of 1.241.21–1.241.40** — the figure who opens the block at 1.241.21 and the figure addressed at 1.241.40, as named in the evidence above.
 
 ## Themes
 
-- **A pact kept in disguise** (1.241.33, 1.241.37) — first carried by the verse at 1.241.33: “How were the lakes, the rivers”; still at work at 1.241.37 — “‘As your reverence wandered through the” — where Thus takes up reverence and wandered again, so the theme grows out of the action.
-- **Praise rehearsed before the beloved** (1.241.21, 1.241.36) — first carried by Subhadrā at 1.241.21: “Long before, in Subhadrā’s presence, the”; still at work at 1.241.36 — “Then on a certain festival juncture” — where Subhadrā takes up festival again, so the theme grows out of the action.
-- **Service as the mask of wooing** (1.241.38, 1.241.39) — first carried by Yudhiṣṭhira at 1.241.38: “Was Yudhiṣṭhira seen rejoicing with all”; still at work at 1.241.39 — “Has Dhanañjaya completed his term of” — where Arjuna takes up penance again, so the theme grows out of the action.
+- **speech, counsel and narration (1.241.21–1.241.40):** 1.241.22, 1.241.28, 1.241.32.
+- **devotion and divine grace (1.241.21–1.241.40):** 1.241.25, 1.241.38.
+- **dharma, duty and the righteous path (1.241.21–1.241.40):** 1.241.26, 1.241.38.
+- **austerity and asceticism (1.241.21–1.241.40):** 1.241.33, 1.241.37.
 
 ## What Comes Next
-
-The narrative continues at 1.241.41 with Arjuna still in motion — “Where indeed does Pārtha wander today” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.241.41–60 | ✅ | arjunavanavasa_1_241_41-60.md |`.
 
 ---
 
@@ -417,3 +419,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.241.21 (opening of this range) ↔ 1.241.40 (close of this range) — the range's own arc.
 - 1.241.21 ↔ 1.241.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

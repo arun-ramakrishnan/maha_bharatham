@@ -377,12 +377,14 @@ The conspiracy is detailed as policy but rests on fragmentation. Duryodhana trie
 - **Drupada** — is imagined as a target for bribery and estrangement from the Pāṇḍavas.
 - **Bhīma** — is singled out as the strongest mainstay to be secretly killed.
 - **Karṇa** — is the audience for Duryodhana’s plan and is later asked for judgment.
+- **Yudhiṣṭhira (1.220.7)** — Kuntī’s son whom the bribery scheme aims to make Drupada abandon.
+- **Arjuna (1.220.14)** — invincible in battle when Vṛkodara [Bhīma] guards his rear; without him, Phālguna is not even a quarter-match for Rādheya [Karṇa].
 
 ## Themes
 
 - **Fracture as strategy** — Duryodhana proposes dissension between Kuntī’s and Mādrī’s sons (1.220.2–4).
 - **Bhīma as mainstay** — he plans covert death for Bhīma because the rest would not equal Karṇa without him (1.220.8–9).
-- **Timing before alliance** — the scheme must act before Drupada’s trust is established (1.220.21).
+- **Seizing the opportune moment** — Duryodhana urges that whichever stratagem seems faultless be put into practice before the opportune moment passes (1.220.20).
 
 ## What Comes Next
 
@@ -406,3 +408,4 @@ missing_sk=[18] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.220.1 (opening of this range) ↔ 1.220.20 (close of this range) — the range's own arc.
 - 1.220.1 ↔ 1.220.1 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies and removed out-of-span theme citation.

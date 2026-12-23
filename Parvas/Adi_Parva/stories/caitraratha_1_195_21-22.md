@@ -61,27 +61,22 @@ Group of verses 21–22 of adhyāya 195.
 
 ## Story Analysis
 
-The range 1.195.21–22 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+The Pitṛs complete their counsel with a twofold command: do not destroy the kṣatriyas or the seven worlds, and instead slay the anger itself (21–22). Anger is named as the taint on Aurva's radiance, the true adversary behind the threatened cataclysm. The block turns the entire Aurva cycle from a story of retaliation into a lesson on mastering inner fire.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.195.21)** — the range opens and sets the scene.
-2. **Development (1.195.22–21)** — the action develops through dialogue.
-3. **Close (1.195.22)** — the range closes, handing forward to the next slice.
+1. **1.195.21 — Prohibition:** the ancestors tell Aurva that destroying the worlds does not please them and bid him restrain his mind from that sin.
+2. **1.195.22 — Redirection:** do not slay kṣatriyas or the seven worlds; slay the arisen anger that stains his splendour.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **Aurva** (1.195.21–22) — the Bhārgava seer whose world-destroying resolve is checked by his ancestors.
+- **The Pitṛs** (1.195.21–22) — the ancestors who forbid the massacre and redefine the enemy as Aurva's own anger.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **Restraint as command:** the ancestors forbid the destruction of the kṣatriyas and seven worlds (1.195.21).
+- **Anger turned inward:** the true adversary is the anger that taints one's radiance, not the external foe (1.195.22).
 
 ## What Comes Next
 
@@ -107,3 +102,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

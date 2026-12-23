@@ -38,7 +38,7 @@ citations:
 
 ## Storyline
 
-Hiḍimbā hastens after the Pāṇḍavas and bows to Kuntī and Yudhiṣṭhira, then speaks to Bhīma of her love born at first sight (1.167.1–4). Bhīma warns that Rākṣasas remember enmity; Yudhiṣṭhira forbids slaying a woman and urges guarding dharma (1.167.5–7). Hiḍimbā then petitions Kuntī and Yudhiṣṭhira: love's anguish, her choice of Bhīma, her death if rejected, her promise to serve and to carry them (1.167.8–20). She foretells Vyāsa's coming at Śālihotra's lake (1.167.27–30).
+Hiḍimbā hastens after the Pāṇḍavas and bows to Kuntī and Yudhiṣṭhira, then speaks to Bhīma of her love born at first sight (1.167.1–4). Bhīma warns that Rākṣasas remember enmity; Yudhiṣṭhira forbids slaying a woman and urges guarding dharma (1.167.5–7). Hiḍimbā then petitions Kuntī and Yudhiṣṭhira: love's anguish, her choice of Bhīma, her death if rejected, her promise to serve and to carry them (1.167.8–20).
 
 ## 1.167.1–4 — Hiḍimbā's Declaration of Love [Saṃbhavaparva]
 
@@ -287,3 +287,5 @@ Rendered 2026-12-14 from extract a167_1-20.txt + store167.txt via helpers/render
 **Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): removed next-span 1.167.27–30 import from Storyline (Rule 9).

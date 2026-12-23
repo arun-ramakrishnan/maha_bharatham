@@ -321,7 +321,7 @@ Aftermath turns victory into alliance. The battle’s rapid end lets both sides 
 
 ## Themes
 
-- **Victory with restraint** — the Pāṇḍavas neither pursue nor mock the wounded kṣatriyas (earlier 1.218.60).
+- **A brief, joyful homecoming** — the Pāṇḍavas and Pāñcālas return joyfully to the city, and the battle that rivalled gods and asuras subsides as swiftly as it began (1.218.61–62).
 - **Alliance announced early** — messengers before the siege report the lac-house escape and Draupadī’s choice (1.218.66–68).
 - **Yādava support materialized** — Kṛṣṇa mobilizes a fourfold army and reaches Pāñcāla (1.218.70–72).
 
@@ -347,3 +347,4 @@ missing_sk=[71] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.218.61 (opening of this range) ↔ 1.218.76 (close of this range) — the range's own arc.
 - 1.218.61 ↔ 1.218.61 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): removed out-of-span theme citation and replaced with in-span evidence.

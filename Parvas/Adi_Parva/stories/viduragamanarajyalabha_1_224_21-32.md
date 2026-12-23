@@ -248,6 +248,7 @@ The argument becomes a map of alliances. Vidura moves from inner virtues to oute
 - **Drupada** — is named as father-in-law and a mighty potential ally.
 - **Dhṛṣṭadyumna** — is named among the heroic Pārṣata brothers-in-law.
 - **Duryodhana, Karṇa, and Śakuni** — are called unrighteous, evil-minded, and childish.
+- **Caidya / Śiśupāla (1.224.24)** — the Cedi king and great chariot-warrior named as cousin of the Yādava ally, cited among the invincible allies whose precedence warrants the Pāṇḍavas’ inheritance.
 
 ## Themes
 
@@ -277,3 +278,4 @@ missing_sk=[27] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.224.21 (opening of this range) ↔ 1.224.32 (close of this range) — the range's own arc.
 - 1.224.21 ↔ 1.224.21 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

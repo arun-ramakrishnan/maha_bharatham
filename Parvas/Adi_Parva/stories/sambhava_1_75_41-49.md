@@ -199,7 +199,9 @@ The bestowal (1.75.41–44) executes the debated clauses in order: self-choice c
 
 ## What Comes Next
 
-The tracked render range ends at 1.75.49. Beyond the range lie the sequel traditions (the sons' curses and Devayānī's later grievances) — not rendered here.
+COVERAGE's next row is `| 1.76.1–20 | ✅ | sambhava_1_76_1-20.md |`.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (Rule 6).
 
 ---
 

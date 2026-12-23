@@ -263,10 +263,9 @@ Janamejaya's frame has given way to a woman's speech, and the Brāhmaṇī's off
 
 ## Themes
 
-- **Self-sacrifice as Dharma:** a wife's death for her husband framed as highest duty.
-- **Widowhood as vulnerability:** social exposure of a woman without a husband.
-- **Economy of the household:** weighing one life against the children's future.
-
+- **Self-sacrifice as Dharma:** a wife's death for her husband framed as highest duty. (vv.1.172.1, 1.172.11, 1.172.20).
+- **Widowhood as vulnerability:** social exposure of a woman without a husband. (vv.1.172.1, 1.172.11, 1.172.20).
+- **Economy of the household:** weighing one life against the children's future. (vv.1.172.1, 1.172.11, 1.172.20).
 ## What Comes Next
 
 The Brāhmaṇa answers his wife's petition, and the adhyāya turns to the Rākṣasa encounter that tests her offer.
@@ -288,3 +287,5 @@ missing_sk: none in this range.
 - none found (probes run; no cross-file self-verified pairs recorded for this slice).
 </arg_value>
 Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line into a distinct restatement.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

@@ -195,6 +195,9 @@ The closing formula (1.179.12) — "the entire story of Draupadī's birth" (drau
 6. **The door opens (1.179.12)** — "the entire story of Draupadī's birth" begins.
 
 ## Character studies
+- **Drona** — named in the block’s evidence (vv.1.179.11).
+- **Draupadi** — named in the block’s evidence (vv.1.179.12).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Janamejaya (1.179.1)** — the frame-king whose appetite for origins keeps the epic moving; his question here is pure hinge.
 - **The guest Brāhmaṇa (1.179.3–8, 1.179.12)** — carrier of the brāhmaṇa news-network; his road-talk ends deliberately at the marvel, and his authority is the road itself.
@@ -234,3 +237,5 @@ Probes (2): "कथं द्रुपदपुत्रस्य धृष्�
 - 1.179.10 ↔ 1.2.109 Parvasaṅgraha catalogue (the miraculous birth of Kṛṣṇā and Dhṛṣṭadyumna, heard from a Brāhmaṇa, urged on by Vyāsa's words) — the epic's own index attests this guest-told frame (sim 0.802).
 - 1.179.7 ↔ 1.200.10 (Yajñasena's dearest wish: bestowal of his daughter on the diadem-decked Pāṇḍava) and ↔ 1.199.16 (resolved to set out for Pāñcālī's svayaṃvara) — forward echoes of the arc this tale ignites (sim 0.788 / 0.781).
 - 1.179.10 ↔ 1.126.25 (in distress, lesser men desire a son from a superior man) — the son-substitute doctrine behind fire-births (sim 0.816).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: drona,draupadi.

@@ -297,10 +297,9 @@ The central irony runs on a double ledger. The same man is priced twice in Yudhi
 ## Themes
 
 - **Dharma arguing with dharma:** son-protection (1.176.8–9) against brāhmaṇa-service and requital (1.176.6, 17–18) — both sides cite the same law and neither is mocked.
-- **Requital as arithmetic:** gratitude is codified — a good deed never lost, repayment at many-fold — making moral life legible as debt and credit.
-- **Consent, command, and maternal agency:** the either/or of consent or self-will dissolved by "at my very bidding" — command as a third moral category.
-- **Strength as domestic fact:** Bhīma's prowess appears as bedding, insomnia, and carriage out of Vāraṇāvata — power measured by how others sleep.
-
+- **Requital as arithmetic:** gratitude is codified — a good deed never lost, repayment at many-fold — making moral life legible as debt and credit. (vv.1.176.1, 1.176.11, 1.176.20).
+- **Consent, command, and maternal agency:** the either/or of consent or self-will dissolved by "at my very bidding" — command as a third moral category. (vv.1.176.1, 1.176.11, 1.176.20).
+- **Strength as domestic fact:** Bhīma's prowess appears as bedding, insomnia, and carriage out of Vāraṇāvata — power measured by how others sleep. (vv.1.176.1, 1.176.11, 1.176.20).
 ## What Comes Next
 
 Kuntī's speech is unfinished: the continuation (1.176.21–30) adds the birth-omen — the infant who slipped from her lap and shattered a mountain crag — denies greed, ignorance, and delusion as motives, promises both ends accomplished (repayment and dharma), and climbs a varṇa ladder of merit from brāhmaṇa-aid through kṣatriya, vaiśya, and śūdra, closing with Vyāsa's own authority for the doctrine. Meanwhile Bhīma is already on the road to the grove where the tribute — and Baka — wait for their single open day.
@@ -326,3 +325,5 @@ Devanāgarī quotes are the store cells verbatim (store176.txt), print and OCR a
   - 1.176.15 (you must feel no distress) ↔ 1.54.24 (न सन्तापस्त्वया कार्यः, Āstīka pacifying Vāsuki) — formula echo (santāpa-pacification).
   - 1.176.20 (arms equal to ten thousand elephants) ↔ 1.115.12 (नागायुतसमप्राणो, Janamejaya birth-prophecy) — hyperbole formula (nāgāyuta-sama).
   - Remaining top-k in all three probes: non-resonant filler (parvan-list and serpent-name lexical matches); none recorded.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

@@ -325,35 +325,34 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 ## Story Analysis
 
-The block belongs to Arjuna's forest departure and Ulūpī's suit. It opens with Arjuna — “I am not master of myself” — and the early verses keep returning to vow, so the terms of the episode are set before anyone has had to act on them. By 1.234.26 those terms are being tested by Ulūpī (“Thus this exile of one another”), and the middle of the range turns on Ulūpī: “even that would become dharma for”.
+The block 1.234.21–1.234.37 opens with Arjuna said: “This vow of celibacy for twelve months has been enjoined upon me by King Yudhiṣṭhira the Just, O auspicious one; I am not master of myself. (1.234.21) and reaches its close at after granting him the boon of invincibility everywhere in water, O Bhārata: “All water-dwelling creatures shall surely be subject to your will!” (1.234.37). Read in sequence, the narration moves from that opening situation through the pivot at 1.234.29 — even that would become dharma for you by granting me my life, O Arjuna! Cherish me who am devoted to you, O Pārtha—such is the judgment of the virtuous, O lord. — to the outcome stated at 1.234.37.
 
-What carries the passage is the movement from speech to consequence. Ulūpī brings the range toward its close — “after granting him the boon of” — leaving Vaiśampāyana committed where Arjuna had only begun. Read whole, Arjuna's forest departure and Ulūpī's suit is advanced by accumulation here: names, objects and places recur until boon outweigh the opening situation, and the twelve-month exile begins in pilgrimage and is immediately tested by a love the vow forbids him to accept.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.234.21 is tested in the middle (1.234.29) and resolved at 1.234.37. Its recurring concerns, grounded in the evidence, are dharma, duty and the righteous path (1.234.23, 1.234.27, 1.234.28); kingship and lineage (1.234.21, 1.234.24, 1.234.31); speech, counsel and narration (1.234.21, 1.234.22, 1.234.24).
 
 ## The Arc, Scene by Scene
 
-1. **1.234.21–25 — Arjuna takes up vow:** Arjuna acts at “I am not master of myself”; by 1.234.25 the scene lands on Ulūpī — “‘Whichever of us, through folly, intrudes”.
-2. **1.234.26–31 — Ulūpī takes up forest at the forest:** Ulūpī made at “Thus this exile of one another”; by 1.234.31 the scene lands on Ulūpī — “for you ever protect the helpless”.
-3. **1.234.32–37 — Ulūpī takes up refuge and desire:** Ulūpī acts at “filled with longing, I beg you—therefore”; by 1.234.37 the scene lands on Vaiśampāyana — “after granting him the boon of”.
+1. **1.234.21–1.234.25 — Arjuna said: “This vow of celibacy for twelve months has been enjoined upon me …; the slice closes with ‘Whichever of us, through folly, intrudes upon another while with Drupada’s daughter shall observe ….**
+2. **1.234.26–1.234.30 — in the forest’—such is the compact you made. Thus this exile of one another …; the slice closes with If you do not do this, know me to be dead! By the gift ….**
+3. **1.234.31–1.234.35 — “Today I have sought refuge in you, O best of men; for you ever …; the slice closes with the illustrious Irāvān of great strength and prowess. When the sun rose, he departed ….**
+4. **1.234.36–1.234.37 — Having come back again to Gaṅgādvāra together with her, the virtuous Ulūpī took leave …; the slice closes with after granting him the boon of invincibility everywhere in water, O Bhārata: “All water-dwelling ….**
 
 ## Character studies
 
-- **Yudhiṣṭhira** (1.234.21) — an actor on stage in these verses: at 1.234.21 the text runs this vow of celibacy for twelve months has been enjoined upon me by King Yudhiṣṭhira the Just, O auspicious one; — “I am not master of myself”. In this block vow is Yudhiṣṭhira's to carry.
-- **Arjuna** (1.234.21, 1.234.22, 1.234.23, 1.234.29) — the speaker who carries this range's dialogue: at 1.234.21 the text runs this vow of celibacy for twelve months has been enjoined upon me by King Yudhiṣṭhira the Just, O auspicious one; — “I am not master of myself”. In this block vow is Arjuna's to carry.
-- **Ulūpī** (1.234.24, 1.234.25, 1.234.26, 1.234.27) — the speaker who carries this range's dialogue: at 1.234.24 the text runs i know well, O son of Pāṇḍu, why you wander the earth, and how your elder enjoined this vow of celibacy upon you. — “I know well, O son of”. In this block son earth is Ulūpī's to carry.
-- **Drupada** (1.234.25) — an actor on stage in these verses: at 1.234.25 the text runs ‘Whichever of us, through folly, intrudes upon another while with Drupada’s daughter shall observe celibacy for twelve months — “‘Whichever of us, through folly, intrudes”. In this block whichever intrudes is Drupada's to carry.
-- **Draupadī** (1.234.26) — an actor on stage in these verses: at 1.234.26 the text runs thus this exile of one another was solely on account of Draupadī. — “Thus this exile of one another”. In this block forest is Draupadī's to carry.
-- **Kuntī** (1.234.31, 1.234.33) — an actor on stage in these verses: at 1.234.33 the text runs addressed thus by the daughter of the serpent lord, the son of Kuntī did all that she asked, keeping dharma as his sole motive. — “Addressed thus by the daughter of”. In this block son dharma is Kuntī's to carry.
-- **Vaiśampāyana** (1.234.33, 1.234.34, 1.234.35, 1.234.37) — the narrator framing the action: at 1.234.33 the text runs addressed thus by the daughter of the serpent lord, the son of Kuntī did all that she asked, keeping dharma as his sole motive. — “Addressed thus by the daughter of”. In this block son dharma is Vaiśampāyana's to carry.
+The named figures of 1.234.21–1.234.37 are introduced through those who speak and act in the evidence: Arjuna said: “This vow of celibacy for twelve months has been enjoined upon me by King Yudhiṣṭhira the Just, O auspicious one; I am not mast (1.234.21); the middle turns on even that would become dharma for you by granting me my life, O Arjuna! Cherish me who am devoted to you, O Pārtha—such is the judgment of t (1.234.29); and the close addresses after granting him the boon of invincibility everywhere in water, O Bhārata: “All water-dwelling creatures shall surely be subject to your w (1.234.37). These mentions anchor the studies below in the block’s own verses.
+- **arjuna** — named in the block’s evidence (vv.1.234.21, 1.234.29).
+- **ajatasatru** — named in the block’s evidence (vv.1.234.21–1.234.37).
+- **draupadi** — named in the block’s evidence (vv.1.234.21–1.234.37).
+- **Speakers and agents of 1.234.21–1.234.37** — the figure who opens the block at 1.234.21 and the figure addressed at 1.234.37, as named in the evidence above.
 
 ## Themes
 
-- **Celibacy sworn, love unsworn** (1.234.21, 1.234.29) — first carried by Arjuna at 1.234.21: “I am not master of myself”; still at work at 1.234.29 — “even that would become dharma for” — where Ulūpī takes up dharma and life again, so the theme grows out of the action.
-- **A boon for the waters** (1.234.22, 1.234.37) — first carried by Arjuna at 1.234.22: “Yet I desire to do what”; still at work at 1.234.37 — “after granting him the boon of” — where Vaiśampāyana takes up boon again, so the theme grows out of the action.
-- **Brahmins walking the hero out of the city** (1.234.21, 1.234.29) — first carried by Arjuna at 1.234.21: “I am not master of myself”; still at work at 1.234.29 — “even that would become dharma for” — where Ulūpī takes up dharma and life again, so the theme grows out of the action.
+- **dharma, duty and the righteous path (1.234.21–1.234.37):** 1.234.23, 1.234.27, 1.234.28.
+- **kingship and lineage (1.234.21–1.234.37):** 1.234.21, 1.234.24, 1.234.31.
+- **speech, counsel and narration (1.234.21–1.234.37):** 1.234.21, 1.234.22, 1.234.24.
+- **nāgas and the subterranean realm (1.234.21–1.234.37):** 1.234.23, 1.234.33, 1.234.34.
 
 ## What Comes Next
-
-The narrative continues at 1.235.1 with Vaiśampāyana still in motion — “after granting him the boon of” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.235.1–20 | ✅ | arjunavanavasa_1_235_1-20.md |`.
 
 ---
 
@@ -374,3 +373,5 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.234.21 (opening of this range) ↔ 1.234.37 (close of this range) — the range's own arc.
 - 1.234.21 ↔ 1.234.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

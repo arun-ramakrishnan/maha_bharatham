@@ -119,27 +119,26 @@ Group of verses 25–28 of adhyāya 198.
 
 ## Story Analysis
 
-The range 1.198.21–28 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+The Brāhmaṇa woman' curse binds Kalmāṣapāda's desire to mortal danger: whenever he approaches his wife in her fertile season he must die, yet placated, she grants that his wife will bear a son to continue his line (21–23). She enters the blazing fire in his presence (24), while Vasiṣṭha witnesses all through jñānayoga (25). Long after, the freed king forgets the curse and approaches Madayantī; her check recalls it and fills him with grief, explaining why he appointed Vasiṣṭha to her (26–28). The block resolves the scandal as a curse's delayed trap preserving both death and lineage.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.198.21)** — the range opens and sets the scene.
-2. **Development (1.198.22–27)** — the action develops through dialogue.
-3. **Close (1.198.28)** — the range closes, handing forward to the next slice.
+1. **1.198.21–24 — Curse and counter-grace:** the wife curses the king to die upon approaching his fertile queen, yet grants him a son; she then enters the fire.
+2. **1.198.25 — Vasiṣṭha's witness:** the sage perceives the whole sequence through knowledge-yoga and austerity.
+3. **1.198.26–28 — The trap springs:** freed from the curse, Kalmāṣapāda approaches Madayantī in her season, is checked, remembers, grieves, and appoints Vasiṣṭha to her.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **The Āṅgirasa Brāhmaṇa woman** (1.198.21–24) — curses Kalmāṣapāda, then shows grace promising a son and immolates herself.
+- **King Kalmāṣapāda** (1.198.21–28) — struck by the curse, later forgets it, and on Madayantī's check grieves and appoints Vasiṣṭha to her.
+- **Madayantī** (1.198.26–27) — the king's queen who checks him in her fertile season and so recalls the curse.
+- **Vasiṣṭha** (1.198.25, 28) — witnesses the curse through jñānayoga and is appointed to the queen.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **Curse joined to lineage:** death at his wife's season is paired with the promise of a continuing son (1.198.21–23).
+- **Self-immolation as final seal:** the wronged wife enters the blazing fire in the king's presence (1.198.24).
+- **Forgotten curse, remembered too late:** Madayantī's refusal restores the king's memory and grief (1.198.26–28).
 
 ## What Comes Next
 
@@ -167,3 +166,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

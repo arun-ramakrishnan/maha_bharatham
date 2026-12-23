@@ -266,9 +266,9 @@ The block also closes the adhyāya's genealogical purpose. The Gandharva's closi
 
 ## Themes
 
-- **Royal absence as cosmic disorder:** the king's body is a public instrument; his absence = drought.
-- **Twelve-year symmetry:** pleasure and famine, absence and sacrifice, share a duration.
-- **Sage as savior:** Vasiṣṭha rescues where the king cannot.
+- **Royal absence as cosmic disorder:** the king's body is a public instrument; his absence = drought. (1.189.43–49, 52)
+- **Twelve-year symmetry:** pleasure and famine, absence and sacrifice, share a duration. (1.189.43–44, 51, 54)
+- **Sage as savior:** Vasiṣṭha rescues where the king cannot. (1.189.50–51)
 - **Genealogy as purpose:** the Tapatī story establishes Arjuna's solar lineage (Tāpatya).
 
 ## What Comes Next
@@ -292,3 +292,5 @@ Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR a
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The twelve-year symmetry and the city-of-the-dead simile are local to this adhyāya.
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

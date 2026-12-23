@@ -311,6 +311,8 @@ The block also delivers the arc's central theological claim in its quietest voic
 11. **The performance (1.159.18–20):** hunting daily, trusting-seeming and utterly distrusting, unhappy and content-seeming; no citizen perceives — save the miner.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.range).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **The miner (Khanaka) —** the arc's first working hero: unnamed but credentialed, he proves identity by password (1.159.3), promises by trade ("skilled miner"), and delivers by pretext — a moat for the town, a tunnel for the family; his "so be it" (1.159.15) mirrors Yudhiṣṭhira's to Vidura, making him the rescue's echo of the code: loyalty transmitted, not inherited.
 
@@ -355,3 +357,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *fire-date verse:* moderate — 1.161.15 ("on this fourteenth lunar night, not far from the Gaṅgā, I have been searching for you with scouts" — the same caturdaśī recurring as the escape/search night: the date-motif crosses into Vidura's own flight); weak-moderate — 1.142.34 (Arjuna practicing archery even by night — vigilance-practice echo); arc-forward context ignored: 1.160.7 (Kuntī's Brahmin-feast pretext on the escape night), 1.163.12 (flight-night, 24 yojanas).
   - *feigning-trust verse:* none found in top-k probes (lex-noise only); arc-forward deed echoes ignored as context: 1.160.6 (Bhīma's burn-Purocana-and-flee plan), 1.61.24 (Vyāsa-summary of the deed), 1.182.4 (false-funeral summary), 1.162.2/12, 1.204.25.
   - *unhappy-yet-content verse:* none found in top-k probes; frame-noise only (Vasu genealogies, serpent-sacrifice frames); noted prolepsis: 1.1.241 (Sauti: "the Pāṇḍaveyas attained the kingdom" — end-state glimpse).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana.

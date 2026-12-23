@@ -387,6 +387,8 @@ What carries the passage is the movement from speech to consequence. Pāṇḍav
 
 - **Drupada** (1.226.21) — an actor on stage in these verses: at 1.226.21 the text runs [Drupada bestowed elephants] adorned with golden girths and neck-chains, decked with golden goads, — “[Drupada bestowed elephants] adorned with golden”. In this block city elephants is Drupada's to carry.
 - **Dhṛtarāṣṭra** (1.226.30, 1.226.37) — an actor on stage in these verses: at 1.226.37 the text runs and who had earlier departed the city harassed by Dhṛtarāṣṭra—had by good fortune now returned with their mother, those scorchers of foes. — “and who had earlier departed the”. In this block city mother is Dhṛtarāṣṭra's to carry.
+- **Draupadī / Pāñcālī (1.226.28)** — the bride whose bridal portion and kinsmen’s gift Somaka/Drupada bestows for the wedding party.
+- **Droṇa (1.226.31)** — the supreme archer named among the Kuru elders escorting the party.
 
 ## Themes
 
@@ -414,3 +416,4 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.226.21 (opening of this range) ↔ 1.226.40 (close of this range) — the range's own arc.
 - 1.226.21 ↔ 1.226.21 — internal echo within Vidurāgamanarājyalābhaparva.
+Bulk-judge fix (2026-12-23): added missing verse-cited character studies.

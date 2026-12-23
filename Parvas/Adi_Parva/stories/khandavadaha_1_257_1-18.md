@@ -341,7 +341,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 ## Story Analysis
 
-The movement of 1.257.1–18 can be followed in its speakers. Jaritā carries 3 of the season's utterances, so the range is heard largely through that voice — “When that wretched mouse came darting out of this burrow” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.257.2, 1.257.4, 1.257.5, 1.257.9…); ‘fire’ (1.257.3, 1.257.15, 1.257.16, 1.257.18); ‘bird’ (1.257.5, 1.257.16, 1.257.18). They are not decorative repeats — each recurrence changes the stakes, from “The Śārṅgakas said: We do not know for certain” at the midpoint to “and Jaritāri then spoke aloud so that the Purifier might hear” at the close. Structurally the range does one thing: it moves from “When that wretched mouse came darting out of this burrow” to “and Jaritāri then spoke aloud so that the Purifier might hear”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “The wise man stays vigilant before the hour of crisis arrives”.
+The movement of 1.257.1–18 can be followed in its speakers. Jaritā carries 3 of the season's utterances, so the range is heard largely through that voice — “When that wretched mouse came darting out of this burrow” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.257.2, 1.257.4, 1.257.5, 1.257.9…); ‘fire’ (1.257.3, 1.257.15, 1.257.16, 1.257.18); ‘bird’ (1.257.5, 1.257.16, 1.257.18). They are not decorative repeats — each recurrence changes the stakes, from “The Śārṅgakas said: We do not know for certain” at the midpoint to “and Jaritāri then spoke aloud so that the Purifier might hear” at the close. Structurally the range does one thing: it moves from “When that wretched mouse came darting out of this burrow” to “and Jaritāri then spoke aloud so that the Purifier might hear”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -383,3 +383,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.257.1 ↔ 1.257.9 — shared phrase “no danger for”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

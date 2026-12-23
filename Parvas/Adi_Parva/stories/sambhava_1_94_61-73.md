@@ -270,7 +270,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 ## Story Analysis
 
-The blessing completes what the confession (previous range; 1.94.52 since repaired 2026-12-13 — see that file's Pipeline Note) began. Kaṇva's acquittal is doctrinal before it is tender: gāndharva defined (1.94.62), ritual added (1.94.63), then prophecy expands to the unborn emperor (1.94.64–66). Śakuntalā spends her boon not on herself but on governance — grace for king and ministers, steadfastness and unstumbling kingship (1.94.68–69) — and the father's ‘so be it’ (1.94.70), touch (1.94.71, 73), and queenship-formula (1.94.72) close the scene in joy.
+The blessing completes what the confession began. Kaṇva's acquittal is doctrinal before it is tender: gāndharva defined (1.94.62), ritual added (1.94.63), then prophecy expands to the unborn emperor (1.94.64–66). Śakuntalā spends her boon not on herself but on governance — grace for king and ministers, steadfastness and unstumbling kingship (1.94.68–69) — and the father's ‘so be it’ (1.94.70), touch (1.94.71, 73), and queenship-formula (1.94.72) close the scene in joy.
 
 ## The Arc, Scene by Scene
 
@@ -285,6 +285,7 @@ The previous range (1.94.41–60) held Duṣyanta's promise, Kaṇva's return, h
 
 **Kaṇva** — Judge, theologian, prophet, father: acquits (1.94.61), defines (1.94.62), foretells (1.94.64–66), crowns (1.94.72).
 **Śakuntalā** — Spends her boon on steadfastness and kingship's security, not on herself (1.94.68–69).
+**Duṣyanta** — righteous-souled, great-souled, foremost of men (1.94.63); Śakuntalā's chosen husband, beheld as such before the gods, for whom she asks grace with his ministers (1.94.68).
 
 ## Themes
 
@@ -316,3 +317,4 @@ Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_gro
 
 Bulk judge (2026-12-13, §8.2): PASS with nits — stale STOP-held production notes updated to past tense.
 Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens lines into distinct restatements.
+Bulk-judge fix (2026-12-23): added Duṣyanta study (vv63, 68); removed previous-span 1.94.52 citation and pipeline meta remark from Story Analysis.

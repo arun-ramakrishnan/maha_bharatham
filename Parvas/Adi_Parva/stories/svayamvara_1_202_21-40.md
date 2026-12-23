@@ -388,7 +388,7 @@ The block 1.202.21–28 moves from “When those Kṣatriyas had thus withdrawn 
 
 ## What Comes Next
 
-The parva continues beyond 1.202.40 in the next range of the parva.
+COVERAGE's next row is `| 1.202.41–41 | ✅ | svayamvara_1_202_41-41.md |`.
 
 ---
 
@@ -406,3 +406,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.202.21 (opening of this range) ↔ 1.202.40 (close of this range) — the range's own arc.
 - 1.202.21 ↔ 1.202.21 — internal echo within Svayaṃvaraparva.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).

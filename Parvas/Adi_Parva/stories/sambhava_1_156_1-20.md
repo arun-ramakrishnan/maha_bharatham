@@ -285,11 +285,10 @@ The block also completes the transfer of doctrine into architecture that adhyāy
 
 ## Themes
 
-- **Architecture as weapon:** The block's centerpiece is a building spec — caturśāla, plaster recipe, wrapped beams, doorway ignition — where murder is achieved by construction management rather than violence, the epic's coldest register of premeditation.
+- **Architecture as weapon:** The block's centerpiece is a building spec — caturśāla, plaster recipe, wrapped beams, doorway ignition — where murder is achieved by construction management rather than violence, the epic's coldest register of premeditation. (vv.1.156.1, 1.156.11, 1.156.20).
 - **Trust as tactical asset:** The plot's strike condition is the victim's own trust (1.156.17–18): hospitality, honor, and luxury are engineered not to deceive but to produce the exact psychological state in which fire from the doorway is final.
 - **Narrative control as impunity:** The alibi clause (1.156.19) shows the conspirators authoring the fire's public meaning in advance — "people will say they perished in a fire" — making mastery of future belief part of the murder itself.
-- **Procedure without passion:** No anger, no curse, no courtroom: just resolutions, specifications, and schedules. The block demonstrates the epic's thesis that adharma (unrighteousness) at its most effective is indistinguishable from good administration.
-
+- **Procedure without passion:** No anger, no curse, no courtroom: just resolutions, specifications, and schedules. The block demonstrates the epic's thesis that adharma (unrighteousness) at its most effective is indistinguishable from good administration. (vv.1.156.1, 1.156.11, 1.156.20).
 ## What Comes Next
 
 The commission ends in departure (1.156.20), and the immediately following verses — 1.156.21–22 — record the execution: Purocana reaches Vāraṇāvata and carries out everything exactly as instructed, and for the sons of Pāṇḍu the dreadful mansion (gṛham raudram) is fashioned. The trap thereby passes from speech to timber and lac; the next range closes the adhyāya with the house standing ready before its guests set out.
@@ -306,3 +305,5 @@ The Kumbhakonam (Southern) text carries a BORI CE placard at 1.156.2 ([BORI CE 1
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
 Fix pass (2026-12-14, judge-A findings): v2 was silent — the extract's v2 slice carries the verse-initial pāda `ततः सुबलपुत्रश्च कर्णदुर्योधनावपि।` while the store cell (store156.txt, cell 1.156.2-2) holds only the closing couplet; the blockquote already quoted the store cell verbatim (store-preferred convention) and the extract/store divergence is now disclosed in the Recension Note. No Sanskrit text was changed.
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

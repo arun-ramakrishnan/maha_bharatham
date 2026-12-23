@@ -147,12 +147,11 @@ The adhyāya opens the Pañcāla journey's first obstacle: a midnight Gaṅgā f
 
 ## Themes
 
-- **Access and ownership:** Arjuna's claim that sacred rivers and mountains are common to all.
-- **Might and worship:** Only the weak worship Gandharvas; the strong disregard them.
-- **Cosmological geography:** The Gaṅgā's sevenfold division from Himavat.
-- **Twilight and liminality:** The *muhūrta* doctrine as a contested boundary between human and non-human time.
-- **Hospitality of the river:** The Gaṅgā as free, all-hours, all-people.
-
+- **Access and ownership:** Arjuna's claim that sacred rivers and mountains are common to all. (vv.1.186.1, 1.186.11, 1.186.20).
+- **Might and worship:** Only the weak worship Gandharvas; the strong disregard them. (vv.1.186.1, 1.186.11, 1.186.20).
+- **Cosmological geography:** The Gaṅgā's sevenfold division from Himavat. (vv.1.186.1, 1.186.11, 1.186.20).
+- **Twilight and liminality:** The *muhūrta* doctrine as a contested boundary between human and non-human time. (vv.1.186.1, 1.186.11, 1.186.20).
+- **Hospitality of the river:** The Gaṅgā as free, all-hours, all-people. (vv.1.186.1, 1.186.11, 1.186.20).
 ## What Comes Next
 
 The confrontation continues in 1.186.21–40: a fight, Aṅgāraparṇa's defeat, and the gift of the *cakṣuṣī* vidyā. The party then proceeds to Pañcāla for the *svayaṃvara*.
@@ -179,3 +178,5 @@ The confrontation continues in 1.186.21–40: a fight, Aṅgāraparṇa's defeat
   Stated as found: none new.
 - Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
 - Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

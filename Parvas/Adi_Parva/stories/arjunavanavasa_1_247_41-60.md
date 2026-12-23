@@ -338,33 +338,35 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 
 ## Story Analysis
 
-The dower is imagined hydrologically: garments are “foam,” elephants “crocodiles,” banners “water-weeds” (48–49). The metaphor lets abundance overflow without ending; Pāṇḍava prosperity is filled “and bring[s] grief to their foes.”
-Departure is as deliberate as gift-giving. Rāma’s embrace and charge to Draupadī (56) translate the bride from natal guardianship to marital household, while Kṛṣṇa’s thirty-four days of hunting (59–60) delay the epic’s next turn by deepening the alliance.
+The block 1.247.41–1.247.60 opens with Likewise he gave ten hundred well-trained mules, swift as the wind, white-coated with collyrium-black manes; (1.247.41) and reaches its close at That far-famed hero roamed the banks of the Yamunā on the hunt, piercing deer and boars as he sported together with the diadem-decked Arjuna. (1.247.60). Read in sequence, the narration moves from that opening situation through the pivot at 1.247.51 — Dharma-king Yudhiṣṭhira accepted all of that wealth and honored those great chariot-warriors of the Vṛṣṇis and Andhakas. — to the outcome stated at 1.247.60.
+
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.247.41 is tested in the middle (1.247.51) and resolved at 1.247.60. Its recurring concerns, grounded in the evidence, are battle, arms and valour (1.247.46, 1.247.49, 1.247.56); gifts, hospitality and offerings (1.247.43, 1.247.44, 1.247.47); ablution and the sacred river (1.247.42, 1.247.49).
 
 ## The Arc, Scene by Scene
 
-1. **1.247.41–47 — Dower completed in kind.** Mules, attendants, horses, gold and thousand battle-elephants are given.
-2. **1.247.48–50 — Ocean of gifts.** The wealth is figured as a river-ocean filling the Pāṇḍavas; Yudhiṣṭhira accepts and honors the givers.
-3. **1.247.51–55 — Celebration and return.** Kurus and Vṛṣṇis revel, then the guests set out for Dvāravatī with reciprocal jewels.
-4. **1.247.56–60 — Bride entrusted; Kṛṣṇa remains.** Rāma entrusts Subhadrā to Draupadī and bows to Kuntī; Vāsudeva stays thirty-four days, hunting with Arjuna.
+1. **1.247.41–1.247.45 — Likewise he gave ten hundred well-trained mules, swift as the wind, white-coated with collyrium-black …; the slice closes with And of the finest worked and unworked gold, gleaming like fire, the Dāśārha Janārdana ….**
+2. **1.247.46–1.247.50 — And of war-elephants in full musth, oozing ichor in three streams, resembling mountain peaks …; the slice closes with brimming over and immense in value, poured into the ocean of the Pāṇḍavas, filling ….**
+3. **1.247.51–1.247.55 — Dharma-king Yudhiṣṭhira accepted all of that wealth and honored those great chariot-warriors of the …; the slice closes with Placing Rāma at their head, the great chariot-warriors of the Vṛṣṇis and Andhakas departed, ….**
+4. **1.247.56–1.247.60 — Then mighty Rāma honored and embraced his sister Subhadrā, and speaking to Draupadī, entrusted …; the slice closes with That far-famed hero roamed the banks of the Yamunā on the hunt, piercing deer ….**
 
 ## Character studies
 
-- Kṛṣṇa/Janārdana (vv41–45, 59–60) — completes the dower and remains in Indraprastha as ally.
-- Balarāma/Rāma (vv46, 56–58) — brother who transfers care of Subhadrā to Draupadī and departs.
-- Subhadrā (vv56) — embraced and formally entrusted to her new household.
-- Draupadī (vv56) — receives the charge of Subhadrā.
-- Yudhiṣṭhira (vv50–51) — accepts the wealth and honors the Vṛṣṇi warriors.
+The named figures of 1.247.41–1.247.60 are introduced through those who speak and act in the evidence: Likewise he gave ten hundred well-trained mules, swift as the wind, white-coated with collyrium-black manes (1.247.41); the middle turns on Dharma-king Yudhiṣṭhira accepted all of that wealth and honored those great chariot-warriors of the Vṛṣṇis and Andhakas. (1.247.51); and the close addresses That far-famed hero roamed the banks of the Yamunā on the hunt, piercing deer and boars as he sported together with the diadem-decked Arjuna (1.247.60). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.247.41–1.247.60).
+- **arjuna** — named in the block’s evidence (vv.1.247.60).
+- **ajatasatru** — named in the block’s evidence (vv.1.247.41–1.247.60).
+- **draupadi** — named in the block’s evidence (vv.1.247.41–1.247.60).
+- **Speakers and agents of 1.247.41–1.247.60** — the figure who opens the block at 1.247.41 and the figure addressed at 1.247.60, as named in the evidence above.
 
 ## Themes
 
-- **Gifts as measured power:** “a hundred thousand” horses (44) and “a thousand” elephants (46) quantify alliance strength.
-- **Overflow and envy:** the wealth “bring[s] grief to their foes” (49), turning ceremony into political pressure.
-- **Women as bonds between houses:** Subhadrā is “a sacred charge” entrusted to Draupadī (56).
+- **battle, arms and valour (1.247.41–1.247.60):** 1.247.46, 1.247.49, 1.247.56.
+- **gifts, hospitality and offerings (1.247.41–1.247.60):** 1.247.43, 1.247.44, 1.247.47.
+- **ablution and the sacred river (1.247.41–1.247.60):** 1.247.42, 1.247.49.
+- **sacrifice and sacred fire (1.247.41–1.247.60):** 1.247.45.
 
 ## What Comes Next
-
-Subhadrā bears Abhimanyu, and Draupadī’s five sons are named.
+COVERAGE's next row is `| 1.247.61–80 | ✅ | arjunavanavasa_1_247_61-80.md |`.
 
 ### Recension Note
 
@@ -379,3 +381,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.247.51 ↔ 1.247.55 — shared phrase “great chariot-warriors of the Vṛṣṇis and”.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

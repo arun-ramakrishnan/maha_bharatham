@@ -146,10 +146,10 @@ This slice (1.188.1–20) is the dialogue's core: the king's collapse and Tapat�
 
 ## Themes
 
-- **Love as total surrender:** The king places life-breaths and reason in her hands.
-- **Marriage rites and hierarchy:** The Gāndharva rite named supreme.
-- **Filial and paternal authority:** Even divine maidens defer to fathers.
-- **Composure vs. passion:** Tapatī's calm answers Saṃvaraṇa's frenzy.
+- **Love as total surrender:** The king places life-breaths and reason in her hands. (1.188.8, 10, 15)
+- **Marriage rites and hierarchy:** The Gāndharva rite named supreme. (1.188.19)
+- **Filial and paternal authority:** Even divine maidens defer to fathers. (1.188.20)
+- **Composure vs. passion:** Tapatī's calm answers Saṃvaraṇa's frenzy. (1.188.3–5, 7–18)
 
 ## What Comes Next
 
@@ -170,3 +170,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a188_1-20.txt` + `sto
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

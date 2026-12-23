@@ -380,7 +380,9 @@ This is a chapter of promises, not events: the epic's "sales pitch" to its heare
 
 ## What Comes Next
 
-[1.63.1–20](sambhava_1_63_1-20.md) — the Saṃbhavaparva proper: the lineages of the sons of the sun, the moon, and the seers.
+COVERAGE's next row is `| 1.62.41–56 | ✅ | sambhava_1_62_41-56.md |`.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6).
 
 ---
 

@@ -345,6 +345,10 @@ This range is one of the epic's densest narrative knots, and its craft is rapid 
 - **Mādrī** — the co-wife who chooses the pyre and entrusts her twins (1.63.66–68).
 - **Vidura** — the rescuer from the lac house (1.63.71–72).
 - **Bhīma** and **Arjuna** — fathers of Ghaṭotkaca and Abhimanyu, whose sons will matter in the war (1.63.72, 77, 80).
+- **Yudhiṣṭhira** — the first of Kuntī's sons, begot from Dharma, and later the husband of Devakī and father of Yaudheya (1.63.65, 75).
+- **Bhīṣma** — the elder to whom the ascetics report Pāṇḍu's departure to heaven (1.63.70).
+- **Draupadī** — won at the Pañcāla svayaṃvara, the wife on whom the Pāṇḍavas beget sons at Indraprastha (1.63.73–74).
+- **Vāsudeva (Kṛṣṇa)** — the Blessed Lord of Dvāravatī whose sister Subhadrā is married by Arjuna and bears Abhimanyu (1.63.77).
 
 ## Themes
 
@@ -367,6 +371,8 @@ KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses carry B
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.61–80)
 
 Extract stopped with `missing_sk=[73]`: the store's 1.63.73 sanskrit cell is `MISSING-IN-OCR` (only the English is present). The Sanskrit is not quoted for that verse; the English is rendered and the gap recorded, per `doc/procedures/story_render.md` §6. All other verses: no missing English, no store mismatch, no gloss mismatch. Preflight: parva 1 at/under baseline.
+
+Bulk-judge fix (2026-12-23): added Yudhiṣṭhira, Bhīṣma, Draupadī, and Vāsudeva to character studies.
 
 ### Embedding-Confirmed Resonances
 

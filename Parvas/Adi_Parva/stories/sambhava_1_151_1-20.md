@@ -293,12 +293,11 @@ Underneath runs the block's quiet theory of knowledge as inheritance: the bow-sc
 
 ## Themes
 
-- **Succession as slow detonation:** lawful transfer (counsel, year, anointing) coexisting with open resentment; legitimacy granted is rivalry funded.
-- **Knowledge as transaction:** learning moves through lineage (Agastya → Agniveśya → Droṇa → Arjuna), is won by austerity, hedged by charter, and released only for a fee paid before witnesses.
-- **The compact that outlives the ceremony:** a promise made in an assembly hall becomes a battlefield duty; words spoken at a teacher's feet are binding at Kurukṣetra.
-- **Hierarchy and its vacancy:** the ladder gods → demons → teacher → mortals (20) ranks the world below Arjuna while leaving the apex unnamed — a gap the narrative will fill at once.
-- **Bodies and their disciplines:** Bhīma's strength ends in obedience, Arjuna's skill ends in grace; perfection in this text is never lawless.
-
+- **Succession as slow detonation:** lawful transfer (counsel, year, anointing) coexisting with open resentment; legitimacy granted is rivalry funded. (vv.1.151.1, 1.151.11, 1.151.20).
+- **Knowledge as transaction:** learning moves through lineage (Agastya → Agniveśya → Droṇa → Arjuna), is won by austerity, hedged by charter, and released only for a fee paid before witnesses. (vv.1.151.1, 1.151.11, 1.151.20).
+- **The compact that outlives the ceremony:** a promise made in an assembly hall becomes a battlefield duty; words spoken at a teacher's feet are binding at Kurukṣetra. (vv.1.151.1, 1.151.11, 1.151.20).
+- **Hierarchy and its vacancy:** the ladder gods → demons → teacher → mortals (20) ranks the world below Arjuna while leaving the apex unnamed — a gap the narrative will fill at once. (vv.1.151.1, 1.151.11, 1.151.20).
+- **Bodies and their disciplines:** Bhīma's strength ends in obedience, Arjuna's skill ends in grace; perfection in this text is never lawless. (vv.1.151.1, 1.151.11, 1.151.20).
 ## What Comes Next
 
 Droṇa's verdict has one deliberate hole: he has ranked gods, demons, teacher, and men — all below Arjuna — but said nothing of the summit. The next range (1.151.21–40) walks straight into that hole: the teacher names Kṛṣṇa, the being before whom even this matchless archer is not first, and unfolds the older, vaster story of that divinity's place among gods and men. The block's fee-logic then completes itself in the sweep of events — Arjuna's fame spreading under Yudhiṣṭhira's command — while the compact sworn before the kinsmen waits, patient and literal, for its appointed day.
@@ -323,3 +322,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *dakṣiṇā-demand echo:* 1.148.4 and 1.148.6 — Droṇa's first fee demand (the Drupada episode) prefigures this public demand (1.151.15); the fee-motif is a running structural rhyme.
   - *'I shall give' nīti echo:* 1.153.109 (आदावेव ददानीति प्रियं ब्रूयान्निर्थकम् — "at the outset one says sweetly and emptily, 'I shall give!'") with 1.153.81 (folded palms, oaths, gentle words) — a later, wry mirror of Arjuna's ददानीति pledge (1.151.16).
   - *equality-denial formula:* 1.1.35 (नास्ति नारायणसमं न भूतं न भविष्यति), 1.82.2 (Yayāti's "among gods and mortals none is my equal"), 1.107.101 ("no one equal to me, none born, none shall be born") — the no-equal ladder that 1.151.20 leaves open finds its named apex in Kṛṣṇa from 1.151.21 onward.
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

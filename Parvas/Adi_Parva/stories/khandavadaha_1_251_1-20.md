@@ -358,7 +358,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 ## Story Analysis
 
-The movement of 1.251.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “smoke-bannered fire-god thought of Varuṇa”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘bow’ (1.251.4, 1.251.6, 1.251.8, 1.251.9…); ‘fire’ (1.251.1, 1.251.3, 1.251.20); ‘king’ (1.251.4, 1.251.8, 1.251.19). They are not decorative repeats — each recurrence changes the stakes, from “equipped with every implement and unconquerable by gods or Dānavas” at the midpoint to “the heroic warrior took hold of that bow as well” at the close. Structurally the range does one thing: it moves from “smoke-bannered fire-god thought of Varuṇa” to “the heroic warrior took hold of that bow as well”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “exerting his strength”.
+The movement of 1.251.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “smoke-bannered fire-god thought of Varuṇa”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘bow’ (1.251.4, 1.251.6, 1.251.8, 1.251.9…); ‘fire’ (1.251.1, 1.251.3, 1.251.20); ‘king’ (1.251.4, 1.251.8, 1.251.19). They are not decorative repeats — each recurrence changes the stakes, from “equipped with every implement and unconquerable by gods or Dānavas” at the midpoint to “the heroic warrior took hold of that bow as well” at the close. Structurally the range does one thing: it moves from “smoke-bannered fire-god thought of Varuṇa” to “the heroic warrior took hold of that bow as well”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -402,3 +402,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.251.2 ↔ 1.251.12 — shared phrase “lord of the”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

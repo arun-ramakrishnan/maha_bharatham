@@ -309,7 +309,7 @@ The range is one long counter-speech, and its shape is an argument that begins b
 - **Śakuni** (1.217.24) — called evil-minded by the narrator, the aggressive counsellor against whom Somadatti speaks.
 - **Arjuna** (1.217.28–30) — praised for his pleasing form, sweet speech, and never-unkind words.
 - **Yudhiṣṭhira** (1.217.33) — the statesman who knows the right time and the four means of policy.
-- **Kṛṣṇa and Saṅkarṣaṇa** (1.217.36) — the Yādava brothers whose constant engagement on the Pāṇḍavas’ side makes them formidable.
+- **Kṛṣṇa and Balarāma (Balabhadra / Saṅkarṣaṇa)** (1.217.36) — the Yādava brothers whose constant engagement on the Pāṇḍavas’ side makes them formidable.
 - **Drupada** (1.217.27, 1.217.37–43) — the ally whose strength makes the Pāṇḍavas hard to assail, and whose city is described in detail.
 - **The Pāṇḍavas** (1.217.27–35) — as a family, endowed with allies, army, popularity and royal marks.
 
@@ -341,3 +341,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
 
 **Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.
+
+Bulk-judge fix (2026-12-23): added evidenced character study per round-1 findings.

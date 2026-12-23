@@ -387,7 +387,7 @@ The block 1.202.1–8 moves from “Vaiśampāyana said: Those youthful kings, d
 
 ## What Comes Next
 
-The parva continues beyond 1.202.20 in the next range of the parva.
+COVERAGE's next row is `| 1.202.21–40 | ✅ | svayamvara_1_202_21-40.md |`.
 
 ---
 
@@ -408,3 +408,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.202.1 (opening of this range) ↔ 1.202.20 (close of this range) — the range's own arc.
 - 1.202.1 ↔ 1.202.1 — internal echo within Svayaṃvaraparva.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).

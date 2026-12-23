@@ -357,6 +357,9 @@ The block also completes the arc's transformation of its central resource: trust
 10. **The awakening (1.160.19–20):** the townsfolk wake; anguished-faced citizens behold the blaze and cry the verdict: built and burned by Duryodhana's man — for Duryodhana's own destruction.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.1.160.20).
+- **Arjuna** — named in the block’s evidence (vv.1.160.4).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Yudhiṣṭhira —** the attack's author: the decode-king of 1.158.13 becomes the order-king of 1.160.5–6; his speech names the outwitting (vañcitaḥ) and the corpse-count (ṣaṭ prāṇinaḥ) in one breath — the son of Dharma authoring a murder whose every clause Kaṇika's manual certified as sound statecraft; the arc's long training in tolerance ends in a strike timed to the enemy's own clock.
 
@@ -402,3 +405,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *six-living-beings verse:* none found in top-k probes (ṣaṭ-lex noise only); arc-forward context ignored: 1.163.4 ("the Niṣāda and her five sons burned there — consumed along with Purocana" — the corpse-count's post-deed confirmation), 1.161.19, 1.163.6, 1.166.26.
   - *slept-as-if-dead verse:* none found in top-k probes (lex noise only).
   - *citizens' verdict verse:* none found in top-k probes; arc-forward context ignored: 1.166.9 (Hidimba's grief retells the boomerang: "Duryodhana caused the Pāṇḍavas to be burned in the lac house — and so caused his own confusion"), 1.182.3 (false-funeral summary).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,arjuna.

@@ -358,7 +358,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 ## Story Analysis
 
-The movement of 1.250.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “the fire-god (bearer of oblations) approached the Grandfather”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘forest’ (1.250.4, 1.250.7, 1.250.9, 1.250.10…); ‘fire’ (1.250.1, 1.250.8, 1.250.12, 1.250.14); ‘burn’ (1.250.1, 1.250.3, 1.250.10, 1.250.14). They are not decorative repeats — each recurrence changes the stakes, from “of that I have no doubt” at the midpoint to “deign to declare the means for accomplishing this task” at the close. Structurally the range does one thing: it moves from “the fire-god (bearer of oblations) approached the Grandfather” to “deign to declare the means for accomplishing this task”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Whatever is to be achieved by human valour”.
+The movement of 1.250.1–20 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “the fire-god (bearer of oblations) approached the Grandfather”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘forest’ (1.250.4, 1.250.7, 1.250.9, 1.250.10…); ‘fire’ (1.250.1, 1.250.8, 1.250.12, 1.250.14); ‘burn’ (1.250.1, 1.250.3, 1.250.10, 1.250.14). They are not decorative repeats — each recurrence changes the stakes, from “of that I have no doubt” at the midpoint to “deign to declare the means for accomplishing this task” at the close. Structurally the range does one thing: it moves from “the fire-god (bearer of oblations) approached the Grandfather” to “deign to declare the means for accomplishing this task”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -402,3 +402,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.250.3 ↔ 1.250.4 — shared phrase “you shall consume”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

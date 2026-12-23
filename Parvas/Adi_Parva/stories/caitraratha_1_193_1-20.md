@@ -188,9 +188,9 @@ The recovery comes not from Vasiṣṭha's own will but from a voice behind him�
 
 ## Themes
 
-- **Grief and the refusal of death:** the elements themselves protect the sage.
-- **Hidden continuity:** the lineage survives in the womb, in silence.
-- **The Veda as living sound:** recitation heard behind him turns Vasiṣṭha back.
+- **Grief and the refusal of death:** the elements themselves protect the sage. (1.193.1–11)
+- **Hidden continuity:** the lineage survives in the womb, in silence. (1.193.12, 15–18)
+- **The Veda as living sound:** recitation heard behind him turns Vasiṣṭha back. (1.193.13–16)
 
 ## What Comes Next
 
@@ -209,3 +209,5 @@ KM page-boundary caution: verse 1 SK in the extract carries the KM placard; the 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

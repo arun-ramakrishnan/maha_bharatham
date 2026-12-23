@@ -358,7 +358,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 ## Story Analysis
 
-The movement of 1.255.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “Why did Agni not burn the Śārṅgakas when that forest was being” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.255.2, 1.255.12, 1.255.14, 1.255.17…); ‘forest’ (1.255.1, 1.255.4, 1.255.18, 1.255.19); ‘king’ (1.255.6, 1.255.8, 1.255.16). They are not decorative repeats — each recurrence changes the stakes, from “by what means human beings are born in debt: through sacred rites” at the midpoint to “she reared them by her own livelihood once they hatched” at the close. Structurally the range does one thing: it moves from “Why did Agni not burn the Śārṅgakas when that forest was” to “she reared them by her own livelihood once they hatched”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “beheld Agni approaching to burn down Khāṇḍava”.
+The movement of 1.255.1–20 can be followed in its speakers. Vaiśampāyana carries 2 of the season's utterances, so the range is heard largely through that voice — “Why did Agni not burn the Śārṅgakas when that forest was being” at the opening gives its register.  Three recurrent pressures shape the telling: ‘son’ (1.255.2, 1.255.12, 1.255.14, 1.255.17…); ‘forest’ (1.255.1, 1.255.4, 1.255.18, 1.255.19); ‘king’ (1.255.6, 1.255.8, 1.255.16). They are not decorative repeats — each recurrence changes the stakes, from “by what means human beings are born in debt: through sacred rites” at the midpoint to “she reared them by her own livelihood once they hatched” at the close. Structurally the range does one thing: it moves from “Why did Agni not burn the Śārṅgakas when that forest was” to “she reared them by her own livelihood once they hatched”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -406,3 +406,5 @@ missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - 1.255.1 ↔ 1.255.4 — shared phrase “not burn the Śārṅgakas when”.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

@@ -196,9 +196,9 @@ The Bhṛgu tale explains how kṣatriya violence against Brāhmaṇas begets fu
 
 ## Themes
 
-- **Vengeance and its futility:** Parāśara's resolve is met with a tale of vengeance's cost.
-- **The Brāhmaṇa's restraint:** Vasiṣṭha answers wrath with narrative.
-- **Wealth and violence:** buried treasure becomes the pretext for massacre.
+- **Vengeance and its futility:** Parāśara's resolve is met with a tale of vengeance's cost. (1.194.9–11, 15–20)
+- **The Brāhmaṇa's restraint:** Vasiṣṭha answers wrath with narrative. (1.194.10–11)
+- **Wealth and violence:** buried treasure becomes the pretext for massacre. (1.194.15–20)
 
 ## What Comes Next
 
@@ -216,3 +216,5 @@ KM page-boundary caution: verse 1 SK in the extract carries the KM placard; vers
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

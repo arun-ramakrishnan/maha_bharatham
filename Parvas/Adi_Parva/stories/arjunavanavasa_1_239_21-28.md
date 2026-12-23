@@ -181,32 +181,35 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 ## Story Analysis
 
-The block belongs to the Raivataka festival and Arjuna's desire for Subhadrā. It opens with Kṛṣṇa — “I shall undertake anything at all” — and the early verses keep returning to tell and means, so the terms of the episode are set before anyone has had to act on them. By 1.239.23 those terms are being tested by Kṛṣṇa (“those who know dharma recognize it”), and the middle of the range turns on Arjuna: “Having thus settled what was to”.
+The block 1.239.21–1.239.28 opens with “Tell me, O Janārdana, what means there may be to obtain her; I shall undertake anything at all, if it is possible for a mortal.” (1.239.21) and reaches its close at he took leave of Pārtha, keeping their intended design within his heart, and returned with his attendants to Dvārakā. (1.239.28). Read in sequence, the narration moves from that opening situation through the pivot at 1.239.25 — Vaiśampāyana said: Having thus settled what was to be done, Arjuna and Kṛṣṇa then dispatched swift-footed messengers. — to the outcome stated at 1.239.28.
 
-What carries the passage is the movement from speech to consequence. Bhīma brings the range toward its close — “he took leave of Pārtha, keeping” — leaving Arjuna committed where Kṛṣṇa had only begun. Read whole, the Raivataka festival and Arjuna's desire for Subhadrā is advanced by accumulation here: names, objects and places recur until heart outweigh the opening situation, and festival licence and family proximity concentrate into a single longing, and the disguise-plot is born.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.239.21 is tested in the middle (1.239.25) and resolved at 1.239.28. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.239.25, 1.239.27); dharma, duty and the righteous path (1.239.23, 1.239.26); love, desire and marriage (1.239.22, 1.239.23).
 
 ## The Arc, Scene by Scene
 
-1. **1.239.21–25 — Kṛṣṇa takes up tell and means:** Kṛṣṇa acts at “I shall undertake anything at all”; by 1.239.25 the scene lands on Arjuna — “Having thus settled what was to”.
-2. **1.239.26–28 — Yudhiṣṭhira takes up dharma and mother:** Yudhiṣṭhira acts at “and immediately upon hearing it, the”; by 1.239.28 the scene lands on Arjuna — “he took leave of Pārtha, keeping”.
+1. **1.239.21–1.239.22 — “Tell me, O Janārdana, what means there may be to obtain her; I shall …; the slice closes with Vāsudeva said: “Self-choice ( svayaṃvara ) is the proper marriage for Kṣatriyas, O bull ….**
+2. **1.239.23–1.239.24 — “Forcible abduction too is praised for Kṣatriyas; those who know dharma recognize it as …; the slice closes with “Therefore, O Arjuna, carry off my auspicious sister by force— † wearing the guise ….**
+3. **1.239.25–1.239.26 — Vaiśampāyana said: Having thus settled what was to be done, Arjuna and Kṛṣṇa then …; the slice closes with They sent word of all this to King Dharma (Yudhiṣṭhira) at Indraprastha; and immediately ….**
+4. **1.239.27–1.239.28 — Bhīmasena, on hearing that news, considered the goal already accomplished. When the wise Kṛṣṇa …; the slice closes with he took leave of Pārtha, keeping their intended design within his heart, and returned ….**
 
 ## Character studies
 
-- **Kṛṣṇa** (1.239.21, 1.239.22, 1.239.23, 1.239.24) — the speaker who carries this range's dialogue: at 1.239.22 the text runs self-choice ( _svayaṃvara_ ) is the proper marriage for Kṣatriyas, O bull among men; — “Self-choice ( _svayaṃvara_ ) is the”. In this block men nature is Kṛṣṇa's to carry.
-- **Arjuna** (1.239.22, 1.239.24, 1.239.25, 1.239.28) — an actor on stage in these verses: at 1.239.25 the text runs having thus settled what was to be done, Arjuna and Kṛṣṇa then dispatched swift-footed messengers. — “Having thus settled what was to”. In this block having settled is Arjuna's to carry.
-- **Vaiśampāyana** (1.239.25) — the narrator framing the action: at 1.239.25 the text runs having thus settled what was to be done, Arjuna and Kṛṣṇa then dispatched swift-footed messengers. — “Having thus settled what was to”. In this block having settled is Vaiśampāyana's to carry.
-- **Yudhiṣṭhira** (1.239.26) — an actor on stage in these verses: at 1.239.26 the text runs they sent word of all this to King Dharma (Yudhiṣṭhira) at Indraprastha; — “and immediately upon hearing it, the”. In this block dharma mother is Yudhiṣṭhira's to carry.
-- **Bhīma** (1.239.27) — an actor on stage in these verses: at 1.239.27 the text runs bhīmasena, on hearing that news, considered the goal already accomplished. — “When the wise Kṛṣṇa heard this”. In this block news is Bhīma's to carry.
+The named figures of 1.239.21–1.239.28 are introduced through those who speak and act in the evidence: “Tell me, O Janārdana, what means there may be to obtain her; I shall undertake anything at all, if it is possible for a mortal.” (1.239.21); the middle turns on Vaiśampāyana said: Having thus settled what was to be done, Arjuna and Kṛṣṇa then dispatched swift-footed messengers. (1.239.25); and the close addresses he took leave of Pārtha, keeping their intended design within his heart, and returned with his attendants to Dvārakā. (1.239.28). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.239.21–1.239.28).
+- **arjuna** — named in the block’s evidence (vv.1.239.24, 1.239.25).
+- **bheema** — named in the block’s evidence (vv.1.239.21–1.239.28).
+- **ajatasatru** — named in the block’s evidence (vv.1.239.21–1.239.28).
+- **Speakers and agents of 1.239.21–1.239.28** — the figure who opens the block at 1.239.21 and the figure addressed at 1.239.28, as named in the evidence above.
 
 ## Themes
 
-- **Every blessing would be accomplished** (1.239.24, 1.239.27) — first carried by Kṛṣṇa at 1.239.24: “Therefore, O Arjuna, carry off my”; still at work at 1.239.27 — “Bhīmasena, on hearing that news, considered” — where Bhīma takes up news again, so the theme grows out of the action.
-- **Anything, if a mortal can do it** (1.239.21, 1.239.22) — first carried by Kṛṣṇa at 1.239.21: “I shall undertake anything at all”; still at work at 1.239.22 — “yet that is uncertain, O Pārtha” — where Kṛṣṇa takes up men and nature again, so the theme grows out of the action.
-- **Festival ground, fatal proximity** (1.239.21, 1.239.25) — first carried by Kṛṣṇa at 1.239.21: “I shall undertake anything at all”; still at work at 1.239.25 — “Having thus settled what was to” — where Arjuna takes up having and settled again, so the theme grows out of the action.
+- **devotion and divine grace (1.239.21–1.239.28):** 1.239.25, 1.239.27.
+- **dharma, duty and the righteous path (1.239.21–1.239.28):** 1.239.23, 1.239.26.
+- **love, desire and marriage (1.239.21–1.239.28):** 1.239.22, 1.239.23.
+- **speech, counsel and narration (1.239.21–1.239.28):** 1.239.22, 1.239.25.
 
 ## What Comes Next
-
-The narrative continues at 1.240.1 with Arjuna still in motion — “he took leave of Pārtha, keeping” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.240.1–20 | ✅ | arjunavanavasa_1_240_1-20.md |`.
 
 ---
 
@@ -224,3 +227,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.239.21 (opening of this range) ↔ 1.239.28 (close of this range) — the range's own arc.
 - 1.239.21 ↔ 1.239.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

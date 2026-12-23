@@ -357,32 +357,34 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 ## Story Analysis
 
-The block belongs to the armed watch on Raivataka and the Yādava assembly. It opens with Andhakas — “Those tigers among men, the mighty” — and the early verses keep returning to tigers and men, so the terms of the episode are set before anyone has had to act on them. By 1.244.47 those terms are being tested by Balarāma (“Then Balarāma, wearing his garland of”), and the middle of the range turns on Balarāma: “Hearing from the Plough-Wielder those words”.
+The block 1.244.41–1.244.59 opens with Those tigers among men, the mighty chariot-warriors of the Vṛṣṇis and Andhakas, took their seats by the hundreds upon those lion-thrones, like sacrificial fires upon their hearths. (1.244.41) and reaches its close at As he thundered thus with a voice like storm-clouds and kettle-drums, all those Bhojas, Vṛṣṇis, and Andhakas roared their approval. (1.244.59). Read in sequence, the narration moves from that opening situation through the pivot at 1.244.50 — Hearing from the Plough-Wielder those words so worthy of acceptance, they all fell silent and cried, “Well spoken! Well spoken!” — to the outcome stated at 1.244.59.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “As he thundered thus with a” — leaving the Yādava chiefs committed where Andhakas had only begun. Read whole, the armed watch on Raivataka and the Yādava assembly is advanced by accumulation here: names, objects and places recur until approval outweigh the opening situation, and the city answers a theft with muster and debate, and honour demands a verdict before any pursuit.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.244.41 is tested in the middle (1.244.50) and resolved at 1.244.59. Its recurring concerns, grounded in the evidence, are speech, counsel and narration (1.244.47, 1.244.50, 1.244.51); kingship and lineage (1.244.41, 1.244.53); battle, arms and valour (1.244.41, 1.244.46).
 
 ## The Arc, Scene by Scene
 
-1. **1.244.41–46 — Andhakas takes up tigers and men at the chariot:** Andhakas took at “Those tigers among men, the mighty”; by 1.244.46 the scene lands on the verse — “As chariots, coats of mail, and”.
-2. **1.244.47–52 — Balarāma takes up garland and flowers:** Balarāma spoke at “Then Balarāma, wearing his garland of”; by 1.244.52 the scene lands on Balarāma — “Then Rāma, scorcher of foes, spoke”.
-3. **1.244.53–59 — Arjuna takes up lineage and honour:** Arjuna was at “yet that wicked-minded stain upon his”; by 1.244.59 the scene lands on the Yādava chiefs — “As he thundered thus with a”.
+1. **1.244.41–1.244.45 — Those tigers among men, the mighty chariot-warriors of the Vṛṣṇis and Andhakas, took their …; the slice closes with Some shouted to their charioteers, “Hitch the cars!” while others with their own hands ….**
+2. **1.244.46–1.244.50 — As chariots, coats of mail, and banners were being brought forth, a mighty uproar …; the slice closes with Hearing from the Plough-Wielder those words so worthy of acceptance, they all fell silent ….**
+3. **1.244.51–1.244.55 — Hearing the measured words of the wise Baladeva, all of them once more took …; the slice closes with Desiring a marriage alliance, and mindful of hospitality already shown, who that seeks prosperity ….**
+4. **1.244.56–1.244.59 — “Disdaining us and showing no regard even for Keśava, he has today forcibly abducted …; the slice closes with As he thundered thus with a voice like storm-clouds and kettle-drums, all those Bhojas, ….**
 
 ## Character studies
 
-- **Arjuna** (1.244.42, 1.244.43, 1.244.53, 1.244.58) — an actor on stage in these verses: at 1.244.53 the text runs for your sake, O Acyuta, Pārtha was honoured by all of us; — “yet that wicked-minded stain upon his”. In this block lineage honour is Arjuna's to carry.
-- **Balarāma** (1.244.47, 1.244.50, 1.244.52) — an actor on stage in these verses: at 1.244.50 the text runs hearing from the Plough-Wielder those words so worthy of acceptance, they all fell silent and cried, “Well spoken! Well spoken! — “Hearing from the Plough-Wielder those words”. In this block words is Balarāma's to carry.
-- **Kṛṣṇa** (1.244.48, 1.244.52, 1.244.56) — an actor on stage in these verses: at 1.244.52 the text runs then Rāma, scorcher of foes, spoke these words to Vāsudeva: “O Lord of the Three Worlds, O Kṛṣṇa, maker of past, present, and future, why do you sit speechless, merely looking on, O Janārdana? — “Then Rāma, scorcher of foes, spoke”. In this block words worlds is Kṛṣṇa's to carry.
-- **Subhadrā** (1.244.56) — an actor on stage in these verses: at 1.244.56 the text runs disdaining us and showing no regard even for Keśava, he has today forcibly abducted Subhadrā—and thereby seized his own death! — “Disdaining us and showing no regard”. In this block death is Subhadrā's to carry.
+The named figures of 1.244.41–1.244.59 are introduced through those who speak and act in the evidence: Those tigers among men, the mighty chariot-warriors of the Vṛṣṇis and Andhakas, took their seats by the hundreds upon those lion-thrones, li (1.244.41); the middle turns on Hearing from the Plough-Wielder those words so worthy of acceptance, they all fell silent and cried, “Well spoken! Well spoken!” (1.244.50); and the close addresses As he thundered thus with a voice like storm-clouds and kettle-drums, all those Bhojas, Vṛṣṇis, and Andhakas roared their approval. (1.244.59). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.244.53, 1.244.57).
+- **arjuna** — named in the block’s evidence (vv.1.244.58).
+- **balabhadra** — named in the block’s evidence (vv.1.244.51).
+- **Speakers and agents of 1.244.41–1.244.59** — the figure who opens the block at 1.244.41 and the figure addressed at 1.244.59, as named in the evidence above.
 
 ## Themes
 
-- **Seats of gold and coral, wrath in council** (1.244.41, 1.244.51) — first carried by Andhakas at 1.244.41: “Those tigers among men, the mighty”; still at work at 1.244.51 — “Hearing the measured words of the” — where the assembly takes up words and seats again, so the theme grows out of the action.
-- **Kettle-drums answered by a roar** (1.244.59) — first carried by the Yādava chiefs at 1.244.59: “As he thundered thus with a”; still at work at 1.244.59 — “As he thundered thus with a” — where the Yādava chiefs takes up approval again, so the theme grows out of the action.
-- **The guard that must not sleep** (1.244.41, 1.244.50) — first carried by Andhakas at 1.244.41: “Those tigers among men, the mighty”; still at work at 1.244.50 — “Hearing from the Plough-Wielder those words” — where Balarāma takes up words again, so the theme grows out of the action.
+- **speech, counsel and narration (1.244.41–1.244.59):** 1.244.47, 1.244.50, 1.244.51.
+- **kingship and lineage (1.244.41–1.244.59):** 1.244.41, 1.244.53.
+- **battle, arms and valour (1.244.41–1.244.59):** 1.244.41, 1.244.46.
+- **gifts, hospitality and offerings (1.244.41–1.244.59):** 1.244.47, 1.244.55.
 
 ## What Comes Next
-
-The narrative continues at 1.245.1 with the Yādava chiefs still in motion — “As he thundered thus with a” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.245.1–20 | ✅ | arjunavanavasa_1_245_1-20.md |`.
 
 ---
 
@@ -403,3 +405,5 @@ missing_sk=[51] is a genuine store gap for 1.244.51 (store cell SK: None); that 
 **Embedding-confirmed resonances:**
 - 1.244.41 (opening of this range) ↔ 1.244.59 (close of this range) — the range's own arc.
 - 1.244.41 ↔ 1.244.41 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

@@ -74,7 +74,9 @@ The movement of 1.260.21–21 can be followed in its speakers. The narration car
 
 ## What Comes Next
 
-The parva continues beyond 1.260.21 from “O bull of the Bharatas”.
+The parva ends here (last row in COVERAGE.md).
+
+Bulk-judge fix (2026-12-23): corrected What comes next to state the parva ends (last COVERAGE row).
 
 ---
 

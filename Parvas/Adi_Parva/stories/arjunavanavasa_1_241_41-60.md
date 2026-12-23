@@ -373,34 +373,33 @@ The range opens at 1.241.41 with Arjuna — ‘Has Pārtha Arjuna been heard of 
 
 ## Story Analysis
 
-The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Arjuna — “‘Has Pārtha Arjuna been heard of” — and the early verses keep returning to words, so the terms of the episode are set before anyone has had to act on them. By 1.241.47 those terms are being tested by Arjuna (“on an auspicious day, O Bhadrā”), and the middle of the range turns on Arjuna: “Knowing by his divine eye all”.
+The block 1.241.41–1.241.60 opens with ‘Has Pārtha Arjuna been heard of or seen by your reverence?’ Hearing her words, he spoke to her as though smiling: (1.241.41) and reaches its close at ‘Do not grieve, O Vārṣṇeyī; take courage, O fair one! After informing the wise king Vasudeva (1.241.60). Read in sequence, the narration moves from that opening situation through the pivot at 1.241.51 — Knowing by his divine eye all that had transpired in the maiden quarters, Kṛṣṇa then instructed Rukmiṇī to arrange food and the like for Arjuna. — to the outcome stated at 1.241.60.
 
-What carries the passage is the movement from speech to consequence. Devakī brings the range toward its close — “take courage, O fair one! After” — leaving Vasudeva committed where Arjuna had only begun. Read whole, the disguised Arjuna in Subhadrā's apartments is advanced by accumulation here: names, objects and places recur until grieve and take outweigh the opening situation, and service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.241.41 is tested in the middle (1.241.51) and resolved at 1.241.60. Its recurring concerns, grounded in the evidence, are speech, counsel and narration (1.241.41, 1.241.44, 1.241.46); austerity and asceticism (1.241.43, 1.241.50, 1.241.57); love, desire and marriage (1.241.51, 1.241.52, 1.241.57).
 
 ## The Arc, Scene by Scene
 
-1. **1.241.41–46 — Arjuna takes up words:** Arjuna heard at “‘Has Pārtha Arjuna been heard of”; by 1.241.46 the scene lands on Arjuna — “‘Just as your heart turned toward”.
-2. **1.241.47–53 — Arjuna takes up heart and dharma:** Arjuna acts at “on an auspicious day, O Bhadrā”; by 1.241.53 the scene lands on Subhadrā — “she grew emaciated, pale of face”.
-3. **1.241.54–60 — Subhadrā takes up pleasure and seats:** Subhadrā acts at “Sighing incessantly, the proud-minded Bhadrā found”; by 1.241.60 the scene lands on Vasudeva — “take courage, O fair one! After”.
+1. **1.241.41–1.241.45 — ‘Has Pārtha Arjuna been heard of or seen by your reverence?’ Hearing her words, …; the slice closes with stood breathing many sighs, tracing figures upon the ground; then that foremost of all ….**
+2. **1.241.46–1.241.50 — ‘I am Arjuna!’—thus Dhanañjaya spoke to her with delight. ‘Just as your heart turned …; the slice closes with fainted upon her splendid couch, lying there unlike her former self; overcome by modesty, ….**
+3. **1.241.51–1.241.55 — Knowing by his divine eye all that had transpired in the maiden quarters, Kṛṣṇa …; the slice closes with Neither by night nor by day did she sleep, appearing as one distraught. Seeing ….**
+4. **1.241.56–1.241.60 — Having thus consoled Subhadrā with Kṛṣṇa’s consent, Rukmiṇī went in private to her mother-in-law …; the slice closes with ‘Do not grieve, O Vārṣṇeyī; take courage, O fair one! After informing the wise ….**
 
 ## Character studies
 
-- **Arjuna** (1.241.41, 1.241.43, 1.241.46, 1.241.47) — the speaker who carries this range's dialogue: at 1.241.46 the text runs ‘I am Arjuna!’—thus Dhanañjaya spoke to her with delight. — “‘Just as your heart turned toward”. In this block delight heart is Arjuna's to carry.
-- **Kuntī** (1.241.42) — an actor on stage in these verses: at 1.241.42 the text runs ‘The noble Kuntī is well, together with her sons and daughter-in-law; — “‘The noble Kuntī is well, together”. In this block sons is Kuntī's to carry.
-- **Kṛṣṇa** (1.241.44, 1.241.51, 1.241.56) — an actor on stage in these verses: at 1.241.51 the text runs knowing by his divine eye all that had transpired in the maiden quarters, Kṛṣṇa then instructed Rukmiṇī to arrange food and the like for Arjuna. — “Knowing by his divine eye all”. In this block eye maiden is Kṛṣṇa's to carry.
-- **Subhadrā** (1.241.44, 1.241.47, 1.241.49, 1.241.52) — an actor on stage in these verses: at 1.241.55 the text runs neither by night nor by day did she sleep, appearing as one distraught. — “Seeing Bhadrā thus sunk in sorrow”. In this block sorrow is Subhadrā's to carry.
-- **Vaiśampāyana** (1.241.49, 1.241.50) — the narrator framing the action: at 1.241.49 the text runs _ Having spoken thus, Pārtha entered a creeper-bower; — “then graceful Subhadrā, overcome with the”. In this block having entered is Vaiśampāyana's to carry.
-- **Vasudeva** (1.241.60) — an actor on stage in these verses: at 1.241.60 the text runs take courage, O fair one! After informing the wise king Vasudeva — “take courage, O fair one! After”. In this block grieve take is Vasudeva's to carry.
+The named figures of 1.241.41–1.241.60 are introduced through those who speak and act in the evidence: ‘Has Pārtha Arjuna been heard of or seen by your reverence?’ Hearing her words, he spoke to her as though smiling (1.241.41); the middle turns on Knowing by his divine eye all that had transpired in the maiden quarters, Kṛṣṇa then instructed Rukmiṇī to arrange food and the like for Arj (1.241.51); and the close addresses ‘Do not grieve, O Vārṣṇeyī; take courage, O fair one! After informing the wise king Vasudeva (1.241.60). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.241.60).
+- **arjuna** — named in the block’s evidence (vv.1.241.41, 1.241.46, 1.241.51).
+- **Speakers and agents of 1.241.41–1.241.60** — the figure who opens the block at 1.241.41 and the figure addressed at 1.241.60, as named in the evidence above.
 
 ## Themes
 
-- **A pact kept in disguise** (1.241.43, 1.241.57) — first carried by Arjuna at 1.241.43: “And permitted by his mother and”; still at work at 1.241.57 — “‘Arjuna has come in the guise” — where Arjuna takes up maiden and quarters again, so the theme grows out of the action.
-- **Praise rehearsed before the beloved** (1.241.49, 1.241.58) — first carried by Arjuna at 1.241.49: “then graceful Subhadrā, overcome with the”; still at work at 1.241.58 — “lying down day and night, she” — where Subhadrā takes up food again, so the theme grows out of the action.
-- **Service as the mask of wooing** (1.241.41, 1.241.51) — first carried by Arjuna at 1.241.41: “‘Has Pārtha Arjuna been heard of”; still at work at 1.241.51 — “Knowing by his divine eye all” — where Arjuna takes up eye and maiden again, so the theme grows out of the action.
+- **speech, counsel and narration (1.241.41–1.241.60):** 1.241.41, 1.241.44, 1.241.46.
+- **austerity and asceticism (1.241.41–1.241.60):** 1.241.43, 1.241.50, 1.241.57.
+- **love, desire and marriage (1.241.41–1.241.60):** 1.241.51, 1.241.52, 1.241.57.
+- **devotion and divine grace (1.241.41–1.241.60):** 1.241.51, 1.241.56.
 
 ## What Comes Next
-
-The narrative continues at 1.241.61 with Vasudeva still in motion — “take courage, O fair one! After” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.241.61–80 | ✅ | arjunavanavasa_1_241_61-80.md |`.
 
 ---
 
@@ -418,3 +417,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.241.41 (opening of this range) ↔ 1.241.60 (close of this range) — the range's own arc.
 - 1.241.41 ↔ 1.241.41 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

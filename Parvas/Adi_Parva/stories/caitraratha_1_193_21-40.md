@@ -194,9 +194,9 @@ The request for an heir converts a curse-story into a genealogy-story. Kalmāṣ
 
 ## Themes
 
-- **Release through mantra:** the sage's word undoes possession.
-- **Heir and continuity:** the curse-story becomes a genealogy-story.
-- **Restoration of kingship:** Ayodhyā welcomes its king like Indra.
+- **Release through mantra:** the sage's word undoes possession. (1.193.27–30)
+- **Heir and continuity:** the curse-story becomes a genealogy-story. (1.193.35–37)
+- **Restoration of kingship:** Ayodhyā welcomes its king like Indra. (1.193.38–40)
 
 ## What Comes Next
 
@@ -214,3 +214,5 @@ KM page-boundary caution: verse 33 SK carries a BORI CE placard; verse 21 SK has
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

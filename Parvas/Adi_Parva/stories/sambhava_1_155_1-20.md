@@ -397,6 +397,9 @@ Extract footer records `missing_en=[] missing_sk=[14, 19] mismatch_vs_store=[] g
 5. **1.155.18–20** — The announcement as obedience; blessing requested as armor; the court blesses with cheerful faces.
 
 ## Character studies
+- **Drona** — named in the block’s evidence (vv.1.155.7, 1.155.15).
+- **Bheeshma** — named in the block’s evidence (vv.1.155.15).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Dhṛtarāṣṭra (1.155.2, 4, 6, 8–13)** — The plot's front-of-house: he prompts the praise, then quotes it as report, then issues the invitation dressed as a father's picnic plan. His mastery is ventriloquism—his voice always arriving through someone else's mouth.
 
@@ -433,3 +436,5 @@ Gap disclosure: missing_sk=[14, 19] are KM page-boundary slice-marker gaps only;
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** probes on "उपस्थितः पशुपतेर्नगरे वारणावते" (festival), "सगणाः सान्वयाश्चैव विहरध्वं यथाऽमराः" (sport like immortals), "आत्मनश्चासहायत्वं तथेति प्रत्युवाच तम्" (so be it) — none found in top-k probes beyond the in-range verses and formula echoes (tatheti-assent formulas; yathā'mara epithet echoes at 1.134.18, 1.232.5). Episode-echoes surfaced: 1.156.8 (Dhṛtarāṣṭra sends Vidura to Vāraṇāvata this very day), 1.158.3 (the citizens blessing the arriving Pāṇḍavas), 1.158.37 (Yudhiṣṭhira: dwell together like the dart lodged in his mind; no terrified separate flights), 1.167.29 (Vyāsa's prophecy: "your exile by Dhṛtarāṣṭra's son, the burning at Vāraṇāvata"), 1.2.102 (parvasaṅgraha: the Vāraṇāvata journey and the treacherous snare).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: drona,bheeshma.

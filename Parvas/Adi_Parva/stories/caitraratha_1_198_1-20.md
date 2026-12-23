@@ -273,27 +273,29 @@ Group of verses 17–20 of adhyāya 198.
 
 ## Story Analysis
 
-The range 1.198.1–20 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+The block opens on Skanda swallowing Parāśara's fresh fire to spare Viśvāmitra, then turns to Arjuna's puzzled question: why did Kalmāṣapāda give his own wife to Vasiṣṭha, and why did the dharma-knowing sage accept (1–5)? Aṅgāraparṇa's answer returns to the curse: the hungry king, roaming the forest, seized a Brāhmaṇa couple, devoured the husband before the wife's eyes, and drew her blazing curse (6–20). The apparent scandal is thus traced to a chain of cursed appetite rather than to Vasiṣṭha's desire.
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.198.1)** — the range opens and sets the scene.
-2. **Development (1.198.2–19)** — the action develops through dialogue.
-3. **Close (1.198.20)** — the range closes, handing forward to the next slice.
+1. **1.198.1–2 — Skanda intervenes:** a new fire kindled by Parāśara is swallowed by Skanda, who wishes well to Viśvāmitra.
+2. **1.198.3–6 — Arjuna's doubt:** he asks why Kalmāṣapāda appointed his wife to Vasiṣṭha and why the sage committed an unrighteous act; the Gandharva promises the answer.
+3. **1.198.7–12 — The cursed hunt:** Kalmāṣapāda, departed with his wife under Śakti's curse, sees a Brāhmaṇa couple in union and seizes the husband.
+4. **1.198.13–20 — Devouring and cursing:** the wife pleads for release; the king eats her husband like a tiger; her tears become fire and she curses Kalmāṣapāda.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **Arjuna / Dhanañjaya** (1.198.3–6) — asks the Gandharva to resolve his doubt about Vasiṣṭha and Kalmāṣapāda.
+- **Aṅgāraparṇa (Gandharva)** (1.198.1–2, 6–20) — narrates Skanda's intervention and the origin of the curse.
+- **Skanda** (1.198.2) — equal to fire in splendour, swallows Parāśara's fire out of goodwill to Viśvāmitra.
+- **King Kalmāṣapāda** (1.198.3, 7–20) — cursed, hungry, seizes a Brāhmaṇa and devours him in the forest.
+- **The Āṅgirasa Brāhmaṇa couple** (1.198.11–20) — the husband seized and eaten, and the wife whose tears turn to fire and whose curse falls on the king.
+- **Vasiṣṭha** (1.198.3–6) — named by Arjuna as the dharma-knowing sage whose union with the queen puzzles him.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **Doubt answered by narrative:** Arjuna's moral question about Vasiṣṭha is met with the backstory of the curse (1.198.3–7).
+- **Curse and appetite:** Kalmāṣapāda's hunger under Śakti's curse drives the forest crime (1.198.7–18).
+- **Grief as catalytic fire:** the wife's tears blaze and her curse takes effect (1.198.18–20).
 
 ## What Comes Next
 
@@ -320,3 +322,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (vv.1–20) into distinct restatements.
 
 - S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

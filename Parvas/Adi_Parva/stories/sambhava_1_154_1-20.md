@@ -382,6 +382,11 @@ Extract footer records `missing_en=[] missing_sk=[11, 19] mismatch_vs_store=[] g
 5. **1.154.17–20** — Janamejaya demands the detailed tale; Vaiśampāyana consents; the narrative restarts with Duryodhana's Vāraṇāvata proposal.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.1.154.1, 1.154.20).
+- **Karna** — named in the block’s evidence (vv.1.154.1).
+- **Sakuni** — named in the block’s evidence (vv.1.154.1).
+- **Bheeshma** — named in the block’s evidence (vv.1.154.16).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Vidura (1.154.3–4, 7–9, 12, 16)** — The range's true protagonist: reader of gestures, builder of boats, author of the escape, and finally performer of the false funeral—his loyalty expressed as secrecy, his greatest deception an act of protection.
 
@@ -418,3 +423,5 @@ Gap disclosure: missing_sk=[11, 19] are KM page-boundary slice-marker gaps only;
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
 **Embedding-confirmed resonances:** probe "निषादी पञ्चपुत्रा तु जातुषे" (episode-echo ↔): 1.160.10 (sim 0.800, the Niṣāda woman & five sons at the feast, Kuntī's friend), 1.162.9 (sim 0.792, her innocent body found with her five sons in the ashes), 1.2.104 (sim 0.784, parvasaṅgraha: the sleeping niṣādī with five sons burned in the jātu-veśmani), 1.160.9 (she was secretly employed by Purocana as inside spy on Kuntī), 1.161.11–13 (Niṣāda chieftain boatman on the Gaṅgā and Vidura's mleccha-speech token—the escape apparatus), 1.159.5 (Duryodhana's settled resolve to burn the Pāṇḍavas with their mother). Probes "तरङ्गपवनक्षमा" (boat) and "कीर्तिवंशप्रणाशनः" (lineage-destroyer): none found in top-k probes beyond the in-range verses (only generic noise; at most the thematic contrast 1.128.52, the Kuru line continued by Vyāsa's seed).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,karna,sakuni,bheeshma.

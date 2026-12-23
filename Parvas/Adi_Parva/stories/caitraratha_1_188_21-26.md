@@ -82,10 +82,10 @@ This slice (1.188.21–26) is Tapatī's reply in full: reciprocal love (21), the
 
 ## Themes
 
-- **Reciprocal love:** Both parties confess total captivation.
-- **Female dependence and agency:** Women are not independent, yet Tapatī governs the courtship's terms.
-- **Marriage by paternal consent:** The Gāndharva rite yields to paternal authority.
-- **Lineage and identity:** Tapatī names herself, sealing the Tāpatya link.
+- **Reciprocal love:** Both parties confess total captivation. (1.188.21, 25)
+- **Female dependence and agency:** Women are not independent, yet Tapatī governs the courtship's terms. (1.188.22–24)
+- **Marriage by paternal consent:** The Gāndharva rite yields to paternal authority. (1.188.24–25)
+- **Lineage and identity:** Tapatī names herself, sealing the Tāpatya link. (1.188.26)
 
 ## What Comes Next
 
@@ -103,3 +103,5 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a188_21-26.txt` + `st
 **Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
 **Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_188_21-26.md`.  
 Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

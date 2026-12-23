@@ -202,6 +202,7 @@ The curse that follows is proportionate in form but terrible in consequence: the
 
 ## Character studies
 
+- **Arjuna:** the inquiring listener who asks Aṅgāraparṇa for the full Vāsiṣṭha-Viśvāmitra enmity (1.192.1–4), framing the tragedy as answered history.
 - **Kalmāṣapāda (Mitrasaha/Saudāsa):** Ikṣvāku king, hunter, whose deluded whip-stroke triggers the whole tragedy.
 - **Śakti:** Vasiṣṭha's eldest son, increaser of his line; upholder of the path's Dharma; curses with ascetic power.
 - **Viśvāmitra:** mighty sage who covets the king as patron; already at enmity with Vasiṣṭha.
@@ -209,9 +210,9 @@ The curse that follows is proportionate in form but terrible in consequence: the
 
 ## Themes
 
-- **Dharma of the path:** even kings yield to Brāhmaṇas; social order is older than power.
-- **Moha (delusion) and its cost:** one rash act converts a king into a Rākṣasa-like devourer.
-- **Ascetic curse (śāpa):** the Brāhmaṇa's word as an irresistible force of history.
+- **Dharma of the path:** even kings yield to Brāhmaṇas; social order is older than power. (1.192.13–16)
+- **Moha (delusion) and its cost:** one rash act converts a king into a Rākṣasa-like devourer. (1.192.17–20)
+- **Ascetic curse (śāpa):** the Brāhmaṇa's word as an irresistible force of history. (1.192.18–20)
 
 ## What Comes Next
 
@@ -230,3 +231,5 @@ KM page-boundary caution: store cell 1.192.5 carries verse 1's Sanskrit (KM page
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes and Arjuna study.

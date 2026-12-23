@@ -286,6 +286,9 @@ The block is the conspiracy's first public test, and its structure is substituti
 7. **The procession (1.162.20):** Kauravas and Bhīṣma walk to the Gaṅgā.
 
 ## Character studies
+- **Duryodhana** — named in the block’s evidence (vv.1.162.3).
+- **Drona** — named in the block’s evidence (vv.1.162.5).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Dhṛtarāṣṭra —** the lake: cool within, hot without (1.162.14); he orders funerals (1.162.16) and pays for them (1.162.19) while knowing, or choosing not to know, that his nephews live; the block's moral center is his performance.
 
@@ -327,3 +330,5 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
   - *Niṣāda substitution:* none found in top-k probes; arc-forward context ignored: 1.162.9–11 (the fire's true victims), 1.162.16–19 (the funeral charge over strangers).
 
 - S1 blockquote repair (2026-12-19): restored 5 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+
+Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,drona.

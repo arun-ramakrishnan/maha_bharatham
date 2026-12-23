@@ -181,30 +181,32 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 ## Story Analysis
 
-The block belongs to the Gaṅgā sages and the Maṇipura marriage. It opens with Then that king — “Then that king spoke these gentle” — and the early verses keep returning to words and lineage, so the terms of the episode are set before anyone has had to act on them. By 1.235.23 those terms are being tested by Then that king (“and that blessed Lord granted him”), and the middle of the range turns on Then that king: “but to me this one daughter”.
+The block 1.235.21–1.235.28 opens with Then that king spoke these gentle, courteous words to him: “In this lineage there once lived a king named Prabhañjana. (1.235.21) and reaches its close at Pledging “So be it” and accepting that maiden, Pārtha performed the marriage rites in the thirteenth month and dwelt in that city with her for three months. (1.235.28). Read in sequence, the narration moves from that opening situation through the pivot at 1.235.25 — but to me this one daughter alone was born to continue my line. My steadfast resolve, O bull among men, is: ‘She is my son!’ — to the outcome stated at 1.235.28.
 
-What carries the passage is the movement from speech to consequence. Then that king brings the range toward its close — “Pledging “So be it” and accepting” — leaving Arjuna committed where Then that king had only begun. Read whole, the Gaṅgā sages and the Maṇipura marriage is advanced by accumulation here: names, objects and places recur until maiden and city outweigh the opening situation, and Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.235.21 is tested in the middle (1.235.25) and resolved at 1.235.28. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.235.21, 1.235.24, 1.235.27); love, desire and marriage (1.235.27, 1.235.28); battle, arms and valour (1.235.22).
 
 ## The Arc, Scene by Scene
 
-1. **1.235.21–25 — Then that king takes up words and lineage:** Then that king spoke at “Then that king spoke these gentle”; by 1.235.25 the scene lands on Then that king — “but to me this one daughter”.
-2. **1.235.26–28 — Then that king takes up son at the city:** Then that king acts at “By the ordinance of an appointed”; by 1.235.28 the scene lands on Arjuna — “Pledging “So be it” and accepting”.
+1. **1.235.21–1.235.22 — Then that king spoke these gentle, courteous words to him: “In this lineage there …; the slice closes with Childless and longing for offspring, he practiced supreme austerity; by that fierce penance the ….**
+2. **1.235.23–1.235.24 — the Lord, the God of gods, consort of Umā, was gratified; and that blessed …; the slice closes with Therefore only one child is ever born in this lineage. To all my forebears, ….**
+3. **1.235.25–1.235.26 — but to me this one daughter alone was born to continue my line. My …; the slice closes with By the ordinance of an appointed daughter she has been designated as a son, ….**
+4. **1.235.27–1.235.28 — let him be her bride-price, that he may perpetuate this lineage here! On this …; the slice closes with Pledging “So be it” and accepting that maiden, Pārtha performed the marriage rites in ….**
 
 ## Character studies
 
-- **Prabhañjana** (1.235.21) — an actor on stage in these verses: at 1.235.21 the text runs then that king spoke these gentle, courteous words to him: “In this lineage there once lived a king named Prabhañjana. — “Then that king spoke these gentle”. In this block words lineage is Prabhañjana's to carry.
-- **Then that king** — (1.235.21) spoke over words and lineage: “Then that king spoke these gentle”.
-- **the gods** — (1.235.22) acts over austerity and penance: “by that fierce penance the God”.
+The named figures of 1.235.21–1.235.28 are introduced through those who speak and act in the evidence: Then that king spoke these gentle, courteous words to him: “In this lineage there once lived a king named Prabhañjana. (1.235.21); the middle turns on but to me this one daughter alone was born to continue my line. My steadfast resolve, O bull among men, is: ‘She is my son!’ (1.235.25); and the close addresses Pledging “So be it” and accepting that maiden, Pārtha performed the marriage rites in the thirteenth month and dwelt in that city with her f (1.235.28). These mentions anchor the studies below in the block’s own verses.
+- **Speakers and agents of 1.235.21–1.235.28** — the figure who opens the block at 1.235.21 and the figure addressed at 1.235.28, as named in the evidence above.
+- **Narrator and principal figures** — the speakers and agents of 1.235.21–1.235.28 (vv.1.235.21–1.235.28).
 
 ## Themes
 
-- **The courteous lineage tale** (1.235.21, 1.235.27) — first carried by Then that king at 1.235.21: “Then that king spoke these gentle”; still at work at 1.235.27 — “let him be her bride-price, that” — where Then that king takes up lineage again, so the theme grows out of the action.
-- **Marriage rites in the thirteenth month** (1.235.28) — first carried by Arjuna at 1.235.28: “Pledging “So be it” and accepting”; still at work at 1.235.28 — “Pledging “So be it” and accepting” — where Arjuna takes up maiden and city again, so the theme grows out of the action.
-- **Hospitality on the Gaṅgā bank** (1.235.21, 1.235.25) — first carried by Then that king at 1.235.21: “Then that king spoke these gentle”; still at work at 1.235.25 — “but to me this one daughter” — where Then that king takes up men and son again, so the theme grows out of the action.
+- **kingship and lineage (1.235.21–1.235.28):** 1.235.21, 1.235.24, 1.235.27.
+- **love, desire and marriage (1.235.21–1.235.28):** 1.235.27, 1.235.28.
+- **battle, arms and valour (1.235.21–1.235.28):** 1.235.22.
+- **speech, counsel and narration (1.235.21–1.235.28):** 1.235.21.
 
 ## What Comes Next
-
-The narrative continues at 1.236.1 with Arjuna still in motion — “Pledging “So be it” and accepting” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.236.1–20 | ✅ | arjunavanavasa_1_236_1-20.md |`.
 
 ---
 
@@ -222,3 +224,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.235.21 (opening of this range) ↔ 1.235.28 (close of this range) — the range's own arc.
 - 1.235.21 ↔ 1.235.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

@@ -315,10 +315,10 @@ The hospitality is also a test. Vasiṣṭha receives Viśvāmitra with full hon
 
 ## Themes
 
-- **Sacred trust vs. market value:** Nandinī cannot be bought because she is already dedicated (gods, guests, ancestors, sacrifices).
-- **Hospitality as demonstration:** the sage's feast shows what Brahminical abundance looks like.
-- **Desire for the source:** Viśvāmitra wants the cow, not the milk — the origin of abundance, not abundance itself.
-- **The king's blindness:** offered everything, he asks for the one thing that cannot be given.
+- **Sacred trust vs. market value:** Nandinī cannot be bought because she is already dedicated (gods, guests, ancestors, sacrifices). (1.191.18–20)
+- **Hospitality as demonstration:** the sage's feast shows what Brahminical abundance looks like. (1.191.7–14)
+- **Desire for the source:** Viśvāmitra wants the cow, not the milk — the origin of abundance, not abundance itself. (1.191.9, 18–19)
+- **The king's blindness:** offered everything, he asks for the one thing that cannot be given. (1.191.14–20)
 
 ## What Comes Next
 
@@ -341,3 +341,5 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 **Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
   - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The hospitality formulas and the wish-granting cow motif are local to this adhyāya.
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

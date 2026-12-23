@@ -373,35 +373,34 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 ## Story Analysis
 
-The block belongs to the Raivataka festival and Arjuna's desire for Subhadrā. It opens with the Yādava chiefs — “After a few days, O best” — and the early verses keep returning to festival, so the terms of the episode are set before anyone has had to act on them. By 1.239.7 those terms are being tested by Balarāma (“Then the mighty Plow-bearer (Balarāma), flushed”), and the middle of the range turns on Vaiśampāyana: “—Satyaka and Sātyaki, Bhaṅgakāra and Mahārava”.
+The block 1.239.1–1.239.20 opens with Vaiśampāyana said: After a few days, O best of kings, a grand festival of the Vṛṣṇis and Andhakas took place upon that Mount Raivataka. (1.239.1) and reaches its close at “Every blessing in my life would surely be accomplished if this Vārṣṇeyī, your sister, were to become my queen.” (1.239.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.239.11 — —Satyaka and Sātyaki, Bhaṅgakāra and Mahārava, Hārdikya (Kṛtavarmā) and Uddhava, and many others not named here: — to the outcome stated at 1.239.20.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “Every blessing in my life would” — leaving Arjuna committed where the Yādava chiefs had only begun. Read whole, the Raivataka festival and Arjuna's desire for Subhadrā is advanced by accumulation here: names, objects and places recur until blessing and life outweigh the opening situation, and festival licence and family proximity concentrate into a single longing, and the disguise-plot is born.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.239.1 is tested in the middle (1.239.11) and resolved at 1.239.20. Its recurring concerns, grounded in the evidence, are kingship and lineage (1.239.3, 1.239.8, 1.239.9); devotion and divine grace (1.239.12, 1.239.13, 1.239.16); gifts, hospitality and offerings (1.239.2, 1.239.9, 1.239.12).
 
 ## The Arc, Scene by Scene
 
-1. **1.239.1–6 — the Yādava chiefs takes up festival:** the Yādava chiefs took at “After a few days, O best”; by 1.239.6 the scene lands on Townsfolk — “Townsfolk too came by the hundreds”.
-2. **1.239.7–13 — Balarāma takes up plow-bearer and flushed:** Balarāma acts at “Then the mighty Plow-bearer (Balarāma), flushed”; by 1.239.13 the scene lands on (Kṛṣṇa) — “after bestowing gifts upon the twice-born”.
-3. **1.239.14–20 — Kṛṣṇa takes up marvel-filled and spectacle:** Kṛṣṇa was at “While that wondrous, marvel-filled spectacle was”; by 1.239.20 the scene lands on Arjuna — “Every blessing in my life would”.
+1. **1.239.1–1.239.5 — Vaiśampāyana said: After a few days, O best of kings, a grand festival of …; the slice closes with Adorned youths of the mighty Vṛṣṇis moved about gleamingly on every side in chariots ….**
+2. **1.239.6–1.239.10 — Townsfolk too came by the hundreds and thousands, on foot and in carriages of …; the slice closes with Akrūra and Sāraṇa, Gada, Babhru, and Vidūratha, Niśaṭha and Cārudeṣṇa, as well as Pṛthu ….**
+3. **1.239.11–1.239.15 — —Satyaka and Sātyaki, Bhaṅgakāra and Mahārava, Hārdikya (Kṛtavarmā) and Uddhava, and many others not …; the slice closes with Strolling there, the two of them beheld Vasudeva’s auspicious daughter Bhadrā (Subhadrā), beautifully adorned ….**
+4. **1.239.16–1.239.20 — The moment he beheld her, desire arose in Arjuna; and Kṛṣṇa noticed Pārtha with …; the slice closes with “Every blessing in my life would surely be accomplished if this Vārṣṇeyī, your sister, ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.239.1, 1.239.3, 1.239.4, 1.239.11) — the narrator framing the action: at 1.239.1 the text runs after a few days, O best of kings, a grand festival of the Vṛṣṇis and Andhakas took place upon that Mount Raivataka. — “After a few days, O best”. In this block festival is Vaiśampāyana's to carry.
-- **Balarāma** (1.239.7) — an actor on stage in these verses: at 1.239.7 the text runs then the mighty Plow-bearer (Balarāma), flushed with honey-wine and accompanied by Revatī, roamed about there, O Bhārata, attended by Gandharvas. — “Then the mighty Plow-bearer (Balarāma), flushed”. In this block plow-bearer flushed is Balarāma's to carry.
-- **Gada** (1.239.10) — an actor on stage in these verses: at 1.239.10 the text runs akrūra and Sāraṇa, Gada, Babhru, and Vidūratha, Niśaṭha and Cārudeṣṇa, as well as Pṛthu and Vipṛthu— — “Akrūra and Sāraṇa, Gada, Babhru, and”. In this block akrūra sāraṇa is Gada's to carry.
-- **Arjuna** (1.239.13, 1.239.14, 1.239.16, 1.239.18) — the speaker who carries this range's dialogue: at 1.239.19 the text runs daughter of Vasudeva and sister of Vāsudeva, and endowed with such beauty—whom indeed would she not enchant? — “Daughter of Vasudeva and sister of”. In this block sister beauty is Arjuna's to carry.
-- **Kṛṣṇa** (1.239.13, 1.239.14, 1.239.16, 1.239.19) — an actor on stage in these verses: at 1.239.16 the text runs and Kṛṣṇa noticed Pārtha with his mind fixed singlepointedly upon her. — “and Kṛṣṇa noticed Pārtha with his”. In this block desire mind is Kṛṣṇa's to carry.
-- **Subhadrā** (1.239.15, 1.239.18, 1.239.20) — an actor on stage in these verses: at 1.239.18 the text runs _†_ Subhadrā by name—good fortune to you!—the beloved daughter of my father. — “If your heart is set on”. In this block sister name is Subhadrā's to carry.
-- **Vasudeva** (1.239.15, 1.239.19) — an actor on stage in these verses: at 1.239.19 the text runs daughter of Vasudeva and sister of Vāsudeva, and endowed with such beauty—whom indeed would she not enchant? — “Daughter of Vasudeva and sister of”. In this block sister beauty is Vasudeva's to carry.
+The named figures of 1.239.1–1.239.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: After a few days, O best of kings, a grand festival of the Vṛṣṇis and Andhakas took place upon that Mount Raivataka. (1.239.1); the middle turns on —Satyaka and Sātyaki, Bhaṅgakāra and Mahārava, Hārdikya (Kṛtavarmā) and Uddhava, and many others not named here (1.239.11); and the close addresses “Every blessing in my life would surely be accomplished if this Vārṣṇeyī, your sister, were to become my queen.” (1.239.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.239.15, 1.239.19).
+- **arjuna** — named in the block’s evidence (vv.1.239.13, 1.239.16, 1.239.19).
+- **balabhadra** — named in the block’s evidence (vv.1.239.1–1.239.20).
+- **Speakers and agents of 1.239.1–1.239.20** — the figure who opens the block at 1.239.1 and the figure addressed at 1.239.20, as named in the evidence above.
 
 ## Themes
 
-- **Festival ground, fatal proximity** (1.239.1, 1.239.12) — first carried by the Yādava chiefs at 1.239.1: “After a few days, O best”; still at work at 1.239.12 — “surrounded each by women and Gandharvas” — where Vaiśampāyana takes up women and festival again, so the theme grows out of the action.
-- **Every blessing would be accomplished** (1.239.18, 1.239.20) — first carried by That tiger among men at 1.239.18: “If your heart is set on”; still at work at 1.239.20 — “Every blessing in my life would” — where Arjuna takes up blessing and life again, so the theme grows out of the action.
-- **Anything, if a mortal can do it** (1.239.9, 1.239.10) — first carried by the brothers at 1.239.9: “Pradyumna (son of Rukmiṇī) and Sāmba”; still at work at 1.239.10 — “Akrūra and Sāraṇa, Gada, Babhru, and” — where Gada takes up akrūra and sāraṇa again, so the theme grows out of the action.
+- **kingship and lineage (1.239.1–1.239.20):** 1.239.3, 1.239.8, 1.239.9.
+- **devotion and divine grace (1.239.1–1.239.20):** 1.239.12, 1.239.13, 1.239.16.
+- **gifts, hospitality and offerings (1.239.1–1.239.20):** 1.239.2, 1.239.9, 1.239.12.
+- **austerity and asceticism (1.239.1–1.239.20):** 1.239.2, 1.239.12, 1.239.13.
 
 ## What Comes Next
-
-The narrative continues at 1.239.21 with Arjuna still in motion — “Every blessing in my life would” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.239.21–28 | ✅ | arjunavanavasa_1_239_21-28.md |`.
 
 ---
 
@@ -419,3 +418,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.239.1 (opening of this range) ↔ 1.239.20 (close of this range) — the range's own arc.
 - 1.239.1 ↔ 1.239.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

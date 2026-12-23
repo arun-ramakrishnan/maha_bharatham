@@ -365,8 +365,9 @@ The argument is that the tale closes by being counted: the last parva is invento
 - **Self-naming:** the chapter closes by naming itself, making the summary part of the story it summarizes (1.2.380).
 
 ### What comes next (381 onward)
-- The final sixteen verses close the Parvasaṅgraha with the total counts and the colophon that hands the narrative back to the Āstīka frame.
-- 1.3 (Pauṣyaparva) then resumes the story of Janamejaya's sacrifice and the serpent-lineage.
+COVERAGE's next row is `| 1.2.381–396 | ✅ | parvasangraha_1_2_381-396.md |`.
+
+Bulk-judge fix (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration).
 
 ### Recension Note
 The Southern tradition keeps the Svargārohaṇa at five chapters and 209 verses and the Mahāprasthāna at three chapters and 320 verses; BORI CE's counts differ slightly. The Khila material (Harivaṃśa, Bhaviṣya) is counted here at 12,000 verses, a Southern-tradition figure.

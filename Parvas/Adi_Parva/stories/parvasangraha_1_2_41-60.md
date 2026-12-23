@@ -263,7 +263,7 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 
 **The catalogue finds its stride.** After the arithmetic proved eighteen (21–40), this batch does what the upaparva is named for: it *lists*. Forty-one opens the genre itself (index, then summary), forty-two stutters a scribe's dittography, and forty-three releases the flood — book after book in marching order, Ādi through Udyoga's threshold.
 
-**Across the parva-border.** The list walks out of our book halfway: verse 48 names Sabhā, Mantra, Jarāsandha, Digvijaya — the neighboring parva's first half, catalogued from inside Ādi. The hinge is visible in one line: Maya met in ashes (47) builds the hall (48). Our apparatus crossed the same border this week (Sabha apply done, Vana embedding).
+**Across the parva-border.** The list walks out of our book halfway: verse 48 names Sabhā, Mantra, Jarāsandha, Digvijaya — the neighboring parva's first half, catalogued from inside Ādi. The hinge is visible in one line: Maya met in ashes (47) builds the hall (48).
 
 **Forest years in shorthand.** Verses 50–59 run the exile in ten verses — dice, rematch, forest, austerities, pilgrimages, discourses, disguises — from the dice-book's fall to Abhimanyu's wedding. The Vana's wonders arrive as nouns — Kairāta, Nala, Mārkaṇḍeya, Sāvitrī — each a world, each a single breath. The catalogue trusts names the way the epic trusts stories: to expand on hearing.
 
@@ -279,6 +279,7 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 ## Characters
 
 - **The list itself** — the catalogue as character: brisk, breathless (55 needs six quarters), honest about its stutters (42).
+- **Yudhiṣṭhira** — the wise Kuru king whose pilgrimage to sacred fords gives its name to the *Tīrthayātrā* sub-book (1.2.53), the exile's penitential journey indexed in a single line.
 - **Arjuna** — departure, humiliation, heaven, disguise (51–52, 58–59): the most-listed Pāṇḍava, exile's syllabus written on one man.
 - **Draupadī** — seized twice (56), avenged once (59), dialoguing between (55): the forest's moral center, named in three verses.
 - **The peacemakers** — Vidura (46), Sañjaya (60): missions bracketing the batch, reason's two rides, both doomed.
@@ -317,3 +318,5 @@ The parva-names are stable across KM and BORI CE; order identical through Udyoga
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; verse 56 TR trimmed of DB spillover; 42 dittography flagged); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; verse 56 TR trimmed of DB spillover; 42 dittography flagged); schema per doc/procedures/story_render.md §6.*
+
+Bulk-judge fix (2026-12-23): added Yudhishthira study at 1.2.53 and deleted meta pipeline remark from Story Analysis per round-1 findings.

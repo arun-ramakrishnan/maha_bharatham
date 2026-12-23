@@ -373,34 +373,34 @@ The range opens at 1.241.1 with Kṛṣṇa — Saying ‘So be it,’ Hari pled
 
 ## Story Analysis
 
-The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Kṛṣṇa — “Saying ‘So be it,’ Hari” — and the early verses keep returning to pact and joy, so the terms of the episode are set before anyone has had to act on them. By 1.241.7 those terms are being tested by Vaiśampāyana (“Having duly welcomed and affectionately honored”), and the middle of the range turns on Then Kṛṣṇa: “for of old, O auspicious lady”.
+The block 1.241.1–1.241.20 opens with Vaiśampāyana said: Saying ‘So be it,’ Hari pledged his word and, having made his pact with the ascetic, Keśava was filled with great joy. (1.241.1) and reaches its close at Watching Bhadrā delighting in playful sports amidst her circle of companions, Arjuna rejoiced like Fire gazing upon Svāhā. (1.241.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.241.11 — ‘Together with your companions, O blessed one, remain devoted to his service; for of old, O auspicious lady, ascetics who followed the path of mendicancy — to the outcome stated at 1.241.20.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “Watching Bhadrā delighting in playful sports” — leaving Arjuna committed where Kṛṣṇa had only begun. Read whole, the disguised Arjuna in Subhadrā's apartments is advanced by accumulation here: names, objects and places recur until sports outweigh the opening situation, and service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.241.1 is tested in the middle (1.241.11) and resolved at 1.241.20. Its recurring concerns, grounded in the evidence, are austerity and asceticism (1.241.1, 1.241.5, 1.241.7); love, desire and marriage (1.241.9, 1.241.12, 1.241.15); speech, counsel and narration (1.241.1, 1.241.3, 1.241.5).
 
 ## The Arc, Scene by Scene
 
-1. **1.241.1–6 — Kṛṣṇa takes up pact and joy:** Kṛṣṇa made at “Saying ‘So be it,’ Hari”; by 1.241.6 the scene lands on Arjuna — “Amidst all who were rejoicing, Pārtha”.
-2. **1.241.7–13 — Vaiśampāyana takes up guest and guests:** Vaiśampāyana honored at “Having duly welcomed and affectionately honored”; by 1.241.13 the scene lands on Kṛṣṇa — “‘I shall do just as you”.
-3. **1.241.14–20 — Arjuna takes up delicacies and foods:** Arjuna dwelt at “Thus in that guise Dhanañjaya dwelt”; by 1.241.20 the scene lands on Arjuna — “Watching Bhadrā delighting in playful sports”.
+1. **1.241.1–1.241.5 — Vaiśampāyana said: Saying ‘So be it,’ Hari pledged his word and, having made his …; the slice closes with Seeing Rukmiṇī and Satyabhāmā rejoicing thus and speaking words so exceedingly affectionate, the ascetic ….**
+2. **1.241.6–1.241.10 — Amidst all who were rejoicing, Pārtha too attained great joy, while Hari honored Arjuna …; the slice closes with O Vārṣṇeyī, lovingly sustain this ascetic at all times with delicacies and foods; whatever ….**
+3. **1.241.11–1.241.15 — ‘Together with your companions, O blessed one, remain devoted to his service; for of …; the slice closes with And as he continually beheld Vāsudeva’s sister Bhadrā, endowed with every virtue, the god ….**
+4. **1.241.16–1.241.20 — Trying as it were to conceal his outward bearing as he gazed upon the …; the slice closes with Watching Bhadrā delighting in playful sports amidst her circle of companions, Arjuna rejoiced like ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.241.1, 1.241.7, 1.241.13) — the narrator framing the action: at 1.241.13 the text runs _ ‘So be it,’ she replied to Kṛṣṇa; — “‘I shall do just as you”. In this block sages conduct is Vaiśampāyana's to carry.
-- **Kṛṣṇa** (1.241.1, 1.241.2, 1.241.6, 1.241.8) — an actor on stage in these verses: at 1.241.8 the text runs then Kṛṣṇa spoke thus to his own full sister Subhadrā: ‘O auspicious one, this is a wandering guest from afar, a sage of strict vows. — “Then Kṛṣṇa spoke thus to his”. In this block sister guest is Kṛṣṇa's to carry.
-- **Satyabhāmā** (1.241.3, 1.241.5) — an actor on stage in these verses: at 1.241.5 the text runs seeing Rukmiṇī and Satyabhāmā rejoicing thus and speaking words so exceedingly affectionate, the ascetic was deeply pleased. — “Seeing Rukmiṇī and Satyabhāmā rejoicing thus”. In this block rejoicing words is Satyabhāmā's to carry.
-- **Arjuna** (1.241.3, 1.241.4, 1.241.6, 1.241.14) — an actor on stage in these verses: at 1.241.16 the text runs trying as it were to conceal his outward bearing as he gazed upon the fair-complexioned maiden, Pārtha heaved long, warm sighs and fell under the sway of love. — “Trying as it were to conceal”. In this block maiden sway is Arjuna's to carry.
-- **Subhadrā** (1.241.8, 1.241.10, 1.241.14, 1.241.15) — an actor on stage in these verses: at 1.241.17 the text runs he deemed neither Kṛṣṇā Draupadī—Indrasenā herself descended to earth—nor even Varuṇa’s daughter equal to Bhadrā in beauty. — “He deemed neither Kṛṣṇā Draupadī—Indrasenā herself”. In this block earth beauty is Subhadrā's to carry.
-- **Draupadī** (1.241.17) — an actor on stage in these verses: at 1.241.17 the text runs he deemed neither Kṛṣṇā Draupadī—Indrasenā herself descended to earth—nor even Varuṇa’s daughter equal to Bhadrā in beauty. — “He deemed neither Kṛṣṇā Draupadī—Indrasenā herself”. In this block earth beauty is Draupadī's to carry.
+The named figures of 1.241.1–1.241.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Saying ‘So be it,’ Hari pledged his word and, having made his pact with the ascetic, Keśava was filled with great joy. (1.241.1); the middle turns on ‘Together with your companions, O blessed one, remain devoted to his service; for of old, O auspicious lady, ascetics who followed the path (1.241.11); and the close addresses Watching Bhadrā delighting in playful sports amidst her circle of companions, Arjuna rejoiced like Fire gazing upon Svāhā. (1.241.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.241.1–1.241.20).
+- **arjuna** — named in the block’s evidence (vv.1.241.6, 1.241.18, 1.241.20).
+- **draupadi** — named in the block’s evidence (vv.1.241.1–1.241.20).
+- **Speakers and agents of 1.241.1–1.241.20** — the figure who opens the block at 1.241.1 and the figure addressed at 1.241.20, as named in the evidence above.
 
 ## Themes
 
-- **A pact kept in disguise** (1.241.1, 1.241.11) — first carried by Kṛṣṇa at 1.241.1: “Saying ‘So be it,’ Hari”; still at work at 1.241.11 — “for of old, O auspicious lady” — where Then Kṛṣṇa takes up service and ascetics again, so the theme grows out of the action.
-- **Praise rehearsed before the beloved** (1.241.8, 1.241.19) — first carried by Then Kṛṣṇa at 1.241.8: “Then Kṛṣṇa spoke thus to his”; still at work at 1.241.19 — “Though the appointed term of his” — where Arjuna takes up brothers and love again, so the theme grows out of the action.
-- **Service as the mask of wooing** (1.241.11, 1.241.20) — first carried by Then Kṛṣṇa at 1.241.11: “for of old, O auspicious lady”; still at work at 1.241.20 — “Watching Bhadrā delighting in playful sports” — where Arjuna takes up sports again, so the theme grows out of the action.
+- **austerity and asceticism (1.241.1–1.241.20):** 1.241.1, 1.241.5, 1.241.7.
+- **love, desire and marriage (1.241.1–1.241.20):** 1.241.9, 1.241.12, 1.241.15.
+- **speech, counsel and narration (1.241.1–1.241.20):** 1.241.1, 1.241.3, 1.241.5.
+- **devotion and divine grace (1.241.1–1.241.20):** 1.241.2, 1.241.8, 1.241.11.
 
 ## What Comes Next
-
-The narrative continues at 1.241.21 with Arjuna still in motion — “Watching Bhadrā delighting in playful sports” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.241.21–40 | ✅ | arjunavanavasa_1_241_21-40.md |`.
 
 ---
 
@@ -421,3 +421,5 @@ missing_sk=[11] is a genuine store gap for 1.241.11 (store cell SK: None); that 
 **Embedding-confirmed resonances:**
 - 1.241.1 (opening of this range) ↔ 1.241.20 (close of this range) — the range's own arc.
 - 1.241.1 ↔ 1.241.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

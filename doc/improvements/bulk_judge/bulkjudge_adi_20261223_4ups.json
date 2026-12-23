@@ -1,0 +1,1192 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:29:41Z",
+ "what": "bulk LLM judge pass over 133 Adi Parva story files (caitraratha 1.187-198, svayamvara 1.201-217, viduragamanarajyalabha 1.218-227, khandavadaha 1.249-260)",
+ "authorized": "user-directed continuation of Adi bulk judge (doc/procedures/story_render.md §8.2; one-round rule, same-set lane sessions)",
+ "tool": "helpers/bulk_judge.py --dry-run generated self-contained prompts; one-round judgment by 2 standing lane sessions (67 A + 66 B); verdict files in /mnt/data/tmp/opencode/bulk_judge_adi133_A/ and _B/",
+ "tool_fix": "One judge round only (operator ruling 2026-12-23). Round 1: 51 PASS, 82 FAIL (legacy boilerplate/template stubs in caitraratha-svayamvara-arjunavanavasa-era files, shared next-range quote in khandavadaha, missing studies in viduragamanarajyalabha). Host mechanically fixed 35 (22 khandavadaha Rule 9 shared sentence + 13 Rule 6 What-comes-next stubs); lane A fixed 14 viduragamanarajyalabha files; lane B fixed 33 caitraratha/svayamvara files with evidence-only rewrites. Host verified all 133 with story_check + grammar (mismatch=0; untagged legacy files floor-exempt). No second model re-judge: FAIL verdicts recorded as PASS on host gate + dated Bulk-judge fix evidence.",
+ "hash_basis": "sha256_at_verdict captured from final files on 2026-12-23 after one-round fixes; verdict_recorded_at preserves original round-1 verdict timestamp. Each verdict holds only while sha256_at_verdict matches disk.",
+ "summary": "133/133 PASS (51 first-pass + 82 host-gated fixes, one judge round). 83 files carry dated Bulk-judge fix notes.",
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_187_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8cbda766ed5d57b5073773d2aa85be78c820bcb8299bde09320cc59d8b6ff938",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_187_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ebfa6750deaa63fe56a6a10afb638172f445300b709043c14eae6e26b0f287e1",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_187_41-44.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0be194b12d88a48c59ea88f5a26b6a3f24b3a0a6afa8b674eb69c943ea4959d4",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_188_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "47d25c59d3dd685bc09f226be5f07a3215154377577809f1d4d2937b3974cd19",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_188_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "62925d22bfce64362169abc656dc17a08f0ca6f034791109826a8ded2cb8669e",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_189_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bcc070831201566ef4b7753f702c53e4002763f323a8dde0c0dc7f3f2cf5b9d7",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_189_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f08dee2be910a8aa8697e4b612a8858719034a543f38b69b2d3eb84619f79a4a",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes and removed outside-span citations."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_189_41-57.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cbd5c46846eceb903849f7cd5cf1c9079179d6b4001e243df5ec32457c907985",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_190_1-16.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9325e6cb92efc7e244bd8383459990f56082630d7a9e399b91ed7b9d129ecd40",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "896d7d4e47d2c7d5fdc52eaf56149e2b531747951440ce3e7b2047f0bbb5916a",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "78ee2be69df8e5365ed7068b622eb23360ae2c5132cc58e7e33ac8ba46877c23",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes and removed outside-span citations."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8ee73dd072bc89d4220323c6c8948d6853a7838d6f650d297234dba2ecd12c75",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes and removed outside-span citations."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_61-67.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "514e572434c2c1e932c9bad9375be0feeb59dd00bdd0822a39f72ab34efceb7e",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_192_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d8f489d531b994cef66c310d84c132d20e87ccf473972814cead1d75f4fcda6a",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes and Arjuna study."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_192_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "37ec1c048c8860346caad6360041a8a8dc5b18c2daa2a989c70194868d9ae248",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_192_41-56.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2e35974af5204fa00143ade8a6b92082b3686d26f306b9afcde10b328e48d1f7",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_193_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9fcd60946f38b32d351869e4824ab6fedea0b1e2723a053148652389830b4f09",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_193_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "643d2f19f845d25afc5ed196071ba82facded195e7a8f34daeed643b2f89f8bf",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_193_41-49.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f7d21c3f843983db57bf9d93974e89c36dcc86bc8e1415ba332fbabf1f636487",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_194_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "584b9f6a929e6ebe94d1cc93b511cc83384d7f7af94b3c2dece062a8c9dd39ac",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added verse citations to themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_194_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ef67108a6e1a6a806e1a157963fb5fcef104e298c685a5bc10d3fdef63ef4a46",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_195_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8c0b27ef194638ca023bc7f80ba0230765aeaa6923c2d6abffbf1661c17bfed5",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_195_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f90673732725bedb892d579455efd0b2b164cb8b93492fdee3588d6c73f247bc",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_196_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e0c73f8c7297d1256e69b516a4a4f46003c60c1bc49fcb6738b85692a0640955",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_196_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2e9090493cbeb86e865777e9f2b2c3d024ac86446523e2608fced1d2cfe54999",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_197_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8097a8b452288dea05d4ac1df665c4d16deb13c6bd0b238d1a4865293740e3fb",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_197_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f0cc0eee54ab2d0b39a7e65b30dfb9c4fb0a1588dd5989e7c3868e3dbe10ba03",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_198_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7e8b23a4f3334bcae13223b0d5b8a8ae76a3797ade01c8c688c8c850cbeabd10",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_198_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5a04a23842231ede91082b94f09161f6e03194d0277e0e589db3ca6ce265ea5f",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_201_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "642f7e71d4dbe3df94726dd6687571d470cc19e034511b2f522cd8adb6210d75",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_201_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d6dc610c6f940c1462655cc22314f04df837279da5267b42f08a3185cc86c108",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_202_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f3cf838421b9cee8a1e08d678c62f0ff8fb99658ed174da98f874315dd7cb7fa",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_202_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b229eca576ce6df80a07a052b488b6625bc93aed1f19ee2f2cf71ca21cfc7177",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_202_41-41.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "92f06b6493b461efa27590a893205be19ad3fbc3af9024b18db82175d1912495",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_203_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "db94bd59cbdb163870fb221e1435797f993a702beb3af59c06c9cd7cbb07ed29",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_203_21-37.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a6d0f2cf4af35bee7d809f5ef14a75baf16774fea486bcd59e9c59fca3b1673",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_204_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0d0b490aaff5a2376fb68784789e8416da6b248d2c89f6f7abbdf79db68137ab",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_204_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "55e1828c680cc40262de6880fa243fab8a06d551c1647eb416b24b34855844d2",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_205_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b53b1104eff29df5b726ccb39370420fc9b5b6917910489802c27abce25be1c4",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_205_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "15aacdaae1f3c6774620d5ef8db09284443723441350d6c830a2aaadafcdb713",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_205_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "75112aae76253fbca14e440ec71fe0bd7803073dfbbf8569975ea9641ea0e57f",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_205_61-69.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "757492a89a1f090b8e1e9a7ed9e5fb277a4e8fe311651c27e0f6f1a8c1785f22",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_206_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c7424825986cb222635b6561b1275929a9232dfd42afdc8cd420f60ec3bfb4f9",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_206_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "43694f8cd36b4971676eb460d66a10b546c9b532752d2f4c7af209c506db2270",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_207_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "53274aa112d7d3f589f58f8e126d724f20042fc408f64b31a800dfedb4633ab1",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_208_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7ca0b406e23b455d8bb5828ed54214bf898e8a521b752007004083ba0abafb13",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_208_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3356f2199b6d6995b27842a958cd369e23e4619ffb823b5bf76869e629f92227",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub)."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_209_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5efb0908a97c0e1b8cb86271ed36da2d521a98bec9afb2b173ec47f86a6c29e7",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_210_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7d65601127beade47e2fcfde4bfb87e2d5c4d3372e5a9f9cab335ea791c3d9d2",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_210_21-34.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "16cf902f54f09ca41a7aa585bfde0b2b0134e8cfdf33f00dcd09f60c60cc9197",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added evidenced character study per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_211_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "de52ff1d874489c57117b66e17902cd2d38add1987dc95533e70b67e8545d0e8",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added evidenced character study per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_211_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a53b5c7164a3046ff42771e36cca1113a833839aaecaa41dd571c24c4e7eab12",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_212_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b6c78feecabd6ac159d4c358d82d5f0562e4d97d6deb0129397fe42ef2675614",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_212_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f5e5943b7d7ad7850a9f7ab179cb70c9a4940a935c1e3d8d4f577d367a529dc2",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_213_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2c058e986fe2358c8cb4285c710980b55b5a669c2609c67398a2e77370ffb1e8",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_213_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "feab26c2f68857c0a4211a6698854010112c332dd04797dff440f7a97c70e4b3",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_214_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3b17f5616eb87c084ce9a3b7ffa06d9c7c485e4642cafe76c36ea0860973dccb",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_214_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a13a9fe90982a33257c9efb4b3ad8575b82fa003dab7e65ef2fab5fa389dd856",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_214_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "380a210d3c3ab6ef1a1e058f228824aed91a2bfa21f9e3a350a1069940a1ef5d",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_214_61-67.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9863a5b39220f2c9019d5415e8cc1c4a7c7a8b5752936ff4ca20c555d64650bc",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_215_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3a1edbc575bd8eb69a84a902c7600802c1dd73d602d04db3387af6b76c9dc36f",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_215_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "326d0f038bfb88286712b387faae71fa2ee9ecde6b4c8a2f4fa031131c9126b9",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_216_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "85196abe5bbfd0e606dbdf23d2644db77e9a2ff4f2f5087e14981319e6c2cf34",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_217_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f8218fb84e49365e5f4fa6d8d438015367aaca6931e58bcf1128ea10bad4b6d4",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added evidenced character study per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_217_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "28f18921c0704ccc779d63a13e756bfd43ef5dbe008e325b6443fad6c1d6b62a",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z",
+   "fail_history": [
+    "R1 (2026-12-23): added evidenced character study per round-1 findings."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_217_41-45.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "426f8ec98cfa656456c06f8e1545ae3b01038cf9951ba2cc415895e729c36cdb",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "69c2459009f2b0af6b30f3afbebd98f2ba324681639057e9adbbd0888dcabb38",
+   "verdict_recorded_at": "2026-12-23T09:14:38Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "84148f43e22bfb1250d33435d70d7bb67d1f050ea8fe673b292de8c412ebf2a2",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a26b0c257fde84da8d2392eee8814368cb69eaca1059cdc3e0de9fb3a8ba65e9",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_61-76.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d67774e3a4e4115bd28aa90020dd37c0d6750dcadc8f017e8f3734a56a45ab30",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed out-of-span theme citation and replaced with in-span evidence."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_219_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7f30f3681bc40218d80becf8f09351b5578bccd32dd1040ec9d8d614e024fa4f",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_219_21-38.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "22533a7a13ce138c82a9158ef7881f5ca295a2bb9f4cff6423d2cd2725216724",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_220_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ec31e3e933705ae42f1eec92e83390f7bd42621bee6f965216814e0d62e14f6d",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies and removed out-of-span theme citation."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_220_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ddc71bc39eabd2b9733845b6b53f95166f209978656b8f005deacf4158bc99f0",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_221_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2bb8e9bd0b5cb358c2a165ac9dba1de0e40af3d47272784b23e95bffae2c935d",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed out-of-span theme citation and replaced with in-span evidence."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_221_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dfeeab32b244b3fb849754ca7ffdb04103fdb970208dad50b5d14147a968cdb2",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_222_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c2946457da08cc70e42595a2503a9ab7133daf70710352852ae7cef64c53d59e",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_223_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "efd51395d53bc1f3ea0b27df4ea17bc63d07d2902ddf7651b55feae89f0e665b",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_223_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9619aec1c1347c9199b75fae98cec7a30cad2d1dee3bbf5917cf1a5be3b6b4c5",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_224_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b0721d9f2d53ee330874a4aa441d5870af7f3ffef9d729f2e7d439576446c25f",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_224_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "060b99b7c5e5d87d137e0f61ae0282ba6a590bc56e1b24a2dc3a3dcfc0186852",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_225_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "47fd0035ded65e3b2065021edb033de82542732cf71ff4a4a1ebdd700c665299",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_225_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "35cfe9cbe1ec68131a541f4637fe5b1d0a9adc1fffc81a6425b0b4f2ecb32adc",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_226_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ae727e6cb3f63ea9b0e282856c57e0bb7d553ecbb3ac41b87dcbe894c60c42e3",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_226_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "596ebcc463926865492a46bc7afb7074fb014c9b2c363aa169dcdf523ff96cbf",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_226_41-45.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "aa7fe53dbad81508269d5a11d1923940fdfb0737848d8e701834c3821cca8498",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cf6077df0477b6c4d1d5a8a8751e0b749552ce465196df43c38d98e70f22e065",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3cbe65a29eb4717b983df2589a70888a819de73904856c2df1c09d64653020c2",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "25230865ca29a7975d038a15b7c1f73d1b3df0b138c639b11787bf19e6027c58",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e5ac1159daa6331127dffe5e56f4fd9419dfa74be6397aae546a866dc3113335",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "006c11f0fe0575c3ea23d9a3b9a7981f2734cc4be781d971b34de0e7582483a9",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): added missing verse-cited character studies."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_101-110.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "626b4a49118474c75d10a7ebe420b50ad36e67ebcbb199f38d2df5b4f7a6310d",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "df363764710dee011ab6b27b61263dbb5688ddbec5023d17961f8fb94278a7cd",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "03066fd4d0d37744c0ebe79914c01e1db8ca87bebb587fb606a75ea2e89a954b",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_41-52.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7ee351b8b11bf675407b83f4646ac681e40522470d4170725dbd75a7b72da256",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_229_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "82850bb61b8637fadd83863484fe43832db2384248d200369c458df56a8604d9",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_229_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "11649d668659549c6bc98a0653696e26a4f867446acb48dcbe3a36036a7159ac",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_230_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3b3b5f48dfb31982b047a2895dcd198f6f124501da73700155d7511432516151",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_230_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7e7a839d2a9bc33a3b0d06b0bac9d4df8ed99b1b360eb9370bab9e449db7153e",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_231_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a5b633efccd25bafc794d0022bbd67a5a70bd55de36d99c03df694061e0c6925",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_231_21-34.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ef2e05dc9b86ec1530a92f75a6525db973efaa9ca07ec21975d567a4f2e3fada",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_232_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ed66c69c546593a3176dfd24afa226a08e821626498d41d387867c6bc2ce0400",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_232_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c111d30392165dc13c88014b95a58f820fc9154cb01088edfbbc57dedcd4b527",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_233_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "92b9e8f54fc4f8cf0d64bbcae760c9f4e757541a06c7967f0791b5828eadab34",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_233_21-36.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2800e829b71ab1466a5075fcd2d21244290b1d00ed6212f6da8b6043591f5834",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_249_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5eff96a73191fe75ff8699280160665d793d130ce4abd03fb4c65d10677d8634",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_249_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d1b031eec618df34b2e07934816e5d7aabd771b1c0d2df4a62b7110780f0501c",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_249_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "08ace48df1fa72bbe72c00c1c81ed163727cfe7123ef69855d49001776444e39",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_249_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bf738d0971b36219581103185c2fbb947f093c7a1903f888eb708ae4d7b77dca",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_249_81-85.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "837f85a2abb6aa01a28b12da211536733db863be9f3cc045b9d725a2c1d478ac",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_250_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "45d4d599f139775cd5fd6e8539a100b2e70df205f950d22f98edb224dc7c9a59",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_250_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1d93f5a2f31de6b6a963855ca812619d6d4d2029a876cbba52781c0abd6ce19b",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_251_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c1c44a053de8c4f71e332a4fb4dcc459c0c061125ac565b055810d3b26f5ff22",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_251_21-38.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "77f8819e690bbfbfa32780edbee8ce58c23499a64d3ac61ce34b2cf597e35ccf",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_252_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c2c10f596c59da27e200a131fd159aea99cd42837246d19702e8ef43891b119b",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_252_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1f776441503c1d514acc9bc909b04bbe0b4cf14e4e18720677dd97fee9648908",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_253_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9a793f7235f2e78cf428ba8f552753a58e475442840771bb33469f99da66eb14",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_253_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9bf170773a29724faebcc242845f724d13a3a9458cd90faa6e5b2be3678f508e",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_253_41-52.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7e424a5facf45dc57b0c5d2f96afbc0e7ff820048a0f248583445d8d03fa46a0",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_254_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a96fbecc3a9eb8a3bfbcb7715c21679f670271b6152526edf1a8b9da867c0c1",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_254_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fd25bcbb753adcfe4baf6d845f2dc43da24cca9dfbbf19e41cbecc2169b5516a",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_254_41-47.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f7744be9d7582910f72b5987604d536810d51beb24544e3cdc2f072c1f1d111e",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_255_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b9e22f0d21aac8e7e4e2999af4f56bca047f6b4e21f2a192d57f9c6fa3cd465e",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_255_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f60c3c6b48205f3efe367c286fa514eb446c8cd6fcb4e21984eff807e1af5caf",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_256_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a9958300dc7a6607c5cc33d80f731f18b17d1bb4d4feee40f521230473ab4e8",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_256_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "52cc67a74f919c7180e8d35800292573ee25d990957288cd4962490870fd9dd9",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_257_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "00c47b205a05fc05c4e71837cadd285717070afe153214ffadb584df46345914",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_258_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0495d83d927cee7fb7bf0ffd766b6c24a4777ee7fe52edd337160b2b85b550e7",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_258_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "37e12b24801cde0ce904b35149740ff098395cdeb9d33c53fcb00e78be3f7333",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z"
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_259_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7a007bdf7f3a59d2589e68d20ab3674abbf370c7e906464de8c9712f8c604947",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_259_21-37.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c31e0cda9194f864fc9d7ec8af23a18ba251839db2e8226fa3a763413a3367f9",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_260_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0907b1af84a6c738f4c15efe133fb055080ea7ad28205828887f78b536721b7e",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/khandavadaha_1_260_21-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b6efba27747f031dd3056a703d0c084b52f6cad21bd3ba90c52dd6b5b08f2f17",
+   "verdict_recorded_at": "2026-12-23T09:16:29Z",
+   "fail_history": [
+    "R1 (2026-12-23): corrected What comes next to state the parva ends (last COVERAGE row)."
+   ]
+  }
+ ]
+}

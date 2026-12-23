@@ -373,33 +373,34 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 ## Story Analysis
 
-The block belongs to the armed watch on Raivataka and the Yādava assembly. It opens with Kṛṣṇa — “By the command of the lord” — and the early verses keep returning to men and army, so the terms of the episode are set before anyone has had to act on them. By 1.244.7 those terms are being tested by Vaiśampāyana (“It has long been my cherished”), and the middle of the range turns on Arjuna: “Thus addressed by Pārtha, O bull”.
+The block 1.244.1–1.244.20 opens with Vaiśampāyana said: By the command of the lord of men [Kṛṣṇa], the mighty Vipṛthuśravas was stationed permanently with a great army on Mount Raivataka. (1.244.1) and reaches its close at Thereupon the Yādavas did not transgress their commander’s word, just as the great waves of the ocean, whipped by the wind, do not overpass the shore. (1.244.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.244.11 — Vaiśampāyana said: Thus addressed by Pārtha, O bull of the Bharatas, the joyful Bhadrā urged the steeds on, and they plunged straight into the host. — to the outcome stated at 1.244.20.
 
-What carries the passage is the movement from speech to consequence. Subhadrā brings the range toward its close — “Thereupon the Yādavas did not transgress” — leaving Subhadrā committed where Kṛṣṇa had only begun. Read whole, the armed watch on Raivataka and the Yādava assembly is advanced by accumulation here: names, objects and places recur until ocean and shore outweigh the opening situation, and the city answers a theft with muster and debate, and honour demands a verdict before any pursuit.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.244.1 is tested in the middle (1.244.11) and resolved at 1.244.20. Its recurring concerns, grounded in the evidence, are battle, arms and valour (1.244.1, 1.244.7, 1.244.10); speech, counsel and narration (1.244.1, 1.244.6, 1.244.9); devotion and divine grace (1.244.1, 1.244.18).
 
 ## The Arc, Scene by Scene
 
-1. **1.244.1–6 — Kṛṣṇa takes up men and army:** Kṛṣṇa was at “By the command of the lord”; by 1.244.6 the scene lands on Subhadrā — “Beholding that surging host of chariots”.
-2. **1.244.7–13 — Vaiśampāyana takes up desire and men at the chariot:** Vaiśampāyana acts at “It has long been my cherished”; by 1.244.13 the scene lands on Arjuna — “In chariots of varied forms drawn”.
-3. **1.244.14–20 — Vaiśampāyana takes up weapons and arms at the ocean:** Vaiśampāyana acts at “Checking their weapons with a celestial”; by 1.244.20 the scene lands on Subhadrā — “Thereupon the Yādavas did not transgress”.
+1. **1.244.1–1.244.5 — Vaiśampāyana said: By the command of the lord of men [Kṛṣṇa], the mighty Vipṛthuśravas …; the slice closes with Gazing upon that bowman Pārtha, who shone like a rain-cloud streaked with lightning, the ….**
+2. **1.244.6–1.244.10 — Beholding that surging host of chariots, elephants, and steeds, the auspicious-spoken Subhadrā was filled …; the slice closes with Behold the strength of my arms, O Bhadrā, as I loose my arrows and ….**
+3. **1.244.11–1.244.15 — Vaiśampāyana said: Thus addressed by Pārtha, O bull of the Bharatas, the joyful Bhadrā …; the slice closes with With his sharpened arrows, the mighty-armed hero sliced apart their shafts, their diadems and ….**
+4. **1.244.16–1.244.20 — Unwilling to slay his adversaries, Pārtha cut asunder with his whetted shafts their yokes, …; the slice closes with Thereupon the Yādavas did not transgress their commander’s word, just as the great waves ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.244.1, 1.244.4, 1.244.7, 1.244.11) — the narrator framing the action: at 1.244.11 the text runs thus addressed by Pārtha, O bull of the Bharatas, the joyful Bhadrā urged the steeds on, and they plunged straight into the host. — “Thus addressed by Pārtha, O bull”. In this block addressed bull is Vaiśampāyana's to carry.
-- **Kṛṣṇa** (1.244.1, 1.244.2) — an actor on stage in these verses: at 1.244.2 the text runs during Vāsudeva’s absence abroad, that enhancer of the city—equal in strength to Balarāma, the Wielder of the Plough—served as the guardian of Dvārakā. — “During Vāsudeva’s absence abroad, that enhancer”. In this block city strength is Kṛṣṇa's to carry.
-- **Vipṛthuśravas** (1.244.1, 1.244.3) — an actor on stage in these verses: at 1.244.3 the text runs learning of the Pāṇḍava’s departure and hearing the commotion within the city, Vipṛthuśravas marched forth and urged his own host forward. — “Learning of the Pāṇḍava’s departure and”. In this block city is Vipṛthuśravas's to carry.
-- **Balarāma** (1.244.2) — an actor on stage in these verses: at 1.244.2 the text runs during Vāsudeva’s absence abroad, that enhancer of the city—equal in strength to Balarāma, the Wielder of the Plough—served as the guardian of Dvārakā. — “During Vāsudeva’s absence abroad, that enhancer”. In this block city strength is Balarāma's to carry.
-- **Subhadrā** (1.244.6, 1.244.10, 1.244.11, 1.244.18) — the speaker who carries this range's dialogue: at 1.244.18 the text runs witnessing that wondrous feat, Subhadrā said to Pārtha: “My heart’s wish is fulfilled! Blessings upon you—proceed at your ease, O Pārtha. — “Witnessing that wondrous feat, Subhadrā said”. In this block heart is Subhadrā's to carry.
+The named figures of 1.244.1–1.244.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: By the command of the lord of men [Kṛṣṇa], the mighty Vipṛthuśravas was stationed permanently with a great army on Mount (1.244.1); the middle turns on Vaiśampāyana said: Thus addressed by Pārtha, O bull of the Bharatas, the joyful Bhadrā urged the steeds on, and they plunged straight into t (1.244.11); and the close addresses Thereupon the Yādavas did not transgress their commander’s word, just as the great waves of the ocean, whipped by the wind, do not overpass (1.244.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.244.1–1.244.20).
+- **arjuna** — named in the block’s evidence (vv.1.244.1–1.244.20).
+- **balabhadra** — named in the block’s evidence (vv.1.244.1–1.244.20).
+- **Speakers and agents of 1.244.1–1.244.20** — the figure who opens the block at 1.244.1 and the figure addressed at 1.244.20, as named in the evidence above.
 
 ## Themes
 
-- **The guard that must not sleep** (1.244.1, 1.244.20) — first carried by Kṛṣṇa at 1.244.1: “By the command of the lord”; still at work at 1.244.20 — “Thereupon the Yādavas did not transgress” — where Subhadrā takes up ocean and shore again, so the theme grows out of the action.
-- **Seats of gold and coral, wrath in council** (1.244.1, 1.244.11) — first carried by Kṛṣṇa at 1.244.1: “By the command of the lord”; still at work at 1.244.11 — “Thus addressed by Pārtha, O bull” — where Arjuna takes up addressed and bull again, so the theme grows out of the action.
-- **Kettle-drums answered by a roar** (1.244.1, 1.244.11) — first carried by Kṛṣṇa at 1.244.1: “By the command of the lord”; still at work at 1.244.11 — “Thus addressed by Pārtha, O bull” — where Arjuna takes up addressed and bull again, so the theme grows out of the action.
+- **battle, arms and valour (1.244.1–1.244.20):** 1.244.1, 1.244.7, 1.244.10.
+- **speech, counsel and narration (1.244.1–1.244.20):** 1.244.1, 1.244.6, 1.244.9.
+- **devotion and divine grace (1.244.1–1.244.20):** 1.244.1, 1.244.18.
+- **love, desire and marriage (1.244.1–1.244.20):** 1.244.7.
 
 ## What Comes Next
-
-The narrative continues at 1.244.21 with Subhadrā still in motion — “Thereupon the Yādavas did not transgress” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.244.21–40 | ✅ | arjunavanavasa_1_244_21-40.md |`.
 
 ---
 
@@ -420,3 +421,5 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.244.1 (opening of this range) ↔ 1.244.20 (close of this range) — the range's own arc.
 - 1.244.1 ↔ 1.244.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

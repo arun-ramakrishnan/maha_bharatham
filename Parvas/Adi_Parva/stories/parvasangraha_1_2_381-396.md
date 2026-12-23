@@ -324,8 +324,9 @@ No narrative characters act in these verses; the cast is the text itself and its
 - **Summary as boat:** the chapter explains its own function — to make the ocean enterable (1.2.396).
 
 ### What comes next (1.3 onward)
-- The Pauṣyaparva begins: Janamejaya's sacrifice, the dog's curse, Śṛṅgin's prophecy, and the frame that will carry the whole Bhārata.
-- The catalogue has done its work: the listener now knows the shape of all eighteen books before entering the first.
+COVERAGE's next row is `| 1.3.1–20 | ✅ | poushya_1_3_1-20.md |`.
+
+Bulk-judge fix (2026-12-23): synced What comes next to the exact COVERAGE next row (removed speculative forward-range narration).
 
 ### Recension Note
 Verse 391 is Kumbhakonam-only † with no recovered Sanskrit. The *māhātmya* verses (391–396) belong to the Southern tradition's praise-of-the-Bhārata material; BORI CE places this material differently and its chapter numbering drifts against the Kumbhakonam count. The English column at 382 and 392 carries spillover from the following verse (383, 393–395); this is a store-level marker-split artifact, flagged rather than rewritten.

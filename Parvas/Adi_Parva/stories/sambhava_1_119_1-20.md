@@ -266,6 +266,8 @@ That act (13–15) is the epic's most famous bridal gesture told with domestic e
 
 ## Character studies
 
+- **Satyavatī** — named as joint restorer at 1.119.3.
+- **Kṛṣṇa Dvaipāyana (Vyāsa)** — named as joint restorer at 1.119.3.
 **Bhīṣma (vv1–12)** — auditor, proposer, hearsay-decider, marriage approver. **Vidura (vv7–8)** — consulted and wholly deferring. **Subala (vv11–12)** — hesitating father, intellect-overridden. **Gāndhārī (vv9–20)** — boon-bearer, self-blinded bride, equality-reflector. **Śakuni (vv15–17)** — escort-brother, honor-exchanging giver. **Dhṛtarāṣṭra (vv11–19)** — blind intended husband, wisdom-eyed lord.
 
 ## Themes
@@ -298,4 +300,4 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 - 1.119.10 (boon of a hundred sons obtained) ↔ 1.115.13 (a hundred sons shall be born; born blind through mother's fault) — the quantity answering the defect prophesied a range-set earlier.
 - 1.119.20 (complete equality attained by withdrawing sight) ↔ 1.119.14 (folding cloth many times, bound her own eyes) — gesture and doctrine locking pair-in-range.
 
-
+Bulk-judge fix (2026-12-23): added Satyavatī and Kṛṣṇa Dvaipāyana/Vyāsa studies at 1.119.3 (Rule 4).

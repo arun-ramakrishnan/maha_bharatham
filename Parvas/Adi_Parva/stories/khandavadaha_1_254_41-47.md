@@ -150,7 +150,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 ## Story Analysis
 
-The movement of 1.254.41–47 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Assuming a bodily form with matted locks and roaring like a thundercloud”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.254.42, 1.254.45, 1.254.46); ‘burn’ (1.254.45, 1.254.46, 1.254.47); ‘forest’ (1.254.46, 1.254.47). They are not decorative repeats — each recurrence changes the stakes, from “Maya as though restoring him to life” at the midpoint to “Agni spared six beings: Aśvasena” at the close. Structurally the range does one thing: it moves from “recognizing Maya as the foremost artisan among the Dānava lords” to “Agni spared six beings: Aśvasena”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Why did Agni not burn the Śārṅgakas when that forest was”.
+The movement of 1.254.41–47 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “Assuming a bodily form with matted locks and roaring like a thundercloud”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.254.42, 1.254.45, 1.254.46); ‘burn’ (1.254.45, 1.254.46, 1.254.47); ‘forest’ (1.254.46, 1.254.47). They are not decorative repeats — each recurrence changes the stakes, from “Maya as though restoring him to life” at the midpoint to “Agni spared six beings: Aśvasena” at the close. Structurally the range does one thing: it moves from “recognizing Maya as the foremost artisan among the Dānava lords” to “Agni spared six beings: Aśvasena”. The range closes on its own final verse, without importing the following range.
 
 ## The Arc, Scene by Scene
 
@@ -192,3 +192,5 @@ gaps: none
 **bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
 **Resonances:**
 - No repeated phrase across verses in this range.
+
+Bulk-judge fix (2026-12-23): removed next-range verse quote from Story Analysis (Rule 9); closed on in-range evidence only.

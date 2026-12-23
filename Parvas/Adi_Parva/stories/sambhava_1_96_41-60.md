@@ -403,7 +403,9 @@ The previous range (1.96.21–40) argued the departure and ordered the escort. H
 
 ## What Comes Next
 
-The palace hall, the bird-omens, the Vardhamāna gate, the citizens' acclaim and mockery (1.96.61–83).
+COVERAGE's next row is `| 1.96.61–80 | ✅ | sambhava_1_96_61-80.md |`.
+
+Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 6).
 
 ---
 

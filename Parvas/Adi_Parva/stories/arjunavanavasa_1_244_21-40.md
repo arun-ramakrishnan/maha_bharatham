@@ -373,33 +373,34 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 ## Story Analysis
 
-The block belongs to the armed watch on Raivataka and the Yādava assembly. It opens with the verse — “Then that bull among men [Vipṛthu]” — and the early verses keep returning to men and chariot, so the terms of the episode are set before anyone has had to act on them. By 1.244.27 those terms are being tested by Vṛṣṇis— (“Now let all your brothers behold”), and the middle of the range turns on Arjuna: “Thereupon Pārtha, delighted, took leave of”.
+The block 1.244.21–1.244.40 opens with Then that bull among men [Vipṛthu] swiftly descended from his splendid chariot, approached that tiger among men, and joyfully embraced him. (1.244.21) and reaches its close at There, golden-framed seats draped with sumptuous coverings, inlaid with gems and coral and shining like blazing fire, stood arrayed. (1.244.40). Read in sequence, the narration moves from that opening situation through the pivot at 1.244.31 — Vaiśampāyana said: Thereupon Pārtha, delighted, took leave of Vipṛthu and paid him respect; abiding by Kṛṣṇa’s counsel, he ascended Kṛṣṇa’s own chariot, — to the outcome stated at 1.244.40.
 
-What carries the passage is the movement from speech to consequence. the Yādava chiefs brings the range toward its close — “There, golden-framed seats draped with sumptuous” — leaving Vaiśampāyana committed where the verse had only begun. Read whole, the armed watch on Raivataka and the Yādava assembly is advanced by accumulation here: names, objects and places recur until seats and gems outweigh the opening situation, and the city answers a theft with muster and debate, and honour demands a verdict before any pursuit.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.244.21 is tested in the middle (1.244.31) and resolved at 1.244.40. Its recurring concerns, grounded in the evidence, are devotion and divine grace (1.244.22, 1.244.24, 1.244.26); battle, arms and valour (1.244.26, 1.244.27, 1.244.28); speech, counsel and narration (1.244.22, 1.244.25, 1.244.31).
 
 ## The Arc, Scene by Scene
 
-1. **1.244.21–26 — the verse takes up men and chariot at the chariot:** the verse acts at “Then that bull among men [Vipṛthu]”; by 1.244.26 the scene lands on Kṛṣṇa — “Having appointed this very divine, splendid”.
-2. **1.244.27–33 — Vṛṣṇis— takes up joy and brothers at the chariot:** Vṛṣṇis— departed at “Now let all your brothers behold”; by 1.244.33 the scene lands on the brothers — “In that golden-bodied chariot, duly fitted”.
-3. **1.244.34–40 — Vaiśampāyana takes up radiance and joy:** Vaiśampāyana acts at “equipped with every weapon, rumbling like”; by 1.244.40 the scene lands on Vaiśampāyana — “There, golden-framed seats draped with sumptuous”.
+1. **1.244.21–1.244.25 — Then that bull among men [Vipṛthu] swiftly descended from his splendid chariot, approached that …; the slice closes with Indeed, Madhusūdana ever sought me alone as his confidant and counsellor in the matter ….**
+2. **1.244.26–1.244.30 — “Having appointed this very divine, splendid chariot equipped with all weapons, as well as …; the slice closes with May you, freed from sorrow, be reunited with your dear ones whose own grief ….**
+3. **1.244.31–1.244.35 — Vaiśampāyana said: Thereupon Pārtha, delighted, took leave of Vipṛthu and paid him respect; abiding …; the slice closes with clad in mail and armour, girt with a sword, and wearing his leather arm-guard ….**
+4. **1.244.36–1.244.40 — Beholding Subhadrā thus being carried off, all the armed guards ran crying out toward …; the slice closes with There, golden-framed seats draped with sumptuous coverings, inlaid with gems and coral and shining ….**
 
 ## Character studies
 
-- **Kṛṣṇa** (1.244.22, 1.244.23, 1.244.24, 1.244.25) — an actor on stage in these verses: at 1.244.26 the text runs having appointed this very divine, splendid chariot equipped with all weapons, as well as this retinue, the elder brother of Gada [Kṛṣṇa]— — “Having appointed this very divine, splendid”. In this block chariot weapons is Kṛṣṇa's to carry.
-- **Subhadrā** (1.244.23, 1.244.25, 1.244.29, 1.244.35) — an actor on stage in these verses: at 1.244.29 the text runs gems and treasures shall follow after Bhadrā. — “Go safely along your road without”. In this block gems is Subhadrā's to carry.
-- **Balarāma** (1.244.24) — an actor on stage in these verses: at 1.244.24 the text runs having arrived in the guise of an ascetic and been lodged here, O Dhanañjaya, you are now bound in kinship with Balarāma and with the younger brother of Great Indra [Kṛṣṇa]. — “Having arrived in the guise of”. In this block kinship brother is Balarāma's to carry.
-- **Gada** (1.244.26) — an actor on stage in these verses: at 1.244.26 the text runs having appointed this very divine, splendid chariot equipped with all weapons, as well as this retinue, the elder brother of Gada [Kṛṣṇa]— — “Having appointed this very divine, splendid”. In this block chariot weapons is Gada's to carry.
-- **Vaiśampāyana** (1.244.31, 1.244.34, 1.244.38, 1.244.40) — the narrator framing the action: at 1.244.31 the text runs thereupon Pārtha, delighted, took leave of Vipṛthu and paid him respect; — “abiding by Kṛṣṇa’s counsel, he ascended”. In this block counsel chariot is Vaiśampāyana's to carry.
+The named figures of 1.244.21–1.244.40 are introduced through those who speak and act in the evidence: Then that bull among men [Vipṛthu] swiftly descended from his splendid chariot, approached that tiger among men, and joyfully embraced him. (1.244.21); the middle turns on Vaiśampāyana said: Thereupon Pārtha, delighted, took leave of Vipṛthu and paid him respect; abiding by Kṛṣṇa’s counsel, he ascended Kṛṣṇa’s (1.244.31); and the close addresses There, golden-framed seats draped with sumptuous coverings, inlaid with gems and coral and shining like blazing fire, stood arrayed. (1.244.40). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.244.21–1.244.40).
+- **arjuna** — named in the block’s evidence (vv.1.244.21–1.244.40).
+- **balabhadra** — named in the block’s evidence (vv.1.244.21–1.244.40).
+- **Speakers and agents of 1.244.21–1.244.40** — the figure who opens the block at 1.244.21 and the figure addressed at 1.244.40, as named in the evidence above.
 
 ## Themes
 
-- **Seats of gold and coral, wrath in council** (1.244.33, 1.244.40) — first carried by the brothers at 1.244.33: “In that golden-bodied chariot, duly fitted”; still at work at 1.244.40 — “There, golden-framed seats draped with sumptuous” — where Vaiśampāyana takes up seats and gems again, so the theme grows out of the action.
-- **The guard that must not sleep** (1.244.21, 1.244.31) — first carried by the verse at 1.244.21: “Then that bull among men [Vipṛthu]”; still at work at 1.244.31 — “Thereupon Pārtha, delighted, took leave of” — where Arjuna takes up counsel and chariot again, so the theme grows out of the action.
-- **Kettle-drums answered by a roar** (1.244.21, 1.244.31) — first carried by the verse at 1.244.21: “Then that bull among men [Vipṛthu]”; still at work at 1.244.31 — “Thereupon Pārtha, delighted, took leave of” — where Arjuna takes up counsel and chariot again, so the theme grows out of the action.
+- **devotion and divine grace (1.244.21–1.244.40):** 1.244.22, 1.244.24, 1.244.26.
+- **battle, arms and valour (1.244.21–1.244.40):** 1.244.26, 1.244.27, 1.244.28.
+- **speech, counsel and narration (1.244.21–1.244.40):** 1.244.22, 1.244.25, 1.244.31.
+- **sacrifice and sacred fire (1.244.21–1.244.40):** 1.244.40.
 
 ## What Comes Next
-
-The narrative continues at 1.244.41 with Vaiśampāyana still in motion — “There, golden-framed seats draped with sumptuous” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.244.41–59 | ✅ | arjunavanavasa_1_244_41-59.md |`.
 
 ---
 
@@ -417,3 +418,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.244.21 (opening of this range) ↔ 1.244.40 (close of this range) — the range's own arc.
 - 1.244.21 ↔ 1.244.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

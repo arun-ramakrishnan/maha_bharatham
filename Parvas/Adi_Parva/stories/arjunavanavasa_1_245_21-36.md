@@ -309,31 +309,33 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 ## Story Analysis
 
-The block belongs to the settlement of the Yādava council. It opens with Subhadrā — “Thus addressed by his beloved Bhadrā” — and the early verses keep returning to mind, so the terms of the episode are set before anyone has had to act on them. By 1.245.26 those terms are being tested by Arjuna (“Beholding Arjuna’s arrows, the Yādavas were”), and the middle of the range turns on Arjuna: “the slopes and Ujjayinī, as well”.
+The block 1.245.21–1.245.36 opens with Vaiśampāyana said: Thus addressed by his beloved Bhadrā, Pārtha of unfailing prowess made up his mind to proceed on his journey. (1.245.21) and reaches its close at even that city free from all blemish [Indraprastha]. (1.245.36). Read in sequence, the narration moves from that opening situation through the pivot at 1.245.29 — the slopes and Ujjayinī, as well as groves and pleasure-gardens, and step-wells and lotus-ponds throughout the sacred realms of Ānarta, — to the outcome stated at 1.245.36.
 
-What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “even that city free from all” — leaving Arjuna committed where Subhadrā had only begun. Read whole, the settlement of the Yādava council is advanced by accumulation here: names, objects and places recur until city outweigh the opening situation, and wrath is talked down by counsel rooted in dharma, and the abduction is converted into alliance.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.245.21 is tested in the middle (1.245.29) and resolved at 1.245.36. Its recurring concerns, grounded in the evidence, are ablution and the sacred river (1.245.30, 1.245.31, 1.245.35); battle, arms and valour (1.245.26, 1.245.32, 1.245.35); speech, counsel and narration (1.245.21, 1.245.22, 1.245.26).
 
 ## The Arc, Scene by Scene
 
-1. **1.245.21–25 — Subhadrā takes up mind at the palace:** Subhadrā made at “Thus addressed by his beloved Bhadrā”; by 1.245.25 the scene lands on Arjuna — “Reaching the royal highway, they beheld”.
-2. **1.245.26–30 — Arjuna takes up arrows and truth at the mountain:** Arjuna acts at “Beholding Arjuna’s arrows, the Yādavas were”; by 1.245.30 the scene lands on Arjuna — “he reached the sacred ford of”.
-3. **1.245.31–36 — Arjuna takes up river at the river:** Arjuna acts at “Approaching the peak of Ārācchṛṅga, he”; by 1.245.36 the scene lands on Arjuna — “even that city free from all”.
+1. **1.245.21–1.245.24 — Vaiśampāyana said: Thus addressed by his beloved Bhadrā, Pārtha of unfailing prowess made up …; the slice closes with Meanwhile, the Vṛṣṇi heroes, clad in armour and composed of mind, rode out on ….**
+2. **1.245.25–1.245.28 — Reaching the royal highway, they beheld the marks of Pārtha’s prowess upon the rows …; the slice closes with yet upon learning that Pārtha had already travelled far away, those great chariot-warriors turned ….**
+3. **1.245.29–1.245.32 — the slopes and Ujjayinī, as well as groves and pleasure-gardens, and step-wells and lotus-ponds …; the slice closes with Beholding Devāpṛthupura with composed vigilance on every side, and passing beyond it, the mighty-armed ….**
+4. **1.245.33–1.245.36 — In Devāraṇya the great sages paid honour to him as he arrived. Then, crossing …; the slice closes with even that city free from all blemish [Indraprastha]..**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.245.21) — the narrator framing the action: at 1.245.21 the text runs thus addressed by his beloved Bhadrā, Pārtha of unfailing prowess made up his mind to proceed on his journey. — “Thus addressed by his beloved Bhadrā”. In this block mind is Vaiśampāyana's to carry.
-- **Subhadrā** (1.245.21, 1.245.23, 1.245.34, 1.245.35) — an actor on stage in these verses: at 1.245.34 the text runs pārtha, with Subhadrā as his charioteer, reached the Kuru country and became free from all sorrow. — “Pārtha, with Subhadrā as his charioteer”. In this block country sorrow is Subhadrā's to carry.
-- **Arjuna** (1.245.21, 1.245.22, 1.245.24, 1.245.25) — the speaker who carries this range's dialogue: at 1.245.22 the text runs addressing his beloved with a smile, embracing her, and raising her up once more, Pārtha said, “Drive on, drive on! — “Addressing his beloved with a smile”. In this block addressing smile is Arjuna's to carry.
+The named figures of 1.245.21–1.245.36 are introduced through those who speak and act in the evidence: Vaiśampāyana said: Thus addressed by his beloved Bhadrā, Pārtha of unfailing prowess made up his mind to proceed on his journey. (1.245.21); the middle turns on the slopes and Ujjayinī, as well as groves and pleasure-gardens, and step-wells and lotus-ponds throughout the sacred realms of Ānarta (1.245.29); and the close addresses even that city free from all blemish [Indraprastha]. (1.245.36). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.245.21–1.245.36).
+- **arjuna** — named in the block’s evidence (vv.1.245.26, 1.245.27).
+- **Speakers and agents of 1.245.21–1.245.36** — the figure who opens the block at 1.245.21 and the figure addressed at 1.245.36, as named in the evidence above.
 
 ## Themes
 
-- **Words rooted in dharma and policy** (1.245.26, 1.245.27) — first carried by Arjuna at 1.245.26: “Beholding Arjuna’s arrows, the Yādavas were”; still at work at 1.245.27 — “Passing beyond Mount Raivataka and hearing” — where Arjuna takes up passing and beyond again, so the theme grows out of the action.
-- **A journey resolved in the beloved's presence** (1.245.21, 1.245.35) — first carried by Subhadrā at 1.245.21: “Thus addressed by his beloved Bhadrā”; still at work at 1.245.35 — “From afar, the mighty-armed Jiṣṇu—delighted with” — where Arjuna takes up brothers and waters again, so the theme grows out of the action.
-- **Slander-loving citizens increase grief** (1.245.21, 1.245.29) — first carried by Subhadrā at 1.245.21: “Thus addressed by his beloved Bhadrā”; still at work at 1.245.29 — “the slopes and Ujjayinī, as well” — where Arjuna takes up slopes and ujjayinī again, so the theme grows out of the action.
+- **ablution and the sacred river (1.245.21–1.245.36):** 1.245.30, 1.245.31, 1.245.35.
+- **battle, arms and valour (1.245.21–1.245.36):** 1.245.26, 1.245.32, 1.245.35.
+- **speech, counsel and narration (1.245.21–1.245.36):** 1.245.21, 1.245.22, 1.245.26.
+- **dharma, duty and the righteous path (1.245.21–1.245.36):** 1.245.26.
 
 ## What Comes Next
-
-The narrative continues at 1.246.1 with Arjuna still in motion — “even that city free from all” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.246.1–20 | ✅ | arjunavanavasa_1_246_1-20.md |`.
 
 ---
 
@@ -351,3 +353,5 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 **Embedding-confirmed resonances:**
 - 1.245.21 (opening of this range) ↔ 1.245.36 (close of this range) — the range's own arc.
 - 1.245.21 ↔ 1.245.21 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.

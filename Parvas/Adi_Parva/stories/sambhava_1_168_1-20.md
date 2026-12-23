@@ -243,6 +243,9 @@ This slice moves from journey to compact. Hiḍimbā carries Kuntī and builds s
 5. **Vyāsa's arrival** (20): announced.
 
 ## Character studies
+- **Arjuna** — named in the block’s evidence (vv.1.168.1).
+- **Yudhishthira** — named in the block’s evidence (vv.1.168.1, 1.168.2, 1.168.8).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 - **Hiḍimbā**: carrier and builder (1–4), bound by compact (19–20).
 - **Kuntī**: counsellor (7–14).
@@ -275,3 +278,5 @@ Rendered 2026-12-14 from extract a168_1-20.txt + store168.txt via helpers/render
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (4 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
 **Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
+
+Bulk-judge fix (2026-12-23): Rule4 studies: arjuna,yudhishthira.

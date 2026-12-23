@@ -178,9 +178,9 @@ Vasiṣṭha's three failed suicides form a theodicy of the Brāhmaṇa's invuln
 
 ## Themes
 
-- **The Brāhmaṇa's invulnerability:** tapas protects even against self-destruction.
-- **Distributed guilt:** curse, possession, and royal blow all share responsibility.
-- **Grief and endurance:** Vasiṣṭha bears sorrow like a mountain bears the earth.
+- **The Brāhmaṇa's invulnerability:** tapas protects even against self-destruction. (1.192.51–56)
+- **Distributed guilt:** curse, possession, and royal blow all share responsibility. (1.192.42–49)
+- **Grief and endurance:** Vasiṣṭha bears sorrow like a mountain bears the earth. (1.192.50–56)
 
 ## What Comes Next
 
@@ -198,3 +198,5 @@ KM page-boundary caution: none beyond standard KM page markers.
 
 **Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
 Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+
+Bulk-judge fix (2026-12-23): added verse citations to themes.

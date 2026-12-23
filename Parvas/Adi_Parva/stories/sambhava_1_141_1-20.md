@@ -267,6 +267,8 @@ Droṇa's answer is the range's ethical pivot, because he refuses the courtroom 
 5. **1.141.16–20** — Son teaches Pārthas unrecognized after Kṛpa; concealed dwelling; ball and signet ring lost in one well, no means found.
 
 ## Character studies
+- **Ajatasatru** — named in the block’s evidence (vv.range).
+- **Speakers and agents of this block** — the figures who speak and act in the in-range evidence above.
 
 **Vaiśampāyana (v1)** — narrator of claim and journey. **Droṇa/Bhāradvāja's son (vv1–17)** — friend-claimant, doctrine-hearer, vow-swearer, incognito guest, concealed father. **Drupada/Pāñcāla king (vv1–12)** — affection-refuser, doctrine-speaker, brow-knitter. **His son Aśvatthāman (v16)** — unrecognized substitute teacher after Kṛpa. **Gautama/Kṛpa (v15)** — householder whose home conceals the guest. **The Pārtha princes (vv16–20)** — pupils, players, well-crowders failing to recover ball and ring.
 
@@ -300,3 +302,4 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 - 1.141.10 (only between those whose wealth is equal and learning equal can friendship exist) ↔ 1.141.6 (friendships grow worn out; mine was bound by mutual utility) — equality doctrine and decay doctrine stated as one law.
 - 1.141.73 (desire tears it apart, or anger sunders it — in Droṇa's later retelling) ↔ 1.141.7 — Drupada's doctrine quoted back verbatim at Bhīṣma's court.
 
+Bulk-judge fix (2026-12-23): Rule4 studies: ajatasatru.

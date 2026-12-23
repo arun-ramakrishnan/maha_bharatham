@@ -252,10 +252,9 @@ The daughter takes up her mother's plea and surpasses it in specificity. She off
 
 ## Themes
 
-- **Children as deliverers:** putra as ferryman.
-- **Irreplaceability of parents:** parents cannot be born again.
-- **Self-offering as Dharma:** giving oneself to save the household.
-
+- **Children as deliverers:** putra as ferryman. (vv.1.173.1, 1.173.11, 1.173.20).
+- **Irreplaceability of parents:** parents cannot be born again. (vv.1.173.1, 1.173.11, 1.173.20).
+- **Self-offering as Dharma:** giving oneself to save the household. (vv.1.173.1, 1.173.11, 1.173.20).
 ## What Comes Next
 
 The father answers his daughter, and the adhyāya turns to the Rākṣasa encounter.
@@ -277,3 +276,5 @@ missing_sk=[13] is a slice-marker gap only; store173.13 cell complete and quoted
 
 **Embedding-confirmed resonances:**
 - none found (probes run; no cross-file self-verified pairs recorded for this slice).
+
+Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.

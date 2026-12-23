@@ -257,27 +257,26 @@ Group of verses 17–20 of adhyāya 196.
 
 ## Story Analysis
 
-The range 1.196.1–20 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
-
-Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
-
-The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+Aurva answers the Pitṛs with a dilemma worthy of the block: his vow of wrath must not be false, yet unfulfilled anger would consume him, and unchecked it would burn the worlds (1–2, 13–15). He justifies anger as the restrainer of evil when kings fail to protect the weak (9–12). The Pitṛs resolve the paradox without breaking the vow: cast the fire of wrath into the waters, which encompass all essences, so the vow holds while the worlds survive (17–20).
 
 ## The Arc, Scene by Scene
 
-1. **Opening (1.196.1)** — the range opens and sets the scene.
-2. **Development (1.196.2–19)** — the action develops through dialogue.
-3. **Close (1.196.20)** — the range closes, handing forward to the next slice.
+1. **1.196.1–4 — The vow's bind:** Aurva cannot live with an unfulfilled vow of wrath; anger on the right occasion restrains the wicked.
+2. **1.196.5–8 — The witness in the womb:** from his mother's thigh he heard the Bhṛgu mothers' wailing when no rescuer came.
+3. **1.196.9–16 — Ruler's duty and dilemma:** a lord who fails to restrain evil shares its taint; he asks the Pitṛs to ordain what is best.
+4. **1.196.17–20 — The watery solution:** cast the wrath-fire into the ocean; all essences are water, so the vow stays true and worlds endure.
 
 ## Character studies
 
-- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
-- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+- **Aurva** (1.196.1–16) — thigh-born Bhārgava who defends his vow of wrath as the duty of a restrainer of evil, yet submits to the Pitṛs.
+- **The Pitṛs** (1.196.17–20) — ancestors who preserve both the vow and the worlds by directing the fire into water.
+- **The Bhṛgu mothers** (1.196.5–8) — their wailing while unprotected reached the child in the thigh.
 
 ## Themes
 
-- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
-- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+- **The burden of a vow:** an unfulfilled vow of anger would consume Aurva himself (1.196.1–2, 15).
+- **Anger as restraint of evil:** kings who fail to check wrongdoing are tainted by it (1.196.3–4, 9–12).
+- **Water as the world's essence:** the fire is lodged in the ocean so the vow holds without destruction (1.196.17–20).
 
 ## What Comes Next
 
@@ -302,3 +301,5 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 **Embedding-confirmed resonances:**
 - None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
 Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Aurva vv.1–20) into distinct restatements.
+
+Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.

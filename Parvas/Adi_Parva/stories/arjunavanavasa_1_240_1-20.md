@@ -373,35 +373,35 @@ The range opens at 1.240.1 with Yudhiṣṭhira — _†_ When that message had 
 
 ## Story Analysis
 
-The block belongs to consent sought and the ascetic guest installed. It opens with Yudhiṣṭhira — “_†_ When that message had been” — and the early verses keep returning to message and consent, so the terms of the episode are set before anyone has had to act on them. By 1.240.7 those terms are being tested by Subhadrā (“Thinking again and again of sweet-spoken”), and the middle of the range turns on Arjuna: “Then Arjuna, pleased at heart, spoke”.
+The block 1.240.1–1.240.20 opens with Vaiśampāyana said: † When that message had been conveyed by envoys and Yudhiṣṭhira had given his consent, Arjuna, permitted by Vāsudeva after settling what was to be done, (1.240.1) and reaches its close at they beheld Kṛṣṇa, the delight of the Yādavas, approaching; and Rauhiṇeya spoke to him, saying: “Come, Keśava, dear brother!” (1.240.20). Read in sequence, the narration moves from that opening situation through the pivot at 1.240.11 — Then Arjuna, pleased at heart, spoke words of welcome: “Be seated, be seated all of you upon this pleasant stone slab.” — to the outcome stated at 1.240.20.
 
-What carries the passage is the movement from speech to consequence. Balarāma brings the range toward its close — “and Rauhiṇeya spoke to him, saying:” — leaving Balarāma committed where Yudhiṣṭhira had only begun. Read whole, consent sought and the ascetic guest installed is advanced by accumulation here: names, objects and places recur until delight and brother outweigh the opening situation, and what desire wants, diplomacy dresses as duty: envoys, a royal consent, and a fiction of hospitality.
+As a unit, the passage is structured by that progression rather than by any single verse: the framing at 1.240.1 is tested in the middle (1.240.11) and resolved at 1.240.20. Its recurring concerns, grounded in the evidence, are speech, counsel and narration (1.240.1, 1.240.2, 1.240.7); austerity and asceticism (1.240.10, 1.240.12, 1.240.14); ablution and the sacred river (1.240.15, 1.240.16).
 
 ## The Arc, Scene by Scene
 
-1. **1.240.1–6 — Yudhiṣṭhira takes up message and consent:** Yudhiṣṭhira was at “_†_ When that message had been”; by 1.240.6 the scene lands on Vaiśampāyana — “as well as _karṇikāra_, _aśoka_, _aṅkola_”.
-2. **1.240.7–13 — Subhadrā takes up sweet-spoken and vṛṣṇi:** Subhadrā saw at “Thinking again and again of sweet-spoken”; by 1.240.13 the scene lands on Vaiśampāyana — “When the Vṛṣṇi heroes had taken”.
-3. **1.240.14–20 — Baladeva takes up words:** Baladeva was at “Reporting that all was well everywhere”; by 1.240.20 the scene lands on Balarāma — “and Rauhiṇeya spoke to him, saying:”.
+1. **1.240.1–1.240.5 — Vaiśampāyana said: † When that message had been conveyed by envoys and Yudhiṣṭhira had …; the slice closes with bordered with sāla, tāla, and aśvakarṇa trees, with bakula and arjuna trees, and with ….**
+2. **1.240.6–1.240.10 — as well as karṇikāra, aśoka, aṅkola, and atimuktaka trees—upon that stone slab surrounded by …; the slice closes with Then all those Vṛṣṇis together, catching sight of the ascetic, grew eager and, filled ….**
+3. **1.240.11–1.240.15 — Then Arjuna, pleased at heart, spoke words of welcome: “Be seated, be seated all …; the slice closes with “Tell us, O foremost of speakers, of the sacred mountains, tīrthas, forests, and shrines ….**
+4. **1.240.16–1.240.20 — Vaiśampāyana said: He recounted to them those tales of his visits to sacred tīrthas, …; the slice closes with they beheld Kṛṣṇa, the delight of the Yādavas, approaching; and Rauhiṇeya spoke to him, ….**
 
 ## Character studies
 
-- **Vaiśampāyana** (1.240.1, 1.240.5, 1.240.6, 1.240.9) — the narrator framing the action: at 1.240.16 the text runs he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata. — “He recounted to them those tales”. In this block mountains forests is Vaiśampāyana's to carry.
-- **Yudhiṣṭhira** (1.240.1) — an actor on stage in these verses: at 1.240.1 the text runs _†_ When that message had been conveyed by envoys and Yudhiṣṭhira had given his consent, Arjuna, permitted by Vāsudeva after settling what was to be done, — “_†_ When that message had been”. In this block message consent is Yudhiṣṭhira's to carry.
-- **Arjuna** (1.240.1, 1.240.4, 1.240.11) — an actor on stage in these verses: at 1.240.4 the text runs thinking of Bhadrā (Subhadrā), Arjuna sat upon a stone slab in a charming woodland spot shrouded by many trees— — “Thinking of Bhadrā (Subhadrā), Arjuna sat”. In this block woodland is Arjuna's to carry.
-- **Kṛṣṇa** (1.240.1, 1.240.2, 1.240.20) — an actor on stage in these verses: at 1.240.2 the text runs and following Kṛṣṇa’s counsel, that bull of the Bhāratas departed; — “_†_ intent on accomplishing his purpose”. In this block counsel pleasure is Kṛṣṇa's to carry.
-- **Subhadrā** (1.240.4, 1.240.7) — an actor on stage in these verses: at 1.240.7 the text runs thinking again and again of sweet-spoken Subhadrā, he saw the Vṛṣṇi heroes approaching there by chance: — “Thinking again and again of sweet-spoken”. In this block sweet-spoken vṛṣṇi is Subhadrā's to carry.
-- **Gada** (1.240.8) — an actor on stage in these verses: at 1.240.8 the text runs baladeva and Hārdikya, Sāmba and Sāraṇa, Pradyumna and Gada, Cārudeṣṇa and Vidūratha, — “Baladeva and Hārdikya, Sāmba and Sāraṇa”. In this block hārdikya sāmba is Gada's to carry.
-- **Janamejaya** (1.240.17) — an actor on stage in these verses: at 1.240.17 the text runs hearing those sacred tales of dharma, the delighted Vṛṣṇi heroes honored the mendicant at the close of his discourse, O Janamejaya. — “Hearing those sacred tales of dharma”. In this block dharma discourse is Janamejaya's to carry.
+The named figures of 1.240.1–1.240.20 are introduced through those who speak and act in the evidence: Vaiśampāyana said: † When that message had been conveyed by envoys and Yudhiṣṭhira had given his consent, Arjuna, permitted by Vāsudeva afte (1.240.1); the middle turns on Then Arjuna, pleased at heart, spoke words of welcome: “Be seated, be seated all of you upon this pleasant stone slab.” (1.240.11); and the close addresses they beheld Kṛṣṇa, the delight of the Yādavas, approaching; and Rauhiṇeya spoke to him, saying: “Come, Keśava, dear brother!” (1.240.20). These mentions anchor the studies below in the block’s own verses.
+- **achyuta** — named in the block’s evidence (vv.1.240.1–1.240.20).
+- **arjuna** — named in the block’s evidence (vv.1.240.1, 1.240.4, 1.240.5).
+- **ajatasatru** — named in the block’s evidence (vv.1.240.1–1.240.20).
+- **balabhadra** — named in the block’s evidence (vv.1.240.8, 1.240.14).
+- **Speakers and agents of 1.240.1–1.240.20** — the figure who opens the block at 1.240.1 and the figure addressed at 1.240.20, as named in the evidence above.
 
 ## Themes
 
-- **Consent carried by envoys** (1.240.1, 1.240.2) — first carried by Yudhiṣṭhira at 1.240.1: “_†_ When that message had been”; still at work at 1.240.2 — “_†_ intent on accomplishing his purpose” — where Bhāratas takes up counsel and pleasure again, so the theme grows out of the action.
-- **A guest from afar, in ascetic dress** (1.240.10, 1.240.18) — first carried by the Yādava chiefs at 1.240.10: “Then all those Vṛṣṇis together, catching”; still at work at 1.240.18 — “Then all the Yādavas took counsel” — where Yādavas takes up counsel and guest again, so the theme grows out of the action.
-- **Hospitality prescribed dish by dish** (1.240.17, 1.240.18) — first carried by Janamejaya at 1.240.17: “Hearing those sacred tales of dharma”; still at work at 1.240.18 — “Then all the Yādavas took counsel” — where Yādavas takes up counsel and guest again, so the theme grows out of the action.
+- **speech, counsel and narration (1.240.1–1.240.20):** 1.240.1, 1.240.2, 1.240.7.
+- **austerity and asceticism (1.240.1–1.240.20):** 1.240.10, 1.240.12, 1.240.14.
+- **ablution and the sacred river (1.240.1–1.240.20):** 1.240.15, 1.240.16.
+- **devotion and divine grace (1.240.1–1.240.20):** 1.240.2, 1.240.20.
 
 ## What Comes Next
-
-The narrative continues at 1.240.21 with Balarāma still in motion — “and Rauhiṇeya spoke to him, saying:” is where this range leaves the thread, and the next verses pick it up from there.
+COVERAGE's next row is `| 1.240.21–31 | ✅ | arjunavanavasa_1_240_21-31.md |`.
 
 ---
 
@@ -422,3 +422,5 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 **Embedding-confirmed resonances:**
 - 1.240.1 (opening of this range) ↔ 1.240.20 (close of this range) — the range's own arc.
 - 1.240.1 ↔ 1.240.1 — internal echo within Arjunavanavāsaparva.
+
+Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
