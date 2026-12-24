@@ -23,7 +23,7 @@ citations:
 
 # Nivātakavacayuddhaparva — 3.175.81–84 (Indra's Blessing and the Prophecy of Yudhiṣṭhira)
 
-> **Chain:** [« 3.175.61–80](nivatakavacayuddhaparva_3_175_61-80.md) · **3.175.81–84** · thread: Nivatakavacayuddhaparva
+> **Chain:** [« 3.175.61–80](nivatakavacayuddhaparva_3_175_61-80.md) · **3.175.81–84** · [3.176.1–17 »](nivatakavacayuddhaparva_3_176_1-17.md) · thread: Nivatakavacayuddhaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 175 (Hiraṇyapurabhaṅgaḥ Paulomakālakeyavadhaś ca), verses 81–84, closing the Nivātakavacayuddhaparva.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.
@@ -85,7 +85,7 @@ The closing verse turns from warfare to kingship: *vasudhāṃ cāpi Kaunteya tv
 
 ### What comes next
 
-`| 3.176.1–17 | ⏳ | |`
+`| 3.176.1–17 | ✅ | nivatakavacayuddhaparva_3_176_1-17.md |`
 
 ### Recension note
 

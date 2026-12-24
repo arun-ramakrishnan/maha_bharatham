@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T14:15:11Z",
+ "what": "single-pass 3-lane judge FAIL findings, Vana Parva 3.175.81-84 -> 3.200.21-28",
+ "total_judged": 64,
+ "pass": 63,
+ "fail": 1,
+ "rule": "one pass only — no story-content fixes or content re-judges performed. Seven first-pass rule-6 FAILs were a host artifact (per-batch What-comes-next sync ran before the next batch flipped, leaving stale ⏳ rows); after a final host WCN sync (64/64 files) those 7 files were re-verified by their original judge lanes and replaced with PASS (151-175 precedent). The 1 remaining FAIL below is genuine and unfixed.",
+ "findings": [
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_195_81-82.md",
+   "verdict": "FAIL",
+   "lane": "A",
+   "sha256_at_verdict": "b36e38afb7bee188605901530019505b0dceb09e5268f29570e3dafc0e490a36",
+   "verdict_recorded_at": "2026-12-24T14:09:49Z",
+   "rounds": 1,
+   "findings": [
+    "9 span discipline: Story Analysis -- paraphrases prior-span events (prince slain, king felled, arrow frozen; vv.73-77) outside vv.81-82"
+   ]
+  }
+ ]
+}

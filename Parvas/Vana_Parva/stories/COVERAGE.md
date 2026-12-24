@@ -1179,165 +1179,165 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 176 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.176.1–17 | ⏳ | |
+| 3.176.1–17 | ✅ | nivatakavacayuddhaparva_3_176_1-17.md |
 
 ## Adhyay 177 Nivātakavacayuddhaparva
 | Range | Status | File |
 |---|---|---|
-| 3.177.1–20 | ⏳ | |
-| 3.177.21–25 | ⏳ | |
+| 3.177.1–20 | ✅ | nivatakavacayuddhaparva_3_177_1-20.md |
+| 3.177.21–25 | ✅ | nivatakavacayuddhaparva_3_177_21-25.md |
 
 ## Adhyay 178 Ājagaraparva
 | Range | Status | File |
 |---|---|---|
-| 3.178.1–20 | ⏳ | |
-| 3.178.21–23 | ⏳ | |
+| 3.178.1–20 | ✅ | ajagaraparva_3_178_1-20.md |
+| 3.178.21–23 | ✅ | ajagaraparva_3_178_21-23.md |
 
 ## Adhyay 179 Ājagaraparva
 | Range | Status | File |
 |---|---|---|
-| 3.179.1–20 | ⏳ | |
-| 3.179.21–24 | ⏳ | |
+| 3.179.1–20 | ✅ | ajagaraparva_3_179_1-20.md |
+| 3.179.21–24 | ✅ | ajagaraparva_3_179_21-24.md |
 
 ## Adhyay 180 Ājagaraparva
 | Range | Status | File |
 |---|---|---|
-| 3.180.1–20 | ⏳ | |
-| 3.180.21–32 | ⏳ | |
+| 3.180.1–20 | ✅ | ajagaraparva_3_180_1-20.md |
+| 3.180.21–32 | ✅ | ajagaraparva_3_180_21-32.md |
 
 ## Adhyay 181 Ājagaraparva
 | Range | Status | File |
 |---|---|---|
-| 3.181.1–20 | ⏳ | |
-| 3.181.21–40 | ⏳ | |
-| 3.181.41–54 | ⏳ | |
+| 3.181.1–20 | ✅ | ajagaraparva_3_181_1-20.md |
+| 3.181.21–40 | ✅ | ajagaraparva_3_181_21-40.md |
+| 3.181.41–54 | ✅ | ajagaraparva_3_181_41-54.md |
 
 ## Adhyay 182 Ājagaraparva
 | Range | Status | File |
 |---|---|---|
-| 3.182.1–20 | ⏳ | |
-| 3.182.21–38 | ⏳ | |
+| 3.182.1–20 | ✅ | ajagaraparva_3_182_1-20.md |
+| 3.182.21–38 | ✅ | ajagaraparva_3_182_21-38.md |
 
 ## Adhyay 183 Ājagaraparva
 | Range | Status | File |
 |---|---|---|
-| 3.183.1–20 | ⏳ | |
-| 3.183.21–40 | ⏳ | |
-| 3.183.41–52 | ⏳ | |
+| 3.183.1–20 | ✅ | ajagaraparva_3_183_1-20.md |
+| 3.183.21–40 | ✅ | ajagaraparva_3_183_21-40.md |
+| 3.183.41–52 | ✅ | ajagaraparva_3_183_41-52.md |
 
 ## Adhyay 184 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.184.1–17 | ⏳ | |
+| 3.184.1–17 | ✅ | markandeyasamasyaparva_3_184_1-17.md |
 
 ## Adhyay 185 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.185.1–20 | ⏳ | |
-| 3.185.21–40 | ⏳ | |
-| 3.185.41–52 | ⏳ | |
+| 3.185.1–20 | ✅ | markandeyasamasyaparva_3_185_1-20.md |
+| 3.185.21–40 | ✅ | markandeyasamasyaparva_3_185_21-40.md |
+| 3.185.41–52 | ✅ | markandeyasamasyaparva_3_185_41-52.md |
 
 ## Adhyay 186 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.186.1–20 | ⏳ | |
-| 3.186.21–40 | ⏳ | |
-| 3.186.41–43 | ⏳ | |
+| 3.186.1–20 | ✅ | markandeyasamasyaparva_3_186_1-20.md |
+| 3.186.21–40 | ✅ | markandeyasamasyaparva_3_186_21-40.md |
+| 3.186.41–43 | ✅ | markandeyasamasyaparva_3_186_41-43.md |
 
 ## Adhyay 187 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.187.1–20 | ⏳ | |
-| 3.187.21–25 | ⏳ | |
+| 3.187.1–20 | ✅ | markandeyasamasyaparva_3_187_1-20.md |
+| 3.187.21–25 | ✅ | markandeyasamasyaparva_3_187_21-25.md |
 
 ## Adhyay 188 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.188.1–20 | ⏳ | |
-| 3.188.21–38 | ⏳ | |
+| 3.188.1–20 | ✅ | markandeyasamasyaparva_3_188_1-20.md |
+| 3.188.21–38 | ✅ | markandeyasamasyaparva_3_188_21-38.md |
 
 ## Adhyay 189 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.189.1–20 | ⏳ | |
-| 3.189.21–30 | ⏳ | |
+| 3.189.1–20 | ✅ | markandeyasamasyaparva_3_189_1-20.md |
+| 3.189.21–30 | ✅ | markandeyasamasyaparva_3_189_21-30.md |
 
 ## Adhyay 190 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.190.1–20 | ⏳ | |
-| 3.190.21–40 | ⏳ | |
-| 3.190.41–56 | ⏳ | |
+| 3.190.1–20 | ✅ | markandeyasamasyaparva_3_190_1-20.md |
+| 3.190.21–40 | ✅ | markandeyasamasyaparva_3_190_21-40.md |
+| 3.190.41–56 | ✅ | markandeyasamasyaparva_3_190_41-56.md |
 
 ## Adhyay 191 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.191.1–20 | ⏳ | |
-| 3.191.21–40 | ⏳ | |
-| 3.191.41–60 | ⏳ | |
-| 3.191.61–80 | ⏳ | |
-| 3.191.81–100 | ⏳ | |
-| 3.191.101–120 | ⏳ | |
-| 3.191.121–140 | ⏳ | |
-| 3.191.141–144 | ⏳ | |
+| 3.191.1–20 | ✅ | markandeyasamasyaparva_3_191_1-20.md |
+| 3.191.21–40 | ✅ | markandeyasamasyaparva_3_191_21-40.md |
+| 3.191.41–60 | ✅ | markandeyasamasyaparva_3_191_41-60.md |
+| 3.191.61–80 | ✅ | markandeyasamasyaparva_3_191_61-80.md |
+| 3.191.81–100 | ✅ | markandeyasamasyaparva_3_191_81-100.md |
+| 3.191.101–120 | ✅ | markandeyasamasyaparva_3_191_101-120.md |
+| 3.191.121–140 | ✅ | markandeyasamasyaparva_3_191_121-140.md |
+| 3.191.141–144 | ✅ | markandeyasamasyaparva_3_191_141-144.md |
 
 ## Adhyay 192 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.192.1–20 | ⏳ | |
-| 3.192.21–40 | ⏳ | |
-| 3.192.41–58 | ⏳ | |
+| 3.192.1–20 | ✅ | markandeyasamasyaparva_3_192_1-20.md |
+| 3.192.21–40 | ✅ | markandeyasamasyaparva_3_192_21-40.md |
+| 3.192.41–58 | ✅ | markandeyasamasyaparva_3_192_41-58.md |
 
 ## Adhyay 193 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.193.1–20 | ⏳ | |
-| 3.193.21–40 | ⏳ | |
-| 3.193.41–60 | ⏳ | |
-| 3.193.61–80 | ⏳ | |
-| 3.193.81–98 | ⏳ | |
+| 3.193.1–20 | ✅ | markandeyasamasyaparva_3_193_1-20.md |
+| 3.193.21–40 | ✅ | markandeyasamasyaparva_3_193_21-40.md |
+| 3.193.41–60 | ✅ | markandeyasamasyaparva_3_193_41-60.md |
+| 3.193.61–80 | ✅ | markandeyasamasyaparva_3_193_61-80.md |
+| 3.193.81–98 | ✅ | markandeyasamasyaparva_3_193_81-98.md |
 
 ## Adhyay 194 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.194.1–20 | ⏳ | |
-| 3.194.21–35 | ⏳ | |
+| 3.194.1–20 | ✅ | markandeyasamasyaparva_3_194_1-20.md |
+| 3.194.21–35 | ✅ | markandeyasamasyaparva_3_194_21-35.md |
 
 ## Adhyay 195 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.195.1–20 | ⏳ | |
-| 3.195.21–40 | ⏳ | |
-| 3.195.41–60 | ⏳ | |
-| 3.195.61–80 | ⏳ | |
-| 3.195.81–82 | ⏳ | |
+| 3.195.1–20 | ✅ | markandeyasamasyaparva_3_195_1-20.md |
+| 3.195.21–40 | ✅ | markandeyasamasyaparva_3_195_21-40.md |
+| 3.195.41–60 | ✅ | markandeyasamasyaparva_3_195_41-60.md |
+| 3.195.61–80 | ✅ | markandeyasamasyaparva_3_195_61-80.md |
+| 3.195.81–82 | ✅ | markandeyasamasyaparva_3_195_81-82.md |
 
 ## Adhyay 196 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.196.1–20 | ⏳ | |
-| 3.196.21–35 | ⏳ | |
+| 3.196.1–20 | ✅ | markandeyasamasyaparva_3_196_1-20.md |
+| 3.196.21–35 | ✅ | markandeyasamasyaparva_3_196_21-35.md |
 
 ## Adhyay 197 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.197.1–8 | ⏳ | |
+| 3.197.1–8 | ✅ | markandeyasamasyaparva_3_197_1-8.md |
 
 ## Adhyay 198 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.198.1–6 | ⏳ | |
+| 3.198.1–6 | ✅ | markandeyasamasyaparva_3_198_1-6.md |
 
 ## Adhyay 199 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.199.1–11 | ⏳ | |
+| 3.199.1–11 | ✅ | markandeyasamasyaparva_3_199_1-11.md |
 
 ## Adhyay 200 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.200.1–20 | ⏳ | |
-| 3.200.21–28 | ⏳ | |
+| 3.200.1–20 | ✅ | markandeyasamasyaparva_3_200_1-20.md |
+| 3.200.21–28 | ✅ | markandeyasamasyaparva_3_200_21-28.md |
 
 ## Adhyay 201 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
