@@ -23,7 +23,7 @@ citations:
 
 # Mārkaṇḍeyasamāsyāparva — 3.200.21–28 (The Weighing; Agni Revealed; Kapotaroman Promised)
 
-> **Chain:** [« 3.200.1–20](markandeyasamasyaparva_3_200_1-20.md) · **3.200.21–28** · thread: Markandeyasamasyaparva
+> **Chain:** [« 3.200.1–20](markandeyasamasyaparva_3_200_1-20.md) · **3.200.21–28** · [3.201.1–20 »](markandeyasamasyaparva_3_201_1-20.md) · thread: Markandeyasamasyaparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 200 (Mārkaṇḍeyasamāsyāparva), verses 21–28.
 > **Sanskrit:** store cells verbatim (OCR garbles, including the v.22 non-Devanāgarī prefix and v.24 duplicated half, preserved and glossed in the Word-by-word and Recension note).
@@ -106,7 +106,7 @@ Blessing then rewrites injury: the flesh cut *asinotkṛtya*, sword-cut, *mama n
 
 ### What comes next
 
-`| 3.201.1–20 | ⏳ | |`
+`| 3.201.1–20 | ✅ | markandeyasamasyaparva_3_201_1-20.md |`
 
 ### Recension note
 

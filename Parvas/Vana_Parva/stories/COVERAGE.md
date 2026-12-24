@@ -1342,317 +1342,317 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 201 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.201.1–20 | ⏳ | |
-| 3.201.21–26 | ⏳ | |
+| 3.201.1–20 | ✅ | markandeyasamasyaparva_3_201_1-20.md |
+| 3.201.21–26 | ✅ | markandeyasamasyaparva_3_201_21-26.md |
 
 ## Adhyay 202 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.202.1–20 | ⏳ | |
-| 3.202.21–27 | ⏳ | |
+| 3.202.1–20 | ✅ | markandeyasamasyaparva_3_202_1-20.md |
+| 3.202.21–27 | ✅ | markandeyasamasyaparva_3_202_21-27.md |
 
 ## Adhyay 203 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.203.1–20 | ⏳ | |
-| 3.203.21–40 | ⏳ | |
-| 3.203.41–60 | ⏳ | |
-| 3.203.61–80 | ⏳ | |
-| 3.203.81–100 | ⏳ | |
-| 3.203.101–120 | ⏳ | |
-| 3.203.121–129 | ⏳ | |
+| 3.203.1–20 | ✅ | markandeyasamasyaparva_3_203_1-20.md |
+| 3.203.21–40 | ✅ | markandeyasamasyaparva_3_203_21-40.md |
+| 3.203.41–60 | ✅ | markandeyasamasyaparva_3_203_41-60.md |
+| 3.203.61–80 | ✅ | markandeyasamasyaparva_3_203_61-80.md |
+| 3.203.81–100 | ✅ | markandeyasamasyaparva_3_203_81-100.md |
+| 3.203.101–120 | ✅ | markandeyasamasyaparva_3_203_101-120.md |
+| 3.203.121–129 | ✅ | markandeyasamasyaparva_3_203_121-129.md |
 
 ## Adhyay 204 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.204.1–20 | ⏳ | |
-| 3.204.21–34 | ⏳ | |
+| 3.204.1–20 | ✅ | markandeyasamasyaparva_3_204_1-20.md |
+| 3.204.21–34 | ✅ | markandeyasamasyaparva_3_204_21-34.md |
 
 ## Adhyay 205 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.205.1–20 | ⏳ | |
-| 3.205.21–32 | ⏳ | |
+| 3.205.1–20 | ✅ | markandeyasamasyaparva_3_205_1-20.md |
+| 3.205.21–32 | ✅ | markandeyasamasyaparva_3_205_21-32.md |
 
 ## Adhyay 206 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.206.1–20 | ⏳ | |
-| 3.206.21–37 | ⏳ | |
+| 3.206.1–20 | ✅ | markandeyasamasyaparva_3_206_1-20.md |
+| 3.206.21–37 | ✅ | markandeyasamasyaparva_3_206_21-37.md |
 
 ## Adhyay 207 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.207.1–20 | ⏳ | |
-| 3.207.21–40 | ⏳ | |
-| 3.207.41–43 | ⏳ | |
+| 3.207.1–20 | ✅ | markandeyasamasyaparva_3_207_1-20.md |
+| 3.207.21–40 | ✅ | markandeyasamasyaparva_3_207_21-40.md |
+| 3.207.41–43 | ✅ | markandeyasamasyaparva_3_207_41-43.md |
 
 ## Adhyay 208 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.208.1–20 | ⏳ | |
-| 3.208.21–25 | ⏳ | |
+| 3.208.1–20 | ✅ | markandeyasamasyaparva_3_208_1-20.md |
+| 3.208.21–25 | ✅ | markandeyasamasyaparva_3_208_21-25.md |
 
 ## Adhyay 209 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.209.1–20 | ⏳ | |
-| 3.209.21–40 | ⏳ | |
-| 3.209.41–51 | ⏳ | |
+| 3.209.1–20 | ✅ | markandeyasamasyaparva_3_209_1-20.md |
+| 3.209.21–40 | ✅ | markandeyasamasyaparva_3_209_21-40.md |
+| 3.209.41–51 | ✅ | markandeyasamasyaparva_3_209_41-51.md |
 
 ## Adhyay 210 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.210.1–20 | ⏳ | |
-| 3.210.21–40 | ⏳ | |
-| 3.210.41–60 | ⏳ | |
-| 3.210.61–63 | ⏳ | |
+| 3.210.1–20 | ✅ | markandeyasamasyaparva_3_210_1-20.md |
+| 3.210.21–40 | ✅ | markandeyasamasyaparva_3_210_21-40.md |
+| 3.210.41–60 | ✅ | markandeyasamasyaparva_3_210_41-60.md |
+| 3.210.61–63 | ✅ | markandeyasamasyaparva_3_210_61-63.md |
 
 ## Adhyay 211 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.211.1–20 | ⏳ | |
-| 3.211.21–40 | ⏳ | |
+| 3.211.1–20 | ✅ | markandeyasamasyaparva_3_211_1-20.md |
+| 3.211.21–40 | ✅ | markandeyasamasyaparva_3_211_21-40.md |
 
 ## Adhyay 212 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.212.1–20 | ⏳ | |
-| 3.212.21–39 | ⏳ | |
+| 3.212.1–20 | ✅ | markandeyasamasyaparva_3_212_1-20.md |
+| 3.212.21–39 | ✅ | markandeyasamasyaparva_3_212_21-39.md |
 
 ## Adhyay 213 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.213.1–20 | ⏳ | |
-| 3.213.21–40 | ⏳ | |
-| 3.213.41–57 | ⏳ | |
+| 3.213.1–20 | ✅ | markandeyasamasyaparva_3_213_1-20.md |
+| 3.213.21–40 | ✅ | markandeyasamasyaparva_3_213_21-40.md |
+| 3.213.41–57 | ✅ | markandeyasamasyaparva_3_213_41-57.md |
 
 ## Adhyay 214 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.214.1–20 | ⏳ | |
-| 3.214.21–21 | ⏳ | |
+| 3.214.1–20 | ✅ | markandeyasamasyaparva_3_214_1-20.md |
+| 3.214.21–21 | ✅ | markandeyasamasyaparva_3_214_21-21.md |
 
 ## Adhyay 215 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.215.1–20 | ⏳ | |
-| 3.215.21–27 | ⏳ | |
+| 3.215.1–20 | ✅ | markandeyasamasyaparva_3_215_1-20.md |
+| 3.215.21–27 | ✅ | markandeyasamasyaparva_3_215_21-27.md |
 
 ## Adhyay 216 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.216.1–20 | ⏳ | |
-| 3.216.21–40 | ⏳ | |
-| 3.216.41–56 | ⏳ | |
+| 3.216.1–20 | ✅ | markandeyasamasyaparva_3_216_1-20.md |
+| 3.216.21–40 | ✅ | markandeyasamasyaparva_3_216_21-40.md |
+| 3.216.41–56 | ✅ | markandeyasamasyaparva_3_216_41-56.md |
 
 ## Adhyay 217 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.217.1–20 | ⏳ | |
-| 3.217.21–29 | ⏳ | |
+| 3.217.1–20 | ✅ | markandeyasamasyaparva_3_217_1-20.md |
+| 3.217.21–29 | ✅ | markandeyasamasyaparva_3_217_21-29.md |
 
 ## Adhyay 218 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.218.1–20 | ⏳ | |
-| 3.218.21–31 | ⏳ | |
+| 3.218.1–20 | ✅ | markandeyasamasyaparva_3_218_1-20.md |
+| 3.218.21–31 | ✅ | markandeyasamasyaparva_3_218_21-31.md |
 
 ## Adhyay 219 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.219.1–20 | ⏳ | |
-| 3.219.21–38 | ⏳ | |
+| 3.219.1–20 | ✅ | markandeyasamasyaparva_3_219_1-20.md |
+| 3.219.21–38 | ✅ | markandeyasamasyaparva_3_219_21-38.md |
 
 ## Adhyay 220 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.220.1–20 | ⏳ | |
-| 3.220.21–21 | ⏳ | |
+| 3.220.1–20 | ✅ | markandeyasamasyaparva_3_220_1-20.md |
+| 3.220.21–21 | ✅ | markandeyasamasyaparva_3_220_21-21.md |
 
 ## Adhyay 221 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.221.1–20 | ⏳ | |
-| 3.221.21–33 | ⏳ | |
+| 3.221.1–20 | ✅ | markandeyasamasyaparva_3_221_1-20.md |
+| 3.221.21–33 | ✅ | markandeyasamasyaparva_3_221_21-33.md |
 
 ## Adhyay 222 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.222.1–20 | ⏳ | |
+| 3.222.1–20 | ✅ | markandeyasamasyaparva_3_222_1-20.md |
 
 ## Adhyay 223 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.223.1–20 | ⏳ | |
-| 3.223.21–31 | ⏳ | |
+| 3.223.1–20 | ✅ | markandeyasamasyaparva_3_223_1-20.md |
+| 3.223.21–31 | ✅ | markandeyasamasyaparva_3_223_21-31.md |
 
 ## Adhyay 224 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.224.1–20 | ⏳ | |
-| 3.224.21–33 | ⏳ | |
+| 3.224.1–20 | ✅ | markandeyasamasyaparva_3_224_1-20.md |
+| 3.224.21–33 | ✅ | markandeyasamasyaparva_3_224_21-33.md |
 
 ## Adhyay 225 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.225.1–16 | ⏳ | |
+| 3.225.1–16 | ✅ | markandeyasamasyaparva_3_225_1-16.md |
 
 ## Adhyay 226 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.226.1–20 | ⏳ | |
-| 3.226.21–40 | ⏳ | |
-| 3.226.41–41 | ⏳ | |
+| 3.226.1–20 | ✅ | markandeyasamasyaparva_3_226_1-20.md |
+| 3.226.21–40 | ✅ | markandeyasamasyaparva_3_226_21-40.md |
+| 3.226.41–41 | ✅ | markandeyasamasyaparva_3_226_41-41.md |
 
 ## Adhyay 227 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.227.1–20 | ⏳ | |
-| 3.227.21–40 | ⏳ | |
+| 3.227.1–20 | ✅ | markandeyasamasyaparva_3_227_1-20.md |
+| 3.227.21–40 | ✅ | markandeyasamasyaparva_3_227_21-40.md |
 
 ## Adhyay 228 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.228.1–20 | ⏳ | |
-| 3.228.21–40 | ⏳ | |
-| 3.228.41–58 | ⏳ | |
+| 3.228.1–20 | ✅ | markandeyasamasyaparva_3_228_1-20.md |
+| 3.228.21–40 | ✅ | markandeyasamasyaparva_3_228_21-40.md |
+| 3.228.41–58 | ✅ | markandeyasamasyaparva_3_228_41-58.md |
 
 ## Adhyay 229 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.229.1–20 | ⏳ | |
-| 3.229.21–40 | ⏳ | |
-| 3.229.41–60 | ⏳ | |
+| 3.229.1–20 | ✅ | markandeyasamasyaparva_3_229_1-20.md |
+| 3.229.21–40 | ✅ | markandeyasamasyaparva_3_229_21-40.md |
+| 3.229.41–60 | ✅ | markandeyasamasyaparva_3_229_41-60.md |
 
 ## Adhyay 230 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.230.1–20 | ⏳ | |
-| 3.230.21–40 | ⏳ | |
-| 3.230.41–59 | ⏳ | |
+| 3.230.1–20 | ✅ | markandeyasamasyaparva_3_230_1-20.md |
+| 3.230.21–40 | ✅ | markandeyasamasyaparva_3_230_21-40.md |
+| 3.230.41–59 | ✅ | markandeyasamasyaparva_3_230_41-59.md |
 
 ## Adhyay 231 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.231.1–20 | ⏳ | |
-| 3.231.21–28 | ⏳ | |
+| 3.231.1–20 | ✅ | markandeyasamasyaparva_3_231_1-20.md |
+| 3.231.21–28 | ✅ | markandeyasamasyaparva_3_231_21-28.md |
 
 ## Adhyay 232 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.232.1–20 | ⏳ | |
-| 3.232.21–40 | ⏳ | |
-| 3.232.41–60 | ⏳ | |
-| 3.232.61–80 | ⏳ | |
-| 3.232.81–89 | ⏳ | |
+| 3.232.1–20 | ✅ | markandeyasamasyaparva_3_232_1-20.md |
+| 3.232.21–40 | ✅ | markandeyasamasyaparva_3_232_21-40.md |
+| 3.232.41–60 | ✅ | markandeyasamasyaparva_3_232_41-60.md |
+| 3.232.61–80 | ✅ | markandeyasamasyaparva_3_232_61-80.md |
+| 3.232.81–89 | ✅ | markandeyasamasyaparva_3_232_81-89.md |
 
 ## Adhyay 233 Mārkaṇḍeyasamāsyāparva
 | Range | Status | File |
 |---|---|---|
-| 3.233.1–20 | ⏳ | |
-| 3.233.21–21 | ⏳ | |
+| 3.233.1–20 | ✅ | markandeyasamasyaparva_3_233_1-20.md |
+| 3.233.21–21 | ✅ | markandeyasamasyaparva_3_233_21-21.md |
 
 ## Adhyay 234 Draupadī-Satyabhāmā-Saṃvādaparva
 | Range | Status | File |
 |---|---|---|
-| 3.234.1–20 | ⏳ | |
-| 3.234.21–40 | ⏳ | |
-| 3.234.41–60 | ⏳ | |
-| 3.234.61–63 | ⏳ | |
+| 3.234.1–20 | ✅ | draupadisatyabhamasamvadaparva_3_234_1-20.md |
+| 3.234.21–40 | ✅ | draupadisatyabhamasamvadaparva_3_234_21-40.md |
+| 3.234.41–60 | ✅ | draupadisatyabhamasamvadaparva_3_234_41-60.md |
+| 3.234.61–63 | ✅ | draupadisatyabhamasamvadaparva_3_234_61-63.md |
 
 ## Adhyay 235 Draupadī-Satyabhāmā-Saṃvādaparva
 | Range | Status | File |
 |---|---|---|
-| 3.235.1–13 | ⏳ | |
+| 3.235.1–13 | ✅ | draupadisatyabhamasamvadaparva_3_235_1-13.md |
 
 ## Adhyay 236 Draupadī-Satyabhāmā-Saṃvādaparva
 | Range | Status | File |
 |---|---|---|
-| 3.236.1–18 | ⏳ | |
+| 3.236.1–18 | ✅ | draupadisatyabhamasamvadaparva_3_236_1-18.md |
 
 ## Adhyay 237 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.237.1–20 | ⏳ | |
-| 3.237.21–31 | ⏳ | |
+| 3.237.1–20 | ✅ | ghosayatratparva_3_237_1-20.md |
+| 3.237.21–31 | ✅ | ghosayatratparva_3_237_21-31.md |
 
 ## Adhyay 238 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.238.1–20 | ⏳ | |
-| 3.238.21–26 | ⏳ | |
+| 3.238.1–20 | ✅ | ghosayatratparva_3_238_1-20.md |
+| 3.238.21–26 | ✅ | ghosayatratparva_3_238_21-26.md |
 
 ## Adhyay 239 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.239.1–20 | ⏳ | |
-| 3.239.21–24 | ⏳ | |
+| 3.239.1–20 | ✅ | ghosayatratparva_3_239_1-20.md |
+| 3.239.21–24 | ✅ | ghosayatratparva_3_239_21-24.md |
 
 ## Adhyay 240 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.240.1–20 | ⏳ | |
-| 3.240.21–29 | ⏳ | |
+| 3.240.1–20 | ✅ | ghosayatratparva_3_240_1-20.md |
+| 3.240.21–29 | ✅ | ghosayatratparva_3_240_21-29.md |
 
 ## Adhyay 241 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.241.1–20 | ⏳ | |
-| 3.241.21–31 | ⏳ | |
+| 3.241.1–20 | ✅ | ghosayatratparva_3_241_1-20.md |
+| 3.241.21–31 | ✅ | ghosayatratparva_3_241_21-31.md |
 
 ## Adhyay 242 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.242.1–20 | ⏳ | |
-| 3.242.21–36 | ⏳ | |
+| 3.242.1–20 | ✅ | ghosayatratparva_3_242_1-20.md |
+| 3.242.21–36 | ✅ | ghosayatratparva_3_242_21-36.md |
 
 ## Adhyay 243 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.243.1–20 | ⏳ | |
-| 3.243.21–24 | ⏳ | |
+| 3.243.1–20 | ✅ | ghosayatratparva_3_243_1-20.md |
+| 3.243.21–24 | ✅ | ghosayatratparva_3_243_21-24.md |
 
 ## Adhyay 244 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.244.1–20 | ⏳ | |
-| 3.244.21–38 | ⏳ | |
+| 3.244.1–20 | ✅ | ghosayatratparva_3_244_1-20.md |
+| 3.244.21–38 | ✅ | ghosayatratparva_3_244_21-38.md |
 
 ## Adhyay 245 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.245.1–20 | ⏳ | |
-| 3.245.21–21 | ⏳ | |
+| 3.245.1–20 | ✅ | ghosayatratparva_3_245_1-20.md |
+| 3.245.21–21 | ✅ | ghosayatratparva_3_245_21-21.md |
 
 ## Adhyay 246 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.246.1–20 | ⏳ | |
-| 3.246.21–31 | ⏳ | |
+| 3.246.1–20 | ✅ | ghosayatratparva_3_246_1-20.md |
+| 3.246.21–31 | ✅ | ghosayatratparva_3_246_21-31.md |
 
 ## Adhyay 247 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.247.1–20 | ⏳ | |
-| 3.247.21–31 | ⏳ | |
+| 3.247.1–20 | ✅ | ghosayatratparva_3_247_1-20.md |
+| 3.247.21–31 | ✅ | ghosayatratparva_3_247_21-31.md |
 
 ## Adhyay 248 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.248.1–14 | ⏳ | |
+| 3.248.1–14 | ✅ | ghosayatratparva_3_248_1-14.md |
 
 ## Adhyay 249 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.249.1–17 | ⏳ | |
+| 3.249.1–17 | ✅ | ghosayatratparva_3_249_1-17.md |
 
 ## Adhyay 250 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.250.1–20 | ⏳ | |
-| 3.250.21–40 | ⏳ | |
-| 3.250.41–42 | ⏳ | |
+| 3.250.1–20 | ✅ | ghosayatratparva_3_250_1-20.md |
+| 3.250.21–40 | ✅ | ghosayatratparva_3_250_21-40.md |
+| 3.250.41–42 | ✅ | ghosayatratparva_3_250_41-42.md |
 
 ## Adhyay 251 Ghoṣayātrāparva
 | Range | Status | File |

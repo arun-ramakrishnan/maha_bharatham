@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T03:52:41Z",
+ "what": "single-pass 3-lane judge FAIL findings, Vana Parva 3.200.21-28 -> 3.225.1-16",
+ "total_judged": 60,
+ "pass": 57,
+ "fail": 3,
+ "rule": "one pass only — no story-content fixes performed. Two first-pass rule-6 FAILs were a stale-prompt artifact (judge prompts snapshotted before the final host What-comes-next sync; files on disk carry exact rows, host-grep verified); those 2 files were re-verified on disk by the original judge lane (3.210.61-63 PASS; 3.213.1-20 rule-6 withdrawn, rule-4 stands). The 3 remaining FAILs below are genuine and unfixed.",
+ "findings": [
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_212_1-20.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "c2b2a3a41d6f226208250e9ca948981097df11c9b71570ad109f7d6c650add41",
+   "verdict_recorded_at": "2026-12-25T03:50:59Z",
+   "rounds": 1,
+   "findings": [
+    "4: Character studies -- NAME CHECKLIST name Yudhiṣṭhira (ajatasatru/ajatashatru/dharmaraja/yudhishthira/yudhisthira/yudhistira, addressed v.1) has no entry in the character studies (Mārkaṇḍeya narrator entry present instead)"
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_213_1-20.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "b7b43adc4889db61e081331f3cc1e0c5ad9caaef27e41d8e3769d54aab3b742e",
+   "verdict_recorded_at": "2026-12-25T03:52:29Z",
+   "rounds": 1,
+   "findings": [
+    "4: Character studies -- NAME CHECKLIST name Yudhiṣṭhira (ajatasatru/ajatashatru/dharmaraja/yudhishthira/yudhisthira/yudhistira, addressed v.1) has no entry in the character studies (mentioned only inside the Mārkaṇḍeya narrator entry)"
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_214_1-20.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "sha256_at_verdict": "d4ee35aa51965cd80a753cff7b9b5a4ec2f132c1eec9737b4141440321429ae2",
+   "verdict_recorded_at": "2026-12-25T03:51:36Z",
+   "rounds": 1,
+   "findings": [
+    "4: Character studies -- NAME CHECKLIST name Yudhiṣṭhira (ajatasatru/ajatashatru/dharmaraja/yudhishthira/yudhisthira/yudhistira, addressed v.1) has no entry in the character studies"
+   ]
+  }
+ ],
+ "resolved": "2026-12-25 user-authorized fix round: all FAIL findings in this file were fixed by original render lane B (Yudhisthira Character studies entries added, grounded in v.1) and PASS on re-judge by original judge lane C; see bulkjudge_vana_20261225_201_225_fixes.json. First-pass findings below preserved verbatim."
+}

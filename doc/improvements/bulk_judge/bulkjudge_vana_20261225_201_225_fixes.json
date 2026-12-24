@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T03:59:57Z",
+ "what": "bulk-judge fix round over the 3 unfixed single-pass FAILs from the 3.201-3.225 judge pass (rule 4 Yudhisthira character-entry gaps in 3.212.1-20, 3.213.1-20, 3.214.1-20) — user-authorized fix round 2026-12-25",
+ "authorized": "user-directed 2026-12-25: fix the fails from this judge pass now",
+ "tool": "minimal targeted fixes by original render lane B (muse-ember-1.1); re-judged by original judge lane C (fixer != judge); verdicts in /mnt/data/tmp/opencode/bulk_judge_fixes_20261225/C/; first-pass findings preserved in singlepass_vana_20261225_201_225_findings.json",
+ "hash_basis": "sha256_at_verdict bound to file bytes after fixes (host-verified story_check PASS + grammar mismatch=0 on all 3).",
+ "summary": "3/3 fixed files PASS on re-judge (rounds=2, fail_history carries R1 finding + fix note). No blockquote/WCN/Chain bytes changed.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_212_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "55b8066bad6508e1256eadcf65dbaf34d3ab5fe50c00b9d35b8ce0c92c43e522",
+   "verdict_recorded_at": "2026-12-25T03:59:35Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-25): 4: Character studies -- NAME CHECKLIST name Yudhiṣṭhira (ajatasatru/ajatashatru/dharmaraja/yudhishthira/yudhisthira/yudhistira, addressed v.1) has no entry in the character studies (Mārkaṇḍeya narrator entry present instead)",
+    "Bulk-judge fix (2026-12-25): Added a standalone Character studies entry for Yudhiṣṭhira grounded in v.1."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_213_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "50e1c7200a2cf2df9a08cb6997f11a4f6e199c68a1328b0bf4dfb46d89a143b9",
+   "verdict_recorded_at": "2026-12-25T03:59:39Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-25): 4: Character studies -- NAME CHECKLIST name Yudhiṣṭhira (ajatasatru/ajatashatru/dharmaraja/yudhishthira/yudhisthira/yudhistira, addressed v.1) has no entry in the character studies (mentioned only inside the Mārkaṇḍeya narrator entry)",
+    "Bulk-judge fix (2026-12-25): Added a standalone Character studies entry for Yudhiṣṭhira grounded in v.1."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_214_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "1504fc514d9a9e9f25620fdfbe36d7629d7399f8d366a85092bc320e563e5ef6",
+   "verdict_recorded_at": "2026-12-25T03:59:44Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-25): 4: Character studies -- NAME CHECKLIST name Yudhiṣṭhira (ajatasatru/ajatashatru/dharmaraja/yudhishthira/yudhisthira/yudhistira, addressed v.1) has no entry in the character studies",
+    "Bulk-judge fix (2026-12-25): Added a standalone Character studies entry for Yudhiṣṭhira grounded in v.1."
+   ]
+  }
+ ]
+}
