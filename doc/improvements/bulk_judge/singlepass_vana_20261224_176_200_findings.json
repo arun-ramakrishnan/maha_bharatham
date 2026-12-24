@@ -18,5 +18,6 @@
     "9 span discipline: Story Analysis -- paraphrases prior-span events (prince slain, king felled, arrow frozen; vv.73-77) outside vv.81-82"
    ]
   }
- ]
+ ],
+ "resolved": "2026-12-24 user-authorized fix round: all FAIL findings in this file were fixed by the original render lanes and PASS on re-judge by the original judge lanes; see bulkjudge_vana_20261224_fixes.json. First-pass findings below preserved verbatim."
 }

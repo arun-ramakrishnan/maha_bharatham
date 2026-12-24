@@ -62,5 +62,6 @@
     "7: VERBATIM DISCIPLINE: 3.162.1 blockquote -- store cell is \"## वैशंपायन उवाच।\" + blank line + verse; render duplicates the header separately and joins it inline (\"## वैशंपायन उवाच। श्रुत्वा...\"), not listed in Pipeline note."
    ]
   }
- ]
+ ],
+ "resolved": "2026-12-24 user-authorized fix round: all FAIL findings in this file were fixed by the original render lanes and PASS on re-judge by the original judge lanes; see bulkjudge_vana_20261224_fixes.json. First-pass findings below preserved verbatim."
 }

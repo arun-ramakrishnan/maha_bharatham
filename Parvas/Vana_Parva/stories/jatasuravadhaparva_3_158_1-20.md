@@ -136,6 +136,7 @@ The climax of the speech is the law of gratitude. The Pāṇḍavas share the re
 - **Vaiśampāyana** — the narrator who recounts the abduction and the demon's disguise to Janamejaya (3.158.1, 4).
 - **Janamejaya** — the questioning king who marvels that a Rākṣasa could prevail while Bhīma was absent (3.158.3).
 - **Bhīma (Bhīmasena, the thorn to Rākṣasas)** — the absent protector whose hunting expedition creates the opportunity and whom Sahadeva calls upon (3.158.2–3, 7, 10).
+- **Arjuna (Pārtha)** — the absent brother whose return the trusting Pāṇḍavas await in the mountain hermitage (3.158.1).
 - **Sahadeva** — one of the twins who draws his Kauśika sword, frees himself from the demon's grasp, and cries out toward Bhīma (3.158.2–3, 10).
 - **Nakula (the twins, Yamau)** — seized along with Yudhiṣṭhira and Kṛṣṇā (3.158.2–3, 9; paired twin of Sahadeva).
 - **Kṛṣṇā (Draupadī)** — the Pāñcālī queen whom Jaṭāsura has long coveted and whom he lays hold of before carrying off the three Pāṇḍavas (3.158.2–5, 9).
@@ -170,3 +171,4 @@ Deferred to the post-render embedding pass.
 - Rendered 2026-12-24 from the self-contained prompt `16_jatasuravadhaparva_3_158_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.
 - Census: 20 verses, 4 groups (1–5, 6–10, 11–15, 16–20). Host-flagged `missing_sk=[11]` STORE-CELL FALLBACK quoted verbatim with `॥ ११ ॥`. All blockquote markers end in `॥ <Devanagari numeral> ॥`; collation banners and speaker headers excluded as non-store text; OCR garbles preserved and glossed. Store v.4 holds only its final line while md English translates the whole verse; noted above. Extract v.15 duplicate overridden by authoritative store cell.
 - Gate results: pending final gate run.
+- Bulk-judge fix (2026-12-24): Added a standalone Character studies entry for Arjuna grounded in 3.158.1 ("longing for Arjuna's return").

@@ -32,7 +32,7 @@ citations:
 
 ## Storyline
 
-Still unsated by the wonders of Gandhamādana, the Pāṇḍavas see the hermitage of the royal sage Ārṣṭiṣeṇa ( _ārṣṭiṣeṇasya rājarṣer āśramam_ ), adorned with garlands of blossoms and with fruit-bearing trees ( _phalavadbhiś ca pādapaiḥ_ ). They then approach the sage himself, fierce in austerity ( _tigmatapasam_ ), emaciated and laced with visible veins ( _kṛśaṃ dhamanisaṃtatam_ ), who has crossed to the farthest shore of all branches of knowledge ( _pāragaṃ sarvavidyānām_ ).
+The Pāṇḍavas see the hermitage of the royal sage Ārṣṭiṣeṇa ( _ārṣṭiṣeṇasya rājarṣer āśramam_ ), adorned with garlands of blossoms and with fruit-bearing trees ( _phalavadbhiś ca pādapaiḥ_ ). They then approach the sage himself, fierce in austerity ( _tigmatapasam_ ), emaciated and laced with visible veins ( _kṛśaṃ dhamanisaṃtatam_ ), who has crossed to the farthest shore of all branches of knowledge ( _pāragaṃ sarvavidyānām_ ).
 
 ## 3.159.101–102 — Approaching the Emaciated Royal Sage [Yakṣayuddhaparva]
 
@@ -57,7 +57,7 @@ The final two verses of Adhyāya 159 close the long celebration of Gandhamādana
 
 The second verse turns from the dwelling to its inhabitant. The travelers approach Ārṣṭiṣeṇa, described as _tigmatapasam_ , one whose penance is sharp and fierce, and as _kṛśaṃ dhamanisaṃtatam_ , emaciated with his veins drawn tight across his body. Yet the same breath of verse calls him _pāragaṃ sarvavidyānām_ , one who has reached the far bank of all branches of knowledge. The contrast between a wasted frame and complete learning gives the encounter its gravity: the sage's authority comes not from power or splendor but from tapas and understanding.
 
-As the last couplet of the adhyāya, the passage serves as a hinge. The visual wonder with which the brothers could not take their fill of the lord of mountains now concentrates into a single respectful approach, handing the story to the conversational teaching that follows in the next chapter.
+As the last couplet of the adhyāya, the passage serves as a hinge. The beholding of v.101 now concentrates into a single respectful approach (v.102), handing the story to the conversational teaching that follows in the next chapter.
 
 ### The arc, scene by scene
 
@@ -92,3 +92,4 @@ Deferred to the post-render embedding pass.
 - Rendered 2026-12-24 from the self-contained prompt `25_yaksayuddhaparva_3_159_101-102.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.
 - Census: 2 verses, 1 group (101–102). Host-flagged extract gap: `missing_sk=[101]` (STORE-CELL FALLBACK quoted verbatim). OCR garble in v.102 preserved and glossed; no edits to shared stores or limitation files.
 - Gate result: PASS yaksayuddhaparva_3_159_101-102.md verses=1; GRAMMAR yaksayuddhaparva_3_159_101-102.md scored=21 agree=18 limitation=0 mismatch=0 lacuna=0 no_parse=3 coverage=100.0% of-parsed=100.0%; COVERAGE coverage=100.0% tagged=21 skipped=0 min=90.0%. Remaining no-parse are genuine engine gaps (3 tokens), preserved verbatim with glosses.
+- Bulk-judge fix (2026-12-24): Rewrote Storyline/Analysis to narrate only vv.101–102, removing pre-101 paraphrases about unsated wonder at Gandhamādana.

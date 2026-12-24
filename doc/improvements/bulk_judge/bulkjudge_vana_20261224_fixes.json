@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T14:25:00Z",
+ "what": "bulk-judge fix round over the 6 unfixed single-pass FAILs (Vana 3.158.1-20, 3.159.101-102, 3.160.1-20, 3.162.1-20, 3.166.1-14 from the Hy4.1 151-175 trial; 3.195.81-82 from the Ember 176-200 trial) — user-authorized fix round after all-3-parva search found no other unfixed FAILs",
+ "authorized": "user-directed 2026-12-24: fix all one-pass fails across all 3 parvas (search: 376 FAIL stems in scratch, 370 already fixed/superseded, 6 unfixed — all Vana)",
+ "tool": "minimal targeted fixes by original render lanes (A/B/C persistent sessions, muse-ember-1.1); re-judged by original judge lanes (fixer != judge) against current on-disk files; verdicts in /mnt/data/tmp/opencode/bulk_judge_fixes_20261224/{A,B,C}/; first-pass findings preserved in singlepass_vana_20261224_150_175_findings.json and singlepass_vana_20261224_176_200_findings.json",
+ "hash_basis": "sha256_at_verdict bound to file bytes after fixes (host-verified story_check PASS + grammar mismatch=0 on all 6; render_resync exact=7925 drift=0).",
+ "summary": "6/6 fixed files PASS on re-judge (rounds=2, fail_history carries the R1 finding + fix note). No blockquote/WCN/Chain bytes changed by the fixes.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/jatasuravadhaparva_3_158_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "9233bbf8a7434ea2a917ff28386eaa9e3a2fda941f35467c0a5923fe3d28e46f",
+   "verdict_recorded_at": "2026-12-24T14:24:09Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-24): 4 character coverage: Character studies -- Arjuna, named in 3.158.1 EN (\"longing for Arjuna's return\") and required by the NAME CHECKLIST (arjuna/dhananjaya/gudakesa/jishnu/phalguna), is absent from Character studies with no grouping explained.",
+    "Bulk-judge fix (2026-12-24): Added a standalone Character studies entry for Arjuna grounded in 3.158.1 (\"longing for Arjuna's return\")."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_195_81-82.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "026916dbbd0373f42317795962b5cff83cbc0a7434e6c8d310b307d5462086de",
+   "verdict_recorded_at": "2026-12-24T14:24:03Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-24): 9 span discipline: Story Analysis -- paraphrases prior-span events (prince slain, king felled, arrow frozen; vv.73-77) outside vv.81-82",
+    "Bulk-judge fix (2026-12-24): Removed the Story Analysis paraphrase of prior-span vv.73–77 events so the analysis narrates only vv.81–82."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_166_1-14.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "7c911a2ecddfe95a9ed088f76211fae8630c8437aa06e08643df4f4e4310e502",
+   "verdict_recorded_at": "2026-12-24T14:24:48Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-24): 9: SPAN DISCIPLINE: Themes (Reunion after long absence) -- quotes \"kṛcchreṇa mahān kālaḥ\" from 3.165.16, outside 3.166.1-14",
+    "Bulk-judge fix (2026-12-24): Removed the out-of-span 3.165.16 quote from Themes and regrounded the reunion theme in 3.166.4–9."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/yaksayuddhaparva_3_159_101-102.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "f0a885dd8333aa01282c212f0c275714ad17d7f4ef022dc8d57c10b012e2b026",
+   "verdict_recorded_at": "2026-12-24T14:24:48Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-24): 9: SPAN DISCIPLINE: Storyline / Story Analysis -- \"unsated by the wonders of Gandhamādana\" and \"could not take their fill of the lord of mountains\" paraphrase pre-101 verses outside span",
+    "Bulk-judge fix (2026-12-24): Rewrote Storyline/Analysis to narrate only vv.101–102, removing pre-101 paraphrases about unsated wonder at Gandhamādana."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/yaksayuddhaparva_3_160_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "8128bd9ac1bbd542a51632eee19fdb1360492922d174ada4cf4f13faa2f996b0",
+   "verdict_recorded_at": "2026-12-24T14:24:48Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-24): 7: VERBATIM DISCIPLINE: 3.160.1 blockquote -- store cell is \"## वैशंपायन उवाच।\" + blank line + verse; render duplicates the header separately and joins it inline (\"## वैशंपायन उवाच। युधिष्ठिरस्तमासाद्य...\"), not listed in Pipeline note.",
+    "Bulk-judge fix (2026-12-24): Added explicit Pipeline/Recension entries listing the 3.160.1 joined speaker-header difference (blockquote untouched)."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/yaksayuddhaparva_3_162_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "e1caa8798eb865c714aad62076f7e57708c2a605889c8686cba6bd7b3d968e61",
+   "verdict_recorded_at": "2026-12-24T14:24:48Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-24): 7: VERBATIM DISCIPLINE: 3.162.1 blockquote -- store cell is \"## वैशंपायन उवाच।\" + blank line + verse; render duplicates the header separately and joins it inline (\"## वैशंपायन उवाच। श्रुत्वा...\"), not listed in Pipeline note.",
+    "Bulk-judge fix (2026-12-24): Added explicit Pipeline entry listing the 3.162.1 joined speaker-header difference (blockquote untouched)."
+   ]
+  }
+ ]
+}

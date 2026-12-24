@@ -55,7 +55,7 @@ The princess said: one boon alone I choose, O venerable sir—let my husband be 
 
 The boon promised in the previous block is spent on absolution, not advantage. The princess, credited with saving the royal house, chooses *ekam eva*, one boon alone: *vimucyatāṃ kilbiṣād adya bhartā*, let my husband be freed today from all guilt, and gracious regard upon him *sa-putra-bāndhavam*, together with son and kinsmen — *varaḥ vṛtaḥ hy eṣaḥ mayā, dvijāgrya*, this boon is chosen by me, O foremost of Brāhmaṇas.
 
-Assent and restitution follow in a single breath. Hearing *rājaputryāḥ vacaḥ*, the sage says *tathāstu*; the king *muditaḥ babhūva*, becomes joyful, and *praṇamya*, bowing reverently, *vāmyau cāsmai sampradadau*, restores the two Vāmyas to him. The horses whose retention killed a prince, felled a king and froze a second king's arrow return at last to their sage, and the adhyāya closes with guilt lifted and property restored.
+Assent and restitution follow in a single breath. Hearing *rājaputryāḥ vacaḥ*, the sage says *tathāstu*; the king *muditaḥ babhūva*, becomes joyful, and *praṇamya*, bowing reverently, *vāmyau cāsmai sampradadau*, restores the two Vāmyas to him. The two Vāmya steeds are thus restored to their sage, and the adhyāya closes with guilt lifted and property restored.
 
 ### The arc, scene by scene
 
@@ -91,4 +91,5 @@ Deferred to the post-render embedding pass.
 
 - Rendered 2026-12-24 from the self-contained prompt `56_markandeyasamasyaparva_3_195_81-82.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.
 - Census: 2 verses, 1 group (81–82). No extract gaps; store ending spacing and garbles preserved verbatim. No edits to shared stores or limitation files.
+- Bulk-judge fix (2026-12-24): Removed the Story Analysis paraphrase of prior-span vv.73–77 events so the analysis narrates only vv.81–82.
 - Gate results: `PASS markandeyasamasyaparva_3_195_81-82.md verses=1`; `GRAMMAR markandeyasamasyaparva_3_195_81-82.md scored=39 agree=31 limitation=0 mismatch=0 lacuna=1 no_parse=7 coverage=100.0% of-parsed=100.0%`; `COVERAGE ... coverage=100.0% tagged=39 skipped=0 min=90.0%`.

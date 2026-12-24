@@ -118,7 +118,7 @@ Vaiśampāyana tells how, one day, the Pāṇḍava great chariot-warriors who h
 
 ### Themes
 
-- **Reunion after long absence:** The joy of _paramaḥ praharṣaḥ_ (3.166.6) answers the pain of _kṛcchreṇa mahān kālaḥ_ in 3.165.16; beauty and longing give way to embodied presence.
+- **Reunion after long absence:** The joy of _paramaḥ praharṣaḥ_ (3.166.6) answers long separation; beauty and longing give way to embodied presence as descent, bowing, and embrace (3.166.4–9) turn waiting into reunion.
 - **Orderly reverence ( _krama_ ):** Dhaumya → Yudhiṣṭhira → Bhīma → the twins → Draupadī (3.166.4–5) enacts dharma as an etiquette of attention, not merely an abstraction.
 - **Divine splendor made domestic:** Lightning, meteor, and smokeless flame (3.166.1–2) resolve into sun-bright ornaments given to a wife and mother (3.166.11), heavenly power placed in the service of household affection.
 - **Gratitude and ritual recognition:** The clockwise circumambulation of Indra's chariot and the lavish _satkāra_ to Mātali (3.166.7–8) turn a military asset into an object of worship and hospitality.
@@ -142,3 +142,4 @@ Deferred to the post-render embedding pass.
 - Extract preflight: `parva 3 at/under baseline (null=0 fragment=0 multi_marker=0 dup_groups=0 english_prefix=0)`; `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`; `gaps: none`. No store-cell fallbacks required. Every blockquote ends `॥ <Devanagari numeral> ॥`; zero `@@` markers.
 - Gate result: `PASS nivatakavacayuddhaparva_3_166_1-14.md verses=3`; `GRAMMAR nivatakavacayuddhaparva_3_166_1-14.md scored=199 agree=149 limitation=0 mismatch=0 lacuna=8 no_parse=42 coverage=96.1% of-parsed=100.0%`.
 - Genuine parser/ocr gaps recorded without relabeling correct grammar: `धातुरुपह्वरे` (v.5, OCR for भ्रातुरुपह्वरे), `दृष्टाः` (v.8, printed reading whose sense is supplied by md English), `ददौ` (v.11, perfect third person singular of दा; parser expects laṅ imperfect, whereas अददात् is the imperfect), `सुतसोममात्रे` (v.11, ṛ-stem dative). Verified `--grammar --no-cache` mismatch=0, coverage 96.1% ≥90%.
+- Bulk-judge fix (2026-12-24): Removed the out-of-span 3.165.16 quote from Themes and regrounded the reunion theme in 3.166.4–9.
