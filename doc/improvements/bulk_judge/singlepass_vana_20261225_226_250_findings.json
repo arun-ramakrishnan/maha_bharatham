@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:31:04Z",
+ "what": "single-pass 3-lane judge FAIL findings (all fixed), Vana Parva 3.225.1-16 -> 3.250.41-42",
+ "total_judged": 57,
+ "pass": 57,
+ "fail": 0,
+ "first_pass_fail": 1,
+ "rule": "first pass recorded one-pass; user then directed 'fix the single judge fails' — that file was fixed by original render lane B and re-judged PASS by original judge lane C (fixer != judge)",
+ "findings": [
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_239_21-24.md",
+   "verdict": "FAIL",
+   "lane": "C",
+   "rounds": 1,
+   "findings": [
+    "9 span discipline: Story Analysis -- imports next-adhyāya events (Saṅgava's staged report, Dhṛtarāṣṭra's divided consent) beyond vv21-24"
+   ],
+   "resolved": "2026-12-25: Story Analysis/Storyline/arc beats rewritten to vv.21-24 only by lane B; lane C re-judged PASS (rounds=2 entry in bulkjudge_vana_20261225_226_250.json)."
+  }
+ ]
+}

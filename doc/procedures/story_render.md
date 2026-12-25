@@ -494,6 +494,25 @@ phase the operator asks for, never a step of a render.
   `.../poushya_1_3_181-185.md`
 - Reference render (combined format, current): `Parvas/Adi_Parva/stories/
   pauloma_1_6_1-14.md` — the canonical shape for future blocks
+- `doc/improvements/proposals/defect_classes_2026_12_25.md` — defect-class
+  registry (D1–D10) for grandfathered & tolerated file defects, with detection
+  rules, live census, mechanism, and exit criteria; machine-readable truth lives
+  in `helpers/echo_legacy.json`, `grammar_limitations.json`, and judge ledgers
+
+### 9.1 Defect-class pointer table (mirrors D1–D10)
+
+| ID | Class | Status | Gate / mechanism | Machine truth |
+|---|---|---|---|---|
+| D1 | Echo containment (shortened near-copy What-happens) | ACTIVE grandfather — 301 files / 888 lines (Adi 119, Vana 103, Sabha 79); separate D1 repair arc pending | `story_check.echo_deficits` (CHECK_VERSION 7): containment > 0.9 + ordered LCS > 0.9, ≥8 unique tokens; grandfathered for listed paths only; Jaccard > 0.9 hard-fails everywhere | `helpers/echo_legacy.json` |
+| D2 | Grammar advisory (`limitation` / `lacuna` / `no_parse`) | ACTIVE by design, no arc | `--grammar`: tag coverage ≥ 90%, only `mismatch` blocks; parser gaps noted in Pipeline Note | `grammar_limitations.json` |
+| D3 | Echo Jaccard grandfather, Adi 1–51 | CLOSED 2026-12-18 | Jaccard > 0.9 hard-fails corpus-wide (CHECK_VERSION 6) | — |
+| D4 | Roman-IAST Word-by-word style (~62 Adi files) | CLOSED 2026-12-14 | per-word Devanāgarī `·` standard | — |
+| D5 | Store/OCR defects quoted verbatim | ACTIVE by design, no story-layer arc | blockquote equals store cell byte-for-byte (`render_resync`), defects glossed/flagged in Recension/Pipeline notes | `_store_repairs` logs |
+| D6 | Apparatus orphan prose lines | ACTIVE tolerated warnings (3 Adi verse wraps, 0 real entry losses, Dec-25 audit) | warning only; `make apparatus-check` passes | `doc/improvements/apparatus_orphan_audit_20261225.md` |
+| D7 | Deferred resonances placeholder | ACTIVE by design, no arc | `### Embedding-confirmed resonances` → `Deferred to the post-render embedding pass.` | — |
+| D8 | Superseded judge-ledger hashes | ACTIVE by design, no arc | `judge_ledger.py --check` binds latest PASS entry per file (369 superseded) | `doc/improvements/bulk_judge/bulkjudge_*.json` |
+| D9 | PASS-WITH-MINOR verdicts | ACTIVE tolerated mechanism; current census 0 | PASS-WITH-MINOR counts as PASS for freshness; historical entry resolved 2026-12-25 | `doc/improvements/bulk_judge/review_digvijaya_20261217.json` |
+| D10 | Digvijaya What-happens echo disclosure (Dec-17) | CLOSED 2026-12-25; folded into D1 | last containment echo line in `2_29_41-60` repaired, removed from `echo_legacy.json`, re-judged PASS | `bulkjudge_sabha_20261225_d10_echo_fix.json` |
 
 ## 10. Chain navigation (post-render step)
 

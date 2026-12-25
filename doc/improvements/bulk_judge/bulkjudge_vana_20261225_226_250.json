@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:31:04Z",
+ "what": "single-pass 3-lane bulk judge over Vana Parva 3.225.1-16 -> 3.250.41-42 (57 files, 3.226-3.250 new renders + refreshed 3.225.1-16); one single FAIL fixed and re-judged PASS",
+ "authorized": "user-directed 3.226-3.250 Ember render arc with single-pass cross-assigned bulk judge + 'fix the single judge fails'",
+ "tool": "helpers/bulk_judge.py --dry-run generated Vana-evidence prompts; 3 cross-assigned persistent opencode-go/muse-ember-1.1 reviewer lanes (zero self-judging); verdicts in /mnt/data/tmp/opencode/bulk_judge_226_250/{A,B,C}/; fix re-judge in /mnt/data/tmp/opencode/bulk_judge_fixes_20261225_226/C/",
+ "hash_basis": "sha256_at_verdict bound to current file bytes at 2026-12-25 closeout after final What-comes-next sync (57/57), story_nav Chain sync (619 chain lines), render_resync drifted=0.",
+ "summary": "57/57 PASS (56 first-pass + 1 fixed on re-judge, 0 remaining FAIL). Judge freshness ledger entry. PASS-only as required by judge_ledger --check.",
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_234_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "e5c15574003f4a3e03eaa6f0f0232bed4eede80690b4f5537b05d87466369f12",
+   "verdict_recorded_at": "2026-12-25T05:26:05Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_234_21-40.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "3c5e1ac10cbcb9c0f88e1ce690558a2c7e20fb2b60aee640cf651302c6bb18cc",
+   "verdict_recorded_at": "2026-12-25T05:26:45Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_234_41-60.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "91a1d111a3fdf69ecc52293d4ed26c5c44b9bd2f714e661edb5c27cb930aeb54",
+   "verdict_recorded_at": "2026-12-25T05:27:08Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_234_61-63.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "c5b45569884e1e177b7caf47814c1abe1b7a90a908be338536fa0b553c0560e0",
+   "verdict_recorded_at": "2026-12-25T05:27:27Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_235_1-13.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "94d70164517660b4577af8e7b19a37442b2c36384f818eaef9ac5404711c4b3d",
+   "verdict_recorded_at": "2026-12-25T05:28:09Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_236_1-18.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "dde99039cb3f257d5f568f324d75bec94d7a39aad8cf35d1bc56815ff4ed3de6",
+   "verdict_recorded_at": "2026-12-25T05:28:14Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_237_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "0a933c6cceab4aa5a54c278061f55969899e7e0cf4ecceaee378cc9dd9774199",
+   "verdict_recorded_at": "2026-12-25T05:28:40Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_237_21-31.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "df13d53e27e82d9e8fc0eb11be7b8ce86ce063d5d15631b0394122258098cb1f",
+   "verdict_recorded_at": "2026-12-25T05:28:54Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_238_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "d830d8e52515d2893e3ee720ce73838e82f4a7f36c17f7edb365b611847010ab",
+   "verdict_recorded_at": "2026-12-25T05:29:12Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_238_21-26.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "139663d8f5ad7aeccbb1c7ed7e00ddd87e708633160406afb6870fe73a8193ff",
+   "verdict_recorded_at": "2026-12-25T05:29:35Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_239_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "6a8dc05bf0c15f918f3d9cd657efe8930efcd8a1fb4e56b558b3e4eb058da6ea",
+   "verdict_recorded_at": "2026-12-25T05:30:25Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_239_21-24.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "19eca1c8b162f84b9aa2db2064961daa444f562b1a6fe35df18a1c0a358e4f13",
+   "verdict_recorded_at": "2026-12-25T06:27:59Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-25): 9 span discipline: Story Analysis -- imports next-adhyāya events (Saṅgava's staged report, Dhṛtarāṣṭra's divided consent) beyond vv21-24",
+    "Bulk-judge fix (2026-12-25): Removed next-adhyaya imports from Story Analysis so it narrates only vv.21-24."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_240_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "f8042bd026165186405688f092b262d9a6889bc822679825137ca49a5b898551",
+   "verdict_recorded_at": "2026-12-25T05:31:19Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_240_21-29.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "b755a3de646d0d21cee6be0d946389ef9081c3f468ee2715ff6a5a1bd3154167",
+   "verdict_recorded_at": "2026-12-25T06:23:44Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_241_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "3ffb4a8cafe3cf3118f546fd012a40252001e731c89c97f415b8f4446afff681",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_241_21-31.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "6ee0a78285967a94340124fe3c65d848660e248c193f24b243ea42aa896796a3",
+   "verdict_recorded_at": "2026-12-25T06:24:04Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_242_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "688da2a0822b707ed57ff9eb5b790b8fa09ae2c9070c3f34a59da6267c1e403e",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_242_21-36.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "dbc79cb367b5f7588d95fc9014a867b19d4130731950abbd0c45ee9398498e43",
+   "verdict_recorded_at": "2026-12-25T06:24:24Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_243_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "15e47b1c11d7583be847b5298aef4dd02df2c16fcc4c006fdcf5a70790290210",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_243_21-24.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "182ed1ca450929cbee637e0fe3d131bca194c3bba6daee7985e351d3be6aa2eb",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_244_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "dc6b3f53cea5a9583c2fe76784134933a3df6564adbd1256a2fd479e5fe4c2b3",
+   "verdict_recorded_at": "2026-12-25T06:24:50Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_244_21-38.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "a1eb24fcbed53527a85f88f067250ed2411144b4ec07b520ceb92e2f812b7763",
+   "verdict_recorded_at": "2026-12-25T06:25:01Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_245_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "3d790e38fe377e1c4a5955a2748fa26974355b14da7962377c3ca7f090654a14",
+   "verdict_recorded_at": "2026-12-25T06:25:10Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_245_21-21.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "dd2309398293a7164e2c23e0383b9fe260ff4b75c89aa9fe8caea1025fec41a9",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_246_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "b26561b5999150f39b25672df9bea1a260f3519fb10ebbb9911e9c79b95f3e9e",
+   "verdict_recorded_at": "2026-12-25T06:25:25Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_246_21-31.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "2af85e9711795c8f013b8c37a80dc0b8bd9282d0c0f362199510d1a1e48332c0",
+   "verdict_recorded_at": "2026-12-25T06:25:35Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_247_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "8226949a33489c251a26fc2f0259b559b439ed7c9ab32e62f47e842092f133f7",
+   "verdict_recorded_at": "2026-12-25T06:25:45Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_247_21-31.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "760ef7adfbca5e965ed30ddfadd2ffa6a843c7552eadf0b46e95c835a27f7eb3",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_248_1-14.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "0886806d5d942b42d7ac957f6f7fc017e61cb8e2c3c8904addc0896a8f690f48",
+   "verdict_recorded_at": "2026-12-25T06:25:59Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_249_1-17.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "72f3f1b2128ef4373e3e832d31976ea8e5b8ba04480716b55bccce310773e069",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_250_1-20.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "ee768aaabd6df6f596c5a30ebd68cfe457b67d96b22b7e8aa673048fe0bf8031",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_250_21-40.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "95489cc9a18720f888aa81878b9c6399780be3100c54f5832b6dd0303aeb74f2",
+   "verdict_recorded_at": "2026-12-25T06:26:43Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_250_41-42.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "6d37bee7843a153aa1ddee9703bcfac342175eb5d4fd83bc56d599455180af4a",
+   "verdict_recorded_at": "2026-12-25T06:26:49Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_225_1-16.md",
+   "verdict": "PASS",
+   "lane": "A",
+   "sha256_at_verdict": "7f9713a964d124ff6ed906d1092f90eea38da01dbe5d35991ce61a279c38101f",
+   "verdict_recorded_at": "2026-12-25T06:26:57Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_226_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "409d99bdb55b186c969305bc72ef0fd514e6731b6012610187879ab160ff0f15",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_226_21-40.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "7b5cbe29171e3f588e5f545bc7fb022f72a416c9623896f3a0a06482a1ac8e86",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_226_41-41.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "c39c6e3ca653e8787e4ed149e26469c06b70913689c5d7381ed14d7bf7f0bd68",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_227_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "e5000eb4457f8e277d9b66d2c2c14ff206842b7382130cbe49e4d02328a15de0",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_227_21-40.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "aa92b093982d4fcda667fd9697f95d4031486ce0580232ad4a9d2f1281661b1f",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_228_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "42cc1ca7234de5a8d6c511826189f4e9679f036f4db3f33afff5a86c807c9849",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_228_21-40.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "968f2cf9f18f8bf913b5369ae007d9ba966df6e0486e662e0933a957ff0f8a50",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_228_41-58.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "644627c50ada68aa1068bf9a36b5e57b3e9bbfb48700e9c39cac9ce5f5a6a13f",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_229_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "4a3b1ac94a9b92c9fed64782fa88090567b617ac49ee538ceea5fe07503b3f35",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_229_21-40.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "ae40307970948ef0a1ebe7f8416b5778361d10cedda2f662fb7f4d0ebddaffa6",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_229_41-60.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "683e38a0512eb45b23745769010de11359de8f9ac2c10ed1f409b58eab6a8714",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_230_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "6760d6ee97ceab812edc177ffc28c30dcf98be19a94fd3ad98122db11e676395",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_230_21-40.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "da6b118667c3b8973cdfc3a1636da627abc95942d76f54d5d0cc7243bf649d7b",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_230_41-59.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "0f27a2487ccf50fc29f5d0920540905c519896622eaadd33cb92c121f70da58d",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_231_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "961ef536772de8eaac96fc52ce4bb62a13fd89b23f5a18d6df299745d5e5ae92",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_231_21-28.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "c75884563f09476528efe2740577eb818b635de38639ec29ae1e681ccc71ea24",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_232_1-20.md",
+   "verdict": "PASS",
+   "lane": "B",
+   "sha256_at_verdict": "ea068ae2682e972998c3b2bfe013077d3f07fbfdc787c8990f0e727c03b4eeda",
+   "verdict_recorded_at": "2026-12-25T05:24:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_232_21-40.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "91a521b926620bd86e0eec94b86c0737a1fc6cb99cf66c889cedb8503c1011e1",
+   "verdict_recorded_at": "2026-12-25T05:23:15Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_232_41-60.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "c39519f818cf259ad15bf3c34dad2c19e501134b479dc401e5deef32768ecdbe",
+   "verdict_recorded_at": "2026-12-25T05:23:54Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_232_61-80.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "4bfbc6a0f9027b51510be7a29ec70051067ef6646f7089e8b3b2c49195eea239",
+   "verdict_recorded_at": "2026-12-25T05:24:35Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_232_81-89.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "905bdd7a9c7ab9d01491c9c2ff3f08dcb1f75b3975c987ee292ed744930cf15a",
+   "verdict_recorded_at": "2026-12-25T05:24:53Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_233_1-20.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "f32dfebf8efaf4ca3f20bc904dbdbfc2e9a49dd8d8c005e66e2a9b4f83e3d063",
+   "verdict_recorded_at": "2026-12-25T05:25:20Z",
+   "rounds": 1
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_233_21-21.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "931c775872045cdd8b73e788021542d6c6e92f0b431d5792f12384a54e837db2",
+   "verdict_recorded_at": "2026-12-25T05:25:44Z",
+   "rounds": 1
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:31:04Z",
+ "what": "bulk-judge re-verification after D10 echo-legacy repair in digvijayaparva_2_29_41-60.md (Sabha legacy rubric: prose What-comes-next is in-format)",
+ "authorized": "user-directed D10 fix + D6 audit 2026-12-25",
+ "tool": "original judge lane C (muse-ember-1.1) re-judged all 9 rules on current on-disk file under Sabha legacy rubric; verdict in /mnt/data/tmp/opencode/bulk_judge_fixes_20261225/digvijayaparva_2_29_41-60.verdict.txt",
+ "hash_basis": "sha256_at_verdict bound to current file bytes after 2 What-happens paraphrases + Echo-legacy repair Pipeline line; story_check PASS, containment echo_deficits(path=None)=[].",
+ "summary": "1/1 PASS (rounds=2; D10 echo class closed in 2.29.41-60, file removed from helpers/echo_legacy.json).",
+ "files": [
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_29_41-60.md",
+   "verdict": "PASS",
+   "lane": "C",
+   "sha256_at_verdict": "bcbc7ecdd5b31a548399557a82feb411245b0cb98142a6599e22947de4b02519",
+   "verdict_recorded_at": "2026-12-25T06:30:38Z",
+   "rounds": 2,
+   "fail_history": [
+    "R1 (2026-12-17): PASS-WITH-MINOR (1 What-happens line repeated Translation; disclosed in Pipeline note)",
+    "R2 (2026-12-25): Echo-legacy repair — paraphrased 2 What-happens lines (v.54-55) to clear containment echo gate"
+   ]
+  }
+ ]
+}

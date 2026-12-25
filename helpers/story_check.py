@@ -21,6 +21,7 @@ but a file whose grammar-tag coverage is below --grammar-min-coverage
 story_render.md §8.1; helpers/audit_grammar.py, helpers/audit_triage.py).
 """
 import argparse
+import difflib
 import hashlib
 import os
 import time
@@ -210,7 +211,7 @@ def check_file(path):
 # size, content sha256, CHECK_VERSION). Only new/changed files are
 # re-judged; --changed limits the run to files dirty or new vs HEAD.
 
-CHECK_VERSION = "6"  # 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed)
+CHECK_VERSION = "7"  # 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed) | 7: + containment metric (set containment>0.9 AND ordered LCS containment>0.9) catches shortened near-copies; pre-existing tracked files grandfathered via echo_legacy.json until the repair arc lands
 
 # --- Echo gate ----------------------------------------------------------
 # "What happens" must be a plain-language restatement, not a copy of the
@@ -227,10 +228,49 @@ def _echo_tokens(s):
     return [w for w in _ECHO_WORD_RE.findall(s.lower()) if len(w) > 1]
 
 
+_ECHO_LEGACY = None
+
+
+def _echo_legacy_paths():
+    """Pre-containment-gate tracked files grandfathered for containment-only
+    deficits (helpers/echo_legacy.json); see CHECK_VERSION 7 note. Jaccard
+    deficits are never grandfathered."""
+    global _ECHO_LEGACY
+    if _ECHO_LEGACY is None:
+        try:
+            data = json.loads(
+                (Path(__file__).resolve().parent / "echo_legacy.json").read_text()
+            )
+            _ECHO_LEGACY = set(data.get("files", []))
+        except Exception:
+            _ECHO_LEGACY = set()
+    return _ECHO_LEGACY
+
+
+def _lcs_len(a, b):
+    """Length of the longest common subsequence of token lists a, b."""
+    if len(b) < len(a):
+        a, b = b, a
+    prev = [0] * (len(b) + 1)
+    for x in a:
+        cur = [0]
+        for j, y in enumerate(b, 1):
+            cur.append(prev[j - 1] + 1 if x == y else max(prev[j], cur[-1]))
+        prev = cur
+    return prev[-1]
+
+
 def echo_deficits(text, path=None):
     """List of {verse, ratio} lines whose What happens echoes Translation."""
     wh = [m.group(1) for m in _WH_RE.finditer(text)]
     tr = [m.group(1) for m in _TR_RE.finditer(text)]
+    grandfathered = False
+    if path is not None:
+        try:
+            rel = str(Path(path).resolve().relative_to(Path(__file__).resolve().parent.parent))
+            grandfathered = rel in _echo_legacy_paths()
+        except Exception:
+            grandfathered = False
     out = []
     for i, (w, e) in enumerate(zip(wh, tr), 1):
         a, b = _echo_tokens(w), _echo_tokens(e)
@@ -238,9 +278,41 @@ def echo_deficits(text, path=None):
             continue
         # Token-level Jaccard catches copy/near-copy irrespective of minor
         # punctuation/spelling differences (the old 0.9 ratio band).
-        ratio = len(set(a) & set(b)) / len(set(a) | set(b))
-        if ratio > ECHO_MAX_RATIO:
-            out.append({"verse": i, "ratio": round(ratio, 3)})
+        sa, sb = set(a), set(b)
+        jaccard = len(sa & sb) / len(sa | sb)
+        # Containment catches shortened near-copies (What-happens tokens
+        # almost wholly a subset of Translation tokens, in order) that
+        # Jaccard under-scores because the union is the longer
+        # Translation. Requiring token-sequence similarity >0.9 as well
+        # keeps mere vocabulary overlap (genuine restatements reusing
+        # content words) from triggering.
+        containment = len(sa & sb) / len(sa) if sa else 0.0
+        # Ordered containment: fraction of the What-happens token
+        # sequence that appears as a subsequence of the Translation.
+        # A shortened verbatim copy scores ~1.0 here while Jaccard
+        # (union-based) and SequenceMatcher.ratio() (length-capped)
+        # both under-score it; genuine restatements with synonyms /
+        # reordering score well below 0.9.
+        ordered = _lcs_len(a, b) / len(a) if a else 0.0
+        containment_hit = (
+            len(sa) >= 8
+            and containment > ECHO_MAX_RATIO
+            and ordered > ECHO_MAX_RATIO
+        )
+        jaccard_hit = jaccard > ECHO_MAX_RATIO
+        if jaccard_hit or (containment_hit and not grandfathered):
+            ratio = jaccard
+            if containment_hit and not jaccard_hit:
+                ratio = max(containment, ordered)
+            out.append(
+                {
+                    "verse": i,
+                    "ratio": round(ratio, 3),
+                    "jaccard": round(jaccard, 3),
+                    "containment": round(containment, 3),
+                    "ordered": round(ordered, 3),
+                }
+            )
     return out
 
 
