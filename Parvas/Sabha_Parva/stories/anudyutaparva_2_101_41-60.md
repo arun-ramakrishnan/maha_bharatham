@@ -97,7 +97,7 @@ Following wailing behind, Pṛthā beholds all sons ornament-stripped (41), ruru
 
 **Translation:** Following behind her in grief as she went forth wailing, Pṛthā then beheld all her sons, stripped of their ornaments and royal garments,
 
-**What happens:** Following wailing behind, Pṛthā beheld all her sons stripped of ornaments.
+**What happens:** While Pṛthā moved forward crying, those behind her mourned too; she looked at her sons, robbed of their ornaments and princely clothes.
 
 **Word-by-word:** तां (acc. sg. f. — her) · क्रोशन्तीं (pres. part. acc. sg. f. — wailing, crying out) · पृथा (nom. sg. f. — Pṛthā) · दुःखात् (abl. sg. n. — from grief) · अनुवब्राज (imperf. 3 sg. — followed behind; printed अनुवब्राज, read अनुव्रजत्/अनुजगाम) · गच्छतीम् (pres. part. acc. sg. f. — going, departing) · अथ (indecl. — then) · अपश्यत् (imperf. 3 sg. — she beheld) · सुतान् (acc. pl. m. — sons) · सर्वान् (acc. pl. m. — all) · हृताभरणवाससः (acc. pl. m. — stripped of ornaments and garments)
 
@@ -129,7 +129,7 @@ Following wailing behind, Pṛthā beholds all sons ornament-stripped (41), ruru
 
 **Translation:** What reversal of destiny is this? From whose wrathful curse do I behold this affliction falling upon you?”
 
-**What happens:** What reversal of destiny? From whose wrathful curse do I behold this affliction?
+**What happens:** How cruelly fate has shifted! Whose furious curse has made this misery fall on you?
 
 **Word-by-word:** व्यसनं (nom. sg. n. — calamity) · वः (dat. pl. — to you) · समभ्यागात् (aor. 3 sg. — has befallen) · कः (interrog. nom. sg. m. — what) · अयं (pron. nom. sg. m. — this) · विधिविपर्ययः (nom. sg. m. — reversal of destiny) · कस्य (gen. sg. m. — of whom) · आपध्यानजं (acc. sg. n. — born of wrathful curse; printed कस्यापध्यानजं, read कस्य आपद् ध्यानजम्) · च (indecl. — and) · इदम् (pron. nom. sg. n. — this) · आगः (nom. sg. n. — affliction, calamity) · पश्यामि (pres. 1 sg. — I behold) · वः (gen. pl. — upon you) · धिया (instr. sg. f. — with [my] thought)
 
@@ -213,7 +213,7 @@ She outstripped me in love, wisdom, final path — fie on my life-love, fie on w
 
 **Translation:** In this perishable course of mortal breath, did the Creator through some oversight fail to appoint my end, that life refuses to leave me?
 
-**What happens:** Did the Creator oversight-fail my end, that life refuses to leave me?
+**What happens:** Our lives are bound to perish; did the Creator overlook my allotted death, leaving this breath in me still?
 
 **Word-by-word:** अन्तवति (loc. sg. n. — in the perishable) · असुधामे (loc. sg. n. — in the breath-course, in life; printed अन्तवत्यसुधमेऽस्मिन्धात्रा) · अस्मिन् (loc. sg. m. — in this) · धात्रा (instr. sg. m. — by the Creator) · किं (interrog. — why) · नु (indecl. — pray) · प्रमादतः (abl. sg. m. — through oversight) · मम (gen. sg. — my) · अन्तः (nom. sg. m. — end) · नैव (indecl. — indeed not, never) · विहितः (pp. nom. sg. m. — appointed) · तेन (instr. sg. m. — therefore) · आयुः (nom. sg. n. — life) · न (indecl. — not) · जहाति (pres. 3 sg. — leaves) · माम् (acc. sg. f. — me)
 
@@ -279,7 +279,7 @@ These righteousness-following youths do not deserve calamity — compassion, sur
 
 **Translation:** Let these your brothers go if they are bound fast to their truth; you stay right here and win the supreme dharma of protecting your mother!”
 
-**What happens:** Let brothers go truth-bound; you stay and win the supreme dharma of protecting mother.
+**What happens:** If your brothers must honor their word and leave, stay by my side instead — shielding your mother is the greatest righteousness you can earn.
 
 **Word-by-word:** ब्रजन्तु (imper. 3 pl. — let [them] go) · भ्रातरः (nom. pl. m. — brothers) · ते (nom. pl. m. — your) · अमी (pron. nom. pl. m. — these) · यदि (indecl. — if) · सत्याभिसन्धिनः (nom. pl. m. — bound fast to truth) · मत्परित्राणजं (acc. sg. m. — born of protecting me) · धर्मम् (acc. sg. m. — dharma) · इह (indecl. — here) · एव (indecl. — indeed) · त्वम् (nom. sg. m. — you) · अवाप्नुहि (imper. 2 sg. — attain, win; printed त्वमवाप्रहि, read त्वम् अवाप्नुहि)
 

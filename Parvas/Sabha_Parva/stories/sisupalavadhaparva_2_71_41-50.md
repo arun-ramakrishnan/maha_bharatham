@@ -105,7 +105,7 @@ All lovely fair-featured Apsarases dance and sing continually during the interva
 
 **Translation:** Scholars versed in the science of language recited Itihāsas, Purāṇas, and ancient narratives on every side throughout the pauses in the ceremony.
 
-**What happens:** Scholars versed in the science of language recite Itihāsas, Purāṇas and ancient narratives throughout the pauses.
+**What happens:** During the ceremony's intervals, linguists and grammarians on every side recited Itihāsas, Purāṇas and tales of old.
 
 **Word-by-word:** इतिहासपुराणानि (indecl.) · आख्यानानि (indecl.) · च (indecl.) · सर्वशः (indecl.) · ऊचुर्वै (indecl.) · शब्दशास्तज्ञा (indecl.) · नित्यं (indecl.) · कर्मान्तरेष्वथ (indecl.)
 

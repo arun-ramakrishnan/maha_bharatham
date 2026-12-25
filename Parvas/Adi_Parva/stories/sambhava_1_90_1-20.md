@@ -69,7 +69,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Translation:** "I desire to hear in full, O knower of truth, O foremost of the wise."
 
-**What happens:** "Desire to hear in full, O knower of truth, O best of the wise."
+**What happens:** 'O you who know the truth, O wisest of men, I want to hear the whole account.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

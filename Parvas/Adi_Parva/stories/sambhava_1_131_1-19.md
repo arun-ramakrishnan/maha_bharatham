@@ -177,7 +177,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **Translation:** "Dṛḍhasandha, Jarāsandha, Satyasandha, Sadaḥ, Suvāk, Ugraśravā, Ugrasena, Senānī, and Duṣparājaya;"
 
-**What happens:** "Dṛḍhasandha, Jarāsandha, Satyasandha, Sadaḥ, Suvāk; Ugraśravā, Ugrasena, Senānī, Duṣparājaya…"
+**What happens:** Next in the roll come Dṛḍhasandha, Jarāsandha, Satyasandha, Sadaḥ, Suvāk, Ugraśravā, Ugrasena, Senānī, and Duṣparājaya.
 
 **Word-by-word:** दृढसन्धः (nom. sg. m. — Dṛḍhasandha) · जरासन्धः (nom. sg. m. — Jarāsandha) · सत्यसन्धः (nom. sg. m. — Satyasandha) · सदः (nom. sg. m. — Sadaḥ) · सुवाक् (nom. sg. m. — Suvāk, eloquent) · उग्रश्रवाः (nom. sg. m. — Ugraśravā) · उग्रसेनः (nom. sg. m. — Ugrasena) · सेनानीः (nom. sg. m. — Senānī) · दुष्पराजयः (nom. sg. m. — Duṣparājaya)
 

@@ -108,7 +108,7 @@ The swan boasts that the righteous man leaves his body at death and ascends to h
 
 **Translation:** Then the other water-roaming sea-birds brought him food as an offering, O Bhīṣma—all for the sake of dharma, as we have heard.
 
-**What happens:** Other seabirds brought him food as an offering, all for the sake of dharma.
+**What happens:** O Bhīṣma, the rest of the ocean birds that live on water also came bearing food for him as an offering, all to uphold dharma, so the tale runs.
 
 **Word-by-word:** अथास्य (indecl. — then for him) · भक्ष्यमाजहुः (indecl. — brought food) · समुद्रजलचारिणः (indecl. — moving in sea water) · अण्डजा (nom. sg. f. — egg-born birds) · भीष्म (voc. sg. n. — Bhishma) · तस्यान्ये (indecl. — others for him) · धर्मार्थमिति (indecl. — for dharma's sake, thus) · शुश्रुम (perfect. 1 pl. — we have heard)
 

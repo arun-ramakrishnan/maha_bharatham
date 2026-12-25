@@ -42,7 +42,7 @@ Coming before the Creator, those thirty gods together with Viṣṇu spoke with 
 
 **Translation:** Coming before the Creator ( _Dhātāram_ ), those thirty gods together with Viṣṇu spoke with joined palms ( _prāñ-_ _jalayaḥ_ ) concerning the refilling of the sea ( _sāgarasyābhipūraṇam_ ).
 
-**What happens:** Coming before the Creator , those thirty gods together with Viṣṇu spoke with joined palms concerning the refilling of the sea .
+**What happens:** With palms joined, the thirty gods and Visnu come before the Creator to ask how the ocean can be filled again.
 
 **Word-by-word:** ते (nom. pl. m. — they) · धातारमुपागम्य (nom. sg. m. — धातारमुपागम्य) · त्रिदशाः (nom. pl. m. — त्रिदशाः) · सह (indecl. — with) · ऊचुः (nom. sg. m. — ऊचुः) · सर्वे (nom. pl. m. — all) · सागरस्याभिपूरणम् (acc. sg. m. — सागरस्याभिपूरणम्)
 

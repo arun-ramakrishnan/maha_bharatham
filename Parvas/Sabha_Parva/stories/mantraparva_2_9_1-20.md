@@ -136,7 +136,7 @@ Therein Varuṇa sits attended by his consort Vāruṇī, robed in celestial jew
 
 **Translation:** “Wearing garlands, breathing celestial fragrance, and anointed with divine unguents, the Ādityas wait there upon Varuṇa, the Lord of the Waters.
 
-**What happens:** garlanded, breathing celestial fragrance and anointed with divine unguents, the Ādityas wait there upon Varuṇa, the Lord of the Waters.
+**What happens:** The Ādityas stand in attendance on Varuṇa, ruler of the waters, wreathed in flowers, scented with heavenly perfume and rubbed with sacred oils.
 
 **Word-by-word:** स्रग्विणः (printed स्रग्विणो, read स्रग्विणः; nom. pl. m. of स्रग्विन् — wearing garlands) · दिव्यगन्धाः (printed दिव्यगन्धाश्च, split दिव्यगन्धाः + च, दिव्य + गन्ध; nom. pl. m. of दिव्यगन्ध — breathing celestial fragrance, of celestial fragrance) · च (indecl. — and) · दिव्यगन्धानुलेपनाः (nom. pl. m. of दिव्यगन्धानुलेपन, दिव्य + गन्ध + अनुलेपन — anointed with divine unguents) · आदित्याः (printed आदित्यास्तत्र, split आदित्याः + तत्र; nom. pl. m. of आदित्य — the Ādityas) · तत्र (indecl. — there) · वरुणम् (acc. sg. m. of वरुण — Varuṇa) · जलेश्वरम् (printed जलेश्वरमुपासते, split जलेश्वरम् + उपासते, जल + ईश्वर; acc. sg. m. of जलेश्वर — the Lord of the Waters) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon)
 
@@ -186,7 +186,7 @@ Pāṇimat and mighty Kuṇḍadhāra, O lord of earth; Prahrāda, Muṣikāda a
 
 **Translation:** “And the mighty serpent Ananta [Śeṣa]—upon beholding whom the sovereign Lord of the Waters rises to honor him with reverent homage and a seat of state;
 
-**What happens:** and the mighty serpent Ananta — upon beholding whom the sovereign Lord of the Waters honors him with reverent homage and a seat of state.
+**What happens:** and huge serpent Ananta, at sight of whom the great Lord of the Waters rises to greet him with homage and offer a distinguished seat;
 
 **Word-by-word:** अनन्तः (printed अनन्तश्च, split अनन्तः + च; nom. sg. m. of अनन्त — Ananta) · च (indecl. — and) · महानागः (printed महानागो यं, split महानागः + यम्, महा + नाग; nom. sg. m. of महानाग — the mighty serpent) · यम् (acc. sg. m. of यद् — whom) · दृष्ट्वा (printed दृष्ट्ा, read दृष्ट्वा; absolutive of √दृश् — upon beholding) · जलजेश्वरः (nom. sg. m. of जलजेश्वर, जलज + ईश्वर — the sovereign Lord of the Waters) · अभ्यर्चयति (pres. 3 sg. of अभि-√अर्च् — honors, worships) · सत्कारैः (printed सत्कारैरासनेन, split सत्कारैः + आसनेन; instr. pl. m. of सत्कार — with reverent homage, with honors) · आसनेन (instr. sg. n. of आसन — with a seat, with a seat of state) · च (indecl. — and) · तम् (acc. sg. m. of तत् — him) · विभुः (nom. sg. m. of विभु — the sovereign lord)
 
@@ -252,7 +252,7 @@ King Bali son of Virocana, Naraka, Pṛthivīñjaya; Saṃhrāda, Vipracitti and
 
 **Translation:** “Garlanded, crowned with diadems, and attended by celestial retinues—all heroes who have won divine boons, all delivered from the fear of death—
 
-**What happens:** garlanded, diadem-crowned and attended by celestial retinues — all heroes who have won divine boons, all delivered from the fear of death.
+**What happens:** Wreathed in garlands and wearing crowns, with heavenly followers in train — every one a hero who gained god-given boons and escaped the dread of dying —
 
 **Word-by-word:** स्रग्विणः (printed ्ग्विणो, read स्रग्विणः; nom. pl. m. of स्रग्विन् — garlanded) · मौलिनः (printed मौलिनश्चैव, split मौलिनः + च + एव; nom. pl. m. of मौलिन् — crowned with diadems, diademed) · च (indecl. — and) · एव (indecl. — indeed) · तथा (indecl. — and) · दिव्यपरिच्छदाः (nom. pl. m. of दिव्यपरिच्छद, दिव्य + परिच्छद — attended by celestial retinues, with celestial attendants) · सर्वे (nom. pl. m. of सर्व — all) · लब्धवराः (nom. pl. m. of लब्धवर, लब्ध + वर — who have won divine boons) · शूराः (nom. pl. m. of शूर — heroes) · सर्वे (nom. pl. m. of सर्व — all) · विगतमृत्यवः (nom. pl. m. of विगतमृत्यु, विगत + मृत्यु — delivered from the fear of death, death-free)
 

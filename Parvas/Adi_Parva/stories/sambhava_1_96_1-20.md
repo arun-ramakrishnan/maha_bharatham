@@ -73,7 +73,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Vaiśampāyana said: Beholding that boy and his superhuman deeds, that twice-born sage reflected, “It is time for his consecration as crown prince.”"
 
-**What happens:** Beholding the boy and his superhuman deeds, the twice-born sage reflected: 'It is time for his consecration as crown prince.'
+**What happens:** Vaiśampāyana said that when the Brahmin sage saw the child and his feats beyond human power, he thought, 'The hour has come to anoint him heir apparent.'
 
 **Word-by-word:** तम् (acc. sg. m. of तद् — that) · कुमारम् (acc. sg. m. — boy) · ऋषिः (nom. sg. m. — sage) · दृष्ट्वा (printed दष्ठा, read दृष्ट्वा; gerund of √दृश् — seeing) · कर्म (acc. sg. n. — deed) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — of him) · अतिमानुषम् (acc. sg. n. — superhuman: अति + मानुष) · समयः (nom. sg. m. — time) · यौवराज्याय (dat. sg. n. — for crown-princeship: युवराज + त्व) · इति (indecl. — thus) · अनुध्याय (gerund of अनु + √ध्यै — reflecting) · सः (nom. sg. m. of तद् — he) · द्विजः (nom. sg. m. — twice-born)
 
@@ -121,7 +121,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "For devoted wives, it is declared to be the foremost and pre-eminent duty to serve their husbands in thought, word, and deed."
 
-**What happens:** For devoted wives it is foremost duty to serve their husbands in thought, word, and deed.
+**What happens:** A loyal wife's highest calling is to please her husband in what she thinks, says, and does.
 
 **Word-by-word:** पतिव्रतानाम् (printed पतिन्रतानां, read पतिव्रतानाम्; gen. pl. f. — of devoted wives: पति + व्रत) · नारीणाम् (gen. pl. f. — of women) · विशिष्टम् (pp. nom. sg. n. of वि + √शिष् — foremost) · इति (indecl. — thus) · च (indecl. — and) · उच्यते (printed चोच्यते, read च उच्यते; pres. 3 sg. passive of √वच् — is declared) · पतिशुश्रूषणम् (nom. sg. n. — service of the husband: पति + शुश्रूषण) · पूर्वम् (acc. sg. n. — first) · मनोवाक्कायचेष्टितैः (instr. pl. n. — by acts of mind, speech, and body: मनस् + वाच् + काय + चेष्टित)
 
@@ -137,7 +137,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Permitted by me beforehand, honor this vow of yours; and by this very conduct, having attained the meritorious worlds,"
 
-**What happens:** Permitted by me beforehand, honor this vow of yours; by this conduct, having attained meritorious worlds,
+**What happens:** I gave you leave in advance, so keep that promise. By acting in this very way you will win the realms of merit,
 
 **Word-by-word:** अनुज्ञाता (pp. nom. sg. f. of अनु + √ज्ञा — permitted) · मया (instr. sg. of अस्मद् — by me) · पूर्वम् (indecl. — before) · पूजय (imper. 2 sg. causative of √पूज् — honor) · एतत् (acc. sg. n. of एतद् — this) · गतम् (acc. sg. n. of गत — course) · तव (gen. sg. of त्वद् — your) · एतेन (instr. sg. n. of एतद् — by this) · एव (printed एतेनैव, read एतेन एव; indecl. — indeed) · च (indecl. — and) · वृत्तेन (instr. sg. n. — conduct) · पुण्यान् (printed पुर्ण्याँल्, read पुण्यान्; acc. pl. m. — meritorious) · लोकान् (acc. pl. m. — worlds) · अवाप्य (gerund of आ + √आप् — having attained) · च (indecl. — and)
 
@@ -155,7 +155,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "at the close of that, in the human world, you shall attain distinguished splendor. Therefore, O blessed one, you must go today into the presence of the Paurava king."
 
-**What happens:** at their close, in the human world, you shall attain distinguished splendor; therefore, O blessed, go today into the Paurava king's presence.
+**What happens:** When those worlds end, you will be born among people with shining fame. So, fortunate lady, go this very day to the Paurava king.
 
 **Word-by-word:** तस्य (gen. sg. m. of तद् — of it) · अन्ते (loc. sg. m. — at the end) · मानुषे (loc. sg. m. — human) · लोके (loc. sg. m. — world) · विशिष्टाम् (pp. acc. sg. f. of वि + √शिष् — distinguished) · लप्स्यसे (fut. 2 sg. middle of √लभ् — you shall obtain) · श्रियम् (acc. sg. f. — splendor) · तस्मात् (indecl. — therefore) · भद्रे (printed हद्रे in तस्माद्धद्रे, read भद्रे; voc. sg. f. — O blessed one) · अद्य (printed हद्रेऽद्य, read भद्रे अद्य; indecl. — today) · यातव्यम् (gerundive nom. sg. n. of √या — must go) · समीपम् (acc. sg. n. — near) · पौरवस्य (gen. sg. m. — of the Paurava) · ह (indecl. — indeed)
 
@@ -171,7 +171,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Thinking that much time has passed, he does not come of his own accord, O fair-smiling one. Go and propitiate King Duṣyanta, desiring his welfare."
 
-**What happens:** Thinking much time has passed, he does not come of his own accord, O fair-smiling; go propitiate King Duṣyanta, desiring his welfare.
+**What happens:** 'Since much time has passed, he thinks, he has not come for you by himself, fair-smiling lady. Go to King Duṣyanta and win him over, with his good at heart.'
 
 **Word-by-word:** स्वयम् (indecl. — himself) · न (printed नायाति, read न आयाति; indecl. — not) · आयाति (pres. 3 sg. of आ + √या — comes) · मत्वा (gerund of √मन् — thinking) · ते (gen. sg. of त्वद् — of you) · गतम् (pp. acc. sg. m. of √गम् — gone) · कालम् (acc. sg. m. — time) · शुचिस्मिते (voc. sg. f. — O radiant-smiled one) · गत्वा (gerund of √गम् — having gone) · आराधय (printed गत्वाऽऽराधय, read गत्वा आराधय; imper. 2 sg. causative of आ + √राध् — propitiate) · राजानम् (acc. sg. m. of राजन् — king) · दुष्यन्तम् (acc. sg. m. — Duṣyanta) · हितकाम्यया (instr. sg. f. — desiring welfare: हित + काम्या)
 
@@ -203,7 +203,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "and especially for husbands, reunion is most salutary. Therefore, O daughter, you must depart with the prince, desiring to please me."
 
-**What happens:** and especially for husbands, reunion is most salutary; therefore, O daughter, depart with the prince, desiring to please me.
+**What happens:** 'Above all, a husband gains most from being reunited with his wife. So, my child, go with the prince, since it would please me.'
 
 **Word-by-word:** भर्तृणाम् (gen. pl. m. of भर्तृ — of husbands) · च (indecl. — and) · विशेषेण (instr. sg. m. — especially) · हितम् (nom. sg. n. — wholesome) · संगमनम् (nom. sg. n. — reunion) · भवेत् (opt. 3 sg. of √भू — would be) · तस्मात् (indecl. — therefore) · पुत्रि (voc. sg. f. — O daughter) · कुमारेण (instr. sg. m. — with the boy) · गन्तव्यम् (gerundive nom. sg. n. of √गम् — must go) · मत्प्रियेप्सया (printed मत्प्रियेप्सया; instr. sg. f. — from desire to please me: मत् + प्रिय + इषया)
 
@@ -237,7 +237,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Vaiśampāyana said: Having spoken thus to his daughter there, Kaṇva addressed his grandson, embracing the Paurava boy with both arms and smelling the crown of his head:"
 
-**What happens:** Having spoken thus to his daughter, Kaṇva addressed his grandson, embracing the Paurava boy with both arms and smelling the crown of his head:
+**What happens:** Vaiśampāyana said that after saying this to Śakuntalā, Kaṇva turned to his grandson. He hugged the Paurava boy in both arms and smelled the top of his head:
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · सुताम् (acc. sg. f. — to his daughter) · तत्र (indecl. — there) · पौत्रम् (acc. sg. m. — grandson) · कण्वः (nom. sg. m. — Kaṇva) · अभ्यभाषत (imperf. 3 sg. middle of अभि + √भाष् — addressed) · परिष्वज्य (gerund of परि + √स्वञ्ज् — having embraced) · च (indecl. — and) · बाहुभ्याम् (instr. du. m. — with both arms) · मूर्ध्नि (printed मूर्ध्यु in मूर्ध्युपाघ्राय, read मूर्ध्नि; loc. sg. m. of मूर्धन् — on the head) · उपाघ्राय (gerund of उप + आ + √घ्रा — having smelled/kissed) · पौरवम् (acc. sg. m. — the Paurava)
 
@@ -285,7 +285,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "That foremost of kings is your father; be obedient to his will. Assume naturally the kingdom of your father and forefathers."
 
-**What happens:** That foremost king is your father; be obedient to his will; assume naturally the kingdom of your father and forefathers.
+**What happens:** 'That greatest of rulers is your own father. Obey him gladly and take up the realm that belonged to your father and his fathers before him.'
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · पिता (nom. sg. m. — father) · तव (gen. sg. of त्वद् — your) · राजेन्द्रः (printed राजेन्द्रस्, read राजेन्द्रः; nom. sg. m. — lord of kings: राज + इन्द्र) · तस्य (gen. sg. m. of तद् — of him) · त्वम् (nom. sg. of त्वद् — you) · वशगः (nom. sg. m. — obedient: वश + ग) · भव (imper. 2 sg. of √भू — become) · पितृपैतामहम् (acc. sg. n. — belonging to father and grandfather: पितृ + पैतामह) · राज्यम् (acc. sg. n. — kingdom) · आतिष्ठस्व (imper. 2 sg. middle of आ + √स्था — assume) · स्वभावतः (abl. sg. m. — naturally: स्वभाव + तस्)
 
@@ -319,7 +319,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Vaiśampāyana said: Saluting the sage’s feet, the Paurava boy spoke these words: “You are my father, O Brahmin-sage; you are my mother, and you are my refuge."
 
-**What happens:** Vaiśampāyana said: saluting the sage's feet, the Paurava boy spoke: 'You are my father, O Brahmin-sage; you are my mother, and my refuge.'
+**What happens:** Vaiśampāyana said that the Paurava boy bowed to the sage's feet and said, 'To me you are both father and mother, O Brahmin-seer. You are my only shelter.'
 
 **Word-by-word:** अभिवाद्य (gerund of अभि + √वद् — having saluted) · मुनेः (gen. sg. m. of मुनि — of the sage) · पादौ (acc. du. m. — feet) · पौरवः (nom. sg. m. — the Paurava) · वाक्यम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · त्वम् (nom. sg. of त्वद् — you) · पिता (nom. sg. m. — father) · मम (gen. sg. of अस्मद् — my) · विप्रर्षे (printed विप्र्षे, read विप्रर्षे; voc. sg. m. — O Brahmin-sage: विप्र + ऋषि) · त्वम् (nom. sg. of त्वद् — you) · माता (nom. sg. f. — mother) · त्वम् (nom. sg. of त्वद् — you) · गतिः (nom. sg. f. — refuge) · च (indecl. — and) · मे (gen. sg. of अस्मद् — of me)
 
@@ -351,7 +351,7 @@ Beholding the boy and his superhuman deeds, Kaṇva reflects it is time for his 
 
 **Translation:** "Let Śakuntalā, who longs for her husband, go by herself as she pleases! Devoted to your service, I shall dwell at the soles of your feet."
 
-**What happens:** Let Śakuntalā, longing for her husband, go by herself as she pleases; devoted to your service, I shall dwell at the soles of your feet.
+**What happens:** 'Let Śakuntalā depart alone whenever she wishes, since she aches to join her husband. As for me, I will stay at your feet and serve you faithfully.'
 
 **Word-by-word:** शकुन्तला (nom. sg. f. — Śakuntalā) · भर्तृकामा (nom. sg. f. — desirous of her husband: भर्तृ + कामा) · स्वयम् (indecl. — herself) · यातु (imper. 3 sg. of √या — let her go) · यथेष्टतः (indecl. — as she wishes: यथा + इष्टतः) · अहम् (nom. sg. of अस्मद् — I) · सुश्रूषणपरः (nom. sg. m. — devoted to service: सुश्रूषण + पर) · पादमूले (loc. sg. n. — at the root of the feet: पाद + मूल) · वसामि (pres. 1 sg. of √वस् — I dwell) · वः (gen. pl. of युष्मद् — of you)
 

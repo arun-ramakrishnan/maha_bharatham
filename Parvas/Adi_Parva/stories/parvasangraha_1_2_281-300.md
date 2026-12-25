@@ -43,7 +43,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Wherein the battles that transpired are recounted in due sequence ( _vṛttāni_ _cātha_ _yuddhāni_ _kīrtyante_ _yatra_ _bhā-_ _gaśaḥ_ ), and the destruction of the foremost Kurus ( _vināśaḥkuru-mukhyānām_ ) is celebrated in the Śalyaparva;
 
-**What happens:** Wherein the battles that transpired are recounted in due sequence, and the destruction of the foremost Kurus is celebrated in the Śalyaparva.
+**What happens:** The Śalyaparva follows the fights in order and tells how the leading Kurus were destroyed.
 
 **Word by word:** *vṛttāni cātha yuddhāni kīrtyante yatra bhāgaśaḥ* — "and where the battles that happened are celebrated part by part"; *vināśaḥ kurumukhyānāṃ śalyaparvaṇi kīrtyate* — "the destruction of the foremost Kurus is declared in the Śalyaparva."
 
@@ -58,7 +58,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Herein too is the death of Śalya at the hands of high-souled Dharmarāja ( _dharmarājān_ _mahātmanaḥ_ ), and the slaying of Śakuni right here by Sahadeva in battle ( _sahadevena saṃyuge_ ); _†_ **[1.2.283]** And when the army was nearly wiped out and only a remnant survived ( _hata-bhūyiṣṭhe kiñcic-chiṣṭe_ ), wherein Suyodhana entered a lake and, congealing the waters ( _saṃstabhyāpo_ ), remained concealed; _†_ **[1.2.284]** Wherein tidings of him were reported to Bhīma by hunters ( _pravṛttis tatra cākhyātā..._ _lubdhakaiḥ_ ), and by the taunting words of wise Dharmarāja ( _kṣepa-yuktair vacobhiś ca_ ), _†_ **[1.2.285]** Wherein the intensely wrathful son of Dhṛtarāṣṭra rose up from the lake ( _hradāt_ _samutthitaḥ_ ) and fought a mace-duel with Bhīma ( _bhīmena gadayā yuddham..._ _kṛtavān saha_ ).
 
-**What happens:** Herein too is the death of Śalya at the hands of high-souled Dharmarāja, and the slaying of Śakuni right here by Sahadeva in battle.
+**What happens:** Noble Dharmarāja puts Śalya to death here, and Sahadeva kills Śakuni in the same fight.
 
 **Word by word:** *śalyasya nidhanaṃ cātra dharmarājān mahātmanaḥ* — "and here the death of Śalya from the high-souled Dharma-king"; *śakuneś ca vadho 'traiva sahadevena saṃyuge* — "and the slaying of Śakuni right here by Sahadeva in war."
 
@@ -73,7 +73,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** And when the army was nearly wiped out and only a remnant survived ( _hata-bhūyiṣṭhe kiñcic-chiṣṭe_ ), wherein Suyodhana entered a lake and, congealing the waters ( _saṃstabhyāpo_ ), remained concealed;
 
-**What happens:** And when the army was nearly wiped out and only a remnant survived, wherein Suyodhana entered a lake and, congealing the waters, remained.
+**What happens:** With most of the force gone and just a few left alive, Suyodhana went into a lake, froze the water solid, and hid there.
 
 **Word by word:** *sainye ca hatabhūyiṣṭhe kiñcic chiṣṭe suyodhanaḥ* — "and when the army was mostly killed and a little remained, Suyodhana"; *hradaṃ praviśya yatrāsau saṃstabhyāpo vyavasthitaḥ* — "entered a lake and stood there, having congealed the waters."
 
@@ -88,7 +88,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Wherein tidings of him were reported to Bhīma by hunters ( _pravṛttis tatra cākhyātā..._ _lubdhakaiḥ_ ), and by the taunting words of wise Dharmarāja ( _kṣepa-yuktair vacobhiś ca_ ),
 
-**What happens:** Wherein tidings of him were reported to Bhīma by hunters, and by the taunting words of wise Dharmarāja.
+**What happens:** Hunters brought Bhīma word of where he hid, and prudent Dharmarāja goaded him with cutting remarks.
 
 **Word by word:** *pravṛttis tatra cākhyātā yatra bhīmasya lubdhakaiḥ* — "where the news was told to Bhīma by hunters"; *kṣepayuktair vacobhiś ca dharmarājasya dhīmataḥ* — "and with taunt-bearing words of the wise Dharma-king."
 
@@ -103,7 +103,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Wherein the intensely wrathful son of Dhṛtarāṣṭra rose up from the lake ( _hradāt_ _samutthitaḥ_ ) and fought a mace-duel with Bhīma ( _bhīmena gadayā yuddham..._ _kṛtavān saha_ ).
 
-**What happens:** Wherein the intensely wrathful son of Dhṛtarāṣṭra rose up from the lake and fought a mace-duel with Bhīma.
+**What happens:** Furious beyond measure, Dhṛtarāṣṭra's son came up out of the water and met Bhīma in a club fight.
 
 **Word by word:** *hradāt samutthito yatra dhārtarāṣṭro 'tyamarṣaṇaḥ* — "where the excessively wrathful son of Dhṛtarāṣṭra rose from the lake"; *bhīmena gadayā yuddhaṃ yatrāsau kṛtavān saha* — "and fought a mace-battle with Bhīma."
 
@@ -118,7 +118,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** And at the juncture of the duel ( _samavāye_ _ca_ _yuddhasya_ ), the arrival of Rāma [Balarāma] is recalled, and the sanctity of the sacred fords of the Sarasvatī ( _sarasvatyāś ca tīrthānāṃpuṇyatā_ ) is celebrated;
 
-**What happens:** And at the juncture of the duel, the arrival of Rāma [Balarāma] is recalled, and the sanctity of the sacred fords of the Sarasvatī is celebrated.
+**What happens:** As the two men met for the fight, Rāma Balarāma is said to have arrived, and the holy river crossings of the Sarasvatī are praised.
 
 **Word by word:** *samavāye ca yuddhasya rāmasyāgamanaṃ smṛtam* — "and at the gathering of the battle, Rāma's arrival is remembered"; *sarasvatyāś ca tīrthānāṃ puṇyatā parikīrtitā* — "and the sacredness of the Sarasvatī's fords is proclaimed."
 
@@ -133,7 +133,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** The tumultuous mace-duel ( _gadā-yuddhaṃca tumulam_ ) is proclaimed right here, wherein King Duryodhana in combat with Bhīma
 
-**What happens:** The tumultuous mace-duel is proclaimed right here, wherein King Duryodhana in combat with Bhīma...
+**What happens:** Here begins the loud and violent club battle, in which King Duryodhana faces Bhīma.
 
 **Word by word:** *gadāyuddhaṃ ca tumulamatraiva parikīrtitam* — "and the uproarious mace-duel is celebrated right here"; *duryodhanasya rājño 'tha yatra bhīmena saṃyuge* — "of King Duryodhana, there, with Bhīma in battle."
 
@@ -148,7 +148,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Had both his thighs violently shattered in battle ( _ūrū bhagnau prasahyājau_ ) by a mace of terrible velocity ( _gadayā_ _bhīma-vegayā_ )—this is designated the ninth book, wondrous and rich in meaning ( _adbhutam arthavat_ ). _†_ **[1.2.289]** Fifty-nine chapters are proclaimed in this book ( _ekona-ṣaṣṭir adhyāyāḥ_ ), enumerated with manifold episodes; now the count of verses is told here:
 
-**What happens:** Had both his thighs violently shattered in battle by a mace of terrible velocity — this is designated the ninth book, wondrous and rich in meaning.
+**What happens:** A club swung with dreadful force smashed both of his thigh bones, and this forms the ninth book, a marvel full of meaning.
 
 **Word by word:** *ūrū bhagnau prasahyājau gadayā bhīmavegayā* — "both thighs were broken violently in the arena by the mace of Bhīma's speed"; *navamaṃ parva nirdiṣṭam etad bhutam arthavat* — "this is pointed out as the ninth Parva, wondrous, meaningful."
 
@@ -163,7 +163,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 > एकोनषष्टिरध्यायाः पर्वण्यत्र प्रकीर्तिताः। संख्याता बहुवृत्तान्ताः श्ोकसंख्याऽत्र कथ्यते ॥ २८९ ॥
 **Translation:** Fifty-nine chapters are proclaimed in this book ( _ekona-ṣaṣṭir adhyāyāḥ_ ), enumerated with manifold episodes; now the count of verses is told here:
 
-**What happens:** Fifty-nine chapters are proclaimed in this book, enumerated with manifold episodes; now the count of verses is told here.
+**What happens:** This volume lists 59 chapters packed with varied tales. Now comes the number of its verses:
 
 **Word by word:** *ekonaṣaṣṭir adhyāyāḥ parvaṇy atra prakīrtitāḥ* — "fifty-nine chapters are celebrated here in this Parva"; *saṅkhyātā bahuvṛttāntāḥ śloka-saṅkhyā 'tra kathyate* — "counted, rich in episodes; the number of ślokas is here told."
 
@@ -178,7 +178,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Three thousand ślokas, two hundred, and twenty besides ( _trīṇi śloka-sahasrāṇi dve śate viṃśatis tathā_ ), composed by the sage who bears the renown of the Kauravas ( _muninā saṃpraṇītāni kauravāṇāṃyaśobhṛtā_ ).
 
-**What happens:** Three thousand ślokas, two hundred, and twenty besides, composed by the sage who bears the renown of the Kauravas.
+**What happens:** The sage famous for the Kauravas' renown wrote 3,220 verses.
 
 **Word by word:** *trīṇi ślokasahasrāṇi dve śate viṃśatis tathā* — "three thousand ślokas, two hundred, and twenty"; *muninā saṃpraṇītāni kauravāṇāṃ yaśobhṛtā* — "composed by the sage who bears the Kurus' glory."
 
@@ -193,7 +193,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Next I shall proclaim the dreadful Sauptikaparva ( _sauptikaṃparva dāruṇam_ ), wherein King Duryodhana, his thighs shattered and filled with unyielding wrath ( _bhagnorum..._ _amarṣaṇam_ ),
 
-**What happens:** Next I shall proclaim the dreadful Sauptikaparva, wherein King Duryodhana, his thighs shattered and filled with unyielding wrath...
+**What happens:** I will now tell the grim Sauptikaparva, where King Duryodhana's thighs are broken and his rage will not yield.
 
 **Word by word:** *ataḥ paraṃ pravakṣyāmi sauptikaṃ parva dāruṇam* — "thereafter I will proclaim the Sauptika Parva, the dreadful"; *bhagnoram yatra rājānaṃ duryodhanam amarṣaṇam* — "where King Duryodhana, his thighs broken and unappeased."
 
@@ -208,7 +208,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** When the Pāṇḍavas had departed ( _apayāteṣu pārtheṣu_ ), those three chariot-warriors—Kṛtavarman, Kṛpa, and Droṇa’s son [Aśvatthāman]—approached at evening ( _sāyāhne_ ), as he lay drenched in blood ( _rudhirokṣitam_ ), _†_ **[1.2.293]** And coming together beheld him fallen upon the forefront of the battlefield ( _bhūmau patitaṃraṇa-mūrdhani_ ); wherein the great chariot-warrior Droṇa’s son, firm in fury ( _dṛḍha-krodho drauṇiḥ_ ), vowed:
 
-**What happens:** When the Pāṇḍavas had departed, those three chariot-warriors — Kṛtavarman, Kṛpa, and Droṇa's son [Aśvatthāman] — approached at evening, as he lay drenched in blood.
+**What happens:** Once the Pāṇḍavas had gone, those three chariot fighters — Kṛtavarman, Kṛpa, and Droṇa's son — drew near at dusk, where he lay soaked in blood.
 
 **Word by word:** *apayāteṣu pārtheṣu trayas te 'bhyāyayū rathāḥ* — "when the Pārthas had gone away, those three chariots approached"; *kṛtavarmā kṛpo drauṇiḥ sāyāhne rudhirokṣitam* — "Kṛtavarman, Kṛpa, and Drauṇi, at evening, to him drenched in blood."
 
@@ -223,7 +223,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** And coming together beheld him fallen upon the forefront of the battlefield ( _bhūmau patitaṃraṇa-mūrdhani_ ); wherein the great chariot-warrior Droṇa’s son, firm in fury ( _dṛḍha-krodho drauṇiḥ_ ), vowed:
 
-**What happens:** And coming together beheld him fallen upon the forefront of the battlefield; wherein the great chariot-warrior Droṇa's son, firm in fury...
+**What happens:** They met and saw him lying at the front of the field. Then Droṇa's son, a great chariot fighter consumed by rage, made a vow:
 
 **Word by word:** *sametya dṛśur bhūmau patitaṃ raṇamūrdhani* — "having met, they saw him fallen on the earth at the war's front"; *pratijajñe dṛḍhakrodho drauṇir yatra mahārathaḥ* — "where Drauṇi, the great chariot-warrior, firm in anger, vowed."
 
@@ -238,7 +238,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** “Without slaying all the Pāñcālas led by Dhṛṣṭadyumna, and the Pāṇḍavas together with their ministers ( _pāṇḍavāṃś ca sahāmātyān_ ), I shall not unfasten my armor ( _na vimokṣyāmi daṃśanam_ )!” _†_ **[1.2.295]** Wherein, having spoken thus to the king and departed ( _apakramya trayo rathāḥ_ ), those three chariot-warriors at the hour of sunset ( _sūryāstamana-velāyām_ ) reached a great forest.
 
-**What happens:** "Without slaying all the Pāñcālas led by Dhṛṣṭadyumna, and the Pāṇḍavas together with their ministers, I shall not unfasten my armor."
+**What happens:** 'My armor stays on until Dhṛṣṭadyumna and all his Pāñcālas, with the Pāṇḍavas and their ministers, are dead.'
 
 **Word by word:** *ahatvā sarvapāñcālān dhṛṣṭadyumnapurogamān* — "without killing all the Pāñcālas headed by Dhṛṣṭadyumna"; *pāṇḍavāṃś ca sahāmātyān na vimokṣyāmi daṃśanam* — "and the Pāṇḍavas with their ministers, I will not loosen my armor."
 
@@ -253,7 +253,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 > यत्रैवमुक्त्वा राजानमपक्रम्य त्रयो रथाः। सूर्यास्तमनवेलायामासेदुस्ते महद्धनम् ॥ २९५ ॥
 **Translation:** Wherein, having spoken thus to the king and departed ( _apakramya trayo rathāḥ_ ), those three chariot-warriors at the hour of sunset ( _sūryāstamana-velāyām_ ) reached a great forest.
 
-**What happens:** Wherein, having spoken thus to the king and departed, those three chariot-warriors at the hour of sunset reached a great forest.
+**What happens:** After saying this to the king, the three chariot fighters left as the sun was going down and came to a huge wood.
 
 **Word by word:** *evam uktvā rājānam apakramya trayo rathāḥ* — "having spoken thus to the king and left, the three chariots"; *sūryāstamanavelāyām āsedus te mahad vanam* — "at the time of sunset they reached a great forest."
 
@@ -268,7 +268,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 > न्यग्रोधस्याथ महतो यत्राधस्ताद्भ्यवस्थिताः। ततः काकान्बहून्नात्री रष्ट्रोलूकेन हिंसितान् ॥ २९६ ॥
 **Translation:** Wherein, resting beneath a mighty banyan tree ( _nyagrodhasyātha mahato..._ _adhastād vyavasthitāḥ_ ), beholding in the night many crows slain by an owl ( _kākān bahūn rātrau dṛṣṭvolūkena hiṃsitān_ ),
 
-**What happens:** Wherein, resting beneath a mighty banyan tree, beholding in the night many crows slain by an owl...
+**What happens:** They stopped to rest under a vast banyan and saw, in the dark, a whole flock of crows killed by an owl.
 
 **Word by word:** *nyagrodhasyātha mahato yatrādhastād vyavasthitāḥ* — "where they stood beneath a great banyan tree"; *tataḥ kākān bahūn rātrau dṛṣṭvolūkena hiṃsitān* — "then, at night, [they] saw many crows killed by an owl."
 
@@ -283,7 +283,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** Droṇa’s son, possessed by wrath ( _krodha-samāviṣṭaḥ_ ) and brooding on his father’s slaying ( _pitur vadham anus-_ _maran_ ), set his mind upon the slaughter of the sleeping Pāñcālas ( _prasuptānāṃvadhaṃprati mano dadhe_ ).
 
-**What happens:** Droṇa's son, possessed by wrath and brooding on his father's slaying, set his mind upon the slaughter of the sleeping Pāñcālas.
+**What happens:** Still grieving over his father's death, Droṇa's son let fury take him and planned to destroy the Pāñcālas while they slept.
 
 **Word by word:** *drauṇiḥ krodhasamāviṣṭaḥ pitur vadham anusmaran* — "Drauṇi, possessed by anger, recalling his father's killing"; *pāñcālānāṃ prasuptānāṃ vadhaṃ prati mano dadhe* — "set his mind on the slaughter of the sleeping Pāñcālas."
 
@@ -298,7 +298,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** And going to the gate of the camp ( _gatvā ca śibira-dvāri_ ), he beheld there a terrifying Rākṣasa of dreadful form ( _durdarśaṃ..._ _ghora-rūpam_ ), standing so as to fill the very sky ( _divam āvṛtya dhiṣṭhitam_ );
 
-**What happens:** And going to the gate of the camp, he beheld there a terrifying Rākṣasa of dreadful form, standing so as to fill the very sky.
+**What happens:** When he reached the camp entrance, a monstrous Rākṣasa of hideous shape stood there, big enough to blot out the sky.
 
 **Word by word:** *gatvā ca śibira-dvāri durdarśaṃ tatra rākṣasam* — "and going to the camp's gate, a terrible Rākṣasa there"; *ghorarūpam apaśyat sa divām āvṛtya tiṣṭhatam* — "he saw a dreadful-form one, standing covering the sky."
 
@@ -313,7 +313,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 > तेन व्याघातमस्त्राणां क्रियमाणमवेक्ष्य च। द्रौणिर्यत्र विरूपाक्षं रुद्रमाराध्य सत्वरः ॥ २९९ ॥
 **Translation:** And seeing the neutralization of his weapons wrought by him ( _vyāghātam astrāṇāṃkriyamāṇam avekṣya ca_ ), wherein Droṇa’s son swiftly propitiated three-eyed Rudra ( _virūpākṣaṃrudram ārādhya satvaraḥ_ ),
 
-**What happens:** And seeing the neutralization of his weapons wrought by him, wherein Droṇa's son swiftly propitiated three-eyed Rudra.
+**What happens:** When he saw that the demon had blunted his weapons, Droṇa's son at once worshiped Rudra of the three eyes.
 
 **Word by word:** *tena vyāghātam astrāṇāṃ kriyamāṇam avekṣya ca* — "and having seen the obstruction of his weapons being made by him"; *drauṇir yatra virūpākṣaṃ rudram ārādhya satvaraḥ* — "where Drauṇi, swift, propitiated the three-eyed Rudra."
 
@@ -328,7 +328,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 **Translation:** And [slew] the Pāñcālas led by Dhṛṣṭadyumna together with their attendants, and all the sons of Draupadī ( _draupadeyāṃś ca sarvaśaḥ_ ), sleeping trustfully in the night ( _prasuptān niśi viśvastān_ ).
 
-**What happens:** And [slew] the Pāñcālas led by Dhṛṣṭadyumna together with their attendants, and all the sons of Draupadī, sleeping trustfully in the night.
+**What happens:** He then killed Dhṛṣṭadyumna's Pāñcālas and their followers, and every son of Draupadī, all of them asleep without fear at night.
 
 **Word by word:** *prasuptān niśi viśvastān dhṛṣṭadyumnapurogamān* — "the sleeping, trusting ones at night, headed by Dhṛṣṭadyumna"; *pāñcālān saparīvārān draupadeyāṃś ca sarvaśaḥ* — "the Pāñcālas with their retinues, and all the sons of Draupadī."
 

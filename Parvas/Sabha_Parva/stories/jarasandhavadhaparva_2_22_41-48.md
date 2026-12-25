@@ -85,7 +85,7 @@ Meanwhile (46 = CE 2.20.32, verbatim), O king, the all-pervading Śauri — that
 
 **Translation:** Whose two names, O king—Haṃsa and Ḍibhika—had formerly been celebrated by men throughout the mortal world, honored among the people.
 
-**What happens:** whose two names, O king — Haṁsa and Ḍibhika — had formerly been celebrated by men throughout the mortal world, honored among the people.
+**What happens:** O king, men everywhere on earth once praised and revered these two, known as Haṁsa and Ḍibhika.
 
 **Word-by-word:** ययोः (gen. du. m. of यद् — whose [two]) · ते (nom. du. m. of तत् — those two) · नामनी (nom. du. n. of नामन् — names) · राजन् (voc. sg. m. of राजन् — O king) · हंसेति (printed हंसेति डिबिकेति, split हंसा + इति + डिभिका + इति, read हंसेति; nom. du. m. of हंस — Haṁsa [and], thus Haṁsa) · डिबिकेति (printed हंसेति डिबिकेति, split हंसा + इति + डिभिका + इति, read डिबिकेति; nom. du. m. of डिभिक — Ḍibhika, thus Ḍibhika) · पूर्वम् (indecl. — formerly) · सङ्कथिते (nom. du. n. of सङ्कथित — celebrated, spoken of) · पुम्भिः (instr. pl. m. of पुमान् — by men) · नृलोके (printed नुलोके, read नृलोके; loc. sg. m. of नृलोक, नृ + लोक — throughout the mortal world) · लोकसत्कृते (loc. sg. m. of लोकसत्कृत, लोक + सत्कृत — honored among the people)
 

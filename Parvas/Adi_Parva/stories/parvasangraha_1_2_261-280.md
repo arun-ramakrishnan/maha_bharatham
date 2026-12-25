@@ -43,7 +43,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** And the remnant of the Saṃśaptakas was utterly wiped out in battle ( _kṛtaṃniḥśeṣam_ _āhave_ ); nine crores of those high-souled Saṃśaptaka heroes _†_ **[1.2.262]** Were dispatched to the abode of Yama ( _prāpitā yama-sādanam_ ) by the diademed Arjuna bursting forth; and the sons of Dhṛtarāṣṭra, as well as the stone-hurling warriors ( _pāṣāṇa-yodhinaḥ_ ), _†_ **[1.2.263]** And the Nārāyaṇa cowherd-warriors, wondrous fighters in combat ( _samare_ _citra-yodhinaḥ_ ); Alambuṣa, Śrutāyus, and the valiant Jalasandha,
 
-**What happens:** And the remnant of the Saṃśaptakas was utterly wiped out in battle; nine crores of those high-souled Saṃśaptaka heroes...
+**What happens:** Not one of the surviving Saṃśaptakas escaped the fight. Nine crores of those noble Saṃśaptaka warriors...
 
 **Word by word:** *saṃśaptakāvaśeṣam ca kṛtaṃ niḥśeṣam āhave* — "and the remainder of the Saṃśaptakas was made without remainder in battle"; *saṃśaptakānāṃ vīrāṇāṃ koṭyo nava mahātmanām* — "nine crores of the high-souled hero Saṃśaptakas."
 
@@ -58,7 +58,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 > किरीटिनाभिनिष्क्रम्य प्रापिता यमसादनम्। धृतराष्ट्रस्य पुत्राश्च तथा पाषाणयोधिनः ॥ २६२ ॥
 **Translation:** Were dispatched to the abode of Yama ( _prāpitā yama-sādanam_ ) by the diademed Arjuna bursting forth; and the sons of Dhṛtarāṣṭra, as well as the stone-hurling warriors ( _pāṣāṇa-yodhinaḥ_ ),
 
-**What happens:** Were dispatched to the abode of Yama by the diademed Arjuna bursting forth; and the sons of Dhṛtarāṣṭra, as well as the stone-hurling warriors...
+**What happens:** Crowned Arjuna burst out and sent them to Yama's home, along with Dhṛtarāṣṭra's sons and the soldiers who hurled rocks.
 
 **Word by word:** *kirīṭinā abhiniṣkramya prāpitā yamasādanam* — "by the diademed one, having burst forth, [they] were brought to Yama's abode"; *dhṛtarāṣṭrasya putrāś ca tathā pāṣāṇayodhinaḥ* — "and Dhṛtarāṣṭra's sons, and also the stone-fighting warriors."
 
@@ -73,7 +73,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 > नारायणाश्च गोपालाः समरे चित्रयोधिनः। अलम्बुषः श्रुतायुश्च जलसन्धश्च वीर्यवान् ॥ २६३ ॥
 **Translation:** And the Nārāyaṇa cowherd-warriors, wondrous fighters in combat ( _samare_ _citra-yodhinaḥ_ ); Alambuṣa, Śrutāyus, and the valiant Jalasandha,
 
-**What happens:** And the Nārāyaṇa cowherd-warriors, wondrous fighters in combat; Alambuṣa, Śrutāyus, and the valiant Jalasandha...
+**What happens:** The Nārāyaṇa men who tended cows and fought with marvelous skill, along with Alambuṣa, Śrutāyus, and gallant Jalasandha.
 
 **Word by word:** *nārāyaṇāś ca gopālāḥ* — "the Nārāyaṇa cowherd troops"; *samare citrayodhinaḥ* — "wondrous fighters in battle"; *alambuṣaḥ śrutāyuś ca jalasandhaś ca vīryavān* — "Alambuṣa, Śrutāyus, and the valorous Jalasandha."
 
@@ -103,7 +103,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Here too, when Droṇa had been struck down in battle ( _droṇe_ _yudhi_ _nipātite_ ), Aśvatthāman, consumed with indignation ( _amarṣitaḥ_ ), unleashed the fierce Nārāyaṇa weapon ( _astraṃprāduścakārogram nārāyaṇam_ ).
 
-**What happens:** Here too, when Droṇa had been struck down in battle, Aśvatthāman, consumed with indignation, unleashed the fierce Nārāyaṇa weapon.
+**What happens:** Here too, after Droṇa fell in battle, Aśvatthāman burned with fury and let fly the grim Nārāyaṇa missile.
 
 **Word by word:** *aśvatthāmā api cātraiva* — "and Aśvatthāman right here"; *droṇe yudhi nipātite* — "when Droṇa was felled in battle"; *astraṃ prāduścakārogrā nārāyaṇam amarṣitaḥ* — "the enraged one manifested the terrible Nārāyaṇa weapon."
 
@@ -118,7 +118,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 > आग्रेयं कीर्त्यते यत्र रुद्रमाहात्म्यमुत्तमम्। व्यासस्य चाप्यागमनं माहात्म्यं कृष्णपार्थयोः ॥ २६६ ॥
 **Translation:** Wherein the Āgneya weapon is celebrated, along with the supreme majesty of Rudra ( _rudra-māhātmyam_ _uttamam_ ), the arrival of Vyāsa, and the greatness of Kṛṣṇa and Pārtha ( _māhātmyaṃkṛṣṇa-pārthayoḥ_ ).
 
-**What happens:** Wherein the Āgneya weapon is celebrated, along with the supreme majesty of Rudra, the arrival of Vyāsa, and the greatness of Kṛṣṇa and Pārtha.
+**What happens:** It praises the Āgneya missile and Rudra's highest glory, and recounts Vyāsa's coming and the might of Kṛṣṇa and Pārtha.
 
 **Word by word:** *āgreyam kīrtyate yatra* — "where the Āgneya [weapon] is celebrated"; *rudramāhātmyam uttamam* — "the supreme glory of Rudra"; *vyāsasya cāpy āgamanaṃ* — "and the coming of Vyāsa"; *māhātmyaṃ kṛṣṇapārthayoḥ* — "the greatness of Kṛṣṇa and Pārtha."
 
@@ -133,7 +133,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** This is declared the great seventh book in the Bhārata ( _saptamaṃbhārate parva mahat_ ), wherein those lords of the earth for the most part met their end ( _prāyaśo nidhanaṃgatāḥ_ ).
 
-**What happens:** This is declared the great seventh book in the Bhārata, wherein those lords of the earth for the most part met their end.
+**What happens:** The Bhārata calls this its grand Book Seven, where nearly all those earthly kings met their deaths.
 
 **Word by word:** *saptamaṃ bhārate parva mahad etad udāhṛtam* — "this is proclaimed the great seventh Parva in the Bhārata"; *yatra te pṛthivīpālāḥ prāyaśo nidhanaṃ gatāḥ* — "where those guardians of the earth mostly went to destruction."
 
@@ -148,7 +148,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Those heroic bulls among men who were named in the Droṇaparva—herein are declared one hundred chapters and seventy chapters besides ( _tathādhyāyāś ca saptatiḥ_ ),
 
-**What happens:** Those heroic bulls among men who were named in the Droṇaparva — herein are declared one hundred chapters and seventy chapters besides.
+**What happens:** The book tells of those heroic 'bulls among men' named in the Droṇaparva, and runs to 170 chapters.
 
 **Word by word:** *droṇaparvaṇi ye śūrā nirdiṣṭāḥ puruṣarṣabhāḥ* — "the hero bulls among men who were named in the Droṇaparva"; *atra adhyāyaśataṃ proktaṃ tathādhyāyāś ca saptatiḥ* — "here are declared a hundred chapters and seventy more."
 
@@ -163,7 +163,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Eight thousand ślokas, and nine hundred more, and nine ślokas besides ( _ślokā nava tathaivātra_ ), enumerated here by the seer of truth ( _tattva-darśinā_ ),
 
-**What happens:** Eight thousand ślokas, and nine hundred more, and nine ślokas besides, enumerated here by the seer of truth.
+**What happens:** The sage who sees the truth gives 8,909 verses: eight thousand, nine hundred, and nine.
 
 **Word by word:** *aṣṭau ślokasahasrāṇi* — "eight thousand ślokas"; *tathā nava śatāni ca* — "and nine hundred"; *ślokā nava tathaivātra saṅkhyātās tattvadarśinā* — "and nine ślokas here, counted by the seer of truth."
 
@@ -178,7 +178,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** The sage son of Parāśara, having reflected upon the Droṇaparva ( _sañcintya droṇa-parvaṇi_ ). Next is proclaimed the supremely wondrous Karṇaparva ( _karṇa-parva procyate paramādbhutam_ ).
 
-**What happens:** The sage son of Parāśara, having reflected upon the Droṇaparva. Next is proclaimed the supremely wondrous Karṇaparva.
+**What happens:** Parāśara's son, that sage, had thought over the Droṇaparva. Now comes the Karṇaparva, a most astonishing book.
 
 **Word by word:** *pārāśaryeṇa muninā sañcintya droṇaparvaṇi* — "by the sage son of Parāśara, having pondered the Droṇaparva"; *ataḥ paraṃ karṇaparva procyate paramādbhutam* — "thereafter the Karṇaparva is proclaimed, supremely marvelous."
 
@@ -193,7 +193,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Wherein is recounted the appointment of the wise king of Madra [Śalya] as charioteer ( _sārathye viniyogaś ca_ ), and wherein the ancient fall of Tripura ( _paurāṇaṃtripurasya nipātanam_ ) is narrated;
 
-**What happens:** Wherein is recounted the appointment of the wise king of Madra [Śalya] as charioteer, and wherein the ancient fall of Tripura is told.
+**What happens:** It tells how the prudent Madra king was made a charioteer, and repeats the old tale of Tripura's downfall.
 
 **Word by word:** *nigrahānugrahau cāpi viditau te narādhipa* — "restraint and favor are known to you, O king of men"; *nātyantam evānuvṛttiḥ kāryā te putrarakṣaṇe* — "in protecting your son, utter compliance need not be practiced" (the editors' summary of the address to Duryodhana).
 
@@ -208,7 +208,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Herein too is the harsh exchange between Karṇa and Śalya upon setting out ( _prayāṇe paruṣaś cātra saṃvādaḥ_ ), and the fable of the Swan and the Crow ( _haṃsa-kākīyam ākhyānam_ ), charged with taunts ( _ākṣepa-saṃhitam_ ); _†_ **[1.2.273]** And the slaying of Pāṇḍya by high-souled Aśvatthāman, and thereafter the slaying of Daṇḍasena and likewise of Daṇḍa;
 
-**What happens:** Herein too is the harsh exchange between Karṇa and Śalya upon setting out, and the fable of the Swan and the Crow, charged with reproach.
+**What happens:** As the army sets out, Karṇa and Śalya trade bitter words, and the story of the Swan and the Crow is told with stinging jibes.
 
 **Word by word:** *prayāṇe paruṣaś cātra saṃvādaḥ karṇaśalyayoḥ* — "in the march, the rough dialogue of Karṇa and Śalya here"; *haṃsakākīyam ākhyānam tatraivākṣepasaṃhitam* — "the Swan-Crow narrative, there, joined with taunts."
 
@@ -238,7 +238,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Wherein in single chariot-combat ( _dvairathe_ ) Dharmarāja Yudhiṣṭhira was brought into grave peril by Karṇa in battle ( _saṃśayaṃgamito yuddhe_ ), even as all the bowmen looked on ( _miṣatāṃsarva-dhanvinām_ );
 
-**What happens:** Wherein in single chariot-combat Dharmarāja Yudhiṣṭhira was brought into grave peril by Karṇa in battle, even as all the bowmen looked on.
+**What happens:** In a one-on-one chariot duel, Karṇa pushed Dharmarāja Yudhiṣṭhira into dire danger while every archer watched.
 
 **Word by word:** *dvairathe yatra karṇena dharmarājo yudhiṣṭhiraḥ* — "where in single combat, Karṇa [brought] Yudhiṣṭhira, the Dharma-king"; *saṃśayaṃ gamito yuddhe miṣatāṃ sarvadhanvinām* — "to doubt in battle, while all bowmen looked on."
 
@@ -253,7 +253,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** And the mutual wrath of Yudhiṣṭhira and the diademed Arjuna ( _anyonyaṃprati_ _ca_ _krodhaḥ_ ), and wherein Mādhava’s gentle conciliation of Arjuna ( _anunayaḥprokto mādhavenārjunasya_ ) is declared.
 
-**What happens:** And the mutual wrath of Yudhiṣṭhira and the diademed Arjuna, and wherein Mādhava's gentle conciliation of Arjuna is told.
+**What happens:** Yudhiṣṭhira and crowned Arjuna grow angry with each other, until Mādhava softly wins Arjuna back with soothing words.
 
 **Word by word:** *anyonyaṃ prati ca krodho yudhiṣṭhirakirīṭinoḥ* — "and the anger of Yudhiṣṭhira and the diademed one toward each other"; *yatraivānunayaḥ prokto mādhavenārjunasya hi* — "where indeed the conciliation of Arjuna by Mādhava is declared."
 
@@ -268,7 +268,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** And wherein Vṛkodara [Bhīma], true to his vow ( _pratijñā-pūrvakaṃcāpi_ ), tore open Duḥśāsana’s chest in battle and drank his blood ( _raktaṃpītavān yatra saṃyuge_ );
 
-**What happens:** And wherein Vṛkodara [Bhīma], true to his vow, tore open Duḥśāsana's chest in battle and drank his blood.
+**What happens:** Keeping his oath, Vṛkodara Bhīma ripped open Duḥśāsana's chest during the fight and drank the blood from it.
 
 **Word by word:** *pratijñāpūrvakaṃ cāpi vakṣo duḥśāsanasya ca* — "and according to his vow, the chest of Duḥśāsana"; *bhittvā vṛkodaro raktaṃ pītavān yatra saṃyuge* — "having split [it], Vṛkodara drank the blood in battle."
 
@@ -283,7 +283,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Wherein the great chariot-warrior Karṇa was slain in single chariot-combat by Pārtha ( _dvairathe yatra pārthena_ _hataḥkarṇaḥ_ )—this is designated the eighth book by those who contemplate the Bhārata ( _bhārata-cintakaiḥ_ ).
 
-**What happens:** Wherein the great chariot-warrior Karṇa was slain in single chariot-combat by Pārtha — this is designated the eighth book by those who contemplate the Bhārata.
+**What happens:** Pārtha killed the famed chariot fighter Karṇa in a chariot duel, and students of the Bhārata call this Book Eight.
 
 **Word by word:** *dvairathe yatra pārthena hataḥ karṇo mahārathaḥ* — "where in single combat the great-chariot-warrior Karṇa was slain by Pārtha"; *aṣṭamaṃ parva nirdiṣṭam etad bhāratacintakaiḥ* — "this is pointed out as the eighth Parva by the Bhārata's contemplators."
 
@@ -298,7 +298,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** Sixty-nine chapters are declared in the Karṇaparva ( _ekona-saptatiḥproktā adhyāyāḥ_ ), and four thousand and nine hundred ślokas,
 
-**What happens:** Sixty-nine chapters are declared in the Karṇaparva, and four thousand and nine hundred ślokas.
+**What happens:** The Karṇaparva contains 69 chapters and 4,900 verses.
 
 **Word by word:** *ekonasaptatiḥ proktā adhyāyāḥ karṇaparvaṇi* — "sixty-nine chapters are declared in the Karṇaparva"; *catvāry eva sahasrāṇi nava ślokakaśatāni ca* — "four thousand and nine hundred ślokas."
 
@@ -313,7 +313,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** And sixty-four ślokas besides ( _catuḥ-ṣaṣṭis_ _tathā_ _ślokāḥ_ ) are proclaimed in this book. Next is celebrated the Śalyaparva of manifold meaning ( _vicitrārthaṃśalya-parva_ ).
 
-**What happens:** And sixty-four ślokas besides are proclaimed in this book. Next is celebrated the Śalyaparva of manifold meaning.
+**What happens:** There are 64 more verses in it. After this comes the Śalyaparva, a book of many meanings.
 
 **Word by word:** *catuḥṣaṣṭis tathā ślokāḥ parvaṇy asmin kīrtitāḥ* — "and sixty-four ślokas are celebrated in this book"; *ataḥ paraṃ vicitrārthaṃ śalyaparva prakīrtitam* — "thereafter the Śalyaparva, of wondrous meaning, is proclaimed."
 
@@ -328,7 +328,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 **Translation:** When the army’s foremost heroes had been slain ( _hata-pravīre_ _sainye_ _tu_ ), the Lord of Madra [Śalya] became commander ( _netā_ _madreśvaro_ _’bhavat_ ); wherein are told the narrative of Kumāra ( _kaumāram_ _ākhyānam_ ) and the rite of consecration ( _abhiṣekasya karma ca_ ).
 
-**What happens:** When the army's foremost heroes had been slain, the Lord of Madra [Śalya] became commander; wherein are told the narrative of Kumāra and the rite of consecration.
+**What happens:** After the army's best fighters were dead, the ruler of Madra took command. Here we also hear Kumāra's tale and the ceremony of anointing a king.
 
 **Word by word:** *hatapravīre sainye tu netā madreśvaro 'bhavat* — "in the army whose heroes were slain, the lord of Madra became the leader"; *yatra kaumāram ākhyānam abhiṣekasya karma ca* — "where the Kumāra narrative and the consecration rite [occur]."
 

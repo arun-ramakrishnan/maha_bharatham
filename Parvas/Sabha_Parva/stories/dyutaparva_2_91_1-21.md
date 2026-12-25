@@ -211,7 +211,7 @@ Draupadī asks the assembly to declare whether she is slave or no slave, promisi
 
 **Translation:** _Bhīṣma spoke:_ “Already have I declared, O blessed lady, that the supreme course of dharma cannot be fathomed in this world even by the wise and great-souled.
 
-**What happens:** Bhīṣma declares that the supreme course of dharma cannot be fathomed even by the wise.
+**What happens:** Bhīṣma tells the blessed lady he has already said that no one here, not even the wise and noble, can grasp the highest path of dharma.
 
 **Word-by-word:** उक्तवान् (perf. part. nom. sg. m. — having declared) · अस्मि (pres. 1 sg. — I am) · कल्याणि (voc. sg. f. — O blessed lady) · धर्मस्य (gen. sg. m. — of dharma) · परमा (nom. sg. f. — supreme) · गतिः (nom. sg. f. — the course, way) · लोके (loc. sg. m. — in this world) · न (indecl. — not) · शक्यते (pres. 3 sg. pass. — is able, can be) · ज्ञातुम् (infinitive — to know) · अपि (indecl. — even) · विज्ञैः (printed विज्ैः, read विज्ञैः; instr. pl. m. — by the wise) · महात्मभिः (instr. pl. m. — by the great-souled)
 
@@ -219,7 +219,7 @@ Draupadī asks the assembly to declare whether she is slave or no slave, promisi
 
 **Translation:** “Whatever a man of power sees as dharma in this world, that alone stands as the highest dharma in the hour of judgment, while another's truth is struck down.
 
-**What happens:** Whatever a powerful man sees as dharma stands as the highest in judgment; another's truth is struck down.
+**What happens:** At the moment of judgment, a strong man's own view of dharma counts as the topmost law here, and any rival claim to truth gets overturned.
 
 **Word-by-word:** बलवान् (nom. sg. m. — a man of power) · च (indecl. — and) · यथा (indecl. — as, however) · धर्मम् (printed धर्म, read धर्मम्; acc. sg. m. — dharma) · लोके (loc. sg. m. — in this world) · पश्यति (pres. 3 sg. — he sees) · पुरुषः (nom. sg. m. — a man) · सः (nom. sg. m. — that) · धर्मः (nom. sg. m. — dharma) · धर्मवेलायाम् (loc. sg. f. — in the hour of judgment) · भवति (pres. 3 sg. — it becomes, stands) · अभिहतः (pp. nom. sg. m. — struck down) · परः (nom. sg. m. — the highest, another's [truth])
 

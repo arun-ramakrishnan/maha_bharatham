@@ -360,7 +360,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **Translation:** "that wise, truth-pledged, self-mastered king becomes a world-guardian by his greatness. Whenever a doubt arises concerning a matter of dharma, or where men rightly seek pleasure (kāma) and wealth (artha),"
 
-**What happens:** That wise, truth-pledged, self-mastered king becomes a world-guardian by his greatness; whenever doubt arises on a matter of dharma — or where men rightly seek pleasure and wealth —
+**What happens:** That discerning king, true to his word and master of himself, guards the world through his might. When a question comes up about duty, or about the right way people pursue enjoyment and riches,
 
 **Word-by-word:** सः (nom. sg. m. — he) · वै (indecl. — indeed) · धीमान् (nom. sg. m. — wise) · सत्यसन्धः (nom. sg. m. — true to his promise: सत्य + सन्ध) · कृतात्मा (nom. sg. m. — self-controlled: कृत + आत्मन्) · राजा (nom. sg. m. — king) · भवेत् (opt. 3 sg. of √bhū — would be; printed भवेल्) · लोकपालः (nom. sg. m. — world-guardian) · महिम्ना (instr. sg. m. — by greatness) · यदा (indecl. — when) · भवेत् (opt. 3 sg. — would be) · संशयः (nom. sg. m. — doubt) · धर्मकार्ये (loc. sg. n. — in a matter of dharma: धर्म + कार्य) · कामार्थौ (nom. dual m. — desire and wealth) · वा (indecl. — or) · यत्र (indecl. — where) · विन्दन्ति (pres. 3 pl. of √vid — they find) · सम्यक् (indecl. — properly)
 

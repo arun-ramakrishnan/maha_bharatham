@@ -316,7 +316,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Translation:** "Overwhelmed by decrepitude, the king spoke these words to his sons—to Yadu, Pūru, Turvasu, Druhyu, and Anu, O Bhārata:"
 
-**What happens:** Overwhelmed by decrepitude, the king spoke to his sons: Yadu, Pūru, Turvasu, Druhyu, Anu.
+**What happens:** Now weak with old age, the king called his boys Yadu, Pūru, Turvasu, Druhyu, and Anu and said to them, O Bhārata:
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

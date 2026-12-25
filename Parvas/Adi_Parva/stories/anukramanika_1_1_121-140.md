@@ -238,7 +238,7 @@ citations:
 
 **Translation:** "Having conquered many realms by warfare and heroic prowess, King Pāṇḍu, devoted to the chase, dwelt in the forest, together with his people."
 
-**What happens:** Having conquered many realms by war and valor, King Pāṇḍu, devoted to the chase, dwelt in the forest together with his people.
+**What happens:** King Pāṇḍu won many lands through battles and bold might. He loved the hunt and lived in the forest with his followers.
 
 **Word-by-word:** पाण्डुः (nom. sg. m. — Pāṇḍu) · जित्वा (gerund of √जि — having conquered) · बहून् (acc. pl. m. — many) · देशान् (acc. pl. m. — regions) · युधा (instr. sg. f. of युध् — by war) · विक्रमणेन (instr. sg. n. — by valorous advance) · च (indecl. — and) · अरण्ये (loc. sg. n. — in the forest) · मृगयाशीलः (nom. sg. m. — devoted to hunting: मृगया hunting + शील disposed) · न्यवसत् (imperfect 3 sg. of नि + √वस् — dwelt) · सजनः (nom. sg. m. — together with his people: स with + जन people) · तथा (indecl. — so, likewise)
 

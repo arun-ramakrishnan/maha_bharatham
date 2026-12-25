@@ -71,7 +71,7 @@ When the dispersal hour came, Hariścandra satisfied with manifold treasures the
 
 **Translation:** “For this very reason, O king, Hariścandra outshines those thousands of other monarchs—know this well, O bull of the Bhāratas!
 
-**What happens:** for this very reason Hariścandra outshines thousands of other monarchs — know it well.
+**What happens:** That is why Hariścandra, O king and bull of the Bhāratas, shines brighter than those thousands of rival rulers — remember it well.
 
 **Word-by-word:** एतस्मात् (abl. sg. n. of एतत् — for this) · कारणात् (abl. sg. n. of कारण — reason) · राजन् (printed राजन्हरिश्चन्द्रो, split राजन् + हरिश्चन्द्रः; voc. sg. m. of राजन् — O king) · हरिश्चन्द्रः (nom. sg. m. of हरिश्चन्द्र — Hariścandra) · विराजते (pres. 3 sg. ātm. of वि-√राज् — outshines, shines forth) · तेभ्यः (abl. pl. m. of तत् — than those) · राजसहस्रेभ्यः (abl. pl. n. of राजसहस्र, राजन् + सहस्र — than thousands of monarchs) · तत् (printed तद्धिन्द्धि, split तत् + विद्धि; acc. sg. n. of तत् — this) · विद्धि (imper. 2 sg. of √विद् — know) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bhāratas)
 

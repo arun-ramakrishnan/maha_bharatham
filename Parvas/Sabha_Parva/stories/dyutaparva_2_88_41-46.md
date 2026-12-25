@@ -98,7 +98,7 @@ The whole assembly trembled in commotion, and sorrow seized the monarchs; upon B
 
 **Translation:** Bāhlīka and Somadatta, Prātipeya and Sañjaya, Droṇa's son, Bhūriśravas, and Yuyutsu son of Dhṛtarāṣṭra— gazing upon this, all sat with downcast faces, sighing like serpents.
 
-**What happens:** Bāhlīka, Somadatta, Prātipeya, Sañjaya, Droṇa's son, Bhūriśravas, and Yuyutsu all sit with downcast faces, sighing like serpents.
+**What happens:** Seeing this, every one of them — Bāhlīka, Somadatta, Prātipeya, Sañjaya, Droṇa's son, Bhūriśravas, and Dhṛtarāṣṭra's son Yuyutsu — sat staring at the ground and let out long, hissing sighs like snakes.
 
 **Word-by-word:** बाह्लीकः (nom. sg. m. — Bāhlīka) · सोमदत्तः (nom. sg. m. — Somadatta) · च (indecl. — and) · प्रातिपेयः (nom. sg. m. — Prātipeya) · च (indecl. — and) · सञ्चयः (printed सञ्चयः, read सञ्जयः; nom. sg. m. — Sañjaya) · द्रोणिः (printed द्रीणिः, read द्रोणिः; nom. sg. m. — Droṇa's son) · भूरिश्रवाः (printed भूरिश्रवाः, read भूरिश्रवाः; nom. sg. m. — Bhūriśravas) · च (indecl. — and) · एव (indecl. — indeed) · युयुत्सुः (nom. sg. m. — Yuyutsu) · धृतराष्ट्रजः (nom. sg. m. — son of Dhṛtarāṣṭra) · आसुः (perf. 3 pl., √आस् — they sat) · वीक्ष्य (gerund — having gazed) · तु (indecl. — now) · अधोवक्त्राः (nom. pl. m. — with downcast faces) · निश्वसन्तः (pres. part. nom. pl. m. — sighing) · इव (indecl. — like) · उरगाः (nom. pl. m. — serpents)
 

@@ -182,7 +182,7 @@ There stands Hiraṇyaśṛṅga, a vast mountain of mighty gems, and the lake B
 
 **Translation:** There a hundred foremost sacrifices were celebrated, O noblest of Bhāratas, where the sacrificial posts were wrought of gems and the altar-mounds of pure gold—
 
-**What happens:** There a hundred foremost sacrifices were celebrated, where sacrificial posts were wrought of gems and altar-mounds of pure gold.
+**What happens:** O best of Bhāratas, a hundred grand rites took place there, with jeweled stakes and heaps of pure gold for the altars —
 
 **Word-by-word:** आहताः (nom. pl. m. of आहत, pp. — offered, celebrated) · क्रतवः (nom. pl. m. of क्रतु — sacrifices) · मुख्याः (nom. pl. m. of मुख्य — foremost) · शतम् (nom. sg. n. of शत — a hundred) · भरतसत्तम (voc. sg. m. of भरतसत्तम — O noblest of Bhāratas) · यत्र (indecl. — where) · यूपाः (nom. pl. m. of यूप — sacrificial posts) · मणिमयाः (nom. pl. m. of मणिमय — wrought of gems) · चैत्याः (nom. pl. m. of चैत्य — altar-mounds) · च (indecl. — and) · अपि (indecl. — also) · हिरण्मयाः (nom. pl. m. of हिरण्मय — of pure gold)
 
@@ -198,7 +198,7 @@ There stands Hiraṇyaśṛṅga, a vast mountain of mighty gems, and the lake B
 
 **Translation:** And where the eternal Lord of Beings, having created all the worlds, abides in fierce effulgence, worshipped by thousands of attendant spirits.
 
-**What happens:** There the eternal Lord of Beings, having created all the worlds, abides in fierce effulgence, worshipped by thousands of attendant spirits.
+**What happens:** and where the ageless Lord of Creatures, maker of every world, shines with terrible radiance, served by thousands of ministering sprites.
 
 **Word-by-word:** यत्र (indecl. — where) · भूतपतिः (nom. sg. m. of भूतपति — Lord of Beings) · सृष्ट्वा (gerund of √सृज् — having created) · सर्वान् (acc. pl. m. of सर्व — all) · लोकान् (acc. pl. m. of लोक — worlds) · सनातनः (nom. sg. m. of सनातन — eternal) · उपास्यते (pres. pass. 3 sg. of उप-√आस् — is worshipped) · तिग्मतेजाः (nom. sg. m. of तिग्मतेजस् — of fierce effulgence) · स्थितः (nom. sg. m. of स्थित, pp. — abiding) · भूतैः (instr. pl. n. of भूत — by spirits) · सहस्रशः (indecl. — by thousands)
 
@@ -216,7 +216,7 @@ Where Nara and Nārāyaṇa, Brahmā, Yama and Sthāṇu as the fifth worship th
 
 **Translation:** Where Nara and Nārāyaṇa, Brahmā, Yama, and Sthāṇu as the fifth worship the Supreme at the turning of a thousand ages;
 
-**What happens:** There Nara and Nārāyaṇa, Brahmā, Yama, and Sthāṇu as the fifth worship the Supreme at the turning of a thousand ages.
+**What happens:** and where Nara with Nārāyaṇa, Brahmā, Yama and Sthāṇu — five in all — revere the Highest One when a thousand ages turn;
 
 **Word-by-word:** नरनारायणौ (nom. du. m. of नरनारायण — Nara and Nārāyaṇa) · ब्रह्मा (nom. sg. m. of ब्रह्मन् — Brahmā) · यमः (nom. sg. m. of यम — Yama) · स्थाणुः (nom. sg. m. of स्थाणु — Sthāṇu) · च (indecl. — and) · पञ्चमः (nom. sg. m. of पञ्चम — the fifth) · उपासते (pres. ātm. 3 pl. of उप-√आस् — they worship) · यत्र (indecl. — where) · परम् (acc. sg. n. of पर — the Supreme) · सहस्रयुगपर्यये (loc. sg. m. of सहस्रयुगपर्यय — at the turning of a thousand ages)
 
@@ -224,7 +224,7 @@ Where Nara and Nārāyaṇa, Brahmā, Yama and Sthāṇu as the fifth worship th
 
 **Translation:** And where Vāsudeva, ever filled with faith, offered sacrificial sessions through many years to establish steadfast trust in dharma—
 
-**What happens:** There Vāsudeva, ever filled with faith, offered sacrificial sessions through many years to establish steadfast trust in dharma.
+**What happens:** and where Vāsudeva, always full of devotion, held long series of sacrifices for years on end to plant firm faith in dharma —
 
 **Word-by-word:** यत्र (indecl. — where) · इष्टम् (nom. sg. n. of इष्ट, pp. — sacrificed) · वासुदेवेन (instr. sg. m. of वासुदेव — by Vāsudeva) · सत्रैः (instr. pl. n. of सत्र — with sessions) · वर्षगणान् (acc. pl. m. of वर्षगण — years' count) · बहून् (acc. pl. m. of बहु — many) · श्रद्धानेन (instr. sg. m. of श्रद्धान — by the faithful) · सततम् (indecl. — ever) · धर्मसम्प्रतिपत्तये (dat. sg. f. of धर्मसम्प्रतिपत्ति — for trust in dharma)
 
@@ -232,7 +232,7 @@ Where Nara and Nārāyaṇa, Brahmā, Yama and Sthāṇu as the fifth worship th
 
 **Translation:** Where Keśava bestowed thousands and millions of sacrificial posts garlanded with gold and altar-mounds of dazzling brilliance.
 
-**What happens:** There Keśava bestowed thousands and millions of sacrificial posts garlanded with gold and altar-mounds of dazzling brilliance.
+**What happens:** where Keśava gave away posts strung with golden wreaths by the thousand and million, and altar heaps of blinding brightness;
 
 **Word-by-word:** सुवर्णमालिनः (nom. pl. m. of सुवर्णमालिन् — gold-garlanded) · यूपाः (nom. pl. m. of यूप — sacrificial posts) · चैत्याः (nom. pl. m. of चैत्य — altar-mounds) · च (indecl. — and) · अपि (indecl. — also) · अतिभास्वराः (nom. pl. m. of अतिभास्वर — supremely brilliant) · ददौ (perfect 3 sg. of √दा — bestowed) · यत्र (indecl. — where) · सहस्राणि (acc. pl. n. of सहस्र — thousands) · प्रयुतानि (acc. pl. n. of प्रयुत — myriads) · च (indecl. — and) · केशवः (nom. sg. m. of केशव — Keśava)
 
@@ -240,7 +240,7 @@ Where Nara and Nārāyaṇa, Brahmā, Yama and Sthāṇu as the fifth worship th
 
 **Translation:** Repairing thither, O Bhārata, he took up the mace and the conch; gathering from that mountain stone slabs of exquisite beauty, together with the crystal building-treasures that had belonged to Vṛṣaparvan,
 
-**What happens:** Repairing thither, Maya took up the mace and the conch, gathering from that mountain stone slabs of exquisite beauty together with the crystal building-treasures that had belonged to Vṛṣaparvan.
+**What happens:** O Bhārata, Maya went there and lifted the mace and the conch, collecting slabs of rare beauty from that mountain and the crystal building-stores once held by Vṛṣaparvan.
 
 **Word-by-word:** तत्र (indecl. — thither) · गत्वा (gerund of √गम् — having gone) · सः (nom. sg. m. of तद् — he) · जग्राह (perfect 3 sg. of √ग्रह् — took up) · गदाम् (acc. sg. f. of गदा — mace) · शङ्कुम् (acc. sg. f. of शङ्ख — conch) · च (indecl. — and) · भारत (voc. sg. m. of भरत — O Bhārata) · तस्मात् (abl. sg. m. of तद् — from that) · गिरेः (gen. sg. m. of गिरि — from the mountain) · उपादाय (gerund of उपा-√दा — having gathered) · शिलाः (acc. pl. f. of शिला — stone slabs) · सुरुचिरावहाः (acc. pl. f. of सुरुचिरावहा — of exquisite beauty) · स्फाटिकम् (acc. sg. n. of स्फाटिक — crystal) · च (indecl. — and) · सभाद्रव्यम् (acc. sg. n. of सभाद्रव्य — hall-building stuff) · यत् (nom. sg. n. of यद् — which) · आसीत् (imperfect 3 sg. of √अस् — was) · वृषपर्वणः (gen. sg. m. of वृषपर्वन् — of Vṛṣaparvan)
 

@@ -82,7 +82,7 @@ As King Dharma set forth, distressed people climbed high on every side (1) — m
 
 **Translation:** Vaiśampāyana said: Then, O king, as King Dharma set forth from the city, distressed people from every side climbed high to catch sight of him.
 
-**What happens:** As King Dharma set forth, distressed people climbed high to catch sight of him.
+**What happens:** As the righteous king Yudhiṣṭhira left the city, sorrowing crowds from all around climbed to high places to watch him go, Vaiśampāyana says.
 
 **Word-by-word:** ततः (indecl. — then) · सम्प्रस्थिते (pp. loc. sg. m. — set forth) · तत्र (indecl. — there) · धर्मराजे (loc. sg. m. — King Dharma) · तदा (indecl. — then) · नृप (voc. sg. m. — O king) · जनाः (nom. pl. m. — people) · समन्तात् (indecl. — from every side) · द्रष्टुं (inf. — to see) · तम् (acc. sg. m. — him) · समारुरुहुः (perf. 3 pl. — they climbed up) · आतुराः (nom. pl. m. — distressed)
 
@@ -164,7 +164,7 @@ He whom the fourfold army followed now goes alone with Kṛṣṇā, followed by
 
 **Translation:** Rain, scorching heat, and bitter cold will swiftly rob her of her radiant hue! Surely today Queen Pṛthā speaks only the bitter truth!
 
-**What happens:** Rain, heat, cold will rob her hue; surely Queen Pṛthā speaks bitter truth today.
+**What happens:** Her bright complexion will fade fast in rain, fierce heat, and harsh cold — Queen Pṛthā's stinging words today are the plain truth.
 
 **Word-by-word:** वर्षम् (nom. sg. n. — rain) · उष्णं (nom. sg. n. — heat) · च (indecl. — and) · शीतं (nom. sg. n. — cold) · नेष्यति (fut. 3 sg. — will carry off, rob) · आशु (indecl. — swiftly, in a moment) · विवर्णताम् (acc. sg. f. — pallor, loss of hue) · अद्य (indecl. — today) · नूनं (indecl. — surely) · पृथा (nom. sg. f. — Pṛthā) · देवी (nom. sg. f. — the queen) · सत्यम् (acc. sg. n. — truth) · आविश्य (gerund — having entered, uttering in earnest) · भाषते (pres. 3 sg. mid. — speaks)
 
@@ -232,7 +232,7 @@ All other people are his flowers, fruits, leaves, branches; come, like brothers 
 
 **Translation:** “And all other people are his flowers, fruits, leaves, and branches! Come, like brothers let us swiftly go, with our sons and our kinsmen,
 
-**What happens:** All other people are his flowers, fruits, leaves, branches — come, like brothers, follow swiftly.
+**What happens:** The rest of us are his blossoms, fruit, foliage, and limbs; let us hurry after him together as brothers, taking our sons and relatives.
 
 **Word-by-word:** पुष्पं (nom. sg. n. — blossom; printed पुष्यं, read पुष्पं) · फलं (nom. sg. n. — fruit) · च (indecl. — and) · पत्रं (nom. sg. n. — leaf) · च (indecl. — and) · शाखाः (nom. pl. f. — branches) · तस्य (gen. sg. m. — his) · इतरे (nom. pl. m. — other) · जनाः (nom. pl. m. — people) · ते (nom. pl. m. — they) · भ्रातरः (nom. pl. m. — brothers) · इव (indecl. — like) · क्षिप्रं (indecl. — swiftly) · सपुत्राः (nom. pl. m. — with sons) · सहबान्धवाः (nom. pl. m. — with kinsmen)
 
@@ -240,7 +240,7 @@ All other people are his flowers, fruits, leaves, branches; come, like brothers 
 
 **Translation:** And follow the departing son of Pāṇḍu wherever he goes! Abandoning our pleasure-gardens, our fertile fields, and our homes,
 
-**What happens:** Follow the departing Pāṇḍava wherever he goes, abandoning gardens, fields, homes.
+**What happens:** Let us trail the son of Pāṇḍu on his journey wherever it leads, giving up our pleasure gardens, fruitful fields, and households.
 
 **Word-by-word:** गच्छन्तम् (pres. part. acc. sg. m. — departing) · अनुगच्छामः (pres. 1 pl. — let us follow) · येन (instr. sg. m. — by which [way]) · गच्छति (pres. 3 sg. — he goes) · पाण्डवः (nom. sg. m. — Pāṇḍava) · उद्यानानि (acc. pl. n. — gardens) · परित्यज्य (gerund — having abandoned) · क्षेत्राणि (acc. pl. n. — fields) · च (indecl. — and) · गृहाणि (acc. pl. n. — houses) · च (indecl. — and)
 
@@ -248,7 +248,7 @@ All other people are his flowers, fruits, leaves, branches; come, like brothers 
 
 **Translation:** Sharing one sorrow and one joy, let us follow the supremely righteous Pārtha! Let our houses—with their banners fallen and their courtyards ruined,
 
-**What happens:** Sharing sorrow and joy, follow the righteous Pārtha; houses banner-fallen, courtyards ruined.
+**What happens:** With one shared grief and one shared gladness, let us go after the truly virtuous Pārtha, even if our homes stand with flags down and courtyards in ruins.
 
 **Word-by-word:** एकदुःखसुखाः (nom. pl. m. — sharing one sorrow and joy) · पार्थम् (acc. sg. m. — Pārtha) · अनुयामः (opt. 1 pl. — let us follow) · सुधार्मिकम् (acc. sg. m. — supremely righteous) · समुच्छ्रितपताकानि (acc. pl. n. — houses with banners fallen; printed समुच्छ्रितपताकानि, read समुच्छिन्नपताकानि) · परिध्वस्ताजिराणि (acc. pl. n. — courtyards ruined) · च (indecl. — and)
 

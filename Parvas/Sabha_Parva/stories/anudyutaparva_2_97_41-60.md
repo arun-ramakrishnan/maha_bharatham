@@ -193,7 +193,7 @@ No one in heaven—not even the Lord of Creatures—could vanquish him (51); Pā
 
 **Translation:** Seeing Indra himself repulsed in the skies together with all the hosts of gods, none dared attempt to restrain Pārtha there.
 
-**What happens:** Seeing Indra repulsed with all the gods, none dares restrain Pārtha.
+**What happens:** Once the gods and their lord Indra had been driven back in the sky, nobody ventured to hold Pārtha back.
 
 **Word-by-word:** प्रतिषेधयितुम् (inf. — to restrain, to oppose) · पार्थम् (acc. sg. m. — Pārtha) · न (indecl. — not) · शेकुः (perf. 3 pl. — they were able) · त्र (printed त्र, read तत्र; indecl. — there) · केचन (nom. pl. m. — any) · दृष्ट्वा (gerund — having seen) · निवारितम् (pp. acc. sg. m. — repulsed) · शक्रम् (acc. sg. m. — Indra) · दिवि (loc. sg. f. — in the skies) · देवगणैः (instr. pl. m. — with the hosts of gods) · सह (indecl. — together with)
 

@@ -245,7 +245,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Translation:** "Yayāti said: “Here on earth I was a universal sovereign, and thence I conquered mighty worlds; there I dwelt for a full thousand years, and thence I attained a still higher world.”"
 
-**What happens:** Yayāti said: "Here I was a universal sovereign; thence I conquered mighty worlds. There I dwelt a full thousand years; thence I attained a still higher world."
+**What happens:** Yayāti said, 'I ruled the whole earth as its king, then won great worlds above. In one of them I lived a thousand years, then rose to a higher world still.'
 
 **Word-by-word:** राजा (nom. sg. m. — king) · अहम् (printed राजाऽहमासम्; nom. sg. — I) · आसम् (imperf. 1 sg. of √अस् — was) · इह (indecl. — here) · सार्वभौमः (printed सार्वभौमस्ततः; nom. sg. m. — universal sovereign: सर्व all + भूमि earth) · ततः (indecl. — thence) · लोकान् (printed लोकान्महतश्च; acc. pl. m. — worlds) · महतः (acc. pl. m. — mighty) · च (indecl. — and) · अजयम् (printed चाजयं; imperf. 1 sg. of √जि — I conquered) · वै (indecl. — indeed) · तत्र (indecl. — there) · अवसम् (printed अवसं; imperf. 1 sg. of √वस् — I dwelt) · वर्षसहस्रमात्रम् (acc. sg. n. — a full thousand years: वर्ष year + सहस्र thousand + मात्र measure) · ततः (indecl. — thence) · लोकम् (printed लोकं; acc. sg. m. — world) · परम् (printed परमस्म्यभ्युपेतः; acc. sg. m. — higher) · अस्मि (pres. 1 sg. of √अस् — I am) · अभ्युपेतः (nom. sg. m. — gone to, attained)
 
@@ -273,7 +273,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Translation:** "“Next, having reached the divine, ageless world of Prajāpati, lord of worlds—so hard to attain—there too I dwelt for a full thousand years, and thence I attained a still higher world."
 
-**What happens:** "Next, having reached the divine, ageless world of Prajāpati, lord of worlds, hard to attain — there I dwelt a full thousand years; thence I attained a still higher world."
+**What happens:** 'After that I reached the heavenly realm of Prajāpati, master of all worlds, where no one grows old — a place hard to win. I lived there a thousand years as well, and then climbed to an even higher realm.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

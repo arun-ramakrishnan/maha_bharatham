@@ -153,7 +153,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **Translation:** "invoke Dharma, the foremost of all the gods, O gentle lady.’"
 
-**What happens:** "Invoke Dharma, foremost of all gods, O gentle lady…'"
+**What happens:** 'Call upon Dharma, who stands above every deity, O kind-hearted woman.'
 
 **Word-by-word:** प्रवरम् (acc. sg. m. — foremost) · सर्वदेवानाम् (gen. pl. m. — of all the gods: सर्व + देव) · धर्मम् (acc. sg. m. — Dharma) · आवाहय (imper. 2 sg. causative of आ + √वह् — invoke) · अबले (printed आवाहयाबले; voc. sg. f. — O gentle lady)
 

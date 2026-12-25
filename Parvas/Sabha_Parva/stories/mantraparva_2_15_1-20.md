@@ -202,7 +202,7 @@ Bhīma spoke: king who shrinks from enterprise crumbles away like anthill, as do
 
 **Translation:** Kṛṣṇa spoke: “A fool launches ventures without weighing their sequel; therefore enemies never spare a fool who blindly pursues gain.
 
-**What happens:** a fool launches ventures without weighing their sequel — therefore enemies never spare a fool who blindly pursues gain.
+**What happens:** Kṛṣṇa says a thoughtless person starts big plans without asking how they will end, so his foes show him no mercy when he chases profit blindly.
 
 **Word-by-word:** अर्थान् (acc. pl. m. of अर्थ — ventures, aims) · आरभते (pres. 3 sg. ātm. of आ-√रभ् — launches, undertakes) · बालः (nom. sg. m. of बाल — a fool) · न (indecl. — not) · अनुबन्धम् (printed नानुबन्धमवेक्षते, split न + अनुबन्धम् + अवेक्षते, read अनुबन्धम्; acc. sg. m. of अनुबन्ध — the sequel, consequence) · अवेक्षते (pres. 3 sg. ātm. of अव-√ईक्ष् — weighing, regarding) · तस्मात् (printed तस्मा्दरें, split तस्मात् + अरयः, read तस्मात्; abl. sg. m. of तत् — therefore) · अरयः (printed तस्मा्दरें न, split तस्मात् + अरयः + न, read अरयः; nom. pl. m. of अरि — enemies) · न (indecl. — never, not) · मृष्यन्ति (pres. 3 pl. of √मृष् — spare, tolerate) · बालम् (acc. sg. m. of बाल — a fool) · अर्थपरायणम् (acc. sg. m. of अर्थपरायण, अर्थ + परायण — blindly pursuing gain, intent on [mere] aims)
 

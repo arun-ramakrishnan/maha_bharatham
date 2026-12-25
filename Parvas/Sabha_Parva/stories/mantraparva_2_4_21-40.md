@@ -118,7 +118,7 @@ Parvata, Mārkaṇḍeya, Pavitrapāṇi, Sāvarṇa, Bhāluki, Gālava (21); Ja
 
 **Translation:** Jaṅghābandhu, Raibhya, Kopavega, and Bhṛgu; Haribabhru, Kauṇḍinya, Babhrumālī, and Sanātana;
 
-**What happens:** Jaṅghābandhu, Raibhya, Kopavega, Bhṛgu; Haribabhru, Kauṇḍinya, Babhrumālī, Sanātana.
+**What happens:** The roll here names Jaṅghābandhu, Raibhya, Kopavega, Bhṛgu, Haribabhru, Kauṇḍinya, Babhrumālī and Sanātana.
 
 **Word-by-word:** जङ्घाबन्धुः (nom. sg. m. of जङ्घाबन्धु — Jaṅghābandhu) · च (indecl. — and) · रैभ्यः (nom. sg. m. of रैभ्य — Raibhya) · च (indecl. — and) · कोपवेगः (nom. sg. m. of कोपवेग — Kopavega; variant कोपवेगश्रवा) · तथा (indecl. — and) · भृगुः (printed भूगुः, read भृगुः; nom. sg. m. of भृगु — Bhṛgu) · हरिबभ्रुः (nom. sg. m. of हरिबभ्रु — Haribabhru) · च (indecl. — and) · कौण्डिन्यः (nom. sg. m. of कौण्डिन्य — Kauṇḍinya) · बभ्रुमाली (nom. sg. m. of बभ्रुमालिन् — Babhrumālī) · सनातनः (nom. sg. m. of सनातन — Sanātana)
 
@@ -126,7 +126,7 @@ Parvata, Mārkaṇḍeya, Pavitrapāṇi, Sāvarṇa, Bhāluki, Gālava (21); Ja
 
 **Translation:** Kakṣīvān, Auśija, Nāciketa, and Gautama; Paiṅgya, Varāha, Śunaka, and Śāṇḍilya of mighty austerity;
 
-**What happens:** Kakṣīvān, Auśija, Nāciketa, Gautama; Paiṅgya, Varāha, Śunaka, Śāṇḍilya of great austerity.
+**What happens:** Next come Kakṣīvān, Auśija, Nāciketa and Gautama, followed by Paiṅgya, Varāha, Śunaka and Śāṇḍilya, famed for severe penance.
 
 **Word-by-word:** काक्षीवान् (printed काक्षीवानौशिजश्, split काक्षीवान् + औशिजः; nom. sg. m. of काक्षीवत् — Kakṣīvān; variant कक्षीवान्) · औशिजः (nom. sg. m. of औशिज — Auśija) · च (indecl. — and) · एव (indecl. — also) · नाचिकेतः (printed नाचिकेतोऽथ, split नाचिकेतः + अथ; nom. sg. m. of नाचिकेत — Nāciketa) · अथ (indecl. — then) · गौतमः (nom. sg. m. of गौतम — Gautama) · पैङ्कः (printed पैङ्को, read पैङ्कः; nom. sg. m. of पैङ्क — Paiṅgya; variant पैङ्गो) · वराहः (nom. sg. m. of वराह — Varāha) · शुनकः (nom. sg. m. of शुनक — Śunaka) · शाण्डिल्यः (nom. sg. m. of शाण्डिल्य — Śāṇḍilya) · च (indecl. — and) · महातपाः (nom. sg. m. of महातपस् — of mighty austerity)
 
@@ -260,7 +260,7 @@ Aṅga, Vaṅga, Sumitra, Śaibya, Sumanas of the Kirātas, the Yavana sovereign
 
 **Translation:** Āhuka, Vipṛthu, Gada, and Sāraṇa; Akrūra, Kṛtavarman, and Satyaka, the son of Śini;
 
-**What happens:** Āhuka, Vipṛthu, Gada, Sāraṇa; Akrūra, Kṛtavarman, Satyaka son of Śini.
+**What happens:** The list gives Āhuka, Vipṛthu, Gada and Sāraṇa, then Akrūra, Kṛtavarman and Satyaka, who was Śini's son.
 
 **Word-by-word:** आहुकः (nom. sg. m. of आहुक — Āhuka) · विपृथुः (nom. sg. m. of विपृथु — Vipṛthu) · च (indecl. — and) · एव (indecl. — also) · गदः (nom. sg. m. of गद — Gada) · सारणः (nom. sg. m. of सारण — Sāraṇa) · एव (indecl. — indeed) · च (indecl. — and) · अक्रूरः (printed अक्कूरः, read अक्रूरः; nom. sg. m. of अक्रूर — Akrūra) · कृतवर्मा (nom. sg. m. of कृतवर्मन् — Kṛtavarman) · च (indecl. — and) · सत्यकः (nom. sg. m. of सत्यक — Satyaka) · च (indecl. — and) · शिनेः (gen. sg. m. of शिनि — of Śini) · सुतः (nom. sg. m. of सुत — son)
 

@@ -1,0 +1,3036 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T13:46:00Z",
+ "what": "Supplemental PASS entries for D1 echo-repair files (What-happens lines only) + 2 Sabha nav chain refreshes",
+ "authorized": "Host D1 repair arc (2026-12-25)",
+ "tool": "host/d1_repair",
+ "hash_basis": "Current disk sha256 after D1 What-happens rewrites; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 302,
+  "verdicts": {
+   "PASS": 302
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f2c9ea1b0cf4ac4792b6381d4765c47f84654bc92503aacf26d4ace2f22efac5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "88358593bbc57baea00d6920b3025669cf73369fcbea9c3b00a603b98f746c58",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_141-160.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6ee21d70610b58a7ffb5385d21f98cd7b4ff8dc5472a13d90dbba1bdfa508415",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_161-180.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7cf0945f562ffa308bf0032f3f7524a48cbc5a123c545029f8e50df97d403d59",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_181-200.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "34f0557f5875f93b162bf6b7e902414fc953b233dcce7f98ad98cb5de22c5874",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_221-240.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "903bd3f20680d3f75ca60cd40bcb91c2bc35b18f141fd05e7db00a5aff06f407",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_241-260.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5ae09f6e5bafc2b32fc8ac15ae9f7ae4bcee256de41ef307280cab4629051012",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/anukramanika_1_1_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c38d1193ffb8b6dc879c2686191641871e3d00bf082e24fa3d5081416887298e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_32_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "27984d7dab189e250c501e9750fdb4eb8d9ca374b0ab03f5ddaf44de6421a2cb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_33_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "291db6d76ef3ef436e32f78e5a39d61f2f90a22a5624aeab39d1babff3a56157",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_34_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a9e2c2d19d105ddb2b5d80056ffc7f182797f2a35b03c770842839d884676ce3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_34_21-35.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6e5fb8c75a96c8bff9d18de15337be41887eaceb08fa8225536e669a57db9bf0",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_35_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "faa989347c9d4dc1e1f19e62333e5db50ae986380935b25b65cd47af51569b03",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_36_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a7048ee57c967cf06440ead0e6f45d76d65b1272f30c5817abbbcd2ab8dd639",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_37_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fc44dab08e92e2362d8e1ec61a6a8e3061f042195d0922349b5ee8413e3d3c11",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_38_1-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e5bc026d9d5c534ed4e68048de95d50c78c8b8100dcab576d6f48372046949d1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_39_1-15.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8d2388cae09aec356152ce2959f4c2a62265c7920afe2efbb783deafd7c29f75",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_49_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "87dd8465a8a1f95199dec66757a41ceb98a43ca891e39885c8d79c4e0fafa4dc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_50_41-55.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ec3ea5820fa1e9e1a17c93d6bf013af8cc7ff24202f69ab84cf0f8a705a5c81b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/astika_1_58_1-34.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5831e36c52e010b8f5ed413991267e0faa6615881101da6c05918206a609ab3d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_190_1-16.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8d47001bb8b72fa8e28f9d2c34d4a13fc26fc7fa04a427cadfb4a49b1b791414",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3ef8a92b3103e8356a671629be93c213a0ccb626091907d232d1cba6cab9dd0a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "329e73aa0363bdcdbd6de932cecf12ae3c3537c014503a0a022fcdc3fa15636a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cdd6a0d8562942631b0fa63ec4bbeac93cb6c52b26a082121ed0c10da5eb7dfc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_191_61-67.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "51f6039e02d8543fbc6cc2f822529e8a3f83b04e25eb48d3204b99a83492de0b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/caitraratha_1_198_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "39c7ae5c4e38d8d4c9ecd26220b449592828027a49ee701fc206f8fa463ccab0",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_241-260.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "51fcadc78cddebe1d65d0dec901e1f6bb4a3ce237cb5a2be305537754647654e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_261-280.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a1d86bec106c29c501af9914c1045fff67592e2a032f53bdf9d05e5617319aad",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/parvasangraha_1_2_281-300.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "db3bf946667d32c2066731ea05e4d5f533ca7b02f61ad8bc994273b85147e944",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_101_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a18eb5f0df9a3b8e83cf7219714023325319bd48028e5a2b00f3476c2f0ea034",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_103_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0c2bfe15aacf2ca9ade7cdebd5143418de8e7b52d2daa4b44f15c362abcaf29d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_104_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3f091751bcff312d10cb5a3c56df8b8d436dde99a62e3dc4b2d93b004dbe3706",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_105_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d763fd7a5d915a6a9fed636e977a1a8bc3c0b9baca0f9b13e6915bca0dd8a9d9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_106_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3c8fa302afaec62080ad83de0b277419bae0b9f763a07ee65c2b3efaadaa34d7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_106_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "911b57801c12ce0fdfce7dc696eda0964e90b021af9b6e050693578666305a64",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_106_41-52.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a991f061a486574f634312b3d5025980d64675ffd3e6d18d9dc588a4322a891f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_107_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c4676fe67d742215ec32a90cf75030b36b1d491e098779dbefe43388f5a9ac54",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_107_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9033b8e5a1057b924e87ae163b430b68b7da90df2ff8bd3c7879b7de07bde536",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_107_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c57391854af0d7ff65c609268a2788f57d09b42a2c1e40a7f19729b390140de9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_107_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "428d371ea150afd07df7ee4d183fdae6629e7d1531c309f6a09c9728443876b1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_107_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e0f0a2ebb3e7cb36ae6e3b99df2ad0dbf5f7ec95f0b5817c609e035eac2209dd",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_108_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1b9d11de1e8f48eea19355f1d7cd926cde1cf91958d4a270388b5c8ee739f2b2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_109_101-103.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "721cd26e8168f0a1c41c2514d4e6f1d69920206926bc30171d1ef13217e7321b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_109_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "01e2d32187bc7c2fbb1d267a42d4a7a7dbd573274047ee5559cedd292decaa75",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_109_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ac082343bfb8dfde76954d0c4d2d4ae694839d5305ac346170db7f1cd7b63751",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_109_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3339425f77e4843715612a51525db3dae02208cac7bca5dbf80803cafb080d2a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_110_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ea027adbc4ee069da82ccd8993ff7bea039fd329587f6c2b51eea6dd302c39e7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_110_21-34.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5e208c3f4f1f606a76d79b6099dc9bae4f61dce7818a9119479e29021f2156a0",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_112_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2784e3ada1906fc484e1ac8c5213e6706343c49919785c27b142a08f0083efb6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_113_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cbf16e44db9bef980a5e3826eb58a11248c5b629a1f02778ab22bbfaa041e9d3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_113_41-59.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bd6412fb55bc671fec2e30f1dc745130caea1ec5719aaba960643ab1abf34203",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_114_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8ec9b5d47e099697444492f533ac87aa7644caa6b97b87d2e56658041f49316b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_114_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a9336b41834a69b50f882ea32c17108e1730f8c96818f2b24b35398912178ea8",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_114_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8470cc58a5ead260e3feb101d117dfae0dc052d528e6d93278898268e2254098",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_114_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0b3a86188ce9428809dd39b5f78dd0854756f58e6d6237a1f21c2841b41e6197",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_123_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "30d0cd63e4c98c1cefe205ad2cdaf8aaa75f5da69471158edfce367a12912958",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_126_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3910b32fef2d3f443b60045f054e66b31f5a5e2d4162990c37c41533c4cf8c76",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_127_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e078f35df20c5dcc3894ca484b7a1f38f73d45f795de9014bfcf2418bb77a504",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_129_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9cc5be5f64696856e8a3f9cf5affe9ccf7a4a9d8d592093e59c1d2193fd64c00",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_131_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7ac27abe8e87d31e2692da87db806ab9b16b17953ad93319804c59046daff66b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_132_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5bc6fa376ad46a404b458a5f7fb049d7ca29a360d866db22539e9939becae58d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_148_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d51aad295b68e9b8ba900dd20c5a95326e63850d7c8eec34d2e8143c0e6572fb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_148_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "128d98eadd9f6cd2ebeda3c26355941002587178292d640c36992f6ba4219d19",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_148_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2f45b8e0303d68226803ec889a76d3e12ea81983867363b36fdf98feff373fc6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_148_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "03e409d6f44d4e5088bbdb7dcf5a47587dff7e8fe752e5ec32b6d980495fc471",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_149_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "35f05657fc9aba6f8d8a750c753bb2991de8074b39366f074769c62c63671eb3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_149_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3e55d8d54b6e7e30b514d5d7b4cad67bc8fb164b06691d53933839415d7ca14a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_150_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d0739693c53c4d83f826297f5842a6bd6625a8026706358bede65b18da83bb3a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "52138d2e4eb30c3c9f4723d7e5632a776360ee1f144aa2f543600a4d980d3b63",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fa86d84da9f2ee78e1f49e6d05d5fcf090c46c07592a8b6d9dc5d9453c05c396",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_162_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a2b10bc03c00f8bc17874f914733d4336b44bfb2fa19f20e355d43d6c5264487",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_163_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b105c60c58a54ecebb7ec651e1ca47b62ba7edb13015484cab7e4d1574375f03",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_164_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "53f4c32062c04e4b534a036f50d816bbf6512b89357ca40220e7bc2efa070b7c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_166_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "aaab4abd6be4b3e0940ee0a6e5a9b614748ee02d59bff66a87c12f4b62c4b453",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_166_41-45.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e0f3be588c8a49377ede2dd5ed8076218cce06784e8292d397bd9a69477141a6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_167_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0f1cd9bfe884d03942ad5f5782efe9961130bc074cfb04a2686992aa4979f1be",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_167_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f95324c810b612c484a36165fb71de52725513cd39daa1ae9391abe8b674046a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_167_41-44.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "48f5182f8f66459fa5e1c50140afa6eafadb355582a67ccef609f0182a1e61fc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_168_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "46feb84e77bf5f4519624190595f1d2a4e1d9c054506bf0fed61f831db3817eb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_168_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "31a11e083d5d8c87ee8f5e82b73c60bf4f52e11fd24a83dc994843fd4fa2c9bc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_172_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0abd4efcc1968a6b01fc9472f7f89233aadf6399678ff359b726ba12276302b9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_173_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9859132bfa5639ac8bf3258e5481f1c2983737f4c57ce9f4dad400d4ec06fab5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_174_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f2c67b8188f8c268a5da92dc0af9fff1d33aa677f9550dffe90b04a9dc25f27a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_175_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "567613d759c9a6bfc64a119d040c27b0591a7779831fe1d1bd8f1791b7de6eb3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_62_41-56.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d6db9dd02f4b50d23980399c7099364038dccc13664c8ec71c90d9050e2c2f09",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d05381ee29bbd51bacff9a57bbd41fb2b7399fa6a02b1c4b2958df13513da27",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "91f041a118b47a7301269f4a58274fe5fa780e3a067bf58969226ef9c7690cc5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_141-160.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8d1fb16fa403bd6b37c3204b55150b75ce1ec6a1aa292cb5f6ce197e6139c663",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_161-167.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3956ee46af2b25bbe3f53cdb0a694f6586e32492e823968f570205719a435f73",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8f70cb28788a93b9d47114edd69657cb004ba4a8f7248c76e559e39157110634",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f61ebf4bfd884843f59a89f8713fc681995017cb907544f48b6146e76d88af0f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "31bd1a348bd8c3c5a7b0909083b7ce9ed8f089595cbe9e9ee1e8f688263ef026",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e7870d0042f06010ed38c600b49c8187846f6b63a5f86c83dbb11b66168167f2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed4e5fbb1048a0608fdaf9f668bb97a41f48ba8b9c691100abba5568624c363c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_76_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9b0311a6917fa601e073567d5dbf8f41d73721c9162bce2f906df54d39d55dd9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "607305fc11ef7af7f9846b89002b3b5c1964d696470331e58343322522ac1f49",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ebb56ad08727bf752f39f30936a052c1d0d42f222720fac2571dde8f02ceb6c1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_61-65.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "72ef52624d1409364beba84bc4ad1afb4c82c33601bbf8e23238909042c1e6ec",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_78_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "20c321df2e167abd88cbe4692d5beae875a54f3b673571110701909b4e167c0f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_79_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "28046e947e199791085b0d7437b6ad292ac8496117e0c402ad19d7d913182bd3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_79_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "937c969be0ed94361da142f7d2036c23efb334d34af1ed3dbb24bf729f66751e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_83_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "15aafe3e9a05939c1fdb12efb1c9adb0495df96303c5051e6f4a72d18f8d8c1b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_86_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4fc83a89ccd3a7c87cabc8c3d7b856a18102606b2d695bfefd5b94dc5228755f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4b91bb628079128d8f386ad80bdf0c4d455a9309a92475f69445f4cfe4b72ad5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "692169cf16e65f145b3a8991e1e311cb1652fd96cf3c9534147afdd4a6a1883e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_41-51.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cc433b9f38e7e1bedf173cfb92e5b34e126fd1923bc19e41915faa824c44a4fb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_90_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2c8590742f67546ff0d39c3f413b0953eb8be6f253118f3461a9165541644d74",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_91_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8b1716cfcc27def92a7bc8e0805eedd61ed4eea77152af525640bae9ea3b4030",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_91_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "767fdc9599a1b6cc1981570d1d580d936228ac78bdaae80fc99a2a9f2e965ca5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_92_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "18837b2262efbef98699c887e01273f3765f078e04660869ac07093f8283dfcc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_92_41-57.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "803b41aad4698eda887eca6423488a978f46d48b66a219bccdbab6ce12db3fc3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_93_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "382fbf74f0b4749325de372b6f5490cd05fe4e857aaa425f68d96b20e0fd258f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b942d2eae45e7b078d2d296f24445811af11163f6f305ba5358201f0bf058e15",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b5b4728eed8653dcef690b7e82cc4c004685a43131e78dc501f41d1a3050c808",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_61-73.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6d833609207c3f6be4873ed4a902cabe6aa7924124cc005fccef41789d943d0e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c6b19cb5dcb6fc4657e2e82a69cf53caa7ebaf80b0d58c59749e11ea9521347f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e5a5ea8b6abe3705a60e34d390c91264d239712ee8c96dc97f901226d20f99c3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "36f506e028ae3768a05c2a915d4fb34b3ec68a4c0a2a8849df42d84dadd0e45f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0d4e342aa290a19fe425b25cad22668419c65299532f1155d35c6f4867ca86b6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_100_1-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9e5071ab1f96f76b70a76edd2a9129ae789f7d674a503706d904e97594ab7ab9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_101_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "113b838e34cd8fd5f3ccd443966926292199ef0ed06d87de886f6b46e68bce76",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_101_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8946b1a5a5ce6689309203252196070b4704976e17ec3ca43bb687964a9535e2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_101_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7fb1076a2b557e9e2957d564d35626d78dff0f69cbaa7fbc093af43c7c445a6e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_102_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0a3b69c279a41ed39880faf0016eb0c7e684a83945e2e4150d74425520c76f1a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_103_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a12ce430bea7628449fb8c36cacd0362001550b1f3d3d3893afaa7286e3a4ea6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_97_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "93e109c121bf076020ae701a465c52d7c7761be09440d2897b8619490bad2a59",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_97_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "401c9636281bdd280660942162af14e9c2b72ab18c0f2e7cc7abbaea2a9f4d9b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_97_81-102.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed327ba12aa332df0730b3391af0e515cb8d5e93ef3639897523ed19038912fd",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_98_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d590029af28c478f04d7a5c970ed6b688adc96ddbb186d36f63344f9980a08cb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_99_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "54f1183c13d15ee861aed427983dedf166b445388679c710e1063f76bd5765ae",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_99_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c7fd6dea97df02a33a41827ccb35a717814402a9456412f3389a9e85303dc340",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_99_41-48.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "88cc68541a0b98a16c00e056090ca73da9e4890d4aced4e70697b958ea58409c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_43_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "04918b6555e3aa1e5411b0e93d46a2d48008cbfed77c9036b08031ee1b79e485",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_48_1-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "86d982b55c7cfe552587acb0dd87861872725ac7285249c1eea94787d9fe14bc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_49_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1140d59535891752558f84b742d22223f08198867e9b67dad9d5c0772f156b8e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_50_41-47.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "89a1d6f7eed02d3b7c793c61d498ddb4a70767cb5781fe40c4aa702bc0296e84",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_51_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d8b7485a34a0c3b1434afb6bd6682219c74c688cab979da248eac7a5f92371d1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_52_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "555c5993ded9e3ccd0cdcaa3d0dc89e7fdee86fc4bd495c0eca4835ed2a450d3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_53_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f1ff630b538bbd67b7c592f5aa5f6e08109216a776233765cc6c41fd699a3ac2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_53_21-34.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d552f975a3f3e9705abb2ebf5cd6a152ab1e208c5ecbab9424e000ca392c5d36",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_55_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "384b3d00e029177c6fc937f93e64a7c0c03ea885fb6049b930b00ff9520e1ae6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_55_21-42.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5fe923ca22be0f950832cea5cc94bc55f60a6ab52f1243298b6df4ea9106db06",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_35_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2dfbc1dde2ed90fa7289f0385d420c09c80e191d7f687263f0885926ba4eb8d1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_37_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8c205852590d659cd2ec7677eb110edae8464782f6801091b47f8169573bf193",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_39_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "076e9bb95293e5da09216c40857e44ef2e571c387c4be7db315505256de19ca9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_76_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "68f732094c0e06c2334348b48706ee7615d0a9ec5a647e22ced6372bb20cdb31",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_76_61-85.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6f1a556a129c1f18212a7ce318fc4560e27f716b8c74f86e615bf7d26b86fbca",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_77_21-38.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0341fe2395ea7c3bf61ddfb80b3eca87548ec9d2d1ecb80e08242eeff74cdb3c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_78_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e1fbe13c57fd2c1ad8e8c542aa53a6df5d040fd0ca6853397fe4167c6491549b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_78_121-128.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fe533388130f6865627831441226cc982419ed09867a5377a71dca2dfa037952",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_78_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8debed7d2f7335b081f019cbef70d223af0fec14b6b95496341eaf8ebbda436d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_78_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e4ab73006f6db0521b26cc6088b799090316f799c8c0c5120ac68ead1d6e8c44",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_78_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "80b45c0073ce3e92d59a093c950be688cc50ebdec49e97807c8c428b1fcf6213",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_79_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b6c68e607222b2d5fd985132bbf029185ecad673b7efd0205f0c4b6ba77ba165",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_79_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bd0f35c3ee6e56259d0cb15cfdfefa87aeb9e496eba2c8fe73e4f6c52577c7d1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_83_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "30ee06b1d775e64a09940e81d68ccbddc7e6eb7af7d47388ba479ab77f43cba2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_83_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "78f90a99a1d845d74138b063fd6632aad428810a5b093a9f96fdf73bb0ac3dff",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_83_41-63.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1ba46242d790fe227273d8d3ecb93fc54fff4a80871e73f8ab45c6cb936ca586",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_84_1-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b7711fbec74e7fb2f53af905f75b180461ad7ef8bfb8af32e09cae18357efc2e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_88_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8867840061840dc68c8f08d228d6f3bec2ed9a75210355d37ab42fa12790fc6d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_88_41-46.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "653fa32ef55f275348d6830df54daabb8347123a80c99ed389cd3042c0a35b24",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/dyutaparva_2_91_1-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "baca503fe11294b6730955918ac7104eb84ebb3593fbe2b7f30a9ce30911b5d7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_20_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "520a70d0a65bbd1553d592cf58d578aa2b49ec76215fee055042cd17018a1a9c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_21_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bac17ba738954530eaa225df955dadb77fe0caee58b27b926d0529c8d4025a91",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_22_41-48.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "822dd4be37afc9c915cdcc6ae5e51dbdd7f379a41b4e6925e7112a73aa9ecc34",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_23_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "530d42080d20962cc5a10b3d6125322a859028b775c6f118de176dbec90fd83a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_24_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8729e0b87b2330d747a02d8817daa5d75d242ccb600b62f0948e4b4dd553b62a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a8a7bdc9e7d660d83b4b817be46cfdc19c0022f8fa60af574682b84b8be9c4cd",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/jarasandhavadhaparva_2_25_81-98.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a107ec2066445baaf467bd9e32d46855aafa26ae060ca84eb735a41d0733e8ce",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_10_21-41.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6300da5b78250fcb810ae26b6c619383a1fecbeefdf590e279b2015fe5c731da",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_11_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b089bc593778f0f1f9c4283c4eee8c7f82c1a2433018d731677d3085f8d99de9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_11_41-62.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b4d61cc7894cbc98ac1be772319535c732d52fdb0dc92bc60af39d4fa83ed748",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_12_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d39581e8683823231f41b3f8f2dfde6963e00739400c6e2ae2e1d6b6c1a6691c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_13_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a2ddc81f94022ededafb3382bf662e65dc9a5de519c6d64079af88b502e1f88",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_13_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "489427253ac82ed2e54e223f7d97fcbf631330a86aa60c47930a2bc25ae93171",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_14_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4e499e55195d14b2d37c9a7b6adcf007ae978d4f7c1b64e3f7e92b810d19aae7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_14_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "810ae1d03d354ca7640063c8601c5bc79fac54d4fb43a718b04ef946c9dfd8a9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_14_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "335a274c020fc2dc73b73c35c85ba296dcf69aadf7468ee7b6122e5ea579f174",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_15_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "574e5b064aff6d9ed621c4a3453f8b12de836da7fd6e32e438ba365811563acd",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_15_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e0b6f885b3ff652ac74bf3efa493197fe43b1351038c7bb5f9649b4135e88e9b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_16_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "589baacef6546654d204cbd5b57651a8b665e5e229f03d956428af622687ce8c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_17_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8a9835e9888205bfbb1140fc9fa85eecc006d2af59f59f2aedcec82e271f537c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_17_41-65.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eeb7d7a90a4dcaf12a0185d3c83aa40e250e9df6cc63ae35ac5473579db0cac5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_18_1-14.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "67f0aacb674c56fecb2a4581da6e15abccdd7fbb807a4f4aea27f2a015004b91",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_19_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "05a58538a85c73a72114780ef9f329ece60feeac05b462d560820955c4467f50",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_1_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f5b308af1c3211592deb459d63dfbc86cda12d8349107dbf6eb235487b7d7d14",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_2_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a12380d8d2a822e2417b3f37fda57d7a033aded48a016a2c489168c56e499d44",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_2_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ab15649d7fcff207b202e5a486baee83646618899adbe01d6d06ba4e1c05a756",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_3_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c913b56c20fbf8c5a3378d58b6193be6128329c57393f46745e545e8a624571f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_3_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b73f36a76f38526bbd7001973d216fdd02fc6d9b5585fbff90f9e4bde6db52c3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_4_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "945d317affd4a1b74a0f3688968a21443471d8700649e0b54681ad2ca6a0a0f7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_4_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5379b6f8744660e90b99ba177c4e31ac6e54ab1080f94e169c2e37ada6138ad2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_5_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "00de893637a52a029a40cd95599d8f7e6e763ed378f46f52d8a52e38a4df4437",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_7_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a3d00720b3c8d2236bdc0ac4eb2f22a97b93fc9cc6d6bfffa9527048855b806b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_8_21-41.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ba28a18c5e5db25927cc5ed6582377dbd842fb07e6785017d35bd6edf9bf223a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/mantraparva_2_9_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2d71215dc8f216bfc76f8751a36a6706d8ad041704e34819bcba8524a7f84d5e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_64_41-52.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f4130ca0c7b63a9aadb71416b770f149672faab08303f079af2ec4576ee45cdb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_71_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b91ee32a95a971bda7eddfde2491504c64edd7f74dc9e2dbc57c960c270bd890",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/sisupalavadhaparva_2_71_41-50.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "246c37766cd33deea133d3742d9dcbe5dfa70f797b4fb4cbe24c0a6372da5588",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_32_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "50b271ee981842bb8935eb46e19a84bfb7297d2183f4d304deb60ea2e476e45d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_32_61-62.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "203aa12ea58ed63536e7545a7f8017b58ba3d7b0c4b5f4eb30951178416c915a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_33_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "39ee3d25e29dd928f8464655ce4a50583916e8dec319f071a62bab7764873564",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_33_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6e6a11650d0d494e0c7b9617366ffcb32bd72559578152ba01142da4b594cb32",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_33_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eb4420d99de780839f50f158882f30682d3e7192513288fd486894a176b73fc4",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_33_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "92351977294d7b2f478e9123f34e6540c735ba607bcdecb66b7558ebe2b686ef",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_33_81-91.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b8748d39beae96b5ee5bc799ba18b7663a070bfff0c7d80fed51c74849f8bb4f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_34_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "87fe455876f322f2f7d98094187734b94b6434c9c2bc9421bd330f5f57ceaa48",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_35_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "357619e31127cfa7fd87883486660b0bc76232650209deaa5db0377770857ed3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_35_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7689bdea4ef4e556a4bf9a22ef1d63d8cdf9632f5fc5315b3ffa0afe7db7f276",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_36_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a694f94a54b856b929329385985d6f5f24f2dc4ce69347e0cf79f366b671c636",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_36_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "288d442db5594c1cb699b266b3e0d7d5b3862529a9bfac90c2d2ad19addbec6c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_36_41-45.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "88b559fde216c5885f0fa5090be951612926c7293a2ff4f07b10c9a459aac7ad",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_37_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0394471b65f142fedf05b01d07abb879afe2102c9a4d392bca9e34453157c09e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_37_81-94.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "dfeda2d66fddf83c71af86d6f39efa0562f9841d0c78b875ca00f121d03a8e82",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_38_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "66b641da910e76d36649c165bf2a0389395112cee05eb139ee1cade2e1c2c62f",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_38_21-35.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "13044b7f0e1748e9e75c16b4b32128bb5566e9e14a72f1e8de6a0a1ef57c16b4",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_39_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "64f0390ef75a8fa70b3bf7198324e6821c00480234894cd7c2a8acca047d680b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_39_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "de53496e15424eac4ef12ed55d525e4346abd6c299f7dd6c43cb186e26644a91",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_39_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "12e8aae06f6f9eb02c0bb436d3cc9edf20ab34f018201bb7bb5b94cc6b3cf944",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_39_81-85.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "20b99fb11ca2fec361ffaa33bd55e7cd6eaab0767fe2721e44ab4fe62e1aae4a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3bf7cc13a4912ea140e64cf57b858afa41aa2a362d201dd89150006c550cd802",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_184_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1747dc53ddfdf138020324ed8ca9251c7ac51c153cf29a48fce2d4cc9b447b2e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_191_141-144.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "19000c6c3ce6c6a0e6439b9b10facb83aab23d0236719ea53f427f3858fb6c4e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_191_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e1123b1229f70c43cc5a59cca992cdd689c95bcbe5279af88ae073a3c65f0e51",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_192_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "48f2ff99e3ebe0ca8fdd858b3a939821370d5e5ab57ccf43462090e882a3dab8",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_100_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "dda901301d8abdc7ff3a0213ed7e519f1cda29780eed4caa589b22ae999a2b08",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_100_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cc5cf868c2b3137bebbc2514df4f592dd2c9840c058ac26e27592d004c0cd333",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_103_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e98c950f4af4f603751cf17ad1076a85791cfeb896c0179e3660a407ea2c4668",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_104_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eab751b2ad561f1e683539009295013352e3b42c5df301d001186b8e0ed18ce9",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_104_21-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d8d474a36c282cc5788dc54c7548a0e8f735a8d9ac38206eba23d39697a383f7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_105_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d0c9d6c04a0f6c9e5e9d45a1ee44677a16dedcf463f9b0474511712c017e5fc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_105_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b304c578211cabec643522fbfc55a7783ea9832b6794b4b5579443daee1997ed",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_110_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "49bf375abb0ccb15b53432cf39d50a9cd6c351ed99864e253969320209e66794",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_111_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "20c767244b79cdddc8e61e945cab6a5fb2f6edad7c8b3d9729ea89aec16e75e1",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_111_21-37.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b5bb889d1f4d1db3a9e068ea7fa33e5015f9714a288f63bc51bcd1dab0b02860",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_112_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2bb9249e571cf1228fdbac76a1579fc5780d813fd7034549474f01a9511cc318",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_113_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1b2d8a385c9431c02e764711f97dfc974f16f60403319a6e50c7679cbbe0c3ab",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_114_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "46a7eaed6fac4c53e848eaf9b26c99235a8bed279a820fe5896e5a69a43c2fa6",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_114_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "142891f02060e5e1ced7465e9b52a196283d8673964f94f59848ae4ae7361e6c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_115_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "372f21fba0d42f1b65598d6424429923b88f1a572716df538c41629e26ee38a0",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_116_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4819d2201f94355dabbc0b7f9b883ebfc20969cffd5e6fc505b0a69e2b3c8b75",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_118_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eeb866cc266d2a76378b8440325be15c45e787979c1903b47a60f8f7fce5e172",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_119_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0f7044beaaaecb060f5ef61f6047fcaf272da644de191d2ebaa4ec1be9f5b0d0",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_119_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "232b4421d3b97cf5a9338da52be2c36f34089c0c06f55f6e53c7e81a690d28a4",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_120_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ed698d272ad25ddf87e0d011f954284bb7ddb35790701d08fea623f1045ff266",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_121_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "28a8804ce2a962265f9180bc3dc09becdd27f869aa0eaeee2d680740e342d43c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_121_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c19165cf996ff6c21b836e7430c249b2497204d086639f6649edcc83dce22d03",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_122_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b8b8b33a470d08953e0acee0d79c784b1843fd25f4ad2ce17bf8324b026dfad4",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_123_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "83d616c90fdf1a592804e783de13f6a63abb9f63f85b9e622080217ab94aaea7",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_123_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fdcdfeb694d8be319eb2f350561cb11da19371da722cc2874baac555b6085450",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_124_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c5fc976342771b238da5bfb05811d01fd621957416c4958525996fa50d8789f2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_124_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7c577a3863fdeb7f4f2e70531ee0dfd1fca1efe30fec885c4d302637f4a04e41",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eb8fedfeb39e097cde591573b82986d10606a4b02e39f5b60680f71a9429bb0b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "64c4914bc5b3c15b2fb3c9f557d1e72681423062039bb112e55ce91a97dfb9fb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_161-180.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4ee0198401b6fcd91f4b1c7e6e5ebfdf6a61c29ffd7fb0d70c989bf08c24a974",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_181-200.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5b7ba96013c6328bf5986a9c3ecf7e9cbd11eac387e91fe7dae7228fb7137d2a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_81_201-206.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d37046aaf25132e2bc709a260bf8e07f5a707bd53df52977c801ba9efe012346",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4f7d64e96dc3184eb61870b6e94a42093b150dafd6e37b0f74e05f4ce18fd810",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6f681220eab259e6395b73cc5424fe34613afadf87acbf8940399cf86137b93c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fcb78f65655c2f9816abe6f13bbd25f04083d31e4641862f0fd1e7de20527e2e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_141-160.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e9c5a072cee5959916fc942ba49268078fbecc16b3eed156339ae6247c16c681",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_161-163.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "59abfbdd8043ee2c0654302c89a8b7bf8c75c79c1c4f2c7567bb229bb3cbd768",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "564c07f469515ccbb6d10ad7af789657f9916c567609fc839d31f03b8fe21e37",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d59494f3d88fc5b1f3e23cb8165c21df9edbbaa94cbae491ce67fe399c407504",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f55674b6eb91c73dc543e143361d0bc20e1fd082e52a45e1d8daf91091119c32",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_82_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "970a753a5b944387cad346237900cca3ee2f90cf01adf0a058ec78aad1ac6c96",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a4469ba19bf7d12af2f1437fce5ff01abb258c64daf25f56f3ba070ddf2f4c8d",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5465f87606c7713e307ea1b3bb1e41248dc9916a10eb4122a8702ed3ec5c89fa",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_121-131.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1dd88dc8868b04de855259864fce0a3a8b9c072512a482643e690fd29b8df973",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1050d564445172880efffca22f4bffd09e5bbc7ed1eb38a7b0a08c0275999936",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "109aa0237584fd82664729012c8b957e28b26242d22de938912afb82f53fb739",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0e20bf41b62c260bb3d451344e9ce18c77c2ff5c306de730938b829c46935a4b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_83_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b355a5b7cd0d9a4a466ea58cd84603ca404d4c826323f9b47b3dbe2e80b712f0",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_84_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c0dcc5b226f21c16e92857c929c5043cb3264daaffb55aabc30cd8c77787571b",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_85_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6b8bcc205da0251a6622e64bcc2e2092485d2491ad594f1fddc1988c6419622e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_85_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8399d00ce1c6118723bb5e076ca077498ca1814cd377fbde818fed7325421ec3",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_86_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8c0ebf5ec65417c6219d69aa960bf7630ad12ab61a99872f532500af0c1f6959",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_86_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "db6973a38a19952fba5816f21f6ddd04bc794f3ecf9ca4548f794a00958537ac",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_87_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a5e30199d95d58cd862bd83a412c8fbfd2e0a75d4d0b2cdbba964168d9d7aa9c",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_88_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5d7bd093737d5c62447e0fbd4ec31b533e8e5095b84f0d197360a1d2564c332e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_88_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "449423a6dafdaa6018329694910d726de5775b1dae651f0228d97624f64ffa22",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_89_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "151ddf49b55a88c9f37866a352949ffb8895690f3da7e50162d9f6189540f7cf",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_89_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2a7c0671630aef6608bfa1fa9fb2e3a51b8de7c13fe55222e0532a388cf8f34e",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_90_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1ac5d61806739e8631c443adafb7c9f789fd8e12eafc4bc9b8f2adc9393851e5",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_90_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0342ce74cd6989e84edee98cc62f08beeb26727eb4b65dbed59e48826ba045bc",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_91_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ac5afe7977943a85a0656f0ac0bcf745942f6d58396459b18fdc0845ad002955",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_91_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "60ce18ac3eb40afe1d761e25355515bb0f128130b17d1a707f447741be82389a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_92_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6cbb4dcb9155072680afdf1eab982391ad414578ac4b28364d10ab14552261a2",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_92_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "11e49ebbf13ea14566944cbf05a9829265002cc928e72d3ea0ae1808f34efd7a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_93_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "83340df08dd641d894b7917f05a9b70ed895a0b29b22ad00ee231f561d4bd8bb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_93_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d22488a5cbdea4ee3bf7b90f3f59943e97dd57c4b9af3706da7e86658d9dc2fd",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_94_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c72de8c77f44fff2b3677d612cd4e6713ab28b95ecfbcd4a66a05d5c619de300",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_94_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "16d3faf92cae812e280a387e5129e1aedbaa5cccfae73cdce413bc157692edb8",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_95_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "32be3b35d0326e3b30cb2c5f3b01bbd78d69a1c3684d4230c436e6b023d38c19",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_95_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "db5a5d48c160a4140073c41458540e9be8ceea4ea0e58edf906c79df88adccbb",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_96_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fb6ab1db58f576a21126bc472715ccf496408f1fd33d92925436f37ff7b46d07",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_97_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "75e1aec1ec57ce519a15d90d0000927947096a3d3eac4cd16273c534d8d1c8c8",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_97_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8283af88462e5423a982f5a575c58b506f4d466281bd1469975b9b6cfa622162",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_98_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "943ce7c1419eded622c0780a68ff11f3e6e0d9803dd0cecea5fab46e58cfb321",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_98_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0f9c55cd21c2faeac4f5dfcf26e405d8c3306790e6f4bb192166c7d15e06cd34",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_99_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3ea8f30592e1ede0534f3faf5ca5449a8fc711df0a83270e2ccea485acd6828a",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_99_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "553f576fef7f510abc627536de3f6c961f91f9ba1b2a2ab9e682679a5872d7d4",
+   "verdict_recorded_at": "2026-12-25T13:46:00Z",
+   "fail_history": [
+    "Host D1 echo-repair arc: What-happens lines rewritten to remove containment echoes; 2 Sabha Chain links refreshed by story_nav --apply --force; mechanical story_check PASS."
+   ]
+  }
+ ]
+}

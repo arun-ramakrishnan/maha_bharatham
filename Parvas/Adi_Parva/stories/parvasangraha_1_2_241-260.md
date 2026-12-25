@@ -43,7 +43,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** The enumeration of _Rathas_ and _Atirathas_ ( _rathātirathasaṅkhyānam_ ) and the episode of Ambā ( _ambopākhyānam_ )— this fifth book in the Bhārata, rich in myriad events ( _subahuvṛttāntam_ ),
 
-**What happens:** The enumeration of Rathas and Atirathas, and the episode of Ambā — this fifth book in the Bhārata, rich in myriad events.
+**What happens:** The fifth book of the Bhārata lists the Rathas and Atirathas and tells Ambā's story. It holds a great many happenings.
 
 **Word by word:** *rathātirathasaṅkhyānam* — "the enumeration of chariot-warriors and great chariot-warriors"; *ambopākhyānam eva ca* — "and indeed the episode of Ambā"; *etat subahu-vṛttāntam* — "this one rich in many events"; *pañcamaṃ parva bhārate* — "the fifth Parva of the Bhārata."
 
@@ -73,7 +73,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Six thousand ślokas and just as many hundreds ( _tāvanty_ _eva_ _śatāni_ ), and ninety-eight ślokas ( _navatiḥ..._ _tathaivāṣṭau_ ) have been proclaimed by the high-souled one,
 
-**What happens:** Six thousand ślokas and just as many hundreds, and ninety-eight ślokas besides, have been proclaimed by the high-souled one.
+**What happens:** The great sage set the total at 6,000 verses, with 600 more, and 98 besides.
 
 **Word by word:** *ṣaṭ sahasrāṇi* — "six thousands"; *tāvanty eva śatāni ca* — "and just as many hundreds"; *navatiḥ... tathaivāṣṭau* — "ninety... and likewise eight"; *proktāḥ mahātmanā* — "declared by the high-souled one."
 
@@ -103,7 +103,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Where the formation of Jambūkhaṇḍa ( _jambūkhaṇḍavinirmāṇam_ ) was recounted by Sañjaya, and where Yudhiṣṭhira’s army fell into supreme dejection ( _viṣādam agamat param_ ).
 
-**What happens:** Where the formation of Jambūkhaṇḍa was recounted by Sañjaya, and where Yudhiṣṭhira's army fell into supreme dejection.
+**What happens:** Sañjaya describes how Jambūkhaṇḍa was shaped, and tells how Yudhiṣṭhira's troops sank into deep despair.
 
 **Word by word:** *jambūkhaṇḍavinirmāṇam* — "the structure of Jambū-dvīpa"; *yatroktaṃ sañjayena ha* — "where it was spoken by Sañjaya"; *yatra yaudhiṣṭhiraṃ sainyam* — "where Yudhiṣṭhira's army"; *viṣādam agamat param* — "reached utter despondency."
 
@@ -118,7 +118,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Where a dreadful, most fierce battle raged for ten days ( _daśāhāni_ _sudāruṇam_ ), and where the high-minded Vāsudeva [dispelled] the despondency ( _kaśmalam_ ) of Pārtha,
 
-**What happens:** Where a dreadful, most fierce battle raged for ten days, and where the high-minded Vāsudeva [dispelled] the despondency of Pārtha.
+**What happens:** A dreadful and fierce fight went on for ten days, and noble Vāsudeva lifted Pārtha out of his gloom.
 
 **Word by word:** *yuddham abhūd ghoram* — "a terrible battle occurred"; *daśāhāni sudāruṇam* — "fierce for ten days"; *kaśmalam yatra pārthasya* — "where Pārtha's fainting"; *vāsudevo mahāmatiḥ* — "high-minded Vāsudeva [removed]."
 
@@ -148,7 +148,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Leaping down swiftly from the chariot ( _rathād āplutya vegena_ ), the noble-minded Kṛṣṇa himself rushed fearlessly ( _vyapetabhīḥ_ ), whip in hand ( _pratodapāṇiḥ_ ), to slay Bhīṣma;
 
-**What happens:** Leaping down swiftly from the chariot, the noble-minded Kṛṣṇa himself rushed fearlessly, whip in hand, to slay Bhīṣma.
+**What happens:** Kṛṣṇa sprang quickly to the ground from his chariot and charged straight at Bhīṣma without fear, holding a whip, bent on killing him.
 
 **Word by word:** *rathād āplutya vegena* — "having leapt from the chariot with speed"; *svayaṃ kṛṣṇa udāradhīḥ* — "Kṛṣṇa himself, the generous-minded"; *pratodapāṇiḥ* — "with the whip in hand"; *ādhāvat bhīṣmaṃ hantuṃ vyapetabhīḥ* — "he ran to kill Bhīṣma, fear departed."
 
@@ -178,7 +178,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** And placing Śikhaṇḍin at the fore ( _śikhaṇḍinaṃpuraskṛtya_ ), where the mighty-bowed Pārtha, piercing him with sharpened arrows ( _vinighnan niśitair bāṇaiḥ_ ), felled Bhīṣma from his chariot.
 
-**What happens:** And placing Śikhaṇḍin at the fore, where the mighty-bowed Pārtha, piercing him with sharpened arrows, felled Bhīṣma from his chariot.
+**What happens:** With Śikhaṇḍin sent ahead of him, Pārtha of the mighty bow shot sharp arrows at Bhīṣma and brought him tumbling down from his chariot.
 
 **Word by word:** *śikhaṇḍinaṃ puraskṛtya* — "having placed Śikhaṇḍin in front"; *yatra pārtho mahādhanuḥ* — "where Pārtha of the great bow"; *vinighnan niśitair bāṇaiḥ* — "striking with sharp arrows"; *rathād bhīṣmam apātayat* — "felled Bhīṣma from the chariot."
 
@@ -193,7 +193,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** And wherein Bhīṣma came to lie upon a bed of arrows ( _śara-talpa-gataḥ_ )—this extensive sixth book ( _ṣaṣṭham..._ _parva vistṛtam_ ) is proclaimed in the Bhārata.
 
-**What happens:** And wherein Bhīṣma came to lie upon a bed of arrows — this extensive sixth book is proclaimed in the Bhārata.
+**What happens:** The long sixth book of the Bhārata also tells how Bhīṣma lay down on a couch made of arrows.
 
 **Word by word:** *asmin loke yaśaḥ prāpya* — "having attained fame in this world"; *tataḥ kālavashaṃ gatān* — "then gone under time's sway" (the fallen warriors); *śaibyaṃ mahārathaṃ vīraṃ sṛñjayaṃ jayatāṃ varam* — "[including] Śaibya, the great chariot-warrior, the hero Sṛñjaya, best of victors."
 
@@ -208,7 +208,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** One hundred chapters are declared therein, and seventeen more besides ( _sapta-daśāpare_ ); five thousand ślokas and eight hundred in number ( _saṅkhyayāṣṭau śatāni ca_ ),
 
-**What happens:** One hundred chapters are declared therein, and seventeen more besides; five thousand ślokas and eight hundred in number.
+**What happens:** Its chapters total 117 — a hundred, with seventeen more added. It also holds 5,800 verses.
 
 **Word by word:** *adhyāyānāṃ śataṃ proktaṃ* — "a hundred chapters proclaimed"; *tathā saptadaśāpare* — "and seventeen more beyond"; *pañca ślokasahasrāṇi* — "five thousand ślokas"; *saṅkhyayāṣṭau śatāni ca* — "and eight hundred by count."
 
@@ -223,7 +223,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** And eighty-four ślokas ( _ślokāś ca catur-āśītiḥ_ ) are celebrated in this book, enumerated by Vyāsa, knower of the Veda ( _veda-viduṣā_ ), in the Bhīṣmaparva.
 
-**What happens:** And eighty-four ślokas are celebrated in this book, enumerated by Vyāsa, knower of the Veda, in the Bhīṣmaparva.
+**What happens:** Vyāsa, who knew the Vedas, counted 84 more verses for this Bhīṣmaparva.
 
 **Word by word:** *ślokāś ca caturāśītiḥ* — "and eighty-four ślokas"; *asmin parvaṇi kīrtitāḥ* — "are celebrated in this Parva"; *vyāsena vedaviduṣā* — "by Vyāsa, skilled in the Veda"; *saṅkhyātā bhīṣmaparvaṇi* — "counted in the Bhīṣmaparva."
 
@@ -238,7 +238,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Next is recited the wondrous Droṇaparva, rich in manifold episodes ( _citraṃbahu-vṛttāntam_ ), wherein the mighty preceptor ( _ācāryaḥpratāpavān_ ) was consecrated to the supreme command ( _saināpatye ’bhiṣiktaḥ_ ), _†_ **[1.2.255]** And to please Duryodhana ( _duryodhanasya prīty-artham_ ), that master of great celestial weapons ( _mahāstra-vit_ ) vowed the capture of the wise Dharmarāja, son of Pāṇḍu ( _grahaṇaṃdharmarājasya_ ).
 
-**What happens:** Next is recited the wondrous Droṇaparva, rich in manifold episodes, wherein the mighty preceptor was consecrated to the supreme command.
+**What happens:** After that comes the marvelous Droṇaparva, full of many tales. There the mighty teacher is anointed as the army's supreme commander.
 
 **Word by word:** *droṇaparva tataś citram* — "then the wondrous Droṇaparva"; *bahu-vṛttāntam ucyate* — "is recited, rich in events"; *saināpatye 'bhiṣikto 'tha* — "then consecrated to the generalship"; *yatra ācāryaḥ pratāpavān* — "where the mighty preceptor."
 
@@ -253,7 +253,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** And to please Duryodhana ( _duryodhanasya prīty-artham_ ), that master of great celestial weapons ( _mahāstra-vit_ ) vowed the capture of the wise Dharmarāja, son of Pāṇḍu ( _grahaṇaṃdharmarājasya_ ).
 
-**What happens:** And to please Duryodhana, that master of great celestial weapons vowed the capture of the wise Dharmarāja, son of Pāṇḍu.
+**What happens:** To gladden Duryodhana, this expert in mighty divine weapons swore to seize the prudent Dharmarāja, Pāṇḍu's son.
 
 **Word by word:** *duryodhanasya prītyartham* — "for Duryodhana's pleasure"; *pratijñe mahāstravit* — "the knower of great weapons vowed"; *grahaṇaṃ dharmarājasya* — "the seizing of the Dharma-king"; *pāṇḍuputrasya dhīmataḥ* — "of the wise son of Pāṇḍu."
 
@@ -268,7 +268,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Wherein the Saṃśaptakas drew Pārtha away from the battlefield ( _apaninyū_ _raṇājirāt_ ), and wherein the great king Bhagadatta, equal to Indra in combat ( _śakra-samo yudhi_ ),
 
-**What happens:** Wherein the Saṃśaptakas drew Pārtha away from the battlefield, and wherein the great king Bhagadatta, equal to Indra in combat...
+**What happens:** The Saṃśaptakas lured Pārtha off the field of battle, while King Bhagadatta, a match for Indra in fighting, appears here too.
 
 **Word by word:** *saṃśaptakāḥ pārtham apaninyū raṇājirāt* — "the Saṃśaptakas led Pārtha away from the arena of war"; *bhagadatto mahārājo* — "the great king Bhagadatta"; *yatra śakrasamo yudhi* — "where he, equal to Indra in battle."
 
@@ -298,7 +298,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Led by Jayadratha—a heroic youth who had not yet reached manhood ( _bālaṃśūram_ _aprāpta-yauvanam_ ); and wherein, upon Abhimanyu’s slaying, the enraged Pārtha in battle,
 
-**What happens:** Led by Jayadratha — a heroic youth who had not yet reached manhood; and wherein, upon Abhimanyu's slaying, the enraged Pārtha in battle...
+**What happens:** Jayadratha, a brave lad still short of manhood, headed that attack; then, after Abhimanyu was killed, Pārtha burned with fury in the fight.
 
 **Word by word:** *jayadrathamukhāḥ* — "with Jayadratha at their head"; *bālaṃ śūram aprāptayauvanam* — "a boy, a hero, not yet arrived at youth"; *hate 'bhimanyau kruddhena* — "when Abhimanyu was slain, by the enraged"; *yatra pārthena saṃyuge* — "Pārtha in war."
 
@@ -313,7 +313,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Translation:** Having slaughtered seven _akṣauhiṇīs_, slew King Jayadratha ( _hato_ _rājā_ _jayadrathaḥ_ ); wherein mighty-armed Bhīma and the great chariot-warrior Sātyaki, _†_ **[1.2.260]** By command of King Yudhiṣṭhira, in search of Pārtha ( _anveṣaṇārthaṃpārthasya_ ), penetrated the Bhārata host— unassailable even by the gods ( _apradhṛṣyāṃsurair api_ ).
 
-**What happens:** Having slaughtered seven akṣauhiṇīs, slew King Jayadratha; wherein mighty-armed Bhīma and the great chariot-warrior Sātyaki...
+**What happens:** After cutting down seven akṣauhiṇīs, he killed King Jayadratha; the tale also tells of strong-armed Bhīma and the famed chariot fighter Sātyaki.
 
 **Word by word:** *akṣauhiṇīḥ sapta hatvā* — "having slain seven akṣauhiṇīs"; *hato rājā jayadrathaḥ* — "King Jayadratha was killed"; *yatra bhīmo mahābāhuḥ* — "where mighty-armed Bhīma"; *sātyakiś ca mahārathaḥ* — "and the great chariot-warrior Sātyaki."
 

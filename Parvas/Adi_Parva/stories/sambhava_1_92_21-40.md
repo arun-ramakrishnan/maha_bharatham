@@ -101,7 +101,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "Thus addressed by that king in the hermitage, that maiden smiled and spoke these words of exceedingly sweet syllables:"
 
-**What happens:** Thus addressed in the hermitage, the maiden smiled and spoke words of exceedingly sweet syllables.
+**What happens:** When the king spoke to her there in the retreat, the young girl smiled and answered in a voice of extraordinary sweetness:
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · तु (indecl. — but) · सा (nom. sg. f. — she) · कन्या (nom. sg. f. — maiden) · तेन (instr. sg. m. — by him) · राज्ञा (instr. sg. m. — by the king) · आश्रमे (loc. sg. m. — in the hermitage) · उवाच (perf. 3 sg. — said) · हसती (nom. sg. f. pres. ptc. of √has — smiling) · वाक्यम् (acc. sg. n. — speech) · इदम् (acc. sg. n. — this) · सुमधुराक्षरम् (acc. sg. n. — with very sweet syllables: सु + मधुर + अक्षर)
 
@@ -135,7 +135,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "__ “I am not independent, O best of kings; Kāśyapa is my elder and father. Ask him alone for your desire; you ought not to act improperly.”"
 
-**What happens:** 'I am not independent, O best of kings; Kāśyapa is my elder and father; ask him alone for your desire; act not improperly.'
+**What happens:** 'I cannot decide for myself, finest of rulers. Kāśyapa is both my elder and my father, so ask only him for what you want, and do nothing unseemly.'
 
 **Word-by-word:** अस्वतन्त्रा (nom. sg. f. — not independent: अ + स्वतन्त्र) · अस्मि (pres. 1 sg. of √as — I am) · राजेन्द्र (voc. sg. m. — O lord of kings) · काश्यपः (nom. sg. m. — Kaśyapa) · मे (gen. sg. — my) · गुरुः (nom. sg. m. — teacher) · पिता (nom. sg. m. — father) · तम् (acc. sg. m. — him) · एव (indecl. — just) · प्रार्थय (imper. 2 sg. of √prārth — ask) · स्वार्थम् (acc. sg. m. — your purpose: स्व + अर्थ) · न (indecl. — not) · अयुक्तम् (acc. sg. n. — improper) · कर्तुम् (inf. of √kṛ — to do) · अर्हसि (pres. 2 sg. — you ought)
 
@@ -167,7 +167,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "How then were you born as his daughter, O fair-complexioned one? Great is my doubt in this matter; you ought to dispel it for me here.”"
 
-**What happens:** 'How then were you born his daughter, O fair-complexioned? Great is my doubt here; dispel it for me.'
+**What happens:** 'Then how were you born his daughter, bright-skinned lady? I am very much in doubt about this, so clear it up for me.'
 
 **Word-by-word:** कथम् (indecl. — how) · त्वम् (nom. sg. — you) · तस्य (gen. sg. m. — of him) · दुहिता (nom. sg. f. — daughter) · संभूता (nom. sg. f. — born) · वरवर्णिनी (nom. sg. f. — fair-complexioned) · संशयः (nom. sg. m. — doubt) · मे (gen. sg. — my) · महान् (nom. sg. m. — great) · अत्र (indecl. — here) · तत् (acc. sg. n. — that) · मे (gen. sg. — for me) · छेत्तुम् (inf. of √chid — to cut off) · इह (indecl. — here) · अर्हसि (pres. 2 sg. — you ought)
 
@@ -299,7 +299,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "This Viśvāmitra of mighty austerity, resplendent as the sun, practising terrible penance, makes my heart tremble."
 
-**What happens:** 'This Viśvāmitra of mighty austerity, sun-resplendent, practising terrible penance, makes my heart tremble.'
+**What happens:** 'Viśvāmitra's fierce penance makes my heart shake. He shines like the sun and undergoes dreadful mortifications.'
 
 **Word-by-word:** असौ (nom. sg. m. — that one) · आदित्यसंकाशः (nom. sg. m. — resembling the sun; printed आदित्यशङ्काशो) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · महातपाः (nom. sg. m. — of great austerity) · तप्यमानः (nom. sg. m. pres. pass. ptc. — practicing austerity) · तपः (acc. sg. n. — austerity) · घोरम् (acc. sg. n. — fearsome) · मम (gen. sg. — my) · कम्पयते (pres. 3 sg. caus. of √kamp — causes to tremble) · मनः (acc. sg. n. — mind)
 
@@ -317,7 +317,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "O Menakā, O slender-waisted one, this Viśvāmitra is your charge! Rigid in his vows and exceedingly hard to assail, he abides in fierce austerity."
 
-**What happens:** 'O Menakā, slender-waisted, this Viśvāmitra is your charge! Rigid in vows, exceedingly hard to assail, he abides in fierce austerity.'
+**What happens:** 'Menakā, slim-waisted lady, you must deal with this Viśvāmitra! He keeps strict vows, is very hard to overcome, and lives in severe penance.'
 
 **Word-by-word:** मेनके (voc. sg. f. — O Menakā) · तव (gen. sg. — your) · भारः (nom. sg. m. — responsibility) · अयम् (nom. sg. m. — this) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · सुमध्यमे (voc. sg. f. — O slender-waisted one) · शंसितात्मा (nom. sg. m. — of disciplined self; printed शंसितात्मा, for संशितात्मा) · सुदुर्धर्षः (nom. sg. m. — very hard to assail; printed सुदुर्ध्ष) · उग्रे (loc. sg. n. — in fierce) · तपसि (loc. sg. n. — austerity) · वर्तते (pres. 3 sg. of √vṛt — engages)
 
@@ -349,7 +349,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **Translation:** "With beauty, youth, sweetness, graceful gestures, smiles, and speech, allure him, O fair-hipped one, and turn him away from his penance.”"
 
-**What happens:** 'With beauty, youth, sweetness, graceful gestures, smiles and speech, allure him, O fair-hipped, and turn him from his penance.'
+**What happens:** 'Use your looks, young charm, gentle ways, pretty motions, smiles, and talk to charm him, lovely-hipped lady, and pull him out of his penance.'
 
 **Word-by-word:** रूपयौवनमाधुर्यचेष्टितस्मितभाषणैः (instr. pl. n. — by beauty, youth, sweetness, gestures, smiles and speech: रूप + यौवन + माधुर्य + चेष्टित + स्मित + भाषण) · लोभयित्वा (gerund of caus. √lubh — having enticed) · वरारोहे (voc. sg. f. — O fair-hipped one) · तपसः (abl. sg. n. — from austerity) · तम् (acc. sg. m. — him) · निवर्तय (imper. 2 sg. caus. of ni-√vṛt — turn away)
 

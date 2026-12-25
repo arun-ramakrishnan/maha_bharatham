@@ -172,7 +172,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **Translation:** "Kaṇva said: “Listen, O Śakuntalā, O lovely one, to these words that are both beneficial and wholesome: apart from the virtues of a devoted wife, nothing is to be achieved."
 
-**What happens:** Kaṇva said: 'Listen, O Śakuntalā, lovely one, to these words both beneficial and wholesome: apart from a devoted wife's virtues, nothing is to be achieved.'
+**What happens:** Kaṇva said, 'Hear me, Śakuntalā, fair one: what I say is for your good and health. Without the graces of a faithful wife, nothing at all can be gained.'
 
 **Word-by-word:** शकुन्तले (voc. sg. f. — O Śakuntalā) · शृणुष्व (printed शृणुष्वेदं, split शृणुष्व; imper. 2 sg. middle of √श्रु — listen) · इदम् (printed इदं, read इदम्; acc. sg. n. of इदम् — this) · हितम् (acc. sg. n. — beneficial) · पथ्यम् (printed पथ्यं, read पथ्यम्; acc. sg. n. — wholesome) · च (indecl. — and) · भामिनि (voc. sg. f. — O lovely lady) · पतिव्रताभावगुणान् (acc. pl. m. — the virtues of the state of a devoted wife: पतिव्रता + भाव + गुण) · हित्वा (gerund of √हा — abandoning) · साध्यम् (nom. sg. n. — to be accomplished) · न (indecl. — not) · किंचन (indecl. — anything)
 

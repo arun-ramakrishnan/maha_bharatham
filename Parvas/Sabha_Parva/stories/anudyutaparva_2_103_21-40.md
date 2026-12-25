@@ -112,7 +112,7 @@ Duryodhana's Agnihotra chamber in jackals hideously howled; asses them back from
 
 **Translation:** ‘In Duryodhana’s own Agnihotra chamber, jackals howled hideously, and asses answered them back from every quarter.
 
-**What happens:** In Duryodhana's Agnihotra chamber jackals howled hideously; asses answered from every quarter.
+**What happens:** Duryodhana's own Agnihotra room echoed with ghastly jackal howls, and donkeys answered from every direction.
 
 **Word-by-word:** दुर्योधनस्य (gen. sg. m. — of Duryodhana) · अग्निहोत्रे (printed अग्निहोत्र, read अग्निहोत्रे; loc. sg. n. — in the Agnihotra chamber) · प्राक्रोशन् (imperf. 3 pl. — they howled) · भैरवम् (adv. acc. sg. n. — hideously) · शिवाः (nom. pl. f. — jackals) · ताः (nom. pl. f. — they) · तदा (indecl. — then) · प्रत्यभाषन्त (imperf. 3 pl. Ātm. — they answered back) · रासभाः (nom. pl. m. — asses) · सर्वतः (indecl. — from every side) · दिशः (acc. pl. f. — [from all] quarters, adverbial acc.)
 
@@ -120,7 +120,7 @@ Duryodhana's Agnihotra chamber in jackals hideously howled; asses them back from
 
 **Translation:** Then Bhīṣma rose and departed together with Droṇa, O Sañjaya, and Kṛpa, Somadatta, and the high-souled Bāhlīka.
 
-**What happens:** Bhīṣma rose and departed with Droṇa — Kṛpa, Somadatta, high-souled Bāhlīka too.
+**What happens:** O Sañjaya, Bhīṣma got up and left alongside Droṇa; Kṛpa, Somadatta, and noble Bāhlīka went with them.
 
 **Word-by-word:** प्रातिष्ठत (imperf. 3 sg. Ātm. — he rose and departed) · ततः (indecl. — then) · भीष्मः (nom. sg. m. — Bhīṣma) · द्रोणेन (instr. sg. m. — with Droṇa) · सह (indecl. — together) · सञ्जय (voc. sg. m. — O Sañjaya) · कृपः (nom. sg. m. — Kṛpa) · च (indecl. — and) · सोमदत्तः (nom. sg. m. — Somadatta) · च (indecl. — and) · बाह्लीकः (printed बाह्ीकश्च, read बाह्लीकः च; nom. sg. m. — Bāhlīka) · च (indecl. — and) · महामनाः (nom. sg. m. — high-souled)
 
@@ -144,7 +144,7 @@ Duryodhana's Agnihotra chamber in jackals hideously howled; asses them back from
 
 **Translation:** Then the deeply wise Vidura, knower of all dharma, spoke: “This marks the end of the Bharatas, since Kṛṣṇā has been dragged into your assembly!”’
 
-**What happens:** 'This marks the end of the Bharatas — since Kṛṣṇā has been dragged into your assembly!'
+**What happens:** Vidura, whose wisdom and grasp of duty were unmatched, warned: 'Now the Bharata line is doomed, for Kṛṣṇā was hauled before this court!'
 
 **Word-by-word:** अथ (indecl. — then) · अब्रवीत् (printed अथाब्रवीन्महाप्राज्ञो, read अथ अब्रवीत् महाप्राज्ञः; imperf. 3 sg. — spoke) · महाप्राज्ञः (nom. sg. m. — deeply wise) · विदुरः (nom. sg. m. — Vidura) · सर्वधर्मवित् (nom. sg. m. — knower of all dharma) · एतदन्ताः (nom. pl. m. — ending here, this the end of) · तु (indecl. — indeed) · भरताः (nom. pl. m. — the Bharatas) · यतः (printed यद्धः, read यतः; indecl. — since) · कृष्णा (nom. sg. f. — Kṛṣṇā) · सभाम् (acc. sg. f. — into the assembly) · गता (pp. nom. sg. f. — gone, been dragged)
 

@@ -75,7 +75,7 @@ Kṛṣṇa applauds Arjuna's judgment (1) with the unknown death-hour (2), the 
 
 **Translation:** This alone is the heart-gladdening duty of men: to advance against foes by policy sanctioned by righteous ordinance.
 
-**What happens:** this alone is men's heart-gladdening duty — to advance against foes by policy sanctioned by righteous ordinance.
+**What happens:** Men's only joy-giving task is to move on their enemies using sound policy that the sacred law approves.
 
 **Word-by-word:**
 एतावत् (nom. sg. n. of एतावत् — this alone, so much) · एव (indecl. — only) · पुरुषैः (instr. pl. m. of पुरुष — by men) · कार्यम् (nom. sg. n. of कार्य — duty) · हृदयतोषणम् (nom. sg. n. of हृदयतोषण, हृदय + तोषण — heart-gladdening) · नयेन (instr. sg. m. of नय — by policy) · विधिदृष्टेन (instr. sg. m. pp. of विधि + दृष्ट — sanctioned by righteous ordinance) · यत् (nom. sg. n. of यद् — that) · उपक्रमते (pres. 3 sg. ātm. of उप-√क्रम् — one advances) · परान् (acc. pl. m. of पर — against foes)
@@ -95,7 +95,7 @@ Kṛṣṇa applauds Arjuna's judgment (1) with the unknown death-hour (2), the 
 
 **Translation:** Conversely, ill policy joined with lack of resource brings utter ruin in battle; from mere parity springs doubt, and victory falls to neither side.
 
-**What happens:** conversely ill policy with lack of resource brings utter ruin in battle; parity breeds doubt, victory to neither.
+**What happens:** Bad planning plus scarce supplies means total defeat in war; when two sides are evenly matched, neither wins and doubt reigns.
 
 **Word-by-word:**
 अनयस्य (gen. sg. m. of अनय — of ill policy) · अनुपायस्य (gen. sg. m. of अनुपाय, अ + उपाय — of lack of resource) · संयुगे (loc. sg. m. of संयुग — in battle) · परमः (nom. sg. m. of परम — utter) · क्षयः (nom. sg. m. of क्षय — ruin) · संशयः (nom. sg. m. of संशय — doubt) · जायते (pres. pass. 3 sg. of √जन् — springs, arises) · साम्यात् (abl. sg. n. of साम्य — from mere parity) · जयः (printed जयश्च, split जयः + च, read जयः; nom. sg. m. of जय — victory) · च (indecl. — and) · न (indecl. — not) · भवेत् (opt. 3 sg. of √भू — falls) · द्वयोः (gen. du. m. of द्वि — of the two)
@@ -115,7 +115,7 @@ Stand on policy near the enemy realm (6), never fight arrayed overwhelming armie
 
 **Translation:** Taking our stand on policy and drawing near the enemy's realm, why should we not bring about his end—like rushing river-currents uprooting a tree—striking at the foe's breach while guarding our own?
 
-**What happens:** standing on policy near the enemy realm, why should we not bring his end — river-currents uprooting a tree — striking the foe's breach, guarding our own?
+**What happens:** With our policy settled and our army near his land, why not finish him, as swift river water tears up a tree — strike where he is weak, and shield our own weak points.
 
 **Word-by-word:**
 ते (nom. pl. m. of तद् — those, we) · वयम् (nom. pl. of अस्मद् — we) · नयम् (acc. sg. m. of नय — policy) · आस्थाय (absolutive of आ-√स्था — taking our stand) · शत्रुदेशसमीपगाः (nom. pl. m. of शत्रुदेशसमीपग, शत्रु + देश + समीप + ग — drawing near the enemy's realm) · कथम् (indecl. — why, how) · अन्तम् (acc. sg. m. of अन्त — end) · न (indecl. — not) · गच्छेम (opt. 1 pl. of √गम् — should we bring about) · वृक्षस्य (gen. sg. m. of वृक्ष — of a tree) · इव (indecl. — like) · नदीरयाः (nom. pl. m. of नदीरय, नदी + रय — rushing river-currents) · पररन्ध्रे (printed पररन्रेपराक्रान्ताः, split पररन्ध्रे + पराक्रान्ताः, read पररन्ध्रे; loc. sg. n. of पररन्ध्र, पर + रन्ध्र — at the foe's breach) · पराक्रान्ताः (printed पराक्रान्ताः in the split above; nom. pl. m. pp. of परा-√क्रम् — striking, advancing) · स्वरन्ध्रावरणे (loc. sg. n. of स्वरन्ध्रावरण, स्व + रन्ध्र + आवरण — in guarding our own [breach]) · स्थिताः (nom. pl. m. pp. of √स्था — standing)
@@ -155,7 +155,7 @@ Stand on policy near the enemy realm (6), never fight arrayed overwhelming armie
 
 **Translation:** Or else, having slain him in combat, even if struck down by the remnant, we shall thereupon attain heaven, devoted to the rescue of our kinsmen!”
 
-**What happens:** or having slain him in combat, even struck down by the remnant, we shall attain heaven — devoted to rescuing our kinsmen.
+**What happens:** If we kill him in the fight and his surviving men cut us down, we still reach heaven, for we strove to free our own kin.
 
 **Word-by-word:**
 अथ (indecl. — or else) · वा (indecl. — or) · एनम् (printed अथवैनं, split अथ + वा + एनम्, read एनम्; acc. sg. m. of एतत् — him) · निहत्य (absolutive of नि-√हन् — having slain) · आजौ (loc. sg. m. of आजि — in combat) · शेषेण (instr. sg. m. of शेष — by the remnant) · अपि (indecl. — even) · समाहताः (nom. pl. m. pp. of सम्-आ-√हन् — struck down) · प्राप्नुयाम (opt. 1 pl. of प्र-√आप् — we shall attain) · ततः (indecl. — thereupon) · स्वर्गम् (acc. sg. m. of स्वर्ग — heaven) · ज्ञातित्राणपरायणाः (nom. pl. m. of ज्ञातित्राणपरायण, ज्ञाति + त्राण + परायण — devoted to the rescue of kinsmen)
@@ -175,7 +175,7 @@ The moth-fire question (11), the promised account (12), Bṛhadratha of Magadha 
 
 **Translation:** _Yudhiṣṭhira_ _spoke:_ "O Kṛṣṇa, who is this Jarāsandha? What is his might and what his prowess, that having touched you—who are like blazing fire—he was not consumed like a moth?”
 
-**What happens:** Yudhiṣṭhira asks — who is this Jarāsandha, what his might and prowess, that touching you, blazing fire, he was not consumed like a moth?
+**What happens:** Yudhiṣṭhira asks Kṛṣṇa who Jarāsandha is and how great his might, seeing that he touched you, a blazing fire, yet did not burn like a moth.
 
 **Word-by-word:**
 कृष्ण (voc. sg. m. of कृष्ण — O Kṛṣṇa) · कः (nom. sg. m. of किम् — who) · अयम् (nom. sg. m. of इदम् — this) · जरासन्धः (nom. sg. m. — Jarāsandha) · किंवीर्यः (nom. sg. m. of किंवीर्य, किम् + वीर्य — what [is] his might) · किंपराक्रमः (nom. sg. m. of किंपराक्रम, किम् + पराक्रम — what [his] prowess) · यः (nom. sg. m. of यद् — who) · त्वाम् (acc. sg. of त्वद् — you) · स्पृष्ट्वा (printed स्पृष्ठाऽग्निसद्दशं, split स्पृष्ट्वा + अग्निसदृशम्, read स्पृष्ट्वा; absolutive of √स्पृश् — having touched) · अग्निसदृशम् (printed अग्निसद्दशं in the split above, read अग्निसदृशम्; acc. sg. m. of अग्निसदृश, अग्नि + सदृश — like blazing fire) · न (indecl. — not) · दग्धः (nom. sg. m. pp. of √दह् — consumed, burnt) · शलभः (nom. sg. m. of शलभ — moth) · यथा (indecl. — like)
@@ -265,7 +265,7 @@ The realm pervaded like sunrays (16, L1 †), the twin Kāśī daughters wedded 
 
 **Translation:** like a lordly tusker flanked by two beloved, well-matched cow-elephants. Seated between them, that sovereign of the earth shone forth,
 
-**What happens:** like a lordly tusker flanked by two beloved, well-matched cow-elephants; seated between them, the earth-lord shone forth.
+**What happens:** A royal bull elephant with two dear, evenly matched females on either side — the earth's ruler sat between them in full glory.
 
 **Word-by-word:**
 प्रियाभ्याम् (instr. du. f. of प्रिया — beloved) · अनुरूपाभ्याम् (instr. du. f. of अनुरूप, अनु + रूप — well-matched) · करेणुभ्याम् (instr. du. f. of करेणु — cow-elephants) · इव (indecl. — like) · द्विपः (nom. sg. m. of द्विप — tusker, elephant) · तयोः (gen. du. m./f. of तद् — of the two) · मध्यगतः (printed मध्यगतश्चापि, split मध्यगतः + च + अपि, read मध्यगतः; nom. sg. m. pp. comp. of मध्य + गत — seated between) · च (indecl. — and) · अपि (indecl. — indeed) · रराज (perf. 3 sg. of √राज् — shone forth) · वसुधाधिपः (nom. sg. m. of वसुधाधिप — lord of the earth)

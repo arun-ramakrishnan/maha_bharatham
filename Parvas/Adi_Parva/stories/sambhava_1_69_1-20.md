@@ -116,7 +116,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Translation:** "I shall recount it to you, O sinless one—wealth-bestowing, fame-bringing, and life-lengthening—for all of them rose resplendent in splendor, equal in brilliance to great seers."
 
-**What happens:** "I shall recount it — wealth-, fame-, life-giving — for all rose resplendent, equal in brilliance to great seers."
+**What happens:** I will tell you this tale, O blameless one: it brings riches, renown, and longer life. All of them shone with glory, matching the great seers in brightness.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -216,7 +216,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Translation:** "On her who was the foremost of the thirteen wives, the daughter of Dakṣa, Kaśyapa son of Marīci begot the Ādityas,"
 
-**What happens:** On the foremost of the thirteen, Kaśyapa son of Marīci begot the Ādityas.
+**What happens:** The Ādityas were born to Kaśyapa, son of Marīci, from the leading wife among his thirteen, Dakṣa's daughter.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -246,7 +246,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Translation:** "From Mārtāṇḍa, O king, was born also his daughter Yamī; and from Mārtāṇḍa was born the wise lord Manu as his son."
 
-**What happens:** From Mārtāṇḍa were born daughter Yamī and wise lord Manu his son.
+**What happens:** Mārtāṇḍa had a daughter called Yamī, and he also fathered Manu, the prudent sovereign, as his son.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -302,7 +302,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Translation:** "Kārūṣa, and Śaryāti, and likewise Ilā as the eighth; Pṛṣadhra they declare to be the ninth, devoted to the duty of the Kṣatriya;"
 
-**What happens:** Kārūṣa, Śaryāti, Ilā the eighth; Pṛṣadhra the ninth, devoted to Kṣatriya-duty.
+**What happens:** The list names Kārūṣa, Śaryāti, and Ilā in eighth place, then Pṛṣadhra as the ninth, who followed the warrior's calling.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

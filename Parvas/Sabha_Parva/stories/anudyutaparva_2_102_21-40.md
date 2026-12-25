@@ -161,7 +161,7 @@ Vidura: hear what Brāhmaṇas, Kṣatriyas, Vaiśyas, Śūdras, others say — 
 
 **Translation:** What affection can we feel for the ill-bred, greedy Kauravas?’ Thus the citizens, stricken with bitter grief, wept and cried out again and again.
 
-**What happens:** 'What affection for ill-bred greedy Kauravas?' — citizens cry again and again.
+**What happens:** The townspeople sobbed repeatedly in deep sorrow: why should we care for those rude, grasping Kauravas?
 
 **Word-by-word:** दुर्विनीतेषु (loc. pl. m. — toward the ill-bred) · लुब्धेषु (loc. pl. m. — toward the greedy) · का (interrog. nom. sg. f. — what) · प्रीतिः (nom. sg. f. — affection) · कौरवेषु (loc. pl. m. — toward the Kauravas) · नः (gen. pl. — of us) · इति (indecl. — thus) · पौराः (nom. pl. m. — citizens) · सुदुःखार्ताः (pp. nom. pl. m. — sorely afflicted with sorrow) · क्रोशन्ति (pres. 3 pl. — they cry out) · स्म (indecl. — indeed) · पुनः (indecl. — again) · पुनः (indecl. — again)
 
@@ -195,7 +195,7 @@ As the foremost men departed Gajāhvaya, cloudless lightning flashed, earth viol
 
 **Translation:** Rāhu swallowed the sun out of season, O lord of the people, and a blazing meteor wheeled counter-clockwise around the city and shattered.
 
-**What happens:** Rāhu swallowed the sun out of season; blazing meteor wheeling counter-clockwise shattered.
+**What happens:** O king of men, Rāhu devoured the sun at the wrong time, and a flaming meteor swept counter-clockwise round the town before bursting apart.
 
 **Word-by-word:** राहुः (nom. sg. m. — Rāhu) · अग्रसत् (imperf. 3 sg. — swallowed) · आदित्यम् (acc. sg. m. — the sun) · अपर्वणि (loc. sg. n. — out of season, not at eclipse-time) · विशाम्पते (voc. sg. m. — O lord of men) · उल्का (nom. sg. f. — a meteor) · चापि (indecl. — and also) · अपसव्येन (instr. sg. n. — counter-clockwise) · पुरं (acc. sg. n. — the city) · कृत्वा (gerund — having made [its circuit]) · व्यशीर्यत (pass. aor. 3 sg. — shattered, broke apart)
 

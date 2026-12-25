@@ -132,7 +132,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Translation:** "'A father guards a woman in her maidenhood, a husband guards her in her youth, and a son in her old age; a woman does not deserve independence.'"
 
-**What happens:** A father guards in maidenhood, a husband guards in youth, a son in old-age state; a woman does not deserve independence.
+**What happens:** 'A father watches over a girl before marriage, a husband in her prime, and a son once she is old. A woman should not be left to rule herself.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

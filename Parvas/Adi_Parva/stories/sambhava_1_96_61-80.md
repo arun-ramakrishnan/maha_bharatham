@@ -85,7 +85,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "resembling the abode of Indra and overflowing with stores of wealth; and in its midst was a divine assembly hall adorned with manifold gems."
 
-**What happens:** resembling Indra's abode, overflowing with stores of wealth; in its midst was a divine assembly hall adorned with manifold gems.
+**What happens:** It looked like Indra's home and brimmed with treasure. At its heart stood a heavenly council hall decked with gems of many kinds.
 
 **Word-by-word:** इन्द्रसद्मप्रतीकाशम् (acc. sg. n. — resembling Indra's abode: इन्द्र + सद्म + प्रतीकाश) · संपूर्णम् (printed संपूर्ण, read संपूर्णम्; acc. sg. n. — full) · वित्तसंचयैः (instr. pl. m. — with hoards of wealth: वित्त + संचय) · तस्य (gen. sg. n. of तद् — of it) · मध्ये (loc. sg. n. — in the middle) · सभा (nom. sg. f. — assembly hall) · दिव्या (nom. sg. f. — divine) · नानारत्नविभूषिता (nom. sg. f. — adorned with various jewels: नाना + रत्न + विभूषिता)
 
@@ -117,7 +117,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "lauded by bards, genealogists, and panegyrists. When the petitioners who had approached him had their business settled and departed, he"
 
-**What happens:** lauded by bards, genealogists, and panegyrists; when petitioners who had approached had their business settled and departed, he
+**What happens:** Minstrels, chroniclers, and praise-singers extolled him. Once the suitors who came to him had their matters settled and went away, he—
 
 **Word-by-word:** संस्तूयमानः (pres. pass. part. nom. sg. m. of सम् + √स्तु — being praised) · राजेन्द्रः (nom. sg. m. — king of kings: राज + इन्द्र) · सूतमागधबन्दिभिः (instr. pl. m. — by bards, panegyrists, and heralds: सूत + मागध + बन्दिन्) · कार्यार्थिषु (loc. pl. m. — among those seeking business: कार्य + अर्थिन्) · तदा (indecl. — then) · अभ्येत्य (printed तदाऽभ्येत्य, split अभ्येत्य; gerund of अभि + आ + √इ — having approached) · कृत्वा (gerund of √कृ — having done) · कार्यम् (acc. sg. n. — business) · गतेषु (loc. pl. m. of गत — among those gone) · सः (nom. sg. m. of तद् — he)
 
@@ -149,7 +149,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "“O Śakuntalā,” they said, “auspicious omens appear for us! These proclaim the success of our mission: surely you shall become queen, and on this very day your son shall become crown prince!”"
 
-**What happens:** 'O Śakuntalā, auspicious omens appear for us! These proclaim the mission's success: surely you shall become queen, and this very day your son shall become crown prince!'
+**What happens:** 'Śakuntalā, good signs have shown themselves to us,' they cried. 'They mean our errand has succeeded: you will be queen, and this same day your boy will be named heir apparent!'
 
 **Word-by-word:** शकुन्तले (voc. sg. f. — O Śakuntalā) · निमित्तानि (nom. pl. n. — omens) · शोभनानि (nom. pl. n. — auspicious) · भवन्ति (pres. 3 pl. of √भू — are) · नः (gen. pl. of अस्मद् — for us) · कार्यसिद्धिम् (printed कार्यसिन्द्धिं, read कार्यसिद्धिम्; acc. sg. f. — success of the undertaking: कार्य + सिद्धि) · वदन्ति (pres. 3 pl. of √वद् — say) · एते (printed वदन्त्येते, split एते; nom. pl. m. of एतद् — these) · ध्रुवम् (indecl. — certainly) · राज्ञी (nom. sg. f. — queen) · भविष्यसि (fut. 2 sg. of √भू — you will become) · अस्मिन् (printed अस्मिस्, read अस्मिन्; loc. sg. n. of इदम् — on this) · तु (indecl. — but) · दिवसे (loc. sg. m. — day) · पुत्रः (nom. sg. m. — son) · युवराजः (nom. sg. m. — crown prince: युव + राज) · भविष्यति (fut. 3 sg. of √भू — will become)
 
@@ -183,7 +183,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "Onlookers praised the king’s son as he entered; and the Paurava boy, even as he stepped through the Vardhamāna city gate,"
 
-**What happens:** Onlookers praised the king's son as he entered; and the Paurava boy, as he stepped through the Vardhamāna gate,
+**What happens:** As the king's boy came in, the crowd cheered him. While the Paurava child crossed the Vardhamāna gate,
 
 **Word-by-word:** प्रविशन्तम् (pres. part. acc. sg. m. of प्र + √विश् — entering) · नृपसुतम् (acc. sg. m. — king's son: नृप + सुत) · प्रशशंसुः (printed प्रशशंसुश्, read प्रशशंसुः; perf. 3 pl. of प्र + √शंस् — praised) · च (indecl. — and) · वीक्षकाः (nom. pl. m. — onlookers) · वर्धमानपुरद्वारम् (printed पुरद्धारं, read पुरद्वारम्; acc. sg. n. — gate of the growing city) · प्रविशन् (pres. part. nom. sg. m. of प्र + √विश् — entering) · एव (printed न्नेव, split एव; indecl. — just) · पौरवः (nom. sg. m. — the Paurava)
 
@@ -199,7 +199,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "filled with delight, felt himself to be standing in the realm of Indra."
 
-**What happens:** filled with delight, felt himself standing in the realm of Indra.
+**What happens:** His heart swelled with joy, and he felt as if he stood in Indra's own heaven.
 
 **Word-by-word:** इन्द्रलोकस्थम् (acc. sg. m. — abiding in Indra's world: इन्द्र + लोक + स्थ) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · मेने (perf. 3 sg. middle of √मन् — considered) · हर्षसमन्वितः (nom. sg. m. — filled with joy: हर्ष + समन्वित)
 
@@ -215,7 +215,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "Then all the citizens, calling out to one another in their eagerness to see the king’s son, gathered together, O Bhārata."
 
-**What happens:** Then all the citizens, calling to one another in eagerness to see the king's son, gathered together, O Bhārata.
+**What happens:** Next every townsman hurried to the spot, shouting to each other in their wish to catch a look at the king's child, O Bhārata.
 
 **Word-by-word:** ततः (indecl. — then) · वै (indecl. — indeed) · नागराः (nom. pl. m. — citizens) · सर्वे (nom. pl. m. of सर्व — all) · समाहूय (gerund of सम् + आ + √ह्वे — having called together) · परस्परम् (indecl. — each other) · द्रष्टुकामाः (printed द्रष्ट्रकामा, read द्रष्टुकामाः; nom. pl. m. — desirous to see: द्रष्टुम् + काम) · नृपसुतम् (acc. sg. m. — king's son) · समपद्यन्त (imperf. 3 pl. middle of सम् + √पद् — assembled) · भारत (voc. sg. m. — O Bhārata)
 
@@ -281,7 +281,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "Vaiśampāyana said: Having spoken thus, some of them together followed the Paurava boy, the lotus-eyed child who looked like the son of Haimavatī (Skanda)."
 
-**What happens:** Vaiśampāyana said: having spoken thus, some together followed the Paurava boy, the lotus-eyed child like Haimavatī's son (Skanda).
+**What happens:** Vaiśampāyana said that after this, several of them went along behind the Paurava boy, that lotus-eyed child who resembled Haimavatī's boy Skanda.
 
 **Word-by-word:** इति (printed इत्युक्त्वा, split इति; indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · सहिताः (nom. pl. m. — together) · केचित् (nom. pl. m. of किंचित् — some) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — followed) · पौरवम् (acc. sg. m. — the Paurava) · हैमवत्याः (gen. sg. f. — of the daughter of Himavant) · सुतम् (acc. sg. m. — son) · इव (indecl. — like) · कुमारम् (acc. sg. m. — prince) · पुष्करेक्षणम् (acc. sg. m. — lotus-eyed: पुष्कर + ईक्षण)
 
@@ -299,7 +299,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "Yet certain foolish men who had come eager to see Śakuntalā’s son, unwilling to look upon those clad in black antelope skins, remarked:"
 
-**What happens:** Yet certain foolish men, eager to see Śakuntalā's son, unwilling to look upon those clad in black antelope skins, remarked:
+**What happens:** But some senseless fellows, who had gathered to look at Śakuntalā's child, could not bear the sight of people wearing black deer hides, and said:
 
 **Word-by-word:** ये (nom. pl. m. of यद् — who) · केचित् (printed केचिद्, read केचित्; indecl. — some) · अब्रुवन् (imperf. 3 pl. of √ब्रू — said) · मूढाः (nom. pl. m. — fools) · शाकुन्तलदिदृक्षवः (printed शाकुन्तलदिरक्षवः, read शाकुन्तलदिदृक्षवः; nom. pl. m. — desirous of seeing Śakuntala's son: शाकुन्तल + दिदृक्षु) · कृष्णाजिनेन (instr. sg. n. — with black antelope hide: कृष्ण + अजिन) · संछन्नान् (pp. acc. pl. m. of सम् + √छद् — covered) · अनिच्छन्तः (printed अनिच्छन्तो, read अनिच्छन्तः; pres. part. nom. pl. m. of √इष् — not wishing) · हि (printed ह्य्, split हि; indecl. — indeed) · अवेक्षितुम् (printed ह्यवेक्षितुम्, split अवेक्षितुम्; infinitive of अव + √ईक्ष् — to look at)
 
@@ -315,7 +315,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "“These deformed creatures look like piśāca ghouls to the townsfolk! Even without twilight having fallen, these ghouls are entering the finest of cities!"
 
-**What happens:** 'These deformed creatures look like piśāca ghouls to the townsfolk! Even without twilight fallen, these ghouls enter the finest of cities!'
+**What happens:** 'The townspeople think these misshapen beings are piśāca ghosts! Here they are, marching into the best of cities before dusk has even come!'
 
 **Word-by-word:** पिशाचाः (nom. pl. m. — piśācas) · इव (indecl. — like) · दृश्यन्ते (pres. pass. 3 pl. of √दृश् — are seen) · नागराणाम् (gen. pl. m. — of the citizens) · विरूपिणः (nom. pl. m. — deformed) · विना (indecl. — without) · सन्ध्याम् (printed सभ्ध्यां, read सन्ध्याम्; acc. sg. f. — twilight) · पिशाचाः (nom. pl. m. — piśācas) · ते (nom. pl. m. of तद् — they) · प्रविशन्ति (pres. 3 pl. of प्र + √विश् — enter) · पुरोत्तमम् (acc. sg. n. — best city: पुर + उत्तम)
 
@@ -331,7 +331,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **Translation:** "Tormented by hunger and thirst, wretched, dressed in bark and hides, reduced to mere skin and bone, fleshless, with veins standing out all over—"
 
-**What happens:** 'Tormented by hunger and thirst, wretched, dressed in bark and hides, mere skin and bone, fleshless, veins standing out all over —'
+**What happens:** They suffered from hunger and thirst, looked miserable, wore tree bark and animal skins, and were so thin that only skin covered their bones, with no flesh and veins bulging everywhere—
 
 **Word-by-word:** क्षुत्पिपासार्दितान् (acc. pl. m. — afflicted by hunger and thirst: क्षुत् + पिपासा + अर्दित) · दीनान् (acc. pl. m. — miserable) · वल्कलाजिनवाससः (acc. pl. m. — wearing bark and hides: वल्कल + अजिन + वासस्) · त्वगस्थिभूतान् (acc. pl. m. — become skin and bone: त्वच् + अस्थि + भूत) · निर्मंसान् (acc. pl. m. — fleshless: निर् + मांस) · धमनीसंततान् (acc. pl. m. — with veins stretched: धमनी + संतत) · अपि (printed धमनीसन्ततानपि, split अपि; indecl. — even)
 

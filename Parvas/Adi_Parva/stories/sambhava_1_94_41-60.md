@@ -106,7 +106,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Having made this promise to her, O Janamejaya, that king set forth, reflecting intently in his mind about Kāśyapa, O lord of earth:"
 
-**What happens:** Having made this promise to her, O Janamejaya, the king set forth, reflecting intently in mind about Kāśyapa, O lord of earth.
+**What happens:** O Janamejaya, after giving her his word, the king left, his thoughts fully fixed on Kaśyapa, O ruler of the land:
 
 **Word-by-word:** इति (indecl. — thus) · तस्याः (gen. sg. f. — of her) · प्रतिश्रुत्य (gerund of प्रति + √श्रु — having promised) · सः (nom. sg. m. of तद् — he) · नृपः (nom. sg. m. — king) · जनमेजय (voc. sg. m. — O Janamejaya) · मनसा (instr. sg. n. of मनस् — in mind) · चिन्तयन् (pres. part. nom. sg. m. of √चिन्त् — thinking) · प्रायात् (imperf. 3 sg. of प्र + √या — set forth) · काश्यपम् (acc. sg. m. — to Kāśyapa) · प्रति (indecl. — towards) · पार्थिव (voc. sg. m. — O king)
 
@@ -122,7 +122,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "“What indeed will that illustrious sage, rich in austerity, do when he hears of this? I have come away without propitiating that foremost Brahmin and begging his grace!” Brooding thus, he entered his own capital city."
 
-**What happens:** 'What indeed will that illustrious sage, rich in austerity, do when he hears? I came away without propitiating that foremost Brahmin, begging his grace!' Brooding thus, he entered his capital.
+**What happens:** 'What will that famed sage, so full of penance, do once he learns of it? I left without winning over that chief Brahmin or asking his pardon!' Turning this over in his mind, he came into his capital.
 
 **Word-by-word:** भगवान् (nom. sg. m. of भगवत् — the blessed one) · तपसा (instr. sg. n. — by austerity) · युक्तः (pp. nom. sg. m. of √युज् — endowed) · श्रुत्वा (gerund of √श्रु — having heard) · किम् (indecl. — what) · नु (indecl. — indeed) · करिष्यति (fut. 3 sg. of √कृ — will do) · तम् (acc. sg. m. of तद् — him) · न (indecl. — not) · प्रसाद्य (printed प्रसाद्यागतो, split प्रसाद्य; gerund causative of प्र + √सद् — propitiating) · आगतः (pp. nom. sg. m. of आ + √गम् — come) · अहम् (nom. sg. of अस्मद् — I) · प्रसीद (imper. 2 sg. of प्र + √सद् — be gracious) · इति (indecl. — thus) · द्विजोत्तमम् (acc. sg. m. — best of twice-born: द्विज + उत्तम) · एवम् (indecl. — thus) · संचिन्तयन् (pres. part. nom. sg. m. of सम् + √चिन्त् — reflecting) · एव (indecl. — indeed) · प्रविवेश (perf. 3 sg. of प्र + √विश् — entered) · स्वकम् (acc. sg. n. — own) · पुरम् (acc. sg. n. — city)
 
@@ -140,7 +140,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father."
 
-**What happens:** Then, a brief while passing, Kaṇva too returned to the hermitage; Śakuntalā, overcome with bashfulness, did not go forward to meet her father.
+**What happens:** A short time later Kaṇva came back to the retreat as well. Too shy to greet him, Śakuntalā stayed where she was instead of going to meet her father.
 
 **Word-by-word:** ततः (indecl. — then) · मुहूर्ते (printed मुहूते, read मुहूर्ते; loc. sg. m. — when a muhūrta) · याते (loc. sg. m. pp. of √या — passed) · तु (indecl. — but) · कण्वः (nom. sg. m. — Kaṇva) · अपि (indecl. — also) · आश्रमम् (acc. sg. m. — hermitage) · आगमत् (imperf. 3 sg. of आ + √गम् — came) · शकुन्तला (nom. sg. f. — Śakuntalā) · च (indecl. — and) · पितरम् (acc. sg. m. — father) · हिया (instr. sg. f. — through shame) · न (indecl. — not) · उपजगाम (perf. 3 sg. of उप + √गम् — approached) · तम् (acc. sg. m. of तद् — him)
 
@@ -172,7 +172,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "She washed the feet of the great-souled Kāśyapa, yet out of modesty she could not bring herself to look him in the eyes."
 
-**What happens:** She washed the feet of great-souled Kāśyapa, yet out of modesty could not look him in the eyes.
+**What happens:** She bathed the feet of noble Kāśyapa, but she was too modest to meet his gaze.
 
 **Word-by-word:** प्राक्षालयत् (printed प्राक्षालयच्च, split प्राक्षालयत् च; imperf. 3 sg. of प्र + √क्षल् causative — washed) · च (indecl. — and) · सा (nom. sg. f. of तद् — she) · पादौ (acc. du. m. — feet) · काश्यपस्य (gen. sg. m. — of Kāśyapa) · महात्मनः (gen. sg. m. — of the great-souled) · न (indecl. — not) · च (indecl. — and) · एनम् (printed चैनं, read च एनम्; acc. sg. m. of एतद् — him) · लज्जया (printed लञ्चया, read लज्जया; instr. sg. f. — from shame) · अशक्रोत् (printed अशक्रोदक्षिभ्याम्, read अशक्रोत्; imperf. 3 sg. of √शक् — was able) · अक्षिभ्याम् (printed अक्षिभ्याम्; instr. du. n. — with eyes) · अभिवीक्षितुम् (infinitive of अभि + वि + √ईक्ष् — to look at)
 
@@ -220,7 +220,7 @@ Having spoken thus, the royal sage embraced the faultless-gaited maiden with bot
 
 **Translation:** "Kaṇva said: “Bashful as you are, O long-lived one, you do not seem as you were before; tell me what has happened, O fair-thighed one, and harbor no fear!”"
 
-**What happens:** Kaṇva said: 'Bashful as you are, O long-lived, you do not seem as before; tell what has happened, O fair-thighed, and harbor no fear!'
+**What happens:** Kaṇva said, 'You are very shy today, long-lived girl, and not at all as you used to be. Tell me what took place, lovely one, and do not be afraid.'
 
 **Word-by-word:** सव्रीडा (printed सब्रीडा, read सव्रीडा; nom. sg. f. — bashful) · एव (printed सब्रीडैव, read सब्रीडा एव; indecl. — indeed) · च (indecl. — and) · दीर्घायुः (voc. sg. m. — O long-lived one: दीर्घ + आयुस्) · पुरा (indecl. — formerly) · इव (printed पुरेव, read पुरा इव; indecl. — as) · भविता (fut. 3 sg. of √भू — will be) · न (indecl. — not) · च (indecl. — and) · वृत्तम् (acc. sg. n. — what happened) · कथय (imper. 2 sg. of √कथ् — tell) · रम्भोरु (voc. sg. f. — O fair-thighed one: रम्भा + ऊरु) · मा (indecl. — do not) · त्रासम् (acc. sg. m. — fear) · च (indecl. — and) · प्रकल्पय (imper. 2 sg. causative of प्र + √कॢप् — create)
 

@@ -104,7 +104,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Translation:** "Between the Suras and the Asuras there arose a fierce mutual rivalry for sovereignty over the three worlds with all moving and unmoving beings."
 
-**What happens:** Between suras and asuras arose mutual rivalry for sovereignty over the three worlds, moving and unmoving.
+**What happens:** A bitter fight broke out between the gods and demons over who would rule the three worlds and all that moves or stands still.
 
 **Word-by-word:** सुराणाम् (gen. pl. m. — of the gods) · असुराणाम् (gen. pl. m. — of the Asuras) · च (indecl. — and) · समजायत (imperf. 3 sg. of sam-√jan — arose) · वै (indecl. — indeed) · मिथः (indecl. — mutually) · ऐश्वर्यम् (acc. sg. n. — sovereignty; printed ऐश्वर्य) · प्रति (indecl. — concerning) · संघर्षः (nom. sg. m. — conflict) · sakhailokye (printed सखैलोक्ये — in the whole world? uncertain) · सचराचरे (loc. sg. n. — with the moving and unmoving: स + चर + अचर)
 
@@ -260,7 +260,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Translation:** "'By good character, courtesy, sweetness, right conduct, and self-restraint — once Devayānī is pleased, you shall surely obtain that lore.'"
 
-**What happens:** "By character, courtesy, sweetness, conduct, and restraint — Devayānī once pleased, you shall surely obtain that lore."
+**What happens:** 'Show noble nature, politeness, gentleness, upright behavior, and self-control. When Devayānī is pleased with you, you will surely gain that knowledge.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

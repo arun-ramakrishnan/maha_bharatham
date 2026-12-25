@@ -254,7 +254,7 @@ Obtaining gracious permission from Mahādeva, Lord of Wealth then takes his seat
 
 **Translation:** “Obtaining gracious permission from Mahādeva, the Lord of Wealth then takes his seat—for at times Blessed Bhava himself, friend of the Lord of Riches, abides there.
 
-**What happens:** having obtained gracious permission from Mahādeva, the Lord of Wealth then takes his seat — for at times Blessed Bhava himself, friend of the Lord of Riches, abides there.
+**What happens:** With Mahādeva's kind leave, the Wealth-Lord sits down there, since gracious Bhava, who befriends the Lord of Riches, sometimes dwells in that place.
 
 **Word-by-word:** ततः (printed ततोऽभ्यनुज्ञां, split ततः + अभ्यनुज्ञाम्; indecl. — then) · अभ्यनुज्ञाम् (acc. sg. f. of अभ्यनुज्ञा, अभि + अनु + ज्ञा — permission) · सम्प्राप्य (absolutive of सम्-प्र-√आप् — having obtained) · महादेवात् (printed महादेवाद्धनेश्वरः, split महादेवात् + धनेश्वरः; abl. sg. m. of महादेव, महा + देव — from Mahādeva) · धनेश्वरः (nom. sg. m. of धनेश्वर, धन + ईश्वर — Lord of Wealth) · आस्ते (pres. 3 sg. ātm. of √आस् — takes his seat, sits) · कदाचित् (indecl. — at times) · भगवान् (printed भगवान्भवो धनपतेः, split भगवान् + भवः + धनपतेः; nom. sg. m. of भगवत् — Blessed) · भवः (nom. sg. m. of भव — Bhava) · धनपतेः (gen. sg. m. of धनपति, धन + पति — of the Lord of Riches) · सखा (nom. sg. m. of सखि — friend)
 

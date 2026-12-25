@@ -86,7 +86,7 @@ Then, having pondered within His mind, Kṛṣṇa — Lord of the worlds and Cr
 
 **Translation:** Then, having pondered within His mind, Kṛṣṇa — Lord of the worlds and Creator of beings — commanded him: "Let an assembly hall indeed be built!
 
-**What happens:** Having pondered within his mind, Kṛṣṇa, Lord of the worlds and Creator of beings, commands him: let an assembly hall indeed be built.
+**What happens:** After thinking it over, Kṛṣṇa, maker of all creatures and lord of the worlds, gave the order: build the meeting hall, by all means.
 
 **Word-by-word:** ततः (indecl. — then) · विचिन्त्य (gerund of वि-√चिन्त् — having pondered) · मनसा (instr. sg. n. of मनस् — within his mind) · लोकनाथः (nom. sg. m. of लोकनाथ — Lord of the worlds) · प्रजापतिः (nom. sg. m. of प्रजापति — Creator of beings) · चोदयामास (imperfect 3 sg. of √चुद् caus. — commanded) · तम् (acc. sg. m. of तद् — him) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · सभा (printed सभा, read सभाम्; nom./acc. sg. f. of सभा — assembly hall) · वै (indecl. — indeed) · क्रियताम् (imperative 3 sg. ātm. of √कृ — let it be built) · इति (indecl. — thus)
 
@@ -128,7 +128,7 @@ _Vaiśampāyana spoke:_ receiving that command, Maya was filled with great joy, 
 
 **Translation:** _Vaiśampāyana spoke:_ receiving that command, Maya was filled with great joy, and undertook to build for the Pāṇḍava an auspicious assembly hall resembling a celestial palace.
 
-**What happens:** Receiving that command, Maya, filled with great joy, undertook for the Pāṇḍava an auspicious assembly hall resembling a celestial palace.
+**What happens:** Vaiśampāyana says Maya was overjoyed to get the order and began a lucky council hall for the Pāṇḍava, built to look like a heavenly palace.
 
 **Word-by-word:** प्रतिगृह्य (gerund of प्रति-√ग्रह् — receiving) · तु (indecl. — and) · तद्वाक्यम् (printed तद्धाक्यम्, read तद्वाक्यम्; acc. sg. n. of तद्वाक्य — that command) · सम्पृष्टः (nom. sg. m. of सम्पृष्ट, pp. of √पृष् — filled with great joy) · मयस्तदा (मयः + तदा; nom. sg. m. of मय — Maya, then) · विमानप्रतिमाम् (acc. sg. f. of विमानप्रतिम — resembling a celestial palace) · चक्रे (printed चक्ने, read चक्रे; perfect 3 sg. of √कृ — undertook) · पाण्डवस्य (gen. sg. m. of पाण्डव — for the Pāṇḍava) · शुभाम् (acc. sg. f. of शुभ — auspicious) · सभाम् (acc. sg. f. of सभा — assembly hall)
 
@@ -152,7 +152,7 @@ _Vaiśampāyana spoke:_ receiving that command, Maya was filled with great joy, 
 
 **Translation:** Seated there among the sons of Pāṇḍu at that time, O lord of the people, the son of Diti recounted the deeds of the ancient gods, O Bhārata.
 
-**What happens:** Seated there among the sons of Pāṇḍu, Diti's son recounted the deeds of the ancient gods.
+**What happens:** O lord of the people, O Bhārata, Diti's boy, sitting with the Pāṇḍava lads, related what the gods of old had done.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · पूर्वदेवचरितम् (acc. sg. n. of पूर्वदेवचरित — the deeds of the ancient gods) · तदा (indecl. — then) · तत्र (indecl. — there) · विशाम्पते (voc. sg. m. of विशाम्पति — O lord of the people) · कथयामास (imperfect 3 sg. of √कथ् caus. — recounted) · दैतेयः (nom. sg. m. of दैतेय — the son of Diti) · पाण्डुपुत्रेषु (loc. pl. m. of पाण्डुपुत्र — among the sons of Pāṇḍu) · भारत (voc. sg. m. of भरत — O Bhārata)
 

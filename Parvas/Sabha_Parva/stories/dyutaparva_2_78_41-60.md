@@ -124,7 +124,7 @@ Blankets of many kinds, and the peoples stood barred at the gate; the heroic lor
 
 **Translation:** "The turbaned folk, the horseless, the Bāhukas, the man-eaters, and the one-footed folk—all these I beheld barred at the gate!"
 
-**What happens:** I saw the turbaned, horseless, Bāhukas, man-eaters, and one-footed folk barred at the gate.
+**What happens:** At the gate I found these turned away: turban-wearing people, those without horses, Bāhukas, cannibals, and single-footed beings.
 
 **Word-by-word:** औष्णीषान् (acc. pl. m. — turbaned) · अहयान् (acc. pl. m. — horseless) · च (indecl. — and) · एव (indecl. — indeed) · बाहुकान् (acc. pl. m. — the Bāhukas) · पुरुषादकान् (acc. pl. m. — man-eaters) · एकपादान् (acc. pl. m. — one-footed folk) · च (indecl. — and) · तत्र (indecl. — there) · अहम् (nom. 1 sg. — I) · अपश्यम् (imperf. 1 sg. — beheld) · द्वारि (loc. sg. n. — at the gate) · वारितान् (pp. acc. pl. m. — barred)
 
@@ -192,7 +192,7 @@ The kings of Pauṇḍra and Dāmalīpta, sovereigns who do as they please, brou
 
 **Translation:** "The kings of Pauṇḍra and Dāmalīpta, sovereigns who do as they please, bringing _kāleyaka_, silver, and royal furnishings,
 
-**What happens:** The kings of Pauṇḍra and Dāmalīpta, who do as they please, brought kāleyaka, silver, and furnishings.
+**What happens:** Self-willed monarchs from Pauṇḍra and Dāmalīpta brought kāleyaka, silver, and royal furnishings.
 
 **Word-by-word:** पौण्ड्राः (printed पौष्ट्राश्च, read पौण्ड्राः; nom. pl. m. — the kings of Pauṇḍra) · च (indecl. — and) · दामलिप्ताः (nom. pl. m. — of Dāmalīpta) · च (indecl. — and) · यथाकामकृतः (nom. pl. m. — sovereigns who do as they please) · नृपाः (nom. pl. m. — kings) · कालेयकम् (acc. sg. n. — kāleyaka (a costly perfume/wood)) · च (indecl. — and) · रूप्यम् (acc. sg. n. — silver) · च (indecl. — and) · परिगृह्य (gerund — having taken) · परिच्छदान् (acc. pl. m. — furnishings, accoutrements)
 
@@ -216,7 +216,7 @@ The kings of Pauṇḍra and Dāmalīpta, sovereigns who do as they please, brou
 
 **Translation:** "And King Śaileya too, bearing fine bleached silks, stood at the gate, O great king, held back by the doorkeepers.
 
-**What happens:** King Śaileya, bearing fine bleached silks, stood at the gate held back by doorkeepers.
+**What happens:** Doorkeepers also stopped King Śaileya at the entrance, though he carried delicate white silks.
 
 **Word-by-word:** शैलेयः (nom. sg. m. — Śaileya) · च (indecl. — and) · ततः (indecl. — then) · राजा (nom. sg. m. — king) · पत्रोर्णान् (acc. pl. m. — fine bleached silks) · परिगृह्य (gerund — having taken) · सः (nom. sg. m. — he) · द्वारि (loc. sg. n. — at the gate) · तिष्ठन् (pres. part. nom. sg. m. — standing) · महाराज (voc. sg. m. — O great king) · द्वारपालैः (instr. pl. m. — by the doorkeepers) · निवारितः (pp. nom. sg. m. — held back, barred)
 

@@ -55,7 +55,7 @@ Eight boons granted, dismissal home (41 †); leave-taking and re-entry (42 †)
 
 **Translation:** and the affection of his subjects—these eight boons I grant, O king. Go now, your duty is accomplished; return home, O lord of men!’
 
-**What happens:** and the subjects' affection — these eight boons I grant, O king; go, your duty accomplished, return home, lord of men ( †).
+**What happens:** and his people's love — O king, I grant you these eight gifts. Your task is done; go back home, lord of men ( †).
 
 **Word-by-word:**
 अनुरागम् (acc. sg. m. of अनुराग — affection) · प्रजानाम् (gen. pl. f. of प्रजा — of subjects) · च (indecl. — and) · इति (indecl. — thus) · एवम् (indecl. — so) · अष्टौ (nom. pl. m. of अष्ट — eight) · वरान् (acc. pl. m. of वर — boons) · नृप (printed न्नूप, read नृप; voc. sg. m. of नृप — O king) · गच्छ (imper. 2 sg. of √गम् — go) · त्वम् (nom. sg. of त्वद् — you) · कृतकृत्यः (printed कृतकृत्योऽसि, split कृतकृत्यः + असि, read कृतकृत्यः; nom. sg. m. of कृतकृत्य, कृत + कृत्य — duty-accomplished) · असि (pres. 2 sg. of √अस् — are) · निवर्तस्व (imper. 2 sg. ātm. of नि-√वृत् — return home) · जनाधिप (voc. sg. m. of जनाधिप, जन + अधिप — O lord of men)
@@ -95,7 +95,7 @@ Eight boons granted, dismissal home (41 †); leave-taking and re-entry (42 †)
 
 **Translation:** In both of them conception came to pass from partaking of that fruit; and beholding them with child, that monarch attained supreme joy.
 
-**What happens:** in both, conception came from partaking that fruit; beholding them with child, the monarch attained supreme joy.
+**What happens:** Each queen conceived after eating that fruit, and seeing them both pregnant filled the king with the highest delight.
 
 **Word-by-word:**
 तयोः (gen. du. f. of तद् — in both of them) · समभवत् (imperf. 3 sg. of सम्-√भू — came to pass) · गर्भः (nom. sg. m. of गर्भ — conception) · फलप्राशनसम्भवः (nom. sg. m. of फलप्राशनसम्भव, फल + प्राशन + सम्भव — born of partaking the fruit) · ते (nom. du. f. of तद् — the two) · च (indecl. — and) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; absolutive of √दृश् — beholding) · सः (nom. sg. m. of तद् — he) · नृपतिः (nom. sg. m. of नृपति — monarch) · पराम् (acc. sg. f. of पर — supreme) · मुदम् (acc. sg. f. of मुद् — joy) · अवाप (perf. 3 sg. of अव-√आप् — attained) · ह (indecl. — indeed)
@@ -115,7 +115,7 @@ Both queens bear body-halves (46), each lacking half of everything (47), the sis
 
 **Translation:** Then, O greatly wise one, when the appointed time arrived, both queens gave birth, O king, to two halves of a body!
 
-**What happens:** then, O greatly wise one, at the appointed time arrived, both queens gave birth to two halves of a body.
+**What happens:** O hugely wise one, at the set hour the two queens were delivered — O king, each bore one half of a body!
 
 **Word-by-word:**
 अथ (indecl. — then) · काले (loc. sg. m. of काल — at the time) · महाप्राज्ञ (voc. sg. m. of महाप्राज्ञ, महा + प्राज्ञ — O greatly wise one) · यथासमयम् (indecl. — at the appointed time) · आगते (loc. sg. m. loc. abs. pp. of आ-√गम् — having arrived) · प्रजायेताम् (printed प्रजायेतामुभे, split प्रजायेताम् + उभे, read प्रजायेताम्; opt. 3 du. ātm. of प्र-√जन् — gave birth) · उभे (printed उभे in the split above; nom. du. f. of उभ — both [queens]) · राजन् (voc. sg. m. of राजन् — O king) · शरीरशकले (nom. du. n. of शरीरशकल, शरीर + शकल — two halves of a body)
@@ -125,7 +125,7 @@ Both queens bear body-halves (46), each lacking half of everything (47), the sis
 
 **Translation:** Each half had one eye, one arm, one leg, half a belly, half a face, and half a hip; beholding those two fragments of a body, both queens trembled violently.
 
-**What happens:** each half one eye, one arm, one leg, half belly, half face, half hip — beholding the two body-fragments, both queens trembled violently.
+**What happens:** Each fragment had a single eye, arm and leg, plus half a belly, half a face and half a hip; at the sight of the two pieces, both queens shook all over.
 
 **Word-by-word:**
 एकाक्षिबाहुचरणे (nom. du. n. of एकाक्षिबाहुचरण, एक + अक्षि + बाहु + चरण — each with one eye, arm, leg) · अर्धोदरमुखस्फिचे (nom. du. n. of अर्धोदरमुखस्फिच, अर्ध + उदर + मुख + स्फिच् — half-bellied, half-faced, half-hipped) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; absolutive of √दृश् — beholding) · शरीरशकले (nom. du. n. of शरीरशकल — the two body-fragments) · प्रवेपतुः (perf. 3 du. of प्र-√वेप् — trembled) · उभे (nom. du. f. of उभ — both [queens]) · भृशम् (indecl. — violently)
@@ -175,7 +175,7 @@ Reports separately made (51 †); Jarā the flesh-eater picks them up (52); to e
 
 **Translation:** Then the two wet-nurses re-entered the inner chambers and reported separately to each of the two queens.
 
-**What happens:** then the two nurses re-entered the inner chambers and reported separately to each queen ( †).
+**What happens:** Then the two nurses returned to the inner rooms and gave each queen her own separate account ( †).
 
 **Word-by-word:**
 ततः (indecl. — then) · विविशतुः (perf. 3 du. of वि-√विश् — re-entered) · धात्र्यौ (nom. du. f. of धात्री — wet-nurses) · पुनर् (indecl. — again) · अन्तःपुरम् (acc. sg. n. of अन्तःपुर — inner chambers) · तदा (indecl. — then) · कथयामासतुः (printed कथयामासतुरुभे, split कथयामासतुः + उभे, read कथयामासतुः; perf. 3 du. caus. of √कथ् — reported) · उभे (printed उभे in the split above; nom. du. f. of उभ — both [nurses]) · देवीभ्याम् (instr. du. f. of देवी — to the two queens) · तु (indecl. — indeed) · पृथक्पृथक् (indecl. — separately)
@@ -245,7 +245,7 @@ The fist-in-mouth roar like a thundercloud (56); the household rushes out with t
 
 **Translation:** Startled by that mighty cry, the palace household rushed forth at once together with the king, O scorcher of foes.
 
-**What happens:** startled by that cry, the palace household rushed forth at once with the king, O scorcher of foes.
+**What happens:** O scorcher of foes, that loud shriek startled the king and his whole household, and they came running out immediately.
 
 **Word-by-word:**
 तेन (instr. sg. m. of तद् — by that) · शब्देन (instr. sg. m. of शब्द — cry, sound) · सम्भ्रान्तः (nom. sg. m. pp. of सम्-√भ्रम् — startled) · सहसा (indecl. — at once) · अन्तःपुरे (loc. sg. n. of अन्तःपुर — in the inner chambers) · जनः (nom. sg. m. of जन — household, people) · निर्जगाम (perf. 3 sg. of निर्-√गम् — rushed forth) · नरव्याघ्र (voc. sg. m. of नरव्याघ्र, नर + व्याघ्र — O tiger among men) · राज्ञा (instr. sg. m. of राजन् — with the king) · सह (indecl. — together) · परन्तप (voc. sg. m. of परन्तप, पर + तप — O scorcher of foes)

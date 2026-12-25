@@ -129,7 +129,7 @@ Entrusted by her with affectionate messages intended for her own kinsfolk, he wa
 
 **Translation:** Bidding farewell unto that radiant lady and greeting her warmly in return, Janārdana of the Vṛṣṇi race next went to see Kṛṣṇā and Dhaumya as well.
 
-**What happens:** Bidding farewell to that radiant lady and greeting her warmly in return, Janārdana of the Vṛṣṇi race next goes to see Kṛṣṇā and Dhaumya as well.
+**What happens:** Janārdana of the Vṛṣṇi clan warmly returned that bright lady's greeting, took his leave, and then called on Kṛṣṇā and Dhaumya too.
 
 **Word-by-word:** ताम् (acc. sg. f. of तद् — her) · अनुज्ञाय (gerund of अनु-√ज्ञा — having bidden farewell) · वाष्गेयः (printed वाष्गेय, read वार्ष्णेय; nom. sg. m. — of the Vṛṣṇi race) · प्रतिनन्द्य (gerund of प्रति-√नन्द् — greeting in return) · च (indecl. — and) · भामिनीम् (acc. sg. f. of भामिनी — the radiant lady) · ददर्श (perfect 3 sg. of √दृश् — went to see) · आनन्तरम् (indecl. — next) · कृष्णाम् (acc. sg. f. of कृष्णा — Kṛṣṇā) · धौम्यम् (acc. sg. m. of धौम्य — Dhaumya) · चापि (indecl. च + अपि — and also) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana)
 
@@ -145,7 +145,7 @@ Entrusted by her with affectionate messages intended for her own kinsfolk, he wa
 
 **Translation:** The wise and mighty Lord went forth together with Pārtha to meet the brothers; and Kṛṣṇa, encircled by those five brothers, shone like Indra amidst the immortals.
 
-**What happens:** The wise and mighty Lord goes forth together with Pārtha to meet the brothers, and Kṛṣṇa, encircled by those five brothers, shines like Indra amidst the immortals.
+**What happens:** With Pārtha at his side, the wise, strong Lord went to meet the brothers; surrounded by those five, Kṛṣṇa radiated like Indra among the immortals.
 
 **Word-by-word:** भ्रातॄन् (acc. pl. m. of भ्रातृ — the brothers) · अभ्यगमद् (imperfect 3 sg. of अभि-√गम् — went to meet) · धीमान् (nom. sg. m. of धीमत् — the wise; printed अभ्यगमद्धिद्धान् = अभ्यगमद् + धीमान्) · पार्थेन (instr. sg. m. of पार्थ — together with Pārtha) · सहितः (nom. sg. m. of सहित — joined) · बली (nom. sg. m. of बलिन् — the mighty) · भ्रातृभिः (instr. pl. m. of भ्रातृ — by the brothers) · पञ्चभिः (instr. pl. m. of पञ्चन् — five) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · वृतः (nom. sg. m. of वृत, pp. of √वृ — encircled) · शक्रः (nom. sg. m. of शक्र — Indra) · इव (indecl. — like) · अमरैः (instr. pl. m. of अमर — amidst the immortals)
 
@@ -171,7 +171,7 @@ That bull among the Yadus worshipped both the gods and the twice-born with garla
 
 **Translation:** That bull among the Yadus worshipped both the gods and the twice-born with garlands, whispered prayers, prostrations, and manifold fragrances.
 
-**What happens:** That bull among the Yadus worships both the gods and the twice-born with garlands, whispered prayers, prostrations and manifold fragrances.
+**What happens:** The Yadu bull honoured both deities and twice-born men, offering flower wreaths, low murmured hymns, bows to the ground and many sweet scents.
 
 **Word-by-word:** अर्चयामास (imperfect 3 sg. of √अर्च् caus. — worshipped) · देवान् (acc. pl. m. of देव — the gods) · च (indecl. — and) · द्विजान् (acc. pl. m. of द्विज — the twice-born) · च (indecl. — and) · यदुपुङ्गवः (nom. sg. m. of यदुपुङ्गव — bull among the Yadus) · माल्य (instr. pl. n. of माल्य — with garlands) · जाप्य (instr. pl. n. of जाप्य — whispered prayers) · अनमस्कारैः (instr. pl. m. of अनमस्कार — with prostrations) · गन्धैः (instr. pl. m. of गन्ध — with fragrances) · उद्यावचैः (instr. pl. n. of उद्यावच? — with auspicious things; printed उद्यावचैरपि) · अपि (indecl. — too)
 
@@ -203,7 +203,7 @@ That bull among the Yadus worshipped both the gods and the twice-born with garla
 
 **Translation:** On an auspicious lunar day, under a favorable star and a virtuous hour, the lotus-eyed Lord set forth, drawn by his steeds Śaibya and Sugrīva.
 
-**What happens:** On an auspicious lunar day, under a favourable star and a virtuous hour, the lotus-eyed Lord sets forth, drawn by his steeds Śaibya and Sugrīva.
+**What happens:** The lotus-eyed Lord departed on a lucky moon-day, when the constellation and the moment were both good, pulled along by Śaibya and Sugrīva.
 
 **Word-by-word:** सुतिथौ (printed सुतिथावथ = सुतिथौ + अथ; loc. sg. m. of सुतिथि — on an auspicious lunar day) · अथ (indecl. — then) · नक्षत्रे (loc. sg. n. of नक्षत्र — under a favorable star) · मुहूर्त्ते (printed मुहू्ते, read मुहूर्त्ते; loc. sg. m. of मुहूर्त — at a virtuous hour) · च (indecl. — and) · गुणान्विते (loc. sg. m. of गुणान्वित — endowed with qualities) · प्रययौ (perfect 3 sg. of प्र-√या — set forth) · पुण्डरीकाक्षः (nom. sg. m. of पुण्डरीकाक्ष — lotus-eyed) · शैब्यसुग्रीववाहनः (nom. sg. m. of शैब्यसुग्रीववाहन — with Śaibya and Sugrīva as steeds; printed शैव्य)
 

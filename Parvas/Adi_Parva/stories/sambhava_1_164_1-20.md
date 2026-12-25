@@ -114,7 +114,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **Translation:** 'After a long time, a meal dear to my heart has come my way today! As I sniff it, my mouth waters with grease and my tongue darts all around my lips!
 
-**What happens:** 'After a long time a meal dear to my heart has come my way today! As I sniff it my mouth waters with grease, my tongue darting round my lips!
+**What happens:** 'At last, today, a meal I love has come to me! The smell makes my mouth drip with fat, and my tongue keeps flicking round my lips!'
 
 **Word-by-word:** उपपन्नम् (pp. acc. sg. n. of उप + √पद् — come about, obtained) · चिरस्य (gen. sg. m. — after long time) · अद्य (indecl. — today) · भक्ष्यम् (nom. sg. n. of भक्ष्य — food) · मम (gen. sg. of अस्मद् — my) · मनःप्रियम् (acc. sg. n. — pleasing to the mind) · जिघ्रतः (pres. part. gen. sg. m. of √घ्रा — of me smelling) · प्रस्रुता (printed प्रसुता, read प्रस्रुता; pp. nom. sg. f. of प्र + √स्रु — streaming) · स्नेहात् (abl. sg. m. of स्नेह — from moisture) · जिह्वा (nom. sg. f. of जिह्वा — the tongue) · पर्येति (pres. 3 sg. of परि + √इ — soaks around, wets) · मे (gen. sg. of अस्मद् — my) · मुखात् (abl. sg. n. of मुख — from the mouth)
 
@@ -172,7 +172,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **Translation:** And after devouring human flesh to our full desire, we shall dance together again and again, clapping out the beat!'
 
-**What happens:** And after devouring human flesh to full desire, we shall dance together again and again, clapping the beat!'
+**What happens:** 'Once we have eaten our fill of human flesh, we will dance together over and over, clapping in time with the rhythm!'
 
 **Word-by-word:** भक्षयित्वा (gerund causative of √भक्ष् — after devouring) · च (indecl. — and) · मांसानि (acc. pl. n. of मांस — flesh) · मानुषाणाम् (gen. pl. m. — of humans) · प्रकामतः (indecl. — to our full desire) · नृत्याव (imperative 1 du. of √नृत् — we two shall dance) · सहितौ (nom. du. m. — together) · आवाम् (nom. du. of अस्मद् — we two) · दत्ततालौ (nom. du. m. — having clapped the beat) · अनेकशः (indecl. — again and again)
 
@@ -206,7 +206,7 @@ Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the 
 
 **Translation:** Arriving there, she saw the Pāṇḍavas lying asleep together with Pṛthā, and unconquerable Bhīmasena keeping watch awake.
 
-**What happens:** Arriving, she sees the Pāṇḍavas asleep with Pṛthā, and unconquerable Bhīmasena keeping watch awake.
+**What happens:** When she got there, the Pāṇḍavas were sleeping beside Pṛthā, while the unbeatable Bhīmasena stayed awake on guard.
 
 **Word-by-word:** ददर्श (perf. 3 sg. of √दृश् — saw) · तत्र (indecl. — there) · सा (nom. sg. f. of तद् — she) · गत्वा (gerund of √गम् — having arrived) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · पृथया (instr. sg. f. — with Pṛthā) · सह (indecl. — together) · शयानान् (pp. acc. pl. m. of √शी — lying asleep) · भीमसेनम् (acc. sg. m. — Bhīmasena) · च (indecl. — and) · जाग्रतम् (acc. sg. m. — awake, keeping watch) · तु (indecl. — but) · अपरजितम् (printed त्वपराजितम्, read अपरजितम्; acc. sg. m. — unconquerable)
 

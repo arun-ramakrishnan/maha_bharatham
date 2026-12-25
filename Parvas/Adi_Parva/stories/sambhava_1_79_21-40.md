@@ -156,7 +156,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Translation:** "One who is dumb, blind, deaf, or leprous does not perform his own dharma; a son who is a thief or a sinner, though eldest by birth, is not called the eldest."
 
-**What happens:** The dumb, blind, deaf, leprous one does not perform his own dharma; a son who is a thief, a sinner — though eldest, is not called eldest.
+**What happens:** A mute, blind, deaf, or leprous man cannot do his proper duty. Even if a son was born first, if he steals or sins he is not counted as the eldest.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -256,7 +256,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Translation:** "Therefore I entreat you all: let Pūru be consecrated in the kingdom."
 
-**What happens:** I entreat you all thus: let Pūru be consecrated in the kingdom.
+**What happens:** 'So I beg you all: anoint Pūru to rule the realm.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -314,7 +314,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Translation:** "Vaiśampāyana said: Thus addressed by the pleased citizens and countryfolk, Nahuṣa's son thereupon consecrated his own son Pūru in his kingdom."
 
-**What happens:** Vaiśampāyana said: thus addressed by the pleased citizens and countryfolk then, Nahuṣa's son consecrated his own son Pūru in his kingdom.
+**What happens:** Vaiśampāyana said that once the glad townspeople and rural folk had spoken so, Nahuṣa's son anointed his boy Pūru to rule his realm.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

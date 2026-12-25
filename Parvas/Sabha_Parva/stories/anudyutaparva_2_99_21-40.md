@@ -100,7 +100,7 @@ May Vṛkodara never win the virtuous worlds if he does not split your chest and
 
 **Translation:** Having slain Dhṛtarāṣṭra’s sons on the battlefield while all the bowmen look on, I shall soon find peace—this truth I swear to you!”
 
-**What happens:** Having slain Dhṛtarāṣṭra's sons before all bowmen, I shall soon find peace — this truth I swear.
+**What happens:** I vow to you: once I have killed every son of Dhṛtarāṣṭra in front of all the archers on the field, I will at last be at peace.
 
 **Word-by-word:** धार्तराष्ट्रान् (acc. pl. m. — Dhṛtarāṣṭra's sons) · रणे (loc. sg. m. — in battle) · हत्वा (gerund — having slain) · मिषताम् (gen. pl. m. — while looking on) · सर्वधन्विनाम् (gen. pl. m. — of all bowmen) · शमम् (acc. sg. m. — peace) · गन्ता (agent noun nom. sg. m. — one who shall go, attain) · अस्मि (pres. 1 sg. — I am, shall be) · नचिरात् (abl. sg. m. — soon, not after long) · सत्यम् (nom. sg. n. — truth) · एतत् (pron. nom. sg. n. — this) · ब्रवीमि (pres. 1 sg. — I speak) · ते (dat. sg. — to you)
 
@@ -200,7 +200,7 @@ The virtuous resolve is not known by words; in the fourteenth year men shall beh
 
 **Translation:** Bhīmasena said: “Of Duryodhana, of Karṇa, of the wicked Śakuni, and of Duḥśāsana as the fourth—the earth shall drink their blood!”
 
-**What happens:** Of Duryodhana, Karṇa, wicked Śakuni — Duḥśāsana fourth — earth shall drink blood.
+**What happens:** Bhīmasena swears that the soil will soak up the blood of four men: Duryodhana, Karṇa, the vile Śakuni, and Duḥśāsana.
 
 **Word-by-word:** दुर्योधनस्य (gen. sg. m. — of Duryodhana) · कर्णस्य (gen. sg. m. — of Karṇa) · शकुनेः (gen. sg. m. — of Śakuni) · च (indecl. — and) · दुरात्मनः (gen. sg. m. — of the wicked-souled) · दुःशासनचतुर्थानां (gen. pl. m. — of [them] with Duḥśāsana fourth) · भूमिः (nom. sg. f. — the earth) · पास्यति (fut. 3 sg. — shall drink) · शोणितम् (acc. sg. n. — blood)
 
@@ -208,7 +208,7 @@ The virtuous resolve is not known by words; in the fourteenth year men shall beh
 
 **Translation:** Arjuna said: “That envious instigator, that speaker of evil and vainglorious boaster—at your command, O Bhīmasena, I shall slay Karṇa in battle!
 
-**What happens:** Envious, onlooker, boaster — at your command I shall slay Karṇa in battle.
+**What happens:** Arjuna promises Bhīmasena that on his word he will kill Karṇa in the fight — that jealous troublemaker and loud, spiteful braggart.
 
 **Word-by-word:** असूयितारं (acc. sg. m. — the envious one) · द्रष्टारं (acc. sg. m. — the onlooker) · प्रवक्तारं (acc. sg. m. — the speaker, boaster) · विकत्थनम् (acc. sg. m. — the braggart) · भीमसेन (voc. sg. m. — O Bhīmasena) · नियोगात् (abl. sg. m. — at [your] command) · ते (gen. sg. — your) · हन्ता (agent noun nom. sg. m. — slayer) · अहम् (nom. sg. m. — I) · कर्णम् (acc. sg. m. — Karṇa) · आहवे (loc. sg. m. — in battle)
 
@@ -274,7 +274,7 @@ Sooner Himavān shift, the sun lose radiance, the moon forfeit coolness, than my
 
 **Translation:** “Those dice you deem mere gaming pieces, O fool, destroyer of the Gāndhāras’ renown—these are no dice, but sharp arrows that you have chosen for yourself in battle!”
 
-**What happens:** Dice you deem pieces, fool — sharp arrows you have chosen in battle.
+**What happens:** You think these dice are only playthings, you fool who stripped the Gāndhāras of their fame; they are sharp arrows you picked for the battle.
 
 **Word-by-word:** अक्षान् (acc. pl. m. — dice) · यान् (rel. pron. acc. pl. m. — which) · मन्यसे (pres. 2 sg. mid. — you deem) · मूढ (voc. sg. m. — O fool) · गान्धाराणां (gen. pl. m. — of the Gāndhāras) · यशोहर (voc. sg. m. — O destroyer of renown) · न (indecl. — not) · एते (pron. nom. pl. m. — these) · अक्षाः (nom. pl. m. — dice) · निशिताः (pp. nom. pl. m. — sharp, whetted) · बाणाः (nom. pl. m. — arrows) · त्वया (instr. sg. m. — by you) · एते (pron. nom. pl. m. — these) · समरे (loc. sg. m. — in battle) · वृताः (pp. nom. pl. m. — chosen)
 

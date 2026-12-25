@@ -82,7 +82,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **Translation:** "Vaiśaṃpāyana said: Hearing Bhīṣma’s speech, which was united with both dharma and practical purpose, his mother Satyavatī addressed Bhīṣma once more:"
 
-**What happens:** Vaiśampāyana said: hearing Bhīṣma's speech, united with dharma and purpose, his mother Satyavatī addressed Bhīṣma once more…
+**What happens:** Vaiśampāyana said that Satyavatī, his mother, spoke to Bhīṣma again after hearing his words, which blended duty with sound practical sense.
 
 **Word-by-word:** भीष्मस्य (gen. sg. m. — of Bhīṣma) · तु (indecl. — but) · वचः (acc. sg. n. — speech) · श्रुत्वा (gerund of √श्रु — having heard) · धर्महेत्वर्थसंहितम् (acc. sg. n. — united with dharma and practical purpose: धर्म dharma + हेतु cause + अर्थ purpose + संहित united) · माता (nom. sg. f. — mother) · सत्यवती (nom. sg. f. — Satyavatī) · भीष्मम् (acc. sg. m. — Bhīṣma) · पुनः (indecl. — once more) · एव (indecl. — indeed) · अभ्यभाषत (imperfect 3 sg. mid. of अभि + √भाष् — addressed)
 

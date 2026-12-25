@@ -237,7 +237,7 @@ The roll continues through the Kuru elders and their allies (11), Drupada, Śāl
 
 **Translation:** The Drāviḍas and Siṃhalas, and the king of Kāśmīra; Kuntibhoja of mighty splendor and King Gauravāhana;
 
-**What happens:** The Drāviḍas and Siṃhalas, the king of Kāśmīra, splendid Kuntibhoja and king Gauravāhana.
+**What happens:** Names in the list include the Drāviḍas, Siṃhalas, Kāśmīra's ruler, the radiant Kuntibhoja, and King Gauravāhana.
 
 **Word-by-word:** द्राविडाः (nom. pl. m.; the Drāviḍas) · सिंहलाः (nom. pl. m.; the Siṃhalas; printed fused with the following words) · च (indecl. — and) · एव (indecl. — indeed) · राजा (nom. sg. m. of राजन्, rāj = to rule; the king) · काश्मीरकः (nom. sg. m.; of Kāśmīra; printed fused with the following particle) · तथा (indecl. — and) · कुन्तिभोजः (nom. sg. m.; Kuntibhoja; visarga printed dropped before the next word) · महातेजाः (nom. sg. m. of महातेजस्; of mighty splendour) · पार्थिवः (nom. sg. m.; a lord of earth; visarga printed dropped) · गौरवाहनः (nom. sg. m.; Gauravāhana)
 

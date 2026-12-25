@@ -127,7 +127,7 @@ citations:
 
 **Translation:** "When I heard that the preceptor Droṇa, alone, having transcended dharma, was slain by Dhṛṣṭadyumna while seated on the chariot-seat, entered upon the prāya fast—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the preceptor Droṇa, alone, with dharma overstepped, was slain by Dhṛṣṭadyumna while seated on the chariot-seat, entered upon the prāya fast — then I did not hope for victory, Sañjaya.
+**What happens:** I heard that the lone teacher Droṇa, having broken with dharma, had seated himself on the chariot bench to begin the fast unto death, and that Dhṛṣṭadyumna cut him down there. Sañjaya, I lost hope of winning.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · द्रोणम् (acc. sg. m. — Droṇa) · आचार्यम् (acc. sg. m. — the teacher) · एकम् (num. — single) · धृष्टद्युम्नेन (instr. sg. m. — by Dhṛṣṭadyumna) · अभ्यतिक्रम्य (gerund of अभि + अति + √क्रम् — having overstepped) · धर्मम् (acc. sg. m. — dharma) · रथोपस्थे (loc. sg. m. — on the chariot-seat: रथ + उपस्थ) · प्रायगतम् (acc. sg. m. — entered upon the fast-unto-death: प्राय + गत) · विशस्तम् (pp. acc. sg. m. of वि + √शस् — cut down) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -394,7 +394,7 @@ citations:
 
 **Translation:** "Dvaipāyana [Vyāsa] and Keśava cursed Droṇa's son with mutual imprecations; and I, bereft of wisdom, today, O Sūta, grieve, stripped of sons and grandsons."
 
-**What happens:** Dvaipāyana and Keśava cursed Droṇa's son with mutual imprecations; and I, bereft of wisdom, today, O Sūta, burn, stripped of sons and grandsons.
+**What happens:** Dvaipāyana and Keśava laid mutual curses on Droṇa's son. Today, O Sūta, I am without my wits and burn with grief, robbed of my sons and grandsons.
 
 **Word-by-word:** द्वैपायनः (nom. sg. m. — Dvaipāyana) · केशवः (nom. sg. m. — Keśava) · द्रोणपुत्रम् (acc. sg. m. — the son of Droṇa) · परस्परेण (instr. sg. n. — mutual) · अभिशापैः (instr. pl. m. — with curses: अभि + शाप) · शशाप (perfect 3 sg. of √शप् — cursed) · बुद्ध्या (printed बुद्धा; instr. sg. f. — with my wits) · च (indecl. — and) · अहम् (nom. sg. — I) · बुद्धिहीनः (nom. sg. m. — witless: बुद्धि + हीन) · अद्य (indecl. — today) · सूत (voc. sg. m. — O Sūta) · संतप्ये (pres. 1 sg. middle of सम् + √तप् — I burn) · वै (indecl. — indeed) · पुत्रपौत्रैः (instr. pl. m. — with sons and grandsons: पुत्र + पौत्र) · च (indecl. — and) · हीनः (nom. sg. m. — bereft)
 

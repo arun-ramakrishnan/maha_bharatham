@@ -176,7 +176,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **Translation:** "’This is my stipulation, O King; accept me as you desire. I was already bespoken by your father—be my husband, O lord!’"
 
-**What happens:** "This is my stipulation, O King; take me as you desire. I was already bespoken by your father — be my husband, lord!"
+**What happens:** 'Here is the condition I set, O ruler: you may have me as you wish. Your father had already promised me to you, so become my husband, my lord!'
 
 **Word-by-word:** एषः (nom. sg. m. of एतत् — this) · मे (gen. sg. of अस्मद् — my) · समयः (nom. sg. m. — stipulation) · राजन् (voc. sg. m. — O king) · भज (printed मज; imper. 2 sg. of √भज् — accept) · माम् (acc. sg. of अस्मद् — me) · त्वम् (nom. sg. of त्वद् — you) · यथेप्सितम् (printed यर्थेप्सितम्; indecl. — as desired: यथा as + ईप्सित desired) · अनुनीता (pp. nom. sg. f. of अनु + √नी — bespoken) · अस्मि (pres. 1 sg. of √अस् — I am) · ते (gen. sg. of त्वद् — your) · पित्रा (instr. sg. m. — by the father) · भर्ता (nom. sg. m. — husband) · मे (gen. sg. of अस्मद् — my) · त्वम् (nom. sg. of त्वद् — you) · भव (imper. 2 sg. of √भू — become) · प्रभो (voc. sg. m. — O lord)
 

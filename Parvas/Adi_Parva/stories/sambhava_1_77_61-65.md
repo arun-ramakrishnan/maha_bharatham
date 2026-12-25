@@ -90,7 +90,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **Translation:** "Śukra said: “You shall transfer your old age at will, O son of Nahuṣa; meditating on me with devotion, you shall incur no sin."
 
-**What happens:** Śukra said: "You shall transfer old age at will, O son of Nahuṣa. Meditating on me with devotion, you shall obtain no sin."
+**What happens:** Śukra said, 'O child of Nahuṣa, you may pass your old age to whom you please. If you think of me with faith, no sin will touch you.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

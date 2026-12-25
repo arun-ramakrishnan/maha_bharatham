@@ -113,7 +113,7 @@ The illustrious Vairājas and Agniṣvāttas, O Bhārata, and the sky-faring Gā
 
 **Translation:** “The Somapas, Ekaśṛṅgas, Caturvedas, and Kalās—these Pitṛs are worshipped across all four _varṇas_, O king.
 
-**What happens:** Somapas, Ekaśṛṅgas, Caturvedas and Kalās are worshipped by all four varṇas.
+**What happens:** O king, people of all four social orders pay honour to the ancestral spirits called Somapas, Ekaśṛṅgas, Caturvedas and Kalās.
 
 **Word-by-word:** सोमपाः (printed सोमपा, before एकशृङ्गाः, read सोमपाः; nom. pl. m. of सोमप — the Somapas) · एकशृङ्गाः (printed एकशूङ्गाश्च, split एकशृङ्गाः + च, read एकशृङ्गाः; nom. pl. m. of एकशृङ्ग — the Ekaśṛṅgas) · च (indecl. — and) · चतुर्वेदाः (nom. pl. m. of चतुर्वेद — the Caturvedas) · कलाः (printed कलास्तथा, split कलाः + तथा; nom. pl. m. of कला — the Kalās) · तथा (indecl. — and) · एते (nom. pl. m. of एतत् — these) · चतुर्षु (loc. pl. m. of चतुर् — in the four) · वर्णेषु (loc. pl. m. of वर्ण — varṇas) · पूज्यन्ते (pres. 3 pl. pass. of √पूज् — are worshipped) · पितरः (nom. pl. m. of पितृ — Pitṛs) · नृप (voc. sg. m. of नृप — O king)
 

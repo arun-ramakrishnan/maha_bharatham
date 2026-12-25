@@ -173,7 +173,7 @@ The cow Nandinī milks forth every desired thing (1.191.9–14).
 
 **Translation:** "Mountains of steaming cooked rice, condiments and broths, and flowing streams of curds as well—"
 
-**What happens:** Mountains of steaming rice, condiments, broths, streams of curds.
+**What happens:** Steaming boiled rice lay piled up like hills, with savory dishes and thin soups, and curds ran off in rivers.
 
 **Word-by-word:** बाष्पायस्य (printed बाष्पा्यस्य, read बाष्पायस्य — gen. sg. m. — of bāṣpāya rice) · ओदनस्य (gen. sg. m. — of boiled rice; printed ओदनस्यैव) · एव (indecl. — indeed) · राशयः (nom. pl. m. — heaps) · पर्वतोपमाः (nom. pl. m. — mountain-like: पर्वत mountain + उपमा resembling) · निष्ठानानि (nom./acc. pl. n. — cooked dishes) · च (indecl. — and) · सूपान् (acc. pl. m. — soups; printed सूपांश्च) · च (indecl. — and) · दधिकुल्याः (nom. pl. f. — streams of curd: दधि curd + कुल्या stream; printed दधिकुल्यास्तथैव) · तथा (indecl. — and likewise) · एव (indecl. — indeed) · च (indecl. — and)
 
@@ -181,7 +181,7 @@ The cow Nandinī milks forth every desired thing (1.191.9–14).
 
 **Translation:** "—wells filled with ghee, thousands of sweet dishes of jaggery and grain, sugarcane, honeys, parched rice, maireya wines, and choice elixirs."
 
-**What happens:** Wells of ghee, thousands of sweet dishes, sugarcane, honeys, parched rice, maireya wines, choice elixirs.
+**What happens:** Wells brimmed with clarified butter, and thousands of sweets made of jaggery and grain were there, plus sugar cane, honey, roasted rice, maireya wines, and rare tonics.
 
 **Word-by-word:** कूपान् (acc. pl. m. — wells; printed कूपांश्च) · च (indecl. — and) · घृतसंपूर्णान् (acc. pl. m. — full of ghee: घृत ghee + संपूर्ण full; printed घृतसंपूर्णान्) · गौड्यान्नानि (nom./acc. pl. n. — Gauḍa-style foods: गौड्य Gauḍa + अन्न food) · सहस्रशः (indecl. — by thousands) · इक्षु (indecl./nom. sg. — sugarcane; printed इक्षुन्मधूनि) · मधूनि (acc. pl. n. — sweet things, honey) · लाजान् (acc. pl. m. — parched grain; printed लाजांश्च) · च (indecl. — and) · मैरेयान् (acc. pl. m. — wines from the mairāya flower; printed मैरेयांश्च) · च (indecl. — and) · वरासवान् (acc. pl. m. — excellent liquors: वर excellent + आसव liquor)
 
@@ -189,7 +189,7 @@ The cow Nandinī milks forth every desired thing (1.191.9–14).
 
 **Translation:** "She milked forth cultivated and wild grains and herbs, milk itself, and an unmatched, nectar-like six-flavored elixir."
 
-**What happens:** Cultivated and wild grains/herbs, milk, and an unmatched nectar-like six-flavored elixir.
+**What happens:** She drew out farmed and wild crops and herbs, plus milk, and a peerless drink with six tastes that tasted like nectar.
 
 **Word-by-word:** ग्राम्यारण्याः (nom./acc. pl. f. — cultivated and wild; printed ग्राम्यारण्याश्चौषधीश्च) · च (indecl. — and) · ओषधीः (acc. pl. f. — herbs) · च (indecl. — and) · दुदुहे (perfect 3 sg. middle of √दुह् — milked) · पयः (printed पय, nom./acc. sg. n. — milk) · एव (indecl. — also) · च (indecl. — and) · षड्रसम् (printed षट्रसं, read षड्रसं — acc. sg. n. — the six tastes: षष् six + रस taste) · च (indecl. — and; printed चामृत...) · अमृतनिभम् (acc. sg. n. — nectar-like: अमृत nectar + निभ resembling) · रसायनम् (acc. sg. n. — elixir) · अनुत्तमम् (acc. sg. n. — unsurpassed)
 
@@ -232,7 +232,7 @@ The king beholds the cow and praises her (1.191.15–17).
 
 **Translation:** "—with prominent frog-like eyes, shapely form, a full udder, faultless, with a handsome tail, pointed ears, lovely horns, and enchanting to behold,"
 
-**What happens:** Frog-like eyes, shapely form, full udder, faultless, handsome tail, pointed ears, lovely horns, enchanting.
+**What happens:** Her eyes stood out like a frog's, her build was graceful, and her udder was full. Without a single blemish, she had a fair tail, sharp ears, pretty horns, and a sight that delighted all who looked.
 
 **Word-by-word:** मण्डकनेत्राम् (acc. sg. f. — with [lotus-]cup eyes? मण्डक cup + नेत्र eye) · स्वाकाराम् (acc. sg. f. — well-formed: स्व own/good + आकार form) · पीनोधसम् (printed पीनोधसं, read पीनोधसम् — acc. sg. f. — with full udder: पीन full + ऊधस् udder) · अनिन्दिताम् (acc. sg. f. — blameless) · सुवालधिम् (acc. sg. f. — with fine tail: सु fine + वालधि tail) · शङ्कुकर्णाम् (acc. sg. f. — with pointed ears: शङ्कु spike + कर्ण ear) · चारुशृङ्गाम् (acc. sg. f. — with lovely horns: चारु lovely + शृङ्ग horn) · मनोरमाम् (acc. sg. f. — charming)
 
@@ -267,7 +267,7 @@ Viśvāmitra offers his kingdom; Vasiṣṭha refuses (1.191.18–20).
 
 **Translation:** " '—bestow Nandinī upon me, and enjoy my kingdom, O great sage!' "
 
-**What happens:** Bestow Nandinī upon me; enjoy my kingdom, O great sage.
+**What happens:** 'Give me Nandinī, and take my realm for your own, O mighty seer!'
 
 **Word-by-word:** नन्दिनीम् (acc. sg. f. — Nandinī; printed नन्दिनीं) · संप्रयच्छस्व (impv. 2 sg. of सम् + प्र + √दा — give over) · भुङ्क्ष्व (printed भुङ्क, read भुङ्क्ष्व — impv. 2 sg. middle of √भुज् — enjoy) · राज्यम् (acc. sg. n. — kingdom; printed राज्यं) · महामुने (voc. sg. m. — O great sage: महा great + मुनि sage)
 

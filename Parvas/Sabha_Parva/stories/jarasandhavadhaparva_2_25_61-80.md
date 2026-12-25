@@ -102,7 +102,7 @@ Sahadeva said: "Here are abundant jewels, along with herds of cattle, goats, she
 
 **Translation:** Sahadeva said: “Here are abundant jewels, along with herds of cattle, goats, sheep, buffaloes, and more,
 
-**What happens:** here are abundant jewels, along with herds of cattle, goats, sheep, buffaloes, and more.
+**What happens:** Sahadeva points to heaps of gems here, and to herds of cattle, goats, sheep, buffaloes and more —
 
 **Word-by-word:** सहदेव (voc. sg. m. of सहदेव — Sahadeva [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · इमे (nom. pl. n. of इदम् — here are, these) · रत्नानि (nom./acc. pl. n. of रत्न — jewels) · भूरीणि (nom./acc. pl. n. of भूरि — abundant) · गोजाविमहिषादयः (nom. pl. m. of गोजाविमहिषादि, गो + अज + अवि + महिष + आदि — herds of cattle, goats, sheep, buffaloes, and more)
 
@@ -118,7 +118,7 @@ Sahadeva said: "Here are abundant jewels, along with herds of cattle, goats, she
 
 **Translation:** Vaiśampāyana said: Having granted fearless safety to that frightened prince, Janārdana then consecrated Sahadeva as king.
 
-**What happens:** having granted fearless safety to that frightened prince, Janārdana then consecrated Sahadeva as king.
+**What happens:** Vaiśampāyana relates that Janārdana first reassured the terrified young ruler that he had nothing to fear, then anointed Sahadeva to the throne.
 
 **Word-by-word:** वैशम्पायन (voc. sg. m. of वैशम्पायन — Vaiśampāyana [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · भयार्ताय (dat. sg. m. of भयार्त, भय + आर्त — to that frightened [prince]) · ततः (indecl. — then) · तस्मै (dat. sg. m. of तत् — to him) · कृत्वा (absolutive of √कृ — having granted, having effected) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · अभयम् (acc. sg. n. of अभय, अ + भय — fearless safety) · तदा (indecl. — then, at that time) · अभ्यषिञ्चत् (imperf. 3 sg. caus. of अभि-√सिच् — consecrated) · राजानम् (acc. sg. m. of राजन् — as king) · सहदेवम् (acc. sg. m. of सहदेव — Sahadeva) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana)
 

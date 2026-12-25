@@ -71,7 +71,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **Translation:** "Vaiśampāyana said: Sporting with her according to his heart’s desire, the lord of men did not notice the many years, seasons, and months that slipped away."
 
-**What happens:** Sporting with her to his heart's desire, the lord of men does not notice the many years, seasons and months slipping away.
+**What happens:** Vaiśampāyana said the king took his pleasure with her as he wished and paid no heed to the years, seasons, and months that passed.
 
 **Word-by-word:** संवत्सरान् (acc. pl. m. — years) · ऋतून् (acc. pl. m. — seasons) · मासान् (acc. pl. m. — months) · बुबुधे (perf. 3 sg. mid. of √बुध् — noticed) · न (indecl. — not) · बहून् (acc. pl. m. — many) · गतान् (pp. acc. pl. m. of √गम् — gone by) · रममाणः (nom. sg. m. pres. mid. ppl. of √रम् — sporting) · तया (instr. sg. f. of तद् — with her) · सार्थम् (indecl. — together) · यथाकामम् (indecl. — according to desire: यथा according to + काम desire) · नरेश्वरः (nom. sg. m. — lord of men: नर man + ईश्वर lord)
 
@@ -333,7 +333,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **Translation:** "’This pact was promised by me to those Vasu gods: ”Each one as soon as born, I shall liberate from mortal birth.”"
 
-**What happens:** "This pact I promised the Vasu gods: each, as soon as born, I shall liberate from mortal birth."
+**What happens:** 'My deal with the Vasus was this: each time one is born, I will save him from a mortal birth.'
 
 **Word-by-word:** देवानाम् (gen. pl. m. — of the gods) · समयः (nom. sg. m. — pact) · एषः (nom. sg. m. of एतत् — this) · वसूनाम् (gen. pl. m. — of the Vasus) · संश्रुतः (pp. nom. sg. m. of सम् + √श्रु — promised) · मया (instr. sg. of अस्मद् — by me) · जातम् (pp. acc. sg. m. — born) · जातम् (pp. acc. sg. m. — each born) · मोक्षयिष्ये (fut. 1 sg. causative of √मुच् — I shall liberate) · जन्मतः (abl. sg. n. — from birth) · मानुषात् (abl. sg. n. — mortal) · इति (indecl. — thus)
 

@@ -143,7 +143,7 @@ The Brāhmaṇa describes the failed propitiation.
 
 **Translation:** ...though praised and propitiated by the foremost Brāhmaṇas, that wicked-souled Rākṣasa still went on slaughtering everyone indiscriminately.
 
-**What happens:** …though praised and propitiated by foremost Brāhmaṇas, that wicked-souled Rākṣasa still slaughtered everyone indiscriminately.
+**What happens:** …Even when the chief Brahmins praised and worshiped him, that evil demon kept killing people without picking and choosing.
 
 **Word-by-word:** ईडितो (pp. nom. sg. m. of √ईड् — praised) · द्विजमुख्यैश्च (द्विजमुख्यैः च; instr. pl. m. + indecl. — and by chief Brāhmaṇas) · पूजितश्च (पूजितः च; pp. nom. sg. m. of √पूज् + indecl. — and honoured) · दुरात्मवान् (nom. sg. m. of दुरात्मवत् — the ill-souled) · यदा (indecl. — when) · च (indecl. — and) · सकलानेवं (सकलान् एवम्; acc. pl. m. + indecl. — all thus) · प्रसूदयति (pres. 3 sg. caus. of प्र + √सूद् — he slaughtered) · राक्षसः (nom. sg. m. of राक्षस — the Rākṣasa)
 
@@ -193,7 +193,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **Translation:** ...diverse jars of clarified butter and many jars of curds, together with freshly cooked dishes richly strewn with ground sesame,
 
-**What happens:** …diverse jars of clarified butter, many jars of curds, with freshly cooked dishes richly strewn with ground sesame,
+**What happens:** …all sorts of pots of ghee and numerous pots of curds, plus hot new dishes thickly sprinkled with crushed sesame,
 
 **Word-by-word:** सर्पिः (acc. pl. n. of सर्पिस् — clarified butter) · कुम्भांश्च (कुम्भान् च; acc. pl. m. + indecl. — and jars) · विविधान् (acc. pl. m. of विविध — diverse) · दधिकुम्भांस्तथा (दधिकुम्भान् तथा; acc. pl. m. + indecl. — curd-jars likewise) · बहून् (acc. pl. m. of बहु — many) · सद्यःसिन्द्रसमायुक्तं (printed सद्यःसिन्द्रसमायुक्तं, read सद्यःसिद्धसमायुक्तम्; acc. sg. n. — joined with freshly cooked food) · तिलचूर्णैः (instr. pl. n. — with sesame powder) · समाकुलम् (pp. acc. sg. n. of सम् + आ + √कुल् — heaped)
 
@@ -235,7 +235,7 @@ The Brāhmaṇa closes on the human cost of the compact.
 
 **Translation:** Each household in turn hands over one human being as his wage; and over the course of many years, that dreadful turn comes round, impossible for men to bear.
 
-**What happens:** Each household in turn hands over one human as his wage; over many years that dreadful turn comes round, unbearable for men.
+**What happens:** In rotation, every family must give one person as his pay. As the years go by, that awful lot falls on someone again, too hard for people to endure.
 
 **Word-by-word:** एकैकं (acc. sg. m. of एकैक — one by one) · चैव (च एव; indecl. — and indeed) · पुरुषं (acc. sg. m. of पुरुष — a man) · संप्रयच्छन्ति (pres. 3 pl. of सम् + प्र + √या — they hand over) · वेतनम् (acc. sg. n. of वेतन — as wage) · स (nom. sg. m. of तद् — that) · वारो (nom. sg. m. of वार — turn) · बहुभिरवर्षेः (बहुभिः अब्दैः; instr. pl. n. + instr. pl. m. — after many years) · भवत्यसुकरो (भवति असुकरः; pres. 3 sg. of √भू + nom. sg. m. — becomes hard to bear) · नरैः (instr. pl. m. of नर — by men)
 

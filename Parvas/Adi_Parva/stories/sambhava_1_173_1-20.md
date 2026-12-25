@@ -109,7 +109,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** And when my father has gone to heaven and my younger brother has perished, the ancestral piṇḍa-offerings will be cut off—which would be deeply displeasing to the forefathers.
 
-**What happens:** Father gone to heaven, younger brother perished — the ancestral piṇḍa-offerings will be cut off, deeply displeasing to the forefathers.
+**What happens:** With our father in heaven and my younger brother dead, the food offerings to our ancestors would stop, and that would greatly anger the forefathers.
 
 **Word-by-word:** ताते (loc. sg. m. of तात — father) · अपि (indecl. — also) · हि (indecl. — indeed) · गते (pp. loc. sg. m. of √गम् — gone) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · विनष्टे (pp. loc. sg. m. of √नश् — perished) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · अनुजे (loc. sg. m. of अनुज — younger brother) · पिण्डः (nom. sg. m. of पिण्ड — ancestral piṇḍa-offering) · पितृणाम् (gen. pl. m. of पितृ — of the forefathers) · व्युच्छिद्येत् (printed व्युच्छिद्ये्त्, read व्युच्छिद्येत्; opt. 3 sg. of √छिद् — would be cut off) · तेषाम् (gen. pl. m. of तद् — to them) · विप्रियम् (nom. sg. n. of विप्रिय — displeasing) · भवेत् (opt. 3 sg. of √भू — would be)
 
@@ -125,7 +125,7 @@ She weighs the consequences for the whole household.
 
 **Translation:** Whereas if you remain safe and delivered from this peril, my mother, my infant brother, our lineage, and the ancestral offerings will all stand secure without a doubt.
 
-**What happens:** Whereas you safe and delivered from this peril, mother, infant brother, lineage and ancestral offerings all stand secure without doubt.
+**What happens:** But if you come through this danger unharmed, then our mother, my baby brother, our family line, and the offerings to the ancestors will all be safe, beyond any doubt.
 
 **Word-by-word:** त्वयि (loc. sg. of युष्मद् — when you) · तु (indecl. — but) · अरोगे (loc. sg. m. of अरोग — healthy) · निर्मुक्ते (printed निर्मुक्तो, read निर्मुक्ते; pp. loc. sg. m. of √मुच् — delivered) · माता (nom. sg. f. of मातृ — mother) · भ्राता (nom. sg. m. of भ्रातृ — brother) · च (indecl. — and) · मे (gen. sg. of अस्मद् — my) · शिशुः (nom. sg. m. of शिशु — infant) · सन्तानः (nom. sg. m. of सन्तान — lineage) · च (indecl. — and) · एव (indecl. — also) · पिण्डः (nom. sg. m. of पिण्ड — ancestral offerings) · च (indecl. — and) · प्रतिष्ठास्यति (fut. 3 sg. of √स्था — will stand secure) · असंशयम् (indecl. — without doubt)
 
@@ -167,7 +167,7 @@ She presses her claim with proverb and pathos.
 
 **Translation:** Or if you go there leaving me behind, O best of the twice-born, I shall be plunged in torment—therefore, have regard for me too!
 
-**What happens:** Or you go there leaving me behind, best of the twice-born, and I shall be plunged in torment — have regard for me too!
+**What happens:** 'Or if you travel on without me, finest of Brahmins, I will be left in agony. So think of me as well!'
 
 **Word-by-word:** अथवा (indecl. — or) · यास्यसे (fut. 2 sg. of √या — you will go) · तत्र (indecl. — there) · त्यक्त्वा (gerund of √त्यज् — having left) · माम् (acc. sg. of अस्मद् — me) · द्विजसत्तम (voc. sg. m. of द्विजसत्तम — O best of the twice-born) · पीडिता (pp. nom. sg. f. of √पीड् — tormented) · अहम् (nom. sg. of अस्मद् — I) · भविष्यामि (fut. 1 sg. of √भू — I shall be) · तत् (indecl. — therefore) · अवेक्षस्व (imperative 2 sg. of √ईक्ष् — have regard for) · माम् (acc. sg. of अस्मद् — me) · अपि (indecl. — too)
 
@@ -201,7 +201,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** we should roam about like dogs begging food from others? But if you are freed unscathed from this calamity along with your kin, I shall dwell in this world blessed with joy, as though immortal.
 
-**What happens:** we roam like dogs begging food from others? But you freed unscathed from this calamity with your kin, I shall dwell in this world blessed with joy, as though immortal.'
+**What happens:** must we wander like dogs, begging scraps from strangers? If you escape this disaster unhurt with our family, I will live in this world full of happiness, as if I could never die.'
 
 **Word-by-word:** याचमानाः (pres. part. nom. pl. m. of √याच् — begging) · परात् (abl. sg. m. of पर — from others) · अन्नम् (acc. sg. n. of अन्न — food) · परिधावेमहि (opt. 1 pl. of √धाव् — we should roam about) · श्ववत् (indecl. — like dogs) · त्वयि (loc. sg. of युष्मद् — when you) · तु (indecl. — but) · अरोगे (loc. sg. m. of अरोग — unscathed) · निर्मुक्ते (pp. loc. sg. m. of √मुच् — freed) · क्लेशात् (printed क्रेशात्, read क्लेशात्; abl. sg. m. of क्लेश — from calamity) · अस्मात् (abl. sg. m. of इदम् — this) · सबान्धवे (loc. sg. m. of सबान्धव — along with your kin) · अमृता (nom. sg. f. of अमृत — immortal) · इव (indecl. — as though) · सती (pres. part. nom. sg. f. of √अस् — being) · लोके (loc. sg. m. of लोक — in the world) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · सुखान्विता (nom. sg. f. of सुखान्वित — blessed with joy)
 
@@ -209,7 +209,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** Though we have heard that in such a giving, neither gods nor forefathers are pleased, yet through the water-libations you offer, they shall indeed turn to our good.
 
-**What happens:** Though heard that in such a giving neither gods nor forefathers are pleased, yet through your water-libations they shall indeed turn to our good.
+**What happens:** We have heard that the gods and ancestors are not pleased by a gift like this. Still, the water you pour for them will surely bring us good.
 
 **Word-by-word:** इतः (indecl. — thus) · प्रदाने (loc. sg. n. of प्रदान — in giving) · देवाः (nom. pl. m. of देव — gods) · च (indecl. — and) · पितरः (nom. pl. m. of पितृ — forefathers) · च (indecl. — and) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard) · त्वया (instr. sg. of युष्मद् — by you) · दत्तेन (pp. instr. sg. n. of √दा — offered) · तोयेन (instr. sg. n. of तोय — water-libation) · भविष्यति (fut. 3 sg. of √भू — will turn) · हिताय (dat. sg. n. of हित — to good) · वै (indecl. — indeed)
 
@@ -217,7 +217,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **Translation:** Weighing both sides, O father, resolve upon what is truly beneficial for you, for mother, for yourself, and for your little son.
 
-**What happens:** Weighing both sides, father, resolve on what is truly beneficial for you, for mother, for yourself, and for your little son.
+**What happens:** 'Think over both choices, father, and decide what will truly help you, our mother, your own self, and your small boy.'
 
 **Word-by-word:** इति (indecl. — thus) · एतत् (acc. sg. n. of एतद् — this) · उभयम् (acc. sg. n. of उभय — both) · तात (voc. sg. m. of तात — O father) · निशाम्य (gerund of √शम् — having heard) · तव (gen. sg. of युष्मद् — for you) · यत् (nom. sg. n. of यद् — what) · हितम् (nom. sg. n. of हित — beneficial) · तत् (acc. sg. n. of तद् — that) · व्यवस्य (printed भ्यवस्य, read व्यवस्य; gerund of √सो — having resolved) · तथा (indecl. — as well) · अम्बायाः (printed अम्बाया, read अम्बायाः; gen. sg. f. of अम्बा — of mother) · हितम् (nom. sg. n. of हित — beneficial) · स्वस्य (gen. sg. m. of स्व — of yourself) · सुतस्य (gen. sg. m. of सुत — of son) · च (indecl. — and)
 

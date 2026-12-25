@@ -100,7 +100,7 @@ Yudhiṣṭhira sends messengers ahead toward the city, and they carry out the s
 
 **Translation:** Thereupon that king of mighty splendor, having arrayed his retinue and had auspicious blessings pronounced by the Brāhmaṇas, stepped forth from his palace.
 
-**What happens:** The king of mighty splendor, having arrayed his retinue and had blessings pronounced by the Brāhmaṇas, steps forth from his palace.
+**What happens:** After lining up his followers and receiving lucky blessings from the Brāhmaṇas, the radiant monarch came out of the palace.
 
 **Word-by-word:** ततः (indecl. — thereupon) · राजा (nom. sg. m. — king) · महातेजाः (nom. sg. m. — of mighty splendor) · संयम्य (gerund — having arrayed) · सपरिच्छदम् (acc. sg. m. — together with the retinue) · ब्राह्मणैः (printed ह्मणैः, read ब्राह्मणैः; instr. pl. m. — by the Brāhmaṇas) · स्वस्ति (acc. sg. n. — auspicious blessings) · वाच्य (gerundive — having caused to be pronounced) · अथ (indecl. — then) · प्रययौ (perf. 3 sg. — stepped forth) · मन्दिरात् (abl. sg. n. — from the palace) · बहिः (printed मन्दिराद्धहिः, read मन्दिरात् बहिः; adv. — outside, forth)
 
@@ -124,7 +124,7 @@ Yudhiṣṭhira sends messengers ahead toward the city, and they carry out the s
 
 **Translation:** Wearing garlands and a radiant diadem, gleaming like burnished gold and decked in every ornament, that Pārtha shone, O king, with supreme regal majesty.
 
-**What happens:** Wearing garlands and a radiant diadem, gleaming like burnished gold and decked in every ornament, that Pārtha shines with supreme regal majesty.
+**What happens:** O king, that Pārtha wore garlands, a shining crown and every sort of adornment, and glowed like polished gold in full kingly majesty.
 
 **Word-by-word:** हारी (nom. sg. m. — wearing garlands) · किरीटी (nom. sg. m. — wearing a diadem) · हेमाभः (nom. sg. m. — gleaming like burnished gold) · सर्वाभरणभूषितः (pp. nom. sg. m. — decked in every ornament) · रराज (perf. 3 sg. — shone) · राजन् (voc. sg. m. — O king) · पार्थः (nom. sg. m. — Pārtha) · वै (indecl. — indeed) · परया (instr. sg. f. — with supreme) · नृपशोभया (instr. sg. f. — regal majesty)
 
@@ -142,7 +142,7 @@ Blazing like a well-fed sacrificial fire upon a golden altar, the king marches f
 
 **Translation:** Blazing like a well-fed sacrificial fire upon a golden altar, the king marched forth with exultant warriors and mounts.
 
-**What happens:** Blazing like a well-fed sacrificial fire upon a golden altar, the king marches forth with exultant warriors and mounts.
+**What happens:** The king moved out with triumphant soldiers and mounts, blazing like a richly fuelled fire on a gold sacrificial altar.
 
 **Word-by-word:** रुक्मवेदिगतः (nom. sg. m. — standing upon a golden altar) · प्राज्यः (nom. sg. m. — well-fed, abundant) · ज्वलन् (pres. part. nom. sg. m. — blazing) · इव (indecl. — like) · हुताशनः (nom. sg. m. — sacrificial fire) · ततः (indecl. — then) · जगाम (perf. 3 sg. — marched) · राजा (nom. sg. m. — the king) · सः (nom. sg. m. — he) · प्रहृष्टनरवाहनः (nom. sg. m. — with exultant men and mounts)
 
@@ -174,7 +174,7 @@ Blazing like a well-fed sacrificial fire upon a golden altar, the king marches f
 
 **Translation:** Along the road, that bull of the Bhāratas duly and graciously received the warm blessings of the jubilant citizens, according to their rank.
 
-**What happens:** Along the road, that bull of the Bhāratas duly receives the warm blessings of the jubilant citizens according to their rank.
+**What happens:** As he passed through the streets, the Bhārata bull accepted the heartfelt good wishes of glad townsfolk in order of their station.
 
 **Word-by-word:** याशिषः (printed याशिषः, read आशिषः; acc. pl. f. — blessings) · प्रहृष्टानाम् (gen. pl. m. — of the jubilant) · नराणाम् (gen. pl. m. — citizens) · पथि (loc. sg. m. — along the road) · पाण्डवः (nom. sg. m. — Pāṇḍava) · प्रत्यगृह्णात् (printed प्रत्यगृह्लात्, read प्रत्यगृह्णात्; imperf. 3 sg. — received) · यथान्यायम् (adv. — according to due order) · यथावत् (printed यथआवद्धरतर्षभः, read यथावत्; adv. — duly, graciously) · भरतर्षभः (nom. sg. m. — bull of the Bhāratas)
 
@@ -200,7 +200,7 @@ The tumultuous acclaim of the soldiers who march in the king's train rises up an
 
 **Translation:** In front of the king rode mighty Bhīmasena, the stalwart chariot-warrior, O monarch; while on either flank of the sovereign rode the well-equipped pair upon richly appointed cars,
 
-**What happens:** In front of the king rides mighty Bhīmasena, the stalwart chariot-warrior, while on either flank ride the well-equipped pair upon richly appointed cars.
+**What happens:** O monarch, mighty Bhīmasena, that sturdy chariot warrior, rode ahead of the king, while on either side the well-equipped pair drove in ornate cars.
 
 **Word-by-word:** नृपस्य (gen. sg. m. — of the king) · अग्रे (adv. — in front of) · ययौ (perf. 3 sg. — rode) · राजन् (voc. sg. m. — O monarch) · भीमसेनः (nom. sg. m. — Bhīmasena) · रथी (nom. sg. m. — chariot-warrior) · बली (nom. sg. m. — stalwart, mighty) · उभौ (acc. du. m. — both) · पार्श्वगतौ (printed पार्गतौ, read पार्श्वगतौ; acc. du. m. — going on the flanks) · राज्ञः (gen. sg. m. — of the sovereign) · सतल्पौ (acc. du. m. — the pair) · वै (indecl. — indeed) · सुकल्पितौ (acc. du. m. — well-equipped, richly appointed)
 
@@ -216,7 +216,7 @@ The tumultuous acclaim of the soldiers who march in the king's train rises up an
 
 **Translation:** Behind them followed Jiṣṇu, the hero foremost among bearers of weapons—he of the white steeds, bearing Gāṇḍīva and riding in the chariot gifted by Agni.
 
-**What happens:** Behind them follows Jiṣṇu, foremost among bearers of weapons, of the white steeds, bearing Gāṇḍīva and riding in the chariot gifted by Agni.
+**What happens:** Jiṣṇu, chief of all armed heroes, came after them with his white horses, carrying the Gāṇḍīva bow in the car that Agni had given him.
 
 **Word-by-word:** पृष्ठतः (adv. — behind) · अनुययौ (printed अनुययौं, read अनुययौ; perf. 3 sg. — followed) · जिष्णुः (nom. sg. m. — Jiṣṇu, Arjuna) · वीरः (nom. sg. m. — hero) · शस्त्रभृताम् (gen. pl. m. — among bearers of weapons) · वरः (nom. sg. m. — foremost) · श्वेताश्वः (nom. sg. m. — he of the white steeds) · गाण्डिवम् (acc. sg. n. — Gāṇḍīva) · गृह्य (gerund — having taken up) · अग्निदत्तम् (acc. sg. m. — gifted by Agni) · रथम् (acc. sg. m. — chariot) · गतः (pp. nom. sg. m. — riding, gone)
 
@@ -224,7 +224,7 @@ The tumultuous acclaim of the soldiers who march in the king's train rises up an
 
 **Translation:** At the center of the army marched King Yudhiṣṭhira, lord of the Kurus, together with the royal ladies led by Draupadī, with their attendants and rich furnishings.
 
-**What happens:** At the center of the army marches King Yudhiṣṭhira, lord of the Kurus, together with the royal ladies led by Draupadī.
+**What happens:** King Yudhiṣṭhira, the Kuru lord, rode in the middle of the host, accompanied by Draupadī and the other royal women, their servants and costly gear.
 
 **Word-by-word:** सैन्यमध्ये (loc. sg. n. — at the center of the army) · ययौ (perf. 3 sg. — marched) · राजन् (voc. sg. m. — O king) · कुरुराजः (nom. sg. m. — lord of the Kurus) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · द्रौपदीप्रमुखाः (nom. pl. f. — led by Draupadī) · नार्यः (nom. pl. f. — royal ladies) · सानुगाः (nom. pl. f. — with their attendants) · सपरिच्छदाः (nom. pl. f. — with rich furnishings)
 
@@ -274,7 +274,7 @@ The fair-limbed ladies ride in diverse splendid carriages, escorted ahead by a m
 
 **Translation:** even so did that son of Pṛthā advance with an army prosperous and endowed with boundless opulence, like Vaiśravaṇa himself.
 
-**What happens:** Even so does that son of Pṛthā advance with an army prosperous and endowed with boundless opulence, like Vaiśravaṇa himself.
+**What happens:** Thus Pṛthā's son came on at the head of a thriving, immensely wealthy host, the very image of Vaiśravaṇa.
 
 **Word-by-word:** तथा (indecl. — even so) · ययौ (perf. 3 sg. — advanced) · सः (nom. sg. m. — he) · पार्थः (nom. sg. m. — son of Pṛthā) · अपि (indecl. — also) · असङ्ख्येयविभूतिना (printed असङ्कोेयविभूतिना, read असङ्ख्येयविभूतिना; instr. sg. f. — with boundless opulence) · सुसमृद्धेन (printed सुसमृद्द्वेन, read सुसमृद्धेन; instr. sg. n. — prosperous) · सैन्येन (instr. sg. n. — with an army) · यथा (indecl. — as) · वैश्रवणः (nom. sg. m. — Vaiśravaṇa) · तथा (indecl. — so)
 

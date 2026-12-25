@@ -146,7 +146,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Translation:** "resounding with sacred Vedic recitation, graced with sandbanks, and frequented by rutting elephants, tigers, and lordly serpents."
 
-**What happens:** Resounding with sacred recitation, adorned with sandbanks, frequented by rutting elephants, tigers, lordly serpents.
+**What happens:** It echoed with holy chants from the Vedas, boasted sandy shores, and drew rutting elephants, tigers, and great snakes.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

@@ -86,7 +86,7 @@ Thrilled with gladness, King of Dharma then spoke these words to Janārdana: "On
 
 **Translation:** Through the slaying of Jarāsandha alone, boundless prosperity has been won by you!”
 
-**What happens:** Through Jarāsandha's slaying alone, boundless prosperity has been won by you!
+**What happens:** By killing Jarāsandha and nothing else, you have gained wealth and fortune beyond measure!
 
 **Word-by-word:** जरासन्धवधेन (instr. sg. m. of जरासन्धवध, जरासन्ध + वध — through the slaying of Jarāsandha) · एव (indecl. — alone) · प्राप्ताः (nom. pl. f. of प्राप्त — won) · ते (gen. sg. of त्वद् — by you, your) · विपुलाः (nom. pl. f. of विपुल — boundless) · श्रियः (nom. pl. f. of श्री — prosperity, glories)
 
@@ -94,7 +94,7 @@ Thrilled with gladness, King of Dharma then spoke these words to Janārdana: "On
 
 **Translation:** Vaiśampāyana said: Having thus spoken with him, the son of Kuntī presented that supreme chariot to the Lord.
 
-**What happens:** having thus spoken with him, the son of Kuntī presented that supreme chariot to the Lord.
+**What happens:** Vaiśampāyana continues: after these words, Kuntī's son handed that finest of chariots over to the Lord.
 
 **Word-by-word:** वैशम्पायन (voc. sg. m. of वैशम्पायन — Vaiśampāyana [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · एवम् (indecl. — thus) · सम्भाष्य (absolutive of सम्-√भाष् — having spoken with [him]) · कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · प्रादात् (aor. 3 sg. of प्र-√दा — presented, gave) · रथवरम् (acc. sg. m. of रथवर, रथ + वर — that supreme chariot) · प्रभोः (gen. sg. m. of प्रभु — to the Lord)
 

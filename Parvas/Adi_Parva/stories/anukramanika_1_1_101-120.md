@@ -359,7 +359,7 @@ citations:
 
 **Translation:** "'Eight thousand ślokas and eight hundred ślokas — I know them, Śuka knows them, and Sañjaya knows them, or does not know them.'"
 
-**What happens:** Eight thousand verses and eight hundred: I know them, Śuka knows them, and Sañjaya knows them — or does not know them.
+**What happens:** The total is eight thousand verses plus eight hundred more. I know them all, and Śuka knows them too; as for Sañjaya, he may know them or may not.
 
 **Word-by-word:** अष्टौ (nom. pl. n. — eight) · श्लोकसहस्राणि (nom. pl. n. — thousand verses) · अष्टौ (nom. pl. n. — eight) · श्लोकशतानि (nom. pl. n. — hundred verses) · च (indecl. — and) · अहम् (nom. sg. — I) · वेद्मि (pres. 1 sg. of √विद् — I know; printed वेद्धि) · शुकः (nom. sg. m. — Śuka) · वेत्ति (pres. 3 sg. of √विद् — knows) · संजयः (nom. sg. m. — Sañjaya) · वेत्ति (pres. 3 sg. of √विद् — knows) · वा (indecl. — or) · न (indecl. — not) · वा (indecl. — or)
 

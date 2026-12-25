@@ -126,7 +126,7 @@ Feasting continually on these, all twice-born attain supreme delight, rejoicing 
 
 **Translation:** Vyāsa, Dhaumya, and the rest—all sixteen officiating priests—duly performed each his appointed office at the Pāṇḍava’s great rite.
 
-**What happens:** Vyāsa, Dhaumya and the rest, all sixteen priests, duly perform each his appointed office.
+**What happens:** Sixteen priests in all, among them Vyāsa and Dhaumya, carried out their own assigned duties properly at the Pāṇḍavas' grand sacrifice.
 
 **Word-by-word:** व्यासधौम्यादयः (indecl.) · सर्वे (indecl.) · विधिवत्षोडशर्त्विजः (indecl.) · स्वस्वकर्माणि (indecl.) · चक्कुस्ते (indecl.) · पाण्डवस्य (indecl.) · महाक्रतौ (indecl.)
 
@@ -202,7 +202,7 @@ Some foremost Brahmins come to display erudition, some for disputation, some pro
 
 **Translation:** Some foremost Brahmins came to display their erudition, some for philosophical disputation, and some proud of their learning.
 
-**What happens:** Some foremost Brahmins come to display erudition, some for disputation, some proud of their learning.
+**What happens:** Leading Brahmins gathered for different reasons: to show off their scholarship, to argue philosophy, or simply out of pride in what they knew.
 
 **Word-by-word:** पाण्डित्यदर्शनार्थाय (indecl.) · केचन (indecl.) · द्विजसत्तमाः (indecl.) · तर्कार्थमागताः (indecl.) · केचित्केचिद्विद्याभिमानिनः (indecl.)
 
@@ -218,7 +218,7 @@ Some foremost Brahmins come to display erudition, some for disputation, some pro
 
 **Translation:** Then the lustrous Sahadeva caused golden sacrificial posts, inlaid with every manner of gem, to be erected for splendor.
 
-**What happens:** Lustrous Sahadeva causes golden sacrificial posts inlaid with every gem to be erected for splendor.
+**What happens:** Radiant Sahadeva had gilded altar-stakes set up, decorated with jewels of every kind, to make the scene glorious.
 
 **Word-by-word:** ततो (indecl.) · वै (indecl.) · हेमयूपांश्च (indecl.) · सर्वरन्नसमाचितान् (indecl.) · शोभार्थं (indecl.) · कारयामास (indecl.) · सहदेवो (indecl.) · महाद्युतिः (indecl.)
 
@@ -268,7 +268,7 @@ That assembly shines with diademed kings, gods, celestials, Yakṣas, Nāgas and
 
 **Translation:** Crowded with bands of Gandharvas, graced by troops of Apsarases, and filled with gods, sages, and Yakṣas, it appeared like a second heaven.
 
-**What happens:** Crowded with Gandharvas, graced by troops of Apsarases, filled with gods, sages and Yakṣas, it appears a second heaven.
+**What happens:** The place seemed heaven twice over, packed with Gandharva troupes, adorned with companies of Apsarases, and swarming with gods, sages and Yakṣas.
 
 **Word-by-word:** गन्धर्वगणसङ्कीर्णः (indecl.) · शोभितोऽप्सरसां (indecl.) · गणैः (indecl.) · देवैर्मुनिगणैर्यक्षैदेवलोक (indecl.) · इवापरः (indecl.)
 

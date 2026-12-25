@@ -63,7 +63,7 @@ Adhyāya 23 (kṛṣṇajarāsandhavairakathanam) answers Janamejaya's question 
 
 **Translation:** “And by his preeminence in strength is he celebrated as Baladeva. Thereafter was conceived in her womb the eighth child, Madhusūdana!
 
-**What happens:** and by his pre-eminence in strength is he celebrated as Baladeva — thereafter was conceived in her womb the eighth child, Madhusūdana!
+**What happens:** His unmatched might earned him the name Baladeva. Later she conceived her eighth child, Madhusūdana.
 
 **Word-by-word:** बलश्रेष्ठतया (instr. sg. f. of बलश्रेष्ठता, बल + श्रेष्ठता — by his pre-eminence in strength) · तस्य (gen. sg. m. of तत् — his) · बलदेवः (printed बलदेव इति, split बलदेवः + इति, read बलदेवः; nom. sg. m. of बलदेव, बल + देव — Baladeva) · इति (indecl. — thus, as) · स्मृतः (nom. sg. m. of स्मृत — celebrated, remembered) · पुनः (indecl. — thereafter, again) · तस्याम् (loc. sg. f. of तत् — in her [womb]) · समभवत् (imperf. 3 sg. of सम्-√भू — was conceived, came to be) · अष्टमः (nom. sg. m. of अष्टम — eighth) · मधुसूदनः (nom. sg. m. of मधुसूदन, मधु + सूदन — Madhusūdana)
 

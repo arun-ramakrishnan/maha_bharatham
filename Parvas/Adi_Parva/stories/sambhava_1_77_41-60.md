@@ -127,7 +127,7 @@ citations:
 
 **Translation:** "Flustered, the king followed behind her, trying to soothe her; yet she did not turn back, her eyes reddened with wrath."
 
-**What happens:** Flustered, the king followed behind, soothing; she did not turn back, her eyes reddened with wrath.
+**What happens:** In a flurry, the king trailed after her and tried to calm her, but she kept walking away, her eyes red with anger.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -285,7 +285,7 @@ citations:
 
 **Translation:** "Weighing these reasons, O scion of Bhṛgu, and agitated by fear of adharma, I approached Śarmiṣṭhā. Thinking, ‘This is my dharma,’ I did it—forgive me, O Brahmin!”"
 
-**What happens:** "Having weighed these reasons, O scion of Bhṛgu, agitated by fear of adharma, I approached Śarmiṣṭhā. Thinking 'this is my dharma,' I did [it] — forgive me, O Brahmin!"
+**What happens:** 'I considered all this, O descendant of Bhṛgu, and dread of doing wrong drove me to Śarmiṣṭhā. I believed it was the right thing to do and went ahead — pardon me, O Brahmin!'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

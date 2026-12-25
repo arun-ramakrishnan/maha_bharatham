@@ -237,7 +237,7 @@ Group of verses 17–20 of adhyāya 198.
 
 **Translation:** Be gracious, O best of kings—let this husband of mine be released!’ Yet even as she wailed thus, he, like a cruel wretch,
 
-**What happens:** 'Be gracious, best of kings — release this husband of mine!' Yet even as she wailed, he, like a cruel wretch,
+**What happens:** 'Show mercy, finest of rulers, and set my husband free!' she cried, but as she sobbed, he, acting like a heartless brute,
 
 **Word-by-word:** प्रसीद (imper. 2 sg. of प्र + √सद् — be gracious) · नृपतिश्रेष्ठ (voc. sg. m. — O best of kings: नृपति king + श्रेष्ठ best) · भर्ता (nom. sg. m. — husband) · अयम् (nom. sg. m. of इदम् — this) · मे (gen. sg. of अस्मद् — my) · विसृज्यताम् (imper. 3 sg. passive of वि + √सृज् — let him be released) · एवम् (indecl. — thus) · विक्रोशमानायाः (pres. part. gen. sg. f. of वि + √क्रुश् — of her wailing) · तस्याः (gen. sg. f. of तद् — of her) · तु (indecl. — but) · सः (nom. sg. m. of तद् — he) · नृशंसवत् (indecl. — like a cruel man)
 

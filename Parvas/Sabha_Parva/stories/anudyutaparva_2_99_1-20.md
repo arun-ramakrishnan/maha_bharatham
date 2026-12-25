@@ -111,7 +111,7 @@ The vanquished Pārthas, consecrated to exile, take deerskins as upper garments 
 
 **Translation:** Today the gods themselves march to our side along smooth, thronging roads—for we are foremost in fortune and senior in rank, surpassing all our rivals!
 
-**What happens:** Today the gods march to our side; we are foremost in fortune and rank.
+**What happens:** The gods themselves have come to our side today along level, crowded roads; we rank first in fortune and seniority above every rival.
 
 **Word-by-word:** अद्य (indecl. — today) · देवाः (nom. pl. m. — the gods) · सम्प्रयाताः (pp. nom. pl. m. — marched to) · समैः (instr. pl. m. — by even [paths]) · वर्त्मभिः (instr. pl. n. — by ways) · अस्थलैः (indecl. — [paths] without stumbling) · गुणज्येष्ठाः (nom. pl. m. — senior in excellence) · तथा (indecl. — and) · श्रेष्ठाः (nom. pl. m. — foremost) · श्रेयांसः (nom. pl. m. — more fortunate) · यत् (rel. pron. — since) · वयम् (nom. pl. m. — we) · परैः (instr. pl. m. — than the others)
 
@@ -187,7 +187,7 @@ Beholding them in rags and deerskins, penniless and homeless in the forest, what
 
 **Translation:** “Beholding them in the forest dressed in flimsy rags and deerskin mantles, penniless and bereft of all standing—what joy will you find, O Yājñasenī? Choose here another husband, whomever you desire!
 
-**What happens:** In rags and deerskin mantles, penniless — what joy, Yājñasenī? Choose another husband.
+**What happens:** You see them in the woods in thin rags and deer hides with no money or standing left — what pleasure could that bring, Yājñasenī? Take your pick of another husband here.
 
 **Word-by-word:** सूक्ष्मप्रावारान् (acc. pl. m. — fine mantles; printed सूक्ष्प्रावारान्) · अजिनोत्तरीयान् (acc. pl. m. — deerskin upper garments) · दृष्ट्वा (gerund — having beheld) · अरण्ये (loc. sg. n. — in the forest) · निर्धनान् (acc. pl. m. — penniless) · अप्रतिष्ठान् (acc. pl. m. — homeless) · काम् (interrog. acc. sg. f. — what) · त्वम् (nom. sg. f. — you) · प्रीतिम् (acc. sg. f. — joy) · लप्स्यसे (fut. 2 sg. mid. — you shall gain) · याज्ञसेनि (voc. sg. f. — O Yājñasenī) · पतिम् (acc. sg. m. — a husband) · वृणीष्व (imper. 2 sg. mid. — choose) · इह (indecl. — here) · यम् (rel. pron. acc. sg. m. — whomsoever) · अन्यम् (acc. sg. m. — another) · इच्छसि (pres. 2 sg. — you wish)
 

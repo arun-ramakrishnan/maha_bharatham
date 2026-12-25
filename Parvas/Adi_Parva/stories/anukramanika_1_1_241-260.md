@@ -97,7 +97,7 @@ citations:
 
 **Translation:** "A vast darkness spreads 'round me; bewilderment seems to enter me; I do not perceive consciousness, O Sūta; my mind seems to reel."
 
-**What happens:** A vast darkness spreads around me; bewilderment seems to enter me; I do not perceive consciousness, O Sūta; my mind seems to reel.
+**What happens:** Thick gloom closes in around me, and confusion seems to wash over me. O Sūta, I cannot lay hold of my own awareness, and my thoughts seem to spin.
 
 **Word-by-word:** तमः (nom. sg. n. — darkness) · तु (indecl. — but) · अतीव (indecl. — exceedingly) · विस्तीर्णम् (printed विस्तीर्ण; nom. sg. n. — vast) · मोहः (nom. sg. m. — delusion) · आविशति (pres. 3 sg. of आ + √विश् — enters) · इव (indecl. — as if) · माम् (acc. sg. of अहम् — me) · संज्ञाम् (acc. sg. f. — consciousness) · न (indecl. — not) · उपलभे (pres. 1 sg. middle of उप + √लभ् — I obtain) · सूत (voc. sg. m. — O Sūta) · मनः (nom. sg. n. — mind) · विद्वलति (pres. 3 sg. of वि + √द्वल् — whirls) · इव (indecl. — as if) · मे (gen. sg. of अहम् — my)
 
@@ -168,7 +168,7 @@ citations:
 
 **Translation:** "The wise son of Gavalgaṇa [Sañjaya] spoke this speech of great import."
 
-**What happens:** The wise son of Gavalgaṇa spoke this speech of great import.
+**What happens:** These weighty words were spoken by the discerning son of Gavalgaṇa.
 
 **Word-by-word:** गावल्गणिः (nom. sg. m. — Gāvalgaṇi, Sañjaya) · इदम् (acc. sg. n. of इदम् — this) · धीमान् (nom. sg. m. — the wise) · महार्थम् (acc. sg. n. — of great meaning: महा great + अर्थ meaning) · वाक्यम् (acc. sg. n. — speech) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
@@ -257,7 +257,7 @@ citations:
 
 **Translation:** "Bāhlīka, Damana, Caidya, Śaryāti, the unconquered [Ajita], and Nala."
 
-**What happens:** Bāhlīka, Damana, Caidya, Śaryāti, the unconquered, and Nala.
+**What happens:** The list names Bāhlīka, Damana, Caidya, Śaryāti, Ajita the invincible, and Nala.
 
 **Word-by-word:** बाह्लीकम् (acc. sg. m. — Bāhlīka) · दमनम् (acc. sg. m. — Damana) · चैद्यम् (acc. sg. m. — Caidya) · शर्यातिम् (acc. sg. m. — Śaryāti) · अजितम् (acc. sg. m. — Ajita) · नलम् (acc. sg. m. — Nala)
 

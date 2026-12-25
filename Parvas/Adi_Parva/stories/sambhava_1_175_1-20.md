@@ -185,7 +185,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **Translation:** He will deliver all that food to the Rākṣasa and will also free himself—such is my settled conviction.
 
-**What happens:** He will deliver all that food to the Rākṣasa and free himself too — such is my settled conviction.
+**What happens:** 'He will hand all that food over to the demon and win his own freedom too. That is what I firmly believe.'
 
 **Word-by-word:** रक्षसाय (dat. sg. m. of रक्षस् — to the Rākṣasa) · च (indecl. — and) · तत् (nom. sg. n. — all that) · सर्वम् (nom. sg. n. — all) · प्रापयितव्यम् (nom. sg. n. gerundive caus. of प्र + √आप् — to be delivered) · भोजनम् (nom. sg. n. of भोजन — food) · मोक्षयितव्यम् (nom. sg. n. gerundive caus. of √मुच् — to be freed) · च (indecl. — and) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · निश्चिता (nom. sg. f. — settled) · मतिः (nom. sg. f. of मति — conviction)
 

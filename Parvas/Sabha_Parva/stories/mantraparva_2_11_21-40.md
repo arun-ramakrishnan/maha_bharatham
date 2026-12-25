@@ -121,7 +121,7 @@ The winds and sacred sacrifices, Resolve and Vital Breath — all embodied, grea
 
 **Translation:** “Thither assemble together the hosts of Gandharvas and Apsarases, the twenty-seven others [or twenty troops and seven chief Gandharvas], and the Guardians of the Worlds on every side.
 
-**What happens:** thither assemble together the hosts of Gandharvas and Apsarases, the twenty-seven others, and the Guardians of the Worlds on every side.
+**What happens:** There gather the troops of Gandharvas and Apsarases, the twenty-seven besides, and the world-guardians stationed in all quarters.
 
 **Word-by-word:** आयान्ति (pres. 3 pl. of आ-√या — assemble, come thither) · तस्याम् (loc. sg. f. of तत् — thither, in that [hall]) · सहिताः (printed सहिता, before गन्धर्वाप्सरसाम्, read सहिताः; nom. pl. m. of सहित — together) · गन्धर्वाप्सरसाम् (printed गन्धर्वाप्सरसां, split गन्धर्वाप्सरसाम् read गन्धर्वाप्सरसाम्; gen. pl. f. of गन्धर्वाप्सरस्, गन्धर्व + अप्सरस् — of Gandharvas and Apsarases) · गणाः (nom. pl. m. of गण — hosts) · विंशतिः (printed विंशतिः सप्त, split विंशतिः + सप्त; nom. sg. f. of विंशति — twenty) · सप्त (nom. sg. n. of सप्तन् — seven) · च (indecl. — and) · एव (printed चैवान्ये, split च + एव + अन्ये; indecl. — indeed) · अन्ये (nom. pl. m. of अन्य — others) · लोकपालाः (printed लोकपालाश्च, split लोकपालाः + च; nom. pl. m. of लोकपाल, लोक + पाल — Guardians of the Worlds) · च (indecl. — and) · सर्वशः (indecl. — on every side)
 

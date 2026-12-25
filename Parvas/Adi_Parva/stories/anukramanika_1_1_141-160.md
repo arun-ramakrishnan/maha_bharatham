@@ -146,7 +146,7 @@ citations:
 
 **Translation:** "And out of affection for them, a mighty uproar born of the delight of all the citizens arose, touching the sky, augmenting their fame."
 
-**What happens:** Out of affection for them, a mighty uproar born of all the citizens' joy arose, touching the sky and augmenting their fame.
+**What happens:** Because the people cared for them, every citizen rejoiced, and a huge clamor rose up to the sky that added to their fame.
 
 **Word-by-word:** तत्प्रीत्या (instr. sg. f. — out of love for them: तत् that + प्रीति love) · च (indecl. — and) · एव (indecl. — indeed) · सर्वेषाम् (gen. pl. m. — of all) · पौराणाम् (gen. pl. m. — of the citizens) · हर्षसंभवः (nom. sg. m. — born of joy: हर्ष joy + संभव origin) · शब्दः (nom. sg. m. — sound) · आसीत् (imperfect 3 sg. of √अस् — arose) · महान् (nom. sg. m. — great) · दिवस्पृक् (nom. sg. m. — touching heaven: दिवस् heaven + स्पृश् touching) · कीर्तिवर्धनः (nom. sg. m. — increasing fame: कीर्ति fame + वर्धन increasing)
 
@@ -217,7 +217,7 @@ citations:
 
 **Translation:** "Thereafter, in the assembly of kings, having performed an exceedingly difficult feat, Arjuna won Kṛṣṇā [Draupadī], the maiden [given] to a husband by svayamvara."
 
-**What happens:** Then, in the assembly of kings, having performed an exceedingly difficult feat, Arjuna won Kṛṣṇā, the maiden given to a husband by svayamvara.
+**What happens:** In the gathering of rulers, Arjuna pulled off a very hard feat and won Kṛṣṇā, the girl who chose her own husband.
 
 **Word-by-word:** समवाये (loc. sg. m. — in the gathering) · ततः (indecl. — then) · राज्ञाम् (gen. pl. m. — of kings) · कन्याम् (acc. sg. f. — the maiden) · भर्तृस्वयंवराम् (acc. sg. f. — whose self-choice is of a husband: भर्तृ husband + स्वयंवर self-choice) · प्राप्तवान् (periphrastic perfect nom. sg. m. of प्र + √आप — obtained) · अर्जुनः (nom. sg. m. — Arjuna) · कृष्णाम् (acc. sg. f. — Kṛṣṇā, Draupadī) · कृत्वा (gerund of √कृ — having done) · कर्म (nom. sg. n. — the deed) · सुदुष्करम् (acc. sg. n. — very hard to do: सु very + दुष्कर difficult)
 
@@ -324,7 +324,7 @@ citations:
 
 **Translation:** "And variegated garments, mantles and wraps [or tents and canopies], blankets, skins, jewels, and rugs of deer-wool [came to him]."
 
-**What happens:** And variegated garments, mantles and wraps, blankets, skins, jewels, and rugs of deer-wool came to him.
+**What happens:** He received bright patterned robes, cloaks and wraps, blankets, hides, gems, and rugs of deer-hair.
 
 **Word-by-word:** विचित्राणि (nom. pl. n. — variegated) · च (indecl. — and) · वासांसि (nom. pl. n. — garments) · प्रावारावरणानि (nom. pl. n. — cloaks and coverings: प्रावार cloak + आवरण covering) · च (indecl. — and) · कम्बलाजिनरत्नानि (nom. pl. n. — blankets, hides and jewels: कम्बल blanket + अजिन hide + रत्न jewel) · राङ्कवास्तरणानि (nom. pl. n. — Rāṅkava deer-hide spreads: राङ्कव + आस्तरण covering) · च (indecl. — and)
 
@@ -395,7 +395,7 @@ citations:
 
 **Translation:** "Even while enjoying varied luxuries and diverse jewels, he was reported to Dhṛtarāṣṭra as discolored, pale, and thin."
 
-**What happens:** Even while enjoying varied luxuries and diverse jewels, he was reported to Dhṛtarāṣṭra as pale, yellow, and thin.
+**What happens:** Dhṛtarāṣṭra was told that although he still enjoyed many comforts and fine gems, he had lost his color, looked yellowish, and grown thin.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · भोगान् (acc. pl. m. — enjoyments) · विविधान् (acc. pl. m. — various) · भुञ्जन् (printed मुञ्जन्; pres. part. nom. sg. m. of √भुज् — enjoying) · रत्नानि (nom. pl. n. — jewels) · विविधानि (nom. pl. n. — various) · च (indecl. — and) · कथितः (pp. nom. sg. m. of √कथ् — reported) · धृतराष्ट्रस्य (gen. sg. m. — to Dhṛtarāṣṭra) · विवर्णः (printed विवर्णों; nom. sg. m. — pale) · हरिणः (nom. sg. m. — yellowish) · कृशः (nom. sg. m. — thin)
 

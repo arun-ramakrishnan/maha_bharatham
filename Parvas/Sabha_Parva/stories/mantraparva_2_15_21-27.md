@@ -120,7 +120,7 @@ Eighty-six kings already gathered, fourteen remain, the cruel rite to begin when
 
 **Translation:** Eighty-six kings have already been gathered by Jarāsandha, O king, and fourteen remain; once they are taken, the cruel rite will begin.
 
-**What happens:** eighty-six kings already gathered by Jarāsandha, O king; fourteen remain — once taken, the cruel rite will begin.
+**What happens:** O king, Jarāsandha has already got hold of eighty-six kings, with fourteen still to go; once he takes them, the cruel ceremony begins.
 
 **Word-by-word:**
 षडशीतिः (nom. sg. f., numeral — eighty-six) · समानीताः (nom. pl. m. pp. of सम्-आ-√नी — gathered) · शेषाः (nom. pl. m. of शेष — remain) · राजन् (voc. sg. m. of राजन् — O king) · चतुर्दश (printed च्चुर्दश, read चतुर्दश; indecl. — fourteen) · जरासन्धेन (instr. sg. m. — by Jarāsandha) · राजानः (nom. pl. m. of राजन् — kings) · ततः (indecl. — then, once [taken]) · क्रूरम् (acc. sg. n. of क्रूर — cruel [rite]) · प्रवर्त्यते (printed प्रवत्र्यते, read प्रवर्त्यते; pres. pass. 3 sg. of प्र-√वृत् caus. — will be begun, set in motion)

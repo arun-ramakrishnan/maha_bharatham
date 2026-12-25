@@ -80,7 +80,7 @@ The maxim of weighed intellect (41) turns Yudhiṣṭhira's mind to Kṛṣṇa 
 
 **Translation:** Knowing this, and bearing the burden of the enterprise with utmost care, he turned in his mind, for a decisive verdict on the matter, to Kṛṣṇa Janārdana alone—
 
-**What happens:** knowing this and bearing the enterprise with utmost care, he turns in mind — for a decisive verdict — to Kṛṣṇa Janārdana alone.
+**What happens:** With this in mind and shouldering the great task with all caution, he looked only to Kṛṣṇa Janārdana in his thoughts, seeking a final ruling.
 
 **Word-by-word:**
 भवति (printed भवतीति, split भवति + इति, read भवति; pres. 3 sg. of √भू — is, comes to be) · इति (indecl. — thus) · समाज्ञाय (absolutive of सम्-आ-√ज्ञा — having known) · यत्नतः (abl. sg. m. of यत्न — with utmost care) · कार्यम् (acc. sg. n. of कार्य — the enterprise) · उद्दहन् (pres. part. nom. sg. m. of उद्-√वह् — bearing, undertaking) · सः (nom. sg. m. of तद् — he) · निश्चयार्थम् (printed निश्चार्थं, read निश्चयार्थं; acc. sg. m. of निश्चयार्थ, निश्चय + अर्थ — for a decisive verdict) · कार्यस्य (gen. sg. n. of कार्य — of the matter) · कृष्णम् (acc. sg. m. — Kṛṣṇa) · एव (indecl. — alone) · जनार्दनम् (acc. sg. m. — Janārdana)
@@ -250,7 +250,7 @@ The worthy monarch defined (56), the friends' verdict submitted to Kṛṣṇa's
 
 **Translation:** "He in whom all virtues abide, he who is honored everywhere, and he who is lord of all kings—that monarch attains the Rājasūya.
 
-**What happens:** he in whom all virtues abide, honoured everywhere, lord of all kings — that monarch attains the Rājasūya.
+**What happens:** Only a ruler in whom every virtue dwells, whom all people revere, and who rules over every other king wins the Rājasūya.
 
 **Word-by-word:**
 यस्मिन् (printed यस्मिन्सर्वं, split यस्मिन् + सर्वम्, read यस्मिन्; loc. sg. m. of यद् — in whom) · सर्वम् (printed सर्वं in the split above, read सर्वम्; nom. sg. n. of सर्व — all) · सम्भवति (pres. 3 sg. of सम्-√भू — abide, come to be) · यः (nom. sg. m. of यद् — who) · च (indecl. — and) · सर्वत्र (indecl. — everywhere) · पूज्यते (pres. pass. 3 sg. of √पूज् — is honoured) · यः (nom. sg. m. of यद् — who) · च (indecl. — and) · सर्वेश्वरः (nom. sg. m. of सर्वेश्वर, सर्व + ईश्वर — lord of all) · राजा (nom. sg. m. of राजन् — king) · राजसूयम् (acc. sg. m. — the Rājasūya) · सः (nom. sg. m. of तद् — that [monarch]) · विन्दति (pres. 3 sg. of √विद् — attains)
@@ -270,7 +270,7 @@ The worthy monarch defined (56), the friends' verdict submitted to Kṛṣṇa's
 
 **Translation:** "For some, out of sheer affection, do not point out a flaw; while others, out of self-interest, speak only what is pleasing to hear.
 
-**What happens:** some, out of sheer affection, do not point out a flaw; others, out of self-interest, speak only what is pleasing.
+**What happens:** Some friends, purely from fondness, stay silent about a mistake; others say only sweet things because they want something for themselves.
 
 **Word-by-word:**
 केचित् (printed केचिन्द्धि, split केचित् + हि, read केचित्; nom. pl. m. of केचित् — some) · हि (indecl. — indeed) · सौहृदात् (printed सौहृदादेव, split सौहृदात् + एव, read सौहृदात्; abl. sg. n. of सौहृद — out of sheer affection) · एव (indecl. — sheer, only) · न (indecl. — not) · दोषम् (acc. sg. m. of दोष — a flaw) · परिचक्षते (pres. 3 pl. ātm. of परि-√चक्ष् — point out) · स्वार्थहेतोः (printed स्वार्थहेतोस्तथैवान्ये, split स्वार्थहेतोः + तथा + एव + अन्ये, read स्वार्थहेतोः; abl. sg. m. of स्वार्थहेतु, स्व + अर्थ + हेतु — out of self-interest) · तथा (indecl. — likewise) · एव (indecl. — indeed) · अन्ये (nom. pl. m. of अन्य — others) · प्रियम् (acc. sg. n. of प्रिय — what is pleasing) · एव (indecl. — only) · वदन्ति (printed वदन्त्युत, split वदन्ति + उत, read वदन्ति; pres. 3 pl. of √वद् — speak) · उत (indecl. — indeed, or)
@@ -280,7 +280,7 @@ The worthy monarch defined (56), the friends' verdict submitted to Kṛṣṇa's
 
 **Translation:** "Still others seek only what is pleasing because it serves their own advantage; of such a cast are men's counsels generally seen to be when a weighty purpose is at hand.
 
-**What happens:** still others seek only the pleasing that serves their own advantage — of such a cast are men's counsels generally seen, when a weighty purpose is at hand.
+**What happens:** Yet more people choose agreeable words purely to profit themselves, and that is usually the colour of human advice whenever a serious goal is at stake.
 
 **Word-by-word:**
 प्रियम् (acc. sg. n. of प्रिय — what is pleasing) · एव (indecl. — only) · परीप्सन्ते (pres. 3 pl. of परि-ईप्स्, desiderative — seek eagerly) · केचित् (nom. pl. m. of केचित् — some) · आत्मनि (loc. sg. m. of आत्मन् — for themselves) · यत् (printed यद्द्धितम्, split यत् + हितम्, read यत्; nom. sg. n. of यद् — what) · हितम् (printed हितं in the split above, read हितम्; nom. sg. n. of हित — advantage) · एवम् (indecl. — thus) · प्रायाः (printed एवम्प्रायाश्च, split एवम् + प्रायाः + च, read प्रायाः; nom. pl. m. of प्राय — of such a cast, generally) · च (indecl. — and) · दृश्यन्ते (printed दृस्यन्ते, read दृश्यन्ते; pres. pass. 3 pl. of √दृश् — are seen) · जनवादाः (nom. pl. m. of जनवाद, जन + वाद — men's counsels, talk) · प्रयोजने (loc. sg. n. of प्रयोजन — when a purpose is at hand, in a weighty matter)

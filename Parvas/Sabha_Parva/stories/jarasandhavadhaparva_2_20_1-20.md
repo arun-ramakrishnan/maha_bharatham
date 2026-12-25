@@ -252,7 +252,7 @@ Vāsudeva said: "Haṁsa and Ḍibhika have fallen, and Kaṃsa has been slain a
 
 **Translation:** “Even so, O foremost of the Yadus, until this purpose is fulfilled, let Arjuna follow Kṛṣṇa, and let Bhīma follow Dhanañjaya; thus policy, victory, and strength together shall reach consummation in prowess!”
 
-**What happens:** So, foremost of the Yadus, until this purpose is fulfilled, let Arjuna follow Kṛṣṇa and Bhīma follow Dhanañjaya; thus policy, victory, and strength together will reach fulfilment in prowess.
+**What happens:** O best of the Yadus, till the aim is won, let Arjuna attend Kṛṣṇa and Bhīma attend Dhanañjaya; then counsel, triumph and might all reach their full bloom in valour.
 
 **Word-by-word:** एवम् (indecl. — even so, thus) · एव (indecl. — indeed) · यदुश्रेष्ठ (voc. sg. m. of यदुश्रेष्ठ, यदु + श्रेष्ठ — O foremost of the Yadus) · यावत् (indecl. — until) · कार्यार्थसिद्धये (printed कार्याथिसिन्द्रये, read कार्यार्थसिद्धये; dat. sg. f. of कार्यार्थसिद्धि, कार्य + अर्थ + सिद्धि — for the fulfillment of this purpose) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · कृष्णम् (acc. sg. m. of कृष्ण — Kṛṣṇa) · अन्वेतु (impv. 3 sg. of अनु-√इ — let [him] follow) · भीमः (printed भीमोऽन्वेतु, split भीमः + अन्वेतु, read भीमः; nom. sg. m. of भीम — Bhīma) · अन्वेतु (impv. 3 sg. of अनु-√इ — let [him] follow) · धनञ्जयम् (acc. sg. m. of धनञ्जय, धन + जय — Dhanañjaya) · नयः (nom. sg. m. of नय — policy) · जयः (nom. sg. m. of जय — victory) · बलं (nom./acc. sg. n. of बल — strength) · च (indecl. — and) · एव (indecl. — indeed) · विक्रमे (loc. sg. m. of विक्रम — in prowess) · सिद्धिम् (printed विक्रमे सिन्द्धिमेष्यति, split विक्रमे + सिद्धिम् + एष्यति, read सिद्धिम्; acc. sg. f. of सिद्धि — consummation) · एष्यति (fut. 3 sg. of √इ — shall reach)
 

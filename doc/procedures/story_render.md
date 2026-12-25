@@ -494,7 +494,7 @@ phase the operator asks for, never a step of a render.
   `.../poushya_1_3_181-185.md`
 - Reference render (combined format, current): `Parvas/Adi_Parva/stories/
   pauloma_1_6_1-14.md` — the canonical shape for future blocks
-- `doc/improvements/proposals/defect_classes_2026_12_25.md` — defect-class
+- `doc/improvements/archive/tooling/defect_classes_2026_12_25.md` — defect-class
   registry (D1–D10) for grandfathered & tolerated file defects, with detection
   rules, live census, mechanism, and exit criteria; machine-readable truth lives
   in `helpers/echo_legacy.json`, `grammar_limitations.json`, and judge ledgers
@@ -503,7 +503,7 @@ phase the operator asks for, never a step of a render.
 
 | ID | Class | Status | Gate / mechanism | Machine truth |
 |---|---|---|---|---|
-| D1 | Echo containment (shortened near-copy What-happens) | ACTIVE grandfather — 301 files / 888 lines (Adi 119, Vana 103, Sabha 79); separate D1 repair arc pending | `story_check.echo_deficits` (CHECK_VERSION 7): containment > 0.9 + ordered LCS > 0.9, ≥8 unique tokens; grandfathered for listed paths only; Jaccard > 0.9 hard-fails everywhere | `helpers/echo_legacy.json` |
+| D1 | Echo containment (shortened near-copy What-happens) | CLOSED 2026-12-25 — 887 lines / 300 files repaired, 0 remaining | `story_check.echo_deficits` (CHECK_VERSION 8): containment > 0.9 + ordered LCS > 0.9, ≥8 unique tokens; Jaccard > 0.9; strict corpus-wide, no grandfather | `bulkjudge_d1_echo_repair_20261225.json` |
 | D2 | Grammar advisory (`limitation` / `lacuna` / `no_parse`) | ACTIVE by design, no arc | `--grammar`: tag coverage ≥ 90%, only `mismatch` blocks; parser gaps noted in Pipeline Note | `grammar_limitations.json` |
 | D3 | Echo Jaccard grandfather, Adi 1–51 | CLOSED 2026-12-18 | Jaccard > 0.9 hard-fails corpus-wide (CHECK_VERSION 6) | — |
 | D4 | Roman-IAST Word-by-word style (~62 Adi files) | CLOSED 2026-12-14 | per-word Devanāgarī `·` standard | — |

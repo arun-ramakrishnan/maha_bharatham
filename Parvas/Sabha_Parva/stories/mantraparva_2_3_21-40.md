@@ -189,7 +189,7 @@ Eight thousand Rākṣasas named Kiṅkaras, commanded by Maya, guarded and bore
 
 **Translation:** Fierce rangers of the sky, huge of frame and mighty in strength, red-eyed and tawny-eyed, shell-eared, and terrible strikers.
 
-**What happens:** fierce sky-rangers, huge and mighty, red- and tawny-eyed, shell-eared, terrible strikers.
+**What happens:** Savage sky-going demons, massive and strong, with red or yellow eyes and ears like shells, dealt fearful blows.
 
 **Word-by-word:** अन्तरिक्षचराः (nom. pl. m. of अन्तरिक्षचर — rangers of the sky) · घोराः (nom. pl. m. of घोर — fierce) · महाकायाः (nom. pl. m. of महाकाय — huge of frame) · महाबलाः (nom. pl. m. of महाबल — mighty in strength) · रक्ताक्षाः (nom. pl. m. of रक्ताक्ष — red-eyed) · पिङ्गलाक्षाः (nom. pl. m. of पिङ्गलाक्ष — tawny-eyed) · च (indecl. — and) · शुक्तिकर्णाः (nom. pl. m. of शुक्तिकर्ण — shell-eared) · प्रहारिणः (nom. pl. m. of प्रहारिन् — strikers)
 
@@ -247,7 +247,7 @@ Certain visiting kings, even gazing straight at the gem-inlaid pool, failed to r
 
 **Translation:** Together with fragrant groves and lotus-tanks on every side, alive with swans and wild ducks and graced by pairs of _cakravāka_ birds.
 
-**What happens:** along with fragrant groves and lotus-tanks alive with swans and wild ducks and pairs of cakravāka birds.
+**What happens:** Sweet-smelling orchards and lotus-filled pools stood all around, alive with swans, wild ducks and pairs of cakravāka birds.
 
 **Word-by-word:** काननानि (nom. pl. n. of कानन — groves) · सुगन्धीनि (nom. pl. n. of सुगन्धि — fragrant) · पुष्करिण्यः (nom. pl. f. of पुष्करिणी — lotus-tanks) · च (indecl. — and) · सर्वशः (indecl. — on every side) · हंसकारण्डवोपेताः (nom. pl. f. of हंसकारण्डवोपेता — with swans and wild ducks) · चक्रवाकोपशोभिताः (nom. pl. f. of चक्रवाकोपशोभिता — graced by cakravāka pairs)
 

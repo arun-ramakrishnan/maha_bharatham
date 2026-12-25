@@ -90,7 +90,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **Translation:** "how much more so when performed according to ritual! You shall obtain noble progeny. Righteous-souled and great-souled is Duṣyanta, foremost of men,"
 
-**What happens:** How much more when ritually performed! You shall obtain noble progeny; righteous-souled and great-souled is Duṣyanta, foremost of men.
+**What happens:** All the more so if the rite is done by the book! You will bear a noble child. Duṣyanta is a just and noble man, the very best of men,
 
 **Word-by-word:** किम् (indecl. — what) · पुनः (indecl. — moreover) · विधिवत् (indecl. — according to rite) · कृत्वा (gerund of √कृ — having done) · सुप्रजस्त्वम् (printed सुप्रजस्त्वम्; acc. sg. n. — good progeny: सु + प्रजस् + त्व) · अवाप्स्यसि (fut. 2 sg. of आ + √आप् — you shall obtain) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म + आत्मन्) · च (indecl. — and) · महात्मा (nom. sg. m. — great-souled: महा + आत्मन्) · च (indecl. — and) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · पुरुषोत्तमः (nom. sg. m. — foremost of men: पुरुष + उत्तम)
 
@@ -124,7 +124,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **Translation:** "and he shall enjoy this entire earth up to the ocean’s rim! And when that great-souled sovereign marches forth against his foes, his chariot-wheel"
 
-**What happens:** And he shall enjoy this entire earth up to the ocean's rim; and when that sovereign marches against his foes, his chariot-wheel
+**What happens:** He will rule the whole land right to the edge of the sea! And when that noble ruler advances on his enemies, his chariot wheel—
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · च (indecl. — and) · सर्वाम् (acc. sg. f. — whole) · समुद्रान्ताम् (acc. sg. f. — ocean-rimmed: समुद्र + अन्त) · कृत्स्नाम् (printed कृत्त्रां, read कृत्स्नाम्; acc. sg. f. — entire) · भोक्ष्यति (fut. 3 sg. of √भुज् — will enjoy) · मेदिनीम् (acc. sg. f. — earth) · परम् (indecl. — moreover) · च (indecl. — and) · अभिप्रयातस्य (printed अभिप्रयातस्य; gen. sg. m. — of him marching forth: अभि + प्र + √या) · चक्रम् (nom. sg. n. — wheel) · तस्य (gen. sg. m. of तद् — of him) · महात्मनः (gen. sg. m. — of the great-souled)
 
@@ -224,7 +224,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **Translation:** "And with both hands he gently touched his daughter, who resembled Śrī incarnate."
 
-**What happens:** And with both hands he gently touched his daughter, resembling Śrī incarnate.
+**What happens:** He laid both hands softly on his child, who looked like the goddess Śrī in human form.
 
 **Word-by-word:** पस्पर्श (perf. 3 sg. of √स्पृश् — touched) · च (indecl. — and) · अपि (indecl. — also) · पाणिभ्याम् (instr. du. m. — with both hands) · सुताम् (acc. sg. f. — daughter) · श्रियम् (printed श्रीम्, read श्रियम्; acc. sg. f. — Śrī/fortune) · इव (indecl. — like) · रूपिणीम् (acc. sg. f. — formed)
 

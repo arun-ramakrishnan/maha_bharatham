@@ -159,7 +159,7 @@ Iron-shafted _nārāca_ arrows, half-_nārācas_, and diverse weapons—bearing 
 
 **Translation:** "The Mālavas too, O king, brought diverse gems and a crore of _droṇa_ -measures of wheat, O lord of kings!"
 
-**What happens:** The Mālavas brought diverse gems and a crore of droṇa-measures of wheat.
+**What happens:** Jewels of many sorts and a crore of droṇa-measures of wheat were the Mālavas' offering, O lord of kings.
 
 **Word-by-word:** मालवाः (nom. pl. m. — the Mālavas) · च (indecl. — and) · ततः (indecl. — then) · राजन् (voc. sg. m. — O king) · रत्नानि (printed त्रानि, read रत्नानि; acc. pl. n. — gems) · विविधानि (acc. pl. n. — diverse) · च (indecl. — and) · गोधूमानाम् (gen. pl. m. — of wheat) · च (indecl. — and) · राजेन्द्र (voc. sg. m. — O lord of kings) · द्रोणानाम् (gen. pl. m. — of droṇa-measures) · कोटिसंमितम् (acc. sg. n. — a crore in measure)
 
@@ -243,7 +243,7 @@ In all the seven _varṣas_ there was no man who did not come to that sacrifice;
 
 **Translation:** "Between Meru and Mandara, along the banks of the Śailodā river, those who dwell in the pleasant shade of _kīcaka_ bamboos—
 
-**What happens:** Between Meru and Mandara, along the Śailodā river, those dwelling in the pleasant shade of kīcaka bamboos.
+**What happens:** Folk living in the cool shade of kīcaka bamboo stands by the Śailodā, in the land between Meru and Mandara —
 
 **Word-by-word:** मेरुमन्दरयोः (gen. du. m. — of Meru and Mandara) · मध्ये (loc. sg. n. — between) · शैलोदाम् (acc. sg. f. — the Śailodā) · अभितः (indecl. — along, on both sides) · नदीम् (acc. sg. f. — river) · ये (rel. pron. nom. pl. m. — those who) · ते (nom. pl. m. — they) · कीचकवेणूनाम् (gen. pl. m. — of kīcaka bamboos) · छायाम् (acc. sg. f. — shade) · रम्याम् (acc. sg. f. — pleasant) · उपासते (pres. 3 pl. — dwell in, frequent)
 

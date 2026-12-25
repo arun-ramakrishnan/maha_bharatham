@@ -78,7 +78,7 @@ Nārada keeps the promise of 2.6.19 — "hear now from me in due sequence" — a
 
 **Translation:** “A hundred _yojanas_ wide and a hundred and fifty _yojanas_ long, it floats aloft in the sky, moves at will, and rises five _yojanas_ in height.
 
-**What happens:** a hundred yojanas wide, a hundred and fifty long, it floats in the sky, moves at will, and rises five yojanas high.
+**What happens:** Its breadth is a hundred yojanas and its length a hundred and fifty; suspended in mid-air, it goes wherever it pleases and towers five yojanas high.
 
 **Word-by-word:** विस्तीर्णा (nom. sg. f. of विस्तीर्ण — wide) · योजनशतम् (printed योजनशतं, split योजनशतम् + शतम्; acc. sg. n. of योजनशत — a hundred yojanas) · शतम् (acc. sg. n. of शत — a hundred) · अध्यर्धम् (printed शतमध्यर्धमायता, split शतम् + अध्यर्धम् + आयता; acc. sg. n. of अध्यर्ध — half as much again, making a hundred and fifty) · आयता (nom. sg. f. of आयत — long) · वैहायसी (nom. sg. f. of वैहायसी — floating aloft in the sky) · कामगमा (nom. sg. f. of कामगम — moving at will) · पञ्चयोजनम् (printed पञ्चयोजनमुच्छ्रिता, split पञ्चयोजनम् + उच्छ्रिता; acc. sg. n. of पञ्चयोजन — five yojanas) · उच्छ्रिता (nom. sg. f. of उच्छ्रित — risen in height)
 
@@ -86,7 +86,7 @@ Nārada keeps the promise of 2.6.19 — "hear now from me in due sequence" — a
 
 **Translation:** “Free from old age, sorrow, and weariness, untroubled by fear, tranquil, and auspicious, it is lovely with pavilions and seats, and graced by celestial trees.
 
-**What happens:** free from age, sorrow, and weariness, fearless, tranquil, and auspicious, it is lovely with pavilions, seats, and celestial trees.
+**What happens:** No one there grows old, grieves, tires or feels fear; calm and full of blessing, the place is beautified by halls, seats and heavenly trees.
 
 **Word-by-word:** जराशोकक्लमापेता (printed जराशोकक्कमापेता, read जराशोकक्लमापेता; nom. sg. f. of जराशोकक्लमापेत — free from old age, sorrow, and weariness) · निरातङ्का (nom. sg. f. of निरातङ्क — untroubled by fear) · शिवा (nom. sg. f. of शिवा — tranquil) · शुभा (nom. sg. f. of शुभा — auspicious) · वेश्मासनवती (nom. sg. f. of वेश्मासनवती — lovely with pavilions and seats) · रम्या (nom. sg. f. of रम्या — lovely) · दिव्यपादपशोभिता (nom. sg. f. of दिव्यपादपशोभित — graced by celestial trees)
 
@@ -94,7 +94,7 @@ Nārada keeps the promise of 2.6.19 — "hear now from me in due sequence" — a
 
 **Translation:** “Upon the supreme throne within that assembly hall sits the Lord of the Gods, O Pārtha, beside Śacī the great queen Indrāṇī, attended by Śrī and Lakṣmī, O Bhārata—
 
-**What happens:** on the supreme throne in that hall sits the Lord of the Gods beside Śacī the great queen Indrāṇī, attended by Śrī and Lakṣmī.
+**What happens:** O Pārtha and Bhārata, in that council chamber the highest seat holds the Lord of the Gods, with queen Śacī Indrāṇī at his side and Śrī and Lakṣmī in waiting.
 
 **Word-by-word:** तस्याम् (loc. sg. f. of तत् — in that) · देवेश्वरः (nom. sg. m. of देवेश्वर — the Lord of the Gods) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · सभायाम् (loc. sg. f. of सभा — in the assembly hall) · परमासने (loc. sg. n. of परमासन — on the supreme throne) · आस्ते (pres. 3 sg. ātm. of √आस् — sits) · शच्या (instr. sg. f. of शची — with Śacī) · महेन्द्राण्या (instr. sg. f. of महेन्द्राणी — with the great queen Indrāṇī) · श्रिया (instr. sg. f. of श्री — with Śrī) · लक्ष्म्या (printed लक्षम्या, read लक्ष्म्या; instr. sg. f. of लक्ष्मी — with Lakṣmī) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
@@ -102,7 +102,7 @@ Nārada keeps the promise of 2.6.19 — "hear now from me in due sequence" — a
 
 **Translation:** “Wearing a form beyond all description, crowned with a diadem, adorned with crimson armlets, clad in spotless robes and variegated garlands, and attended by Modesty, Fame, and Splendor.
 
-**What happens:** wearing a form beyond description, crowned, with crimson armlets, spotless robes, and variegated garlands, attended by Modesty, Fame, and Splendor.
+**What happens:** His shape defies description: a diadem on his head, red armlets, unstained garments, multicoloured flower chains, and Modesty, Fame and Splendor waiting on him.
 
 **Word-by-word:** बिभ्रत् (printed बिभ्रद्धपुरनि्देश्यं, split बिभ्रत् + निर्देश्यम्, the printed cluster between them damaged; nom. sg. m. of बिभ्रत्, pres. part. of √भृ — wearing) · निर्देश्यम् (acc. sg. n. of निर्देश्य — a form to be pointed out, beyond description) · किरीटी (nom. sg. m. of किरीटिन् — crowned with a diadem) · लोहिताङ्गदः (nom. sg. m. of लोहिताङ्गद — adorned with crimson armlets) · विरजोम्बरः (printed विरजोम्बरश्चित्रमाल्यो, split विरजोम्बरः + चित्रमाल्यः; nom. sg. m. of विरजोम्बर — clad in spotless robes) · चित्रमाल्यः (nom. sg. m. of चित्रमाल्य — with variegated garlands) · हीकीर्तिद्युतिभिः (instr. pl. f. of हीकीर्तिद्युति — by Modesty, Fame, and Splendor) · सह (indecl. — together with)
 
@@ -144,7 +144,7 @@ Maruts on every side and all householder-sacrificers ever wait on Śatakratu (6)
 
 **Translation:** “And likewise all the divine seers wait upon Śakra, O Pārtha—spotless, cleansed of every taint, blazing like consecrated fires,
 
-**What happens:** likewise all divine seers wait upon Śakra — spotless, cleansed of taint, blazing like consecrated fires.
+**What happens:** O Pārtha, the heavenly sages also serve Śakra, pure and rid of all blemish, luminous like altars newly lit for sacrifice.
 
 **Word-by-word:** तथा (indecl. — likewise) · देवर्षयः (nom. pl. m. of देवर्षि — the divine seers) · सर्वे (printed सरवे, read सर्वे; nom. pl. m. of सर्व — all) · पार्थ (printed पार्ते, read पार्थ; voc. sg. m. of पार्थ — O Pārtha) · शक्रम् (acc. sg. m. of शक्र — Śakra) · उपासते (pres. 3 pl. ātm. of उप-√आस् — wait upon) · अमलाः (printed अमला धूतपाप्मानो, split अमलाः + धूतपाप्मानः; nom. pl. m. of अमल — spotless) · धूतपाप्मानः (nom. pl. m. of धूतपाप्मन् — cleansed of every taint) · दीप्यमानाः (printed दीप्यमाना इवाग्रयः, split दीप्यमानाः + इव + अग्नयः; nom. pl. m. of दीप्यमान — blazing) · इव (indecl. — like) · अग्नयः (nom. pl. m. of अग्नि — fires)
 

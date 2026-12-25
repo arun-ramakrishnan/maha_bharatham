@@ -95,7 +95,7 @@ As Bhīma spoke of you with kin, I shall be the doer of that deed — set your a
 
 **Translation:** With swift might I shall slay you together with your kinsmen in war, O Saubala—if indeed you stand your ground in battle by the kṣatriya code!”
 
-**What happens:** With swift might I slay you with kinsmen in war, if you stand by the kṣatriya code.
+**What happens:** O Saubala, if you will meet me on the field as a true warrior of the kṣatriya order, I will cut you down quickly along with your kin.
 
 **Word-by-word:** हन्ता (agent noun nom. sg. m. — slayer) · अस्मि (pres. 1 sg. — I am, shall be) · तरसा (instr. sg. n. — with swift might) · युद्धे (loc. sg. n. — in war) · त्वाम् (acc. sg. m. — you) · एव (indecl. — indeed) · हे (indecl. — O) · सबान्धवम् (acc. sg. m. — with [your] kinsmen) · यदि (indecl. — if) · स्थास्यसि (fut. 2 sg. — you shall stand) · सङ्ग्रामे (loc. sg. m. — in battle) · क्षत्रधर्मेण (instr. sg. m. — by the kṣatriya code) · सौबल (voc. sg. m. — O son of Subala)
 
@@ -111,7 +111,7 @@ As Bhīma spoke of you with kin, I shall be the doer of that deed — set your a
 
 **Translation:** “Those sons of Dhṛtarāṣṭra who, in this gambling match, made Yajñasena’s daughter hear harsh words to please Duryodhana—
 
-**What happens:** Those who made Yajñasena's daughter hear harsh words to please Duryodhana.
+**What happens:** Dhṛtarāṣṭra's sons, who in that dice game made Yajñasena's daughter listen to cruel insults just to gratify Duryodhana —
 
 **Word-by-word:** सुता (nom. sg. f. — daughter) · इयं (pron. nom. sg. f. — this) · यज्ञसेनस्य (gen. sg. m. — of Yajñasena) · द्यूते (loc. sg. n. — in the dice game) · अस्मिन् (loc. sg. n. — in this) · धृतराष्ट्रजैः (instr. pl. m. — by Dhṛtarāṣṭra's sons) · यैः (rel. pron. instr. pl. m. — by whom) · वाचः (nom. pl. f. — words) · श्राविताः (pp. nom. pl. f. — were made to hear) · रूक्षाः (nom. pl. f. — harsh) · स्थितैः (instr. pl. m. — standing, intent; printed स्थितर्दुयोधनप्रिये, read स्थितैर्दुर्योधनप्रिये) · दुर्योधनप्रिये (loc. sg. n. — to please Duryodhana)
 
@@ -153,7 +153,7 @@ Ulūka, foul-souled beloved son of Subala, cruel and vilest of men, I shall slay
 
 **Translation:** Vaiśampāyana said: Having thus sworn their manifold vows, all those tigers among men, long-armed and mighty, approached King Dhṛtarāṣṭra.
 
-**What happens:** Having sworn manifold vows, all tiger-men, long-armed, approached Dhṛtarāṣṭra.
+**What happens:** Vaiśampāyana says that once these oaths were sworn, the long-armed heroes, fierce as tigers, made their way to King Dhṛtarāṣṭra.
 
 **Word-by-word:** एवं (indecl. — thus) · ते (nom. pl. m. — they) · पुरुषव्याघ्राः (nom. pl. m. — tiger-like men) · सर्वे (nom. pl. m. — all) · व्यायतबाहवः (nom. pl. m. — long-armed) · प्रतिज्ञाः (acc. pl. f. — vows) · बहुलाः (acc. pl. f. — manifold) · कृत्वा (gerund — having made) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · उपागमन् (imperf. 3 pl. — they approached)
 

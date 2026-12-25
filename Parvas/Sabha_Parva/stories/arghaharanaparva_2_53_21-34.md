@@ -84,7 +84,7 @@ Summary (21), the camp and the sacrifice (22–23), and the mountain (24–25).
 
 **Translation:** Thus even in childhood the two brothers sported with the cowherds in manifold games
 
-**What happens:** So even in childhood the two brothers sported with the cowherds in manifold games.
+**What happens:** Even as boys, the pair played many different games alongside the cowherd lads.
 
 **Word-by-word:** एवं (indecl.; thus) · बाल्येऽपि (loc.; even in childhood — noun fused with the particle) · गोपालैः (instr.; with the cowherds) · क्रीडाभिश्च (instr.; with games and — instrumental fused with the conjunction) · विजहतुः (perf. 3 du. active; the two sported)
 
@@ -166,7 +166,7 @@ Indra's homage (26–27), and the first three slayings (28–30).
 
 **Translation:** Madhusūdana slew that steed with his lotus-hand hard as a thunderbolt; and next he struck down the mighty Asura wrestler Cāṇūra
 
-**What happens:** Madhusūdana slew with his lotus-hand, a thunderbolt; and next he struck down the mighty Asura wrestler Cāṇūra.
+**What happens:** The horse died under Madhusūdana's lotus hand, which struck like a thunderbolt; he then felled the mighty Asura wrestler Cāṇūra.
 
 **Word-by-word:** कराम्भोरुहवज्रेण (instr.; with his lotus-hand, a thunderbolt — compound of three members) · जघान (perf. 3 sg. active; he slew) · मधुसूदनः (nom. sg. m.; Madhusūdana) · अथ (indecl.; and next) · म्लुं (acc. sg. n.; then — a word printed beyond recognition) · तु (indecl.; indeed) · चाणूरं (acc. sg. m.; Cāṇūra) · निजघान (perf. 3 sg. active; he struck down) · महाऽसुरम् (acc. sg. m.; the mighty Asura — adjective fused with the noun)
 
@@ -200,7 +200,7 @@ The last slayings (31–32), the enthronement and the bow (33), and the close (3
 
 **Translation:** Having slain Kaṃsa while all the people looked on, that destroyer of foes consecrated Ugrasena as king and bowed down at the feet of his father and mother
 
-**What happens:** Having slain Kaṃsa while all looked on, that destroyer of foes consecrated Ugrasena and bowed at the feet of his father and mother.
+**What happens:** After killing Kaṃsa in front of the whole crowd, the foe-slayer made Ugrasena king and paid homage at his parents' feet.
 
 **Word-by-word:** हत्वा (absolutive; having slain) · कंसममित्रप्नः (acc. sg. m.; Kaṃsa, O destroyer of foes — object fused with the vocative, which is printed with a consonant cluster lost) · सर्वेषां (gen.; of all) · पश्यतां (gen.; while … looked on) · तदा (indecl.; then) · अभिषिच्योग्रसेनं (absolutive; having consecrated Ugrasena — absolutive fused with its object) · तं (acc. sg. m.; him) · पित्रोः (gen. du.; of father and mother — 'feet of the parents') · पादमवन्दत (imperf. 3 sg. active; he bowed at the feet — verb fused with its object)
 

@@ -66,7 +66,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **Translation:** "Kuntī said: ‘O knower of Dharma, you ought not in any way speak thus to me, your lawful wife who is wholly devoted to you, the lotus-eyed one."
 
-**What happens:** Kuntī said: "O knower of dharma, you ought not in any way to speak thus to me, your lawful wife wholly devoted to you, lotus-eyed [one]…"
+**What happens:** Kuntī replied, 'O sage who knows duty, you should never talk to me like this. I am your wedded wife, entirely faithful to you, with eyes like a lotus.'
 
 **Word-by-word:** न (indecl. — not) · माम् (acc. sg. of अस्मद् — to me) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · धर्मज्ञ (voc. sg. m. — O knower of dharma) · वक्तुम् (inf. of √वच् — to speak) · एवम् (indecl. — thus) · कथंचन (indecl. — in any way) · धर्मपत्नीम् (acc. sg. f. — lawful wife: धर्म + पत्नी) · अभिरताम् (pp. acc. sg. f. of अभि + √रम् — wholly devoted) · त्वयि (loc. sg. of त्वद् — to you) · राजीवलोचने (voc. sg. f. — O lotus-eyed one: राजीव lotus + लोचना eye)
 
@@ -230,7 +230,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **Translation:** "brought under his sway the eastern, northern, western, and southern rulers at his great Aśvamedha sacrifice, mighty Vyuṣitāśva."
 
-**What happens:** "…brought under sway the eastern, northern, western, southern [rulers] at the great Aśvamedha sacrifice, mighty Vyuṣitāśva…'"
+**What happens:** …the powerful Vyuṣitāśva, who at his grand horse sacrifice brought the kings of the east, north, west, and south under his rule.
 
 **Word-by-word:** प्राच्यान् (acc. pl. m. — eastern) · उदीच्यान् (printed उदिच्यान्; acc. pl. m. — northern) · पाश्चात्यान् (acc. pl. m. — western) · दाक्षिणात्यान् (acc. pl. m. — southern) · अकालयत् (imperfect 3 sg. causative of √कल् — brought under sway) · अश्वमेधे (loc. sg. m. — at the Aśvamedha) · महायज्ञे (loc. sg. m. — great sacrifice: महा + यज्ञ) · व्युषिताश्वः (nom. sg. m. — Vyuṣitāśva) · प्रतापवान् (nom. sg. m. — mighty)
 

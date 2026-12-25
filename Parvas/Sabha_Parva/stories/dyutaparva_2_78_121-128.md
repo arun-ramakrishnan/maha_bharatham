@@ -142,7 +142,7 @@ Eighty-eight thousand householder _snātakas_—each attended by thirty serving-
 
 **Translation:** "Ten thousand other celibate ascetics dine daily from vessels of pure gold in Yudhiṣṭhira's palace.
 
-**What happens:** Ten thousand celibate ascetics dine daily from gold vessels in Yudhiṣṭhira's palace.
+**What happens:** Another ten thousand celibate hermits take their meals every day on pure gold plates in Yudhiṣṭhira's hall.
 
 **Word-by-word:** दशान्यानि (दश+अन्यानि — ten thousand other) · सहस्राणि (acc. pl. n. — thousands) · यतीनामूर्ध्वरेतसाम् (gen. pl. m. — of celibate ascetics) · भुञ्चते (printed भुञ्चते, read भुञ्जते; pres. 3 pl. — they dine) · रुक्मपात्रीभिर्युधिष्ठिरनिवेशने (रुक्मपात्रीभिः+युधिष्ठिरनिवेशने — with gold vessels in Yudhiṣṭhira's palace)
 

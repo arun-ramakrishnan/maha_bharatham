@@ -192,7 +192,7 @@ Yudhiṣṭhira says noble men never speak in debased tongues nor walk in guile;
 
 **Translation:** "Noble men never speak in debased tongues nor walk in guile; straightforward and artless battle—such is the sacred vow of the virtuous!
 
-**What happens:** Yudhiṣṭhira says noble men never speak in debased tongues nor walk in guile; straightforward, artless battle is the sacred vow of the virtuous.
+**What happens:** Yudhiṣṭhira says good men neither use low speech nor act with trickery; an open, honest fight is the holy vow of the righteous.
 
 **Word-by-word:** न (indecl. — not) · आर्याः (printed नार्या, read नार्याः; nom. pl. m. — noble men) · म्लेच्छन्ति (pres. 3 pl. — speak in debased tongues) · भाषाभिः (instr. pl. f. — in tongues) · मायया (instr. sg. f. — in guile) · न (indecl. — not) · चरन्ति (pres. 3 pl. — they walk) · उत (indecl. — nor) · अजिह्मम् (printed अजिह्यम्, read अजिह्मम्; acc. sg. n. — straightforward) · अशठम् (acc. sg. n. — artless) · युद्धम् (acc. sg. n. — battle) · एतत् (nom. sg. n. — this) · सत्पुरुषव्रतम् (nom. sg. n. — the sacred vow of the virtuous)
 
@@ -216,7 +216,7 @@ Yudhiṣṭhira says noble men never speak in debased tongues nor walk in guile;
 
 **Translation:** Śakuni said: "A learned Vedic scholar approaches other scholars precisely to outmatch them, O Yudhiṣṭhira; the learned bests the unlearned—yet men do not call that deceit!
 
-**What happens:** Śakuni says a learned Vedic scholar approaches other scholars to outmatch them, and the learned bests the unlearned—yet men do not call that deceit.
+**What happens:** Śakuni tells Yudhiṣṭhira that a Vedic expert meets other experts to beat them, and knowledge beats ignorance, without anyone calling it fraud.
 
 **Word-by-word:** श्रोत्रियः (nom. sg. m. — a learned Vedic scholar) · श्रोत्रियान् (acc. pl. m. — other scholars) · एति (pres. 3 sg. — approaches) · निकृत्यै (dat. sg. f. — precisely to outmatch) · एव (indecl. — indeed) · युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira) · विद्वान् (printed विद्धानविदुषः, read विद्वान्; nom. sg. m. — the learned) · अविदुषः (acc. pl. m. — the unlearned) · अभ्येति (pres. 3 sg. — bests, approaches) · न (indecl. — not) · आहुः (perf. 3 pl. — they call) · ताम् (acc. sg. f. — that) · निकृतिम् (acc. sg. f. — deceit) · जनाः (nom. pl. m. — men)
 
@@ -242,7 +242,7 @@ Yudhiṣṭhira says noble men never speak in debased tongues nor walk in guile;
 
 **Translation:** "The master of arms bests the untrained in weapons, and the stronger overcomes the weaker; thus in every field of endeavor, O Yudhiṣṭhira, the skilled bests the unskilled—yet men do not call that deceit!
 
-**What happens:** Śakuni says the master of arms bests the untrained, and the stronger overcomes the weaker; in every field the skilled bests the unskilled—yet men do not call that deceit.
+**What happens:** Śakuni adds that a weapon expert defeats someone unpractised with arms, and might overpowers weakness; in every pursuit, O Yudhiṣṭhira, skill beats lack of skill, yet nobody labels it cheating.
 
 **Word-by-word:** अकृतास्त्रम् (printed अकृतास्रं, read अकृतास्त्रम्; acc. sg. n. — the untrained in weapons) · कृतास्त्रः (printed कृतास्श्च, read कृतास्त्रः; nom. sg. m. — the master of arms) · च (indecl. — and) · दुर्बलम् (acc. sg. n. — the weaker) · बलवत्तरः (nom. sg. m. — the stronger) · एवम् (adv. — thus) · कर्मसु (loc. pl. n. — in fields of endeavor) · सर्वेषु (loc. pl. n. — every) · निकृत्यै (dat. sg. f. — by mastery) · एव (indecl. — indeed) · युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira) · विद्वान् (printed विद्धानविदुषः, read विद्वान्; nom. sg. m. — the skilled) · अविदुषः (acc. pl. m. — the unskilled) · अभ्येति (pres. 3 sg. — bests) · न (indecl. — not) · आहुः (perf. 3 pl. — they call) · ताम् (acc. sg. f. — that) · निकृतिम् (acc. sg. f. — deceit) · जनाः (nom. pl. m. — men)
 

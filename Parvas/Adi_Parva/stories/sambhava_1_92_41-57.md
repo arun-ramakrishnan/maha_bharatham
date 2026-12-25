@@ -140,7 +140,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "There, pleased in heart, he himself officiated as priest for Mataṅga; and out of fear of him, even you went to drink the Soma, O lord of gods!"
 
-**What happens:** There, pleased in heart, he himself officiated as priest for Mataṅga; and from fear of him even Indra went to drink the Soma, O lord of gods.
+**What happens:** Glad at heart, he served as Mataṅga's own priest there. So afraid were you of him, Indra, lord of gods, that even you came to drink the Soma!
 
 **Word-by-word:** मतङ्गम् (acc. sg. m. — Mataṅga) · याजयाम् (caus. of √yaj — caused to sacrifice; printed याजयाच्) · चक्रे (perf. 3 sg. — made) · यत्र (indecl. — where) · प्रीतमनाः (nom. sg. m. — delighted in mind: प्रीत + मनस्) · स्वयम् (indecl. — himself) · त्वम् (nom. sg. — you) · च (indecl. — and) · सोमम् (acc. sg. m. — Soma) · भयात् (abl. sg. n. — from fear) · यस्य (gen. sg. m. — of whom) · गतः (nom. sg. m. — gone) · पातुम् (inf. of √pā — to drink) · सुरेश्वर (voc. sg. m. — O lord of gods)
 
@@ -156,7 +156,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "In wrath he created another world with a wealth of constellations, and fashioned counter-constellations headed by Śravaṇa; __ and he gave refuge even to Triśaṅku, smitten by his guru’s curse."
 
-**What happens:** In wrath he created another world rich in constellations, counter-constellations headed by Śravaṇa, and gave refuge even to Triśaṅku smitten by his guru's curse.
+**What happens:** Angry, he made a second heaven full of stars, with rival star-groups led by Śravaṇa. He also sheltered Triśaṅku, who had been cursed by his teacher.
 
 **Word-by-word:** चकार (perf. 3 sg. of √kṛ — made) · अन्यम् (acc. sg. m. — another) · च (indecl. — and) · लोकम् (acc. sg. m. — world) · वै (indecl. — indeed) · क्रुद्धः (nom. sg. m. — angry) · नक्षत्रसंपदा (instr. sg. f. — with host of stars: नक्षत्र + संपद्) · प्रतिश्रवणपूर्वाणि (acc. pl. n. — preceded by hearing? printed प्रतिश्रवणपूर्वाणि, uncertain) · नक्षत्राणि (acc. pl. n. — constellations) · चकार (perf. 3 sg. — made) · यः (nom. sg. m. — who) · गुरुशापहतस्य (gen. sg. m. — struck by the guru's curse: गुरु + शाप + हत) · अपि (indecl. — even) · त्रिशङ्कोः (gen. sg. m. — of Triśaṅku) · शरणम् (acc. sg. n. — refuge) · ददौ (perf. 3 sg. of √dā — gave; printed ददौं)
 
@@ -188,7 +188,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "__ Yet that mighty-splendoured lord created other sacrificial requisites, and that great ascetic bore Triśaṅku straight to heaven!"
 
-**What happens:** Yet that mighty-splendoured lord created other sacrificial requisites, and bore Triśaṅku straight to heaven.
+**What happens:** Still, that glorious lord made the other things needed for the rite, and the great hermit carried Triśaṅku straight up to heaven.
 
 **Word-by-word:** अन्यानि (acc. pl. n. — other) · च (indecl. — and) · महातेजाः (nom. sg. m. — of great splendour) · यज्ञाङ्गानि (acc. pl. n. — parts of sacrifice) · असृजत् (imperf. 3 sg. of √sṛj — created; printed असूजत्) · प्रभुः (nom. sg. m. — lord) · निनाय (perf. 3 sg. of √nī — led) · च (indecl. — and) · तदा (indecl. — then) · स्वर्गम् (acc. sg. m. — heaven; printed स्वर्ग) · त्रिशङ्कुम् (acc. sg. m. — Triśaṅku; printed त्रिशाङ्गुं) · सः (nom. sg. m. — he) · महातपाः (nom. sg. m. — of great austerity)
 
@@ -254,7 +254,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "Blazing with fire as his mouth, having the sun and moon as the pupils of his eyes, with Time itself as his tongue—how, O best of gods, could one like me touch him?"
 
-**What happens:** Blazing with fire as his mouth, sun and moon as pupils of his eyes, Time as his tongue — how, O best of gods, could one like me touch him?
+**What happens:** His mouth blazes like fire, his eye-pupils are the sun and moon, and Time serves as his tongue. O finest of gods, how could someone like me lay a hand on him?
 
 **Word-by-word:** हुताशनमुखम् (acc. sg. m. — fire-faced: हुताशन + मुख) · दीप्तम् (acc. sg. m. — blazing) · सूर्यचन्द्राक्षितारकम् (acc. sg. m. — with sun and moon as eyes and stars: सूर्य + चन्द्र + अक्षि + तारक) · कालजिङ्लम् (acc. sg. m. — conqueror of time? printed कालजिङ्लं, corrupt) · सुरश्रेष्ठ (voc. sg. m. — O chief of gods) · कथम् (indecl. — how) · अस्मद्विधा (nom. sg. f. — one like us) · स्पृशेत् (opt. 3 sg. of √spṛś — should touch)
 
@@ -270,7 +270,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **Translation:** "Yama, Soma, the great sages, the Sādhyas, the Viśvedevas, and all the Vālakhilyas—even they tremble at his power; why then should one like me not tremble?"
 
-**What happens:** Yama, Soma, great sages, Sādhyas, Viśvedevas, all Vālakhilyas tremble at his power: why should not one like me?
+**What happens:** Even Yama, Soma, the great seers, the Sādhyas, the Viśvedevas, and every Vālakhilya shake before his might. So why wouldn't I shake too?
 
 **Word-by-word:** यमः (nom. sg. m. — Yama) · च (indecl. — and) · सोमः (nom. sg. m. — Soma) · च (indecl. — and) · महर्षयः (nom. pl. m. — great sages) · च (indecl. — and) · साध्याः (nom. pl. m. — Sādhyas) · विश्वे (nom. pl. m. — Viśve) · वालखिल्याः (nom. pl. m. — Vālakhilyas) · च (indecl. — and) · सर्वे (nom. pl. m. — all) · एते (nom. pl. m. — these) · अपि (indecl. — even) · यस्य (gen. sg. m. — of whom) · उद्विजन्ते (pres. 3 pl. of ud-√vij — shrink) · प्रभावात् (abl. sg. m. — from power) · तस्मात् (indecl. — therefore) · कस्मात् (indecl. — why) · मादृशी (nom. sg. f. — one like me; printed मादृदशी) · न (indecl. — not) · उद्विजेत् (opt. 3 sg. — should shrink; printed नोद्धिजेत्)
 

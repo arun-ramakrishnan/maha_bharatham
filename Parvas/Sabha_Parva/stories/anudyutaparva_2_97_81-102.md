@@ -95,7 +95,7 @@ Either they or we, vanquished, shall dwell twelve years in deerskins (81), a thi
 
 **Translation:** and pass the thirteenth year unrecognized among our kinsmen; and if discovered, dwell yet another twelve years in the forest.
 
-**What happens:** A thirteenth year unrecognized; if discovered, another twelve years in the forest.
+**What happens:** Live that thirteenth year among our kin without being recognized, and if found out, face twelve more years in the forest.
 
 **Word-by-word:** त्रयोदशम् (acc. sg. n. — thirteenth) · च (indecl. — and) · स्वजनैः (instr. pl. m. — among kinsmen) · अज्ञाताः (pp. nom. pl. m. — unrecognized) · परिवत्सरम् (acc. sg. m. — year) · ज्ञाताः (pp. nom. pl. m. — if discovered) · च (indecl. — and) · पुनः (indecl. — again) · अन्यानि (acc. pl. n. — other) · वने (loc. sg. n. — in the forest) · वर्षाणि (acc. pl. n. — years) · द्वादश (num. acc. pl. n. — twelve)
 
@@ -111,7 +111,7 @@ Either they or we, vanquished, shall dwell twelve years in deerskins (81), a thi
 
 **Translation:** This is our most urgent course, O king, O bull of the Bhāratas; for Śakuni here knows the full mastery of dice, joined with its secret art.
 
-**What happens:** This is our most urgent course, for Śakuni knows dice-mastery with its secret art.
+**What happens:** O king, chief of the Bhāratas, no plan is more pressing than this: Śakuni is a master of dice and knows its hidden tricks as well.
 
 **Word-by-word:** एतत् (pron. nom. sg. n. — this) · कृत्यतमम् (nom. sg. n. — most urgent, most to be done) · राजन् (voc. sg. m. — O king) · अस्माकम् (gen. pl. — of us) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas) · अयम् (pron. nom. sg. m. — this) · हि (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · वेद (perf. 3 sg. — knows) · सविद्याम् (acc. sg. f. — joined with its secret art) · अक्षसम्पदम् (acc. sg. f. — mastery/wealth of dice)
 
@@ -119,7 +119,7 @@ Either they or we, vanquished, shall dwell twelve years in deerskins (81), a thi
 
 **Translation:** Meanwhile, firmly rooted in the kingdom, winning over allies and honoring a vast, formidable, and invincible army,
 
-**What happens:** Firmly rooted in the kingdom, winning allies and honoring a vast invincible army.
+**What happens:** Meanwhile, with our rule well established in the realm, we shall win allies and lavish respect on a vast, terrible, unconquerable host.
 
 **Word-by-word:** दृढमूलम् (acc. sg. n. — firmly rooted) · वयम् (nom. pl. m. — we) · राज्ये (loc. sg. n. — in the kingdom) · मित्राणि (acc. pl. n. — allies) · परिगृह्य (gerund — having won over) · च (indecl. — and) · सारवत् (acc. sg. n. — possessed of substance) · विपुलम् (acc. sg. n. — vast) · सैन्यम् (acc. sg. n. — army) · सत्कृत्य (gerund — having honored) · च (indecl. — and) · दुरासदम् (acc. sg. n. — invincible, hard to assail)
 
@@ -137,7 +137,7 @@ Even if they fulfill the thirteenth year, we shall then conquer them in war (86)
 
 **Translation:** even if they should fulfill their vow through the thirteenth year, we shall then conquer them in war, O king! Let this please you, O scorcher of foes.
 
-**What happens:** Even if they fulfill the thirteenth year, we shall conquer them in war.
+**What happens:** Should they complete all thirteen years of their vow, O king, we can still defeat them in battle — may that cheer you, destroyer of enemies.
 
 **Word-by-word:** ते (nom. pl. m. — they) · च (indecl. — and) · त्रयोदशम् (acc. sg. n. — thirteenth) · वर्षम् (acc. sg. n. — year) · पारयिष्यन्ति (fut. 3 pl. — they shall fulfill) · चेत् (indecl. — if) · भतम् (acc. sg. n. — [the vow]; printed भतम्, read व्रतम्) · जेष्यामः (fut. 1 pl. — we shall conquer) · तान् (acc. pl. m. — them) · वयम् (nom. pl. m. — we) · राजन् (voc. sg. m. — O king) · रोचताम् (imper. 3 sg. — let it please) · ते (gen. sg. — you) · परन्तप (voc. sg. m. — O scorcher of foes)
 
@@ -161,7 +161,7 @@ Even if they fulfill the thirteenth year, we shall then conquer them in war (86)
 
 **Translation:** Bhūriśravas, Bhīṣma son of Śantanu, and the great chariot-warrior Vikarṇa—all cried out together: ’No more gambling! Let there be peace!’
 
-**What happens:** Bhūriśravas, Bhīṣma, and Vikarṇa cry together: no more gambling, let there be peace.
+**What happens:** With one voice, Bhūriśravas, Śantanu's son Bhīṣma, and the famed chariot fighter Vikarṇa shouted: 'Stop the dice! Make peace!'
 
 **Word-by-word:** भूरिश्रवाः (nom. sg. m. — Bhūriśravas) · शान्तनवः (nom. sg. m. — son of Śantanu, Bhīṣma) · विकर्णः (nom. sg. m. — Vikarṇa) · च (indecl. — and) · महारथः (nom. sg. m. — great chariot-warrior) · मा (indecl. — no, do not) · द्यूतम् (nom. sg. n. — gambling) · इति (indecl. — thus) · अभाषन्त (imperf. 3 pl. — they spoke) · शमः (nom. sg. m. — peace) · अस्तु (imper. 3 sg. — let there be) · इति (indecl. — thus) · च (indecl. — and) · सर्वशः (indecl. — altogether, together)
 
@@ -211,7 +211,7 @@ Gāndhārī, wasted with grief, righteous, moved by a mother's love, speaks (91)
 
 **Translation:** Do not drown yourself in vast waters by your own fault, O Bhārata! Do not approve the counsel of foolish, undisciplined boys, O lord!
 
-**What happens:** Do not drown yourself by your own fault; do not approve foolish boys' counsel.
+**What happens:** Do not sink in deep waters through your own folly, O Bhārata, and never endorse the schemes of wild, thoughtless boys, my lord.
 
 **Word-by-word:** मा (indecl. — do not) · निमङ्जीः (aor. 2 sg. mid. — drown yourself) · स्वदोषेण (instr. sg. m. — by your own fault) · महाप्सु (loc. pl. f. — in vast waters) · त्वम् (nom. sg. m. — you) · हि (indecl. — indeed) · भारत (voc. sg. m. — O Bhārata) · मा (indecl. — do not) · बालानाम् (gen. pl. m. — of boys, foolish ones) · अशिष्टानाम् (gen. pl. m. — of the undisciplined) · अभिमंस्थाः (aor. 2 sg. — approve, esteem) · मतिम् (acc. sg. f. — counsel) · प्रभो (voc. sg. m. — O lord)
 

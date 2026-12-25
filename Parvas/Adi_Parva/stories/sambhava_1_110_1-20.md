@@ -55,7 +55,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **Translation:** "Ambā said: “Thinking me already claimed by another, the foolish Śālva does not welcome me. Thus I am bereft of both dharma and desire, bearing only sorrow."
 
-**What happens:** Ambā said: "Thinking me already claimed by another, the foolish Śālva does not welcome me; thus I, bereft of dharma and of desire, bear only sorrow…"
+**What happens:** Ambā said, 'The foolish Śālva thinks another has already claimed me and will not take me in. So I am cut off from both duty and what I longed for, with only grief to bear.'
 
 **Word-by-word:** अन्यपूर्वा (nom. sg. f. — claimed by another: अन्य + पूर्वा) · इति (indecl. — thus) · माम् (acc. sg. of अस्मद् — me) · साल्वः (nom. sg. m. — Śālva) · न (indecl. — not) · अभिनन्दति (pres. 3 sg. of अभि + √नन्द् — welcomes) · बालिशः (nom. sg. m. — foolish one) · सा (nom. sg. f. of तद् — she) · अहम् (nom. sg. of अस्मद् — I) · धर्मात् (abl. sg. m. — from dharma) · च (indecl. — and) · कामात् (abl. sg. m. — from desire) · च (indecl. — and) · विहीना (nom. sg. f. — bereft) · शोकधारिणी (nom. sg. f. — bearing sorrow: शोक + धारिणी)
 
@@ -239,7 +239,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **Translation:** "Yajñasena said: “I know you and recognize your plight well, O princess. According to my strength and according to dharma, I uphold my power."
 
-**What happens:** Yajñasena said: "I know you — I recognize [your plight], O princess, especially; according to strength, according to dharma, I uphold my power…"
+**What happens:** Yajñasena said, 'I know you, O princess, and understand your distress. Guided by my strength and by dharma, I maintain my rule.'
 
 **Word-by-word:** जानामि (pres. 1 sg. of √ज्ञा — I know) · त्वाम् (acc. sg. of त्वद् — you) · बोधयामि (pres. 1 sg. causative of √बुध् — I recognize) · राजपुत्रि (voc. sg. f. — O princess: राज + पुत्री) · विशेषतः (indecl. — especially) · यथाशक्ति (indecl. — according to strength: यथा + शक्ति) · यथाधर्मम् (indecl. — according to dharma: यथा + धर्मम्) · बलम् (acc. sg. n. — power) · संधारयामि (pres. 1 sg. causative of सम् + √धृ — I uphold) · अहम् (nom. sg. of अस्मद् — I)
 

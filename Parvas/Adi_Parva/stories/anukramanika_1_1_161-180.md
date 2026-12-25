@@ -81,7 +81,7 @@ citations:
 
 **Translation:** "Brushing aside Vidura, Bhīṣma, Droṇa, Śāradvata [Kṛpa], in that tumultuous conflict he burnt the warrior class, each against the other."
 
-**What happens:** Brushing aside Vidura, Bhīṣma, Droṇa, and Kṛpa, in that tumultuous conflict he burnt the warrior class, each against the other.
+**What happens:** He pushed past Vidura, Bhīṣma, Droṇa, and Kṛpa; amid that noisy clash he set the warrior order ablaze, making them fight one another.
 
 **Word-by-word:** निरस्य (gerund of निर् + √अस् — having cast aside) · विदुरम् (acc. sg. m. — Vidura) · भीष्मम् (acc. sg. m. — Bhīṣma) · द्रोणम् (acc. sg. m. — Droṇa) · शारद्वतम् (acc. sg. m. — the son of Śaradvat, i.e. Kṛpa) · कृपम् (acc. sg. m. — Kṛpa) · विग्रहे (loc. sg. m. — in the war) · तुमुले (loc. sg. m. — tumultuous) · तस्मिन् (loc. sg. m. of तद् — that) · दहन् (pres. part. nom. sg. m. of √दह् — burning) · क्षत्रम् (acc. sg. n. — the Kṣatriya order) · परस्परम् (indecl. — one another)
 
@@ -276,7 +276,7 @@ citations:
 
 **Translation:** "When I heard that at Dvārakā, Subhadrā, the daughter of Madhu's race, was borne away by force by Arjuna, and the two Vṛṣṇi heroes went to Indraprastha — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that at Dvārakā Subhadrā was borne away by force by Arjuna, and the two Vṛṣṇi heroes went to Indraprastha — then I did not hope for victory, Sañjaya.
+**What happens:** News reached me that Arjuna had taken Subhadrā of Madhu's line by force at Dvārakā and that the two Vṛṣṇi warriors had gone to Indraprastha. Sañjaya, I stopped expecting to win.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · द्वारकायाम् (loc. sg. f. — at Dvārakā) · सुभद्राम् (acc. sg. f. — Subhadrā) · प्रसह्य (gerund of प्र + √सह् — having used force) · ऊढाम् (printed उढां; pp. acc. sg. f. of √वह् — carried off, wedded) · माधवीम् (acc. sg. f. — the Mādhava maiden) · अर्जुनेन (instr. sg. m. — by Arjuna) · इन्द्रप्रस्थम् (acc. sg. n. — to Indraprastha) · वृष्णिवीरौ (nom. du. m. — the two Vṛṣṇi heroes: वृष्णि + वीर) · च (indecl. — and) · यातौ (pp. nom. du. m. of √या — gone) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -365,7 +365,7 @@ citations:
 
 **Translation:** "When I heard that during their conquest of the directions, the Pāṇḍu sons subdued the earth-protectors by force, and the great rite, the Rājasūya, was performed — then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that during their conquest of the quarters the Pāṇḍu sons forcibly subdued the earth-protectors, and the great rite, the Rājasūya, was performed — then I did not hope for victory, Sañjaya.
+**What happens:** I was told that Pāṇḍu's sons had crushed the kings by force while conquering the directions and had performed the grand Rājasūya sacrifice. Sañjaya, my hopes of triumph died.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · दिग्जये (loc. sg. m. — in the conquest of the quarters: दिश् quarter + जय conquest) · पाण्डुपुत्रैः (printed पुत्रै्व; instr. pl. m. — by the sons of Pāṇḍu) · वशीकृतान् (pp. acc. pl. m. of वशी + √कृ — brought into subjection) · भूमिपालान् (acc. pl. m. — the earth-guardians, kings: भूमि earth + पाल guardian) · प्रसह्य (gerund of प्र + √सह् — having forced) · महाक्रतुम् (acc. sg. m. — the great sacrifice: महा + क्रतु) · राजसूयम् (acc. sg. m. — the Rājasūya) · कृतम् (pp. acc. sg. m. of √कृ — made) · च (indecl. — and) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 

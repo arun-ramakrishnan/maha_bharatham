@@ -151,7 +151,7 @@ citations:
 
 **Translation:** "When I heard that those Kālakeyas and Paulomas, puffed up by the granting of boons, unconquerable by the gods, were conquered by Arjuna—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that those Kālakeyas and Paulomas, puffed up by the boons granted them, unconquerable by the gods, were conquered by Arjuna — then I did not hope for victory, Sañjaya.
+**What happens:** Word came that Arjuna had beaten the Kālakeyas and Paulomas, who were swollen with pride from their boons and could not be defeated by the gods. Sañjaya, I gave up hope of winning.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · कालकेयाः (nom. pl. m. — the Kālakeyas) · ततः (indecl. — then) · ते (nom. pl. m. of तद् — they) · पौलोमानः (nom. pl. m. — the Paulomas) · वरदानात् (abl. sg. n. — from the boon-gift: वर boon + दान gift) · च (indecl. — and) · दृप्ताः (pp. nom. pl. m. of √दृप् — proud) · देवैः (instr. pl. m. — by the gods) · अजेयाः (nom. pl. m. — unconquerable: अ + जेय) · निर्जिताः (pp. nom. pl. m. of निस् + √जि — conquered) · च (indecl. — and) · अर्जुनेन (instr. sg. m. — by Arjuna) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -187,7 +187,7 @@ citations:
 
 **Translation:** "When I heard that the son of Pāṇḍu [Yudhiṣṭhira], set upon the pilgrimage of holy places, accompanied by Lomasha, attained the heart of the tale from Bṛhadaśva—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard that the son of Pāṇḍu, set upon the pilgrimage of holy places and accompanied by Lomasha, attained the heart of dice from Bṛhadaśva — then I did not hope for victory, Sañjaya.
+**What happens:** I heard that Pāṇḍu's son, off on a pilgrimage to holy places with Lomasha, had received from Bṛhadaśva the heart-secret of dice. Sañjaya, that took away my hope of victory.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · तीर्थयात्राप्रवृत्तम् (acc. sg. m. — engaged in pilgrimage: तीर्थ + यात्रा + प्रवृत्त) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · सुतम् (acc. sg. m. — son) · सहितम् (pp. acc. sg. m. — accompanied) · लोमशेन (instr. sg. m. — by Lomaśa) · बृहदश्वात् (abl. sg. m. — from Bṛhadaśva) · अक्षहृदयम् (printed अक्षहदयं; acc. sg. n. — the heart-secret of the dice: अक्ष dice + हृदय heart) · च (indecl. — and) · प्राप्तम् (pp. acc. sg. n. of प्र + √आप — obtained) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
@@ -364,7 +364,7 @@ citations:
 
 **Translation:** "When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are Nara and Nārāyaṇa—whom I have seen in Brahmā's world—then I did not hope for victory, Sañjaya."
 
-**What happens:** When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are Nara and Nārāyaṇa, whom I myself have beheld in Brahmā's world — then I did not hope for victory, Sañjaya.
+**What happens:** Nārada told me that Kṛṣṇa and Arjuna are Nara and Nārāyaṇa, the very pair I had seen in Brahmā's world. Sañjaya, I no longer expected to prevail.
 
 **Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · नरनारायणौ (nom. du. m. — Nara and Nārāyaṇa: नर + नारायण) · तौ (nom. du. m. of तद् — those two) · कृष्णार्जुनौ (nom. du. m. — Kṛṣṇa and Arjuna: कृष्ण + अर्जुन) · वदतः (gen. sg. m. of pres. part. √वद् — of the speaking) · नारदस्य (gen. sg. m. — of Nārada) · अहम् (nom. sg. — I) · द्रष्टा (nom. sg. m. of द्रष्टृ — a seer) · ब्रह्मलोके (loc. sg. m. — in the Brahmā-world: ब्रह्म + लोक) · च (indecl. — and) · सम्यक् (indecl. — rightly) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 

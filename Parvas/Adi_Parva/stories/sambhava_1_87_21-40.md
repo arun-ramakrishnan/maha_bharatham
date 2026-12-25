@@ -74,7 +74,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Translation:** "Mādhavī said: Listen together, O my sons: this son of Nahuṣa is my father; Yayāti is remembered as the maternal grandfather of all my sons."
 
-**What happens:** Listen together, sons: this son of Nahuṣa is my father; Yayāti is remembered as maternal grandfather of my sons.
+**What happens:** Mādhavī said, 'Hear me, all my boys: this child of Nahuṣa is my own father. Yayāti will be known as the grandfather on my side of every son I have.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

@@ -100,7 +100,7 @@ Neither Rantideva, Nābhāga, Yauvanāśva, nor Manu (21), nor King Pṛthu son 
 
 **Translation:** nor King Pṛthu son of Vena, nor Bhagīrtha, nor Yayāti, nor Nahuṣa ever attained such glory as King Yudhiṣṭhira.
 
-**What happens:** Neither Pṛthu son of Vena, nor Bhagīrtha, nor Yayāti, nor Nahuṣa attained such glory as Yudhiṣṭhira.
+**What happens:** Yudhiṣṭhira's renown outshone even that of Pṛthu Vena's son, Bhagīrtha, Yayāti and Nahuṣa.
 
 **Word-by-word:** न (indecl. — nor) · च (indecl. — and) · राजा (nom. sg. m. — king) · पृथुः (nom. sg. m. — Pṛthu) · वैन्यः (printed पृथुर्ैन्यो, read वैन्यः; nom. sg. m. — son of Vena) · न (indecl. — nor) · च (indecl. — and) · अपि (indecl. — also) · आसीत् (printed आसीद्धगीरथः, read आसीत्; imperf. 3 sg. — there was) · भगीरथः (printed धगीरथः, read भगीरथः; nom. sg. m. — Bhagīrtha) · ययातिः (nom. sg. m. — Yayāti) · नहुषः (nom. sg. m. — Nahuṣa) · वा (indecl. — or) · अपि (indecl. — also) · यथा (indecl. — as) · राजा (nom. sg. m. — king) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
@@ -108,7 +108,7 @@ Neither Rantideva, Nābhāga, Yauvanāśva, nor Manu (21), nor King Pṛthu son 
 
 **Translation:** Seeing the son of Kuntī endowed beyond all measure with supreme royal splendor, having achieved the Rājasūya even like Lord Hariścandra,
 
-**What happens:** Seeing Kuntī's son endowed beyond measure with supreme splendor, having achieved the Rājasūya like Lord Hariścandra.
+**What happens:** With majesty beyond all measure he, Kuntī's son, had accomplished the Rājasūya, a peer to Lord Hariścandra —
 
 **Word-by-word:** यथा (indecl. — as) · अतिमात्रम् (indecl. — beyond all measure) · कौन्तेयः (nom. sg. m. — the son of Kuntī) · श्रिया (instr. sg. f. — with splendor) · परमया (instr. sg. f. — supreme) · युतः (pp. nom. sg. m. — endowed) · राजसूयम् (acc. sg. m. — the Rājasūya) · अवाप्य (gerund — having achieved) · एवम् (indecl. — thus) · हरिश्चन्द्रः (nom. sg. m. — Hariścandra) · इव (indecl. — even like) · प्रभुः (nom. sg. m. — lord)
 
@@ -134,7 +134,7 @@ Beholding in Pārtha such majesty as dwelt in Hariścandra, how can you deem lif
 
 **Translation:** Like a yoke harnessed awry by a blind man, O ruler of men, all is turned upside down: the younger line waxes mighty, while the elder wastes away!
 
-**What happens:** Like a yoke harnessed awry by a blind man, all is upside down: the younger line waxes while the elder wastes away.
+**What happens:** O ruler of men, everything stands reversed, like a blind man's badly fitted yoke: the younger branch grows strong as the older one declines.
 
 **Word-by-word:** अन्धेन (instr. sg. m. — by a blind man) · इव (indecl. — like) · युगम् (acc. sg. n. — a yoke) · नद्धम् (printed नद्द्धं, read नद्धम्; pp. acc. sg. n. — harnessed) · विपर्यस्तम् (pp. acc. sg. n. — turned upside down) · नराधिप (voc. sg. m. — O ruler of men) · कनीयांसः (nom. pl. m. — the younger) · विवर्धन्ते (pres. 3 pl. — wax mighty) · ज्येष्ठाः (nom. pl. m. — the elder) · हीयन्ते (imperf. 3 pl. — wastes away) · एव (indecl. — indeed) · च (indecl. — and)
 

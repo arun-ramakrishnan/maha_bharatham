@@ -50,7 +50,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **Translation:** "Vaiśampāyana said: Permitted by Dhṛtarāṣṭra, he presented the wealth won by the might of his arms to Bhīṣma, to Satyavatī, and to his mother."
 
-**What happens:** Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented wealth won by his own arms to Bhīṣma and to Satyavatī and to [his] mother.
+**What happens:** Vaiśampāyana said that with Dhṛtarāṣṭra's leave, he gave the riches his own strength had earned to Bhīṣma, Satyavatī, and his mother.
 
 **Word-by-word:** धृतराष्ट्राभ्यनुज्ञातः (nom. sg. m. — permitted by Dhṛtarāṣṭra: धृतराष्ट्र + अभ्यनुज्ञात) · स्वबाहुविजितम् (acc. sg. n. — won by his own arms: स्व own + बाहु arm + विजित conquered) · धनम् (acc. sg. n. — wealth) · भीष्माय (dat. sg. m. — to Bhīṣma) · सत्यवत्यै (dat. sg. f. — to Satyavatī) · च (indecl. — and) · मात्रे (dat. sg. f. — to his mother) · च (indecl. — and) · उपजहार (perf. 3 sg. of upa-√hṛ — presented) · सः (nom. sg. m. — he)
 
@@ -360,7 +360,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **Translation:** "Both openly and by stratagem is the slaying of deer sanctioned; that indeed is the dharma of kings—why then do you censure it?"
 
-**What happens:** "Openly and by stratagem the slaying of deer is approved; that indeed [is] the dharma of kings — why then do you censure [it]…?"
+**What happens:** 'Killing deer is permitted, in plain chase or by craft; that is truly the duty of kings, so why do you blame it?'
 
 **Word-by-word:** अच्छद्मना (instr. sg. n. — without deceit; printed अच्छद्ना) · अमायया (instr. sg. f. — without artifice) · च (indecl. — and) · मृगाणाम् (gen. pl. m. — of deer) · वधः (nom. sg. m. — slaying) · इष्यते (pres. pass. 3 sg. of √iṣ — is sanctioned) · सः (nom. sg. m. — that) · एव (indecl. — indeed) · धर्मः (nom. sg. m. — dharma; printed धर्मों) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तत् (nom. sg. n. — that) · हि (indecl. — indeed; printed तन्द्धि) · त्वम् (nom. sg. — you) · किम् (indecl. — why) · नु (indecl. — then) · गर्हसे (pres. 2 sg. of √garh — you censure; printed गहसे)
 

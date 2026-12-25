@@ -162,7 +162,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **Translation:** "Then, granted leave by Brahmā Parameṣṭhin, Kṛṣṇa [Vyāsa] sat down near the seat, delighted and wearing a radiant smile."
 
-**What happens:** Granted leave by Brahmā Parameṣṭhin, Kṛṣṇa sits near the seat — delighted, wearing a radiant smile.
+**What happens:** After Brahmā Parameṣṭhin gave his leave, Kṛṣṇa took his place beside the seat, well pleased and smiling a bright, pure smile.
 
 **Word-by-word:** अनुज्ञातः (pp. nom. sg. m. of अनु + √ज्ञा — permitted) · अथ (indecl. — then) · कृष्णः (nom. sg. m. — Kṛṣṇa, Vyāsa) · तु (indecl. — but) · ब्रह्मणा (instr. sg. m. — by Brahmā) · परमेष्ठिना (instr. sg. m. — the supreme) · निषसाद (perfect 3 sg. of नि + √सद् — sat down) · आसनाभ्याशे (loc. sg. m. — near the seat) · प्रीयमाणः (pres. part. middle nom. sg. m. of √प्री — being pleased) · शुचिस्मितः (nom. sg. m. — with a pure smile)
 

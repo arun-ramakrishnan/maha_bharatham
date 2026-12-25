@@ -175,7 +175,7 @@ Clan-lists fleeing south and west (26–28 †-free except 30), the Pañcālas s
 
 **Translation:** "the kings of the Śālvāyanas with their brothers and retainers, the southern Pañcālas, and the eastern Kośalas among the Kuntis—
 
-**What happens:** the Śālvāyana kings with brothers and retainers, the southern Pañcālas, and the eastern Kośalas among the Kuntis.
+**What happens:** Śālvāyana rulers with their brothers and followers, the Pañcālas in the south, and the eastern Kośalas counted among the Kuntis —
 
 **Word-by-word:**
 शाल्वायनाः (nom. pl. m. — Śālvāyanas) · च (indecl. — and) · राजानः (nom. pl. m. of राजन् — kings) · सोदर्यानुचरैः (instr. pl. m. of सोदर्यानुचर, सोदर्य + अनुचर — with brothers and retainers) · सह (indecl. — together with) · दक्षिणाः (nom. pl. m. of दक्षिण — southern) · ये (nom. pl. m. of यद् — who) · च (indecl. — and) · पञ्चालाः (nom. pl. m. — Pañcālas) · पूर्वाः (nom. pl. m. of पूर्व — eastern) · कुन्तिषु (loc. pl. m. of कुन्ति — among the Kuntis) · कोसलाः (nom. pl. m. — Kośalas)
@@ -305,7 +305,7 @@ Kindred sheltered elsewhere after Kaṃsa's death (36 †); the peril passed, Ja
 
 **Translation:** "‘Even if we fought without pause, slaying with mighty foe-destroying missiles, we could not annihilate his army in three hundred years!’
 
-**What happens:** "even fighting without pause, slaying with mighty foe-destroying missiles, we could not annihilate his army in three hundred years!"
+**What happens:** "The speakers say that even with nonstop fighting and powerful weapons that cut down foes, three hundred years would not be enough to wipe out his troops!"
 
 **Word-by-word:**
 अनारमन्तः (nom. pl. m. pres. part. of अ-आ-√रभ् — without pause, unfaltering) · निच्चन्तः (printed निच्चन्तो, read निच्चन्तः; nom. pl. m. pres. part. of निर्-√हन् intens. — slaying, utterly destroying) · महास्त्रैः (instr. pl. n. of महास्त्र, महा + अस्त्र — with mighty missiles) · शत्रुघातिभिः (instr. pl. n. of शत्रुघातिन्, शत्रु + घातिन् — foe-destroying) · न (indecl. — not) · हन्यामः (printed हन्यामो, read हन्यामः; opt. 1 pl. of √हन् — we could annihilate) · वयम् (nom. pl. of अस्मद् — we) · तस्य (gen. sg. n. of तद् — his) · त्रिभिः (instr. pl. n. of त्रि — in three) · वर्षशतैः (instr. pl. n. of वर्षशत, वर्ष + शत — hundreds of years) · बलम् (acc. sg. n. of बल — army, strength)
@@ -325,7 +325,7 @@ Kindred sheltered elsewhere after Kaṃsa's death (36 †); the peril passed, Ja
 
 **Translation:** "Those two heroes together with valorous Jarāsandha—those three alone, I judge, were a match for all the three worlds!
 
-**What happens:** those two heroes with valorous Jarāsandha — those three alone, I judge, a match for all three worlds.
+**What happens:** In my judgment, just those two champions plus the brave Jarāsandha — three in all — could stand up to the whole three worlds.
 
 **Word-by-word:**
 तौ (nom. du. m. of तद् — those two) · उभौ (nom. du. m. of उभ — both) · सहितौ (nom. du. m. pp. of सम्-इ-√धा with सह — together) · वीरौ (nom. du. m. of वीर — heroes) · जरासन्धः (printed जरासन्धश्च, split जरासन्धः + च, read जरासन्धः; nom. sg. m. — Jarāsandha) · च (indecl. — and) · वीर्यवान् (nom. sg. m. of वीर्यवत् — valorous) · त्रयः (nom. pl. m. of त्रि — the three) · त्रयाणाम् (gen. pl. m. of त्रि — of the three) · लोकानाम् (gen. pl. m. of लोक — worlds) · पर्याप्ताः (nom. pl. m. pp. of परि-√आप् — a match, sufficient) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — judgment)

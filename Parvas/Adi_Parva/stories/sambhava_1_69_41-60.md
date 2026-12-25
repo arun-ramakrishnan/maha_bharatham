@@ -107,7 +107,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Translation:** "Let one of you govern the kingdom in my aged body, while I, young in a fresh body, attain the pleasures of desire.’"
 
-**What happens:** Let one govern in my body; I, young in a fresh body, shall attain desire.
+**What happens:** 'Let one of you rule the realm in my old frame, while I take a new, youthful body and enjoy life's delights.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

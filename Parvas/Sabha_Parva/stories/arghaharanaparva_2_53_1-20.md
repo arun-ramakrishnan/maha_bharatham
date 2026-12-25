@@ -74,7 +74,7 @@ The solitary wanderer (1) and his adornment in three verses of compounds (2–4)
 
 **Translation:** Bhīṣma said: Once upon a time, Govinda, fair of form and lovely of countenance, wandered through that enchanting forest without his elder brother Saṅkarṣaṇa
 
-**What happens:** Once Govinda, fair of form and lovely of face, wandered that enchanting forest without his elder brother Saṅkarṣaṇa.
+**What happens:** Bhīṣma relates that lovely, bright-complexioned Govinda once strolled through that delightful wood without his older brother Saṅkarṣaṇa.
 
 **Word-by-word:** ततः (indecl.; then) · कदाचिद्रोविन्दो (nom. sg. m.; once Govinda — adverb fused with the name, a consonant lost in the fusion) · ज्येष्ठं (acc. sg. m.; without the elder) · सङ्कर्षणं (acc. sg. m.; Saṅkarṣaṇa) · विना (indecl.; without) · चचार (perf. 3 sg. active; he wandered) · तद्धनं (acc. sg. n.; that forest — pronoun fused with its noun) · रम्यं (acc. sg. n.; enchanting) · सुस्वरूपो (nom. sg. m.; fair of form) · वराननः (nom. sg. m.; lovely of face)
 
@@ -248,7 +248,7 @@ Dhenuka (16), the pair again (17–19), and the closing gloss (20).
 
 **Translation:** calling the calves and cows by their individual names, those two unconquered scorchers of foes roamed about in games famed among the people
 
-**What happens:** calling the calves and cows by their names, those two unconquered scorchers of foes roamed in games famed among men.
+**What happens:** They called each calf and cow by its own name as the two undefeated destroyers of enemies wandered about at games renowned among the people.
 
 **Word-by-word:** नामभिर्व्याहरन्तौ (nom. pres. part.; calling by name, the two — instrumental fused with the participle) · च (indecl.; and) · वत्सान्गाश्च (acc.; the calves and cows and — two nouns fused with the conjunction) · परन्तपौ (nom.; scorchers of foes, the two) · चेरतुलोकसिद्धाभिः (imperf. 3 du. active; the two roamed in games famed among the people — verb fused with its instrumental compound) · क्रीडाभिरपराजितौ (nom. pp.; unconquered in games, the two — instrumental fused with the participle)
 

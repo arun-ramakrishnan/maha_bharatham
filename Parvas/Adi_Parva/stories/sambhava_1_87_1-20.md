@@ -349,7 +349,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **Translation:** "Inhaling the fragrance of the sacrificial smoke, she wandered with the deer themselves; roaming through the sacrificial ground, she beheld those unconquered sons of hers,"
 
-**What happens:** Inhaling the fragrance of the sacrificial smoke, she wandered with the deer through the sacrificial ground and beheld those unconquered sons of hers.
+**What happens:** She breathed in the scent of the offering smoke as she roamed alongside the deer. Across the place of sacrifice, she came upon her sons, whom no one had beaten.
 
 **Word-by-word:** आपघ्रायन्ती (nom. sg. f. pres. ptc. of āpa-√ghrā — smelling) · धूमगन्धम् (acc. sg. m. — smell of smoke) · मृगैः (instr. pl. m. — with deer) · एव (indecl. — indeed) · चचार (perf. 3 sg. of √car — moved) · सा (nom. sg. f. — she) · यज्ञवाटम् (acc. sg. m. — sacrificial enclosure) · अटन्ती (nom. sg. f. pres. ptc. of √aṭ — roaming) · सा (nom. sg. f. — she) · पुत्रान् (acc. pl. m. — sons) · तान् (acc. pl. m. — those) · अपराजितान् (acc. pl. m. — unconquered)
 

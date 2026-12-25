@@ -73,7 +73,7 @@ Yudhiṣṭhira spoke: coveting rank of Emperor for my own sake, how could I, O 
 
 **Translation:** Yudhiṣṭhira spoke: “Coveting the rank of Emperor for my own sake, how could I, O Kṛṣṇa, dispatch you all out of sheer rashness?
 
-**What happens:** coveting the rank of Emperor for my own sake, how could I, O Kṛṣṇa, dispatch you all out of sheer rashness?
+**What happens:** Yudhiṣṭhira asks Kṛṣṇa how he could possibly send them all off on a reckless errand just to win the title of Emperor for himself.
 
 **Word-by-word:** सम्राड्गणम् (printed सम्राङ्गणमभीप्सन्वै, split सम्राड्गणम् + अभीप्सन् + वै, read सम्राड्गणम्; acc. sg. n. of सम्राड्गण, सम्राज् + अङ्गण — the rank of Emperor) · अभीप्सन् (printed सम्राङ्गणमभीप्सन्वै, split सम्राड्गणम् + अभीप्सन् + वै; nom. sg. m. pres. part. of अभि-√आप् desid. — coveting) · वै (indecl. — indeed) · युष्मान् (acc. pl. of त्वद् — you all) · स्वार्थपरायणः (nom. sg. m. of स्वार्थपरायण, स्व + अर्थ + परायण — [for] my own sake, intent on my own interest) · कथं (indecl. — how?) · प्रहिणुयाम् (opt. 1 sg. caus. of प्र-√हि — could I dispatch) · कृष्ण (voc. sg. m. of कृष्ण — O Kṛṣṇa) · सः (printed सोऽहम्, split सः + अहम्; nom. sg. m. of तत् — that [I]) · अहम् (printed सोऽहम् केवलसाहसात्, split सः + अहम् + केवलसाहसात्; nom. sg. of अस्मद् — I) · केवलसाहसात् (abl. sg. n. of केवलसाहस, केवल + साहस — out of sheer rashness)
 
@@ -123,7 +123,7 @@ Vaiśampāyana spoke: then Pārtha — who had obtained foremost bow, two inexha
 
 **Translation:** Vaiśampāyana spoke: Then Pārtha—who had obtained the foremost bow, the two inexhaustible mighty quivers, the chariot, banner, and steeds—addressed Yudhiṣṭhira.
 
-**What happens:** then Pārtha — who had obtained the foremost bow, the two inexhaustible mighty quivers, the chariot, banner, and steeds — addressed Yudhiṣṭhira.
+**What happens:** Vaiśampāyana continues: Pārtha now spoke to Yudhiṣṭhira, having gained the peerless bow, a pair of never-empty strong quivers, the car, its flag and its horses.
 
 **Word-by-word:** वैशम्पायन (nom. sg. m. of वैशम्पायन — Vaiśampāyana) · उवाच (perf. 3 sg. of √वच् — spoke) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्राप्य (absolutive of प्र-√आप् — having obtained) · धनुः (acc. sg. n. of धनुस् — bow) · श्रेष्ठम् (acc. sg. n. of श्रेष्ठ — foremost) · अक्षय्यौ (printed अक्षय्यौ च महेषुधी, split अक्षय्यौ + च + महेषुधी, read अक्षय्यौ; nom. du. m. of अक्षय्य — inexhaustible) · च (indecl. — and) · महेषुधी (nom. du. m. of महेषुधि, महा + इषुधि — mighty quivers) · रथम् (acc. sg. m. of रथ — chariot) · ध्वजम् (acc. sg. m. of ध्वज — banner) · हयान् (printed हयांश्वैव, split हयान् + च + एव; acc. pl. m. of हय — steeds) · च (indecl. — and) · एव (indecl. — indeed) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · अभाषत (imperf. 3 sg. ātm. of अभि-√भाष् — addressed)
 

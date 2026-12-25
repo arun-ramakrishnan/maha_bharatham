@@ -130,7 +130,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "anxious for her garment and flustered, that best of sages beheld Menakā uncovered, of indescribable youth and beauty."
 
-**What happens:** Anxious for her garment and flustered, the best of sages beheld Menakā uncovered, of indescribable youth and beauty.
+**What happens:** Worried about her clothes and thrown off balance, that foremost seer saw Menakā with her robe fallen away, her youth and loveliness beyond words.
 
 **Word-by-word:** गृद्धाम् (acc. sg. f. — clinging; printed गृद्द्धां, for गृद्धाम्) · वाससि (loc. sg. n. — in garment) · संभ्रान्ताम् (acc. sg. f. — bewildered) · मेनकाम् (acc. sg. f. — Menakā) · मुनिसत्तमः (nom. sg. m. — best of sages: मुनि + सत्तम) · अनिर्देश्यवयोरूपाम् (acc. sg. f. — whose age and form cannot be stated: अनिर्देश्य + वयस् + रूप) · अपश्यत् (imperf. 3 sg. — saw) · विवृताम् (acc. sg. f. — revealed; printed हिवृतां) · तदा (indecl. — then)
 
@@ -162,7 +162,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "He invited her, and that blameless lady too consented; __ and there the two of them sported together for a very long time,"
 
-**What happens:** He invited her, and the blameless lady consented; there the two of them sported together for a very long time.
+**What happens:** He asked her to stay and the faultless woman agreed. The pair amused themselves there together for a long, long while,
 
 **Word-by-word:** न्यमन्त्रयत (imperf. 3 sg. of ni-√mantr — invited) · च (indecl. — and) · अपि (indecl. — also) · एनाम् (acc. sg. f. — her) · सा (nom. sg. f. — she) · च (indecl. — and) · अपि (indecl. — also) · ऐच्छत् (imperf. 3 sg. of √iṣ — consented) · अनिन्दिता (nom. sg. f. — blameless) · तौ (nom. dual m. — the two) · तत्र (indecl. — there) · सुचिरम् (indecl. — very long) · कालम् (acc. sg. m. — time) · उभौ (nom. dual m. — both) · व्यवहरताम् (imperf. dual of vi-√hṛ — associated) · तदा (indecl. — then)
 
@@ -228,7 +228,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "__ making a splashing sound in the water with his feet, he went to his hut on the river-island. Menakā, who was about to depart, heard the sound of the water."
 
-**What happens:** Making a splashing sound with his feet, he went to his hut on the river-island; Menakā, about to depart, heard the water's sound.
+**What happens:** He splashed the water with his feet as he walked back to his hut on the island in the river. Menakā, getting ready to leave, heard that splash.
 
 **Word-by-word:** पादैः (instr. pl. m. — with feet) · जलरवम् (acc. sg. m. — sound in water: जल + रव) · कृत्वा (gerund of √kṛ — having made) · अन्तरीपे (loc. sg. n. — on an island; printed अन्तर्ीपे) · कुटीम् (acc. sg. f. — hut; printed कुटीं) · गतः (nom. sg. m. — gone) · मेनका (nom. sg. f. — Menakā) · गन्तुकामा (nom. sg. f. — desiring to go: गन्तु + कामा) · तु (indecl. — but) · शुश्राव (perf. 3 sg. of √śru — heard) · जलनिस्वनम् (acc. sg. m. — sound of water: जल + निस्वन)
 
@@ -358,7 +358,7 @@ Kaṇva narrates: thus addressed, Śakra instructed the Wind, and at the appoint
 
 **Translation:** "There the birds (śakuntas) protected Menakā’s daughter; and I, having gone to perform my water-ablutions, beheld her lying there—"
 
-**What happens:** There the birds protected Menakā's daughter; and I, gone to perform my water-ablutions, beheld her lying there.
+**What happens:** The birds watched over Menakā's daughter there. I had gone to bathe for my ritual washing, and saw her lying there—
 
 **Word-by-word:** पर्यरक्षन्त (imperf. 3 pl. of pari-√rakṣ — protected) · ताम् (acc. sg. f. — her) · तत्र (indecl. — there) · शकुन्ताः (nom. pl. m. — birds) · मेनकात्मजाम् (acc. sg. f. — daughter of Menakā: मेनका + आत्मज) · उपस्परष्टुम् (inf. of upa-√spṛś — to touch; printed उपस्परष्टं) · गतः (nom. sg. m. — gone) · च (indecl. — and) · अहम् (nom. sg. — I) · अपश्यम् (imperf. 1 sg. of √paś — I saw) · शयिताम् (acc. sg. f. pres. mid. ptc. of √śī — lying) · इमाम् (acc. sg. f. — this one)
 

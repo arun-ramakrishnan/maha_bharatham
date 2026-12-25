@@ -211,7 +211,7 @@ def check_file(path):
 # size, content sha256, CHECK_VERSION). Only new/changed files are
 # re-judged; --changed limits the run to files dirty or new vs HEAD.
 
-CHECK_VERSION = "7"  # 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed) | 7: + containment metric (set containment>0.9 AND ordered LCS containment>0.9) catches shortened near-copies; pre-existing tracked files grandfathered via echo_legacy.json until the repair arc lands
+CHECK_VERSION = "8"  # 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed) | 7: + containment metric (set containment>0.9 AND ordered LCS containment>0.9, >=8 unique tokens) catches shortened near-copies | 8: D1 repair arc complete (887 lines / 300 files), echo_legacy.json removed; containment gate strict corpus-wide
 
 # --- Echo gate ----------------------------------------------------------
 # "What happens" must be a plain-language restatement, not a copy of the
@@ -226,25 +226,6 @@ _TR_RE = re.compile(r"\*\*Translation:\*\*\s*(.+)")
 def _echo_tokens(s):
     """Lowercased IAST-ish word tokens; ignore punctuation/verse tags."""
     return [w for w in _ECHO_WORD_RE.findall(s.lower()) if len(w) > 1]
-
-
-_ECHO_LEGACY = None
-
-
-def _echo_legacy_paths():
-    """Pre-containment-gate tracked files grandfathered for containment-only
-    deficits (helpers/echo_legacy.json); see CHECK_VERSION 7 note. Jaccard
-    deficits are never grandfathered."""
-    global _ECHO_LEGACY
-    if _ECHO_LEGACY is None:
-        try:
-            data = json.loads(
-                (Path(__file__).resolve().parent / "echo_legacy.json").read_text()
-            )
-            _ECHO_LEGACY = set(data.get("files", []))
-        except Exception:
-            _ECHO_LEGACY = set()
-    return _ECHO_LEGACY
 
 
 def _lcs_len(a, b):
@@ -264,13 +245,6 @@ def echo_deficits(text, path=None):
     """List of {verse, ratio} lines whose What happens echoes Translation."""
     wh = [m.group(1) for m in _WH_RE.finditer(text)]
     tr = [m.group(1) for m in _TR_RE.finditer(text)]
-    grandfathered = False
-    if path is not None:
-        try:
-            rel = str(Path(path).resolve().relative_to(Path(__file__).resolve().parent.parent))
-            grandfathered = rel in _echo_legacy_paths()
-        except Exception:
-            grandfathered = False
     out = []
     for i, (w, e) in enumerate(zip(wh, tr), 1):
         a, b = _echo_tokens(w), _echo_tokens(e)
@@ -300,7 +274,7 @@ def echo_deficits(text, path=None):
             and ordered > ECHO_MAX_RATIO
         )
         jaccard_hit = jaccard > ECHO_MAX_RATIO
-        if jaccard_hit or (containment_hit and not grandfathered):
+        if jaccard_hit or containment_hit:
             ratio = jaccard
             if containment_hit and not jaccard_hit:
                 ratio = max(containment, ordered)

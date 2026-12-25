@@ -130,7 +130,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **Translation:** There the king remained steadfast in his vows, O best of the Bharatas. Then, not long afterward, into that very forest, O lord of men,
 
-**What happens:** There the king stays steadfast in his vows, best of the Bharatas. Then, not long after, into that very forest, lord of men,
+**What happens:** The king stayed firm in his promises there, O finest of Bharatas. Soon after, into that same wood, O ruler of men,
 
 **Word-by-word:** नियमस्थः (nom. sg. m. of नियमस्थ — steadfast in his vows) · च (indecl. — and) · राजा (nom. sg. m. of राजन् — the king remained) · आसीत् (imperfect 3 sg. of √अस् — was) · तदा (indecl. — there) · भरतसत्तम (voc. sg. m. of भरतसत्तम — O best of the Bharatas) · ततः (indecl. — then) · नातिचिरात् (indecl. — not long afterward) · काले (loc. sg. m. of काल — at that time) · वनम् (acc. sg. n. of वन — into that very forest) · तत् (acc. sg. n. of तद् — that) · मनुजेश्वर (voc. sg. m. of मनुजेश्वर — O lord of men)
 
@@ -164,7 +164,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **Translation:** Then that king of kings, overcome with bashfulness, himself stepped upon it with his feet, O long-lived one—and from that, Drupada came into being.
 
-**What happens:** Then that king of kings, overcome with bashfulness, himself steps upon it with his feet, long-lived one — and from that, Drupada comes into being.
+**What happens:** Ashamed and shy, that greatest of rulers set his own foot upon it, O long-lived one, and out of that act Drupada was born.
 
 **Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. of राजन् — king) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · लज्जया (instr. sg. f. of लज्जा — overcome with bashfulness) · नृपतिः (nom. sg. m. of नृपति — that king) · स्वयम् (indecl. — himself) · पादाभ्याम् (instr. du. m. of पाद — with his feet) · आक्रमत (imperfect 3 sg. of √क्रम् — stepped upon it) · आयुष्मन् (printed आयुष्मंस्ततस्तु, read आयुष्मन्; voc. sg. m. of आयुष्मत् — O long-lived one) · ततः (indecl. — then) · तु (indecl. — but) · द्रुपदः (printed द्वुपदो, read द्रुपदः; nom. sg. m. of द्रुपद — Drupada) · अभवत् (imperfect 3 sg. of √भू — came into being)
 

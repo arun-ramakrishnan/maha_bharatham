@@ -110,7 +110,7 @@ The refusal and the kingly claim (1.191.21–24).
 
 **Translation:** " '—I shall not abandon my own dharma, and I will carry off the cow by force!' "
 
-**What happens:** I will not abandon my dharma; I will carry off the cow by force.
+**What happens:** 'I will never give up my duty,' he said. 'I mean to seize this cow by strength!'
 
 **Word-by-word:** स्वधर्मम् (acc. sg. m. — own dharma: स्व own + धर्म dharma; printed स्वधर्मं) · न (indecl. — not) · प्रहास्यामि (fut. 1 sg. of प्र + √हा — I shall abandon) · नेष्यामि (fut. 1 sg. of √नी — I shall lead away) · च (indecl. — and) · बलेन (instr. sg. n. — by force) · गाम् (acc. sg. f. of गो — the cow)
 
@@ -208,7 +208,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **Translation:** " '—you are being carried off by force, O blessed Nandinī, by Viśvāmitra. What can I do in this matter? For I am a forgiving Brahmin!' "
 
-**What happens:** You are being carried off by force by Viśvāmitra; what can I do? I am a forgiving Brahmin.
+**What happens:** 'Viśvāmitra is dragging you away against your will, good Nandinī. I can do nothing here, since I am a Brahmin who prefers to forgive.'
 
 **Word-by-word:** हियसे (passive pres. 2 sg. of √हि/√हृ — thou art dragged) · त्वम् (nom. sg. of त्वद् — thou) · बलात् (indecl./abl. — by force; printed बलाद्धद्रे) · भद्रे (printed हद्रे, read भद्रे — voc. sg. f. — O good one) · विश्वामित्रेण (instr. sg. m. — by Viśvāmitra) · नन्दिनि (voc. sg. f. — O Nandinī) · किम् (indecl. — what?) · कर्तव्यम् (gerundive nom./acc. sg. n. of √कृ — to be done; printed कर्तव्यं) · मया (instr. sg. of अस्मद् — by me) · तत्र (indecl. — there, in that matter) · क्षमावान् (nom. sg. m. — forbearing: क्षमा patience + वत् possessed; printed क्षमावान्त्राह्मणो) · ब्राह्मणः (printed त्राह्मणो, read ब्राह्मणः — nom. sg. m. — Brāhmaṇa) · हि (indecl. — for) · अहम् (nom. sg. — I)
 
@@ -232,7 +232,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **Translation:** "The cow said: 'Struck by whip-tips and staves, crying out like one without a protector, why do you overlook me, O blessed one, amid Viśvāmitra's terrible troops?'"
 
-**What happens:** The cow: struck by whips and staves, crying like one without a protector — why do you overlook me?
+**What happens:** The cow protested that whips and sticks had struck her and that she cried out like a creature with no guardian. 'Why ignore my cries, O holy sage, with Viśvāmitra's awful soldiers all around?'
 
 **Word-by-word:** कशाग्रदण्डाभिहताम् (acc. sg. f. — struck by whip-tip and staff: कशा whip + अग्र tip + दण्ड staff + अभिहत struck; printed कशाग्रदण्डाभिहतां) · क्रोशन्तीम् (pres. part. acc. sg. f. of √क्रुश् — crying out; printed क्रोशन्तीं) · माम् (acc. sg. of अस्मद् — me) · अनाथवत् (indecl. — like one without a protector: अनाथ unprotected + वत् like) · विश्वामित्रबलैः (printed बलैघोरैर्, read बलैः — instr. pl. n. — by Viśvāmitra’s forces) · घोरैः (printed घोरैर्, instr. pl. n. — dreadful) · भगवन् (voc. sg. m. of भगवत् — O Blessed) · किम् (indecl. — why?) · उपेक्षसे (pres. 2 sg. middle of उप + √ईक्ष् — dost overlook)
 
@@ -274,7 +274,7 @@ Nandinī defies abandonment and scatters the army (1.191.37–40).
 
 **Translation:** "Nandinī said: 'Have I then been abandoned by you, O blessed one, that you speak thus? If I am not abandoned by you, O Brahmin, I cannot be taken away by force!'"
 
-**What happens:** Nandinī: have I been abandoned, that you speak thus? If not abandoned, I cannot be taken by force.
+**What happens:** Nandinī asked whether he had cast her off, that he could speak so. 'If you have not given me up, O Brahmin, I cannot be seized by force.'
 
 **Word-by-word:** किम् (indecl. — what?) · नु (indecl. — then, indeed) · त्यक्ता (pp. nom. sg. f. of √त्यज् — abandoned) · अस्मि (pres. 1 sg. of √अस् — I am; printed त्यक्ताऽस्मि) · भगवन् (voc. sg. m. of भगवत् — O Blessed; printed भगवन्यदेवं) · यत् (indecl. — that; relative) · एवम् (indecl. — thus; printed यदेवं) · त्वम् (nom. sg. of त्वद् — thou) · प्रभाषसे (pres. 2 sg. middle of प्र + √भाष् — speakest) · अत्यक्ता (nom. sg. f. — not abandoned: अ + त्यक्ता) · अहम् (nom. sg. — I; printed अत्यक्ताऽहं) · त्वया (instr. sg. of त्वद् — by thee) · ब्रह्मन् (voc. sg. m. of ब्रह्मन् — O Brāhmaṇa; printed ब्रह्ान्) · नेतुम् (infinitive of √नी — to lead) · शक्या (gerundive nom. sg. f. of √शक् — able to be) · न (indecl. — not) · वै (indecl. — indeed) · बलात् (indecl./abl. — by force)
 

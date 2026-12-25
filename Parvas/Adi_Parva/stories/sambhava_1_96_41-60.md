@@ -217,7 +217,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta."
 
-**What happens:** Taking the lotus-eyed boy, immortal-like, they came from the forest to the delightful city inhabited by Duṣyanta.
+**What happens:** They led the lotus-eyed child, who looked like a god, out of the woods and into Duṣyanta's pleasant town.
 
 **Word-by-word:** गृहीत्वा (gerund of ग्रह् — having taken) · चामरप्रख्यम् (acc. sg. m. — resembling a chowry: चामर + प्रख्य) · पुत्रम् (acc. sg. m. — son) · कमललोचनम् (acc. sg. m. — lotus-eyed: कमल + लोचन) · आजग्मुः (printed आजग्मुश्, read आजग्मुः; perf. 3 pl. of आ + √गम् — came) · च (indecl. — and) · पुरम् (acc. sg. n. — city) · रम्यम् (acc. sg. n. — delightful) · दुष्यन्ताध्युषितम् (acc. sg. n. — dwelt in by Duṣyanta: दुष्यन्त + अध्युषित) · वनात् (abl. sg. n. — from the forest)
 
@@ -315,7 +315,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **Translation:** "graced with a grand, well-ordered royal highway, and embellished with gateways towering like the peaks of Mount Kailāsa;"
 
-**What happens:** graced with a grand, well-ordered royal highway, and embellished with gateways towering like Kailāsa's peaks;
+**What happens:** It had a broad, neat main street fit for kings, and gate arches rising as high as the summits of Kailāsa;
 
 **Word-by-word:** राजमार्गेण (printed राजमारगेण, read राजमार्गेण; instr. sg. m. — by the royal road: राज + मार्ग) · महता (instr. sg. m. of महत् — great) · सुविभक्तेन (instr. sg. m. — well divided) · शोभिताम् (pp. acc. sg. f. of √शुभ् — adorned) · कैलासशिखराकारगोपुरैः (instr. pl. m. — with gateways shaped like Kailāsa peaks: कैलास + शिखर + आकार + गोपुर) · समलङ्कृताम् (printed समलङ्गतां, read समलङ्कृताम्; pp. acc. sg. f. — adorned)
 

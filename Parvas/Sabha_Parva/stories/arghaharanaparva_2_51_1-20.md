@@ -192,7 +192,7 @@ The gods are mustered by companies (11–12); the lines meet (13–14); and the 
 
 **Translation:** the two Aśvins of mighty prowess, and all the other companies of the gods waged a most dreadful war against the Dānavas in due order
 
-**What happens:** The two Aśvins of great prowess and all other companies of the gods waged a dreadful war against the Dānavas in due order.
+**What happens:** In proper sequence the powerful Aśvins together with every other band of gods fought a grim battle against the Dānavas.
 
 **Word-by-word:** अश्विनौ (nom. du. m.; the two Aśvins) · च (indecl.; and) · महावीयौ (nom. du. m.; of mighty prowess — a vowel lost in print in the second member) · ये (nom. pl. m.; who) · चान्ये (nom. pl. m.; and the others — fused with 'and') · देवतागणाः (nom. pl. m.; companies of the gods) · चक्र्युद्धं (imperf. 3 pl. active; waged war — verb and object fused) · महाघोरं (acc. sg. n.; most dreadful) · दानवैश्च (instr. pl. m.; against the Dānavas — fused with 'and') · यथाक्रमम् (indecl.; in due order)
 
@@ -216,7 +216,7 @@ The gods are mustered by companies (11–12); the lines meet (13–14); and the 
 
 **Translation:** The demons struck down the gods together with the Gandharvas, Yakṣas, Nāgas, and Cāraṇas; thus harried and slain by the Daityas in battle, the hosts of the gods—
 
-**What happens:** The demons struck the gods, with Gandharvas, Yakṣas, Nāgas and Cāraṇas; slaughtered by the Daityas in battle, the hosts of the gods —
+**What happens:** The fiends attacked the gods and their Gandharva, Yakṣa, Nāga and Cāraṇa allies; pressed and slaughtered by the Daityas in the fight, the divine ranks —
 
 **Word-by-word:** प्रन्ति (imperf. 3 pl. active; struck down — a syllable lost in print at the start of the verb) · देवान्सगन्धर्वान्सयक्षोरगचारणान् (acc. pl. m.; the gods together with the Gandharvas, Yakṣas, Nāgas and Cāraṇas — six words printed fused) · ते (nom. pl. m.; they, the hosts of the gods — the subject waits at the verse's end) · वध्यमाना (nom. pl. pres. part.; being slaughtered) · दैतेयैर्देवसङ्गास्तदा (nom. pl. m.; by the Daityas, the hosts of the gods — three words printed fused) · रणे (loc. sg. m.; in battle)
 
@@ -266,7 +266,7 @@ The turn. The defeated gods reach Nārāyaṇa in their minds (16); Hari appears
 
 **Translation:** Harried and hard-pressed by the immortals, those Daityas and Dānavas broke and fled
 
-**What happens:** Harried by the immortals, those Daityas and Dānavas broke.
+**What happens:** Pressed hard by the immortals, the Daitya and Dānava ranks gave way and ran.
 
 **Word-by-word:** ते (nom. pl. m.; those) · बाध्यमाना (nom. pres. part.; harried and hard-pressed) · बिबुधैर्दुद्वुदैत्यदानवाः (nom. pl. m.; by the immortals, those Daityas and Dānavas broke and fled — instrumental, verb and subject printed fused; the verb has a stray syllable)
 

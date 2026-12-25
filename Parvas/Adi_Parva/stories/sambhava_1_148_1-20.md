@@ -230,7 +230,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **Translation:** Drupada’s dreadful shafts ranged across every quarter; then thousands of conches, kettle-drums, and tabors
 
-**What happens:** Drupada's dreadful shafts range every quarter; then thousands of conches, kettle-drums and tabors—
+**What happens:** Drupada's grim arrows swept through every direction; next rose thousands of conch horns, great drums, and little hand drums.
 
 **Word-by-word:** द्रुपदस्य (printed द्वुपदस्य, read द्रुपदस्य; gen. sg. m. of द्रुपद — Drupada's) · शराः (nom. pl. m. of शर — dreadful shafts) · घोराः (nom. pl. m. of घोर — dreadful) · विचेरुः (perfect 3 pl. of √चर् — ranged) · सर्वतोदिशम् (indecl. — across every quarter) · ततः (indecl. — then) · शङ्खाः (nom. pl. m. of शङ्ख — thousands of conches) · च (indecl. — and) · भेर्यः (nom. pl. f. of भेरी — kettle-drums) · च (indecl. — and) · मृदङ्गाः (nom. pl. m. of मृदङ्ग — tabors) · च (indecl. — and) · सहस्रशः (indecl. — by thousands)
 

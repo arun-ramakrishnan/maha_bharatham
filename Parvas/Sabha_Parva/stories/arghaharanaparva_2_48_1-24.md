@@ -308,7 +308,7 @@ The fourth share curbs the brigands (21); doors are never shut (21). He is guard
 
 **Translation:** “He himself was guardian of the realm, protector of women, keeper of his subjects, and shepherd of the kine and earth, O lord of men
 
-**What happens:** He was guardian of the realm, protector of women, of his subjects, and of cattle and earth, O lord of men.
+**What happens:** O king of men, this ruler watched over the whole domain and shielded its women, its people, its herds, and the land itself.
 
 **Word-by-word:** स (nom. sg. m. of तद्; he; printed fused with the following word) · एव (indecl. — indeed) · राष्ट्रपालोऽभूत् (nom. sg. m. of राष्ट्रपाल, rāṣṭra + pāl = to protect + perf. 3 sg. of √भू, bhū = to be; was guardian of the realm; printed fused with the following word) · त्रीपालोऽभवदर्जुनः (nom. sg. m. of स्त्रीपाल as printed + imperf. 3 sg. of √भू, bhū = to be + nom. sg. m. of अर्जुन; protector of women was Arjuna; printed fused) · स (nom. sg. m. of तद्; he) · एवासीदजापालः (indecl. + perf. 3 sg. of √अस्, as = to be + nom. sg. m. of अजापाल, aja + pāla; was keeper of the subjects; printed fused) · स (nom. sg. m. of तद्; he) · गोपालो (nom. sg. m. of गोपाल, go + pāla; protector of cattle; printed fused with the following word) · विशाम्पते (voc. sg. m. of विशाम्पति, viśām + pati; O lord of men)
 

@@ -61,7 +61,7 @@ The escape is invisible; the town reads only ashes, and names its author aloud.
 
 **Translation:** Extinguishing the flames, those people then beheld that house of lac burned to ashes, together with the minister Purocana.
 
-**What happens:** extinguishing flames; those people then beheld; house of lac burned; minister Purocana too.
+**What happens:** After putting out the fire, the people saw the lac house reduced to cinders, with the minister Purocana burned in it too.
 
 **Word-by-word:** निर्वापयन्तः (printed निर्वापयन्तो; nom. pl. m. causative pres. ppl. of निर् + √वप् — extinguishing) · ज्वलनम् (acc. sg. m. — flame) · ते (nom. pl. m. of तद् — those) · जनाः (nom. pl. m. — people) · ददृशुः (printed दद्दशुः; perf. 3 pl. of √दृश् — beheld) · ततः (indecl. — then) · जातुषम् (acc. sg. n. — made of lac) · तत् (acc. sg. n. of तद् — that) · गृहम् (acc. sg. n. — house) · दग्धम् (acc. sg. n. — burned) · अमात्यम् (acc. sg. m. — minister) · च (indecl. — and) · पुरोचनम् (acc. sg. m. — Purocana)
 

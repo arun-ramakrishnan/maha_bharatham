@@ -186,7 +186,7 @@ Vasiṣṭha's utility to kingship: earth won, sacrifices performed (1.190.11–
 
 **Translation:** "Obtaining this Vasiṣṭha, foremost of sages, as their family priest, those kings performed great sacrifices, O delight of the Kurus."
 
-**What happens:** Obtaining Vasiṣṭha as family priest, those kings performed great sacrifices.
+**What happens:** The kings chose Vasiṣṭha, the best of sages, to serve as their family priest. Then they held grand sacrificial rites.
 
 **Word-by-word:** पुरोहितं (printed पुरोहितं, read पुरोहितम्; acc. sg. m. — family priest) · इमं (printed इमं, read इमम्; acc. sg. m. of इदम् — this) · प्राप्य (gerund of प्र + √आप् — obtaining) · वसिष्ठं (printed वसिष्ठं, read वसिष्ठम्; acc. sg. m. — Vasiṣṭha) · ऋषिसत्तमं (printed ऋषिसत्तमं, read ऋषिसत्तमम्; acc. sg. m. — foremost of sages) · ईजिरे (perfect 3 pl. of √यज् — performed sacrifices) · क्रतुभिः (printed क्रतुभिस्, read क्रतुभिः; instr. pl. m. — with sacrifices) · च (indecl. — and) · एव (indecl. — indeed) · नृपाः (printed नृपास्, read नृपाः; nom. pl. m. — kings) · ते (nom. pl. m. of तद् — those) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus)
 

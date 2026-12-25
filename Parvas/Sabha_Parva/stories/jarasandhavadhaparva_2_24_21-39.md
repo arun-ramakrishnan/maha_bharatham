@@ -234,7 +234,7 @@ Then Jarāsandha struck Bhīma full upon chest with his fist, and Bhīma in turn
 
 **Translation:** Then, filled with fierce ardor to vanquish the unconquered Jarāsandha, Vṛkodara—foremost of the strong, delight of the Kurus—seized hold of him!
 
-**What happens:** then, filled with fierce ardour to vanquish the unconquered Jarāsandha, Vṛkodara — foremost of the strong, delight of the Kurus — seized hold of him!
+**What happens:** Vṛkodara, the Kurus' delight and foremost in might, seized Jarāsandha, burning with fierce resolve to subdue the never-subdued king.
 
 **Word-by-word:** ततः (indecl. — then) · तम् (acc. sg. m. of तत् — him) · अजितम् (acc. sg. m. of अजित, अ + जित — unconquered) · जेतुम् (inf. caus. of √जि — to vanquish) · जरासन्धम् (acc. sg. m. of जरासन्ध — Jarāsandha) · वृकोदरः (nom. sg. m. of वृकोदर, वृक + उदर — Vṛkodara, Bhīma) · संरम्भात् (abl. sg. m. of संरम्भ — filled with fierce ardour, from ardour) · बलिनाम् (gen. pl. m. of बलिन् — of the strong) · श्रेष्ठः (nom. sg. m. of श्रेष्ठ — foremost) · जग्राह (perf. 3 sg. of √ग्रह् — seized hold [of him]) · कुरुनन्दनः (nom. sg. m. of कुरुनन्दन, कुरु + नन्दन — delight of the Kurus)
 

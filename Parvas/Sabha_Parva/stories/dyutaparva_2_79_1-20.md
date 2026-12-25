@@ -111,7 +111,7 @@ The noble kings—true to their vows, steadfast in austerities, accomplished in 
 
 **Translation:** With utmost reverence and unhurried care, O Bhārata, the monarchs themselves lifted up and brought diverse vessels of every kind for his royal consecration.
 
-**What happens:** With reverence and unhurried care, the monarchs themselves lifted and brought diverse vessels for the consecration.
+**What happens:** O Bhārata, the kings themselves carefully raised every sort of ceremonial vessel and carried them in for the anointing, with deep respect and no haste.
 
 **Word-by-word:** आजहुः (perf. 3 pl. — they brought) · तत्र (printed त्र, read तत्र; indecl. — there) · सत्कृत्य (gerund — having honored, with reverence) · स्वयम् (indecl. — themselves) · उद्यम्य (gerund — having lifted up) · भारत (voc. sg. m. — O Bhārata) · अभिषेकार्थम् (indecl. — for the consecration) · अव्यग्राः (nom. pl. m. — unhurried) · भाण्डम् (acc. sg. n. — vessels) · उद्चावचम् (printed उद्चावचं, read उद्चावचम्; acc. sg. n. — of every kind) · नृपाः (nom. pl. m. — monarchs)
 
@@ -137,7 +137,7 @@ The mighty Sunītha brought the lower timber-frame, and the lord of the Cedis bo
 
 **Translation:** The mighty Sunītha joyfully brought the lower timber-frame of the chariot, and the lord of the Cedis himself bore the lofty standard.
 
-**What happens:** Mighty Sunītha joyfully brought the chariot's lower frame, and the lord of the Cedis bore the lofty standard.
+**What happens:** Strong Sunītha gladly carried the chariot's bottom wooden frame, while the Cedi king lifted the tall banner himself.
 
 **Word-by-word:** सुनीथः (nom. sg. m. — Sunītha) · प्रीतिमान् (printed प्रीतिमांश्चैव, read प्रीतिमान्; nom. sg. m. — joyful) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — indeed) · अनुकर्षम् (printed ह्यनुकर्ष, read अनुकर्षम्; acc. sg. m. — the lower timber-frame) · महाबलः (nom. sg. m. — mighty) · ध्वजम् (acc. sg. m. — the standard) · चेदिपतिः (nom. sg. m. — the lord of the Cedis) · च (indecl. — and) · एव (indecl. — indeed) · महार्षीत् (imperf. 3 sg. — bore) · स्वयम् (printed त्वयमुद्यतम्, read स्वयम्; indecl. — himself) · उद्यतम् (pp. acc. sg. m. — lofty, raised)
 
@@ -169,7 +169,7 @@ The mighty Sunītha brought the lower timber-frame, and the lord of the Cedis bo
 
 **Translation:** Thereafter Dhaumya and the mighty ascetic Vyāsa consecrated him, placing the sages Nārada and Asita Devala at their head.
 
-**What happens:** Dhaumya and Vyāsa consecrated him, placing Nārada and Asita Devala at their head.
+**What happens:** The anointing was performed by Dhaumya and the great hermit Vyāsa, with Nārada and Asita Devala leading the seers.
 
 **Word-by-word:** अभ्यषिञ्चत् (imperf. 3 sg. — consecrated) · तु (printed तो धौम्यो, read तु; indecl. — thereafter) · धौम्यः (nom. sg. m. — Dhaumya) · व्यासः (nom. sg. m. — Vyāsa) · च (indecl. — and) · सुमहातपाः (nom. sg. m. — the mighty ascetic) · नारदम् (acc. sg. m. — Nārada) · च (indecl. — and) · पुरस्कृत्य (gerund — having placed at their head) · देवलम् (acc. sg. m. — Devala) · च (indecl. — and) · असितम् (acc. sg. m. — Asita) · मुनिम् (acc. sg. m. — the sage)
 
@@ -203,7 +203,7 @@ With joyful hearts the great seers attended the consecration, with Jāmadagnya a
 
 **Translation:** Sātyaki of unfailing prowess held the royal parasol above him, while Dhanañjaya and Bhīmasena the Pāṇḍava waved the two fans.
 
-**What happens:** Sātyaki held the royal parasol, while Dhanañjaya and Bhīmasena waved the two fans.
+**What happens:** Above the king Sātyaki, whose valour never failed, carried the state umbrella; Dhanañjaya and Bhīmasena Pāṇḍava fanned him with the twin fly-whisks.
 
 **Word-by-word:** अधारयत् (imperf. 3 sg. — held) · छत्रम् (acc. sg. n. — the royal parasol) · अस्य (gen. sg. m. — above him) · सात्यकिः (nom. sg. m. — Sātyaki) · सत्यविक्रमः (nom. sg. m. — of unfailing prowess) · धनञ्चयः (nom. sg. m. — Dhanañjaya) · च (indecl. — and) · व्यजने (acc. du. n. — the two fans) · भीमसेनः (nom. sg. m. — Bhīmasena) · च (indecl. — and) · पाण्डवः (nom. sg. m. — the Pāṇḍava)
 

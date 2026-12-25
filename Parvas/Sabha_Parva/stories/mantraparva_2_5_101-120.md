@@ -122,7 +122,7 @@ Abiding in trayī-rooted dharma practised by ancients (101); twice-born eating s
 
 **Translation:** I trust neither grief nor wrath is ever provoked by you, O sinless one—and surely an auspicious-handed person stands ever beside you invoking blessings!
 
-**What happens:** grief, nor wrath, is provoked by you, O sinless one; an auspicious-handed person stands beside you.
+**What happens:** O sinless one, I trust you have roused no grief or rage, since one whose hands bring good fortune stands at your side calling down blessings.
 
 **Word-by-word:** कश्चित् (printed कश्चिच्छोको, split कश्चित् + शोकः; indecl. — ever) · शोकः (nom. sg. m. of शोक — grief) · न (indecl. — not) · मन्युः (printed मन्युर्वा, split मन्युः + वा; nom. sg. m. of मन्यु — wrath) · वा (indecl. — or) · त्वया (instr. sg. of त्वद् — by you) · प्रोत्पाद्यते (printed प्रोत्पाद्यतेऽनघ, split प्रोत्पाद्यते + अनघ; pres. 3 sg. pass. of प्र-उत्-√पद् caus. — is provoked) · अनघ (voc. sg. m. of अनघ — O sinless one) · अपि (indecl. — also) · मङ्गलहस्तः (printed मङ्गलहस्तश्च, split मङ्गलहस्तः + च; nom. sg. m. of मङ्गलहस्त — auspicious-handed) · च (indecl. — and) · जनः (nom. sg. m. of जन — person) · पार्श्वे (printed पार्श्वेऽनुतिष्ठति, split पार्श्वे + अनुतिष्ठति; loc. sg. n. of पार्श्व — beside you) · अनुतिष्ठति (pres. 3 sg. of अनु-√स्था — stands)
 

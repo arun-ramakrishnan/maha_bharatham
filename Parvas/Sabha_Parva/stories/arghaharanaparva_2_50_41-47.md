@@ -138,7 +138,7 @@ The catalogue reaches past the present into the last age: Kalki to come at Kali'
 
 **Translation:** “These and many other manifestations of Viṣṇu, attended by hosts of gods, are hymned in the Purāṇas by knowers of the sacred Word.”
 
-**What happens:** These and many other manifestations of Viṣṇu, attended by hosts of gods, are sung in the Purāṇas by knowers of the sacred Word.
+**What happens:** Men versed in the sacred texts recount in the Purāṇas these forms of Viṣṇu and many more, surrounded by troops of celestial beings.
 
 **Word-by-word:** एते (nom. pl. m. of एतद्; these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य; others) · च (indecl. — and) · बहवः (nom. pl. m. of बहु; many) · विष्णोः (gen. sg. m.; of Viṣṇu; final visarga fused with the next word in print) · देवगणैः (instr. pl. m. of देवगण; attended by hosts of gods) · युताः (nom. pl. m. pp. of √युज्, yuj = to join; attended) · प्रादुर्भावाः (nom. pl. m. of प्रादुर्भाव, pradur + √भू; manifestations) · पुराणेषु (loc. pl. n. of पुराण; in the Purāṇas) · गीयन्ते (pres. passive 3 pl. of √गै, gai = to sing; are sung) · ब्रह्मवादिभिः (instr. pl. m. of ब्रह्मवादिन्; by knowers of the sacred Word)
 

@@ -48,7 +48,7 @@ Hiḍimbā pursues the Pāṇḍavas and declares love at first sight (1–4).
 
 **Translation:** Vaiśaṃpāyana said: That sister of the Rākṣasa, Hiḍimbā, swiftly hastened after the Pāṇḍavas, addressing them.
 
-**What happens:** that sister of the rākṣasa; Hiḍimbā; swiftly hastened after; addressing the Pāṇḍavas
+**What happens:** Vaiśampāyana said that Hiḍimbā, the demon's sister, hurried quickly after the Pāṇḍavas and called out to them.
 
 **Word-by-word:** सा (nom. sg. f. of तद् — she) · तान् (acc. pl. m. of तद् — them) · एव (indecl. — indeed) · आपतत् (imperfect 3 sg. of आ + √पत् — hastened) · तूर्णम् (printed आपत्तूर्णम्, read तूर्णम्; indecl. — swiftly) · भगिनी (nom. sg. f. of भगिनी — sister) · तस्य (gen. sg. m. of तद् — of that) · रक्षसः (gen. sg. n. of रक्षस् — Rākṣasa) · अब्रुवाणा (pres. part. nom. sg. f. of √ब्रू — addressing) · हिडिम्बा (nom. sg. f. — Hiḍimbā) · तु (indecl. — and) · राक्षसी (nom. sg. f. of राक्षसी — Rākṣasī) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · प्रति (indecl. — toward)
 
@@ -56,7 +56,7 @@ Hiḍimbā pursues the Pāṇḍavas and declares love at first sight (1–4).
 
 **Translation:** Bowing to Kuntī and to King Yudhiṣṭhira the Pāṇḍava, and honouring them all, she spoke to Bhīmasena:
 
-**What happens:** bowing to Kuntī and Dharma-king Pāṇḍava; honouring all; spoke to Bhīmasena
+**What happens:** She bowed to Kuntī and to the Pāṇḍava king Yudhiṣṭhira, paid respect to everyone, and then said to Bhīmasena:
 
 **Word-by-word:** अभिवाद्य (gerund causative of अभि + √वाद् — having bowed) · ततः (indecl. — then) · कुन्तीम् (acc. sg. f. — Kuntī) · धर्मराजम् (acc. sg. m. — King Yudhiṣṭhira) · च (indecl. — and) · पाण्डवम् (acc. sg. m. — the Pāṇḍava) · अभिपूज्य (gerund of अभि + √पूज् — having honoured) · ततः (indecl. — then) · सर्वान् (acc. pl. m. of सर्व — them all) · भीमसेनम् (acc. sg. m. — Bhīmasena) · अभाषत (imperfect 3 sg. ātmanepada of अभि + √भाष् — spoke to)
 
@@ -64,7 +64,7 @@ Hiḍimbā pursues the Pāṇḍavas and declares love at first sight (1–4).
 
 **Translation:** “At the very sight of you I fell under the sway of Manmatha; forsaking my brother’s cruel command, I have remained devoted solely to you.
 
-**What happens:** at sight of you; fell under Manmatha's sway; forsaking brother's cruel command; devoted solely to you
+**What happens:** 'The moment I saw you, the god of love took hold of me. I gave up my brother's harsh order and have kept my heart fixed on you alone.'
 
 **Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · ते (gen. sg. of त्वद् — your) · दर्शनात् (abl. sg. n. of दर्शन — at the sight) · एव (indecl. — very) · मन्मथस्य (gen. sg. m. — of Manmatha) · वशम् (acc. sg. m. of वश — sway) · गता (pp. nom. sg. f. of √गम् — fallen under) · क्रूरम् (acc. sg. n. — cruel) · भ्रातृवचः (acc. sg. n. — my brother's command) · हित्वा (gerund of √हा — forsaking) · सा (nom. sg. f. of तद् — she) · त्वाम् (acc. sg. of त्वद् — you) · एव (indecl. — alone) · अनिरुन्धती (pres. part. nom. sg. f. causative of अनु + √रुध् — devoted, intent on)
 
@@ -72,7 +72,7 @@ Hiḍimbā pursues the Pāṇḍavas and declares love at first sight (1–4).
 
 **Translation:** I beheld your prowess against that fierce-looking Rākṣasa; longing to serve you, I desire to attend upon your person.”
 
-**What happens:** beheld your prowess against fierce rākṣasa; longing to serve; desire to attend upon your person
+**What happens:** 'I watched how strong you were against that grim demon, and I longed to wait on you and stay by your side.'
 
 **Word-by-word:** राक्षसे (loc. sg. m. — against the Rākṣasa) · रौद्रसङ्काशे (loc. sg. m. — fierce-looking) · तव (gen. sg. of त्वद् — your) · अपश्यम् (imperfect 1 sg. of √दृश् — I beheld) · विचेष्टितम् (acc. sg. n. — prowess) · अहम् (nom. sg. of अस्मद् — I) · शुश्रूषुः (desiderative nom. sg. f. of √श्रु — longing to serve) · इच्छेयम् (opt. 1 sg. ātmanepada of √इष् — I would desire) · तव (gen. sg. of त्वद् — your) · गात्रम् (acc. sg. n. of गात्र — person) · निषेवितुम् (infinitive causative of निर् + √सेव् — to attend upon)
 
@@ -90,7 +90,7 @@ Bhīma warns of rākṣasa enmity; Yudhiṣṭhira forbids slaying a woman (5–
 
 **Translation:** Bhīmasena said: “Rākṣasas remember enmity and resort to deluding magic. O Hiḍimbā, walk this very path trodden by your brother!”
 
-**What happens:** rākṣasas remember enmity; resort to deluding magic; O Hiḍimbā; walk this path trodden by your brother
+**What happens:** Bhīmasena answered, 'Demons never forget a grudge and use tricks to beguile. Hiḍimbā, follow the same road your brother took!'
 
 **Word-by-word:** स्मरन्ति (pres. 3 pl. of √स्मृ — remember) · वैरम् (acc. sg. n. of वैर — enmity) · रक्षांसि (nom. pl. n. of रक्षस् — Rākṣasas) · मायाम् (acc. sg. f. of माया — magic) · आश्रित्य (gerund of आ + √श्रि — resorting to) · मोहिनीम् (acc. sg. f. — deluding) · हिडिम्बे (voc. sg. f. — O Hiḍimbā) · ब्रज (imper. 2 sg. of √व्रज् — walk) · पन्थानम् (acc. sg. m. of पन्थन् — the path) · त्वम् (nom. sg. of त्वद् — you) · इमम् (acc. sg. m. of इदम् — this) · भ्रातृसेवितम् (acc. sg. m. — trodden by your brother)
 
@@ -98,7 +98,7 @@ Bhīma warns of rākṣasa enmity; Yudhiṣṭhira forbids slaying a woman (5–
 
 **Translation:** Yudhiṣṭhira said: “Even in anger, O tiger among men, Bhīma, do not slay a woman! Guard dharma even above the protection of your own body, O Pāṇḍava.
 
-**What happens:** even in anger; tiger among men Bhīma; do not slay woman; guard dharma above body's protection; Pāṇḍava
+**What happens:** Yudhiṣṭhira said, 'Bhīma, tiger among men, never kill a woman, even in rage. O Pāṇḍava, hold duty dearer than your own life itself.'
 
 **Word-by-word:** क्रुद्धः (pp. nom. sg. m. of √क्रुध् — even in anger) · अपि (indecl. — even) · पुरुषव्याघ्र (voc. sg. m. — O tiger among men) · भीम (voc. sg. m. — O Bhīma) · मा (indecl. — never) · स्म (indecl. — ever) · स्त्रियम् (printed ख्रियं, read स्त्रियम्; acc. sg. f. of स्त्री — a woman) · वधीः (aor. 2 sg. of √हन् — slay) · शरीरगुप्तिम् (acc. sg. f. — the protection of your body) · अभ्यधिकम् (acc. sg. m. — above) · धर्मम् (acc. sg. m. of धर्म — dharma) · गोपाय (imper. 2 sg. causative of √गुप् — guard) · पाण्डव (voc. sg. m. — O Pāṇḍava)
 
@@ -106,7 +106,7 @@ Bhīma warns of rākṣasa enmity; Yudhiṣṭhira forbids slaying a woman (5–
 
 **Translation:** You have slain that mighty one who came with murderous intent; what can that Rākṣasa’s sister do to us, even if enraged?”
 
-**What happens:** slain mighty one with murderous intent; what can rākṣasa's sister do to us even enraged
+**What happens:** 'You have killed the strong demon who came to murder us. What harm can his sister do to us, even if she is furious?'
 
 **Word-by-word:** वधाभिप्रायम् (acc. sg. m. — with murderous intent) · आयान्तम् (pres. part. acc. sg. m. of आ + √या — coming) · अवधीः (aor. 2 sg. of √हन् — you have slain) · त्वम् (nom. sg. of त्वद् — you) · महाबलम् (acc. sg. m. — the mighty one) · रक्षसः (gen. sg. n. of रक्षस् — Rākṣasa's) · तस्य (gen. sg. m. of तद् — that) · भगिनी (nom. sg. f. of भगिनी — sister) · किम् (nom. sg. n. of किम् — what) · नः (dat. pl. of अस्मद् — against us) · क्रुद्धा (pp. nom. sg. f. of √क्रुध् — even enraged) · करिष्यति (fut. 3 sg. of √कृ — can she do)
 
@@ -132,7 +132,7 @@ Hiḍimbā bows to Kuntī and petitions her with love's anguish and her terms (8
 
 **Translation:** “Noble lady, you know the anguish that women suffer here from love; that very anguish has come upon me on account of Bhīmasena, O auspicious one.
 
-**What happens:** noble lady know; anguish women suffer from love; that very anguish come upon me; on account of Bhīmasena; auspicious
+**What happens:** 'Good lady, you know how women ache with love in this place. That same pain has struck me because of Bhīmasena, O lucky one.'
 
 **Word-by-word:** आये (printed आये, read आर्ये; voc. sg. f. — O noble lady) · जानासि (pres. 2 sg. of √ज्ञा — you know) · यत् (acc. sg. n. of यद् — which) · दुःखम् (acc. sg. n. of दुःख — anguish) · इह (indecl. — here) · स्त्रीणाम् (gen. pl. f. of स्त्री — of women) · अनङ्गजम् (acc. sg. n. — born of love) · तत् (nom. sg. n. of तद् — that very) · इदम् (nom. sg. n. of इदम् — this) · माम् (acc. sg. of अस्मद् — me) · अनुप्राप्तम् (pp. acc. sg. n. of अनु + प्र + √आप् — has come upon) · भीमसेनकृते (loc. sg. n. — on account of Bhīmasena) · शुभे (voc. sg. f. — O auspicious one)
 
@@ -140,7 +140,7 @@ Hiḍimbā bows to Kuntī and petitions her with love's anguish and her terms (8
 
 **Translation:** I endured that supreme torment awaiting the right moment; that very moment has now arrived, which will bring the dawn of my happiness.”
 
-**What happens:** endured supreme torment; awaiting right moment; that moment now arrived; will bring dawn of happiness
+**What happens:** 'I bore that awful pain while waiting for the proper time. Now that time has come, and it will bring me the start of joy.'
 
 **Word-by-word:** सोढम् (pp. nom. sg. n. of √सह् — endured) · तत् (acc. sg. n. of तद् — that) · परमम् (acc. sg. n. — supreme) · दुःखम् (acc. sg. n. of दुःख — torment) · मया (instr. sg. of अस्मद् — by me) · कालप्रतीक्षया (instr. sg. f. — awaiting the right moment) · सः (nom. sg. m. of तद् — that) · अयम् (nom. sg. m. of इदम् — very) · अभ्यागतः (pp. nom. sg. m. of अभि + आ + √गम् — arrived) · कालः (nom. sg. m. of काल — moment) · भविता (nom. sg. m. of भवितृ — will be) · मे (gen. sg. of अस्मद् — my) · सुखोदयः (nom. sg. m. — dawn of happiness)
 
@@ -148,7 +148,7 @@ Hiḍimbā bows to Kuntī and petitions her with love's anguish and her terms (8
 
 **Translation:** “Forsaking my friends, my own law, and my kinsfolk, I have chosen this tiger among men, your son, as my husband, O auspicious one.
 
-**What happens:** forsaking friends, own law, kinsfolk; chosen this tiger among men; your son; as husband; auspicious
+**What happens:** 'I left behind my friends, my people's rules, and my own family, and chose this tiger among men, your son, to be my husband, O lucky one.'
 
 **Word-by-word:** मया (instr. sg. of अस्मद् — by me) · हि (indecl. — indeed) · उत्सृज्य (gerund of उत् + √सृज् — forsaking) · सुहदः (acc. pl. m. of सुहृद् — friends) · स्वधर्मम् (acc. sg. m. — my own law) · स्वजनम् (acc. sg. m. — my kinsfolk) · तथा (indecl. — and) · वृतः (pp. nom. sg. m. of √वृ — chosen) · अयम् (nom. sg. m. of इदम् — this) · पुरुषव्याघ्रः (nom. sg. m. — tiger among men) · तव (gen. sg. of त्वद् — your) · पुत्रः (nom. sg. m. of पुत्र — son) · पतिः (nom. sg. m. of पति — husband) · शुभे (voc. sg. f. — O auspicious one)
 
@@ -164,7 +164,7 @@ Hiḍimbā bows to Kuntī and petitions her with love's anguish and her terms (8
 
 **Translation:** Therefore you ought to show compassion to me, O fair-complexioned lady—whether deeming me foolish, or devoted, or one who has followed you.
 
-**What happens:** you ought show compassion to me; fair-complexioned lady; whether deeming me foolish or devoted or one who followed
+**What happens:** 'So have mercy on me, bright-skinned lady, whether you think me silly, or loyal, or simply a woman who has come to you.'
 
 **Word-by-word:** यत् (nom. sg. n. of यद् — therefore) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · कृपाम् (acc. sg. f. of कृपा — compassion) · कर्तुम् (infinitive of √कृ — to show) · मयि (loc. sg. of अस्मद् — to me) · त्वम् (nom. sg. of त्वद् — you) · वरवर्णिनि (voc. sg. f. — O fair-complexioned lady) · मत्वा (gerund of √मन् — deeming) · मूढा (nom. sg. f. — foolish) · इति (indecl. — thus) · तत् (acc. sg. n. of तद् — me) · माम् (acc. sg. of अस्मद् — me) · त्वम् (nom. sg. of त्वद् — you) · भक्ता (nom. sg. f. — devoted) · वा (indecl. — or) · अनुगता (pp. nom. sg. f. of अनु + √गम् — one who has followed) · इति (indecl. — thus) · वा (indecl. — or)
 
@@ -172,7 +172,7 @@ Hiḍimbā bows to Kuntī and petitions her with love's anguish and her terms (8
 
 **Translation:** O blessed one, unite me with this son of yours as my husband! Taking this god-like one with me, I shall roam at will and bring him back again—put your trust in me, O auspicious one!
 
-**What happens:** O blessed one unite me with this son as husband; taking god-like one roam at will; bring back again; put trust in me auspicious
+**What happens:** 'O holy lady, let me marry this son of yours! I will take this godlike one with me wherever I please and bring him back — trust me, O fortunate one!'
 
 **Word-by-word:** भर्ता (nom. sg. m. of भर्तृ — husband) · अनेन (instr. sg. m. of इदम् — with this) · महाभागे (voc. sg. f. — O blessed one) · संयोजय (imper. 2 sg. causative of सम् + √युज् — unite me) · सुतेन (instr. sg. m. of सुत — with your son) · हि (indecl. — indeed) · समुपादाय (gerund of सम् + उप + आ + √दा — taking) · गच्छेयम् (opt. 1 sg. of √गम् — I shall go) · यथेष्टम् (indecl. — at will) · देवरूपिणम् (acc. sg. m. — the godlike one) · पुनः (indecl. — again) · च (indecl. — and) · एव (indecl. — indeed) · आनयिष्यामि (fut. 1 sg. causative of आ + √नी — I shall bring back) · विस्रम्भम् (acc. sg. m. of विस्रम्भ — trust) · कुरु (imper. 2 sg. of √कृ — put) · मे (gen. sg. of अस्मद् — in me) · शुभे (voc. sg. f. — O auspicious one)
 
@@ -190,7 +190,7 @@ Hiḍimbā explains her hope for an appointed time, her love growing with Bhīma
 
 **Translation:** For I had hoped to obtain my appointed time before my brother’s casting off, but then he rushed upon us in the night desiring to slay Bhīmasena.”
 
-**What happens:** hoped to obtain appointed time before brother's casting off; then he rushed at night desiring to slay Bhīmasena
+**What happens:** 'I had hoped to win my chance before my brother gave up his life, but he attacked us at night, meaning to kill Bhīmasena.'
 
 **Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · हि (indecl. — indeed) · समये (loc. sg. m. of समय — at the appointed time) · लप्स्ये (fut. 1 sg. ātmanepada of √लभ् — I would obtain) · प्राक् (indecl. — before) · भ्रातुः (gen. sg. m. of भ्रातृ — my brother's) · अपराजनात् (abl. sg. n. — casting off) · ततः (indecl. — then) · सः (nom. sg. m. of तद् — he) · अभ्यपतत् (imperfect 3 sg. of अभि + √पत् — rushed) · रात्रौ (loc. sg. f. of रात्रि — at night) · भीमसेनजिघांसया (instr. sg. f. — desiring to slay Bhīmasena)
 
@@ -198,7 +198,7 @@ Hiḍimbā explains her hope for an appointed time, her love growing with Bhīma
 
 **Translation:** “The more he strode forth in valour and overwhelmed his foe, the more, infatuated by love, I drew near to the Pāṇḍava.
 
-**What happens:** the more he strode in valour and overwhelmed foe; the more infatuated by love; drew near to Pāṇḍava
+**What happens:** 'The more he showed his might and crushed his enemy, the more love crazed me and pulled me closer to that Pāṇḍava.'
 
 **Word-by-word:** यथा (indecl. — the more) · यथा (indecl. — more) · विक्रमते (pres. 3 sg. ātmanepada of वि + √क्रम् — strode in valour) · यथा (indecl. — as) · अरिम् (acc. sg. m. of अरि — his foe) · अधितिष्ठति (pres. 3 sg. of अधि + √स्था — overwhelms) · तथा (indecl. — the more) · तथा (indecl. — so) · समासाद्य (gerund of सम् + आ + √सद् — drawing near) · पाण्डवम् (acc. sg. m. — the Pāṇḍava) · काममोहिता (pp. nom. sg. f. — infatuated by love)
 
@@ -214,7 +214,7 @@ Hiḍimbā explains her hope for an appointed time, her love growing with Bhīma
 
 **Translation:** United with your son, a youthful maiden of divine beauty, I shall attend upon you all, placing Vṛkodara foremost.
 
-**What happens:** united with your son; youthful maiden divine beauty; attend upon you all; placing Vṛkodara foremost
+**What happens:** 'As a young girl with heavenly beauty joined to your son, I will serve all of you, with Vṛkodara first in my care.'
 
 **Word-by-word:** पुत्रेण (instr. sg. m. of पुत्र — with your son) · तव (gen. sg. of त्वद् — your) · संयुक्ता (pp. nom. sg. f. of सम् + √युज् — united) · युवतिः (nom. sg. f. of युवति — a youthful maiden) · देवरूपिणी (nom. sg. f. — of divine beauty) · सर्वान् (acc. pl. m. of सर्व — upon you all) · वः (acc. pl. of त्वद् — you) · अहम् (nom. sg. of अस्मद् — I) · उपस्थास्ये (fut. 1 sg. ātmanepada of उप + √स्था — shall attend) · पुरस्कृत्य (gerund of पुरस् + √कृ — placing foremost) · वृकोदरम् (acc. sg. m. — Vṛkodara)
 
@@ -222,7 +222,7 @@ Hiḍimbā explains her hope for an appointed time, her love growing with Bhīma
 
 **Translation:** Ever vigilant while you rest, eager to serve you again and again, I shall carry you across distress like a handmaid, O bulls among men.
 
-**What happens:** vigilant while you rest; eager to serve again and again; carry across distress like handmaid; O bulls among men
+**What happens:** 'I will stay watchful while you sleep and gladly serve you over and over, helping you through trouble like a devoted maid, O finest of men.'
 
 **Word-by-word:** अप्रमत्ता (nom. sg. f. — ever vigilant) · प्रमत्तेषु (loc. pl. m. — while you rest off guard) · शुश्रूषुः (desiderative nom. sg. f. of √श्रु — eager to serve) · असकृत् (indecl. — again and again) · तु (indecl. — but) · अहम् (nom. sg. of अस्मद् — I) · वृजिने (loc. sg. n. of वृजिन — in distress) · तारयिष्यामि (fut. 1 sg. causative of √तॄ — I shall carry across) · दासीवत् (indecl. — like a handmaid) · च (indecl. — and) · नरर्षभाः (printed नर्षभाः, read नरर्षभाः; voc. pl. m. — O bulls among men)
 
@@ -230,7 +230,7 @@ Hiḍimbā explains her hope for an appointed time, her love growing with Bhīma
 
 **Translation:** I shall bear you upon my back as a celestial chariot bears the meritorious; be gracious to me, so that Bhīmasena may accept me!”
 
-**What happens:** bear you on back; as celestial chariot bears meritorious; be gracious; so Bhīmasena may accept me
+**What happens:** 'I will carry you on my back the way a heavenly car carries a holy man. Show me kindness, so Bhīmasena will take me as his wife!'
 
 **Word-by-word:** पृष्ठेन (instr. sg. n. of पृष्ठ — upon my back) · वः (acc. pl. of त्वद् — you) · वहिष्यामि (fut. 1 sg. of √वह् — I shall bear) · विमानम् (acc. sg. n. of विमान — a celestial chariot) · सुकृतान् (acc. pl. m. — the meritorious) · इव (indecl. — as) · यूयम् (nom. pl. of त्वद् — you) · प्रसादम् (acc. sg. m. of प्रसाद — grace) · कुरुत (imper. 2 pl. of √कृ — bestow) · भीमसेनः (nom. sg. m. — Bhīmasena) · भजेत (opt. 3 sg. ātmanepada of √भज् — may accept) · माम् (acc. sg. of अस्मद् — me)
 

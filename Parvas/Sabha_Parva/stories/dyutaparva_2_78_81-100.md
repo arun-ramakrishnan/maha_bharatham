@@ -116,7 +116,7 @@ The mountain kings brought black-tailed yak-whisks and white-tailed ones, and ab
 
 **Translation:** "Those kings beyond the farther side of Himavat along the Mountain of Sunrise, and those of like form at the ocean's rim and along the Lauhitya river,
 
-**What happens:** Kings beyond Himavat along the Mountain of Sunrise, and those of similar form at the ocean's rim and along the Lauhitya river.
+**What happens:** Kings beyond Himavat near Sunrise Mountain, and others resembling them along the seashore and the Lauhitya —
 
 **Word-by-word:** ये (rel. pron. nom. pl. m. — those who) · परार्ध्याः (nom. pl. m. — beyond the farther side) · हिमवतः (gen. sg. m. — of Himavat) · सूर्योदयगिरेः (gen. sg. m. — of the Mountain of Sunrise) · अनु (indecl. — along) · एवंरूपाः (nom. pl. m. — of such form) · समुद्रान्ते (loc. sg. m. — at the ocean's rim) · लौहित्यम् (acc. sg. n. — the Lauhitya river) · अभितः (indecl. — along, around) · च (indecl. — and) · ये (rel. pron. nom. pl. m. — those who)
 
@@ -192,7 +192,7 @@ The Cauṇḍikas, Audakas, and Sālvas, the Aṅkas, Vaṅkas, Yavanas, and Ana
 
 **Translation:** "The Cauṇḍikas, Audakas, and Sālvas, O lord of the people, the Aṅkas, Vaṅkas, Yavanas, and Anavadyas together with the Gayas—
 
-**What happens:** The Cauṇḍikas, Audakas, Sālvas, Aṅkas, Vaṅkas, Yavanas, and Anavadyas with the Gayas.
+**What happens:** O lord of the people, the muster includes these seven — Cauṇḍikas, Audakas, Sālvas, Aṅkas, Vaṅkas, Yavanas, Anavadyas — and Gayas too.
 
 **Word-by-word:** चौण्डिकाः (nom. pl. m. — the Cauṇḍikas) · चौदकाः (nom. pl. m. — the Audakas) · च (indecl. — and) · एव (indecl. — indeed) · साल्वाः (nom. pl. m. — the Sālvas) · च (indecl. — and) · एव (indecl. — indeed) · विशाम्पते (voc. sg. m. — O lord of the people) · अङ्कवङ्काः (nom. pl. m. — the Aṅkas and Vaṅkas) · च (indecl. — and) · यवनाः (nom. pl. m. — the Yavanas) · अनवद्याः (nom. pl. m. — the Anavadyas) · गयैः (instr. pl. m. — with the Gayas) · सह (indecl. — together with)
 
@@ -208,7 +208,7 @@ The Cauṇḍikas, Audakas, and Sālvas, the Aṅkas, Vaṅkas, Yavanas, and Ana
 
 **Translation:** "The Vaṅkas, Kaliṅgas, Magadhas, and Tāmraliptas with the Puṇḍrakas brought fine _dukūla_ linen, _kauśika_ silk, and bleached _patrorṇa_ silk, O Bhārata.
 
-**What happens:** The Vaṅkas, Kaliṅgas, Magadhas, and Tāmraliptas with the Puṇḍrakas brought dukūla linen, kauśika silk, and patrorṇa silk.
+**What happens:** O Bhārata, fine dukūla linen, kauśika silk and bleached patrorṇa cloth were offered by the Vaṅka, Kaliṅga, Magadha, Tāmralipta and Puṇḍraka peoples.
 
 **Word-by-word:** वङ्काः (nom. pl. m. — the Vaṅkas) · कलिङ्गाः (nom. pl. m. — the Kaliṅgas) · मगधाः (nom. pl. m. — the Magadhas) · ताम्रलिप्ताः (nom. pl. m. — the Tāmraliptas) · सपुण्ड्रकाः (printed सपुष्ट्रकाः, read सपुण्ड्रकाः; nom. pl. m. — with the Puṇḍrakas) · दुकूलम् (acc. sg. n. — dukūla linen) · कौशिकम् (acc. sg. n. — kauśika silk) · च (indecl. — and) · एव (indecl. — indeed) · पत्रोर्णम् (printed पत्रोर्ण चैव, read पत्रोर्णम्; acc. sg. n. — patrorṇa silk) · च (indecl. — and) · एव (indecl. — indeed) · भारत (voc. sg. m. — O Bhārata)
 

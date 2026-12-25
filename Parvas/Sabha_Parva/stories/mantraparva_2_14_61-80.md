@@ -80,7 +80,7 @@ Seven more chariot-warriors named (61), seven completed and five more opened (62
 
 **Translation:** "together with Niśaṭha and Gada—these are another seven great chariot-warriors! Vikrama, Jhilli, Babhru, Uddhava, and Vidūratha,
 
-**What happens:** with Niśaṭha and Gada another seven great chariot-warriors; Vikrama, Jhilli, Babhru, Uddhava and Vidūratha ( †).
+**What happens:** The muster names seven more great chariot fighters as well: Niśaṭha, Gada, Vikrama, Jhilli, Babhru, Uddhava, and Vidūratha ( †).
 
 **Word-by-word:**
 निशठः (printed निशठश्च, split निशठः + च, read निशठः; nom. sg. m. — Niśaṭha) · च (indecl. — and) · गदः (printed गदश्चैव, split गदः + च + एव, read गदः; nom. sg. m. — Gada) · च (indecl. — and) · एव (indecl. — indeed) · सप्त (indecl. — seven) · च (indecl. — and) · एते (nom. pl. m. of एतत् — these) · महारथाः (nom. pl. m. of महारथ — great chariot-warriors) · विक्रमः (printed विकमो, read विक्रमः; nom. sg. m. — Vikrama) · झिल्लिः (printed झिल्लिबध्रू, split झिल्लिः + बभ्रुः, read झिल्लिः; nom. sg. m. — Jhilli) · बभ्रुः (printed बध्रू in the split above, read बभ्रुः; nom. sg. m. — Babhru) · च (indecl. — and) · उद्धवः (printed उद्द्धवोऽथ, split उद्धवः + अथ, read उद्धवः; nom. sg. m. — Uddhava) · अथ (indecl. — and, then) · विदूरथः (nom. sg. m. — Vidūratha)
@@ -240,7 +240,7 @@ King after king chained into a cattle-pen of men (76); our own flight from Mathu
 
 **Translation:** "Conquering king after king who met him in battle, he has brought them to his city in chains and made of them a veritable cattle-pen of men!
 
-**What happens:** conquering king after king who met him in battle, he brought them chained to his city and made a veritable cattle-pen of men.
+**What happens:** "One ruler after another who faced him in war ended up bound and led to his capital, packed together like cattle in a pen!"
 
 **Word-by-word:**
 सः (nom. sg. m. of तद् — he) · हि (indecl. — indeed) · निर्जित्य (absolutive of निर्-√जि — having conquered) · निर्जित्य (absolutive of निर्-√जि — having conquered, again and again) · पार्थिवान् (acc. pl. m. of पार्थिव — kings) · पृतनागतान् (acc. pl. m. pp. of पृतना + गत — come to battle) · पुरम् (acc. sg. n. of पुर — city) · आनीय (absolutive of आ-√नी — having brought) · बद्ध्वा (absolutive of √बन्ध् — having bound) · च (indecl. — and) · चकार (perf. 3 sg. of √कृ — he made) · पुरुषव्रजम् (printed पुरुषब्रजम्, read पुरुषव्रजम्; acc. sg. m. of पुरुषव्रज, पुरुष + व्रज — a cattle-pen, herd of men)

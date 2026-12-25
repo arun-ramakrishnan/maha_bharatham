@@ -128,7 +128,7 @@ Uśaṅgava, Śataratha, Devarāja, Jayadratha; wise royal sage Vṛṣadarbha w
 
 **Translation:** “And thousands more of the Śaśabindu line who ascended thither after offering many grand Horse Sacrifices with bounteous gifts—
 
-**What happens:** thousands more of the Śaśabindu line went thither after offering many grand Horse Sacrifices with bounteous gifts.
+**What happens:** Thousands more from Śaśabindu's lineage rose up to that place after celebrating many great Horse Sacrifices and making rich gifts.
 
 **Word-by-word:** अथ (indecl. — then, and) · अपरे (nom. pl. m. of अपर — others, more) · सहस्राणि (nom. pl. n. of सहस्र — thousands) · ये (nom. pl. m. of यद् — who) · गताः (nom. pl. m. of गत — gone, ascended thither) · शशबिन्दवः (nom. pl. m. of शशबिन्दु — of the Śaśabindu line) · इष्ट्या (printed इष्ट्याऽश्वमेधैर्बहुभिः, split इष्ट्या + अश्वमेधैः + बहुभिः; instr. sg. f. of इष्टि — after the offering) · अश्वमेधैः (instr. pl. m. of अश्वमेध — by Horse Sacrifices) · बहुभिः (instr. pl. m. of बहु — many) · महद्भिः (printed महद्धिभूरिदक्षिणैः, split महद्भिः + भूरिदक्षिणैः; instr. pl. n. of महत् — grand) · भूरिदक्षिणैः (instr. pl. m. of भूरिदक्षिण — with bounteous sacrificial fees)
 
@@ -236,7 +236,7 @@ Serene, renouncers, pure, sanctified by meritorious deeds, radiant-bodied, spotl
 
 **Translation:** “Great-souled Gandharvas and throngs of Apsarases attend on every side with music of instruments, dance and song, laughter and graceful play.
 
-**What happens:** great-souled Gandharvas and throngs of Apsarases attend on every side, with instrumental music, dance and song, laughter and graceful play.
+**What happens:** On all sides high-souled Gandharvas and crowds of Apsarases entertain with instrumental music, dancing and singing, laughter and graceful frolic.
 
 **Word-by-word:** गन्धर्वाः (printed गन्धर्वाश्च, split गन्धर्वाः + च; nom. pl. m. of गन्धर्व — Gandharvas) · च (indecl. — and) · महात्मानः (nom. pl. m. of महात्मन् — great-souled) · सङ्गशाः (printed सङ्गशश्चाप्सरोगणाः, split सङ्गशाः + च + अप्सरोगणाः, read सङ्गशाः; nom. pl. m. of सङ्गश — assembled in throngs) · च (indecl. — and) · अप्सरोगणाः (nom. pl. m. of अप्सरोगण — throngs of Apsarases) · वादित्रम् (printed वादित्रं नृत्तगीतं च, split वादित्रम् + नृत्तगीतम् + च; nom. sg. n. of वादित्र — instrumental music) · नृत्तगीतम् (nom. sg. n. of नृत्तगीत — dance and song) · च (indecl. — and) · हास्यम् (nom. sg. n. of हास्य — laughter) · लास्यम् (printed लास्यं च, split लास्यम् + च; nom. sg. n. of लास्य — graceful play) · च (indecl. — and) · सर्वशः (indecl. — on every side)
 

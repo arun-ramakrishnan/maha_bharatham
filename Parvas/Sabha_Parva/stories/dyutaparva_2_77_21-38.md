@@ -74,7 +74,7 @@ citations:
 
 # Dyūtaparva 2.77.21–38 (Duryodhana's Confession of the Banished Kings and the Illusions of the Hall)
 
-> **Chain:** [« 2.77.1–20](dyutaparva_2_77_1-20.md) · **2.77.21–38** · 2.78.1–20 · thread: Dyutaparva
+> **Chain:** [« 2.77.1–20](dyutaparva_2_77_1-20.md) · **2.77.21–38** · [2.78.1–20 »](dyutaparva_2_78_1-20.md) · thread: Dyutaparva
 
 > **Source:** Sabha Parva, Kumbhakonam (Southern) recension, Adhyāya 77 (Dyūtaparva), verses 21–38.
 > **Sanskrit:** store cells verbatim, Parvas/database/shlokas.duckdb (parva=2, adhyaya=77; blockquotes injected programmatically).

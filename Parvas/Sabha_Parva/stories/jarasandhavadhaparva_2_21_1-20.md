@@ -265,7 +265,7 @@ Vāsudeva said: "Behold, O Pārtha, how splendidly shines this vast, auspicious 
 
 **Translation:** _Vaiśampāyana said:_ Having spoken thus, all those brothers of boundless luster—
 
-**What happens:** having spoken thus, all those brothers of boundless luster.
+**What happens:** Vaiśampāyana says that once they had said this, the brothers whose radiance knew no bounds —
 
 **Word-by-word:** वैशम्पायन (voc. sg. m. of वैशम्पायन — O Vaiśampāyana [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said [heading]) · एवम् (indecl. — thus) · उक्त्वा (absolutive caus. of √वच् — having spoken) · ततः (indecl. — then) · सर्वे (nom. pl. m. of सर्व — all) · भ्रातरः (printed भ्रातरो विपुलौजसः, split भ्रातरः + विपुलौजसः, read भ्रातरः; nom. pl. m. of भ्रातृ — brothers) · विपुलौजसः (printed भ्रातरो विपुलौजसः, split भ्रातरः + विपुलौजसः, read विपुलौजसः; nom. pl. m. of विपुलौजस्, विपुल + ओजस् — of boundless luster)
 

@@ -113,7 +113,7 @@ Announcement (1–2), command (3–4), and the roll of those ordered to be born 
 
 **Translation:** For the suppression of the Daityas, he then summoned and directed the Maruts, the Vasus, and both the Sun and the Moon,
 
-**What happens:** For the suppression of the Daityas he then directed the Maruts, the Vasus, and the Sun and Moon together.
+**What happens:** To put down the Daityas, he next called on the Maruts, the Vasus, and both the sun and moon and sent them forth.
 
 **Word-by-word:** निग्रहार्थाय (dat. sg.; for the suppression) · दैत्यानां (gen. pl. m.; of the Daityas) · चोदयामास (imperf. 3 sg. active; he directed) · वै (indecl.; indeed) · तदा (indecl.; then) · मरुतश्च (nom. pl. m.; the Maruts and — fused with the conjunction) · वसूं्ैव (acc. pl. n.; the Vasus indeed — noun fused with the adverb, with a vowel-sign misplaced) · सूर्याचन्द्रमसावुभौ (nom. du. m.; both the Sun and the Moon — four words printed fused)
 
@@ -255,7 +255,7 @@ The withdrawal (16), the household (17–18), and the first feat (19–20).
 
 **Translation:** Yaśodā left him there and went down to the Yamunā river. Then, sporting in infant play and flinging out his little hands and feet,
 
-**What happens:** Yaśodā left him and went to the river Yamunā. Then in infant play, flinging out his hands and feet,
+**What happens:** Yaśodā set him down and walked off toward the Yamunā; kicking and waving his tiny limbs in baby sport,
 
 **Word-by-word:** यशोदा (nom. sg. f.; Yaśodā) · सम्परित्यज्य (absolutive; having left him behind) · जगाम (perf. 3 sg. active; she went) · यमुनां (acc. sg. f.; the Yamunā) · नदीम् (acc. sg. f.; river) · शिशुलीलां (acc. sg. f.; in infant play) · ततः (indecl.; then) · कुर्वन्स्वहस्तचरणौ (nom. sg. m. pres. part.; doing, with his own hands and feet — participle fused with its instrumental dual) · क्षिपन् (nom. sg. m. pres. part.; flinging out)
 

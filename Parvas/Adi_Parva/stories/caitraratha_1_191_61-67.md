@@ -63,7 +63,7 @@ Viśvāmitra's shame and his verdict (1.191.61–63).
 
 **Translation:** "The Gandharva said: Thus addressed by Vasiṣṭha, King Viśvāmitra, overwhelmed with shame and his mighty army routed, uttered not a word."
 
-**What happens:** Addressed by Vasiṣṭha, Viśvāmitra, overwhelmed with shame and his army routed, utters not a word.
+**What happens:** After Vasiṣṭha spoke thus, King Viśvāmitra felt deep shame, for his great army had been beaten. He said nothing at all.
 
 **Word-by-word:** विश्वामित्रः (nom. sg. m. — Viśvāmitra; printed विश्वामित्रस्तथा) · तथा (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · नराधिपः (nom. sg. m. — lord of men, king) · न (indecl. — not) · उवाच (perfect 3 sg. of √वच् — said) · किञ्चित् (printed किंचित्, acc. sg. n. — anything) · भीडाढ्यः (printed; read भीताढ्यः — very frightened) · विद्रावितमहाबलः (nom. sg. m. — whose great force was routed: विद्रावित routed + महाबल great force)
 
@@ -81,7 +81,7 @@ Viśvāmitra's shame and his verdict (1.191.61–63).
 
 **Translation:** " 'Having weighed strength and weakness, austerity alone is the supreme strength.' "
 
-**What happens:** Having weighed strength and weakness, austerity alone is supreme strength.
+**What happens:** 'Once you compare might with frailty, you will see that penance alone is the highest power.'
 
 **Word-by-word:** बलाबले (loc./acc. dual n. — strength and weakness) · विनिश्चित्य (gerund of वि + निस् + √चि — having determined) · तपः (nom./acc. sg. n. — austerity) · एव (indecl. — alone) · परम् (nom./acc. sg. n. — supreme) · बलम् (nom./acc. sg. n. — strength)
 
@@ -96,7 +96,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **Translation:** "The Gandharva said: Renouncing his prosperous kingdom and that blazing royal majesty—"
 
-**What happens:** Renouncing his prosperous kingdom and blazing royal majesty—
+**What happens:** The Gandharva told how he gave up a thriving realm and all its dazzling kingly splendor.
 
 **Word-by-word:** सः (nom. sg. m. of तद् — he) · राज्यम् (acc. sg. n. — kingdom; printed राज्यं) · स्फीतम् (pp. acc. sg. n. of √स्फाय् — prosperous) · उत्सृज्य (gerund of उत् + √सृज् — having abandoned) · ताम् (acc. sg. f. of तद् — that; printed तां) · च (indecl. — and) · दीप्ताम् (pp. acc. sg. f. of √दीप् — blazing) · नृपश्रियम् (acc. sg. f. — royal splendor: नृप king + श्री splendor)
 
@@ -104,7 +104,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **Translation:** "—and casting worldly enjoyments behind him, he fixed his mind solely on austerity. Attaining perfection through austerity and pervading the worlds with his radiance,"
 
-**What happens:** Casting worldly enjoyments behind, he fixes his mind on austerity; attaining perfection through austerity, pervading the worlds with his radiance.
+**What happens:** He left every pleasure of the world behind and bent all his thoughts to penance. As penance brought him to perfection, his glow spread through every world.
 
 **Word-by-word:** भोगान् (acc. pl. m. — enjoyments; printed भोगांश्च) · च (indecl. — and) · पृष्ठतः (indecl. — behind) · कृत्वा (gerund of √कृ — having made) · तपसि (loc. sg. n. — in austerity) · एव (indecl. — indeed) · मनः (acc. sg. n. of मनस् — mind) · दधे (perfect 3 sg. middle of √धा — fixed) · सः (nom. sg. m. of तद् — he) · गत्वा (gerund of √गम् — having gone) · तपसा (instr. sg. n. — by austerity) · सिद्धिम् (acc. sg. f. — perfection) · लोकान् (acc. pl. m. — worlds; printed लोकान्विष्टभ्य) · विष्टभ्य (gerund of वि + √स्तम्भ् — having pervaded) · तेजसा (instr. sg. n. — by fiery energy)
 
@@ -112,7 +112,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **Translation:** "blazing with energy, he heated all the worlds and attained Brahminhood; and Kauśika then drank Soma together with Indra."
 
-**What happens:** Blazing with energy, he heated all the worlds, attained Brahminhood, and Kauśika drank Soma with Indra.
+**What happens:** His fiery vigor warmed every world until he won the status of a Brahmin. After that, Kauśika shared the Soma drink with Indra.
 
 **Word-by-word:** तताप (perfect 3 sg. of √तप् — heated, tormented) · सर्वान् (acc. pl. m. — all; printed सर्वान्दीप्तौजा) · दीप्तौजाः (nom. sg. m. — of blazing might: दीप्त blazing + ओजस् might) · ब्राह्मणत्वम् (acc. sg. n. — Brāhmaṇa-hood; printed ब्राह्मणत्वम्) · अवाप्तवान् (perfect active participle nom. sg. m. of अव + √आप् — obtained) · अपिबत् (printed अपिबद्च, imperfect 3 sg. of √पा — drank) · च (indecl. — and) · ततः (indecl. — then) · सोमम् (acc. sg. m. — Soma) · इन्द्रेण (instr. sg. m. — with Indra) · सह (indecl. — together; printed सह) · कौशिकः (nom. sg. m. — Kauśika, descendant of Kuśika)
 

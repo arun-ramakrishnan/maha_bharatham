@@ -173,7 +173,7 @@ In the beginning was Nārāyaṇa, the thousand-headed Puruṣa (11), thousand-f
 
 **Translation:** “Thousand-faced, thousand-eyed, thousand-footed is the all-pervading One; thousand-armed, all-knowing, the God who bears a thousand names
 
-**What happens:** Thousand-faced, thousand-eyed, thousand-footed, thousand-armed, all-knowing — the God who carries a thousand names.
+**What happens:** The all-pervading Lord has a thousand faces, a thousand eyes, a thousand feet, and a thousand arms; he knows all things and is called by a thousand names.
 
 **Word-by-word:** सहस्रास्यः (nom. sg. m. of सहस्रास्य, sahasra + āsya; thousand-faced) · सहस्राश्चः (nom. sg. m. of सहस्राक्ष, sahasra + akṣi; thousand-eyed; palatal printed for the guttural) · सहस्रचरणः (nom. sg. m. of सहस्रचरण, sahasra + caraṇa; thousand-footed; final visarga garbled in print) · विभुः (nom. sg. m.; the all-pervading One) · सहस्रवाहुः (nom. sg. m. of सहस्रवाहु, sahasra + bāhu; thousand-armed) · सर्वज्ञः (nom. sg. m. of सर्वज्ञ, sarva + jñā; all-knowing) · देवः (nom. sg. m.; the God) · नामसहस्रवान् (nom. sg. m. of नामसहस्रवत्, nāman + sahasra + vant; bearing a thousand names)
 
@@ -231,7 +231,7 @@ When all dissolves and the deluge has come, the Great Principle merges into natu
 
 **Translation:** “Heaven is His head, O king, the sky His navel, and the earth His two feet; the twin Aśvins are the deities in His ears, and the moon and sun His two eyes
 
-**What happens:** Heaven is his head, the sky his navel, the earth his feet; the Aśvins are in his ears, sun and moon his eyes.
+**What happens:** O king, this vast body has the sky for its navel, the heavens for its head, and the earth for its feet; the twin Aśvins sit in its ears, and sun and moon serve as its eyes.
 
 **Word-by-word:** शिरः (nom. sg. n. of शिरस्; the head; printed fused with the following word) · तस्य (gen. sg. m. of तद्; of him) · दिवम् (acc. sg. f. of दिव्, dyu = to shine; heaven — used as nom.; visarga printed dropped) · राजन् (voc. sg. m.; O king; printed fused with the following word) · नाभिः (nom. sg. f. of नाभि; the navel) · खम् (nom. sg. n. of ख; the sky; visarga printed dropped) · चरणौ (nom. du. m. of चरण; the two feet) · मही (nom. sg. f. of मही, mah = to be great; the earth) · अश्विनौ (nom. du. m.; the twin Aśvins; first consonant garbled in print) · कर्णयोः (gen. du. m. of कर्ण; in the ears) · देवौ (nom. du. m.; the deities) · चक्षुषी (nom. du. n. of चक्षुस्; the two eyes) · शशिभास्करौ (nom. du. m. of शशिभास्कर, śaśin + bhāskara; the moon and sun)
 

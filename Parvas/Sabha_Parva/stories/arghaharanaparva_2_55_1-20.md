@@ -69,7 +69,7 @@ The journey and the gifts (1–2), the hindrance (3), the crime (4), and its mea
 
 **Translation:** Bhīṣma said: Having departed from the city of Śūrasena, O Bhārata, the blessed Lord Kṛṣṇa, delight of the Yādavas, betook himself to Dvārakā
 
-**What happens:** Having departed from the city of Śūrasena, O Bhārata, the blessed Lord Kṛṣṇa, delight of the Yādavas, betook himself to Dvārakā.
+**What happens:** Bhīṣma relates that the blessed Kṛṣṇa, joy of the Yādavas, left the town of Śūrasena for Dvārakā, O Bhārata.
 
 **Word-by-word:** शूरसेनपुरं (acc. sg. n.; the city of Śūrasena — compound of two members) · त्यक्त्वा (absolutive; having departed) · ततो (indecl.; thence) · यादवनन्दनः (nom. sg. m.; delight of the Yādavas — compound of two members) · द्वारकां (acc. sg. m.; Dvārakā) · भगवान्कृष्णः (nom. sg. m.; the blessed Lord Kṛṣṇa — adjective fused with its noun) · प्रत्यपद्यत (imperf. 3 sg. active; he betook himself) · भारत (voc.; O Bhārata)
 

@@ -152,7 +152,7 @@ You are equal to this task, O mighty-armed one, we are all subject to your comma
 
 **Translation:** Vaiśampāyana said: Attended by his four brothers headed by Bhīmasena, and thus addressed with salutary counsel, Pārtha fixed his mind upon Dharma alone.
 
-**What happens:** Attended by four brothers headed by Bhīmasena and thus addressed with salutary counsel, Pārtha fixed his mind on Dharma alone.
+**What happens:** Vaiśampāyana relates: with Bhīmasena leading his four brothers, and after that wholesome advice, Pārtha set his heart solely on Dharma.
 
 **Word-by-word:** चतुर्भिः (instr. pl. m. of चतुर् — with four) · भीमसेनाद्यैः (printed भीमसेनार्यैः, split भीमसेनाद्यैः, read भीमसेनाद्यैः; instr. pl. m. of भीमसेनादि, भीमसेन + आदि — headed by Bhīmasena) · भ्रातृभिः (instr. pl. m. of भ्रातृ — brothers) · सहितः (printed सहितो हितम्, split सहितः + हितम्; nom. sg. m. of सहित — attended) · हितम् (acc. sg. n. of हित — salutary counsel) · एवम् (printed एवमुक्तः, split एवम् + उक्तः; indecl. — thus) · उक्तः (nom. sg. m. of उक्त — addressed) · तथा (indecl. — and) · पार्थः (printed पार्थो धर्म, split पार्थः + धर्म; nom. sg. m. of पार्थ — Pārtha) · धर्मः (printed धर्म एव, split धर्मः + एव — read धर्मम् as the object of दधे; acc. sg. m. of धर्म — Dharma) · एव (indecl. — alone) · मनः (acc. sg. n. of मनस् — mind) · दधे (perf. 3 sg. ātm. of √धा — fixed, set)
 
@@ -186,7 +186,7 @@ That bull among Kurus, royal chief Yudhiṣṭhira, immediately turned mind towa
 
 **Translation:** Then the wise King of Dharma, Yudhiṣṭhira, once again assembled his brothers, his great-souled sacrificial priests, and his ministers as well;
 
-**What happens:** Then wise Yudhiṣṭhira, King of Dharma, once again assembled his brothers, his great-souled sacrificial priests, and his ministers;
+**What happens:** Next Yudhiṣṭhira, the discerning Dharma-king, called together again his brothers, his high-souled offering priests and his councillors.
 
 **Word-by-word:** सः (nom. sg. m. of तत् — he) · भ्रातृभिः (instr. pl. m. of भ्रातृ — with his brothers) · पुनः (indecl. — once again) · धीमान् (nom. sg. m. of धीमत् — wise) · ऋत्विग्भिः (printed ऋत्विग्भिश्च, split ऋत्विग्भिः + च; instr. pl. m. of ऋत्विज् — with sacrificial priests) · च (indecl. — and) · महात्मभिः (instr. pl. m. of महात्मन्, महा + आत्मन् — great-souled) · मन्त्रिभिः (printed मन्त्रिभिश्चापि, split मन्त्रिभिः + च + अपि; instr. pl. m. of मन्त्रिन् — with ministers) · च (indecl. — and) · अपि (indecl. — as well) · सहितः (printed सहितो धर्मराजः, split सहितः + धर्मराजः; nom. sg. m. of सहित — assembled, accompanied) · धर्मराजः (nom. sg. m. of धर्मराज, धर्म + राजन् — King of Dharma) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
@@ -228,7 +228,7 @@ Yudhiṣṭhira said: tell me, O venerable ones, how I, who cherish faith in it,
 
 **Translation:** Vaiśampāyana said: Thus addressed by that king, O lotus-eyed Janamejaya, they spoke these timely words to Yudhiṣṭhira, King of Dharma:
 
-**What happens:** thus addressed by that king, O lotus-eyed Janamejaya, they spoke these timely words to Yudhiṣṭhira, King of Dharma.
+**What happens:** Vaiśampāyana tells lotus-eyed Janamejaya that, when the king had spoken thus, they answered the Dharma-king Yudhiṣṭhira with fitting words:
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्ताः (printed उक्तास्तु, split उक्ताः + तु; nom. pl. m. of उक्त — addressed) · तु (indecl. — then) · ते (nom. pl. m. of तत् — they) · तेन (instr. sg. m. of तत् — by that) · राज्ञा (instr. sg. m. of राजन् — by the king) · राजीवलोचन (voc. sg. m. of राजीवलोचन, राजीव + लोचन — O lotus-eyed [Janamejaya]) · इदम् (acc. sg. n. of इदम् — these) · ऊचुः (perf. 3 pl. of √वच् — they spoke) · वचः (acc. sg. n. of वचस् — words) · काले (loc. sg. m. of काल — timely, at the right moment) · धर्मराजम् (acc. sg. m. of धर्मराज, धर्म + राजन् — Yudhiṣṭhira, King of Dharma) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
@@ -252,7 +252,7 @@ Yudhiṣṭhira said: tell me, O venerable ones, how I, who cherish faith in it,
 
 **Translation:** desiring the welfare of all the worlds, Pārtha reflected deeply, weighing the measure of his strength and resources, place and time, expenditure and revenue.
 
-**What happens:** desiring welfare for all the worlds, Pārtha reflected deeply, weighing his strength and resources, place and time, expenditure and revenue.
+**What happens:** Wishing well for every world, Pārtha thought long and hard, checking his power and supplies against the right spot, the right hour, what he would spend and what he would take in.
 
 **Word-by-word:** भूयः (indecl. — deeply, again) · विममृशे (perf. 3 sg. ātm. of वि-√मृश् — reflected deeply) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · लोकानाम् (gen. pl. m. of लोक — of all the worlds) · हितकाम्यया (instr. sg. f. of हितकाम्या, हित + काम्या — desiring [their] welfare) · सामर्थ्ययोगम् (acc. sg. m. of सामर्थ्ययोग, सामर्थ्य + योग — the measure of his strength and resources) · सम्प्रेक्ष्य (printed सम्प्रक्ष्य, read सम्प्रेक्ष्य; absolutive of सम्-प्र-√ईक्ष् — weighing, having considered) · देशकालौ (acc. du. m. of देशकाल, देश + काल — place and time) · व्ययागमौ (acc. du. m. of व्ययागम, व्यय + आगम — expenditure and revenue)
 

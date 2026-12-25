@@ -125,7 +125,7 @@ The questions narrow from the whole family to Draupadī and then to a request fo
 
 **Translation:** I long to hear the whole account of those heroes abundant in valor and splendor ( _bhūri-draviṇa-tejasām_ ) as you relate it, O Brahmin, for my curiosity is boundless.
 
-**What happens:** I long to hear the whole account from you, O Brahmin; my curiosity is boundless.
+**What happens:** He said his eagerness knew no bounds: he wanted the Brahmin to tell the full story of those heroes, their great valor and brightness, from beginning to end.
 
 **Word-by-word:** श्रोतुम् (inf. of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · तत् (acc. sg. n. — that) · सर्वम् (acc. sg. n. — all) · भूरिद्रविणतेजसाम् (gen. pl. m. — of those of abundant wealth and splendor) · कथ्यमानम् (acc. sg. n. pres. pass. part. of √कथ् — being told) · त्वया (instr. sg. of युष्मद् — by you) · विप्र (voc. sg. m. — O Brahmin) · परम् (acc. sg. n. — supreme) · कौतूहलम् (nom. sg. n. — curiosity) · हि (indecl. — indeed) · मे (gen. sg. of अस्मद् — my)
 

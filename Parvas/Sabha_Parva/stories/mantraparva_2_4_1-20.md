@@ -228,7 +228,7 @@ Asita, Devala, Satya, Sarpirmālī, Mahāśiras; Arvāvasu, Sumitra, Maitreya, �
 
 **Translation:** Baka Dālbhya, Sthūlaśiras, Kṛṣṇa Dvaipāyana Vyāsa, and Śuka; Sumantu, Jaimini, Paila, and we ourselves, the disciples of Vyāsa;
 
-**What happens:** Baka Dālbhya, Sthūlaśiras, Kṛṣṇadvaipāyana, Śuka; Sumantu, Jaimini, Paila, and we, the disciples of Vyāsa.
+**What happens:** Among the teachers are Baka Dālbhya, Sthūlaśiras, Śuka and Kṛṣṇa Dvaipāyana Vyāsa; Sumantu, Paila, Jaimini and us, the students of Vyāsa;
 
 **Word-by-word:** बकः (nom. sg. m. of बक — Baka) · दाल्भ्यः (nom. sg. m. of दाल्भ्य — Dālbhya) · स्थूलशिराः (nom. sg. m. of स्थूलशिरस् — Sthūlaśiras) · कृष्णद्वैपायनः (nom. sg. m. of कृष्णद्वैपायन — Kṛṣṇa Dvaipāyana) · शुकः (nom. sg. m. of शुक — Śuka) · सुमन्तुः (nom. sg. m. of सुमन्तु — Sumantu) · जैमिनिः (nom. sg. m. of जैमिनि — Jaimini) · पैलः (nom. sg. m. of पैल — Paila) · व्यासशिष्याः (nom. pl. m. of व्यासशिष्य — disciples of Vyāsa) · तथा (indecl. — and) · वयम् (nom. pl. of अस्मद् — we)
 
@@ -252,7 +252,7 @@ Asita, Devala, Satya, Sarpirmālī, Mahāśiras; Arvāvasu, Sumitra, Maitreya, �
 
 **Translation:** Balivāka, Sinīvāka, Saptapāla, and Kṛtaśrama; Jātūkarṇa, Śikhāvān, Ālamba, and Pārijātaka;
 
-**What happens:** Balivāka, Sinīvāka, Saptapāla, Kṛtaśrama; Jātūkarṇa, Śikhāvān, Ālamba, Pārijātaka.
+**What happens:** The list continues with Balivāka, Sinīvāka, Saptapāla and Kṛtaśrama, followed by Jātūkarṇa, Śikhāvān, Ālamba and Pārijātaka.
 
 **Word-by-word:** बलिवाकः (nom. sg. m. of बलिवाक — Balivāka) · सिनीवाकः (nom. sg. m. of सिनीवाक — Sinīvāka) · सप्तपालः (nom. sg. m. of सप्तपाल — Saptapāla) · कृतश्रमः (nom. sg. m. of कृतश्रम — Kṛtaśrama) · जातूकर्णः (nom. sg. m. of जातूकर्ण — Jātūkarṇa) · शिखावान् (nom. sg. m. of शिखावत् — Śikhāvān) · च (indecl. — and) · आलम्बः (nom. sg. m. of आलम्ब — Ālamba) · पारिजातकः (nom. sg. m. of पारिजातक — Pārijātaka)
 

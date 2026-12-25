@@ -132,7 +132,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **Translation:** "Then King Pāṇḍu, the Kaurava, having consulted with the great sages, enjoined upon Kuntī an auspicious year-long vow."
 
-**What happens:** "Then King Pāṇḍu, the Kaurava, having consulted with the great sages, enjoined upon Kuntī the auspicious year-vow…"
+**What happens:** After taking counsel with the great seers, the Kuru king Pāṇḍu told Kuntī to keep a sacred vow for a full year.
 
 **Word-by-word:** ततः (indecl. — then) · पाण्डुः (nom. sg. m. — Pāṇḍu) · महाराजः (nom. sg. m. — great king) · मन्त्रयित्वा (gerund of √मन्त्र् — having consulted) · महर्षिभिः (instr. pl. m. — with the great sages) · दिदेश (perf. 3 sg. of √दिश् — enjoined) · कुन्त्याः (gen. sg. f. — upon Kuntī) · कौरव्यः (nom. sg. m. — the Kaurava) · व्रतम् (acc. sg. n. — vow) · सांवत्सरम् (acc. sg. n. — year-long) · शुभम् (acc. sg. n. — auspicious)
 

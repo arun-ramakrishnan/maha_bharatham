@@ -135,7 +135,7 @@ Pondering repayment day and night, she chanced on the halves (6); joined by dest
 
 **Translation:** Capable as I am of devouring Mount Meru itself, what is your child to me? Pleased by your household worship, I have restored him to you.
 
-**What happens:** capable of devouring Meru itself — what is your child to me? Pleased by your household worship, I have restored him to you ( †).
+**What happens:** I could swallow Meru whole, so your boy is nothing to me; your family's offerings pleased me, and I gave him back ( †).
 
 **Word-by-word:**
 मेरुम् (acc. sg. m. of मेरु — Mount Meru) · वा (indecl. — itself, even) · खादितुम् (inf. of √खाद् — to devour) · शक्ता (nom. sg. f. of शक्त, pp. adj. of √शक् — capable) · किम् (indecl. — what) · पुनः (indecl. — [then]) · तव (gen. sg. of त्वद् — your) · बालकम् (acc. sg. m. of बालक — child) · गृहसम्पूजनात् (abl. sg. n. of गृहसम्पूजन, गृह + सम्पूजन — by [your] household worship) · तुष्ट्या (instr. sg. f. of तुष्टि — pleased) · मया (instr. sg. of अस्मद् — by me) · प्रत्यर्पितः (nom. sg. m. pp. caus. of प्रति-आ-√ऋ — restored) · तव (dat. sg. of त्वद् — to you)

@@ -48,7 +48,7 @@ Hiḍimbā carries Kuntī to Śālihotra's lake and builds shelters (1–4); Ś�
 
 **Translation:** Vaiśaṃpāyana said: Hearing Yudhiṣṭhira’s words, she lifted Kuntī onto her shoulder, walked between Bhīma and Arjuna, and was led ahead by the twins.
 
-**What happens:** hearing Yudhiṣṭhira's words; lifted Kuntī onto shoulder; walked between Bhīma and Arjuna; led ahead by twins
+**What happens:** Vaiśampāyana said that when she heard Yudhiṣṭhira speak, she set Kuntī on her shoulder and walked between Bhīma and Arjuna, with the twins leading the way.
 
 **Word-by-word:** युधिष्ठिरवचः (acc. sg. n. — Yudhiṣṭhira's words) · श्रुत्वा (gerund of √श्रु — hearing) · कुन्तीम् (acc. sg. f. — Kuntī) · अङ्गे (loc. sg. n. of अङ्ग — upon her shoulder) · अधिरोप्य (gerund causative of अधि + √रुह् — having lifted up) · सा (nom. sg. f. of तद् — she) · भीमार्जुनान्तरगता (pp. nom. sg. f. — gone between Bhīma and Arjuna) · यमाभ्याम् (instr. du. m. — by the twins) · च (indecl. — and) · पुरस्कृता (pp. nom. sg. f. — led ahead)
 
@@ -56,7 +56,7 @@ Hiḍimbā carries Kuntī to Śālihotra's lake and builds shelters (1–4); Ś�
 
 **Translation:** While Yudhiṣṭhira walked alongside, Hiḍimbā, moving with dreadful swiftness in search of water, reached the lovely lake of Śālihotra.
 
-**What happens:** Yudhiṣṭhira walked alongside; Hiḍimbā moving with dreadful swiftness; in search of water; reached lovely lake of Śālihotra
+**What happens:** Hiḍimbā rushed ahead at a fearful pace looking for water, with Yudhiṣṭhira beside her, until they came to Śālihotra's beautiful lake.
 
 **Word-by-word:** तिर्यक् (indecl. — alongside) · युधिष्ठिरे (loc. sg. m. — while Yudhiṣṭhira) · याति (pres. 3 sg. of √या — walks) · हिडिम्बा (nom. sg. f. — Hiḍimbā) · भीमगामिनी (nom. sg. f. — moving with dreadful swiftness) · शालिहोत्रसरः (acc. sg. n. — Śālihotra's lake) · रम्यम् (acc. sg. n. — lovely) · आससाद (perf. 3 sg. of आ + √सद् — reached) · जलार्थिनी (nom. sg. f. — in search of water)
 
@@ -64,7 +64,7 @@ Hiḍimbā carries Kuntī to Śālihotra's lake and builds shelters (1–4); Ś�
 
 **Translation:** Going beneath a great forest tree and sweeping the ground clean like a home, she fashioned a leafy dwelling there for the Pāṇḍavas.
 
-**What happens:** going beneath great forest tree; sweeping ground clean like home; fashioned leafy dwelling for Pāṇḍavas
+**What happens:** Under a huge tree in the wood, she swept the earth spotless as if it were a house and built the Pāṇḍavas a shelter out of leaves.
 
 **Word-by-word:** वनस्पतितलम् (acc. sg. n. — beneath a great forest tree) · गत्वा (gerund of √गम् — going) · परिमृज्य (gerund of परि + √मृज् — sweeping clean) · गृहम् (acc. sg. n. of गृह — a home) · यथा (indecl. — like) · पाण्डवानाम् (gen. pl. m. — for the Pāṇḍavas) · च (indecl. — and) · वासम् (acc. sg. m. of वास — a dwelling) · सा (nom. sg. f. of तद् — she) · कृत्वा (gerund of √कृ — having fashioned) · पर्णमयम् (acc. sg. m. — leafy) · तथा (indecl. — there)
 
@@ -72,7 +72,7 @@ Hiḍimbā carries Kuntī to Śālihotra's lake and builds shelters (1–4); Ś�
 
 **Translation:** She likewise made a separate quarter nearby for herself and Kuntī. Then the Pāṇḍavas bathed, purified themselves, and performed their twilight devotions.
 
-**What happens:** made separate quarter for herself and Kuntī; Pāṇḍavas bathed; purified; performed twilight devotions
+**What happens:** She also fixed up a nearby space of her own with Kuntī. After that the Pāṇḍavas washed, made themselves clean, and said their evening prayers.
 
 **Word-by-word:** आत्मनः (gen. sg. of आत्मन् — for herself) · च (indecl. — and) · तथा (indecl. — likewise) · कुन्त्याः (gen. sg. f. — for Kuntī) · एकोद्देशे (loc. sg. m. — in a separate quarter) · चकार (perf. 3 sg. of √कृ — made) · सा (nom. sg. f. of तद् — she) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · तु (indecl. — then) · ततः (indecl. — then) · स्नात्वा (gerund of √स्ना — bathing) · शुद्धाः (pp. nom. pl. m. of √शुध् — purified) · सन्ध्याम् (acc. sg. f. of सन्ध्या — their twilight devotions) · उपास्य (gerund of उप + √आस् — having performed) · च (indecl. — and)
 
@@ -80,7 +80,7 @@ Hiḍimbā carries Kuntī to Śālihotra's lake and builds shelters (1–4); Ś�
 
 **Translation:** Parched and afflicted by hunger and thirst, they subsisted on water alone. Perceiving the Pāṇḍavas tormented by hunger, Śālihotra then—
 
-**What happens:** parched; afflicted by hunger and thirst; subsisted on water alone; Śālihotra perceiving tormented by hunger
+**What happens:** Dry with thirst and aching from hunger, they lived on water only. When Śālihotra saw how hungry the Pāṇḍavas were, he—
 
 **Word-by-word:** तृषिताः (pp. nom. pl. m. of √तृष् — parched) · क्षुत्पिपासार्ताः (nom. pl. m. — afflicted by hunger and thirst) · जलमात्रेण (instr. sg. n. — on water alone) · वर्तयन् (imperfect 3 pl. causative of √वृत् — subsisted) · शालिहोत्रः (nom. sg. m. — Śālihotra) · ततः (indecl. — then) · ज्ञात्वा (gerund of √ज्ञा — perceiving) · क्षुधार्तान् (acc. pl. m. — tormented by hunger) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · तदा (indecl. — then)
 
@@ -88,7 +88,7 @@ Hiḍimbā carries Kuntī to Śālihotra's lake and builds shelters (1–4); Ś�
 
 **Translation:** —mentally conjured abundant drinking water and sumptuous food. Refreshed, all those Pāṇḍavas rested there together with Pṛthā.
 
-**What happens:** mentally conjured abundant drinking water and sumptuous food; refreshed; all Pāṇḍavas rested with Pṛthā
+**What happens:** —he thought up plenty of water to drink and rich food to eat. Feeling renewed, every Pāṇḍava rested there with Pṛthā.
 
 **Word-by-word:** मनसा (instr. sg. n. of मनस् — mentally) · चिन्तयामास (perf. 3 sg. causative of √चिन्त् — conjured) · पानीयम् (acc. sg. n. of पानीय — drinking water) · भोजनम् (acc. sg. n. of भोजन — food) · महत् (acc. sg. n. — abundant) · ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · सर्वे (printed सर्वें, read सर्वे; nom. pl. m. of सर्व — all) · विश्रान्ताः (pp. nom. pl. m. of वि + √श्रम् — refreshed, rested) · पृथया (instr. sg. f. — with Pṛthā) · सह (indecl. — together)
 
@@ -114,7 +114,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** —the princess Kuntī spoke these words to Bhīmasena: “Just as Pāṇḍu is venerable to you, so is your eldest brother Yudhiṣṭhira.
 
-**What happens:** princess Kuntī spoke to Bhīmasena; as Pāṇḍu venerable; so eldest brother Yudhiṣṭhira
+**What happens:** —Princess Kuntī said to Bhīmasena, 'You revere Pāṇḍu, and your oldest brother Yudhiṣṭhira deserves the same honor.'
 
 **Word-by-word:** कुन्ती (nom. sg. f. — Kuntī) · राजसुता (nom. sg. f. — the princess) · वाक्यम् (acc. sg. n. of वाक्य — words) · भीमसेनम् (acc. sg. m. — to Bhīmasena) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · यथा (indecl. — just as) · पाण्डुः (nom. sg. m. — Pāṇḍu) · तथा (indecl. — so) · मान्यः (nom. sg. m. pp. gerundive of √मन् — venerable) · तव (gen. sg. of त्वद् — to you) · ज्येष्ठः (nom. sg. m. — your eldest brother) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
@@ -122,7 +122,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** And I, honored by this knower of dharma, am even more venerable to you. Therefore, for Pāṇḍu’s welfare, O crown prince, do what is beneficial for me.
 
-**What happens:** I honored by knower of dharma more venerable; therefore for Pāṇḍu's welfare; crown prince do beneficial for me
+**What happens:** 'This wise man of duty honors me too, so I deserve even greater respect from you. For Pāṇḍu's sake, heir apparent, grant me what is good for me.'
 
 **Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · धर्मविदा (instr. sg. m. of धर्मविद् — by this knower of dharma) · अनेन (instr. sg. m. of इदम् — by this) · मान्या (pp. nom. sg. f. gerundive of √मन् — honoured) · गुरुतरा (nom. sg. f. — even more venerable) · तव (gen. sg. of त्वद् — to you) · तस्मात् (abl. sg. n. of तद् — therefore) · पाण्डुहितार्थम् (acc. sg. m. — for Pāṇḍu's welfare) · मे (gen. sg. of अस्मद् — for me) · युवराज (voc. sg. m. — O crown prince) · हितम् (acc. sg. n. of हित — beneficial) · कुरु (imper. 2 sg. of √कृ — do)
 
@@ -130,7 +130,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** Wronged by the wicked, foolish son of Dhṛtarāṣṭra, I see no remedy for his evil deed, O Vṛkodara.
 
-**What happens:** wronged by wicked son of Dhṛtarāṣṭra; no remedy for evil deed; O Vṛkodara
+**What happens:** 'Dhṛtarāṣṭra's cruel, senseless son has wronged me, and I can find no cure for what he did, Vṛkodara.'
 
 **Word-by-word:** निकृता (pp. nom. sg. f. of नि + √कृ — wronged) · धार्तराष्ट्रण (printed धार्तराष्ट्रण; instr. sg. m. — by the son of Dhṛtarāṣṭra) · पापेन (instr. sg. m. of पाप — by the wicked) · अकृतबुद्धिना (instr. sg. m. — foolish-minded) · दुष्कृतस्य (gen. sg. n. — of his evil deed) · प्रतीकारम् (acc. sg. m. of प्रतीकार — a remedy) · न (indecl. — no) · पश्यामि (pres. 1 sg. of √दृश् — I see) · वृकोदर (voc. sg. m. — O Vṛkodara)
 
@@ -138,7 +138,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** Therefore within a few days our security and well-being will be assured, so that we may dwell safely in this forest fastness.
 
-**What happens:** within few days security and well-being assured; dwell safely in forest fastness
+**What happens:** 'In just a few days we will be safe and sound, able to live without fear in this hidden woodland.'
 
 **Word-by-word:** तस्मात् (abl. sg. n. of तद् — therefore) · कतिपयाहेन (instr. sg. m. — within a few days) · योगक्षेमम् (nom. sg. n. — security and well-being) · भविष्यति (fut. 3 sg. of √भू — will be) · क्षेमम् (nom. sg. n. of क्षेम — safe) · दुर्गम् (acc. sg. n. of दुर्ग — a fastness) · इमम् (acc. sg. n. of इदम् — this) · वासम् (acc. sg. m. of वास — dwelling) · वत्स्याम (fut. 1 pl. of √वस् — we shall dwell) · हि (indecl. — indeed) · यथा (indecl. — so that) · वयम् (nom. pl. of अस्मद् — we)
 
@@ -146,7 +146,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** Here is another great hardship and crisis of dharma, O Vṛkodara: the moment she saw you, O greatly wise one, impelled by the god of love,
 
-**What happens:** another great hardship and crisis of dharma; O Vṛkodara; moment she saw you; greatly wise; impelled by god of love
+**What happens:** 'Now we face another grave trouble and test of duty, Vṛkodara. From the instant she laid eyes on you, wise one, driven by the god of love,'
 
 **Word-by-word:** इदम् (nom. sg. n. of इदम् — here is) · अन्यत् (nom. sg. n. of अन्य — another) · महत् (nom. sg. n. of महत् — great) · दुःखम् (nom. sg. n. of दुःख — hardship) · धर्मकृच्छ्रम् (nom. sg. n. — crisis of dharma) · वृकोदर (voc. sg. m. — O Vṛkodara) · दृष्ट्वा (printed दृष्ट्रैव, read दृष्ट्वा; gerund of √दृश् — the moment she saw) · एव (indecl. — very) · त्वाम् (acc. sg. of त्वद् — you) · महाप्राज्ञ (voc. sg. m. — O greatly wise one) · अनङ्गाभिप्रचोदिता (pp. nom. sg. f. — impelled by the god of love)
 
@@ -154,7 +154,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** she lawfully entreated both Yudhiṣṭhira and me. For the sake of dharma, give her a son; he will accomplish our welfare.
 
-**What happens:** lawfully entreated Yudhiṣṭhira and me; for sake of dharma give her a son; he will accomplish welfare
+**What happens:** 'She asked Yudhiṣṭhira and me in proper form for a child. Grant her a son for duty's sake; he will bring us good.'
 
 **Word-by-word:** युधिष्ठिरम् (acc. sg. m. — Yudhiṣṭhira) · च (indecl. — and) · माम् (acc. sg. of अस्मद् — me) · च (indecl. — and) · एव (indecl. — also) · वरयामास (perf. 3 sg. causative of √वृ — entreated) · धर्मतः (indecl. — lawfully) · धर्मार्थम् (acc. sg. m. — for the sake of dharma) · देहि (imper. 2 sg. of √दा — give her) · पुत्रम् (acc. sg. m. of पुत्र — a son) · त्वम् (nom. sg. of त्वद् — you) · सः (nom. sg. m. of तद् — he) · नः (dat. pl. of अस्मद् — our) · श्रेयः (acc. sg. n. of श्रेयस् — welfare) · करिष्यति (fut. 3 sg. of √कृ — will accomplish)
 
@@ -162,7 +162,7 @@ Kuntī speaks to Bhīma of Yudhiṣṭhira's venerability and urges progeny by H
 
 **Translation:** I wish to hear no refusal; carry out the word of us both.”
 
-**What happens:** wish no refusal; carry out word of us both
+**What happens:** 'I will not take no for an answer. Do as we both have asked.'
 
 **Word-by-word:** प्रतिवाक्यम् (acc. sg. n. of प्रतिवाक्य — a refusal) · तु (indecl. — but) · न (indecl. — not) · इच्छामि (pres. 1 sg. of √इष् — I wish) · आवयोः (gen. du. of अस्मद् — of us both) · वचनम् (acc. sg. n. of वचन — word) · कुरु (imper. 2 sg. of √कृ — carry out)
 
@@ -188,7 +188,7 @@ Bhīma promises and sets his compact; Vyāsa arrives (15–20).
 
 **Translation:** “I shall carry out your command even as a Vedic injunction.” Then, in the presence of his brothers, he addressed that rākṣasī:
 
-**What happens:** shall carry out command as Vedic injunction; in presence of brothers addressed that rākṣasī
+**What happens:** 'I will obey your order as if it were a command from the Vedas.' Then, with his brothers listening, he spoke to the demon woman:
 
 **Word-by-word:** शासनम् (acc. sg. n. of शासन — your command) · ते (gen. sg. of त्वद् — your) · करिष्यामि (fut. 1 sg. of √कृ — I shall carry out) · वेदशासनम् (acc. sg. n. — even as a Vedic injunction) · इति (indecl. — thus) · अपि (indecl. — even) · समक्षम् (indecl. — in the presence) · भ्रातृमध्ये (loc. sg. n. — among his brothers) · तु (indecl. — then) · ताम् (acc. sg. f. of तद् — that) · च (indecl. — and) · उवाच (perf. 3 sg. of √वच् — addressed) · सः (nom. sg. m. of तद् — he) · राक्षसीम् (acc. sg. f. — the Rākṣasī)
 
@@ -196,7 +196,7 @@ Bhīma promises and sets his compact; Vyāsa arrives (15–20).
 
 **Translation:** “Listen, O rākṣasī; in truth I declare my pact to you: for as long as it takes to beget a son, O auspicious one,
 
-**What happens:** listen rākṣasī; in truth declare pact; for as long as it takes to beget a son; auspicious one
+**What happens:** 'Hear me, demon woman. I tell you my true agreement: until a son is conceived, O lucky lady,'
 
 **Word-by-word:** शृणु (imper. 2 sg. of √श्रु — listen) · राक्षसि (voc. sg. f. — O Rākṣasī) · सत्येन (instr. sg. n. of सत्य — in truth) · समयम् (acc. sg. m. of समय — my pact) · ते (dat. sg. of त्वद् — to you) · वदामि (pres. 1 sg. of √वद् — I declare) · अहम् (nom. sg. of अस्मद् — I) · यावत्कालेन (instr. sg. m. — for as long as it takes) · भवति (pres. 3 sg. of √भू — it takes) · पुत्रस्य (gen. sg. m. of पुत्र — to beget a son) · उत्पादनम् (nom. sg. n. of उत्पादन — begetting) · शुभे (voc. sg. f. — O auspicious one)
 
@@ -204,7 +204,7 @@ Bhīma promises and sets his compact; Vyāsa arrives (15–20).
 
 **Translation:** for that span of time shall I consort with you, O slender-waisted one. Especially in my presence, do not display any baseness.
 
-**What happens:** for that span consort with you; slender-waisted; especially in my presence do not display baseness
+**What happens:** 'I will live with you during that time, slim-waisted lady. Above all, never act meanly when I am watching.'
 
 **Word-by-word:** तावत्कालम् (acc. sg. m. — for that span of time) · चरिष्यामि (fut. 1 sg. of √चर् — shall I consort) · त्वया (instr. sg. of त्वद् — with you) · सह (indecl. — together) · सुमध्यमे (voc. sg. f. — O slender-waisted one) · विशेषतः (indecl. — especially) · मत्सकाशे (loc. sg. m. — in my presence) · मा (indecl. — do not) · प्रकाशय (imper. 2 sg. causative of प्र + √काश् — display) · नीचताम् (acc. sg. f. of नीचता — baseness)
 
@@ -212,7 +212,7 @@ Bhīma promises and sets his compact; Vyāsa arrives (15–20).
 
 **Translation:** Endowed with the virtues of a noble woman, wait upon me, O fair-complexioned one.”
 
-**What happens:** endowed with virtues of noble woman; wait upon me; fair-complexioned
+**What happens:** 'Serve me with the graces of a well-born lady, you whose skin is bright and fair.'
 
 **Word-by-word:** उत्तमस्त्रीगुणोपेता (pp. nom. sg. f. of उप + √इ — endowed with the virtues of a noble woman) · भजेथाः (opt. 2 sg. ātmanepada of √भज् — wait upon me) · वरवर्णिनि (voc. sg. f. — O fair-complexioned one)
 

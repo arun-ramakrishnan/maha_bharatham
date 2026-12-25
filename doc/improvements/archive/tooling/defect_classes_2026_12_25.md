@@ -1,10 +1,19 @@
+---
+title: "Defect-class registry — grandfathered & tolerated file defects (D1–D10)"
+status: executed
+filed: "2026-12-25"
+area: "doc/procedures/story_render.md, helpers/story_check.py, doc/improvements/bulk_judge/"
+outcome: "D1 repaired (887 lines / 300 files); echo_legacy.json removed at CHECK_VERSION 8; D6 audited with 0 entry losses; D10 closed; D2/D5/D7/D8/D9 permanent modes."
+---
+
 # Defect-class registry — grandfathered & tolerated file defects
 
-Date: 2026-12-25. Status: proposal (registry + exit criteria; no repairs in scope here).
+Date: 2026-12-25. Status: executed (registry + exit criteria; D1/D6/D10 arcs closed).
 Origin: host inventory requested 2026-12-25 ("what are all the file defect classes
-grandfathered till now"), captured verbatim in §Registry. The only code change already
-landed is the containment echo metric (`helpers/story_check.py` CHECK_VERSION 7,
-2026-12-25); everything else below is pre-existing practice made explicit.
+grandfathered till now"), captured verbatim in §Registry. Code changes landed: the
+containment echo metric (`helpers/story_check.py` CHECK_VERSION 7, 2026-12-25) and
+D1 closure with strict corpus-wide enforcement (CHECK_VERSION 8, 2026-12-25);
+everything else below is pre-existing practice made explicit.
 
 ## Proposal in one paragraph
 
@@ -18,18 +27,24 @@ enforcement truth; this document is the human index into them.
 
 ## Registry
 
-### D1. Echo containment (shortened near-copy What-happens) — ACTIVE grandfather
+### D1. Echo containment (shortened near-copy What-happens) — CLOSED 2026-12-25
 
 - **Detection:** `story_check.echo_deficits` — set containment > 0.9 AND ordered
-  (LCS) containment > 0.9, ≥8 unique tokens. Full-copy class (Jaccard > 0.9) is NOT
-  grandfathered and hard-fails everywhere.
-- **Census (2026-12-25, tracked files):** 301 files / 888 lines — Adi 119 files,
-  Vana 103, Sabha 79 (`helpers/echo_legacy.json`).
-- **Mechanism:** containment-only deficits downgraded (skipped) for listed paths only.
-- **Exit:** separate echo-repair arc rewrites the flagged What-happens lines in plain
-  language; regenerate `echo_legacy.json` after each batch; delete the file (and the
-  grandfather branch) when the census reaches zero. This arc supersedes the older
-  Digvijaya-only scoping (see D10).
+  (LCS) containment > 0.9, ≥8 unique tokens; Jaccard > 0.9 also fails. Strict
+  corpus-wide at `CHECK_VERSION = "8"`.
+- **Census at registry creation (2026-12-25 12:30):** 300 files / 887 lines — Adi
+  119 files / 399 lines, Sabha 78 / 212, Vana 103 / 276 (0 Jaccard hits).
+- **Repair arc (2026-12-25 12:41–13:34):** 31 packets across 3 persistent Ember
+  lanes rewrote all 887 flagged `**What happens:**` lines into faithful, plainer
+  restatements; only `**What happens:**` lines changed corpus-wide (887 insertions /
+  887 deletions). Each batch was verified by `d1_verify.py` (0 remaining deficits),
+  `story_check --no-cache` (PASS), and host audits (`d1_audit.py`, `d1_quality.py`).
+  `helpers/echo_legacy.json` was regenerated after every wave and deleted at zero;
+  the grandfather branch was removed from `helpers/story_check.py` (CHECK_VERSION 8).
+  Judge freshness maintained continuously via the supplemental ledger
+  `doc/improvements/bulk_judge/bulkjudge_d1_echo_repair_20261225.json` (300 entries).
+  Full-corpus `story_check --parva 1/2/3 --no-cache`: 665/242/619 PASS, 0 fail.
+- **Exit:** achieved. This arc supersedes the older Digvijaya-only scoping (see D10).
 
 ### D2. Grammar advisory tokens (limitation / lacuna / no_parse) — ACTIVE by design
 
@@ -142,9 +157,10 @@ enforcement truth; this document is the human index into them.
 
 ## Sequencing
 
-1. D1 repair arc (888 lines / 301 files) — separate arc, after current render arcs;
-   regenerate `echo_legacy.json` per batch; remove grandfather branch at zero.
-2. D6 only if a demonstrable entry loss appears in apparatus audits.
+1. D1 repair arc — CLOSED 2026-12-25 (887 lines / 300 files; `echo_legacy.json` and
+   grandfather branch removed; CHECK_VERSION 8 strict corpus-wide).
+2. D6 — no arc (`doc/improvements/apparatus_orphan_audit_20261225.md`: 0 real entry
+   losses; only if a demonstrable entry loss appears in future apparatus audits).
 3. D2/D5/D7/D8/D9 are permanent operating modes — no arcs (D9 current census 0).
 4. D3/D4 remain closed; registry keeps them so the pattern (grandfather → repair →
    remove) stays precedent for D1.

@@ -141,7 +141,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Translation:** Tempting him with every desired object, he resorted to the steadfast Upayāja, devoted to serving him like a guru, doing what pleased him, to that granter of all wishes.
 
-**What happens:** Tempting him with every desired object, he resorts to steadfast Upayāja — devoted to serving him like a guru, doing what pleases him, to that granter of all wishes.
+**What happens:** He tried to win him over with gifts of every kind and went to the steadfast Upayāja, attending on him as on a revered teacher, doing all that pleased him, the giver of all boons.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -191,7 +191,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Translation:** Upayāja said: “I am not a seeker of material fruits, O Drupada; go to one who desires them.”
 
-**What happens:** Upayāja said: 'I am no seeker of material fruits, Drupada; go to one who desires them.'
+**What happens:** Upayāja answered, 'Worldly rewards are not what I seek, Drupada. Seek out someone who longs for such things.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -225,7 +225,7 @@ Drupada continued to wait upon him, striving to win his favor. Then, at the end 
 
 **Translation:** Upayāja, spoke a timely word in a gentle voice: “Once, while wandering in a lonely forest, my elder brother did not refrain from taking up
 
-**What happens:** Upayāja, speaks a timely word in gentle voice: 'Once, wandering in a lonely forest, my elder brother did not refrain from taking up
+**What happens:** In a soft voice, Upayāja spoke at just the right moment: 'Once, as we roamed in a deserted wood, my older brother went ahead and took up—
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

@@ -192,7 +192,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Translation:** "All that is called external giving, O king, not giving that rests in one's own body; hard is the gift of a son, and hard is the gift of oneself."
 
-**What happens:** That is called external giving, O king, not body-based giving. Hard is the gift of a son, and hard the gift of oneself.
+**What happens:** 'O ruler, people call that giving away outer goods, not a gift drawn from your own body. Parting with a son is hard, and parting with yourself is just as hard.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -264,7 +264,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Translation:** "Śarmiṣṭhā said: Save me from unrighteousness, O king, and establish me in dharma!"
 
-**What happens:** Save me from unrighteousness, O king, and establish me in *dharma*.
+**What happens:** Śarmiṣṭhā cried, 'Rescue me from sin, O ruler, and set me on the path of duty!'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

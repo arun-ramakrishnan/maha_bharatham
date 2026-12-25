@@ -55,7 +55,7 @@ After some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, o
 
 **Translation:** Kṛṣṇa said: Then, after some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, once more journeyed back to the land of Magadha.
 
-**What happens:** after some time had passed, the mighty ascetic, the blessed Caṇḍakauśika, once more journeyed back to the land of Magadha.
+**What happens:** Kṛṣṇa recounts that in time the blessed, powerful hermit Caṇḍakauśika made his way once again to Magadha.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. of श्रीमन्महाभारत, श्रीमत् + महाभारत — in the glorious Mahābhārata [heading]) · सभापर्व (loc. sg. n. of सभापर्व, सभा + पर्व — in the Sabha Parva [heading]) · मन्त्रपर्व (loc. sg. n. of मन्त्रपर्व, मन्त्र + पर्व — in the Mantraparva [heading]) · एकोनविंशः (nom. sg. m. of एकोनविंश — nineteenth [heading]) · अध्यायः (nom. sg. m. of अध्याय — chapter [heading]) · जरासन्धप्रभावकथनम् (nom. sg. n. of जरासन्धप्रभावकथन, जरासन्ध + प्रभाव + कथन — the account of Jarāsandha's might [heading]) · कृष्ण (voc. sg. m. of कृष्ण — O Kṛṣṇa [speaker heading]) · उवाच (perf. 3 sg. of √वच् — said) · कस्यचित् (gen. sg. m. of कश्चित् — after some [time]) · तु (indecl. — then, but) · अथ (indecl. — then, after) · कालस्य (gen. sg. m. of काल — of time) · पुनः (indecl. — once more) · एव (indecl. — indeed) · महातपाः (printed महातपाः। मगधेषूपचक्राम, split महातपाः + मगधेषु + उपचक्राम; nom. sg. m. of महातपस्, महा + तपस् — the mighty ascetic) · मगधेषु (loc. pl. m. of मगध — to the land of Magadha) · उपचक्राम (perf. 3 sg. of उप-√क्रम् — journeyed back, proceeded) · भगवान् (printed भगवांश्चण्डकौशिकः, split भगवान् + चण्डकौशिकः, read भगवान्; nom. sg. m. of भगवत् — the blessed [one]) · चण्डकौशिकः (nom. sg. m. of चण्डकौशिक — Caṇḍakauśika)
 
@@ -213,7 +213,7 @@ Speaking thus, sage — as though turning his thoughts to his own affairs — to
 
 **Translation:** “Returning then to his capital surrounded by his kinsmen and allies, the lord of Magadha consecrated Jarāsandha upon the throne;
 
-**What happens:** Returning then to his capital amid kinsmen and allies, the lord of Magadha consecrated Jarāsandha upon the throne;
+**What happens:** Back in his own capital with kin and friends around him, Magadha's king set Jarāsandha on the royal seat;
 
 **Word-by-word:** प्रविश्य (absolutive of प्र-√विश् — returning, having entered) · नगरीं (acc. sg. f. of नगरी — [his] capital) · च (indecl. — and) · अपि (indecl. — then) · ज्ञातिसम्बन्धिभिः (instr. pl. m. of ज्ञातिसम्बन्धिन्, ज्ञाति + सम्बन्धिन् — by kinsmen and allies) · वृतः (nom. sg. m. of वृत — surrounded) · अभिषिच्य (absolutive of अभि-√सिच् — consecrated, having anointed) · जरासन्धं (acc. sg. m. of जरासन्ध — Jarāsandha) · मगधाधिपतिः (printed अभिषिच्य जरासन्धं मगधाधिपतिस्तदा, split अभिषिच्य + जरासन्धम् + मगधाधिपतिः + तदा; nom. sg. m. of मगधाधिपति, मगध + अधिपति — the lord of Magadha) · तदा (indecl. — then, at that time)
 

@@ -118,7 +118,7 @@ Followed closely behind Kṛṣṇa, surrounded by officiating priests and citiz
 
 **Translation:** Then, having journeyed half a yojana, Kṛṣṇa, conqueror of hostile cities, took leave of Yudhiṣṭhira, saying, "Turn back now, O Bhārata!"
 
-**What happens:** Having journeyed half a yojana, Kṛṣṇa, conqueror of hostile cities, takes leave of Yudhiṣṭhira: "Turn back now, O Bhārata!"
+**What happens:** Half a yojana along the road, Kṛṣṇa, who conquers enemy cities, bade Yudhiṣṭhira farewell: 'Now turn back, O Bhārata!'
 
 **Word-by-word:** योजनार्धम् (acc. sg. n. of योजनार्ध — half a yojana) · अथो (indecl. — then) · गत्वा (gerund of √गम् — having gone) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · परपुरञ्जयः (nom. sg. m. of परपुरञ्जय — conqueror of hostile cities) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · समामन्त्रय (gerund of सम्-आ-√मन्त्र् — having addressed in full) · निवर्तस्व (imperative 2 sg. ātm. of नि-√वृत् — turn back) · इति (indecl. — thus) · भारत (voc. sg. m. of भरत — O Bhārata)
 
@@ -152,7 +152,7 @@ Thereupon Govinda, knower of dharma, saluted him and clasped his feet; and the K
 
 **Translation:** Then Madhusūdana exchanged a solemn assurance with them in due form, and with great reluctance caused the Pāṇḍavas and their attendants to turn back.
 
-**What happens:** Then Madhusūdana makes a solemn assurance with them in due form and, with great reluctance, causes the Pāṇḍavas and their attendants to turn back.
+**What happens:** Madhusūdana pledged them his word with full ceremony, then, sorely against his will, sent the Pāṇḍavas and their followers homeward.
 
 **Word-by-word:** ततः (indecl. — then) · तैः (instr. pl. m. of तद् — with them) · संविदम् (acc. sg. f. of संविद् — solemn assurance) · कृत्वा (gerund of √कृ — having made) · यथावत् (indecl. — in due form) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana) · निवर्त्य (gerund of नि-√वृत् caus. — having caused to turn back) · च (indecl. — and) · तथा (indecl. — likewise) · कृच्छ्रात् (abl. sg. n. of कृच्छ्र — with great reluctance; printed कृच्छट्रात्, read कृच्छ्रात्) · पाण्डवान् (acc. pl. m. of पाण्डव — the Pāṇḍavas) · सपदानुगान् (acc. pl. m. of सपदानुग — with their attendants)
 
@@ -160,7 +160,7 @@ Thereupon Govinda, knower of dharma, saluted him and clasped his feet; and the K
 
 **Translation:** Filled with gladness, he sped toward his own city even as Indra journeys to Amarāvatī; and they followed him with their eyes until the very boundary of sight.
 
-**What happens:** Filled with gladness, he speeds toward his own city even as Indra journeys to Amarāvatī; and they follow him with their eyes until the very boundary of sight.
+**What happens:** Joyful, he hurried on to his own capital the way Indra heads for Amarāvatī, while the others watched him go until he vanished past the range of vision.
 
 **Word-by-word:** स्वाम् (acc. sg. f. of स्व — his own) · पुरीम् (acc. sg. f. of पुरी — city) · प्रययौ (perfect 3 sg. of प्र-√या — sped forth) · हृष्टः (nom. sg. m. of हृष्ट, pp. — filled with gladness) · यथा (indecl. — even as) · शक्रः (nom. sg. m. of शक्र — Indra) · अमरावतीम् (acc. sg. f. of अमरावती — to Amarāvatī) · लोचनैः (instr. pl. n. of लोचन — with their eyes) · अनुजग्मुः (perfect 3 pl. of अनु-√गम् — followed) · ते (nom. pl. m. of तद् — they) · तम् (acc. sg. m. of तद् — him) · आदृष्टिपथात् (abl. sg. m. of आदृष्टिपथ — to the boundary of sight) · तदा (indecl. — then)
 
@@ -194,7 +194,7 @@ Swiftly did Śauri, beloved to behold, vanish from their sight; and those sons o
 
 **Translation:** Turning back, those bulls among men returned swiftly unto their own city; and Kṛṣṇa too hastened in his chariot toward Dvārakā.
 
-**What happens:** Turning back, those bulls among men return swiftly unto their own city; and Kṛṣṇa too hastens in his chariot toward Dvārakā.
+**What happens:** The foremost men wheeled about and made quickly for their own town, while Kṛṣṇa drove his car in haste toward Dvārakā.
 
 **Word-by-word:** निवृत्य (gerund of नि-√वृत् — having turned back) · उपययुः (perfect 3 pl. of उप-√यु — went up to) · तूर्णम् (indecl. — swiftly) · स्वम् (acc. sg. n. of स्व — own) · पुरम् (acc. sg. n. of पुर — city) · पुरुषर्षभाः (nom. pl. m. of पुरुषर्षभ — bulls among men) · स्यन्दनेन (instr. sg. m. of स्यन्दन — by chariot) · अथ (indecl. — then) · कृष्णोऽपि (कृष्णः + अपि — Kṛṣṇa too) · त्वरितम् (indecl. — hastening) · द्वारकामगात् (imperfect 3 sg. of आ-√गम् — went to Dvārakā)
 
@@ -210,7 +210,7 @@ Swiftly did Śauri, beloved to behold, vanish from their sight; and those sons o
 
 **Translation:** _Vaiśampāyana spoke:_ Returning thence, the King of Dharma — unfallen from virtue — together with his brothers and surrounded by his friends, re-entered that foremost of cities.
 
-**What happens:** Returning thence, the King of Dharma — unfallen from virtue — together with his brothers and surrounded by his friends, re-enters that foremost of cities.
+**What happens:** Vaiśampāyana continues: the Dharma-king, never swerving from goodness, went back with his brothers and friends into that best of towns.
 
 **Word-by-word:** निवृत्य (gerund of नि-√वृत् — returning) · धर्मराजस्तु (nom. sg. m. of धर्मराज + तु — the King of Dharma indeed) · सह (indecl. — together) · भ्रातृभिः (instr. pl. m. of भ्रातृ — with brothers) · अच्युतः (nom. sg. m. of अच्युत — unfallen) · सुहृद्भिः (printed सुहत्परिवृतो = सुहृद् + परिवृतः; instr. pl. m. of सुहृद् — by friends) · वृतः · परिवृतः (nom. sg. m. of परिवृत, pp. — surrounded) · राजा (nom. sg. m. of राजन् — the king) · प्रविवेश (perfect 3 sg. of प्र-√विश् — re-entered) · पुरोत्तमम् (acc. sg. n. of पुरोत्तम — the foremost of cities)
 
@@ -236,7 +236,7 @@ Keśava too, filled with joy, entered that supreme of cities, worshipped by the 
 
 **Translation:** Keśava too, filled with joy, entered that supreme of cities, worshipped by the foremost of the Yadus led by Ugrasena.
 
-**What happens:** Keśava too, filled with joy, enters that supreme of cities, worshipped by the foremost of the Yadus led by Ugrasena.
+**What happens:** In high spirits Keśava likewise arrived at that greatest city, where the leading Yadus under Ugrasena honoured him.
 
 **Word-by-word:** केशवोऽपि (केशवः + अपि — Keśava too) · मुदा (instr. sg. f. of मुद् — with joy) · युक्तः (nom. sg. m. of युक्त, pp. — joined/filled) · प्रविवेश (perfect 3 sg. of प्र-√विश् — entered) · पुरोत्तमम् (acc. sg. n. of पुरोत्तम — the supreme of cities) · पूज्यमानः (nom. sg. m. of पूज्यमान, pres. part. mid. of √पूज् — being worshipped) · यदुश्रेष्ठैः (instr. pl. m. of यदुश्रेष्ठ — by the foremost of the Yadus) · उग्रसेनमुखैः (instr. pl. m. of उग्रसेनमुख — with Ugrasena at the head) · तथा (indecl. — likewise)
 
@@ -244,7 +244,7 @@ Keśava too, filled with joy, entered that supreme of cities, worshipped by the 
 
 **Translation:** Saluting Āhuka, his aged father, his illustrious mother, and likewise Balarāma, the lotus-eyed Lord tarried awhile in their presence.
 
-**What happens:** Saluting Āhuka, his aged father, his illustrious mother, and likewise Balarāma, the lotus-eyed Lord tarries awhile in their presence.
+**What happens:** The lotus-eyed Lord paid respects to Āhuka, to his aged father, to his renowned mother and to Balarāma, remaining in their company a while.
 
 **Word-by-word:** आहुकम् (acc. sg. m. of आहुक — Āhuka, Ugrasena) · पितरम् (acc. sg. m. of पितृ — father) · वृद्धम् (printed वृद्द्धं, read वृद्धम्; acc. sg. m. of वृद्ध — aged) · मातरम् (acc. sg. f. of मातृ — mother) · च (indecl. — and) · यशस्विनीम् (acc. sg. f. of यशस्विनी — illustrious) · अभिवाद्य (gerund of अभि-√वद् — having saluted) · बलम् (acc. sg. m. of बल — Balarāma) · चैव (च + एव — and indeed) · स्थितः (nom. sg. m. of स्थित, pp. — tarried/stood) · कमललोचनः (nom. sg. m. of कमललोचन — lotus-eyed)
 

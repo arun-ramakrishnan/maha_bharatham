@@ -56,7 +56,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Translation:** "Charity, austerity, Truth, and Dharma too, moral modesty, splendour, forbearance, gentleness, and the will to cherish all — O king, these virtues abide beyond measure in the intellect of matchless King Śibi."
 
-**What happens:** Charity, austerity, truth, *dharma*, modesty, splendour, forbearance, gentleness, and cherishing-will — O king, these immeasurable [virtues] abide in the intellect of matchless King Śibi.
+**What happens:** O ruler, peerless King Śibi's mind held boundless good qualities: giving, penance, honesty, duty, shy decency, radiance, patience, mildness, and a wish to care for everyone.
 
 **Word-by-word:** दानम् (nom. sg. n. — giving) · तपः (nom. sg. n. — austerity) · सत्यम् (nom. sg. n. — truth) · अथ (indecl. — then) · अपि (indecl. — also) · धर्मः (nom. sg. m. — dharma) · ह्रीः (nom. sg. f. — modesty; printed हीः) · श्रीः (nom. sg. f. — prosperity) · क्षमा (nom. sg. f. — patience) · सौम्यम् (nom. sg. n. — gentleness) · अथो (indecl. — and now) · विधित्सा (nom. sg. f. — desire to act) · राजन् (voc. sg. m. — O king) · एतानि (nom. pl. n. — these) · अप्रमेयाणि (nom. pl. n. — immeasurable) · राज्ञः (gen. sg. m. — of the king) · शिबेः (gen. sg. m. — of Śibi) · स्थितानि (nom. pl. n. — established) · अप्रतिमस्य (gen. sg. m. — of the unequalled) · बुद्ध्या (instr. sg. f. — by intelligence; printed बुद्भ्या)
 
@@ -86,7 +86,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Translation:** "Vaiśampāyana said: Then Aṣṭaka once again questioned his Indra-like maternal grandfather out of wonder:"
 
-**What happens:** Then Aṣṭaka again questioned his Indra-like maternal grandfather, out of wonder.
+**What happens:** Vaiśampāyana said that Aṣṭaka then asked his grandfather, who was like Indra, still more questions because he marveled:
 
 **Word-by-word:** अथ (indecl. — then) · अष्टकः (nom. sg. m. — Aṣṭaka) · पुनः (indecl. — again) · एव (indecl. — indeed) · अन्वपृच्छत् (imperf. 3 sg. of anu-√prach — asked; printed अन्वपृच्छन्) · मातामहम् (acc. sg. m. — maternal grandfather) · कौतुकेन (instr. sg. n. — with curiosity) · इन्द्रकल्पम् (acc. sg. m. — like Indra)
 

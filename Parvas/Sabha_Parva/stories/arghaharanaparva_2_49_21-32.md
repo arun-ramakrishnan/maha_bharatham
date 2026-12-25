@@ -116,7 +116,7 @@ The lore-masters sing of the deed (21) — the golden altar Kaśyapa received (2
 
 **Translation:** “Having sacrificed thus with rites rich in stipends, the mighty-armed Rāma battled Śālva in Saubha for another hundred years
 
-**What happens:** Having sacrificed with rites rich in stipends, Rāma battles Śālva in Saubha for another hundred years.
+**What happens:** After offering those generous sacrifices, mighty Rāma kept fighting Śālva at Saubha for a further century.
 
 **Word-by-word:** एवम् (indecl. — thus) · इष्टया (instr. sg. f. of इष्टि, iṣ = to wish; with rites) · महाबाहुः (nom. sg. m. of महाबाहु, mahā + bāhu; mighty-armed) · क्रतुभिः (instr. pl. m. of क्रतु; with rites) · भूरिदक्षिणैः (instr. pl. m. of भूरिदक्षिण, bhūri + dakṣiṇa; rich in stipends) · अन्यत् (indecl. — another) · वर्षशतम् (acc. sg. n. of वर्षशत, varṣa + śata; a hundred years; consonants garbled in print) · रामः (nom. sg. m. of राम; Rāma) · सौभे (loc. sg. n. of सौभ; in Saubha) · साल्वम् (acc. sg. m. of साल्व; Śālva) · अयोधयत् (imperf. 3 sg. of आ-√युध्, yudh = to fight; battled; printed fused with the preceding word)
 
@@ -124,7 +124,7 @@ The lore-masters sing of the deed (21) — the golden altar Kaśyapa received (2
 
 **Translation:** “Then, while that tiger among the Bhṛgus, the mighty lord, was fighting that Saubha from his well-yoked chariot, O bull of the Bhāratas,
 
-**What happens:** While that tiger among Bhṛgus fights Saubha from his chariot, O bull of the Bhāratas,
+**What happens:** O bull of the Bhāratas, as that foremost Bhṛgu in his harnessed chariot battled the fortress of Saubha,
 
 **Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. of तद्; he) · भृगुशार्दूलः (nom. sg. m. of भृगुशार्दूल; tiger among the Bhṛgus) · तम् (acc. sg. m. of तद्; that) · सौभम् (acc. sg. n. of सौभ; Saubha) · योधयन् (pres. part. nom. sg. m. causative of √युध्, yudh = to fight; fighting; printed fused with the following word) · प्रभुः (nom. sg. m. of प्रभु; the lord) · सुबन्धुरम् (acc. sg. m. of सुबन्धुर, su + bandh = to bind; well-yoked) · रथम् (acc. sg. m. of रथ; chariot) · राजन् (voc. sg. m. of राजन्; O king) · नास्थाय (absolutive of नि-आ-√स्था, sthā = to stand; having mounted; printed fused) · भरतर्षभ (voc. sg. m. of भरतर्षभस्, bhārata + ṛṣabha; O bull of the Bhāratas)
 
@@ -208,7 +208,7 @@ Bows to the waters, supreme austerity (29); five qualities fixed within, the cha
 
 **Translation:** “That very portion of Him, the world-renowned Bhārgava, went forth to practice austerity.”
 
-**What happens:** that very portion of Him, the world-renowned Bhārgava, went forth to practise austerity.
+**What happens:** This same celebrated Bhārgava, a portion of that Lord, set off to live as an ascetic.
 
 **Word-by-word:** सः (nom. sg. m. of तद्; he) · अस्य (gen. sg. m. of तद्; of him) · भागः (nom. sg. m. of भाग; portion; printed fused with the following word) · तपः (acc. sg. n. of तपस्; austerity) · तेपे (perf. 3 sg. ātm. of √तप्, tap = to be hot; practised; printed fused with the following word) · भार्गवः (nom. sg. m. of भार्गव; the Bhārgava) · लोकविश्रुतः (nom. sg. m. of लोकविश्रुत, loka + vi + śrut = to hear; world-renowned)
 

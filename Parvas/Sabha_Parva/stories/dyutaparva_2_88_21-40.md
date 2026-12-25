@@ -162,7 +162,7 @@ Yudhiṣṭhira stakes Arjuna—he who is like a ship bearing them to the far sh
 
 **Translation:** Vaiśampāyana spoke: Having spoken thus, the master of dice proclaimed one by one before the assembled kings the defeat of all those world-heroes who had stood as stakes.
 
-**What happens:** The master of dice proclaims, one by one before the kings, the defeat of all the world-heroes who had stood as stakes.
+**What happens:** After that, the master of dice read out before the gathered kings, one at a time, every famed hero who had been staked and defeated.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund — having spoken) · मताक्षः (printed मताक्षः, read मताक्षः; nom. sg. m. — the master of dice, the gamester) · तान् (acc. pl. m. — those) · ग्लहे (loc./acc. sg. m. — as stakes) · सर्वान् (acc. pl. m. — all) · अवस्थितान् (pp. acc. pl. m. — standing, placed) · पराजयत् (imperf. 3 sg. — proclaimed defeated) · लोकवीरान् (acc. pl. m. — the world-heroes) · उक्त्वा (gerund — having declared) · राज्ञाम् (gen. pl. m. — before the kings) · पृथक् (indecl. — one by one) · पृथक् (indecl. — one by one)
 
@@ -170,7 +170,7 @@ Yudhiṣṭhira stakes Arjuna—he who is like a ship bearing them to the far sh
 
 **Translation:** Śakuni spoke: "One beloved stake yet remains to you unconquered, O king! Wager Kṛṣṇā, princess of Pāñcāla, and through her win back your very self!"
 
-**What happens:** Śakuni says one beloved stake remains—wager Kṛṣṇā of Pāñcāla and through her win back your very self.
+**What happens:** Śakuni tells the king that one dear stake is still unwon: put up Kṛṣṇā of Pāñcāla and by staking her you can win yourself back.
 
 **Word-by-word:** अस्ति (pres. 3 sg. — there is) · ते (gen. sg. — to you) · वै (indecl. — indeed) · प्रिया (nom. sg. f. — beloved) · राजन् (voc. sg. m. — O king) · ग्लहः (nom. sg. m. — stake) · एकः (nom. sg. m. — one) · अपराजितः (pp. nom. sg. m. — unconquered) · पणस्व (imper. 2 sg., √पण् — wager, stake) · कृष्णाम् (acc. sg. f. — Kṛṣṇā) · पाञ्चालीम् (acc. sg. f. — princess of Pāñcāla) · तया (instr. sg. f. — through her) · आत्मानम् (acc. sg. m. — your very self) · पुनः (indecl. — again, back) · जय (imper. 2 sg., √जि — win)
 

@@ -92,7 +92,7 @@ Vidura sets forth with fleet, mighty steeds at the king's command (1); swiftly c
 
 **Translation:** Vaiśampāyana said: Thereupon Vidura set forth with noble steeds—fleet, mighty, and finely trained—compelled by King Dhṛtarāṣṭra's command to travel into the presence of the wise Pāṇḍavas.
 
-**What happens:** Vidura sets forth with noble, fleet, mighty steeds, compelled by Dhṛtarāṣṭra's command, to travel into the presence of the wise Pāṇḍavas.
+**What happens:** King Dhṛtarāṣṭra ordered Vidura to ride to the wise Pāṇḍavas, so he set out on fine, swift, powerful, well-trained horses.
 
 **Word-by-word:** ततः (indecl. — thereupon) · प्रायात् (imperf. 3 sg. — set forth) · विदुरः (printed प्रायाद्धिदुरः, read प्रायात् विदुरः; nom. sg. m. — Vidura) · अश्वैः (instr. pl. m. — with steeds) · उदारैः (instr. pl. m. — noble) · महाजवैः (instr. pl. m. — fleet, very swift) · बलिभिः (instr. pl. m. — mighty) · साधु (adv. — well, finely) · दान्तैः (instr. pl. m. — trained) · बलात् (abl. sg. n. — by force, compelled) · नियुक्तः (pp. nom. sg. m. — impelled) · धृतराष्ट्रेण (instr. sg. m. — by Dhṛtarāṣṭra) · राज्ञा (instr. sg. m. — by the king) · मनीषिणाम् (gen. pl. m. — of the wise) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · सकाशे (loc. sg. m. — into the presence)
 
@@ -142,7 +142,7 @@ Vidura reports that the great-souled king fares well with his sons, seated like 
 
 **Translation:** Vidura said: "The great-souled king fares well with his sons, seated like Indra amidst his kinsmen; pleased with his sons' qualities, self-possessed, free from grief, that great-souled lord delights solely in his own gratification.
 
-**What happens:** Vidura reports the great-souled king fares well with his sons, pleased, self-possessed, free from grief, delighting in his own gratification.
+**What happens:** Vidura reports the high-souled king is well with his sons, sitting among his kin like Indra; glad of their virtues, calm and sorrow-free, he takes joy only in what pleases himself.
 
 **Word-by-word:** राजा (nom. sg. m. — the king) · महात्मा (nom. sg. m. — great-souled) · कुशली (nom. sg. m. — faring well) · सपुत्रः (nom. sg. m. — with his sons) · आस्ते (pres. 3 sg. — sits, fares) · वृतः (pp. nom. sg. m. — surrounded) · ज्ञातिभिः (instr. pl. m. — by his kinsmen) · इन्द्रकल्पः (nom. sg. m. — like Indra) · प्रीतः (pp. nom. sg. m. — pleased) · राजन् (voc. sg. m. — O king) · पुत्रगुणैः (instr. pl. m. — with his sons' qualities) · विनीतः (pp. nom. sg. m. — self-possessed, modest) · विशोकः (nom. sg. m. — free from grief) · एव (indecl. — indeed) · आत्मरतिः (nom. sg. m. — delighting in his own gratification) · महात्मा (nom. sg. m. — great-souled)
 
@@ -208,7 +208,7 @@ Vidura says he knows gambling is the root of calamity and strove hard to prevent
 
 **Translation:** Vidura said: "King Śakuni of Gandhāra, O lord of the people—a sovereign past master of excessive wagers, deft of hand, and skilled in the lore of dice; along with Viviṃśati, King Citrasena, Satyavrata, Purumitra, and Jaya."
 
-**What happens:** Vidura lists King Śakuni of Gandhāra, past master of excessive wagers, deft of hand, skilled in dice lore, along with Viviṃśati, King Citrasena, Satyavrata, Purumitra, and Jaya.
+**What happens:** O lord of the people, Vidura lists Śakuni of Gandhāra — a ruler expert at huge wagers, quick with his hands and versed in dice — together with Viviṃśati, Satyavrata, Purumitra, Jaya, and King Citrasena.
 
 **Word-by-word:** गन्धारराजः (nom. sg. m. — king of Gandhāra) · शकुनिः (nom. sg. m. — Śakuni) · विशाम्पते (voc. sg. m. — O lord of the people) · राजा (nom. sg. m. — sovereign) · अतिदेवी (nom. sg. m. — past master of excessive wagers) · कृतहस्तः (nom. sg. m. — deft of hand) · मताक्षः (nom. sg. m. — skilled in the lore of dice) · विविंशतिः (nom. sg. m. — Viviṃśati) · चित्रसेनः (nom. sg. m. — Citrasena) · च (indecl. — and) · राजा (nom. sg. m. — king) · सत्यव्रतः (printed सत्यन्नतः, read सत्यव्रतः; nom. sg. m. — Satyavrata) · पुरुमित्रः (nom. sg. m. — Purumitra) · जयः (nom. sg. m. — Jaya) · च (indecl. — and)
 
@@ -274,7 +274,7 @@ Yudhiṣṭhira says he would never willingly play at dice with Śakuni unless t
 
 **Translation:** Mounting a stately chariot drawn by Bāhlīka steeds, that slayer of hostile heroes rode forth encircled by his brothers, the Pāṇḍavas—blazing with royal splendor, with Brāhmaṇas marching at his fore.
 
-**What happens:** Mounting a stately chariot drawn by Bāhlīka steeds, the slayer of hostile heroes rides forth encircled by his brothers, blazing with royal splendor, with Brāhmaṇas at his fore.
+**What happens:** The foe-killing hero climbed a grand car pulled by Bāhlīka horses and rode out with the Pāṇḍava brothers around him, shining in kingly state, while Brāhmaṇas went ahead of the party.
 
 **Word-by-word:** बाह्लिकेन (instr. sg. m. — by Bāhlīka steeds) · रथम् (acc. sg. m. — chariot) · यत्तम् (pp. acc. sg. m. — stately, prepared) · आस्थाय (gerund — having mounted) · परवीरहा (nom. sg. m. — slayer of hostile heroes) · परिच्छन्नः (pp. nom. sg. m. — encircled) · ययौ (perf. 3 sg. — rode forth) · पार्थः (nom. sg. m. — Pārtha) · भ्रातृभिः (instr. pl. m. — by his brothers) · सह (indecl. — together) · पाण्डवः (nom. sg. m. — Pāṇḍava) · राजश्रिया (instr. sg. f. — with royal splendor) · दीप्यमानः (pres. part. nom. sg. m. — blazing) · ययौ (perf. 3 sg. — went) · ब्रह्मपुरःसरः (nom. sg. m. — with Brāhmaṇas marching at his fore)
 

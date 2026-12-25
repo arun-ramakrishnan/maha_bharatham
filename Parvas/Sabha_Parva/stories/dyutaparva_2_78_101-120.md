@@ -116,7 +116,7 @@ The Siṃhalas presented ocean-essence, cat's-eye gems, pearls, conches, auspici
 
 **Translation:** "The accomplished king of the Śūkaras, O Kauravya, O lord of the people, gave many hundreds of elephant-jewels;
 
-**What happens:** The accomplished king of the Śūkaras gave many hundreds of elephant-jewels.
+**What happens:** The able Śūkara king, O Kauravya, offered hundreds of fine elephants fit to be called jewels.
 
 **Word-by-word:** कृती (nom. sg. m. — accomplished) · राजा (nom. sg. m. — king) · च (indecl. — and) · कौरव्य (voc. sg. m. — O Kauravya) · शूकराणां (gen. pl. m. — of the Śūkaras) · विशाम्पते (voc. sg. m. — O lord of the people) · अददद्वजरत्नानां (printed अददद्वजरत्नानां, read अददात्+गजरत्नानाम् — gave of elephant-jewels) · शतानि (acc. pl. n. — hundreds) · सुबहून्यथ (सुबहूनि+अथ — very many, then)
 
@@ -158,7 +158,7 @@ King Vasudāna from Pāṃsurāṣṭra brought twenty-six elephants and two tho
 
 **Translation:** "By Yajñasena were offered fourteen thousand serving-maids and ten thousand menservants with their wives, O lord of the people,
 
-**What happens:** Yajñasena offered fourteen thousand serving-maids and ten thousand menservants with their wives.
+**What happens:** Yajñasena's gift numbered fourteen thousand maids and ten thousand manservants, the men accompanied by their wives.
 
 **Word-by-word:** यज्ञसेनेन (instr. sg. m. — by Yajñasena) · दासीनाम् (gen. pl. f. — of serving-maids) · सहस्राणि (acc. pl. n. — thousands) · चतुर्दश (indecl. — fourteen) · दासानाम् (gen. pl. m. — of menservants) · अयुतम् (acc. sg. n. — ten thousand) · च (indecl. — and) · एव (indecl. — indeed) · सदाराणाम् (gen. pl. m. — with their wives) · विशाम्पते (voc. sg. m. — O lord of the people)
 
@@ -266,7 +266,7 @@ Clad in jeweled robes, dark-complexioned and copper-cornered of eye, men leading
 
 **Translation:** "With folk sprung from every land and every lineage, this whole world seemed transposed into Yudhiṣṭhira's palace!
 
-**What happens:** With folk from every land and lineage, the whole world seemed transposed into Yudhiṣṭhira's palace.
+**What happens:** Guests from every country and lineage crowded in, making Yudhiṣṭhira's palace look like the whole world transferred there.
 
 **Word-by-word:** नानादेशसमुत्थैः (instr. pl. m. — with folk sprung from every land) · च (indecl. — and) · नानाजातिभिः (instr. pl. f. — with every lineage) · एव (indecl. — indeed) · च (indecl. — and) · पर्यस्तः (pp. nom. sg. m. — transposed, overturned) · इव (indecl. — as if) · लोकः (nom. sg. m. — the world) · अयम् (nom. sg. m. — this) · युधिष्ठिरनिवेशने (loc. sg. n. — in Yudhiṣṭhira's palace)
 

@@ -151,7 +151,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Translation:** "You have many sons, O king, dearer to you than I am; O knower of dharma, choose another among them to accept your old age."
 
-**What happens:** You have many sons, O king, dearer than I; O knower of *dharma*, therefore choose another to accept old age.
+**What happens:** 'O ruler, you have lots of sons whom you love more than me. O sage who knows duty, pick one of them to take on your old age.'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

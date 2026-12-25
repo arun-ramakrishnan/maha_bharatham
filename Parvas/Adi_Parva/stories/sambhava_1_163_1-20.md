@@ -115,7 +115,7 @@ The march meets water and the mother's fragility.
 
 **Translation:** Repeatedly swimming across broad, far-banked waters using their arms as rafts, they kept to hidden paths in fear of Dhṛtarāṣṭra's sons.
 
-**What happens:** repeatedly swimming; broad far-banked waters; arms as rafts; hidden paths; Dhṛtarāṣṭra's sons' fear.
+**What happens:** Again and again they crossed wide rivers with distant shores by swimming, using their arms as floats. They took secret routes because they feared Dhṛtarāṣṭra's boys.
 
 **Word-by-word:** असकृत् (indecl. — repeatedly) · अपि (indecl. — also) · संतीर्य (gerund causative of सम् + √तृ — having swum across) · दूरपारम् (acc. sg. n. — broad, far-banked waters) · भुजप्लवैः (printed भुजप्रवैः, read भुजप्लवैः; instr. pl. m. — using their arms as rafts) · पथि (loc. sg. m. of पथिन् — on the path) · प्रच्छन्नम् (acc. sg. n. — hidden) · आसेदुः (perf. 3 pl. of आ + √सद् — they kept to, resorted to) · धार्तराष्ट्रभयात् (abl. sg. n. — in fear of Dhṛtarāṣṭra's sons) · तदा (indecl. — then)
 

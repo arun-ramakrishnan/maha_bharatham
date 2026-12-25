@@ -235,7 +235,7 @@ The litany closes on refuge — the Infinite, the end of foes, source of all bei
 
 **Translation:** The Infinite One, the End of all foes, the crusher of hostile hosts, the source of all creatures, the fearless refuge in every peril, the Unfallen Lord,
 
-**What happens:** the Infinite, the end of foes, crusher of hostile hosts, source of all beings, fearless refuge in every peril,
+**What happens:** He is without limit, the finish of enemies, the breaker of hostile armies, the origin of every creature, and a fearless shelter in all danger —
 
 **Word-by-word:** अनन्तम् (acc. sg. m. of अनन्त; the Infinite) · अन्तम् (acc. sg. m. of अन्त; the End) · शत्रूणाम् (gen. pl. m. of शत्रु; of foes) · अमित्रगणमर्दनम् (acc. sg. m. of अमित्रगणमर्दन; crusher of hostile hosts) · प्रभवम् (acc. sg. m. of प्रभव; the source) · सर्वभूतानाम् (gen. pl. n. of सर्वभूत; of all beings) · आपत्सु (loc. pl. f. of आपत्; in perils) · भयम् (acc. sg. n. of भय; terror; read as its negative, fearless) · अच्युतम् (acc. sg. m. of अच्युत; the Unfallen)
 

@@ -105,7 +105,7 @@ Prātikāmin overtakes Yudhiṣṭhira far upon his way and addresses him at Dh�
 
 **Translation:** ’The assembly hall is spread anew, O king, and the dice are laid out, O Yudhiṣṭhira! Come, O Pāṇḍava, and play—so your father the king summons you.’
 
-**What happens:** The hall is spread wide and the dice laid out: come, play.
+**What happens:** The council room has been made ready again and the dice set out; Yudhiṣṭhira, son of Pāṇḍu, your father the king calls you to come and throw.
 
 **Word-by-word:** विस्तीर्णा (pp. nom. sg. f. — spread wide) · सभा (nom. sg. f. — the hall) · अभ्यागतः (pp. nom. sg. m. — arrived, come to) · अक्षाः (nom. pl. m. — the dice) · निहिताः (pp. nom. pl. m. — laid out) · देहि (imper. 2 sg. — give, come) · दीव्य (imper. 2 sg. — play)
 
@@ -179,7 +179,7 @@ Knowing Śakuni's deceit, he turned back with his brothers (6); the great chario
 
 **Translation:** Either we, defeated by you at dice, shall enter the great forest for twelve years clad in ruru-deerskins,
 
-**What happens:** Either we, defeated, enter the forest twelve years in ruru-deerskins.
+**What happens:** If you beat us at the dice, we will spend twelve years in the deep forest wearing ruru deer hides,
 
 **Word-by-word:** वयम् (nom. pl. m. — we) · वा (indecl. — or) · पराजिताः (pp. nom. pl. m. — defeated) · प्रविशेम (opt. 1 pl. — let us enter) · वनम् (acc. sg. n. — the forest) · द्वादश (num. acc. pl. n. — twelve) · समाः (acc. pl. f. — years) · रुरुचर्मभिः (instr. pl. n. — in ruru-deerskins) · संवृताः (pp. nom. pl. m. — clad)
 
@@ -197,7 +197,7 @@ Thirteenth year unrecognized; if found, another twelve (11, for us); or you dwel
 
 **Translation:** and pass the thirteenth year unrecognized among our kinsmen; and if discovered, dwell yet another twelve years in the forest.
 
-**What happens:** The thirteenth year unrecognized among kinsmen; if found, another twelve years.
+**What happens:** then spend our thirteenth year among our relatives without being known; should they spot us, twelve more years in the woods.
 
 **Word-by-word:** त्रयोदशम् (acc. sg. n. — thirteenth) · च (indecl. — and) · स्वजनैः (instr. pl. m. — among kinsmen) · अज्ञाताः (pp. nom. pl. m. — unrecognized) · परिवत्सरम् (acc. sg. m. — year) · ज्ञाताः (pp. nom. pl. m. — if discovered) · च (indecl. — and) · पुनः (indecl. — again) · अन्यानि (acc. pl. n. — other [years]) · द्वादश (num. acc. pl. n. — twelve) · वने (loc. sg. n. — in the forest)
 
@@ -205,7 +205,7 @@ Thirteenth year unrecognized; if found, another twelve (11, for us); or you dwel
 
 **Translation:** Or else you, defeated by us, shall dwell for twelve years in the forest together with Kṛṣṇā, clad in deerskins,
 
-**What happens:** Or you, defeated, shall dwell twelve years with Kṛṣṇā in deerskins.
+**What happens:** But if we win, you and Kṛṣṇā must live twelve years in the wild wearing deer hides,
 
 **Word-by-word:** अथ (indecl. — or) · यूयम् (nom. pl. m. — you) · पराजिताः (pp. nom. pl. m. — defeated) · वत्स्यथ (fut. 2 pl. — you shall dwell) · द्वादश (num. acc. pl. n. — twelve) · समाः (acc. pl. f. — years) · कृष्णया (instr. sg. f. — with Kṛṣṇā) · सह (indecl. — together) · अजिनैः (instr. pl. n. — in deerskins) · संवृताः (pp. nom. pl. m. — clad)
 
@@ -255,7 +255,7 @@ The courtiers raise their arms, crying in agitation (16): 'Alas, fie on these ki
 
 **Translation:** ’Alas, fie upon these kinsmen who do not warn him of this grave peril—whether he perceives it by his own intellect or perceives it not, O bull of the Bhāratas!’
 
-**What happens:** Alas, fie on kinsmen who do not warn him of this grave peril.
+**What happens:** Shame on those relatives who fail to caution him about such deadly danger, whether he sees it for himself or does not, O chief of the Bhāratas!
 
 **Word-by-word:** हा (indecl. — alas) · धिक् (indecl. — fie) · स्वजनान् (acc. pl. m. — kinsmen) · ये (rel. pron. nom. pl. m. — who) · न (indecl. — not) · वारयन्ति (pres. 3 pl. caus. — they warn, restrain) · एनम् (acc. sg. m. — him) · महतः (abl. sg. m. — from great [peril]) · भयात् (abl. sg. n. — from danger) · अस्मात् (abl. sg. n. — from this) · उत (indecl. — or) · बुद्ध्या (instr. sg. f. — by intellect) · स्वया (instr. sg. f. — by his own) · पश्यति (pres. 3 sg. — he perceives) · न (indecl. — not) · वा (indecl. — or)
 
@@ -279,7 +279,7 @@ The courtiers raise their arms, crying in agitation (16): 'Alas, fie on these ki
 
 **Translation:** Yudhiṣṭhira said: ’How could a king such as I, upholding his own sacred duty, turn back when challenged? I will play with you, O Śakuni!’
 
-**What happens:** Yudhiṣṭhira: how could I turn back when challenged? I will play, Śakuni.
+**What happens:** Yudhiṣṭhira answered that a king bound by duty cannot refuse a challenge: 'I will sit down to the dice with you, Śakuni.'
 
 **Word-by-word:** युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · उवाच (perf. 3 sg. — said) · कथम् (interrog. — how) · निवर्तेयम् (opt. 1 sg. mid. — could I turn back) · आहूतः (pp. nom. sg. m. — challenged) · सन् (pres. part. nom. sg. m. — being) · दीव्येयम् (opt. 1 sg. — I shall play) · शकुने (voc. sg. m. — O Śakuni)
 

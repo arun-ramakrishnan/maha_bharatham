@@ -169,7 +169,7 @@ Beholding my rivals prospering and myself diminishing, seeing that rising, unapp
 
 **Translation:** ‘and hundreds of she-camels roam there in herds; indeed, kings bearing tribute have assembled there, threatening the ruin of other monarchs.’
 
-**What happens:** Hundreds of she-camels roam, and kings bearing tribute have assembled, threatening ruin.
+**What happens:** By the hundreds, female camels graze in herds; monarchs arriving with tribute have gathered to destroy fellow kings.
 
 **Word-by-word:** त्रिशतम् (acc. sg. n. — three hundred) · च (indecl. — and) · उष्ट्रवामीनाम् (printed चाोष्ट्रवामीनां, read चोष्ट्रवामीनाम्; gen. pl. f. — of she-camels) · शतानि (acc. pl. n. — hundreds) · विचरन्ति (pres. 3 pl. — roam) · उत (indecl. — indeed) · राजन्याः (nom. pl. m. — kings) · बलिम् (acc. sg. m. — tribute) · आदाय (gerund — having brought) · समेताः (nom. pl. m. — assembled) · हि (indecl. — indeed) · नृपक्षये (loc. sg. m. — in the ruin of monarchs)
 
@@ -237,7 +237,7 @@ Just as the celestial nymphs bear honey-mead for Indra, so the ocean brought for
 
 **Translation:** ‘Just as the celestial nymphs bear honey-mead for Indra, so the ocean itself brought for him a bronze vessel brimming with Varuṇa’s sacred waters.
 
-**What happens:** As nymphs bear honey-mead for Indra, the ocean brought a bronze vessel of Varuṇa's waters.
+**What happens:** A bronze jar brimming with Varuṇa's holy water came from the sea itself, as heaven's nymphs bring sweet mead to Indra.
 
 **Word-by-word:** यथा (indecl. — just as) · एव (indecl. — indeed) · मधु (acc. sg. n. — honey-mead) · शक्राय (dat. sg. m. — for Indra) · धारयन्ति (pres. 3 pl. — they bear) · अमरस्त्रियः (printed अमरस्त्रियः, read अमरस्त्रियः; nom. pl. f. — celestial nymphs) · तत् (indecl. — so) · अस्मै (dat. sg. m. — for him) · कांस्यम् (acc. sg. n. — a bronze vessel) · आहार्षीत् (aor. 3 sg. — brought) · वारुणम् (acc. sg. n. — of Varuṇa) · कलशः (nom. sg. m. — a vessel) · उदधिः (nom. sg. m. — the ocean)
 
@@ -253,7 +253,7 @@ Just as the celestial nymphs bear honey-mead for Indra, so the ocean brought for
 
 **Translation:** ‘Seeing all that, it became like a burning fever within me! Taking those vessels, messengers travel to the eastern and southern oceans,
 
-**What happens:** Seeing it all became a burning fever; messengers travel to the eastern and southern oceans.
+**What happens:** That whole sight felt like a raging fever in me; envoys carried the vessels off to the eastern and southern seas.
 
 **Word-by-word:** दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund — having seen) · च (indecl. — and) · मम (gen. sg. — of me) · तत् (nom. sg. n. — that) · सर्वम् (nom. sg. n. — all) · ज्वररूपम् (nom. sg. n. — a burning fever) · इव (indecl. — like) · अभवत् (imperf. 3 sg. — became) · गृहीत्वा (gerund — having taken) · तत् (acc. sg. n. — those) · तु (indecl. — indeed) · गच्छन्ति (pres. 3 pl. — they go) · समुद्रौ (acc. du. m. — the two oceans) · पूर्वदक्षिणौ (acc. du. m. — eastern and southern)
 

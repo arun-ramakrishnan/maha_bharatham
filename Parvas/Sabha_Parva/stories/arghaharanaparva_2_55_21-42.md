@@ -118,7 +118,7 @@ The embraces completed (21), the worship accepted and the errand spoken (22–23
 
 **Translation:** Śrī Kṛṣṇa said: “Having slain Naraka, the son of Earth, I shall bring back the pair of earrings.”
 
-**What happens:** Having slain Naraka, the son of Earth, I shall bring back the pair of earrings.
+**What happens:** Kṛṣṇa declares he will destroy Naraka, Earth's own son, and regain the two earrings.
 
 **Word-by-word:** निहत्य (absolutive; having slain) · नरकं (acc. sg. m.; Naraka) · भौममाहरिष्यामि (fut. 1 sg. active; I shall bring back the earth-born one — accusative adjective fused with the future verb) · कुण्डले (acc. du.; the pair of earrings — accusative dual; the OCR source gives only this second half-verse — the first pāda is not in the source (even_0930-0944.txt:66; v. 23 is likewise a single line))
 
@@ -268,7 +268,7 @@ The fall and its simile (36), Earth's speech (37–38), and the first half of K�
 
 **Translation:** Śrī Vāsudeva said: “A tormentor of gods, sages, and the great-souled ancestors, a terror to all living beings, a hater of the sacred order, and the vilest of men—
 
-**What happens:** A tormentor of gods, sages, and the great-souled ancestors, a terror to all living beings, a hater of the sacred order, and the vilest of men—
+**What happens:** Vāsudeva says he tormented gods, sages and high-souled forebears, terrified every living creature, rejected the sacred law, and was the worst of men —
 
 **Word-by-word:** देवानां (gen.; of the gods) · च (indecl.; and) · मुनीनां (gen.; of the sages) · च (indecl.; and) · पितृणां (gen.; of the ancestors) · च (indecl.; and) · महात्मनाम् (gen.; of the great-souled — compound of two members in the genitive plural) · उद्धेजनीयो (gerundive; a terror — gerundive adjective) · भूतानां (gen.; of all beings) · ब्रह्मद्विद् (nom. sg. m.; a hater of the sacred order — compound of two members) · पुरुषाधमः (nom. sg. m.; the vilest of men — compound of two members)
 

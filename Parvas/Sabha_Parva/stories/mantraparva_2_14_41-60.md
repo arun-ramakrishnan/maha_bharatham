@@ -82,7 +82,7 @@ Nor was this our judgment alone — every other king upon earth held very same c
 
 **Translation:** “Someone cried out, ‘Haṃsa is slain!’ O Bhārata; and hearing that cry, Ḍimbika plunged into the waters of the Yamunā.
 
-**What happens:** Someone cried out, 'Haṃsa is slain!', O Bhārata; hearing that cry, Ḍimbika plunged into Yamunā's waters.
+**What happens:** O Bhārata, when a voice announced that Haṃsa had been killed, Ḍimbika heard it and leapt into the Yamunā river.
 
 **Word-by-word:** हतः (nom. sg. m. of हत — slain) · हंसः (printed हंस इति प्रोक्तम्, split हंसः + इति + प्रोक्तम्; nom. sg. m. of हंस — Haṃsa) · इति (indecl. — thus) · प्रोक्तम् (printed हंस इति प्रोक्तमथ, split हंसः + इति + प्रोक्तम् + अथ; nom. sg. n. of प्रोक्त — cried out, spoken) · अथ (indecl. — then) · केनापि (printed केनापि भारत, split केन + अपि + भारत; instr. sg. m. of किम् — by someone) · भारत (voc. sg. m. of भारत — O Bhārata) · तत् (printed तच्छुत्वा, split तत् + श्रुत्वा; acc. sg. n. of तत् — that [cry]) · श्रुत्वा (absolutive of √श्रु — hearing) · डिम्बिकः (printed डिबिको राजन्, split डिम्बिकः + राजन्, read डिम्बिकः; nom. sg. m. of डिम्बिक — Ḍimbika) · राजन् (voc. sg. m. of राजन् — O king) · यमुनाम्भसि (printed यमुनाम्भस्यमञ्चजत, split यमुनाम्भसि + अमञ्चत, read यमुनाम्भसि; loc. sg. n. of यमुनाम्भस्, यमुना + अम्भस् — into the waters of the Yamunā) · अमञ्चत (imperf. 3 sg. of √मञ्ज् — plunged)
 
@@ -158,7 +158,7 @@ Recalling [that counsel] with heavy hearts, O lord of men, withdrew; each gather
 
 **Translation:** “and recalling it with heavy hearts, O lord of men, we withdrew; each gathering up his abundant wealth,
 
-**What happens:** and, recalling it with heavy hearts, O lord of men, we withdrew, each gathering up plentiful wealth,
+**What happens:** O lord of men, we thought back on that plan with sad hearts and pulled back, every man collecting his great hoard of riches as he went,
 
 **Word-by-word:** संस्मरन्तः (nom. pl. m. pres. part. of सम्-√स्मृ — recalling) · विमनसः (nom. pl. m. of विमनस्, वि + मनस् — heavy-hearted, dejected) · व्यपयाताः (nom. pl. m. of व्यपयात — withdrew) · नराधिप (voc. sg. m. of नराधिप, नर + अधिप — O lord of men) · पृथक्त्वेन (instr. sg. n. of पृथक्त्व — severally, each) · महाराज (voc. sg. m. of महाराज — O great king) · सञ्चिप्य (printed सङ्गिप्य, read सञ्चिप्य; absolutive of सम्-√चि — gathering up) · महतीम् (acc. sg. f. of महती — abundant) · श्रियं (acc. sg. f. of श्री — wealth)
 
@@ -216,7 +216,7 @@ Mādhavas attained supreme gladness, O tiger of Kurus (56, line 1); thus, having
 
 **Translation:** “though rich in might through our alliances, we took refuge in Mount Gomanta—a stronghold stretching three _yojanas_ in length, in three divisions, each a _yojana_ in span,
 
-**What happens:** though rich in might through our alliances, we took refuge on Mount Gomanta — a stronghold three yojanas long, in three divisions each a yojana in span,
+**What happens:** Strong as we were with our allies, we sought shelter on Mount Gomanta, a fortress three yojanas from end to end, split into three sectors of one yojana each,
 
 **Word-by-word:** सामर्थ्यवन्तः (nom. pl. m. of सामर्थ्यवत्, सामर्थ्य + वत् — rich in might) · सम्बन्धात् (printed सम्बन्धाद्रोमन्तम्, split सम्बन्धात् + गोमन्तम्, read सम्बन्धात्; abl. sg. m. of सम्बन्ध — through alliances) · गोमन्तम् (printed सम्बन्धाद्रोमन्तम्, split सम्बन्धात् + गोमन्तम्, read गोमन्तम्; acc. sg. m. of गोमन्त — Mount Gomanta) · समुपाश्रिताः (nom. pl. m. of समुपाश्रित — took refuge) · त्रियोजनायतम् (acc. sg. n. of त्रियोजनायत, त्रि + योजन + आयत — stretching three yojanas) · सद्म (printed सद्न, read सद्म; nom./acc. sg. n. of सद्म — a stronghold, abode) · त्रिस्कन्धम् (acc. sg. n. of त्रिस्कन्ध, त्रि + स्कन्ध — in three divisions) · योजनावधि (acc. sg. n. of योजनावधि, योजन + अवधि — each a yojana in span)
 

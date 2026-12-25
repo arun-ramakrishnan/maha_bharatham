@@ -232,7 +232,7 @@ Hearing his son's piteous words in wounded affection, Dhṛtarāṣṭra, standi
 
 **Translation:** Without consulting Vidura he had no firm resolve of his own; yet even while knowing the evils of gambling, he was dragged along by fondness for his son.
 
-**What happens:** Without consulting Vidura Dhṛtarāṣṭra had no resolve, yet was dragged by fondness for his son.
+**What happens:** Dhṛtarāṣṭra had no firm plan unless Vidura advised him; even so, aware of the harm in gambling, love for his son dragged him along.
 
 **Word-by-word:** अपृष्ट्वा (printed अपृष्ट्या, read अपृष्ट्वा; gerund — without consulting) · विदुरम् (acc. sg. m. — Vidura) · स्वस्य (gen. sg. m. — of his own) · न (indecl. — not) · आसीत् (imperf. 3 sg. — there was) · कश्चित् (nom. sg. m. — any) · हि (indecl. — indeed) · निश्चयः (nom. sg. m. — resolve) · द्यूते (loc. sg. n. — in gambling) · दोषान् (acc. pl. m. — the evils) · च (indecl. — and) · जानन् (pres. part. nom. sg. m. — knowing) · सः (nom. sg. m. — he) · पुत्रस्नेहात् (abl. sg. m. — by fondness for his son) · अकृष्यत (imperf. 3 sg. — was dragged)
 

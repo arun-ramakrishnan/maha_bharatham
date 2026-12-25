@@ -53,7 +53,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Vaiśaṃpāyana said: Then, having slain thousands of deer along with his army and mounts, [he beheld] there a forest dark as dense rain-clouds, frequented by Siddhas and Cāraṇas."
 
-**What happens:** After slaying thousands of deer with army and mounts, he beheld a forest dark as dense rain-clouds, frequented by Siddhas and Cāraṇas.
+**What happens:** Vaiśampāyana said that after he and his troops and horses killed thousands of deer, they came on a wood as dark as thick storm clouds, where Siddhas and Cāraṇas used to gather.
 
 **Word-by-word:** ततः (indecl. — then) · मृगसहस्राणि (acc. pl. n. — thousands of deer: मृग + सहस्र) · हत्वा (gerund of √han — having killed) · सबलवाहनः (nom. sg. m. — with army and vehicles: स + बल + वाहन) · तत्र (indecl. — there) · मेघघनप्रख्यम् (acc. sg. n. — like a dense cloud: मेघ + घन + प्रख्य) · सिद्धचारणसेवितम् (acc. sg. n. — served by Siddhas and Cāraṇas: सिद्ध + चारण + सेवित; printed सिन्द्धचारणसेवितम्)
 
@@ -135,7 +135,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "Cooled by gentle breezes, he entered that other great forest, strewn with blossoming trees and exceedingly pleasant with lush green grass,"
 
-**What happens:** Cooled by gentle breezes he entered another great forest, strewn with blossoming trees, exceedingly pleasant with lush green grass.
+**What happens:** A soft wind refreshed him as he went into another vast wood, thick with flowering trees and carpeted in bright green grass, a most delightful place.
 
 **Word-by-word:** शीतमारुतसंयुक्तम् (acc. sg. n. — joined with cool breeze: शीत + मारुत + संयुक्त) · जगाम (perf. 3 sg. of √gam — went) · अन्यत् (acc. sg. n. — another) · महत् (acc. sg. n. — great) · वनम् (acc. sg. n. — forest; printed हनम्) · पुष्पितैः (instr. pl. m. — flowering) · पादपैः (instr. pl. m. — trees) · कीर्णम् (acc. sg. n. — filled) · अतीव (indecl. — exceedingly) · सुखशाद्वलम् (acc. sg. n. — with pleasant grass: सुख + शाद्वल; printed सुखशाद्धलम्)
 
@@ -249,7 +249,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "The trees shone there clad in garments of colorful flowers; upon their tender shoots weighed down by clusters of blossoms,"
 
-**What happens:** The trees shone clad in garments of colourful flowers; upon their tender shoots weighed down by clusters of blossoms,
+**What happens:** Bright blooms draped the trees like robes of many hues. Their soft young branches bent beneath bunches of flowers,
 
 **Word-by-word:** विरेजुः (perf. 3 pl. of vi-√rāj — shone) · पादपाः (nom. pl. m. — trees) · तत्र (indecl. — there; printed त्र) · विचित्रकुसुमाम्बराः (nom. pl. m. — whose garments are variegated flowers: विचित्र + कुसुम + अम्बर) · तेषाम् (gen. pl. m. — of them) · तत्र (indecl. — there) · प्रवालेषु (loc. pl. m. — in shoots) · पुष्पभारावनामिषु (loc. pl. m. — bent down by weight of flowers: पुष्प + भार + अवनामिन्)
 
@@ -299,7 +299,7 @@ After slaying thousands of deer, the king beholds a forest dark as rain-clouds, 
 
 **Translation:** "With flowering trees whose branches intertwined with one another, resembling the great banners of Indra, that forest shone resplendently;"
 
-**What happens:** With flowering trees whose branches intertwined, like the great banners of Indra, that forest shone resplendently.
+**What happens:** That wood gleamed with blooming trees whose boughs tangled together like Indra's huge war flags.
 
 **Word-by-word:** परस्पराश्लिष्टशाखैः (instr. pl. m. — with mutually embraced branches: परस्पर + आश्लिष्ट + शाख; printed परस्पराश्चिष्टशाखैः) · पादपैः (instr. pl. m. — trees) · कुसुमान्वितैः (instr. pl. m. — endowed with flowers: कुसुम + अन्वित) · अशोभत (imperf. 3 sg. of √śubh — shone) · वनम् (nom. sg. n. — forest) · तत् (nom. sg. n. — that) · तु (indecl. — but) · महेन्द्रध्वजसन्निभैः (instr. pl. m. — resembling the banner of Mahendra: महेन्द्र + ध्वज + सन्निभ)
 

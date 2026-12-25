@@ -55,7 +55,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "From that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, gave birth to three sons—Druhyu, Anu, and Pūru."
 
-**What happens:** From that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, bore three sons: Druhyu, Anu, and Pūru.
+**What happens:** By that same king-sage, Śarmiṣṭhā, Vṛṣaparvan's girl, became the mother of Druhyu, Anu, and Pūru — three sons.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -99,7 +99,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "Devayānī said: “Whose are these auspicious boys, O King, equal to sons of the gods? In luster and in beauty they seem to me just like you!”"
 
-**What happens:** "Whose are these auspicious boys, O King, equal to sons of the gods? In luster and in beauty they seem to me like you!"
+**What happens:** Devayānī asked, 'O king, whose lucky children are these, as fine as the sons of gods? They look just like you in glow and good looks!'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -201,7 +201,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "Vaiśampāyana said: Having spoken thus, all together they approached the king; but the king did not welcome them there in Devayānī’s presence."
 
-**What happens:** Having spoken thus, all together they approached the king; the king did not welcome them then in Devayānī's presence.
+**What happens:** Vaiśampāyana said that after saying this, they went up to the king as a group. Yet with Devayānī standing there, he gave them no greeting.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -287,7 +287,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Translation:** "Being dependent on me, why have you done what is hateful to me? Resorted once again to that very demonic code, do you have no fear of me?”"
 
-**What happens:** "Being dependent on me, why have you done what is hateful to me? Having resorted to that very demonic code, do you have no fear of me?"
+**What happens:** 'You live under my protection, so why act in a way I despise? You have turned once more to that same demon way of life — are you not afraid of me?'
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 

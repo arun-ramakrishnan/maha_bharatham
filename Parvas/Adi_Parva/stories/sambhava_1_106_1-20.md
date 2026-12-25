@@ -104,7 +104,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **Translation:** "Vaiśampāyana said: Thus addressed, the goddess Gaṅgā Jāhnavī spoke these words to her husband, King Śantanu, O bull among men."
 
-**What happens:** Thus addressed, goddess Gaṅgā Jāhnavī speaks these words to her husband King Śantanu.
+**What happens:** Vaiśampāyana said that when the goddess Gaṅgā Jāhnavī heard this, she answered her husband, King Śantanu.
 
 **Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · तदा (indecl. — then) · गङ्गा (nom. sg. f. — Gaṅgā) · राजानम् (acc. sg. m. — king) · इदम् (acc. sg. n. of इदम् — this) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · भर्तारम् (acc. sg. m. — husband) · जाह्नवी (printed जाह्वी; nom. sg. f. — Jāhnavī) · देवी (nom. sg. f. — goddess) · शान्तनुम् (acc. sg. m. — Śantanu) · पुरुषर्षभ (voc. sg. m. — O bull among men: पुरुष man + ऋषभ bull)
 

@@ -122,7 +122,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Translation:** My son, your valiant brother so deeply dear to you, has gone to heaven while still a youth, without a son, O bull among men.
 
-**What happens:** 'My son, your valiant brother dear to you, has gone to heaven still a youth, sonless, bull among men.'
+**What happens:** 'My child, that brave brother of yours whom you loved so much went to heaven while still young, leaving no son, O chief of men.'
 
 **Word-by-word:** मम (gen. sg. of अस्मद् — my) · पुत्रः (nom. sg. m. — son) · तव (gen. sg. of त्वद् — your) · भ्राता (nom. sg. m. — brother) · वीर्यवान् (nom. sg. m. — valiant) · सुप्रियः (nom. sg. m. — so deeply dear: सु + प्रिय) · च (indecl. — and) · ते (gen. sg. of त्वद् — to you) · बालः (nom. sg. m. — youth) · एव (indecl. — while still) · गतः (pp. nom. sg. m. of √गम् — gone) · स्वर्गम् (acc. sg. m. — to heaven) · अपुत्रः (nom. sg. m. — without a son: अ + पुत्र) · पुरुषर्षभ (voc. sg. m. — O bull among men: पुरुष + ऋषभ)
 
@@ -238,7 +238,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Translation:** Addressed thus by her son of immense strength and fiery energy, Mother Satyavatī then spoke again to Bhīṣma:
 
-**What happens:** Addressed thus by her son of immense strength and fiery energy, Mother Satyavatī then speaks again to Bhīṣma:
+**What happens:** When her mighty, blazing son had spoken to her in this way, Mother Satyavatī addressed Bhīṣma once more:
 
 **Word-by-word:** (No Devanāgarī for 1.112.20 — the blockquote above repeats verse 16; no gloss is invented.)
 

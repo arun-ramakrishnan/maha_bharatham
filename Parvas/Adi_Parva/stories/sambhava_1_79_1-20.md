@@ -99,7 +99,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Translation:** "Gladdening all his subjects rightly through dharma, Yayāti protected the earth like a second Indra in person."
 
-**What happens:** And gladdening all subjects rightly through dharma, Yayāti protected [the earth], like a second Indra in person.
+**What happens:** Yayāti ruled the land as though a second Indra had taken form, making all his people content by governing in line with duty.
 
 **Word-by-word:** धर्मेण (instr. sg. m. — by dharma; printed धरमेण) · च (indecl. — and) · प्रजाः (acc. pl. f. — subjects) · सर्वाः (acc. pl. f. — all) · यथावत् (indecl. — duly) · अनुरञ्जयन् (nom. sg. m. of caus. anu-√rañj — pleasing) · ययातिः (nom. sg. m. — Yayāti) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · साक्षात् (indecl. — as if) · इन्द्रः (nom. sg. m. — Indra) · इव (indecl. — like) · अपरः (nom. sg. m. — another)
 

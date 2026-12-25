@@ -200,7 +200,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **Translation:** "The Gandharva said: ‘You share my very name—give me battle, O prince, or else take another name if you will not give battle!’"
 
-**What happens:** "You indeed share [my] name — give battle, O prince; or take another name if you will not give battle!"
+**What happens:** The Gandharva said, 'Since you bear the same name as I, O prince, fight me — or pick a different name if you refuse to fight!'
 
 **Word-by-word:** त्वम् (nom. sg. — you) · वै (indecl. — indeed) · सदृशनाम (nom. sg. m. — of like name; printed सद्दशनामासि) · असि (pres. 2 sg. of √as — you are) · युद्धम् (acc. sg. n. — battle) · देहि (imper. 2 sg. of √dā — give) · नृपात्मज (voc. sg. m. — O prince: नृप king + आत्मज son) · नाम (acc. sg. n. — name) · वा (indecl. — or) · अन्यत् (acc. sg. n. — another) · गृह्लीष्व (imper. 2 sg. of √grah — take; printed गृह्लीष्व) · यदि (indecl. — if) · युद्धम् (acc. sg. n. — battle) · न (indecl. — not) · दास्यसि (fut. 2 sg. of √dā — you will give)
 

@@ -142,7 +142,7 @@ The king enters the Elephant-named city, summoned alike by Dhṛtarāṣṭra an
 
 **Translation:** Vaiśampāyana said: Thereupon the king entered the Elephant-named city, summoned alike by Dhṛtarāṣṭra and by the appointed decree of Time.
 
-**What happens:** The king enters the Elephant-named city, summoned alike by Dhṛtarāṣṭra and by the appointed decree of Time.
+**What happens:** The king went into the city called after the elephant, called there by Dhṛtarāṣṭra and equally by Time's appointed order.
 
 **Word-by-word:** प्रविवेश (perf. 3 sg. — entered) · ततः (indecl. — thereupon) · राजा (nom. sg. m. — the king) · नगरम् (acc. sg. n. — city) · नागसाह्वयम् (acc. sg. n. — named after the elephant) · धृतराष्ट्रेण (instr. sg. m. — by Dhṛtarāṣṭra) · च (indecl. — and) · आहूतः (pp. nom. sg. m. — summoned) · कालस्य (gen. sg. m. — of Time) · समयेन (instr. sg. m. — by the appointed decree) · च (indecl. — and)
 
@@ -158,7 +158,7 @@ The king enters the Elephant-named city, summoned alike by Dhṛtarāṣṭra an
 
 **Translation:** In due order that mighty lord also met Bhīṣma, Droṇa, Karṇa, and Kṛpa, together with Droṇa's son Aśvatthāman.
 
-**What happens:** In due order that mighty lord meets Bhīṣma, Droṇa, Karṇa, and Kṛpa, together with Droṇa's son Aśvatthāman.
+**What happens:** Next the powerful lord greeted Bhīṣma, Droṇa, Karṇa and Kṛpa, along with Aśvatthāman, Droṇa's own son.
 
 **Word-by-word:** तथा (indecl. — likewise) · भीष्मेण (instr. sg. m. — with Bhīṣma) · द्रोणेन (instr. sg. m. — with Droṇa) · कर्णेन (instr. sg. m. — with Karṇa) · च (indecl. — and) · कृपेण (instr. sg. m. — with Kṛpa) · च (indecl. — and) · समियाय (perf. 3 sg. — met) · यथान्यायम् (adv. — in due order) · द्रौणिना (instr. sg. m. — with Droṇa's son) · च (indecl. — and) · विभुः (nom. sg. m. — mighty lord) · सह (indecl. — together)
 
@@ -216,7 +216,7 @@ Having met Jayadratha and all the Kurus on every side, the mighty-armed king, en
 
 **Translation:** he beheld his aged father, the sovereign whose eyes were wisdom.
 
-**What happens:** He beholds his aged father, the sovereign whose eyes were wisdom.
+**What happens:** Then he saw the old king, his father, whose very gaze was wise.
 
 **Word-by-word:** ददर्श (perf. 3 sg. — beheld) · पितरम् (acc. sg. m. — father) · वृद्धम् (acc. sg. m. — aged) · प्रज्ञाचक्षुषम् (acc. sg. m. — whose eyes were wisdom) · ईश्वरम् (acc. sg. m. — sovereign)
 
@@ -266,7 +266,7 @@ Great joy arises among the Kauravas upon beholding the beloved Pāṇḍavas, ti
 
 **Translation:** Thereupon those tigers among men, having exchanged pleasant converse with the ladies, performed their refreshing exercises, daily duties, and personal adornment.
 
-**What happens:** Those tigers among men, having exchanged pleasant converse with the ladies, perform their exercises, daily duties, and personal adornment.
+**What happens:** After friendly talk with the women, those tigers among men did their bracing exercises, daily rounds and grooming.
 
 **Word-by-word:** ततः (indecl. — thereupon) · ते (nom. pl. m. — those) · पुरुषव्याघ्राः (nom. pl. m. — tigers among men) · गत्वा (gerund — having gone) · स्त्रीभिः (printed सत्रीभिः, read स्त्रीभिः; instr. pl. f. — with the ladies) · तु (indecl. — indeed) · संविदम् (acc. sg. f. — pleasant converse) · कृत्वा (gerund — having exchanged) · व्यायामपूर्वाणि (acc. pl. n. — refreshing exercises first) · कृत्यानि (acc. pl. n. — daily duties) · प्रतिकर्म (acc. sg. n. — personal adornment) · च (indecl. — and)
 
@@ -308,7 +308,7 @@ Having partaken of delectable fare, those bulls of the Kurus retire to their bed
 
 **Translation:** Having passed the night in comfort, they all performed their morning rites at dawn and entered that delightful assembly hall, warmly welcomed by the gamblers.
 
-**What happens:** Having passed the night in comfort, they perform their morning rites at dawn and enter that delightful assembly hall, warmly welcomed by the gamblers.
+**What happens:** After a comfortable night, they observed their dawn ceremonies and entered the pleasant assembly hall to a warm welcome from the gamblers.
 
 **Word-by-word:** सुखोषिताः (pp. nom. pl. m. — having passed the night in comfort) · ते (nom. pl. m. — they) · रजनीम् (acc. sg. f. — the night) · प्रातः (adv. — at dawn) · सर्वे (printed सवे, read सर्वे; nom. pl. m. — all) · कृताह्निकाः (printed कृताहिकाः, read कृताह्निकाः; nom. pl. m. — having performed their morning rites) · सभाम् (acc. sg. f. — assembly hall) · रम्याम् (acc. sg. f. — delightful) · प्रविविशुः (perf. 3 pl. — they entered) · कितवैः (instr. pl. m. — by the gamblers) · अभिनन्दिताः (pp. nom. pl. m. — warmly welcomed)
 

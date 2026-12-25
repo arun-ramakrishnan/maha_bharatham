@@ -88,7 +88,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Translation:** "When recited and celebrated, it releases mortals from great sin. In three years the illustrious Kṛṣṇa Dvaipāyana uttered it;"
 
-**What happens:** Recited, it releases from great sin; in three years Vyāsa uttered it.
+**What happens:** Reading and honoring it frees people from heavy sin. The famed Kṛṣṇa Dvaipāyana spoke it in just three years.
 
 **Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
@@ -188,7 +188,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Translation:** "Just as the blessed ocean and the great mountain Meru are both famed as treasuries of jewels, even so is the Bhārata declared to be."
 
-**What happens:** As ocean and Meru are jewel-treasuries, so is the Bhārata.
+**What happens:** The ocean and Mount Meru are both known as storehouses of gems, and the Bhārata is said to be the same.
 
 **Word-by-word:** यथा (indecl. — as) · समुद्रः (nom. sg. m. — ocean) · भगवान् (nom. sg. m. — blessed) · यथा (indecl. — as) · मेरुः (nom. sg. m. — Meru) · महागिरिः (nom. sg. m. — great mountain: महा + गिरि) · उभौ (nom. dual m. — both) · ख्यातौ (nom. dual m. — celebrated) · रत्ननिधी (nom. dual m. — treasure-troves of jewels: रत्न + निधि; printed रत्रनिधी) · तथा (indecl. — so) · भारतम् (nom. sg. n. — the Bhārata) · उच्यते (pres. pass. 3 sg. of √vac — is called)
 

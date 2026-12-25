@@ -87,7 +87,7 @@ I take leave of the Bharatas, grandsire Bhīṣma, Somadatta, Bāhlīka (1), Dro
 
 **Translation:** Yudhiṣṭhira said: “I take my leave of all the Bharatas, and of our aged grandsire Bhīṣma, of King Somadatta, and of the great monarch Bāhlīka;
 
-**What happens:** I take leave of the Bharatas, grandsire Bhīṣma, Somadatta, and Bāhlīka.
+**What happens:** Yudhiṣṭhira says goodbye to the whole Bharata family — his old grandfather Bhīṣma, King Somadatta, and the great ruler Bāhlīka.
 
 **Word-by-word:** आमन्त्रयामि (pres. 1 sg. — I take leave of, bid farewell) · भरतान् (acc. pl. m. — the Bharatas) · तथा (indecl. — and) · वृद्धम् (acc. sg. m. — aged) · पितामहम् (acc. sg. m. — grandsire) · राजानम् (acc. sg. m. — the king) · सोमदत्तम् (acc. sg. m. — Somadatta) · च (indecl. — and) · महाराजम् (acc. sg. m. — the great king) · च (indecl. — and) · बाह्लिकम् (acc. sg. m. — Bāhlīka)
 
@@ -95,7 +95,7 @@ I take leave of the Bharatas, grandsire Bhīṣma, Somadatta, Bāhlīka (1), Dro
 
 **Translation:** Of Droṇa, Kṛpa, the other assembled kings, and Aśvatthāman too; of Vidura, of Dhṛtarāṣṭra, and of all Dhṛtarāṣṭra’s sons;
 
-**What happens:** Of Droṇa, Kṛpa, other kings, Aśvatthāman, Vidura, Dhṛtarāṣṭra, and all his sons.
+**What happens:** Next he names teachers Droṇa and Kṛpa, the other rulers gathered there, Aśvatthāman, Vidura, and Dhṛtarāṣṭra with every one of Dhṛtarāṣṭra's sons.
 
 **Word-by-word:** द्रोणम् (acc. sg. m. — Droṇa) · कृपम् (acc. sg. m. — Kṛpa) · नृपान् (acc. pl. m. — kings) · च (indecl. — and) · अन्यान् (acc. pl. m. — other) · अश्वत्थामानम् (acc. sg. m. — Aśvatthāman) · एव (indecl. — also) · च (indecl. — and) · विदुरम् (acc. sg. m. — Vidura) · धृतराष्ट्रं (acc. sg. m. — Dhṛtarāṣṭra) · च (indecl. — and) · धार्तराष्ट्रान् (acc. pl. m. — Dhṛtarāṣṭra's sons) · च (indecl. — and) · सर्वशः (indecl. — altogether, all)
 
@@ -103,7 +103,7 @@ I take leave of the Bharatas, grandsire Bhīṣma, Somadatta, Bāhlīka (1), Dro
 
 **Translation:** Of Somadatta’s mighty son Bhūriśravas, and of wise Vikarṇa; of Yuyutsu, Sañjaya, and all the other councillors of the hall;
 
-**What happens:** Of Bhūriśravas, Vikarṇa, Yuyutsu, Sañjaya, and the other councillors.
+**What happens:** Also Somadatta's powerful son Bhūriśravas, thoughtful Vikarṇa, Yuyutsu, Sañjaya, and the remaining men who advise the court.
 
 **Word-by-word:** सौमदत्तिं (acc. sg. m. — son of Somadatta, Bhūriśravas) · महावीर्यं (acc. sg. m. — mighty in heroism) · विकर्णं (acc. sg. m. — Vikarṇa) · च (indecl. — and) · महामतिम् (acc. sg. m. — great-minded) · युयुत्सुं (acc. sg. m. — Yuyutsu) · सञ्जयं (acc. sg. m. — Sañjaya; printed सञ्चयं, read सञ्जयं) · चैव (indecl. — and also) · तथा (indecl. — likewise) · एव (indecl. — indeed) · अन्यान् (acc. pl. m. — other) · सभासदः (acc. pl. m. — councillors, courtiers)
 
@@ -111,7 +111,7 @@ I take leave of the Bharatas, grandsire Bhīṣma, Somadatta, Bāhlīka (1), Dro
 
 **Translation:** Of the illustrious Gāndhārī, and likewise of our mother Pṛthā—taking leave of you all, I depart, and returning once more I shall behold you again!”
 
-**What happens:** Of Gāndhārī and mother Pṛthā — taking leave I depart; returning, I shall behold you again.
+**What happens:** Also Gāndhārī the honored queen and our mother Pṛthā; with that goodbye I set out, and hope to see you all again when I come back.
 
 **Word-by-word:** गान्धारीं (acc. sg. f. — Gāndhārī) · च (indecl. — and) · महाभागां (acc. sg. f. — greatly fortunate) · मातरं (acc. sg. f. — mother) · च (indecl. — and) · तथा (indecl. — likewise) · पृथाम् (acc. sg. f. — Pṛthā) · सर्वान् (acc. pl. m. — all) · आमन्त्र्य (gerund — having taken leave) · गच्छामि (pres. 1 sg. — I go, depart) · द्रष्टा (agent noun nom. sg. m. — shall behold) · अस्मि (pres. 1 sg. — I am, shall) · पुनः (indecl. — again) · एत्य (gerund — having returned) · वः (gen. pl. — you)
 
@@ -169,7 +169,7 @@ Noble Pṛthā ought not go to the forest — delicate, aged, comfort-accustomed
 
 **Translation:** Vidura said: “Hear and understand this counsel of mine, O Yudhiṣṭhira, bull of the Bharatas: no man defeated by unrighteousness ever despairs in his defeat.
 
-**What happens:** Know this — no man defeated by unrighteousness ever despairs in defeat.
+**What happens:** Vidura tells Yudhiṣṭhira, chief of the Bharatas, to mark this: a man who loses through injustice never gives up hope in his defeat.
 
 **Word-by-word:** युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira) · विजानीहि (imper. 2 sg. — know) · मम (gen. sg. — my) · इदं (pron. nom. sg. n. — this) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas) · न (indecl. — not) · अधमेण (instr. sg. m. — by unrighteousness) · जितः (pp. nom. sg. m. — defeated) · कश्चित् (pron. nom. sg. m. — anyone) · मयथते (pres. 3 sg. mid. — despairs; printed मयथते for विषीदति sense) · वै (indecl. — indeed) · पराजये (loc. sg. m. — in defeat)
 
@@ -187,7 +187,7 @@ You know righteousness; Dhanañjaya conqueror in war, Bhīmasena slayer of foes,
 
 **Translation:** “You truly know righteousness; Dhanañjaya is conqueror in war; Bhīmasena is the slayer of foes; and Nakula is the gatherer of wealth;
 
-**What happens:** You know righteousness; Dhanañjaya conqueror, Bhīmasena slayer, Nakula wealth-gatherer.
+**What happens:** Vidura notes your virtue, Yudhiṣṭhira, and your brothers' strengths: Dhanañjaya wins wars, Bhīmasena kills enemies, and Nakula amasses fortune.
 
 **Word-by-word:** त्वं (nom. sg. m. — you) · वै (indecl. — indeed) · धर्म (acc. sg. m. — righteousness) · विजानीषे (pres. 2 sg. mid. — you know) · युद्धे (loc. sg. n. — in war) · जेता (agent noun nom. sg. m. — conqueror) · धनञ्जयः (nom. sg. m. — Dhanañjaya) · हन्ता (agent noun nom. sg. m. — slayer) · अरीणां (gen. pl. m. — of foes) · भीमसेनः (nom. sg. m. — Bhīmasena) · नकुलः (nom. sg. m. — Nakula) · त्वर्थसङ्ग्रही (printed त्वर्थसङ्कही, read त्वर्थसङ्ग्रही; nom. sg. m. — gatherer of wealth)
 
@@ -203,7 +203,7 @@ You know righteousness; Dhanañjaya conqueror in war, Bhīmasena slayer of foes,
 
 **Translation:** Dear to one another are you all, and lovely to behold—indivisible by any foe, ever content in heart; who in this world would not envy you?
 
-**What happens:** Dear to one another, lovely, indivisible by foes, ever content — who would not envy you?
+**What happens:** You are close to one another and pleasing to look at; no foe can break your bond, and your hearts stay content. Who on earth would not envy you?
 
 **Word-by-word:** अन्योन्यस्य (gen. sg. — of one another) · प्रियाः (nom. pl. m. — dear) · सर्वे (nom. pl. m. — all) · तथा (indecl. — likewise) · एव (indecl. — indeed) · प्रियदर्शनाः (nom. pl. m. — lovely to behold) · परैः (instr. pl. m. — by foes) · अभेद्याः (pp. nom. pl. m. — indivisible, unbreakable) · सन्तुष्टाः (pp. nom. pl. m. — content) · कः (interrog. nom. sg. m. — who) · वः (gen. pl. — you) · न (indecl. — not) · स्पृहयेत् (opt. 3 sg. — would envy) · इह (indecl. — here)
 
@@ -211,7 +211,7 @@ You know righteousness; Dhanañjaya conqueror in war, Bhīmasena slayer of foes,
 
 **Translation:** This very harmony is your all-auspicious composure, O Bharata; no enemy can withstand it, even were he equal to Śakra himself!
 
-**What happens:** This your all-auspicious composure no enemy withstands, even equal to Śakra.
+**What happens:** Your joyous unity brings every blessing, O Bharata; no adversary can face it down, not even one as strong as Śakra.
 
 **Word-by-word:** एषः (pron. nom. sg. m. — this) · वै (indecl. — indeed) · सर्वकल्याणः (nom. sg. m. — all-auspicious) · समाधिः (nom. sg. m. — composure) · तव (gen. sg. — your) · भारत (voc. sg. m. — O Bhārata) · न (indecl. — not) · एनं (acc. sg. m. — it) · शत्रुः (nom. sg. m. — an enemy) · विषहते (pres. 3 sg. mid. — withstands) · शक्रेण (instr. sg. m. — with Śakra) · अपि (indecl. — even) · समः (nom. sg. m. — equal) · अपि (indecl. — also) · उत (indecl. — even)
 
@@ -295,7 +295,7 @@ Forbearance from Earth, radiance from the sun, strength of Wind, wealth of self-
 
 **Translation:** May freedom from ill and all blessings be yours—I shall behold you returned again! In times of distress, in crises of dharma and wealth, and in every undertaking,
 
-**What happens:** Freedom from ill be yours; I shall behold you returned in distress and every undertaking.
+**What happens:** I wish you health and every blessing, and hope to see you come home again — in hardship, in trouble over duty or wealth, and in whatever work you undertake.
 
 **Word-by-word:** अगदम् (nom. sg. n. — freedom from ill) · वः (dat. pl. — to you) · अस्तु (imper. 3 sg. — let it be) · भद्रं (nom. sg. n. — good) · वः (dat. pl. — to you) · द्रष्टा (agent noun nom. sg. m. — shall behold) · अस्मि (pres. 1 sg. — I am, shall) · पुनः (indecl. — again) · आगतान् (pp. acc. pl. m. — returned) · आपद्धर्मार्थकृच्छ्रेषु (loc. pl. m. — in distress, righteous difficulty) · सर्वकार्येषु (loc. pl. n. — in every undertaking) · वा (indecl. — or) · पुनः (indecl. — again)
 

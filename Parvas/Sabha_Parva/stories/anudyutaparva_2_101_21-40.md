@@ -92,7 +92,7 @@ Deprived of offerings, sacrifices, mantras, oblations, prayers; famine-shattered
 
 **Translation:** “Deprived of daily offerings, sacrifices, mantras, fire-oblations, and prayers, shattered as if by famine and strewn with broken vessels—
 
-**What happens:** Deprived of offerings, mantras, oblations; famine-shattered, strewn with broken vessels.
+**What happens:** No daily offerings, rites, chants, fire sacrifices, or prayers are left; it lies as if struck by famine, littered with shattered jars.
 
 **Word-by-word:** प्रनष्टबलिकर्मेज्यामन्त्रहोमजपानि (acc. pl. n. — deprived of offerings, sacrifices, mantras, fire-oblations, prayers) · च (indecl. — and) · दुष्कालेनेव (instr. sg. m. — as if by famine) · भग्नानि (pp. acc. pl. n. — shattered) · भिन्नभाजनवन्ति (acc. pl. n. — possessing broken vessels) · च (indecl. — and)
 
@@ -250,7 +250,7 @@ No instruction needed on husbands, pure-smiling one; virtue-endowed, you adorned
 
 **Translation:** Fortunate indeed are these Kurus that they were not consumed to ashes by you, O sinless one! Go along an untroubled path, strengthened by my constant thoughts of you!
 
-**What happens:** Fortunate the Kurus, not consumed to ashes by you; go untroubled, strengthened by my thoughts.
+**What happens:** How lucky the Kurus are, O spotless one, that you did not turn them to ash! May your journey be calm, carried by my unceasing thoughts of you.
 
 **Word-by-word:** सभाग्याः (pp. nom. pl. m. — fortunate) · कुरवः (nom. pl. m. — the Kurus) · च (indecl. — and) · इमे (pron. nom. pl. m. — these) · ये (rel. pron. nom. pl. m. — who) · न (indecl. — not) · दग्धाः (pp. nom. pl. m. — consumed, burned) · त्वया (instr. sg. m. — by you) · अनघे (voc. sg. f. — O sinless one) · अरिष्टं (acc. sg. m. — untroubled [path]) · व्रज (imper. 2 sg. — go) · पन्थानं (acc. sg. m. — path) · मद्नुध्यानबृंहिता (pp. nom. sg. f. — strengthened by my constant thoughts; printed मदनुध्यानबृंहिता)
 
@@ -266,7 +266,7 @@ No instruction needed on husbands, pure-smiling one; virtue-endowed, you adorned
 
 **Translation:** And ever watch over my son Sahadeva as you dwell in the forest, lest that great-minded youth sink in spirit upon meeting this calamity!”
 
-**What happens:** Ever watch over Sahadeva in the forest, lest the great-minded youth sink in spirit.
+**What happens:** While you live in the woods, keep a kind eye on my boy Sahadeva, so this noble young man does not lose heart when the disaster weighs on him.
 
 **Word-by-word:** सहदेवः (nom. sg. m. — Sahadeva) · च (indecl. — and) · मे (gen. sg. — my) · पुत्रः (nom. sg. m. — son) · सदा (indecl. — ever) · अवेक्ष्यः (gerundive nom. sg. m. — to be watched over) · वने (loc. sg. n. — in the forest) · वसन् (pres. part. nom. sg. f. — dwelling [you]) · यथा (indecl. — lest) · इदं (pron. nom. sg. n. — this) · व्यसनं (acc. sg. n. — calamity) · प्राप्य (gerund — having reached) · न (indecl. — not) · अयं (pron. nom. sg. m. — this [youth]) · सीदेत् (opt. 3 sg. — may sink, flag) · महामतिः (nom. sg. m. — great-minded)
 

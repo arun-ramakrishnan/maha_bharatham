@@ -205,7 +205,7 @@ Dhṛtarāṣṭra says he knows Jiṣṇu's unassailable valor, but Duryodhana 
 
 **Translation:** Whether by gambling, by clash of arms, or by harsh words—if any such provocation is offered, hostility with him will surely be yours.
 
-**What happens:** By gambling, arms, or harsh words, hostility with Pārtha will surely be yours.
+**What happens:** If you provoke him at the dice table, with weapons, or with cruel talk, you will surely earn his hatred.
 
 **Word-by-word:** द्यूतम् (nom. sg. n. — gambling) · वा (indecl. — or) · शस्त्रयुद्धम् (nom. sg. n. — clash of arms; printed शख्ख्युद्धं) · वा (indecl. — or) · दुर्वाक्यम् (nom. sg. n. — harsh words) · वा (indecl. — or) · कथम् (indecl. — how, in any way) · चन (indecl. — at all) · एतेषु (loc. pl. n. — by these) · एवं (indecl. — thus) · कृते (pp. loc. sg. n. — [wrong] done) · तस्य (gen. sg. m. — against him) · विग्रहः (nom. sg. m. — hostility; printed विग्रहश्_ैव, read विग्रहश्चैव) · एव (indecl. — indeed) · वः (gen. pl. — yours) · भवेत् (opt. 3 sg. — would be)
 
@@ -263,7 +263,7 @@ Dhṛtarāṣṭra: no stratagem against the Pāṇḍavas; your many old plots 
 
 **Translation:** then together with your friends, kinsmen, and brothers, dear child, ever conduct yourself in affection toward Pārtha.
 
-**What happens:** With friends, kinsmen, and brothers, ever conduct yourself in affection toward Pārtha.
+**What happens:** Dear child, let your friends, relatives, and brothers join you in always showing Pārtha warmth.
 
 **Word-by-word:** त्वम् (nom. sg. m. — you) · चिकीर्षसि (pres. 2 sg. — you wish [what is wholesome]) · चेत् (indecl. — if) · वत्स (voc. sg. m. — O dear child) · समित्रः (nom. sg. m. — together with friends) · सहबान्धवः (nom. sg. m. — together with kinsmen) · सभ्रातृकः (nom. sg. m. — together with brothers) · त्वम् (nom. sg. m. — you) · पार्थेन (instr. sg. m. — with Pārtha) · नित्यम् (indecl. — ever) · स्नेहेन (instr. sg. m. — in affection) · वर्तय (imper. 2 sg. — conduct yourself)
 
