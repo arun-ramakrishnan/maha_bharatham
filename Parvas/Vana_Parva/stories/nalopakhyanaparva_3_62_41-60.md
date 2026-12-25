@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: store vv.41–49 = CE 3.62.15–21 (v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.62.1 (sim 0.840) — lead-in: Bṛhadaśva said: hearing those words of the caravan-leader, the faultless-limbed princess went onward with that very caravan, yearning for her husband.
+- 3.62.43 (sim 0.843) — self-resonance: when that lovely woman, tormented by grief, had uttered these and other laments — faithful Damayantī, devoted to her husband.
+- 3.62.44 (sim 0.841) — self-resonance: together with the surviving Brahmins versed in the Vedas, she journeyed onward, O tiger among kings, absorbed in pain and sorrow.
+- 3.62.45 (sim 0.837) — self-resonance: walking on for a long time, that young woman reached at evening the great capital city of Subāhu, the truth-speaking king of the Cedis.
+- 3.62.52 (sim 0.805) — self-resonance: dispersing the crowd, O king, she led Damayantī up to the splendid upper terrace of the palace and, filled with wonder, questioned her.
+- 3.62.58 (sim 0.802) — self-resonance: by fate, an overwhelming passion for dice seized him; vanquished in the game, he departed alone into the forest.
+- 3.219.36 (sim 0.837) — cross-echo: the greatness of a devoted wife, the stature of the Brahmin, O best of men, and devoted service to mother and father — all this was proclaimed.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_62_41-60.md`.

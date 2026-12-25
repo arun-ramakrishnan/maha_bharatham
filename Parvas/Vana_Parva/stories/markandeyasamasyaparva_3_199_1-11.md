@@ -132,8 +132,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 199 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.199.8 (sim 0.858) — self-resonance: thereupon the Brahmin went to Vṛṣadarbha's presence and begged a thousand horses; and that king struck him with a whip.
+- 3.199.5 (sim 0.842) — self-resonance: "May your honor grant me a thousand horses," he said; to that Brahmin Seduka replied.
+- 3.199.10 (sim 0.841) — self-resonance: seeing him about to pronounce a curse after speaking thus, the king said: "O Brahmin, what is it to you if one does not give to you — or is this indeed Brahminhood?"
+- 3.197.2 (sim 0.864) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.195.71 (sim 0.842) — cross-echo: "If you fear unrighteousness, O lord of men, give me back my two Vāmyas swiftly today!" — hearing those words of Vāmadeva, the king spoke in wrath to his charioteer.
+- 3.195.57 (sim 0.836) — cross-echo: the king answered him: "This is a mount fit for kings; Brāhmaṇas are unworthy of jewels such as these."
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `61_markandeyasamasyaparva_3_199_1-11.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

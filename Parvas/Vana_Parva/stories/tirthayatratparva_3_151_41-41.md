@@ -83,8 +83,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 151 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.151.41 (sim 0.944) — self-resonance: "All that you asked of me — the reckoning of the ages — I have now declared to you, O mightyarmed one. May well-being attend you; go now on your way!"
+- 3.151.39 (sim 0.865) — lead-in: "This is called the Kali age, which will commence before long; and this conformity to the age is observed even by the immortals."
+- 3.151.11 (sim 0.848) — lead-in: Bhīma spoke: "Recount to me the reckoning of the ages and the conduct in age after age, the states of dharma, kāma, and artha, as well as action and potency."
+- 3.151.37 (sim 0.843) — lead-in: "As the ages revolve, dharma turns around anew; and as dharma turns, the whole world turns with it."
+- 3.151.12 (sim 0.839) — lead-in: Hanumān spoke: "The foremost age is called Kṛta, wherein dharma is eternal; in that supreme age everything is already accomplished."
+- 3.194.15 (sim 0.855) — cross-echo: as well as that which prevails in the final Yuga-age — all this has been declared to you, along with the Yuga-reckoning known to all the worlds, O Pāṇḍava.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `03_tirthayatratparva_3_151_41-41.prompt.txt`, using the store cell verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

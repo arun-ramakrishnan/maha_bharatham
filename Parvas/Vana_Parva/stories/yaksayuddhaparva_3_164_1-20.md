@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 164 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.164.1 (sim 0.826) — self-resonance: Vaiśampāyana said: then at sunrise, Dhaumya, accompanied by Ārṣṭiṣeṇa, approached the Pāṇḍavas together with their companions.
+- 3.164.4 (sim 0.818) — self-resonance: yonder stands the king of mountains, Mandara, O great king, overspreading the earth to the ocean's rim and shining forth bright.
+- 3.164.7 (sim 0.817) — self-resonance: in the southern quarter, the goal of departed beings, abides King Yama, knower of righteousness and lord of the dead.
+- 3.165.1 (sim 0.835) — cross-echo: Vaiśampāyana said: as those great-souled ones, steadfast in noble vows, dwelt upon that king of mountains, delighting in its groves.
+- 3.5.1 (sim 0.839) — cross-echo: Vaiśampāyana spoke: resolved upon forest exile, those bulls among the Bharatas — the Pāṇḍavas, together with their followers — set forth.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `39_yaksayuddhaparva_3_164_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

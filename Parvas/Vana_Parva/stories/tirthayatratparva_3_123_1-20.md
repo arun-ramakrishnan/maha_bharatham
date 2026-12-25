@@ -164,8 +164,14 @@ BORI CE mapping per the spread collation: Adhyāya 123, Spreads 1–4 (3.123.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.123.1 (sim 0.848) — self-resonance: Lomaśa said: the great sage Bhṛgu had a son named Cyavana, O Bhārata, who of mighty splendor practiced fierce austerity beside that very lake.
+- 3.123.6 (sim 0.809) — self-resonance: four thousand wives formed his royal retinue, yet he had but a single daughter, fair-browed and named Sukanyā, O Bhārata.
+- 3.123.12 (sim 0.809) — self-resonance: then Sukanyā, spying the Bhārgava's two eyes within the anthill, driven by curiosity and overpowered by bewilderment of mind, exclaimed "What can this be?" and pierced them.
+- 3.123.24 (sim 0.812) — forward: Lomaśa said: understanding the sage's command, Śaryāti without hesitating bestowed his daughter upon that great-souled Cyavana.
+- 3.116.21 (sim 0.824) — cross-echo: while he dwelt in the forest, a daughter fair as an Apsaras was born to him; and Ṛcīka of Bhṛgu's line sought her in marriage, O Bhārata.
+- 3.114.1 (sim 0.830) — cross-echo: Vibhāṇḍaka said: those are rākṣasas that roam about, my son, wearing that wondrous guise; of matchless power and fair form, they ever plot obstruction to austerity.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `15_tirthayatratparva_3_123_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

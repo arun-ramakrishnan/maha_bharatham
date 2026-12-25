@@ -160,8 +160,14 @@ Vulgate adhyāya 22 = BORI CE adhyāya 23 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.22.28 (sim 0.839) — self-resonance: resolved on the slaying of King Śālva and the downfall of Saubha, I said to Dāruka, hold firm for a single moment.
+- 3.22.21 (sim 0.835) — self-resonance: look closely, O scion of Vṛṣṇi, at Śālva, lord of Saubha, standing right before you; stop making light of him, O Kṛṣṇa, and put forth your true effort.
+- 3.22.22 (sim 0.829) — self-resonance: cast away today all gentleness and friendliness toward Śālva; slay Śālva, O mighty-armed one — do not let him live, O Keśava.
+- 3.21.2 (sim 0.843) — lead-in: in fury, the dull-witted Śālva, craving victory, hurled upon me iron-spiked engines, great maces, blazing spears, pestles and swords.
+- 3.18.16 (sim 0.848) — lead-in: knowing as you do the entire conduct of the Vṛṣṇis at the front of battle, O Sauti, never again execute a retreat in any manner.
+- 3.35.35 (sim 0.845) — cross-echo: make up your mind to slay our enemies; for every Kṣatriya, indeed, there is no higher dharma than battle.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Jāmadagnya (v.25) character study; corrected "human moment" and Story Analysis — conch gladdens Kṛṣṇa's friends (39), Dānavas flee in terror (38).

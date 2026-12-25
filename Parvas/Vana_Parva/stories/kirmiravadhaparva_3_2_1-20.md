@@ -185,8 +185,14 @@ The md apparatus marks verse 19 as Kumbhakonam Vulgate only (†, omitted in BOR
 
 ### Embedding-confirmed resonances
 
-Deferred. The resonance pass (sana leg over source verses, katha leg over rendered stories) runs after the render, when the bge embedding server is available; no hits are claimed here.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.2.1 (sim 0.839) — self-resonance: at dawn the alms-subsisting Brahmins rise and prepare to depart.
+- 3.2.5 (sim 0.808) — self-resonance: the Brahmins' vow to tread whatever path the Pāṇḍavas tread.
+- 3.2.10 (sim 0.830) — self-resonance: their reply that they will gather wild forest produce and feel no anxiety about nourishment.
+- 3.3.2 (sim 0.840) — forward: Yudhiṣṭhira's confession that Veda-mastering Brahmins followed him into the forest with no means to feed them.
+- 3.263.2 (sim 0.826) — forward: gratifying the Brahmins from the Sun's inexhaustible food until Draupadī's own meal ends the gift.
+- [kirmiravadhaparva_3_3_1-20.md](kirmiravadhaparva_3_3_1-20.md) § Story Analysis (katha lex) — forward: the 'conversion scene in two halves' whose first half is this admitted practical embarrassment.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 adhyāya=2 verses 1–20 (store cells verbatim; census max verse 84, 84 rows, no gaps in 1–20) + the md spread `Adhyayas_1_315.md` pages 25–31 (Spreads 1–4) + OCR chunk `even_0018-0032.txt` pages 24, 26, 28, 30. `render_extract` reports missing_en=0, missing_sk=0, mismatch_vs_store=0, and one gloss mismatch at 3.2.13 (the store reads printed `मद्धत्त्या` where the English glosses `madbhaktyā`); the blockquote keeps the printed form and the Word-by-word notes it. No store repairs were made. Grammar gate (`--grammar --no-cache`): PASS, 227 scored, 184 agree, 0 mismatch, 1 limitation, 5 lacuna, 37 no_parse, coverage 99.6 % (floor 90 %), of-parsed 99.5 %; the no_parse forms are compound stems the parser lexicon lacks. Blockquote audit (`render_resync --parva 3`): drifted 0. Bulk judge and COVERAGE flip were not run in this session.

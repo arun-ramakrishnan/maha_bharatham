@@ -180,8 +180,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.131.1; v.2 = 3.1
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.133.1 (sim 0.843) — self-resonance: the hawk said: all kings on earth declare you alone to be righteous-souled, O king; why then do you seek to do a deed contrary to righteousness?
+- 3.133.7 (sim 0.836) — self-resonance: the hawk said: from food all beings come into existence, O lord of earth; by food they grow, and by it living creatures endure.
+- 3.133.5 (sim 0.832) — self-resonance: trembling and distraught, the dove appears before me, O hawk, seeking its life; to abandon such a one is utterly condemned.
+- 3.133.4 (sim 0.827) — self-resonance: in not surrendering a dove that has thus arrived here seeking safety, lies the supreme dharma — what else do you see here, O hawk?
+- 3.133.20 (sim 0.827) — self-resonance: hawks devour doves — this is an eternal ordinance; O king, without knowing the essence, do not cling to a hollow plantain-stalk.
+- 3.133.18 (sim 0.826) — self-resonance: the hawk said: neither boar, nor bull, nor deer of various kinds do I eat, O great king; what use have I for any other food?
+- 3.133.24 (sim 0.849) — forward: the hawk said: O Uśīnara, lord of men, if you have such affection for this dove, cut off flesh from your own body and weigh it on a scale against the dove.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `15_tirthayatratparva_3_133_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

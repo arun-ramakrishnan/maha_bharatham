@@ -146,8 +146,15 @@ Vulgate adhyāya 30 = BORI CE adhyāya 31 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.30.1 (sim 0.860) — self-resonance: Draupadī said: homage to the Ordainer and to the Disposer, who have wrought this bewilderment in you — so that when an ancestral kingdom must be shouldered, your mind turns otherwise.
+- 3.30.7 (sim 0.843) — self-resonance: both Bhīmasena and Arjuna, the twin sons of Mādrī, and myself along with them — all of us you might abandon, yet never would you abandon dharma.
+- 3.30.8 (sim 0.842) — self-resonance: a king who guards dharma is guarded in turn by dharma — so have I heard from the noble; yet you, I think, it does not guard.
+- 3.120.8 (sim 0.852) — cross-echo: this very king, born of Dharma, steadfast in righteousness, firm in truth and generous, may indeed fall from kingdom and comfort — yet how could Pārtha prosper if estranged from dharma.
+- 3.314.96 (sim 0.851) — cross-echo: Yudhiṣṭhira said: delusion is bewilderment about dharma; pride is infatuation with oneself; sloth is inaction toward righteousness.
+- 3.268.26 (sim 0.849) — cross-echo: born in a lineage of righteous men, do you have no regard for dharma — thus rebuked, the king of Sindhu spoke in reply.
+- [arjunabhigamanaparva_3_36_1-20.md](arjunabhigamanaparva_3_36_1-20.md) § Storyline (katha sim 0.866) — forward: Yudhiṣṭhira hears Bhīmasena and does not answer at once; sighing deeply, he falls into reflection, having heard the royal duties and the duties of each order.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.1–5 and 11–15; replaced "The brothers" grouping with named Bhīmasena, Arjuna, the twins and Mādrī.

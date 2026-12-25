@@ -166,8 +166,13 @@ BORI CE mapping per the spread collation: Adhyāya 108 Spread 1 (3.108.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.108.2 (sim 0.841) — self-resonance: that mighty-armed monarch heard of the dreadful death of his forefathers at the hands of great-souled Kapila, burnt to ashes by his fiery gaze.
+- 3.108.3 (sim 0.822) — self-resonance: entrusting the kingdom to his minister with a grieving heart, that lord of men set out to propitiate the Gaṅgā for their release.
+- 3.108.4 (sim 0.845) — self-resonance: longing to propitiate the Gaṅgā, his sins burned away by austerity, he beheld the river in her heavenly course with steadfast mind.
+- 3.255.6 (sim 0.851) — cross-echo: vanquishing the mountain kings of the Himālayas, he made them all pay tribute, and conquered the rulers who dwelt in those northern regions.
+- 3.157.9 (sim 0.846) — cross-echo: passing beyond Gaṅgādvāra, we have seen many auspicious mountains, and Mount Himavat, the abode of snow and sacred rivers.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `06_tirthayatratparva_3_108_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

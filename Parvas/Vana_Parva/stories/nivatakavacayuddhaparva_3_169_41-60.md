@@ -158,8 +158,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 169 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.169.46 (sim 0.834) — self-resonance: then I beheld the mansion of Śakra, the city of Amarāvatī, adorned with jewels and divine trees that yield every desired fruit.
+- 3.169.45 (sim 0.816) — self-resonance: and Mātali, the charioteer of Śakra, swiftly showed me the gardens and pleasure-groves of the gods on every side.
+- 3.169.42 (sim 0.812) — self-resonance: having spoken thus and entered the expanse of the sky, Mātali showed me the abodes of the gods and the celestial regions.
+- 3.41.46 (sim 0.827) — cross-echo: my chariot yoked and driven by Mātali has set forth for your sake; there in heaven I shall bestow upon you all celestial honors.
+- 3.162.25 (sim 0.827) — cross-echo: then they yoked a chariot resembling a dense rain-cloud and towering like a mountain peak, with golden trappings, for the lord of gods.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `50_nivatakavacayuddhaparva_3_169_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

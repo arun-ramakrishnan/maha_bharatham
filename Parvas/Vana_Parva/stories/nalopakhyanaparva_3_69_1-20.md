@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: v.1 = BORI CE 3.69.1 first pāda plus 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.69.3 (sim 0.840) — self-resonance: I wish to travel to Vidarbha for Damayantī's svayaṃvara in a single day, O knower of horse-lore, if you deem it possible.
+- 3.69.4 (sim 0.838) — self-resonance: addressed thus by that king, O son of Kuntī, the heart of high-souled Nala was rent asunder with anguish at hearing of a second wedding.
+- 3.69.2 (sim 0.834) — self-resonance: then, summoning Bāhuka too concerning Damayantī's svayaṃvara, he addressed Bāhuka with soothing, gentle speech.
+- 3.69.38 (sim 0.843) — cross-echo: and King Ṛtuparṇa, lord of kings, reflecting upon Bāhuka's mastery of horses, rejoiced exceedingly together with his charioteers.
+- 3.69.20 (sim 0.827) — cross-echo: these very horses shall carry us to Vidarbha — have no doubt! Yet if you think any others better, O king, tell me which ones.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 69 --lo 1 --hi 20`). Preflight clean, `gaps: none`; no store, OCR, COVERAGE, nav or helper files were edited in this session.

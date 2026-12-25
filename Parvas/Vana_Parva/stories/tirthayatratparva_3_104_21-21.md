@@ -84,8 +84,15 @@ BORI CE mapping per the spread collation: Adhyāya 104, Spread 4 (3.104.16–21)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.104.1 (sim 0.815) — lead-in: Lomaśa said: reaching the ocean, the blessed seer, son of Varuṇa, addressed the assembled gods and sages who had gathered there:
+- 3.104.7 (sim 0.835) — lead-in: seeing the mighty ocean made waterless, all the gods, filled with supreme delight, grasped their finest celestial weapons, undaunted in spirit.
+- 3.104.20 (sim 0.887) — lead-in: then the thirty gods, together with Viṣṇu, approached the Grandfather, having deliberated again and again on the refilling of the ocean.
+- 3.104.21 (sim 0.931) — self-resonance: coming before the Creator, those thirty gods together with Viṣṇu spoke with joined palms concerning the refilling of the sea.
+- 3.105.5 (sim 0.830) — cross-echo: Yudhiṣṭhira said: who were those kinsmen, O Brahmin, and what was the cause therein, O sage? And how was the ocean refilled through the exertions of Bhagīratha?
+- 3.109.22 (sim 0.824) — cross-echo: how the Kāleyas were struck down by the thirty gods, O great king, and how the ocean was drunk dry for a great purpose by the high-souled sage;
+- 3.102.11 (sim 0.825) — cross-echo: hearing these words spoken by Viṣṇu, the gods, placing Viṣṇu himself at their head, approached Brahmā.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `07_tirthayatratparva_3_104_21-21.prompt.txt`, using store cells verbatim from the prompt extract (store `Parvas/database/shlokas.duckdb` cells) and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` spreads.

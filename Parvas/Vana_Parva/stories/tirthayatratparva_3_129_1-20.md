@@ -173,8 +173,13 @@ BORI CE mapping per the spread collation in `Adhyayas_1_315.md`: store v.1 = BOR
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.129.1 (sim 0.862) — self-resonance: Somaka said: O Brahman, whatever is to be done and in whatever manner, do it just so; out of desire for sons, nothing is forbidden to you here.
+- 3.129.7 (sim 0.845) — self-resonance: then after ten months, O lord of men, a full hundred of sons was born to Somaka from all his hundred wives together.
+- 3.129.5 (sim 0.828) — self-resonance: and having immolated him according to ordinance, he offered his omentum into the fire; as the omentum burned, the hundred sons were granted.
+- 3.128.13 (sim 0.841) — cross-echo: O Brahman, O lord, desiring sons, I married this hundred of well-tested, well-matched wives; yet they have borne me no child for many years.
+- 3.129.2 (sim 0.839) — cross-echo: Lomaśa said: then he caused Somaka to sacrifice with that Jantu; but the mothers, filled with pity, intervened to rescue the child from the fire.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `07_tirthayatratparva_3_129_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

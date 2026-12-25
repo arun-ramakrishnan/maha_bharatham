@@ -170,8 +170,15 @@ Vulgate adhyāya 44 is wholly Kumbhakonam-only † and absent from BORI CE. No s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.44.22 (sim 0.810) — self-resonance: with her long, soft, curling tresses crowned with the choicest blossoms, the lovely woman shone in splendor as she went upon her way.
+- 3.44.21 (sim 0.798) — self-resonance: beholding the rise of the moon as the first watch of night deepened, that broad-hipped beauty set out for Pārtha's stately palace.
+- 3.44.33 (sim 0.782) — self-resonance: arriving at its gateway there, the lovely-eyed Urvaśī was announced to Arjuna by the doorkeepers, O foremost of men.
+- 3.44.17 (sim 0.780) — lead-in: having dismissed the Gandharva, her heart fulfilled, the sweetly smiling Urvaśī bathed, burning with longing to woo Pārtha.
+- 3.52.13 (sim 0.813) — cross-echo: there he beheld the princess of Vidarbha, surrounded by her throng of companions, blazing with beauty of form and radiant grace.
+- 3.278.20 (sim 0.805) — cross-echo: comprehending those words, she decked herself in all her ornaments, displaying her peerless beauty with a waist as slender as a sacrificial altar.
+- [indralokabhigamanparva_3_43_21-40.md](indralokabhigamanparva_3_43_21-40.md) § Storyline (katha sim 0.879) — lead-in: smelling the crown of Arjuna's head in paternal tenderness, Indra draws him up into his lap; at the Thousand-Eyed One's bidding, Pārtha moves to share the Śakra throne.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=44, verses 21–40; Sanskrit pp. 774–780; English md spreads pp. 775–781 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0770-0784.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Kumbhakonam-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

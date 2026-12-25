@@ -172,8 +172,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.102.1; v.2 = CE 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.103.1 (sim 0.835) — self-resonance: Yudhiṣṭhira said: why did Mount Vindhya suddenly swell up, stupefied with rage? This I desire to hear in full detail, O great sage!
+- 3.103.2 (sim 0.830) — self-resonance: Lomaśa said: around Meru, the golden mountain, the mighty and awesome king of mountains, the Sun revolved clockwise at rising and setting.
+- 3.103.3 (sim 0.841) — self-resonance: beholding him thus, Mount Vindhya spoke to the Sun: just as Meru is circumambulated by you unceasingly.
+- 3.103.6 (sim 0.821) — self-resonance: spoken to thus, the mountain suddenly swelled in wrath, desiring to obstruct the path of the sun and moon, O scorcher of foes.
+- 3.103.7 (sim 0.825) — self-resonance: then all the gods together, with Indra at their head, came to that mighty king of mountains and sought to restrain him by every expedient; yet he paid no heed to their words.
+- 3.103.9 (sim 0.841) — self-resonance: the gods said: the path of the sun and moon and the course of the constellations — this lord of mountains Vindhya, swayed by wrath, is blocking!
+- 3.102.23 (sim 0.832) — cross-echo: Mount Vindhya, who swelled up in wrath into the sky to block the course of the sun, does not transgress your word and grows no more.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `04_tirthayatratparva_3_103_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

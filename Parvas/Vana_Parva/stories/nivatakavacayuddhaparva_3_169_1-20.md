@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 169 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.169.1 (sim 0.853) — self-resonance: Arjuna said: then I passed that night there in gladness, O Bhārata, by the grace of the great-souled Tryambaka, the God of gods.
+- 3.169.5 (sim 0.817) — self-resonance: together with all the Guardians of the Worlds, headed by Vaivasvata Yama, you shall behold Indra, the Lord of the Gods, O sinless one — and he shall bestow his celestial weapon.
+- 3.169.33 (sim 0.818) — forward: Arjuna said: then I beheld Indra's chariot standing before me, yoked with bay steeds — divine, wondrous as magic, sacred, and guided by Mātali, O king.
+- 3.170.1 (sim 0.839) — cross-echo: Arjuna said: then the Lord of the bay steeds, touching me upon the head with both hands as I stood perfected in weapons and full of trust, spoke these words.
+- 3.167.5 (sim 0.828) — cross-echo: hosts of Gandharvas and Apsarases followed on every side behind that subduer of foes, the king of the gods, riding in aerial cars resplendent as the sun.
+- 3.38.1 (sim 0.839) — cross-echo: Janamejaya said: O blessed sage, I long to hear in full detail this narrative of Pārtha of unwearied deeds, and how he won the celestial weapons.
+- 3.42.29 (sim 0.842) — cross-echo: having spoken thus and taken leave of the mountain, Arjuna, slayer of hostile heroes, mounted the celestial chariot, blazing forth like the sun.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `48_nivatakavacayuddhaparva_3_169_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

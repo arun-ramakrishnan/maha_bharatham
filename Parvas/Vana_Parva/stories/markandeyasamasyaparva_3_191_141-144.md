@@ -99,8 +99,15 @@ Kumbhakonam Vulgate adhyāya 191, verses 141–144 (closing verses of the adhyā
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.143 (sim 0.836) — self-resonance: all this I long to hear from You in full and exact truth, O Lord of the gods, O Lotus-petal-eyed One, out of a Brahmin's yearning for sacred knowledge.
+- 3.191.141 (sim 0.825) — self-resonance: why do You abide here visibly as a little Child, having drunk in this entire universe? Deign to reveal all this to me.
+- 3.191.142 (sim 0.819) — self-resonance: for what purpose does the entire cosmos rest within Your body, O Sinless One, and for how long a span of time will You remain here, O subduer of foes?
+- 3.191.136 (sim 0.808) — lead-in: with palms joined in reverence and bowing low before Him, I spoke these words: O God, I long to know You truly, and this supreme cosmic mystery of Yours.
+- 3.191.10 (sim 0.823) — lead-in: many times of old, O sage, having performed the divine unveiling of the pericarp of Viṣṇu and of shape-shifting Brahmā, you beheld the World-Maker Lord with disciplined eyes.
+- 3.186.9 (sim 0.828) — cross-echo: Mārkaṇḍeya said: this searching inquiry is altogether worthy of you, O foremost of speakers; all that is to be known is already known to you.
+- [tirthayatratparva_3_103_1-20.md](tirthayatratparva_3_103_1-20.md) § Storyline (katha lex) — cross-echo: Yudhiṣṭhira asks Lomaśa why Mount Vindhya suddenly swelled up, stupefied with rage, and desires to hear it in full detail, O great sage; Lomaśa tells how, around Meru, the golden mountain, king of mountains, the gods assembled.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `41_markandeyasamasyaparva_3_191_141-144.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

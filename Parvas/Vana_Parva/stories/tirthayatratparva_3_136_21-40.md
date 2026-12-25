@@ -171,8 +171,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.136.23 (sim 0.859) — self-resonance: Lomaśa said: then a mighty uproar rose in the hall as they saw the Sūta's son struck mute by Aṣṭāvakra, hanging his head in defeat before the assembly.
+- 3.136.26 (sim 0.842) — self-resonance: Bandin said: I am the son of King Varuṇa! There a twelve-year sacrificial session was held by my father in former days, and there I mastered the sacred lore.
+- 3.136.22 (sim 0.839) — self-resonance: Aṣṭāvakra said: for thirteen days did Keśin move forth in debate; and the hyper-meters are declared to have been answered by him in succession.
+- 3.134.16 (sim 0.824) — cross-echo: when Uddālaka heard that he had thus been submerged in the waters by the bard in debate, he said to Sujātā then and there: this son shall be restored.
+- 3.136.21 (sim 0.830) — cross-echo: Lomaśa said: having spoken only this much, Bandin fell silent; and Aṣṭāvakra completed the second half of the stanza before the whole assembly.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `22_tirthayatratparva_3_136_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

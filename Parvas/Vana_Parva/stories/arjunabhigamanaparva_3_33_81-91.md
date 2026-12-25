@@ -118,8 +118,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.33.82 (sim 0.861) — self-resonance: like milk poured into a dog-skin bag, the Veda in an unrighteous outcaste, truth in a thief, might in a woman — even so is kingship misplaced.
+- 3.33.83 (sim 0.838) — self-resonance: such a proverb runs everywhere among the people; even women and children recite it as their daily Vedic chant.
+- 3.33.86 (sim 0.837) — self-resonance: having the foremost Brahmins pronounce auspicious blessings, march this day upon the Elephant City, Hastināpura, surrounded by hosts.
+- 3.49.5 (sim 0.838) — cross-echo: distressed by separation from Dhanañjaya and the loss of the kingdom, Bhīma spoke to Yudhiṣṭhira.
+- 3.120.9 (sim 0.837) — cross-echo: how can Bhīṣma, Kṛpa, Droṇa and the aged king find comfort after exiling the Pārthas — shame on these wicked elders.
+- [tirthayatratparva_3_143_1-20.md](tirthayatratparva_3_143_1-20.md) § Storyline (katha sim 0.879) — cross-echo: Yudhiṣṭhira addresses Bhīmasena, the twins and Pāñcālī: nothing once done is undone, wandering in the forest.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=33, verses 81–91; Sanskrit pp. 566, 568, English md spreads pp. 567, 569 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0562-0576.txt). Census: 11 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 33 = BORI CE adhyāya 34. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

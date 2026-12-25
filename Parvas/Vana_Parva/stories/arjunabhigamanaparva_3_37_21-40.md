@@ -140,8 +140,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.37.23 (sim 0.875) — self-resonance: the Brahmins spoke to Pārtha blessings of victory, hosts of Siddhas and Cāraṇas attending.
+- 3.37.21 (sim 0.865) — self-resonance: the Kaunteya, bow in hand, with Brahmins and Siddhas and unseen beings about him.
+- 3.37.22 (sim 0.828) — self-resonance: swiftly attain whatever your mind desires; accomplish your quest, victory is yours.
+- 3.37.82 (sim 0.832) — forward: smiling repeatedly, the Brahmin spoke to the hero of boundless vigor as an ordinary mortal.
+- 3.38.1 (sim 0.843) — cross-echo: Janamejaya longs to hear in full detail this narrative of Pārtha of unwearied deeds, and how he won the celestial weapons.
+- 3.26.4 (sim 0.832) — cross-echo: bowstring twang and brahmaghoṣa together, kṣatra united with brahma.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=37, verses 21–40; Sanskrit pp. 618, 620, 622, 624, 626, English md spreads pp. 619, 621, 623, 625, 627 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0610-0624.txt and even_0626-0640.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 37 = BORI CE adhyāya 38. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -164,8 +164,14 @@ Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12. Every ver
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.11.63 (sim 0.836) — self-resonance: knowing that rākṣasa to be spent, the son of Pāṇḍu gripped him fiercely with both arms and slew him after the manner of a sacrificial victim.
+- 3.11.61 (sim 0.836) — self-resonance: perceiving him utterly exhausted, Vṛkodara bound him fast with his two arms, even as a beast is yoked with a rope.
+- 3.11.64 (sim 0.832) — self-resonance: planting his knee upon the hip of that vilest of rākṣasas, Vṛkodara crushed his throat with both his hands.
+- 3.162.21 (sim 0.853) — cross-echo: the foremost among the Rākṣasa chiefs and the Yakṣas lie slain, O ruler of men, bereft of strength and drained of life.
+- 3.195.67 (sim 0.859) — cross-echo: when Vāmadeva had spoken thus, O king, Rākṣasas of dreadful form sprang up; and being struck down by them.
+- [kirmiravadhaparva_3_11_41-60.md](kirmiravadhaparva_3_11_41-60.md) § Storyline (katha sim 0.872) — lead-in: the duel prepared — Kirmīra's boast that he will digest Bhīma as Agastya digested Vātāpi.
 ### Pipeline note
 
 Rendered 2026-12-21 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyāya 11, verses 61–75), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (pp. 193–197, Spreads 13–15), and OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0178-0192.txt` and `Parvas/Vana_Parva/ocr_sanskrit/even_0194-0208.txt` (Sanskrit pp. 192, 194, 196). Census: 15 store cells, all present and distinct; no NULLs and no duplication across verses, so no store repair was made. Bulk judge not run. COVERAGE.md and story_nav not touched per render scope.

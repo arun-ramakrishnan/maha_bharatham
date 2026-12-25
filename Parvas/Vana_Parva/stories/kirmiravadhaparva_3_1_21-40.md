@@ -176,8 +176,14 @@ This block is heavily KM-side. The md marks a Vulgate-only stretch at 3.1.32 (fi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is fresh as of 2026-12-20.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.1.15 (sim 0.858) — lead-in: the citizens' indictment of Duryodhana and Śakuni, which their plea here continues.
+- 3.1.26 (sim 0.828) — self-resonance: company with fools is the womb of delusion, with the virtuous the womb of dharma.
+- 3.1.34 (sim 0.842) — self-resonance: Yudhiṣṭhira's gratitude that his subjects ascribe to him virtues he does not possess.
+- 3.4.8 (sim 0.853) — cross-echo: Vidura's premise that the threefold aim and sovereignty itself are rooted in dharma, the ground of the citizens' argument.
+- 3.33.82 (sim 0.845) — cross-echo: milk in a dog-skin bag and Veda in an outcaste, the image of kingship in Duryodhana whom the citizens flee.
+- [kirmiravadhaparva_3_1_1-20.md](kirmiravadhaparva_3_1_1-20.md) § Story Analysis (katha lex) — lead-in: the adhyāya as 'a hinge between parvas' whose domestic questions the departing citizens' speech answers.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 (store cells verbatim) + md spread `Adhyayas_1_315.md` pages 12–19 (Spreads 5–8) + OCR chunks `even_0002-0016.txt` (pages 12, 14, 16) and `even_0018-0032.txt` (page 18). Source extraction reports no missing English/Sanskrit and no store mismatches beyond the printed OCR forms noted above. Grammar gate and bulk judge to run before status moves from draft.

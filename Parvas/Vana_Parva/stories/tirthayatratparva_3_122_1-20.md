@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation: Adhyāya 122, Spreads 1–4 (3.122.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.122.7 (sim 0.847) — self-resonance: at those foremost rites of King Gaya, lord of the earth, Indra grew exhilarated with soma, and the twice-born received gifts beyond counting.
+- 3.122.6 (sim 0.844) — self-resonance: upon each single sacrificial stake stood seven crowning rings; and the gods themselves, with Indra at their head, attended the sacrifice in person.
+- 3.122.5 (sim 0.840) — self-resonance: the crowning rings, sacrificial stakes, drinking cups, cooking pots, platters, offering ladles, and dipping spoons stood arrayed in solid gold.
+- 3.122.1 (sim 0.831) — cross-echo: Lomaśa said: here, it is heard, O king, Purandara was gladdened with soma by Gaya as he sacrificed, and being sated, attained supreme delight.
+- 3.140.1 (sim 0.821) — cross-echo: Lomaśa said: at that very time, the mighty and illustrious king Bṛhaddyumna, a patron of Raibhya, instituted a great sacrifice of his own.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `13_tirthayatratparva_3_122_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

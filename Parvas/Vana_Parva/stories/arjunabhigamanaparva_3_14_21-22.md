@@ -84,8 +84,15 @@ Vulgate adhyāya 14 = BORI CE adhyāya 15, verified from the OCR apparatus (p.27
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.14.21 (sim 0.863) — self-resonance: for a brief hour a fierce battle raged between me and the Dānavas, and all were reduced to corpses felled to earth.
+- 3.14.22 (sim 0.848) — self-resonance: the mission that kept me from coming; the moment I heard of the dice match born of arrogance in Hāstinapura, I came in haste.
+- 3.14.5 (sim 0.843) — lead-in: hearing that he had been slain, Śālva consumed by fierce rage marched upon Dvārakā while it stood empty and I was still here with you.
+- 3.13.2 (sim 0.858) — cross-echo: even uninvited by the Kauravas I would have come to the dice match and prevented the gambling.
+- 3.13.14 (sim 0.846) — cross-echo: my absence from the Ānarta lands at that time, by which you all fell into this calamity brought on by dicing.
+- 3.17.9 (sim 0.859) — forward: enraged, Śālva could not brook Pradyumna's bold onset in the great battle.
+- [arjunabhigamanaparva_3_14_1-20.md](arjunabhigamanaparva_3_14_1-20.md) § Story Analysis (katha lex) — lead-in: Yudhiṣṭhira's question as the adhyāya's engine, Kṛṣṇa's answer a chain of causes ending before its final link.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=14, verses 21–22; Sanskrit p. 270, English md spread p. 271 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0258-0272.txt). Census: 2 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.15.21, 3.15.22 (partial, line 3 KM-only). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

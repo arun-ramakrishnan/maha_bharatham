@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 195 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.195.61 (sim 0.885) — self-resonance: the king said: two well-trained, gentle oxen — that is the proper conveyance for Brāhmaṇas, O Vāmadeva! Go wherever you wish with them, great sage.
+- 3.195.64 (sim 0.871) — self-resonance: Vāmadeva said: dreadful is this vow of a Brāhmaṇa, they say, O king, when he lives upon it in this world.
+- 3.195.66 (sim 0.852) — self-resonance: Vāmadeva said: Brāhmaṇas are never to be coerced or questioned by speech, thought, or deed, O king; for the wise one who pursues the sacred Brahman through austerity matters.
+- 3.195.57 (sim 0.840) — lead-in: the king answered him: "This is a mount fit for kings; Brāhmaṇas are unworthy of jewels such as these."
+- 3.195.81 (sim 0.814) — forward: the princess said: one boon alone I choose, O venerable sir: let my husband be freed this day from all guilt.
+- 3.188.1 (sim 0.834) — lead-in: Mārkaṇḍeya said: hear yet again from me the majesty of the Brāhmaṇas: here on earth a royal sage named Vainya was consecrated for the horse sacrifice.
+- 3.197.2 (sim 0.828) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `55_markandeyasamasyaparva_3_195_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

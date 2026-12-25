@@ -150,8 +150,15 @@ BORI CE mapping per the spread collation: Adhyāya 121, Spreads 5–7 (3.121.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.121.21 (sim 0.867) — self-resonance: let the assembled Sātvata host of heroes, led by the foremost Vṛṣṇi, Bhoja, and Andhaka warriors, slay those sons of Dhṛtarāṣṭra in battle and win abundant renown in the world!
+- 3.121.22 (sim 0.863) — self-resonance: then let Abhimanyu rule the earth until the great-souled Yudhiṣṭhira, foremost upholder of righteousness, completes the vow spoken by that best of Kurus at the dice-match.
+- 3.121.26 (sim 0.860) — self-resonance: both Vṛkodara and Dhanañjaya are matchless in battle upon this earth; attended also by the two sons of Mādrī, why should this king not rule the entire world?
+- 3.121.23 (sim 0.855) — self-resonance: then Dharmarāja shall enjoy the earth, its foes vanquished by our shafts, rid of Dhṛtarāṣṭra's sons and with the charioteer's son slain — this indeed is our highest, most glorious duty.
+- 3.121.24 (sim 0.836) — self-resonance: Vāsudeva said: beyond all doubt, O Mādhava, what you say is true, and we welcome your words, O undaunted hero; yet that bull among the Kurus would never desire an earth unwon by his own two arms.
+- 3.121.25 (sim 0.824) — self-resonance: never from desire, nor from fear, nor from greed would Yudhiṣṭhira forsake his own dharma — nor would the great car-warriors Bhīma and Arjuna, nor the twins.
+- 3.121.6 (sim 0.834) — lead-in: you alone in wrath could roll up this very earth — let the wielder of the Śārṅga bow stand aside! Slay Dhṛtarāṣṭra's son with all his followers, as great Indra, lord of the gods, slew Vṛtra.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `12_tirthayatratparva_3_121_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

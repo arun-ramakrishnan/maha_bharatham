@@ -167,8 +167,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.98.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.98.2 (sim 0.840) — self-resonance: here Rāma bathed and regained the splendor that had been taken from him.
+- 3.98.5 (sim 0.846) — self-resonance: once bathed at that sacred ford, his form shone brighter than brightness itself.
+- 3.98.6 (sim 0.858) — self-resonance: then the son of Pāṇḍu asked Lomaśa, O best of kings: O blessed Lord, why was Rāma's splendor taken away, and how was it recovered?
+- 3.98.7 (sim 0.871) — self-resonance: Lomaśa said: hear the account of the wise Bhārgava Rāma, O best of kings! To the great-souled Daśaratha was born a son named Rāma.
+- 3.98.11 (sim 0.837) — self-resonance: hearing that he had reached the border of his realm, Daśaratha sent forth his son Rāma in the van to meet Rāma.
+- 3.98.35 (sim 0.841) — forward: Rāma did exactly as his father and ancestors bade him, O son of Kuntī, and regained his splendor once more.
+- 3.111.11 (sim 0.843) — cross-echo: Lomaśa said: hear how the mighty son Ṛṣyaśṛṅga was born to the Brāhmaṇa-seer Vibhāṇḍaka, whose self was refined by austerity.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `70_tirthayatratparva_3_98_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

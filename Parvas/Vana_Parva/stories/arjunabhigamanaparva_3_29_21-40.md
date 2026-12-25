@@ -146,8 +146,15 @@ Vulgate adhyāya 29 = BORI CE adhyāya 30 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.29.21 (sim 0.861) — self-resonance: an angry man does not see rightly what ought to be done, nor what must be shunned, nor the bounds of propriety.
+- 3.29.26 (sim 0.863) — self-resonance: a man who acts rightly should ever renounce wrath; even one who strays from his own duties is better than an angry man.
+- 3.29.28 (sim 0.859) — self-resonance: if there were not among humankind forbearing souls equal to the earth, there could be no peace among men, for strife has wrath as its root.
+- 3.29.45 (sim 0.829) — forward: higher still than the worlds of sacrificers are those of the forbearing; when one forbears all things, one attains Brahman itself.
+- 3.28.21 (sim 0.838) — cross-echo: inflicting varied punishments out of wrath and folly, a man swiftly falls from sovereignty, from life itself, and even from his own kin.
+- 3.216.45 (sim 0.831) — cross-echo: ever guard austerity from anger, fortune from envy, learning from pride and slight, and the Self from heedlessness.
+- [arjunabhigamanaparva_3_29_1-20.md](arjunabhigamanaparva_3_29_1-20.md) § Story Analysis (katha lex) — lead-in: Yudhiṣṭhira answers Draupadī's evening prosecution with a smile, a concession and a redefinition — the calm she called wrathlessness.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.21–25 and 31–35.

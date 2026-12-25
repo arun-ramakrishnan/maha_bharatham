@@ -83,8 +83,14 @@ Kumbhakonam Vulgate adhyāya 250, verses 41–42, correspond to BORI CE 3.250.41
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.250.41 (sim 0.910) — self-resonance: in such a pass one ought not yield to despair like a common man; all the brothers cast down, now you have entered fast unto death.
+- 3.250.42 (sim 0.908) — self-resonance: therefore cease making all men sorrowful, lord of men; arise and come away, a blessing attend you, console your brothers.
+- 3.250.11 (sim 0.869) — lead-in: hear, bulls among men, what I have resolved today: here I shall sit fast unto death (prāyam); return to your homes.
+- 3.152.26 (sim 0.864) — cross-echo: do not act rashly, dear brother; guard your own allotted duty (svadharmam), understand righteousness.
+- 3.49.63 (sim 0.859) — cross-echo: surrounded by heroic brothers equal to the gods and foremost brahmins Brahmā-like.
+- [arjunabhigamanaparva_3_24_1-20.md](arjunabhigamanaparva_3_24_1-20.md) § Storyline (katha lex) — lead-in: when the crowd of Kāmyaka had departed, Yudhiṣṭhira addressed his brothers on dwelling twelve years in the uninhabited forest.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `56_ghosayatratparva_3_250_41-42.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.41 (sim 0.867) — self-resonance: and worshipping Rāma, O king of kings, one obtains abundant gold. Next, reaching Vaṃśamūlaka.
+- 3.81.44 (sim 0.846) — self-resonance: next, O knower of dharma, one should go to the tīrtha renowned across the three worlds where of old the worlds were uplifted.
+- 3.81.45 (sim 0.865) — self-resonance: reaching Lokoddhāra, a tīrtha revered across the three worlds, and bathing in that foremost of fords, O king.
+- 3.81.64 (sim 0.846) — forward: right at that tīrtha too is Daśāśvamedhika, O lord of the earth; bathing there, O tiger among men, one attains the supreme goal.
+- 3.81.62 (sim 0.840) — self-resonance: having bathed, attain the supreme goal, O best of the Bhāratas. At that tīrtha Śvānalomāpanayana.
+- 3.81.77 (sim 0.839) — self-resonance: at Rudrakoṭi, and in its well and lakes, O lord of the earth; and right there too is the tīrtha Śuddhāspada.
+- 3.86.20 (sim 0.851) — cross-echo: there too the Brāhmaṇas speak of Camasodbhedana, and of the tīrtha Prabhāsa by the ocean, renowned throughout the worlds.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

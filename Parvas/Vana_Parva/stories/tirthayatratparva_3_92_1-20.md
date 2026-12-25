@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.92.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.92.3 (sim 0.853) — self-resonance: Lomaśa said: you must never grieve over this, O king, O Pārtha, that men delighting in unrighteousness should thrive through unrighteousness.
+- 3.92.2 (sim 0.845) — self-resonance: and I deem my foes devoid of virtue and strangers to dharma; by what cause, O Lomaśa, do they prosper in this world?
+- 3.92.1 (sim 0.844) — self-resonance: Yudhiṣṭhira said: I do not deem myself devoid of virtue, O foremost of celestial sages, yet I am scorched by sorrow as no other ruler of the earth is.
+- 3.92.6 (sim 0.840) — self-resonance: for I myself have beheld Daityas and Dānavas, O ruler of the earth, waxing mighty through unrighteousness and then meeting destruction once more.
+- 3.92.5 (sim 0.839) — self-resonance: whereas kings who prosper through righteousness, O best of kings, subdue all their rivals, and their kingdom grows ever greater.
+- 3.92.4 (sim 0.833) — self-resonance: through unrighteousness a man first prospers, then beholds good fortune, then conquers his rivals — yet perishes root and branch.
+- 3.120.6 (sim 0.845) — cross-echo: Duryodhana rules the earth, and the ground does not open a chasm to swallow him; thus a man of little wit might think unrighteousness better to practice than righteousness!
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `59_tirthayatratparva_3_92_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -171,8 +171,14 @@ Vulgate adhyāya 44 is wholly Kumbhakonam-only † and absent from BORI CE. No s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.44.43 (sim 0.850) — self-resonance: while lutes were being played by the Gandharvas, O joy of Śakra, and celestial, heart-ravishing song went forth, O wide-eyed hero.
+- 3.44.44 (sim 0.838) — self-resonance: as the foremost among all the apsarases danced, O upholder of the Kurus, you gazed with unblinking eyes.
+- 3.44.46 (sim 0.829) — self-resonance: so too all the distinguished apsarases returned to their homes, and the others as well, O slayer of foes, were dismissed.
+- 3.177.17 (sim 0.836) — cross-echo: urged by the gods, the Gandharvas sang manifold hymns, O King, and troops of Apsaras danced in throngs.
+- 3.169.10 (sim 0.834) — cross-echo: hosts of Apsarases and Gandharvas alike sang songs on all sides before the God of gods.
+- [tirthayatratparva_3_99_1-20.md](tirthayatratparva_3_99_1-20.md) § Story Analysis (katha lex) — cross-echo: Yudhiṣṭhira said: once again I wish to hear in full detail of the deeds of that wise great sage Agastya, O foremost of the twice-born.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=44, verses 41–60; Sanskrit pp. 782–788; English md spreads pp. 783–789 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0770-0784.txt and even_0786-0800.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Kumbhakonam-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

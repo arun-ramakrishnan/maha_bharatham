@@ -157,8 +157,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 229): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.229.1 (sim 0.839) — self-resonance: Mārkaṇḍeya said: then, having adopted Skanda as their son, the host of Mothers departed: Kākī, Halimā, Mātā, and Halī, the fierce ones.
+- 3.229.3 (sim 0.837) — self-resonance: this hero is declared the eighth, sprung from Skanda and the band of Mothers; and reckoned together with the goat-faced one he is counted.
+- 3.229.4 (sim 0.822) — self-resonance: know that sixth goat-like face to belong to Skanda himself, O king — set amidst his six heads and forever worshipped by the worlds.
+- 3.229.2 (sim 0.816) — self-resonance: their exceedingly fierce, valorous son named Śiśu, born through the grace of Skanda, is red-eyed and terrible to behold.
+- 3.229.35 (sim 0.806) — cross-echo: the twice-born declare that Agni is Rudra, and therefore Skanda is the son of Rudra; thus is the lineage proclaimed.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `09_markandeyasamasyaparva_3_229_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

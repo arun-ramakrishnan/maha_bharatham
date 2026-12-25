@@ -156,8 +156,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 216 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.216.2 (sim 0.848) — self-resonance: the Brāhmaṇa said: declare to me truthfully and in due order, as I inquire here, the nature and attributes of the three guṇas.
+- 3.216.1 (sim 0.843) — self-resonance: Mārkaṇḍeya said: when this subtle doctrine had been expounded by Dharmavyādha, O Bhārata, that Brāhmaṇa, deeply composed, questioned him again.
+- 3.216.4 (sim 0.838) — self-resonance: among them, tamas is of the nature of delusion, rajas is the impelling force, and by virtue of its abundance sattva clarifies.
+- 3.220.5 (sim 0.831) — cross-echo: filled with keen wonder, O foremost of the Bhārgavas, O great sage, I wish to hear all of this from you in its exact truth.
+- 3.186.9 (sim 0.829) — cross-echo: Mārkaṇḍeya said: this searching inquiry is altogether worthy of you, O foremost of speakers; all that is to be known shall be declared.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `41_markandeyasamasyaparva_3_216_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

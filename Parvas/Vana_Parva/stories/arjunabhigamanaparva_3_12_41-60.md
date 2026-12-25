@@ -192,8 +192,15 @@ Kumbhakonam (Southern) adhyāya 12 corresponds to BORI CE adhyāya 13 with the o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.45 (sim 0.841) — self-resonance: the Pāṇḍava, Kṛṣṇa's very self, having fallen silent, Janārdana spoke to Pārtha.
+- 3.12.47 (sim 0.829) — self-resonance: 'You are Nara and I am Hari-Nārāyaṇa, two ancient sages come upon earth at the appointed time.'
+- 3.12.42 (sim 0.816) — self-resonance: in old times there was a great mahāsatra in the Caitraratha grove, a rite rich in gifts.
+- 3.24.23 (sim 0.836) — cross-echo: saluting the elders and, honored like a king or a god, he entered with joined palms.
+- 3.40.19 (sim 0.837) — cross-echo: Pārtha, purified and composed, clasping the feet of the Lord of the Universe, said: 'Impart it to me!'
+- 3.177.18 (sim 0.835) — cross-echo: Nārada, dispatched by the gods, approached Pārtha and spoke words worthy of heed.
+- [arjunabhigamanaparva_3_12_21-40.md](arjunabhigamanaparva_3_12_21-40.md) § Storyline (katha sim 0.852) — lead-in: Arjuna's hymn moves through distribution, identity spread across the gods, and sovereignty handed to Indra, the anger that provoked it answered at a different scale.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added character studies for Dhṛṣṭadyumna (v.51) and Baladeva (v.44).

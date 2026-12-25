@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: vv.1–20 = BORI CE 3.78.1–20 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.77.2 (sim 0.861) — self-resonance: hearing that the king of holy fame was established once more on his throne, King Bhīma was filled with supreme joy, O bull of the Bharatas.
+- 3.77.5 (sim 0.841) — self-resonance: and when Vaidarbhī had arrived together with her children, King Nala lived in delight, even as the lord of the gods in the Nandana grove.
+- 3.77.4 (sim 0.826) — self-resonance: having duly honored Damayantī, her father of immeasurable soul, Bhīma of dread prowess and slayer of hostile heroes, bade her farewell.
+- 3.77.1 (sim 0.821) — self-resonance: Bṛhadaśva said: when the city was tranquil and jubilant and a grand festival was underway, the king brought Damayantī home with a mighty army.
+- 3.77.8 (sim 0.813) — self-resonance: such dire misery did Nala, conqueror of hostile cities, suffer through dicing along with his wife, O best of men, O bull of the Bharatas.
+- 3.77.23 (sim 0.816) — forward: addressed thus by the son of Kuntī, the great sage Bṛhadaśva thereupon bestowed the Heart of Dice upon the great-souled Pāṇḍava; and having received it, the Pāṇḍava king became free.
+- [nalopakhyanaparva_3_50_1-20.md](nalopakhyanaparva_3_50_1-20.md) § Storyline (katha sim 0.857) — cross-echo: Bṛhadaśva begins: there once was a king named Nala, the mighty son of Vīrasena — endowed with every cherished virtue, handsome of form, and a master of horses.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

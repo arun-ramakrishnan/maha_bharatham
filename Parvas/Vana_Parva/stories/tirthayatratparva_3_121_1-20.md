@@ -181,8 +181,15 @@ BORI CE mapping per the spread collation: Adhyāya 121, Spreads 1–4 (3.121.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.121.1 (sim 0.851) — self-resonance: Sātyaki said: this is no time for lamentation, O Rāma! Let us all promptly carry out what must come next without letting the moment pass.
+- 3.121.4 (sim 0.855) — self-resonance: why should these Pārthas with their brothers dwell in the forest when they have Rāma and Janārdana, and Pradyumna and Sāmba together with me — lords of the three worlds?
+- 3.121.2 (sim 0.831) — self-resonance: those who possess protectors in this world do not undertake their tasks themselves; rather, their protectors act in their affairs.
+- 3.121.5 (sim 0.842) — self-resonance: let the Daśārha army, well equipped with diverse weapons and gleaming armor, march forth today!
+- 3.121.6 (sim 0.827) — self-resonance: you alone in wrath could roll up this very earth — let the wielder of the Śārṅga bow stand aside!
+- 3.121.21 (sim 0.843) — forward: let the assembled Sātvata host of heroes, led by the foremost Vṛṣṇi, Bhoja, and Andhaka warriors, slay those sons of Dhṛtarāṣṭra in battle.
+- 3.120.13 (sim 0.850) — cross-echo: questioning these broad-shouldered, large-red-eyed elders, he surely heeds them — or destroys them.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `11_tirthayatratparva_3_121_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

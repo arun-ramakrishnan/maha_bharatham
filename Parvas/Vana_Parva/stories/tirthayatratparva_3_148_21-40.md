@@ -169,8 +169,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 148 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.148.3 (sim 0.798) — self-resonance: upon that lovely mountain graced with trees bursting into bloom, bowed low with loads of fruit, thronged with flocks of male cuckoos.
+- 3.148.20 (sim 0.832) — lead-in: across Gandhamādana's slopes, enchanting in every season, he moved with captivated gaze while pondering her wishes.
+- 3.148.21 (sim 0.834) — self-resonance: with ears, mind, and eyes held fast by the calls of male cuckoos and the haunts of six-footed bees.
+- 3.148.23 (sim 0.838) — self-resonance: fanned by the sacred Gandhamādana breeze, redolent of manifold flowers and cool as a father's touch.
+- 3.148.25 (sim 0.806) — self-resonance: that tamer of foes gazed across the mountain haunted by Yakṣas, Gandharvas, gods, and hosts of Brahmarṣis.
+- 3.148.55 (sim 0.829) — forward: and then the mighty-armed hero beheld upon Gandhamādana's slopes a lovely banana grove stretching for many yojanas.
+- 3.159.75 (sim 0.844) — cross-echo: fanned within that forest by a breeze pleasant to the touch, laden with the fragrance of kamalas, utpalas, kahlāras.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `49_tirthayatratparva_3_148_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

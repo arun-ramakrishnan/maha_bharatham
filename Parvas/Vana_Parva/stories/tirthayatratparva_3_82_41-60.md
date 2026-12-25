@@ -171,8 +171,15 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.21 (sim 0.849) — self-resonance: next a pilgrim who has fasted three nights should visit Dhūmāvatī.
+- 3.82.43 (sim 0.861) — self-resonance: next one should go to Brahmāvarta, celibate and self-controlled; he obtains an Aśvamedha.
+- 3.82.31 (sim 0.841) — self-resonance: next, O lord of men, the pilgrim devoted to sacred fords should go to Kapilāvaṭa; fasting there for a single night.
+- 3.82.30 (sim 0.841) — self-resonance: next, bathing at Kanakhala after fasting three nights, a man obtains the merit of an Aśvamedha.
+- 3.82.65 (sim 0.850) — forward: reaching Gaṅgodbheda and fasting three nights, a man wins the merit of a Vājapeya.
+- 3.82.78 (sim 0.844) — forward: reaching Avimukta, O upholder of the Kurus, the devoted pilgrim is freed even from the sin of Brahmin-slaying.
+- 3.81.22 (sim 0.843) — cross-echo: next is Muñjavaṭa, the abode of great-souled Sthāṇu; fasting there for a single night.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `30_tirthayatratparva_3_82_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

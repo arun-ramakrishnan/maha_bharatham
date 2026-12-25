@@ -152,8 +152,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 206 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.206.21 (sim 0.831) — self-resonance: beholding the Grandsire, lotus-eyed, seated upon the lotus, the two began to dispute.
+- 3.206.22 (sim 0.830) — self-resonance: terrified, the illustrious Brahmā shook his lotus-stalk.
+- 3.206.25 (sim 0.828) — self-resonance: laughing with immense pride, the two mighty ones spoke in reply to Hṛṣīkeśa.
+- 3.39.83 (sim 0.830) — cross-echo: smiling, the bull-bannered Lord clasped Phalguna, the handsome one, with his hand.
+- 3.197.2 (sim 0.854) — cross-echo: you have recounted the greatness of Brahmanas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `17_markandeyasamasyaparva_3_206_21-37.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

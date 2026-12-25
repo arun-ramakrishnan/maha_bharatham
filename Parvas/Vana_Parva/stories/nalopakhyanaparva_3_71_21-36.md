@@ -161,8 +161,13 @@ BORI CE mapping per the spread collation: vv.21–36 = BORI CE 3.71.21–34. The
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.71.25 (sim 0.850) — self-resonance: then the king, lord of Kosala, weighed the matter swiftly in his mind and answered him: I have come solely to pay my respects to you, O Bhīma.
+- 3.71.30 (sim 0.848) — self-resonance: when King Ṛtuparṇa had departed along with Vārṣṇeya, O king, Bāhuka took the chariot and repaired to the carriage-house.
+- 3.71.32 (sim 0.834) — self-resonance: meanwhile Damayantī, stricken with sorrow, having seen King Bhāgasvari, the charioteer son Vārṣṇeya, and Bāhuka in that strange arrival, pondered deeply.
+- 3.69.38 (sim 0.851) — cross-echo: and King Ṛtuparṇa, lord of kings, reflecting upon Bāhuka's mastery of horses, rejoiced exceedingly together with his charioteers.
+- 3.75.9 (sim 0.844) — cross-echo: Ṛtuparṇa too heard that Nala, who had gone disguised as Bāhuka, was reunited with Damayantī, and that lord of men rejoiced at the news.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 71 --lo 21 --hi 36`). The extract flagged `missing_sk=[31]` (OCR marker gap supplied as a store-cell fallback, quoted verbatim with marker). No store or OCR edits were made in this session.

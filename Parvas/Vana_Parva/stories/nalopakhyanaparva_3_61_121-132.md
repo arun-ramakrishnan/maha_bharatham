@@ -139,8 +139,13 @@ BORI CE mapping per the spread collation: store vv.121–122 = CE 3.61.116–117
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.132 (sim 0.837) — self-resonance: the caravan leader said: this caravan is traveling swiftly for trade to the kingdom of the truth-seeing king of the Cedis, Subāhu.
+- 3.61.125 (sim 0.823) — self-resonance: the king of the Vidarbhas is my father, and my husband is the king of the Niṣadhas — the greatly blessed Nala by name, that unconquered hero.
+- 3.61.122 (sim 0.834) — self-resonance: addressed thus by that caravan, the chaste royal daughter Damayantī, afflicted by her husband's calamity, spoke in reply with folded palms.
+- 3.61.13 (sim 0.841) — lead-in: Damayantī said: O lion-chested, mighty-armed lord of the Niṣadhas, where, O king, have you gone, leaving me behind helpless in the forest?
+- 3.50.28 (sim 0.828) — cross-echo: O Damayantī, among the Niṣadhas there is a king named Nala, equal in beauty to the Aśvins; no mortal is like him in virtues.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_121-132.md`.

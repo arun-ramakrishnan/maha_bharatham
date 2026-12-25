@@ -89,8 +89,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.129.20–21; st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.131.21 (sim 0.876) — self-resonance: behold this sacred Sarasvatī, frequented by those whose sole refuge is merit, bathing wherein, O best of men, you shall be washed clean of sin.
+- 3.131.22 (sim 0.849) — self-resonance: here divine seers sacrificed with Sārasvata rites, and seers as well, O son of Kuntī, and royal sages too.
+- 3.131.23 (sim 0.847) — self-resonance: this is the altar of Prajāpati, extending five yojanas on every side; this is the sacred field of the noble-souled, sacrifice-devoted Kuru.
+- 3.131.14 (sim 0.862) — lead-in: here great seers, worshipping with Sārasvata sacrifices, bearing sacrificial posts and mortars, O dear one, proceed to the final ablution.
+- 3.131.16 (sim 0.851) — lead-in: repeatedly releasing the dark-spotted steed after winning the earth by dharma — right here, O tiger among men, Marutta too attained a supreme sacrificial session.
+- 3.131.20 (sim 0.844) — lead-in: Lomaśa said: even so, O mighty-armed one, do the great seers behold the three worlds with all moving and unmoving beings when they bathe here.
+- 3.131.18 (sim 0.841) — lead-in: Vaiśampāyana said: having bathed there together with his brothers, praised by the great seers, the foremost of the Pāṇḍavas spoke these words to Lomaśa.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `12_tirthayatratparva_3_131_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

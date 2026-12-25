@@ -161,8 +161,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 231): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.231.1 (sim 0.873) — self-resonance: Mārkaṇḍeya said: when Skanda had thus fulfilled the desire of the Mothers, Svāhā spoke to him: you are my very own true-born son.
+- 3.231.3 (sim 0.847) — self-resonance: Svāhā said: I am Dakṣa's beloved daughter, named Svāhā, O mighty-armed one; ever since childhood my heart has been filled with longing for Pāvaka.
+- 3.231.5 (sim 0.850) — self-resonance: Skanda said: whatever oblation for the gods or for the ancestors, duly consecrated with mantras, the twice-born lift up in sacrifice shall be offered in my name.
+- 3.230.6 (sim 0.849) — cross-echo: Skanda said: you are indeed my mothers, O blameless ones, and I am your son; whatever you desire shall surely come to pass for you.
+- 3.228.7 (sim 0.848) — cross-echo: hearing the talk that 'this is my son', Suparṇī gently approached Skanda and said to him: I am your mother.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `15_markandeyasamasyaparva_3_231_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

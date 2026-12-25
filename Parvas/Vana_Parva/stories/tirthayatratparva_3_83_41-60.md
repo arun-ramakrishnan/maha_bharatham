@@ -167,8 +167,15 @@ BORI CE mapping per the spread collation: store v.41 = BORI CE 3.83.38; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.41 (sim 0.864) — self-resonance: reaching the sacred Daṇḍaka forest, O king, one should bathe there; merely upon bathing, O Bhārata, he wins the fruit of a thousand cows.
+- 3.83.46 (sim 0.843) — self-resonance: reaching the Tuṅgaka forest, chaste and master of his senses — there of old the sage Sārasvata taught the Vedas.
+- 3.83.43 (sim 0.825) — self-resonance: next one should go to Śūrpāraka, frequented by the son of Jamadagni; bathing at Rāmatīrtha there, a man obtains abundant gold.
+- 3.83.53 (sim 0.824) — self-resonance: for anyone who merely enters that Tuṅgaka forest, O best of kings — whether woman or man — all sin perishes completely.
+- 3.83.61 (sim 0.823) — forward: going there, O best of kings, one attains perfection merely by the journey; and bathing at Koṭitīrtha, a man obtains the fruit of a thousand cows.
+- 3.83.55 (sim 0.823) — self-resonance: reaching Medhāvika, one should offer libations to the ancestors and the gods; he attains the Agniṣṭoma and gains both memory and intellect.
+- 3.83.44 (sim 0.819) — self-resonance: bathing at Saptagodāvara, self-restrained and moderate in diet, one acquires great merit and ascends to the world of the gods.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `39_tirthayatratparva_3_83_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

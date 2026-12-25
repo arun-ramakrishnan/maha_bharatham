@@ -88,8 +88,13 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.92.19; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.92.23 (sim 0.867) — self-resonance: even as the gods and celestial sages won holy fame in full through the power of austerity, so too shall you at the sacred fords, O king.
+- 3.92.24 (sim 0.862) — self-resonance: as for the sons of Dhṛtarāṣṭra, mastered by unrighteousness and delusion, they shall swiftly perish, O lord, by their own evil courses.
+- 3.92.21 (sim 0.860) — self-resonance: won holy renown and wealth, O lord of the people; so too shall you, O king of kings, attaining vast splendor through the pilgrimage.
+- 3.127.38 (sim 0.865) — cross-echo: having piled sacrificial altars and attained abundant merits of dharma, that king of boundless splendor and mighty luster won imperishable fame.
+- 3.4.12 (sim 0.863) — cross-echo: thus your fame shall not perish, no rift among kinsmen shall arise, nor shall righteousness ever fail you when this injury is borne rightly.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `60_tirthayatratparva_3_92_21-24.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

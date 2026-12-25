@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: vv.1–14 = BORI CE 3.76.1–14 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.75.1 (sim 0.825) — self-resonance: Bṛhadaśva said: having passed that night, King Nala, richly adorned and accompanied by Vaidarbhī, beheld the lord of the earth at dawn.
+- 3.75.2 (sim 0.829) — self-resonance: then Nala, composed and reverent, bowed in salutation to his father-in-law, and right after him the fair Damayantī paid homage to her father.
+- 3.75.3 (sim 0.816) — self-resonance: Bhīma received him like a son with supreme joy; and having honored him as was fitting, the mighty sovereign consoled him.
+- 3.75.19 (sim 0.830) — self-resonance: having received the Heart of Horsemanship with delight, King Bhāṅgasvari — who had also bestowed the Heart of Dice upon the lord of Niṣadha — took another charioteer.
+- 3.75.20 (sim 0.830) — self-resonance: when Ṛtuparṇa had departed, O king, Lord Nala, O ruler of the people, dwelt in the city of Kuṇḍina for no very long time.
+- 3.70.29 (sim 0.834) — cross-echo: "Receive as promised this supreme Heart of the Dice; let the Heart of the Steeds remain with you as a trust for me, O Bāhuka."
+- [nalopakhyanaparva_3_70_21-40.md](nalopakhyanaparva_3_70_21-40.md) § Story Analysis (katha lex) — cross-echo: the chapter resolves the wager into a transaction — the tree's fruits match the king's count exactly, and Bāhuka's amazement turns into a request for the science behind it.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 75 --lo 1 --hi 20`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

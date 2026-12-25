@@ -135,8 +135,15 @@ Verses 81–85 are all attested in the BORI Critical Edition as BORI CE 3.3.29�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is stale until arc closeout.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.3.81 (sim 0.804) — self-resonance: this is the sacred hundred and eight names of the Sun, originally proclaimed by Śakra.
+- 3.3.83 (sim 0.817) — self-resonance: fix the mind on Bhāskara, served by gods, Pitṛs and Yakṣas and venerated by Asuras, Rākṣasas and Siddhas.
+- 3.3.84 (sim 0.809) — self-resonance: recitation at sunrise wins sons, wife, wealth and jewels, and remembrance of past births.
+- 3.3.85 (sim 0.812) — self-resonance: the pure, concentrated reciter is delivered from the ocean ablaze with the wildfire of grief.
+- 3.3.87 (sim 0.794) — self-resonance: whoever holds the hymn in mind or hears it often, man or woman, gains son, wealth or knowledge as desired.
+- 3.315.28 (sim 0.814) — cross-echo: whoever recites the great narrative of the brothers' revival shall become master of his senses — the same phalaśruti turn from praise to promise.
+- 3.83.103 (sim 0.807) — cross-echo: whoever listens daily, remaining pure, remembers many past births — echoing this hymn's sunrise promise.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 adhyaya=3 vv.81–89 (store cells verbatim, census 9/9) + md spread `Adhyayas_1_315.md` pages 91 and 93 (Spreads 17–18) + OCR chunk `even_0082-0096.txt` pages 90 and 92. No store or OCR repairs were made: printed corruptions are kept verbatim in the blockquotes and glossed with their read forms in Word-by-word. Grammar gate and bulk judge to run before status moves from draft.

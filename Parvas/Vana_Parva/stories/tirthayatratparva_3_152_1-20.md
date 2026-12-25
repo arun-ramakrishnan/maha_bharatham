@@ -154,8 +154,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 152 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.152.3 (sim 0.845) — self-resonance: wishing to gratify his brother, he assumed an immense body — that very form which had been his of old in the Rāma tale.
+- 3.152.7 (sim 0.828) — self-resonance: beholding that vast form of his brother, Bhīma, joy of the Kauravas, was struck with wonder and thrilled all over his body.
+- 3.152.9 (sim 0.828) — self-resonance: and Hanumān addressed Bhīmasena as though smiling: only thus much of my form, O sinless one, are you able to behold without harm.
+- 3.180.5 (sim 0.833) — cross-echo: Janamejaya said: how could Bhīma of terrible prowess, endowed with the strength of ten thousand elephants, not marvel at that sight?
+- 3.149.1 (sim 0.831) — cross-echo: Vaiśampāyana spoke: hearing those words of the wise king of monkeys, heroic Bhīmasena of measureless prowess stood humbled before him.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `04_tirthayatratparva_3_152_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

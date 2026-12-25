@@ -159,8 +159,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.2 (sim 0.848) — self-resonance: Yudhiṣṭhira questioned the sage concerning the vain stages of life.
+- 3.203.4 (sim 0.846) — self-resonance: four births are vain, sixteen gifts are vain, and vain is the birth of a son.
+- 3.203.6 (sim 0.844) — self-resonance: wasted is the gift of one who has climbed to a vow and fallen into wealth through injustice.
+- 3.197.2 (sim 0.834) — cross-echo: you have recounted the greatness of Brahmanas; now we wish to hear of the greatness of kings.
+- 3.201.4 (sim 0.826) — cross-echo: Ask, said the sage, O long-lived one, rejoicing in every virtue.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `05_markandeyasamasyaparva_3_203_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

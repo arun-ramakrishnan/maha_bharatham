@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 227): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.227.1 (sim 0.853) — self-resonance: Mārkaṇḍeya said: Śivā was the wife of Aṅgiras, endowed with noble character, beauty, and virtue; first taking on her form, O king of men, the goddess Svāhā.
+- 3.227.4 (sim 0.845) — self-resonance: I am Śivā by name, the wife of Aṅgiras, O Fire; I have come here together with my companions, after we took counsel and reached a firm resolve.
+- 3.227.5 (sim 0.835) — self-resonance: Agni said: how did you come to know that I was stricken with desire, and how did the others — all those beloved wives of the Seven Sages whom you have named?
+- 3.227.8 (sim 0.833) — self-resonance: Mārkaṇḍeya said: thereupon Agni united with that Śivā, filled with delight and joy; and the goddess, united with him in love, received his seed in her hand.
+- 3.226.33 (sim 0.819) — cross-echo: beholding those wives of the foremost brāhmaṇas, Agni's mind was stirred and his senses thrown into turmoil, and he fell under the sway of desire.
+- 3.228.15 (sim 0.812) — cross-echo: the great sage also attested to Svāhā's assumption of other forms and told all the munis: your wives are wholly blameless!
+- 3.231.7 (sim 0.824) — cross-echo: Mārkaṇḍeya said: addressed thus and honoured by Skanda, Svāhā was filled with joy; united with her husband Pāvaka, she paid reverence to Skanda.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `04_markandeyasamasyaparva_3_227_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

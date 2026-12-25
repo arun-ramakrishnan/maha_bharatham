@@ -160,8 +160,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 159 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.159.30 (sim 0.822) — forward: then Yudhiṣṭhira, son of Kuntī, of unfailing prowess, set forth on foot together with his brothers toward the mountain frequented by herds of diverse deer.
+- 3.159.3 (sim 0.822) — self-resonance: "Four years have passed as we wandered auspiciously through the forest; Bībhatsu fixed his rendezvous around the fifth year."
+- 3.159.4 (sim 0.819) — self-resonance: "Having reached that king of mountains, Śveta, foremost of peaks, adorned with flowering groves."
+- 3.159.1 (sim 0.818) — self-resonance: Vaiśampāyana spoke: when that Rākṣasa had been slain, the lordly King Yudhiṣṭhira, son of Kuntī, returned to the hermitage of Nārāyaṇa and took up his abode.
+- 3.159.16 (sim 0.813) — self-resonance: then King Yudhiṣṭhira, pondering many hardships, journeyed toward the northern quarter, teeming with lions, tigers, and elephants.
+- 3.25.1 (sim 0.829) — cross-echo: Vaiśampāyana said: having reached that forest, those royal princes, though bred to ease, accepted that arduous dwelling and roamed like equals of Indra through those auspicious sāla groves.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `20_yaksayuddhaparva_3_159_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

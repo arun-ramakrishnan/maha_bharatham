@@ -85,8 +85,13 @@ Kumbhakonam Vulgate adhyāya 210, verses 61–63, correspond to BORI CE 3.198.61
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.210.61 (sim 0.910) — self-resonance: know greed and delusion to be the very foundation of all sins, O foremost of Brahmins; therefore the wise man must especially shun them.
+- 3.210.62 (sim 0.902) — self-resonance: greedy men of shallow learning resolve upon sinful deeds, unrighteous at heart yet wearing the mask of righteousness, like hidden wolves.
+- 3.210.63 (sim 0.887) — self-resonance: those for whom the five sacred purifiers are mere pious prattle cloaked in righteousness, though everything else be found in them.
+- 3.214.5 (sim 0.886) — cross-echo: in one overwhelmed by greed and stricken by attachment and aversion, no discernment for righteousness arises.
+- 3.211.3 (sim 0.878) — cross-echo: the hunter said: sacrifice, charity, austerity, the Vedas, and truth, O best of twice-born men — these five are ever the purifiers.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `29_markandeyasamasyaparva_3_210_61-63.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

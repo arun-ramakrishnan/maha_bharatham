@@ -1,0 +1,416 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T14:29:07Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Vana_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 40,
+  "verdicts": {
+   "PASS": 40
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_169_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "28bbc9b9b5d1dc70bb7a2dc04653578b0567afad805fcb571883d5dd7a34495d",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_170_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "726f60a1242b2a09a3c9a2efb82a29646152fd0e988aa9df50e13f704d22eabd",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_172_21-29.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "adb376e0b56aed3f69ed7251426465cc2d76953e845c1eb6144a0a6d26c50d6f",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_174_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b9346bdc46f04ef839abd5c76a5f5acc12bb3287651b53e40805f847dd4c91ed",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_175_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d9c6443f24109fb7e8b4b1e60319e11f3b488f0271fc94622ed173cbfb565de3",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_175_81-84.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "db1e47aca8562520e92863d661a43913088a7feeca6fce0b80d0c676f74a461d",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/nivatakavacayuddhaparva_3_177_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "48581702f8893c1d155438da35bd45285bbba48bdba7635a9570b270e786ec8f",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_102_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ea9e8b93354a721b3a1f56065377607188a889e30118b0d3b90254206cc39ef7",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_104_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e76c7e2ab1782a9ff8ea1b31946346e6269287d6e00709a29ee34b7662feb80e",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_105_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bb572a72941f6b705750d73fdd3e1e071cd67a0c22b70e154a912f353ce90097",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_107_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "9f81ce1c4fe22814c75c57e5c58ad32b7be2b0a1908fa6a99ff480c370594b3e",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_108_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "37f3dde3034c5f076402a0d973a187c6967bcf7032d4467ff771bfed1bd3a3a9",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_109_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cfbf5b2c556ac9428517c7abe88abb0b538368135c807f60aa9d9c0f6d525301",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_111_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "69bb5cfd77ba373a01c63fdcd34378c7c1885fa509eb830ec1deb8007975e073",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_112_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6493e643f64ac6d62ef6c6f3a90c1e7db6acd213c8bf679084671395c2150179",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_114_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "18c6e1780da4c010844bee7bf0beecb9b90fafc19aef5cf5c0cd9a8548c7f999",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_116_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ae125c81e17d6a1529808d921dd03cc17d28fdd5a11b6506e392da4e398d72b9",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_117_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "901358740ab8013a4cef4650f355014966d77bdc223644b7a8ae3955a1f753c8",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_119_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b1807d56cf8d4850c65f53a0bb25231e467aaf31390b37d77f593781a924b290",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_120_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1cd84e9b084d8a9427ed10d8eb4acb55997230b2aeb7445518519c0b0dd562f7",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_122_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "89d2dc41ef3676452e98dd0f07e3216c11b4bf1a29b4cb520024bfd8b72a6aa6",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_123_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e8804773f0d5982db06f64e19e5ae0ba52983a7566a39d4b1356647c1faca44e",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_125_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c2072c5522e7e70190d0d03462b84e55aade474ea35a39791e8fd5c58df0d47c",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_126_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "63aea54abb3a96b1b439831cbb3304261b59acdc77b86467f4a05691e1db4203",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_127_41-48.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6e13d8b631e07ff9914f36489cd1082b1030337251fe03bd1f78c770c6eadfbb",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_129_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "883c33ae3fc0faa679740421cab92d2edd98cbbfff8f09244f7fe20295837bed",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_130_21-34.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f04933a9f5e61d8c42af689787d162c332483b29d32265bdfc00de3b50841dad",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_132_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "97f0cdcfed9915e3e73f3c02eca10073a5e61c081f06874175d054f0f7d90dfb",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_133_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2cdeae69ceb8c952b4db0f7b205ef9e0b5848fa70c408340b468f0dc8b9b62f6",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_135_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "15ba2c3068018550ce223ce84e873290daccc7af01977438d4151a26eca9b017",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_136_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "83f06b58a10fb3128828a9895cbec59d18a8e83a7b3c4eacf087a922564e3bce",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_137_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7050a311bffbc8cc6389c8139bec65a93f2552b7c74e31fdd1cafc87beb6f8e8",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_138_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "211a7212b25624cb5050e22eb9810c641cf34fd22c1baed4c2f1c781b0f08a91",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_140_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "74c167c79a7067ee65518486b3cdac9b57620a440cbccef4ddef711e971367bb",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_142_21-29.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e919dfcbcae53c534660464cacbf4538dd4ee45c1e42d8b8abb796c933fab3d2",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_144_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "79aecfd989816fd60d083520f4b7a5a7c83370a1f2e5594357ff1e88aabdb5d1",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_144_61-63.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bb154b7b5ffa333b88889b82440bfbf65c9ae45ccd3d862369658e0c2045c6e7",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_146_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "536d1e38f0b6be599d90b576ce8d2b925d41e9a0d7fe72b9f8e43e9698f964a7",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_147_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fbb14bdb3e00764047737ce9b491f28a36d875644d5d125657e5c532df27a0e2",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_148_101-103.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "995d69c641c93231ee1202619fae40a04686ae4c766a415c61fde885a84eae32",
+   "verdict_recorded_at": "2026-12-25T14:29:07Z",
+   "fail_history": [
+    "D7 resonance batch A chunk4 (40 files, 200 bullets, sana-only): filled from verified retrieval; tirthayatratparva_3_101_1-20 excluded (no resonance section/graft point, host-handled separately); story_check PASS."
+   ]
+  }
+ ]
+}

@@ -179,8 +179,13 @@ Spreads: Spread 13 (3.80.61–65) pages 1360–1361, Spread 14 (3.80.66–70) pa
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.61 (sim 0.854) — self-resonance: there dwells Fire, whose charioteer is the wind, the mouth of the gods, O hero — Fire, whose flame consumes offerings at Prabhāsa.
+- 3.80.62 (sim 0.848) — self-resonance: bathing at that sacred ford, pure and self-restrained in mind, a mortal obtains the fruit of both Agniṣṭoma and Atirātra together there.
+- 3.80.65 (sim 0.834) — self-resonance: going to the sacred ford Varadāna, O best of Bharatas, where a boon was granted by Durvāsas to Viṣṇu, O Yudhiṣṭhira — bathing at Varadāna, a man wins heaven.
+- 3.83.35 (sim 0.837) — cross-echo: bathing at the confluence of the Veṇā, one wins the fruit of a Horse Sacrifice; bathing at the confluence of the rivers frees sin.
+- 3.120.3 (sim 0.833) — cross-echo: Vaiśampāyana said: having reached Prabhāsa, that sacred ford of the mighty ocean, the heroic Vṛṣṇis gathered around and waited upon Kṛṣṇa.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

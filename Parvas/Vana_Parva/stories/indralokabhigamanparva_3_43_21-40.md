@@ -164,8 +164,15 @@ Vulgate adhyāya 43 = BORI CE adhyāya 44 (one ahead) for vv.21–32 and BORI CE
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.43.21 (sim 0.830) — self-resonance: smelling the crown of his head in paternal tenderness, the Lord of the Gods, slayer of hostile heroes, drew him — bowed low in humility — up into his lap.
+- 3.43.23 (sim 0.823) — self-resonance: then out of deep affection, the foe of Vṛtra gently stroked Arjuna's fair face with his sacred-scented hand, soothing him tenderly.
+- 3.43.36 (sim 0.817) — self-resonance: from the very hand of Śakra he received the cherished, irresistible Vajra weapon, together with thunderbolts of mighty roar.
+- 3.40.21 (sim 0.830) — lead-in: that weapon waited upon the great-souled Arjuna just as it attended the three-eyed Lord of Umā; and Arjuna, filled with joy, duly received it.
+- 3.41.2 (sim 0.834) — lead-in: Arjuna, slayer of rival heroes, was filled with supreme wonder: 'I have beheld the Great God himself face to face, O Bhārata!'
+- 3.6.21 (sim 0.824) — cross-echo: drawing Vidura into his lap and smelling the crown of his head, he said: let it be forgiven, O sinless one, whatever harsh words were spoken.
+- [indralokabhigamanparva_3_43_1-20.md](indralokabhigamanparva_3_43_1-20.md) § Storyline (katha sim 0.896) — lead-in: Arjuna beholds the enchanting city of Amarāvatī, frequented by Siddhas and Cāraṇas and graced by sacred trees blossoming in every season.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=43, verses 21–40; Sanskrit pp. 756, 758, 760, 762; English md spreads pp. 757, 759, 761, 763 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0754-0768.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.44.21–3.44.32, 3.45.1–3.45.8. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

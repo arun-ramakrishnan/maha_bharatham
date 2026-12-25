@@ -104,8 +104,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 162 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.162.61 (sim 0.856) — self-resonance: my friend, the glorious Rākṣasa lord named Maṇimat, out of folly and ignorance, arrogance and delusion, committed his outrage here.
+- 3.162.66 (sim 0.844) — self-resonance: such was the curse I received of old from that foremost of sages; and by your brother Bhīma, O great king, it has now been lifted.
+- 3.162.63 (sim 0.856) — self-resonance: because this wicked-souled friend of yours, scorning me, has committed this outrage right before your eyes, O Kubera, lord of riches.
+- 3.195.48 (sim 0.853) — cross-echo: spoken to thus, fearful alike of the king's wrath and of Vāmadeva's curse, he disclosed to the king all that had come to pass.
+- 3.195.65 (sim 0.851) — cross-echo: the king said: those who know you as a Brāhmaṇa, O Vāmadeva, able to slay by speech, thought, or deed — let my mind be at ease.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `36_yaksayuddhaparva_3_162_61-66.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

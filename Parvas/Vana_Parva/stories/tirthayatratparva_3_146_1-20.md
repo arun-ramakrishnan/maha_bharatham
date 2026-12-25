@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 146 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.146.1 (sim 0.815) — self-resonance: Vaiśampāyana spoke: barely had the great-souled Pāṇḍavas set out again, when Draupadī, unaccustomed to traveling on foot, sank down upon the ground.
+- 3.146.6 (sim 0.842) — self-resonance: Nakula spoke: O king, this dark-eyed daughter of the Pāñcāla king has fallen exhausted upon the earth; look upon her, O Bhārata, sustained by our arms.
+- 3.146.5 (sim 0.803) — self-resonance: as that fair-hipped lady fell like a snapping creeper, valiant Nakula darted forward swiftly and caught her in his arms before she touched the dust.
+- 3.146.2 (sim 0.805) — cross-echo: exhausted, overwhelmed with sorrow, battered by that wind and rain, and by reason of her delicate nature, poor Draupadī swooned upon the path.
+- 3.85.1 (sim 0.829) — cross-echo: Vaiśampāyana said: seeing all the Pāṇḍavas downcast and filled with longing, Dhaumya, equal to Bṛhaspati, comforted them with words of wisdom.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `43_tirthayatratparva_3_146_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

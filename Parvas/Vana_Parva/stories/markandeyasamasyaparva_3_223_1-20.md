@@ -176,8 +176,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 223 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.223.5 (sim 0.847) — self-resonance: Brahmins who have crossed to the far shore of the Vedas call another Fire Śambhu; and the twice-born call the blazing, greatly effulgent Fire Āvasathya.
+- 3.223.8 (sim 0.836) — self-resonance: from Tapas Aṅgiras created the son Manu and likewise Bhānu; Brahmins who have mastered the Vedas call that Bhānu Bṛhadbhānu.
+- 3.223.4 (sim 0.835) — self-resonance: and Ūṣman was born from heat itself; that Fire is perceived within all living beings. And the Fire named Manu effected the work of Prajāpati.
+- 3.223.23 (sim 0.821) — forward: he also created these other fierce purifying Fires of famed might for the expiation of a flawed Agnihotra.
+- 3.221.9 (sim 0.831) — lead-in: Bṛhaspati's illustrious wife was Cāndramasī; she gave birth to six sacred Fires and to a single daughter as well.
+- 3.224.32 (sim 0.832) — forward: he has issued forth in manifold ways from the body, just like the Jyotiṣṭoma sacrifice. Thus have I proclaimed to you this vast lineage of the Fires.
+- 3.225.1 (sim 0.824) — forward: Mārkaṇḍeya said: the manifold lineages of the Fires have been proclaimed to you by me, O sinless one; hear now, O scion of Kuru, of the birth of the wise Kārttikeya.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `55_markandeyasamasyaparva_3_223_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

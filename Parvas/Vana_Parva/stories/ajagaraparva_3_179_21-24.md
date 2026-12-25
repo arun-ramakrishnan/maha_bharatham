@@ -88,8 +88,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 179 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.179.21 (sim 0.886) — self-resonance: journeying along the edge of the arid desert-tracts, ever devoted above all to the lore of archery, they came to the Sarasvatī desiring a dwelling.
+- 3.179.22 (sim 0.868) — self-resonance: seeing them settled again in Dvaitavana, the forest-dwellers there came forth to meet them, endowed with austerity, self-restraint, right conduct and meditation, bearing grass and water-pots to welcome them.
+- 3.179.24 (sim 0.835) — self-resonance: ranging with glad hearts along that Sarasvatī, dear to Yakṣas, Gandharvas and great sages, like a very habitation of the gods, those sons of a king sported there in happiness.
+- 3.5.3 (sim 0.848) — cross-echo: upon the banks of the Sarasvatī amidst level arid plains and scrublands, they beheld the forest named Kāmyaka, cherished by ascetic sages.
+- 3.25.1 (sim 0.844) — cross-echo: having reached that forest, those royal princes, though bred to ease, accepted that arduous dwelling and roamed like equals of Indra through those auspicious sāla groves.
+- 3.24.13 (sim 0.843) — cross-echo: the righteous Pāṇḍavas set forth together with many Brahmins toward the sacred Lake Dvaitavana.
+- [arjunabhigamanaparva_3_24_1-20.md](arjunabhigamanaparva_3_24_1-20.md) § Storyline (katha sim 0.864) — lead-in: when the crowd of Kāmyaka had departed, Yudhiṣṭhira, steadfast in his vow and righteous-souled, addressed his brothers on dwelling twelve years in the uninhabited forest.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `07_ajagaraparva_3_179_21-24.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

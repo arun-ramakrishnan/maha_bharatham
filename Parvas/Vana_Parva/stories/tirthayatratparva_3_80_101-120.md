@@ -174,8 +174,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.101 (sim 0.845) — self-resonance: turning back from there, O king of kings, one should enter Rudrapada; worshipping Mahādeva, one obtains the fruit of a horse-sacrifice.
+- 3.80.103 (sim 0.844) — self-resonance: then, O king of kings, one should go to world-renowned Devikā, where the origin of the brāhmaṇas is famed to be, O bull of Bharatas,
+- 3.80.106 (sim 0.840) — self-resonance: there stands Rudra's sacred ford named Kāmākhya, frequented by the gods; bathing there, a man swiftly attains perfection, O Bhārata.
+- 3.80.104 (sim 0.840) — self-resonance: and where stands the abode of the Trident-Bearer, renowned throughout the three worlds; bathing in the Devikā and duly worshipping Maheśvara,
+- 3.80.109 (sim 0.835) — self-resonance: then the knower of dharma should go in due order to Dīrghasatra, where Brahmā and the other gods, Siddhas, and supreme seers, consecrated and firm in vows,
+- 3.80.110 (sim 0.831) — self-resonance: by merely going to Dīrghasatra, O king of kings, tamer of foes, one obtains the fruit of both a Rājasūya and a horse-sacrifice, O Bhārata.
+- 3.80.125 (sim 0.819) — forward: attains the fruit of a horse-sacrifice and uplifts his lineage; then, O king of kings, one should go to the world-renowned Confluence.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

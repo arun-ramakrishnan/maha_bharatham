@@ -189,8 +189,15 @@ Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12. Every ver
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.11.46 (sim 0.857) — self-resonance: Kirmīra too, suddenly uprooting a tree, rushed at the Pāṇḍava in battle like enraged Yama, wielder of the rod.
+- 3.11.42 (sim 0.844) — self-resonance: speaking thus, exceedingly enraged, the Pāṇḍava tightened his waist-girdle, ground palm against palm, bit his lip, and charged him at full speed, armed with his tree.
+- 3.11.45 (sim 0.841) — self-resonance: that hurled torch, however, Bhīma — foremost of strikers — kicked away with his left foot, and it flew straight back upon the rākṣasa.
+- 3.11.72 (sim 0.838) — forward: with the rākṣasa destroyed, crushed by the strength of Bhīma's arms, those heroes entered the forest — now safe and rid of its thorn.
+- 3.11.39 (sim 0.815) — lead-in: then mighty-armed Bhīma, forcefully wrenching up a towering tree ten fathoms tall, stripped it clean of its leaves.
+- 3.158.71 (sim 0.829) — cross-echo: with bitten lips and rolling eyes, like a fruit fallen from a tree, Jaṭāsura's head, wrenched off by Bhīmasena's might, fell.
+- [kirmiravadhaparva_3_11_21-40.md](kirmiravadhaparva_3_11_21-40.md) § Storyline (katha sim 0.896) — lead-in: Dhaumya's mantras have stripped the illusion, and now the fiend stands revealed, assuming forms at will, cruel like Time the Destroyer.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Duryodhana (v.55) character study.

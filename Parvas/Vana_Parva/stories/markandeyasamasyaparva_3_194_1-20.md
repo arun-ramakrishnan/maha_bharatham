@@ -162,8 +162,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 194 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.194.3 (sim 0.852) — self-resonance: mankind dwelling throughout the world will emulate his righteous conduct; and when the brigands have been wiped out, righteousness will flourish again.
+- 3.194.5 (sim 0.849) — self-resonance: extolled by foremost Brahmins and honoring the best of the twice-born, Kalki will range over the earth, ever devoted to the destruction of lawless dasyus.
+- 3.194.1 (sim 0.845) — self-resonance: Mārkaṇḍeya said: then, having made an end of the brigands, he will duly bestow this entire earth upon the twice-born.
+- 3.201.1 (sim 0.845) — cross-echo: tell me yet again of great magnanimity, said the Pāṇḍava to Mārkaṇḍeya; then Mārkaṇḍeya related it.
+- 3.189.2 (sim 0.833) — cross-echo: Tārkṣya said: what is the highest good for a mortal here? Acting in what manner does one not fall from righteousness?
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `50_markandeyasamasyaparva_3_194_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

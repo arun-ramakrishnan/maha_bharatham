@@ -151,8 +151,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 154 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.154.1 (sim 0.844) — self-resonance: Vaiśampāyana said: proceeding onward, he beheld upon the lovely peak of Kailāsa, amid an auspicious forest, a charming lotus pond guarded by Rākṣasas.
+- 3.154.5 (sim 0.834) — self-resonance: there the son of Kuntī, the Pāṇḍava, beheld water clear and pure, cool, wholesome, and tasting like nectar, and he drank of it abundantly.
+- 3.154.6 (sim 0.832) — self-resonance: that lovely lotus lake was surrounded by celestial Saugandhika blooms and carpeted with lotuses of pure gold breathing supreme fragrance.
+- 3.154.3 (sim 0.822) — self-resonance: overspread with verdant lotuses, celestial, graced with golden blooms, thronged with varied flocks of birds, possessed of fair banks,
+- 3.154.9 (sim 0.819) — self-resonance: frequented by celestial sages, Yakṣas, and Kimpuruṣas, as well as Rākṣasas and Kinnaras, it was guarded by Vaiśravaṇa himself.
+- 3.155.12 (sim 0.824) — cross-echo: moreover, this lovely lotus pond sprang from a mountain waterfall; it does not lie within the palace precincts of great-souled Kubera.
+- 3.155.28 (sim 0.821) — cross-echo: taking leave of the Lord of Wealth, they went back free of anger to that foremost of the Kurus, and beheld Bhīma alone in that lotus pond, enjoying himself as he pleased.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `09_tirthayatratparva_3_154_1-16.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

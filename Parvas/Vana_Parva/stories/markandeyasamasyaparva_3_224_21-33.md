@@ -135,8 +135,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 224 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.224.27 (sim 0.830) — self-resonance: Adbhuta had a beloved wife, and her son was Viḍūratha; as many purifying Fires as have been declared, just so many are the Soma sacrifices.
+- 3.224.21 (sim 0.828) — self-resonance: thus, wandering and roaming across diverse lands, he engendered many Vedic hearth-gods.
+- 3.224.26 (sim 0.826) — self-resonance: these are the rivers that have been celebrated as the mothers of the Dhiṣṇya fires.
+- 3.223.5 (sim 0.820) — lead-in: Brahmins who have crossed to the far shore of the Vedas call another Fire Śambhu; and the twice-born call the blazing, greatly effulgent Fire Āvasathya.
+- 3.309.26 (sim 0.827) — cross-echo: from the Aśvanadī that casket drifted into the river Carmaṇvatī, and from the Carmaṇvatī into the Yamunā, and thence it passed into the sacred Gaṅgā.
+- 3.88.3 (sim 0.825) — cross-echo: there flows the exceedingly sacred Sarasvatī, a river garlanded with tīrthas, and the swift, ocean-going Yamunā, O Pāṇḍava.
+- [tirthayatratparva_3_88_1-20.md](tirthayatratparva_3_88_1-20.md) § Storyline (katha sim 0.850) — cross-echo: Dhaumya said: I shall now celebrate for you, O tiger among kings, the sacred places and holy shrines that lie in the northern quarter.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `58_markandeyasamasyaparva_3_224_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

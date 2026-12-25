@@ -170,8 +170,14 @@ Vulgate adhyāya 40 = BORI CE adhyāya 41 (one ahead), markers on Sanskrit pp. 6
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.40.1 (sim 0.867) — self-resonance: the God of gods said: in a former body you were indeed Nara, with Nārāyaṇa as your companion; at Badarī you practiced fierce austerity for many tens of thousands of years.
+- 3.40.4 (sim 0.837) — self-resonance: this very Gāṇḍīva, worthy of your hand, O Pārtha, is that same bow — which, resorting to divine illusion, I swallowed up, O noblest of men.
+- 3.40.8 (sim 0.829) — self-resonance: Arjuna said: if out of grace you grant me my chosen boon, O Bull-bannered Lord, then I desire that dreadful celestial weapon, the Pāśupata, O Lord.
+- 3.40.21 (sim 0.823) — forward: that weapon waited upon the great-souled Arjuna just as it attended the three-eyed Lord of Umā; and Arjuna, filled with joy, duly received it.
+- 3.46.24 (sim 0.851) — forward: that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians revealed themselves before Arjuna, that bull of the Kurus.
+- 3.39.36 (sim 0.841) — lead-in: then Arjuna poured a dense shower of arrows upon the Kirāta, which Śaṅkara calmly received with a serene and pleased mind.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=40, verses 1–20; Sanskrit pp. 698, 700, 702, 704, English md spreads pp. 699, 701, 703, 705 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0690-0704.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.41.1–3.41.18 (v.5 second half and v.10 wholly Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

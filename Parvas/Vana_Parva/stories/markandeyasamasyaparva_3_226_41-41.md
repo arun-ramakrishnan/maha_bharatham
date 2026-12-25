@@ -83,8 +83,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 226): v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.226.41 (sim 0.913) — self-resonance: assuming the forms of the wives of the Seven Sages, I shall make love to Pāvaka, love-struck and enchanted by me.
+- 3.226.39 (sim 0.816) — lead-in: now Svāhā, daughter of Dakṣa, had loved him first and foremost; for a long time that passionate beauty had watched for her chance.
+- 3.231.7 (sim 0.863) — cross-echo: Mārkaṇḍeya said: addressed thus and honoured by Skanda, Svāhā was filled with joy; united with her husband Pāvaka, she conceived that son.
+- 3.227.5 (sim 0.846) — cross-echo: Agni said: how did you come to know that I was stricken with desire, and how did the others — all those beloved wives of the Seven Sages — know it too?
+- 3.228.10 (sim 0.860) — cross-echo: meanwhile the great sage Viśvāmitra, after performing the sacrifice of the Seven Sages, had followed love-tormented Pāvaka unobserved.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `03_markandeyasamasyaparva_3_226_41-41.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

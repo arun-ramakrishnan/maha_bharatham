@@ -136,8 +136,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 204 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.204.25 (sim 0.859) — self-resonance: Udaṅka said: "This alone is boon enough for me: that I have beheld Hari — the eternal, divine Person, the Creator and Lord of the universe!"
+- 3.204.23 (sim 0.856) — self-resonance: while the lords of the Daityas met utter defeat when Thou wert roused to wrath, O Splendid One; Thou indeed art the Creator and Transformer of all beings.
+- 3.204.21 (sim 0.847) — self-resonance: bringer of joy to all beings, to gods and mortals alike — with three vast strides, O Lord, the three worlds were encompassed by Thee.
+- 3.204.14 (sim 0.844) — lead-in: Udaṅka said: "By Thee, O Lord, were all creatures fashioned — gods, Asuras, and mortals alike — both immovable beings and those that move."
+- 3.204.13 (sim 0.829) — lead-in: pleased with him, that blessed Lord granted him direct vision of Himself; beholding that supreme Brahman, the great seer praised Him with manifold hymns.
+- 3.273.68 (sim 0.840) — cross-echo: "Saying 'Blessings upon you!', the god addressed Bali with a gentle smile: 'O lord of the Dānavas, grant me three paces of earth!'"
+- 3.127.35 (sim 0.845) — cross-echo: consecrated by the blessed Śakra himself, O Bhārata, he conquered the three worlds through righteousness, as Viṣṇu did with his three strides.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `13_markandeyasamasyaparva_3_204_21-34.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

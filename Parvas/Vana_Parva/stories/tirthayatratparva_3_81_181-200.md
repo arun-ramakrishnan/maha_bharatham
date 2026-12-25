@@ -172,8 +172,15 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.181�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.12 (sim 0.834) — lead-in: next one should go to Pariplava, a tīrtha renowned across the three worlds; there, O Bhārata, one obtains the fruit of the Agniṣṭoma.
+- 3.81.181 (sim 0.849) — self-resonance: by fasting for a day and a night, one is honored in the world of Śakra. Reaching Ekarātra and dwelling there.
+- 3.81.188 (sim 0.839) — self-resonance: next one should go to Kanyāśrama, self-controlled and observant of celibacy, having fasted three nights, O king.
+- 3.81.187 (sim 0.835) — self-resonance: bathing at that tīrtha, a man obtains the fruit of a horse sacrifice and attains the Sārasvata goal.
+- 3.81.183 (sim 0.834) — self-resonance: where lies the hermitage of the great-souled Āditya, mass of brilliance; bathing at that tīrtha.
+- 3.81.185 (sim 0.828) — self-resonance: a man attains the world of Soma — of this there is no doubt.
+- 3.82.30 (sim 0.847) — cross-echo: next, bathing at Kanakhala after fasting three nights, a man obtains the merit of an Aśvamedha.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `26_tirthayatratparva_3_81_181-200.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

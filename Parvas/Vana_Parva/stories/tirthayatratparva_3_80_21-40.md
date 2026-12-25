@@ -186,8 +186,15 @@ Spreads: Spread 5 (3.80.21–25) pages 1344–1345, Spread 6 (3.80.26–30) page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.21 (sim 0.839) — self-resonance: ten thousand crores of sacred fords, O great-minded one, have their presence in Puṣkara at the three junctures of the day.
+- 3.80.33 (sim 0.843) — self-resonance: whoever at dusk and dawn recalls the Puṣkaras with joined palms has thereby bathed in all sacred fords, O Bhārata.
+- 3.80.35 (sim 0.848) — self-resonance: just as Madhusūdana is the primal source of all the gods, even so, O king, is Puṣkara declared the primal source of all sacred fords.
+- 3.80.36 (sim 0.819) — self-resonance: dwelling twelve years at Puṣkara, self-restrained and pure, one attains the fruit of all sacrifices.
+- 3.80.71 (sim 0.827) — forward: having worshipped the god Śaṅukarṇeśvara, O Yudhiṣṭhira, the wise declare the merit to be tenfold that of a horse-sacrifice.
+- 3.80.114 (sim 0.820) — forward: and reaching the hard-won sacred ford Śaśayāna, O king of kings, where the Puṣkaras dwell disguised in a hundred forms.
+- 3.83.84 (sim 0.851) — cross-echo: ten thousand sacred fords and sixty crores besides are declared to be perpetually present right here.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

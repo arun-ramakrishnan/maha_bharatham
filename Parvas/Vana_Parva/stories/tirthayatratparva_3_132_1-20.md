@@ -190,8 +190,13 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.130.1; v.2 = 3.1
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.132.1 (sim 0.811) — self-resonance: Lomaśa said: here mortals who cast off their bodies ascend to heaven, O Bhārata; men longing to die come to this land and win the highest world.
+- 3.132.2 (sim 0.840) — self-resonance: for thus was a blessing pronounced of old by Dakṣa as he sacrificed: those men who die here shall surely be conquerors of heaven, free from rebirth.
+- 3.132.5 (sim 0.848) — self-resonance: and this is Camasodbheda, where the Sarasvatī becomes visible once more, and where all the divine, sacred, ocean-bound rivers meet together.
+- 3.132.4 (sim 0.821) — cross-echo: it is the gateway to the Niṣāda realm: because of their taint, O hero, the Sarasvatī entered the earth and hid herself from that impure land.
+- 3.111.1 (sim 0.840) — cross-echo: Lomaśa said: this is the sacred celestial river Kauśikī, O bull of the Bharatas, and here shines forth the lovely hermitage of Viśvāmitra on her banks.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `13_tirthayatratparva_3_132_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -170,8 +170,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 205 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.205.4 (sim 0.846) — self-resonance: was born in the city of Śrāvastaka; Śrāvastī was founded by his heir.
+- 3.205.1 (sim 0.837) — self-resonance: Ikṣvāku passed away righteous; Śaśāda inherited the kingdom.
+- 3.205.5 (sim 0.836) — self-resonance: Bṛhadaśva was the heir; Kuvalāśva had twenty-one thousand sons.
+- 3.275.6 (sim 0.829) — cross-echo: the great king Aja was of the lineage of Ikṣvāku, foremost of kings, the son.
+- 3.204.33 (sim 0.826) — cross-echo: his son, pure and self-controlled, renowned as Kuvalāśva, relying upon him.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `14_markandeyasamasyaparva_3_205_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

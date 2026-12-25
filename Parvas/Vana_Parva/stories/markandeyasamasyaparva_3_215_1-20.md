@@ -152,8 +152,15 @@ Kumbhakonam Vulgate adhyāya 215, verses 1–20, correspond to BORI CE 3.203.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.215.4 (sim 0.895) — self-resonance: earth has five qualities, O Brāhmaṇa, and water has four; in fire there are three qualities, and three altogether between space and wind.
+- 3.215.3 (sim 0.863) — self-resonance: the Hunter said: earth, water, fire, wind, and space — all of these possess successively accumulating qualities; I shall declare their attributes to you.
+- 3.215.5 (sim 0.859) — self-resonance: sound, touch, form, taste, and odor as the fifth — these are the five qualities of earth, richer in attributes than all the rest.
+- 3.215.6 (sim 0.845) — self-resonance: sound, touch, form, and taste, O noblest twice-born — these are declared to you as the four qualities of water, O sage of steadfast vows.
+- 3.215.2 (sim 0.844) — lead-in: the Brāhmaṇa said: tell me accurately, O foremost among knowers of dharma, the qualities belonging to each one of those five great elements of which the wise speak.
+- 3.214.17 (sim 0.891) — cross-echo: the five great elements are space, wind, fire, water, and earth; sound, touch, form, taste, and odor are their qualities.
+- 3.3.70 (sim 0.826) — cross-echo: earth, water, fire, ether, wind, and the Supreme Goal; Soma, Bṛhaspati, Śukra, Budha, and likewise.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `39_markandeyasamasyaparva_3_215_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

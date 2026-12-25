@@ -166,8 +166,15 @@ Vulgate adhyāya 42 = BORI CE adhyāya 43 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.42.9 (sim 0.826) — self-resonance: beholding the charioteer standing upon that car, decked in burnished gold, mighty-armed Pārtha supposed him to be the King of the Gods himself.
+- 3.42.1 (sim 0.807) — self-resonance: when the guardians of the worlds had departed, Pārtha, slayer of foes, turned his thoughts to the coming of the chariot of the King of the Gods.
+- 3.42.2 (sim 0.782) — self-resonance: even as wise Guḍākeśa was meditating thus, there arrived a chariot of mighty radiance, yoked and driven by Mātali.
+- 3.42.29 (sim 0.791) — forward: having spoken thus and taken leave of the mountain, Arjuna, slayer of hostile heroes, mounted the celestial chariot, blazing forth like the sun.
+- 3.169.5 (sim 0.818) — cross-echo: together with all the Guardians of the Worlds, headed by Vaivasvata Yama, you shall behold Indra, the Lord of the Gods, O sinless one — and he shall bestow his celestial weapon.
+- 3.45.1 (sim 0.817) — forward: then the gods together with the Gandharvas, discerning Śakra's mind, brought forth the choicest guest-offering and duly worshiped Pārtha.
+- 3.162.25 (sim 0.821) — cross-echo: then they yoked a chariot resembling a dense rain-cloud and towering like a mountain peak, with golden-garlanded Gandharva steeds.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=42, verses 1–20; Sanskrit pp. 730, 732, 734, 736; English md spreads pp. 731, 733, 735, 737 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0722-0736.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.43.1–3.43.20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

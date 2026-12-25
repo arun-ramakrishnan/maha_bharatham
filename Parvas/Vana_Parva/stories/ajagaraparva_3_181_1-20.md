@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 181 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.181.3 (sim 0.863) — self-resonance: 'I was born after Dharmarāja; I possess the vitality of ten thousand elephants — how is it brought under sway?'
+- 3.181.8 (sim 0.842) — self-resonance: the serpent seized Bhīmasena with its immense coils and wrapped them round him on every side.
+- 3.181.2 (sim 0.837) — self-resonance: 'Speak your will, O serpent! Who are you, foremost of snakes, and what will you do with me?'
+- 3.180.1 (sim 0.839) — cross-echo: Janamejaya asks how Bhīmasena, endowed with the strength of ten thousand elephants, could suffer acute and terrible fear.
+- 3.180.22 (sim 0.857) — cross-echo: frightened by the din, the serpents dwelling in mountain caves fled, while radiant Bhīmasena followed them at leisure.
+- 3.155.1 (sim 0.838) — cross-echo: 'I am the Pāṇḍava Bhīmasena, next after King Dharma; along with my brothers I came to this spacious Badarī.'
+- [kirmiravadhaparva_3_11_61-75.md](kirmiravadhaparva_3_11_61-75.md) § Storyline (katha sim 0.854) — cross-echo: the grapple with Kirmīra is finished by the hands, and Vṛkodara binds the rākṣasa fast with his two arms.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `10_ajagaraparva_3_181_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

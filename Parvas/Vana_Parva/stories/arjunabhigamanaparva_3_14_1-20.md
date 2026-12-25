@@ -160,8 +160,14 @@ Vulgate adhyāya 14 = BORI CE adhyāya 15, verified from the md [BORI CE …] ma
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.14.2 (sim 0.818) — self-resonance: Kṛṣṇa says: I had gone forth to destroy Saubha, the city of Śālva, O bull of the Bharatas; hear from me the reason why.
+- 3.14.5 (sim 0.817) — self-resonance: hearing that he had been slain, Śālva, consumed by fierce rage, marched upon Dvārakā while it stood empty and I was still here with you.
+- 3.14.6 (sim 0.810) — self-resonance: there he waged battle with the youthful Vṛṣṇi heroes, then withdrew, ascending his will-driven aerial city Saubha like a ruthless marauder.
+- 3.15.2 (sim 0.838) — forward: hearing that the son of Śrutaśravā had been slain by me, Śālva marched against the city of Dvāravatī.
+- 3.22.28 (sim 0.815) — forward: resolved on the slaying of King Śālva and the downfall of Saubha, I said to Dāruka, hold firm for a single moment.
+- 3.22.1 (sim 0.819) — forward: seizing my resplendent bow, I felled with my arrows the heads of the foes of the gods from Saubha.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=14, verses 1–20; Sanskrit pp. 262–270, English md spreads pp. 263–271 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0258-0272.txt). Census: 20 verses, 4 groups of 5. Sanskrit blockquotes are store cells verbatim (the OCR chunk’s stray glyph after जनार्दनम् in v.14 is not in the store cell and not reproduced); no store repairs in this range. BORI CE: 3.15.1–3.15.20, v.7 partial KM-only first line. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

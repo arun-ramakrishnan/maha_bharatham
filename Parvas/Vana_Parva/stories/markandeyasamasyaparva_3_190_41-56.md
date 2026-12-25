@@ -146,8 +146,14 @@ Kumbhakonam Vulgate adhyāya 190, verses 41–56, correspond to BORI CE 3.185.36
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.190.41 (sim 0.867) — self-resonance: in that ship he crossed the ocean, O lord of men — an ocean seeming to dance with its towering billows and roaring aloud with its waters.
+- 3.190.44 (sim 0.839) — self-resonance: when the whole universe had turned thus into one vast confusion, O best of Bharatas, none were to be seen save the Seven Seers, Manu, and the Fish.
+- 3.190.45 (sim 0.829) — self-resonance: even thus, for many long courses of years, that Fish untiringly drew the ship onward across that immense gathering of waters.
+- 3.190.37 (sim 0.857) — lead-in: and Manu bent his thought upon that Fish, O lord of earth; and knowing that thought of his, O conqueror of cities, the horned Fish swiftly appeared there.
+- 3.103.23 (sim 0.810) — cross-echo: together they approached the ocean of dreadful roar, seeming to dance with its rolling waves and to leap and frolic with the wind.
+- 3.31.24 (sim 0.812) — cross-echo: dharma alone is the raft, and none other, for those bound for heaven, O Draupadī — it is the very ship, like a merchant's vessel longing for the farther shore of the sea.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `33_markandeyasamasyaparva_3_190_41-56.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

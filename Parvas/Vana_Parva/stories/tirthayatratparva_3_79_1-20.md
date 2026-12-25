@@ -182,8 +182,15 @@ BORI CE mapping per the spread collation: KM v.1 = CE 3.80.1; KM v.2 = Kumbhakon
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.79.1 (sim 0.858) — self-resonance: Vaiśaṃpāyana said: longing for Dhanaṃjaya, those illustrious mighty chariot-warriors dwelt in that forest together with Kṛṣṇā Draupadī.
+- 3.79.11 (sim 0.841) — self-resonance: then the king, son of Dharma, bowing down together with his brothers and folding his palms, spoke to Nārada, who is equal to the gods.
+- 3.79.2 (sim 0.840) — self-resonance: hearing the words of his brothers and Kṛṣṇā, all yearning for Dhanaṃjaya, the Dharma-king too became heavy-hearted.
+- 3.79.4 (sim 0.836) — self-resonance: seeing him arrive, the Dharma-king together with his brothers rose to meet him and offered worship to that great-souled one according to rule.
+- 3.79.10 (sim 0.830) — self-resonance: and he said to the great-souled Dharma-king Yudhiṣṭhira: "Speak, O foremost of upholders of dharma: what is your need, and what shall I bestow upon you?"
+- 3.79.8 (sim 0.830) — self-resonance: then King Yudhiṣṭhira, scion of Kuru, beholding that foremost of celestial sages, worshipped him duly and fittingly according to ordinance.
+- 3.165.1 (sim 0.849) — cross-echo: Vaiśampāyana said: as those great-souled ones, steadfast in noble vows, dwelt upon that king of mountains, delight and joy arose in them while longing for the sight of Arjuna.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

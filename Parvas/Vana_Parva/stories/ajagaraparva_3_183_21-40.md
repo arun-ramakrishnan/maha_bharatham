@@ -162,8 +162,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 183 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.183.24 (sim 0.865) — self-resonance: 'Declare the supreme distinguishing mark of mind and intellect, the highest concern of the learned.'
+- 3.183.21 (sim 0.849) — self-resonance: in each sense-field the mind is singly appointed; simultaneous apprehension of several objects does not occur.
+- 3.183.26 (sim 0.843) — self-resonance: the intellect arises in response to the occasion, the mind already produced, ever-present, ordering the qualities.
+- 3.214.2 (sim 0.831) — cross-echo: first the human mind goes forth in quest of cognition, and having attained it gives itself over to desire and anger.
+- 3.314.92 (sim 0.817) — cross-echo: knowledge is direct awakening to ultimate truth; tranquility is stillness of the heart; compassion is wishing the happiness of all beings.
+- 3.219.29 (sim 0.821) — cross-echo: contemplating the impermanence of beings, the perfected, whose wisdom is beyond intellect, never grieve, beholding the supreme goal.
+- [tirthayatratparva_3_83_101-120.md](tirthayatratparva_3_83_101-120.md) § Storyline (katha sim 0.831) — cross-echo: this recounting of the lineage of the sacred fords is declared the foremost awakener of intellect, by which the sonless obtains a son.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `16_ajagaraparva_3_183_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

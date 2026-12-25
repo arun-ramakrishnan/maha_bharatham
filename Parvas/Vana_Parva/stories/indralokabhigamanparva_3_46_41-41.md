@@ -84,8 +84,14 @@ Vulgate adhyāya 46 = BORI CE adhyāya 46, one-to-one (v.41 = BORI CE 3.46.41). 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.46.41 (sim 0.877) — self-resonance: in every way my sons, together with their ministers and kinsmen, are as good as no more — when Pārtha, Bhīma, and Sātvata Vāsudeva are enraged.
+- 3.46.36 (sim 0.866) — lead-in: arrows loosed even casually by Pārtha of boundless splendor would incinerate my sons — how much more when sped by wrath.
+- 3.46.31 (sim 0.863) — lead-in: I deem that the Pārthas, sprung from wrath and filled with valor and indignation, will make an end of your sons in battle.
+- 3.48.10 (sim 0.862) — cross-echo: and the Vṛṣṇis, mighty bowmen, and the Pāñcālas of vast energy, together with the sons of Pṛthā, protected in battle by Vāsudeva of unfailing truth, will burn my sons' host.
+- 3.247.18 (sim 0.861) — cross-echo: by good fortune this ill-behaved son of Dhṛtarāṣṭra, with his ministers, kinsmen, and relatives, was not slain by you, mighty and capable as you all are.
+- 3.244.29 (sim 0.860) — cross-echo: granting a boon, gaining a kingdom, and the birth of a son, O Pāṇḍavas — rescuing an enemy from calamity equals all three.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=46, verse 41; Sanskrit p. 830; English md spread p. 831 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0801-0815.txt and adjacent). Census: 1 verse, 1 group. Sanskrit blockquote is the store cell verbatim; no store repairs in this range. BORI CE: 3.46.41. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

@@ -83,8 +83,13 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.84.20. Page ran
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.84.21 (sim 0.945) — self-resonance: speak to us, O Brāhmaṇa; for without Arjuna, dwelling in this Kāmyaka forest pleases me no longer — let us depart toward another quarter.
+- 3.84.17 (sim 0.837) — self-resonance: yet without that hero, O foremost of men, we find no peace of mind in this Kāmyaka forest together with Kṛṣṇā, remembering Pārtha.
+- 3.176.8 (sim 0.850) — cross-echo: then Śakra, full of affection, spoke to me in the midst of the immortals: it is time for you to depart, Arjuna, for your brothers await.
+- 3.45.32 (sim 0.831) — cross-echo: meanwhile, at my behest, let Your Reverence descend to the earth; in Kāmyaka forest you shall behold the heroic Pāṇḍavas dwelling.
+- 3.91.1 (sim 0.831) — cross-echo: Vaiśampāyana said: then, as the son of Kuntī was about to set forth, the forest-dwelling Brahmins approached him with joined palms.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `45_tirthayatratparva_3_84_21-21.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

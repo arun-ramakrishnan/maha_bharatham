@@ -122,8 +122,15 @@ BORI CE mapping per the spread collation: vv.41–42 are Kumbhakonam-only (_†_
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.54.44 (sim 0.854) — self-resonance: when the royal sovereigns had departed, great-minded King Bhīma, deeply pleased, caused the wedding rites of Damayantī and Nala to be solemnized.
+- 3.54.41 (sim 0.831) — self-resonance: and Damayantī, surveying that prosperous circle of kings, looked upon them all and chose the prince of Niṣadha in accordance with dharma, O Bhārata.
+- 3.54.47 (sim 0.828) — self-resonance: the hero gladdened his subjects, protecting them in accordance with dharma; he sacrificed with the Horse-Sacrifice, like Yayāti son of Nahuṣa.
+- 3.54.46 (sim 0.827) — self-resonance: delighted with her, O king, even as the slayer of Bala and Vṛtra delights with Śacī; exceedingly joyful was that monarch, shining forth like the radiant sun.
+- 3.54.35 (sim 0.827) — lead-in: and when Bhīma's daughter had chosen the prince of Niṣadha, all the mighty World-Guardians, gladdened in heart, bestowed eight boons upon Nala.
+- 3.55.4 (sim 0.828) — forward: Indra laughed aloud and answered him: "That Svayaṃvara is already over! In our very presence, she has chosen King Nala as her husband!"
+- 3.74.49 (sim 0.861) — forward: King Nala too, shining once more in splendor as of old, embraced Bhīma's daughter and lovingly greeted his two children as was fitting.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_54_41-50.md`.

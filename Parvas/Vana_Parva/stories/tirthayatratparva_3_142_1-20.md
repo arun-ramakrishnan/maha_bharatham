@@ -160,8 +160,14 @@ BORI CE mapping per the spread collation (spreads 1–4, pages 2258–2265 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.142.1 (sim 0.874) — self-resonance: Yudhiṣṭhira said: "Invisible beings and mighty rākṣasas dwell ahead; only through sacred fire and austerity can one go onward, O Vṛkodara.
+- 3.142.2 (sim 0.853) — self-resonance: suppress hunger and thirst by relying on your strength, O son of Kuntī, and summon both might and alertness, O Vṛkodara.
+- 3.142.5 (sim 0.817) — self-resonance: with the chariots, horses, and those other brāhmaṇas unable to bear the hardships of the road — turn back with all of them, O wide-eyed Bhīma.
+- 3.142.22 (sim 0.837) — forward: Lomaśa said: "Only through austerity can Mount Gandhamādana be reached, and to austerity, O son of Kuntī, we shall all yoke ourselves."
+- 3.141.1 (sim 0.842) — cross-echo: Lomaśa said: "You have passed beyond Uśīrabīja, Maināka, and Mount Śveta, O Bhārata, as well as the dark peak Kālaśaila, O son of Kuntī, O lord of the earth."
+- 3.131.19 (sim 0.837) — cross-echo: "Through austerity, O you of unfailing prowess, I behold all the worlds; standing right here, I behold the best of the Pāṇḍavas, white-steeded."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `33_tirthayatratparva_3_142_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T13:51:00Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Vana_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 41,
+  "verdicts": {
+   "PASS": 41
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/ajagaraparva_3_178_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a79a1af3cdfc03112a45d26a75ec1859385cd3f9aa7189ee2cde018b605bda92",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ajagaraparva_3_180_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3902e9a40e576059fbcb09e134813f864e93fc937b5b35f63b4dd1cec9d0c0ff",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ajagaraparva_3_181_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0f06a1a8330206031df05b9b1776f3ce0c3aa84e4ea4a4b10455b7b4d7c2e401",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ajagaraparva_3_182_21-38.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7e3dfa67f3946ab6d3b4d52f7e610fe7da4de3852d6e6ac64b97404996774525",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ajagaraparva_3_183_41-52.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6623e2f25aa651b7ae03dda50f8c374bf536cf3d8ba86810462ecfad45729f0a",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_121-139.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "61ab2218087622180293859d902b514a3ecc3ecc1910afa9b10da25c6db42295",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_12_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "211c7e4a3738bc3815c731b3285a0a56a3e941ef3a27ae41ab2dbbccd0259b05",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_14_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c966b877cfe0bf26f5c686cd3a84083db8f857e43888609d8ca669a4ade68499",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_15_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2ebc551bc9762219a30a4aba4594be6b04fa20f99925c9d052f479f76d05b64d",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_17_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e46b258a3faca030dc8159d06795392fb69bba88f09ac9a1276d1509a51de13b",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_18_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c9aa0387f1a70e7b34bb05f60b4ab5f2b6192846aea55e8fcf88dff86c3a3b02",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_20_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d0658e037dbd1ba679175e90053cdfeebd9be184ac7b1ce2cd87b84a43fac49",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_21_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f55bbdbc32d850945037bf9e5b3c638024b271107b41e9028f07cf0450c28331",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_22_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5365ae8a5030e0d730ee32bfa98668b59312e2121ae789c24b742f4f7ce696e0",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_24_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "50c7a33a7af869b3bba9cbed9c452aea95bc747d5c6fe2a741e670b22ef13d1c",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_26_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "76208a60a10a268ef398cda5782e0ba0323d2bb1fec50952d68df7c144def39f",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_27_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "794f3f02516dbc8f1c7a77b4958c0709646d62c265ad428752109c3fd503c34d",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_29_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f790f8975cd87e81b63c4094187da9ac1a7f3a7215fb3d05687ddf4dd7566162",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_30_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2ce11cd2ce104781d19e9d689470abc0de26010075dea78e48b50429505c8757",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_31_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d14e0b9413fdae8e9b64c7512c2d5fad8a8d526cd97baa1b3c1df45c44142694",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_32_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cea9dbe46ef130c38c38b5e0d768b492ad03e6a4510aeb16d4a0831d1375b913",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_32_61-62.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "47552a4de135e5d4770003a973761e24950d9bbda45af519989d6e8093769797",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_33_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a64e13426d6eed6e0e67ad0dd0e8ad897e96c9f57f3bf6c28171c5c5cf31de0d",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_34_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1b4c91084cdec2ac3b1ed93471e6e0c8759e74856ff273a98543d47e19c081df",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_35_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d39a9686446a4be547eed70c1a6e79acc1a9ac6c6963bcfcc7f404ae56c63109",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_36_41-45.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d5d9f69b34a9efbcdd214916f2b53caec4d09a39383287a33b51cc46b4afdf36",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/arjunabhigamanaparva_3_37_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "973f7746aa1c846cb8f55b0a818b094d5b17c0454286ab369ad23c0e57c98bd6",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_234_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ba36094d5d1b13c9b21c4f48cdfed479a6c798f180d5c4940f11f8b4f3a144b3",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadisatyabhamasamvadaparva_3_234_61-63.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f22328666bba4b0e1356990ba19f7fcd641d0a6cfbc6d7bff82824d5b1f64017",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_237_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "79daa142a092f2cbb84b2cd1c27a397f3ba91fa12544d75528689b105cd88c8c",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_238_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d14aa7bbaff02aa3010071df3e8fa074dac0b27d1c16e7670db37eb88c927f2",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_240_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "35e5b73734038b1f179b79b52a466692cf8a4316f2437aaa183636a31ba0bddd",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_241_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "157af05462104825572733fd2f852d7a8b572ea559ac18d875225d7ea15e78b0",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_243_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "85a0a1dbae50278f6348d5f00ee9a0fa7ea30ce578d41c4bc70154fed18937e9",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_244_21-38.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8b119eab5b4b5f87461d540447fad0f9a0113e2b209ac8a7a9b32d5ab3334e35",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_246_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3a4eb98929c17cd84f26f99d8751be1495caf9024b5cc1c8480823fd887ef6e2",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_247_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "79296d6ab6bb6a4ea6f339e52cf6e2fb9082a812a9f06dc794b3954abbeb6b74",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_250_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "81c6c403d779134da993660f7451e88a77616c3ecc8da13bdf1a91a64127fe15",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/indralokabhigamanparva_3_43_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fc7e3374dd22bbcef2b8a2a15ed622920e10eeefe583d33bb703a1d95a55209e",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/indralokabhigamanparva_3_44_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7c086c489856b3b62a04ff23ba3ee38d40059cb6f1cc0769a3fb3a8ef54b225c",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/indralokabhigamanparva_3_44_61-79.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "85ac089bfef3d572a7822f62ad9a75774b19d8792dcf4a79f56ecf1ea6aa0a59",
+   "verdict_recorded_at": "2026-12-25T13:51:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk1 (41 files, 274 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
+   ]
+  }
+ ]
+}

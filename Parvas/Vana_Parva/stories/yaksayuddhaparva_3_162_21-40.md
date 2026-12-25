@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 162 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.162.18 (sim 0.849) — lead-in: their weapons and arms cast aside, exhausted, their trappings drenched in blood.
+- 3.162.21 (sim 0.865) — self-resonance: the foremost among the Rākṣasa chiefs and the Yakṣas, O ruler of men, lie slain, O lord, bereft of strength and drained of life.
+- 3.162.23 (sim 0.844) — self-resonance: hearing this, the lord of all Yakṣa hosts grew furiously enraged, his eyes reddened with wrath.
+- 3.162.24 (sim 0.846) — self-resonance: hearing that Bhīma had offended a second time, the Lord of Wealth, sovereign of Yakṣas, flared in anger.
+- 3.162.25 (sim 0.839) — self-resonance: then they yoked a chariot resembling a dense rain-cloud and towering like a mountain peak, with golden garlands.
+- 3.162.27 (sim 0.845) — self-resonance: then those mighty Yakṣas, seeing the Lord of Wealth enraged, cheered one another with gestures portending victory.
+- 3.160.27 (sim 0.853) — cross-echo: seated upon the summit, that lord of Yakṣas and Rākṣasas is gazed upon by all creatures like the newly risen sun.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `34_yaksayuddhaparva_3_162_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

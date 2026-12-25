@@ -129,8 +129,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 218 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.218.23 (sim 0.844) — self-resonance: in a former life I was indeed a Brahmin, son of a noble twice-born father, a devoted student of the Vedas, deeply skilled by study.
+- 3.218.28 (sim 0.829) — self-resonance: supposing him to be a deer, I hastened straight up to the silent sage; and there I beheld that seer pierced by my straight-jointed arrow.
+- 3.218.31 (sim 0.817) — self-resonance: then that seer, overwhelmed with fury, answered me with these words: you shall become a cruel hunter, a Śūdra by birth.
+- 3.217.3 (sim 0.842) — cross-echo: the hunter said: behold now with your own eyes that visible righteousness of mine, O best of the twice-born.
+- 3.191.143 (sim 0.839) — cross-echo: all this I long to hear from You in full and exact truth, O Lord of the gods, O Lotuspetal-eyed One, out of devotion to Brahmins.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `47_markandeyasamasyaparva_3_218_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

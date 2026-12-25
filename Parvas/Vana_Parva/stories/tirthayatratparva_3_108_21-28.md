@@ -105,8 +105,15 @@ BORI CE mapping per the spread collation: Adhyāya 108 Spread 5 (3.108.21–25),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.108.2 (sim 0.827) — lead-in: that mighty-armed monarch heard of the dreadful death of his forefathers at the hands of great-souled Kapila, and of their failure to attain heaven.
+- 3.108.21 (sim 0.852) — self-resonance: Lomaśa said: hearing these words of the king, Gaṅgā, revered by all the worlds, was deeply pleased and spoke to Bhagīratha:
+- 3.108.22 (sim 0.829) — self-resonance: I shall surely fulfill your word, O great king — of this there is no doubt; yet the irresistible impetus of my descent as I fall headlong from the sky.
+- 3.108.24 (sim 0.829) — self-resonance: therefore propitiate that boon-giving Hara with austerity, O mighty-armed one! That God will receive me upon his head as I descend from heaven.
+- 3.108.26 (sim 0.843) — self-resonance: hearing this, O king, the great monarch Bhagīratha went to Mount Kailāsa and propitiated Śaṅkara.
+- 3.108.28 (sim 0.836) — self-resonance: and that foremost of men received from him the boon for sustaining the Gaṅgā, O king, with his heart set upon a dwelling in heaven for his forefathers.
+- 3.109.18 (sim 0.855) — cross-echo: having sustained Gaṅgā, Hara, revered by all the worlds, departed for Kailāsa, foremost of mountains, accompanied by the thirty gods.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `07_tirthayatratparva_3_108_21-28.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

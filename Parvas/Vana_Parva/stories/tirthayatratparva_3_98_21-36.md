@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.98.20; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.98.21 (sim 0.868) — self-resonance: 'Because you gained extraordinary splendor above Kṣatriyas through the grace of the Grandfather, you surely slight me! Behold me now in my own true form.'
+- 3.98.22 (sim 0.818) — self-resonance: thereupon Bhārgava Rāma beheld within Rāma's body the Ādityas with the Vasus, the Rudras, the Sādhyas, and the hosts of Maruts,
+- 3.98.25 (sim 0.816) — self-resonance: the Vedas with the Upaniṣads, the sacrifices with their vaṣaṭ-calls, the living Sāman chants, the science of archery, O Bhārata,
+- 3.98.29 (sim 0.810) — self-resonance: having fallen into bewilderment and then regaining consciousness and breath, Bhārgava Rāma bowed down before him who bore the splendor of Viṣṇu.
+- 3.98.24 (sim 0.809) — self-resonance: the seers and Vālakhilyas, eternal and one with Brahman, all the divine sages in their entirety, and the oceans and mountains,
+- 3.98.23 (sim 0.805) — self-resonance: the ancestors, Fire, the lunar mansions and planets, Gandharvas, Rākṣasas, Yakṣas, rivers, and all sacred fords,
+- 3.169.52 (sim 0.853) — cross-echo: then I beheld the Vasus, the Rudras, the Sādhyas with the hosts of Maruts, the Ādityas, and the twin Aśvins — and I paid reverence to them all.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `71_tirthayatratparva_3_98_21-36.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 162 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.162.43 (sim 0.859) — self-resonance: wearing a fair golden garland upon his head, Bhīmasena — with bow, sword, and arrows in hand — gazed steadily upon the Lord of Wealth.
+- 3.162.45 (sim 0.855) — self-resonance: seeing Bhīma taking up sharp arrows and standing eager to fight, the Manborne lord spoke to the son of Dharma:
+- 3.162.47 (sim 0.842) — self-resonance: you should harbor no resentment against Bhīmasena, O Pāṇḍava; these were already slain by Time, and your younger brother was merely the instrument.
+- 3.162.54 (sim 0.842) — self-resonance: Vaiśampāyana said: having spoken thus to the king, he addressed Bhīmasena: 'This does not weigh upon my mind, O dear one, foremost of the Kurus!'
+- 3.162.24 (sim 0.840) — lead-in: hearing that Bhīma had offended a second time, the Lord of Wealth, sovereign of Yakṣas, flared in anger and commanded, 'Let it be yoked!'
+- 3.162.44 (sim 0.831) — self-resonance: neither fear nor weariness touched Bhīma, though wounded by the Rākṣasas, even in that plight as he looked upon Kubera.
+- 3.162.51 (sim 0.829) — self-resonance: 'This bold deed you have wrought for Kṛṣṇā's sake, O Bhīma — disregarding me and the gods in the destruction of the Yakṣas and Rākṣasas,'
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `35_yaksayuddhaparva_3_162_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

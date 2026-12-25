@@ -186,8 +186,15 @@ BORI numbering runs four verses behind the Vulgate/Kumbhakonam here. Verses 61 a
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.2.56 (sim 0.788) — lead-in: the welcoming gaze, attentive mind, kind speech and rising to greet a guest that define the householder's eternal dharma.
+- 3.2.63 (sim 0.792) — self-resonance: abiding in the householder's order, in which his dharma is supreme.
+- 3.2.70 (sim 0.788) — self-resonance: deluded by wives and sense-pleasures in mahāmoha's jaws, men fail to know the Self.
+- 3.2.79 (sim 0.812) — self-resonance: diet, scripture study, renunciation of actions and stilling the mind as the discipline that ends rebirth.
+- 3.215.21 (sim 0.824) — cross-echo: attachment to the senses incurs fault while curbing them attains perfection, the remedy for senses bolted like horses.
+- 3.216.51 (sim 0.816) — cross-echo: possessionlessness, deep contentment and steadiness as the mark of the wise.
+- [kirmiravadhaparva_3_2_41-60.md](kirmiravadhaparva_3_2_41-60.md) § Storyline (katha sim 0.879) — lead-in: the file ending with the wealthy man 'standing in a ring of fears,' from which Śaunaka's hospitality argument continues.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 2, verses 61–80 (store cells verbatim; store census for the adhyāya: 84 verses, max 84) + md spread `Adhyayas_1_315.md` pages 48–55 (Spreads 13–16) + OCR chunks `even_0034-0048.txt` (page 48) and `even_0050-0064.txt` (pages 50, 52, 54). Source extraction (`render_extract.py --parva 3 --adhyaya 2 --lo 61 --hi 80`) reports `gaps: none` (missing_en=[], missing_sk=[], mismatch_vs_store=[], gloss_mismatch=[]). No store repairs were made. Grammar gate on this file (`story_check.py --grammar --no-cache`): PASS, mismatch=0, coverage 100.0% (floor 90%), of-parsed 94.8%; agree=55, no_parse=93, lacuna=2, limitation=3. The no_parse tokens are the printed OCR corrupt forms, unresolved sandhi compounds and prefixed verbs the parser's dictionary lacks (e.g. चक्चर्द्यान्मनो, विषयेषुभिः, सम्यक्संकल्पसंबन्धात्) and are not defects; two sandhi forms (मनो → read मनः, रता → read रताः) are audited on their read forms so the parser agrees. No limitation entries were added. Bulk judge not run; status stays draft.

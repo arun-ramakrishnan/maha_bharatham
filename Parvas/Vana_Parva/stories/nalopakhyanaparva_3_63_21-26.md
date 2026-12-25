@@ -113,8 +113,15 @@ BORI CE mapping per the spread collation: v.21 = BORI CE 3.63.19–20, v.22 = BO
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.63.4 (sim 0.835) — lead-in: raising his palms in supplication and trembling before Nala, that serpent spoke: know me, O king, to be the Nāga Karkoṭaka, O monarch!
+- 3.63.14 (sim 0.820) — lead-in: then the Nāga Karkoṭaka, comforting Nala, spoke to him: I have concealed your true form so that men shall not recognize you!
+- 3.63.20 (sim 0.824) — lead-in: go now from here, O king, declaring yourself to be the charioteer Bāhuka, into the service of King Ṛtuparṇa — for he knows the supreme art of dice!
+- 3.63.21 (sim 0.882) — self-resonance: go today to the lovely city of Ayodhyā, O lord of Niṣadha: that king shall give you the secret heart of dice in exchange for your secret heart of horsemanship!
+- 3.63.26 (sim 0.841) — self-resonance: having thus instructed Nala and given him the raiment, O Kaurava, the king of serpents thereupon vanished on the very spot, O king.
+- 3.77.21 (sim 0.860) — cross-echo: I know the Heart of Dice in its entirety, O hero of true valor! Receive it, O son of Kuntī — well pleased with you, I shall impart it to you!
+- 3.70.27 (sim 0.843) — cross-echo: Bāhuka replied to him then: bestow upon me this twofold science, and receive from me in turn the Heart of the Steeds, O bull among men!
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 63 --lo 21 --hi 26`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

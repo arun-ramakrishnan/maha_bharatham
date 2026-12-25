@@ -181,8 +181,15 @@ BORI CE mapping per the spread collation: Adhyāya 118 Spread 1 (3.118.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.118.1 (sim 0.872) — self-resonance: Rāma said: through my own fault, O father, have you been slain by those mean and foolish heirs of Kārtavīrya, like a deer in the forest pierced with arrows.
+- 3.118.6 (sim 0.864) — self-resonance: Rāma, conqueror of hostile cities, consigned his father to the funeral fire and swore a solemn vow to slay the entire Kṣatriya race, O Bhārata.
+- 3.118.8 (sim 0.833) — self-resonance: and whatever other Kṣatriyas followed in their train, O bull among Kṣatriyas, Rāma, foremost of smiters, crushed them all completely.
+- 3.118.7 (sim 0.829) — self-resonance: blazing with wrath, mighty and heroic, taking up his weapons in battle, he slew single-handedly all the sons of Kārtavīrya, like Death itself.
+- 3.118.5 (sim 0.821) — self-resonance: Akṛtavraṇa said: having lamented thus piteously in many and varied ways, O king, that sage of great austerity performed all the funeral rites for his father.
+- 3.118.2 (sim 0.804) — self-resonance: how could so cruel a death befall you, O father — knower of righteousness, treading the path of the virtuous, and guiltless toward all creatures?
+- 3.118.4 (sim 0.802) — self-resonance: what will those shameless men say among their ministers and friends, after slaying a lone, unarmed knower of righteousness?
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `06_tirthayatratparva_3_118_1-18.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

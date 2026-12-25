@@ -189,8 +189,15 @@ BORI CE mapping per the spread collation in `Adhyayas_1_315.md`: store v.1 = BOR
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.131.1 (sim 0.815) — self-resonance: Lomaśa said: here indeed, O king, Prajāpati himself of old performed the thousand-year sacrificial session.
+- 3.131.2 (sim 0.844) — self-resonance: and Ambarīṣa, son of Nābhāga, sacrificed along the Yamunā; having sacrificed here, he bestowed ten padmas.
+- 3.131.4 (sim 0.832) — self-resonance: O son of Kuntī, this here is the sacrificial ground of the universal sovereign Yayāti of boundless energy.
+- 3.131.12 (sim 0.833) — self-resonance: right here King Yayāti, son of Nahuṣa, sacrificed with rites rich in floods of jewels.
+- 3.131.7 (sim 0.837) — self-resonance: and this, O protector of earth, is the roaming-ground along the silvery Raupyā of Ṛcīka's son.
+- 3.131.16 (sim 0.807) — forward: repeatedly releasing the dark-spotted steed after winning the earth by dharma — right here, O tiger among men.
+- 3.198.1 (sim 0.833) — cross-echo: Mārkaṇḍeya said: hear this other tale as well! King Yayāti, son of Nahuṣa, sat upon his throne.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `11_tirthayatratparva_3_131_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

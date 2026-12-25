@@ -142,8 +142,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.36.1 (sim 0.863) — self-resonance: hearing Bhīmasena's words, Kuntī's son Yudhiṣṭhira heaved a deep sigh and fell into grave reflection.
+- 3.36.15 (sim 0.817) — self-resonance: even though the disposition of Bhīṣma, of Droṇa, and of great-souled Kṛpa is impartial toward us and toward them alike.
+- 3.36.21 (sim 0.828) — forward: understanding these words, the fiercely indignant Bhīmasena grew calm, restrained by his elder brother's counsel.
+- 3.120.9 (sim 0.838) — cross-echo: how can Bhīṣma, the Brahmin Kṛpa, Droṇa and the aged king find comfort after exiling the Pārthas? Shame upon those wicked-minded elders.
+- 3.121.25 (sim 0.833) — cross-echo: never from desire, fear or greed would Yudhiṣṭhira forsake his own dharma — nor Bhīma and Arjuna, nor the twin brothers.
+- 3.49.35 (sim 0.828) — cross-echo: to Bhīma speaking thus, Dharma's king spoke soothing words, gently smelling the crown of the Pāṇḍava's head.
+- [arjunabhigamanaparva_3_35_21-36.md](arjunabhigamanaparva_3_35_21-36.md) § Story Analysis (katha lex) — lead-in: Bhīma turns from the nature of Time to the concrete impossibility of the incognito year and its political dangers, invoking Manu's royal duties.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=36, verses 1–20; Sanskrit pp. 594, 596, 598, 600, English md spreads pp. 595, 597, 599, 601 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0594-0608.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 36 = BORI CE adhyāya 37. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.95.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.95.1 (sim 0.846) — self-resonance: Lomaśa said: when Agastya judged her fit for the householder's life, he approached the King of Vidarbha, lord of the earth, and spoke:
+- 3.95.5 (sim 0.822) — self-resonance: seeing the king together with his wife thus plunged in grief, Lopāmudrā approached them at the fitting moment and spoke these words:
+- 3.95.8 (sim 0.821) — self-resonance: having received his wife, Agastya spoke to Lopāmudrā: 'Cast aside these costly garments and these ornaments.'
+- 3.95.7 (sim 0.816) — self-resonance: at his daughter's word, that king duly gave Lopāmudrā to the great-souled Agastya, O lord of the people.
+- 3.95.4 (sim 0.811) — self-resonance: then that ruler of the earth went to his queen and said: 'This great seer is mighty in power; if enraged, he would burn us with the fire of his curse.'
+- 3.95.3 (sim 0.810) — self-resonance: addressed thus by the sage, that lord of the earth was stunned; incapable of refusing, he yet had no wish to give her away.
+- 3.95.2 (sim 0.803) — self-resonance: 'O king, my mind is set upon marriage for the sake of a son. I ask you as a suitor, O ruler of the earth: bestow Lopāmudrā upon me.'
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `65_tirthayatratparva_3_95_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

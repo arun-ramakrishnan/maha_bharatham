@@ -77,8 +77,14 @@ Vulgate 3.20.41–42 = BORI CE 3.21.37–38 (recombined verses; verified from `[
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.20.41 (sim 0.854) — self-resonance: neither day nor night nor the quarters of space could be discerned; entering into deliberation, I fitted the Knowledge-Missile (Prajñāstram) to my bow.
+- 3.20.42 (sim 0.844) — self-resonance: that missile of his was blown away by my missile like a tuft of reed-cotton; thus raged that tumultuous battle, and regaining clear light, O king of kings.
+- 3.20.39 (sim 0.849) — lead-in: when that illusion had been destroyed by me in battle, O great king, the Dānava conjured another illusion that bewildered the mind.
+- 3.242.24 (sim 0.853) — cross-echo: resorting to the māyā-weapon, he shrouded the sky in utter darkness, so that neither sun nor moon could be seen.
+- 3.249.3 (sim 0.843) — cross-echo: the sky-farers fought with superior illusion-combat, though the combat was no longer equal.
+- [arjunabhigamanaparva_3_20_21-40.md](arjunabhigamanaparva_3_20_21-40.md) § Storyline (katha sim 0.853) — lead-in: wrath entered Kṛṣṇa, Vāsudeva recovered himself, and Śālva rains down arrow-streams.
 ### Pipeline note
 
 Sources: store `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyaya 20, vv. 41–42; Sanskrit p. 348); English/BORI spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` p. 349; Sanskrit OCR chunk `Parvas/Vana_Parva/ocr_sanskrit/even_0338-0352.txt`. Census: 2 verses in 1 group; story_check and grammar gates run on this draft before stabilising. Bulk judge not run.

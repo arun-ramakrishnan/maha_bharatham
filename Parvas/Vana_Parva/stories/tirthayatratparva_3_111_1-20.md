@@ -168,8 +168,13 @@ BORI CE mapping per the spread collation: Adhyāya 111, Spreads 1–4 (3.111.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.111.1 (sim 0.840) — self-resonance: Lomaśa said: this is the sacred celestial river Kauśikī, O bull of the Bharatas, and here shines forth the lovely hermitage of Viśvāmitra.
+- 3.111.11 (sim 0.833) — self-resonance: Lomaśa said: hear how the mighty son Ṛṣyaśṛṅga was born to the Brāhmaṇa-seer Vibhāṇḍaka, whose self was refined by austerity.
+- 3.111.5 (sim 0.826) — self-resonance: when the crops had been restored, King Lomapāda gave him his daughter Śāntā in marriage, even as the drought ended with the sage's coming.
+- 3.114.11 (sim 0.826) — cross-echo: Romapāda, his desire wholly fulfilled, bestowed his daughter Śāntā upon Ṛṣyaśṛṅga; and he devised a remedy for the famine thereafter.
+- 3.111.6 (sim 0.815) — cross-echo: Yudhiṣṭhira said: how was Ṛṣyaśṛṅga, son of Kāśyapa, born from a hind, and how, sprung from a contrary womb-union, did he come to the king.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `12_tirthayatratparva_3_111_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

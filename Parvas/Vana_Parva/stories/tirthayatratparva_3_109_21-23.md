@@ -87,8 +87,13 @@ BORI CE mapping per the spread collation: Adhyāya 109 Spread 5 (3.109.21–23),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.109.21 (sim 0.898) — self-resonance: thus has all been recounted to you — how Gaṅgā, who flows along three paths, was brought down to the earth to refill the ocean.
+- 3.109.22 (sim 0.893) — self-resonance: how the Kāleyas were struck down by the thirty gods, O great king, and how the ocean was drunk dry for a great long age thereafter.
+- 3.109.23 (sim 0.883) — self-resonance: and how Vātāpi, that slayer of Brāhmaṇas, was brought to destruction by Agastya, O lord, all of which you asked me to tell.
+- 3.97.36 (sim 0.858) — cross-echo: thus was the Brahmin-slaying, wicked-minded Vātāpi, scion of Prahlāda's line, destroyed by the great-souled Agastya, O king.
+- 3.109.5 (sim 0.849) — cross-echo: for the purification of your ancestors, O lord of men, I shall sustain that foremost of rivers upon my head as she descends.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `09_tirthayatratparva_3_109_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

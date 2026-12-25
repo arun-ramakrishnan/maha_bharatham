@@ -127,8 +127,15 @@ Vulgate adhyāya 29 = BORI CE adhyāya 30 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.29.45 (sim 0.856) — self-resonance: the worlds won by sacrificers through their rites are surpassed by the forbearing's, and the forbearing attains Brahman.
+- 3.29.42 (sim 0.847) — self-resonance: other worlds belong to ritualists and doers of deeds; in Brahmaloka the highest and most revered are the forbearing's.
+- 3.29.46 (sim 0.833) — self-resonance: this world and the world beyond belong to the forbearing; honor here, and the supreme goal hereafter.
+- 3.314.77 (sim 0.828) — cross-echo: the Yakṣa asks what is the highest dharma in the world, what dharma forever bears fruit, and by curbing what men never grieve.
+- 3.209.37 (sim 0.820) — cross-echo: the whole world is one's own self to him who knows righteousness and walks in righteous duties, whom the gods know as a Brahmin.
+- 3.314.132 (sim 0.818) — cross-echo: impartial compassion is the highest dharma to seek and practice, in non-cruelty toward all beings.
+- [arjunabhigamanaparva_3_29_21-40.md](arjunabhigamanaparva_3_29_21-40.md) § Storyline (katha sim 0.868) — lead-in: the angry man does not see rightly, neither what is to be shunned nor the bounds of propriety.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=29, verses 41–55; Sanskrit pp. 466, 468, 470, English md spreads pp. 467, 469, 471 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0466-0480.txt). Census: 15 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.30.38–3.30.50 (v.49 second line Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

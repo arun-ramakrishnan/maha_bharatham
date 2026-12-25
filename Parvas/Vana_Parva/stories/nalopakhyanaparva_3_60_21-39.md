@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation: vv.21–26 = BORI CE 3.60.20–25 (the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.60.28 (sim 0.826) — self-resonance: with his keen-edged blade that hunter split the snake open at its mouth and sliced the motionless python, freeing Damayantī.
+- 3.60.23 (sim 0.822) — self-resonance: alas, my lord! Why do you not rush to save me, blameless as I am, being devoured here in this lonely forest by this monster?
+- 3.60.22 (sim 0.810) — self-resonance: even while being swallowed by that monster and overwhelmed by sorrow, she grieved not so much for herself as she grieved for her absent lord.
+- 3.61.36 (sim 0.825) — cross-echo: or else, O king of the forest, if you cannot tell me of Nala, devour me, O noblest of beasts, and free me from this anguish.
+- 3.60.39 (sim 0.801) — cross-echo: no sooner had she spoken those words than that hunter fell dead upon the earth, like a forest tree blasted by lightning.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_60_21-39.md`.

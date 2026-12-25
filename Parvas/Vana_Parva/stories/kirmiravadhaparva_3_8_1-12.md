@@ -156,8 +156,15 @@ Vulgate adhyāya 8 corresponds to BORI CE adhyāya 9: verses 1–5 map to BORI C
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.8.1 (sim 0.820) — self-resonance: 'O Dhṛtarāṣṭra of vast wisdom, hear my words; I shall declare unto you the supreme welfare of all the Kauravas.'
+- 3.8.5 (sim 0.821) — self-resonance: 'Let this fool be duly restrained, and let your son turn toward peace; wishing to slay them while they dwell in the forest, he shall only cast away his own life-breaths.'
+- 3.8.7 (sim 0.789) — self-resonance: war against one's own kinsmen is universally condemned; do not embrace a course devoid of righteousness and devoid of honor.
+- 3.4.3 (sim 0.818) — cross-echo: 'Your wisdom is pure as Bhārgava's own, and you know the highest, subtlest law; impartial and honored among the Kauravas, speak what is wholesome.'
+- 3.4.23 (sim 0.828) — cross-echo: Dhṛtarāṣṭra brands Vidura's speech concerning the Pāṇḍavas and himself wholesome for them and harmful to his own sons.
+- 3.260.12 (sim 0.819) — cross-echo: beholding his emaciated grandsons living in the woods on forest fare, the great sage, moved by compassion, spoke in a voice choked with tears.
+- [kirmiravadhaparva_3_7_1-20.md](kirmiravadhaparva_3_7_1-20.md) § Storyline (katha sim 0.912) — lead-in: adhyāya 6 closed on a reconciliation — Dhṛtarāṣṭra drew Vidura into his lap and asked forgiveness — and adhyāya 7 opens on the other side of it.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 8, verses 1–12 (store cells verbatim after one repair; store census for the adhyāya: 12 verses, max 12) + md spread `Adhyayas_1_315.md` pages 137–141 (Spreads 1–3) + OCR chunk `even_0130-0144.txt` (pages 136, 138, 140). Store repair before rendering: cell 3.8.5 duplicated verse 1's Sanskrit with a ५ marker; restored from OCR page 136 (BORI CE 3.9.5) to "वार्यतां साध्वयं मूढः शमं गच्छतु ते सुतः। वनस्थांस्तानयं हन्तुमिच्छन्ग्राणान्विमोक्ष्यति ॥ ५ ॥", with printed corruptions kept verbatim; backup `db-backups/shlokas_backup.pre-3.8.1-12fix.db`, log `Parvas/Vana_Parva/ocr_sanskrit/_store_repairs_20261220_3_8_1-12.json`, and the row re-embedded via `sana_fresh.py --apply --parva 3`. Source extraction (`render_extract.py --parva 3 --adhyaya 8 --lo 1 --hi 12`) reports `missing_en=[]`, `missing_sk=[1, 12]`, `mismatch_vs_store=[]`, `gloss_mismatch=[]`: the two OCR marker garbles on pages 136 and 140 (५ for १, ५२ for १२) leave no marker-matched OCR line for verses 1 and 12, but their store cells are intact and used verbatim here, so no further repair was made. Grammar gate on this file (`story_check.py --grammar --no-cache`): PASS, mismatch=0, coverage 100.0% (floor 90%), scored=157, agree=142, no_parse=15, limitation=0, lacuna=0, of-parsed=100.0%. The no_parse tokens are unresolved sandhi compounds, prefixed or OCR forms the parser dictionary lacks (e.g. साध्वयं, ग्राणान्, निकृताश्ैव, राज्यहेतोः, संसर्गजः, कृतकृत्यः, अपसर्पति) and are not defects; no limitation entries were needed. Blockquote audit (`render_resync.py --parva 3`): 0 drift in this file. Bulk judge not run; status stays draft.

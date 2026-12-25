@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.97.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.97.7 (sim 0.872) — self-resonance: when he had finished eating, the Asura Ilvala summoned his brother: 'Awake, O Vātāpi, displaying your strength and fiery power, before this sage.'
+- 3.97.12 (sim 0.847) — self-resonance: again and again Ilvala cried out, 'Come forth, O Vātāpi!' Laughing at him, O king, Agastya, best of sages, replied: 'How can he come forth, when that Asura has been digested by me?'
+- 3.97.4 (sim 0.842) — self-resonance: then Agastya, best of seers, spoke to those royal sages: 'You need feel no despondency; I myself shall eat this great Asura!'
+- 3.97.2 (sim 0.839) — self-resonance: then that foremost of Asuras offered them hospitality, O scion of Kuru, with his own brother Vātāpi finely dressed and cooked.
+- 3.97.1 (sim 0.836) — self-resonance: Lomaśa said: learning that those kings had arrived together with the great sage, Ilvala came forth with his ministers and honored them at the border of his realm.
+- 3.97.13 (sim 0.832) — self-resonance: seeing the great Asura digested, Ilvala was filled with dismay; standing with joined palms together with his ministers, he spoke these words: 'For what purpose have you come? Tell me.'
+- 3.209.29 (sim 0.827) — cross-echo: 'Through contempt for Brahmins, the exceedingly wicked and cruel great Asura Vātāpi encountered the sage Agastya and was wholly digested.'
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `68_tirthayatratparva_3_97_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

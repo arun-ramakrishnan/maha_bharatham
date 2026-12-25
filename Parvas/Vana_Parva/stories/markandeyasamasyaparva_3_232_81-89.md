@@ -110,8 +110,13 @@ Kumbhakonam Vulgate adhyāya 232, verses 81–89 (close), correspond to BORI CE 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.232.81 (sim 0.866) — self-resonance: he to whom the gods were mere blades of grass, O foremost of victors — that thorn in the side of the gods has now been cut down by you, O Skanda.
+- 3.232.86 (sim 0.860) — self-resonance: Rudra proceeded to Bhadravaṭa, and the sky-dwellers returned to their abodes; and Rudra charged the gods: look upon Skanda even as you look upon me.
+- 3.232.83 (sim 0.859) — self-resonance: and hundreds of throngs of other Dānavas have been devoured by your followers; invincible are you to foes in war, like the lord of Umā himself.
+- 3.196.6 (sim 0.852) — cross-echo: Mārkaṇḍeya said: when the hair-raising battle between the gods and the Asuras had passed, O king, I beheld that wondrous host.
+- 3.127.35 (sim 0.852) — cross-echo: consecrated by the blessed Śakra himself, O Bhārata, he conquered the three worlds through righteousness, as Viṣṇu did in days of old.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `21_markandeyasamasyaparva_3_232_81-89.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

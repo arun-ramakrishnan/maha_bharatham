@@ -138,8 +138,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 225 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.225.2 (sim 0.843) — self-resonance: I shall tell of the wondrous son of Adbhuta, of immeasurable vigor, born through the wives of the Seven Seers.
+- 3.225.1 (sim 0.830) — self-resonance: Mārkaṇḍeya said: the manifold lineages of the Fires have been proclaimed to you by me, O sinless one; hear now, O science-knower, of the wondrous son.
+- 3.225.5 (sim 0.816) — self-resonance: beholding the army of the gods shattered by the Dānavas, I must discover that mighty hero who, relying on his own valor, will protect them.
+- 3.232.65 (sim 0.831) — cross-echo: at that pass, the Lord summoned his son Guha and said: behold the insolence of this wicked-souled Asura who oppresses the worlds.
+- 3.3.78 (sim 0.833) — cross-echo: Mind, Fair-Winged Eagle, Origin of Elements, Swift-Moving, and Sustainer of Life-Breath — thus are the titles enumerated.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `59_markandeyasamasyaparva_3_225_1-16.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

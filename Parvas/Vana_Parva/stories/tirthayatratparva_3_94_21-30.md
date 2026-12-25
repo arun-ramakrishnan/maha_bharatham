@@ -111,8 +111,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.94.18; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.94.21 (sim 0.818) — self-resonance: that great ascetic bestowed her, whom he had fashioned for his own sake, upon the King of Vidarbha.
+- 3.94.22 (sim 0.834) — self-resonance: she was born there, auspicious and radiant as a flash of Saudāmanī lightning; shining brightly in bodily splendor.
+- 3.94.23 (sim 0.829) — self-resonance: beholding her the very moment she was born, the King of Vidarbha, lord of the earth, announced her birth with great joy.
+- 3.94.24 (sim 0.836) — self-resonance: all those Brahmins welcomed her with blessings, O sovereign of the earth, and those twice-born bestowed upon her the name Lopāmudrā.
+- 3.94.25 (sim 0.803) — self-resonance: she grew up, O great king, bearing unsurpassed beauty, swiftly as a lotus-plant in water or a bright tongue of flame.
+- 3.94.27 (sim 0.797) — self-resonance: surrounded by a hundred handmaids amid that hundred of maidens, the radiant girl shone like Rohiṇī blazing in the heavens.
+- 3.295.18 (sim 0.830) — cross-echo: magnanimous as Yayāti, lovely to look upon as the Moon, and in beauty like one of the twin Aśvins.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `64_tirthayatratparva_3_94_21-30.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

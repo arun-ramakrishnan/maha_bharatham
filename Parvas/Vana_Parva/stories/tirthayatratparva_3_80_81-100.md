@@ -179,8 +179,15 @@ Spreads: Spread 17 (3.80.81–85) pages 1368–1369, Spread 18 (3.80.86–90) pa
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.55 (sim 0.833) — lead-in: reaching the southern Sindhu, chaste and master of the senses, one attains an Agniṣṭoma.
+- 3.80.81 (sim 0.837) — self-resonance: reaching Brahmatīrtha, pure and endowed with good conduct, one attains the world of Brahmā and reaches the supreme goal.
+- 3.80.82 (sim 0.815) — self-resonance: there is the ford of Śakra's maidens, frequented by Siddhas; bathing there, a man swiftly attains the world of heaven.
+- 3.80.83 (sim 0.817) — self-resonance: there too is the ford of Reṇukā, frequented by Siddhas; bathing there, a brāhmaṇa becomes stainless as the moon.
+- 3.80.96 (sim 0.830) — self-resonance: Rākṣasas, sons of Diti, Rudras, and Brahmā too, O lord of men, self-restrained, undertook a supreme consecration lasting a thousand years.
+- 3.80.106 (sim 0.822) — forward: there stands Rudra's sacred ford named Kāmākhya, frequented by the gods; bathing there, a man swiftly attains perfection.
+- 3.81.169 (sim 0.841) — cross-echo: there Brahmā himself ever abides together with the gods, O lord of the earth; there too is the presence of Rudra's consort.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

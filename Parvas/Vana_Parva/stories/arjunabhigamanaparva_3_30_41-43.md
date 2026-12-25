@@ -80,8 +80,15 @@ Vulgate adhyāya 30 = BORI CE adhyāya 31 (one ahead), markers on Sanskrit p.488
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.30.41 (sim 0.900) — self-resonance: when fortune is bestowed on Dhṛtarāṣṭra's son, a transgressor of scripture, cruel, greedy, a destroyer of dharma — what fruit does the Ordainer enjoy?
+- 3.30.43 (sim 0.869) — self-resonance: that evil deeds do not rebound is sheer might alone; it is the sole cause to grieve, powerless.
+- 3.30.42 (sim 0.844) — self-resonance: the deed follows its doer only and touches no other; the Lord is stained by an evil deed.
+- 3.32.21 (sim 0.869) — cross-echo: the Ordainer apportions to mortals the fruit of their former deeds, by instrumental causes.
+- 3.92.24 (sim 0.858) — cross-echo: Dhṛtarāṣṭra's sons, mastered by unrighteousness and delusion, will perish like the Daityas — of this there is no doubt.
+- 3.120.8 (sim 0.858) — cross-echo: the Dharma-born king, steadfast in truth and generous, may fall from his kingdom.
+- [arjunabhigamanaparva_3_30_21-40.md](arjunabhigamanaparva_3_30_21-40.md) § Story Analysis (katha lex) — lead-in: Draupadī's rival cosmology of total dependence, from which these verses draw their conclusion.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=30, verses 41–43; Sanskrit p.488, English md spread p.489 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0482-0496.txt). Census: 3 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.31.40–3.31.42. The forward chain link to arjunabhigamanaparva_3_31_1-20.md is written conventionally though that file does not yet exist (orchestrator resolves at close-out). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

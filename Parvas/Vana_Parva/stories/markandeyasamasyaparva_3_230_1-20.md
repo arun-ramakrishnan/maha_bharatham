@@ -160,8 +160,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 230): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.230.1 (sim 0.874) — self-resonance: Mārkaṇḍeya said: then the six goddesses, wives of the Seven Seers, approached Mahāsena, who was graced with splendour and radiance.
+- 3.230.6 (sim 0.833) — self-resonance: Skanda said: you are indeed my mothers, O blameless ones, and I am your son; whatever you desire shall surely come to pass for you.
+- 3.230.19 (sim 0.834) — self-resonance: the Mothers said: we desire to feed upon the offspring of those very Mothers — grant them to us, along with yourself, and those fierce hosts that follow you.
+- 3.228.8 (sim 0.841) — cross-echo: then the Seven Sages, hearing that a son of mighty splendor had been born, abandoned those six wives, sparing only Arundhatī.
+- 3.228.23 (sim 0.836) — cross-echo: honoring them and granting their heart's desires, Mahāsena — mightiest of the mighty — beheld his father Agni approaching.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `12_markandeyasamasyaparva_3_230_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

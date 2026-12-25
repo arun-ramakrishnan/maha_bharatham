@@ -130,8 +130,15 @@ Kumbhakonam Vulgate adhyāya 237, verses 21–31, correspond to BORI CE 3.225.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.237.21 (sim 0.866) — self-resonance: Duryodhana, Śakuni, the Sūta's son and dim-witted Duḥśāsana see only the honey and not the sheer precipice — nor do they behold Vṛkodara and Dhanañjaya.
+- 3.237.24 (sim 0.871) — self-resonance: through what the master of dice wrought so unrighteously, through the upright Pāṇḍava's restraint, and through me who followed the will of my wicked son, this hour of doom has begun.
+- 3.237.23 (sim 0.845) — self-resonance: when a field is well plowed, the seed duly sown, and the sky rains in due season, how could a harvest fail to appear, save through destiny? No other cause exists.
+- 3.92.24 (sim 0.843) — cross-echo: the sons of Dhṛtarāṣṭra, mastered by unrighteousness and delusion, shall swiftly perish like the Daityas — of this there is no doubt.
+- 3.9.1 (sim 0.837) — cross-echo: Dhṛtarāṣṭra spoke: neither did I approve of this calamity sprung from the dice; I deem myself dragged into it and made to act by Destiny.
+- 3.4.21 (sim 0.838) — cross-echo: let Duryodhana, Śakuni and the charioteer's son wait upon the sons of Pāṇḍu with affection, and Duḥśāsana beg pardon of Bhīmasena and Drupada's daughter in the midst of the assembly.
+- [kirmiravadhaparva_3_4_21-27.md](kirmiravadhaparva_3_4_21-27.md) § Story Analysis (katha lex) — lead-in: the failure of peace staged as a quarrel between a brother and a cousin who love the same family differently, behind this doom reckoning.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `31_ghosayatratparva_3_237_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

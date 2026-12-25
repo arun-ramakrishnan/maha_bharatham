@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 163 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.163.1 (sim 0.872) — self-resonance: Kubera said: O Yudhiṣṭhira, fortitude, diligence, place, time, and prowess — this is the fivefold ordinance governing the order of the world.
+- 3.163.2 (sim 0.819) — self-resonance: steadfast in fortitude and diligent each in his own duty, O Bhārata, men in the Kṛta Age.
+- 3.163.3 (sim 0.844) — self-resonance: a Kṣatriya who possesses fortitude, knows place and time.
+- 3.163.4 (sim 0.827) — self-resonance: the man who conducts himself thus in all his undertakings, O Pārtha, wins fame in this world, O hero, and a blessed path.
+- 3.163.5 (sim 0.819) — self-resonance: awaiting the right juncture of place and time, Śakra, the slayer of Vṛtra, put forth his prowess and attained sovereignty.
+- 3.314.92 (sim 0.838) — cross-echo: Yudhiṣṭhira said: knowledge is direct awakening to ultimate truth; tranquility is stillness of the heart.
+- 3.197.2 (sim 0.838) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `37_yaksayuddhaparva_3_163_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

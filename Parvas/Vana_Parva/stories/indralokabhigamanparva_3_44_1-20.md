@@ -164,8 +164,14 @@ Vulgate adhyāya 44 is wholly Kumbhakonam-only † and is absent from BORI CE; i
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.44.4 (sim 0.831) — self-resonance: thus instructed, the king of the Gandharvas answered "So be it," and, taking leave of Vāsava, went to the noble apsaras Urvaśī.
+- 3.44.1 (sim 0.827) — self-resonance: once, indeed, Vāsava, the lord of the gods, perceiving that Pārtha's gaze remained fixed upon Urvaśī, spoke in private to Citrasena.
+- 3.44.17 (sim 0.812) — self-resonance: having dismissed the Gandharva, her heart fulfilled, the sweetly smiling Urvaśī bathed, burning with longing to woo Pārtha.
+- 3.40.26 (sim 0.817) — lead-in: "Go to heaven!" — thus bidden by the Three-eyed Lord, Arjuna bowed down with his head, O king, and gazed upon Bhava with joined palms.
+- 3.41.43 (sim 0.810) — lead-in: then the King of the Gods, whose voice resounded like a celestial kettledrum, addressed Pārtha of untiring deeds, comforting him with gentle words.
+- [indralokabhigamanparva_3_44_61-79.md](indralokabhigamanparva_3_44_61-79.md) § Storyline (katha sim 0.884) — forward: Arjuna solemnly declares to Urvaśī that Kuntī, Mādrī and Śacī are equal in reverence to him, but she, as the mother of his race, is even more venerable; he bids her depart in peace, bowing his head to her feet.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=44, verses 1–20; Sanskrit pp. 766–772; English md spreads pp. 767–773 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0754-0768.txt and even_0770-0784.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Kumbhakonam-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

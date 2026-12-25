@@ -171,8 +171,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.134.1 (sim 0.858) — self-resonance: Lomaśa said: behold, O sons of Pāṇḍu, the hermitage of him who is famed on earth as Śvetaketu, son of Uddālaka.
+- 3.134.2 (sim 0.818) — self-resonance: here Śvetaketu beheld Goddess Sarasvatī face to face in human form; and as she stood ready, saying I shall impart speech.
+- 3.134.3 (sim 0.829) — self-resonance: in this age there were two sages, foremost among knowers of Brahman, uncle and nephew: Aṣṭāvakra.
+- 3.134.6 (sim 0.845) — self-resonance: Yudhiṣṭhira said: of what great power was that Brahmin who vanquished such a Vandi?
+- 3.134.8 (sim 0.819) — self-resonance: Lomaśa said: Uddālaka had a single disciplined disciple named Kahoḍa, O king; devoted to service and obedient to his preceptor.
+- 3.134.16 (sim 0.832) — forward: when Uddālaka heard that he had thus been submerged in the waters by the bard in debate, he said to Sujātā then and there.
+- 3.136.25 (sim 0.810) — cross-echo: Aṣṭāvakra said: by this very man were learned Brahmins plunged into the waters after being bested in debate.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `17_tirthayatratparva_3_134_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

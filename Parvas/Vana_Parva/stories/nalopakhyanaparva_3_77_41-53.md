@@ -144,8 +144,15 @@ BORI CE mapping per the spread collation: vv.41–53 = BORI CE 3.79.1–13 one-t
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.77.22 (sim 0.802) — lead-in: Vaiśampāyana said: thereupon the glad-hearted king spoke to Bṛhadaśva: O Revered One, I long to learn the Heart of Dice in its true essence!
+- 3.77.23 (sim 0.813) — lead-in: addressed thus by the son of Kuntī, the great sage Bṛhadaśva thereupon bestowed the Heart of Dice upon the great-souled Pāṇḍava.
+- 3.77.41 (sim 0.843) — self-resonance: then, having heard the entire tale of Hariścandra, the king, banner of earthly lords, cast off his sorrow and roamed happily anew, recalling Hariścandra.
+- 3.77.49 (sim 0.823) — self-resonance: having received the Heart of Dice, Kuntī's son Yudhiṣṭhira was glad of heart, O king, joined with Bhīmasena and the rest.
+- 3.77.43 (sim 0.821) — self-resonance: when Bṛhadaśva had departed, Yudhiṣṭhira heard of the ambidextrous Pārtha, the wise hero, engaged in fierce austerity and subsisting on air alone.
+- 3.77.42 (sim 0.807) — self-resonance: having thus related the stories centering on Hariścandra and Nala and taken leave of all the Pāṇḍavas, Bṛhadaśva departed; having spoken, the great ascetic went swiftly to a lake.
+- 3.219.37 (sim 0.837) — cross-echo: Yudhiṣṭhira said: most wondrous is this incomparable narrative of righteousness, O Brahmin, which you have related, O foremost among all knowers of dharma.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

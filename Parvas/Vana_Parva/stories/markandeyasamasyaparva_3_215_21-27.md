@@ -108,8 +108,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 215 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.215.23 (sim 0.900) — self-resonance: the body of man is beheld as a chariot, the Self as its controller, and the senses are called the steeds; heedful and skilled with those noble horses.
+- 3.215.24 (sim 0.875) — self-resonance: that resolute sage who holds fast the reins of the six turbulent senses yoked to the Self — he indeed is the supreme charioteer.
+- 3.215.22 (sim 0.860) — self-resonance: he who establishes sovereignty over the six faculties to be yoked within the Self — that conqueror of the senses is never touched by sins.
+- 3.215.21 (sim 0.842) — self-resonance: through attachment to the senses a man beyond doubt incurs grievous fault; yet by thoroughly curbing those very senses, he attains supreme perfection.
+- 3.215.12 (sim 0.840) — lead-in: whatever is apprehended by the senses is known as the Manifest; that which transcends the senses and is grasped only through inferential marks.
+- 3.203.98 (sim 0.850) — cross-echo: hard indeed is the purification of the six sense-faculties beginning with sight; most restless and hardest of all to conquer among them, O king of kings, is the mind.
+- 3.2.66 (sim 0.842) — cross-echo: even while knowing better, a man is carried away by the ravishing senses, like a bewildered charioteer dragged off by unruly, unbroken horses.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `40_markandeyasamasyaparva_3_215_21-27.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -170,8 +170,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.93.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.93.1 (sim 0.843) — self-resonance: Vaiśampāyana said: dwelling thus united in various places, O protector of the earth, those heroes gradually arrived at sacred Naimiṣa.
+- 3.93.2 (sim 0.839) — self-resonance: then, having performed ritual ablutions in the holy fords of the Gomatī, O king, the Pāṇḍavas gifted cattle and wealth.
+- 3.93.4 (sim 0.838) — self-resonance: and having sojourned at Kālakoṭi and upon the mountain Viṣaprastha, O ruler of the earth, all the Kauravas performed their sacred bath.
+- 3.93.6 (sim 0.810) — self-resonance: at the confluence of the Gaṅgā and the Yamunā, those great-souled men, steadfast in their vows and freed from all sins.
+- 3.93.7 (sim 0.818) — self-resonance: then, O king, the sons of Pāṇḍu proceeded together with the Brahmins to the altar of Prajāpati, frequented by hosts of ascetics.
+- 3.93.11 (sim 0.821) — self-resonance: there lies the divine peak Pavitrakūṭa, the sacred mountain, and that exceedingly holy ford, the incomparable Brahmasaras.
+- 3.24.20 (sim 0.838) — cross-echo: approaching the enchanting river Bhogavatī, he beheld in that forest — the dwelling of upholders of dharma — countless throngs.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `61_tirthayatratparva_3_93_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

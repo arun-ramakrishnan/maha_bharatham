@@ -86,8 +86,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 161 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.161.81 (sim 0.885) — self-resonance: "Leaping up into the sky and whirling his mace swiftly, that mighty-armed hero roared at the van of battle and hurled it."
+- 3.161.83 (sim 0.871) — self-resonance: "All beings beheld that Rākṣasa of terrible strength, struck down by Bhīmasena's might, like a bull slain by a lion."
+- 3.161.82 (sim 0.854) — self-resonance: "Flung with the velocity of the wind like Indra's thunderbolt by Indra himself, it slew the Rākṣasa, struck the earth, and fell like a destructive spell."
+- 3.161.84 (sim 0.847) — self-resonance: "Seeing him slain upon the earth, the surviving night-stalkers raised a fearful wail of distress and fled toward the eastern quarter."
+- 3.161.57 (sim 0.846) — lead-in: "The pikes, spears, and battle-axes hurled by those masters of great illusion, Bhīma severed right there with broad-headed arrows of fearful velocity."
+- 3.161.61 (sim 0.845) — lead-in: "Severed by weapons discharged with the strength of Bhīma's arms, the bodies and heads of Yakṣas and Rākṣasas were seen scattered."
+- 3.158.69 (sim 0.867) — cross-echo: then mighty-armed Bhīma, equal to an immortal, lifted him up with both arms and dashed him violently down upon the earth.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `32_yaksayuddhaparva_3_161_81-84.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

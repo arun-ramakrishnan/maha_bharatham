@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 193 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.193.81 (sim 0.856) — self-resonance: sons will slay their own mother and father when the Yuga decays, and wives, relying upon their sons, will murder their own husbands.
+- 3.193.89 (sim 0.833) — self-resonance: then, while that tumultuous collision of the Yuga's decay is underway, the world headed by the twice-born will gradually begin to arise anew.
+- 3.193.84 (sim 0.812) — self-resonance: whirlwind-crows, serpents, birds of omen, and wild beasts and fowl alike will utter harsh, inauspicious cries when the end of the Yuga is at hand.
+- 3.193.82 (sim 0.812) — self-resonance: out of season, O great King, Rāhu will assail the sun, and at the end of the Yuga wildfire will blaze forth on every side.
+- 3.193.28 (sim 0.832) — lead-in: a son having slain his father, and a father having slain his son — and wives too slaying their husbands, sons, and kin when the Yuga decays — shall boast loudly without a tremor.
+- 3.273.35 (sim 0.825) — cross-echo: when the end of the cosmic age arrives, as the Fire of Time he consumes the entire universe — mountains, oceans, continents, forests, and groves — burning up everything.
+- [tirthayatratparva_3_106_1-20.md](tirthayatratparva_3_106_1-20.md) § Storyline (katha sim 0.837) — cross-echo: hearing the voice from the sky, King Sagara does everything just as instructed, with steadfast faith, O bull of the Bharatas.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `49_markandeyasamasyaparva_3_193_81-98.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

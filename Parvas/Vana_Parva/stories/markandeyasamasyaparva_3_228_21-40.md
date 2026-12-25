@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 228): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.228.23 (sim 0.834) — self-resonance: honoring them and granting their heart's desires, Mahāsena — mightiest of the mighty — beheld his father Agni approaching.
+- 3.228.27 (sim 0.812) — self-resonance: Agni himself, assuming the goat-faced form of Naigameya, rich in offspring, amused the mountain-dwelling boy as though with playthings.
+- 3.228.24 (sim 0.810) — self-resonance: duly honored by him along with the host of Mothers, the auspicious Fire-god stood surrounding and protecting Mahāsena.
+- 3.228.25 (sim 0.807) — self-resonance: and among all those Mothers, the fierce goddess born of wrath, holding a trident in her hand, guarded Skanda like a nurse protecting her own son.
+- 3.228.21 (sim 0.791) — self-resonance: reflecting "he is impossible to overcome", they took refuge in him alone and said: you are our son, for by us is the universe upheld!
+- 3.228.53 (sim 0.820) — forward: therefore people on earth call Skanda the newborn Kumāra, and mighty worshippers everywhere adore Rudra, Agni, Umā, and Svāhā.
+- 3.229.35 (sim 0.814) — cross-echo: the twice-born declare that Agni is Rudra, and therefore Skanda is the son of Rudra; thus is that exceedingly radiant, wondrous-looking Kumāra celebrated.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `07_markandeyasamasyaparva_3_228_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

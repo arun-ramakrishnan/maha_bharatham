@@ -114,8 +114,13 @@ BORI CE mapping per the spread collation (spreads 5–6, pages 2246–2249 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.140.27 (sim 0.826) — self-resonance: whereas this sage Raibhya, pleasing his teachers through hardship and his own labor, attained the supreme Veda by service in his youth.
+- 3.140.24 (sim 0.826) — self-resonance: then Yavakrīta spoke to the gods headed by Agni: I have thoroughly mastered the Veda and observe the sacred vows; now grant me the boons I seek.
+- 3.140.22 (sim 0.822) — self-resonance: as well as the resurrection of both Bharadvāja and Yavakrīta, and the enduring establishment of the solar Veda upon the earth for the twice-born.
+- 3.140.28 (sim 0.825) — cross-echo: Lomaśa said: having spoken thus to Yavakrīta and having restored them all to life, the gods with Agni at their head returned to their own abodes.
+- 3.137.41 (sim 0.829) — cross-echo: Lomaśa said: Indra granted to that great ascetic the boons he had requested: the Vedas shall shine forth as desired to the twice-born without study.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `31_tirthayatratparva_3_140_21-30.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: vv.41–54 = BORI CE 3.75.11–24 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.74.2 (sim 0.834) — lead-in: then Damayantī, tormented by grief yet trembling with eager hope that he was Nala, dispatched Keśinī once more into her mother's presence:
+- 3.74.44 (sim 0.835) — self-resonance: worthy of you is Bhīma's daughter, and worthy of her are you, O lord of earth! Harbor no doubt in this — be united with your wife!
+- 3.74.52 (sim 0.830) — self-resonance: then Damayantī's mother, O king, joyfully recounted to Bhīma everything that had transpired between Damayantī and Nala.
+- 3.74.57 (sim 0.829) — self-resonance: and Damayantī too, regaining her husband, was utterly refreshed and restored, like the earth with half-grown crops upon receiving rain.
+- 3.74.49 (sim 0.828) — self-resonance: King Nala too, shining once more in splendor as of old, embraced Bhīma's daughter and lovingly greeted his two children as was fitting.
+- 3.74.53 (sim 0.827) — self-resonance: and the great king Bhīma said: tomorrow at dawn, after Nala has performed his purifying bath and rested happily united with Damayantī, I shall behold him.
+- 3.75.9 (sim 0.838) — cross-echo: Ṛtuparṇa too heard that Nala, who had gone disguised as Bāhuka, was reunited with Damayantī, and that lord of men rejoiced.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 74 --lo 41 --hi 59`). The extract flagged `missing_sk=[51, 59]` (two OCR marker gaps supplied as store-cell fallbacks, quoted verbatim with markers). v.55's store cell duplicates v.51; left untouched. No store, OCR, COVERAGE, nav or helper files were edited in this session.

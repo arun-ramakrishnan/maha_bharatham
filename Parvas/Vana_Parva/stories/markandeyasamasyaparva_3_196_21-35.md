@@ -138,8 +138,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 196 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.196.22 (sim 0.857) — self-resonance: gods, Dānavas, Gandharvas, men, serpents, and Rākṣasas — all alike undergo reversal of fortune: what indeed could be more grievous than that?
+- 3.196.21 (sim 0.857) — self-resonance: this too is directly before your own eyes, O god Śatakratu — how the reversal of lineage overtakes even prosperous upstarts!
+- 3.196.24 (sim 0.852) — self-resonance: such wide-spreading disorder is seen throughout the world: men poor in wisdom rejoice, while the learned and discerning suffer.
+- 3.196.5 (sim 0.829) — lead-in: therefore I desire, O venerable sir, to hear recounted truthfully by you that meeting of Baka and Śakra, which treats of both happiness and sorrow.
+- 3.186.17 (sim 0.850) — cross-echo: overcome by lust and wrath, subsisting by deceit and sham, and overwhelmed by greed and delusion, mortals were thereupon forsaken by the gods.
+- 3.31.13 (sim 0.843) — cross-echo: before your very eyes you behold these sages endowed with divine yoga, able both to curse and to bless, mightier even than the gods.
+- [arjunabhigamanaparva_3_30_1-20.md](arjunabhigamanaparva_3_30_1-20.md) § Storyline (katha sim 0.850) — cross-echo: Draupadī said: homage to the Ordainer and to the Disposer, who have wrought this bewilderment in you — by deeds is this world fashioned.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `58_markandeyasamasyaparva_3_196_21-35.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

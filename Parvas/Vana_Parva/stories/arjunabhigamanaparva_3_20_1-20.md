@@ -133,8 +133,15 @@ Vulgate 3.20.1–20 ↔ BORI CE 3.21.1–18 with recombined verses: verified fro
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.20.1 (sim 0.853) — self-resonance: when your great Rājasūya sacrifice had concluded, I returned to the Ānarta city, now freed from siege.
+- 3.20.2 (sim 0.837) — self-resonance: I beheld Dvārakā stripped of its splendor, devoid of Vedic recitation and vaṣaṭ offerings, its noble women stripped of ornaments.
+- 3.20.9 (sim 0.835) — self-resonance: know that I am setting forth for the destruction of King Śālva; without slaying him, I shall not return to the city of Dvāravatī.
+- 3.14.2 (sim 0.834) — lead-in: I had gone forth to destroy Saubha, the city of Śālva, O bull of the Bharatas; hear from me the reason why.
+- 3.15.1 (sim 0.831) — cross-echo: tell me in full detail, O mighty-armed high-minded Vāsudeva, of the destruction of Saubha, for I am never sated as you speak.
+- 3.13.1 (sim 0.837) — cross-echo: you would never have fallen into this dire affliction, O lord of the earth, had I been present in Dvārakā at that time.
+- [arjunabhigamanaparva_3_14_1-20.md](arjunabhigamanaparva_3_14_1-20.md) § Storyline (katha sim 0.904) — lead-in: Yudhiṣṭhira asks how Kṛṣṇa's absence came about — where was your sojourn abroad, and what did you do while away.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Yudhiṣṭhira (v.19), Bhava (v.12) and horses Śaibya–Sugrīva (v.13) character studies.

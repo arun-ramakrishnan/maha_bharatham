@@ -120,8 +120,14 @@ BORI CE mapping per the spread collation (spreads 5–6, pages 2278–2281 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.143.21 (sim 0.859) — self-resonance: in his own valor, that slayer of foes follows close upon mighty Saṃkarṣaṇa, upon you, O unconquered Bhīma, and upon Vāsudeva himself;
+- 3.143.22 (sim 0.847) — self-resonance: he who in strength of arm and majesty is Purandara's peer, the Wind in speed, the Moon in countenance, and eternal Death in wrath
+- 3.143.23 (sim 0.843) — self-resonance: all of us, O mighty-armed hero, longing to behold that tiger among men, shall enter Mount Gandhamādana.
+- 3.143.24 (sim 0.824) — self-resonance: we shall behold that supreme mountain, ever inhabited by yakṣas, where lies Viśālā Badarī, the hermitage of Nara and Nārāyaṇa.
+- 3.143.27 (sim 0.823) — self-resonance: thither we shall all go, O Bhīma, seeking Arjuna's abode, armed and girt with swords, accompanied by brāhmaṇas of great vows.
+- 3.157.12 (sim 0.847) — cross-echo: how, O Bhīma, shall we proceed onward over this impassable Gandhamādana, the dwelling of Vaiśravaṇa? Let our course herein be deliberated.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `36_tirthayatratparva_3_143_21-29.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

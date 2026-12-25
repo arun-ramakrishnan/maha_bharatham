@@ -159,8 +159,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 200 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.200.6 (sim 0.856) — self-resonance: the dove spoke: O venerable sir, I take refuge in you, fearing this hawk; save my life, best of kings.
+- 3.200.1 (sim 0.838) — self-resonance: Vaiśampāyana said: let us go down to earth and test the king, in a conversation among the gods.
+- 3.200.5 (sim 0.821) — self-resonance: the mighty king shall bestow great wealth and perform expiation for his sons.
+- 3.133.30 (sim 0.829) — cross-echo: the hawk said: I am Indra; and this dove is Agni, bearer of oblations.
+- 3.132.23 (sim 0.819) — cross-echo: wishing to prove the great-souled Uśīnara, the two givers of boons approached the sacrifice, Indra and Agni.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `62_markandeyasamasyaparva_3_200_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

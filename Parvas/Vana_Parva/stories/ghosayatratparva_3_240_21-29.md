@@ -112,8 +112,13 @@ Kumbhakonam Vulgate adhyāya 240, verses 21–29, correspond to BORI CE 3.240.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.240.22 (sim 0.830) — self-resonance: addressed thus by Śakuni, Dhṛtarāṣṭra, lord of men, gave leave to Duryodhana and his counselors — yet not willingly.
+- 3.240.29 (sim 0.858) — self-resonance: marching forth with all his mounts and vehicles toward Lake Dvaitavana, King Duryodhana then pitched camp at the distance of a single gavyūti.
+- 3.240.24 (sim 0.822) — self-resonance: he was accompanied by Duḥśāsana and the shrewd Saubala, surrounded by his other brothers and by women by the thousands.
+- 3.1.10 (sim 0.820) — lead-in: thus vanquished at dice and provoked by the wicked-souled sons of Dhṛtarāṣṭra together with their ministers, the Pārthas departed from the Elephant-named City.
+- 3.25.1 (sim 0.831) — cross-echo: having reached that forest, those royal princes, though bred to ease, accepted that arduous dwelling and roamed like equals of Indra through the auspicious sāla groves.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `37_ghosayatratparva_3_240_21-29.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

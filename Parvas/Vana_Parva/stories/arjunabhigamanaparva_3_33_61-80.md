@@ -140,8 +140,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.33.61 (sim 0.882) — self-resonance: knowing thus that everything belongs to the strong, slay your foes, mighty-armed one — they who have taken their stand upon the vilest fraud.
+- 3.33.63 (sim 0.873) — self-resonance: even a mighty warrior wages war through resolute mettle, not by mere bulk nor bluster; stand firm in mettle, O Pāṇḍava.
+- 3.33.74 (sim 0.865) — self-resonance: not so much by asceticism does a Kṣatriya attain the higher worlds as by open battle — whether through victory or through the other outcome.
+- 3.33.52 (sim 0.872) — lead-in: embrace your own dharma and slay the assembled foes; together with me and Pārtha lay waste this forest of the Dhārtarāṣṭras.
+- 3.33.87 (sim 0.864) — forward: heroes fierce as venomous serpents, as Vṛtra's slayer marches with the Maruts — crushing your foes as Indra crushed the Asuras, seize back royal fortune.
+- 3.29.36 (sim 0.859) — cross-echo: he who, reviled, struck and provoked by one stronger than himself, yet forbears — that best of men, learned, ever victorious over wrath.
+- [arjunabhigamanaparva_3_33_41-60.md](arjunabhigamanaparva_3_33_41-60.md) § Story Analysis (katha lex) — lead-in: from the theory of the three aims to the concrete choice — Bhīma insists a man must choose either liberation or royal attainment.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=33, verses 61–80; Sanskrit pp. 558, 560, 562, 564, English md spreads pp. 559, 561, 563, 565 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0546-0560.txt and even_0562-0576.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 33 = BORI CE adhyāya 34. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

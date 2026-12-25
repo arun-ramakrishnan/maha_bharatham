@@ -85,8 +85,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 145 Spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.145.23 (sim 0.883) — self-resonance: they all slowly emerged from shelter and came together once more, O Bhārata; and again those heroes set forth toward Mount Gandhamādana.
+- 3.145.7 (sim 0.878) — lead-in: as the heroes were entering Mount Gandhamādana, a fierce wind-driven tempest suddenly broke forth, O lord of the people.
+- 3.145.21 (sim 0.863) — self-resonance: bearing abundant waters strewn with rafts of foam, the mountain streams rushed along with a mighty roar, tearing away the trees.
+- 3.145.3 (sim 0.838) — lead-in: lakes and rivers, mountains and forests, and trees of thick shade they beheld upon the mountain crest.
+- 3.145.11 (sim 0.838) — lead-in: a tremendous roar arose from the wind-shattered trees and other earth-born giants crashing ceaselessly to the ground.
+- 3.145.22 (sim 0.833) — self-resonance: when that uproar ceased and the wind grew calm, when the waters had drained into the low valleys and the sun shone forth again —
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `42_tirthayatratparva_3_145_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -151,8 +151,14 @@ Kumbhakonam Vulgate adhyāya 211, verses 1–20, correspond to BORI CE 3.199.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.211.3 (sim 0.893) — self-resonance: the hunter said: sacrifice, charity, austerity, the Vedas, and truth, O best of twice-born men — these five are ever the purifying foundations within noble conduct.
+- 3.211.1 (sim 0.867) — self-resonance: Mārkaṇḍeya said: then that Brāhmaṇa asked the righteous hunter, O greatly wise one: O best of men, how may I truly understand noble conduct?
+- 3.211.4 (sim 0.860) — self-resonance: those who bring desire and anger under their sway, along with hypocrisy, greed, and crookedness, and who rest content in dharma alone — they are the cultured, esteemed.
+- 3.211.24 (sim 0.845) — forward: the first dharma is that declared by the Veda; the second is set forth in the Dharmaśāstras; and that practiced by the cultured forms the third — such is the threefold mark.
+- 3.210.63 (sim 0.871) — cross-echo: those for whom the five sacred purifiers are mere pious prattle cloaked in righteousness — though everything else be found in them, true cultured conduct is exceeding rare.
+- 3.192.21 (sim 0.841) — cross-echo: whatever noble deeds men perform, O Brahmin — truth, generosity, fierce austerity, and non-violence toward all living beings — by these they attain me.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `30_markandeyasamasyaparva_3_211_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

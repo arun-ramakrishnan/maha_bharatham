@@ -153,8 +153,15 @@ Kumbhakonam Vulgate adhyāya 233, verses 1–20, correspond to BORI CE 3.221.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.233.1 (sim 0.855) — self-resonance: Yudhiṣṭhira said: O Blessed One, best of the twice-born, I wish to hear the names of this great-souled lord that are celebrated throughout the three worlds.
+- 3.233.2 (sim 0.849) — lead-in: Vaiśampāyana said: addressed thus by the son of Pāṇḍu in the presence of the sages, the blessed Mārkaṇḍeya, great-souled and rich in austerity, spoke these words.
+- 3.233.3 (sim 0.859) — self-resonance: he is Āgneya, the son of Fire, and Skanda; blazing in renown and free from affliction; peacock-bannered, righteous-souled, Lord of all beings, and crusher of Mahiṣa.
+- 3.233.4 (sim 0.820) — self-resonance: he is conqueror of desire, granter of wishes, beloved, true of speech, and Lord of the worlds; ever-youthful, swift, pure, fierce, and radiant of hue.
+- 3.233.17 (sim 0.821) — self-resonance: eternal even among the eternal, Lord even of lords and wielder of a terrible bow; maker of cosmic order, destroyer of Diti's sons, vanquisher of foes.
+- 3.203.64 (sim 0.851) — cross-echo: Yudhiṣṭhira said: again and again, O knower of dharma, O lord, do I long to hear sacred discourses grounded in dharma as narrated by you.
+- 3.203.43 (sim 0.849) — cross-echo: Vaiśampāyana said: filled with eager wonder, Yudhiṣṭhira, together with his younger brothers, questioned the great-souled Mārkaṇḍeya once more.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `22_markandeyasamasyaparva_3_233_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

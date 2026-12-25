@@ -142,8 +142,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.33.1 (sim 0.850) — self-resonance: having heard the words of Yājñasenī, intolerant Bhīmasena, sighing heavily and striding near in anger, spoke to the king.
+- 3.33.2 (sim 0.836) — self-resonance: tread the noble, righteous path befitting true men; deprived of dharma, kāma and artha, what purpose have we in dwelling in a penance-grove?
+- 3.33.3 (sim 0.830) — self-resonance: neither by righteousness, uprightness nor prowess was that kingdom taken — by fraudulent dice was it stolen by Duryodhana.
+- 3.33.82 (sim 0.822) — forward: like milk poured into a dog-skin bag, or the Veda in an unrighteous outcaste — even so is kingship in Duryodhana.
+- 3.237.18 (sim 0.837) — cross-echo: through this forest exile Bhīma's wrath swells ever fiercer like fire fanned by the wind, while the son of Dharma will never harbor an evil thought.
+- 3.27.20 (sim 0.841) — cross-echo: beholding Bhīmasena brooding in sorrow as a forest-dweller, why does your wrath not swell now that the hour has come?
+- [arjunabhigamanaparva_3_34_1-20.md](arjunabhigamanaparva_3_34_1-20.md) § Storyline (katha sim 0.908) — forward: Yudhiṣṭhira, steadfast in his vow of truth and armed with fortitude, answers Bhīmasena, conceding his words are true and wound him like darts.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=33, verses 1–20; Sanskrit pp. 534, 536, 538, 540, English md spreads pp. 535, 537, 539, 541 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0530-0544.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 33 = BORI CE adhyāya 34. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

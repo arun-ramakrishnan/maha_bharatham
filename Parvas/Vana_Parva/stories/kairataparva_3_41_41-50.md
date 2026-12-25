@@ -115,8 +115,13 @@ Vulgate adhyāya 41 = BORI CE adhyāya 42 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.41.42 (sim 0.841) — self-resonance: he duly received from Kubera a celestial weapon.
+- 3.41.41 (sim 0.824) — self-resonance: held in readiness for your sake; you alone are worthy to bear it.
+- 3.41.48 (sim 0.824) — self-resonance: he worshiped the assembled World-Guardians with homage of water and fruits.
+- 3.36.31 (sim 0.834) — cross-echo: having obtained this lore, Arjuna shall accomplish his goal in quest of celestial weapons.
+- 3.42.29 (sim 0.840) — cross-echo: having taken leave of the mountain, he mounted the celestial chariot, blazing.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=41, verses 41–50; Sanskrit pp. 726, 728; English md spreads pp. 727, 729 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0722-0736.txt). Census: 10 verses, 2 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: v.41 KM-only, 3.42.34–3.42.42. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

@@ -109,8 +109,13 @@ BORI CE mapping per the spread collation: Adhyāya 123, Spreads 5–6 (3.123.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.123.21 (sim 0.848) — self-resonance: then the lord of the earth, with palms joined in supplication, pleaded for his army's sake: what this child has done in ignorance, forgive it, O sage.
+- 3.123.24 (sim 0.836) — self-resonance: Lomaśa said: understanding the sage's command, Śaryāti without hesitating bestowed his daughter upon that great-souled Cyavana in formal marriage.
+- 3.123.22 (sim 0.833) — self-resonance: then Cyavana the Bhārgava spoke thus to the protector of the earth: out of arrogance I was pierced by her, brimming with pride, as she gazed upon me unknowing.
+- 3.123.25 (sim 0.827) — cross-echo: upon accepting the maiden, the blessed sage grew appeased; and the king, having won his favor, returned joyfully to his camp with his army.
+- 3.117.20 (sim 0.838) — cross-echo: on another occasion, O lord, when his sons had likewise gone forth from the hermitage, the heroic Kārtavīrya, sovereign of the Haihayas, came upon it.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `16_tirthayatratparva_3_123_21-27.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

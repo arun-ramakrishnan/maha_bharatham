@@ -108,8 +108,15 @@ Vulgate adhyāya 24 = BORI CE adhyāya 25 (one ahead), markers on Sanskrit p.398
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.24.21 (sim 0.866) — self-resonance: descending from his chariot with his brothers and retinue, that foremost righteous-souled man entered the woodland like Indra entering the triple heaven.
+- 3.24.24 (sim 0.851) — self-resonance: like a father among them, that great-souled king of pure conduct, honored by the ascetics devoted to dharma, took his seat at the root of a great flowering tree.
+- 3.24.26 (sim 0.846) — self-resonance: that great tree, bowed down by canopies of creepers and graced by the five Pāṇḍava bowmen, shone like a mighty mountain.
+- 3.24.20 (sim 0.828) — lead-in: approaching the enchanting river Bhogavatī, he beheld in that forest countless throngs of perfected sages, pure of soul.
+- 3.3.63 (sim 0.835) — cross-echo: having had auspicious blessings pronounced, the Pāṇḍavas, with Dhaumya and hosts of Brahmins, departed for the Kāmyaka forest.
+- 3.25.2 (sim 0.835) — forward: in that wilderness, that noble-hearted bull of the Kurus delighted all the ascetics, sages and foremost Brahmins with abundant roots and fruits.
+- [arjunabhigamanaparva_3_25_1-19.md](arjunabhigamanaparva_3_25_1-19.md) § Storyline (katha sim 0.865) — forward: having reached that forest, the royal princes accepted the arduous dwelling and roamed like Indra's equals through the sāla groves along the Sarasvatī.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): v24 blockquote store-verbatim महाद्वुमस्योपविवेश + word-by-word/Recension note.

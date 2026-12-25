@@ -167,8 +167,13 @@ BORI CE mapping per the spread collation: vv.1–5 = BORI CE 3.66.1–5; v.6 = B
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.66.1 (sim 0.829) — self-resonance: Sudeva said: there is a righteous king of Vidarbha, Bhīma of awesome prowess; this auspicious lady is his daughter, the wife of Nala son of Vīrasena.
+- 3.66.10 (sim 0.840) — self-resonance: Bṛhadaśva said: hearing those words of Sudeva, O lord of the people, Sunandā gently washed away the grime that veiled the lady's countenance.
+- 3.66.4 (sim 0.835) — self-resonance: for Damayantī's sake we have been wandering across this entire earth, and now this young lady has been found in the city of Cedī.
+- 3.65.29 (sim 0.865) — cross-echo: endowed with matching character and youth and graced by equal lineage, the king of Vidarbha sent out his messengers in that quest.
+- 3.52.13 (sim 0.860) — cross-echo: there he beheld the princess of Vidarbha, surrounded by her throng of companions, blazing with beauty of form and radiance.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 66 --lo 1 --hi 20`). The extract flagged `missing_sk=[12, 19]` (OCR marker gaps supplied as store-cell fallbacks, quoted verbatim with markers). No store or OCR edits were made in this session.

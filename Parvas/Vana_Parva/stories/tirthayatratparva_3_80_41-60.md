@@ -183,8 +183,15 @@ Spreads: Spread 9 (3.80.41–45) pages 1352–1353, Spread 10 (3.80.46–50) pag
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.45 (sim 0.847) — self-resonance: reaching Lake Agastya, devoted to worshipping ancestors and gods, and fasting for three nights, O king, one obtains the fruit of an Agniṣṭoma.
+- 3.80.41 (sim 0.833) — self-resonance: entering Jambūmārga, frequented by celestial seers and ancestors, one attains the fruit of a horse-sacrifice and goes to the world of Viṣṇu.
+- 3.80.46 (sim 0.823) — self-resonance: subsisting on greens or fruits, one attains the station of Kumāra; then one should go to Kaṇva's hermitage, graced by Śrī and honoured by the world.
+- 3.80.55 (sim 0.823) — self-resonance: reaching the southern Sindhu, chaste and master of the senses, one attains an Agniṣṭoma and ascends a celestial chariot.
+- 3.80.50 (sim 0.817) — self-resonance: then one should go to Mahākāla, self-restrained and regulated in diet; touching the waters of Koṭitīrtha, one obtains the fruit of a horse-sacrifice.
+- 3.80.44 (sim 0.814) — self-resonance: returning from Jambūmārga, one should go to the hermitage of Sthaṇḍilaka; one never meets an evil fate and goes to the world of Brahmā.
+- 3.80.65 (sim 0.819) — forward: going to the sacred ford Varadāna, O best of Bharatas, where a boon was granted by Durvāsas to Viṣṇu, O Yudhiṣṭhira — bathing at Varadāna, a man obtains the fruit of a thousand kine.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

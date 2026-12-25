@@ -78,8 +78,13 @@ Kumbhakonam Vulgate adhyāya 214, verse 21, corresponds to BORI CE 3.202.21 in t
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.214.21 (sim 0.971) — self-resonance: encompassed completely by all the manifest and unmanifest sense-objects here, this twenty-fourfold totality is the embodied self's ground.
+- 3.214.20 (sim 0.836) — lead-in: together with the five senses, the embodied self, and rajas, sattva, and tamas — this aggregate of seventeen is enumerated.
+- 3.135.27 (sim 0.832) — cross-echo: Aṣṭāvakra said: may that ever-moving wheel of twenty-four joints, six naves, twelve fellies, and threefold motion turn for you.
+- 3.191.6 (sim 0.827) — cross-echo: you behold those fourfold beings rightly shaped by the Supreme Lord, once He has reduced the directions to primordial form.
+- 3.182.23 (sim 0.839) — cross-echo: the serpent said: the fourfold order is an established authority, along with truth and Brahman, non-cruelty, and renunciation.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `38_markandeyasamasyaparva_3_214_21-21.prompt.txt`, using the store cell verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

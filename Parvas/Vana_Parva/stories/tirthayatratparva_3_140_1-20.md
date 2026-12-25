@@ -171,8 +171,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.140.2 (sim 0.862) — self-resonance: that wise king Bṛhaddyumna chose Raibhya's two sons, Arvāvasu and Parāvasu, as his assistants for the sacrificial session.
+- 3.140.1 (sim 0.855) — self-resonance: Lomaśa said: at that very time, the mighty and illustrious king Bṛhaddyumna, a patron of Raibhya, instituted a great sacrifice.
+- 3.140.3 (sim 0.838) — self-resonance: with their father's permission, the two went thither, O son of Kuntī, while Raibhya and the wife of Parāvasu remained behind at the hermitage.
+- 3.140.4 (sim 0.836) — self-resonance: then Parāvasu went home alone wishing to see his wife, and beheld his father in the forest draped in a black antelope skin.
+- 3.140.6 (sim 0.822) — self-resonance: taking him for a wild beast, he slew his own father unwittingly, seeking only to protect his own body.
+- 3.140.10 (sim 0.820) — self-resonance: Arvāvasu said: "Do you indeed conduct the sacrifice of wise Bṛhaddyumna; I shall perform the expiation for Brahmin-slaying on your behalf, with senses controlled."
+- 3.140.19 (sim 0.818) — self-resonance: Lomaśa said: pleased with the conduct of Arvāvasu, O king, the gods chose him above all and cast out Parāvasu.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `30_tirthayatratparva_3_140_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -122,8 +122,14 @@ Units 48 and 49 are Kumbhakonam Vulgate only (†, omitted in BORI CE); 46–47 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is fresh as of 2026-12-20.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.1.42 (sim 0.841) — self-resonance: the citizens turn back and the Pāṇḍavas reach the banyan at Pramāṇa on the Gaṅgā.
+- 3.1.46 (sim 0.850) — self-resonance: sacred fires kindled and Vedic chant opening the night's conversation.
+- 3.1.47 (sim 0.857) — self-resonance: the Brahmins, sweet-voiced as swans, consoling the king and speeding the night.
+- 3.47.5 (sim 0.841) — cross-echo: the Brahmins with and without sacred fires who followed the heroic bowmen into the forest.
+- 3.26.4 (sim 0.838) — cross-echo: bowstring twang and brahmaghoṣa together, kṣatra united with brahma in this camp.
+- 3.37.49 (sim 0.835) — cross-echo: homage to Dhātṛ and Vidhātṛ with Dharma, Sun and Fire attending the forest journey.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 (store cells verbatim) + md spread `Adhyayas_1_315.md` pages 20–23 (Spreads 9–10) + OCR chunks `even_0018-0032.txt` (pages 20 and 22). Source extraction reports no missing English/Sanskrit and no store mismatches beyond the printed OCR forms noted above. Grammar gate and bulk judge to run before status moves from draft.

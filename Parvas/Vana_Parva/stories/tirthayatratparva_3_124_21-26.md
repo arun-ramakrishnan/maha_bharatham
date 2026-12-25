@@ -109,8 +109,14 @@ BORI CE mapping per the spread collation: Adhyāya 124, Spread 5 (3.124.21–26)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.124.23 (sim 0.868) — self-resonance: having regained his wife and the youth and beauty he desired, the greatly radiant Cyavana, filled with joy, spoke these words to the twin Nāsatyas.
+- 3.124.26 (sim 0.853) — self-resonance: hearing this, those two returned to heaven with gladdened hearts, while Cyavana and Sukanyā sported together in bliss like a pair of immortals.
+- 3.124.21 (sim 0.847) — self-resonance: "Either one of the twin Aśvins or Cyavana, O illustrious lady — whichever one your heart desires, choose him, O most lovely one!"
+- 3.124.1 (sim 0.838) — lead-in: Lomaśa said: now after some time had passed, the twin Aśvins among the gods, O king, beheld Sukanyā freshly bathed and uncovered.
+- 3.124.22 (sim 0.824) — self-resonance: carefully beholding all three standing there in identical form, the noble lady, discerning with mind and intellect, chose her own husband.
+- 3.124.24 (sim 0.821) — self-resonance: "Since, though aged, I have been endowed by you two with beauty and youth and have won back this wife of mine,"
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `18_tirthayatratparva_3_124_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -110,8 +110,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 217 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.217.28 (sim 0.868) — self-resonance: there are five venerable gurus, O Brahmin, for a man who aspires to true prosperity: father, mother, the sacred fire, the Self, and the preceptor.
+- 3.217.22 (sim 0.853) — self-resonance: these two, my father and my mother, are my supreme deity, O Brahmin; with flowers, fruits, and choice food I ever keep them delighted, O twice-born one.
+- 3.217.27 (sim 0.846) — self-resonance: regarding these two directly as dharma incarnate and my foremost guru, O best of the twice-born, I tirelessly perform their service at all times, O Brahmin.
+- 3.217.19 (sim 0.830) — lead-in: my father and my mother, O revered one — these two are my supreme deity; whatever ritual duty is owed to the gods, that very service I render unto these two.
+- 3.217.29 (sim 0.822) — self-resonance: whoever conducts himself rightly toward these five, O best of the twice-born, has by that very conduct constantly tended the sacred fires; for one abiding in the householder's stage.
+- 3.217.23 (sim 0.819) — self-resonance: these two alone are for me those sacred fires of which the wise speak; the sacrifices and the four Vedas — all these are embodied for me in them, O Brahmin.
+- 3.218.1 (sim 0.823) — cross-echo: Mārkaṇḍeya said: having thus introduced those two venerable elders — both his mother and his father — to the Brahmin, that righteous-souled hunter once again spoke to the twice-born guest.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `45_markandeyasamasyaparva_3_217_21-29.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

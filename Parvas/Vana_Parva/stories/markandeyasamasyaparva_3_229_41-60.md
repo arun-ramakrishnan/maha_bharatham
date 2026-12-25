@@ -156,8 +156,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 229): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.229.42 (sim 0.845) — self-resonance: that cosmic energy, luster, power, and might that moves all beings marched ahead of him as his Śakti, increasing the victory of the gods.
+- 3.229.41 (sim 0.811) — self-resonance: the rooster bestowed by Agni, adorning his standard and hoisted high upon his chariot, blazed crimson like the fire of time's end.
+- 3.229.46 (sim 0.797) — self-resonance: thus consecrated and splendidly adorned by all the hosts of gods, he shone forth joyful and serene of heart, fair to behold as the full moon.
+- 3.229.39 (sim 0.798) — lead-in: sprung from the mingled radiance of Rudra, Agni, Svāhā, and the six ladies, Skanda, foremost of gods, thus became Rudra's son.
+- 3.233.5 (sim 0.839) — forward: he is unfailing, sinless, terrible, dear, and moon-faced; wielder of the blazing spear, serene of spirit, and the auspicious lord who delights in the cock.
+- 3.233.10 (sim 0.842) — forward: Mārkaṇḍeya said: according to my power, I shall praise the immeasurable Guha, worshipped by gods and sages alike — six-faced, spear-bearing, and supremely heroic.
+- 3.233.15 (sim 0.838) — forward: thousand-headed art thou and infinite of form, thousand-footed and wielder of ten spears; O god, by thine own will thou art the son of Gaṅgā.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `11_markandeyasamasyaparva_3_229_41-60.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

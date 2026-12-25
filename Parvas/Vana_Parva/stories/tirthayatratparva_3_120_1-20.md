@@ -187,8 +187,14 @@ BORI CE mapping per the spread collation: Adhyāya 120 Spread 1 (3.120.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.120.1 (sim 0.881) — self-resonance: Janamejaya said: having met at the sacred ford of Prabhāsa, what did the Pāṇḍavas and the Vṛṣṇis do, and what conversations passed among them there, O ascetic rich in austerity?
+- 3.120.4 (sim 0.873) — self-resonance: then Rāma, bearer of the ploughshare and garlanded with forest blooms, radiant as cow's milk, jasmine, the moon, lotus-fibers, and silver, spoke to the lotus-eyed Kṛṣṇa.
+- 3.120.5 (sim 0.855) — self-resonance: not for prosperity, O Kṛṣṇa, is righteousness practiced by creatures, nor is unrighteousness for ruin, when great-souled Yudhiṣṭhira, wearing matted locks and bark garments, abides.
+- 3.120.2 (sim 0.841) — self-resonance: for they were all great-souled heroes, well versed in every treatise — the Vṛṣṇis and the Pāṇḍavas alike — and cherished friends to one another.
+- 3.120.3 (sim 0.835) — self-resonance: Vaiśampāyana said: having reached Prabhāsa, that sacred ford of the mighty ocean, the heroic Vṛṣṇis gathered around and waited upon the Pāṇḍavas.
+- 3.119.22 (sim 0.844) — cross-echo: with serene mind, he recounted to Kṛṣṇa all the doings of their foes, their dwelling in the forest, and how Pārtha, son of the king of the immortals, had gone to Indra for weapons.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `09_tirthayatratparva_3_120_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -167,8 +167,15 @@ BORI CE mapping per the spread collation: vv.1–5 = BORI CE 3.61.1–5; store v
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.1 (sim 0.850) — self-resonance: Bṛhadaśva said: having struck down that hunter of deer, the lotus-eyed princess set forth into a fearful, desolate wilderness.
+- 3.61.13 (sim 0.837) — self-resonance: Damayantī said: O lion-chested, mighty-armed lord of the Niṣadhas, where, O king, have you gone, leaving me behind in this trackless, empty forest?
+- 3.61.9 (sim 0.837) — self-resonance: there too the daughter of Vidarbha's lord beheld herd upon herd of wild buffaloes, boars, jackals, bears, monkeys, and forest serpents.
+- 3.61.11 (sim 0.834) — self-resonance: that royal daughter, Bhaimī, feared not a single creature there, though she had entered a dreadful wilderness, wasted away by her husband's calamity.
+- 3.61.20 (sim 0.821) — self-resonance: this fierce, gaping-jawed lord of the forest, terrible of form and driven by hunger, menaces me — why will you not come to save me?
+- 3.61.102 (sim 0.829) — forward: drawing near to that noblest of trees, the flowering aśoka in the forest — garlanded with fresh shoots, heart-delighting, and echoing with birdsong.
+- 3.159.37 (sim 0.844) — cross-echo: resonant with deer and birds, graced with manifold trees and vines, frequented by troops of forest monkeys, and enchanting to the heart.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_1-20.md`.

@@ -112,8 +112,13 @@ Vulgate adhyāya 40 = BORI CE adhyāya 41 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.40.21 (sim 0.857) — self-resonance: the weapon waited upon Arjuna, as the attended lord of Umā, three-eyed, is waited upon; he was filled with joy.
+- 3.40.24 (sim 0.830) — self-resonance: gods and Dānavas beheld the blazing, dreadful weapon embodied beside the Pāṇḍava.
+- 3.40.27 (sim 0.852) — self-resonance: the sovereign, self-mastered Mountain-dweller placed it into his keeping.
+- 3.46.24 (sim 0.852) — cross-echo: that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians revealed themselves.
+- 3.237.30 (sim 0.846) — cross-echo: with the Gāṇḍīva bow and celestial weapons in hand, who could withstand him?
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=40, verses 21–28; Sanskrit pp. 706, 708, English md spreads pp. 707, 709 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0706-0720.txt). Census: 8 verses, 2 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.41.19–3.41.26. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

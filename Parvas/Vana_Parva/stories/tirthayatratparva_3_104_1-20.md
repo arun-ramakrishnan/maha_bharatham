@@ -167,8 +167,13 @@ BORI CE mapping per the spread collation: Adhyāya 104, Spreads 1–4 (3.104.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.104.7 (sim 0.849) — self-resonance: seeing the mighty ocean made waterless, all the gods, filled with supreme delight, grasped their finest celestial weapons and praised the seer.
+- 3.104.3 (sim 0.825) — self-resonance: having spoken these words, the unshaken son of Mitra and Varuṇa drank the ocean in wrath before the assembled gods and sages.
+- 3.104.1 (sim 0.833) — self-resonance: Lomaśa said: reaching the ocean, the blessed seer, son of Varuṇa, addressed the assembled gods and sages who had gathered there.
+- 3.109.22 (sim 0.839) — cross-echo: how the Kāleyas were struck down by the thirty gods, O great king, and how the ocean was drunk dry for a great long age thereafter.
+- 3.107.37 (sim 0.833) — cross-echo: his sacrifice fulfilled and acclaimed by all the gods, Sagara adopted the ocean, abode of Varuṇa, as his son and successor in fame.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `06_tirthayatratparva_3_104_1-20.prompt.txt`, using store cells verbatim from the prompt extract (store `Parvas/database/shlokas.duckdb` cells) and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` spreads.

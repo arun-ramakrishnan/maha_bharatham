@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: vv.1–8 = BORI CE 3.56.1–8; v.9 is 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.56.1 (sim 0.841) — self-resonance: Bṛhadaśva said: having thus sealed his pact with Dvāpara, Kali then came to the realm where that king, the lord of Niṣadha, dwelt.
+- 3.56.2 (sim 0.814) — self-resonance: ever watching for an opening, he lingered long in the land of Niṣadha; at last, in the twelfth year, Kali beheld a breach in him.
+- 3.56.3 (sim 0.826) — self-resonance: having relieved himself and sipped water, the Niṣadha king sat to worship the twilight without washing his feet — and in that instant Kali entered him.
+- 3.56.4 (sim 0.866) — self-resonance: having taken possession of Nala, Kali went to Puṣkara's side and spoke to Puṣkara thus: come, play at dice with Nala!
+- 3.56.5 (sim 0.835) — self-resonance: with me at your side, you shall surely vanquish Nala in the game of dice; defeat King Nala and seize the kingdom of Niṣadha for yourself!
+- 3.56.20 (sim 0.859) — self-resonance: thus that dice-match between Puṣkara and Nala dragged on for many months, O Yudhiṣṭhira — and Puṇyaśloka, the king of purifying fame, went on losing.
+- 3.48.16 (sim 0.824) — cross-echo: upon hearing that the Pāṇḍavas had been vanquished at dice, Madhusūdana — the unfallen one — hastened to Kāmyaka and paid honor to the sons of Pṛthā.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_56_1-20.md`.

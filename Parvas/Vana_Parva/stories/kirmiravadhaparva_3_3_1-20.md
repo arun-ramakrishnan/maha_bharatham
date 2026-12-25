@@ -184,8 +184,15 @@ BORI CE numbering diverges from the Vulgate throughout this block. Verse 1 is a 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.3.1 (sim 0.824) — self-resonance: Yudhiṣṭhira approaches Dhaumya with the crisis of feeding the Brahmins who followed into the forest.
+- 3.3.5 (sim 0.760) — self-resonance: Savitṛ's compassion in drawing waters and saps so that hungry beings are sustained.
+- 3.3.9 (sim 0.828) — self-resonance: all food solar in essence, and the summons to take refuge in the Sun.
+- 3.314.120 (sim 0.842) — cross-echo: earth as vessel, sky as lid, sun's fire and the seasons as ladle — the same cosmic dish of nourishment.
+- 3.298.42 (sim 0.839) — cross-echo: Vivasvat's son as impartial lawgiver, echoing the solar order Yudhiṣṭhira is invited to worship.
+- 3.5.21 (sim 0.821) — cross-echo: unboasting truth and equal food shared with one's allies, the ethic behind the king's anxiety.
+- [kirmiravadhaparva_3_3_21-40.md](kirmiravadhaparva_3_3_21-40.md) § Story Analysis (katha lex) — forward: the hymn that 'does not argue; it accumulates,' building on Sūrya as the eye of the universe and open gate of liberation.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 3, verses 1–20 (store cells verbatim after the recorded repairs) + md spread `Adhyayas_1_315.md` pages 59–65 (Spreads 1–4) + OCR chunk `even_0050-0064.txt` (pages 58, 60, 62, 64). Store repairs made before rendering: backup `db-backups/shlokas_backup.pre-3.3.1-20fix.db`, log `Parvas/Vana_Parva/ocr_sanskrit/_store_repairs_20261220.json` — 3.3.5 and 3.3.15 were duplicate-of-earlier cells and were restored from OCR pages 58/62 against the md English (Savitṛ/hunger and Divākara-worship verses); 3.3.1 speaker-heading debris (## वैशंपायन उवाच।) and the stray `I)` (3.3.14) and `१[` (3.3.16) were removed; word-level corruptions were kept. Source extraction (`render_extract.py --parva 3 --adhyaya 3 --lo 1 --hi 20`) still reports `missing_sk=[1, 11]` because the OCR danda markers on pages 58/62 misread १ as ५ and ११ as १५; the corresponding store cells are now correct against the md, so these are OCR-marker artifacts rather than missing text — no `--allow-gaps` was used and the rendered blockquotes come from the repaired store cells. Grammar gate (`story_check.py --grammar --no-cache`): PASS, mismatch=0, coverage 100.0% (floor 90%); scored=199, agree=149, limitation=1, lacuna=4, no_parse=45, of-parsed=99.3%. The no_parse tokens are unresolved sandhi compounds and prefixed or OCR forms the parser's dictionary lacks (e.g. अत्रवीदिदम्, बहुदुःखसमन्वितः, परित्यक्तुम्, तपोयोगसमाधिस्थैः, अनावृतार्गलद्वारम्, म्त्रैर्चन्त्य) and are not defects. One gate triage limitation was recorded in `Parvas/database/grammar_audit_limitations.json` before the final `--no-cache` run: उद्धृता (11) was kept as nom. pl. f. pp. of उत्-√हृ (visarga lost before ह्यापदः) after the parser offered only the nom. sg. f. analysis. Blockquote audit (`render_resync.py --parva 3`): 193 exact matches, drifted 0. Bulk judge not run; status stays draft.

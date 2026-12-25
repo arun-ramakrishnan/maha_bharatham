@@ -155,8 +155,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 161 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.161.42 (sim 0.839) — self-resonance: reaching that rugged, fearsome single-file ascent, the mighty hero climbed the peak towering many palm-trees high in strength.
+- 3.161.41 (sim 0.832) — self-resonance: neither exhaustion, nor cowardice, nor dejection, nor envy ever touches Pārtha, the mighty-armed son of Pāṇḍu, in his ascent.
+- 3.161.46 (sim 0.823) — self-resonance: rising higher than the mountain itself, gleaming with rampart-foundations and watchtowers, resplendent with gates and arches stands the city.
+- 3.155.20 (sim 0.845) — cross-echo: mighty, nobly begotten of the Wind upon Kuntī, valiant, impetuous, destroyer of foes, ever devoted to truth is Bhīmasena the hero.
+- 3.37.69 (sim 0.846) — cross-echo: striding calmly yet irresistibly toward the northern quarter, O bull among the Bharatas, sweeping aside trees, creepers, and rocks in his path.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `30_yaksayuddhaparva_3_161_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

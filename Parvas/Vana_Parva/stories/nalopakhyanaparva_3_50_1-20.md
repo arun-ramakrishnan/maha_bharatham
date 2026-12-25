@@ -174,8 +174,15 @@ BORI CE mapping per the OCR collation: v.1 = 3.50.1; v.2 = 3.50.2 (line 1 Kumbha
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.50.1 (sim 0.839) — self-resonance: Bṛhadaśva said: there once was a king named Nala, the mighty son of Vīrasena — endowed with every cherished virtue, handsome of form, and a master of horses.
+- 3.50.5 (sim 0.809) — self-resonance: even so among the Vidarbhas there dwelt Bhīma, terrible in prowess, heroic and graced with every virtue; yet though he longed for children, he was childless.
+- 3.50.7 (sim 0.803) — self-resonance: longing for offspring and versed in dharma, Bhīma together with his queen gratified that radiant sage with reverent hospitality, O king of kings.
+- 3.50.28 (sim 0.796) — forward: O Damayantī, among the Niṣadhas there is a king named Nala, equal in beauty to the Aśvins; no mortal men are his peer.
+- 3.55.1 (sim 0.821) — cross-echo: Bṛhadaśva said: when Bhīma's daughter had chosen the prince of Niṣadha, the mighty World-Guardians, as they departed, beheld Dvāpara coming toward them along with Kali.
+- 3.61.125 (sim 0.817) — cross-echo: the king of the Vidarbhas is my father, and my husband is the king of the Niṣadhas — the greatly blessed Nala by name; it is that unconquered hero whom I seek.
+- 3.74.49 (sim 0.816) — cross-echo: King Nala too, shining once more in splendor as of old, embraced Bhīma's daughter and lovingly greeted his two children as was fitting.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=50, verses 1–20; Sanskrit pp. 882–888; English md spreads pp. 883–889 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0882-0896.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.50.1–19 mixed as noted. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

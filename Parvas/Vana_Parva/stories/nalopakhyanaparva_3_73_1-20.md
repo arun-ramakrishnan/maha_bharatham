@@ -163,8 +163,13 @@ BORI CE mapping per the spread collation: v.1 = KM-only first pāda († `keśin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.73.2 (sim 0.825) — self-resonance: go once more, O Keśinī, and put Bāhuka to the test: staying close at hand in silence, watch closely all his ways and movements.
+- 3.73.8 (sim 0.823) — self-resonance: Keśinī said: steadfastly pure in all his ways is he! Never anywhere before, O Damayantī, have I seen or even heard of such a man.
+- 3.73.19 (sim 0.861) — self-resonance: suspecting that her own husband Nala stood before her in the guise of Bāhuka, she wept and spoke once more to Keśinī in secret.
+- 3.74.2 (sim 0.859) — cross-echo: then Damayantī, tormented by grief yet trembling with eager hope that he was Nala, dispatched Keśinī once again to observe him.
+- 3.73.18 (sim 0.820) — cross-echo: Bṛhadaśva said: hearing of those deeds of the sacred-famed king, Damayantī deemed that Nala had indeed arrived, betrayed by his signs.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 73 --lo 1 --hi 20`). No marker gaps flagged; v.10 store-cell duplication preserved verbatim. No store, OCR, COVERAGE, nav or helper files were edited in this session.

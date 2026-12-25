@@ -154,8 +154,14 @@ BORI CE mapping per the spread collation (Adhyāya 184): vv.1–17 = BORI CE 3.1
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.184.1 (sim 0.844) — self-resonance: while they were dwelling in that very place, the rainy season arrived — the season that brings the scorching summer to an end and bestows comfort.
+- 3.184.12 (sim 0.826) — self-resonance: nights appeared freed of dust and cooled by lingering autumn clouds, gleaming with throngs of planets and lunar mansions.
+- 3.184.7 (sim 0.810) — self-resonance: from the forest fringes rose the mingled cries of wild boars, deer, and birds, roaring and calling as they were pelted by the downpour.
+- 3.164.37 (sim 0.830) — cross-echo: having thus traversed that trackless sky-path, the radiant Lord, illumining his creatures, once more brings forth the rains.
+- 3.3.30 (sim 0.829) — cross-echo: drawing up with your rays during the summer heat the vital essence of all embodied beings and of all medicinal herbs, you release it once more in the rainy season.
+- 3.145.19 (sim 0.832) — cross-echo: then torrents mingled with hailstones, shrouding every quarter, poured down unceasingly there, driven onward by swift winds.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `18_markandeyasamasyaparva_3_184_1-17.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

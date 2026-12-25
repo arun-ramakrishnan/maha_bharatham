@@ -160,8 +160,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 202, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.202.2 (sim 0.876) — self-resonance: there was indeed a royal sage named Indradyumna who fell from heaven when his merit was exhausted.
+- 3.202.1 (sim 0.819) — self-resonance: Vaiśampāyana said: the sages and the Pāṇḍavas asked Mārkaṇḍeya: is there anyone born earlier than your honor?
+- 3.202.9 (sim 0.859) — self-resonance: thus addressed, he replied to him: there is indeed a lake named Lake Indradyumna; there dwells a crane named Nāḍījaṅgha. He is older than I — ask him.
+- 3.202.20 (sim 0.826) — self-resonance: and heavenly voices were heard addressing Indradyumna: heaven is made ready for you; ascend to your rightful seat! You possess renown.
+- 3.203.1 (sim 0.830) — forward: having heard from the illustrious Mārkaṇḍeya how the royal sage Indradyumna was restored to heaven.
+- 3.197.2 (sim 0.830) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings. To them the great sage Mārkaṇḍeya said: listen now.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `03_markandeyasamasyaparva_3_202_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

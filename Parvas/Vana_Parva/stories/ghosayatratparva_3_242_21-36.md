@@ -149,8 +149,14 @@ Kumbhakonam Vulgate adhyāya 242, verses 21–36, correspond to BORI CE 3.242.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.242.26 (sim 0.840) — self-resonance: foot-soldiers cut to pieces by arrow showers, the Kauravas utterly bewildered by Citrasena's illusion.
+- 3.242.35 (sim 0.839) — self-resonance: thousands of Gandharvas reduced, chariot and all, to sesame splinters, and the Sūta's son leaped down from his car bearing a sword.
+- 3.242.27 (sim 0.837) — self-resonance: every warrior of Dhṛtarāṣṭra's son seemed surrounded by ten Gandharvas at the same time.
+- 3.249.11 (sim 0.844) — cross-echo: Arjuna, Bhīma and the twins poured incessant arrow showers against the Gandharvas.
+- 3.291.7 (sim 0.849) — cross-echo: Rāma slew the rākṣasas with a celestial weapon, and the lord of the rākṣasas fashioned yet another illusion.
+- [arjunabhigamanaparva_3_20_21-40.md](arjunabhigamanaparva_3_20_21-40.md) § Storyline (katha sim 0.880) — cross-echo: wrath entered Kṛṣṇa, and Śālva rains down thousands of arrow-streams, covering soldiers and charioteer.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `41_ghosayatratparva_3_242_21-36.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

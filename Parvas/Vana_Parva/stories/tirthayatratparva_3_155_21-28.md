@@ -110,8 +110,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 155 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.155.21 (sim 0.867) — self-resonance: striking down their varied modes of attack and the weapons of those foes, the great-souled Bhīma slew.
+- 3.155.22 (sim 0.836) — self-resonance: seeing his heroism and strength, his mastery of martial lore and the might of his arms, those champions.
+- 3.155.26 (sim 0.854) — self-resonance: meanwhile those Krodhavaśas, driven back by Bhīma's might, came before the Lord of Wealth and, utterly crestfallen.
+- 3.155.27 (sim 0.801) — self-resonance: hearing their report, the god smiled and addressed the Rākṣasas: let Bhīma take as many lotuses as he pleases for Kṛṣṇā.
+- 3.155.24 (sim 0.809) — self-resonance: like Śakra overcoming the hosts of Dānavas and Daityas, he vanquished those hostile bands in battle by his prowess.
+- 3.155.28 (sim 0.827) — self-resonance: taking leave of the Lord of Wealth, they went back free of anger to that foremost of the Kurus, and beheld Bhīma alone in that lotus pond.
+- 3.272.6 (sim 0.831) — cross-echo: though pelted on every side by dense showers of lances, javelins, and iron arrows hurled by heroic arms.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `11_tirthayatratparva_3_155_21-28.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

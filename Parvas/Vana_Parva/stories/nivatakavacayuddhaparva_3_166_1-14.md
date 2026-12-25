@@ -134,8 +134,15 @@ Kumbhakonam Vulgate adhyāya 166 (Nivātakavacayuddhaparva, “Gandhamādane Arj
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.166.3 (sim 0.883) — self-resonance: mounted upon it was seen the diadem-crowned hero, garlanded and wearing fresh celestial ornaments; Dhanañjaya, equal in might to the wielder of the thunderbolt, came down.
+- 3.166.1 (sim 0.861) — self-resonance: Vaiśampāyana said: then, on a certain day, beholding the chariot of Mahendra yoked with bay steeds suddenly approaching with the brilliance of lightning, joy arose.
+- 3.166.4 (sim 0.851) — self-resonance: having reached the mountain, he who wore the diadem descended from that chariot of Mahendra, and bowed first at the feet of Dhaumya and immediately thereafter at those of Ajātaśatru.
+- 3.166.2 (sim 0.843) — self-resonance: blazing forth and suddenly illuminating the firmament, guided by Mātali, it shone like a great meteor lodged amidst the clouds or like a smokeless leaping tongue of fire.
+- 3.166.11 (sim 0.836) — self-resonance: the great-souled hero gladly gave to his beloved, the mother of Sutasoma, those costly, exquisitely fashioned ornaments resplendent as the sun, which Śakra had bestowed.
+- 3.166.14 (sim 0.828) — self-resonance: having thus recounted in brief his entry into heaven to them, that diadem-crowned hero of pure deeds slept happily through that night together with them.
+- 3.165.1 (sim 0.842) — lead-in: Vaiśampāyana said: as those great-souled ones, steadfast in noble vows, dwelt upon that king of mountains, delight and joy arose in them while longing for the sight of Arjuna.
 ### Pipeline Note
 
 - Authoritative blockquotes: store cells `Parvas/database/shlokas.duckdb` parva 3, adhyāya 166, verses 1–14; verified byte-for-byte (14/14). English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pages 2693, 2695, 2697 (adhyāya 166 spreads 1–3).

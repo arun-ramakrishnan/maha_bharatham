@@ -158,8 +158,15 @@ Kumbhakonam Vulgate adhyāya 187 (Mārkaṇḍeyasamāsyāparva, “Brāhmaṇam
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.187.3 (sim 0.845) — self-resonance: there was once a mighty young king, founder of the Haihaya line's renown and conqueror of hostile citadels, handsome in form, who went roaming on a hunt.
+- 3.187.1 (sim 0.839) — self-resonance: then the sons of Pāṇḍu spoke to great-souled Mārkaṇḍeya: we desire to hear of the greatness of the foremost Brahmins; pray recount it to us.
+- 3.187.6 (sim 0.822) — self-resonance: that lotus-eyed young king, O lord of earth, went straightway into the presence of the renowned kings of the Haihayas.
+- 3.186.1 (sim 0.828) — lead-in: observing that the great sage was ready to speak, the Kuru king Pāṇḍava prompted him in order to call forth his discourse.
+- 3.197.2 (sim 0.873) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.201.1 (sim 0.833) — forward: 'tell me yet again of great magnanimity,' said the Pāṇḍava to Mārkaṇḍeya; then Mārkaṇḍeya related the horse sacrifice of Aṣṭaka, son of Viśvāmitra.
+- [tirthayatratparva_3_99_1-20.md](tirthayatratparva_3_99_1-20.md) § Storyline (katha sim 0.861) — lead-in: Yudhiṣṭhira said: once again I wish to hear in full detail of the deeds of that wise great sage Agastya, O foremost of the twice-born.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `25_markandeyasamasyaparva_3_187_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

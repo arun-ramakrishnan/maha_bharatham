@@ -151,8 +151,15 @@ Kumbhakonam Vulgate adhyāya 232, verses 41–60, correspond to BORI CE 3.220.41
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.232.43 (sim 0.880) — self-resonance: beholding his army thus put to flight, Lord Purandara, the slayer of Bala, rallied the Dānava-harried host and spoke these words.
+- 3.232.41 (sim 0.862) — self-resonance: slaughtered by the Asuras like a forest consumed by wildfires, it fell, mostly scorched and shattered like a grove of great trees.
+- 3.232.46 (sim 0.845) — self-resonance: hearing Śakra's words, the sky-dwellers took heart and fought back against the Dānavas, making Śakra their bulwark.
+- 3.232.42 (sim 0.843) — self-resonance: with cloven heads and mangled bodies, those sky-dwellers fled in panic, finding no protector as they were cut down in that great battle.
+- 3.232.51 (sim 0.839) — self-resonance: then that Dānava army, terrified by manifold arrows from all the celestial hosts in battle, was forced to turn its back.
+- 3.232.80 (sim 0.836) — forward: by you, O Skanda, has this Mahiṣa been slain — he who held Brahmā's boon, that mighty Dānava invincible in battle to the gods!
+- 3.175.25 (sim 0.844) — cross-echo: being thus slaughtered, those Daityas once more took refuge in their city and, resorting to Dānava illusion, soared up into the sky together with the fortress.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `19_markandeyasamasyaparva_3_232_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -161,8 +161,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 160 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.160.15 (sim 0.861) — self-resonance: Yudhiṣṭhira spoke: "O blessed and noble one, just as you have declared this true determination of dharma, so is it performed by me duly, according to my power and right ordinance."
+- 3.160.4 (sim 0.845) — self-resonance: "That knower of dharma, the sage, recognized with his divine eye those sons of Pāṇḍu, foremost of Kurus, and said, 'Be seated'."
+- 3.160.3 (sim 0.841) — self-resonance: "In like manner Dhaumya, knower of dharma and family priest of the Pāṇḍavas, approached that sage of sharpened vows according to proper ordinance."
+- 3.160.1 (sim 0.834) — self-resonance: Vaiśampāyana spoke: "Approaching him whose sins had been burned away by austerity, Yudhiṣṭhira joyfully bowed with his head, proclaiming his own name."
+- 3.160.2 (sim 0.829) — self-resonance: "Then Kṛṣṇā, Bhīma, and the twins of great austerity, bowing with their heads before the royal sage, stood around him in attendance."
+- 3.157.1 (sim 0.847) — cross-echo: Vaiśampāyana said: as King Dharma Yudhiṣṭhira dwelt there, he summoned his assembled brothers together with the Brahmins and spoke thus:
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `26_yaksayuddhaparva_3_160_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

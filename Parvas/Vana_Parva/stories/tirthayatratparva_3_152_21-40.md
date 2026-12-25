@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 152 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.152.12 (sim 0.822) — lead-in: then Bhīma, the hairs on his body bristling with awe, with palms joined in reverence yet undaunted in spirit.
+- 3.152.23 (sim 0.862) — self-resonance: here lies your path, O best of Kurus, to the Saugandhika grove; you shall behold Kubera's pleasure-garden.
+- 3.152.24 (sim 0.855) — self-resonance: do not pluck the flowers yourself by force; for the deities are ever to be honored, above all by a mortal.
+- 3.152.26 (sim 0.847) — self-resonance: do not act rashly, my dear brother; guard your own allotted duty.
+- 3.152.32 (sim 0.827) — self-resonance: the threefold Veda, livelihood, and the science of governance are the three branches of knowledge for the wise.
+- 3.152.54 (sim 0.815) — forward: for kings who wield the rod of justice rightly, free from desire and hatred, devoid of greed.
+- 3.61.71 (sim 0.859) — cross-echo: and in the observance of your own sacred duties, O greatly blessed ones? They answered the illustrious princess.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `05_tirthayatratparva_3_152_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

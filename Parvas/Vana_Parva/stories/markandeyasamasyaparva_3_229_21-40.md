@@ -162,8 +162,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 229): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.229.21 (sim 0.865) — self-resonance: Skanda said: do you yourself rule the three worlds, composed and devoted to victory; I am your servant, O Śakra — I have no desire for the office.
+- 3.229.27 (sim 0.839) — self-resonance: Skanda said: blessings upon you — you alone are king of the three worlds and of myself as well! Tell me, O Śakra, what command of yours I may carry out.
+- 3.229.23 (sim 0.819) — self-resonance: even though I remain in the seat of Indra, O hero, stripped of strength and vanquished, the worlds will despise me before your blazing splendor, O foremost of gods.
+- 3.229.29 (sim 0.816) — self-resonance: and if you truly wish to carry out my command, O Skanda, then hear me: be consecrated to the generalship of the gods, O mighty hero!
+- 3.229.15 (sim 0.819) — lead-in: Skanda said: what does Indra do here for all the worlds, O wealth-in-austerity sages? And in what manner does the Lord of the Gods constantly protect the celestial hosts?
+- 3.229.54 (sim 0.813) — forward: the Destroyer of Bala spoke to Skanda: O foremost of gods, this maiden was appointed to be your wife by the Self-Born Brahmā even before you were born!
+- 3.228.32 (sim 0.817) — cross-echo: beholding Skanda's tremendous speed and wondrous valor, Indra was filled with astonishment, O king, yet he urged on the army of the gods.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `10_markandeyasamasyaparva_3_229_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

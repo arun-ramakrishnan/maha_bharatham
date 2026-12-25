@@ -192,8 +192,15 @@ Kumbhakonam (Southern) adhyāya 12 corresponds to BORI CE adhyāya 13 with the o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.67 (sim 0.830) — self-resonance: they desired to enjoy me as a slave-woman, even while the sons of Pāṇḍu, the Pāñcālas and the Vṛṣṇis were alive.
+- 3.12.63 (sim 0.809) — self-resonance: I shall speak my sorrow to you out of loving trust, O Madhusūdana; for you are the Lord of all beings, both heavenly and human.
+- 3.12.61 (sim 0.807) — self-resonance: the world-guardians, the worlds, the constellations, the ten quarters, the sky, the moon and the sun are all established in you.
+- 3.27.34 (sim 0.832) — cross-echo: born in the lineage of Drupada, daughter-in-law of great-souled Pāṇḍu, sister of Dhṛṣṭadyumna, and devoted wife of heroes.
+- 3.101.21 (sim 0.830) — cross-echo: you are our creator, our sustainer and the destroyer of the world, O Lord; by you this universe was created, all that moves and moves not.
+- 3.204.14 (sim 0.833) — cross-echo: by Thee, O Lord, were all creatures fashioned, gods, Asuras and mortals alike, both immovable beings and those that move.
+- [arjunabhigamanaparva_3_12_41-60.md](arjunabhigamanaparva_3_12_41-60.md) § Storyline (katha sim 0.889) — lead-in: the hymn that cooled Keśava's blaze concludes, is answered, and is taken up by a second voice.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added character studies for Dhṛṣṭadyumna (v.64), Bhīṣma and Dhṛtarāṣṭra (v.68), Pradyumna (v.77).

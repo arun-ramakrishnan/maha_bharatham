@@ -157,8 +157,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 175 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.175.23 (sim 0.843) — lead-in: wheeling along intricate chariot-paths in battle, I utterly bewildered them all; and thoroughly confounded, those Dānavas began striking down one another.
+- 3.175.34 (sim 0.831) — lead-in: thereupon sixty thousand chariots of those wrathful warriors eager to fight wheeled around me, O Bhārata; and I scattered them with keen vulture-feathered arrows.
+- 3.175.41 (sim 0.832) — self-resonance: hard-pressed by those many warriors, accomplished in weapons and skilled in combat, I grew distressed in that great battle, and a mighty fear came over me.
+- 3.175.43 (sim 0.838) — self-resonance: why are these foes not slain by my floods of arrows consecrated with terrible celestial weapons? Tell me the truth as I ask!
+- 3.175.44 (sim 0.833) — self-resonance: he answered me: you alone are a match for them, O bull of the Bharatas; aim at their vital spots and deliver your counter-stroke!
+- 3.175.49 (sim 0.832) — self-resonance: thereupon, purified and bowing low in reverence to Rudra, the God of gods of unmanifest form, saluting that Great Soul, I called to mind the weapon renowned as the Raudra.
+- 3.46.24 (sim 0.850) — cross-echo: and that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians revealed themselves before Arjuna, that bull of the Kurus.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `63_nivatakavacayuddhaparva_3_175_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

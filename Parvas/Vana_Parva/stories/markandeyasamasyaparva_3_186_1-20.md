@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (Adhyāya 186): vv.1–20 = BORI CE 3.1
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.186.6 (sim 0.825) — self-resonance: or else, O foremost of knowers of Brahman, in the joys and sorrows of mortals, does a deed performed here follow them in this very life, or rather in another body?
+- 3.186.9 (sim 0.823) — self-resonance: Mārkaṇḍeya said: this searching inquiry is altogether worthy of you, O foremost of speakers; all that is to be known is already known to you.
+- 3.186.8 (sim 0.818) — self-resonance: does this fruition belong solely to this world, or to the world beyond? And where, O scion of Bhṛgu, do the deeds of a departed creature abide?
+- 3.185.41 (sim 0.830) — lead-in: even as the scion of Vṛṣṇi and Dharmarāja were conversing thus, O Bhārata, there appeared the righteous great ascetic Mārkaṇḍeya, aged in austerity.
+- 3.187.1 (sim 0.834) — forward: then the sons of Pāṇḍu spoke to great-souled Mārkaṇḍeya: we desire to hear of the greatness of the foremost Brahmins; pray recount it to us.
+- 3.197.2 (sim 0.852) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- [arjunabhigamanaparva_3_30_1-20.md](arjunabhigamanaparva_3_30_1-20.md) § Storyline (katha sim 0.859) — cross-echo: Draupadī said: homage to the Ordainer and to the Disposer, who have wrought this bewilderment in you — by deeds is this world fashioned.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `22_markandeyasamasyaparva_3_186_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

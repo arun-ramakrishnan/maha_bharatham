@@ -165,8 +165,13 @@ The spread collation marks the whole of Adhyāya 144 — every verse from 1 thro
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.144.1 (sim 0.839) — self-resonance: Lomaśa spoke: behold, all the mountains have been seen, and the rivers with their cities and groves, as well as the glorious sacred fords in due order.
+- 3.144.9 (sim 0.825) — self-resonance: her waters the Bull-bannered Lord bore upon his head at Gaṅgādvāra, O greatly blessed one, so that the stability of the world might be preserved.
+- 3.144.4 (sim 0.819) — self-resonance: yonder flows this sacred great river of auspicious waters, O gentle king, issuing from Badarī and frequented by hosts of great seers.
+- 3.159.97 (sim 0.825) — cross-echo: behold the mighty Gaṅgā, that sacred, auspicious river of the gods, thronged with flocks of birds and shining with lotus waters.
+- 3.164.4 (sim 0.822) — cross-echo: yonder stands the king of mountains, Mandara, O great king, overspreading the earth to the ocean's rim and shining with snow-white peaks.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `37_tirthayatratparva_3_144_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

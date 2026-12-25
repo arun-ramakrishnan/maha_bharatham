@@ -114,8 +114,15 @@ Vulgate 3.18.21–33 = BORI CE 3.19.21–33 (chapter +1, verse numbers unchanged
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.18.26 (sim 0.856) — self-resonance: that son of Hṛdika, honoring my word, turned back; having abandoned the battlefield, what shall I say when I meet that great chariot-warrior.
+- 3.18.21 (sim 0.845) — self-resonance: what will the assembled women of the Vṛṣṇi heroes say to me, one esteemed as brave, self-possessed and ever proud of his manhood.
+- 3.18.32 (sim 0.823) — self-resonance: have you ever known me to be overcome by fear, abandoning the battlefield in flight like a wretched coward.
+- 3.19.1 (sim 0.838) — forward: thus addressed, the charioteer's son immediately spoke smooth and gentle words to Pradyumna in the midst of battle.
+- 3.21.5 (sim 0.827) — forward: then Dāruka spoke to me as though fainting: I hold my post because I must stand firm, though sorely afflicted by Śālva's arrows; I can endure no longer.
+- 3.254.6 (sim 0.845) — cross-echo: before your very eyes, O son of Gāndhārī, as you stood there with your army, the charioteer's son fled in terror from the battle.
+- [arjunabhigamanaparva_3_18_1-20.md](arjunabhigamanaparva_3_18_1-20.md) § Story Analysis (katha lex) — lead-in: the adhyāya answers a swoon with a seminar on duty — into that collapse steps not a champion but a driver, doing his trained work.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Śālva (v.25) character study.

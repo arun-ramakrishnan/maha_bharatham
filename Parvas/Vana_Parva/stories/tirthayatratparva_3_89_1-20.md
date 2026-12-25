@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.89.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.89.5 (sim 0.844) — self-resonance: Lomaśa said: wandering at will through all the worlds, O son of Kuntī, I went to the mansion of Śakra and there beheld the lord of the gods.
+- 3.89.2 (sim 0.832) — self-resonance: the eldest of the Pāṇḍavas, the king, together with his retinue and those Brahmins, waited upon that illustrious sage just as the immortals attend Śakra in heaven.
+- 3.89.1 (sim 0.831) — self-resonance: Vaiśampāyana said: even as Dhaumya was speaking thus, O delight of the Kurus, the greatsplendored sage Lomaśa arrived there.
+- 3.89.3 (sim 0.817) — self-resonance: having duly worshipped him according to proper rite, Yudhiṣṭhira, the son of Dharma, asked the reason for his coming and the purpose of his wanderings.
+- 3.134.1 (sim 0.850) — cross-echo: Lomaśa said: behold, O sons of Pāṇḍu, the hermitage of him who is famed on earth as Śvetaketu, son of Uddālaka, knower of mantras and foremost in intellect — adorned with trees.
+- 3.45.9 (sim 0.834) — cross-echo: one day, wandering through the worlds, the great sage Lomaśa journeyed to the abode of Śakra, eager to behold Purandara.
+- 3.98.6 (sim 0.840) — cross-echo: then the son of Pāṇḍu asked Lomaśa, O best of kings: 'O blessed Lord, why was Rāma's splendor taken away, and how was it recovered? Recount this to me as I ask.'
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `53_tirthayatratparva_3_89_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

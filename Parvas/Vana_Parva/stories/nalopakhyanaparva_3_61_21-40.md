@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: vv.21–25 = BORI CE 3.61.20–24; v.2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.15 (sim 0.836) — lead-in: whatever you vowed in my presence, O foremost of men, O lord of great splendor — be pleased, O auspicious bull among kings, to make that word true!
+- 3.61.21 (sim 0.856) — self-resonance: no woman other than you is ever dear to me — so you swore to me then! Make true, O noble king, that solemn speech you uttered of old.
+- 3.61.22 (sim 0.848) — self-resonance: crazed with grief and weeping aloud, your cherished wife, O lord of men — I who am longed for by you, as you are longed for by me — why do you not answer me?
+- 3.61.25 (sim 0.843) — self-resonance: O great king, here in this vast wilderness, I am your chaste wife, all alone, calling out to you — why do you not answer me?
+- 3.61.24 (sim 0.837) — self-resonance: like a solitary doe separated from her herd, O wide-eyed lord — do you feel no tenderness, O noble scorcher of foes, for me as I weep?
+- 3.61.80 (sim 0.829) — forward: that foremost of kings named Nala, matching the king of the gods in splendor, is my husband — wide-eyed, full-moon-faced, and slayer of enemies.
+- 3.282.21 (sim 0.854) — cross-echo: I am another man's wife, unattainable, ever devoted to my husband; nor am I, a mortal woman, a fit wife for you, O Rākṣasa.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_21-40.md`.

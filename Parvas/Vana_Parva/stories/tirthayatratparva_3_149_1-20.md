@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 149 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.149.4 (sim 0.868) — self-resonance: receiving that speech of Bhīmasena with a gentle smile, Hanumān, son of the Wind, spoke to the Wind-god's son.
+- 3.149.1 (sim 0.853) — self-resonance: Vaiśampāyana spoke: hearing those words of the wise king of monkeys, heroic Bhīmasena of measureless prowess then replied.
+- 3.149.3 (sim 0.849) — self-resonance: "I am a Kaurava of the Lunar lineage, borne in Kuntī's womb, a Pāṇḍava, the son of the Windgod, renowned as Bhīmasena."
+- 3.149.2 (sim 0.836) — self-resonance: Bhīma spoke: "Who are you, and for what purpose have you assumed a monkey's form? A Kṣatriya — the order next after the Brāhmaṇa — is questioning you."
+- 3.149.17 (sim 0.836) — self-resonance: Vaiśampāyana spoke: when Hanumān had spoken thus, Bhīma, proud of the strength of his own arms, judged him in his mind to be feeble in vigor and prowess.
+- 3.149.9 (sim 0.828) — self-resonance: "Had I not come to know through the scriptures that Creator of all beings, I would stride right over you and this mountain too, even as Hanumān leaped the ocean!"
+- 3.149.27 (sim 0.828) — forward: "I am the monkey named Hanumān, begotten in Kesarin's wife by the Wind-god, the very life-breath of the universe, O lotus-eyed one."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `54_tirthayatratparva_3_149_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

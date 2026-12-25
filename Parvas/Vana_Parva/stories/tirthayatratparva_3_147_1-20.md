@@ -173,8 +173,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 147 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.147.4 (sim 0.821) — self-resonance: merely upon being thought of by his father, the righteous, mighty-armed Ghaṭotkaca straightway stood before them with joined palms, saluting the Pāṇḍavas and the Brāhmaṇas.
+- 3.147.2 (sim 0.814) — self-resonance: borne by your son, O Bhīma of dread prowess, I would go unharmed together with Pāñcālī to Mount Gandhamādana.
+- 3.147.1 (sim 0.811) — self-resonance: Yudhiṣṭhira said: knowing dharma, mighty, heroic, and devoted to us, your own true-born son, that foremost of rākṣasas, is fit to carry his mother at once.
+- 3.147.7 (sim 0.808) — self-resonance: hearing this, Bhīmasena warmly embraced the rākṣasa who had arrived at a mere thought, and Vṛkodara spoke to him thus:
+- 3.147.8 (sim 0.807) — self-resonance: O son of Hiḍimbā, your unconquered mother is utterly exhausted. You, dear son, are mighty and able to go at will: carry her, O sky-farer!
+- 3.147.3 (sim 0.804) — self-resonance: Vaiśampāyana said: understanding his brother's word, mighty Bhīmasena called to mind Ghaṭotkaca, possessed of vast strength and valor.
+- 3.147.12 (sim 0.801) — self-resonance: Vaiśampāyana said: having spoken thus, that hero Ghaṭotkaca bore Kṛṣṇā in the midst of the Pāṇḍavas, while the other rākṣasas carried the Pāṇḍava brothers.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `45_tirthayatratparva_3_147_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

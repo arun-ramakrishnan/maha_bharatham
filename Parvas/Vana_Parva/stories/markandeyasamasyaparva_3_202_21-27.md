@@ -111,8 +111,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 202, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.202.26 (sim 0.861) — self-resonance: and the Pāṇḍavas, delighted, exclaimed: "Well done! A splendid deed was performed by your honor in restoring to his own heavenly seat King Indradyumna, who had fallen from heaven!"
+- 3.202.21 (sim 0.853) — self-resonance: "The report of a meritorious deed touches both heaven and earth; so long as that report endures, so long is a man called a true person."
+- 3.202.22 (sim 0.853) — self-resonance: "Whatever creature's infamy is spoken of in the world falls down to the lowest worlds for as long as that report is uttered."
+- 3.202.2 (sim 0.838) — lead-in: he said to them: "There was indeed a royal sage named Indradyumna who fell from heaven when his merit was exhausted."
+- 3.204.1 (sim 0.840) — forward: Vaiśampāyana said: having heard from the illustrious Mārkaṇḍeya that account of how the royal sage Indradyumna was restored to heaven.
+- 3.314.122 (sim 0.836) — cross-echo: Yudhiṣṭhira said: "The report of a man's righteous deed touches both heaven and earth; so long as that renown endures, so long is he truly called a Man."
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `04_markandeyasamasyaparva_3_202_21-27.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

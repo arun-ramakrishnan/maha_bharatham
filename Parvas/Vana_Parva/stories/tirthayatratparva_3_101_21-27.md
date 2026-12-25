@@ -112,8 +112,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.100.18 (marker 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.101.20 (sim 0.829) — lead-in: and approaching the refuge of all who seek shelter, the unborn, all-pervading God Nārāyaṇa, bowing before unconquered Vaikuṇṭha, all those gods then addressed Madhusūdana:
+- 3.101.21 (sim 0.882) — self-resonance: you are our creator, our sustainer, and the destroyer of the world, O Lord! By you this universe was created — all that moves and all that moves not.
+- 3.101.22 (sim 0.827) — self-resonance: by you, O lotus-eyed one, the earth once lost in the ocean was lifted up for the sake of the world, when you assumed the form of the Boar.
+- 3.101.23 (sim 0.838) — self-resonance: and that primal Daitya of mighty prowess, Hiraṇyakaśipu, was slain of old by you, O Supreme Person, assuming the form of the Man-Lion.
+- 3.101.24 (sim 0.866) — self-resonance: the great Asura Bali too, unslayable by all beings, was cast down from sovereignty over the three worlds by you assuming the form of the Dwarf.
+- 3.101.27 (sim 0.832) — self-resonance: therefore, O God of gods, we make our plea to you for the welfare of the worlds: protect the worlds, the gods, and Śakra from this great peril.
+- 3.144.29 (sim 0.842) — cross-echo: when the entire Earth was lost and submerged in Pātāla, she was lifted up again by him in the form of the One-tusked Boar.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `01_tirthayatratparva_3_101_21-27.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -156,8 +156,14 @@ Kumbhakonam Vulgate adhyāya 188, verses 21–38, correspond to BORI CE 3.183.18
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.188.22 (sim 0.885) — self-resonance: then Gautama addressed the foremost sages serving as assessors: hear, O best of the twice-born, the question voiced between us two — Atri calls Vainya the Ordainer.
+- 3.188.24 (sim 0.866) — self-resonance: unto Sanatkumāra, knower of righteousness, to sever their doubt; bowing low, all of them questioned him as the Soma-drinking gods question Brahmā.
+- 3.188.21 (sim 0.864) — self-resonance: then the supremely righteous Kaśyapa, knower of every law, reported the two disputants who had arrived before the assembly.
+- 3.188.16 (sim 0.864) — lead-in: thereupon Atri also, O lord of kings, replied to Gautama: this very monarch is the Ordainer, and likewise Indra and Prajāpati; it is you who are bewildered by delusion.
+- 3.197.2 (sim 0.878) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.31.37 (sim 0.854) — cross-echo: these mysteries are closely guarded by the gods, for inscrutable is the power of the deities; only lean-limbed twice-born sages of noble vows, whose sins are burned away, may know them.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `28_markandeyasamasyaparva_3_188_21-38.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

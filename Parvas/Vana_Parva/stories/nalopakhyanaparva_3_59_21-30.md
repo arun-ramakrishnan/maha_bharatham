@@ -116,8 +116,15 @@ BORI CE mapping per the spread collation: vv.21–24 = BORI CE 3.59.18–21; vv.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.59.9 (sim 0.841) — lead-in: yet once Damayantī was asleep, O lord of men, King Nala — his heart churned by sorrow — could not sleep as he had in days of old.
+- 3.59.21 (sim 0.818) — self-resonance: then, his heart still bound fast to her, the lord of Niṣadha came back once more to that hall — and gazing upon Damayantī, he broke down and wept.
+- 3.59.24 (sim 0.813) — self-resonance: how will fair, virtuous Bhaimī wander all alone, parted from me, through this dreadful wilderness haunted by wild beasts and serpents?
+- 3.59.27 (sim 0.825) — self-resonance: going away and going away, King Nala came back again and again — dragged forward by Kali, yet drawn backward by love!
+- 3.59.26 (sim 0.816) — self-resonance: having spoken thus to his beloved wife, peerless in beauty upon earth, Nala — robbed of his reason by Kali — made ready to depart.
+- 3.59.29 (sim 0.860) — self-resonance: at last, dragged off by Kali and utterly bewildered, Nala fled away, leaving his sleeping wife behind after lamenting long and bitterly.
+- 3.60.1 (sim 0.860) — cross-echo: Bṛhadaśva said: when Nala had departed, O King, fair-hipped Damayantī, her weariness now eased, awoke terrified in the desolate forest.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_59_21-30.md`.

@@ -114,8 +114,13 @@ Store vv.21–26 = BORI CE 3.57.18–23 per the spread collation; the collation 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.57.21 (sim 0.840) — self-resonance: entrust the two children, the chariot, and these horses to my kinsmen; then dwell there as you wish, or go elsewhere at your pleasure.
+- 3.57.24 (sim 0.842) — self-resonance: there the charioteer placed in safekeeping the horses, that peerless chariot, the little girl Indrasenā, and the boy Indrasena.
+- 3.57.26 (sim 0.843) — self-resonance: deeply sorrowful, he presented himself before King Ṛtuparṇa, who appointed him to the office of charioteer and gave him his confidence.
+- 3.65.5 (sim 0.841) — cross-echo: and Bhīma instructed them, bestowing abundant wealth for their journey: go search out Nala and my daughter Damayantī in every place.
+- 3.71.32 (sim 0.857) — cross-echo: meanwhile Damayantī, stricken with sorrow, having seen King Bhāgasvari, the charioteer son Vārṣṇeya, and Bāhuka in that strange form, suspected the truth.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_57_21-26.md`.

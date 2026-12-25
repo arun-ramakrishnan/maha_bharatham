@@ -152,8 +152,15 @@ Kumbhakonam Vulgate adhyāya 232, verses 61–80, correspond to BORI CE 3.220.61
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.232.63 (sim 0.880) — self-resonance: when furious Mahiṣa thus suddenly laid hold of Rudra's chariot, heaven and earth howled aloud and the great seers fell into a swoon.
+- 3.232.62 (sim 0.862) — self-resonance: then enraged Mahiṣa charged swiftly toward Rudra's chariot, and dashing up, seized hold of the pole of Rudra's car!
+- 3.232.61 (sim 0.841) — self-resonance: seeing Mahiṣa rushing down upon them, the sky-dwellers with Indra at their head fled in terror across the field, scattering their weapons and standards.
+- 3.232.66 (sim 0.847) — self-resonance: having spoken thus and honoured Skanda, Lord Maheśvara appointed him to destroy doomed Mahiṣa, calling to mind Skanda, the very Death of that wicked foe.
+- 3.232.70 (sim 0.839) — self-resonance: mounted upon a gold-gleaming chariot radiant as the sun — at the very sight of him, that Daitya army broke and fled headlong in battle!
+- 3.232.80 (sim 0.831) — self-resonance: "By you, O Skanda, has this Mahiṣa been slain — he who held Brahmā's boon, that mighty Dānava invincible in battle to the gods!"
+- 3.232.60 (sim 0.826) — lead-in: then Mahiṣa, terrifying the gods alongside those Dānavas, charged swiftly in battle like a lion rushing upon small deer.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `20_markandeyasamasyaparva_3_232_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

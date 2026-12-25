@@ -157,8 +157,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 195 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.195.3 (sim 0.825) — self-resonance: in Ayodhyā there was a king named Parikṣit, born in the lineage of Ikṣvāku, who went forth to hunt.
+- 3.195.1 (sim 0.818) — self-resonance: Vaiśampāyana said: the son of Pāṇḍu said to Mārkaṇḍeya, "Once again, you ought to recount the greatness of the Brāhmaṇas."
+- 3.195.37 (sim 0.826) — forward: hearing those words, the frog-king, deeply distressed in mind and senses, spoke: "Be gracious, O king! I am Āyu, king of the frogs."
+- 3.195.82 (sim 0.814) — forward: Mārkaṇḍeya said: hearing those words of the princess, that sage said, "So be it," O hero of the Kurus; thereupon the king became full of joy.
+- 3.187.1 (sim 0.824) — lead-in: then the sons of Pāṇḍu spoke to great-souled Mārkaṇḍeya: "We desire to hear of the greatness of the foremost Brahmins; pray recount it to us!"
+- 3.197.2 (sim 0.861) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- [tirthayatratparva_3_120_1-20.md](tirthayatratparva_3_120_1-20.md) § Storyline (katha sim 0.879) — cross-echo: Janamejaya said: "Having met at the sacred ford of Prabhāsa, what did the Pāṇḍavas and the Vṛṣṇis do, and what conversations passed among them there, O ascetic rich in austerity?"
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `52_markandeyasamasyaparva_3_195_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

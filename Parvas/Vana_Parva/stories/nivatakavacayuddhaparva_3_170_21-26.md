@@ -108,8 +108,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 170 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.170.26 (sim 0.859) — self-resonance: thus equipped with conch, armor, arrows, and uplifted bow, I marched forth in eagerness for battle with the Dānavas.
+- 3.170.25 (sim 0.839) — self-resonance: praised by the immortals, I accepted for victory that ocean-born conch Devadatta as it was presented to me by the king of gods.
+- 3.170.21 (sim 0.828) — self-resonance: in this very chariot Maghavan conquered Śambara in battle, and Namuci, Bala and Vṛtra, and Prahlāda and Naraka as well.
+- 3.291.13 (sim 0.861) — cross-echo: Mātali said: this is the victorious, foremost chariot of Maghavan, yoked with bay steeds, come here for your sake, O son of Kuntī.
+- 3.175.23 (sim 0.855) — cross-echo: wheeling along intricate chariot-paths in battle, I utterly bewildered them all; and thoroughly confounded, those Dānava hosts broke.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `53_nivatakavacayuddhaparva_3_170_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

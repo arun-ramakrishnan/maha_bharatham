@@ -140,8 +140,14 @@ Vulgate adhyāya 23 = BORI CE adhyāya 24 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.23.1 (sim 0.845) — self-resonance: when the lord of the Daśārhas, Kṛṣṇa, had departed, Yudhiṣṭhira, Bhīma and Arjuna, the twins, Kṛṣṇā and their purohita mounted their costly chariots.
+- 3.23.6 (sim 0.843) — self-resonance: Dharmarāja, glad at heart, greeted his brothers when he had halted.
+- 3.23.5 (sim 0.833) — self-resonance: in the interval the citizens approached the best of the Kurus and circumambulated them, and the Brahmins.
+- 3.5.6 (sim 0.839) — cross-echo: having reached that Kāmyaka woodland borne in a chariot by swift steeds, Vidura beheld the righteous-souled king seated in a secluded spot with Draupadī and his brothers.
+- 3.25.18 (sim 0.834) — cross-echo: having fulfilled this arduous forest exile in accordance with your pledge, you shall thereafter reclaim from the Kauravas that royal fortune.
+- [arjunabhigamanaparva_3_22_41-54.md](arjunabhigamanaparva_3_22_41-54.md) § Storyline (katha sim 0.904) — lead-in: having destroyed Saubha and felled Śālva, he returned to Ānarta and brought joy to his friends.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Kṛṣṇa (v.1) and Maya (v.12) character studies.

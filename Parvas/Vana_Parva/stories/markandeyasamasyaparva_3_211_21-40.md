@@ -151,8 +151,15 @@ Kumbhakonam Vulgate adhyāya 211, verses 21–40, correspond to BORI CE 3.199.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.211.24 (sim 0.890) — self-resonance: the first dharma is that declared by the Veda; the second is set forth in the Dharmaśāstras; and that practiced by the cultured forms the third.
+- 3.211.22 (sim 0.866) — self-resonance: beholding with righteous vision that wondrous, ancient, eternal, and steadfast conduct aligned with dharma, the wise attain heaven.
+- 3.211.21 (sim 0.857) — self-resonance: for those of undiminished spiritual strength who perform arduous discipline and sacred acts, honored by their own deeds, every stain of harshness utterly perishes.
+- 3.211.20 (sim 0.856) — lead-in: venerable in the threefold Veda, pure, principled, and high-minded, devoted to serving their preceptors and self-restrained — they too embody noble conduct.
+- 3.209.42 (sim 0.843) — lead-in: knowers of righteousness declare truth and straightforwardness to be the highest duty; hard to fathom is eternal righteousness, and it stands firmly grounded in truth.
+- 3.213.46 (sim 0.847) — forward: there truly exist cultured sages learned in sacred tradition and skilled in scripture, who perform actions in the world through their own svadharma, untainted by confusion of duties.
+- 3.31.37 (sim 0.858) — cross-echo: these mysteries are closely guarded by the gods, for inscrutable is the power of the deities; only lean-limbed twice-born sages of noble vows, whose sins are burned away.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `31_markandeyasamasyaparva_3_211_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

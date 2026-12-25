@@ -173,8 +173,15 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.1 (sim 0.853) — self-resonance: Pulastya said: next, O great king, one should journey to the unsurpassed Dharmatīrtha.
+- 3.82.2 (sim 0.847) — self-resonance: bathing there, O king, a righteous and self-collected man purifies his lineage up to the seventh generation.
+- 3.82.3 (sim 0.835) — self-resonance: next, O lord of kings, one should proceed to supreme Jñānapāvana; there one obtains the merit of an Agniṣṭoma sacrifice.
+- 3.82.4 (sim 0.844) — self-resonance: then, O king, a mortal should visit Saugandhikavana, where the gods headed by Brahmā and the ascetics rich in austerity.
+- 3.82.6 (sim 0.842) — self-resonance: there too flows the foremost of streams, the supreme river among rivers — the sacred Goddess Sarasvatī.
+- 3.82.36 (sim 0.838) — forward: next, O lord of kings, one should visit world-renowned Sugandha; cleansed of every sin, one is exalted.
+- 3.81.151 (sim 0.847) — cross-echo: next, O king of kings, one should go in due order to the tīrtha of the Goddess at the world-renowned confluence of the Sarasvatī and the Aruṇā.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `28_tirthayatratparva_3_82_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

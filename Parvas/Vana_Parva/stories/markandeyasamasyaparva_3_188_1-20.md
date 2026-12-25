@@ -159,8 +159,14 @@ Kumbhakonam Vulgate adhyāya 188 (Mārkaṇḍeyasamāsyāparva, “Vainyāśvam
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.188.1 (sim 0.877) — self-resonance: hear yet again from me the majesty of the Brāhmaṇas: here on earth a royal sage named Vainya was consecrated for the horse sacrifice.
+- 3.188.5 (sim 0.837) — self-resonance: then his wife answered him, still inclining toward wealth: go to the great-souled Vainya and ask him for abundant treasure.
+- 3.188.2 (sim 0.837) — self-resonance: so have we heard that Atri set out to visit him in quest of wealth; yet he did not pursue wealth excessively, recognizing how righteousness manifests through its fruit.
+- 3.197.2 (sim 0.878) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings. To them the great sage Mārkaṇḍeya said: listen now.
+- 3.201.1 (sim 0.861) — cross-echo: tell me yet again of great magnanimity, said the Pāṇḍava to Mārkaṇḍeya; then Mārkaṇḍeya related: to the horse sacrifice of Aṣṭaka, son of Viśvāmitra.
+- 3.54.47 (sim 0.856) — cross-echo: the hero gladdened his subjects, protecting them in accordance with dharma; he sacrificed with the Horse-Sacrifice, like Yayāti son of Nahuṣa.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `27_markandeyasamasyaparva_3_188_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

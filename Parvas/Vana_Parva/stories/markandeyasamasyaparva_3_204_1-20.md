@@ -158,8 +158,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 204 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.204.9 (sim 0.853) — self-resonance: Mārkaṇḍeya said: come, O King Yudhiṣṭhira, I shall recount it unto thee; listen well to this most righteous tale of Dhundhumāra — hearken to it!
+- 3.204.6 (sim 0.849) — self-resonance: how did the king famed as Kuvalāśva, sprung from the line of Ikṣvāku, come through a change of name to be called Dhundhumāra?
+- 3.204.2 (sim 0.827) — self-resonance: King Yudhiṣṭhira, O bull of the Bharatas, questioned Mārkaṇḍeya — rich in austerity, long-lived, and free from stain.
+- 3.204.33 (sim 0.828) — forward: his son, pure and self-controlled, shall be renowned as Kuvalāśva. That foremost of kings, relying upon My yogic power, shall at thy command, O Brāhmaṇa.
+- 3.207.32 (sim 0.829) — forward: from that slaying of Dhundhu, the great-souled King Kuvalāśva thenceforth became renowned by the name Dhundhumāra.
+- 3.202.2 (sim 0.826) — cross-echo: there was indeed a royal sage named Indradyumna who fell from heaven when his merit was exhausted.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `12_markandeyasamasyaparva_3_204_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

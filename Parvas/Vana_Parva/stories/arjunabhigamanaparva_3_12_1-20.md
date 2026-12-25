@@ -193,8 +193,15 @@ Kumbhakonam (Southern) adhyāya 12 corresponds to BORI CE adhyāya 13, with the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.1 (sim 0.828) — self-resonance: hearing the Pāṇḍavas driven into exile, the Bhojas, Vṛṣṇis and Andhakas come to meet them scorched by sorrow.
+- 3.12.2 (sim 0.851) — self-resonance: Dhṛṣṭaketu lord of Cedi and the mighty Kekaya brothers among the arriving kings.
+- 3.12.5 (sim 0.837) — self-resonance: of Duryodhana, Karṇa, wicked-souled Śakuni and Duḥśāsana the earth shall drink the blood.
+- 3.185.32 (sim 0.830) — cross-echo: Kṛṣṇa tells Dharmarāja the Daśārha, Kukura and Andhaka warriors stand ready to obey his command.
+- 3.121.21 (sim 0.829) — cross-echo: let the Sātvata host led by the foremost Vṛṣṇi, Bhoja and Andhaka warriors slay Dhṛtarāṣṭra's sons.
+- 3.12.51 (sim 0.824) — forward: Pāñcālī, surrounded by her heroic brothers with Dhṛṣṭadyumna at their head, approaches the lotus-eyed one seeking refuge.
+- [arjunabhigamanaparva_3_12_41-60.md](arjunabhigamanaparva_3_12_41-60.md) § Storyline (katha lex) — forward: the hymn that cooled Keśava's blaze, concluded and answered by a second voice.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added character studies for Duryodhana, Karṇa, Śakuni, Duḥśāsana (v.5) and Naraka (v.19); v10 blockquote store-verbatim विष्गोलोकनाथस्य + word-by-word/Recension note.

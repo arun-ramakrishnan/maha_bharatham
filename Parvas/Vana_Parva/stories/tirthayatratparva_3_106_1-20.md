@@ -163,8 +163,15 @@ BORI CE mapping per the spread collation (Sanskrit pages 1826–1834): CE marker
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.106.1 (sim 0.857) — self-resonance: Lomaśa said: hearing that voice from the sky, that foremost of kings did everything just as instructed, with steadfast faith, O bull of the Bharatas.
+- 3.106.4 (sim 0.808) — self-resonance: thus sixty thousand sons were born to that royal sage of matchless splendor through the grace of Rudra, O king.
+- 3.106.6 (sim 0.802) — self-resonance: heroic and proud in battle, they harassed the thirty gods, as well as Gandharvas, Rākṣasas, and all living beings.
+- 3.106.7 (sim 0.829) — self-resonance: slain and oppressed by those dull-witted sons of Sagara, the worlds, together with all the deities, sought refuge with Brahmā.
+- 3.106.8 (sim 0.813) — self-resonance: to them spoke the illustrious Grandfather of all the worlds: return, all you thirty gods, together with the worlds, by the way you came.
+- 3.106.22 (sim 0.822) — forward: accepting that stern command of their father, those sons of Sagara once again began to scour the whole earth.
+- 3.105.24 (sim 0.832) — cross-echo: place it portion by portion in warm, steamed vessels filled with clarified butter; from these you shall obtain sixty thousand sons, O king!
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `01_tirthayatratparva_3_106_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

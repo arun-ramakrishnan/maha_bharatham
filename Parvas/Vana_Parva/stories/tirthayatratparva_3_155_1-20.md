@@ -156,8 +156,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 155 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.155.1 (sim 0.853) — self-resonance: Bhīma said: I am the Pāṇḍava Bhīmasena, next in birth after King Dharma; together with my brothers, O Rākṣasas, I have come to this pond for lotuses.
+- 3.155.14 (sim 0.846) — self-resonance: having spoken thus to all the Rākṣasas, the heroic Bhīmasena plunged into that lotus pond like a rutting elephant entering cool waters.
+- 3.155.9 (sim 0.832) — self-resonance: first ask leave of the king of Yakṣas, and then drink and take them; otherwise you cannot even lay eyes upon a single lotus here.
+- 3.148.12 (sim 0.845) — cross-echo: having spoken thus to Bhīmasena, blameless Pāñcālī took that lotus and went at once to present it to the Dharma King in the forest.
+- 3.162.43 (sim 0.845) — cross-echo: wearing a fair golden garland upon his head, Bhīmasena — with bow, sword, and arrows in hand — gazed upon the assembled Yakṣa host.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `10_tirthayatratparva_3_155_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

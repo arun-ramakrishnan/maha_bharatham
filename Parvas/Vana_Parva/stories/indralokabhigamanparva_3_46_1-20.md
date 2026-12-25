@@ -175,8 +175,15 @@ Vulgate adhyāya 46 = BORI CE adhyāya 46, one-to-one (vv.1–20 = BORI CE 3.46.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.46.2 (sim 0.850) — self-resonance: having heard from Dvaipāyana, foremost of sages, that Pārtha had ascended to Śakra's heaven, the king, son of Ambikā, spoke these words to Sañjaya.
+- 3.46.1 (sim 0.826) — self-resonance: Janamejaya said: hearing of this most wondrous deed of Pārtha of immeasurable splendor, what did the mighty-splendored Dhṛtarāṣṭra say then?
+- 3.46.5 (sim 0.818) — self-resonance: that great-souled king whose words are ever true, even in casual jest — even the three worlds would belong to him who has Dhanañjaya as his warrior.
+- 3.48.1 (sim 0.822) — forward: hearing of that wondrous, superhuman conduct of theirs, his soul overcome by anxiety and grief, Dhṛtarāṣṭra was overwhelmed by dejection.
+- 3.119.5 (sim 0.829) — cross-echo: hearing there of that deed of Arjuna, foremost of archers, impossible for others, and honored by hosts of supreme sages, that son of Pāṇḍu attained boundless joy.
+- 3.44.79 (sim 0.823) — cross-echo: hearing this awe-inspiring and stainless exploit of Phalguna, son of the chief of immortals, lords of men — cleansed of pride, hypocrisy, passion, and taint.
+- [nalopakhyanaparva_3_49_1-20.md](nalopakhyanaparva_3_49_1-20.md) § Storyline (katha sim 0.891) — lead-in: Janamejaya asks what Yudhiṣṭhira and the other Pāṇḍavas did when the great-souled Pārtha had gone to Śakra's world for the sake of celestial weapons.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=46, verses 1–20; Sanskrit pp. 816–822; English md spreads pp. 817–823 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0801-0815.txt and adjacent). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.46.1–20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

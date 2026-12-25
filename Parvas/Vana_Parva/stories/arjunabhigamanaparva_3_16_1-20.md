@@ -159,8 +159,15 @@ Vulgate adhyāya 16 = BORI CE adhyāya 17 (one ahead), markers on Sanskrit pp. 2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.16.1 (sim 0.821) — self-resonance: marching up to that city, Śālva lord of Saubha encamped there with a vast host of men and elephants.
+- 3.16.9 (sim 0.830) — self-resonance: unable to brook King Śālva's incursion, Cārudeṣṇa, Sāmba and mighty chariot-warrior Pradyumna.
+- 3.16.18 (sim 0.813) — self-resonance: though closely pressed, heroic Sāmba stood firm and checked the onrush of Vegavān.
+- 3.16.28 (sim 0.818) — forward: all Dvārakā's defending army thrown into dismay, beholding Śālva riding Saubha descending toward the earth.
+- 3.15.9 (sim 0.822) — lead-in: defended by heroes headed by Gada, Sāmba and Uddhava, well able to beat back any assault.
+- 3.17.13 (sim 0.817) — forward: mounting that splendid foremost chariot, the mighty king (Śālva) let fly his arrows at Pradyumna.
+- [arjunabhigamanaparva_3_15_1-20.md](arjunabhigamanaparva_3_15_1-20.md) § Storyline (katha sim 0.924) — lead-in: Yudhiṣṭhira asks for Saubha's destruction in full detail, and Kṛṣṇa obliges at length.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Vāsudeva (Kṛṣṇa) character study.

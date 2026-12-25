@@ -116,8 +116,15 @@ BORI CE mapping per the spread collation: Adhyāya 117 Spread 5 (3.117.21–25),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.117.14 (sim 0.825) — lead-in: afterward Rāma, slayer of hostile heroes, returned to the hermitage; and to him spoke Jamadagni of great austerity, consumed with mighty wrath:
+- 3.117.15 (sim 0.830) — lead-in: slay this sinful mother, and feel no hesitation, my son! Thereupon, taking up his axe, Rāma severed his mother's head.
+- 3.117.22 (sim 0.824) — self-resonance: ransacking that hermitage, he forcibly carried off the calf of the bellowing sacrificial cow and broke down the great trees.
+- 3.117.23 (sim 0.848) — self-resonance: when Rāma returned, his father himself recounted all to him; and seeing the cow weeping bitterly, wrath possessed Rāma, and overcome by fury, he rushed after Kārtavīrya.
+- 3.117.26 (sim 0.831) — self-resonance: thereupon the sons of Arjuna, filled with wrath against Rāma, rushed upon Jamadagni while he was in the hermitage without Rāma.
+- 3.117.28 (sim 0.822) — self-resonance: having caused Jamadagni to be slain with arrows, O Yudhiṣṭhira, those subduers of foes, the sons of Kārtavīrya, departed the way they had come.
+- 3.118.1 (sim 0.839) — cross-echo: Rāma said: through my own fault, O father, have you been slain by those mean and foolish heirs of Kārtavīrya, like a deer in the forest pierced with arrows.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `05_tirthayatratparva_3_117_21-30.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

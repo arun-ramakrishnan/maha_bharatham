@@ -153,8 +153,14 @@ Kumbhakonam Vulgate adhyāya 234, verses 41–60, correspond to BORI CE 3.222.41
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.234.42 (sim 0.858) — self-resonance: I ever wait on noble Kuntī, mother of heroes, speaker of truth, attending her with drink, raiment and food.
+- 3.234.46 (sim 0.851) — self-resonance: ten thousand ascetics of unbroken celibacy, whose food is served daily in golden platters.
+- 3.234.47 (sim 0.850) — self-resonance: the Vedic Brahmins, honor-worth, receive the first portion of food, drink, garments and meals.
+- 3.81.69 (sim 0.849) — cross-echo: directing the fruit toward the gods and ancestors, the merit is immense for a single Brahmin fed.
+- 3.207.34 (sim 0.847) — cross-echo: may he ever bestow wealth on foremost Brāhmaṇas.
+- [arjunabhigamanaparva_3_30_1-20.md](arjunabhigamanaparva_3_30_1-20.md) § Storyline (katha sim 0.847) — lead-in: Draupadī's homage to the Ordainer and Disposer, and the bewilderment wrought by it.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `26_draupadisatyabhamasamvadaparva_3_234_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

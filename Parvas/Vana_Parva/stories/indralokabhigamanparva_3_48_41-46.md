@@ -122,8 +122,14 @@ Vulgate vv.41–46 = BORI CE 3.48.36–41, all attested one-to-one with the one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.48.42 (sim 0.881) — self-resonance: chosen by the Dharma-king, after the thirteenth year those mighty chariot-warriors shall march forth, placing Vāsudeva at their head.
+- 3.48.45 (sim 0.866) — self-resonance: Dhṛtarāṣṭra said: that which Vidura spoke to me at the time of the dice-game — "If you defeat the Pāṇḍavas, O lord of men, assuredly this will prove the hour of doom for the Kurus."
+- 3.48.44 (sim 0.849) — self-resonance: all these unconquerable world-heroes, great-souled, with their allies and hosts — what man who values his life would advance in battle against them, as against enraged ones.
+- 3.48.17 (sim 0.850) — lead-in: so too did the sons of Drupada headed by Dhṛṣṭadyumna, together with Virāṭa, Dhṛṣṭaketu, and the Kekayas — all mighty chariot-warriors.
+- 3.47.2 (sim 0.851) — cross-echo: and how could he overlook that weak-minded prince Duryodhana, who kept provoking the sons of Pāṇḍu, those mighty chariot-warriors?
+- [indralokabhigamanparva_3_48_1-20.md](indralokabhigamanparva_3_48_1-20.md) § Storyline (katha sim 0.879) — lead-in: hearing of the Pāṇḍavas' superhuman conduct, his soul overcome by anxiety and grief, Dhṛtarāṣṭra was seized by anguish, sighing long and hotly as he addressed his charioteer.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=48, verses 41–46; Sanskrit p. 854; English md spread p. 855 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0850-0864.txt). Census: 6 verses, 2 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.48.36–41. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

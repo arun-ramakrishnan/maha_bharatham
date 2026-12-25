@@ -160,8 +160,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 195 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.195.43 (sim 0.859) — self-resonance: after some time, three sons were born to the king by her — Śala, Dala, and Bala. In due season their father consecrated the eldest, Śala, upon the throne.
+- 3.195.41 (sim 0.840) — self-resonance: and the king, regaining her — his heart bound fast by her amorous charms — felt as though he had attained lordship over the three worlds.
+- 3.195.46 (sim 0.833) — self-resonance: thus commanded, the charioteer said to the king: do not persist in this chase! You cannot overtake this deer even if the two Vāmya steeds were yoked to your chariot.
+- 3.195.37 (sim 0.858) — lead-in: hearing those words, the frog-king, deeply distressed in mind and senses, spoke: be gracious, O king! I am Āyu, king of the frogs.
+- 3.130.3 (sim 0.832) — cross-echo: seeing it, that king questioned Lomaśa, foremost of sages: what delightful forest is this that comes into view, teeming with deer and birds?
+- 3.201.1 (sim 0.827) — cross-echo: tell me yet again of great magnanimity, said the Pāṇḍava to Mārkaṇḍeya. Then Mārkaṇḍeya related: to the horse sacrifice of Aṣṭaka, son of Viśvāmitra.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `54_markandeyasamasyaparva_3_195_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

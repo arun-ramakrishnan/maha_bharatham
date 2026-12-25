@@ -81,8 +81,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.39.83 (sim 0.879) — self-resonance: smiling, the bull-bannered Lord of mighty splendor clasped Phalguna's handsome arm and spoke to him: it is forgiven.
+- 3.39.85 (sim 0.856) — self-resonance: as Śarva, whose matted locks bear the mark of Gaṅgā, held fast the shapely, rounded, copper-palmed arm of Pārtha of boundless splendor.
+- 3.39.84 (sim 0.854) — self-resonance: embracing him warmly in both arms, the delighted Lord Hara, bull-bannered Śiva, spoke soothing words once more to Pārtha.
+- 3.39.74 (sim 0.843) — lead-in: Arjuna said: O braided-haired Kapardin, Lord of all beings, caster-down of Bhaga's eyes! O God of Gods, Mahādeva, blue-throated wearer of matted locks.
+- 3.168.2 (sim 0.870) — cross-echo: smelling the crown of the bowing Pāṇḍava's head, the overjoyed king spoke to Arjuna in a voice choked with delight.
+- 3.40.8 (sim 0.868) — forward: Arjuna said: if out of grace you grant me my chosen boon, O Bull-bannered Lord, then I desire that dreadful celestial weapon, the Pāśupata, O Lord.
+- [kairataparva_3_39_61-80.md](kairataparva_3_39_61-80.md) § Storyline (katha sim 0.895) — lead-in: Arjuna, pinned motionless and breathless by the God of Gods, collapses in a swoon — and at that moment Bhava is well pleased; after a while the Pāṇḍava regains consciousness and rises, his limbs drenched in blood.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=39, verses 81–85; Sanskrit pp. 696, English md spreads pp. 697 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0690-0704.txt). Census: 5 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 39 = BORI CE adhyāya 40. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

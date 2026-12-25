@@ -167,8 +167,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.135.1 (sim 0.856) — self-resonance: Aṣṭāvakra said: the road belongs to the blind, the road to the deaf, the road to a woman, and the road to the bearer of a burden — yield it to those who have the right of way.
+- 3.135.2 (sim 0.824) — self-resonance: the King said: this road is yielded to you today by me; go freely by whichever path you desire. No fire is ever too slight to be honored with a Brahmin's presence.
+- 3.135.5 (sim 0.816) — self-resonance: we have come to witness the sacrifice of Aindradyumni, wishing to speak and to behold the foremost of Janakas. Do not be angry with us, good sir, for the sake of that sacred rite.
+- 3.135.3 (sim 0.818) — cross-echo: Lomaśa said: addressed thus, he proceeded along his chosen path together with his maternal uncle to that sacrificial session of the Janaka king.
+- 3.83.96 (sim 0.816) — cross-echo: there is no sacred ford equal to the Gaṅgā, no god higher than Keśava, and none higher than the Brahmins — thus the ancient declaration stands for all.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `19_tirthayatratparva_3_135_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -90,8 +90,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.136.25 (sim 0.852) — lead-in: Aṣṭāvakra said: by this very man were learned Brahmins plunged into the waters after being bested in debate.
+- 3.136.41 (sim 0.883) — self-resonance: then, in the presence of his mother, his father spoke to Aṣṭāvakra: enter swiftly into this river Samāṅgā!
+- 3.136.42 (sim 0.880) — self-resonance: and that river Samāṅgā became sacred, bathing in which one is freed from all sin.
+- 3.136.43 (sim 0.830) — forward: dwelling happily here with your brothers, O son of Kuntī, serene in the company of Brahmins, you shall wander with me.
+- 3.136.32 (sim 0.848) — self-resonance: Aṣṭāvakra said: I have no use for Bandin alive, O King; if Varuṇa is truly his father, then plunge him into the waters.
+- 3.136.39 (sim 0.844) — self-resonance: Lomaśa said: when all those Brahmins had risen from the waters, radiant with heightened splendor.
+- 3.137.6 (sim 0.858) — cross-echo: here the blessed Sanatkumāra attained spiritual perfection of old; plunging into this river, O scion of Ajamīḍha, you shall be delivered.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `23_tirthayatratparva_3_136_41-43.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

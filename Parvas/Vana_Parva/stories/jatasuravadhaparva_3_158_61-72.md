@@ -132,8 +132,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 158 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.158.64 (sim 0.867) — self-resonance: vast crags battered as by thunderbolts.
+- 3.158.61 (sim 0.867) — self-resonance: whirling trees struck down, roaring.
+- 3.158.70 (sim 0.857) — self-resonance: crushing with his arms, blinded by wrath, he pulverized its limbs.
+- 3.180.15 (sim 0.862) — cross-echo: uprooted trees snapped asunder.
+- 3.148.42 (sim 0.859) — cross-echo: uprooting great trees, crushing the chest.
+- [kirmiravadhaparva_3_11_41-60.md](kirmiravadhaparva_3_11_41-60.md) § Storyline (katha sim 0.907) — lead-in: the duel prepared, Kirmīra boasting he will digest Bhīma as Agastya digested Vātāpi.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `19_jatasuravadhaparva_3_158_61-72.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

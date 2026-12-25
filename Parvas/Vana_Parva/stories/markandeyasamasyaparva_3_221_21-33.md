@@ -142,8 +142,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 221 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.221.25 (sim 0.833) — self-resonance: and he who is remembered as the inner fire that digests whatever embodied beings eat is born in all the worlds as Viśvabhuj, O Bhārata.
+- 3.221.23 (sim 0.830) — self-resonance: he through whom afflicted beings here groan aloud in pain is his son, the purifying Fire named Svana, who causes bodily maladies.
+- 3.221.21 (sim 0.816) — self-resonance: sinless, freed from every stain, pure and blazing with flame, his son is the Fire Vipāpa, to be invoked in covenantal rites.
+- 3.223.2 (sim 0.833) — cross-echo: ever radiant is this greatly effulgent purifier, O foremost of the Bhāratas; and the Fire who is named Śiva, devoted to the worship of Śakti.
+- 3.223.17 (sim 0.827) — cross-echo: he who is celebrated as the lord of this entire world is the Fire named Viśvapati, the second son of Tapas's austerity.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `53_markandeyasamasyaparva_3_221_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

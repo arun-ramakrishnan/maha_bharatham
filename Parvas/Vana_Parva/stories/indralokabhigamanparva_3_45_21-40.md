@@ -170,8 +170,13 @@ Vulgate adhyāya 45 = BORI CE adhyāya 45, one-to-one (vv.21–40 = BORI CE 3.45
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.45.26 (sim 0.844) — self-resonance: that glorious Lord Viṣṇu, slayer of Madhu, who abides beneath the earth, is the invincible god Hari known as Kapila.
+- 3.45.25 (sim 0.844) — self-resonance: fierce dwellers of the netherworld Pātāla, those mighty sons of Danu, are not equal to all the hosts of the gods together.
+- 3.45.23 (sim 0.832) — self-resonance: now certain arrogant Asuras named the Nivātakavacas, deluded by a boon, stand ever bent on deeds hostile to us.
+- 3.164.18 (sim 0.834) — cross-echo: more blazing than sun and fire is that abode of great-souled Viṣṇu; by its own effulgence it is hard to behold.
+- 3.206.15 (sim 0.836) — cross-echo: I beheld, O Bharata, the Source and Maker of the worlds, the eternal, imperishable Viṣṇu, four-armed and noble of form.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=45, verses 21–40; Sanskrit pp. 806–812; English md spreads pp. 807–813 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0801-0815.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.45.21–40. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

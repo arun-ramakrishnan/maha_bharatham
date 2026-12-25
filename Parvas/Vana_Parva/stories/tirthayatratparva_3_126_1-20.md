@@ -170,8 +170,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.126.2 (sim 0.845) — self-resonance: his arm paralyzed and licking the corners of his mouth again and again in terror — the king of the gods, stricken with fear, spoke to Cyavana.
+- 3.126.3 (sim 0.841) — self-resonance: "From this day forth, O Bhārgava, these two Aśvins shall be worthy of soma; this word of mine is truth, O brahmin — be gracious to me!"
+- 3.126.1 (sim 0.840) — self-resonance: Lomaśa said: beholding that dread-faced Mada rushing on to devour him, with jaws gaping wide like Death, the god Śatakratu —
+- 3.126.16 (sim 0.835) — self-resonance: and yonder stands Mount Ārcīka, the dwelling of the wise — ever bearing fruit, ever flowing with streams, the supreme abode of the Maruts.
+- 3.126.5 (sim 0.825) — self-resonance: "Just as these two Aśvins have today been made drinkers of soma by you, so too, O brahmin, you ought to unite me with auspicious good."
+- 3.125.8 (sim 0.841) — cross-echo: Cyavana then drew a draught of soma for the twin gods, the Aśvins; and as he held up that libation-cup for them, Indra forbade him.
+- 3.197.2 (sim 0.853) — cross-echo: "You have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings." To them the great sage Mārkaṇḍeya said: "Listen now."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `01_tirthayatratparva_3_126_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

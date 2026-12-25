@@ -90,8 +90,14 @@ Kumbhakonam Vulgate adhyāya 186 (Mārkaṇḍeyasamāsyāparva), verses 41–43
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.186.41 (sim 0.899) — self-resonance: as for all of you — endowed with surpassing vigor and spirit, possessed of divine energy and compact, mighty frames — you have descended to this earth.
+- 3.186.43 (sim 0.868) — self-resonance: you shall attain in due course, through your own deeds, supreme heaven, the abode of the meritorious; let no misgiving enter your heart, O lord.
+- 3.186.33 (sim 0.849) — lead-in: those great-souled sages, whose intellects perceive scripture directly, having reached this earth, the field of action, performed auspicious deeds.
+- 3.207.34 (sim 0.869) — cross-echo: may I ever bestow wealth upon foremost Brāhmaṇas, be unconquerable by foes, enjoy friendship with Viṣṇu, harbor no malice toward any creature.
+- 3.31.11 (sim 0.852) — cross-echo: with your own eyes have you beheld that sage of mighty austerity walking before you — Mārkaṇḍeya of immeasurable spirit, endowed with enduring life through dharma alone.
+- 3.178.11 (sim 0.856) — cross-echo: thereafter reclaim the earth, O Dharmarāja! Wandering this heaven-like region, one may indeed dispel one's sorrow, O lord.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `24_markandeyasamasyaparva_3_186_41-43.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

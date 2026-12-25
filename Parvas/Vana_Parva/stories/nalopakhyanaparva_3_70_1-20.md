@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation: vv.1–20 = BORI CE 3.70.1–20 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.70.1 (sim 0.855) — self-resonance: Bṛhadaśva said: swiftly he sped past rivers, mountains, forests, and lakes, gliding onward like a sky-farer moving through the heavens.
+- 3.70.2 (sim 0.831) — self-resonance: as the chariot raced along thus, King Bhāgasvari, conqueror of hostile cities, saw his upper garment fallen down below.
+- 3.70.6 (sim 0.847) — self-resonance: when Nala spoke thus, the king, not overly pleased in mind, came upon a fruit-laden vibhītaka tree in the forest, O monarch.
+- 3.70.7 (sim 0.834) — self-resonance: beholding it, the king spoke swiftly to Bāhuka: "Witness now, O charioteer, my own supreme power in reckoning!"
+- 3.70.12 (sim 0.834) — self-resonance: thereupon Bāhuka leaped down from the chariot and addressed the king: "You boast to me of what lies beyond direct sight, O crusher of foes!"
+- 3.70.13 (sim 0.827) — self-resonance: "I shall bring this into direct view by felling the vibhītaka tree, and then, O king, I shall know whether your reckoning stands up to plain proof!"
+- 3.70.9 (sim 0.818) — self-resonance: count the leaves and fruits upon this tree, O Bāhuka, together with those fallen to the ground — there is one hundred and one more upon the tree than fallen.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 70 --lo 1 --hi 20`). The extract flagged `gloss_mismatch=[9]` (store v.9 lacks gloss for `ekam adhikaṃ śatam`; md gloss supplied). No store, OCR, COVERAGE, nav or helper files were edited in this session.

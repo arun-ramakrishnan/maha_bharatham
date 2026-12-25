@@ -115,8 +115,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.91.19; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.91.2 (sim 0.832) — lead-in: O king, you are going to the sacred fords together with your brothers and accompanied by the great-souled celestial sage Lomaśa.
+- 3.91.21 (sim 0.859) — self-resonance: the sages said: O Yudhiṣṭhira, O twins, O Bhīma, cultivate uprightness of mind; purified in mind, go forth.
+- 3.91.22 (sim 0.845) — self-resonance: Brahmins call bodily restraint a human vow, while the twice-born declare an intellect purified in mind to be a divine vow.
+- 3.91.23 (sim 0.829) — self-resonance: an uncorrupted mind suffices for purification, O lord of men.
+- 3.91.24 (sim 0.831) — self-resonance: thus purified by mental restraints and bodily observances, and abiding in the divine vow.
+- 3.91.25 (sim 0.829) — self-resonance: pledging So shall it be! — all the Pāṇḍavas together with Kṛṣṇā received auspicious blessings.
+- 3.314.92 (sim 0.844) — cross-echo: Yudhiṣṭhira said: knowledge is direct awakening to ultimate truth; tranquility is stillness of the heart.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `58_tirthayatratparva_3_91_21-30.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

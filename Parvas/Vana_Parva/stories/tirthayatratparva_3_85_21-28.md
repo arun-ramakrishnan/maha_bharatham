@@ -111,8 +111,14 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.85.15–16; sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.85.21 (sim 0.856) — self-resonance: great Hiraṇyabindu is proclaimed upon Mount Kālañjara, and the delightful mountain of Agastya is a sacred, auspicious king of peaks.
+- 3.85.28 (sim 0.816) — self-resonance: now hear from me of the sacred tīrthas in the other three quarters, together with their rivers, mountains, and holy shrines.
+- 3.85.26 (sim 0.813) — self-resonance: there lies the sacred Devavana, adorned by ascetics, and the river Bāhudā, and Nandā upon the mountain crest.
+- 3.85.22 (sim 0.812) — self-resonance: there is the mountain named Mahendra, O scion of Kuru, belonging to the great-souled Bhārgava; there in days of old the Grandsire offered sacrifice, O son of Kuntī.
+- 3.85.25 (sim 0.811) — self-resonance: and delightful Mount Kuṇḍoda, abounding in roots, fruits, and waters, where the thirsty king of Niṣadha obtained water and relief.
+- 3.85.8 (sim 0.810) — lead-in: in that same quarter stands the sacred foremost mountain Gaya, honored by royal sages, where lies the auspicious Brahmasaras, frequented by celestial seers.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `47_tirthayatratparva_3_85_21-28.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -110,8 +110,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.86.18; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.86.12 (sim 0.820) — lead-in: at Śūrpāraka, O dear one, stands the altar of the great-souled Jamadagni, together with delightful Pāṣāṇatīrtha.
+- 3.86.21 (sim 0.842) — self-resonance: there lies the auspicious shrine named Piṇḍāraka, frequented by ascetics, and the great peak Ujjayanta.
+- 3.86.23 (sim 0.827) — self-resonance: upon the sacred mountain Ujjayanta in Surāṣṭra, frequented by deer and birds, one who mortifies his body in austerity.
+- 3.86.25 (sim 0.843) — self-resonance: there lies sacred Dvāravatī, where abides Madhusūdana — he is the ancient God manifest before our eyes, for he is Eternal Dharma.
+- 3.86.27 (sim 0.821) — self-resonance: for Govinda is called the supreme purifier of all purifiers; he is the holiest of the holy.
+- 3.86.28 (sim 0.831) — self-resonance: the imperishable Self and the perishable Self, the Knower of the field, the Supreme Lord.
+- 3.88.11 (sim 0.838) — cross-echo: there is famed the exceedingly sacred Dṛṣadvatī, O Yudhiṣṭhira, and Nyagrodha of the Pañcālas, O foremost of men.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `49_tirthayatratparva_3_86_21-28.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

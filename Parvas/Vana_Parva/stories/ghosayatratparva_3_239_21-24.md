@@ -86,8 +86,14 @@ Kumbhakonam Vulgate adhyāya 239, verses 21–24 (close), correspond to BORI CE 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.239.21 (sim 0.870) — self-resonance: discussing the cattle-tour decision, Śakuni, king of Gandhāra, spoke as if laughing.
+- 3.239.23 (sim 0.862) — self-resonance: all the cattle-stations in Dvaitavana await your inspection, O ruler of men; under pretext of the cattle-tour, march right to them.
+- 3.239.24 (sim 0.843) — self-resonance: bursting into laughter, he slapped his palms, and the plan firmly settled, went to wait upon the king.
+- 3.240.29 (sim 0.841) — cross-echo: marching with mounts and vehicles toward Lake Dvaitavana, Duryodhana pitched camp at a distance of a single gavyūti.
+- 3.76.21 (sim 0.843) — cross-echo: all the kingdom is mine, untroubled and cleared of thorns; it is not fit to look upon Vaidarbhī with vilest kings in retinue.
+- [kirmiravadhaparva_3_7_1-20.md](kirmiravadhaparva_3_7_1-20.md) § Story Analysis (katha lex) — cross-echo: a council converts fear into a decision, opening not with a battle but with the news that Vidura has come home and the king has embraced him.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `35_ghosayatratparva_3_239_21-24.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

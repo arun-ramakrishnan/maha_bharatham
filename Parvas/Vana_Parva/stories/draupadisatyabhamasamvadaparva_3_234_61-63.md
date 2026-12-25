@@ -86,8 +86,15 @@ Kumbhakonam Vulgate adhyāya 234, verses 61–63 (close), correspond to BORI CE 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.234.61 (sim 0.865) — self-resonance: this alone is the great husband-winning charm that I know how to perform; the conduct of unvirtuous women I neither practice nor desire.
+- 3.234.62 (sim 0.859) — self-resonance: hearing those words of Kṛṣṇā steeped in dharma, Satyā paid honor to the righteous Pāñcālī and spoke.
+- 3.234.63 (sim 0.858) — self-resonance: I throw myself upon thy grace, O Pāñcālī, O Yājñasenī — forgive me; for playful teasing is the cherished privilege of close friends.
+- 3.234.39 (sim 0.841) — lead-in: devotion to one's husband is deemed by me the eternal dharma of women: he is a woman's deity, he is her refuge; what woman would act against his pleasure.
+- 3.235.1 (sim 0.863) — forward: Draupadī said: now I shall declare to thee a blameless path for winning a husband's heart.
+- 3.209.48 (sim 0.849) — cross-echo: forgive me, O blameless sage, for everything I may have spoken too boldly; for women are ever inviolable to all who truly understand righteousness.
+- 3.208.5 (sim 0.851) — cross-echo: I deem all of these worthy of reverence like preceptors, and likewise women who are devoted to a single husband; the dedicated service of faithful wives.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `27_draupadisatyabhamasamvadaparva_3_234_61-63.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

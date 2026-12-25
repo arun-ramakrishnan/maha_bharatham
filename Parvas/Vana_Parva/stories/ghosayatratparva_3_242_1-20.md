@@ -155,8 +155,14 @@ Kumbhakonam Vulgate adhyāya 242, verses 1–20, correspond to BORI CE 3.242.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.242.5 (sim 0.843) — self-resonance: then, trampling down those guards, they forced their way into that forest and filled all ten quarters with a mighty lion-roar.
+- 3.242.6 (sim 0.835) — self-resonance: then other Gandharvas sought to halt the Kuru soldiers, trying gently to restrain those charging troops, saying, 'Commit no rashness, O lord!'
+- 3.242.13 (sim 0.834) — self-resonance: beholding the great army of the Gandharvas sweeping down upon him, Rādheya checked them with a mighty downpour of arrows.
+- 3.241.25 (sim 0.840) — lead-in: hearing that command of the king, the foremost troops of his vanguard went to Lake Dvaitavana and addressed the Gandharvas thus.
+- 3.243.1 (sim 0.838) — forward: when the mighty chariot-warrior Karṇa was broken by the Gandharvas, the entire host fled headlong right before Dhṛtarāṣṭra's son's eyes.
+- 3.249.9 (sim 0.840) — forward: repairing then to that spot, the Pāṇḍavas — bulls among men and mighty chariot-warriors — though fully able to prevail by force, first entreated them with gentle words.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `40_ghosayatratparva_3_242_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

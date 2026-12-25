@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 182 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.182.23 (sim 0.893) — self-resonance: the serpent says the fourfold order is an established authority, along with truth and Brahman, non-cruelty, non-violence and compassion.
+- 3.182.21 (sim 0.867) — self-resonance: Yudhiṣṭhira lists truth, generosity, forbearance, noble character, non-cruelty, austerity and compassion as the marks wherever found.
+- 3.182.25 (sim 0.849) — self-resonance: if that defining mark be found in a Śūdra and absent in a twice-born, then that Śūdra is no Śūdra nor is that Brāhmaṇa a Brāhmaṇa.
+- 3.314.113 (sim 0.834) — cross-echo: even a master of all four Vedas, if vile in conduct, sinks below a Śūdra; he who tends the sacred fire and masters his senses is remembered as a Brāhmaṇa.
+- 3.314.92 (sim 0.847) — cross-echo: Yudhiṣṭhira defines knowledge as direct awakening to ultimate truth, tranquility as stillness of heart, and compassion as wishing the happiness of all.
+- 3.29.40 (sim 0.842) — cross-echo: forbearance is the sacred order, forbearance is truth, forbearance is austerity and purity.
+- [arjunabhigamanaparva_3_28_1-20.md](arjunabhigamanaparva_3_28_1-20.md) § Storyline (katha sim 0.837) — cross-echo: Draupadī cites the ancient dialogue between Prahlāda and Bali, in which Bali questioned the greatly wise lord of the Asuras.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `14_ajagaraparva_3_182_21-38.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 180 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.180.5 (sim 0.866) — self-resonance: Janamejaya asks how Bhīma of terrible prowess, endowed with the strength of ten thousand elephants, could suffer acute terror.
+- 3.180.12 (sim 0.837) — self-resonance: renowned Bhīmasena, endowed with the vigor of a hundred elephants, forcibly slew huge tusked beasts in that forest.
+- 3.180.18 (sim 0.831) — self-resonance: great elephants and mighty kings of beasts abandoned their mountain caves in terror at Bhīmasena's roar.
+- 3.180.22 (sim 0.857) — forward: serpents dwelling in mountain caves, terrified by Bhīma's din, fled swiftly away as mighty Bhīmasena followed leisurely behind them.
+- 3.181.3 (sim 0.842) — forward: Bhīmasena asks how he, who possesses the vitality of ten thousand elephants, has been brought under the serpent's sway.
+- 3.149.17 (sim 0.843) — cross-echo: when Hanumān had spoken thus, Bhīma, proud of the strength of his own arms, judged him feeble in vigor and prowess.
+- [tirthayatratparva_3_148_21-40.md](tirthayatratparva_3_148_21-40.md) § Storyline (katha sim 0.893) — cross-echo: Bhīma of boundless valor strides onward with ears, mind and eyes held by cuckoos and bees, inhaling the perfume of blossoms of every season.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `08_ajagaraparva_3_180_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

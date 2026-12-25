@@ -135,8 +135,15 @@ Kumbhakonam Vulgate adhyāya 247, verses 21–31, correspond to BORI CE 3.247.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.247.21 (sim 0.835) — self-resonance: given leave by the wise son of Pāṇḍu, the Gandharvas, led by Citrasena and accompanied by the Apsarases, departed in high spirits.
+- 3.247.24 (sim 0.834) — self-resonance: having liberated their kinsmen and all the royal wives, and having accomplished a most difficult feat, the Pāṇḍavas were filled with gladness.
+- 3.247.29 (sim 0.827) — self-resonance: given leave by the Pāṇḍava, King Duryodhana saluted the son of Dharma like a sick man bereft of his senses, and torn apart by shame.
+- 3.249.7 (sim 0.831) — forward: deliver that monarch with his wives, may blessing attend you; let no outrage whatsoever befall the ladies of the Kuru house.
+- 3.249.9 (sim 0.829) — forward: repairing then to that spot, the Pāṇḍavas — bulls among men and mighty chariot-warriors — though fully able to prevail by force, first entreated them with gentle words.
+- 3.242.9 (sim 0.832) — lead-in: then the Gandharva king Citrasena, fiercely indignant, commanded all his followers concerning the Kauravas: chastise these ignoble men.
+- [tirthayatratparva_3_121_21-33.md](tirthayatratparva_3_121_21-33.md) § Storyline (katha sim 0.892) — cross-echo: let the assembled Sātvata host of heroes slay those sons of Dhṛtarāṣṭra in battle and win abundant renown in the world.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `51_ghosayatratparva_3_247_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

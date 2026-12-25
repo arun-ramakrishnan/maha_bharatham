@@ -87,8 +87,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 150 Spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.150.22 (sim 0.870) — self-resonance: "For this is the celestial road of the gods, where human beings do not walk; and the very lake for whose sake you have come lies right near here."
+- 3.150.21 (sim 0.847) — self-resonance: "lest, as you went along this way, some Yakṣa or Rākṣasa should assail or curse you, O Bhārata."
+- 3.150.20 (sim 0.827) — lead-in: "Now this path is impassable for mortals, O delight of the Kurus; therefore I blocked this god-trodden road before you,"
+- 3.83.45 (sim 0.861) — cross-echo: then going to Devapatha, self-restrained and moderate in diet, a mortal attains the very merit that belongs to the sacrificial session of the gods.
+- 3.148.72 (sim 0.859) — cross-echo: blocked the skyward path leading to heaven for Bhīma's sake, reflecting, "Let him surely not travel by this road!"
+- 3.148.99 (sim 0.850) — cross-echo: without the power of Siddhas, O hero, there is no passage here; this is the path to the realm of the gods, forever inaccessible to mortals.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `57_tirthayatratparva_3_150_21-22.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

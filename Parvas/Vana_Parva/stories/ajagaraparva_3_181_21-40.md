@@ -162,8 +162,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 181 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.181.25 (sim 0.870) — self-resonance: the mighty-armed Bhīmasena replies to that serpent that he bears no wrath toward it, nor toward himself.
+- 3.181.36 (sim 0.829) — self-resonance: Bhīma asks how, through his destruction, all the cherished longings of that unprotected mother centering upon him shall bear fruit.
+- 3.181.21 (sim 0.822) — self-resonance: the seer spoke that he who, knowing the true distinctions of reality, shall answer the questions propounded shall deliver the serpent from the curse.
+- 3.181.3 (sim 0.827) — lead-in: Bhīmasena asks how he, possessed of the vitality of ten thousand elephants, has been brought under the serpent's sway.
+- 3.162.53 (sim 0.854) — cross-echo: long ago I was cursed by the enraged supreme sage Agastya for a certain offense; this is surely the expiation of that curse.
+- 3.29.36 (sim 0.859) — cross-echo: he who, reviled, struck and provoked by one stronger than himself, yet forbears — learned and ever victorious over wrath.
+- [tirthayatratparva_3_149_1-20.md](tirthayatratparva_3_149_1-20.md) § Storyline (katha sim 0.861) — cross-echo: Bhīma asks the monkey who he is and for what purpose he has assumed a monkey's form, the same who-are-you questioning of the serpent here.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `11_ajagaraparva_3_181_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

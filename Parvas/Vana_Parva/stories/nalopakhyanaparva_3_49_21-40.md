@@ -166,8 +166,15 @@ BORI CE mapping per the OCR collation: vv.21–25 = 3.49.18–23 (v.24 = 21–22
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.49.16 (sim 0.832) — lead-in: the wise know that kingship itself is the highest duty of a kṣatriya; knowing that warrior dharma, O king, do not stray from or ruin the righteous path.
+- 3.49.21 (sim 0.868) — self-resonance: and by performing manifold sacrifices, O dear brother and chastiser of foes, having shaken off whatever sin was incurred, we shall attain the highest heaven.
+- 3.49.24 (sim 0.863) — self-resonance: a single day and night, O great king, is equal to a full year; so too is the Vedic utterance ever heard, O lord: a year, O great king, is fulfilled through austere penance.
+- 3.49.25 (sim 0.836) — self-resonance: if the Vedas are your authority, O unshakeable one, then from this day onward let the thirteen-year term be recognized as already accomplished!
+- 3.49.23 (sim 0.812) — self-resonance: that men skilled in deceit must be slain through deceit is the settled maxim; no sin is declared in slaying a deceiver by deceit. Thus, O Bhārata, is it seen among the dharmas.
+- 3.49.33 (sim 0.821) — self-resonance: if indeed, O great king, you deem it right to make us wretched, then go on observing every Vedic dharma as long as you live! Yet the firm truth is that a master of deceit must be slain by deceit.
+- 3.61.15 (sim 0.850) — cross-echo: whatever you vowed in my presence, O foremost of men, O lord of great splendor — be pleased, O auspicious bull among kings, to make that word true!
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=49, verses 21–40; Sanskrit pp. 864–870; English md spreads pp. 865–871 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0850-0864.txt and even_0866-0880.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.49.18–30 mixed as noted. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

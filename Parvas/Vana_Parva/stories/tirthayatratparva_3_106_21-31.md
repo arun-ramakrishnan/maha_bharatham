@@ -132,8 +132,15 @@ BORI CE mapping per the spread collation: Spread 5 (3.106.21–25) carries CE ma
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.106.29 (sim 0.832) — self-resonance: then, in the northeastern quarter of the ocean, O lord of the earth, the enraged sons of Sagara tore open the underworld.
+- 3.106.26 (sim 0.830) — self-resonance: Asuras, serpents, Rākṣasas, and diverse living creatures cried out in anguish as they were slaughtered by the sons of Sagara.
+- 3.106.22 (sim 0.823) — self-resonance: accepting that stern command of their father, those sons of Sagara once again began to scour the whole earth.
+- 3.106.21 (sim 0.814) — self-resonance: "Go forth never to return! Search once more for the steed! Without that sacrificial horse, you must never come back, my sons!"
+- 3.106.23 (sim 0.811) — self-resonance: then those heroes beheld the earth split open, and within the ocean bed, O protector of the earth, the tracks and path of the steed.
+- 3.106.24 (sim 0.809) — self-resonance: reaching that chasm, the sons of Sagara began to dig into the ocean, exerting all their might with spades and heavy pestles.
+- 3.106.14 (sim 0.846) — lead-in: deeming that foremost steed stolen, O dear one, the sons of Sagara returned and reported to their father that the horse had vanished and been carried off; and he told them: "Search for the thief."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `02_tirthayatratparva_3_106_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

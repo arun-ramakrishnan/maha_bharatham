@@ -139,8 +139,15 @@ BORI CE mapping per the spread collation and the exemplar: vv.1–7 = BORI CE 3.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.53.22 (sim 0.828) — self-resonance: thus addressed by the princess of Vidarbha, King Nala, O lord of the people, returned once more to the place where the gods were assembled.
+- 3.53.24 (sim 0.828) — self-resonance: the gods said: "Did you indeed behold Damayantī of the radiant smile, O king? And what did she say concerning us all? Tell us, O sinless lord of earth!"
+- 3.53.29 (sim 0.828) — self-resonance: and the young princess spoke thus to me: "Let the gods come together along with you, O tiger among men, to where my Svayaṃvara shall be."
+- 3.53.21 (sim 0.814) — self-resonance: "There, in the very presence of the World-Guardians, O lord of men, I shall choose you, O tiger among men — thus no blame shall befall you!"
+- 3.53.5 (sim 0.831) — lead-in: thus addressed by the princess of Vidarbha, Nala answered her: "When the World-Guardians stand here before you, how can you desire a mortal man?"
+- 3.53.1 (sim 0.829) — lead-in: Bṛhadaśva said: bowing in reverence to the gods, she smiled gently and addressed Nala: "With trusting devotion take me to wife, O king!"
+- 3.54.12 (sim 0.841) — forward: among those indistinguishable in age, attire, and beauty, whichever one that fair maiden beheld, that very one she deemed to be King Nala; reflecting with keen intelligence.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_53_21-31.md`.

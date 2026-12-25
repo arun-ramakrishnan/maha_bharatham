@@ -84,8 +84,13 @@ Kumbhakonam Vulgate adhyāya 207, verses 41–43 (closing verses of the adhyāya
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.207.43 (sim 0.879) — self-resonance: hearing of the sacred lunar days brings longevity and prosperity.
+- 3.207.41 (sim 0.868) — self-resonance: thus was recounted all that was asked, the narrative of Dhundhumāra.
+- 3.207.42 (sim 0.864) — self-resonance: whoever listens to this sacred narrative, the glorification of Viṣṇu, becomes righteous.
+- 3.204.9 (sim 0.869) — cross-echo: Mārkaṇḍeya said: come, O King Yudhiṣṭhira, I shall recount it unto thee; listen well to this most righteous tale.
+- 3.219.37 (sim 0.866) — cross-echo: most wondrous is this incomparable narrative of righteousness, O Brahmin, which you have recounted.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `20_markandeyasamasyaparva_3_207_41-43.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

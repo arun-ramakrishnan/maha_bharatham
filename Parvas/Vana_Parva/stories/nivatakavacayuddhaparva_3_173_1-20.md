@@ -154,8 +154,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 173 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.173.1 (sim 0.848) — self-resonance: Arjuna said: then a vast shower of stones materialized on every side, made of crags as huge as trees, and it battered me severely.
+- 3.173.3 (sim 0.837) — self-resonance: as that rain of boulders was crushed to powder, fire blazed forth, and the pulverized stone-dust rained down like glowing heaps of embers.
+- 3.173.4 (sim 0.840) — self-resonance: when the boulder-storm was destroyed, an even mightier deluge of water broke out around me in torrents thick as chariot-axles.
+- 3.173.5 (sim 0.831) — self-resonance: falling from the sky in thousands of fierce, stinging streams, those torrents enveloped the whole firmament, the cardinal quarters, and every intermediate direction.
+- 3.173.8 (sim 0.812) — self-resonance: thereupon I loosed the blazing, dreadful divine drying-weapon imparted to me by Indra, and by it all that water was parched dry.
+- 3.173.10 (sim 0.816) — self-resonance: then I extinguished the fire completely with the water-weapon, and with the mighty mountain-weapon I arrested the fury of the wind.
+- 3.172.25 (sim 0.837) — cross-echo: thus cut down, those Nivātakavacas rallied once more and encompassed me on every side with immense showers of arrows.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `57_nivatakavacayuddhaparva_3_173_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

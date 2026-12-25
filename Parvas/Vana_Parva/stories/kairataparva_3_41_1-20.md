@@ -170,8 +170,14 @@ Vulgate adhyāya 41 = BORI CE adhyāya 42 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.41.2 (sim 0.843) — self-resonance: then Arjuna, slayer of rival heroes, was filled with supreme wonder: I have beheld the Great God himself face to face, O Bhārata.
+- 3.41.17 (sim 0.824) — self-resonance: Arjuna! Arjuna! Look upon us, the Guardians of the Worlds assembled here! Today we bestow divine sight upon you, for you are worthy to behold us.
+- 3.41.6 (sim 0.837) — self-resonance: escorted by Nāgas, great male rivers and rivers, Daityas, Sādhyas, and hosts of Maruts, self-mastered Varuṇa, lord of aquatic beings, came to that spot.
+- 3.46.24 (sim 0.840) — cross-echo: and that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians revealed themselves before Arjuna, that bull of the Kurus.
+- 3.89.13 (sim 0.832) — cross-echo: from Yama, Kubera, Varuṇa, and Indra, O delight of the Kurus, Pārtha of boundless prowess has mastered the divine weapons.
+- 3.40.21 (sim 0.842) — lead-in: that weapon waited upon the great-souled Arjuna just as it attended the three-eyed Lord of Umā; and Arjuna, filled with joy, duly received it.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=41, verses 1–20; Sanskrit pp. 710, 712, 714, 716; English md spreads pp. 711, 713, 715, 717 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0706-0720.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim (v.1 speaker header omitted from the blockquote as apparatus); no store repairs in this range. BORI CE: 3.42.1–3.42.20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

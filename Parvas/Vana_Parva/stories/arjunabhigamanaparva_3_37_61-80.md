@@ -139,8 +139,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.37.63 (sim 0.849) — self-resonance: in you, O Pārtha, rest the happiness and sorrow of us all — our life and our death, our kingdom and our sovereignty.
+- 3.37.62 (sim 0.838) — self-resonance: while you dwell far away on this long sojourn, neither in pleasures nor in wealth nor even in life itself shall we find contentment or purpose.
+- 3.37.64 (sim 0.828) — self-resonance: you have taken leave of us; go forth in safety, O Pāṇḍava — safe and master of all weapons, I shall behold you returned again.
+- 3.37.49 (sim 0.844) — lead-in: homage to Dhātṛ and Vidhātṛ; go in safety from forest to forest; may Dharma attend you, along with the Sun and Fire.
+- 3.37.93 (sim 0.808) — forward: having spoken thus to Phalguna, Śakra vanished from sight; Arjuna remained right there on the mountain, deeply absorbed in yoga.
+- 3.237.12 (sim 0.832) — cross-echo: Arjuna too, tender-framed yet high-souled, abiding under King Dharmasuta's sway — with all his limbs aching, surely he sleeps not through the nights.
+- [arjunabhigamanaparva_3_37_1-20.md](arjunabhigamanaparva_3_37_1-20.md) § Storyline (katha sim 0.886) — lead-in: Yudhiṣṭhira remembers Vyāsa's message, draws Arjuna aside in private, smiles gently, touches him with his hand, and speaks after brooding on their forest exile.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=37, verses 61–80; Sanskrit pp. 636, 638, 640, 642, English md spreads pp. 637, 639, 641, 643 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0626-0640.txt and even_0642-0656.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 37 = BORI CE adhyāya 38. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

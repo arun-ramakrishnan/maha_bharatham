@@ -140,8 +140,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 194 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.194.21 (sim 0.835) — self-resonance: hearing the words of Mārkaṇḍeya, the wise and supremely radiant king, foremost of the Kurus, spoke this lofty utterance.
+- 3.194.22 (sim 0.832) — self-resonance: having heard all this, what ought I to do, O best of sages? And how shall this conquered world be rightly protected?
+- 3.194.23 (sim 0.820) — self-resonance: in what dharma shall I stand firm while guarding my subjects, O sage, conducting myself so that I never swerve from my own allotted duty?
+- 3.194.19 (sim 0.818) — lead-in: never must dharma be understood otherwise by you, O foremost upholders of righteousness; for the righteous-souled king rejoices happily in the world beyond.
+- 3.203.45 (sim 0.843) — forward: I shall declare to you, O king, best of the upholders of dharma, the most secret and sacred, sage-praised teaching of dharma.
+- 3.189.2 (sim 0.831) — cross-echo: Tārkṣya said: what is the highest good for a mortal here, O gracious lady? Acting in what manner does one not fall from one's own righteousness? Tell me all, O fair-limbed one.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `51_markandeyasamasyaparva_3_194_21-35.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

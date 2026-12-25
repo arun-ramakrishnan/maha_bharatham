@@ -119,8 +119,15 @@ BORI CE mapping per the spread collation: vv.21–28 = BORI CE 3.68.18–24; v.2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.68.25 (sim 0.855) — self-resonance: "Bhīma's daughter Damayantī is about to hold a second Svayaṃvara, and thither kings and princes are flocking from every side!"
+- 3.68.21 (sim 0.851) — self-resonance: "For you have done me a mighty service such as no other could ever do, since through you I shall soon be reunited with my husband, O best of brahmins."
+- 3.68.24 (sim 0.851) — self-resonance: "Go to the city of Ayodhyā, O Sudeva, and address King Ṛtuparṇa who dwells there with these words: 'Desiring to take another husband —'"
+- 3.68.27 (sim 0.848) — self-resonance: "At sunrise she will choose a second husband, for it is not known whether that hero Nala is alive or dead!"
+- 3.68.22 (sim 0.847) — self-resonance: addressed thus, that high-souled brahmin consoled her with auspicious blessings and departed for his own home, his mission fulfilled.
+- 3.68.15 (sim 0.842) — lead-in: "This matter must never be disclosed to Bhīma, O mother; in your presence I shall commission Sudeva, foremost of brahmins."
+- 3.68.28 (sim 0.835) — self-resonance: exactly as she had instructed him, O great king, the brahmin Sudeva journeyed swiftly and spoke those very words to King Ṛtuparṇa.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 68 --lo 21 --hi 28`). Preflight clean, `gaps: none`; no store, OCR, COVERAGE, nav or helper files were edited in this session.

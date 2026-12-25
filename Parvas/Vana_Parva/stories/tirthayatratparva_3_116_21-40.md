@@ -180,8 +180,15 @@ BORI CE mapping per the spread collation: Adhyāya 116 Spread 5 (3.116.21–25),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.116.21 (sim 0.800) — self-resonance: while he dwelt in the forest, a daughter fair as an Apsaras was born to him; and Ṛcīka of Bhṛgu's line sought her in marriage, O Bhārata.
+- 3.116.22 (sim 0.809) — self-resonance: then Gādhi spoke to that Brahmin of sharpened vows: there is a custom in our lineage, established of old by our forebears.
+- 3.116.23 (sim 0.843) — self-resonance: know, O best of the twice-born, that the bride-price is a thousand swift, pale-white steeds, each dark upon a single ear.
+- 3.116.25 (sim 0.855) — self-resonance: Ṛcīka said: a thousand swift, pale-white steeds, each dark upon a single ear, I shall give to you — let your daughter become my wife!
+- 3.116.26 (sim 0.827) — self-resonance: Gādhi said: if you give me the thousand steeds, let my daughter become your wife!
+- 3.116.27 (sim 0.853) — self-resonance: Akṛtavraṇa said: having pledged so be it, O king, he spoke to Varuṇa: grant me as a bride-price a single thousand of swift, pale-white steeds, each dark upon one ear!
+- 3.116.28 (sim 0.816) — self-resonance: thereupon Varuṇa bestowed upon him a thousand steeds; and the place where those horses rose forth is famed as Aśvatīrtha.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `02_tirthayatratparva_3_116_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

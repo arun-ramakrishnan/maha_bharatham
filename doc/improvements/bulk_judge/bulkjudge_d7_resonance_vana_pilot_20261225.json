@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T11:28:49Z",
+ "what": "Supplemental PASS entries for D7 resonance pilot files (Embedding-confirmed resonances section only)",
+ "authorized": "User-directed D7 pilot (apply all 14, 2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 resonance fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 14,
+  "verdicts": {
+   "PASS": 14
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7cc17c85942689b71134b3dceb2ebf7653eb00a2d5a43513308c4b1ae43bd4ef",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_1_41-49.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e79ebbeca6a1b4d02e0cc91b846f17ab14310266780c172a8450042878862b13",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c480af18cfedf5cef7065317a1fd027c8d7afdc3e8a6ffe6eb621a9fce83a774",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1c1f0c8e87af0c722fef740a4758291dffa09c2056645dfe2108df697109dcf7",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "76937832f062734f8390613f86dc8b9b6a79e62c00f5718fe29a3098584a2145",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "df7f1583899d01c92f1b0b1ada588a8ad90d46c6d93ee69696add624309e3122",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_2_81-84.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "36818ab8e77038ba8b4b3cb360a79ff1c474bb095db44f2a50f4cf51fa71520d",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_3_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "aece681516f3f473d54a52d87f59bafc1099388a93af1902b03a621e8cd9082f",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_3_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5feaa503eeeeeec4afc246df8c43b45baf817cc1c1daded690ff2ead3809b4ae",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_3_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "04a489de5ca11c0db3e460fec9a0b61dfcc79ca5214fecafeba3e09a27be6b31",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_3_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "57bffab485a831f97db7196a53e4c7b1ff9d47a82110e06533b13c8b09c5a376",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_3_81-89.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a57d4852417cd3c4d3fe61bbdf529beb4b3550e6aa1aee332d50c401da59492d",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_4_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fdc1fea57119a345de576a6d4301356e46173a8f1d5d8f0e08dfd0f11b2aee56",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_4_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bb0abfc947dded6a987bc053dffe1401aabe78ea3bae64e89b4b4cd008043dc0",
+   "verdict_recorded_at": "2026-12-25T11:28:49Z",
+   "fail_history": [
+    "D7 resonance pilot (2026-12-25): Embedding-confirmed resonances filled from verified sana/katha retrieval; story_check PASS on all 14 files. Prior PASS verdict retained; bullets host-verified against recorded hits, not re-judged in full."
+   ]
+  }
+ ]
+}

@@ -137,8 +137,15 @@ All five units are attested in the BORI Critical Edition as 3.7.20–3.7.24 (the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is stale until arc closeout.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.6.21 (sim 0.843) — self-resonance: drawing Vidura into his lap and smelling the crown of his head, the king begs forgiveness for whatever harsh words were spoken.
+- 3.6.22 (sim 0.846) — self-resonance: 'It is already forgiven by me, O king, for you are my supreme elder; therefore have I come swiftly, wholly devoted to beholding you.'
+- 3.6.25 (sim 0.824) — self-resonance: conciliating one another thus, the two brothers of mighty splendor, Vidura and Dhṛtarāṣṭra, attained transcendent joy.
+- 3.39.83 (sim 0.870) — cross-echo: the bull-bannered Lord, smiling, clasped Phalguna's handsome arm and spoke: 'It is forgiven!'
+- 3.195.81 (sim 0.871) — cross-echo: the princess chooses one boon alone, that her husband be freed this day from all guilt and looked upon with favor.
+- 3.4.8 (sim 0.868) — cross-echo: the threefold aim of life and sovereignty itself are rooted in dharma, the ground on which this pardon is sought and granted.
+- [kirmiravadhaparva_3_6_1-20.md](kirmiravadhaparva_3_6_1-20.md) § Story Analysis (katha lex) — lead-in: the sixth adhyāya built as a relay between two griefs, opening with Vidura gone to the Pāṇḍavas and staying with the man he left behind.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 adhyaya=6 vv.21–25 (store cells verbatim: vv.21–24 pages 122/124, v.25 page 124) + md spread `Adhyayas_1_315.md` page 125 (Adhyāya 6, Spread 5: 3.6.21–25) + OCR chunk `even_0114-0128.txt` pages 122/124. One store repair was made before rendering: the v.25 cell was a duplicate of v.21 (सोऽङ्कमानीय...); it was replaced from OCR page 124 with the reconciliation verse अन्योन्यमनुनीयैवं... (keeping the OCR corrupt धृतराष्ट्र्च), with backup `db-backups/shlokas_backup.pre-3.6.21-25fix.db`, log `Parvas/Vana_Parva/ocr_sanskrit/_store_repairs_20261220_3_6_21-25.json`, and a single-row bge re-embed of 3.6.25. A second concurrent store correction changed v.24 from the duplicate-ध form बुद्द्धि (as printed in the md/OCR) to the read form बुद्धि; the blockquote was synchronized to that cell and the OCR form is noted in the Word-by-word and Recension note. The other printed corrupt forms (v.21 सोङ्कमानीय, v.25 धृतराष्ट्र्च) are kept in the blockquotes and read forms glossed in the Word-by-word. Grammar gate run on this file; status moves from draft only after gate and review clear.

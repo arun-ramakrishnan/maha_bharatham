@@ -159,8 +159,15 @@ The spread collation marks the whole of Adhyāya 144 — every verse from 1 thro
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.144.47 (sim 0.846) — self-resonance: "Taking up the Earth upon his single shining tusk, that Imperishable One lifted her up a hundred yojanas, O hero!"
+- 3.144.51 (sim 0.842) — self-resonance: "Approaching Brahmā, Lord of the gods and Witness of the worlds, all of them stood with joined palms and uttered these words."
+- 3.144.50 (sim 0.839) — self-resonance: "Thereupon the gods, together with the hosts of seers, approached Brahmā in throngs where he sat blazing as it were with splendor."
+- 3.144.41 (sim 0.836) — self-resonance: the Earth spoke: "O Blessed One, by thy grace indeed have I endured here so long; now I am overwhelmed by this burden and am unable to bear up any longer."
+- 3.144.45 (sim 0.836) — self-resonance: Lomaśa spoke: "Having dismissed the Earth, whose earrings are the mountains, he then became a Boar, one-tusked and of mighty splendor."
+- 3.144.58 (sim 0.833) — self-resonance: the gods spoke: "'Where is that Being who joyfully lifts up the Earth? Tell us that place, O Blessed One, for thither we shall go!'"
+- 3.144.29 (sim 0.831) — lead-in: "When the entire Earth was lost and submerged in Pātāla, she was lifted up again by him in the form of the One-tusked Boar."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `39_tirthayatratparva_3_144_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

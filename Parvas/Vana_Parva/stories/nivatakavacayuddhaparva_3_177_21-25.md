@@ -90,8 +90,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 177 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.177.21 (sim 0.877) — self-resonance: guarded according to traditional precept, O Dhanañjaya, these weapons will assuredly prove mighty and bringers of victory for you.
+- 3.177.22 (sim 0.855) — self-resonance: but unguarded, O Pāṇḍava, they become the ruin even of the three worlds; never again act thus in displaying them before the assembled gods.
+- 3.177.24 (sim 0.871) — self-resonance: Vaiśampāyana said: having thus restrained Pārtha, all the gods departed as they had come, along with all the others who had assembled there.
+- 3.177.25 (sim 0.849) — cross-echo: when all of them had returned, O scion of the Kurus, the Pāṇḍavas dwelt joyfully in that very forest together with Kṛṣṇā.
+- 3.46.24 (sim 0.874) — cross-echo: and that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians reveal themselves pleased with his tapas.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `03_nivatakavacayuddhaparva_3_177_21-25.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

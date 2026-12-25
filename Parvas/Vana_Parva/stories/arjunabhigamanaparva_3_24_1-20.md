@@ -159,8 +159,15 @@ Vulgate adhyāya 24 = BORI CE adhyāya 25 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.24.20 (sim 0.839) — self-resonance: approaching the enchanting river Bhogavatī, he beheld in that forest, the dwelling of upholders of dharma, countless throngs of perfected sages, pure of soul.
+- 3.24.1 (sim 0.828) — self-resonance: when they had departed, Kuntī's son Yudhiṣṭhira, steadfast in his vow and righteous-souled, addressed all his brothers.
+- 3.24.2 (sim 0.813) — self-resonance: for these twelve years we must dwell in the uninhabited forest; look about in this great wilderness for a region rich in deer and birds.
+- 3.25.10 (sim 0.845) — cross-echo: that great-souled son of Daśaratha, equal to thousand-eyed Indra, blameless, fulfilled his own dharma wandering in the forest.
+- 3.2.1 (sim 0.839) — cross-echo: when night had brightened into dawn, those heroes of tireless deeds prepared to depart for the forest.
+- 3.26.1 (sim 0.838) — forward: while the great-souled Pāṇḍavas dwelt in Dvaitavana, that vast forest became filled on every side with Brahmins.
+- [arjunabhigamanaparva_3_23_1-16.md](arjunabhigamanaparva_3_23_1-16.md) § Storyline (katha sim 0.894) — lead-in: when the lord of the Daśārhas, Kṛṣṇa, had departed, Yudhiṣṭhira, Bhīmasena and Arjuna, the twins, Kṛṣṇā and their purohita mounted their costly chariots and set forth together.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): v16 blockquote store-verbatim सह + word-by-word note; corrected Story Analysis ordering — entry (16) precedes the survey (17–20).

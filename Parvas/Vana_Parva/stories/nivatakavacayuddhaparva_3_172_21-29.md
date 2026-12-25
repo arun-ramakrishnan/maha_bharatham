@@ -110,8 +110,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 172 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.172.21 (sim 0.842) — self-resonance: then by the potency of that divine weapon, I sliced into a hundred pieces thousands of swords, tridents, and iron javelins hurled at me.
+- 3.172.26 (sim 0.840) — self-resonance: shattering their arrow-volleys with counter-weapons that destroy weapons, I pierced them by the thousands with my shafts.
+- 3.172.22 (sim 0.836) — self-resonance: having severed all their weapons, I pierced those demons themselves on every side in wrath, each one with ten arrows.
+- 3.246.13 (sim 0.862) — cross-echo: cutting down those showers of maces, spears, and lances, Dhanañjaya, supreme master of weapons, sliced the Gandharva host apart.
+- 3.269.18 (sim 0.851) — cross-echo: when you behold the valiant Arjuna loosing torrents of mighty arrows from Gāṇḍīva, swift as flocks of locusts, then know the battle joined.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `56_nivatakavacayuddhaparva_3_172_21-29.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

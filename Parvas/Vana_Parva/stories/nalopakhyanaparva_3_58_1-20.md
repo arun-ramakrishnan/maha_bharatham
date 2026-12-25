@@ -166,8 +166,15 @@ BORI CE mapping per the spread collation: vv.1–4 = BORI CE 3.58.1–4; v.5 is 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.58.1 (sim 0.825) — self-resonance: Bṛhadaśva said: then, once Vārṣṇeya had departed, as Puṇyaśloka played on, Puṣkara stripped him of his kingdom and whatever other wealth remained.
+- 3.58.2 (sim 0.829) — self-resonance: laughing aloud at Nala, now robbed of his realm, O King, Puṣkara said: let the game go on! What counter-stake do you have left?
+- 3.58.9 (sim 0.831) — self-resonance: meanwhile, O great King, Puṣkara caused a proclamation to be cried throughout the city: whoever shows proper hospitality to Nala shall incur sentence of death from me!
+- 3.58.10 (sim 0.808) — self-resonance: out of dread of Puṣkara's decree and his fierce hostility, O Yudhiṣṭhira, the citizens rendered no hospitality to Nala.
+- 3.58.12 (sim 0.806) — self-resonance: tormented there by hunger, digging up forest roots and fruits, the king then set forth into the wilds, and Damayantī followed after him.
+- 3.58.18 (sim 0.824) — self-resonance: beholding the dice thus depart and seeing himself stripped bare of clothing, King Puṇyaśloka then spoke to Damayantī.
+- 3.56.7 (sim 0.826) — cross-echo: coming before heroic Nala, Puṣkara, slayer of rival champions, cried out again and again: let us gamble with the bull-die, O brother!
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_58_1-20.md`.

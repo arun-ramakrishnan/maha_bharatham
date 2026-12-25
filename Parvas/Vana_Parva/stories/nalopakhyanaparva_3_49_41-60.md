@@ -168,8 +168,15 @@ BORI CE mapping per the OCR collation: vv.41–43 = BORI CE 3.49.31–33; vv.44�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.49.41 (sim 0.846) — self-resonance: when the sage was rested and seated, mighty-armed Yudhiṣṭhira sat respectfully beside him, looked upon him, and spoke many piteous words.
+- 3.49.43 (sim 0.843) — self-resonance: unversed in dice as I was, those evil-minded men robbed me by fraud, and my wife, dearer to me than life itself, was dragged into the assembly hall.
+- 3.49.44 (sim 0.831) — self-resonance: defeating me a second time at dice, they banished me to a terrible forest exile in the great wilderness, clad only in deerskins.
+- 3.49.46 (sim 0.829) — self-resonance: remembering the words of distressed friends who recount all that has passed since the dice-game — words lodged deep in my heart — I lie awake pondering through entire nights.
+- 3.49.50 (sim 0.818) — self-resonance: when I return from this forest exile, those evil-minded men — knowing my weakness and taking delight in gambling, skilled as they are in the dice — will forcibly summon me once again.
+- 3.49.39 (sim 0.806) — lead-in: even as Dharma's king Yudhiṣṭhira was speaking thus to Bhīma, there arrived the illustrious great sage Bṛhadaśva.
+- 3.77.20 (sim 0.838) — forward: and as for the fear from which you tremble — thinking, "Someone skilled in dice will challenge me again!" — that dread, O king, I shall destroy for you!
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=49, verses 41–60; Sanskrit pp. 872–878; English md spreads pp. 873–879 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0866-0880.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.49.31–39 mixed as noted. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

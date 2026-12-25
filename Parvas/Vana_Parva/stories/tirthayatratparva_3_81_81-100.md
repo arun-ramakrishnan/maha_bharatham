@@ -162,8 +162,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.84 (sim 0.852) — self-resonance: next one should go to Triviṣṭapa, renowned across the three worlds; there flows the sacred river Vaitaraṇī, destroyer of sins for bathers.
+- 3.81.81 (sim 0.840) — self-resonance: to the east of Śaṅkara lies the tīrtha of the great-souled Nārada, O foremost of Kuru's race, renowned by the name Ajānanta of old.
+- 3.81.82 (sim 0.837) — self-resonance: having bathed at that tīrtha and cast off one's vital breaths, O Bhārata, with Nārada's leave one attains unsurpassed worlds beyond.
+- 3.80.54 (sim 0.848) — cross-echo: reaching the river Narmadā, renowned throughout the three worlds, and gratifying the ancestors and the gods, one obtains the fruit of sacrifice.
+- 3.83.18 (sim 0.841) — cross-echo: reaching Śrīparvata, one should bathe along the river bank; worshiping the Bull-bannered Lord there, he attains perfection in due course.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

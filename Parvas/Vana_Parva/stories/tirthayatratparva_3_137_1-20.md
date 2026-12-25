@@ -169,8 +169,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.137.5 (sim 0.882) — self-resonance: Lomaśa said: behold, shining before us is the river Samaṅgā, once called Madhuvilā; and here is Kardamila, the consecration-ground of King Bharata.
+- 3.137.6 (sim 0.838) — self-resonance: here the blessed Sanatkumāra attained spiritual perfection of old; plunging into this river, O scion of Ajamīḍha, you shall be delivered from all sins.
+- 3.137.2 (sim 0.833) — self-resonance: when the lord of Śacī was afflicted with misfortune after slaying Vṛtra, he bathed in the Samaṅgā and was freed from all his sins.
+- 3.137.7 (sim 0.821) — self-resonance: in silence, O son of Kuntī, together with your younger brothers, touch the waters of the sacred lake Puṇya, Mount Bhṛgutuṅga, and the Gaṅgā.
+- 3.111.1 (sim 0.846) — cross-echo: Lomaśa said: "This is the sacred celestial river Kauśikī, O bull of the Bharatas, and here shines forth the lovely hermitage of Viśvāmitra."
+- 3.136.42 (sim 0.845) — cross-echo: and that river Samāṅgā became sacred, bathing in which one is freed from all sin. Do you too, together with your brothers and your wife, enter her for bathing.
+- 3.115.4 (sim 0.850) — cross-echo: Lomaśa said: here lie the Kaliṅgas, O son of Kuntī, where flows the river Vaitaraṇī, where Dharma himself once offered sacrifice after taking refuge with the gods.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `24_tirthayatratparva_3_137_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

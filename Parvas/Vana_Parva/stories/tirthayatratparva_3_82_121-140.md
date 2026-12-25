@@ -173,8 +173,13 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.121�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.125 (sim 0.852) — self-resonance: approaching the Lord of the Three Worlds, the boon-giving, imperishable Viṣṇu, one obtains an Aśvamedha and ascends to the Viṣṇu-world.
+- 3.82.121 (sim 0.844) — self-resonance: was carrying away, when it was reclaimed, O king, by the mighty Lord Viṣṇu; one should perform ablution there at that tīrtha in devotion.
+- 3.81.11 (sim 0.863) — cross-echo: having bathed there and worshipped Hari, the source of the three worlds, one attains the merit of an Aśvamedha without fail.
+- 3.80.78 (sim 0.844) — cross-echo: bathing there, O foremost of Kurus, self-restrained and composed in mind, and gratifying the gods and ancestors, one is exalted upward.
+- 3.81.44 (sim 0.842) — cross-echo: next, O knower of dharma, one should go to the tīrtha renowned across the three worlds where of old the worlds were uplifted.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `34_tirthayatratparva_3_82_121-140.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

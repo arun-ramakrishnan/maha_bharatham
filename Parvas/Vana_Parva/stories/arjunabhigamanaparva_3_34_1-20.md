@@ -142,8 +142,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.34.3 (sim 0.858) — self-resonance: desiring to wrest the kingdom with its realm from the son of Dhṛtarāṣṭra, I myself took to the dice; then that cunning gambler, Subala's son, played against me.
+- 3.34.2 (sim 0.843) — self-resonance: beyond a doubt, O Bhārata, what you say is true, piercing and wounding me with the darts of your words; yet I do not reproach you for this harshness.
+- 3.34.4 (sim 0.825) — self-resonance: that master of illusion, Śakuni of the mountains, casting the clusters of dice amid the assembly hall, overcame guileless me by guile.
+- 3.4.9 (sim 0.834) — cross-echo: that very righteousness was cheated in the assembly hall by wicked-souled men led by Subala's son, summoning Kuntī's truth-bound son to the dice-board.
+- 3.1.2 (sim 0.840) — lead-in: thus vanquished at dice and provoked by the wicked-souled sons of Dhṛtarāṣṭra together with their ministers through deceit.
+- 3.121.22 (sim 0.835) — cross-echo: let Abhimanyu rule the earth until the great-souled Yudhiṣṭhira, foremost upholder of righteousness, completes the vow spoken by that best of Kurus at the dice-match.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=34, verses 1–20; Sanskrit pp. 570, 572, 574, 576, 578, English md spreads pp. 571, 573, 575, 577, 579 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0562-0576.txt and even_0578-0592.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 34 = BORI CE adhyāya 35. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

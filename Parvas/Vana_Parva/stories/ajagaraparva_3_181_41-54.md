@@ -136,8 +136,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 181 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.181.48 (sim 0.829) — self-resonance: Draupadī to be closely guarded, and Nakula and Sahadeva appointed to watch over the Brāhmaṇas.
+- 3.181.41 (sim 0.818) — self-resonance: a frightened she-jackal south of the hermitage, in the blazing quarter, howls a harsh inauspicious cry.
+- 3.181.46 (sim 0.818) — self-resonance: apprehending great peril, the King of Dharma asks Draupadī where Bhīma is.
+- 3.270.3 (sim 0.834) — cross-echo: beasts and birds facing the sun-blazed quarter cry harshly, announcing fierce distress and great peril.
+- 3.298.77 (sim 0.829) — cross-echo: savage she-jackals facing the southwestern quarter raise dreadful howls that make the heart tremble.
+- [tirthayatratparva_3_145_1-20.md](tirthayatratparva_3_145_1-20.md) § Story Analysis (katha lex) — lead-in: the Pāṇḍavas setting out fully equipped for Mount Gandhamādana, taking the foremost brāhmaṇas into their charge.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `12_ajagaraparva_3_181_41-54.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

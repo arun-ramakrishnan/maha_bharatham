@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.68 (sim 0.851) — self-resonance: by a warm welcome the sacred fires are pleased, by offering a seat Indra of a hundred sacrifices is pleased, and by washing the feet the ancestors are gratified.
+- 3.203.66 (sim 0.845) — self-resonance: the merit won by gifting a tawny cow at the great pilgrimage of Jyeṣṭha-Puṣkara — that very same merit, O best of Bharatas, is won by washing the feet of brāhmaṇas.
+- 3.203.61 (sim 0.843) — self-resonance: asking for a giver of food, he comes to your home in hope — honor him with utmost care, for he is both a guest (atithiḥ) and a brāhmaṇa.
+- 3.203.25 (sim 0.841) — lead-in: removing faded temple garlands, wiping away the remnants left by a brāhmaṇa, adorning him with perfumes and ornaments, and massaging his limbs.
+- 3.203.81 (sim 0.830) — forward: Yudhiṣṭhira said: what is that purity by which a brāhmaṇa remains forever stainless? That I wish to hear, O deeply wise one, O best of the upholders of dharma.
+- 3.197.2 (sim 0.852) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.96.8 (sim 0.847) — cross-echo: Bradhnaśva presented to them both the guest-offering (arghya) and water for the feet (pādya); having obtained leave to speak, he asked the purpose of their arrival.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `08_markandeyasamasyaparva_3_203_61-80.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

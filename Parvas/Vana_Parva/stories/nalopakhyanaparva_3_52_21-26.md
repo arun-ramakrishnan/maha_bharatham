@@ -117,8 +117,13 @@ BORI CE mapping per the spread collation: store vv.21–26 = BORI CE 3.52.19–2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.52.21 (sim 0.851) — self-resonance: who are you, O hero faultless in every limb, who awaken the love within my heart? You have cast a splendour upon this guarded chamber.
+- 3.52.23 (sim 0.837) — self-resonance: thus questioned by the princess of Vidarbha, Nala answered her: know me to be Nala, O gracious lady, come hither as the envoy of the gods.
+- 3.52.24 (sim 0.829) — self-resonance: the gods desire to win you — Śakra, Agni, Varuṇa, and Yama; choose one among those immortals as your husband, O lovely one.
+- 3.53.22 (sim 0.843) — cross-echo: thus addressed by the princess of Vidarbha, King Nala, O lord of the people, returned once more to the place where the gods were assembled.
+- 3.74.21 (sim 0.840) — cross-echo: I am Nala, O lady of ample hips, who departed leaving you behind; possessed by Kali, O gentle one, I wandered in misery.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_52_21-26.md`.

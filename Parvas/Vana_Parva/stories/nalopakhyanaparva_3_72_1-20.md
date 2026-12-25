@@ -166,8 +166,15 @@ BORI CE mapping per the spread collation: vv.1–20 = BORI CE 3.72.1–20 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.72.1 (sim 0.845) — self-resonance: Damayantī said: go, Keśinī, and find out who this chariot-driver is, seated upon the chariot-seat — deformed and short of arm.
+- 3.72.2 (sim 0.837) — self-resonance: approach him with gentle words, O gracious one, inquire of his welfare with composed mind, and question this man truly as to who he is, O blameless maid.
+- 3.72.3 (sim 0.816) — self-resonance: for a strong suspicion stirs within me that this may be King Nala himself — so deep is the contentment of my mind and the quiet solace of my heart.
+- 3.72.5 (sim 0.826) — self-resonance: Bṛhadaśva said: thus instructed, the messenger went composedly and addressed Bāhuka, while gracious Damayantī watched them intently from the palace terrace.
+- 3.72.8 (sim 0.847) — self-resonance: Bāhuka said: the great-souled King of Kosala heard from a Brahmin that a second bride-choice of Damayantī would take place tomorrow.
+- 3.72.13 (sim 0.824) — self-resonance: Keśinī said: does Vārṣṇeya then know whither King Nala has gone? Or has he perchance spoken of it to you, O Bāhuka?
+- 3.73.6 (sim 0.839) — cross-echo: thus addressed by Damayantī, Keśinī went forth at once; and having observed the telling signs of that master of horses, she came back again.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 72 --lo 1 --hi 20`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

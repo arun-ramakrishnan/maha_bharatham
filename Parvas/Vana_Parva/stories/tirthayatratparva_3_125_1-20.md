@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: Adhyāya 125, Spreads 1–4 (3.125.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.125.5 (sim 0.829) — self-resonance: thereupon, O great king, Śaryāti the lord of the earth, transported with supreme joy, reverently welcomed Cyavana and Sukanyā together.
+- 3.125.2 (sim 0.828) — self-resonance: beholding Cyavana and Sukanyā like the children of the gods, Śaryāti with his wife rejoiced as though he had won the entire earth in conquest.
+- 3.125.8 (sim 0.811) — self-resonance: Cyavana then drew a draught of soma for the twin gods, the Aśvins; and as he held up that libation-cup for them, Indra forbade the offering.
+- 3.123.22 (sim 0.825) — cross-echo: then Cyavana the Bhārgava spoke thus to the protector of the earth: out of arrogance I was pierced by her, brimming with pride, when first she saw me.
+- 3.125.1 (sim 0.807) — cross-echo: Lomaśa said: then Śaryāti, hearing that Cyavana had been restored to the prime of youth, came filled with delight together with his army to behold the sage.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `19_tirthayatratparva_3_125_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

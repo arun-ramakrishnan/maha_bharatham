@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 148 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.148.55 (sim 0.804) — lead-in: and then the mighty-armed hero beheld upon Gandhamādana's slopes a lovely banana grove stretching for many yojanas.
+- 3.148.75 (sim 0.776) — lead-in: the huge-bodied monkey named Hanumān, dwelling in the heart of the banana grove and seemingly overcome by sleep.
+- 3.148.81 (sim 0.799) — self-resonance: there in the midst of the banana grove, upon a broad stone slab, the mighty-armed hero beheld the sovereign of monkeys.
+- 3.148.85 (sim 0.785) — self-resonance: short-lipped, copper-tongued, red-eared, with quivering brows — he beheld that monkey's face.
+- 3.148.87 (sim 0.802) — self-resonance: seated amid the golden banana trees, greatly radiant, blazing with his own splendor like a brightly flaming fire.
+- 3.148.88 (sim 0.786) — self-resonance: that wise, colossal, mighty chief of monkeys, blocking the road to heaven and standing immovable.
+- 3.145.1 (sim 0.810) — cross-echo: Vaiśampāyana spoke: those heroes of immeasurable might, with bows strung and ready, bearing quivers and arrows.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `52_tirthayatratparva_3_148_81-100.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

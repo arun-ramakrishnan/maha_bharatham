@@ -173,8 +173,13 @@ BORI CE mapping per the OCR collation: v.1 = 3.49.1; v.2 = 3.49.1–2; v.3 = 3.4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.49.1 (sim 0.852) — self-resonance: Janamejaya said: when the great-souled Pārtha had departed to the world of Śakra for the sake of celestial weapons, what did Yudhiṣṭhira and the rest do then?
+- 3.49.5 (sim 0.850) — self-resonance: distressed alike by their separation from Dhanañjaya and by the loss of their kingdom, mighty-armed Bhīmasena spoke in anger.
+- 3.49.17 (sim 0.824) — self-resonance: before the twelve years have run their course, O king, let us slay the sons of Dhṛtarāṣṭra, recalling Pārtha from the world of the gods.
+- 3.5.1 (sim 0.859) — cross-echo: Vaiśampāyana spoke: resolved upon forest exile, those bulls among the Bharatas — the Pāṇḍavas, together with their followers — entered the woods.
+- 3.185.1 (sim 0.842) — cross-echo: Vaiśampāyana said: having reached the Kāmyaka forest, O scion of Kuru, those princes led by Yudhiṣṭhira, received with hospitality, dwelt there.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=49, verses 1–20; Sanskrit pp. 856–862; English md spreads pp. 857–863 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0850-0864.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.49.1–17 mixed as noted. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

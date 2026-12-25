@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: Spread 5 (3.107.21–25) Sanskrit p.18
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.107.11 (sim 0.818) — lead-in: Yudhiṣṭhira said: for what reason did that tiger among kings, Sagara, abandon his own heroic son, so hard to forsake? Tell me that, O ascetic rich in austerity!
+- 3.107.19 (sim 0.826) — lead-in: all of this I have now related to you — how the great-souled Sagara, desiring the welfare of his citizens, exiled his own son.
+- 3.107.21 (sim 0.837) — self-resonance: Sagara said: by the abandonment of your father, by the death of my sons, and by the loss of the horse, I am consumed with anguish, my child.
+- 3.107.27 (sim 0.833) — self-resonance: first he chose the steed for the sake of the sacrifice, and second he chose water out of his longing to purify his forefathers.
+- 3.107.29 (sim 0.843) — self-resonance: in you abide forbearance, righteousness, and truth; through you Sagara has attained his goal, and through you your father is truly blessed with a son.
+- 3.107.31 (sim 0.824) — self-resonance: and your grandson, after propitiating Maheśvara, shall bring down the Three-Pathed River from heaven to purify the sons of Sagara.
+- 3.107.37 (sim 0.838) — self-resonance: his sacrifice fulfilled and acclaimed by all the gods, Sagara adopted the ocean, abode of Varuṇa, as his own son.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `04_tirthayatratparva_3_107_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

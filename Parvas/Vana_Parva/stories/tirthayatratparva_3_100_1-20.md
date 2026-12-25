@@ -167,8 +167,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.100.1; store v.2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.100.1 (sim 0.864) — self-resonance: Lomaśa said: then that wielder of the thunderbolt, slayer of Bala, guarded by the gods, approached Vṛtra, who stood enveloping heaven and earth.
+- 3.100.3 (sim 0.823) — self-resonance: then a mighty battle broke out between the gods and the Dānavas — lasting a moment, O best of Bharatas, yet striking terror through the worlds.
+- 3.100.15 (sim 0.827) — self-resonance: struck by Śakra's thunderbolt, that great Asura wearing a golden garland fell, like the foremost of great mountains, Mandara.
+- 3.100.16 (sim 0.836) — self-resonance: even when that foremost of Daityas was slain, Śakra, stricken with fear, fled to enter a lake: he did not believe the thunderbolt had left his hand.
+- 3.100.17 (sim 0.832) — self-resonance: meanwhile all the gods and great sages, overjoyed and thrilled, praising Indra, beheld Vṛtra lying slain upon the earth like a mountain split by lightning.
+- 3.99.24 (sim 0.837) — cross-echo: fashioned a thunderbolt of exceedingly fierce form; having made it, he spoke gladly to Śakra: with this foremost of thunderbolts, O god, reduce the fierce foe of the gods.
+- 3.144.24 (sim 0.841) — cross-echo: seeing the boon-giving God Viṣṇu, Lord of the heavenly hosts, the Thunderbolt-bearer bowed low with joined palms, paid homage, and truthfully declared the cause.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `74_tirthayatratparva_3_100_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

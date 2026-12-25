@@ -157,8 +157,15 @@ BORI CE mapping per the spread collation: Adhyāya 113, Spreads 1–4 (3.113.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.113.1 (sim 0.887) — self-resonance: Ṛṣyaśṛṅga said: there came here a matted-haired student of sacred lore, neither short nor over-tall, high-souled, golden-hued, with eyes wide as lotuses.
+- 3.113.2 (sim 0.826) — self-resonance: rich in beauty and blazing like the sun, soft-spoken and darker of pupil than the cakora bird, his dark, glossy, fragrant tresses were long and braided with cord.
+- 3.113.3 (sim 0.801) — self-resonance: round his throat shone a luminous circlet gleaming like lightning in the sky; and below his throat were two smooth, hairless orbs, most enchanting to behold.
+- 3.113.4 (sim 0.830) — self-resonance: slender-waisted was he at the navel, and his hips were of surpassing proportion; and beneath his bark-robe shone a golden girdle, like this cord of mine.
+- 3.113.6 (sim 0.819) — self-resonance: whenever he moved about, those ornaments chimed like wild swans intoxicated in a lotus-lake; and his robes were wondrous to behold.
+- 3.113.9 (sim 0.801) — self-resonance: his neatly gathered locks were parted in two and shone upon his brow; and his ears were framed by what seemed a pair of bright, shapely cakravāka birds.
+- 3.112.20 (sim 0.812) — cross-echo: a moment later appeared Vibhāṇḍaka Kāśyapa, tawny-eyed, enveloped in hair to the very tips of his nails, rich in Vedic study.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `16_tirthayatratparva_3_113_1-19.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

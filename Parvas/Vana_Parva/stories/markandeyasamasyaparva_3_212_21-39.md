@@ -151,8 +151,14 @@ Kumbhakonam Vulgate adhyāya 212, verses 21–39, correspond to BORI CE 3.200.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.212.22 (sim 0.903) — self-resonance: I have turned away from overweening pride and harsh speech, O best of twice-born men. People esteem agriculture as noble, yet supreme violence is declared.
+- 3.212.23 (sim 0.873) — self-resonance: tearing up the earth with iron plowshares, plowmen slay countless earth-dwelling creatures and many other living beings besides — what do you think of that?
+- 3.212.24 (sim 0.880) — self-resonance: those grain-seeds called rice and the rest, O best of twice-born men — all of these are themselves living beings; what do you think of that?
+- 3.212.25 (sim 0.861) — self-resonance: overpowering beasts as well, men slay and devour them; and men cut down living trees and medicinal herbs, O twice-born one.
+- 3.210.25 (sim 0.842) — cross-echo: agriculture, cattle-rearing, and trade sustain the life of this world; while governance and the threefold Vedic lore secure the higher world.
+- 3.210.26 (sim 0.840) — cross-echo: service is enjoined upon the Śūdra, agriculture upon the Vaiśya, and battle upon the Kṣatriya; while celibate study, austerity, sacred mantras, and truthfulness ever belong to the Brahmin.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `33_markandeyasamasyaparva_3_212_21-39.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

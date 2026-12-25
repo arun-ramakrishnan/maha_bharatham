@@ -145,8 +145,15 @@ Vulgate adhyāya 27 = BORI CE adhyāya 28 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.27.4 (sim 0.839) — self-resonance: that evil-minded fool sent you with me into the forest clad in deerskins and felt no remorse.
+- 3.27.1 (sim 0.834) — self-resonance: one evening the Pārthas sat together with Kṛṣṇā and spoke in sorrow and grief.
+- 3.27.34 (sim 0.822) — forward: born in Drupada's lineage, Pāṇḍu's daughter-in-law, Dhṛṣṭadyumna's sister, wife of heroes.
+- 3.185.21 (sim 0.837) — cross-echo: your Kurujāṅgala realm stolen from you, and Kṛṣṇā helpless in the assembly hall.
+- 3.268.21 (sim 0.839) — cross-echo: at the Sindhu king's heart-shaking words, Kṛṣṇā stepped back, her face darkened.
+- 3.49.2 (sim 0.839) — cross-echo: when the great-souled Pārtha had departed to the world of Śakra for the sake of celestial weapons, those bulls among the Bharatas dwelt with Kṛṣṇā in the Kāmyaka forest.
+- [kirmiravadhaparva_3_2_1-20.md](kirmiravadhaparva_3_2_1-20.md) § Story Analysis (katha lex) — cross-echo: exile in the Mahābhārata is never only a place, it is a company; the Brahmins who followed them out of the banyan at Pramāṇa.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted verse-group headings, store-verbatim blockquotes and Translations for vv.6–10 and 16–20; corrected Yudhiṣṭhira study (Bhīma broods, Draupadī questions, v.20).

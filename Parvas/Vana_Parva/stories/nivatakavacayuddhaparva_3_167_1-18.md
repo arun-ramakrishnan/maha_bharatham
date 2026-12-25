@@ -156,8 +156,13 @@ Kumbhakonam Vulgate adhyāya 167 (Nivātakavacayuddhaparva, “Indra-kṛtāśī
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.167.1 (sim 0.846) — self-resonance: Vaiśampāyana said: then, when the night had passed into dawn, Dhanañjaya together with all his brothers paid homage and awaited the king of gods.
+- 3.167.10 (sim 0.836) — self-resonance: and the radiant Dhanañjaya, having prostrated himself before Purandara, stood bowed in humility like a servant beside the throne.
+- 3.167.4 (sim 0.835) — self-resonance: turning their faces eagerly toward that sound, O foremost of the Kurus, they beheld Śakra descending through the sky, attended by his hosts.
+- 3.169.11 (sim 0.839) — cross-echo: the hosts of the Maruts arrived there in celestial aerial cars, together with Mahendra's attendants and the divine seers.
+- 3.42.1 (sim 0.839) — cross-echo: Vaiśampāyana said: when the guardians of the worlds had departed, Pārtha, slayer of foes, turned his thoughts, O chief of kings, to Indra's world.
 ### Pipeline Note
 
 - Authoritative blockquotes: store cells `Parvas/database/shlokas.duckdb` parva 3, adhyāya 167, verses 1–18; verified byte-for-byte (18/18). English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pages 2699, 2701, 2703, 2705 (adhyāya 167 spreads 1–4).

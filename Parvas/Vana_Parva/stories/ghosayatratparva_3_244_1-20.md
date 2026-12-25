@@ -158,8 +158,14 @@ Kumbhakonam Vulgate adhyāya 244, verses 1–20, correspond to BORI CE 3.244.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.244.5 (sim 0.839) — self-resonance: by the forcible capture of Duryodhana in battle by a Gandharva, and by an outsider's laying hands upon our women, our whole lineage is disgraced.
+- 3.244.1 (sim 0.837) — self-resonance: Yudhiṣṭhira said: how can you speak in such a manner, dear brother, to the Kauravas who have come to us in terror, seeking refuge in their hour of calamity?
+- 3.244.2 (sim 0.831) — self-resonance: divisions arise among kinsmen, and quarrels and prolonged feuds as well; yet the sacred law of kinship never perishes.
+- 3.182.1 (sim 0.834) — cross-echo: drawing near to his beloved brother wrapped tightly in the serpent's coils, the sagacious Yudhiṣṭhira spoke these words.
+- 3.4.23 (sim 0.835) — cross-echo: Dhṛtarāṣṭra brands Vidura's speech wholesome for the Pāṇḍavas and harmful to his own sons.
+- [tirthayatratparva_3_143_1-20.md](tirthayatratparva_3_143_1-20.md) § Story Analysis (katha lex) — cross-echo: Yudhiṣṭhira's long lament for the absent Arjuna, spoken before Bhīmasena, the twins and Pāñcālī.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `44_ghosayatratparva_3_244_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

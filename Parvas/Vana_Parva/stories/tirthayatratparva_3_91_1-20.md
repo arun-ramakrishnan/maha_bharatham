@@ -172,8 +172,13 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.91.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.91.1 (sim 0.844) — self-resonance: Vaiśampāyana said: then, as the son of Kuntī was about to set forth, the forest-dwelling Brahmins approached him and spoke these words.
+- 3.91.2 (sim 0.842) — self-resonance: O king, you are going to the sacred fords together with your brothers and accompanied by the great-souled celestial sage Lomaśa on pilgrimage.
+- 3.91.6 (sim 0.830) — self-resonance: through your favor, indeed, we shall happily attain the fruit of the sacred fords and forests, O prince, sharing in your pilgrimage merit.
+- 3.180.4 (sim 0.840) — cross-echo: Vaiśampāyana said: while those fierce bowmen dwelt in that wondrous forest, O King, having reached the hermitage of the royal sage, they honored him.
+- 3.264.46 (sim 0.838) — cross-echo: and the Pāṇḍavas, O greatly fortunate one, together with Draupadī, O lord, dwelt with joyful hearts, roaming from forest to forest in exile.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `57_tirthayatratparva_3_91_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

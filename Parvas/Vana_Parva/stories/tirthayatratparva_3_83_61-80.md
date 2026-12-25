@@ -169,8 +169,13 @@ BORI CE mapping per the spread collation: store v.61 = BORI CE 3.83.58; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.63 (sim 0.850) — self-resonance: there, O great king, O bull of the Bharatas, in a renowned well dwell the four oceans, O Yudhiṣṭhira, gathered in sacred waters.
+- 3.83.61 (sim 0.846) — self-resonance: going there, O best of kings, one attains perfection merely by the journey; and bathing at Koṭitīrtha, a man obtains a thousand cows' fruit.
+- 3.83.69 (sim 0.834) — self-resonance: bathing in the Jāhnavī at that sacred ford, one is freed from all sins; next, O lord of kings, one should go to Prayāga, extolled by the sages.
+- 3.81.93 (sim 0.841) — cross-echo: next one should go to Vyāsavana, self-controlled and temperate in diet; bathing at Manojava, a man gains the merit of sacrifice.
+- 3.81.150 (sim 0.838) — cross-echo: right there too is the tīrtha Madhusrava, O best of the Bhāratas; bathing there, O king, a man gains the merit of a thousand cows.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `40_tirthayatratparva_3_83_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

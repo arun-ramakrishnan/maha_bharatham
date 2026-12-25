@@ -93,8 +93,15 @@ BORI CE mapping per the spread collation: vv.41–44 = BORI CE 3.65.34–37 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.65.44 (sim 0.866) — self-resonance: addressed thus by her, O king, Sudeva, best of the twice-born, seated himself comfortably and recounted Damayantī's history exactly as it was.
+- 3.65.41 (sim 0.855) — self-resonance: then summoning Sudeva before her, O lord of the people, the queen mother asked: "Whose wife is this radiant woman, or whose daughter is she?"
+- 3.65.40 (sim 0.849) — lead-in: thereupon the mother of Cedī's king came forth from the royal inner apartments to the place where that young lady stood with the Brahmin.
+- 3.65.43 (sim 0.843) — self-resonance: "All of this I wish to hear from you completely; tell me truthfully, as I inquire about this woman of goddess-like beauty."
+- 3.65.42 (sim 0.801) — self-resonance: "How did this fair-eyed lady become separated from her kinsfolk or her husband? And how, O Brahmin, did you recognize her when she was reduced to such a state?"
+- 3.65.32 (sim 0.836) — lead-in: Bṛhadaśva said: having weighed her identity thus through various proofs and distinctive marks, the Brahmin Sudeva approached Bhīma's daughter and spoke.
+- 3.69.1 (sim 0.837) — forward: Bṛhadaśva said: upon hearing Sudeva's words, King Ṛtuparṇa assembled his charioteers, headed by Vārṣṇeya, and recounted all that had been heard from the brahmin.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 65 --lo 41 --hi 44`). Preflight clean, `gaps: none`; no store or OCR edits were made in this session.

@@ -161,8 +161,15 @@ Vulgate adhyāya 15 = BORI CE adhyāya 16, verified from the md [BORI CE …] ma
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.15.1 (sim 0.840) — self-resonance: Yudhiṣṭhira asks to be told in full the destruction of Saubha, for he is never sated with the hearing.
+- 3.15.2 (sim 0.839) — self-resonance: Vāsudeva's son Śrutāśravas slain by me, on hearing this Śālva marched upon Dvārāvatī.
+- 3.15.17 (sim 0.805) — self-resonance: the city was guarded with all manner of weapons, like a citadel of Indra.
+- 3.18.1 (sim 0.829) — cross-echo: Pradyumna afflicted by Śālva's arrows, the Vṛṣṇis' resolve shattered and their army trembled in front.
+- 3.17.10 (sim 0.823) — cross-echo: Śālva, wrath and pride together, descended in his wish-moving car and gave battle to Pradyumna.
+- 3.22.1 (sim 0.820) — cross-echo: Vāsudeva, seizing his bow, felled from Saubha the heads of the foes of the gods.
+- [arjunabhigamanaparva_3_16_1-20.md](arjunabhigamanaparva_3_16_1-20.md) § Storyline (katha sim 0.913) — forward: the inventory of defences done, Śālva marches and encamps with a vast host of elephants that level the ground.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=15, verses 1–20; Sanskrit pp. 272–280, English md spreads pp. 273–281 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0258-0272.txt and even_0274-0288.txt). Census: 20 verses, 4 groups of 5. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.16.1–3.16.21 with vv.8, 9 combined and v.15 partial KM-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

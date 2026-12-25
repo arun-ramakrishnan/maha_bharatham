@@ -85,8 +85,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 148 Spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.148.101 (sim 0.860) — self-resonance: in every way you are welcome here today, O bull among men! Here are roots and fruits sweet as nectar: partake of them freely, O son of Vāyu.
+- 3.148.102 (sim 0.829) — self-resonance: partake of them and turn back — do not needlessly meet your death, if my salutary counsel is acceptable to you, O friend, in this matter.
+- 3.159.50 (sim 0.842) — cross-echo: these and many other diverse trees upon the slopes of Gandhamādana, laden with sweet fruits rivaling immortal nectar, stood shining in the mountain air.
+- 3.148.103 (sim 0.831) — cross-echo: thus ends the one hundred and forty-eighth Adhyāya of the Tīrthayātrāparva in the Araṇyaparva of the illustrious Mahābhārata.
+- 3.148.57 (sim 0.821) — cross-echo: uprooting banana trunks tall as many palms, Bhīma, foremost of the strong, hurled them on every side, trampling all before him in his search.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `53_tirthayatratparva_3_148_101-103.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

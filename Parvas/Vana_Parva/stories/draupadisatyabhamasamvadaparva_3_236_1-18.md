@@ -153,8 +153,14 @@ Kumbhakonam Vulgate adhyāya 236, verses 1–18, correspond to BORI CE 3.224.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.236.3 (sim 0.861) — self-resonance: Satyabhāmā embraced Drupada's daughter and spoke heartfelt, measured words matching the deep affection.
+- 3.236.7 (sim 0.854) — self-resonance: having slain Dhṛtarāṣṭra's sons and requited your enmities, behold the earth securely in Yudhiṣṭhira's hands.
+- 3.236.1 (sim 0.853) — self-resonance: he lingered in pleasant discourse with Mārkaṇḍeya, other Brahmins, the great-souled Pāṇḍavas and Janārdana.
+- 3.185.41 (sim 0.858) — cross-echo: while the Vṛṣṇi scion and Dharmarāja were conversing, there appeared the righteous great ascetic Mārkaṇḍeya.
+- 3.12.131 (sim 0.852) — cross-echo: Kṛṣṇa spoke in the midst of that assembly of heroes: thus indeed shall the women of those against whom you are enraged weep.
+- [tirthayatratparva_3_121_21-33.md](tirthayatratparva_3_121_21-33.md) § Storyline (katha sim 0.876) — forward: the Sātvata host, led by foremost Vṛṣṇi, Bhoja and Andhaka, shall slay Dhṛtarāṣṭra's sons and win renown.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `29_draupadisatyabhamasamvadaparva_3_236_1-18.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

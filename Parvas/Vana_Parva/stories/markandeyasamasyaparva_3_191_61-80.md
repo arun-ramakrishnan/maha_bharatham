@@ -153,8 +153,14 @@ Kumbhakonam Vulgate adhyāya 191, verses 61–80, correspond to BORI CE 3.186.61
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.61 (sim 0.866) — self-resonance: in their sixteenth year men already grow gray-haired, and the exhaustion of human life's span overtakes them swiftly.
+- 3.191.64 (sim 0.848) — self-resonance: even wives of heroes take up with other men, O king, and betray their own husbands even while they are still alive.
+- 3.191.65 (sim 0.844) — self-resonance: then, when that close of a thousand ages arrives and life's span runs dry, a drought lasting many years descends, O great king.
+- 3.191.55 (sim 0.828) — lead-in: short-lived and impoverished are righteous men in that time, while the lawless enjoy long life and abundant wealth at the wasting of the age.
+- 3.151.39 (sim 0.839) — cross-echo: this is called the Kali age, which will commence before long; and this conformity to the age is observed even by the immortals.
+- 3.151.37 (sim 0.838) — cross-echo: as the ages revolve, dharma turns around anew; and as dharma turns, the whole world turns with it.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `37_markandeyasamasyaparva_3_191_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

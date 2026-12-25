@@ -165,8 +165,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 201, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.201.5 (sim 0.898) — self-resonance: "For what reason?" he asked; Nārada explained: "I once stayed in Aṣṭaka's house, and he drove me along in his chariot; there I saw many thousands of cows sorted by color."
+- 3.201.1 (sim 0.879) — self-resonance: "Tell me yet again of great magnanimity," said the Pāṇḍava to Mārkaṇḍeya; then Mārkaṇḍeya related the horse sacrifice of Aṣṭaka.
+- 3.201.2 (sim 0.848) — self-resonance: with him were his kinsmen Pratardana, Vasumanas, and Śibi Auśīnara; when the sacrifice was concluded, he set out in a chariot with those brothers; seeing Nārada approaching, they saluted him.
+- 3.197.2 (sim 0.868) — lead-in: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.197.3 (sim 0.832) — forward: they answered Nārada: "It is not thus, O venerable sir: the right of way is yielded to one superior in deeds, lineage, and the like, or to one more capable."
+- 3.195.63 (sim 0.830) — cross-echo: the king said: "Let four asses bear you, or prime mules, or bay horses — travel with those! This mount belongs to a Kṣatriya."
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `01_markandeyasamasyaparva_3_201_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

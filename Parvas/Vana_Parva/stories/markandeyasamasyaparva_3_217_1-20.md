@@ -158,8 +158,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 217 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.217.3 (sim 0.836) — self-resonance: the hunter said: behold now with your own eyes that visible righteousness of mine, O best of the twice-born, through which I have attained this station.
+- 3.217.8 (sim 0.842) — self-resonance: the Brahmin beheld the mother and father of that hunter; and Dharmavyādha, seeing them, threw himself down with his head at their feet.
+- 3.217.1 (sim 0.831) — self-resonance: Mārkaṇḍeya said: when the entire doctrine of liberation had thus been expounded, O Yudhiṣṭhira, the Brahmin, his heart filled with wonder, spoke.
+- 3.203.45 (sim 0.844) — cross-echo: Mārkaṇḍeya said: I shall declare to you, O king, O best of the upholders of dharma, this most secret, sacred, and sagacious doctrine.
+- 3.185.41 (sim 0.843) — cross-echo: Vaiśampāyana said: even as the scion of Vṛṣṇi and Dharmarāja were conversing thus, O Bhārata, there appeared the righteous great ascetic Mārkaṇḍeya.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `44_markandeyasamasyaparva_3_217_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

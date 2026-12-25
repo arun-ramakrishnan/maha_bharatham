@@ -184,8 +184,15 @@ BORI CE numbers this material as 3.5.1–3.5.13, one adhyāya ahead of the Vulga
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.4.8 (sim 0.806) — self-resonance: the threefold aim of life and sovereignty itself are rooted in dharma.
+- 3.4.9 (sim 0.784) — self-resonance: dharma was cheated in the assembly hall when the truth-bound son of Kuntī was summoned to the dice-board.
+- 3.4.11 (sim 0.767) — self-resonance: let Pāṇḍu's sons receive back what was formerly bestowed on them; the highest law is for a monarch to be content with his own.
+- 3.4.18 (sim 0.798) — self-resonance: restrain Duryodhana and install Pāṇḍu's son in supreme sovereignty, else certain ruin awaits king, son and kinsmen.
+- 3.4.23 (sim 0.798) — forward: Dhṛtarāṣṭra's reply that this same speech is wholesome for the Pāṇḍavas and harmful to his own sons, refusing the counsel.
+- 3.6.21 (sim 0.810) — forward: Dhṛtarāṣṭra drawing Vidura into his lap and asking pardon for harsh words, the reconciliation this counsel seeks.
+- [kirmiravadhaparva_3_5_21-22.md](kirmiravadhaparva_3_5_21-22.md) § Story Analysis (katha sim 0.820) — forward: Vidura's closing counsel to the exiled Pāṇḍavas on how a displaced court should hold itself together.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 4, verses 1–20 (store cells verbatim; store census for the adhyāya: 27 verses, max 27) + md spread `Adhyayas_1_315.md` pages 95–101 (Spreads 1–4) + OCR chunks `even_0082-0096.txt` (pages 94, 96) and `even_0098-0112.txt` (pages 98, 100). Source extraction (`render_extract.py --parva 3 --adhyaya 4 --lo 1 --hi 20`) reports `missing_sk=[15]`: this is an OCR-layer marker defect only — page 98 prints the verse-15 danda as `॥ ५५॥` (55 for 15) — while the store cell for verse 15 is intact and carries `॥ १५॥`; the render uses the store cell verbatim, so no store repair was made and the OCR marker was left untouched (not requested). The printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file (`story_check.py --grammar --no-cache`): PASS, mismatch=0, coverage 98.9% (floor 90%); agree=310, no_parse=33, lacuna=2, limitation=2, of-parsed=99.4%. The no_parse tokens are unresolved sandhi compounds, proper names and printed/OCR forms the parser's dictionary lacks (e.g. अगाधबुद्धिः, संमतः, उद्धेयुः, शात्रवाणाम्, स्वरमाणः, विमुक्तरागः, उपतिष्ठन्तु) and are not defects; the 2 limitations are recorded parser gaps. Three gate-triage label corrections were applied before the final run: लभन्तां् (11) was relabelled from optative to imperative 3 pl. ātm. of √लभ्, and आसीत् (11, 15) from perfect to imperfect 3 sg. of √अस्, matching the parser and the md's "let them receive" / "was". No limitation entry was needed. Bulk judge not run; status stays draft.

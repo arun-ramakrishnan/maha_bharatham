@@ -88,8 +88,15 @@ BORI CE mapping per the spread collation: Adhyāya 125, Spread 5 (3.125.21–25)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.125.20 (sim 0.839) — lead-in: his body was beyond the power of gods and asuras to describe; and his mouth was vast and terrifying, bristling with sharp-pointed teeth.
+- 3.125.21 (sim 0.851) — self-resonance: one of his jaws rested upon the earth, while the other reached up to heaven.
+- 3.125.22 (sim 0.836) — self-resonance: his remaining teeth were ten yojanas long, shaped like palace spires and terrible to behold as the points of tridents.
+- 3.125.23 (sim 0.851) — self-resonance: his two arms, resembling iron clubs, stretched for ten thousand yojanas, matched in size; his eyes blazed like the sun and moon.
+- 3.125.24 (sim 0.841) — self-resonance: licking his mouth with a tongue restless as a flash of lightning, gaping wide and fierce of gaze.
+- 3.125.25 (sim 0.860) — self-resonance: enraged and bent on devouring him, he charged at Śatakratu, making all the worlds resound with his mighty, terrifying roar.
+- 3.39.38 (sim 0.851) — cross-echo: seeing his entire volley of arrows rendered utterly vain, Dhanañjaya was seized with supreme amazement.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `20_tirthayatratparva_3_125_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

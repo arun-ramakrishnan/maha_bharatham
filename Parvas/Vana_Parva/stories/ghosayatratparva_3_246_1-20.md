@@ -158,8 +158,15 @@ Kumbhakonam Vulgate adhyāya 246, verses 1–20, correspond to BORI CE 3.246.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.246.13 (sim 0.837) — self-resonance: cutting down those showers of maces, spears, and lances, Dhanañjaya, supreme master of weapons, sliced the Gandharvas' limbs with broad-headed arrows.
+- 3.246.10 (sim 0.834) — self-resonance: slaughtered by those mighty chariot-warriors with celestial weapons, the Gandharvas then soared upward into the sky, carrying Dhṛtarāṣṭra's sons along with them.
+- 3.246.8 (sim 0.824) — self-resonance: so too Bhīma, the mighty bowman, foremost of the strong in combat, slew hundreds of Gandharvas with whetted arrows, O king.
+- 3.245.21 (sim 0.839) — lead-in: then a tremendous, tumultuous battle broke out between the swift Gandharvas and the Pāṇḍavas of terrible impetuosity, O Bhārata.
+- 3.243.3 (sim 0.846) — lead-in: seeing that vast army of Gandharvas swooping down upon him, that subduer of foes drenched them with a mighty downpour of arrows.
+- 3.249.13 (sim 0.839) — forward: then on every side we beheld Dhanañjaya — having enclosed the sky in a lattice of arrows — discharging superhuman weapons.
+- 3.42.36 (sim 0.847) — cross-echo: he beheld thousands of Gandharvas blazing with the splendor of the sun, as well as throngs of Guhyakas, sages, and Apsarases.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `48_ghosayatratparva_3_246_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

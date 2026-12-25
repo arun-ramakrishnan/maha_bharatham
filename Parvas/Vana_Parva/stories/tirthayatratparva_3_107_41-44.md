@@ -78,8 +78,14 @@ BORI CE mapping per the spread collation: Spread 9 (3.107.41–44; English p.185
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.107.42 (sim 0.862) — self-resonance: the king made a mighty effort to bring about the descent of the Gaṅgā, yet strive as he might to the utmost of his power, he could not bring her down.
+- 3.107.44 (sim 0.852) — self-resonance: consecrating him upon the throne, Dilīpa retired to the forest.
+- 3.107.43 (sim 0.850) — self-resonance: to him was born a glorious son devoted to righteousness, famed as Bhagīratha, truthful in speech and free from malice.
+- 3.107.41 (sim 0.844) — self-resonance: hearing of the terrible death of his forefathers, Dilīpa was scorched with sorrow and pondered their final state.
+- 3.107.40 (sim 0.839) — lead-in: to him was born a son named Dilīpa, knower of righteousness; entrusting the kingdom to him, Aṃśumān also departed this life.
+- 3.97.34 (sim 0.849) — cross-echo: seeing him thus devoted, the sage rejoiced greatly; thus did he beget an unsurpassed son, O Bhārata, and his ancestors attained the worlds they desired, O king.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `05_tirthayatratparva_3_107_41-44.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

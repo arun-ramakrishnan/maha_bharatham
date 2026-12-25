@@ -92,8 +92,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.99.19–20; sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.99.10 (sim 0.830) — lead-in: casting off his body, he will give you his own bones; from his bones let a fiercely dread, unyielding thunderbolt.
+- 3.99.21 (sim 0.840) — self-resonance: then Dadhīca, supremely pleased, spoke thus to those foremost of gods: I shall do what is for your welfare today, O gods.
+- 3.99.22 (sim 0.852) — self-resonance: having spoken thus, that best of mortals, self-mastered, at once released his lifebreaths.
+- 3.99.23 (sim 0.836) — self-resonance: joyous of aspect for the sake of victory, the gods went to Tvaṣṭṛ and told him that purpose; and Tvaṣṭṛ, hearing their words, filled with joy.
+- 3.99.24 (sim 0.860) — self-resonance: fashioned a thunderbolt of exceedingly fierce form; having made it, he spoke gladly to Śakra.
+- 3.99.25 (sim 0.864) — self-resonance: then, with your foe slain, rule happily over all of heaven amid your hosts, dwelling in the sky!
+- 3.174.13 (sim 0.828) — cross-echo: hearing that word of his, O lord of men, I invoked the Thunderbolt — that dreaded, beloved weapon of the King of the Gods.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `73_tirthayatratparva_3_99_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

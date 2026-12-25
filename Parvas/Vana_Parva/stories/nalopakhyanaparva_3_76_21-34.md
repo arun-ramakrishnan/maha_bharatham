@@ -140,8 +140,15 @@ BORI CE mapping per the spread collation: v.21 = BORI CE 3.77.20 (joint marker `
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.76.11 (sim 0.821) — lead-in: addressed thus by the lord of Niṣadha, Puṣkara — laughing as it were and deeming his own victory assured — replied to the king of Niṣadha:
+- 3.76.18 (sim 0.819) — lead-in: yet smiling, with eyes reddened by wrath, King Nala spoke to him: let us stake! Why prattle? Once vanquished, you will prattle no more!
+- 3.76.20 (sim 0.818) — lead-in: together with his heaps of jewels and treasure, having staked his very life as well; and having vanquished Puṣkara, the king laughed and spoke these words:
+- 3.76.21 (sim 0.880) — self-resonance: all this kingdom is mine, untroubled and cleared of thorns! You are not fit even to look upon Vaidarbhī, O vilest of kings; with all your retinue, fool, you have fallen into her bondage.
+- 3.76.26 (sim 0.833) — self-resonance: having thus consoled his brother, Nala of unfailing valor embraced him again and again and gladdened him with gentle words.
+- 3.76.27 (sim 0.823) — self-resonance: consoled thus by the lord of Niṣadha, Puṣkara, bowing with joined palms, replied to that king of holy renown, O monarch:
+- 3.195.81 (sim 0.845) — cross-echo: the princess said: one boon alone I choose, O venerable sir: let my husband be freed this day from all guilt.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host (`render_extract.py`). The extract flagged `missing_sk=[21]`: v.21 is a store-cell fallback for a missing OCR marker and is quoted verbatim with `॥ २१ ॥`. v.25's store cell duplicates v.21 (a store defect left untouched). No store, OCR, COVERAGE, nav or helper files were edited in this session.

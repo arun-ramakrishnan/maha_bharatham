@@ -113,8 +113,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.126.21 (sim 0.876) — self-resonance: here indeed those sages partook of sacrificial oblation-porridge, O lord of the people; here flows the Yamunā of unfailing currents, and here Kṛṣṇa practiced austerity.
+- 3.126.23 (sim 0.844) — self-resonance: yonder is the sacred spring of Indra, O lord of men, where Dhātṛ, Vidhātṛ, and Varuṇa ascended upward from this very place before the world.
+- 3.126.25 (sim 0.833) — self-resonance: yonder is that Yamunā, O king, attended by throngs of great seers, lined with manifold sacrifices performed along her sacred banks.
+- 3.119.16 (sim 0.846) — cross-echo: bathing there, that wide- and red-eyed prince with his younger brothers offered libations to the hosts of gods and ancestors in due rite.
+- 3.126.26 (sim 0.838) — cross-echo: here the great bowman King Māndhātṛ sacrificed in person, and here too, O son of Kuntī, sacrificed Somaka, son of Sahadeva, for the sake of sons.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `01_tirthayatratparva_3_126_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

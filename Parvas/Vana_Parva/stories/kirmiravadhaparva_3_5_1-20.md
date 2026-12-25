@@ -203,8 +203,15 @@ BORI CE numbers this chapter as adhyāya 6: Vulgate 3.5.1–20 = BORI CE 3.6.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.5.7 (sim 0.820) — self-resonance: seeing Vidura approaching swiftly from afar, the truth-bound king asks Bhīmasena what Kṣattṛ will say on meeting them.
+- 3.5.16 (sim 0.772) — self-resonance: destruction of the Kauravas is certain, for Dhṛtarāṣṭra cannot grasp his own good, like water poured on a lotus leaf that does not linger.
+- 3.5.18 (sim 0.777) — self-resonance: cast off by King Dhṛtarāṣṭra, Vidura has come to counsel and guide them, bidding them hold fast what he spoke in the assembly hall and what he will now declare.
+- 3.3.63 (sim 0.819) — cross-echo: after auspicious blessings, the Pāṇḍavas with Dhaumya and hosts of Brahmins departed for the Kāmyaka forest that Vidura now reaches.
+- 3.25.18 (sim 0.820) — cross-echo: having fulfilled the arduous forest exile in accordance with the pledge, they shall thereafter reclaim the royal fortune from the Kauravas.
+- 3.300.16 (sim 0.828) — cross-echo: thus consoled by the great-souled sage, the son of Pāṇḍu dwelt thenceforth in the Kāmyaka forest, freed from sorrow and feverish care.
+- [kirmiravadhaparva_3_4_21-27.md](kirmiravadhaparva_3_4_21-27.md) § Story Analysis (katha lex) — lead-in: the failure of peace staged as a quarrel between a brother and a cousin who love the same family differently, behind Vidura's journey.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 5, verses 1–20 (store cells verbatim; store census for the adhyāya: 22 verses, max 22) + md spread `Adhyayas_1_315.md` pages 106–114 (Spreads 1–5) + OCR chunks `even_0098-0112.txt` (pages 106, 108, 110, 112) and `even_0114-0128.txt` (page 114). Source extraction (`render_extract.py --parva 3 --adhyaya 5 --lo 1 --hi 20`) reports `gaps: none` (missing_en=[], missing_sk=[], mismatch_vs_store=[], gloss_mismatch=[]). No store repairs were made; the printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file: PASS, mismatch=0, coverage 97.7% (floor 90%); agree=258, limitation=5, lacuna=6, no_parse=34, of-parsed=98.1%. The no_parse tokens are OCR-corrupt forms, unresolved sandhi compounds, and forms the parser's dictionary lacks (e.g. क्रेशौस्ती्वैः, सपन्नैः, भुङ्गे, यक्षमं, स्मास्य, सोहं, अक्षवत्याम्, सहायाप्तौ) and are not defects; the 5 limitations are recorded parser gender/paradigm gaps. Bulk judge not run; status stays draft.

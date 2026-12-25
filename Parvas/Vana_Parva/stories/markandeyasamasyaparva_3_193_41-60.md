@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 193 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.193.46 (sim 0.866) — self-resonance: the entire world will become mleccha, O Yudhiṣṭhira; neither gods nor ancestors will men satisfy in the śrāddha rite.
+- 3.193.42 (sim 0.848) — self-resonance: Brahmins, Kṣatriyas, and Vaiśyas will perish, O lord of men; the world will then become of a single social order.
+- 3.193.45 (sim 0.844) — self-resonance: unrestrained in their diet and habits, men and women alike will no longer tolerate one another when the end of the age comes.
+- 3.191.36 (sim 0.840) — cross-echo: then no Brahmin whatsoever lives by his own sacred duty; Kṣatriyas and Vaiśyas alike persist in wrongful deeds.
+- 3.130.13 (sim 0.846) — cross-echo: Brahmins, Kṣatriyas, Vaiśyas, Śūdras, and all women, together with cattle, birds, and wild beasts, overwhelmed by hunger.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `47_markandeyasamasyaparva_3_193_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

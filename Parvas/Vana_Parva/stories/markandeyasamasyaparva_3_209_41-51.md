@@ -124,8 +124,15 @@ Kumbhakonam Vulgate adhyāya 209, verses 41–51, correspond to BORI CE 3.197.41
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.209.41 (sim 0.908) — self-resonance: the wise declare that a Brahmin's true wealth is scriptural study, self-restraint, uprightness, and perpetual mastery over the senses, O best of the twice-born.
+- 3.209.43 (sim 0.874) — self-resonance: that righteousness has revelation (śruti) as its authority is the teaching of the elders; yet righteousness appears in manifold forms and is exceedingly subtle.
+- 3.209.45 (sim 0.873) — self-resonance: if you do not truly know supreme righteousness, O twice-born Brahmin, then go to the city of Mithilā and question the righteous fowler there.
+- 3.209.40 (sim 0.838) — lead-in: one should ever proclaim what is auspicious for Brahmins; for the mind of those who speak the truth never takes delight in falsehood.
+- 3.210.3 (sim 0.852) — forward: it is said that a self-perfected knower of righteousness, a fowler rich in austerity, dwells there; this very day I shall go to him to inquire about righteousness.
+- 3.219.15 (sim 0.854) — cross-echo: whereas a Śūdra who is ever steadfast in self-restraint, truth, and righteousness — him I deem a true Brahmin, for it is by conduct that one becomes twice-born!
+- 3.213.55 (sim 0.853) — cross-echo: through the restraint of the senses, through truth, and through self-control, one attains the supreme abode of Brahman, O best of twice-born men.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `25_markandeyasamasyaparva_3_209_41-51.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

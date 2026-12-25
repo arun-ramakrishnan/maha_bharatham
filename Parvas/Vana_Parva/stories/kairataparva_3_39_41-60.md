@@ -137,8 +137,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.39.51 (sim 0.852) — self-resonance: his bow thus lost, Arjuna stood fast with sword in hand, and longing to bring the battle to an end, rushed at him with furious speed.
+- 3.39.41 (sim 0.842) — self-resonance: surely none other than the god who bears the Pināka has the power to endure the momentum of my webs of arrows loosed by the thousand.
+- 3.39.56 (sim 0.827) — self-resonance: then the blessed Lord in Kirāta guise battered Phalguna with dreadfully heavy fists equal to Indra's thunderbolt.
+- 3.39.36 (sim 0.835) — lead-in: then Arjuna poured a dense shower of arrows upon the Kirāta, which Śaṅkara calmly received with a serene and pleased mind.
+- 3.39.72 (sim 0.836) — forward: thereupon Phalguna beheld the great God Mahādeva, Lord of the Mountain, bearing the trident in his hand, blazing with radiance beside the Goddess.
+- 3.46.23 (sim 0.826) — cross-echo: assuming the guise of a Kirāta hunter, the Lord of all the gods, the matted-haired Bhagavān himself, fought with Phalguna to test his prowess.
+- [kairataparva_3_39_1-20.md](kairataparva_3_39_1-20.md) § Storyline (katha sim 0.907) — lead-in: after the great ascetics depart, the blessed Lord Hara, wielder of the Pināka bow and remover of every sin, assumes the guise of a Kirāta hunter.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=39, verses 41–60; Sanskrit pp. 680, 682, 684, 686, English md spreads pp. 681, 683, 685, 687 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0674-0688.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 39 = BORI CE adhyāya 40. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

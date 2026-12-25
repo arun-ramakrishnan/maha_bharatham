@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 169 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.169.25 (sim 0.849) — self-resonance: then I spoke to Śakra: "Be gracious to me, O blessed Lord; I choose you as my preceptor for the sake of celestial weapons, O Lord of the Thirty!"
+- 3.169.26 (sim 0.845) — self-resonance: Indra said: "You shall become a fierce-deeded knower of weapons, O dear one, O scorcher of foes; obtain that desire for whose sake you seek these missiles, O Pāṇḍava!"
+- 3.169.22 (sim 0.841) — self-resonance: "Yet a supreme austerity must still be practiced — hard to perform and formidable, which will generate ascetic power for your weapons."
+- 3.169.27 (sim 0.839) — self-resonance: Arjuna said: then I answered him: "I will never discharge celestial weapons against mortals, O slayer of foes, except to counter another celestial weapon!"
+- 3.169.5 (sim 0.809) — lead-in: "Together with all the Guardians of the Worlds, headed by Vaivasvata Yama, you shall behold Indra, the Lord of the Gods, O sinless one — and he shall bestow his celestial weapons."
+- 3.40.15 (sim 0.846) — cross-echo: Bhava said: I grant you my beloved Pāśupata weapon, O mighty one; you are worthy to bear, release, and withdraw it, O Pāṇḍava!
+- [kairataparva_3_42_1-20.md](kairataparva_3_42_1-20.md) § Storyline (katha sim 0.899) — cross-echo: when the Lokapālas have departed, Pārtha, slayer of foes, turns his thoughts to the coming of the King of the Gods' chariot; as wise Guḍākeśa meditates, a chariot of mighty radiance yoked and driven by Mātali approaches.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `49_nivatakavacayuddhaparva_3_169_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

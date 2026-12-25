@@ -158,8 +158,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 161 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.161.19 (sim 0.841) — lead-in: "There the Pāṇḍavas together with their companions, and the illustrious Draupadī, beheld divine five-colored flowers."
+- 3.161.25 (sim 0.831) — self-resonance: "And this auspicious lotus in particular, O tiger among men, endowed with fragrance and perfection of form, swells the joy of my heart."
+- 3.161.15 (sim 0.822) — lead-in: "Pure-souled and strict in their vows, they came to behold the Pāṇḍavas, and those best of Bharatas held divine converse with them."
+- 3.161.44 (sim 0.822) — forward: "Then that bull of the Bharatas beheld the abode of Vaiśravaṇa, richly adorned with mansions of gold and crystal."
+- 3.161.21 (sim 0.812) — self-resonance: "Driven by the wind's force from the rush of Suparṇa's wings, five-colored flowers are being showered down, O bull of the Bharatas."
+- 3.161.24 (sim 0.807) — self-resonance: "Having worshipped the deities with such divine, auspicious, sweet-scented blossoms, I would desire union with you."
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `29_yaksayuddhaparva_3_161_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

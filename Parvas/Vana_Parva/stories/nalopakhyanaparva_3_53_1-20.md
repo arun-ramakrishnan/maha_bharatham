@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: vv.1–7 = BORI CE 3.53.1–7 one-to-o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass (the katha index has pending new sections; `make katha-fresh` was reported stale).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.53.1 (sim 0.809) — self-resonance: Bṛhadaśva said: bowing in reverence to the gods, she smiled gently and addressed Nala: with trusting devotion take me to wife, O king! What may I do.
+- 3.53.5 (sim 0.799) — self-resonance: thus addressed by the princess of Vidarbha, Nala answered her: when the World-Guardians stand here before you, how can you desire a mortal man?
+- 3.53.11 (sim 0.809) — self-resonance: the righteous-souled, great-souled crusher of Daityas and Dānavas, great Indra, lord of all the gods — what woman would not choose him as her husband?
+- 3.53.18 (sim 0.793) — self-resonance: then Damayantī of the radiant smile, slowly checking her tear-choked voice, addressed King Nala.
+- 3.53.22 (sim 0.822) — forward: thus addressed by the princess of Vidarbha, King Nala, O lord of the people, returned once more to the place where the gods were assembled.
+- 3.54.12 (sim 0.830) — cross-echo: among those indistinguishable in age, attire, and beauty, whichever one that fair maiden beheld, that very one she deemed to be King Nala.
+- 3.294.33 (sim 0.827) — cross-echo: the king said: daughter, the time for bestowing you in marriage has arrived, yet no one comes to ask me for your hand; seek out for yourself a husband.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as a timed trial with Hy4-flash (inline, same staged-extract format as the SubQ/Ember/DeepSeek trials): staging via `render_extract.py --parva 3 --adhyaya 53 --lo 1 --hi 20 --outdir /mnt/data/tmp/opencode/stage_3_53` at 09:04:32 IST (1.16 s) reported `missing_sk=[11]`; one OCR marker misread (॥ ५१ ॥ for ११) in `Parvas/Vana_Parva/ocr_sanskrit/even_0914-0928.txt` was repaired on the host (backup `_pre_marker_repair_20261222_even_0914-0928.txt`, log `_marker_repair_20261222.json`), and the extract re-run at 09:05:15 IST (1.11 s) → `gaps: none`. Composition began 09:04 IST.

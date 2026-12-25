@@ -157,8 +157,14 @@ Kumbhakonam Vulgate adhyāya 240, verses 1–20, correspond to BORI CE 3.228.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.240.2 (sim 0.883) — self-resonance: thereupon a cowherd named Saṅgava, previously coached by them, reported to Dhṛtarāṣṭra that the royal herds were grazing close at hand.
+- 3.240.6 (sim 0.878) — self-resonance: Dhṛtarāṣṭra said: hunting is good, my son, and so is inspecting the cattle; yet one should not place blind trust in cowherds.
+- 3.240.5 (sim 0.826) — self-resonance: hunting too is fitting for your son in this season, O king; therefore you ought to grant leave for Duryodhana's departure.
+- 3.114.12 (sim 0.849) — cross-echo: along the road by which Vibhāṇḍaka would come, the king stationed abundant cattle and stalwart herdsmen, instructing them.
+- 3.242.8 (sim 0.843) — forward: when the sons of Dhṛtarāṣṭra along with their king would not heed gentle words, all those sky-rangers reported it to Citrasena.
+- 3.114.20 (sim 0.842) — cross-echo: beholding the villages and cowherd stations of his son, and beholding Śāntā, that fierce wrath of his grew calm; and Vibhāṇḍaka bestowed his highest grace.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `36_ghosayatratparva_3_240_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: v.1 = BORI CE 3.65.1 first pāda + KM-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.65.3 (sim 0.852) — self-resonance: whichever Brahmin tracks down Damayantī and Nala, to that twice-born man I shall be the giver of hundreds of villages.
+- 3.65.9 (sim 0.848) — self-resonance: addressed thus, those Brahmins set out joyfully in every direction, searching cities and kingdoms for the king of Niṣadha.
+- 3.65.1 (sim 0.845) — self-resonance: Bṛhadaśva said: when Nala had been robbed of his kingdom and vanished from sight together with his wife, King Bhīma heard the tidings.
+- 3.65.10 (sim 0.827) — cross-echo: then a Brahmin named Sudeva, searching through the lovely city of Cedī, beheld the princess standing amid the company there.
+- 3.66.1 (sim 0.834) — cross-echo: Sudeva said: there is a righteous king of Vidarbha, Bhīma of awesome prowess; this auspicious lady is his daughter, wedded to Nala.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 65 --lo 1 --hi 20`). The extract flagged `missing_sk=[11, 19]` (OCR marker gaps supplied as store-cell fallbacks, quoted verbatim with markers) and `mismatch_vs_store=[15]` (store v.15 duplicates v.11). No store or OCR edits were made in this session.

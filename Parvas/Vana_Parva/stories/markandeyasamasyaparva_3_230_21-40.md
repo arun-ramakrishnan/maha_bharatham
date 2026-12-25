@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 230): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.230.26 (sim 0.847) — self-resonance: the foremost among the twice-born call that seizer-spirit Skandāpasmāra; while fiercely dreadful Vinatā is named the Bird-Seizer.
+- 3.230.31 (sim 0.845) — self-resonance: those youths and maidens who were spoken of as born of Skanda — they too, O scion of Kuru, are all mighty seizer-spirits who devour embryos.
+- 3.230.29 (sim 0.841) — self-resonance: Aditi they call Revatī, and her seizer-spirit is Raivata; that mighty, terribly fierce spirit likewise torments young children.
+- 3.230.30 (sim 0.841) — self-resonance: Diti, the mother of the Daityas, is named Mukhamaṇḍikā — hard to resist, she exults exceedingly in the flesh of infants.
+- 3.230.21 (sim 0.833) — self-resonance: the Mothers said: we shall indeed protect those children, O Skanda, as you wish — blessings upon you! Yet it pleases us, O lord, to dwell with you forever.
+- 3.230.42 (sim 0.826) — forward: Āryā, the mother of Kumāra, is worshipped separately for the fulfilment of desires. Thus have I declared to you these mighty seizer-spirits of children.
+- 3.229.1 (sim 0.838) — cross-echo: Mārkaṇḍeya said: then, having adopted Skanda as their son, the host of Mothers departed: Kākī, Halimā, Mātā, and Halī, together with Āryā, Bālā, and Dhātrī.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `13_markandeyasamasyaparva_3_230_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 175 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.175.64 (sim 0.852) — self-resonance: seeing them propelled by the weapons of Gāṇḍīva, lifeless and tumbling from the sky, I bowed once more to the Destroyer of the Three Cities.
+- 3.175.67 (sim 0.845) — self-resonance: seeing those Dānavas slain by me in battle by the thousand, he spoke these words in delight with joined palms.
+- 3.175.66 (sim 0.842) — self-resonance: beholding that unbearable feat, hard to accomplish even for the gods, Mātali, the charioteer of Śakra, honored me.
+- 3.175.68 (sim 0.841) — self-resonance: "The deed you have achieved is truly unbearable for gods and Asuras alike; not even the Lord of the Gods could perform this in battle! Surely Indra is pleased with you, O Dhanañjaya."
+- 3.175.70 (sim 0.834) — self-resonance: Arjuna said: when that sky-city was shattered and the Dānavas lay slain, all the women rushed out of the city wailing aloud.
+- 3.175.63 (sim 0.836) — self-resonance: and with other destructive arrows wrought of mountain-iron, O Bhārata, I slew all those Dānavas in a single moment.
+- 3.175.53 (sim 0.844) — lead-in: and bowing to the Three-Eyed Śarva of boundless splendor, I loosed it, O Bhārata, for the utter destruction of the Dānava chiefs.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `64_nivatakavacayuddhaparva_3_175_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

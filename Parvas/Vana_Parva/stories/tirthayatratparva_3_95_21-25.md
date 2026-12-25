@@ -91,8 +91,13 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.95.20; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.95.21 (sim 0.876) — self-resonance: Lopāmudrā said: by your austerity, O sage rich in penance, you have the power to gather in a single instant whatever wealth exists in the world.
+- 3.95.22 (sim 0.868) — self-resonance: Agastya said: it is indeed as you say, yet that would cause the expenditure of my austerity; direct me to a righteous source of wealth.
+- 3.95.25 (sim 0.862) — self-resonance: Agastya said: if this desire, O fair one, is firmly fixed in your mind, then I go forth to acquire wealth from kings by lawful means.
+- 3.96.4 (sim 0.857) — cross-echo: Agastya said: know that I have come to you seeking wealth, O lord of the earth; grant me a share according to dharma and your capacity.
+- 3.96.15 (sim 0.845) — cross-echo: Agastya said: know that we have come here desiring wealth, O lord of the earth; grant us a share according to dharma, as is fitting for sages.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `66_tirthayatratparva_3_95_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

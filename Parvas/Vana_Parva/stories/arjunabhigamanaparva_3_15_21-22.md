@@ -83,8 +83,14 @@ Vulgate adhyāya 15 = BORI CE adhyāya 16 with the drift established on OCR p.28
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.15.22 (sim 0.833) — self-resonance: thus was generous Dvārakā well ordered and thoroughly guarded by King Āhuka.
+- 3.15.21 (sim 0.825) — self-resonance: not a single soldier was paid in base metal nor kept in arrears of pay; none was a raw recruit hired for the emergency nor any untested in valor.
+- 3.15.19 (sim 0.845) — lead-in: along every broad avenue and in every crossroads square stood an army rich in elephants and steeds.
+- 3.21.12 (sim 0.848) — cross-echo: Āhuka, the lord of Dvārakā, sends you this word: come, O Keśava, and hear what your father's friend has spoken to you.
+- 3.185.32 (sim 0.847) — cross-echo: these warriors of the Daśārhas, Kukuras and Andhakas stand ready to obey your command wherever you wish, O king.
+- [arjunabhigamanaparva_3_15_1-20.md](arjunabhigamanaparva_3_15_1-20.md) § Storyline (katha sim 0.878) — lead-in: Yudhiṣṭhira asks for Saubha's destruction in full detail — tell it at length, mighty-armed high-minded Vāsudeva, for I am never sated as you speak.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=15, verses 21–22; Sanskrit p. 280, English md spread p. 281 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0274-0288.txt). Census: 2 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.16.22–3.16.23. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

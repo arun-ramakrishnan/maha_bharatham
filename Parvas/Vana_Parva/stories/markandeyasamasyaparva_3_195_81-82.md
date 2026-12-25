@@ -85,8 +85,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 195 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.195.81 (sim 0.924) — self-resonance: the princess said: one boon alone I choose, O venerable sir — let my husband be freed this day from all guilt.
+- 3.195.82 (sim 0.912) — self-resonance: Mārkaṇḍeya said: hearing those words of the princess, that sage said, So be it, O hero of the Kurus; thereupon the king became free.
+- 3.195.80 (sim 0.867) — lead-in: Vāmadeva said: by you has this royal house been saved, O fair-eyed lady; choose an unrivaled boon.
+- 3.105.14 (sim 0.873) — cross-echo: as soon as he beheld that giver of boons, the mighty-armed king, together with his two wives, bowed down in obeisance and entreated him.
+- 3.37.83 (sim 0.869) — cross-echo: then, well pleased, that twice-born sage smiled gently and spoke to him: choose a boon, blessings upon you.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `56_markandeyasamasyaparva_3_195_81-82.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

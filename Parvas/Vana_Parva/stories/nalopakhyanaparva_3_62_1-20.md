@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store vv.1–6 = CE 3.62.1–6; vv.7�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.62.1 (sim 0.880) — self-resonance: Bṛhadaśva said: hearing those words of the caravan-leader, the faultless-limbed princess went onward with that very caravan, yearning for her husband.
+- 3.62.2 (sim 0.860) — self-resonance: then, after many days within that vast and dreadful forest, they beheld a lake auspicious on every side, teeming with red and fragrant lotuses.
+- 3.62.3 (sim 0.845) — self-resonance: the merchants beheld that enchanting pool, abounding in fodder and firewood, rich with roots and fruits, and haunted by flocks of varied birds.
+- 3.62.6 (sim 0.844) — self-resonance: then, in the hush of midnight, shrouded in silent darkness, while the weary caravan lay fast asleep, a herd of elephants came down from the mountain slope to drink.
+- 3.62.13 (sim 0.841) — self-resonance: with scores of camels and horses struck down, the footmen crowded in confusion, racing in panic and striking one another dead in the dark.
+- 3.62.15 (sim 0.851) — self-resonance: thus, assailed by fate through those elephants in many dreadful ways, O king, the whole thriving company of the caravan was destroyed.
+- 3.62.36 (sim 0.832) — forward: when the caravan was thus cut down in that forest, sweet-smiling Damayantī, standing in the company of the Brahmins, was not slain.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_62_1-20.md`.

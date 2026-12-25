@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation: Adhyāya 109 Spread 1 (3.109.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.109.9 (sim 0.831) — self-resonance: then Gaṅgā, daughter of Himavat, fell from the heavens, churning with great swirling eddies and teeming with fishes and crocodiles.
+- 3.109.7 (sim 0.830) — self-resonance: then the lovely river of sacred waters, invoked in thought by the king, beheld Īśāna standing ready and suddenly plunged from the sky.
+- 3.109.2 (sim 0.826) — self-resonance: "For your sake, O foremost of kings, O greatly fortunate one, I shall bear the auspicious, holy, celestial river of the gods as she falls from the sky."
+- 3.109.5 (sim 0.814) — self-resonance: "For the purification of your ancestors, O lord of men, I shall sustain that foremost of rivers as she plunges from heaven."
+- 3.109.4 (sim 0.810) — self-resonance: standing there, he spoke to Bhagīratha, best of men: "O mighty-armed one, now entreat the river, the daughter of the king of mountains."
+- 3.109.6 (sim 0.804) — self-resonance: hearing those words uttered by Śarva, the king, self-restrained and bowed in homage, fixed his mind upon Gaṅgā.
+- 3.109.1 (sim 0.797) — self-resonance: Lomaśa said: hearing the words of Bhagīratha, and seeking what was pleasing to the dwellers of heaven, the Blessed Lord replied to the king, "So be it."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `08_tirthayatratparva_3_109_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

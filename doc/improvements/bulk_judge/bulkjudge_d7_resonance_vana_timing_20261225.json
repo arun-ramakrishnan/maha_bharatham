@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T12:09:26Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Vana_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 9,
+  "verdicts": {
+   "PASS": 9
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_5_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "27691e5324a4a5e7350efc37011f5fa6e025a4664cf65fcfbf4165d55fd22d08",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_5_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "28df084c464a007550a66fde6f329d35e44fa5f44f4358795f4b44433da9cc1a",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_6_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e381138e55b718f0066ba8377bfe0ae65314497c053d81fe4b46f9d884dedb11",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_6_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d5b5dcada801769ce682e932066ea0ade2c1993c2dd073815d4fecb8e15569f1",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_7_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b309a30c66a5c9f04c3470439248f69e61901bcd055aaa70c6a18573536ef977",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_7_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6a44f3e90cd9ba310d7bc34a74634f36ffc905353bc5dc744b011ac3e9c90053",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_8_1-12.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4b8da23db651ab13475a6323bee601a1a646242092f90fc6ea3b308909dc11ff",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_9_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7f2c33b584372f5de149b436d7f6fb132cd6f79663369a6df443200f4623d75e",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_9_21-23.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "fd46e06c3f134bc93b5c679670038770f4013c5228bf92c2cb9eb29900c01df4",
+   "verdict_recorded_at": "2026-12-25T12:09:26Z",
+   "fail_history": [
+    "D7 timing tranche (Muse Ember lane ses_d52edf392ffePQV0rs4qmIPgg6, 2026-12-25): resonances filled, story_check PASS 9/9; prior PASS retained."
+   ]
+  }
+ ]
+}

@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 170 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.170.4 (sim 0.880) — self-resonance: then the god spoke again, the hairs of his body bristling with joy: "In weapon-warfare, O hero, there shall never be anyone equal to you."
+- 3.170.3 (sim 0.843) — self-resonance: "Immeasurable, unassailable, and matchless in battles, you are indeed invincible in combat even by all the gods and Asuras together."
+- 3.170.5 (sim 0.840) — self-resonance: "Ever vigilant, skillful, truthful in speech, master of your senses, devoted to Brahmins, learned in weapons, and valiant are you, O sustainer of the Kurus."
+- 3.170.6 (sim 0.839) — self-resonance: "You have acquired the ten weapons and five besides, together with their fivefold procedures, O Pārtha; there is none equal to you."
+- 3.170.1 (sim 0.833) — self-resonance: Arjuna said: then the Lord of the bay steeds, touching me upon the head with both hands as I stood perfected in weapons and full of trust, spoke these words.
+- 3.170.16 (sim 0.815) — self-resonance: then I set forth in that resplendent chariot with which the Lord of the Gods had vanquished Bali, son of Virocana, in days of old.
+- 3.89.13 (sim 0.840) — cross-echo: from Yama, Kubera, Varuṇa, and Indra, O delight of the Kurus, Pārtha of boundless prowess has mastered the divine weapons.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `52_nivatakavacayuddhaparva_3_170_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

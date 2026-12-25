@@ -145,8 +145,15 @@ Vulgate adhyāya 28 = BORI CE adhyāya 29 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.28.1 (sim 0.834) — self-resonance: Draupadī cites an ancient chronicle — the dialogue between Prahlāda and Bali, son of Virocana.
+- 3.28.3 (sim 0.821) — self-resonance: is forbearance indeed the higher good, revered sire, or is spirited vigor? Resolve this doubt of mine truthfully.
+- 3.28.6 (sim 0.818) — self-resonance: unceasing rigor is not the highest good, nor is perpetual forbearance always best; know both of these truths beyond doubt.
+- 3.26.13 (sim 0.842) — cross-echo: that Asura son of Virocana knew no lack of his heart's desires and his royal fortune was imperishable, having won the earth through union with Brahmins.
+- 3.107.29 (sim 0.831) — cross-echo: in you abide forbearance, righteousness and truth; through you Sagara has attained his goal.
+- 3.6.21 (sim 0.829) — cross-echo: drawing Vidura into his lap and smelling the crown of his head, let it be forgiven, whatever harsh words were spoken.
+- [arjunabhigamanaparva_3_28_21-38.md](arjunabhigamanaparva_3_28_21-38.md) § Storyline (katha sim 0.875) — forward: Prahlāda finishes the mirror — the wrathful man who inflicts punishments out of wrath and folly swiftly falls from sovereignty, life and kin.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.1–5 and 11–15.

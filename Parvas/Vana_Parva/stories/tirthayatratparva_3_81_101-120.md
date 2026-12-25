@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.103 (sim 0.884) — self-resonance: next one should go to Vāmanaka, renowned across the three worlds; bathing there at Viṣṇupada and worshipping Vāmana, one wins liberation.
+- 3.81.107 (sim 0.854) — self-resonance: bathing according to rule at the tīrtha of Śālihotra in Śāliśūrpa, O foremost of men, one gains the merit of a horse sacrifice.
+- 3.81.102 (sim 0.854) — self-resonance: and worshipping Mahādeva one obtains the fruit of an Aśvamedha. Bathing at the tīrtha of the Goddess, a man gains a thousand cows' merit.
+- 3.82.9 (sim 0.849) — cross-echo: bathing there, O tiger among men, one gains the merit of gifting a thousand tawny cows and performing a Vājimedha, as declared of old.
+- 3.80.78 (sim 0.850) — cross-echo: bathing there, O foremost of Kurus, self-restrained and composed in mind, and gratifying the gods and ancestors, one is exalted in the world of Brahmā.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

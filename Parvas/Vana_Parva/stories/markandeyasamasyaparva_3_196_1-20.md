@@ -161,8 +161,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 196 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.196.1 (sim 0.847) — self-resonance: Vaiśampāyana said: the sages, the Brāhmaṇas, and Yudhiṣṭhira questioned Mārkaṇḍeya: through what cause was the sage Baka so long-lived?
+- 3.196.4 (sim 0.836) — self-resonance: the great-souled Baka Dālbhya is famed as an immortal of vast years, a friend of the king of the gods, a sage esteemed.
+- 3.196.2 (sim 0.827) — self-resonance: Mārkaṇḍeya of mighty austerity answered them all: indeed, O king, the sage Baka is long-lived — of that there is no doubt.
+- 3.196.25 (sim 0.808) — forward: Indra said: once more, O illustrious sage, waited upon by throngs of divine seers, tell me truly, O Brāhmaṇa: what is the happiness of the long-lived?
+- 3.197.2 (sim 0.863) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings. To them the great sage Mārkaṇḍeya said: listen now.
+- 3.26.5 (sim 0.824) — cross-echo: then Baka Dālbhya addressed the King of Dharma, Yudhiṣṭhira, son of Kuntī, seated at the twilight hour surrounded by the seers.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `57_markandeyasamasyaparva_3_196_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

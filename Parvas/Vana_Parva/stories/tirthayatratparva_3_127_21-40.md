@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.127.24 (sim 0.869) — self-resonance: "The waters sanctified by rite and mantra, charged with the power of my austerity, which you drank in your thirst, O great king —"
+- 3.127.19 (sim 0.851) — lead-in: "Not well done!" the blessed Bhārgava said to him then; "those waters were set aside for the sake of a son and charged with austerity."
+- 3.127.22 (sim 0.845) — self-resonance: "By this ritual ordinance, O king, I had prepared it; this drinking of the water done by you today, O monarch, was not proper."
+- 3.127.11 (sim 0.832) — lead-in: a great jar filled with water consecrated by sacred mantras stood there, O lord of kings, carefully prepared beforehand.
+- 3.127.21 (sim 0.831) — self-resonance: "He was to be of mighty strength, mighty valor, and endowed with the power of austerity — one who by his prowess could dispatch even Śakra to the abode of Yama."
+- 3.127.28 (sim 0.827) — self-resonance: then, when a hundred years had passed, cleaving open the left side of that great-souled king, a son emerged, shining like the sun.
+- 3.127.26 (sim 0.826) — self-resonance: "So that you, full of vigor, shall bring forth a son equal to Śakra, and yet, O great king, you shall suffer no parting from your vital breaths."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `03_tirthayatratparva_3_127_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

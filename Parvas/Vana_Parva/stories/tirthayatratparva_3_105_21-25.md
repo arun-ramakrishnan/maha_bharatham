@@ -91,8 +91,13 @@ BORI CE mapping per the spread collation: Adhyāya 105, Spread 5 (3.105.21–25)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.105.21 (sim 0.878) — self-resonance: then in due time Vaidarbhī gave birth to a gourd-like fetus, while Śaibyā brought forth a son, a boy of godlike form and beauty.
+- 3.105.23 (sim 0.863) — self-resonance: O king, do not commit a rash deed! You must not abandon your sons; drawing forth the gourd's seeds, tend them in due season.
+- 3.105.24 (sim 0.863) — self-resonance: place it portion by portion in warm, steamed vessels filled with clarified butter, and let each seed grow in its own vessel.
+- 3.106.4 (sim 0.852) — cross-echo: thus sixty thousand sons were born to that royal sage of matchless splendor through the boon obtained by his austerities.
+- 3.105.25 (sim 0.826) — cross-echo: by the Great God has this birth of your sons been ordained, O lord of men, in this very sequence ordained by heaven.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `09_tirthayatratparva_3_105_21-25.prompt.txt`, using store cells verbatim from the prompt extract (store `Parvas/database/shlokas.duckdb` cells) and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` spreads.

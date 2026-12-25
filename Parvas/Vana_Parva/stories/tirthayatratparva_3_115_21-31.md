@@ -140,8 +140,15 @@ BORI CE mapping per the spread collation: Adhyāya 115, Spreads 5–6 (3.115.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.115.23 (sim 0.844) — self-resonance: then, pleased by his austerity, O Pāṇḍava, the Earth rose up once more from the waters and stood radiant in the form of a sacrificial altar.
+- 3.115.22 (sim 0.838) — self-resonance: seeing her thus sinking in distress, O lord of men, the blessed sage Kaśyapa thereupon set about propitiating the Earth.
+- 3.115.27 (sim 0.836) — self-resonance: "Om, homage to you, the Keeper of the Universe, homage to you, the Supreme Beyond the Universe! Grant your sacred presence, O Lord of the gods, in this rite."
+- 3.115.28 (sim 0.835) — self-resonance: "Agni and Mitra are your womb, the divine waters too; you are the seed of Viṣṇu and the navel of immortality." Speaking this truthful utterance, O Pāṇḍava.
+- 3.115.21 (sim 0.831) — self-resonance: "You ought not, O blessed Lord, to give me away to any mortal! This gift of yours shall be in vain — behold, I am going down to Rasātala!"
+- 3.115.24 (sim 0.829) — self-resonance: that very altar shines forth here, O king, marked with the shape of a vedī; by ascending it, O great king, you shall become endowed with vigor.
+- 3.115.19 (sim 0.810) — lead-in: in that very sacrifice, the earth — together with its mountains, forests, and regions — was given by the Self-Born as the sacrificial fee to great-souled Kaśyapa.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `20_tirthayatratparva_3_115_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

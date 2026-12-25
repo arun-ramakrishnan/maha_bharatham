@@ -170,8 +170,15 @@ BORI CE mapping per the spread collation: vv.1–6 = BORI CE 3.101.1–6; v.7 = 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.102.3 (sim 0.837) — self-resonance: yet now a supreme terror has overtaken the worlds, and we do not know by whom the Brahmins are being slain in the night.
+- 3.102.6 (sim 0.829) — self-resonance: Viṣṇu said: known to Me, O gods, is the entire cause of the destruction of creatures; I shall declare it to you — listen now, freed from feverish grief.
+- 3.102.11 (sim 0.826) — self-resonance: hearing these words spoken by Viṣṇu, the gods, placing Viṣṇu himself at their head, approached Brahmā.
+- 3.102.14 (sim 0.825) — self-resonance: known to me, O gods, is the entire wicked enterprise of the Dānavas, and the slaughter of humans and others by the Kāleyas impelled by Fate.
+- 3.102.7 (sim 0.816) — self-resonance: there are exceedingly terrible hosts renowned as the Kāleyas; relying upon Vṛtra, they once churned and ravaged the entire universe.
+- 3.102.1 (sim 0.807) — self-resonance: the gods said: by Your grace all fourfold orders of creatures flourish; nourished thus, they in turn sustain the dwellers of heaven with offerings to gods and ancestors.
+- 3.144.17 (sim 0.839) — cross-echo: "By the ancient God Viṣṇu, the Supreme Self, was that Daitya slain, by him who ever seeks the welfare of the king of the gods."
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `02_tirthayatratparva_3_102_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.90.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.90.1 (sim 0.820) — self-resonance: Lomaśa said: hear too, O Yudhiṣṭhira, what Dhanañjaya spoke to me: unite my brother Yudhiṣṭhira with righteous resolve.
+- 3.90.4 (sim 0.830) — self-resonance: act with your whole soul so that the king may visit the sacred fords and bestow gifts of kine.
+- 3.90.5 (sim 0.818) — self-resonance: protected by you, let him visit the sacred fords everywhere, and let him be guarded from Rākṣasas.
+- 3.90.6 (sim 0.809) — self-resonance: as Dadhīca protected the lord of the gods, and as Aṅgiras guarded the Sun, so do you protect the sons of Kuntī from Rākṣasas.
+- 3.90.8 (sim 0.807) — self-resonance: therefore, at the word of Indra and the bidding of Arjuna, I shall journey with you, shielding you from every peril.
+- 3.90.10 (sim 0.816) — self-resonance: this pilgrimage to the sacred fords, which dispels all fear, was trodden of old by meritorious royal sages.
+- 3.91.2 (sim 0.835) — cross-echo: O king, you are going to the sacred fords together with your brothers and accompanied by the great-souled celestial sage Lomaśa.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `55_tirthayatratparva_3_90_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

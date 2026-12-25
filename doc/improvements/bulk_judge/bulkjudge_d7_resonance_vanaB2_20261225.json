@@ -1,0 +1,396 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T13:54:00Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Vana_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 38,
+  "verdicts": {
+   "PASS": 38
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/indralokabhigamanparva_3_45_41-43.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "63f4f36a6c94771b2997beaadea174c0e2031c1650514a8be7b5bb3dc0850c29",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/indralokabhigamanparva_3_46_41-41.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "54101df0d3445830e224709309f632d07adc60d5118ebf47cb274c827ae51941",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/indralokabhigamanparva_3_48_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "65c233e5da14c993a4f203344dfd3a835464339c2c5af0d13af807bcabdaf2aa",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/jatasuravadhaparva_3_158_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "592089855269e2864896ef4a8c98397d7d76b854bac3c09b356bb8d4dcac1a0c",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_38_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "97f59acd547addaed65406e350800ae85c662b182f55fa5c86532c372fd6979a",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_39_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7ad294d987b63433622029de0136554dbefcc7dbd1c2cb5305031cfc40f287b8",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_39_81-85.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "23a47155a10885c2ce27d37cfb1ca88e0feceb6b577c26eb8fc61b8b1da1edad",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_41_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4a30b194be54406289580efa0c2fe30d13f2687f31d5c0ced045a683b232a0b5",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kairataparva_3_42_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a70760b3cf8f33e13e262a7ce47e9beec75e13760dd70ddee041148ba02407dc",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_10_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c42cc430585354111025505dd81fd88e5defd7dbde31415b7889ff4db6914370",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/kirmiravadhaparva_3_11_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7b25f8dec49221ca8c8273c3bdd3b80c54fc36695b4cf0bd47eb85f822bda232",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_184_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "eec499b3247e6313520a53e4637db204c9e69f7de1ad36173952cbfcebfa8922",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_185_41-52.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "60d5b179a17d0c9e976e942db116efdc73876af874e47790378e004b4ab137f2",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_186_41-43.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cec9791098cb2f30d81bbf2403a7cfeb6586cb65efd82ade4b8f31414a27e19e",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_188_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "71087d2f0e894c48fed79e12b01bbc0cdd15009cdf0dd4499fa1046302c819dc",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_189_21-30.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d551d8d49860855deb71bbd5416eb39e8adf88e7e6ca46c0512f04248ed41be",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_190_41-56.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0c4e07d996147f30aeb1318f3ebab7c929b98466478cc8582d5a1a60697d93c8",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_191_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "53d851fde148c489c6d4dc32969e8b7373ea7db38063a1e070ba386f4df84971",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_191_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "f44ab619ce9dc7c0f6ce04e1c33dfe3aa346caf59dbd15084fa630537f4897a5",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_192_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "49feed91f54afc453e38a71958bc624bb29615b9b0af025ccb5206a6b97e088b",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_193_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ecd1d7af9c472f2f1c99ddad50190c04005fdab026eba5bdfd0d99b7b6aec088",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_193_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "982925ea99128727e154514622d0234e1812eff25b4c3cc6d3a9003ea5a5eb84",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_194_21-35.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d86e53ecdcf36916f4982dfd0cca6d6984c457aa34046c1002aa729801413b65",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_195_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7bc2ff78728d7877c34896c679e7e5f0e14658a0c1d353da9130fa7249b5259a",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_196_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "25e6dd0d28828e0a89d76abe701cdb51c1e36e27715d584759c73969b8a8913d",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_198_1-6.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0ef17bdca369f2307379d6ac1511a245fe67857e91eb71fbae7cb2f03d19452e",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_200_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "17a47808c207eec2a0801af83196fd1cd358f19338950705c548ca2422a87882",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_202_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5c86d4d8b55de65e4ee0389f5d9ad4b87914010ad394d3e45640e2deec5ca064",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_203_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "560a54d08ae43276856661d89574364d1f388e8f1a3e1550125d5d64a6ef4917",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_203_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c14c920e5b3132d8e24461768ce32925bddb4ee32f5197905f1f955fd86e7de3",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_204_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1a5b07641da961f1a551decc5a48fd839181b8cb8130702cbe795a649aed0285",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_205_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a656ac571ca0345c0becd4ccfff977f858694e22d4f1b09ac0744839ba9bd9f7",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_207_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1b1bb01862f157a4edc1454e581ff4a16f438c1dfeae1046f91f37d0034ed1c6",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_208_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8249eb986190e98fce8223dbc49a799efc96127224240c1415f0f895fdbf3e0b",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_209_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "de53e6224e02b2ee15717426727c74e9337c37885639f6c8e7d981a8c3deb36b",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_210_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e9127c30013161db55c00a0e2223c97b93b84617ede2e6a0c1c8879bcc07f0ba",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_211_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8fd5ff5eb41c9ddad8001a38ddf9ec814690257d8b5449530d3984dc9940f00b",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/markandeyasamasyaparva_3_212_21-39.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3d9ec4f084ab3954e82ce59bfa445e189de205bd57f553b3189db51adb989f62",
+   "verdict_recorded_at": "2026-12-25T13:54:00Z",
+   "fail_history": [
+    "D7 resonance batch B chunk2 (38 files, 236 bullets): filled from verified retrieval; 3 timing-lane stems (kirmiravadhaparva_3_5_1-20, 3_6_21-25, 3_8_1-12) already applied via timing lane, excluded; story_check PASS."
+   ]
+  }
+ ]
+}

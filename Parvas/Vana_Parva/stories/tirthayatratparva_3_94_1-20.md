@@ -166,8 +166,13 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.94.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.94.4 (sim 0.832) — self-resonance: Lomaśa said: there was of old a Daitya named Ilvala, O delight of the Kauravas, in the city of Maṇimatī, and Vātāpi was his brother.
+- 3.94.12 (sim 0.821) — self-resonance: bursting open the flank of that Brahmin, the mighty Asura Vātāpi emerged laughing, O king, O lord of men, at the moment of the feast.
+- 3.94.8 (sim 0.815) — self-resonance: assuming the form of a ram, Vātāpi, who could take any shape at will, became so in an instant, dressing and cooking himself for the victim.
+- 3.97.36 (sim 0.837) — cross-echo: thus was the Brahmin-slaying, wicked-minded Vātāpi, scion of Prahlāda's line, destroyed by the great-souled Agastya, O king.
+- 3.97.7 (sim 0.818) — cross-echo: when he had finished eating, the Asura Ilvala summoned his brother: awake, O Vātāpi, displaying your strength and fiery power now.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `63_tirthayatratparva_3_94_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

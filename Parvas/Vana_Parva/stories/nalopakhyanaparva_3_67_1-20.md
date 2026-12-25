@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: vv.1–20 = BORI CE 3.67.1–20 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.67.4 (sim 0.852) — self-resonance: then the queen spoke these words to great King Bhīma: "O king, Damayantī grieves ceaselessly for her husband."
+- 3.67.6 (sim 0.828) — self-resonance: Bṛhadaśva said: urged on by her, the king dispatched obedient brahmins to all the quarters, commanding: "Strive for the finding of Nala!"
+- 3.67.1 (sim 0.819) — self-resonance: Damayantī said: "If you wish me to remain alive, O mother, I speak the truth to you: strive once more to bring back Nala, that hero among men."
+- 3.67.2 (sim 0.820) — self-resonance: Bṛhadaśva said: addressed thus by Damayantī, that noble queen, stricken with deep sorrow and choked with tears, could utter no reply.
+- 3.67.20 (sim 0.809) — self-resonance: thus instructed, those brahmins departed in every direction, O king, to search for Nala, who was then plunged in misfortune.
+- 3.65.1 (sim 0.833) — lead-in: Bṛhadaśva said: when Nala had been robbed of his kingdom and vanished from sight with his wife, King Bhīma pondered long and deeply together with his counselors.
+- 3.65.9 (sim 0.823) — lead-in: addressed thus, those Brahmins set out joyfully in every direction, searching cities and kingdoms for the king of Niṣadha and his wife — yet nowhere could they catch sight of Nala.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 67 --lo 1 --hi 20`). Preflight clean, `gaps: none`; no store, OCR, COVERAGE, nav or helper files were edited in this session.

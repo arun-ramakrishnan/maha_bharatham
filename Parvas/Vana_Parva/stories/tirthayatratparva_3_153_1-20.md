@@ -160,8 +160,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 153 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.153.4 (sim 0.866) — self-resonance: addressing Bhīma out of deep affection in a voice choked with tears, he said: go, O hero, to your own path in peace and safety.
+- 3.153.2 (sim 0.844) — self-resonance: embraced by his elder brother, O Bhārata, Bhīma's weariness vanished in an instant, and all things turned auspicious toward him.
+- 3.153.15 (sim 0.815) — self-resonance: addressed thus, Hanumān spoke to Bhīmasena: out of brotherhood and affection, I shall indeed do what is dear to you, brother.
+- 3.141.19 (sim 0.859) — cross-echo: Vaiśampāyana said: then he spoke to Bhīma of noble valor: watchfully protect Kṛṣṇā, O Bhīmasena, when Arjuna is absent and far away.
+- 3.149.1 (sim 0.855) — cross-echo: Vaiśampāyana spoke: hearing those words of the wise king of monkeys, heroic Bhīmasena of measureless prowess replied with joined palms.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `07_tirthayatratparva_3_153_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

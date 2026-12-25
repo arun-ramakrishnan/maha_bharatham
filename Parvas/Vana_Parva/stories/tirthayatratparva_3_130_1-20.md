@@ -177,8 +177,15 @@ BORI CE mapping per the spread collation: every verse of store adhyāya 130 (vv.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.130.3 (sim 0.842) — self-resonance: seeing it, that king questioned Lomaśa, foremost of sages: "What delightful forest is this that comes into view, teeming with deer and birds?"
+- 3.130.6 (sim 0.835) — self-resonance: Lomaśa said: listen, O best of kings, blessings upon you, to the ancient account of this forest as I relate it to you in full today, O sinless one.
+- 3.130.1 (sim 0.825) — self-resonance: Vaiśampāyana said: having dwelt self-restrained for six nights with his brothers and companions at Somaka's sacred hermitage, Dharmarāja Yudhiṣṭhira, tamer of foes, departed swiftly thence.
+- 3.130.15 (sim 0.813) — self-resonance: emerging from deep absorption, the yogin Mārkaṇḍeya of great austerity beheld that forest densely crowded with people tormented by hunger and thirst.
+- 3.5.6 (sim 0.842) — cross-echo: having reached that Kāmyaka woodland borne in a chariot by swift steeds, Vidura beheld the righteous-souled king seated in a secluded spot with Draupadī and his brothers.
+- 3.144.1 (sim 0.825) — cross-echo: Lomaśa spoke: "Behold, all the mountains have been seen, and the rivers with their cities and groves, as well as the glorious sacred fords."
+- 3.121.32 (sim 0.823) — cross-echo: having bid farewell to the Vṛṣṇis, Dharmarāja, accompanied by his brothers, retainers, and Lomaśa, proceeded to the sacred river Payoṣṇī, endowed with fair fords.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `09_tirthayatratparva_3_130_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

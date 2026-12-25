@@ -130,8 +130,14 @@ Kumbhakonam Vulgate adhyāya 235, verses 1–13, correspond to BORI CE 3.223.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.235.1 (sim 0.904) — self-resonance: now I shall declare to thee a blameless path for winning a husband's heart; walking rightly therein, O friend, thou shalt draw thy husband.
+- 3.235.5 (sim 0.854) — self-resonance: with baths, fair seats, choice garlands, gracious courtesies and varied perfumes, act so that, knowing 'I am dear to her,' he clings to thee alone with all his heart.
+- 3.235.8 (sim 0.838) — self-resonance: whatever thy husband confides in thy presence, even if it be no secret, must be carefully guarded, lest some co-wife report it back to Vāsudeva.
+- 3.234.38 (sim 0.862) — lead-in: gentle, virtuous, truthful in character, and upholders of true dharma — he is a woman's deity, he is her refuge; what woman would act against his pleasure?
+- 3.209.31 (sim 0.856) — cross-echo: the righteousness that comes from serving one's husband delights my heart; among all the gods, my husband is my highest deity.
+- 3.298.20 (sim 0.851) — cross-echo: having seen to the safekeeping of her husband's body, that slender-waisted ascetic followed her lord in his captive state, the illustrious devoted wife.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `28_draupadisatyabhamasamvadaparva_3_235_1-13.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

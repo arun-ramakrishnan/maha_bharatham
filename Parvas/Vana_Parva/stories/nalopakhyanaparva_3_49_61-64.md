@@ -94,8 +94,13 @@ Vulgate vv.61–64 = BORI CE 3.49.40–43 one-to-one. No store repairs in this r
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.49.61 (sim 0.880) — self-resonance: we have heard that this king was defeated through deceit by Puṣkara, and, deeply afflicted by grief, dwelt in forest exile, sunk in calamity.
+- 3.49.64 (sim 0.832) — self-resonance: Yudhiṣṭhira said: in full detail I long to hear the life-story of that great-souled Nala; O foremost of speakers, tell it all.
+- 3.49.62 (sim 0.821) — self-resonance: neither servants nor chariot, neither brother nor kinsmen were ever heard of with him as he dwelt in the forest in that plight.
+- 3.61.125 (sim 0.849) — cross-echo: the king of the Vidarbhas is my father, and my husband is the king of the Niṣadhas — the greatly blessed Nala by name, that unconquered hero.
+- 3.294.1 (sim 0.850) — cross-echo: Yudhiṣṭhira said: I do not grieve for myself, O great sage, nor for these my brothers, nor even for the seizure of our kingdom.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=49, verses 61–64; Sanskrit p. 880; English md spread p. 881 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0866-0880.txt). Census: 4 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.49.40–43. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

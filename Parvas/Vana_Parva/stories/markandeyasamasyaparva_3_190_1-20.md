@@ -157,8 +157,15 @@ Kumbhakonam Vulgate adhyāya 190 (Mārkaṇḍeyasamāsyāparva, “Matsyopākhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.190.2 (sim 0.863) — self-resonance: Mārkaṇḍeya said: the son of Vivasvān, O King, was a great sage of mighty prowess, O tiger among men, equal in splendor to the Lord of Creatures.
+- 3.190.1 (sim 0.843) — self-resonance: then that Pāṇḍava addressed Mārkaṇḍeya once again: relate unto me, O sage, the wondrous career of Vaivasvata Manu.
+- 3.185.41 (sim 0.835) — lead-in: even as the scion of Vṛṣṇi and Dharmarāja were conversing thus, O Bhārata, there appeared the righteous great ascetic Mārkaṇḍeya, aged in austerity.
+- 3.197.2 (sim 0.854) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.298.42 (sim 0.835) — cross-echo: you are the mighty son of Vivasvat, the Sun, and therefore the wise name you Vaivasvata; by your impartial law all creatures move.
+- 3.204.33 (sim 0.844) — forward: his son, pure and self-controlled, shall be renowned as Kuvalāśva; that foremost of kings, relying upon My yogic power, shall act at thy command, O Brāhmaṇa.
+- [tirthayatratparva_3_99_1-20.md](tirthayatratparva_3_99_1-20.md) § Storyline (katha sim 0.872) — lead-in: Yudhiṣṭhira said: once again I wish to hear in full detail of the deeds of that wise great sage Agastya, O foremost of the twice-born.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `31_markandeyasamasyaparva_3_190_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

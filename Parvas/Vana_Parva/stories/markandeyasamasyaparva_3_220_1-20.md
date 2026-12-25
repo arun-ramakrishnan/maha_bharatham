@@ -159,8 +159,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 220 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.220.2 (sim 0.864) — self-resonance: Yudhiṣṭhira said: how did Agni depart into the forest of old, and how did the greatly effulgent Aṅgiras come to be when Agni had vanished?
+- 3.220.1 (sim 0.837) — self-resonance: Vaiśampāyana said: having heard that auspicious, dharma-imbued narrative, King Yudhiṣṭhira, the Dharmarāja, once again questioned Mārkaṇḍeya.
+- 3.220.7 (sim 0.834) — self-resonance: and how the blessed Fire became Aṅgiras himself, warming the worlds with his radiance and dispelling the dense array of darkness.
+- 3.191.1 (sim 0.836) — cross-echo: Vaiśampāyana said: then once again Dharma's royal son Yudhiṣṭhira, filled with humility, questioned the ascetic Mārkaṇḍeya.
+- 3.178.18 (sim 0.826) — cross-echo: Vaiśampāyana said: understanding that resolve of theirs, the high-souled Yudhiṣṭhira, foremost son of Dharma, addressed his brothers.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `50_markandeyasamasyaparva_3_220_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

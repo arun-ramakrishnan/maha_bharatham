@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.127.1 (sim 0.848) — self-resonance: Yudhiṣṭhira said: how, O great brahmin, was that tiger among kings, Māndhātṛ, renowned through the three worlds, born?
+- 3.127.5 (sim 0.834) — self-resonance: Lomaśa said: listen with attentive mind, O king, to the tale of that great-souled monarch.
+- 3.127.2 (sim 0.830) — self-resonance: and how did that king of boundless splendor attain such supreme renown, under whose sway stood all three worlds?
+- 3.127.3 (sim 0.823) — self-resonance: this I desire to hear — the life and deeds of that wise monarch Māndhātṛ of true fame, as recounted by you.
+- 3.127.6 (sim 0.814) — self-resonance: there was a king sprung from Ikṣvāku's line named Yuvanāśva; that protector of the earth worshiped the gods.
+- 3.127.35 (sim 0.819) — forward: consecrated by the blessed Śakra himself, O Bhārata, he conquered the three worlds through righteousness.
+- 3.197.2 (sim 0.846) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `02_tirthayatratparva_3_127_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

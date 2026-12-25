@@ -156,8 +156,15 @@ Kumbhakonam Vulgate adhyāya 213, verses 1–20, correspond to BORI CE 3.201.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.213.1 (sim 0.857) — self-resonance: Mārkaṇḍeya said: once more, O Yudhiṣṭhira, the righteous hunter spoke skillfully to that bull among Brāhmaṇas, O foremost upholder of every dharma.
+- 3.213.2 (sim 0.852) — self-resonance: that this dharma has the Veda as its authority is the teaching of the elders; yet subtle indeed is the course of dharma, manifold in its branches.
+- 3.213.4 (sim 0.848) — self-resonance: whatever conduces supremely to the welfare of all beings — that alone is truth, such is the settled conviction; whatever works the opposite is adharma.
+- 3.212.1 (sim 0.854) — lead-in: Mārkaṇḍeya said: then the righteous hunter spoke once more to that Brāhmaṇa, O Yudhiṣṭhira: "Undoubtedly, this occupation that I follow is indeed dreadful."
+- 3.218.13 (sim 0.850) — forward: the hunter said: like unto a god indeed are you, since you remain faithfully vowed to dharma — that ancient, eternal, divine path so hard to attain.
+- 3.314.78 (sim 0.844) — cross-echo: compassion free from cruelty is the highest dharma; the dharma of the threefold sacred fire forever bears fruit.
+- 3.219.37 (sim 0.852) — cross-echo: most wondrous is this incomparable narrative of righteousness, O Brahmin, which you have related, O foremost among all knowers of dharma.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `34_markandeyasamasyaparva_3_213_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

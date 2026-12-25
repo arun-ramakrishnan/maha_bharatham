@@ -169,8 +169,15 @@ Vulgate adhyāya 43 = BORI CE adhyāya 44 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.43.4 (sim 0.819) — self-resonance: that realm of the meritorious cannot be beheld by one who has not practiced austerity, nor by one who has not tended the sacred fires.
+- 3.43.1 (sim 0.802) — self-resonance: he beheld that enchanting city, frequented by Siddhas and Cāraṇas and graced by sacred trees blossoming with flowers of every season.
+- 3.43.3 (sim 0.812) — self-resonance: he beheld the celestial Nandana grove, haunted by hosts of Apsarases, where trees seemed to beckon him with their divine blossoms.
+- 3.175.1 (sim 0.819) — cross-echo: Arjuna said: as I was returning thence, I beheld another mighty city, celestial and moving at will, shining with the brilliance of fire and the sun.
+- 3.174.35 (sim 0.818) — cross-echo: Arjuna said: then, having thoroughly surveyed that city and slain those Dānavas, I returned once more with Mātali to that heavenly abode of the gods.
+- 3.147.22 (sim 0.825) — cross-echo: close beside it they beheld the hermitage of Nara and Nārāyaṇa, graced with celestial trees ever laden with blossoms and fruit.
+- [kairataparva_3_42_21-40.md](kairataparva_3_42_21-40.md) § Storyline (katha sim 0.879) — lead-in: after offering libations to the ancestors according to rule, Arjuna begins to take affectionate leave of Mandara, king of mountains; the mountain is the refuge of virtuous, pure-charactered men and sages.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=43, verses 1–20; Sanskrit pp. 748, 750, 752, 754; English md spreads pp. 749, 751, 753, 755 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0738-0752.txt, even_0754-0768.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.44.1–3.44.20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

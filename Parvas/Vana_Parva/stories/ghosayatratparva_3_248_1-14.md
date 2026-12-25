@@ -139,8 +139,14 @@ Kumbhakonam Vulgate adhyāya 248, verses 1–14, correspond to BORI CE 3.248.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.248.1 (sim 0.863) — self-resonance: Janamejaya said: defeated and bound by enemies, and afterward freed in battle by the great-souled Pāṇḍavas — for that proud, deeply wicked-souled king.
+- 3.248.5 (sim 0.839) — self-resonance: released by Dharmarāja, Dhṛtarāṣṭra's son Suyodhana moved onward slowly, sinking with shame, his face downcast and deeply afflicted.
+- 3.248.2 (sim 0.833) — self-resonance: who was ever boastful, arrogant and swollen with conceit, and who constantly scorned the Pāṇḍavas in his own manliness and pride.
+- 3.247.29 (sim 0.864) — lead-in: given leave by the Pāṇḍava, King Duryodhana saluted the son of Dharma like a sick man bereft of his senses, torn apart by shame.
+- 3.249.1 (sim 0.839) — forward: Duryodhana said: I do not resent your words, O Rādheya, spoken as they are in ignorance; for you suppose that the Gandharva foes were vanquished by my prowess.
+- 3.7.14 (sim 0.843) — cross-echo: addressed thus by Karṇa, King Duryodhana was far from gladdened in spirit, and swiftly turned his face away.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `52_ghosayatratparva_3_248_1-14.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

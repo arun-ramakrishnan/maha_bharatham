@@ -126,8 +126,14 @@ Kumbhakonam Vulgate adhyāya 241, verses 21–31, correspond to BORI CE 3.241.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.241.25 (sim 0.852) — self-resonance: hearing that command of the king, the foremost troops of his vanguard went to Lake Dvaitavana and addressed the Gandharvas thus.
+- 3.241.21 (sim 0.832) — self-resonance: as they were entering the gateway of the wood, the Gandharvas barred their way; for the king of the Gandharvas had already arrived there earlier, O lord of the people.
+- 3.241.28 (sim 0.811) — self-resonance: your dim-witted king Suyodhana has lost his senses, that he issues commands to us dwellers of heaven as though we were his subjects.
+- 3.240.29 (sim 0.842) — lead-in: marching forth with all his mounts and vehicles toward Lake Dvaitavana, King Duryodhana then pitched camp at the distance of a single gavyūti.
+- 3.242.9 (sim 0.814) — forward: then the Gandharva king Citrasena, fiercely indignant, commanded all his followers concerning the Kauravas: chastise these ignoble men.
+- 3.240.22 (sim 0.826) — lead-in: addressed thus by Śakuni, Dhṛtarāṣṭra, lord of men, gave leave to Duryodhana and his counselors — yet not willingly.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `39_ghosayatratparva_3_241_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

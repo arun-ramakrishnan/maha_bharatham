@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.2 (sim 0.867) — self-resonance: whoever continually speaks the resolve, "I shall go to Kurukṣetra; I shall dwell in Kurukṣetra," even he is liberated from all sins.
+- 3.81.13 (sim 0.855) — self-resonance: reaching Pṛthivītīrtha, one gains the merit of a thousand cows; then, proceeding to Śālūkinī, O ruler of men devoted to tīrthas,
+- 3.81.7 (sim 0.853) — self-resonance: even for one who longs for Kurukṣetra solely in his mind, O foremost of warriors, all sins perish utterly and he attains the world of Brahmā.
+- 3.81.4 (sim 0.852) — self-resonance: south of the Sarasvatī and north of the Dṛṣadvatī — those who dwell in Kurukṣetra dwell in heaven itself.
+- 3.81.9 (sim 0.843) — self-resonance: next, O king, by duly saluting the mighty Yakṣa gatekeeper Mantuka, one obtains the merit of bestowing a thousand cows.
+- 3.81.3 (sim 0.842) — self-resonance: even the particles of dust in Kurukṣetra, stirred up by the wind, lead even a doer of evil deeds to the supreme goal.
+- 3.81.1 (sim 0.835) — self-resonance: Pulastya said: next, O king of kings, one should repair to the celebrated Kurukṣetra; all living beings who reach that sacred field are wholly released from their sins.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

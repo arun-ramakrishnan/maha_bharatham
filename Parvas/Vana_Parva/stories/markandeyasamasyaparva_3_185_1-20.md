@@ -166,8 +166,15 @@ BORI CE mapping per the spread collation (Adhyāya 185): vv.1–20 = BORI CE 3.1
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.185.1 (sim 0.870) — self-resonance: having reached the Kāmyaka forest, O scion of Kuru, those princes led by Yudhiṣṭhira, received with hospitality by the hosts of sages, took their seats together.
+- 3.185.8 (sim 0.843) — self-resonance: descending from his chariot, the wise and joyful Kṛṣṇa bowed in due order to Dharma's royal son and saluted Bhīma, foremost of the strong.
+- 3.185.7 (sim 0.839) — self-resonance: accompanied by Satyabhāmā, like Indra attended by Paulomī, Devakī's son approached, longing to behold the foremost of the Kurus.
+- 3.185.41 (sim 0.828) — forward: even as the scion of Vṛṣṇi and Dharmarāja were conversing thus, O Bhārata, there appeared the righteous great ascetic Mārkaṇḍeya, aged in austerity.
+- 3.197.2 (sim 0.865) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
+- 3.3.1 (sim 0.842) — lead-in: addressed thus by Śaunaka, Kuntī's son Yudhiṣṭhira bowed to that tiger among twice-born sages whose words were venerable and well-spoken.
+- [arjunabhigamanaparva_3_12_1-20.md](arjunabhigamanaparva_3_12_1-20.md) § Storyline (katha sim 0.865) — lead-in: Kirmīravadhaparva ended with a thorn-cleared forest and a sighing king; here that forest fills with visitors — hearing that the Pāṇḍavas had been driven into exile, the Bhojas and Vṛṣṇis came.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `19_markandeyasamasyaparva_3_185_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

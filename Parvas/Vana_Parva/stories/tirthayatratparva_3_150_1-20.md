@@ -176,8 +176,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 150 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.150.1 (sim 0.849) — self-resonance: Hanumān spoke: robbed of his wife, searching for his spouse together with his brother, that scion of Raghu beheld Sugrīva.
+- 3.150.2 (sim 0.828) — self-resonance: friendship was forged between Sugrīva and that great-souled Rāghava; slaying Vālin, Rāma established Sugrīva upon the throne.
+- 3.150.3 (sim 0.824) — self-resonance: having gained the kingdom, Sugrīva dispatched monkeys by hundreds and thousands in search of Sītā.
+- 3.150.4 (sim 0.823) — self-resonance: then I set out toward the southern quarter accompanied by tens of millions of monkeys, O bull among men, searching for Sītā.
+- 3.150.5 (sim 0.815) — self-resonance: there news of Sītā was reported to us by the great-souled vulture Sampāti — that she was held within Rāvaṇa's abode.
+- 3.150.7 (sim 0.813) — self-resonance: having crossed by my own prowess the ocean, home of sea-monsters, I beheld King Janaka's daughter Sītā.
+- 3.151.2 (sim 0.834) — cross-echo: and with gentle speech addressed Hanumān, lord of monkeys: none is more blessed than I.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `56_tirthayatratparva_3_150_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

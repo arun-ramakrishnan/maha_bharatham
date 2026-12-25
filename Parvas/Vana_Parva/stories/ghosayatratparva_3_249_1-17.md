@@ -157,8 +157,14 @@ Kumbhakonam Vulgate adhyāya 249, verses 1–17, correspond to BORI CE 3.249.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.249.6 (sim 0.851) — self-resonance: yonder is King Duryodhana, Dhṛtarāṣṭra's son, with brothers, ministers and wives, carried off by the sky-dwellers.
+- 3.249.3 (sim 0.831) — self-resonance: the heroic sky-farers fought with superior illusion-combat, though our combat was no longer equal.
+- 3.249.1 (sim 0.826) — self-resonance: Duryodhana says he does not resent Rādheya's words spoken in ignorance, supposing the Gandharva foes vanquished by his prowess.
+- 3.244.10 (sim 0.835) — cross-echo: mounting them, strive with alert resolve to battle the Gandharvas in combat, and exert yourselves untiringly for the release of Suyodhana.
+- 3.246.10 (sim 0.823) — cross-echo: having slaughtered mighty warriors with celestial weapons, the Gandharvas soared to the sky carrying Dhṛtarāṣṭra's sons.
+- [tirthayatratparva_3_120_1-20.md](tirthayatratparva_3_120_1-20.md) § Storyline (katha sim 0.863) — cross-echo: Janamejaya asks what the Pāṇḍavas and the Vṛṣṇis did, and what conversations passed among them, having met at the sacred ford of Prabhāsa.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `53_ghosayatratparva_3_249_1-17.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

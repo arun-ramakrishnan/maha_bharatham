@@ -160,8 +160,15 @@ Vulgate adhyāya 25 = BORI CE adhyāya 26 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.25.18 (sim 0.850) — self-resonance: having fulfilled this arduous forest exile in accordance with your pledge, O noble-hearted king, you shall thereafter reclaim from the Kauravas that royal fortune.
+- 3.25.5 (sim 0.847) — self-resonance: Yudhiṣṭhira honored the great sage on his arrival, blazing like a kindled fire.
+- 3.25.2 (sim 0.846) — self-resonance: the bull of the Kurus delighted the ascetics, the sages and the Brahmins with abundant roots and fruits.
+- 3.5.1 (sim 0.846) — cross-echo: resolved upon forest exile, those bulls among the Bharatas — the Pāṇḍavas together with their followers — marched forth from the banks of the Ganga.
+- 3.24.26 (sim 0.847) — cross-echo: bowed down by canopies of creepers, that great tree, graced by the five great-souled Pāṇḍava bowmen who had taken up their abode there, shone like a mighty mountain.
+- 3.147.29 (sim 0.849) — cross-echo: the Pāṇḍavas together with the bulls among the twice-born beheld that hermitage resorted to by Nara and Nārāyaṇa.
+- [arjunabhigamanaparva_3_23_1-16.md](arjunabhigamanaparva_3_23_1-16.md) § Storyline (katha sim 0.904) — lead-in: when the lord of the Daśārhas, Kṛṣṇa, had departed, the Pāṇḍavas set forth together in their chariots.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Bhīmasena, Arjuna (v.6) and Lakṣmaṇa (v.9) character studies.

@@ -79,8 +79,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 220 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.220.21 (sim 0.921) — self-resonance: in this connection I shall now proclaim the manifold, greatly effulgent Fires, renowned for their diverse offices and varied purposes in the Brāhmaṇa scriptures.
+- 3.220.3 (sim 0.844) — lead-in: and since Agni is in truth one alone, O Blessed One, how is multiplicity beheld in his ritual offices? All this I wish to know.
+- 3.220.2 (sim 0.837) — lead-in: Yudhiṣṭhira said: how did Agni depart into the forest of old, and how did the greatly effulgent Aṅgiras, when Agni had vanished, become Fire himself and bear the oblations?
+- 3.224.32 (sim 0.842) — cross-echo: he has issued forth in manifold ways from the body, just like the Jyotiṣṭoma sacrifice. Thus have I proclaimed to you this vast lineage of the Fires.
+- 3.223.5 (sim 0.837) — cross-echo: Brahmins who have crossed to the far shore of the Vedas call another Fire Śambhu; and the twice-born call the blazing, greatly effulgent Fire Āvasathya.
+- 3.223.1 (sim 0.836) — cross-echo: Mārkaṇḍeya said: endowed with weighty vows, O king, is the Fire named Bharata — also called Puṣṭimati — who, when gratified, bestows nourishment.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `51_markandeyasamasyaparva_3_220_21-21.prompt.txt`, using store cell verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

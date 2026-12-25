@@ -163,8 +163,15 @@ BORI CE mapping per the spread collation: a block of five CE-only verses earlier
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.69.13 (sim 0.847) — lead-in: then, O king, Bāhuka entered the royal stables at the command of King Bhāgasvari and began a careful inspection of the horses.
+- 3.69.20 (sim 0.833) — lead-in: these very horses shall carry us to Vidarbha — have no doubt! Yet if you think any others better, O king, tell me which, and I shall yoke them for you.
+- 3.69.21 (sim 0.841) — self-resonance: Ṛtuparṇa said: you alone are the knower of horse-lore and skilled in this art, Bāhuka; whichever horses you deem equal to the task, yoke those swiftly!
+- 3.69.38 (sim 0.879) — self-resonance: and King Ṛtuparṇa, lord of kings, reflecting upon Bāhuka's mastery of horses, rejoiced exceedingly together with his charioteer Vārṣṇeya.
+- 3.69.28 (sim 0.851) — self-resonance: and hearing that thunder of the chariot and witnessing that mastery of the reins, Vārṣṇeya reflected deeply upon Bāhuka's horse-lore.
+- 3.69.29 (sim 0.838) — self-resonance: can this be Mātali, the charioteer of the king of the gods? For such an extraordinary mark of mastery shines forth in this heroic Bāhuka!
+- 3.42.19 (sim 0.840) — cross-echo: Vaiśampāyana said: hearing those words of his, Mātali, the charioteer of Śakra, mounted the car swiftly and gathered up the steeds by their reins.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 69 --lo 21 --hi 39`). The extract flagged `gloss_mismatch=[33]` (store v.33 lacks English glosses for `vayaḥ`/`tadvidyaḥ`; md glosses supplied). No store, OCR, COVERAGE, nav or helper files were edited in this session.

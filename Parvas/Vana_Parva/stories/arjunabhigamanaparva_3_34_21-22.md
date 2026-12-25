@@ -77,8 +77,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.34.22 (sim 0.858) — self-resonance: hear now my unshakable vow of truth: I choose Truth above immortality and above life itself.
+- 3.34.21 (sim 0.848) — self-resonance: he attains complete fortune in this world; his very enemies bow down before him and his friends cleave to him with surpassing devotion.
+- 3.34.15 (sim 0.879) — lead-in: having entered into that compact in the presence of the righteous, who could ever forsake it for the sake of a kingdom?
+- 3.34.20 (sim 0.841) — lead-in: when one previously wronged strikes down his foes only after recognizing their enmity has come to full flower and fruit, then by his prowess he wins abundant reward.
+- 3.29.18 (sim 0.884) — cross-echo: truth is superior to falsehood, and non-cruelty to cruelty; how could one like me unleash that wrath shunned by the good?
+- 3.216.46 (sim 0.862) — cross-echo: non-cruelty is the highest dharma, forbearance the supreme strength, Self-knowledge the highest wisdom, and the vow of truth the supreme.
+- [arjunabhigamanaparva_3_34_1-20.md](arjunabhigamanaparva_3_34_1-20.md) § Storyline (katha sim 0.834) — lead-in: Yudhiṣṭhira, steadfast in his vow of truth and armed with fortitude, answers Bhīmasena, conceding his words are true and wound him like darts.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=34, verses 21–22; Sanskrit pp. 578, English md spreads pp. 579 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0578-0592.txt). Census: 2 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 34 = BORI CE adhyāya 35. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -172,8 +172,13 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.81�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.84 (sim 0.848) — self-resonance: next, going to Brahmasaras, adorned by the sacred Dharmāraṇya forest, one attains Brahmā's world by bathing there in faith.
+- 3.82.43 (sim 0.839) — self-resonance: next one should go to Brahmāvarta, celibate and self-controlled; he obtains an Aśvamedha and ascends to the world of Brahmā.
+- 3.81.11 (sim 0.847) — cross-echo: having bathed there and worshipped Hari, the source of the three worlds, one attains the merit of an Aśvamedha by that bathing alone.
+- 3.80.51 (sim 0.839) — cross-echo: then the knower of dharma should go to the sacred ford of Sthāṇu, Lord of Umā, renowned by name as Bhadravaṭa among pilgrims.
+- 3.80.45 (sim 0.840) — cross-echo: reaching Lake Agastya, devoted to worshipping ancestors and gods, and fasting for three nights, O king, one wins the fruit declared.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `32_tirthayatratparva_3_82_81-100.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

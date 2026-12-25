@@ -186,8 +186,15 @@ BORI CE and the Kumbhakonam Vulgate diverge sharply here. Vulgate 3.3.41–50 �
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.3.41 (sim 0.822) — self-resonance: the Sun named as Indra, Rudra, Viṣṇu, Prajāpati, Agni, subtle mind and eternal Brahman.
+- 3.3.48 (sim 0.809) — self-resonance: petition to the Lord of Food for abundant food on every side for universal hospitality.
+- 3.3.59 (sim 0.810) — self-resonance: Yudhiṣṭhira partaking of the vighasa only after the Brahmins and his brothers.
+- 3.263.2 (sim 0.831) — forward: gratifying the Brahmins from the Sun's inexhaustible supply until Draupadī's last mouthful ends it.
+- 3.203.68 (sim 0.813) — cross-echo: welcome, seat, footwashing and food offered to a guest pleasing the fires, Indra and the ancestors.
+- [kirmiravadhaparva_3_3_21-40.md](kirmiravadhaparva_3_3_21-40.md) § Storyline (katha sim 0.909) — lead-in: the segment that closed the hymn's first movement with Sūrya as the eye of the universe and the twelvefold Sun.
+- [kirmiravadhaparva_3_3_81-89.md](kirmiravadhaparva_3_3_81-89.md) § Storyline (katha sim 0.912) — forward: the closing movement of the long stava, whose fruits this block's boon already secures.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 3, verses 41–60 (store cells verbatim; store census for the adhyāya: 89 verses, max 89) + md spread `Adhyayas_1_315.md` pages 75–81 (Spreads 9–12) + OCR chunk `even_0066-0080.txt` (pages 74, 76, 78, 80). Source extraction (`render_extract.py --parva 3 --adhyaya 3 --lo 41 --hi 60`) reports `gaps: none` for missing_en, missing_sk and mismatch_vs_store, with one `gloss_mismatch=[47]`: the md English apparatus splits the gloss of त्वद्भावभक्ताः across a line break as `_tvadb-_ _hāvabhakta_`, so the stored gloss list lacks the fragment "hāvabhakta"; the store Sanskrit cell itself is intact and is quoted verbatim. No store repairs were made; the printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file: PASS. Bulk judge not run; status stays draft.

@@ -88,8 +88,15 @@ Kumbhakonam Vulgate adhyāya 208, verses 21–25 (closing verses, v.25 colophon 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.208.21 (sim 0.859) — self-resonance: he who brings to fruition the hope of his mother and father — who ever seek his welfare — O lord of kings — he truly is a knower of righteousness.
+- 3.208.22 (sim 0.850) — self-resonance: he with whom father and mother are continually pleased, O king of kings, attains both in this world and the next eternal fame and imperishable righteousness.
+- 3.208.24 (sim 0.842) — self-resonance: taking this very theme as our subject, O King Yudhiṣṭhira, listen with concentrated attention to the steadfast duty of devoted wives.
+- 3.208.20 (sim 0.828) — lead-in: for both father and mother cherish high hopes in their sons, O Bhārata — hoping for renown, glory, sovereignty, spiritual lustre, and righteousness as well.
+- 3.208.5 (sim 0.834) — lead-in: I deem all of these worthy of reverence like preceptors, and likewise women who are devoted to a single husband (ekapatnyaḥ).
+- 3.219.36 (sim 0.832) — cross-echo: the greatness of a devoted wife, the stature of the Brahmin, O best of men, and devoted service to mother and father — all this was proclaimed.
+- 3.209.31 (sim 0.832) — forward: yet the righteousness that comes from serving one's husband delights my heart, O twice-born one; among all the gods, my husband is my highest deity.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `22_markandeyasamasyaparva_3_208_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

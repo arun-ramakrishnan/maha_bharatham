@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 230): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.230.42 (sim 0.838) — self-resonance: Āryā, the mother of Kumāra, is worshipped separately for the fulfilment of desires. Thus have I declared to you these mighty seizer-spirits of children.
+- 3.230.43 (sim 0.817) — self-resonance: until sixteen years have passed, they are inauspicious to infants — both the hosts of Mothers already named and those male spirits who are seizers.
+- 3.230.41 (sim 0.806) — self-resonance: under the name Lohitāyanī she is worshipped in the kadamba tree; and just as Rudra is pre-eminent among males, so is Āryā among women.
+- 3.230.36 (sim 0.819) — lead-in: therefore men who desire sons bow down to her beneath the karañja tree. And these eighteen other seizer-spirits delight in flesh and wine.
+- 3.230.44 (sim 0.793) — self-resonance: all of them are ever to be known by embodied beings as Skanda-grahas. Their pacification must be performed through ritual baths, incense, collyrium, and offerings.
+- 3.230.46 (sim 0.793) — self-resonance: now the seizer-spirits that come upon mortals beyond the sixteenth year — those I shall duly declare to you, having bowed down to Maheśvara.
+- 3.228.49 (sim 0.824) — lead-in: now hear of the dreadful, wondrous-looking Pāriṣadas of Skanda: from that thunderbolt blow upon Skanda were born fierce boy-spirits who seize infants both newborn and young.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `14_markandeyasamasyaparva_3_230_41-59.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

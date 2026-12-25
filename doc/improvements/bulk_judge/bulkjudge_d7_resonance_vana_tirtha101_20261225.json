@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T14:30:07Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Vana_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 1,
+  "verdicts": {
+   "PASS": 1
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/tirthayatratparva_3_101_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a4f8350e193095bf287ad93e7635b672372d2c69b74a3fce3e731a062ceae66a",
+   "verdict_recorded_at": "2026-12-25T14:30:07Z",
+   "fail_history": [
+    "D7 resonance host-handled special (1 file, 7 bullets): tirthayatratparva_3_101_1-20 had no resonance section and no Pipeline Note graft point; section inserted before ## Pipeline and curated host-side from verified digest; story_check PASS."
+   ]
+  }
+ ]
+}

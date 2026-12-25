@@ -163,8 +163,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.137.21 (sim 0.823) — self-resonance: only after a long stretch of time can the Vedas be obtained from a teacher's lips, O lord; therefore has this supreme effort been undertaken by me.
+- 3.137.27 (sim 0.822) — self-resonance: Yavakrīta said: if this my cherished desire is not thus fulfilled, O king of the gods, I shall practice under a mighty vow of penance until the Vedas stand revealed.
+- 3.137.38 (sim 0.817) — self-resonance: Indra said: just as this austerity of yours undertaken for the sake of the Vedas is impossible of attainment, even so have I taken up this course in opposition.
+- 3.140.26 (sim 0.834) — cross-echo: the gods said: do not think thus, O Yavakrīta, as you speak, O sage! For of old you acquired the Vedas by yourself without a teacher, through fierce austerity.
+- 3.137.19 (sim 0.823) — cross-echo: Yavakrīta said: may the Vedas shine forth spontaneously to the twice-born without being studied, O you who know the course of all things.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `25_tirthayatratparva_3_137_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

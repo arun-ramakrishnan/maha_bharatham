@@ -134,8 +134,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 183 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.183.47 (sim 0.874) — self-resonance: having spoken thus, King Nahuṣa cast off his python body, assumed a celestial form, and departed straight to the third heaven.
+- 3.183.46 (sim 0.863) — self-resonance: at that very moment with a mighty descent he received there that supreme aerial car moving at will.
+- 3.183.43 (sim 0.842) — self-resonance: truth, self-restraint, austerity, yoga, non-violence and constancy in knowledge are the means of perfection for virtuous men, not birth nor lineage.
+- 3.181.18 (sim 0.848) — lead-in: plunging swiftly from the forefront of his celestial car and from Śakra's throne, he besought that blessed supreme sage, grant an end to this curse.
+- 3.261.34 (sim 0.852) — cross-echo: ascend this aerial car won by your deeds, O sage; you have attained supreme perfection.
+- 3.24.21 (sim 0.853) — cross-echo: descending from his chariot with his brothers and retinue, that foremost of righteous-souled men entered the woodland like Indra entering the triple heaven.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `17_ajagaraparva_3_183_41-52.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

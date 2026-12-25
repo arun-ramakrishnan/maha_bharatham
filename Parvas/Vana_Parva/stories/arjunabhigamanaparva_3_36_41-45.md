@@ -95,8 +95,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.36.42 (sim 0.860) — self-resonance: following after him went Brahmins skilled in Vedic phonetics and syllables and rich in austerity, like seers attending the Lord of the Gods.
+- 3.36.41 (sim 0.851) — self-resonance: gladdened by Vyāsa's words, he departed from Dvaitavana and journeyed to the forest named Kāmyaka on the bank of the Sarasvatī.
+- 3.36.44 (sim 0.836) — self-resonance: there those high-minded heroes dwelt for some time, devoted to the science of archery and chanting the supreme Veda.
+- 3.3.63 (sim 0.862) — cross-echo: having had auspicious blessings pronounced over them, the Pāṇḍavas, accompanied by Dhaumya and surrounded by hosts of twice-born Brahmins, departed for the Kāmyaka forest.
+- 3.185.1 (sim 0.864) — cross-echo: having reached the Kāmyaka forest, those princes led by Yudhiṣṭhira, received with hospitality by the hosts of sages, took their seats together.
+- 3.47.5 (sim 0.855) — cross-echo: Brahmins followed after those heroic, mighty bowmen then dwelling in the forest — both householders maintaining sacred fires and fireless renunciants.
+- [arjunabhigamanaparva_3_36_21-40.md](arjunabhigamanaparva_3_36_21-40.md) § Story Analysis (katha lex) — lead-in: the second file of adhyāya 36 marks the turn from human argument to divine guidance; Bhīma is subdued by Yudhiṣṭhira's counsel, and Vyāsa arrives, honoring and honored.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=36, verses 41–45; Sanskrit pp. 610, English md spreads pp. 611 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0610-0624.txt). Census: 5 verses, 2 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 36 = BORI CE adhyāya 37. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

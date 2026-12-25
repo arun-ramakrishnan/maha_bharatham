@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 157 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.157.1 (sim 0.831) — self-resonance: Vaiśampāyana said: as King Dharma Yudhiṣṭhira dwelt there, he summoned his assembled brothers together with the Brahmins.
+- 3.157.9 (sim 0.832) — self-resonance: passing beyond Gaṅgādvāra, we have seen many auspicious mountains, and Mount Himavat.
+- 3.197.2 (sim 0.863) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
+- 3.24.20 (sim 0.844) — cross-echo: approaching the enchanting river Bhogavatī, he beheld in that forest — the dwelling of upholders of dharma — countless throngs.
+- 3.82.90 (sim 0.833) — cross-echo: next one should visit Gṛdhravaṭa, the sanctuary of the wise Lord; approaching the Bull-Bannered God.
+- 3.196.14 (sim 0.832) — cross-echo: seeing the lord of the gods, Baka became deeply pleased at heart, and honored him with water for the feet, a seat.
+- 3.81.164 (sim 0.831) — cross-echo: next is the radiant Taijasa, tīrtha of Varuṇa, blazing with its own splendor.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `14_tirthayatratparva_3_157_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

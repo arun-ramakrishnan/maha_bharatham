@@ -137,8 +137,15 @@ Vulgate adhyāya 16 = BORI CE adhyāya 17 (one ahead), markers on Sanskrit pp. 2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.16.27 (sim 0.846) — self-resonance: with Vivindhya slain, his host in turmoil, Śālva returned to his will-driven Saubha.
+- 3.16.26 (sim 0.835) — self-resonance: challenging Vivindhya in his wrath, he let fly a shaft and the demon fell lifeless to earth.
+- 3.16.22 (sim 0.833) — self-resonance: the Dānava Vivindhya, a great chariot-warrior, clashed with Cārudeṣṇa.
+- 3.18.1 (sim 0.839) — cross-echo: Pradyumna afflicted by Śālva's arrows, the Vṛṣṇis' resolve shattered and their army trembled in front.
+- 3.17.14 (sim 0.829) — cross-echo: Pradyumna's torrential arrow-shower, overwhelming Śālva with bewilderment.
+- 3.19.19 (sim 0.829) — cross-echo: Śālva, collapsed and overwhelmed by the arrows, while Rukmiṇī's son, the scorcher of foes, fitted another arrow.
+- [arjunabhigamanaparva_3_17_1-20.md](arjunabhigamanaparva_3_17_1-20.md) § Storyline (katha sim 0.879) — lead-in: Pradyumna mounts his golden chariot under the Makara standard and presses on.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=16, verses 21–33; Sanskrit pp. 290, 292, 294, English md spreads pp. 291, 293, 295 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0290-0304.txt). Census: 13 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.17.21–3.17.33. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

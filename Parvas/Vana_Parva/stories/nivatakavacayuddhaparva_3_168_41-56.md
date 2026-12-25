@@ -153,8 +153,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 168 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.168.46 (sim 0.856) — self-resonance: then, taking up that bow and those two quivers of inexhaustible arrows, the blessed lord restored them to me and said: choose a boon, O son of Kuntī.
+- 3.168.45 (sim 0.843) — self-resonance: approaching me as I stood still facing him in battle, the trident-bearer then said: I am pleased with you, O son of Kuntī — speak your desire.
+- 3.168.51 (sim 0.814) — self-resonance: and well pleased, that lord bestowed upon me the Pāśupata weapon; and having given me that eternal weapon, he vanished from my sight.
+- 3.168.43 (sim 0.822) — cross-echo: casting aside his Kirāta guise, the blessed lord of the gods, Maheśvara, stood there established in his own divine form before me.
+- 3.232.71 (sim 0.857) — cross-echo: and mighty Mahāsena, O king of kings, hurled forth that blazing spear, the cleaver of Mahiṣa, radiant like a second sun.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `47_nivatakavacayuddhaparva_3_168_41-56.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

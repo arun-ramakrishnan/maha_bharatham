@@ -185,8 +185,15 @@ BORI CE mapping per the OCR collation: vv.21–25 = BORI CE 3.48.17–21; vv.26�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.48.22 (sim 0.844) — self-resonance: where I saw all the monarchs of the earth, cowed by fear of the radiance of your arms — the Vaṅgas, Aṅgas, Pauṇḍras, Oḍras, Colas, Draviḍas, and Āndhrakas.
+- 3.48.21 (sim 0.809) — self-resonance: that splendor of the sons of Pṛthā which once shone in Indraprastha — beheld by me at the Rājasūya sacrifice, so hard for other kings to attain.
+- 3.48.29 (sim 0.812) — self-resonance: together with heroic Dhṛṣṭadyumna and the son of Śiśupāla, having slain in battle Duryodhana on the spot, O Bhārata, and Karṇa, Duḥśāsana, Śakuni son of Subala.
+- 3.48.45 (sim 0.811) — forward: Dhṛtarāṣṭra said: that which Vidura spoke to me at the time of the dice-game — "If you defeat the Pāṇḍavas, O lord of men, assuredly this will prove the hour of doom for the Kurus."
+- 3.256.6 (sim 0.850) — cross-echo: ever since I beheld the Pāṇḍava's Rājasūya, that foremost of sacrifices, a longing has sprung up within me; bring it to fulfilment, O charioteer's son.
+- 3.234.23 (sim 0.848) — cross-echo: thus do I serve the sons of Pṛthā, mighty chariot-warriors like unto the Sun, Fire, and the Moon, fierce in prowess and splendor.
+- [indralokabhigamanparva_3_48_1-20.md](indralokabhigamanparva_3_48_1-20.md) § Storyline (katha sim 0.876) — lead-in: Vaiśampāyana says that, hearing of the Pāṇḍavas' superhuman conduct, his soul overcome by anxiety and grief, Dhṛtarāṣṭra was seized by anguish; sighing long and hotly, the son of Ambikā addressed his charioteer.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=48, verses 21–40; Sanskrit pp. 846–852; English md spreads pp. 847–853 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0834-0848.txt and even_0850-0864.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.48.17–35 mixed as noted. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

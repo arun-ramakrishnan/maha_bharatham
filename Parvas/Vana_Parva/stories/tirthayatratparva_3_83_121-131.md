@@ -138,8 +138,13 @@ BORI CE mapping per the spread collation: store v.121 = BORI CE 3.83.104; store 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.122 (sim 0.848) — self-resonance: all these foremost sages, rich in austerity, are awaiting you; together with them, O great king, follow in due course along the sacred fords.
+- 3.83.125 (sim 0.846) — self-resonance: even as the righteous Yayāti and King Purūravas shone of old, so do you, O tiger of the Kurus, shine resplendent through your dharma.
+- 3.83.121 (sim 0.841) — self-resonance: Śaunaka together with his son, Vyāsa, foremost of ascetics, Durvāsas, best of sages, and Jābāli of great austerity are gathered here.
+- 3.298.42 (sim 0.855) — cross-echo: you are the mighty son of Vivasvat, the Sun, and therefore the wise name you Vaivasvata; by your impartial law you restrain all creatures.
+- 3.204.33 (sim 0.853) — cross-echo: his son, pure and self-controlled, shall be renowned as Kuvalāśva; that foremost of kings, relying upon My yogic power, shall conquer.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `43_tirthayatratparva_3_83_121-131.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

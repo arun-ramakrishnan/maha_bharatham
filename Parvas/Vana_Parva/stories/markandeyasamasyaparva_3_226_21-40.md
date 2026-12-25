@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 226): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.226.21 (sim 0.866) — self-resonance: "If this Agni should engender a child, he indeed would be this goddess's husband." Having thus resolved, the lord Indra repaired at once to the world of Brahmā.
+- 3.226.23 (sim 0.832) — self-resonance: Brahmā said: just as you have conceived this design, O slayer of Dānavas, so shall that child come to be — mighty and of vast prowess.
+- 3.226.22 (sim 0.824) — self-resonance: taking Devasenā with him, he bowed before the Grandsire and said: appoint, I pray you, a noble and heroic husband for this goddess.
+- 3.226.20 (sim 0.828) — lead-in: whatever son Soma might engender here would become this goddess's husband; and Agni too possesses manifold virtues — indeed, Agni is all the gods!
+- 3.229.53 (sim 0.842) — forward: surely this hero is the husband ordained for her by Brahmā himself! Reflecting thus, Indra had Devasenā brought forward, richly adorned.
+- 3.229.54 (sim 0.833) — forward: the Destroyer of Bala spoke to Skanda: O foremost of gods, this maiden was appointed to be your wife by the Self-Born Brahmā even before you were born!
+- 3.229.57 (sim 0.824) — forward: thus do people know Devasenā as the royal consort of Skanda — she whom brāhmaṇas call Ṣaṣṭhī, Lakṣmī, Hope, and Bestower of Happiness.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `02_markandeyasamasyaparva_3_226_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

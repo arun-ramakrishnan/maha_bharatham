@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.137.9 (sim 0.843) — lead-in: and behold, O Pāṇḍava, the splendid hermitage of Raibhya shines before us.
+- 3.137.41 (sim 0.883) — self-resonance: Lomaśa said: Indra granted to that great ascetic the boons he had requested: the Vedas shall shine forth as desired.
+- 3.137.43 (sim 0.857) — self-resonance: Yavakrīta said: the Vedas shall indeed shine forth spontaneously to both myself and you, O father.
+- 3.137.44 (sim 0.836) — self-resonance: Bharadvāja said: arrogance will seize you, my son, now that you have gained your desired boons; filled with pride.
+- 3.137.58 (sim 0.841) — self-resonance: yonder Raibhya is of great power, and his two sons are likewise; act vigilantly, my son.
+- 3.137.61 (sim 0.853) — forward: Lomaśa said: having spoken thus smoothly to his father, Yavakrī, fearless of all, took supreme delight.
+- 3.122.20 (sim 0.845) — cross-echo: Lomaśa said: one attains co-residence with the gods and with righteous kings, O son of Kuntī, simply by beholding Mount Vaidūrya.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `26_tirthayatratparva_3_137_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -154,8 +154,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 172 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.172.2 (sim 0.856) — self-resonance: blocking the track of my chariot and roaring aloud, those mighty chariot-warriors hemmed me in on every side and showered me with torrents of arrows.
+- 3.172.6 (sim 0.845) — self-resonance: I struck each one of them in the fray with ten swift, unswerving arrows of manifold forms, loosed from Gāṇḍīva.
+- 3.172.1 (sim 0.841) — self-resonance: Arjuna said: then all the Nivātakavacas, O Bhārata, rushed upon me together in battle with full fury, their weapons raised aloft.
+- 3.172.14 (sim 0.824) — self-resonance: thereupon, with swift and varied celestial weapons, I severed those armed Asuras in battle, O King, by the hundreds and by the thousands.
+- 3.172.15 (sim 0.828) — self-resonance: seeing me fight thus with all my might, O slayer of foes, the heroic Mātali, charioteer of Śakra, was filled with delight.
+- 3.172.29 (sim 0.835) — forward: their bodies cleft a hundredfold and the vigor of their weapons exhausted, the Nivātakavacas then began to fight me with sorcerous illusion.
+- [arjunabhigamanaparva_3_21_1-20.md](arjunabhigamanaparva_3_21_1-20.md) § Storyline (katha sim 0.886) — cross-echo: light regained in the previous adhyāya does not end Śālva's fighting; still battling Kṛṣṇa, the tiger among men rises once more into the sky, and in fury hurls iron-spiked engines, great maces, blazing spears.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `55_nivatakavacayuddhaparva_3_172_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

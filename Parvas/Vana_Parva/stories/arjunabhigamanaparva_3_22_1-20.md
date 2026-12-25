@@ -159,8 +159,15 @@ Vulgate adhyāya 22 = BORI CE adhyāya 23 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.22.1 (sim 0.891) — self-resonance: seizing my resplendent bow, I felled with my arrows the heads of the foes of the gods from Saubha.
+- 3.22.2 (sim 0.852) — self-resonance: I dispatched against King Śālva arrows shaped like venomous serpents, loosed from Śārṅga.
+- 3.22.28 (sim 0.842) — forward: resolved on the slaying of King Śālva and the downfall of Saubha, I said to Dāruka: hold firm for a single moment.
+- 3.15.2 (sim 0.848) — cross-echo: hearing that the son of Śrutaśravā had been slain by me, Śālva marched with a great army against Dvārāvatī.
+- 3.21.2 (sim 0.840) — cross-echo: in fury, craving victory, the dull-witted Śālva hurled up engines — maces, spears, pestles and swords.
+- 3.3.29 (sim 0.840) — cross-echo: out of your radiance Viśvakarman forged the fair-naved discus, by which, wielder of Śārṅga, you crushed the pride of your foes.
+- [arjunabhigamanaparva_3_20_21-40.md](arjunabhigamanaparva_3_20_21-40.md) § Storyline (katha sim 0.929) — lead-in: wrath entered Kṛṣṇa as Śālva rains down arrow-streams upon Dvārakā.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=22, verses 1–20; Sanskrit pp. 362, 364, 366, 368, English md spreads pp. 363, 365, 367, 369 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0354-0368.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.23.1–3.23.19 (v.20 Kumbhakonam-only †). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

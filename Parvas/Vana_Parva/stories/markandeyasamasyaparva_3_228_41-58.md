@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 228): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.228.45 (sim 0.858) — self-resonance: from the blow of the thunderbolt there sprang forth from Skanda another mighty youth — clad in golden armor, wielding a spear.
+- 3.228.42 (sim 0.845) — self-resonance: scorched by the flames, the gods abandoned the Thunderbolt-Wielder and took refuge in the son of Pāvaka, whereupon they found peace.
+- 3.228.47 (sim 0.837) — self-resonance: beholding that second hero born, blazing like the fire of cosmic dissolution, Indra in terror folded his palms and took refuge in Skanda.
+- 3.228.46 (sim 0.833) — self-resonance: because he was born from the piercing entry of the thunderbolt, he became renowned as Viśākha.
+- 3.228.41 (sim 0.828) — self-resonance: with heads and bodies ablaze, their weapons and mounts on fire, they tumbled headlong, shining like bright clusters of falling stars.
+- 3.228.31 (sim 0.826) — lead-in: taking up his thunderbolt, the mighty Indra, surrounded by all the hosts of gods, rushed swiftly forward eager to slay Mahāsena.
+- 3.99.24 (sim 0.836) — cross-echo: fashioned a thunderbolt of exceedingly fierce form. Having made it, he spoke gladly to Śakra: with this foremost of thunderbolts, O god, reduce the fierce foe of the gods.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `08_markandeyasamasyaparva_3_228_41-58.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

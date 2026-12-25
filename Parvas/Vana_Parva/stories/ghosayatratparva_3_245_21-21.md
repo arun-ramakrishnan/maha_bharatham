@@ -79,8 +79,14 @@ Kumbhakonam Vulgate adhyāya 245, verse 21, corresponds to BORI CE 3.245.21 in t
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.245.21 (sim 0.896) — self-resonance: then a tremendous, tumultuous battle broke out between the swift Gandharvas and the Pāṇḍavas of terrible impetuosity, O Bhārata.
+- 3.245.20 (sim 0.866) — lead-in: in like manner those fiercely powerful Gandharvas swept down upon the Pāṇḍavas with a shower of arrows, and the Pāṇḍavas upon the celestials.
+- 3.104.9 (sim 0.874) — cross-echo: assailed by the thirty gods, those Dānavas of terrifying roar waged a fiercely tumultuous battle for but a single moment, O Bhārata.
+- 3.246.7 (sim 0.864) — cross-echo: fierce in his might, Arjuna dispatched thousands upon thousands of Gandharvas, hitherto invincible in war, to the abode of Yama.
+- 3.244.10 (sim 0.865) — cross-echo: mounting them, strive with alert resolve to battle the Gandharvas in combat, and exert yourselves untiringly for the release of Suyodhana.
+- [arjunabhigamanaparva_3_18_1-20.md](arjunabhigamanaparva_3_18_1-20.md) § Story Analysis (katha lex) — cross-echo: the adhyāya that answers a swoon with a seminar on duty, Pradyumna motionless, his army trembling, Śālva exultant.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `47_ghosayatratparva_3_245_21-21.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

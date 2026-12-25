@@ -166,8 +166,13 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.97.14; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.97.21 (sim 0.852) — self-resonance: Lomaśa said: upon being examined, O son of Kuntī, that chariot proved indeed to be golden; deeply shaken, the Daitya bestowed even greater gifts.
+- 3.97.28 (sim 0.846) — self-resonance: Lopāmudrā said: let me have a single son equal to a thousand, O ascetic rich in austerity; for one wise and virtuous son brings the worlds.
+- 3.97.19 (sim 0.837) — cross-echo: Lomaśa said: Ilvala replied to the sage: all of it exists just as you have said; I shall give you all this gold, the cows, and the wealth.
+- 3.93.20 (sim 0.845) — cross-echo: Śamaṭha said: the son of Ādhūrtarajas was Gaya, foremost of royal sages; hear from me, O Bhārata, of his meritorious deeds and gifts.
+- 3.97.13 (sim 0.833) — cross-echo: seeing the great Asura digested, Ilvala was filled with dismay; standing with joined palms together with his ministers, he bowed before Agastya.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `69_tirthayatratparva_3_97_21-39.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -163,8 +163,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 224 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.224.1 (sim 0.856) — self-resonance: Mārkaṇḍeya said: Muditā was the wife of Āpa and his dearest beloved; she gave birth to a purifying Fire, lord of the earth and maker of beings.
+- 3.224.4 (sim 0.840) — self-resonance: the Fire named Gṛhapati, "Lord of the House", is ever worshiped in sacrifices; that purifying Fire bears the oblation of clarified butter for all the worlds.
+- 3.224.2 (sim 0.817) — self-resonance: he whom the twice-born in their sacrifices acclaim as the purifying lord of all creatures, the Self, and the creator of the worlds.
+- 3.224.20 (sim 0.816) — self-resonance: thus Agni, who had vanished of old, was summoned back by the blessed Atharvan, and evermore bears the oblations of all living beings.
+- 3.224.32 (sim 0.819) — forward: he has issued forth in manifold ways from the body, just like the Jyotiṣṭoma sacrifice. Thus have I proclaimed to you this vast lineage of the Fires.
+- 3.226.20 (sim 0.827) — cross-echo: whatever son Soma might engender here would become this goddess's husband; and Agni too possesses manifold virtues — indeed, Agni is all the gods!
+- 3.223.17 (sim 0.821) — cross-echo: he who is celebrated as the lord of this entire world is the Fire named Viśvapati, the second son of Tapas's line.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `57_markandeyasamasyaparva_3_224_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

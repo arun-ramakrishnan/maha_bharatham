@@ -113,8 +113,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 231): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.231.19 (sim 0.826) — lead-in: the two bells of Airāvata, celebrated by the name Vaijayantī, were brought in due order and presented by wise Indra himself to Guha.
+- 3.231.18 (sim 0.823) — lead-in: countless are the hosts of Piśācas reckoned among these very beings. Now hear from me, O king, the origin of the bell and the banner!
+- 3.84.7 (sim 0.822) — cross-echo: in no way inferior to Indra, the god's son was sent forth to behold Śakra, lord of the celestials, and to obtain weapons from Indra.
+- 3.228.45 (sim 0.827) — cross-echo: from the blow of the thunderbolt there sprang forth from Skanda another mighty youth — clad in golden armor, wielding a spear, and decked with.
+- 3.229.54 (sim 0.820) — cross-echo: the Destroyer of Bala spoke to Skanda: O foremost of gods, this maiden was appointed to be your wife by the Self-Born Brahmā even before you were born!
+- 3.314.7 (sim 0.844) — cross-echo: in your very birth-chamber, O Dhanañjaya, the gods themselves proclaimed: O Kuntī, this son of yours shall be no less than thousand-eyed Indra!
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `16_markandeyasamasyaparva_3_231_21-28.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

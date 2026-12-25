@@ -88,8 +88,13 @@ BORI CE mapping per the spread collation: vv.21–22 = BORI CE 3.67.21–22 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.67.21 (sim 0.876) — self-resonance: searching for Nala through cities, kingdoms, villages, cowherd stations, and forest hermitages, O king, those twice-born envoys found him nowhere.
+- 3.67.22 (sim 0.830) — self-resonance: yet everywhere they went, O lord of men, all those brahmins proclaimed that message precisely as Damayantī had uttered it to them.
+- 3.67.20 (sim 0.836) — lead-in: thus instructed, those brahmins departed in every direction, O king, to search for Nala, who was then plunged in misfortune in an unknown place.
+- 3.65.3 (sim 0.863) — cross-echo: whichever Brahmin tracks down Damayantī and Nala, to that twice-born man I shall be the giver of hundreds of villages.
+- 3.65.9 (sim 0.862) — cross-echo: addressed thus, those Brahmins set out joyfully in every direction, searching cities and kingdoms for the king of Niṣadha.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 67 --lo 21 --hi 22`). Preflight clean, `gaps: none`; no store, OCR, COVERAGE, nav or helper files were edited in this session.

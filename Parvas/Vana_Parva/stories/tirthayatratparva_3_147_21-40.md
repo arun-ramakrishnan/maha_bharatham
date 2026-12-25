@@ -168,8 +168,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 147 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.147.21 (sim 0.817) — self-resonance: passing beyond many lands and the realm of the Northern Kurus, they beheld Kailāsa, foremost of mountains, teeming with manifold peaks and sacred groves.
+- 3.147.23 (sim 0.812) — self-resonance: there too they saw that enchanting jujube tree, the great Badarī, with its rounded trunk, glossy luster, and unbroken shade upon the hermitage ground.
+- 3.147.25 (sim 0.802) — self-resonance: heavily laden with plump, heavenly, exceedingly sweet fruits that ever dripped honey, that divine tree was frequented by hosts of great seers.
+- 3.169.46 (sim 0.819) — cross-echo: then I beheld the mansion of Śakra, the city of Amarāvatī, adorned with jewels and divine trees that yield every desired fruit in season.
+- 3.61.5 (sim 0.816) — cross-echo: thickly roofed with jujube and bilva and crowded with spreading banyans, it abounded too with pleasant waters and flowers in the forest.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `46_tirthayatratparva_3_147_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

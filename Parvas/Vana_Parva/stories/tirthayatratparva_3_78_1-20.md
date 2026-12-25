@@ -180,8 +180,13 @@ BORI CE mapping per the spread collation: vv.1–20 = BORI CE 3.79.1–20 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.78.1 (sim 0.858) — self-resonance: Janamejaya said: O blessed sage, when my great-grandfather Pārtha had departed from Kāmyaka, what did those Pāṇḍavas do without him?
+- 3.78.12 (sim 0.874) — self-resonance: without that foremost of the Pāṇḍavas — that two-armed Arjuna who equals the many-armed Kārtavīrya — this forest holds no luster for us.
+- 3.78.4 (sim 0.842) — self-resonance: Vaiśampāyana said: when the ambidextrous Pāṇḍava had departed from Kāmyaka, O dear one, those scions of Kuru became wholly given over to sorrow.
+- 3.49.2 (sim 0.862) — cross-echo: Vaiśampāyana said: when the great-souled Pārtha had departed to the world of Śakra for the sake of celestial weapons, those bulls among men remained.
+- 3.78.15 (sim 0.833) — cross-echo: without that lotus-eyed hero, Kāmyaka shines no more for me; remembering that ambidextrous archer, the twang of whose bow sounds in my ears.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

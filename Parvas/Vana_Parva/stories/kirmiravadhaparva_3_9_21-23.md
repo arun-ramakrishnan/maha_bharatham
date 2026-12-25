@@ -119,8 +119,13 @@ Vulgate 3.9.21–23 corresponds to BORI CE 3.10.21–3.10.23 (the BORI adhyāya 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is stale until arc closeout.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.9.23 (sim 0.874) — self-resonance: if you wish the Kauravas to remain alive, let your son Duryodhana make peace.
+- 3.9.21 (sim 0.846) — self-resonance: your hundred-and-one sons against the five sons of Pāṇḍu, guileless as they are.
+- 3.9.20 (sim 0.841) — lead-in: just as Pāṇḍu was my son, so are you and wise Vidura; affection speaks in me.
+- 3.128.12 (sim 0.857) — cross-echo: Somaka, fie — a single son is better than none; better is childlessness than a son who brings ruin.
+- 3.8.5 (sim 0.848) — cross-echo: let the fool, restrained by his son, turn to peace (śamam).
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 adhyaya=9 verses 21–23, page 150 (store cells verbatim) + md spread `Adhyayas_1_315.md` page 151 (Spread 5) + OCR chunk `even_0146-0160.txt` page 150. Census: 3 verses, max verse 23; `render_extract` reported gaps: none, `missing_en=[]`, `missing_sk=[]`, `mismatch_vs_store=[]`, `gloss_mismatch=[]`; no duplicate store cells and no marker repairs, so no backup or repair log was needed. All 3 blockquotes verified verbatim against the store cells (exact-length and text match, plus a clean `render_resync.py --parva 3` audit: `blockquotes exact-match: 350, drifted: 0`). Grammar gate (`story_check.py --grammar --no-cache`): PASS, mismatch=0, coverage 100.0% (floor 90%), scored=40, agree=34, limitation=1, lacuna=1, no_parse=4, of-parsed=97.1%. The single limitation is the pre-existing numeral-inflection entry for पञ्च (v.21, "nom. pl."); no new limitation entry and no label fix were needed. The four no_parse tokens are forms the parser dictionary lacks — जीवेयुः and वर्धेयुः (v.22 optatives), परितप्यते (v.22), and जीवमानान् (v.23 participle) — and are not defects. COVERAGE.md untouched, `story_nav` not run, bulk judge not run; status draft.

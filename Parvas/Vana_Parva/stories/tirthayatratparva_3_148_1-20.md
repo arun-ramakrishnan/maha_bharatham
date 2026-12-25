@@ -165,8 +165,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 148 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.148.1 (sim 0.869) — self-resonance: Vaiśampāyana said: there those tigers among men, steadfast in supreme purity, dwelt for six nights, longing to behold Dhanañjaya.
+- 3.148.8 (sim 0.830) — self-resonance: approaching that peerless, auspicious saugandhika lotus, the lovely queen, filled with surpassing joy, O king, then spoke to Bhīmasena:
+- 3.148.4 (sim 0.820) — self-resonance: beholding varied lakes of crystal-clear water shining everywhere with lotuses and blue water-lilies, fair of form, the Pāṇḍavas rejoiced there.
+- 3.148.7 (sim 0.816) — self-resonance: Pāñcālī beheld that pure water-born blossom, divinely fragrant and enchanting, carried by the wind and fallen upon the ground.
+- 3.148.12 (sim 0.816) — self-resonance: having spoken thus to Bhīmasena, blameless Pāñcālī took that lotus and went at once to present it to the Dharma King.
+- 3.148.9 (sim 0.811) — self-resonance: behold, O Bhīma, this divine, exquisitely beautiful, peerless flower, perfect in fragrance and symmetry, the delight of my heart!
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `48_tirthayatratparva_3_148_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -158,8 +158,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 165 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.165.1 (sim 0.883) — self-resonance: Vaiśampāyana said: as those great-souled ones, steadfast in noble vows, dwelt upon that king of mountains, delight and joy arose in their hearts.
+- 3.165.3 (sim 0.859) — self-resonance: reaching that noblest of mountains abounding in flowering and fruit-laden trees, those great chariot-warriors felt supreme serenity of mind.
+- 3.165.5 (sim 0.837) — self-resonance: and on that foremost of mountains they beheld lotus-filled ponds fashioned by Kubera himself, their thickets dense around the banks.
+- 3.178.2 (sim 0.856) — cross-echo: Vaiśampāyana said: in those very forests, those heroic kings dwelt together with Indra-like Arjuna, sporting upon that enchanting prince of mountains.
+- 3.158.1 (sim 0.861) — cross-echo: Vaiśampāyana said: while the Pāṇḍavas dwelt there in full trust upon the king of mountains together with the twins, peace settled over them.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `42_yaksayuddhaparva_3_165_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

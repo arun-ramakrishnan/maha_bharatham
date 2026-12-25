@@ -85,8 +85,13 @@ Vulgate adhyāya 42 = BORI CE adhyāya 43 (one ahead), markers on Sanskrit p. 74
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.42.42 (sim 0.886) — self-resonance: passing onward, he beheld the famed city Amarāvatī.
+- 3.42.41 (sim 0.844) — self-resonance: the lotus-eyed one moved across the celestial realms among righteous kings.
+- 3.42.29 (sim 0.847) — lead-in: having taken leave of the mountain, he mounted the celestial chariot, blazing.
+- 3.175.1 (sim 0.862) — cross-echo: returning from the celestial realm, he beheld another mighty city, celestial, moving at will.
+- 3.169.33 (sim 0.849) — cross-echo: he beheld Indra upon his chariot, yoked with bay steeds, divine and wondrous by magic.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=42, verses 41–43; Sanskrit p. 746; English md spread p. 747 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0738-0752.txt). Census: 3 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: v.41 = 3.43.38, v.42 second half = 3.43.38, bracketed first line and colophon KM-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

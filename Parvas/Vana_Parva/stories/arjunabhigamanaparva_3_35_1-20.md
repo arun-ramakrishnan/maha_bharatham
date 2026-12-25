@@ -144,8 +144,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.35.1 (sim 0.844) — self-resonance: as though struck a treaty with Time, the Ender with swift winged arrow is boundless, immeasurable, an all-sweeping flood.
+- 3.35.2 (sim 0.829) — self-resonance: treat Time as seen and assured, though mortal bound by Time, fleeting as foam.
+- 3.35.5 (sim 0.817) — self-resonance: the thirteen-year term, eroding the allotted life, leads straight to death.
+- 3.151.11 (sim 0.828) — cross-echo: Bhīma asks to recount the reckoning of the ages and the conduct of age after age in dharma, kāma and artha.
+- 3.2.40 (sim 0.826) — cross-echo: fear from kings, water, fire, thieves, kinsfolk and suppliants haunts the wealthy, as death haunts all breathing beings.
+- [arjunabhigamanaparva_3_34_21-22.md](arjunabhigamanaparva_3_34_21-22.md) § Story Analysis (katha sim 0.889) — lead-in: the hinge between Yudhiṣṭhira's defence to Bhīma and the next move, the reward of the hero waiting for the hour of the enemy's enmity.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=35, verses 1–20; Sanskrit pp. 580, 582, 584, 586, English md spreads pp. 581, 583, 585, 587 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0578-0592.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 35 = BORI CE adhyāya 36. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -168,8 +168,15 @@ Vulgate adhyāya 41 = BORI CE adhyāya 42 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.41.28 (sim 0.837) — self-resonance: O Pārtha, foremost of Kṣatriyas, steadfast in the warrior's code, look upon me, O hero with broad copper-red eyes — I am Varuṇa, Lord of the Waters.
+- 3.41.23 (sim 0.831) — self-resonance: imperishable shall your renown endure in the world, O Phalguna, for you have satisfied the Great God himself in a mighty combat.
+- 3.41.22 (sim 0.832) — self-resonance: those portions of gods, Gandharvas, and Rākṣasas who have descended to earth, once struck down by you in battle, O son of Kuntī, shall each attain their rightful destiny.
+- 3.41.2 (sim 0.823) — lead-in: then Arjuna, slayer of rival heroes, was filled with supreme wonder: 'I have beheld the Great God himself face to face, O Bhārata.'
+- 3.41.42 (sim 0.822) — forward: thereupon mighty-armed Arjuna of great strength, delight of the Kurus, duly received that celestial weapon of Kubera.
+- 3.273.31 (sim 0.840) — cross-echo: unconquerable and unslayable though they are, you shall check them in battle — saving only mighty-armed Arjuna, that lord of gods named Nara.
+- [kairataparva_3_41_1-20.md](kairataparva_3_41_1-20.md) § Story Analysis (katha lex) — lead-in: the chapter is a procession of light and authority that ends in a commission, beginning with the vanishing of Śiva and Arjuna's inward celebration.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=41, verses 21–40; Sanskrit pp. 718, 720, 722, 724; English md spreads pp. 719, 721, 723, 725 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0706-0720.txt, even_0722-0736.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.42.21–3.42.40. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

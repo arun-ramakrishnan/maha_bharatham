@@ -162,8 +162,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.61 (sim 0.892) — self-resonance: there, O great king, is the tīrtha remembered as Śvānalomāpaha, where learned Brahmins, O tiger among men, devoted to tīrthas,
+- 3.81.64 (sim 0.860) — self-resonance: right at that tīrtha too is Daśāśvamedhika, O lord of the earth; bathing there, O tiger among men, one attains the supreme goal.
+- 3.81.65 (sim 0.831) — self-resonance: next, O king of kings, one should go to world-renowned Mānuṣa, where black antelopes, O king, sorely harassed by a hunter,
+- 3.81.62 (sim 0.829) — self-resonance: having bathed, attain the supreme goal, O best of the Bhāratas. At that tīrtha Śvānalomāpanayana, O best of the Bhāratas,
+- 3.81.63 (sim 0.821) — self-resonance: foremost Brahmins cast off their own hairs through breath-control, and purified in self, O king of kings, they attain the supreme goal.
+- 3.81.113 (sim 0.841) — forward: next, O king of kings, one should go to the supreme tīrtha of Brahmā; bathing there, a man of lower varṇa attains Brahminhood,
+- 3.81.110 (sim 0.840) — forward: undertaking a pilgrimage, came to Kurukṣetra. Bathing at that tīrtha, a man obtains the fruit of a horse sacrifice.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

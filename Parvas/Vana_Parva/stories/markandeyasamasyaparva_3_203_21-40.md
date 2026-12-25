@@ -160,8 +160,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.25 (sim 0.844) — self-resonance: removing the faded garlands and wiping away remnants, the brahmana adorning himself.
+- 3.203.28 (sim 0.833) — self-resonance: a cow given by such men never makes one wealthy.
+- 3.203.26 (sim 0.831) — self-resonance: the gift of a tawny cow, freed from sin, bestow adorned with cloth.
+- 3.189.11 (sim 0.826) — cross-echo: gives a tawny cow, draped with cloth and a bronze vessel, with offerings.
+- 3.147.39 (sim 0.831) — cross-echo: sages radiant as fire, to whom hospitality is due in due form.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `06_markandeyasamasyaparva_3_203_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

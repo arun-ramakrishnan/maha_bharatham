@@ -158,8 +158,15 @@ Vulgate adhyāya 13 = BORI CE adhyāya 14, verified from the md [BORI CE …] ma
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.13.2 (sim 0.855) — self-resonance: even uninvited by the Son of Ambikā or by Duryodhana he would have come to the dice match, to prevent the gambling and lay bare the deceit.
+- 3.13.1 (sim 0.817) — self-resonance: Vāsudeva's lament that, never fallen into affliction had he been present, Dvārakā would not have seen such a calamity.
+- 3.13.7 (sim 0.809) — self-resonance: women, dice, hunting and drink — this fourfold misery, born of desire, makes a man fall from fortune.
+- 3.4.9 (sim 0.842) — cross-echo: that very righteousness was cheated in the assembly hall by wicked-souled men led by Subala's son, summoning Kuntī's truth-bound son to the dice-board.
+- 3.48.45 (sim 0.833) — cross-echo: Dhṛtarāṣṭra recalls what Vidura spoke at the dice-game — that the defeat of the Pāṇḍavas proves the hour of doom for the Kurus.
+- 3.58.1 (sim 0.828) — cross-echo: when Vāsudeva departed, Puṣkara had stripped Pāṇḍu's son of kingdom and wealth.
+- [arjunabhigamanaparva_3_34_1-20.md](arjunabhigamanaparva_3_34_1-20.md) § Story Analysis (katha lex) — cross-echo: Yudhiṣṭhira's answer to Bhīma as a masterclass in self-knowledge and restraint, conceding Bhīma's truth and refusing to blame his brother.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Duryodhana (v.2) character study.

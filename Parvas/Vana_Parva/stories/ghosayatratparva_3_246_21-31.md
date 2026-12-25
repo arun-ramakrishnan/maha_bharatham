@@ -129,8 +129,15 @@ Kumbhakonam Vulgate adhyāya 246, verses 21–31, correspond to BORI CE 3.246.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.246.25 (sim 0.840) — self-resonance: perceiving him striking while invisible, Arjuna lashed him with sky-coursing shafts consecrated with divine weapon-mantras.
+- 3.246.22 (sim 0.832) — self-resonance: seeing his mace severed into many pieces by the swift warrior's shafts, he cloaked himself in mystic power and fought on against the Pāṇḍava.
+- 3.246.28 (sim 0.814) — self-resonance: Citrasena cried out: know me in this battle to be your friend! Recognizing Citrasena as his friend, Arjuna was filled with wonder.
+- 3.246.7 (sim 0.832) — lead-in: fierce in his might, Arjuna dispatched thousands upon thousands of Gandharvas — hitherto invincible in war — to the abode of Yama.
+- 3.38.1 (sim 0.833) — cross-echo: Janamejaya said: O blessed sage, I long to hear in full detail this narrative of Pārtha of unwearied deeds, and how he won the celestial weapons.
+- 3.45.4 (sim 0.829) — cross-echo: from Śakra's own hand he received the beloved, irresistible thunderbolt-missile and the deep-roaring lightning-shaft.
+- [kirmiravadhaparva_3_11_21-40.md](kirmiravadhaparva_3_11_21-40.md) § Storyline (katha sim 0.837) — lead-in: Dhaumya's mantras have stripped the illusion, and now the fiend stands revealed, assuming forms at will, cruel, like Time the Destroyer.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `49_ghosayatratparva_3_246_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

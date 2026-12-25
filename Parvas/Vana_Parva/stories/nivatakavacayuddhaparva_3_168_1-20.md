@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 168 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.168.1 (sim 0.819) — self-resonance: Vaiśampāyana said: when Śakra had departed by the way he came, Bībhatsu, united with his brothers and with Kṛṣṇā, paid reverence to Dharmarāja.
+- 3.168.2 (sim 0.827) — self-resonance: smelling the crown of the bowing Pāṇḍava's head, the overjoyed king spoke to Arjuna in a voice choked with delight:
+- 3.168.3 (sim 0.832) — self-resonance: how, O Arjuna, did this time pass for you in heaven? And how were the celestial weapons obtained, and the king of the gods gratified?
+- 3.168.4 (sim 0.830) — self-resonance: were the weapons truly mastered by you in full, O Pāṇḍava? Was the lord of the gods pleased, and did Rudra also bestow weapons upon you?
+- 3.168.5 (sim 0.844) — self-resonance: how were Śakra and the blessed wielder of the Pināka beheld by you? How indeed were the weapons acquired, and how were those gods propitiated?
+- 3.168.9 (sim 0.827) — self-resonance: Arjuna said: listen, O great king, to the manner in which I beheld the god Śatakratu and the blessed lord Śaṅkara.
+- 3.167.15 (sim 0.839) — cross-echo: all the celestial weapons have been obtained from me by this self-controlled Pāṇḍava, O king; Dhanañjaya has done me a great service.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `45_nivatakavacayuddhaparva_3_168_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

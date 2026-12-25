@@ -188,15 +188,14 @@ BORI CE markers per the spread collation are recorded in the Pipeline Note censu
 
 ---
 
-## Pipeline
+### Embedding-confirmed resonances
 
-- **Extract:** render_extract.py --parva 3 --adhyaya 101 --lo 1 --hi 20 --allow-gaps "SK missing for v15 (OCR page gap)"; preflight PASS.
-- **Grammar:** not yet run (draft).
-- **Story check:** not yet run (draft).
-- **Resonances:** not yet scanned.
-- **Ledger:** not yet judged.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
-
-Bulk-judge fix (2026-12-23): corrected v.12 translation conflation (now kalasha/sruc/agnihotra earth overspread, vv.12-13 separated) and its word-by-word tokens; synced What comes next to the ✅ COVERAGE row for 3.101.21–27.
-
-Bulk-judge fix (2026-12-22): synced What comes next to the current COVERAGE next row `| 3.101.21–27 | ✅ | tirthayatratparva_3_101_21-27.md |`.
+- 3.101.6 (sim 0.822) — self-resonance: in Bharadvāja's hermitage, twenty disciplined celibate students who lived on air and water alone were slain.
+- 3.101.1 (sim 0.807) — self-resonance: taking shelter in the ocean, Varuṇa's treasure-house of waters, the Kāleyas set about the destruction of the three worlds.
+- 3.101.3 (sim 0.803) — self-resonance: in Vasiṣṭha's hermitage the wicked-souled ones devoured 188 Brahmins and nine other ascetics besides.
+- 3.101.5 (sim 0.801) — self-resonance: they acted by night and entered the ocean by day, devouring ascetics rich in austerity.
+- 3.102.9 (sim 0.821) — forward: having entered the dreadful ocean teeming with crocodiles and sea monsters, they slay the sages by night to bring about the uprooting of the worlds.
+- 3.104.7 (sim 0.808) — forward: seeing the mighty ocean made waterless, all the gods, filled with supreme delight, grasped their finest celestial weapons.
+- 3.224.18 (sim 0.829) — cross-echo: beholding the sages, out of fear of them he plunged into the great ocean; when he had vanished, the terrified world took refuge in Atharvan.

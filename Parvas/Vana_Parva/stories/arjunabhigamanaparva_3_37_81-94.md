@@ -121,8 +121,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.37.83 (sim 0.864) — self-resonance: well pleased, the twice-born smiled: 'Choose a boon; I am Śakra.'
+- 3.37.86 (sim 0.863) — self-resonance: Mahendra, delighted, says he has now reached the height — what need of weapons?
+- 3.37.84 (sim 0.855) — self-resonance: Dhanañjaya bowed with joined palms and answered the thousand-eyed one.
+- 3.37.93 (sim 0.824) — forward: Śakra vanished from sight, and Arjuna remained upon the mountain absorbed in yoga.
+- 3.158.4 (sim 0.871) — cross-echo: 'I am a Brahmin skilled in sacred spells and foremost among weapon-knowers in all missiles.'
+- 3.39.38 (sim 0.859) — cross-echo: the volley of arrows vain against Dhanañjaya, supreme amazement — 'Well done!'
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=37, verses 81–94; Sanskrit pp. 644, 646, 648, English md spreads pp. 645, 647, 649 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0642-0656.txt). Census: 14 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 37 = BORI CE adhyāya 38. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

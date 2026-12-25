@@ -177,8 +177,13 @@ BORI CE mapping per the spread collation: vv.21–40 = BORI CE 3.78.21–40 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.77.23 (sim 0.881) — self-resonance: addressed thus by the son of Kuntī, the great sage Bṛhadaśva thereupon bestowed the Heart of Dice upon the great-souled king.
+- 3.77.22 (sim 0.872) — self-resonance: Vaiśampāyana said: thereupon the glad-hearted king spoke to Bṛhadaśva: O Revered One, I long to learn the Heart of Dice in its full essence.
+- 3.77.24 (sim 0.838) — self-resonance: Bṛhadaśva said: yet once more shall I tell you of a king even more afflicted than you; listen to his tale, O great monarch.
+- 3.77.49 (sim 0.860) — cross-echo: having received the Heart of Dice, Kuntī's son Yudhiṣṭhira was glad of heart, O king, joined with Bhīma and the rest.
+- 3.49.59 (sim 0.848) — cross-echo: Bṛhadaśva said: listen attentively, O king, together with your brothers, O unshakeable one, to the tale of a king far more afflicted than you.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

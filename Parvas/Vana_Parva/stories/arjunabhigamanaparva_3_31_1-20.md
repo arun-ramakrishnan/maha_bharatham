@@ -145,8 +145,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.31.1 (sim 0.842) — self-resonance: gracious, artfully worded and smooth is the speech you have spoken, O Yājñasenī; I have heard it — yet what you utter is sheer disbelief.
+- 3.31.2 (sim 0.842) — self-resonance: not as one craving the fruit of dharma do I practice it, O princess; I give simply because it ought to be given, and I sacrifice simply because sacrifice ought to be offered.
+- 3.31.6 (sim 0.841) — self-resonance: he never attains the true fruit of dharma who wishes to milk dharma like a cow, nor does the evil-minded skeptic who, having practiced it, doubts it.
+- 3.314.100 (sim 0.866) — cross-echo: he who knows dharma is to be known as learned; the unbeliever is called the fool; desire is the root of worldly rebirth.
+- 3.314.131 (sim 0.850) — cross-echo: dharma destroyed destroys in turn; dharma protected protects; therefore I will not forsake dharma.
+- 3.313.1 (sim 0.852) — cross-echo: calamities know no fixed boundary, no visible motive and no outward cause; it is dharma alone that apportions the fruit.
+- [arjunabhigamanaparva_3_32_1-20.md](arjunabhigamanaparva_3_32_1-20.md) § Storyline (katha sim 0.902) — forward: Draupadī answers that she does not despise dharma or the Lord; she speaks as a woman in affliction, asking Yudhiṣṭhira to hear her calmly, and her doctrine is action.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=31, verses 1–20; Sanskrit pp. 490, 492, 494, 496, English md spreads pp. 491, 493, 495, 497 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0482-0496.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 31 = BORI CE adhyāya 32. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

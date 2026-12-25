@@ -164,8 +164,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 148 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.148.42 (sim 0.831) — self-resonance: trampling lions, tigers, and wild beasts in his mighty stride, uprooting great trees and crushing them with his chest,
+- 3.148.41 (sim 0.829) — self-resonance: shaking the earth beneath his feet like a thunderbolt-blast on festival days, frightening herds of elephants, wind-swift Vṛkodara surged on,
+- 3.148.44 (sim 0.822) — self-resonance: dark and massive as a water-laden cloud flashing with lightning, mighty Bhīmasena let out a tremendous roar.
+- 3.148.57 (sim 0.820) — self-resonance: uprooting banana trunks tall as many palms, Bhīma, foremost of the strong, hurled them on every side, trampling all before him like a proud lion among men.
+- 3.148.53 (sim 0.799) — self-resonance: battered by Bhīma, those lions, tigers, and hyenas broke away from him in terror, voiding dung and urine as they fled.
+- 3.180.17 (sim 0.807) — cross-echo: leaping down again and again with fearless speed, slapping his arms, emitting war-cries, and clapping thunderous palms, Bhīmasena —
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `50_tirthayatratparva_3_148_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

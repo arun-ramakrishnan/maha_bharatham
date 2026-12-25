@@ -88,8 +88,15 @@ Vulgate adhyāya 26 = BORI CE adhyāya 27 (one ahead), markers on Sanskrit p.416
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.26.21 (sim 0.876) — self-resonance: all those Brahmins honored Baka Dālbhya, and as Yudhiṣṭhira was thus praised they became even more glad of heart.
+- 3.26.25 (sim 0.895) — self-resonance: all these and many other Brahmins steadfast in their vows honored Ajātaśatru even as the seers honor Indra, destroyer of citadels.
+- 3.26.22 (sim 0.852) — self-resonance: Dvaipāyana, Nārada, Jāmadagnya, Pṛthuśravas, Indradyumna, Bhāluki, Kṛtacetas and Sahasrapāt among them.
+- 3.26.1 (sim 0.837) — lead-in: while the great-souled Pāṇḍavas dwelt in Dvaitavana, that vast forest became filled on every side with Brahmins.
+- 3.24.15 (sim 0.851) — lead-in: multitudes of Brahmins, ascetics of truthful character, by the hundreds steadfast in their vows, surrounded Yudhiṣṭhira there.
+- 3.234.1 (sim 0.845) — cross-echo: while the Brahmins and the Pāṇḍavas sat together in assembly, Draupadī and Satyabhāmā entered together.
+- [arjunabhigamanaparva_3_26_1-20.md](arjunabhigamanaparva_3_26_1-20.md) § Storyline (katha lex) — lead-in: the forest filled with Brahmins, ceaseless Vedic chanting rising in every direction round the sacred Lake Dvaitavana.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=26, verses 21–25; Sanskrit p. 416, English md spread p. 417 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0402-0416.txt). Census: 5 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.27.21–3.27.25. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

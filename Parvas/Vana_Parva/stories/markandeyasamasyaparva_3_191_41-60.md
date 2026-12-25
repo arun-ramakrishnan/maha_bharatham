@@ -153,8 +153,14 @@ Kumbhakonam Vulgate adhyāya 191, verses 41–60, correspond to BORI CE 3.186.40
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.42 (sim 0.850) — self-resonance: provinces will sell their food, crossroads will sell the Veda, and women will traffic in their own bodies, O king, at the wasting of the age.
+- 3.191.43 (sim 0.848) — self-resonance: cows will yield scant milk, O lord of men, and trees will bear sparse blossom and fruit, crowded instead with flocks of crows.
+- 3.191.41 (sim 0.836) — self-resonance: bearing many offspring, short of stature, devoid of modesty and right conduct, women will indulge in unrestrained sensual license, O king, at the wasting of the age.
+- 3.191.38 (sim 0.839) — lead-in: provinces will lie largely desolate, the quarters overrun with wild beasts and predators, when the age's end draws near.
+- 3.193.52 (sim 0.843) — cross-echo: realms will be plagued by food-vending, crossroads by harlots, and women will be ruined through their tresses when the Yuga decays.
+- 3.193.65 (sim 0.832) — cross-echo: topsy-turvy and upside down shall this world become: men will worship bone-reliquary mounds and forsake the gods, and Śūdras, not the twice-born.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `36_markandeyasamasyaparva_3_191_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

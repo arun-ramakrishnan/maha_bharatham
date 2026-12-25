@@ -165,8 +165,14 @@ Kumbhakonam Vulgate adhyāya 250, verses 21–40, correspond to BORI CE 3.250.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.250.22 (sim 0.850) — self-resonance: overwhelmed by such brooding, he then spoke to Duḥśāsana: hearken, O Duḥśāsana, O scion of Bharata, to these words of mine.
+- 3.250.21 (sim 0.838) — self-resonance: laughed to scorn by my foes, a proud man stripped of manhood, and looked upon with contempt by the Pāṇḍavas rich in valor.
+- 3.76.21 (sim 0.849) — cross-echo: 'All this kingdom is mine, untroubled and cleared of thorns!'
+- 3.33.87 (sim 0.848) — cross-echo: heroes fierce as venomous serpents, even as Vṛtra's slayer marches with the Maruts — crushing your foes, seize back royal fortune.
+- [arjunabhigamanaparva_3_30_1-20.md](arjunabhigamanaparva_3_30_1-20.md) § Storyline (katha sim 0.845) — cross-echo: Draupadī says homage to the Ordainer and to the Disposer, who have wrought this bewilderment — so that when an ancestral kingdom must be shouldered, your mind turns otherwise.
+- [arjunabhigamanaparva_3_12_121-139.md](arjunabhigamanaparva_3_12_121-139.md) § Story Analysis (katha lex) — cross-echo: Draupadī's tears inventory her birth, her rank, her violation and Karṇa's laugh with a lawyer's completeness, then strip herself of every relation.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `55_ghosayatratparva_3_250_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

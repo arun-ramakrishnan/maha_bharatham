@@ -94,8 +94,14 @@ BORI CE mapping per the spread collation: this range is Adhyāya 103, Spread 5 (
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.103.21 (sim 0.886) — self-resonance: having spoken thus, he set forth to the ocean, lord of rivers, accompanied by seers perfected in austerity and by the gods, O observer of noble vow.
+- 3.103.25 (sim 0.880) — self-resonance: together with Agastya, the gods, accompanied by Gandharvas and great serpents, and the illustrious seers arrived at the mighty ocean.
+- 3.103.22 (sim 0.849) — self-resonance: humans, serpents, Gandharvas, Yakṣas, and Kimpuruṣas alike followed after the great-souled sage, eager to witness that marvel.
+- 3.103.23 (sim 0.834) — self-resonance: together they approached the ocean of dreadful roar, seeming to dance with its rolling waves and to leap and frolic with the wind.
+- 3.103.19 (sim 0.834) — lead-in: "This deed we wish to see done by you, O great-souled one: that the mighty ocean be drunk dry; then we shall slay those foes of the gods, doomed by Time, together."
+- 3.104.1 (sim 0.851) — forward: Lomaśa said: reaching the ocean, the blessed seer, son of Varuṇa, addressed the assembled gods and sages who had gathered there.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `05_tirthayatratparva_3_103_21-25.prompt.txt`, using store cells verbatim from the prompt extract (store `Parvas/database/shlokas.duckdb` cells) and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` spreads.

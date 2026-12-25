@@ -114,8 +114,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 200 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.200.25 (sim 0.866) — self-resonance: the dove said: I am Agni Vaiśvānara, the smoke-bannered fire, and that hawk is Indra, lord of Śacī, wielder of the thunderbolt.
+- 3.200.23 (sim 0.836) — self-resonance: then the king himself climbed onto the scale, and there was no distress in the king. Beholding this spectacle, the hawk said: he is saved.
+- 3.200.22 (sim 0.813) — self-resonance: again he cut off another piece, and still the dove was heavier. Thus, slicing away his entire body, he placed it upon the scale — yet even then the dove remained heavier.
+- 3.200.20 (sim 0.858) — lead-in: the hawk said: cut off your own flesh from your right thigh, O king, equal in weight to the dove. Thus shall the dove be well.
+- 3.133.30 (sim 0.823) — cross-echo: the hawk said: I am Indra, O knower of dharma, and this dove is Agni, the bearer of oblations; we came to your sacrificial ground wishing to test your righteousness.
+- 3.311.37 (sim 0.828) — cross-echo: beholding Karṇa slicing into his very self, gods, mortals, and Dānavas alike raised mighty lion-roars — for not a trace of anguish crossed his face!
+- [tirthayatratparva_3_133_21-36.md](tirthayatratparva_3_133_21-36.md) § Storyline (katha sim 0.909) — katha: King Uśīnara, the generous Śibi, answers the hawk by offering his whole prosperous realm of the Śibis to rule as a king; he adds that whatever boon the hawk desires he will grant.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `63_markandeyasamasyaparva_3_200_21-28.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

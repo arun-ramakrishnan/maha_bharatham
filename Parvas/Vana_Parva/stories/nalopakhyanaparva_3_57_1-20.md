@@ -167,8 +167,15 @@ BORI CE mapping per the spread collation: vv.1–3 = BORI CE 3.57.1–3; v.4 is 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.57.6 (sim 0.836) — self-resonance: thus instructed, O lord of men, Bṛhatsenā went before the ministers and delivered the queen's message.
+- 3.57.5 (sim 0.834) — self-resonance: "Go, Bṛhatsenā, summon the ministers in Nala's name, and declare to them what wealth has already been lost and what treasure yet remains!"
+- 3.57.2 (sim 0.832) — self-resonance: seized by fear and sorrow, O King, Bhīma's daughter reflected upon a weighty measure to take for her royal husband.
+- 3.57.1 (sim 0.831) — self-resonance: Bṛhadaśva said: seeing Puṇyaśloka, the lord of men, bent upon gambling like one mad, though she herself kept her reason, Damayantī.
+- 3.57.11 (sim 0.825) — self-resonance: "Go again, Bṛhatsenā, and summon the charioteer Vārṣṇeya in Nala's name! Bring the charioteer, good woman, for a grave crisis is at hand."
+- 3.57.16 (sim 0.816) — self-resonance: "Just as the dice fall obedient to Puṣkara's will, so the very opposite is seen whenever Nala throws!"
+- 3.65.1 (sim 0.857) — forward: Bṛhadaśva said: when Nala had been robbed of his kingdom and vanished from sight with his wife, King Bhīma pondered long and deeply together with his counselors.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_57_1-20.md`.

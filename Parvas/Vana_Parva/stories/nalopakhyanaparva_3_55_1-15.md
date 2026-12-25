@@ -142,8 +142,13 @@ BORI CE mapping per the spread collation: vv.1–8 = BORI CE 3.55.1–8 one-to-o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.55.1 (sim 0.819) — self-resonance: Bṛhadaśva said: when Bhīma's daughter had chosen the prince of Niṣadha, the mighty World-Guardians, as they departed, bestowed blessings upon the couple.
+- 3.55.3 (sim 0.804) — self-resonance: then Kali answered Śakra: to Damayantī's svayaṃvara! Going there, I shall woo and win her, for my heart has set itself upon that lovely lady.
+- 3.55.5 (sim 0.815) — self-resonance: thus told by Śakra, Kali was seized with burning wrath; addressing all those gods, he spoke these words of vow.
+- 3.55.7 (sim 0.812) — cross-echo: when Kali had spoken thus, those dwellers of heaven replied: it was with our full consent that Damayantī chose Nala as her husband.
+- 3.53.1 (sim 0.840) — cross-echo: Bṛhadaśva said: bowing in reverence to the gods, she smiled gently and addressed Nala: with trusting devotion take me as your wife.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_55_1-15.md`.

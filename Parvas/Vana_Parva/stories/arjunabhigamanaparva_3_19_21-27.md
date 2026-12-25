@@ -99,8 +99,15 @@ Vulgate 3.19.21–27 = BORI CE 3.20.21–27 (chapter +1, verse numbers unchanged
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.19.24 (sim 0.853) — self-resonance: Devakīnandana, Kṛṣṇa, ordained by the Creator that Śālva's death come in battle — let that decree not be false.
+- 3.19.22 (sim 0.842) — self-resonance: the dwellers of heaven declare their command: Śālva is by no means to be slain by you.
+- 3.19.27 (sim 0.827) — self-resonance: Śālva, hard-pressed, boarding his aerial Saubha, ascended to the sky.
+- 3.21.19 (sim 0.832) — cross-echo: heroes lived who held that the son of Sura could never be slain even by Vajrabhṛt.
+- 3.17.21 (sim 0.830) — cross-echo: rising and regaining consciousness, the warrior loosed his arrows at Pradyumna.
+- 3.202.27 (sim 0.840) — cross-echo: by Devakīputra Kṛṣṇa, too, the sage Nṛga, sinking to hell, was lifted up and restored.
+- [arjunabhigamanaparva_3_17_1-20.md](arjunabhigamanaparva_3_17_1-20.md) § Storyline (katha sim 0.902) — lead-in: Pradyumna's vow, mounting his golden chariot under the Makara standard and pressing on.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Dhātṛ (v.24) character study with store-verbatim quote (कृष्णः संकल्पितो धात्रा).

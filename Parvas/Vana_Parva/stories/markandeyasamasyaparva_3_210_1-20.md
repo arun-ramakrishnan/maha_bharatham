@@ -151,8 +151,13 @@ Kumbhakonam Vulgate adhyāya 210, verses 1–20, correspond to BORI CE 3.198.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.210.2 (sim 0.863) — self-resonance: contemplating the subtle course of righteousness, he then declared to himself: one must indeed act with faith.
+- 3.210.1 (sim 0.859) — self-resonance: Mārkaṇḍeya said: reflecting in full upon that marvel spoken by the woman, the Brahmin reproached himself and stood looking like one convicted.
+- 3.210.5 (sim 0.840) — self-resonance: filled with eager wonder, he set forth for Mithilā, traversing forests, villages, and cities along the way.
+- 3.209.45 (sim 0.852) — cross-echo: if you do not truly know supreme righteousness, O twice-born Brahmin, then go to the city of Mithilā and question the righteous fowler.
+- 3.219.37 (sim 0.848) — cross-echo: most wondrous is this incomparable narrative of righteousness, O Brahmin, which you have recounted.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `26_markandeyasamasyaparva_3_210_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

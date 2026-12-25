@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 207 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.207.28 (sim 0.825) — self-resonance: when they had been consumed by the fire of his wrath, O best of the Bharatas, the resplendent King Kuvalāśva himself closed in upon that awakened giant, like a second Kumbhakarṇa.
+- 3.207.22 (sim 0.825) — self-resonance: covering the entire western quarter, O great king, Dhundhu lay sleeping, O tiger among kings, radiant as the fire of cosmic dissolution.
+- 3.207.24 (sim 0.823) — self-resonance: with battle-axes, iron clubs, lances, and bright, sharp swords — struck on all sides, that mighty demon sprang up in fury.
+- 3.207.6 (sim 0.805) — lead-in: conquering the gods together with the Gandharvas, the unforgiving Dhundhu repeatedly and grievously harassed them all — Viṣṇu and the gods alike.
+- 3.207.1 (sim 0.803) — lead-in: Mārkaṇḍeya said: "Their son, O great king, was the radiant Dhundhu, of mighty vigor and prowess, who practiced great austerity."
+- 3.205.31 (sim 0.826) — cross-echo: taking upon thyself that fiery energy, unbearable upon earth, O lord of kings, go forth as commanded and slay that Daitya of terrible prowess!
+- [tirthayatratparva_3_107_1-20.md](tirthayatratparva_3_107_1-20.md) § Storyline (katha sim 0.887) — cross-echo: beholding the horse at last, the sons of Sagara stand with body-hairs bristling in delight and pay no heed to the great-souled Kapila, impelled as they are by Time.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `19_markandeyasamasyaparva_3_207_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

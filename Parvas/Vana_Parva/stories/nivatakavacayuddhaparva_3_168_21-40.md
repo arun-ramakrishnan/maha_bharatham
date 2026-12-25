@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 168 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.168.21 (sim 0.866) — self-resonance: "Taking up my bow and two inexhaustible great quivers, I then struck that hair-raising creature with an arrow."
+- 3.168.25 (sim 0.848) — self-resonance: "Thereupon he covered me completely with mighty arrows as though shrouding a mountain, and I in turn overwhelmed him with a great shower of shafts."
+- 3.168.26 (sim 0.847) — self-resonance: "Then with blazing-tipped arrows, drawn taut again and again, I pierced him in return as though striking a mountain with thunderbolts."
+- 3.168.24 (sim 0.846) — self-resonance: "'With these sharpened arrows I shall crush your pride — stand firm!' Filled with fierce rivalry, that gigantic hunter then rushed upon me."
+- 3.168.23 (sim 0.833) — self-resonance: "Then he spoke to me, O king: 'This was my prior quarry! Abandoning the code of the hunt, why have you struck it?'"
+- 3.168.20 (sim 0.833) — lead-in: "Close behind it came another mighty being in the guise of a Kirāta hunter, armed with bow, arrows, and sword, accompanied by a troop of women."
+- [kairataparva_3_39_41-60.md](kairataparva_3_39_41-60.md) § Storyline (katha sim 0.947) — cross-echo: Arjuna calls to mind Agni, who gave him the two inexhaustible quivers at Khāṇḍava, and wonders what he can shoot now that all his arrows are ended and who this wondrous being is who swallows his shafts.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `46_nivatakavacayuddhaparva_3_168_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

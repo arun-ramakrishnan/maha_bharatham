@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: store v.101 is Kumbhakonam-only (†);
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.101 (sim 0.848) — self-resonance: glorious, heaven-bestowing, meritorious, subduing rivals, auspicious, and the foremost awakener of intellect is this recounting of the lineage of sacred fords.
+- 3.83.102 (sim 0.841) — self-resonance: the sonless man obtains a son, the poor man wins wealth, the Śūdra gains his cherished desires, the Brahmin who recites it reaches the farther shore of learning.
+- 3.83.103 (sim 0.835) — self-resonance: and whoever, remaining pure, listens daily to this meritorious account of sacred fords remembers many past births and rejoices in heaven.
+- 3.83.117 (sim 0.820) — self-resonance: because you will serve as the leader and protector of the sages, therefore your reward is eightfold; for these sacred fords are infested with hosts of rākṣasas.
+- 3.83.106 (sim 0.817) — self-resonance: in this very way, O Kauravya, steadfast in vows, go forth self-restrained to the sacred fords, increasing merit through merit.
+- 3.83.118 (sim 0.810) — self-resonance: whoever reads or listens to this narrative of the divine sage, encompassed by all sacred fords, is freed from all sins.
+- 3.83.80 (sim 0.819) — lead-in: merely by hearing of that sacred ford, by chanting its name, or even in the terror of the hour of death, a man is freed from sin.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `42_tirthayatratparva_3_83_101-120.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

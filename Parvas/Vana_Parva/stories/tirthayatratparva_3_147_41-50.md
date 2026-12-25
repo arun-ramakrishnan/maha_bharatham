@@ -124,8 +124,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 147 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.147.29 (sim 0.835) — self-resonance: then, O king, the Pāṇḍavas, accompanied by those bulls among the twice-born, beheld that sacred hermitage resorted to by Nara.
+- 3.147.41 (sim 0.844) — self-resonance: glad at heart, together with Kṛṣṇā, that Pāṇḍava regarded that sacred, enchanting, divinely fragrant hermitage.
+- 3.147.45 (sim 0.833) — self-resonance: those high-souled heroes, filled with joy, delighted there then, gazing upon Mount Maināka thronged with varied flocks of birds.
+- 3.147.50 (sim 0.832) — self-resonance: beholding there the varied, charming pastimes of Kṛṣṇā, those tigers among men, the Pāṇḍavas.
+- 3.147.46 (sim 0.819) — self-resonance: they beheld the auspicious Bhāgīrathī with its fair fords, cool and stainless waters.
+- 3.147.43 (sim 0.813) — self-resonance: there the righteous king beheld the sacred abode of Nara and Nārāyaṇa, revered by gods and divine ṛṣis.
+- 3.159.19 (sim 0.843) — cross-echo: there, O king, the Pāṇḍavas beheld Gandhamādana close at hand upon the sacred ridge of Himavat, clothed in diverse trees.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `47_tirthayatratparva_3_147_41-50.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

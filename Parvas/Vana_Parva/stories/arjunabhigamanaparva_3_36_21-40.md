@@ -144,8 +144,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.36.21 (sim 0.852) — self-resonance: indignant Bhīmasena grew calm, restrained by his elder brother's counsel.
+- 3.36.24 (sim 0.845) — self-resonance: Vyāsa: 'I know what dwells in your heart; perceiving by inner insight I have come hither.'
+- 3.36.22 (sim 0.820) — self-resonance: while the two Pāṇḍavas were conversing, there arrived the great yogin Vyāsa, son of Satyavatī.
+- 3.141.19 (sim 0.838) — cross-echo: he spoke to Bhīma — watchfully protect Kṛṣṇā while Arjuna is absent and far away.
+- 3.121.25 (sim 0.837) — cross-echo: through desire, fear or greed, Yudhiṣṭhira would never forsake his own dharma.
+- [arjunabhigamanaparva_3_36_1-20.md](arjunabhigamanaparva_3_36_1-20.md) § Story Analysis (katha lex) — lead-in: Yudhiṣṭhira's reply as a demand for action timed and weighed, sighing and reflecting.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=36, verses 21–40; Sanskrit pp. 600, 602, 604, 606, 608, English md spreads pp. 601, 603, 605, 607, 609 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0594-0608.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 36 = BORI CE adhyāya 37. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: vv.1–6 = BORI CE 3.59.1–6; v.7 is 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.59.9 (sim 0.826) — self-resonance: yet once Damayantī was asleep, O lord of men, King Nala — his heart churned by sorrow — could not sleep as he had in days of old.
+- 3.59.20 (sim 0.820) — self-resonance: with it that scorcher of foes severed half her garment, wrapped it around himself, and leaving the sleeping lady, went forth into the forest.
+- 3.59.18 (sim 0.817) — self-resonance: how may I sever the cloth without waking my beloved? Pondering thus, King Nala paced round and round the resting place.
+- 3.59.29 (sim 0.820) — cross-echo: at last, dragged off by Kali and utterly bewildered, Nala fled away, leaving his sleeping wife behind after lamenting long and bitterly.
+- 3.54.12 (sim 0.844) — cross-echo: among those indistinguishable in age, attire, and beauty, whichever one that fair maiden beheld, that very one she took for Nala.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_59_1-20.md`.

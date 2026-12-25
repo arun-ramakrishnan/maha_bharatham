@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation: Adhyāya 124, Spreads 1–4 (3.124.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.124.1 (sim 0.827) — self-resonance: Lomaśa said: now after some time had passed, the twin Aśvins among the gods, O king, beheld Sukanyā freshly bathed and uncovered.
+- 3.124.2 (sim 0.847) — self-resonance: seeing her of lovely limbs, radiant as a daughter of the king of the gods, the twin Nāsatyas hurried toward her and spoke these words.
+- 3.124.3 (sim 0.819) — self-resonance: whose daughter or wife are you, O fair-thighed one, and what are you doing in this forest? We wish to know you, O auspicious one — tell us.
+- 3.124.4 (sim 0.838) — self-resonance: then Sukanyā, having drawn her garment about her, answered those two foremost of gods: know me to be the daughter of Śaryāti.
+- 3.124.13 (sim 0.834) — self-resonance: I am wholly devoted to my husband Cyavana; do not suspect me of such a thing!
+- 3.124.23 (sim 0.813) — self-resonance: having regained his wife and the youth and beauty he desired, the greatly radiant Cyavana, filled with joy, spoke these words.
+- 3.103.11 (sim 0.831) — cross-echo: Lomaśa said: hearing those words of the gods, the Brahmin went to the mountain, arriving there together with his wife.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `17_tirthayatratparva_3_124_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

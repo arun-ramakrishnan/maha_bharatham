@@ -141,8 +141,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.37.41 (sim 0.880) — self-resonance: on Mount Śataśṛṅga, Maghavat kissed the crown of your head and spoke these words in the hearing of all creatures.
+- 3.37.43 (sim 0.832) — self-resonance: honored by the thirty gods, O Pārtha, and sporting in supreme bliss in heaven, you shall obtain the highest weapons and return once more to the earth.
+- 3.37.49 (sim 0.827) — self-resonance: homage to Dhātṛ and Vidhātṛ; go in safety from forest to forest; may Dharma attend you, O Pārtha, along with the Sun and Fire.
+- 3.37.28 (sim 0.816) — lead-in: all the divine weapons must be won from Vāsava; obtain the weapons, O Kaunteya.
+- 3.261.31 (sim 0.824) — cross-echo: your mighty gift is proclaimed aloud by the dwellers of heaven; in your very body, O observer of noble vows, you shall ascend to heaven.
+- 3.162.46 (sim 0.828) — cross-echo: all creatures know you, O Pārtha, as one devoted to the welfare of all beings; dwell therefore without fear upon this mountain summit together with your kinsmen.
+- [arjunabhigamanaparva_3_37_21-40.md](arjunabhigamanaparva_3_37_21-40.md) § Story Analysis (katha lex) — lead-in: the second file of adhyāya 37 is a liturgy of blessing around Arjuna's quest — Arjuna bows to the Brahmins, Siddhas and the family priest, then to his two elder brothers.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=37, verses 41–60; Sanskrit pp. 628, 630, 632, 634, English md spreads pp. 629, 631, 633, 635 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0626-0640.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 37 = BORI CE adhyāya 38. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

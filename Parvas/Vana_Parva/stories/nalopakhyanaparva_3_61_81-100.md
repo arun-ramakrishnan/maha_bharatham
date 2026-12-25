@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store vv.81–96 = CE 3.61.77–92 (un
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.80 (sim 0.820) — lead-in: that foremost of kings named Nala, matching the king of the gods in splendor, is my husband — wide-eyed, full-moon-faced, and slayer of enemies.
+- 3.61.81 (sim 0.853) — self-resonance: performer of the noblest sacrifices, master of the Vedas and their auxiliary sciences, slayer of rivals in battle, matching the sun and moon in brilliance.
+- 3.61.83 (sim 0.804) — self-resonance: know me to be the wife of that bull among kings, famed as Damayantī, consumed with longing for the sight of my lord.
+- 3.61.85 (sim 0.832) — self-resonance: searching for my husband Nala — skilled in war, high-souled, and master of weapons — I wander on here in bitter sorrow.
+- 3.61.95 (sim 0.808) — self-resonance: having spoken thus to Nala's beloved queen, the royal daughter, those ascetics vanished from sight, together with their sacred fires and entire hermitage.
+- 3.61.105 (sim 0.823) — forward: Nala by name, tamer of foes, Damayantī's cherished lord, sovereign of the Niṣadhas — have you seen my beloved?
+- 3.54.47 (sim 0.833) — cross-echo: the hero gladdened his subjects, protecting them in accordance with dharma; he sacrificed with the Horse-Sacrifice, like Yayāti son of Nahuṣa.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_81-100.md`.

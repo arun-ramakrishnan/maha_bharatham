@@ -162,8 +162,15 @@ BORI CE mapping per the spread collation (spreads 1–4, pages 2270–2277 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.143.1 (sim 0.826) — self-resonance: Yudhiṣṭhira said: listen, O Bhīmasena, you twin brothers, and Pāñcālī: what has been done in the past never perishes.
+- 3.143.4 (sim 0.833) — self-resonance: scorched by not beholding him as I dwell in the forest with my younger brothers, the laying of hands upon Yājñasenī.
+- 3.143.5 (sim 0.826) — self-resonance: because I do not behold Pārtha, elder brother of Nakula, of boundless energy, unconquerable and fierce of bow.
+- 3.120.13 (sim 0.852) — cross-echo: questioning these broad-shouldered, large-red-eyed elders, he surely heeds them — or destroys them.
+- 3.78.12 (sim 0.843) — cross-echo: without that foremost of the Pāṇḍavas — that two-armed Arjuna — this forest holds no lustre.
+- 3.12.8 (sim 0.845) — cross-echo: Vaiśampāyana spoke: seeing Janārdana thus enraged by the humiliation of the Pārthas, as though about to consume all creatures.
+- 3.197.2 (sim 0.840) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `35_tirthayatratparva_3_143_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

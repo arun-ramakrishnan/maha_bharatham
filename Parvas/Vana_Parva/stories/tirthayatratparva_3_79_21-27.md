@@ -116,8 +116,13 @@ BORI CE mapping per the spread collation: KM vv.21–26 = BORI CE 3.80.17–22 o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.79.21 (sim 0.866) — self-resonance: Bhīṣma, foremost of upholders of dharma, worshipped that illustrious guest who had arrived, O Bhārata, with rites ordained by scripture.
+- 3.79.23 (sim 0.853) — self-resonance: I am Bhīṣma; may all be well with you! I am your servant, O keeper of noble vows; by the mere sight of you all my vows bear fruit.
+- 3.79.25 (sim 0.859) — self-resonance: beholding Bhīṣma, foremost of the Kuru lineage, emaciated by vows and Vedic study, the sage became delighted in hearing his words.
+- 3.96.8 (sim 0.854) — cross-echo: Bradhnaśva presented to them both the guest-offering and water for the feet; having obtained leave to speak, he asked them honors due.
+- 3.79.22 (sim 0.843) — cross-echo: taking the guest-offering upon his head, pure and self-restrained in mind, he announced his name and lineage before the exalted guest.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

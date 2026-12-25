@@ -155,8 +155,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 159 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.159.71 (sim 0.845) — self-resonance: clear as spotless crystal, graced by white-plumed birds and sweet-voiced geese, and echoing with the calls of cranes upon its lakes.
+- 3.159.77 (sim 0.843) — self-resonance: in this enchanting wood, celestial forest-born trees and vines of manifold forms, rich in leaves, blossoms, and fruits, cover the slopes.
+- 3.159.62 (sim 0.835) — self-resonance: they beheld joyful peacocks dancing, enamored of the woods, and other crested birds sporting alongside their beloved mates in delight.
+- 3.38.20 (sim 0.851) — cross-echo: melodious with swans and kāraṇḍava ducks, ringing with the cries of sārasa cranes, vibrant with the notes of male cuckoos calling.
+- 3.169.51 (sim 0.840) — cross-echo: the ground is variegated with every kind of gem and decked with blossoms; many lovely deer and sweet-voiced birds dwell there in peace.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `23_yaksayuddhaparva_3_159_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

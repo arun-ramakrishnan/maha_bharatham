@@ -81,8 +81,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 164 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.164.41 (sim 0.905) — self-resonance: apportioning the lifespan and karma of all creatures, O Bhārata, this omnipresent Lord forever generates day and night, kalās, and kāṣṭhās.
+- 3.164.29 (sim 0.835) — lead-in: having reached setting and passed beyond twilight, the Day-Maker turns toward the northern quarter, dividing time variously at the lunar junctures.
+- 3.164.25 (sim 0.830) — lead-in: this abode, O greatly fortunate one, is eternal, imperishable, and undecaying; it belongs forever to the Supreme Lord — bow down to it, O Yudhiṣṭhira!
+- 3.164.26 (sim 0.828) — lead-in: day after day the Sun and Moon ever perform a clockwise circuit around this steadfast Meru, O delight of the Kurus.
+- 3.190.51 (sim 0.858) — cross-echo: 'By Manu shall all creatures — gods, Asuras, and human beings — be created anew, and all the worlds, both whatever stirs and whatever stirs not.'
+- 3.49.24 (sim 0.854) — cross-echo: a single day and night, O great king, is equal to a full year; so too is the Vedic utterance ever heard, O lord: a year, O great king, is fulfilled through austere penance.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `41_yaksayuddhaparva_3_164_41-41.prompt.txt`, using the store cell verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

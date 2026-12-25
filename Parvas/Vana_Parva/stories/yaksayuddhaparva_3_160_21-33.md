@@ -135,8 +135,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 160 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.160.21 (sim 0.844) — self-resonance: remaining right here, all that may be heard by you, O bulls of the Bharatas; on no account should you ever set your mind upon going up there.
+- 3.160.23 (sim 0.840) — self-resonance: a mortal who acts with even slight rashness here, O Bhārata, is loathed by all beings, and Rākṣasas beat him down to death.
+- 3.160.27 (sim 0.852) — self-resonance: seated upon the summit, that lord of Yakṣas and Rākṣasas is gazed upon by all creatures like the newly risen sun in splendor.
+- 3.141.11 (sim 0.850) — cross-echo: yonder stands Mount Kailāsa, O king, rising six hundred yojanas high, where the gods assemble and where Viśālā dwells in glory.
+- 3.178.13 (sim 0.847) — cross-echo: what you receive here from Kubera you can always attain again, O lord of men; set your mind now upon the slaying of your foes.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `27_yaksayuddhaparva_3_160_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

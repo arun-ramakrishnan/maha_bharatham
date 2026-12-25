@@ -165,8 +165,15 @@ Vulgate adhyāya 44 is wholly Kumbhakonam-only † and absent from BORI CE. No s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.44.62 (sim 0.825) — self-resonance: just as Kuntī and Mādrī and Śacī stand equal in reverence for me here, even more venerable are you to me today as the mother of my race.
+- 3.44.63 (sim 0.830) — self-resonance: depart in peace; with bowed head I take refuge at your feet, O fair-complexioned lady — for to me you are to be revered as a mother.
+- 3.44.66 (sim 0.792) — self-resonance: therefore, O Pārtha, you shall roam as a dancer amidst women, stripped of honor, known for your loss of manhood and living like a eunuch.
+- 3.314.25 (sim 0.830) — cross-echo: and what shall I say to Mother Kuntī, forever a sharer in sorrow, when she sees me stripped of my brothers and questions me in her longing for her sons.
+- 3.138.3 (sim 0.831) — cross-echo: shameless and robbed of reason by lust, Yavakrī said to that modest woman: wait upon me, O lovely one.
+- 3.228.19 (sim 0.825) — cross-echo: you have no manly vigor, since you speak in such a fashion; let all the Mothers of the World go forth today against Skanda.
+- [indralokabhigamanparva_3_44_41-60.md](indralokabhigamanparva_3_44_41-60.md) § Story Analysis (katha lex) — lead-in: the heart of the episode is a debate about the meaning of kinship; Urvaśī's long narrative establishes that Arjuna's gaze at the festival was public and ambiguous.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=44, verses 61–79; Sanskrit pp. 790–796; English md spreads pp. 791–797 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0786-0800.txt). Census: 19 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Kumbhakonam-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

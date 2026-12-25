@@ -121,8 +121,15 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.201�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.205 (sim 0.894) — self-resonance: Kurukṣetra is the Altar of Brahmā, holy and frequented by Brahmin seers; whatever mortals dwell therein are never to be grieved for in any way.
+- 3.81.204 (sim 0.880) — self-resonance: those who dwell in Kurukṣetra dwell in heaven itself! "I shall go to Kurukṣetra; I shall dwell in Kurukṣetra" — uttering even a single such speech, one is freed from all sins.
+- 3.81.202 (sim 0.872) — self-resonance: yet across all three worlds, Kurukṣetra stands supreme! Even the particles of dust blown up by the wind from Kurukṣetra,
+- 3.81.206 (sim 0.868) — self-resonance: that space which lies between Tarantuka and Arantuka, and between the Lakes of Rāma and Macakruka — this is Kurukṣetra-Samantapañca.
+- 3.81.201 (sim 0.860) — self-resonance: a mortal obtains the fruit of both the Rājasūya and the Aśvamedha sacrifices. On earth Naimiṣa is the foremost tīrtha, and in the mid-sky Puṣkara;
+- 3.81.145 (sim 0.860) — lead-in: holy, they say, is Kurukṣetra; holier than Kurukṣetra is the Sarasvatī; holier than the Sarasvatī are its tīrthas; and holier than all its tīrthas is Pṛthūdaka!
+- 3.81.4 (sim 0.858) — lead-in: south of the Sarasvatī and north of the Dṛṣadvatī — those who dwell in Kurukṣetra dwell in heaven itself.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `27_tirthayatratparva_3_81_201-206.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -155,8 +155,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 175 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.175.30 (sim 0.834) — self-resonance: then with a net of arrows propelled by celestial spells, O bull among men, I seized and hemmed in that city together with the Dānavas within.
+- 3.175.23 (sim 0.824) — self-resonance: wheeling along intricate chariot-paths in battle, I utterly bewildered them all; and thoroughly confounded, those Dānavas lost their bearings.
+- 3.175.26 (sim 0.835) — self-resonance: then, O delight of the Kurus, blocking the path of the Daityas with a great shower of arrows, I checked the flight of their sky-city.
+- 3.172.28 (sim 0.829) — cross-echo: struck down by my swift, straight-flying shafts whose impact equaled Indra's thunderbolt, those Dānavas fell in heaps upon the field.
+- 3.174.3 (sim 0.825) — cross-echo: then the Nivātakavacas, thus cut down by me in battle, abruptly withdrew their illusion and fled back into their own city.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `62_nivatakavacayuddhaparva_3_175_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -157,8 +157,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 164 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.164.11 (sim 0.819) — lead-in: illumining the northern quarter stands renowned Mahāmeru, O greatly fortunate one — auspicious, the goal of those who know Brahman.
+- 3.164.21 (sim 0.821) — self-resonance: not even Brahmarṣis, dear one — much less Mahārṣis — attain here that goal which belongs to self-purified ascetics.
+- 3.164.22 (sim 0.841) — self-resonance: all the luminaries, reaching it, do not illuminate it, O Pāṇḍava; for there abides the Self-existent Lord of inconceivable soul.
+- 3.164.23 (sim 0.862) — self-resonance: ascetics go thither through devotion to Nārāyaṇa Hari — endowed with supreme austerity, purified by auspicious deeds.
+- 3.164.29 (sim 0.823) — self-resonance: having reached setting and passed beyond twilight, the Day-Maker turns toward the northern quarter.
+- 3.164.33 (sim 0.817) — forward: so too does that darkness-slaying god, illumining the world with his rays, revolve along this unobstructed path.
+- 3.39.81 (sim 0.843) — cross-echo: to this supreme abode of ascetics, so dear to you, O Lord of the Gods! I seek your grace, O blessed One.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `40_yaksayuddhaparva_3_164_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

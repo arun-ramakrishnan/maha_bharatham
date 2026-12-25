@@ -109,8 +109,14 @@ BORI CE mapping per the spread collation: store v.21 is Kumbhakonam-only (†); 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.90.26 (sim 0.827) — self-resonance: then the king, son of Kuntī, accompanied by a small band of Brahmins and greatly pleased with Lomaśa, dwelt for three nights in Kāmyaka.
+- 3.90.24 (sim 0.825) — self-resonance: Vaiśampāyana said: thereupon most of the citizens, weighed down by the heavy burden, together with the foremost Brahmins and ascetics, departed for the Elephant-City.
+- 3.90.22 (sim 0.822) — self-resonance: and let those citizens who followed us out of royal devotion repair to the great king Dhṛtarāṣṭra; he will give each in due season his proper stipend.
+- 3.90.23 (sim 0.820) — self-resonance: and if that lord of men should fail to grant you your proper maintenance, the king of Pañcāla will bestow it upon you for the sake of our welfare and pleasure.
+- 3.90.25 (sim 0.814) — self-resonance: out of affection for the Dharma-king, the son of Ambikā received them all with due honor and gratified them with wealth.
+- 3.33.86 (sim 0.829) — cross-echo: having had the foremost Brahmins pronounce auspicious blessings, march this very day upon the Elephant City [Hastināpura], surrounded by your brothers — firm bowmen skilled.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `56_tirthayatratparva_3_90_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

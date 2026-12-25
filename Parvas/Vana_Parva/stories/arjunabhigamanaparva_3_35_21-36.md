@@ -136,8 +136,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.35.21 (sim 0.863) — self-resonance: you have heard the royal duties just as Manu declared them — stern, resourceful in stratagem, ordained, and not grounded in quietism.
+- 3.35.22 (sim 0.842) — self-resonance: why do you forbear with the wicked-souled sons of Dhṛtarāṣṭra, O great king; when action is demanded, why do you lie still like a motionless python.
+- 3.35.25 (sim 0.832) — self-resonance: like a towering śāla tree in a watered lowland crowned with branches, blossoms and foliage, or like a white elephant, how shall Jiṣṇu wander unrecognized.
+- 3.178.7 (sim 0.832) — cross-echo: striving to keep your vow true, O Kuru king, and seeking what is dear to you, we have not left the forests to go forth and slay Suyodhana with all his followers.
+- 3.25.18 (sim 0.831) — cross-echo: having fulfilled this arduous forest exile in accordance with your pledge, O noble-hearted king, you shall thereafter reclaim from the Kauravas that royal fortune.
+- 3.146.23 (sim 0.839) — cross-echo: Bhīmasena spoke: thee, O king, and the princess, and the twins as well, I myself will carry — do not give thy mind over to despondency.
+- [arjunabhigamanaparva_3_35_1-20.md](arjunabhigamanaparva_3_35_1-20.md) § Story Analysis (katha lex) — lead-in: Bhīma's answer to Yudhiṣṭhira's truth-vow is an assault on the very category of waiting — the king behaves as though he had made a treaty with Time.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=35, verses 21–36; Sanskrit pp. 588, 590, 592, English md spreads pp. 589, 591, 593 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0578-0592.txt). Census: 16 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 35 = BORI CE adhyāya 36. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

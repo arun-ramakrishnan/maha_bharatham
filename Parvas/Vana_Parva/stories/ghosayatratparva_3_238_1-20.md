@@ -156,8 +156,14 @@ Kumbhakonam Vulgate adhyāya 238, verses 1–20, correspond to BORI CE 3.226.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.238.3 (sim 0.858) — self-resonance: today the entire sea-girt earth is yours, with mountains, forests and mines, moving and unmoving.
+- 3.238.9 (sim 0.852) — self-resonance: yours now is the entire sea-girt earth, the goddess adorned with mountains, forests, villages, cities and mines.
+- 3.238.2 (sim 0.840) — self-resonance: having banished the heroic Pāṇḍavas by your own prowess, enjoy the earth alone, even as Indra, slayer of Sambara, enjoys it.
+- 3.37.8 (sim 0.853) — cross-echo: today the entire earth, villages, cities, oceans, forests and mines, is subject to Duryodhana's will.
+- 3.255.31 (sim 0.851) — cross-echo: having conquered the earth with its mountains, forests, plains and oceans, Karṇa turned to the southern quarter.
+- [tirthayatratparva_3_89_1-20.md](tirthayatratparva_3_89_1-20.md) § Storyline (katha sim 0.873) — cross-echo: even as Dhaumya was speaking, the great-splendored Lomaśa arrived at the eldest Pāṇḍava king.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `32_ghosayatratparva_3_238_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

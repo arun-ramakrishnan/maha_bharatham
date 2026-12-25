@@ -172,8 +172,13 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.21 (sim 0.865) — self-resonance: next a pilgrim who has fasted three nights should visit Dhūmāvatī; he undoubtedly obtains whatever desires he cherishes in his mind.
+- 3.82.40 (sim 0.842) — self-resonance: next, O lord of men, the devoted pilgrim should visit Kubjāvatī; he wins the merit of a thousand cows and ascends to heaven.
+- 3.81.22 (sim 0.842) — cross-echo: next is Muñjavaṭa, the abode of great-souled Sthāṇu; fasting there for a single night, one wins the fruit of a horse sacrifice.
+- 3.80.109 (sim 0.839) — cross-echo: then the knower of dharma should go in due order to Dīrghasatra, where Brahmā and the other gods, Siddhas, and supreme seers assemble.
+- 3.83.41 (sim 0.837) — cross-echo: reaching the sacred Daṇḍaka forest, O king, one should bathe there; merely upon bathing, O Bhārata, he wins freedom from sin.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `29_tirthayatratparva_3_82_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

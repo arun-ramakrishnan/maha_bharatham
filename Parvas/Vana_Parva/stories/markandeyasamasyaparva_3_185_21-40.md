@@ -169,8 +169,13 @@ BORI CE mapping per the spread collation (Adhyāya 185): vv.21–40 = BORI CE 3.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.185.21 (sim 0.851) — self-resonance: the realm of the Kurujāṅgalas stolen away, Kṛṣṇā helpless in the assembly hall — who other than you?
+- 3.185.24 (sim 0.844) — self-resonance: well-mannered young boys, your sons, devoted and taking delight in archery.
+- 3.185.23 (sim 0.827) — self-resonance: the lord of the Daśārhas, surrounded by friends, addressed Kṛṣṇā Yājñasenī: by good fortune.
+- 3.234.4 (sim 0.835) — cross-echo: Satyabhāmā, his beloved queen, spoke in private.
+- 3.48.43 (sim 0.833) — cross-echo: Balarāma and Kṛṣṇa and Dhanañjaya and Pradyumna and Sāmba.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `20_markandeyasamasyaparva_3_185_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

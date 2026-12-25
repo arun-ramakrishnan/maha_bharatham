@@ -136,8 +136,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 152 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.152.42 (sim 0.817) — self-resonance: for kings, policy, espionage, intelligence, counsel, and prowess, along with restraint and favor and diligence, are truly what accomplish
+- 3.152.44 (sim 0.812) — self-resonance: all policies and intelligence-gathering have their root in counsel, O bull of the Bharatas; one should deliberate with virtuous counselors of like caliber.
+- 3.152.46 (sim 0.806) — self-resonance: one should take counsel with the learned, have deeds carried out by the capable and by devoted stewards of statecraft.
+- 3.152.41 (sim 0.802) — self-resonance: therefore, in realm and fortress and among the forces of foe and ally, one must ever ascertain through spies the three states of stability, growth, and decline.
+- 3.152.43 (sim 0.794) — self-resonance: through conciliation, gifts, sowing dissension, force, and strategic disregard, affairs are to be accomplished by applying them singly or in combination.
+- 3.152.39 (sim 0.795) — lead-in: taking counsel with elders who are virtuous, wise, and steeped in learning, a king thus supported rules with the rod of justice.
+- 3.36.7 (sim 0.846) — cross-echo: when an enterprise is well-counseled, boldly executed, well-performed, and thoroughly weighed, then aims succeed, O mighty-armed one, and Destiny too turns favorable.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `06_tirthayatratparva_3_152_41-54.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

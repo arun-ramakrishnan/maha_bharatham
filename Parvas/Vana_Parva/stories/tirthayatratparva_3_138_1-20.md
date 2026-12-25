@@ -170,8 +170,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.138.19 (sim 0.804) — self-resonance: while Yavakrīta was thus held fast by the Śūdra, that Rākṣasa struck him with his spear, and he fell with his heart cloven in two upon the ground.
+- 3.138.20 (sim 0.825) — self-resonance: having slain Yavakrīta, the Rākṣasa returned to Raibhya; and with Raibhya's leave, he took up his abode together with that created Śūdra in the hermitage.
+- 3.138.6 (sim 0.813) — self-resonance: seeing his daughter-in-law, the wife of Parāvasu, weeping in distress, he comforted her with gentle words and asked the cause of her grief.
+- 3.138.7 (sim 0.810) — cross-echo: that virtuous woman recounted to him all that Yavakrī had spoken, and how she herself had prudently answered him back in defense of the hermitage.
+- 3.137.9 (sim 0.820) — cross-echo: and behold, O Pāṇḍava, the splendid hermitage of Raibhya shines before us, where Bharadvāja's learned son, the seer Yavakrīta, dwelt in austerity.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `28_tirthayatratparva_3_138_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

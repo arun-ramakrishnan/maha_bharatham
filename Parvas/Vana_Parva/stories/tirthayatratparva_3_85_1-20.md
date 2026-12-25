@@ -174,8 +174,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.85.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.85.1 (sim 0.825) — self-resonance: Vaiśampāyana said: seeing all the Pāṇḍavas downcast and filled with longing, Dhaumya, equal to Bṛhaspati, comforted them and spoke.
+- 3.85.2 (sim 0.834) — self-resonance: hear from me as I recount, O sinless bull of the Bharatas, the sacred hermitages approved by Brāhmaṇas, the quarters, the tīrthas.
+- 3.85.5 (sim 0.825) — self-resonance: hear first of the eastern quarter, O king, frequented by hosts of divine sages; delightful as it is, I shall recount it to you, O Yudhiṣṭhira.
+- 3.85.8 (sim 0.844) — self-resonance: in that same quarter stands the sacred foremost mountain Gaya, honored by royal sages, where lies the auspicious Brahmasaras.
+- 3.86.1 (sim 0.835) — cross-echo: Dhaumya said: hear now, O Bhārata, of the sacred tīrthas in the southern quarter.
+- 3.264.46 (sim 0.839) — cross-echo: and the Pāṇḍavas, O greatly fortunate one, together with Draupadī, O lord, dwelt with joyful hearts, roaming from forest to forest.
+- 3.197.2 (sim 0.841) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `46_tirthayatratparva_3_85_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

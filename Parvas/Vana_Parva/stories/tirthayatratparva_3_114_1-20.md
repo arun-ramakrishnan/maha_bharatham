@@ -163,8 +163,15 @@ BORI CE mapping per the spread collation: Adhyāya 114, Spreads 1–4 (3.114.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.114.1 (sim 0.843) — self-resonance: Vibhāṇḍaka said: those are rākṣasas that roam about, my son, wearing that wondrous guise; of matchless power and fair form, they ever plot obstruction to austerity.
+- 3.114.6 (sim 0.841) — self-resonance: when Kāśyapa went forth once more according to hermit rule to gather forest fruits, that courtesan came again to entice the sage Ṛṣyaśṛṅga.
+- 3.114.2 (sim 0.836) — self-resonance: taking on lovely shapes, my boy, they entice sages by diverse wiles; fierce of nature, they hurl ascetics in the forests down from bliss and higher worlds.
+- 3.114.5 (sim 0.835) — self-resonance: Lomaśa said: having thus warned his son that they were rākṣasas, Vibhāṇḍaka went searching for that woman; when after three days he could not find her, he turned back to his hermitage.
+- 3.114.7 (sim 0.828) — self-resonance: the moment Ṛṣyaśṛṅga saw her, overjoyed and flustered, he rushed forward and said to her: "Let us go to your hermitage before my father returns!"
+- 3.114.8 (sim 0.816) — self-resonance: Lomaśa said: then, O king, bringing Kāśyapa's only son aboard and swiftly loosing the vessel, they enticed him by diverse wiles and brought him to the king of Aṅga.
+- 3.114.11 (sim 0.816) — self-resonance: Romapāda, his desire wholly fulfilled, bestowed his daughter Śāntā upon Ṛṣyaśṛṅga; and he devised a remedy against the father's wrath.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `17_tirthayatratparva_3_114_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

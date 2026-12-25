@@ -83,8 +83,14 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.127.21, in spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.128.19 (sim 0.890) — lead-in: the priest said: sacrifice with Jantu, O king, in a rite spread forth by me; then a glorious hundred of sons will swiftly be yours.
+- 3.128.17 (sim 0.854) — lead-in: the priest said: there is indeed such a rite by which a hundred sons may be obtained; if you are able to perform it, O Somaka, then I shall declare it.
+- 3.128.4 (sim 0.849) — lead-in: at length, as that wise king grew old and still strove on, a son named Jantu was born to him of his eldest queen.
+- 3.128.21 (sim 0.847) — self-resonance: and in that very same mother Jantu shall be born to you again as your son, and upon his left side there shall be a golden mark.
+- 3.128.18 (sim 0.845) — lead-in: Somaka said: be it a deed proper or improper, by which a hundred sons may be born, consider it already done — let the blessed one tell me!
+- 3.129.8 (sim 0.878) — forward: Jantu was born as the eldest in his very own mother, just as before; he remained dear to all of them — not so dear were even their own sons.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `06_tirthayatratparva_3_128_21-21.prompt.txt`, using the store cell verbatim from `Parvas/database/shlokas.duckdb` and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

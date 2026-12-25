@@ -166,8 +166,13 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.99.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.99.2 (sim 0.825) — self-resonance: Lomaśa said: hear, O king, the wondrous, divine, and superhuman tale, O great monarch, of the power of Agastya of old.
+- 3.99.3 (sim 0.839) — self-resonance: in the Kṛta age there lived dreadful Dānavas, intoxicated with battle, renowned as the Kālakeyas — a most terrifying brood of Asuras.
+- 3.99.5 (sim 0.824) — self-resonance: then in that ancient time the thirty-three gods strove to slay Vṛtra; placing Purandara at their head, they approached Brahmā for aid.
+- 3.205.20 (sim 0.836) — cross-echo: for he cannot be slain by gods, Daityas, or Rākṣasas, nor by Nāgas, Yakṣas, or Gandharvas in any wise — having obtained that boon from the Grandsire.
+- 3.99.22 (sim 0.828) — cross-echo: having spoken thus, that best of mortals, self-mastered, at once released his lifebreaths; then those gods too stood amazed at the sacrifice.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `72_tirthayatratparva_3_99_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

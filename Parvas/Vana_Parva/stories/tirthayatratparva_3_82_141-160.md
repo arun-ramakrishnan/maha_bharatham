@@ -171,8 +171,15 @@ BORI CE mapping per the spread collation: store v.141 = BORI CE 3.82.122; store 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.72 (sim 0.841) — lead-in: bathing at Rāmatīrtha on the Gomatī, O delight of the Kurus, a man obtains an Aśvamedha and purifies his entire lineage.
+- 3.82.141 (sim 0.847) — self-resonance: reaching Devakūṭa, frequented by hosts of Brahmin sages, one obtains an Aśvamedha.
+- 3.82.142 (sim 0.830) — self-resonance: next, O lord of kings, one should visit the pool of sage Kauśika, where Viśvāmitra Kauśika attained supreme perfection.
+- 3.82.145 (sim 0.832) — self-resonance: then, approaching Lord Kumāra, who dwells in Vīrāśrama, a man undoubtedly obtains the merit of an Aśvamedha.
+- 3.82.147 (sim 0.826) — self-resonance: approaching the great God, the boon-giving, imperishable Viṣṇu, and going to Pitāmahasaras.
+- 3.82.155 (sim 0.832) — self-resonance: bathing at Kālikāsaṅgama, where the Kauśikī and Aruṇā meet, and fasting three nights, O king.
+- 3.81.99 (sim 0.834) — cross-echo: one attains supreme perfection, freed from all debts, O upholder of the Kurus. Bathing at Vedītīrtha.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `35_tirthayatratparva_3_82_141-160.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

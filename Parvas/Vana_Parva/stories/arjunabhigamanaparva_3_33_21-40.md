@@ -139,8 +139,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.33.38 (sim 0.853) — self-resonance: that is kāma, the highest fruit of actions, beholding dharma, artha and kāma each distinct in nature.
+- 3.33.26 (sim 0.849) — self-resonance: he who constantly chases pleasure, neglecting the other two, loses his friends, stripped of dharma and artha.
+- 3.33.40 (sim 0.843) — self-resonance: practice dharma in the first part of the day, wealth in the middle, pleasure at its closing — follow this daily round.
+- 3.314.103 (sim 0.841) — cross-echo: the Yakṣa asks how righteousness, wealth and desire, mutually opposed, can three adversaries exist together.
+- 3.209.41 (sim 0.847) — cross-echo: the wise declare a Brahmin's true wealth to be scriptural study, self-restraint, uprightness and mastery of the senses.
+- [arjunabhigamanaparva_3_33_41-60.md](arjunabhigamanaparva_3_33_41-60.md) § Storyline (katha sim 0.901) — forward: kāma for youth, wealth for the middle, dharma for old age, serving each in its season.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=33, verses 21–40; Sanskrit pp. 542, 544, 546, 548, English md spreads pp. 543, 545, 547, 549 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0530-0544.txt and even_0546-0560.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 33 = BORI CE adhyāya 34. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -150,8 +150,14 @@ Kumbhakonam Vulgate adhyāya 210, verses 21–40, correspond to BORI CE 3.198.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.210.21 (sim 0.895) — self-resonance: the fowler said: this is a vocation befitting my lineage, handed down from father and grandfather; do not feel distress, O Brahmin, as I abide in my own allotted duty.
+- 3.210.26 (sim 0.873) — self-resonance: service is enjoined upon the Śūdra, agriculture upon the Vaiśya, and battle upon the Kṣatriya; while celibate study, austerity, sacred mantras, and truthfulness ever belong to the Brahmin.
+- 3.210.24 (sim 0.859) — self-resonance: I disparage nothing, nor do I slander anyone more powerful than myself; past action inevitably follows its doer, O best of Brahmins.
+- 3.218.23 (sim 0.868) — cross-echo: in a former life I was indeed a Brahmin, son of a noble twice-born father, a devoted student of the Vedas, deeply skilled and having crossed to the farther shore of the Vedāṅgas.
+- 3.219.6 (sim 0.850) — cross-echo: having lived as a righteous hunter devoted to the service of your parents, once the term of the curse has fully expired, you shall become a Brahmin once more.
+- 3.152.31 (sim 0.856) — cross-echo: by tribute, mining, and commerce, by agriculture and the tending of livestock, all the world is sustained through livelihood and these duties practiced.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `27_markandeyasamasyaparva_3_210_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

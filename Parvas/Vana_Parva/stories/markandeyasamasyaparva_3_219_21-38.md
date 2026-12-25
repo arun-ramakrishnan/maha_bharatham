@@ -156,8 +156,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 219 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.219.22 (sim 0.865) — self-resonance: nothing whatever is gained by one who grieves — he only torments himself in vain; those men who renounce both sorrow and joy alike.
+- 3.219.28 (sim 0.854) — self-resonance: rather, one should discern a skillful means for deliverance from sorrow; without grieving, let him set to work, self-disciplined and free from vice.
+- 3.219.24 (sim 0.849) — self-resonance: to discontent there is no end, whereas contentment is the supreme bliss; those who have traversed the path never grieve, for they behold the supreme goal.
+- 3.219.10 (sim 0.851) — lead-in: the Brahmin said: even thus do mortals encounter both sorrows and joys, O man of vast intellect; you ought not to yield to longing or distress.
+- 3.219.18 (sim 0.841) — lead-in: the hunter said: one should slay mental suffering through wisdom and bodily affliction through medicines; such is the power of discernment.
+- 3.2.46 (sim 0.873) — cross-echo: fools are given over to discontent, while the wise attain contentment; there is no end to thirst, and contentment is the highest happiness.
+- 3.2.27 (sim 0.849) — cross-echo: therefore one should quench mental grief with wisdom, as fire with water; once mental suffering is calmed, bodily pain too subsides.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `49_markandeyasamasyaparva_3_219_21-38.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -150,8 +150,14 @@ Kumbhakonam Vulgate adhyāya 191, verses 121–140, correspond to BORI CE 3.186.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.121 (sim 0.862) — self-resonance: Gandharvas, Apsarases, Yakṣas, and great Seers, O lord of earth, and throngs of Daityas and Dānavas, and Nāgas too, O ruler of men.
+- 3.191.123 (sim 0.843) — self-resonance: all of it I beheld, O king, within the belly of that Great-Souled One, hurrying onward and subsisting on fruits, beholding this entire universe, O mighty lord.
+- 3.191.138 (sim 0.837) — self-resonance: within Your body, O God, abide gods, Dānavas, and Rākṣasas, Yakṣas, Gandharvas, and Nāgas, and the whole world of moving and unmoving things.
+- 3.191.102 (sim 0.832) — lead-in: having suddenly entered His belly, O lord of men, I beheld the entire earth teeming with all its kingdoms and cities.
+- 3.169.44 (sim 0.851) — cross-echo: thereupon I beheld the self-moving worlds of the divine sages and the majesty of the Gandharvas and Apsarases of boundless might.
+- 3.314.120 (sim 0.847) — cross-echo: with the earth as the vessel and the sky as its lid, over the fire of the sun fueled by nights and days, stirring with the ladle of months and seasons.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `40_markandeyasamasyaparva_3_191_121-140.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

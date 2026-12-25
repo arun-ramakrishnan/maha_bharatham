@@ -151,8 +151,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 149 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.149.27 (sim 0.837) — self-resonance: I am the monkey named Hanumān, begotten in Kesarin's wife by the Wind-god, the very life-breath of the universe, son of Vāyu.
+- 3.149.22 (sim 0.822) — self-resonance: though the glorious hero exerted himself to the utmost in raising the tail, Bhīma stood beside the monkey with his face bowed in wonder.
+- 3.149.23 (sim 0.822) — self-resonance: bowing down in reverence with palms joined, the son of Kuntī spoke: be gracious, O tiger among monkeys, and reveal who you are.
+- 3.152.12 (sim 0.831) — cross-echo: then Bhīma, the hairs on his body bristling with awe, with palms joined in reverence yet undaunted in heart, stood before his brother in devotion.
+- 3.180.1 (sim 0.828) — cross-echo: Janamejaya said: how could Bhīma of terrible prowess, endowed with the strength of ten thousand elephants, fail to move that tail at all?
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `55_tirthayatratparva_3_149_21-34.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 232): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.232.1 (sim 0.835) — self-resonance: Mārkaṇḍeya said: when the lord Pāvaki had been consecrated to the supreme command, glorious Hara set out in joy for Bhadravaṭa.
+- 3.232.2 (sim 0.840) — self-resonance: riding with Pārvatī in a chariot of solar hue, followed by all the gods with Thousand-Eyed Indra at their head.
+- 3.232.3 (sim 0.831) — self-resonance: a thousand lions, yoked to that peerless chariot, sprang upward into the gleaming sky, urged onward by Time himself.
+- 3.232.5 (sim 0.824) — self-resonance: standing in that chariot beside Umā, Lord Paśupati shone resplendent — even as the sun joined with lightning shines within a rainbow-girdled cloud.
+- 3.232.70 (sim 0.824) — forward: mounted upon a gold-gleaming chariot radiant as the sun — at the very sight of him, that Daitya army broke and fled headlong in battle!
+- 3.167.5 (sim 0.831) — cross-echo: hosts of Gandharvas and Apsarases followed on every side behind that subduer of foes, the king of the gods, riding in aerial cars resplendent as the sun.
+- [kairataparva_3_41_1-20.md](kairataparva_3_41_1-20.md) § Storyline (katha sim 0.892) — cross-echo: even as Arjuna gazes, Pinākin of the bull-banner vanishes from sight like the setting sun; he has seen the Great God face to face, blessed and gracious.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `17_markandeyasamasyaparva_3_232_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

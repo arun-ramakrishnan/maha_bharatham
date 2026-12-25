@@ -166,8 +166,14 @@ Vulgate adhyāya 42 = BORI CE adhyāya 43 (one ahead), markers on Sanskrit pp. 7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.42.23 (sim 0.840) — self-resonance: through your grace, O mountain, Brahmins, Kṣatriyas, and Vaiśyas have ever attained heaven and roamed alongside the gods, freed from all sorrow.
+- 3.42.29 (sim 0.839) — self-resonance: having spoken thus and taken leave of the mountain, Arjuna, slayer of hostile heroes, mounted the celestial chariot, blazing forth like the sun.
+- 3.42.21 (sim 0.804) — self-resonance: then, having offered libations to the ancestors rightly and according to rule, he began to take affectionate leave of Mandara, king of mountains.
+- 3.144.1 (sim 0.849) — cross-echo: Lomaśa spoke: behold, all the mountains have been seen, and the rivers with their cities and groves, as well as the glorious sacred fords.
+- 3.163.30 (sim 0.834) — cross-echo: dwelling fearlessly upon this mountain summit together with your kinsmen, ever show honor to Suparṇa, the Pitṛs, and the gods.
+- [indralokabhigamanparva_3_43_1-20.md](indralokabhigamanparva_3_43_1-20.md) § Storyline (katha sim 0.909) — forward: Arjuna beholds the enchanting city of Amarāvatī, frequented by Siddhas and Cāraṇas and graced by sacred trees blossoming in every season.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=42, verses 21–40; Sanskrit pp. 738, 740, 742, 744; English md spreads pp. 739, 741, 743, 745 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0738-0752.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: vv.26–28 KM-only, 3.43.21–3.43.37. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

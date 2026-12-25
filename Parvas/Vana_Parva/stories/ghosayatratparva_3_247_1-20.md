@@ -159,8 +159,14 @@ Kumbhakonam Vulgate adhyāya 247, verses 1–20, correspond to BORI CE 3.247.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.247.9 (sim 0.864) — self-resonance: release our brother Suyodhana, O Citrasena, at the command of Dharmarāja, if you wish to do me a favor.
+- 3.247.1 (sim 0.857) — self-resonance: the mighty bowman, the great-splendored Arjuna, smiling amid the hosts of Gandharvas, spoke to Citrasena.
+- 3.247.2 (sim 0.836) — self-resonance: what was your purpose, hero, in seizing the Kauravas? What reason had you for capturing Suyodhana with his wives?
+- 3.12.8 (sim 0.849) — cross-echo: seeing Janārdana enraged by the humiliation of the Pārthas, as about to consume creatures in fire.
+- 3.176.1 (sim 0.841) — cross-echo: Arjuna: the King of the Gods, graciously favouring me, deeply trusted, scarred with embedded arrows, spoke beside me timely words.
+- [tirthayatratparva_3_121_1-20.md](tirthayatratparva_3_121_1-20.md) § Story Analysis (katha lex) — cross-echo: Sātyaki's speech as a doctrine of protection turned into a war vow, because Yudhiṣṭhira is silent the moment must not slip.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `50_ghosayatratparva_3_247_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

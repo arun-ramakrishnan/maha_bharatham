@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 227): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.227.22 (sim 0.853) — self-resonance: he took up that vast, hair-raising bow, destroyer of the gods' foes, which had been laid down there by the Slayer of Tripura.
+- 3.227.24 (sim 0.826) — self-resonance: hearing that roar, which resounded like the crash of massed storm-clouds, the two great celestial elephants Citra and Airāvata sprang forward.
+- 3.227.23 (sim 0.817) — self-resonance: grasping that supreme bow, the mighty Guha let out a tremendous roar, throwing into bewilderment these three worlds with all beings moving and still.
+- 3.227.26 (sim 0.822) — self-resonance: with yet another arm the heir of Agni caught hold of a gigantic, mighty red-crested rooster that had drawn near, and roaring terribly, the mighty-armed boy sported.
+- 3.227.28 (sim 0.816) — self-resonance: at play there, Mahāsena shone as though drinking in the three worlds with his six mouths — immeasurable of soul atop the mountain crest, like the rayed sun at dawn.
+- 3.229.41 (sim 0.846) — forward: the rooster bestowed by Agni, adorning his standard and hoisted high upon his chariot, blazed crimson like the fire of time's end.
+- 3.161.53 (sim 0.847) — cross-echo: then blowing his conch that made the hair of foes stand on end, and raising the twang of his bowstring and the slap of his palms, he stunned all beings.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `05_markandeyasamasyaparva_3_227_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

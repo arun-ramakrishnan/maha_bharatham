@@ -91,8 +91,13 @@ The spread collation marks the whole of Adhyāya 144 — every verse from 1 thro
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.144.61 (sim 0.852) — self-resonance: upon his chest shines forth unmistakably the Śrīvatsa mark; behold, all ye gods, this flawless, undecaying being illumined before you.
+- 3.144.63 (sim 0.874) — self-resonance: Vaiśampāyana spoke: having heard that sacred tale, all the Pāṇḍavas, O Janamejaya, swiftly marched onward in great delight along their path.
+- 3.144.62 (sim 0.871) — self-resonance: Lomaśa spoke: then, having beheld that Great-souled One, having heard his glory and taken leave, the immortals placed the Grandfather Brahmā before them in reverence.
+- 3.105.1 (sim 0.868) — cross-echo: Lomaśa said: then Brahmā, Grandfather of the worlds, addressed the assembled gods, reassuring them with his deep-resounding voice in the sacrifice hall.
+- 3.144.59 (sim 0.848) — cross-echo: Brahmā spoke: come, go forth — may good fortune attend you! Behold him stationed in the Nandana grove; there indeed shines forth the Lord of all.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `40_tirthayatratparva_3_144_61-63.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

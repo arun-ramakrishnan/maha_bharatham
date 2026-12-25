@@ -85,8 +85,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 159 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.159.101 (sim 0.902) — self-resonance: then they beheld the hermitage of the royal sage Ārṣṭiṣeṇa, graced with garlands of blossoms and fruit-bearing trees beside clear waters.
+- 3.159.102 (sim 0.916) — self-resonance: thereupon they approached Ārṣṭiṣeṇa, fierce in austerity, emaciated and laced with visible veins, seated deep in meditation.
+- 3.178.23 (sim 0.891) — cross-echo: instructed likewise by that sage Ārṣṭiṣeṇa, those foremost of men, the Pārthas, pressed onward, beholding lovely ranges in their journey.
+- 3.161.1 (sim 0.872) — cross-echo: Janamejaya spoke: at that hermitage of Ārṣṭiṣeṇa, those foremost forebears of mine, the great-souled sons of Pāṇḍu, dwelt a while in reverence.
+- 3.103.8 (sim 0.876) — cross-echo: thereupon they approached the ascetic sage dwelling in his hermitage, foremost of upholders of dharma, Agastya blazing with austerity.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `25_yaksayuddhaparva_3_159_101-102.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

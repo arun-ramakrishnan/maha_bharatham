@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 226): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.226.1 (sim 0.846) — self-resonance: the maiden said: I am a daughter of Prajāpati, renowned by the name Devasenā; my sister Daityasenā was previously abducted by Keśin.
+- 3.226.8 (sim 0.845) — self-resonance: he shall be of immense vigor and towering might, the conqueror of gods, Dānavas, Yakṣas, Kinnaras, serpents, Rākṣasas, and wicked Daityas.
+- 3.226.6 (sim 0.828) — self-resonance: the maiden said: I myself am without strength, O mighty-armed one, yet by my father's boon my husband is destined to be mighty, revered by gods and asuras alike.
+- 3.226.4 (sim 0.826) — self-resonance: she was carried off by him, O Lord, while I have been freed by your might; O King of the Gods, I desire an invincible husband appointed by you.
+- 3.226.22 (sim 0.835) — forward: taking Devasenā with him, he bowed before the Grandsire and said: appoint, I pray you, a noble and heroic husband for this goddess.
+- 3.229.53 (sim 0.816) — cross-echo: surely this hero is the husband ordained for her by Brahmā himself! Reflecting thus, Indra had Devasenā brought forward, richly adorned.
+- 3.225.9 (sim 0.821) — cross-echo: crowned with a diadem, mace in hand, towering like a mountain rich in mineral ores. Taking the maiden by the hand, Vāsava then addressed him.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `01_markandeyasamasyaparva_3_226_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

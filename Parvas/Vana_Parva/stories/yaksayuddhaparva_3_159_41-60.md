@@ -152,8 +152,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 159 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.159.37 (sim 0.852) — lead-in: resonant with deer and birds, graced with manifold trees and vines, frequented by troops of forest monkeys, and enchanting to the heart,
+- 3.159.42 (sim 0.842) — self-resonance: that Gandhamādana woodland rivaling Indra's Nandana grove, delighting both mind and eye — the joyful sons of Pāṇḍu.
+- 3.159.41 (sim 0.839) — self-resonance: echoing with the roars of śarabhas and frequented by diverse wild beasts —
+- 3.159.43 (sim 0.833) — self-resonance: entered by degrees, that wilderness of auspicious groves, those heroes accompanied by Draupadī and those great-souled Brāhmaṇas,
+- 3.159.50 (sim 0.830) — self-resonance: these and many other diverse trees upon the slopes of Gandhamādana, laden with sweet fruits rivaling immortal nectar —
+- 3.159.47 (sim 0.814) — self-resonance: jackfruits, breadfruits, plantains, date palms, sour vetasas, pārāvatas, honey-yielding trees, and lovely nīpas;
+- 3.159.19 (sim 0.806) — lead-in: there, O king, the Pāṇḍavas beheld Gandhamādana close at hand upon the sacred ridge of Himavat, clothed in diverse trees and creepers,
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `22_yaksayuddhaparva_3_159_41-60.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

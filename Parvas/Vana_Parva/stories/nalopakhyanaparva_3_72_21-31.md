@@ -138,8 +138,15 @@ BORI CE mapping per the spread collation: vv.21–24 = BORI CE 3.72.21–24 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.72.21 (sim 0.870) — self-resonance: "Speak again that cherished utterance for her, O great-minded one! The blameless princess of Vidarbha longs to hear that very speech."
+- 3.72.23 (sim 0.867) — self-resonance: Bṛhadaśva said: addressed thus by Keśinī, O delight of the Kurus, Nala's heart was pierced with anguish, and his eyes brimmed with tears.
+- 3.72.25 (sim 0.855) — self-resonance: "Even when plunged into adversity, noble wives guard themselves by their own steadfastness; thus virtuous women win heaven without a doubt!"
+- 3.72.24 (sim 0.833) — self-resonance: curbing his inner grief, though burning within, that lord of earth spoke once again in a voice choked with tears.
+- 3.72.26 (sim 0.824) — self-resonance: even when forsaken by their husbands, they never yield to wrath; wearing virtue as their armor, the noblest of women preserve their lives.
+- 3.72.31 (sim 0.826) — self-resonance: then Keśinī went back and reported everything to Damayantī — all that he had spoken and every sign of his overwhelming emotion.
+- 3.73.19 (sim 0.879) — forward: suspecting that her own husband Nala stood before her in the guise of Bāhuka, she wept and spoke once more to Keśinī in gentle words.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 72 --lo 21 --hi 31`). The extract flagged `missing_sk=[31]` (OCR marker gap supplied as a store-cell fallback, quoted verbatim with marker). No store or OCR edits were made in this session.

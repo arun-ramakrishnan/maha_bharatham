@@ -162,8 +162,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 148 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.148.66 (sim 0.830) — self-resonance: then he plunged swiftly into that densely wooded forest, blew his resonant conch with all his breath, and slapped his mighty arms upon his shoulders.
+- 3.148.65 (sim 0.829) — self-resonance: having reveled delightfully there, he of boundless splendor climbed out, churning the water like a rutting tusker elephant in sport.
+- 3.148.62 (sim 0.826) — self-resonance: observing those flocks of aquatic birds and following their course, the bull of Bharatas beheld a vast, enchanting lake thick with lotuses.
+- 3.161.53 (sim 0.829) — cross-echo: then blowing his conch that made the hair of foes stand on end, and raising the twang of his bowstring and the slap of his arms in challenge.
+- 3.70.1 (sim 0.829) — cross-echo: Bṛhadaśva said: swiftly he sped past rivers, mountains, forests, and lakes, gliding onward like wind through the wide wilderness.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `51_tirthayatratparva_3_148_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

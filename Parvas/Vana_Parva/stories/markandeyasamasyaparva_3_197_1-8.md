@@ -114,8 +114,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 197 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.197.2 (sim 0.944) — self-resonance: you have recounted the greatness of Brahmanas; now we wish to hear of the greatness of kings.
+- 3.197.3 (sim 0.895) — self-resonance: they answered Nārada: it is not thus, O venerable sir — the right of way is yielded to one superior in deeds, lineage, and austerity.
+- 3.197.6 (sim 0.856) — self-resonance: both of you alike are noble; now let whichever of you recognizes himself as the lesser step aside.
+- 3.204.9 (sim 0.844) — cross-echo: Mārkaṇḍeya said: come, O King Yudhiṣṭhira, I shall recount it unto thee; listen well to this most righteous tale.
+- 3.201.14 (sim 0.853) — cross-echo: then on another occasion I visited again, and again there was occasion for the chariot; it is truly your reverence's, the king said once more.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `59_markandeyasamasyaparva_3_197_1-8.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

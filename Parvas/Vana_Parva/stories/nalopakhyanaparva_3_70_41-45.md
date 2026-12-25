@@ -95,8 +95,15 @@ BORI CE mapping per the spread collation: v.41 = BORI CE 3.70.36 (line 46456); v
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.70.33 (sim 0.844) — lead-in: then, freed from the venom, Kali assumed his own proper form, and in wrath King Nala, sovereign of Niṣadha, sought to curse him.
+- 3.70.39 (sim 0.853) — lead-in: addressed thus, King Nala curbed his own wrath; then terrified Kali swiftly entered the vibhītaka tree.
+- 3.70.41 (sim 0.849) — self-resonance: and filled with supreme gladness and transcendent luster, that radiant hero mounted the chariot and drove onward with his swift-footed steeds.
+- 3.70.44 (sim 0.852) — self-resonance: facing toward Vidarbha, that king of mighty renown sped onward; and once Nala had passed far beyond, Kali too departed to his own abode.
+- 3.70.42 (sim 0.835) — self-resonance: from that day forth, O lord of kings and scion of Pāṇḍu, the vibhītaka tree became ill-omened in this world through Kali's taking refuge within it.
+- 3.70.45 (sim 0.873) — self-resonance: thus King Nala, sovereign of the earth, grew free from all fever of sorrow, wholly delivered from Kali, O king — deprived now only of his former outward shape.
+- 3.183.47 (sim 0.850) — cross-echo: having spoken thus, King Nahuṣa cast off his python body, assumed a celestial form, and departed straight to the third heaven.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 70 --lo 41 --hi 45`). No marker gaps, store repairs or gloss-mismatch flags in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 192 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.192.21 (sim 0.864) — self-resonance: whatever noble deeds men perform, O Brahmin — truth, generosity, fierce austerity, and non-violence toward all living beings — by these they attain me.
+- 3.192.25 (sim 0.856) — self-resonance: know therefore that the supreme state of the righteous is rich in great reward — exceedingly hard for the deluded to win, the very path trodden by those perfected in yoga.
+- 3.192.23 (sim 0.838) — self-resonance: the twice-born who duly study the Vedas and worship with manifold sacrifices — tranquil of spirit and masters of wrath — attain to me.
+- 3.192.16 (sim 0.835) — lead-in: established in lucidity, free from egoism, and ever skilled in the science of the Self — those wise Brahmins perpetually contemplate and worship me alone.
+- 3.183.43 (sim 0.870) — cross-echo: truth, self-restraint, austerity, yoga, non-violence, and constancy in knowledge — these are the means of perfection for virtuous men.
+- 3.191.10 (sim 0.844) — lead-in: many times of old, O sage, having performed the divine unveiling of the pericarp of Viṣṇu and of shape-shifting Brahmā, you beheld the World-Maker Lord with disciplined eyes.
+- [arjunabhigamanaparva_3_12_41-60.md](arjunabhigamanaparva_3_12_41-60.md) § Story Analysis (katha lex) — cross-echo: this range contains the adhyāya's two great speeches and the hinge between them — Arjuna's hymn ends by absorbing even Brahmā and Śambhu into the god's body.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `43_markandeyasamasyaparva_3_192_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

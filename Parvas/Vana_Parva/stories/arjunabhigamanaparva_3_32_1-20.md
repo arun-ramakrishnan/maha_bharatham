@@ -142,8 +142,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.32.3 (sim 0.854) — self-resonance: action must indeed be performed in this world by every creature born; immobile beings alone live without action, never other creatures.
+- 3.32.11 (sim 0.854) — self-resonance: all creatures would utterly perish if they did not perform action; likewise they would never prosper if action bore no fruit.
+- 3.32.1 (sim 0.825) — self-resonance: Draupadī said: I neither despise nor revile dharma in any way, O Pārtha; how could I ever scorn the Lord, the Creator of beings.
+- 3.31.39 (sim 0.841) — lead-in: actions truly bear fruit in this world, and such is this ordinance of dharma which Brahmā proclaimed to his sons and which the sage Kāśyapa knows.
+- 3.25.16 (sim 0.834) — cross-echo: behold all creatures ever performing the deeds proper to their own nature exactly as ordained by the Creator.
+- 3.312.21 (sim 0.839) — cross-echo: never in this lineage has righteousness sunk low, nor has worldly purpose ever faltered through sloth.
+- [arjunabhigamanaparva_3_31_1-20.md](arjunabhigamanaparva_3_31_1-20.md) § Story Analysis (katha lex) — lead-in: Yudhiṣṭhira's reply transforms the terms of Draupadī's attack — she had argued that dharma does not pay kings; he answers that dharma was never a wage-contract.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=32, verses 1–20; Sanskrit pp. 508, 510, 512, 514, English md spreads pp. 509, 511, 513, 515 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0498-0512.txt and even_0514-0528.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 32 = BORI CE adhyāya 33. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

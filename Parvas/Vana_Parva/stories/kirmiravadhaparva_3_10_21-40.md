@@ -183,8 +183,15 @@ The Vulgate adhyāya 10 corresponds to BORI CE adhyāya 11: Vulgate 21 → BORI 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.10.21 (sim 0.886) — self-resonance: when a fierce-souled Rākṣasa named Kirmīra encountered the Pāṇḍavas by night and stood blocking their path, immovable as a mountain.
+- 3.10.39 (sim 0.848) — self-resonance: having spoken thus, Maitreya departed even as he had come; and Duryodhana, shaken by the slaying of Kirmīra, fell into dread.
+- 3.10.37 (sim 0.843) — self-resonance: then that sovereign of kings, the father of Duryodhana, utterly abashed, asked Maitreya: 'How was Kirmīra struck down by Bhīma?'
+- 3.10.18 (sim 0.829) — lead-in: then turning toward the wrathful Prince Duryodhana, the blessed sage Maitreya addressed him in gentle words.
+- 3.11.72 (sim 0.860) — forward: with the rākṣasa destroyed, crushed by the strength of Bhīma's arms, those heroes entered the forest — now safe and rid of its thorn.
+- 3.11.69 (sim 0.840) — forward: thus was Kirmīra slain in battle, O sovereign of men, by Bhīma at the bidding of Dharmarāja.
+- [kirmiravadhaparva_3_11_21-40.md](kirmiravadhaparva_3_11_21-40.md) § Storyline (katha sim 0.885) — lead-in: Dhaumya's mantras have stripped the illusion, and now the fiend stands revealed, assuming forms at will, cruel like Time the Destroyer.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `Parvas/database/shlokas.duckdb` (`shlokas` table, parva 3, adhyāya 10, verses 21–40), the English spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` (Spreads 5–8, pp. 161–167), and the OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0146-0160.txt` (p. 160) and `even_0162-0176.txt` (pp. 162, 164, 166). Census: 20 store cells for verses 21–40, all present and distinct; no marker-loss duplication or debris found, so no store repair, backup, or UPDATE was made (see `_store_repairs` convention, unused here). Devanāgarī blockquotes are store-verbatim; printed OCR corruptions are glossed "printed X, read Y" in the Word-by-word fields and listed in the Recension note, not silently corrected. The word "सत्यन्नरतधराः" at 25 is the printed form; the BORI apparatus records the variant "सत्यत्रतपराः" against it, but the store cell was kept verbatim. Grammar gate on this file: PASS, mismatch=0, coverage=100.0% (floor 90%). Bulk judge not run; status stays draft. embedding resonances deferred; COVERAGE.md and story_nav not touched per render scope.

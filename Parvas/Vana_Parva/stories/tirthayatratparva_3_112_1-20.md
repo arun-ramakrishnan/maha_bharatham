@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation: Adhyāya 112, Spreads 1–4 (3.112.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.112.1 (sim 0.829) — self-resonance: Lomaśa said: to accomplish the king's design, following the monarch's command and her own keen wit, O Bhārata, she fashioned a floating hermitage upon a boat.
+- 3.112.3 (sim 0.820) — self-resonance: exceedingly enchanting and captivating to the heart, she made that lovely boat-hermitage a sight akin to a marvel.
+- 3.112.7 (sim 0.809) — self-resonance: the courtesan said: is it well with the ascetics, O sage? Have you roots and fruits in plenty? Do you take delight in this hermitage? I have come just now in order to behold you.
+- 3.112.11 (sim 0.801) — self-resonance: the courtesan said: my charming hermitage, O son of Kāśyapa, lies three leagues beyond this mountain. There our own code forbids receiving salutation, nor do I receive your salutation.
+- 3.112.20 (sim 0.800) — self-resonance: a moment later appeared Vibhāṇḍaka Kāśyapa, tawny-eyed, enveloped in hair to the very tips of his nails, rich in Vedic study and steadfast in discipline.
+- 3.112.4 (sim 0.795) — self-resonance: then, mooring that vessel not far from Kāśyapa's hermitage, she had her men spy out the comings and goings of that sage.
+- 3.112.17 (sim 0.792) — self-resonance: bending down and snapping flowering boughs of sarja, aśoka, and tilaka trees, feigning shyness as though overcome by wine, she enticed the great sage's son.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `14_tirthayatratparva_3_112_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

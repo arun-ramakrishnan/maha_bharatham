@@ -163,8 +163,13 @@ BORI CE mapping per the spread collation: vv.21–26 = BORI CE 3.70.21–26 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.70.30 (sim 0.832) — self-resonance: the very instant he came to know the Heart of the Dice, Kali issued forth from his body and stood before him.
+- 3.70.40 (sim 0.830) — self-resonance: then, freed from his fever of anguish, King Naiṣadha, slayer of hostile heroes, once Kali had vanished, counted the fruits of the tree.
+- 3.70.39 (sim 0.830) — self-resonance: addressed thus, King Nala curbed his own wrath; then terrified Kali swiftly entered the vibhītaka tree and hid there.
+- 3.70.29 (sim 0.826) — cross-echo: receive as promised this supreme Heart of the Dice; let the Heart of the Steeds remain with you as a trust in return.
+- 3.77.23 (sim 0.828) — cross-echo: addressed thus by the son of Kuntī, the great sage Bṛhadaśva thereupon bestowed the Heart of Dice upon the great-souled king.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 70 --lo 21 --hi 40`). No marker gaps, store repairs or gloss-mismatch flags in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

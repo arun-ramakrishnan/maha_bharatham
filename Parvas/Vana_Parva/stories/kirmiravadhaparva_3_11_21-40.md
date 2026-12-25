@@ -151,10 +151,15 @@ Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12 (3.12.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
----
-
+- 3.11.26 (sim 0.839) — self-resonance: I am Dharmarāja the Pāṇḍava, if my name has reached your ears, accompanied by all my brothers — Bhīmasena, Arjuna, and the rest.
+- 3.11.21 (sim 0.836) — self-resonance: assuming forms at will, cruel, like Time the Destroyer, he stood revealed; then King Yudhiṣṭhira, far-sighted in wisdom, addressed him.
+- 3.11.28 (sim 0.826) — self-resonance: filled with supreme amazement, that rākṣasa of dreadful sight, Kirmīra, spoke to him: by good fortune have the gods fulfilled today this long-cherished desire of my heart.
+- 3.11.69 (sim 0.820) — forward: thus was Kirmīra slain in battle, O sovereign of men, by Bhīma at the bidding of Dharmarāja, O Kaurava.
+- 3.265.1 (sim 0.830) — cross-echo: roaming about in that Kāmyaka forest abounding in deer, those great chariot-warriors, foremost of the Bharatas, sported there like the immortals.
+- 3.147.7 (sim 0.826) — cross-echo: hearing this, Bhīmasena warmly embraced the rākṣasa who had arrived at a mere thought, and Vṛkodara spoke to him thus.
+- 3.291.7 (sim 0.827) — cross-echo: Rāma slew all those rākṣasas with a celestial weapon; thereupon the lord of rākṣasas fashioned yet another illusion.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): rewrote Story Analysis/themes/arc to range only (removed later events and vv.55/71); added Baka, Hiḍimba, Agastya character studies; What comes next → 3.11.41–60; v40 marker ४॰→४०.

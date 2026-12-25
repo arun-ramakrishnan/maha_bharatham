@@ -157,8 +157,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 159 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.159.77 (sim 0.843) — lead-in: in this enchanting wood, celestial forest-born trees and vines of manifold forms, rich in leaves, blossoms, and fruit.
+- 3.159.78 (sim 0.844) — lead-in: here are no thorny trees at all, nor are any found without blossoms; every tree on Gandhamādana's slopes bears glossy flowers.
+- 3.159.81 (sim 0.849) — self-resonance: rich in the fragrance of manifold blossoms, these forest-rows of the mountain shine forth in this noblest of woods.
+- 3.159.82 (sim 0.843) — self-resonance: behold, O Bhīma, these auspicious regions on every side, the pleasure-grounds of the gods!
+- 3.159.84 (sim 0.850) — self-resonance: hear, O Bhīma, the resonant chorus of peacocks calling upon the mountain slopes as they wander alongside their peahens.
+- 3.159.86 (sim 0.858) — self-resonance: crimson, golden, and ruddy-hued, O Pārtha, perched upon the treetops, countless jīvajīvaka birds.
+- 3.147.20 (sim 0.852) — cross-echo: they beheld many regions laced with networks of rivers, abounding in diverse birds, frequented by wild beasts of every kind.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `24_yaksayuddhaparva_3_159_81-100.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

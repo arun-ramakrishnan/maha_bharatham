@@ -181,8 +181,15 @@ All twenty verses of this block are marked with † and labelled "Kumbhakonam Vu
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.3.21 (sim 0.808) — self-resonance: Siddhas, Cāraṇas, Gandharvas and Yakṣas attending the Sun's celestial chariot in quest of boons.
+- 3.3.26 (sim 0.828) — self-resonance: none in the seven worlds or Brahmā's realm surpasses the radiant Arka.
+- 3.3.28 (sim 0.812) — self-resonance: all luminaries and sāttvika qualities gathered in him, the lord of all lights.
+- 3.136.8 (sim 0.811) — cross-echo: one Fire kindled in many forms, one Sun illuminating the whole world — the hymn's unity in plurality.
+- 3.37.49 (sim 0.814) — cross-echo: homage to Dhātṛ and Vidhātṛ, with Dharma, Sun and Fire attending the forest journey.
+- 3.216.4 (sim 0.829) — cross-echo: tamas, rajas and sattva as the three strands of being, matching the hymn's sāttvika register.
+- [kirmiravadhaparva_3_3_41-60.md](kirmiravadhaparva_3_3_41-60.md) § Story Analysis (katha lex) — forward: the moment 'when a hymn becomes a household,' as the praise turns into a roll of Vedic names for the Sun.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 3, verses 21–40 (store cells verbatim; store census for the adhyāya: 89 verses, max 89) + md spread `Adhyayas_1_315.md` pages 66–73 (Spreads 5–8) + OCR chunk `even_0066-0080.txt` (pages 66, 68, 70, 72). Source extraction (`render_extract.py --parva 3 --adhyaya 3 --lo 21 --hi 40`) reports `gaps: none` (missing_en=[], missing_sk=[], mismatch_vs_store=[], gloss_mismatch=[]). No store repairs were made; the printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file: PASS, mismatch=0, coverage 99.5% (floor 90%); agree=149, no_parse=41, lacuna=4, limitation=2, of-parsed=98.7%. The no_parse tokens are unresolved sandhi compounds and prefixed or OCR forms the parser's dictionary lacks and are not defects; the 2 limitations are recorded parser gender/paradigm gaps. One label was corrected before the final run: अहः (36) was relabelled from acc. sg. n. to nom. sg. n. as the subject of प्रोक्तम्, clearing the parser's single mismatch (it offers only a nominative masculine analysis). Bulk judge not run; resonances deferred; status stays draft.

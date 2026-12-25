@@ -134,8 +134,14 @@ BORI CE mapping per the spread collation (Adhyāya 185): vv.41–52 = BORI CE 3.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.185.41 (sim 0.866) — self-resonance: even as the scion of Vṛṣṇi and Dharmarāja were conversing thus, O Bhārata, there appeared the righteous great ascetic Mārkaṇḍeya, aged in austerity.
+- 3.185.43 (sim 0.839) — self-resonance: unto that venerable sage who had lived through many thousands of years, all the Pāṇḍavas together with the Yādavas rose and waited upon him in reverence.
+- 3.185.47 (sim 0.832) — self-resonance: while they were seated together there, the divine sage Nārada of pure soul also arrived, desirous of beholding the Pāṇḍavas.
+- 3.185.5 (sim 0.822) — lead-in: and the great ascetic Mārkaṇḍeya, who has lived through countless years, rich in Vedic study and austerity, will also swiftly join you.
+- 3.187.1 (sim 0.822) — forward: then the sons of Pāṇḍu spoke to great-souled Mārkaṇḍeya: we desire to hear of the greatness of the foremost Brahmins; pray recount it to us.
+- 3.186.1 (sim 0.820) — forward: observing that the great sage was ready to speak, the Kuru king Pāṇḍava prompted him in order to call forth his discourse.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `21_markandeyasamasyaparva_3_185_41-52.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

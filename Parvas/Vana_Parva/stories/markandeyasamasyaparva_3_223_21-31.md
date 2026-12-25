@@ -122,8 +122,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 223 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.223.24 (sim 0.868) — self-resonance: whenever the sacred fires happen by chance to touch one another through the wind, an offering on eight potsherds is to be made to Agni.
+- 3.223.26 (sim 0.857) — self-resonance: if the fires dwelling in one's abode should be touched by a forest conflagration, an offering on eight potsherds is to be performed.
+- 3.223.21 (sim 0.855) — self-resonance: and he whom ascetics ever call the supreme seer Kapila is the Fire named Kapila, the promulgator of Sāṅkhya and Yoga.
+- 3.226.29 (sim 0.841) — cross-echo: emerging in due ritual order, Lord Agni drew near and entered the consecrated Āhavanīya fire into which those two fires had been merged.
+- 3.224.32 (sim 0.822) — cross-echo: he has issued forth in manifold ways from the body, just like the Jyotiṣṭoma sacrifice; thus have I proclaimed to you the fires.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `56_markandeyasamasyaparva_3_223_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

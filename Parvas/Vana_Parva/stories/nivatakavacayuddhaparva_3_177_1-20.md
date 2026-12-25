@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 177 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.177.7 (sim 0.826) — self-resonance: shining with exceeding brilliance, the mighty-armed Kaunteya began in due sequence to display those celestial weapons.
+- 3.177.3 (sim 0.820) — self-resonance: thereupon Dhanañjaya the Pāṇḍava, O King, proceeded to display those celestial weapons bestowed by the gods, O Bhārata.
+- 3.177.2 (sim 0.812) — self-resonance: then he prompted Arjuna, the delight of his mother: "Display those weapons, O Kaunteya, by which you conquered the Dānavas!"
+- 3.177.8 (sim 0.801) — self-resonance: now, as those celestial weapons were about to be discharged, the earth, pressed down by his feet, trembled together with all its trees.
+- 3.177.1 (sim 0.801) — self-resonance: Vaiśampāyana said: when that night had passed away, King Yudhiṣṭhira the Just rose and performed his morning duties together with his brothers.
+- 3.38.1 (sim 0.827) — cross-echo: Janamejaya said: "O blessed sage, I long to hear in full detail this narrative of Pārtha of unwearied deeds, and how he won the celestial weapons."
+- 3.167.1 (sim 0.825) — cross-echo: Vaiśampāyana said: then, when the night had passed into dawn, Dhanañjaya together with all his brothers paid homage to Dharmarāja Yudhiṣṭhira.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `02_nivatakavacayuddhaparva_3_177_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

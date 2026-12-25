@@ -117,8 +117,15 @@ BORI CE mapping per the spread collation: vv.21–28 = BORI CE 3.66.19–26 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.66.1 (sim 0.824) — lead-in: Sudeva said: there is a righteous king of Vidarbha, Bhīma of awesome prowess; this auspicious lady is his daughter, renowned as Damayantī.
+- 3.66.14 (sim 0.831) — lead-in: your mother and I, O lovely-faced one, are both daughters of that great-souled royal sage, Sudāman, sovereign of the Daśārṇas.
+- 3.66.24 (sim 0.827) — self-resonance: before long, that auspicious lady arrived in Vidarbha, and all her kinsfolk, overjoyed, received her with high honor.
+- 3.66.26 (sim 0.814) — self-resonance: the illustrious queen Damayantī, O lord of the people, worshiped the gods and the Brahmins with the highest ritual observance.
+- 3.66.27 (sim 0.830) — self-resonance: and the king, overjoyed upon beholding his daughter, gratified Sudeva with a thousand cows, a village, and abundant wealth.
+- 3.77.5 (sim 0.835) — cross-echo: and when Vaidarbhī had arrived together with her children, King Nala lived in delight, even as the lord of the gods in the Nandana grove.
+- 3.195.80 (sim 0.838) — cross-echo: Vāmadeva said: by you has this royal house been saved, O fair-eyed lady! Choose an unrivaled boon, and I will grant it to you.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 66 --lo 21 --hi 28`). Preflight clean, `gaps: none`; no store, OCR, COVERAGE, nav or helper files were edited in this session.

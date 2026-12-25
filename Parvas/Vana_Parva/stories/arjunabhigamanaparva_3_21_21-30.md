@@ -112,8 +112,15 @@ Vulgate adhyāya 21 = BORI CE adhyāya 22 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.21.25 (sim 0.849) — self-resonance: Śārṅga, foremost of bows, slipped from my hand, and overcome by bewilderment I sank down upon the floor of my chariot.
+- 3.21.22 (sim 0.824) — self-resonance: I beheld the son of Śūra tumbling down from Saubha — and at that sight delusion overcame me.
+- 3.21.29 (sim 0.812) — self-resonance: after a moment, regaining awareness, I saw there neither Saubha, nor my foe Śālva, nor my aged father.
+- 3.21.5 (sim 0.854) — lead-in: Dāruka spoke as though fainting: I hold my post because I must stand firm, though sorely afflicted by Śālva's arrows.
+- 3.118.1 (sim 0.839) — cross-echo: Rāma's cry over his father — through my own fault have you been slain like a deer in the forest pierced with arrows.
+- [arjunabhigamanaparva_3_22_1-20.md](arjunabhigamanaparva_3_22_1-20.md) § Storyline (katha sim 0.910) — forward: awakened and showering arrows, Kṛṣṇa seizes his resplendent bow and fells the heads of the god-foes from Saubha.
+- [arjunabhigamanaparva_3_21_1-20.md](arjunabhigamanaparva_3_21_1-20.md) § Story Analysis (katha lex) — lead-in: Śālva's second sky-assault, his iron weapons sliced midair and Kṛṣṇa standing steady, until the battle changes character.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=21, verses 21–30; Sanskrit pp. 358, 360, English md spreads pp. 359, 361 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0354-0368.txt). Census: 10 verses, 2 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.22.21–3.22.30. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

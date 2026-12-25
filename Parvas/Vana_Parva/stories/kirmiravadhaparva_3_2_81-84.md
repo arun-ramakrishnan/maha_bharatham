@@ -114,8 +114,15 @@ All four units are attested in BORI CE 3.2.76–3.2.79; vv. 82 and 83 match BORI
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is stale until arc closeout.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.2.81 (sim 0.877) — self-resonance: Rudras, Vasus, Ādityas and Sādhyas uphold all creatures by their yogaiśvarya.
+- 3.2.82 (sim 0.871) — self-resonance: the gods establish śama and seek perfection through austerity and yoga.
+- 3.2.83 (sim 0.852) — self-resonance: Yudhiṣṭhira's perfection already won through parents and action; what remains is tapas for nourishing the twice-born.
+- 3.183.43 (sim 0.871) — cross-echo: truth, self-restraint, austerity, yoga and constancy in knowledge as the means to perfection, not high birth.
+- 3.215.20 (sim 0.861) — cross-echo: the whole ordinance of yoga as steadfast restraint of the senses, the root of austerity.
+- 3.3.12 (sim 0.847) — forward: the command to take one's stand upon austerity in dharma and nourish the twice-born, answered directly by Dhaumya's teaching.
+- [kirmiravadhaparva_3_3_81-89.md](kirmiravadhaparva_3_3_81-89.md) § Storyline (katha sim 0.817) — forward: the stava to Sūrya in which Yudhiṣṭhira, standing in the water after Dhaumya's instruction, brings this teaching to its close.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 (store cells verbatim) + md spread `Adhyayas_1_315.md` page 56 (Spread 17) + OCR chunk `even_0050-0064.txt` page 56. Grammar gate and bulk judge to run before status moves from stable.

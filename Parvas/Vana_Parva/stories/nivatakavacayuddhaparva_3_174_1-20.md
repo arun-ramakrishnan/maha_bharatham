@@ -157,8 +157,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 174 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.174.4 (sim 0.827) — self-resonance: when the Daityas had retreated and clear vision returned, I beheld Dānavas lying slain there by the hundreds of thousands.
+- 3.174.2 (sim 0.822) — self-resonance: arrows loosed from Gāṇḍīva and rightly sped by sacred weapons sheared off their heads wherever they stood in battle.
+- 3.174.3 (sim 0.799) — self-resonance: then the Nivātakavacas, thus cut down by me in battle, abruptly withdrew their illusion and fled back into their own city.
+- 3.172.29 (sim 0.834) — cross-echo: their bodies cleft a hundredfold and the vigor of their weapons exhausted, the Nivātakavacas then began to fight once more.
+- 3.172.25 (sim 0.823) — cross-echo: thus cut down, those Nivātakavacas rallied once more and encompassed me on every side with immense showers of weapons.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `59_nivatakavacayuddhaparva_3_174_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

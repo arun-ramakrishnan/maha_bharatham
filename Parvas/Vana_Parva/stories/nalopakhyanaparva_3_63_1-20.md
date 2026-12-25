@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation: vv.1–5 = BORI CE 3.63.1–5 one-to-o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.63.3 (sim 0.840) — self-resonance: crying 'have no fear!', Nala plunged straight into the heart of the flames and beheld the king of serpents lying coiled upon the ground.
+- 3.63.1 (sim 0.835) — self-resonance: Bṛhadaśva said: having abandoned Damayantī, O lord of the people, King Nala beheld a mighty forest fire blazing fiercely within the dense woods.
+- 3.63.4 (sim 0.825) — self-resonance: raising his palms in supplication and trembling before Nala, that serpent spoke: know me, O king, to be the Nāga Karkoṭaka, king of serpents.
+- 3.63.9 (sim 0.822) — cross-echo: having spoken thus, that lord of Nāgas shrank to the measure of a thumb; lifting him up, Nala carried him forth to open ground.
+- 3.63.26 (sim 0.823) — cross-echo: having thus instructed Nala and given him the raiment, O Kaurava, the king of serpents thereupon vanished on the very spot.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract already prepared on the host (`render_extract.py --parva 3 --adhyaya 63 --lo 1 --hi 20`). Stage reported `missing_sk=[11]`; v.11's cell was supplied as a store-cell fallback for that OCR-marker gap and is quoted verbatim here. No store or OCR edits were made in this session.

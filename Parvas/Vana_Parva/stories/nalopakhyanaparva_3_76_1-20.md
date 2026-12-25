@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: vv.1–18 = BORI CE 3.77.1–18 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.76.1 (sim 0.863) — self-resonance: Bṛhadaśva said: having dwelt there for a month, O son of Kuntī, the lord of Niṣadha took leave of Bhīma and set out from that city.
+- 3.76.19 (sim 0.851) — self-resonance: then the game of dice commenced between Puṣkara and Nala; and in a single throw — blessings upon you — Nala won back kingdom and wealth.
+- 3.76.4 (sim 0.822) — self-resonance: then approaching Puṣkara, Nala the son of Vīrasena spoke: let us dice again, for I have amassed abundant wealth for the stake.
+- 3.56.20 (sim 0.834) — cross-echo: thus that dice-match between Puṣkara and Nala dragged on for many months, O Yudhiṣṭhira — and Puṇyaśloka, the king of purifying fame, lost all.
+- 3.64.1 (sim 0.843) — cross-echo: Bṛhadaśva said: when that serpent had vanished from sight, Nala of Niṣadha set forth and entered the city of Ṛtuparṇa.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

@@ -173,8 +173,13 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.161�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.164 (sim 0.833) — self-resonance: next is the radiant Taijasa, tīrtha of Varuṇa, blazing with its own splendor, where the waters purify bathers of all stain.
+- 3.81.166 (sim 0.827) — self-resonance: bathing at Kurutīrtha, celibate and master of his senses, purified in self from all sins, a man attains the world of Brahmā.
+- 3.81.172 (sim 0.819) — self-resonance: bathed in the tīrthas of all the gods, O bull among men, forsaken by all sorrows, a man attains supreme perfection there.
+- 3.83.46 (sim 0.834) — cross-echo: reaching the Tuṅgaka forest, chaste and master of his senses — there of old the sage Sārasvata taught the pilgrims in austerity.
+- 3.80.121 (sim 0.832) — cross-echo: then the Lord of Yoga, resorting to yoga, O lord of earth, in order to dispel any resentment among the assembled seers at the session.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `25_tirthayatratparva_3_81_161-180.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

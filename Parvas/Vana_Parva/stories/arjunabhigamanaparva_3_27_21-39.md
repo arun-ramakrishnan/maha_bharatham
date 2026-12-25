@@ -150,8 +150,15 @@ Vulgate adhyāya 27 = BORI CE adhyāya 28 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.27.23 (sim 0.832) — self-resonance: this mighty hero is able to slay all the Kurus in battle, yet wolf-bellied Bhīma endures all this only because he awaits your pledge.
+- 3.27.21 (sim 0.825) — self-resonance: beholding unyielding Bhīmasena performing menial tasks with his own hands — he who deserves ease, now plunged in misery — why, O king, do you look on indifferently.
+- 3.27.26 (sim 0.824) — self-resonance: beholding this tiger among men, Arjuna, honored by gods and Dānavas alike, now brooding in thought, why, O king, do you not grow angry.
+- 3.272.52 (sim 0.837) — cross-echo: hearing those words, Draupadī — her senses shaken, blazing with wrath, yet modest and wise — spoke to both her husbands, Bhīma and Arjuna.
+- 3.120.9 (sim 0.837) — cross-echo: how can Bhīṣma, the Brahmin Kṛpa, Droṇa and the aged king of the lineage find comfort after exiling the Pārthas; shame upon those wicked-minded elders of Bharata's race.
+- 3.4.14 (sim 0.831) — cross-echo: neither enraged Bhīmasena nor Arjuna would leave any remnant in the host of their foes.
+- [tirthayatratparva_3_143_1-20.md](tirthayatratparva_3_143_1-20.md) § Storyline (katha sim 0.885) — cross-echo: Yudhiṣṭhira addresses Bhīmasena, the two twins and Pāñcālī: nothing once done can be undone, and here they all are, wandering the forest.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.21–25 and 31–35; added Pāṇḍu (v.34), Kārtavīrya Arjuna (v.24), Drupada, Dhṛṣṭadyumna (v.34) and Mādrī (v.32) character studies.

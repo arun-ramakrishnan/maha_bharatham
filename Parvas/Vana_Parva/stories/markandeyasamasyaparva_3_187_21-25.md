@@ -92,8 +92,13 @@ Kumbhakonam Vulgate adhyāya 187 (Mārkaṇḍeyasamāsyāparva), verses 21–25
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.187.21 (sim 0.879) — self-resonance: whatever is auspicious and good in Brahmins, speak it; recount their noble conduct.
+- 3.187.22 (sim 0.853) — self-resonance: nourished by guests' food and drink, dependents find their sustenance; we ourselves lean on that.
+- 3.187.23 (sim 0.851) — self-resonance: forbearing and self-controlled, patient in pilgrimage and charity in sacred regions.
+- 3.303.6 (sim 0.839) — cross-echo: fear falsehood (anṛtāt) more than death when it comes to righteous brahmins.
+- 3.197.3 (sim 0.841) — cross-echo: the right of way is yielded to one superior in deeds and lineage.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `26_markandeyasamasyaparva_3_187_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

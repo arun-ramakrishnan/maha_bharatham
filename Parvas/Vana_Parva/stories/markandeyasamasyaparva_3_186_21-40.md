@@ -159,8 +159,13 @@ Kumbhakonam Vulgate adhyāya 186 (Mārkaṇḍeyasamāsyāparva, “Mārkaṇḍ
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.186.21 (sim 0.867) — self-resonance: low-born, disease-ridden, wicked and short-lived, reaping what has risen from their own deeds.
+- 3.186.22 (sim 0.856) — self-resonance: listen, what is asked: the path of the departed through their own deeds, and where their store is laid up.
+- 3.186.26 (sim 0.851) — self-resonance: one's own self-wrought karma, trailing like a shadow, ripens into fruit.
+- 3.213.29 (sim 0.849) — cross-echo: the virtuous are meritorious, the evil lowest; all are followed by their own deeds.
+- 3.213.32 (sim 0.847) — cross-echo: the soul, gathered with its karmic provisions, is born again; the doer of good reaches auspicious wombs.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `23_markandeyasamasyaparva_3_186_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

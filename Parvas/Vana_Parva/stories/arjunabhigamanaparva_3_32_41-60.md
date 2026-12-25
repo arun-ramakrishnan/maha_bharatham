@@ -137,8 +137,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.32.41 (sim 0.889) — self-resonance: even if fulfillment is impossible, the cause is discerned, requiring expiation.
+- 3.32.42 (sim 0.873) — self-resonance: misfortune enters the slothful, sleeping in idleness; the diligent, gaining undoubted fruit, enjoy prosperity.
+- 3.32.43 (sim 0.869) — self-resonance: steadfast men devoted to action, casting aside doubt, embrace danger whose ruin is uncertain.
+- 3.213.5 (sim 0.856) — cross-echo: whatever evil or good deed a person performs, that fruit he infallibly reaps, of this there is no doubt.
+- 3.186.34 (sim 0.856) — cross-echo: some attain through destiny, some through sudden force, some through their own deeds.
+- 3.312.21 (sim 0.855) — cross-echo: never in this lineage has righteousness sunk low, nor has worldly purpose ever faltered through sloth.
+- [arjunabhigamanaparva_3_28_21-38.md](arjunabhigamanaparva_3_28_21-38.md) § Storyline (katha sim 0.826) — cross-echo: the wrathful man who inflicts punishments out of wrath and folly falls from sovereignty, from life and from kin.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=32, verses 41–60; Sanskrit pp. 524, 526, 528, 530, 532, English md spreads pp. 525, 527, 529, 531, 533 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0514-0528.txt and even_0530-0544.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 32 = BORI CE adhyāya 33. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

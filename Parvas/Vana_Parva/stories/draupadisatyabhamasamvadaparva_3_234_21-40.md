@@ -150,8 +150,15 @@ Kumbhakonam Vulgate adhyāya 234, verses 21–40, correspond to BORI CE 3.222.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.234.21 (sim 0.869) — self-resonance: restraining jealous possessiveness and anchoring my mind within myself, eager to serve, free from vanity, I ever guard the hearts of my husbands.
+- 3.234.31 (sim 0.855) — self-resonance: ever devoted to truth and to the shunning of all sins, nothing harmful to my husband is ever pleasing to me in any way.
+- 3.234.40 (sim 0.847) — self-resonance: I never outdo my husbands, nor eat more richly, nor adorn myself more lavishly than they; nor do I ever speak ill of my mother-in-law.
+- 3.234.20 (sim 0.857) — lead-in: casting aside pride, lust and anger at all times, I ever wait with disciplined devotion upon the Pāṇḍavas together with their other wives.
+- 3.234.41 (sim 0.852) — forward: through watchful care, constant readiness for action, and devoted service to elders, my husbands remain ever under my sway.
+- 3.269.21 (sim 0.860) — cross-echo: just as I have never transgressed against my noble husbands even in thought, by that truth I shall behold you today subdued and dragged away by the Pārthas.
+- 3.208.5 (sim 0.857) — cross-echo: I deem women devoted to a single husband worthy of reverence like preceptors, and likewise the dedicated service of faithful wives.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `25_draupadisatyabhamasamvadaparva_3_234_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

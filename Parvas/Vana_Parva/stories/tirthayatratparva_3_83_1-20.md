@@ -167,8 +167,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.83.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.1 (sim 0.862) — self-resonance: Pulastya said: next, reaching Sandhyā at the supreme sacred ford of Saṃvedya and sipping its waters.
+- 3.83.3 (sim 0.851) — self-resonance: reaching the Karatoyā and fasting there for three nights, a man wins the fruit of a Horse Sacrifice.
+- 3.83.4 (sim 0.853) — self-resonance: there, O lord of kings, at the confluence of the Gaṅgā and the Ocean, the wise declare the merit to be tenfold that of a Horse Sacrifice.
+- 3.83.6 (sim 0.847) — self-resonance: going next to the Vaitaraṇī, the liberator from all sins, and reaching the sacred ford of Virajā.
+- 3.83.35 (sim 0.853) — forward: bathing at the confluence of the Veṇā, one wins the fruit of a Horse Sacrifice.
+- 3.83.41 (sim 0.851) — forward: reaching the sacred Daṇḍaka forest, O king, one should bathe there; merely upon bathing, O Bhārata, he wins the fruit.
+- 3.81.17 (sim 0.856) — cross-echo: and touching the waters of Koṭitīrtha, one obtains the fruit of a horse sacrifice.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `37_tirthayatratparva_3_83_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.128.1 (sim 0.819) — self-resonance: Yudhiṣṭhira said: of what prowess was that king Somaka, foremost of givers? I wish to hear in truth.
+- 3.128.2 (sim 0.818) — self-resonance: Lomaśa said: O Yudhiṣṭhira, there was a righteous king named Somaka; that monarch then had a hundred wives.
+- 3.128.4 (sim 0.817) — self-resonance: at length, as that wise king grew old and still strove on, a son named Jantu was born to him.
+- 3.128.6 (sim 0.793) — self-resonance: then one day an ant bit Jantu upon the hip; bitten, the little boy wept aloud from that pain, O king.
+- 3.128.9 (sim 0.802) — self-resonance: thereupon the king sent word to ask, what is this? And the doorkeeper reported to him exactly what had happened.
+- 3.128.19 (sim 0.799) — forward: the priest said: sacrifice with Jantu, O king, in a rite spread forth by me; then a glorious hundred of sons.
+- 3.197.2 (sim 0.844) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `05_tirthayatratparva_3_128_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

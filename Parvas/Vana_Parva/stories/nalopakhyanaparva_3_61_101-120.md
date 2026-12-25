@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store vv.101–120 = CE 3.61.96–115 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.101 (sim 0.828) — self-resonance: proceeding then to another stretch of woodland, with eyes brimming with tears and voice choked by sobs, she wept aloud upon beholding a blossoming aśoka tree.
+- 3.61.109 (sim 0.825) — self-resonance: she beheld countless trees and countless flowing streams, countless charming mountains, and countless wild beasts and birds.
+- 3.61.104 (sim 0.822) — self-resonance: "Make me swiftly free from sorrow, O Aśoka, lovely to behold! Have you chanced to see that king, once free from all sorrow, fear, and affliction?"
+- 3.61.107 (sim 0.822) — self-resonance: "Grant, O aśoka tree, that I may depart free from sorrow! Make your name ring true, O Aśoka, by destroying my grief!"
+- 3.61.108 (sim 0.816) — self-resonance: having walked reverently around that aśoka tree in her distress, the lovely-limbed daughter of Bhīma pressed onward into a still more dreadful region.
+- 3.61.111 (sim 0.806) — self-resonance: having traversed a vast stretch of road, the bright-smiling Damayantī at length beheld a great merchant caravan crowded with elephants, horses, and chariots.
+- 3.61.36 (sim 0.812) — lead-in: "Or else, O king of the forest, if you cannot tell me of Nala, devour me, O noblest of beasts, and free me from this anguish!"
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_101-120.md`.

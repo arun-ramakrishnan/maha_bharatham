@@ -165,8 +165,15 @@ Vulgate adhyāya 18 = BORI CE adhyāya 19 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.18.5 (sim 0.848) — self-resonance: 'O son of the charioteer, what has been undertaken by you, that you face away? This is never the code of the Vṛṣṇi heroes.'
+- 3.18.1 (sim 0.839) — self-resonance: Pradyumna afflicted by Śālva's arrows, the Vṛṣṇis' resolve shattered and their army trembled in front.
+- 3.18.6 (sim 0.838) — self-resonance: 'Is there no bewilderment or despondency in you at the sight of Śālva? Tell the truth!'
+- 3.19.1 (sim 0.857) — cross-echo: addressed thus, the Kaunteya, the charioteer's son, spoke smooth and gentle words to Pradyumna in the midst of battle.
+- 3.15.2 (sim 0.845) — cross-echo: on hearing that Vāsudeva's son Śrutāśravas had been slain by me, Śālva marched upon Dvārāvatī.
+- 3.21.2 (sim 0.843) — cross-echo: Śālva in fury, craving victory, hurled engines — maces, spears, pestles and swords.
+- [tirthayatratparva_3_121_1-20.md](tirthayatratparva_3_121_1-20.md) § Story Analysis (katha lex) — cross-echo: Sātyaki's speech as a doctrine of protection turned into a war vow, the moment that must not slip.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=18, verses 1–20; Sanskrit pp. 306, 308, 310, 312, English md spreads pp. 307, 309, 311, 313 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0306-0320.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.19.1–3.19.20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

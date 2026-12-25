@@ -93,8 +93,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 175 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.175.81 (sim 0.851) — self-resonance: a deed surpassing gods and Asuras has truly been done by you in battle; and the teacher's fee has been earned by this service, O Dhanañjaya.
+- 3.175.82 (sim 0.855) — self-resonance: ever thus must you remain steadfast in combat, O Dhanañjaya, and with an unclouded mind must you deploy your celestial weapons.
+- 3.175.84 (sim 0.829) — self-resonance: and the righteous son of Kuntī, Yudhiṣṭhira, O Kaunteya, shall surely protect the whole earth conquered by the might of your arm.
+- 3.89.13 (sim 0.858) — cross-echo: from Yama, Kubera, Varuṇa, and Indra, O delight of the Kurus, Pārtha of boundless prowess has mastered the divine weapons in full.
+- 3.232.83 (sim 0.866) — cross-echo: and hundreds of throngs of other Dānavas have been devoured by your followers; invincible are you to foes in war, like the lord of Umā himself.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `65_nivatakavacayuddhaparva_3_175_81-84.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

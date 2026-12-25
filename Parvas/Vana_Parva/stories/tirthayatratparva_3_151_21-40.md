@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 151 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.151.21 (sim 0.863) — self-resonance: ever united in one God, sharing a single mantra, rite, and action, though distinct in their duties.
+- 3.151.24 (sim 0.849) — self-resonance: desire lay utterly vanished even among longing Brāhmaṇas; this is called the Kṛta age, wholly free from the three guṇas.
+- 3.151.26 (sim 0.842) — self-resonance: devoted to truth, men remain dedicated to righteous ritual action.
+- 3.151.25 (sim 0.836) — self-resonance: hear now of the Tretā age as well, wherein sacrificial sessions commence: dharma diminishes by a quarter.
+- 3.151.28 (sim 0.821) — self-resonance: in the Dvāpara age, dharma proceeds diminished by two quarters; Viṣṇu turns yellow.
+- 3.151.39 (sim 0.844) — forward: this is called the Kali age, which will commence before long.
+- 3.314.103 (sim 0.848) — cross-echo: the Yakṣa said: righteousness, wealth, and desire are mutually opposed.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `02_tirthayatratparva_3_151_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

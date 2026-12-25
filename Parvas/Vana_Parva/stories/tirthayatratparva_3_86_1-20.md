@@ -166,8 +166,13 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.86.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.86.4 (sim 0.836) — self-resonance: and there, O bull of the Bharatas, is the river of the royal sage Nṛga — the Payoṣṇī, of lovely fords and abundant waters, frequented by seers.
+- 3.86.2 (sim 0.820) — self-resonance: in that quarter is famed the sacred river Godāvarī, rich in groves and abounding in waters, auspicious and frequented by ascetics of old.
+- 3.86.1 (sim 0.795) — self-resonance: Dhaumya said: hear now, O Bhārata, of the sacred tīrthas in the southern quarter, as I celebrate them in full according to my understanding.
+- 3.83.40 (sim 0.825) — cross-echo: next, reaching the most sacred river Payoṣṇī, foremost of streams, devoted to worshipping ancestors and gods, one wins the declared fruit.
+- 3.85.7 (sim 0.816) — cross-echo: there flows the sacred, delightful Gomatī, frequented by divine sages — the sacrificial ground of the gods and the seers of old.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `48_tirthayatratparva_3_86_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

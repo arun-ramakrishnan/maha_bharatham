@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 156 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.156.1 (sim 0.858) — self-resonance: Vaiśampāyana said: then he gathered many of those priceless celestial blooms, O bull of the Bharatas, manifold in form and stainless.
+- 3.156.6 (sim 0.817) — self-resonance: many other dreadful portents also appeared there. Beholding that marvel, Yudhiṣṭhira, son of Dharma, foremost of speakers, asked, 'Who is about to assail us?
+- 3.156.4 (sim 0.812) — self-resonance: a fearful thunderclap resounded as Bhīma put forth his prowess; the earth quaked, and a shower of dust fell from the sky.
+- 3.156.13 (sim 0.811) — self-resonance: 'That Saugandhika blossom, O king, which was borne hither by the wind, I gladly presented today to Bhīmasena.
+- 3.156.9 (sim 0.810) — self-resonance: that subduer of foes then questioned Kṛṣṇā and the twins, who stood close by, concerning his brother Bhīma, doer of dreadful deeds in battle:
+- 3.270.3 (sim 0.850) — cross-echo: "Facing the sun-blazed quarter, these beasts and birds cry out harshly, announcing fierce distress, great peril, or humiliation at the hands of foes."
+- 3.145.11 (sim 0.840) — cross-echo: a tremendous roar arose from the wind-shattered trees and other earth-born giants crashing ceaselessly to the ground.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `12_tirthayatratparva_3_156_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -150,8 +150,13 @@ Kumbhakonam Vulgate adhyāya 209, verses 1–20, correspond to BORI CE 3.197.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.209.2 (sim 0.861) — self-resonance: that best of Brahmins mastered the Vedas together with their auxiliary sciences and Upaniṣads; once he sat at the royal court.
+- 3.209.1 (sim 0.856) — self-resonance: Mārkaṇḍeya said: there was once a certain foremost twice-born sage named Kauśika, O Bhārata, a dedicated student of the Vedas.
+- 3.209.4 (sim 0.835) — self-resonance: beholding her, the twice-born sage grew furious and cast an evil, wrathful thought upon that crane perched at the crown of the tree.
+- 3.218.23 (sim 0.847) — cross-echo: in a former life I was indeed a Brahmin, son of a noble twice-born father, a devoted student of the Vedas, deeply skilled.
+- 3.139.10 (sim 0.836) — cross-echo: Bharadvāja said: was it not for the sake of Brahmins that you practiced austerity, wishing that the unstudied Vedas shine forth?
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `23_markandeyasamasyaparva_3_209_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

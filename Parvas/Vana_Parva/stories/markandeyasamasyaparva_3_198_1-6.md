@@ -107,8 +107,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 198 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.198.1 (sim 0.895) — self-resonance: Mārkaṇḍeya said: hear this other tale as well! King Yayāti, son of Nahuṣa, sat upon his throne surrounded by his citizens. A Brāhmaṇa seeking a fee for his.
+- 3.198.5 (sim 0.840) — self-resonance: I give to you a thousand reddish cows, for dear to me is the Brāhmaṇa who comes asking! My heart feels no anger toward a supplicant, nor do I.
+- 3.198.6 (sim 0.814) — self-resonance: having spoken thus, the king bestowed a thousand cows upon the Brāhmaṇa; and the Brāhmaṇa received that thousand of cows.
+- 3.198.3 (sim 0.844) — self-resonance: the Brāhmaṇa said: in this world of the living, O king, a man who is asked for a gift may conceive the deepest resentment. Therefore I ask you.
+- 3.197.2 (sim 0.848) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings. To them the great sage Mārkaṇḍeya said: listen now.
+- 3.201.8 (sim 0.833) — cross-echo: he drove on, and still another Brahmin seeking a horse approached. Pratardana said to him: I shall give it once I have gone past. Let it be given right now, demanded the Brahmin.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `60_markandeyasamasyaparva_3_198_1-6.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

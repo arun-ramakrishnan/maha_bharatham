@@ -181,8 +181,15 @@ BORI numbering runs one verse ahead of the Vulgate throughout this block: Vulgat
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.10.5 (sim 0.843) — self-resonance: this great seer shall duly instruct your son Duryodhana in accordance with justice, for the peace of this lineage.
+- 3.10.3 (sim 0.832) — self-resonance: if I am worthy of your grace, and if you have compassion for the Kauravas, then do you yourself admonish my wicked-souled son Duryodhana.
+- 3.10.2 (sim 0.829) — self-resonance: whatever you deem righteous and conducive to the prosperity of the Kurus — that very counsel Vidura, Bhīṣma, and Droṇa have spoken to me, O sage.
+- 3.10.36 (sim 0.829) — forward: if your son shall turn to peace, O king, then this curse shall not come to pass, O dear one; if he acts otherwise, it shall surely be fulfilled.
+- 3.4.18 (sim 0.843) — cross-echo: restraining Duryodhana, who is truly hostile to your welfare, install Pāṇḍu's son in supreme sovereignty; else certain ruin awaits you, O wise one.
+- 3.4.21 (sim 0.837) — cross-echo: let Duryodhana, Śakuni, and the charioteer's son wait upon the sons of Pāṇḍu with affection, O king; and let Duḥśāsana beg pardon of Bhīmasena.
+- [kirmiravadhaparva_3_10_21-40.md](kirmiravadhaparva_3_10_21-40.md) § Story Analysis (katha lex) — forward: Maitreya's second speech is an argument staged as a courtroom; he begins not with a threat but with a display — the Pāṇḍavas are the men who killed Kirmīra and Jarāsandha, allied to Kṛṣṇa and the Pāñcālas.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 10, verses 1–20 (store cells verbatim; store census for the adhyāya: 40 verses, max 40) + md spread `Adhyayas_1_315.md` pages 153–159 (Spreads 1–4) + OCR chunk `even_0146-0160.txt` (pages 152, 154, 156, 158). Source extraction (`render_extract.py --parva 3 --adhyaya 10 --lo 1 --hi 20`) reports `missing_sk=[16]` but `mismatch_vs_store=[]`, `gloss_mismatch=[]`, all EN present, preflight clean: the OCR marker for verse 16 on page 158 reads `॥ ५६ ॥` (१ misread as ५), so the extractor could not match it, while the store cell is intact, correctly numbered `॥ १६ ॥`, and agrees with the printed BORI CE 3.11.16 line. No store repair was made (no duplication or debris) and the OCR slice was left untouched; the blockquote is taken verbatim from the store cell as instructed. Printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file: PASS, mismatch=0, coverage 100.0% (floor 90%). Bulk judge not run; status stays draft.

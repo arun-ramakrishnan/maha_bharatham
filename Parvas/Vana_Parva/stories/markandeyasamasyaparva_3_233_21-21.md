@@ -78,8 +78,13 @@ Kumbhakonam Vulgate adhyāya 233, verse 21 (close), corresponds to BORI CE 3.221
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.233.21 (sim 0.891) — self-resonance: obtaining wealth, long life, blazing renown, sons, and triumph over enemies, he attains nourishment and contentment and reaches the very realm of Skanda.
+- 3.233.20 (sim 0.828) — lead-in: whatever Brahmin, with collected mind, recites this birth of Skanda, or causes Brahmins to hear it, or listens to it when recited by a twice-born sage.
+- 3.232.89 (sim 0.862) — cross-echo: gaining wealth, long life, fame, splendour, sons, victory over foes, and thriving prosperity here on earth, shall attain fellowship in the world of Skanda.
+- 3.83.102 (sim 0.863) — cross-echo: the sonless man obtains a son, the poor man wins wealth, the Śūdra gains his cherished desires, the Brahmin who recites it reaches the farther shore of learning.
+- 3.3.84 (sim 0.850) — cross-echo: whoever, deeply composed, recites this at sunrise shall obtain sons, wife, and stores of wealth and jewels; that mortal ever gains remembrance of past births.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `23_markandeyasamasyaparva_3_233_21-21.prompt.txt`, using the store cell verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

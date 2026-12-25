@@ -117,8 +117,15 @@ BORI CE mapping per the spread collation: vv.21–28 = BORI CE 3.73.21–28 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.73.19 (sim 0.850) — lead-in: suspecting that her own husband Nala stood before her in the guise of Bāhuka, she wept and spoke once more to Keśinī in gentle words.
+- 3.73.20 (sim 0.804) — lead-in: go back again, O lovely one, and while Bāhuka is off his guard, bring me here from the kitchen a portion of the meat he has seasoned and cooked.
+- 3.73.22 (sim 0.856) — self-resonance: having tasted many times of old meat cooked by Nala's own hand, she ate a morsel, knew the charioteer to be Nala himself, and cried out aloud in overwhelming anguish.
+- 3.73.21 (sim 0.839) — self-resonance: seeing Bāhuka absorbed in his work, Keśinī swiftly drew away a portion of that meat — still piping hot — and, eager to please her mistress, brought it that very instant.
+- 3.73.23 (sim 0.822) — self-resonance: sinking into the deepest agitation, she then washed her tear-stained face and sent her pair of children along with Keśinī, O Bhārata.
+- 3.73.24 (sim 0.816) — self-resonance: recognizing Indrasenā together with her brother, Bāhuka — the king — rushed forward, clasped them both in his arms, and lifted them onto his lap.
+- 3.73.25 (sim 0.825) — self-resonance: folding those two children, radiant as the sons of the gods, against his breast, Bāhuka — his heart wholly overcome by sorrow — broke into loud, unrestrained weeping.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 73 --lo 21 --hi 28`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

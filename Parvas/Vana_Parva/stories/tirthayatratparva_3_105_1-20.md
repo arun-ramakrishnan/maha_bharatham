@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation: Adhyāya 105, Spreads 1–4 (3.105.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.105.5 (sim 0.845) — self-resonance: Yudhiṣṭhira said: who were those kinsmen, O Brahmin, and what was the cause therein, O sage? And how was the ocean refilled through the exertions of Bhagīratha?
+- 3.105.1 (sim 0.825) — self-resonance: Lomaśa said: then Brahmā, Grandfather of the worlds, addressed the assembled gods, reassuring them with his deep-resounding voice, O king.
+- 3.105.3 (sim 0.823) — self-resonance: making his kinsmen the occasion, the great king Bhagīratha shall fill the ocean, treasure-house of waters, with floods of water.
+- 3.105.8 (sim 0.802) — self-resonance: Lomaśa said: born in the lineage of the Ikṣvākus was a king named Sagara, endowed with beauty, goodness, and strength, full of majesty — yet childless.
+- 3.105.7 (sim 0.801) — self-resonance: Vaiśampāyana said: addressed thus by the great-souled King of Dharma, that foremost of Brahmins proceeded to recount the greatness of the great-souled Sagara.
+- 3.105.2 (sim 0.798) — self-resonance: "Go now, all you gods, wherever you wish and as you desire; after a great lapse of time, the ocean shall return to its natural state."
+- 3.107.37 (sim 0.821) — cross-echo: his sacrifice fulfilled and acclaimed by all the gods, Sagara adopted the ocean, abode of Varuṇa, as his own son.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `08_tirthayatratparva_3_105_1-20.prompt.txt`, using store cells verbatim from the prompt extract (store `Parvas/database/shlokas.duckdb` cells) and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` spreads.

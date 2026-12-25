@@ -158,8 +158,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 206 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.206.5 (sim 0.843) — self-resonance: answered "So be it!" by the sage of immeasurable splendor, the royal sage consigned his son to the great-souled Udaṅka with the command "Let it be done!" — and departed for the sacred forest.
+- 3.206.4 (sim 0.839) — self-resonance: surrounded by all his heroic sons with arms like iron bludgeons, that mighty-armed prince shall slay that great Asura Dhundhu; grant me leave to go, O Brāhmaṇa.
+- 3.206.1 (sim 0.830) — self-resonance: Mārkaṇḍeya said: "Addressed thus by Udaṅka, that unconquered royal sage joined his palms in reverence, O best of the Kurus, and answered Udaṅka."
+- 3.204.33 (sim 0.866) — lead-in: his son, pure and self-controlled, shall be renowned as Kuvalāśva; that foremost of kings, relying upon My yogic power, shall act at thy command, O Brāhmaṇa.
+- 3.207.1 (sim 0.835) — forward: Mārkaṇḍeya said: "Their son, O great king, was the radiant Dhundhu, of mighty vigor and prowess, who practiced great austerity."
+- 3.197.2 (sim 0.856) — forward: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings — to them the great sage Mārkaṇḍeya said: listen now.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `16_markandeyasamasyaparva_3_206_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

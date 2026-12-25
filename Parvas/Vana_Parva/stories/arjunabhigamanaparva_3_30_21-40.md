@@ -147,8 +147,15 @@ Vulgate adhyāya 30 = BORI CE adhyāya 31 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.30.21 (sim 0.842) — self-resonance: they cite this ancient account — how the world stands ever under the sway of the Lord, and never under its own.
+- 3.30.22 (sim 0.841) — self-resonance: the Ordainer alone, the Sovereign Lord, bestows upon all beings pleasure and pain, unfolding beforehand the seed of past deeds.
+- 3.30.29 (sim 0.846) — self-resonance: just as blades of grass fall under the sway of a mighty wind, even so do all creatures fall under the sway of the Ordainer.
+- 3.32.21 (sim 0.841) — forward: even the Ordainer, the Supreme Lord, apportions and bestows here upon mortals, through instrumental causes, the fruit of their own former deeds.
+- 3.32.24 (sim 0.825) — forward: appointing creatures to their various tasks, the Great Lord causes all beings to act, even though they lack autonomy.
+- 3.31.41 (sim 0.829) — forward: never revile the Lord, the Ordainer of all creatures; learn of Him, bow down to Him, and never again let your mind entertain such a thought.
+- [arjunabhigamanaparva_3_30_1-20.md](arjunabhigamanaparva_3_30_1-20.md) § Storyline (katha sim 0.855) — lead-in: Draupadī's homage to the Ordainer and the Disposer who have wrought this bewilderment, so that when an ancestral kingdom must be shouldered the mind turns otherwise.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted heading, store-verbatim blockquotes and Translation for vv.26–30; added Yudhiṣṭhira character study; corrected v23 quotation; धातुः nom. fix.

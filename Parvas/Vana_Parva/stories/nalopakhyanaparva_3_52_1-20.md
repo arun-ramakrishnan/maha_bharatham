@@ -170,8 +170,15 @@ BORI CE mapping per the spread collation: the first spread (3.52.1–5) attests 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass (the katha index has pending new sections; `make katha-fresh` was reported stale).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.52.3 (sim 0.840) — self-resonance: when the prince of Niṣadha had thus spoken, Maghavan addressed him in reply: "Know us to be the immortals, come hither for the sake of Damayantī."
+- 3.52.1 (sim 0.824) — self-resonance: Bṛhadaśva said: having pledged his word to them, "I will do it," O Bhārata, Nala then stood before them with joined palms and respectfully inquired.
+- 3.52.4 (sim 0.815) — self-resonance: "I am Indra, this is Agni, and this likewise is the Lord of Waters; and this, O king, is Yama, the ender of mortal bodies."
+- 3.52.9 (sim 0.813) — self-resonance: thus addressed by the prince of Niṣadha, Maghavan spoke once more: having first promised us, "I will do it," O Naiṣadha, why will you not fulfill your word? Go, O Naiṣadha.
+- 3.52.23 (sim 0.811) — forward: thus questioned by the princess of Vidarbha, Nala answered her: "Know me to be Nala, O gracious lady, come hither as the envoy of the gods."
+- 3.52.24 (sim 0.809) — forward: "The gods desire to win you — Śakra, Agni, Varuṇa, and Yama; choose one among those immortals as your husband, O lovely one."
+- 3.53.5 (sim 0.817) — forward: thus addressed by the princess of Vidarbha, Nala answered her: "When the World-Guardians stand here before you, how can you desire a mortal man?"
 ### Pipeline Note
 
 - Rendered 2026-12-22 as a timed trial with DeepSeek (session model switched from Ember for this trial): staging via `render_extract.py --parva 3 --adhyaya 52 --lo 1 --hi 20 --outdir /mnt/data/tmp/opencode/stage_3_52` at 08:46:41 IST, 1.1 s, `gaps: none` (preflight at/under baseline); composition began 08:46 IST.

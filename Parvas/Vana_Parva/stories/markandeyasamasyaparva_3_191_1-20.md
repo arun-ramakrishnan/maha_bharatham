@@ -151,8 +151,15 @@ Kumbhakonam Vulgate adhyāya 191, verses 1–20, correspond to BORI CE 3.186.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.1 (sim 0.839) — self-resonance: then once again Dharma's royal son Yudhiṣṭhira, filled with humility, questioned the ascetic Mārkaṇḍeya.
+- 3.191.10 (sim 0.822) — self-resonance: many times of old, O sage, having performed the divine unveiling of the pericarp of Viṣṇu and of shape-shifting Brahmā, you beheld the World-Maker Lord with disciplined eyes.
+- 3.191.3 (sim 0.820) — self-resonance: setting aside the great-souled Brahmā, the Supreme Lord, there is none equal to you in longevity, O foremost of knowers of Brahman.
+- 3.191.143 (sim 0.823) — forward: all this I long to hear from You in full and exact truth, O Lord of the gods, O Lotus-petal-eyed One, out of a Brahmin's yearning for sacred knowledge.
+- 3.185.5 (sim 0.837) — lead-in: the great ascetic Mārkaṇḍeya, who has lived through countless years, rich in Vedic study and austerity, will also swiftly join you.
+- 3.298.56 (sim 0.858) — cross-echo: Mārkaṇḍeya said: saying 'So be it!', Yama Vaivasvata, the King of Dharma, loosed that noose and with a gladdened heart spoke thus to Sāvitrī.
+- [arjunabhigamanaparva_3_12_1-20.md](arjunabhigamanaparva_3_12_1-20.md) § Storyline (katha sim 0.860) — lead-in: Kirmīravadhaparva ended with a thorn-cleared forest and a sighing king; here that forest fills with visitors — hearing that the Pāṇḍavas had been driven into exile, the Bhojas and Vṛṣṇis came.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `34_markandeyasamasyaparva_3_191_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

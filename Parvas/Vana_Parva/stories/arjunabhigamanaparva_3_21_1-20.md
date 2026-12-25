@@ -161,8 +161,15 @@ Vulgate adhyāya 21 = BORI CE adhyāya 22 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.21.2 (sim 0.872) — self-resonance: in fury, the dull-witted Śālva, craving victory, hurled upon me iron-spiked engines, great maces, blazing spears, pestles and swords.
+- 3.21.1 (sim 0.867) — self-resonance: thus fighting me in battle, that tiger among men Śālva, my mighty foe, rose once more into the sky.
+- 3.21.4 (sim 0.847) — self-resonance: with a hundred thousand straight-knotted arrows he completely covered Dāruka, my horses and my chariot.
+- 3.17.13 (sim 0.857) — lead-in: mounting that splendid foremost chariot, the mighty king let fly his arrows at Pradyumna.
+- 3.172.2 (sim 0.847) — cross-echo: blocking the track of my chariot and roaring aloud, those mighty chariot-warriors hemmed me in on every side and showered me with torrents of arrows.
+- 3.175.21 (sim 0.845) — cross-echo: those enraged Dānava chiefs, fierce in valor, struck back at me with barbed darts, iron arrows, broad-headed shafts, spears, lances and javelins.
+- [arjunabhigamanaparva_3_20_21-40.md](arjunabhigamanaparva_3_20_21-40.md) § Storyline (katha sim 0.916) — forward: wrath has entered Kṛṣṇa and Śālva answers with volume, raining thousands of arrow-streams and covering Kṛṣṇa's soldiers, charioteer and steeds.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Vasudeva (vv.13, 19–20) and Yudhiṣṭhira (v.11) character studies.

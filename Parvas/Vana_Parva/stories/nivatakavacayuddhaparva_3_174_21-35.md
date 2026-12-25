@@ -140,8 +140,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 174 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.174.3 (sim 0.812) — lead-in: then the Nivātakavacas, thus cut down by me in battle, abruptly withdrew their illusion and fled back into their own city.
+- 3.174.21 (sim 0.843) — self-resonance: when the Asura hosts were slain, their wives wailed aloud throughout that city, like female sārasa cranes crying in autumn.
+- 3.174.22 (sim 0.864) — self-resonance: then, accompanied by Mātali, I drove straight into that city, striking terror into the Nivātakavaca women with the thunderous roar of my chariot.
+- 3.174.26 (sim 0.841) — self-resonance: beholding that exquisite city of wondrous design, surpassing even the city of the gods, I then questioned Mātali:
+- 3.174.28 (sim 0.822) — self-resonance: Mātali said: long ago, O Pārtha, this was indeed the city of our own King of the Gods; then the gods were driven out from here by the Nivātakavacas.
+- 3.174.35 (sim 0.856) — self-resonance: Arjuna said: then, having thoroughly surveyed that city and slain those Dānavas, I returned once more with Mātali to that heavenly abode of the gods.
+- 3.175.17 (sim 0.858) — cross-echo: Arjuna said: learning that it could not be slain by gods or Asuras, O lord of the people, I joyfully told Mātali: drive straightway to this city!
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `60_nivatakavacayuddhaparva_3_174_21-35.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -163,8 +163,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 163 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.163.21 (sim 0.854) — self-resonance: never out of delusion does Jiṣṇu commit a blameworthy deed, O Pāṇḍava; nor do men ever report false words spoken of Pārtha among men.
+- 3.163.24 (sim 0.845) — self-resonance: takes delight in heaven, O Pārtha, in Pārtha the wielder of Gāṇḍīva, for that mighty hero stands duly as the very yoke-bearer of the lineage.
+- 3.163.22 (sim 0.844) — self-resonance: honored and brought thither by gods, Pitṛs, and Gandharvas, that augmenter of the Kurus' fame practices celestial weapons in Śakra's abode, O Bhārata.
+- 3.163.5 (sim 0.844) — lead-in: awaiting the right juncture of place and time, Śakra, the slayer of Vṛtra, put forth his prowess and attained sovereignty in heaven together with the Vasus.
+- 3.163.26 (sim 0.836) — self-resonance: that supreme sovereign Śantanu, your great-grandfather, winner of heaven abiding in Śakra's world, inquires after your well-being, O king.
+- 3.49.1 (sim 0.856) — cross-echo: Janamejaya said: when the great-souled Pārtha had departed to the world of Śakra for the sake of celestial weapons, what did Yudhiṣṭhira and the other Pāṇḍavas do?
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `38_yaksayuddhaparva_3_163_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

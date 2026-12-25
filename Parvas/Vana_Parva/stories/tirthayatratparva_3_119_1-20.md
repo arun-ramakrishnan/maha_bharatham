@@ -178,8 +178,13 @@ BORI CE mapping per the spread collation: Adhyāya 119 Spread 1 (3.119.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.119.1 (sim 0.844) — self-resonance: Vaiśampāyana said: proceeding onward, that magnanimous king beheld lovely and sacred fords along the ocean, all adorned here and there by Brahmins, O Bhārata.
+- 3.119.4 (sim 0.849) — self-resonance: then, freed from sin, reaching the world-sanctifying ocean in the Draviḍa land, O king, the hero beheld the supremely holy ford of Rāma and bathed there.
+- 3.119.3 (sim 0.834) — self-resonance: bathing there as well, that magnanimous king satisfied the ancestors and the gods, distributed wealth among the foremost Brahmins, and gifted thousands of kine.
+- 3.98.4 (sim 0.838) — cross-echo: Vaiśampāyana said: bathing there together with his brothers and Kṛṣṇā, O Bhārata, that son of Pāṇḍu offered libations to the ancestors and the gods.
+- 3.122.16 (sim 0.837) — cross-echo: Vaiśampāyana said: having bathed in the Payoṣṇī together with his brothers, that foremost of men set his sights upon Mount Vaidūrya, the next sacred ford.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `07_tirthayatratparva_3_119_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

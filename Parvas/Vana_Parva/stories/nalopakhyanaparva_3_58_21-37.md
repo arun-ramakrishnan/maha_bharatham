@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation: vv.21–24 = BORI CE 3.58.19–22; v.2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.58.33 (sim 0.835) — self-resonance: Damayantī said: "If you have no wish to abandon me here, O great King, then why do you keep pointing out the road to Vidarbha?"
+- 3.58.24 (sim 0.831) — self-resonance: "This road leads to Vidarbha, and that yonder goes to Kośala; beyond them lies this southern realm, the Dakṣiṇāpatha."
+- 3.58.21 (sim 0.828) — self-resonance: "Fallen into the utmost extremity, sorrow-stricken and bereft of reason, I, your husband, speak to you — heed these words for your own good!"
+- 3.58.26 (sim 0.823) — self-resonance: then, wasted with grief, Damayantī spoke to that Niṣadha king piteous words in a voice trembling with tears.
+- 3.58.31 (sim 0.815) — self-resonance: Nala said: "It is truly as you say, O slender-waisted Damayantī — there is no friend and no medicine for an afflicted man like a wife!"
+- 3.60.1 (sim 0.838) — forward: Bṛhadaśva said: when Nala had departed, O King, fair-hipped Damayantī, her weariness now eased, awoke terrified in the desolate forest.
+- 3.61.125 (sim 0.831) — forward: "The king of the Vidarbhas is my father, and my husband is the king of the Niṣadhas — the greatly blessed Nala by name; it is that unconquered hero whom I seek."
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_58_21-37.md`.

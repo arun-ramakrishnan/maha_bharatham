@@ -180,8 +180,13 @@ BORI numbering runs two verses behind the Vulgate in this adhyāya: Vulgate 21 =
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.2.27 (sim 0.845) — self-resonance: mental grief quenched by wisdom as fire is quenched by water, and bodily pain subsiding.
+- 3.2.31 (sim 0.815) — self-resonance: fire hidden in a hollow trunk burning its tree, image of slight passion destroying the seeker.
+- 3.2.40 (sim 0.827) — self-resonance: fear from kings, water, fire, thieves, kinsfolk and suppliants haunting the wealthy as death haunts all breathing beings.
+- 3.219.18 (sim 0.829) — cross-echo: the hunter's matched prescription — slay mental suffering with wisdom, bodily suffering with medicines.
+- 3.314.94 (sim 0.824) — cross-echo: anger as the hardest enemy and greed as an endless sickness, echoing Janaka's diagnosis of craving.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 2, verses 21–40 (store cells verbatim; store census for the adhyāya: 84 verses, max 84) + md spread `Adhyayas_1_315.md` pages 32–39 (Spreads 5–8) + OCR chunks `even_0018-0032.txt` (page 32) and `even_0034-0048.txt` (pages 34, 36, 38). Source extraction (`render_extract.py --parva 3 --adhyaya 2 --lo 21 --hi 40`) reports `gaps: none` (missing_en=[], missing_sk=[], mismatch_vs_store=[]). No store repairs were made. Grammar gate on this file: PASS, mismatch=0, coverage 100.0% (floor 90%); agree=160, no_parse=45, lacuna=4, limitation=0. The no_parse tokens are unresolved sandhi compounds and prefixed verbs the parser's dictionary lacks (e.g. मनोदेहसमुत्थाभ्याम्, इष्टविवर्जनात्, उपतप्यते) and are not defects. Bulk judge not run; status stays draft.

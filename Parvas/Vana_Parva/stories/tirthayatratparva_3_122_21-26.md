@@ -114,8 +114,15 @@ BORI CE mapping per the spread collation: Adhyāya 122, Spread 5 (3.122.21–26)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.122.21 (sim 0.833) — self-resonance: this, O foremost of men, is the very juncture of the Tretā and Dvāpara ages; reaching this spot.
+- 3.122.22 (sim 0.859) — self-resonance: behold, dear one, the gleaming site of Śaryāti's sacrifice, where Vāsava visibly drank soma together with the twin Aśvins.
+- 3.122.23 (sim 0.846) — self-resonance: here the great ascetic Bhārgava grew wrathful at Mahendra, and the mighty Cyavana paralyzed Vāsava himself.
+- 3.122.24 (sim 0.848) — self-resonance: here too he won the princess Sukanyā as his wife, and made the twin Nāsatyas drinkers of soma.
+- 3.122.25 (sim 0.869) — self-resonance: Yudhiṣṭhira said: how was the blessed slayer of Pāka immobilized by him, and for what reason?
+- 3.122.26 (sim 0.848) — self-resonance: and how, O Brahmin, did he make the twin Nāsatyas drinkers of soma? Let your reverence relate all of this to me exactly.
+- 3.121.33 (sim 0.851) — cross-echo: at the Payoṣṇī — whose waters are mingled with pressed soma — that great-souled king dwelt subsisting on milk alone.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `14_tirthayatratparva_3_122_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

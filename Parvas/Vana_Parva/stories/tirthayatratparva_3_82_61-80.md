@@ -172,8 +172,15 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.61�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.61 (sim 0.847) — self-resonance: a resolute pilgrim devoted to sacred fords should dwell a full month in Naimiṣa; for whatever tīrthas exist upon the earth, all of them abide in Naimiṣa!
+- 3.82.66 (sim 0.842) — self-resonance: reaching the Sarasvatī, one should offer water-libations to the ancestors and gods; thereby one rejoices in the worlds of Sarasvatī.
+- 3.82.59 (sim 0.845) — lead-in: next one should journey to sacred Naimiṣa, frequented by Siddhas, where Brahmā himself ever abides together with the hosts of gods.
+- 3.82.63 (sim 0.837) — self-resonance: whoever casts off his vital breaths in Naimiṣa while devoted to fasting rejoices in all the worlds — so declare the wise.
+- 3.82.62 (sim 0.835) — self-resonance: having bathed there, self-restrained and sparing in food, one wins the merit of the Gavāṃ Medha sacrifice, O Bhārata, and purifies his lineage to the seventh generation.
+- 3.82.64 (sim 0.833) — self-resonance: forever pure and forever sacred is Naimiṣa, O best of kings.
+- 3.82.65 (sim 0.829) — self-resonance: reaching Gaṅgodbheda and fasting three nights, a man wins the merit of a Vājapeya and becomes forever united with Brahman.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `31_tirthayatratparva_3_82_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -165,8 +165,14 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.87.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.87.4 (sim 0.810) — self-resonance: all come perpetually with hosts of Siddhas, sages, and Cāraṇas, O best of the Kurus, to bathe in the waters of the Narmadā with floods of merit, O Bhārata.
+- 3.87.2 (sim 0.809) — self-resonance: there flows the sacred, westward-flowing river Narmadā, O Bhārata, adorned with groves of priyaṅgu and mango and garlanded with cane-fruits.
+- 3.87.6 (sim 0.801) — self-resonance: there stands the sacred, auspicious king of mountains named Vaiḍūryaśikhara, whose greenleaved trees bear flowers and fruits perpetually.
+- 3.87.9 (sim 0.792) — self-resonance: there flows that sacred-forded river of the royal sage, fashioned by Viśvāmitra through austerity and purifying all.
+- 3.87.7 (sim 0.792) — self-resonance: upon the summit of that mountain lies a sacred lake, O lord of earth, filled with blooming lotuses and frequented by gods and Gandharvas.
+- 3.87.14 (sim 0.788) — self-resonance: beyond that, O king, are Ketumālā, ever thronged with ascetics, Medhyā, Gaṅgādvāra, O lord of earth, and the renowned, sacred Saindhavāraṇya, frequented by the twice-born.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `50_tirthayatratparva_3_87_1-17.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

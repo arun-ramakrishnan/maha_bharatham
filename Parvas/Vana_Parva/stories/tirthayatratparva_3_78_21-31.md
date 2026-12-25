@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation: KM v.21 = CE 3.79.21; KM v.22 = CE 3.7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.78.15 (sim 0.835) — lead-in: without that lotus-eyed hero, Kāmyaka shines no more for me; remembering that ambidextrous archer.
+- 3.78.20 (sim 0.848) — lead-in: relying upon that mighty-armed hero, the Pāñcālas and the Kurus do not fear even the marshalled hosts of the gods.
+- 3.78.21 (sim 0.836) — self-resonance: relying upon the two arms of that great-souled one, we all reckon our foes already conquered in battle and the earth already won.
+- 3.78.22 (sim 0.840) — self-resonance: without that hero Phalguna, I find no steadiness in Kāmyaka; and I behold all the quarters as though shrouded in darkness.
+- 3.78.24 (sim 0.847) — self-resonance: Nakula said: having marched to the northern quarter and conquered mighty foes in battle, that hero of great splendour.
+- 3.78.26 (sim 0.811) — self-resonance: without that hero of awesome bow, younger brother of Bhīma and peer of the immortals, I no longer desire to dwell in Kāmyaka.
+- 3.120.19 (sim 0.859) — cross-echo: he who, skilled in war, on a single chariot vanquished the kings of the western quarter in battle.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

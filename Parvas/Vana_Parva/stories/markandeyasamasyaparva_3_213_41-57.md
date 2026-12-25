@@ -148,8 +148,15 @@ Kumbhakonam Vulgate adhyāya 213, verses 41–57, correspond to BORI CE 3.201.41
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.213.45 (sim 0.892) — self-resonance: let a twice-born man live by the dharma of the good, perform action after the manner of the cultured, and seek his livelihood without causing distress to the world.
+- 3.213.46 (sim 0.879) — self-resonance: there truly exist cultured sages learned in sacred tradition and skilled in scripture, who perform actions in the world through their own svadharma, untainted by confusion of duties.
+- 3.213.47 (sim 0.868) — self-resonance: the wise man delights in dharma and sustains his life by dharma; with the wealth rightfully gained from that very dharma, O best of twice-born men.
+- 3.213.51 (sim 0.857) — self-resonance: endowed with the eye of wisdom, a man here never yields to passion's faults; though he may grow wholly detached at will, he never.
+- 3.213.53 (sim 0.859) — forward: in this manner he attains dispassion, casts aside every sinful deed, becomes firmly established in dharma, and wins supreme liberation.
+- 3.211.18 (sim 0.863) — cross-echo: an undertaking guided by justice and right reason is remembered as dharma, whereas lawless conduct is adharma — such is the teaching of the cultured.
+- 3.211.4 (sim 0.859) — cross-echo: those who bring desire and anger under their sway, along with hypocrisy, greed, and crookedness, and who rest content in dharma alone — they are the cultured, esteemed.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `36_markandeyasamasyaparva_3_213_41-57.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

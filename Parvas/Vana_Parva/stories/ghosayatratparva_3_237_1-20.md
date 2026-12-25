@@ -157,8 +157,15 @@ Kumbhakonam Vulgate adhyāya 237, verses 1–20, correspond to BORI CE 3.225.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.237.1 (sim 0.900) — self-resonance: living thus in the wilderness, their limbs worn down by cold and heat, wind and scorching sun, what did the foremost of men, the Pārthas, do thereafter.
+- 3.237.2 (sim 0.869) — self-resonance: upon reaching that lake, the sons of Pāṇḍu left the throngs behind and, having made their chosen dwelling, roamed through delightful woodlands, mountain tracts.
+- 3.237.3 (sim 0.863) — self-resonance: while those foremost heroes dwelt thus in the forest, ancient sages learned in the Vedas, rich in scriptural recitation and austerity, came to visit them.
+- 3.254.1 (sim 0.865) — cross-echo: when the great-souled Pārthas had thus departed into that forest, what did the mighty-bowed sons of Dhṛtarāṣṭra then do.
+- 3.263.1 (sim 0.852) — cross-echo: while those great-souled Pāṇḍavas were dwelling thus in the forest, delighting in varied sacred narratives in the company of the sages.
+- 3.166.12 (sim 0.852) — cross-echo: then, seating himself in the midst of those foremost of the Kurus and those foremost of Brāhmaṇas who shone like the sun and fire, he narrated everything in due order.
+- [arjunabhigamanaparva_3_25_1-19.md](arjunabhigamanaparva_3_25_1-19.md) § Storyline (katha sim 0.867) — lead-in: having reached that forest, the royal princes, though bred to ease, accepted the arduous dwelling and roamed like Indra's equals through the auspicious sāla groves along the Sarasvatī.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `30_ghosayatratparva_3_237_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

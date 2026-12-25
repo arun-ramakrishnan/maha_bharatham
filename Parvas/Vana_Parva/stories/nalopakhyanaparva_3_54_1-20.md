@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: vv.1–4 = BORI CE 3.54.1–4 one-to-o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.54.5 (sim 0.832) — self-resonance: into that assembly filled with tigers among men, like a mountain cavern filled with tigers, entered King Nala of holy renown.
+- 3.54.12 (sim 0.830) — self-resonance: among those indistinguishable in age, attire, and beauty, whichever one that fair maiden beheld, that very one she took for the prince of Niṣadha.
+- 3.54.17 (sim 0.811) — self-resonance: she folded her palms before the deities and, trembling, spoke these words: as truly as I chose the prince of Niṣadha for my husband, so may you reveal your true forms.
+- 3.75.1 (sim 0.842) — cross-echo: Bṛhadaśva said: having passed that night, King Nala, richly adorned and accompanied by Vaidarbhī, beheld the lord of the earth of Vidarbha.
+- 3.67.4 (sim 0.835) — cross-echo: then the queen spoke these words to great King Bhīma: O king, Damayantī grieves ceaselessly for her husband.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_54_1-20.md`.

@@ -136,8 +136,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 156 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.156.24 (sim 0.813) — self-resonance: they beheld great-souled Bhīma standing upon its bank, and they beheld as well the broad-eyed Yakṣas lying slain around Kubera's lotus pond.
+- 3.156.25 (sim 0.813) — self-resonance: with bodies, eyes, arms, and thighs shattered and necks crushed to powder — and beside them, great-souled Bhīma standing unhurt.
+- 3.156.21 (sim 0.825) — self-resonance: saying 'So be it,' all of them led by Hiḍimbā's son, who knew the exact site of Kubera's lotus pond, approached in fear and reverence.
+- 3.155.14 (sim 0.831) — cross-echo: having spoken thus to all the Rākṣasas, the heroic Bhīmasena plunged into that lotus pond like a rutting elephant stirred to battle.
+- 3.162.45 (sim 0.829) — cross-echo: seeing Bhīma taking up sharp arrows and standing eager to fight, the Manborne lord, Naravāhana Kubera, spoke to him with restraint.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `13_tirthayatratparva_3_156_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

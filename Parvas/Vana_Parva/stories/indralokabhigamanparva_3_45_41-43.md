@@ -89,8 +89,15 @@ Vulgate adhyāya 45 = BORI CE adhyāya 45, one-to-one: v.41 = BORI CE 3.45.35, v
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.45.42 (sim 0.895) — self-resonance: assenting with "So be it," Lomaśa of mighty austerity descended to the earth, directing his course toward Kāmyaka forest.
+- 3.45.43 (sim 0.856) — self-resonance: there he beheld Kuntī's son, Dharmarāja, subduer of foes, surrounded on every side by ascetics and by his brothers.
+- 3.45.41 (sim 0.851) — self-resonance: O best of sages, act so that the king, protected by you, may visit the sacred fords and bestow charitable gifts as is fitting, O great ascetic.
+- 3.45.32 (sim 0.832) — lead-in: meanwhile, at my behest, let Your Reverence descend to the earth; in Kāmyaka forest you shall behold the heroic Yudhiṣṭhira dwelling there.
+- 3.89.5 (sim 0.856) — cross-echo: Lomaśa said: wandering at will through all the worlds, O son of Kuntī, I went to the mansion of Śakra and there beheld the lord of the gods.
+- 3.91.2 (sim 0.852) — forward: O king, you are going to the sacred fords together with your brothers and accompanied by the great-souled celestial sage Lomaśa.
+- 3.122.20 (sim 0.863) — cross-echo: Lomaśa said: one attains co-residence with the gods and with righteous kings, O son of Kuntī, simply by beholding Mount Vaidūrya and descending into the Narmadā.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=45, verses 41–43; Sanskrit p. 814; English md spread p. 815 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0801-0815.txt). Census: 3 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.45.35–37. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

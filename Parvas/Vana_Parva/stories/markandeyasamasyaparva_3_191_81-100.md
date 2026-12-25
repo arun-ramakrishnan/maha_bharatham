@@ -151,8 +151,13 @@ Kumbhakonam Vulgate adhyāya 191, verses 81–100, correspond to BORI CE 3.186.7
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.84 (sim 0.866) — self-resonance: then the ocean bursts beyond its appointed shore, O Bharata; the mountains are rent asunder, and the very earth splits apart.
+- 3.191.81 (sim 0.866) — self-resonance: then those dreadful, roaring rain-clouds, O bull among men, urged onward by the Supreme Lord, swiftly submerge the earth.
+- 3.191.82 (sim 0.861) — self-resonance: pouring down a mighty flood of water and filling the whole earth, they extinguish that exceedingly dreadful, baleful, ferocious fire.
+- 3.273.37 (sim 0.843) — cross-echo: those clouds, tamers of the doomsday conflagration, quenched that raging fire and stood filling the whole universe.
+- 3.190.43 (sim 0.843) — cross-echo: neither earth, nor the cardinal quarters, nor the intermediate regions shone forth any longer; all had become water alone.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `38_markandeyasamasyaparva_3_191_81-100.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

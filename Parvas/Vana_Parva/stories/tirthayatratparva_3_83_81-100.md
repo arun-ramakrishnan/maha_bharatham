@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: store v.81 = BORI CE 3.83.76; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.4 (sim 0.836) — lead-in: there, O lord of kings, at the confluence of the Gaṅgā and the Ocean, the wise declare the merit to be tenfold that of a Horse Sacrifice.
+- 3.83.35 (sim 0.845) — lead-in: bathing at the confluence of the Veṇā, one wins the fruit of a Horse Sacrifice.
+- 3.83.81 (sim 0.871) — self-resonance: whoever performs ablution there at the world-renowned confluence obtains the sacred fruit of both a Rājasūya and a Horse Sacrifice.
+- 3.83.86 (sim 0.855) — self-resonance: there stands the supreme sacred ford of Vāsuki named Bhogavatī; whoever performs ablution there obtains the fruit of a Horse Sacrifice.
+- 3.83.87 (sim 0.847) — self-resonance: there too lies Haṃsaprapatana, a sacred ford renowned across the three worlds, and Daśāśvamedhika as well upon the Gaṅgā.
+- 3.83.85 (sim 0.829) — self-resonance: whatever merit belongs to mastery of the four Vedas and to those who speak the truth, one attains simply by bathing.
+- 3.81.175 (sim 0.847) — cross-echo: right there too is Gaṅgāhrada and a sacred well, O bull of the Bhāratas.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `41_tirthayatratparva_3_83_81-100.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

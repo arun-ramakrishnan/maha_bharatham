@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store v.41 is Kumbhakonam-only; vv.42�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.42 (sim 0.841) — self-resonance: thronged with bird-haunted streams and towering crests, standing like the radiant crest-jewel of the earth — let me now question this king of mountains.
+- 3.61.48 (sim 0.829) — self-resonance: that lord, righteous protector of the Vidarbhas and conqueror of hostile hosts — know me to be his daughter, O revered one, now standing before you.
+- 3.61.45 (sim 0.821) — self-resonance: my father is the great chariot-warrior, the sovereign of the Vidarbhas — King Bhīma by name, ruler of earth and protector of the four social orders.
+- 3.61.44 (sim 0.811) — self-resonance: approaching you, I bow in reverence: know me to be a king's daughter, a king's daughter-in-law, and a king's wife, renowned as Damayantī.
+- 3.61.60 (sim 0.816) — self-resonance: having spoken thus to that foremost of mountains, the royal daughter Damayantī turned and pressed onward once more toward the northern quarter.
+- 3.61.38 (sim 0.824) — lead-in: I shall question this towering mountain, radiant with its many lofty, sky-touching peaks, enchanting in their myriad hues.
+- 3.61.125 (sim 0.840) — forward: the king of the Vidarbhas is my father, and my husband is the king of the Niṣadhas — the greatly blessed Nala by name; it is that unconquered hero whom I seek.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_41-60.md`.

@@ -168,8 +168,13 @@ BORI CE mapping per the spreads' collation: vv.1–10 = BORI CE 3.51.1–10 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass (the katha index has pending new sections; `make katha-fresh` was reported stale).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.51.1 (sim 0.834) — self-resonance: Bṛhadaśva said: but Damayantī, O Bhārata, upon hearing those words of the swan, was from that day forward no longer herself — her heart was fixed on Nala.
+- 3.51.2 (sim 0.826) — self-resonance: then, lost in brooding, dejected, pale of countenance, and grown slender, Damayantī became wholly given over to deep sighs.
+- 3.51.6 (sim 0.817) — self-resonance: then Damayantī's troop of companions reported to the lord of Vidarbha that Damayantī was distraught and unwell.
+- 3.67.2 (sim 0.836) — cross-echo: Bṛhadaśva said: addressed thus by Damayantī, that noble queen, stricken with deep sorrow and choked with tears, consulted the king.
+- 3.59.9 (sim 0.831) — cross-echo: yet once Damayantī was asleep, O lord of men, King Nala — his heart churned by sorrow — could not sleep as he had in days of old.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as a timed trial (SubQ Savant 1.4) using the staged-extract workflow: `render_extract.py --parva 3 --adhyaya 51 --lo 1 --hi 20 --outdir /mnt/data/tmp/opencode/stage_3_51` → `gaps: none`, staging 1.2 s (preflight at/under baseline).

@@ -144,8 +144,15 @@ BORI CE mapping per the spread collation: Adhyāya 111, Spreads 5–8 (3.111.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.111.3 (sim 0.821) — lead-in: by the power of his austerity he compelled Vāsava to rain; in dread of him, the slayer of Bala and Vṛtra poured down rain during a drought.
+- 3.111.7 (sim 0.813) — lead-in: and for what reason did Śakra, the slayer of Bala and Vṛtra, out of fear of that wise boy, pour down rain when a drought had set in?
+- 3.111.21 (sim 0.861) — self-resonance: because of that offense against his royal priest on the king's part, the Thousand-Eyed One withheld the rain, and thereupon the subjects were sorely afflicted.
+- 3.111.22 (sim 0.844) — self-resonance: he questioned wise Brāhmaṇas endowed with austerity, O lord of the earth, who knew how to induce the lord of the gods to send rain.
+- 3.111.23 (sim 0.821) — self-resonance: how may the rain-cloud pour forth? Let a remedy be sought out! Thus urged by him, those wise men declared their considered views.
+- 3.111.25 (sim 0.832) — self-resonance: and bring hither the sage's son Ṛṣyaśṛṅga, O lord of earth — that deer-born youth, wholly unacquainted with women and devoted to simplicity.
+- 3.111.26 (sim 0.824) — self-resonance: if that mighty ascetic sets foot within your realm, O king, Parjanya will rain upon the instant — of this I have no doubt.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `13_tirthayatratparva_3_111_21-37.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

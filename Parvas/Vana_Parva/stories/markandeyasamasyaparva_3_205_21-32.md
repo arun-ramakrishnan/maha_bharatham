@@ -129,8 +129,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 205 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.205.23 (sim 0.829) — self-resonance: whenever he breathes out, the earth quakes with all its mountains, forests, and groves; and by the blast of his breath a vast cloud of dust is whirled aloft.
+- 3.205.31 (sim 0.823) — self-resonance: taking upon thyself that fiery energy, unbearable upon earth, O lord of kings, go forth as commanded and slay that Daitya of terrible prowess!
+- 3.205.30 (sim 0.810) — self-resonance: whichever monarch shall go forth to slay that fierce great Asura, into him shall enter that invincible Vaiṣṇava splendor!
+- 3.205.17 (sim 0.823) — lead-in: there dwells beneath the earth, O king, a fierce lord of the Dānavas of mighty vigor and prowess, of boundless valor — the dreadful son of Madhu and Kaiṭabha, named Dhundhu.
+- 3.207.6 (sim 0.830) — forward: conquering the gods together with the Gandharvas, the unforgiving Dhundhu repeatedly and grievously harassed them all — Viṣṇu and the gods alike.
+- 3.192.27 (sim 0.819) — cross-echo: whenever fierce Daityas steeped in violence, unslayable even by the foremost gods, and dreadful Rākṣasas arise within this world.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `15_markandeyasamasyaparva_3_205_21-32.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

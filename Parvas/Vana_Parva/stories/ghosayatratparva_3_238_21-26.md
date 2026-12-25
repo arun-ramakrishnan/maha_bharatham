@@ -104,8 +104,14 @@ Kumbhakonam Vulgate adhyāya 238, verses 21–26, correspond to BORI CE 3.226.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.238.21 (sim 0.890) — self-resonance: what happiness would he not know who, having achieved all his ends, gazes in a hermitage upon Dhanañjaya clad in bark and deerskin.
+- 3.238.22 (sim 0.867) — self-resonance: let your richly robed wives behold the sorrowful Kṛṣṇā wrapped in bark and deerskin, and let her once more grow sick of life.
+- 3.238.25 (sim 0.843) — self-resonance: having spoken thus to the king, Karṇa together with Śakuni fell silent at the close of their speech, O Janamejaya.
+- 3.59.3 (sim 0.846) — cross-echo: speaking thus again and again, King Nala gently consoled fair Damayantī, who now wore only half her garment.
+- 3.74.13 (sim 0.845) — cross-echo: clad in an ochre garment, with matted hair and limbs coated in dust and grime, Damayantī spoke these words to Bāhuka.
+- 3.20.2 (sim 0.841) — cross-echo: I beheld Dvārakā stripped of its splendor, devoid of Vedic recitation and vaṣaṭ offerings, its noble women stripped of ornaments.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `33_ghosayatratparva_3_238_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

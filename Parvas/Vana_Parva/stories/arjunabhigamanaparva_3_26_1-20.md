@@ -159,8 +159,15 @@ Vulgate adhyāya 26 = BORI CE adhyāya 27 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.26.2 (sim 0.850) — self-resonance: with the ceaseless sound of Vedic chanting rising in every direction, the sacred Lake Dvaitavana became like the very world of Brahmā.
+- 3.26.1 (sim 0.833) — self-resonance: while the great-souled Pāṇḍavas dwelt in Dvaitavana, that vast forest became filled on every side with Brahmins.
+- 3.26.4 (sim 0.809) — self-resonance: the twang of the Pārthas' bowstrings and the Vedic chant of the wise — thus kṣatra united with brahma shone all the more resplendently.
+- 3.24.13 (sim 0.842) — lead-in: thereupon all those righteous-living Pāṇḍavas set forth, accompanied by many Brahmins, toward the sacred Lake Dvaitavana.
+- 3.93.24 (sim 0.816) — cross-echo: at the hour of distributing gifts, the roar of Vedic recitation ascended to heaven, and nothing else could be discerned amid that sound of the Veda.
+- 3.238.14 (sim 0.831) — cross-echo: it is reported that the Pāṇḍavas are now abiding near Lake Dvaitavana, together with forest-dwelling brāhmaṇas.
+- [arjunabhigamanaparva_3_24_1-20.md](arjunabhigamanaparva_3_24_1-20.md) § Storyline (katha sim 0.919) — lead-in: when the crowd of Kāmyaka had departed, steadfast Yudhiṣṭhira addressed his brothers: for these twelve years we must dwell in the uninhabited forest.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Pāṇḍavas/Pārthas character study.

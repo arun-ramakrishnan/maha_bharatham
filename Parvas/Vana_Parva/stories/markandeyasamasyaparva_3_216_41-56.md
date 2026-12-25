@@ -151,8 +151,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 216 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.216.41 (sim 0.857) — self-resonance: the mark of such serenity is like a contented man sleeping in peace — having renounced both pleasure and pain, free of dualities and possessions — or like a lamp burning steady.
+- 3.216.46 (sim 0.857) — self-resonance: non-cruelty is the highest dharma, forbearance is the supreme strength, Self-knowledge is the highest wisdom.
+- 3.216.51 (sim 0.851) — self-resonance: possessionlessness, deep contentment, freedom from craving, and steadiness of mind — this indeed is the highest wisdom, the supreme knowledge.
+- 3.216.40 (sim 0.826) — lead-in: through serenity of mind a man destroys all karma, both good and evil; abiding within the Self with a tranquil spirit, he enjoys boundless bliss.
+- 3.216.7 (sim 0.855) — lead-in: abounding in clarity, steadfast, free from restless inquisitiveness, unenvious, free from anger, wise, and self-restrained — such a man is sāttvic.
+- 3.215.21 (sim 0.842) — lead-in: through attachment to the senses a man beyond doubt incurs grievous fault; yet by thoroughly curbing those very senses, he attains supreme perfection.
+- 3.314.124 (sim 0.851) — cross-echo: he who gazes with equanimity upon all beings, free of craving, serene of mind, ever radiant in yoga — he indeed is the mortal possessed of all wealth.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `43_markandeyasamasyaparva_3_216_41-56.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

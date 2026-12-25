@@ -154,8 +154,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 171 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.171.1 (sim 0.810) — self-resonance: Arjuna said: then, praised here and there by the divine sages, I beheld the dreadful, imperishable ocean, the Lord of Waters.
+- 3.171.4 (sim 0.812) — self-resonance: timiṅgilas, tortoises, and timitimiṅgilas, as well as sea-monsters, were seen there like mountains submerged in the waters.
+- 3.171.5 (sim 0.821) — self-resonance: and thousands of conches submerged beneath the waters on all sides shone forth like stars in the night sky veiled by thin clouds.
+- 3.171.7 (sim 0.785) — self-resonance: passing beyond that swift-surging, foremost reservoir of all waters, I beheld close at hand that Daitya city swarming with Dānavas.
+- 3.104.7 (sim 0.826) — cross-echo: seeing the mighty ocean made waterless, all the gods, filled with supreme delight, grasped their finest celestial weapons, undaunted in spirit.
+- 3.145.20 (sim 0.826) — cross-echo: thereupon ocean-bound waters, pouring forth on every side, surged into being, turbid and crested with foam, O lord of the people.
+- 3.119.1 (sim 0.819) — cross-echo: Vaiśampāyana said: proceeding onward, that magnanimous king beheld lovely and sacred fords along the ocean, all adorned here and there by Brahmins, O Bhārata.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `54_nivatakavacayuddhaparva_3_171_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

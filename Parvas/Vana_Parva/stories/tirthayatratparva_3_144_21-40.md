@@ -163,8 +163,15 @@ The spread collation marks the whole of Adhyāya 144 — every verse from 1 thro
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.144.21 (sim 0.814) — self-resonance: contemplated in mind by him, the imperishable God Viṣṇu, all-pervading, glorious Lord, arrived and stood forth.
+- 3.144.23 (sim 0.834) — self-resonance: beholding him, the blessed Fire-god of blazing splendor lost his own radiance, outshone and humbled by Viṣṇu's splendor.
+- 3.144.24 (sim 0.856) — self-resonance: seeing the boon-giving God Viṣṇu, Lord of the heavenly hosts, the Thunderbolt-bearer bowed low with joined palms.
+- 3.144.25 (sim 0.832) — self-resonance: Viṣṇu spoke: I know thy fear, O Śakra, arising from that lord of Daityas, Naraka; he covets the seat of Indra.
+- 3.144.27 (sim 0.854) — self-resonance: Lomaśa spoke: the greatly effulgent Viṣṇu then took away his consciousness with his hand; he fell to the earth.
+- 3.144.56 (sim 0.810) — forward: this entire Earth, which had sunk a hundred yojanas, has been lifted up again by that Supreme Self, Viṣṇu.
+- 3.43.25 (sim 0.835) — cross-echo: soothing him with his own hand marked by the callus of gripping the thunderbolt, the Wielder of the Vajra patted his arms.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `38_tirthayatratparva_3_144_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

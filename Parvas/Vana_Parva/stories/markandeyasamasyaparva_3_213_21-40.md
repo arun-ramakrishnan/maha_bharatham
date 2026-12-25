@@ -151,8 +151,13 @@ Kumbhakonam Vulgate adhyāya 213, verses 21–40, correspond to BORI CE 3.201.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.213.24 (sim 0.883) — self-resonance: such indeed is this Vedic revelation, O Brāhmaṇa: the individual soul is truly eternal, whereas the body perishes.
+- 3.213.25 (sim 0.847) — self-resonance: when the body is struck down, it is only the frame that perishes; bound by the fetters of karma, the soul transmigrates.
+- 3.213.23 (sim 0.845) — self-resonance: no one holds true mastery, O Brāhmaṇa, even over what he himself grasps as his own; it is the fruition of deeds done long ago.
+- 3.183.8 (sim 0.849) — cross-echo: Yudhiṣṭhira said: how, O serpent, can attainment of heaven, the inescapable fruit of deeds, and experience of suffering be explained?
+- 3.216.4 (sim 0.842) — cross-echo: among them, tamas is of the nature of delusion, rajas is the impelling force, and by virtue of its abundance sattva binds.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `35_markandeyasamasyaparva_3_213_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

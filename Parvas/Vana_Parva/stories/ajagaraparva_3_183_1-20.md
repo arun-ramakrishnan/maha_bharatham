@@ -159,8 +159,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 183 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.183.3 (sim 0.890) — self-resonance: between charity and truth, which is weightier, and the relative weight of non-violence.
+- 3.183.4 (sim 0.863) — self-resonance: charity, truth, reality, non-violence and pleasing speech, their weight discerned by the gravity of the purpose.
+- 3.183.2 (sim 0.845) — self-resonance: giving to a worthy recipient, pleasing words, truth, and devotion to non-violence.
+- 3.182.9 (sim 0.848) — lead-in: whether god, Daitya or serpent, speak the truth — it is Yudhiṣṭhira who questions you.
+- 3.182.21 (sim 0.832) — lead-in: truth, generosity, forbearance, noble character, non-cruelty, austerity and compassion wherever they abide.
+- 3.260.27 (sim 0.834) — cross-echo: between the dharmas of charity and austerity, which is more fruitful hereafter and which harder.
+- 3.314.115 (sim 0.834) — cross-echo: the speaker of kindly words becomes beloved, the deliberate actor wins more, and the friend-maker dwells happily.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `15_ajagaraparva_3_183_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

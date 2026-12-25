@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 158 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.158.41 (sim 0.858) — self-resonance: even knowing him to be a Rākṣasa, one who slays an unoffending guest would go to hell; moreover, for one not yet ripened by Time, death does not occur.
+- 3.158.43 (sim 0.852) — self-resonance: you have swallowed this fish-hook hung upon the thread of Time; like a fish in the water with its mouth pierced, how shall you escape today?
+- 3.158.47 (sim 0.836) — self-resonance: I have heard of all the Rākṣasas whom you have slain in battle; today I shall perform their funeral water-rites with your blood.
+- 3.158.38 (sim 0.834) — lead-in: seeing those brothers and Draupadī carried off, mighty Bhīma summoned up his wrath and spoke thus to the Rākṣasa.
+- 3.158.68 (sim 0.829) — forward: seeing that Rākṣasa now exhausted, battered by Bhīmasena's arms and reeling in utter dizziness, Bhīmasena pressed forward with redoubled vigor.
+- 3.162.47 (sim 0.832) — cross-echo: you should harbor no resentment against Bhīmasena, O Pāṇḍava; these were already slain by Time, and your younger brother was merely the instrument.
+- [kirmiravadhaparva_3_11_61-75.md](kirmiravadhaparva_3_11_61-75.md) § Storyline (katha sim 0.868) — cross-echo: the grapple is finished here by hands alone; perceiving him utterly exhausted, Vṛkodara binds him fast with his two arms.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `18_jatasuravadhaparva_3_158_41-60.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

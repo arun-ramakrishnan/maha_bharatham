@@ -161,8 +161,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 193 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.193.1 (sim 0.865) — self-resonance: then Yudhiṣṭhira, son of Kuntī, together with his counselors, once more asked the great sage Mārkaṇḍeya concerning the future course of the world.
+- 3.193.9 (sim 0.834) — self-resonance: in the Kṛta-yuga, Dharma stands whole and four-footed, like a steadfast bull free from deceit and devoid of selfish taint, firmly established in mankind.
+- 3.193.2 (sim 0.828) — self-resonance: Yudhiṣṭhira said: a wondrous tale have we heard from you, O foremost of speakers, O Bhārgava sage — concerning what came to pass at the dawn of the Yuga, both origin and dissolution.
+- 3.193.89 (sim 0.821) — forward: then, while that tumultuous collision of the Yuga's decay is underway, the world headed by the twice-born will gradually begin to arise anew.
+- 3.220.1 (sim 0.839) — cross-echo: having heard that auspicious, dharma-imbued narrative, King Yudhiṣṭhira, the Dharmarāja, once again questioned the great sage Mārkaṇḍeya.
+- 3.191.1 (sim 0.832) — lead-in: then once again Dharma's royal son Yudhiṣṭhira, filled with humility, questioned the ascetic Mārkaṇḍeya.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `45_markandeyasamasyaparva_3_193_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

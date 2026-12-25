@@ -150,8 +150,13 @@ BORI CE mapping per the spread collation: all verses 130.21–34 are marked `[Ku
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.130.21 (sim 0.808) — self-resonance: thus, after a very long time, Maheśvara manifested himself before the sage Mārkaṇḍeya in answer to his austerities.
+- 3.130.24 (sim 0.808) — self-resonance: having bowed down, the sage rose swiftly with cupped palms joined and lauded Mahādeva, Lord of the universe, with hymns of devotion.
+- 3.130.25 (sim 0.808) — self-resonance: then Mahādeva spoke to the great sage Mārkaṇḍeya: choose a boon, blessings upon you! I am ready to grant a boon to you in full.
+- 3.81.130 (sim 0.840) — cross-echo: by your grace all the gods dwell free from fear from any quarter. Having thus praised Mahādeva, the gods departed reassured to their abodes.
+- 3.232.27 (sim 0.839) — cross-echo: thus all the hosts of gods, with gladdened hearts, worshipped Maheśvara with devotion of manifold kinds and bowed before the Lord.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `10_tirthayatratparva_3_130_21-34.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

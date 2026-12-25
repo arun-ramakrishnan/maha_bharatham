@@ -167,8 +167,14 @@ Kumbhakonam Vulgate adhyāya 250, verses 1–20, correspond to BORI CE 3.250.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.250.2 (sim 0.833) — self-resonance: O hero, best of Gandharvas, you ought to release my brothers; for they do not deserve to be humiliated while the sons of Pāṇḍu are alive.
+- 3.250.3 (sim 0.832) — self-resonance: thus addressed by the great-souled Pāṇḍava, O Karṇa, the Gandharva disclosed the very plot we had been hatching when we set forth.
+- 3.250.6 (sim 0.823) — self-resonance: then the Gandharvas, together with the Pāṇḍavas, came before Yudhiṣṭhira, reported our evil counsel to him, and presented us in bonds.
+- 3.247.1 (sim 0.842) — lead-in: then the mighty bowman of great splendor, Arjuna, smiling amid the Gandharva hosts, spoke thus to Citrasena.
+- 3.249.9 (sim 0.835) — lead-in: repairing then to that spot, the Pāṇḍavas — bulls among men and mighty chariot-warriors — though fully able to prevail by force, first entreated them with gentle words.
+- 3.244.1 (sim 0.835) — lead-in: Yudhiṣṭhira said: how can you speak in such a manner, dear brother, to the Kauravas who have come to us in terror, seeking refuge in their hour of calamity.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `54_ghosayatratparva_3_250_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

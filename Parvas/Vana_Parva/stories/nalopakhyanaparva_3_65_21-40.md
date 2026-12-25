@@ -171,8 +171,15 @@ BORI CE mapping per the spread collation: vv.21–34 = BORI CE 3.65.15–28 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.65.12 (sim 0.826) — lead-in: he saw her — emaciated, pale, and dust-stained, wholly absorbed in grief for her husband — standing alongside Sunandā at the king's auspicious blessing rite.
+- 3.65.24 (sim 0.889) — self-resonance: truly a husband is a woman's highest ornament, even without jewels; parted from him, though lovely in herself, she shines no more.
+- 3.65.21 (sim 0.867) — self-resonance: delicate and finely limbed, worthy of jewel-walled chambers, she seems like a freshly uprooted lotus-stalk scorched by the blazing sun.
+- 3.65.25 (sim 0.861) — self-resonance: exceedingly hard is the feat that Nala performs: separated from her, he still bears up his own body and does not sink beneath his sorrow.
+- 3.65.26 (sim 0.861) — self-resonance: beholding this dark-tressed lady with eyes wide as hundred-petaled lotuses, deserving of happiness yet plunged in misery, even my own heart aches with pain.
+- 3.65.31 (sim 0.849) — self-resonance: I shall speak words of comfort to this lady whose face rivals the full moon — one who never knew sorrow before, now pierced by grief and lost in brooding and tears.
+- 3.58.31 (sim 0.846) — cross-echo: Nala said: it is truly as you say, O slender-waisted Damayantī — there is no friend and no medicine for an afflicted man like a wife!
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 65 --lo 21 --hi 40`). The extract flagged `gloss_mismatch=[30, 37]` (English glosses absent from those store cells; md glosses supplied in Translation). No store, OCR, COVERAGE, nav or helper files were edited in this session.

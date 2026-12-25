@@ -164,8 +164,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 158 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.158.4 (sim 0.848) — self-resonance: a Brahmin skilled in spells, foremost among knowers of weapons.
+- 3.158.3 (sim 0.831) — self-resonance: Janamejaya asks how a Rākṣasa carried off King Dharma, the twins, and Kṛṣṇā — wondrous is this, when Bhīma is their thorn.
+- 3.158.2 (sim 0.839) — self-resonance: after the Rākṣasas and Ghaṭotkaca had departed, they were left without Bhīma.
+- 3.141.19 (sim 0.829) — cross-echo: watchfully protect Kṛṣṇā when Arjuna is absent from the forest dwelling.
+- 3.312.2 (sim 0.828) — cross-echo: after Kṛṣṇā had been carried off, matchless distress arose.
+- [arjunabhigamanaparva_3_25_1-19.md](arjunabhigamanaparva_3_25_1-19.md) § Storyline (katha lex) — lead-in: those royal princes, though bred to ease, accepted that arduous forest dwelling.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `16_jatasuravadhaparva_3_158_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

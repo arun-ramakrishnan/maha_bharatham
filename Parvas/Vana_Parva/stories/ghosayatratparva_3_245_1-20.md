@@ -157,8 +157,13 @@ Kumbhakonam Vulgate adhyāya 245, verses 1–20, correspond to BORI CE 3.245.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.245.7 (sim 0.839) — self-resonance: seeing those four heroic Pāṇḍavas standing in their chariots on the field, all the triumphant Gandharvas wheeled back to face them.
+- 3.245.2 (sim 0.839) — self-resonance: then all those mighty chariot-warriors strapped on impenetrable coats of mail adorned with Jāmbūnada gold and took up diverse celestial weapons.
+- 3.245.3 (sim 0.817) — self-resonance: clad in armor, mounted on their chariots with banners flying and bows in hand, the Pāṇḍavas shone forth like blazing fires.
+- 3.249.9 (sim 0.842) — forward: repairing then to that spot, the Pāṇḍavas — bulls among men and mighty chariot-warriors — though fully able to prevail by force, first entreated them with gentle words.
+- [arjunabhigamanaparva_3_23_1-16.md](arjunabhigamanaparva_3_23_1-16.md) § Storyline (katha sim 0.870) — lead-in: when the lord of the Daśārhas, Kṛṣṇa, had departed, Yudhiṣṭhira, Bhīmasena and Arjuna, the twins, Kṛṣṇā and their priest mounted their costly chariots yoked with the finest steeds.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `46_ghosayatratparva_3_245_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

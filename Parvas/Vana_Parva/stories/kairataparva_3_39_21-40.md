@@ -139,8 +139,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.39.36 (sim 0.852) — self-resonance: then Arjuna poured a dense shower of arrows upon the Kirāta, which Śaṅkara calmly received with a serene and pleased mind.
+- 3.39.32 (sim 0.838) — self-resonance: hearing those taunting words of the Kirāta, Arjuna summoned his wrath and struck him swiftly with arrows.
+- 3.39.26 (sim 0.831) — self-resonance: Arjuna said: relying upon Gāṇḍīva and iron shafts blazing like fire, I dwell in this vast forest like a second God of Fire.
+- 3.39.51 (sim 0.831) — forward: his bow thus lost, Arjuna stood fast with sword in hand, and longing to bring the battle to an end, rushed at him with furious speed.
+- 3.246.25 (sim 0.826) — cross-echo: perceiving him striking while invisible, Arjuna lashed him with sky-coursing shafts consecrated with divine weapon-mantras.
+- 3.249.11 (sim 0.820) — cross-echo: then Arjuna and Bhīma, together with the mighty twins, poured forth incessant showers of arrows against the Gandharvas.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=39, verses 21–40; Sanskrit pp. 672, 674, 676, 678, English md spreads pp. 673, 675, 677, 679 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0658-0672.txt and even_0674-0688.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 39 = BORI CE adhyāya 40. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

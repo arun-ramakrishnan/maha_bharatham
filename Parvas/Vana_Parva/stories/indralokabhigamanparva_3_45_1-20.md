@@ -166,8 +166,14 @@ Vulgate adhyāya 45 = BORI CE adhyāya 45, one-to-one (vv.1–20 = BORI CE 3.45.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.45.4 (sim 0.833) — self-resonance: from Śakra's own hand he received the beloved, irresistible thunderbolt-missile and the deep-roaring lightning-shaft.
+- 3.45.3 (sim 0.826) — self-resonance: thus honored, Jiṣṇu dwelt in the mansion of his father, learning the mighty celestial weapons together with the rites of their withdrawal.
+- 3.45.6 (sim 0.801) — self-resonance: then, when the appointed time arrived, Śakra spoke to Pārtha, now accomplished in weapons: learn dance and song, O son of Kuntī, from Citrasena.
+- 3.43.42 (sim 0.805) — forward: burning with wrath to slay Duḥśāsana and Śakuni, he nonetheless at times attained matchless delight in Citrasena's company and mastered peerless Gandharva music.
+- 3.84.2 (sim 0.802) — cross-echo: by me has that tiger among men, Jiṣṇu of unfailing prowess, mighty-armed and of boundless resolve, been sent away for the sake of celestial weapons.
+- [indralokabhigamanparva_3_43_21-40.md](indralokabhigamanparva_3_43_21-40.md) § Storyline (katha sim 0.923) — lead-in: smelling the crown of Arjuna's head in paternal tenderness, Indra draws him up into his lap; at the Thousand-Eyed One's bidding, Pārtha moves to share the Śakra throne.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=45, verses 1–20; Sanskrit pp. 798–804; English md spreads pp. 799–805 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0786-0800.txt and adjacent). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.45.1–20. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

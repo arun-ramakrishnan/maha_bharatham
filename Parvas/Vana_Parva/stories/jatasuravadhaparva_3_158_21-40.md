@@ -159,8 +159,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 158 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.158.36 (sim 0.844) — self-resonance: he beheld his two brothers there and the illustrious Draupadī, and Sahadeva standing upon the ground, taunting the Rākṣasa.
+- 3.158.23 (sim 0.840) — self-resonance: or if, O wicked-minded one, bereft of all righteousness, you are bent on this, give us back our weapons and win Draupadī by battle.
+- 3.158.38 (sim 0.838) — self-resonance: seeing those brothers and Draupadī carried off, mighty Bhīma summoned up his wrath and spoke thus to the Rākṣasa.
+- 3.272.46 (sim 0.853) — cross-echo: hunt down that fool, that treacherous villain who brought suffering upon Draupadī; blessings on you — what use is felling common soldiers.
+- 3.291.7 (sim 0.842) — cross-echo: Rāma slew all those rākṣasas with a celestial weapon; thereupon the lord of rākṣasas fashioned yet another illusion.
+- 3.179.19 (sim 0.839) — cross-echo: there Yudhiṣṭhira, foremost upholder of Dharma, of boundless radiance, became an island of refuge for Vṛkodara, delivering him when his every limb was coiled tight.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `17_jatasuravadhaparva_3_158_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

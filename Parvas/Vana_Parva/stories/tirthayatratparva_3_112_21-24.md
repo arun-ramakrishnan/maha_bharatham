@@ -88,8 +88,13 @@ BORI CE mapping per the spread collation: Adhyāya 112, Spread 5 (3.112.21–24)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.112.21 (sim 0.884) — self-resonance: approaching, Vibhāṇḍaka beheld his son seated alone, brooding with a distracted mind, sighing repeatedly and gazing upward in silence.
+- 3.112.22 (sim 0.857) — self-resonance: why have the kindling-sticks not been prepared, my boy? Have you offered the Agnihotra oblation today? Why is the threshold unswept and the rite neglected?
+- 3.112.24 (sim 0.844) — self-resonance: you are not at all as you were before, my son — you are sunk in thought and beside yourself. Why are you so estranged from your accustomed duties?
+- 3.314.18 (sim 0.824) — cross-echo: then steadying his own spirit, that righteous son of Dharma — having lamented long and bitterly — recovered his resolve and spoke again.
+- 3.299.8 (sim 0.824) — cross-echo: though comforted once more, the aged pair longed to behold their son; recalling Satyavān's childhood deeds and Sāvitrī's words, they waited in hope.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `15_tirthayatratparva_3_112_21-24.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

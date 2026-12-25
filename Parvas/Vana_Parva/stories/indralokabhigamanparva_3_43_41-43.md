@@ -90,8 +90,13 @@ Vulgate adhyāya 43 = BORI CE adhyāya 44/45; vv.41–43 are wholly Kumbhakonam-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.43.42 (sim 0.881) — self-resonance: burning with wrath to slay Duḥśāsana, Śakuni and Subala's son, nonetheless at times he attained matchless delight in Citrasena's company.
+- 3.43.41 (sim 0.851) — self-resonance: Citrasena instructed him further in song, instrumental music and dance; even so the spirited hero found no peace.
+- 3.43.43 (sim 0.847) — self-resonance: though trained in manifold graces, dance refinements, song and instrumental melody, the slayer of hostile heroes found no peace.
+- 3.45.35 (sim 0.843) — cross-echo: thick-haired Guḍākeśa, mighty and great-souled, acquired weapons and reached the farthest shore of celestial dance.
+- 3.142.9 (sim 0.835) — cross-echo: fierce restlessness consumes you at not seeing great-souled Guḍākeśa, who never flees battle.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=43, verses 41–43; Sanskrit p. 764; English md spread p. 765 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0754-0768.txt). Census: 3 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: KM-only. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

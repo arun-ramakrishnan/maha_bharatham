@@ -178,8 +178,15 @@ All seven units (vv.21–27) are attested in the BORI Critical Edition as 3.5.14
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is stale until arc closeout.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.4.21 (sim 0.854) — self-resonance: let Duryodhana, Śakuni and the charioteer's son wait on Pāṇḍu's sons with affection, and Duḥśāsana beg pardon of Bhīmasena and Drupada's daughter in the midst of the assembly.
+- 3.4.23 (sim 0.857) — self-resonance: Dhṛtarāṣṭra brands the counsel wholesome for the Pāṇḍavas and harmful to his own sons, so his mind will not accept it.
+- 3.4.26 (sim 0.827) — self-resonance: all Vidura speaks is crooked, and the dismissed counsellor is dismissed with the proverb of the unfaithful woman.
+- 3.4.27 (sim 0.845) — self-resonance: the king withdraws into the inner chambers; Vidura murmurs 'this house is no more' and hastens to the Pārthas.
+- 3.4.18 (sim 0.838) — lead-in: restraining hostile Duryodhana and installing Pāṇḍu's son, the demand whose final refusal closes this block.
+- 3.7.1 (sim 0.856) — forward: Duryodhana burning with bitter anguish on hearing Vidura returned and tenderly conciliated by the king.
+- 3.48.45 (sim 0.831) — cross-echo: Dhṛtarāṣṭra later recalls what Vidura spoke at the dice-game — defeat of the Pāṇḍavas as the hour of doom for the Kurus.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 (store cells verbatim) + md spread `Adhyayas_1_315.md` pages 103 & 105 (Spreads 5 and 6) + OCR chunk `even_0098-0112.txt` pages 102 & 104. OCR forms noted and glossed: v.21 दु्ोधनः→दुर्योधनः and सभामध्े→सभामध्ये; v.22 किमहमन्यद्धदेयम्→किमहमन्यद्वदेयम् and कृतकृत्योसि→कृतकृत्योऽसि; v.23 एतद्धाक्यं→एतद्वाक्यं; v.24 तेषामर्थें→तेषामर्थे; v.26 जिह्यं→जिह्मं and OCR सख्री (store स्त्री); vv.22, 23, 27 carry OCR line-wrap hyphens joined in the store cells. No store repairs were made. Grammar gate and bulk judge to run before status moves from draft.

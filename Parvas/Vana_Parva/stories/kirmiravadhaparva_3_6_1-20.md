@@ -176,8 +176,14 @@ Vulgate 1 = BORI CE 3.7.1. Vulgate 2 is Kumbhakonam-only (†, omitted in BORI C
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass (the source-store bge leg is available; the katha leg remains stale until arc closeout).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.6.1 (sim 0.842) — self-resonance: when Vidura had gone to the hermitage of the Pāṇḍavas, O king, the greatly wise Dhṛtarāṣṭra was consumed with bitter remorse.
+- 3.6.7 (sim 0.839) — self-resonance: consumed by repentance and dazed by the memory of Vidura, out of brotherly affection the king spoke these words.
+- 3.6.5 (sim 0.775) — self-resonance: my brother and dearest friend, he is like a second Dharma incarnate; in remembrance of him today my heart fails.
+- 3.293.14 (sim 0.840) — cross-echo: thus comforted by the wise Mārkaṇḍeya, the king cast off his sorrow, undaunted in spirit.
+- 3.105.7 (sim 0.835) — cross-echo: addressed thus by the great-souled King of Dharma, that foremost of Brahmins proceeded to recount the going forth to the forest.
+- [kirmiravadhaparva_3_5_21-22.md](kirmiravadhaparva_3_5_21-22.md) § Story Analysis (katha sim 0.846) — lead-in: Vidura's closing counsel to the exiled Pāṇḍavas is a lesson in how a displaced court should hold itself together.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 adhyāya=6 verses 1–20 (store cells verbatim; store census for the adhyāya: 25 verses, max 25) + md spread `Adhyayas_1_315.md` pages 117, 119, 121 and 123 (Adhyāya 6, Spreads 1–4) + OCR chunk `even_0114-0128.txt` pages 116, 118, 120 and 122. No store repairs were made; printed corruptions carried in the store cells are kept verbatim in the blockquotes and their read forms glossed, while the OCR-page-only forms (परमबुद्द्धिमान् at v.10; the "॥ ५१ ॥" marker for v.11) are recorded in the Recension note rather than substituted into the blockquotes. Source extraction (`render_extract.py --parva 3 --adhyaya 6 --lo 1 --hi 20`) reports `gaps: none` for the English (`missing_en=[]`), no store mismatches and no gloss mismatches, but flags verse 11 in `missing_sk`: the OCR slice on page 120 reads the verse-11 danda marker as "॥ ५१ ॥" (51) rather than "॥ ११ ॥", so the helper could not map that verse from OCR. The store cell for verse 11 is intact and carries the correct marker, so the blockquote is taken verbatim from the store; the OCR marker garble is recorded here rather than repaired, per the render scope. Grammar gate on this file: PASS, mismatch=0, coverage 97.5% (floor 90%); agree=198, no_parse=29, lacuna=5, limitation=2, of-parsed=99.0%. The no_parse tokens are unresolved sandhi compounds, prefixed or OCR forms the parser's dictionary lacks (e.g. सन्धिविग्रहकारितम्, सभाद्वारम्, विदुरस्मारमोहितः, प्रापतात्, समीपोपस्थितम्, स्वजनवत्सलः, राजाह्वयम्, दिवारात्रौ, प्रपश्यामि) and are not defects; the 2 limitations are recorded parser gender/paradigm gaps. Bulk judge not run; status stays draft.

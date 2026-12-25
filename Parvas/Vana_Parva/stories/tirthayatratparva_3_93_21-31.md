@@ -133,8 +133,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.93.18; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.93.26 (sim 0.829) — self-resonance: concerning it, radiant men, satisfied with fine food and drink, sang celebratory ballads in every land, O bull of the Bharatas:
+- 3.93.7 (sim 0.829) — lead-in: then, O king, the sons of Pāṇḍu proceeded together with the Brahmins to the altar of Prajāpati, frequented by hosts of ascetics, O Bhārata.
+- 3.93.30 (sim 0.823) — self-resonance: 'Just as the grains of sand on earth, or the stars in heaven, or the streams of falling rain cannot be counted by anyone, so too the sacrificial gifts.'
+- 3.93.21 (sim 0.822) — self-resonance: here took place his sacrifice, abundant in food and overflowing with priestly gifts, where mountains of food, O king, rose by the hundreds and thousands.
+- 3.93.27 (sim 0.819) — self-resonance: 'Who among living beings today desires to eat at Gaya's sacrifice? Even of the leftovers from the feast, there stand twenty-five mountains!'
+- 3.93.24 (sim 0.815) — self-resonance: there, at the hour of distributing gifts, the roar of Vedic recitation ascended to heaven, and nothing else could be discerned amid that sound of the Veda.
+- 3.134.21 (sim 0.826) — cross-echo: 'Let us both go to the sacrifice of King Janaka; his sacrifice is said to be full of wonders. There we shall hear the disputations of Brahmins.'
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `62_tirthayatratparva_3_93_21-31.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

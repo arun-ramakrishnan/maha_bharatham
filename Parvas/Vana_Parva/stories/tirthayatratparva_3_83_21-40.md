@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.83.19; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.83.18 (sim 0.822) — lead-in: reaching Śrīparvata, one should bathe along the river bank; worshiping the Bull-bannered Lord.
+- 3.83.21 (sim 0.829) — self-resonance: going to Mount Ṛṣabha in the Pāṇḍya country, revered by kings, one attains the merit of a Vājapeya.
+- 3.83.22 (sim 0.825) — self-resonance: next one should go to the Kāverī, thronged with hosts of Apsarases; bathing there, O king.
+- 3.83.23 (sim 0.818) — self-resonance: then on the shore of the ocean one should bathe at Kanyātīrtha; touching those waters, O lord of kings.
+- 3.83.29 (sim 0.835) — self-resonance: close by is the sanctuary of Gāyatrī, worshiped across the three worlds; dwelling there three nights.
+- 3.83.61 (sim 0.830) — forward: going there, O best of kings, one attains perfection merely by the journey; and bathing at Koṭitīrtha, a man obtains the fruit.
+- 3.82.37 (sim 0.824) — cross-echo: then, O sovereign of men, the devoted pilgrim should proceed to Rudrāvarta; bathing there, O king, a man ascends to the heavenly realm.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `38_tirthayatratparva_3_83_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

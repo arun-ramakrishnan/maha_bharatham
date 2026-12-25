@@ -85,8 +85,14 @@ BORI CE mapping per the spread collation: store v.161 = BORI CE 3.82.141–143; 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.161 (sim 0.898) — self-resonance: reaching sacred Dharmatīrtha, frequented by Brahmin sages, one obtains a Vājapeya and is revered seated in a celestial car.
+- 3.82.162 (sim 0.882) — self-resonance: then, reaching Pampā, performing water-rites in the Bhāgīrathī, and visiting Daṇḍārta, one wins the fruit of a thousand cows.
+- 3.82.163 (sim 0.880) — self-resonance: next one should visit sacred Levalikā, frequented by the righteous; there one obtains a Vājapeya and is revered seated in a celestial car.
+- 3.82.141 (sim 0.860) — lead-in: reaching Devakūṭa, frequented by hosts of Brahmin sages, one obtains an Aśvamedha and uplifts one's entire lineage.
+- 3.82.1 (sim 0.844) — lead-in: Pulastya said: next, O great king, one should journey to the unsurpassed Dharmatīrtha, where the illustrious Dharma performed supreme austerity.
+- 3.83.14 (sim 0.871) — cross-echo: likewise, reaching Campā and performing water-rites in the Bhāgīrathī, merely approaching Daṇḍākhya wins the fruit of a thousand cows.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `36_tirthayatratparva_3_82_161-163.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

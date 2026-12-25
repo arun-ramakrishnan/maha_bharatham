@@ -153,8 +153,13 @@ Kumbhakonam Vulgate adhyāya 190, verses 21–40, correspond to BORI CE 3.185.24
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.190.21 (sim 0.890) — self-resonance: self-controlled Manu carried the fish to the Gaṅgā and placed it there with his own hands.
+- 3.190.24 (sim 0.861) — self-resonance: lifting the fish out of the Gaṅgā, he carried it to the Ocean and released it.
+- 3.190.36 (sim 0.855) — self-resonance: as the Fish commanded, he took all the seeds and set sail on the billow-tossed ocean.
+- 3.103.21 (sim 0.843) — cross-echo: he set forth to the ocean, lord of rivers, accompanied by seers perfected in austerity.
+- 3.105.3 (sim 0.831) — cross-echo: Bhagīratha shall fill the ocean, the treasure-house of waters.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `32_markandeyasamasyaparva_3_190_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

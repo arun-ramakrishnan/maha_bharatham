@@ -90,8 +90,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 146 Spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.146.8 (sim 0.843) — lead-in: Vaiśampāyana spoke: at his words, the king, filled with deep grief, together with Bhīma and Sahadeva, hurried at once to her side.
+- 3.146.21 (sim 0.861) — self-resonance: King Dharma Yudhiṣṭhira also comforted her thoroughly, and then that foremost of the Kurus spoke these words to Bhīmasena.
+- 3.146.22 (sim 0.864) — self-resonance: many mountains lie ahead, O Bhīma, rugged and impassable with snow; how indeed, O mighty-armed one, shall Kṛṣṇā travel across them?
+- 3.146.23 (sim 0.868) — self-resonance: Bhīmasena spoke: thee, O king, and the princess, and the twins as well, O bull among men, I myself will carry, O lord of kings.
+- 3.158.2 (sim 0.879) — cross-echo: after those Rākṣasas and Bhīmasena's son Ghaṭotkaca had departed, once by chance, when they were left without Bhīmasena.
+- 3.158.3 (sim 0.863) — cross-echo: Janamejaya said: O Brahmin, how did a Rākṣasa carry off King Dharma, the twins, and Kṛṣṇā? Wondrous is this.
+- 3.156.8 (sim 0.863) — cross-echo: having spoken thus, the king, Yudhiṣṭhira son of Dharma, looked all around, and not seeing Bhīma.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `44_tirthayatratparva_3_146_21-24.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

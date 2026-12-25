@@ -168,8 +168,13 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.88.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.88.1 (sim 0.831) — self-resonance: Dhaumya said: I shall now celebrate for you, O tiger among kings, the sacred places and holy shrines that lie in the northern quarter.
+- 3.88.4 (sim 0.829) — self-resonance: there lies the most holy, auspicious tīrtha Plakṣāvataraṇa, where the twice-born, having sacrificed with Sārasvata rites, attained perfection.
+- 3.88.3 (sim 0.821) — self-resonance: there flows the exceedingly sacred Sarasvatī, a river garlanded with tīrthas, and the swift, oceangoing Yamunā, O Pāṇḍava, in that region.
+- 3.81.92 (sim 0.837) — cross-echo: Vyāsa, O tiger among kings, for the sake of the twice-born — so have we heard. Whoever bathes at Miśraka bathes in all the tīrthas together.
+- 3.159.97 (sim 0.835) — cross-echo: behold the mighty Gaṅgā, that sacred, auspicious river of the gods, thronged with flocks of birds upon its shining waters.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `51_tirthayatratparva_3_88_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

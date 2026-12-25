@@ -145,8 +145,15 @@ Vulgate adhyāya 29 = BORI CE adhyāya 30 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.29.3 (sim 0.881) — self-resonance: wrath is the slayer of men, yet wrath is also their fosterer; know that both thriving and ruin have wrath as their root.
+- 3.29.5 (sim 0.845) — self-resonance: for the man who perpetually unleashes wrath, that exceedingly dreadful anger leads straight to his own undoing.
+- 3.29.9 (sim 0.830) — self-resonance: out of wrath he would strike down those who must never be slain and honor those who merit death; an enraged man would dispatch even himself to the abode of Yama.
+- 3.29.28 (sim 0.825) — forward: if there were not among humankind forbearing souls equal to the earth, there could be no peace among men, for strife has wrath as its root.
+- 3.314.94 (sim 0.844) — cross-echo: anger is the enemy hardest to conquer; greed is the sickness without end; the good man is he who wills the welfare of all beings.
+- 3.28.13 (sim 0.823) — lead-in: to such an ever-forbearing man, menials, sons, servants and even indifferent bystanders speak harsh and biting words.
+- [arjunabhigamanaparva_3_28_21-38.md](arjunabhigamanaparva_3_28_21-38.md) § Storyline (katha sim 0.841) — lead-in: Prahlāda finishes the mirror: the wrathful man who inflicts punishments out of wrath and folly swiftly falls from sovereignty, from life itself, and even from his own kin.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.1–5, 11–15 and 16–20.

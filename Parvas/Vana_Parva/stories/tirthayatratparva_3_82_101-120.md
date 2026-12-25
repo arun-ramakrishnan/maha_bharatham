@@ -174,8 +174,15 @@ BORI CE mapping per the spread collation: CE markers in spread order for vv.101�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.82.103 (sim 0.869) — self-resonance: next, O lord of kings, one should visit unsurpassed Brahmasthāna; approaching Brahmā there, O bull among men, a mortal wins the combined fruit of a Rājasūya and an Aśvamedha.
+- 3.82.101 (sim 0.840) — self-resonance: entering that glorious hermitage, which destroys weariness and sorrow, a mortal reaps the fruit of the Gavāmayana sacrifice.
+- 3.82.107 (sim 0.838) — self-resonance: whoever partakes of the pilgrim-offering of Maṇināga, O Bhārata — even if bitten by a venomous serpent, its poison has no power over him.
+- 3.82.105 (sim 0.829) — self-resonance: there a pure man should partake of the daily food-offering of the Yakṣiṇī; by the grace of the Yakṣiṇī, he is freed even from the sin of Brahmin-slaying.
+- 3.82.108 (sim 0.828) — self-resonance: dwelling there a single night, one wins the fruit of a thousand cows; next one should visit the beloved forest of the Brahmin sage Gautama.
+- 3.82.119 (sim 0.828) — self-resonance: next one should go to Somapada, celibate and self-collected; bathing at Māheśvarapada, one wins the fruit of a Vājimedha.
+- 3.82.104 (sim 0.825) — self-resonance: next, O lord of men, the devoted pilgrim should go to Rājagṛha; bathing there, he rejoices like the sage Kakṣīvat.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `33_tirthayatratparva_3_82_101-120.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

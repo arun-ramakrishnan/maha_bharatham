@@ -163,8 +163,15 @@ Vulgate adhyāya 17 = BORI CE adhyāya 18 (one ahead), markers on Sanskrit pp. 2
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.17.3 (sim 0.846) — self-resonance: scattering his foes and making his great bow resound with those mighty steeds, the hero rode forth bearing quiver and sword, wearing lizard-skin armguards and finger-protectors.
+- 3.17.17 (sim 0.833) — self-resonance: pierced by Śālva's arrows, the son of Rukmiṇī swiftly released a vital-piercing shaft in battle.
+- 3.17.10 (sim 0.824) — self-resonance: filled with wrath and drunk with pride, Śālva, conqueror of hostile cities, descended from his wish-moving aerial car and gave battle to Pradyumna.
+- 3.16.25 (sim 0.832) — lead-in: the son of Rukmiṇī, consecrating with a mighty spell a foe-destroying arrow radiant as fire and the sun, fitted it to his bowstring.
+- 3.19.7 (sim 0.843) — forward: having spoken thus, the hero urged the steeds onward in battle, lifting them with the reins and charging forward with great speed.
+- 3.19.14 (sim 0.831) — forward: then that lord of Saubha once more loosed arrows of many kinds upon my son, Rukmiṇī's child.
+- [arjunabhigamanaparva_3_18_1-20.md](arjunabhigamanaparva_3_18_1-20.md) § Storyline (katha sim 0.902) — forward: Pradyumna motionless, the Vṛṣṇis tremble at the army's front, their resolve shattered, and Alas rings through the Vṛṣṇi-and-Andhaka host while Śālva exults.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Vāsudeva (Kṛṣṇa) character study.

@@ -155,8 +155,15 @@ Kumbhakonam Vulgate adhyāya 239, verses 1–20, correspond to BORI CE 3.227.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.239.1 (sim 0.871) — self-resonance: hearing Karṇa's words, King Duryodhana was at first delighted, then grew dejected again, and spoke thus to the son of Rādhā.
+- 3.239.2 (sim 0.835) — self-resonance: all that you say, O Karṇa, lies deep within my own heart; yet I shall not obtain permission to go where the Pāṇḍavas dwell.
+- 3.239.3 (sim 0.830) — self-resonance: King Dhṛtarāṣṭra laments those heroes and even deems the Pāṇḍavas greater still through the power of their austerity.
+- 3.237.31 (sim 0.847) — lead-in: overhearing these words of the king, Saubala sought out Duryodhana in private and, going also to Karṇa, apprised them of all.
+- 3.7.14 (sim 0.860) — cross-echo: addressed thus by Karṇa, King Duryodhana was far from gladdened in spirit, and swiftly turned his face away.
+- 3.247.29 (sim 0.857) — forward: given leave by the Pāṇḍava, King Duryodhana saluted the son of Dharma like a sick man bereft of his senses, torn apart by shame.
+- 3.243.1 (sim 0.847) — forward: when the mighty chariot-warrior Karṇa was broken by the Gandharvas, the entire host fled headlong right before Dhṛtarāṣṭra's son's eyes.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `34_ghosayatratparva_3_239_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

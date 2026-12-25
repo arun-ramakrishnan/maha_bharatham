@@ -164,8 +164,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 162 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.162.6 (sim 0.843) — self-resonance: huge-bodied Rākṣasas, still quivering and drained of life, mighty and great in strength, they beheld struck down upon the mountain.
+- 3.162.4 (sim 0.835) — self-resonance: reaching the mountain summit and looking about, those great chariot-warriors, mighty bowmen, beheld Bhīmasena there in triumph.
+- 3.162.3 (sim 0.824) — self-resonance: entrusting Draupadī to Ārṣṭiṣeṇa, those great chariot-warriors, united, armed, and heroic, then ascended the peak together.
+- 3.162.16 (sim 0.824) — self-resonance: meanwhile, those Rākṣasas who survived the slaughter by Bhīmasena gathered together and hastened back toward Kubera's abode in fear.
+- 3.158.35 (sim 0.835) — cross-echo: even as Mādrī's son was speaking thus, mighty-armed Bhīmasena appeared by chance, like Vāsava wielding his thunderbolt in the sky.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `33_yaksayuddhaparva_3_162_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

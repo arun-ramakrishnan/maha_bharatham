@@ -130,8 +130,15 @@ Vulgate 3.20.21–40 ↔ BORI CE 3.21.19–36 with recombined verses: verified f
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.20.21 (sim 0.810) — self-resonance: that wicked-natured wretch of the Daityas rained down upon me streams of arrows by the thousands.
+- 3.20.25 (sim 0.813) — self-resonance: neither horses nor chariot, banner nor Dāruka could any longer be seen, hidden beneath arrows with myself and my soldiers.
+- 3.20.27 (sim 0.809) — self-resonance: my army had no reach there, for that city of Saubha hung suspended in the sky fully a krośa away.
+- 3.20.17 (sim 0.798) — lead-in: King Śālva, reaching the vast billow-crested ocean, had stationed himself in the very navel of the sea aboard Saubha.
+- 3.15.2 (sim 0.821) — lead-in: hearing that the son of Śrutaśravā had been slain by me, Śālva marched against the city of Dvāravatī.
+- 3.22.1 (sim 0.821) — forward: seizing my resplendent bow, I felled with my arrows the heads of the foes of the gods from Saubha.
+- [arjunabhigamanaparva_3_21_1-20.md](arjunabhigamanaparva_3_21_1-20.md) § Storyline (katha sim 0.929) — forward: light regained does not end Śālva's fighting; still battling Kṛṣṇa, he rises once more into the sky hurling iron-spiked engines.
 ### Pipeline note
 
 Sources: store `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyaya 20, vv. 21–40; Sanskrit pp. 340, 342, 344, 346, 348); English/BORI spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pp. 341, 343, 345, 347, 349; Sanskrit OCR chunk `Parvas/Vana_Parva/ocr_sanskrit/even_0338-0352.txt`. Census: 20 verses in 4 groups; story_check and grammar gates run on this draft before stabilising. Bulk judge not run.

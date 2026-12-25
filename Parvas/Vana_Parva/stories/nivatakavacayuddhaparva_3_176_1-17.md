@@ -154,8 +154,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 176 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.176.4 (sim 0.851) — self-resonance: and the mighty Maghavan bestowed upon me this body-armor, an impenetrable celestial coat of mail, and a garland of gold.
+- 3.176.5 (sim 0.849) — self-resonance: Arjuna said: then the King of the Gods, graciously favoring me — so deeply trusted and scarred with embedded arrows — spoke these timely words:
+- 3.176.6 (sim 0.832) — self-resonance: then Śakra presented me with these celestial garments and divine ornaments, radiant and precious.
+- 3.176.16 (sim 0.816) — self-resonance: Arjuna said: tomorrow at daybreak you shall behold all those celestial weapons by which the dreadful Nivātakavacas were struck down by me!
+- 3.168.3 (sim 0.842) — cross-echo: how, O Arjuna, did this time pass for you in heaven? And how were the celestial weapons obtained, and the king of the gods gratified?
+- 3.41.42 (sim 0.840) — cross-echo: thereupon mighty-armed Arjuna of great strength, delight of the Kurus, duly received that celestial weapon of Kubera.
+- 3.170.15 (sim 0.835) — cross-echo: he gave me this impenetrable armor, exquisite to touch and sight, and fitted this ageless bowstring onto Gāṇḍīva as well.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `01_nivatakavacayuddhaparva_3_176_1-17.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

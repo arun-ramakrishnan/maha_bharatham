@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation (spreads 1–4, pages 2308–2315 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.145.1 (sim 0.788) — self-resonance: Vaiśampāyana spoke: those heroes of immeasurable might, with bows strung and ready, bearing quivers and arrows.
+- 3.145.2 (sim 0.786) — self-resonance: taking the foremost Brāhmaṇas into their charge, those chiefest of all bowmen, accompanied by Pāñcālī, O king.
+- 3.145.7 (sim 0.805) — self-resonance: as the heroes were entering Mount Gandhamādana, a fierce wind-driven tempest suddenly broke forth, O lord of the people.
+- 3.145.23 (sim 0.835) — forward: they all slowly emerged from shelter and came together once more, O Bhārata; and again those heroes set forth toward Mount Gandhamādana.
+- 3.91.30 (sim 0.842) — cross-echo: bearing weapons, girt with swords, equipped with quivers and arrows, the heroic Pāṇḍavas marched.
+- 3.180.4 (sim 0.840) — cross-echo: Vaiśampāyana said: while those fierce bowmen dwelt in that wondrous forest, O King, having reached the hermitage of the royal sage.
+- 3.23.2 (sim 0.846) — cross-echo: mounted them and set forth together for the forest, radiant as Śiva, lord of beings, having bestowed gold coins.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `41_tirthayatratparva_3_145_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

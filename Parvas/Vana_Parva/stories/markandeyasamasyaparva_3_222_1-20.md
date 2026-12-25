@@ -169,8 +169,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 222 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.222.10 (sim 0.861) — self-resonance: and Anudātta, son of Prāṇa — thus are declared the five founders of lineages. He also created fifteen other gods who are stealers of sacrifices.
+- 3.222.5 (sim 0.859) — self-resonance: fashioned through austerity by those five beings, he is famed in sacred lore as the god Pāñcajanya, the founder of five lineages.
+- 3.222.8 (sim 0.838) — self-resonance: from his two arms the two unaccented tones, and all created beings as well. Having created these five, he then created five sons of the Pitṛs.
+- 3.222.3 (sim 0.816) — self-resonance: meditated upon by those five with the Great Utterances, there was born a five-hued Fire, radiant with blazing splendor and effulgence.
+- 3.222.1 (sim 0.816) — self-resonance: Mārkaṇḍeya said: Kāśyapa, Vāsiṣṭha, Prāṇa the son of Prāṇa, Agni Āṅgirasa, and Cyavana of fierce luster.
+- 3.223.6 (sim 0.822) — cross-echo: thus the Fire Tapas begot here five sacrifice-born sons — invigorating, oblation-bearing, and gleaming like pure gold.
+- 3.160.14 (sim 0.822) — cross-echo: father, mother, fire, preceptor, and the self as the fifth — he by whom these five are honored, O Pārtha, has conquered both worlds.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `54_markandeyasamasyaparva_3_222_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

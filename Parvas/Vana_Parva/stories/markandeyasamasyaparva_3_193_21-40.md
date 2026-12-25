@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 193 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.193.22 (sim 0.860) — self-resonance: plundering and injuring one another, human beings will become prayerless, godless unbelievers, and thieves when the Yuga decays.
+- 3.193.21 (sim 0.854) — self-resonance: once the cows have perished, even those men who had ever held fast to their vows will become filled with greed when the Yuga decays.
+- 3.193.37 (sim 0.843) — self-resonance: and discontented, deluded kings will seize the wealth of others by every possible stratagem when the end of the Yuga is at hand.
+- 3.193.19 (sim 0.835) — lead-in: such shall the world become when the end of the Yuga draws near: the finest of garments shall be coarse hemp, and the finest of grains wild millet.
+- 3.193.44 (sim 0.855) — forward: whatever regions subsist on barley, and likewise those that subsist on wheat — to those very lands will people resort when the end of the Yuga is at hand.
+- 3.193.65 (sim 0.829) — forward: topsy-turvy and upside down shall this world become: men will worship bone-reliquary mounds and forsake the gods, and Śūdras, not the twice-born, shall hold sway.
+- 3.151.34 (sim 0.835) — cross-echo: thus, arriving at the Dvāpara age, creatures waste away through unrighteousness; and in the Kali age, O son of Kuntī, dharma stands upon a single foot.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `46_markandeyasamasyaparva_3_193_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

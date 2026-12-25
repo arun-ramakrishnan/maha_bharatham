@@ -179,8 +179,14 @@ BORI numbering runs two verses behind the Vulgate throughout: Vulgate 41 = BORI 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.2.41 (sim 0.806) — self-resonance: flesh in sky, land and water devoured by birds, beasts and fish, like the rich man preyed on by claimants.
+- 3.2.46 (sim 0.825) — self-resonance: contentment as the highest happiness, while thirst for wealth has no end.
+- 3.2.48 (sim 0.829) — self-resonance: renounce hoards, for no hoarder is free from trouble; praise wealth gained without toil.
+- 3.216.51 (sim 0.837) — cross-echo: possessionlessness, deep contentment and freedom from craving named as the highest wisdom.
+- 3.207.34 (sim 0.826) — cross-echo: bestowing wealth on foremost Brāhmaṇas, the use Yudhiṣṭhira will plead for his own resources.
+- 3.260.28 (sim 0.827) — cross-echo: nothing harder than giving, and the painful thirst for wealth acquired with pain.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 2, verses 41–60 (store cells verbatim; store census for the adhyāya: 84 verses, max 84) + md spread `Adhyayas_1_315.md` pages 40–47 (Spreads 9–12) + OCR chunk `even_0034-0048.txt` (pages 40, 42, 44, 46). Source extraction (`render_extract.py --parva 3 --adhyaya 2 --lo 41 --hi 60`) reports `gaps: none` (missing_en=[], missing_sk=[], mismatch_vs_store=[], gloss_mismatch=[]). No store repairs were made; the printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file: PASS, mismatch=0, coverage 100.0% (floor 90%); agree=242, no_parse=34, lacuna=6, limitation=4, of-parsed=98.4%. The no_parse tokens are unresolved sandhi compounds and prefixed or OCR forms the parser's dictionary lacks (e.g. मनोमोहविवर्धनाः, अर्थश्रेयसि, पघ्रन्ति, गृद्धोत्त्र, अश्नीयात्, निर्वपेत्) and are not defects; the 4 limitations are recorded parser gender/paradigm gaps. One gate triage label fix was applied before the final run: अनड्वान् (57) was relabelled from acc. pl. m. to nom. sg. m. after the parser showed the form is nominative singular (matching the md's "the ox"). Bulk judge not run; status stays draft.

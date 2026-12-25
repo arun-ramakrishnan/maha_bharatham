@@ -141,8 +141,15 @@ BORI CE mapping per the spread collation (each CE marker printed immediately bef
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass (the katha index has pending new sections; `make katha-fresh` was reported stale).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.51.21 (sim 0.831) — self-resonance: the daughter of the king of Vidarbha, renowned as Damayantī, surpasses in beauty all women upon the earth.
+- 3.51.23 (sim 0.810) — self-resonance: seeking that jewel of the world, all the lords of earth long for her above all else, O slayer of Bala and Vṛtra!
+- 3.51.26 (sim 0.813) — self-resonance: then all of them, O great king, with their retinues and celestial mounts, set out for Vidarbha where all the lords of earth were gathering.
+- 3.51.27 (sim 0.798) — self-resonance: King Nala too, O son of Kuntī, hearing of that gathering of kings, set forth with an undaunted heart, wholly devoted to Damayantī.
+- 3.51.28 (sim 0.824) — self-resonance: then on the road, the gods beheld Nala standing upon the earth — radiant as Manmatha himself standing visibly in bodily form through the perfection of his beauty.
+- 3.66.1 (sim 0.837) — cross-echo: Sudeva said: there is a righteous king of Vidarbha, Bhīma of awesome prowess; this auspicious lady is his daughter, renowned as Damayantī.
+- 3.54.30 (sim 0.837) — cross-echo: and the royal son of Vīrasena, O scion of Kuru, with a deeply gladdened heart, spoke words of tender reassurance to fair-hipped Damayantī.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as a timed trial on Muse Ember (session model changed from SubQ, which the operator judged unusable slow): staging via `render_extract.py --parva 3 --adhyaya 51 --lo 21 --hi 31 --outdir /mnt/data/tmp/opencode/stage_3_51b` at 08:42 IST, 1.1 s, `gaps: none` (preflight at/under baseline); composition began 08:42 IST.

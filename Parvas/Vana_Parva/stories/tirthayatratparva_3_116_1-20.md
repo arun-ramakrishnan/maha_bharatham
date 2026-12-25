@@ -189,8 +189,13 @@ BORI CE mapping per the spread collation: Adhyāya 116 Spread 1 (3.116.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.116.3 (sim 0.835) — self-resonance: approaching them with joined palms and bowing in reverence, that royal sage questioned the heroic disciple of Rāma, Akṛtavraṇa, about the sage's appearance.
+- 3.116.4 (sim 0.815) — self-resonance: when will the blessed ascetic Rāma reveal himself? I long to behold that son of Bhṛgu's line, the Bhārgava endowed with supreme austerity and splendor.
+- 3.116.6 (sim 0.804) — self-resonance: on the fourteenth and the eighth lunar days the ascetics behold Rāma; once this night has passed, tomorrow will be the fourteenth, O king.
+- 3.118.16 (sim 0.838) — cross-echo: Vaiśampāyana said: then on the fourteenth lunar day, according to his appointed custom, the magnanimous Rāma showed himself to the assembled ascetics.
+- 3.117.23 (sim 0.821) — cross-echo: when Rāma returned, his father himself recounted all to him; and seeing the cow weeping bitterly, wrath possessed Rāma, and he resolved upon vengeance.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `01_tirthayatratparva_3_116_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

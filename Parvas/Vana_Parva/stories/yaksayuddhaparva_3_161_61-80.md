@@ -156,8 +156,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 161 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.161.55 (sim 0.834) — lead-in: maces, iron clubs, swords, pikes, spears, and battle-axes gleamed aloft, gripped in the arms of Yakṣas and Rākṣasas.
+- 3.161.61 (sim 0.857) — self-resonance: severed by weapons discharged with the strength of Bhīma's arms, the bodies and heads of Yakṣas and Rākṣasas.
+- 3.161.64 (sim 0.841) — self-resonance: threatening him and roaring mighty roars, all the Rākṣasas beheld the resolute battle-readiness of Bhīmasena.
+- 3.161.65 (sim 0.843) — self-resonance: indeed, with every limb mangled and tormented by dread of Bhīmasena, they raised a fearful wail of anguish.
+- 3.161.67 (sim 0.850) — self-resonance: there stood a broad-chested, mighty-armed Rākṣasa named Maṇimat, bearing pike and mace, the cherished friend of Vaiśravaṇa.
+- 3.161.70 (sim 0.834) — self-resonance: having thus addressed them all, that Rākṣasa advanced forward; gripping spear, pike, and mace, he charged straight at Bhīma.
+- 3.158.52 (sim 0.848) — cross-echo: Bhīmasena too, bracing himself, stood ready for close wrestling; and the Rākṣasa likewise, full of confidence.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `31_yaksayuddhaparva_3_161_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

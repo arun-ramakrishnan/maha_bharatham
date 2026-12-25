@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: vv.21–27 = BORI CE 3.54.20–26 one-
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.54.12 (sim 0.823) — lead-in: among those indistinguishable in age, attire, and beauty, whichever one that fair maiden beheld, that very one she deemed to be King Nala.
+- 3.54.21 (sim 0.828) — self-resonance: let the great World-Guardians manifest their own true forms, so that I may recognize that king of holy renown!
+- 3.54.24 (sim 0.813) — self-resonance: she beheld all the immortals free of sweat, with unblinking eyes, wearing unfading garlands and untouched by dust.
+- 3.54.25 (sim 0.813) — self-resonance: and Nala of Niṣadha stood revealed accompanied by his shadow, with a wilting garland, touched by dust and sweat, standing firmly upon the ground, and blinking his eyes.
+- 3.54.26 (sim 0.809) — self-resonance: having discerned both those gods and the king of holy renown, O Bhārata, Bhīma's daughter chose the prince of Niṣadha in accordance with dharma, O Pāṇḍava.
+- 3.54.35 (sim 0.843) — self-resonance: and when Bhīma's daughter had chosen the prince of Niṣadha, all the mighty World-Guardians, gladdened in heart, bestowed eight boons upon Nala.
+- 3.55.1 (sim 0.826) — cross-echo: Bṛhadaśva said: when Bhīma's daughter had chosen the prince of Niṣadha, the mighty World-Guardians, as they departed, beheld Dvāpara coming toward them along with Kali.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_54_21-40.md`.

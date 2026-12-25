@@ -184,8 +184,13 @@ Kumbhakonam (Southern) adhyāya 11 corresponds to BORI CE adhyāya 12 (3.12.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.11.3 (sim 0.857) — self-resonance: having departed from here, O king of kings, the Pāṇḍavas, vanquished at dice, traveled for three days and nights.
+- 3.11.2 (sim 0.841) — self-resonance: Vidura spoke: hear this exploit of Bhīma, whose deeds surpass those of mortals; I have heard it before.
+- 3.11.1 (sim 0.796) — self-resonance: Dhṛtarāṣṭra spoke: I wish to hear of Kirmīra's slaying, O Kṣattṛ — tell it to me; how did that encounter between Bhīmasena and the rākṣasa come about?
+- 3.158.3 (sim 0.847) — cross-echo: Janamejaya said: how did a Rākṣasa carry off King Dharma, the twins, and Kṛṣṇā? Wondrous is this, when Bhīma is the thorn to Rākṣasas.
+- 3.158.45 (sim 0.835) — cross-echo: addressed thus by Bhīma, the Rākṣasa, driven by Time, terrified, released them all and stood forth for battle.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added verse citations to all themes; v8 blockquote trimmed to store cell (printed first half absent from store) + note; removed duplicated character studies after Pipeline note; cleared grammar mismatches.

@@ -141,8 +141,15 @@ Vulgate adhyāya 47 = BORI CE adhyāya 47, one-to-one (vv.1–12 = BORI CE 3.47.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.47.4 (sim 0.849) — self-resonance: wild forest produce and deer brought down with pure, unpoisoned arrows — first offering the foremost portion to the Brahmins, those mighty chariot-warriors.
+- 3.47.1 (sim 0.837) — self-resonance: Janamejaya said: all this lamentation uttered by King Dhṛtarāṣṭra after banishing the heroic Pāṇḍavas, O sage, was wholly in vain.
+- 3.47.9 (sim 0.827) — self-resonance: like dear sons, like brothers, like uterine kinsmen — that foremost of the Kurus, Dharma-king Yudhiṣṭhira, nourished them all.
+- 3.3.63 (sim 0.850) — lead-in: then, having had auspicious blessings pronounced over them, the Pāṇḍavas, accompanied by Dhaumya and surrounded by hosts of twice-born Brahmins, departed for the Kāmyaka forest.
+- 3.26.1 (sim 0.845) — cross-echo: while the great-souled Pāṇḍavas dwelt in Dvaitavana, that vast forest became filled on every side with Brahmins.
+- 3.25.2 (sim 0.840) — cross-echo: in that wilderness, that noble-hearted bull of the Kurus delighted all the ascetics, sages, and foremost Brahmins with abundant roots and fruits.
+- [arjunabhigamanaparva_3_24_1-20.md](arjunabhigamanaparva_3_24_1-20.md) § Storyline (katha sim 0.888) — lead-in: when they — the crowd of Kāmyaka — had departed, Kuntī's son Yudhiṣṭhira, steadfast in his vow and righteous-souled, addressed all his brothers: for these twelve years we must dwell in the uninhabited forest.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=47, verses 1–12; Sanskrit pp. 832–836; English md spreads pp. 833–837 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0816-0830.txt). Census: 12 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.47.1–12. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

@@ -168,8 +168,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.136.7 (sim 0.839) — self-resonance: Lomaśa said: roaring thus in the assembly, O King, Aṣṭāvakra grew wrathful and addressed Bandin: "Give answer to each verse I speak, and I too shall answer every verse you utter!"
+- 3.136.1 (sim 0.832) — self-resonance: Aṣṭāvakra said: here in this assembly of matchless kings led by Ugrasena, O King, I see no real contest for me among the debaters, like a throng of swans crying out!
+- 3.136.3 (sim 0.829) — self-resonance: Bandin said: do not rouse a sleeping tiger, nor a venomous serpent licking the corners of its jaws! Striking the head of one already trodden underfoot, know him well.
+- 3.136.2 (sim 0.825) — self-resonance: you shall not escape today, boasting as you sink beneath the waters, O Bandin, like a pauper plunging into the ocean's flood — stand firm before me now, as before a blazing fire of kindled splendor.
+- 3.136.5 (sim 0.815) — self-resonance: Aṣṭāvakra said: all other kings stand beneath the King of Mithilā as other mountains stand beneath Maināka — inferior, like calves beside a mighty bull!
+- 3.136.6 (sim 0.794) — self-resonance: just as Great Indra is foremost among the gods and the Gaṅgā foremost among rivers, so you alone are foremost among kings — bring Bandin before me now!
+- 3.136.25 (sim 0.812) — forward: Aṣṭāvakra said: by this very man were learned Brahmins plunged into the waters after being bested in debate. Let Bandin now receive that same fate — seize him now.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `21_tirthayatratparva_3_136_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

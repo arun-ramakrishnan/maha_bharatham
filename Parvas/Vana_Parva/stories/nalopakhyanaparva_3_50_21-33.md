@@ -141,8 +141,15 @@ BORI CE mapping per the OCR collation: v.21 = 3.50.20; v.22 = Kumbhakonam-only; 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.50.23 (sim 0.850) — self-resonance: addressed thus, the lord of earth immediately released the swan; and those swans, soaring aloft into the sky, flew swiftly away toward Vidarbha.
+- 3.50.28 (sim 0.823) — self-resonance: "O Damayantī, among the Niṣadhas there is a king named Nala, equal in beauty to the Aśvins; no mortal men are his peer."
+- 3.50.27 (sim 0.819) — self-resonance: now the very swan that Damayantī chased close at hand assumed a human voice and spoke to Damayantī.
+- 3.50.32 (sim 0.843) — self-resonance: addressed thus by the swan, Damayantī said to that bird right there, O lord of the people: "Do you speak even thus to Nala too!"
+- 3.50.24 (sim 0.806) — self-resonance: arriving at the city of Vidarbha, those winged creatures alighted close to Damayantī, and she beheld those wondrous birds.
+- 3.50.15 (sim 0.801) — lead-in: and Nala, tiger among men, was peerless in beauty upon the earth; in loveliness he seemed Kandarpa himself walking in embodied form.
+- 3.61.83 (sim 0.829) — forward: know me to be the wife of that bull among kings, famed as Damayantī, consumed with longing for the sight of my lord.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=50, verses 21–33; Sanskrit pp. 890–894; English md spreads pp. 891–895 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0882-0896.txt). Census: 13 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.50.20–31 mixed as noted. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

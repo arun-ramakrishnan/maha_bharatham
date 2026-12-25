@@ -167,8 +167,15 @@ Vulgate adhyāya 12 = BORI CE adhyāya 13, verified from the [BORI CE 3.13.101]�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.103 (sim 0.866) — self-resonance: Bhīma's proud words — he will not tremble; when he arrives, Bhīma shall slay him.
+- 3.12.101 (sim 0.859) — self-resonance: addressed by Bhīmasena, the shape-shifting rākṣasī spoke to the great-souled Bhīmasena.
+- 3.12.104 (sim 0.843) — self-resonance: overhearing their conversation, the vilest of the rākṣasas came rushing in dreadful form, roaring.
+- 3.158.68 (sim 0.856) — cross-echo: seeing the Rākṣasa exhausted and battered by Bhīma's arms, reeling and dizzy, Bhīmasena pressed him with redoubled vigor.
+- 3.158.67 (sim 0.847) — cross-echo: clenching his fist like a five-headed serpent, Bhīma struck the Rākṣasa on the neck with terrific force.
+- 3.36.21 (sim 0.842) — cross-echo: indignant Bhīmasena grew calm, restrained by his elder brother's counsel.
+- [kirmiravadhaparva_3_11_21-40.md](kirmiravadhaparva_3_11_21-40.md) § Story Analysis (katha lex) — cross-echo: a contest of claims rather than blows, as the illusion is stripped away and Kirmīra stands revealed as Baka's brother announcing his vendetta.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added character studies for Kṛṣṇa, Baka, Ghaṭotkaca, Rukmiṇī and Drupada; What comes next names 3.12.121–139.

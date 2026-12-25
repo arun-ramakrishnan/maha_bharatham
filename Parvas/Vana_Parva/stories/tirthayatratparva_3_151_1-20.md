@@ -158,8 +158,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 151 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.151.1 (sim 0.859) — self-resonance: Vaiśampāyana spoke: addressed thus, mighty-armed, majestic Bhīmasena bowed down in affection to his brother with a delightful smile.
+- 3.151.11 (sim 0.821) — self-resonance: Bhīma spoke: recount to me the reckoning of the ages and the conduct in age after age, the states of dharma as they decline through time.
+- 3.151.12 (sim 0.821) — self-resonance: Hanumān spoke: the foremost age is called Kṛta, wherein dharma is eternal; in that supreme age creatures lived in full righteousness.
+- 3.153.15 (sim 0.836) — cross-echo: addressed thus, Hanumān spoke to Bhīmasena: out of brotherhood and affection, I shall indeed do what is dear to you, O mighty-armed one.
+- 3.149.1 (sim 0.857) — cross-echo: Vaiśampāyana spoke: hearing those words of the wise king of monkeys, heroic Bhīmasena of measureless prowess replied in eager questioning.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `01_tirthayatratparva_3_151_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

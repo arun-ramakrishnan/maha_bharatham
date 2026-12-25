@@ -115,8 +115,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.127.41 (sim 0.852) — self-resonance: ten thousand padmas of cows, O great king, were given away by that great-souled monarch to the brahmins — so the ancient tale declares.
+- 3.127.44 (sim 0.846) — self-resonance: by that self-mastered monarch, O king, the fourfold orders of creatures were protected; and by his own righteousness the whole earth was upheld.
+- 3.127.43 (sim 0.828) — self-resonance: by him was crushed and slain with arrows the mighty lord of Gandhāra, sprung from the lunar race, who roared like a great lion in battle.
+- 3.127.46 (sim 0.807) — cross-echo: so too, O lord of kings, like King Māndhātṛ, practice righteousness and protect the earth, and you shall attain the same exalted station.
+- 3.130.11 (sim 0.848) — cross-echo: in the meantime, O king, a most dreadful drought arose, all-destroying, by which all moving and unmoving creatures were afflicted alike.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `04_tirthayatratparva_3_127_41-48.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -160,8 +160,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.21 (sim 0.851) — self-resonance: reaching Śataśauca, O ruler of men devoted to tīrthas, one attains the Pauṇḍarīka sacrifice and becomes utterly purified of sin.
+- 3.81.24 (sim 0.838) — self-resonance: that is the celebrated gateway of Kurukṣetra, O bull of the Bhāratas; having circumambulated it clockwise, one wins the fruit of the Kurukṣetra bath.
+- 3.81.25 (sim 0.831) — self-resonance: should bathe and worship the ancestors and gods at the confluence of the Puṣkaras, fashioned of old by Brahmā for the sacrifice.
+- 3.82.22 (sim 0.840) — cross-echo: to the southern side of the Goddess lies Rathāvarta, O lord of men; ascending there with faith and conquered senses, one wins heaven.
+- 3.81.8 (sim 0.832) — cross-echo: having gone to Kurukṣetra endowed with faith, O upholder of the Kurus, a mortal obtains the fruit of both the Rājasūya and the Aśvamedha.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

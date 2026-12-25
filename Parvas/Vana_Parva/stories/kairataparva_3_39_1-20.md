@@ -140,8 +140,13 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.39.1 (sim 0.857) — self-resonance: the ascetics had departed; there was Hara, bearer of the Pināka bow.
+- 3.39.3 (sim 0.835) — self-resonance: bow and arrows, venomous serpents as it were, rushed like wildfire.
+- 3.39.2 (sim 0.816) — self-resonance: in the guise of a Kirāta hunter, gleaming like gold, a tree-like figure.
+- 3.166.3 (sim 0.842) — cross-echo: the diadem-crowned hero, garlanded with celestial ornaments — Dhanañjaya.
+- 3.145.1 (sim 0.844) — cross-echo: those heroes of immeasurable might, with bows strung and ready, bearing quivers and arrows.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=39, verses 1–20; Sanskrit pp. 664, 666, 668, 670, English md spreads pp. 665, 667, 669, 671 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0658-0672.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 39 = BORI CE adhyāya 40. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

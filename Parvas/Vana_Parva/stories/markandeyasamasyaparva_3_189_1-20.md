@@ -158,8 +158,13 @@ Kumbhakonam Vulgate adhyāya 189 (Mārkaṇḍeyasamāsyāparva, “Tārkṣya-S
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.189.1 (sim 0.891) — self-resonance: hear the song of the Sarasvatī, questioned by the sage Tārkṣya.
+- 3.189.2 (sim 0.848) — self-resonance: the highest good for a mortal — acting how, does one not fall from righteousness?
+- 3.189.3 (sim 0.828) — self-resonance: how, by offering fire and worship in season, does righteousness never perish?
+- 3.186.9 (sim 0.834) — cross-echo: searching inquiry is worthy of you, foremost of speakers; all is to be known.
+- 3.203.65 (sim 0.831) — cross-echo: listen attentively to another discourse on dharma.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `29_markandeyasamasyaparva_3_189_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

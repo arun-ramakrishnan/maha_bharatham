@@ -150,8 +150,14 @@ Kumbhakonam Vulgate adhyāya 209, verses 21–40, correspond to BORI CE 3.197.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.209.22 (sim 0.878) — self-resonance: the Brahmin said: are Brahmins not more venerable, that you have made your husband greater than them? Living in the householder's order, you dare to slight Brahmins!
+- 3.209.34 (sim 0.866) — self-resonance: do not rage at me — I am a devoted wife, not to be slain like a crane! He who casts away anger and delusion, him the gods know to be a Brahmin.
+- 3.209.25 (sim 0.843) — self-resonance: the woman said: I am no crane, O Brahmin seer! Cast away your wrath, O man rich in austerity! Enraged though you are, what can you do to me with that angry gaze?
+- 3.209.49 (sim 0.837) — forward: the Brahmin said: I am well pleased with you — may blessings be upon you, O fair lady — and my wrath has departed! The rebuke you have spoken is for my supreme spiritual good.
+- 3.219.36 (sim 0.849) — cross-echo: the greatness of a devoted wife, the stature of the Brahmin, O best of men, and devoted service to mother and father — all this was proclaimed.
+- 3.208.2 (sim 0.842) — cross-echo: I wish to hear from you, O blessed Brahmin, the supreme greatness of women — expounded truthfully in all its subtlety and conformity with righteousness.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `24_markandeyasamasyaparva_3_209_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -155,8 +155,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 216 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.216.25 (sim 0.852) — self-resonance: meanwhile the fire diffused through the bodily tissues, fanned into motion by the wind, courses throughout the frame regulating the nutritive juices and tissues.
+- 3.216.21 (sim 0.846) — self-resonance: this internal fire is sustained by apāna and prāṇa, and from behind by samāna, each resorting to its own appointed course.
+- 3.216.27 (sim 0.846) — self-resonance: between apāna and udāna are positioned prāṇa and vyāna; harmoniously united with the bodily seat, the fire properly cooks all nourishment.
+- 3.216.23 (sim 0.832) — self-resonance: that single wind which operates across the triad of exertion, action, and physical strength is termed udāna by those versed in inner science.
+- 3.216.13 (sim 0.833) — lead-in: the Brāhmaṇa said: having entered the earthy bodily element, how does the internal fire subsist? And how does the vital wind operate through the specific.
+- 3.261.26 (sim 0.808) — cross-echo: the vital breaths spring from food, and the mind is fickle and hard to curb; one-pointedness of mind and senses is assuredly true austerity.
+- 3.223.4 (sim 0.799) — cross-echo: and Ūṣman, "Warmth", was born from heat itself; that Fire is perceived within all living beings. And the Fire named Manu effected the work of Prajāpati.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `42_markandeyasamasyaparva_3_216_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

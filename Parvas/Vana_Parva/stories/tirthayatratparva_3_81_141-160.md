@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.141 (sim 0.851) — self-resonance: and purifies one's lineage unto the seventh generation — of this there is no doubt. Next, O king of kings, one should go to the tīrtha renowned across the three worlds,
+- 3.81.145 (sim 0.844) — self-resonance: holy, they say, is Kurukṣetra; holier than Kurukṣetra is the Sarasvatī; holier than the Sarasvatī are its tīrthas; and holier than all its tīrthas is Pṛthūdaka!
+- 3.81.142 (sim 0.839) — self-resonance: known as Pṛthūdaka, belonging to Kārttikeya, O king; there one should perform ablution, devoted to worshipping the ancestors and gods.
+- 3.81.148 (sim 0.838) — self-resonance: there is no tīrtha holier than Pṛthūdaka, O upholder of the Kurus; it is sacrificial, it is pure, it is purifying — of this there is no doubt!
+- 3.81.146 (sim 0.832) — self-resonance: whoever casts off his own body at Pṛthūdaka, foremost of all tīrthas, absorbed in muttered prayer,
+- 3.81.153 (sim 0.818) — self-resonance: he also purifies his lineage unto the seventh generation, O bull of the Bhāratas. Right there too is the tīrtha Avatīrṇa, O upholder of Kuru's race,
+- 3.81.166 (sim 0.830) — forward: bathing at Kurutīrtha, celibate and master of his senses, purified in self from all sins, a man attains the world of Brahmā.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

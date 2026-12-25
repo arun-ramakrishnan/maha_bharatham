@@ -166,8 +166,15 @@ BORI CE mapping per the spread collation: vv.1–8 = BORI CE 3.68.1–8; v.9 = B
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.68.1 (sim 0.850) — self-resonance: Bṛhadaśva said: after a long lapse of time, a brahmin named Parṇāda returned to the city and spoke these words to Bhīma's daughter.
+- 3.68.5 (sim 0.838) — self-resonance: yet once I had been dismissed by the king, a certain man approached me in private — a servant of Ṛtuparṇa, Bāhuka by name.
+- 3.68.14 (sim 0.836) — self-resonance: hearing these words of Parṇāda, O lord of men, Damayantī, her eyes brimming with tears, drew near to her mother in secret and replied.
+- 3.68.19 (sim 0.827) — self-resonance: thereafter, when Parṇāda, foremost of brahmins, had rested, the radiant princess of Vidarbha honored him lavishly with wealth.
+- 3.68.20 (sim 0.829) — self-resonance: having honored him with abundant treasure, she spoke to him thus: when Nala has come hither, O brahmin, I shall bestow yet greater wealth upon you!
+- 3.68.24 (sim 0.817) — forward: go to the city of Ayodhyā, O Sudeva, and address King Ṛtuparṇa who dwells there with these words: desiring to take another husband.
+- 3.75.9 (sim 0.849) — cross-echo: Ṛtuparṇa too heard that Nala, who had gone disguised as Bāhuka, was reunited with Damayantī, and that lord of men rejoiced.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 68 --lo 1 --hi 20`). The extract flagged `missing_sk=[11]` (OCR marker gap supplied as store-cell fallback, quoted verbatim with marker). No store, OCR, COVERAGE, nav or helper files were edited in this session.

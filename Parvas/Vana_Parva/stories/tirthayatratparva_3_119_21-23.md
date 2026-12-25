@@ -87,8 +87,15 @@ BORI CE mapping per the spread collation: Adhyāya 119 Spread 5 (3.119.21–23),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.119.13 (sim 0.836) — lead-in: of Sarasvatī, the companies of Siddhas, Pūṣan, and whatever other immortals there are — all their sacred and enchanting sanctuaries did the king behold.
+- 3.119.21 (sim 0.887) — self-resonance: they too, returning the homage of all the Pārthas and duly honored by the sons of Pāṇḍu in turn, sat encircling Yudhiṣṭhira, O king, as the hosts of gods sit around Indra.
+- 3.119.22 (sim 0.899) — self-resonance: with serene mind, he recounted to Kṛṣṇa all the doings of their foes, their dwelling in the forest, and how Pārtha, son of the king of the immortals, had gone to Indra for weapons.
+- 3.185.16 (sim 0.876) — cross-echo: having duly honored the Pārthas, Kṛṣṇā, and their priest, the slayer of Madhu sat down beside King Yudhiṣṭhira and spoke to him in heartfelt praise:
+- 3.43.10 (sim 0.865) — cross-echo: then the gods together with the Gandharvas, the Siddhas, and the supreme sages joyfully paid homage to Pārtha of untiring deeds.
+- 3.185.7 (sim 0.859) — cross-echo: accompanied by Satyabhāmā, like Indra attended by Paulomī, Devakī's son approached, longing to behold the foremost of the Kurus.
+- 3.166.8 (sim 0.865) — cross-echo: exceedingly delighted, those sons of the Kuru king rendered unto Mātali supreme hospitality worthy of the king of the gods himself.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `08_tirthayatratparva_3_119_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

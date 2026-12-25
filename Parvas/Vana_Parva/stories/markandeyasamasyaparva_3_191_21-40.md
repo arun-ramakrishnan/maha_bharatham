@@ -152,8 +152,13 @@ Kumbhakonam Vulgate adhyāya 191, verses 21–40, correspond to BORI CE 3.186.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.23 (sim 0.847) — self-resonance: three thousand years of Tretā at the dawn, and hundreds of twilight years follows.
+- 3.191.22 (sim 0.838) — self-resonance: four thousand years of Kṛta preceding, with dawn hundreds closing the count.
+- 3.191.26 (sim 0.830) — self-resonance: dawn and twilight are of equal duration; once Kali has waned, Kṛta age returns.
+- 3.193.11 (sim 0.823) — cross-echo: three quarters of unrighteousness overruns the worlds; the dark tāmasa age has arrived.
+- 3.144.35 (sim 0.819) — cross-echo: in the old Kṛta Yuga the Primordial God assumed the office of Yama.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `35_markandeyasamasyaparva_3_191_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

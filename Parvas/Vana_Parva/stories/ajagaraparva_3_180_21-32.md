@@ -128,8 +128,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 180 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.180.21 (sim 0.829) — self-resonance: Bhīma's wondrous roars in the wilderness strike terror into all creatures.
+- 3.180.24 (sim 0.821) — self-resonance: the python's mountain-sized bulk, its coils marked with sun-and-moon discs.
+- 3.180.31 (sim 0.770) — self-resonance: equal to ten thousand elephants, yet once seized he loses his resolve.
+- 3.179.18 (sim 0.808) — lead-in: Vṛkodara meets a hunger-racked serpent in a mountain cavern, terrible as Death.
+- 3.314.40 (sim 0.811) — cross-echo: the colossal Yakṣa blazing like fire and sun, tall as a palmyra, akin to this monster's frame.
+- [kirmiravadhaparva_3_11_41-60.md](kirmiravadhaparva_3_11_41-60.md) § Storyline (katha sim 0.873) — cross-echo: Kirmīra's boast that he will digest Bhīma as Agastya digested Vātāpi, another monster's challenge to him.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `09_ajagaraparva_3_180_21-32.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

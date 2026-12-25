@@ -155,8 +155,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 218 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.218.5 (sim 0.864) — self-resonance: the hunter said: that you were directed unto me, O best of the twice-born, by that chaste wife devoted solely to her husband — surely she foresaw this aright, beyond all doubt.
+- 3.218.4 (sim 0.848) — self-resonance: the Brahmin said: recalling the words of that faithful, truthful wife rich in noble character, O keeper of strict vows, I indeed hold you to be endowed with sublime virtue.
+- 3.218.1 (sim 0.846) — self-resonance: Mārkaṇḍeya said: having thus introduced those two venerable elders — both his mother and his father — to the Brahmin, that righteous-souled hunter once again spoke to the twice-born guest.
+- 3.218.3 (sim 0.842) — self-resonance: that self-controlled, truth-abiding woman devoted to her husband's service declared to you: "A hunter dwelling in Mithilā — he will expound the laws of dharma unto you."
+- 3.218.22 (sim 0.829) — forward: the hunter said: Brahmins are never to be refused by me, O best of the twice-born; hear then, O sinless one, the whole story of what befell me in my former body.
+- 3.218.23 (sim 0.828) — forward: in a former life I was indeed a Brahmin, son of a noble twice-born father, a devoted student of the Vedas, deeply skilled and having crossed to the farther shore of the Vedāṅgas.
+- 3.209.45 (sim 0.832) — lead-in: if you do not truly know supreme righteousness, O twice-born Brahmin, then go to the city of Mithilā and question the righteous fowler there.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `46_markandeyasamasyaparva_3_218_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

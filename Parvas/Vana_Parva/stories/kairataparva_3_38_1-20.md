@@ -139,8 +139,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.38.5 (sim 0.840) — self-resonance: most wondrous, O sage of great wisdom, and hair-raising was the matchless battle that Arjuna — foremost of strikers, unconquered in combat — is famed to have waged.
+- 3.38.2 (sim 0.838) — self-resonance: how did that tiger among men, long-armed Dhanañjaya, radiant with fiery vigor, enter the unpeopled forest without a trace of fear.
+- 3.38.1 (sim 0.815) — self-resonance: Janamejaya said: O blessed sage, I long to hear in full detail this narrative of Pārtha of unwearied deeds, and how he won the celestial weapons.
+- 3.119.22 (sim 0.843) — cross-echo: with serene mind he recounted to Kṛṣṇa all the doings of their foes, their dwelling in the forest, and how Pārtha, son of the king of the immortals, had gone to Indra for weapons.
+- 3.46.23 (sim 0.823) — forward: assuming the guise of a Kirāta hunter, the Lord of all the gods, the matted-haired Bhagavān himself, fought with Phalguna to test his prowess.
+- 3.25.11 (sim 0.835) — cross-echo: though equal in majesty to Śakra, noble-hearted, and invincible in battle, he too renounced all pleasures and wandered in the forests.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=38, verses 1–20; Sanskrit pp. 650, 652, 654, 656, English md spreads pp. 651, 653, 655, 657 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0642-0656.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 38 = BORI CE adhyāya 39. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

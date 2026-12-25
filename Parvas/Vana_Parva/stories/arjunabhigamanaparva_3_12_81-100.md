@@ -163,8 +163,15 @@ Vulgate adhyāya 12 = BORI CE adhyāya 13, verified from the [BORI CE 3.13.81]�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.81 (sim 0.848) — self-resonance: fie upon Bhīmasena's strength and Pārtha's manhood, when Duryodhana lives on for even a moment.
+- 3.12.83 (sim 0.846) — self-resonance: that sinner cast fresh, virulent, hair-raising kālakūṭa poison, compounded to kill, into Bhīmasena's food.
+- 3.12.86 (sim 0.844) — self-resonance: Kaunteya awoke, snapping his bonds asunder, and rose up from the waters.
+- 3.12.70 (sim 0.832) — lead-in: fie upon Bhīmasena's strength and Pārtha's bow Gāṇḍīva, that the two could endure my outrage at the hands of wretches.
+- 3.181.5 (sim 0.832) — cross-echo: radiant Bhīmasena, fallen into the serpent's power, pondered the serpent's prodigious might.
+- 3.155.17 (sim 0.837) — cross-echo: seize him, bind him, hack him to pieces — let us cook and devour Bhīmasena, the roaring threat against him.
+- [arjunabhigamanaparva_3_12_101-120.md](arjunabhigamanaparva_3_12_101-120.md) § Story Analysis (katha lex) — forward: everything before Hiḍimbā — poison, river, snakes, fire — was Duryodhana killing by arrangement.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Arjuna (vv.81, 94) and Yudhiṣṭhira (v.94) character studies; corrected Bībhatsu back-carrier; What comes next names 3.12.101–120.

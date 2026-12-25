@@ -121,8 +121,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.38.22 (sim 0.828) — self-resonance: rejoicing in that lovely woodland tract, the great-minded hero of fierce radiance gave himself over to scorching austerity.
+- 3.38.26 (sim 0.828) — self-resonance: then the mighty-armed son of Pāṇḍu became one who feeds on air alone, standing with arms uplifted, wholly unsupported, poised upon the very tips of his toes.
+- 3.38.21 (sim 0.811) — self-resonance: beholding those rivers fringed with enchanting groves and brimming with pure, cool, crystal waters, the supreme chariot-warrior Arjuna felt his heart fill with delight.
+- 3.38.18 (sim 0.837) — lead-in: having traversed the tangled forest fastnesses into the precincts of the great mountain, Arjuna shone in splendor as he took up his dwelling upon the slopes of Himavat.
+- 3.37.78 (sim 0.832) — cross-echo: blazing with Brahmic splendor, tawny-hued, matted-haired, and emaciated — seeing Arjuna standing there, that sage of mighty austerity spoke to him.
+- 3.39.26 (sim 0.833) — forward: Arjuna said: relying upon Gāṇḍīva and iron shafts blazing like fire, I dwell in this vast forest like a second God of Fire.
+- [kairataparva_3_38_1-20.md](kairataparva_3_38_1-20.md) § Story Analysis (katha lex) — lead-in: the Kairātaparva opens with Janamejaya's eager question — he wants the whole story of Pārtha of unwearied deeds and how he won the celestial weapons.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=38, verses 21–35; Sanskrit pp. 658, 660, 662, English md spreads pp. 659, 661, 663 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0658-0672.txt). Census: 15 verses, 3 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 38 = BORI CE adhyāya 39. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

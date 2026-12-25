@@ -151,8 +151,14 @@ Kumbhakonam Vulgate adhyāya 208, verses 1–20, correspond to BORI CE 3.196.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.208.1 (sim 0.864) — self-resonance: Vaiśampāyana said: thereupon King Yudhiṣṭhira asked the intensely radiant Mārkaṇḍeya, O best of the Bharatas, a question concerning righteous duty that is most difficult to expound.
+- 3.208.2 (sim 0.837) — self-resonance: I wish to hear from you, O blessed Brahmin, the supreme greatness of women — expounded truthfully in all its subtlety and conformity with righteousness.
+- 3.208.3 (sim 0.821) — self-resonance: in this world, O Brahmin seer, O best of the virtuous, the gods are beheld directly before our eyes: the sun and the moon, the wind, the earth, and fire as well.
+- 3.294.4 (sim 0.830) — forward: hear, O King Yudhiṣṭhira, of the surpassing greatness of highborn women, and how all of it was attained in full by the royal maiden Sāvitrī.
+- 3.219.36 (sim 0.832) — cross-echo: the greatness of a devoted wife, the stature of the Brahmin, O best of men, and devoted service to mother and father — all this was proclaimed.
+- 3.203.81 (sim 0.841) — cross-echo: what is that purity by which a brāhmaṇa remains forever stainless? That I wish to hear, O deeply wise one, O best of the upholders of dharma.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `21_markandeyasamasyaparva_3_208_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

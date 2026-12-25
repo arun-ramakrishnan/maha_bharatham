@@ -153,8 +153,13 @@ Kumbhakonam Vulgate adhyāya 212, verses 1–20, correspond to BORI CE 3.200.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.212.3 (sim 0.886) — self-resonance: I strive earnestly, O Brāhmaṇa, to counteract this very fault; when a creature has already been struck down by destiny, I do not add my own act.
+- 3.212.1 (sim 0.879) — self-resonance: Mārkaṇḍeya said: then the righteous hunter spoke once more to that Brāhmaṇa, O Yudhiṣṭhira: undoubtedly, this occupation that I follow is mine by birth.
+- 3.212.5 (sim 0.871) — self-resonance: even those slain creatures whose flesh we sell, O twice-born one, themselves gain dharma through its rightful use as food when gods and guests are served.
+- 3.217.3 (sim 0.861) — cross-echo: the hunter said: behold now with your own eyes that visible righteousness of mine, O best of the twice-born.
+- 3.210.33 (sim 0.855) — cross-echo: I never myself slay animals, O Brahmin seer; it is boars and buffaloes already slain by others that I take up.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `32_markandeyasamasyaparva_3_212_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

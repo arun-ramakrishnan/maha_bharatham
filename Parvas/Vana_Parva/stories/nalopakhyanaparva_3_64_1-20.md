@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: vv.1–4 = BORI CE 3.64.1–4 one-to-o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.64.9 (sim 0.833) — self-resonance: Bṛhadaśva said: spoken to thus by him, Nala dwelt there greatly honored in Ṛtuparṇa's city alongside Vārṣṇeya and Jīvala.
+- 3.64.2 (sim 0.832) — self-resonance: he approached the king, declaring, "I am Bāhuka; in the driving of steeds, there is no one upon this earth who is my equal."
+- 3.64.1 (sim 0.827) — self-resonance: when that serpent had vanished from sight, Nala of Niṣadha set forth and entered the city of Ṛtuparṇa on the tenth day.
+- 3.64.5 (sim 0.817) — self-resonance: addressed thus by Nala, King Ṛtuparṇa, lord of men, gazed upon him with a greatly delighted heart, O sovereign of the earth, and spoke.
+- 3.64.13 (sim 0.830) — self-resonance: King Nala answered him: "A certain man of feeble wit possessed a dearly prized wife, and he was even more deeply devoted to her."
+- 3.65.1 (sim 0.836) — lead-in: Bṛhadaśva said: when Nala had been robbed of his kingdom and vanished from sight with his wife, King Bhīma pondered long and deeply together with his counselors.
+- [nalopakhyanaparva_3_49_41-60.md](nalopakhyanaparva_3_49_41-60.md) § Storyline (katha sim 0.845) — cross-echo: when the sage was rested and seated, mighty-armed Yudhiṣṭhira sat respectfully beside him, looked upon him, and spoke many piteous words about wealth and kingdom stolen at dice.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 64 --lo 1 --hi 20`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

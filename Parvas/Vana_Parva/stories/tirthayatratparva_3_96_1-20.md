@@ -163,8 +163,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.96.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.96.1 (sim 0.850) — self-resonance: Lomaśa said: then, O scion of Kuru, that sage Agastya went forth to solicit wealth from King Śrutarvan.
+- 3.96.3 (sim 0.807) — self-resonance: bringing him the guest-offering according to proper rite, the lord of the earth stood with joined palms in humble composure.
+- 3.96.4 (sim 0.796) — self-resonance: Agastya said: know that I have come to you seeking wealth, O lord of the earth; grant me a share.
+- 3.96.5 (sim 0.808) — self-resonance: Lomaśa said: thereupon the king laid before him the full account of his income and expenditure.
+- 3.96.8 (sim 0.830) — self-resonance: Bradhnaśva presented to them both the guest-offering and water for the feet; having obtained leave to speak.
+- 3.96.15 (sim 0.802) — self-resonance: Agastya said: know that we have come here desiring wealth, O lord of the earth; grant us a share.
+- 3.95.1 (sim 0.818) — cross-echo: Lomaśa said: when Agastya judged her fit for the householder's life, he approached the King of Vidarbha, lord of the earth.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `67_tirthayatratparva_3_96_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

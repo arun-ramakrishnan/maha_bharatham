@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation: vv.1–6 = BORI CE 3.60.1–6; v.7 is 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.60.1 (sim 0.848) — self-resonance: Bṛhadaśva said: when Nala had departed, O King, fair-hipped Damayantī, her weariness now eased, awoke terrified in the desolate forest.
+- 3.60.18 (sim 0.814) — self-resonance: lamenting thus, the wife of that great-souled king went searching for her husband through the forest haunted by wild beasts.
+- 3.60.2 (sim 0.806) — self-resonance: not seeing her husband anywhere, overcome with grief and pain, she cried aloud in terror to the Niṣadha king: "O Great King!"
+- 3.60.3 (sim 0.806) — self-resonance: "Alas, my lord! Alas, Great King! Alas, my husband, why do you forsake me? Alas, I am slain, I am undone, I am terrified in this lonely wood!"
+- 3.60.23 (sim 0.821) — forward: "Alas, my lord! Why do you not rush to save me, blameless as I am, being devoured here in this lonely forest by this monstrous serpent?"
+- 3.59.9 (sim 0.835) — lead-in: yet once Damayantī was asleep, O lord of men, King Nala — his heart churned by sorrow — could not sleep as he had in days of old.
+- 3.61.29 (sim 0.828) — forward: whom, stricken with grief and wasted by sorrow for your sake, can I ask, "Have you chanced to meet and see King Nala in this forest?"
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_60_1-20.md`.

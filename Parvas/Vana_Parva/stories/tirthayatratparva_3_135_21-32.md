@@ -139,8 +139,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.135.16 (sim 0.813) — lead-in: let the Brahmins of perfected learning, together with the king and his foremost priests, behold today.
+- 3.135.21 (sim 0.828) — self-resonance: hearing this in the presence of Brahmins, I have come today to expound the sacred disputation on Brahman.
+- 3.135.25 (sim 0.842) — self-resonance: Aṣṭāvakra said: he has never yet debated with the likes of me; that is why, acting the lion.
+- 3.135.22 (sim 0.814) — self-resonance: the King said: you aspire to defeat Bandin without knowing your opponent's power of speech.
+- 3.135.26 (sim 0.821) — self-resonance: the King said: he who knows the meaning of the wheel with six naves, twelve axles, twenty-four joints.
+- 3.135.27 (sim 0.813) — self-resonance: Aṣṭāvakra said: may that ever-moving wheel of twenty-four joints, six naves, twelve fellies.
+- 3.197.2 (sim 0.843) — cross-echo: you have recounted the greatness of Brāhmaṇas; now we wish to hear of the greatness of kings.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `20_tirthayatratparva_3_135_21-32.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

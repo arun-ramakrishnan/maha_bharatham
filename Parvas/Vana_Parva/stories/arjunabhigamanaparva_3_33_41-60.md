@@ -139,8 +139,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.33.42 (sim 0.850) — self-resonance: having duly apportioned dharma, artha and kāma in their proper seasons, the wise knower of time should serve them all.
+- 3.33.43 (sim 0.844) — self-resonance: either liberation is the supreme good for those who seek happiness, O king, or else resolve upon worldly attainment with all its proper means.
+- 3.33.51 (sim 0.831) — self-resonance: neither begging nor the livelihood of Vaiśyas and Śūdras is ordained for a Kṣatriya; his special dharma is innate, spirited might.
+- 3.4.8 (sim 0.842) — cross-echo: this threefold aim of life is rooted in righteousness, O lord of men, and sovereignty itself, the wise declare, has righteousness as its root.
+- 3.186.39 (sim 0.840) — cross-echo: those who practice righteousness first of all acquire wealth righteously in due season, take wives, and worship with Vedic sacrifices.
+- 3.31.39 (sim 0.835) — cross-echo: actions truly bear fruit in this world, and such is this ordinance of dharma which Brahmā proclaimed to his sons and which the sage Kāśyapa knows.
+- [arjunabhigamanaparva_3_33_21-40.md](arjunabhigamanaparva_3_33_21-40.md) § Story Analysis (katha lex) — lead-in: in this second part of Bhīma's speech, the attack on Yudhiṣṭhira becomes a positive doctrine of the three aims of life.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=33, verses 41–60; Sanskrit pp. 550, 552, 554, 556, English md spreads pp. 551, 553, 555, 557 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0546-0560.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 33 = BORI CE adhyāya 34. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

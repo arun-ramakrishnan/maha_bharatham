@@ -142,8 +142,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.37.2 (sim 0.825) — self-resonance: drawing aside in solitude the wise and renowned Arjuna, smiling gently with soothing words and touching him affectionately with his hand.
+- 3.37.4 (sim 0.826) — self-resonance: in Bhīṣma, Droṇa, Kṛpa, Karṇa and the son of Droṇa, in these five today stands established the fourfold science of archery.
+- 3.37.13 (sim 0.813) — self-resonance: in Indra reside all the divine weapons together; terrified of Vṛtra, the gods of old entrusted all their might to Śakra.
+- 3.37.28 (sim 0.823) — forward: having saluted him, those two heroes spoke to the son of Indra: all the divine weapons must be won from Vāsava — obtain the weapons, O Kaunteya.
+- 3.36.31 (sim 0.831) — lead-in: obtaining this lore, mighty-armed Arjuna shall accomplish his goal; for the sake of celestial weapons let him go forth to Mahendra and to Rudra.
+- 3.237.30 (sim 0.829) — cross-echo: Arjuna the ambidextrous archer, that bow Gāṇḍīva, and his celestial weapons — who on earth could withstand the combined blaze of those three?
+- [arjunabhigamanaparva_3_36_1-20.md](arjunabhigamanaparva_3_36_1-20.md) § Storyline (katha sim 0.890) — lead-in: Yudhiṣṭhira hears Bhīmasena and does not answer at once; sighing deeply he falls into reflection on who truly weighs future consequence.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=37, verses 1–20; Sanskrit pp. 612, 614, 616, 618, English md spreads pp. 613, 615, 617, 619 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0610-0624.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 37 = BORI CE adhyāya 38. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

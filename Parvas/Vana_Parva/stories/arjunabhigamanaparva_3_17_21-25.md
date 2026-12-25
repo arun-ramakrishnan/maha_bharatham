@@ -91,8 +91,15 @@ Vulgate adhyāya 17 = BORI CE adhyāya 18 (one ahead), markers on Sanskrit p. 30
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.17.23 (sim 0.847) — self-resonance: having pierced Rukmiṇī's son, Śālva roared a lion's roar, filling the entire earth with its reverberation.
+- 3.17.24 (sim 0.848) — self-resonance: as my son fell into a swoon, that wicked-souled foe swiftly loosed yet other shafts upon him.
+- 3.17.25 (sim 0.840) — self-resonance: overwhelmed and stunned by those many arrows, Pradyumna became utterly motionless upon the field.
+- 3.17.18 (sim 0.824) — lead-in: splitting his armor in an instant, that winged arrow entered his (Śālva's) chest; deeply struck, Śālva fell to the ground.
+- 3.19.26 (sim 0.849) — forward: rising up deeply dejected and sorely afflicted by Pradyumna's shafts, Śālva swiftly withdrew together with his army.
+- 3.19.14 (sim 0.849) — forward: that lord of Saubha once more loosed arrows of many kinds upon my son, Rukmiṇī's child.
+- [arjunabhigamanaparva_3_17_1-20.md](arjunabhigamanaparva_3_17_1-20.md) § Storyline (katha sim 0.887) — lead-in: Pradyumna mounts his golden chariot yoked with armoured steaming horses and raises his Makara standard.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=17, verses 21–25; Sanskrit p. 304, English md spread p. 305 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0290-0304.txt). Census: 5 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.18.20–3.18.24. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

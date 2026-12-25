@@ -86,8 +86,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 157 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.157.21 (sim 0.924) — self-resonance: surrounded by all his brothers headed by Bhīmasena, together with Pāñcālī and the Brahmins, he dwelt there then in supreme happiness.
+- 3.157.1 (sim 0.857) — lead-in: Vaiśampāyana said: as King Dharma Yudhiṣṭhira dwelt there, he summoned his assembled brothers together with the Brahmins and spoke thus:
+- 3.157.14 (sim 0.848) — lead-in: return by this very path, O king, just as you came, to the sanctuary of Nara and Nārāyaṇa renowned as Badarī.
+- 3.153.2 (sim 0.882) — cross-echo: embraced by his elder brother, O Bhārata, Bhīma's weariness vanished in an instant, and all things turned auspicious for him.
+- 3.155.1 (sim 0.868) — cross-echo: Bhīma said: I am the Pāṇḍava Bhīmasena, next in birth after King Dharma; together with my brothers, O Rākṣasas, I have come to spacious Badarī.
+- 3.183.52 (sim 0.868) — cross-echo: yet beholding mighty Bhīma delivered from peril, the Pāṇḍavas gave themselves up to joy and roamed happily, filled with gladness.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `15_tirthayatratparva_3_157_21-21.prompt.txt`, using the verbatim store cell from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -181,8 +181,14 @@ BORI numbering is discontinuous across this block: Vulgate 61–63 equal BORI CE
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.3.61 (sim 0.823) — self-resonance: having received the boon, the lord radiant as the Sun bestows on the Brahmins every desire of their hearts.
+- 3.3.63 (sim 0.810) — self-resonance: after auspicious blessings, the Pāṇḍavas with Dhaumya and hosts of Brahmins depart for the Kāmyaka forest.
+- 3.3.68 (sim 0.807) — self-resonance: the invitation to hear the hundred and eight names imparted by Dhaumya to the great-souled Pārtha.
+- 3.3.51 (sim 0.808) — lead-in: the Day-Maker revealed, pleased by hymns chanted standing neck-deep in water, before the gift is made public here.
+- 3.263.2 (sim 0.815) — forward: the Brahmins gratified with the Sun's inexhaustible nourishment until Draupadī's own meal ends the supply.
+- [kirmiravadhaparva_3_3_41-60.md](kirmiravadhaparva_3_3_41-60.md) § Storyline (katha sim 0.901) — lead-in: the preceding hymn segment hailing Sūrya as the beginning and end of Brahmā's day and the twelvefold Sun.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 3, verses 61–80 (store cells verbatim; store census for the adhyāya: 89 verses, max 89) + md spread `Adhyayas_1_315.md` pages 83–89 (Spreads 13–16) + OCR chunk `even_0082-0096.txt` (pages 82, 84, 86, 88). Source extraction (`render_extract.py --parva 3 --adhyaya 3 --lo 61 --hi 80`) reports `gaps: none` (missing_en=[], missing_sk=[], mismatch_vs_store=[], gloss_mismatch=[]). No store repairs were made; the printed OCR corruptions listed in the Recension note are kept verbatim, not corrected. Grammar gate on this file: PASS, mismatch=0, coverage 100.0% (floor 90%); agree=180, no_parse=34, lacuna=1, limitation=1, of-parsed=99.4%. The no_parse tokens are unresolved sandhi compounds and OCR/prefixed forms the parser's dictionary lacks (e.g. मनोभिलषितान्, विधिमन्त्रप्रमाणतः, अद्भुतविक्रमम्, नाम्रामष्टोत्तरं, and garbled forms such as चाग्िरैन्धन), and are not defects; the single limitation and single lacuna are recorded parser gaps. One gate triage label fix was applied before the final run: the vocative token was relabelled from भगवान् to भगवन् (66), the correct vocative singular of the stem भगवत्, printed in sandhi as भगवन्नास्ति. Blockquote audit (`render_resync.py --parva 3`): exact-match 221, drifted 0. Bulk judge not run; status stays draft.

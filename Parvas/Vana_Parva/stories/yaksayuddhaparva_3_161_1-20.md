@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 161 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.161.1 (sim 0.818) — self-resonance: Janamejaya spoke: at that hermitage of Ārṣṭiṣeṇa, those foremost forebears of mine, the great-souled sons of Pāṇḍu.
+- 3.161.2 (sim 0.818) — self-resonance: how long a time did they dwell upon Mount Gandhamādana?
+- 3.161.4 (sim 0.815) — self-resonance: and recount to me in full the prowess of Bhīmasena, whatever that mighty-armed hero performed upon that Himālayan peak.
+- 3.161.5 (sim 0.826) — self-resonance: did he not indeed fight a battle again with the Yakṣas, O best of twice-born, while dwelling upon that mountain?
+- 3.161.6 (sim 0.830) — self-resonance: did they have a meeting with Vaiśravaṇa? For the Giver of Wealth comes thither, just as Ārṣṭiṣeṇa declared.
+- 3.161.52 (sim 0.807) — forward: with mace, sword, and bow in hand, having cast away all care for life, mighty-armed Bhīmasena.
+- 3.158.1 (sim 0.825) — cross-echo: Vaiśampāyana said: while the Pāṇḍavas dwelt there in full trust upon the king of mountains together with the twins.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `28_yaksayuddhaparva_3_161_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

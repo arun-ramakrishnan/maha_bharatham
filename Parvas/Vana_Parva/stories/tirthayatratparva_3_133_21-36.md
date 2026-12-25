@@ -157,8 +157,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.133.27 (sim 0.822) — self-resonance: Lomaśa said: then that king, supreme knower of righteousness, slicing off his own flesh, weighed it against the dove in the great scales.
+- 3.133.28 (sim 0.845) — self-resonance: yet as it was weighed, the dove outweighed the flesh; again and again King Uśīnara cut off his flesh and placed it in the balance.
+- 3.133.24 (sim 0.840) — self-resonance: the hawk said: O Uśīnara, lord of men, if you have such affection for this dove, cut off flesh from your own body equal in weight to the bird.
+- 3.200.20 (sim 0.854) — cross-echo: the hawk said: cut off your own flesh from your right thigh, O king, equal in weight to the dove, and give it me in place of the bird.
+- 3.132.23 (sim 0.831) — cross-echo: wishing to prove the great-souled Uśīnara, those two givers of boons approached his sacrifice — Indra becoming a hawk and Agni a dove.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `16_tirthayatratparva_3_133_21-36.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

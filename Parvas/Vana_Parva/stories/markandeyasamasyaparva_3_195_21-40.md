@@ -159,8 +159,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 195 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.195.23 (sim 0.852) — self-resonance: thereupon the minister had a waterless pleasure-wood laid out, filled with stately trees and abundant roots, flowers, and fruits.
+- 3.195.21 (sim 0.841) — self-resonance: then the chief minister questioned the women who attended closely upon the king: what manner of affair is taking place here?
+- 3.195.24 (sim 0.835) — self-resonance: at his word, the king entered that grove together with his queen; and as he sported with her one day in that delightful wood, he beheld the stepped well.
+- 3.196.12 (sim 0.838) — cross-echo: then descending upon the lovely earth, O king, Śatakratu came to a charming, auspicious tract thick with forests and hermitages.
+- 3.78.13 (sim 0.831) — cross-echo: empty indeed I behold this earth on every side, and even this forest of many wonders with its blossoming trees.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `53_markandeyasamasyaparva_3_195_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

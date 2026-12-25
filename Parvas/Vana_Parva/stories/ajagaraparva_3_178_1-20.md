@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 178 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.178.1 (sim 0.831) — self-resonance: Janamejaya asks what the Pārthas did thereafter, once that master of weapons, foremost of chariot-warriors, had returned from the abode of Vṛtra's Slayer.
+- 3.178.2 (sim 0.854) — self-resonance: in those very forests the heroic kings dwelt together with Indra-like Arjuna, sporting upon that enchanting prince of mountains within the pleasure-groves of the Lord of Wealth.
+- 3.178.5 (sim 0.818) — self-resonance: reunited with Pārtha, they dwelt there four years as though a single night; together with the six preceding years, ten years passed auspiciously.
+- 3.49.2 (sim 0.830) — cross-echo: when the great-souled Pārtha had departed to the world of Śakra for the sake of celestial weapons, those bulls among the Bharatas dwelt with Kṛṣṇā in the Kāmyaka forest.
+- 3.240.13 (sim 0.823) — cross-echo: mighty-armed Dhanañjaya has dwelt in Indra's heaven, obtained celestial weapons, and returned from there to the forest.
+- 3.158.1 (sim 0.830) — cross-echo: while the Pāṇḍavas dwelt trustingly on that mountain king together with the twice-born, longing for Arjuna's return.
+- [tirthayatratparva_3_120_1-20.md](tirthayatratparva_3_120_1-20.md) § Storyline (katha sim 0.891) — cross-echo: Janamejaya asks what the Pāṇḍavas and the Vṛṣṇis did, and what conversations passed among them, having met at the sacred ford of Prabhāsa.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `04_ajagaraparva_3_178_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

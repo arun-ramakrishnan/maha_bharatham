@@ -90,8 +90,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 178 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.178.22 (sim 0.881) — self-resonance: Lomaśa with gladdened heart instructs them as they set forth, like a father his sons, and proclaims their victory.
+- 3.178.21 (sim 0.868) — self-resonance: surrounded by younger brothers and the twice-born, he turns back along that very path and Ghaṭotkaca bears them in troops across the mountain cascades.
+- 3.178.23 (sim 0.851) — self-resonance: instructed likewise by Ārṣṭiṣeṇa, the Pārthas press onward beholding lovely sacred fords and penance-groves.
+- 3.166.9 (sim 0.856) — cross-echo: Mātali blesses those Pārthas, instructing them as a father instructs his sons, before departing in his radiant chariot.
+- 3.147.12 (sim 0.851) — cross-echo: Ghaṭotkaca bears Kṛṣṇā in the midst of the Pāṇḍavas while the other rākṣasas carry the Pāṇḍava brothers.
+- 3.91.2 (sim 0.854) — lead-in: you are going to the sacred fords together with your brothers and accompanied by the great-souled celestial sage Lomaśa.
+- [tirthayatratparva_3_147_1-20.md](tirthayatratparva_3_147_1-20.md) § Story Analysis (katha lex) — lead-in: Yudhiṣṭhira proposes Bhīma summon Ghaṭotkaca, strong enough to carry Draupadī to Gandhamādana, the bearing this block resumes.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `05_ajagaraparva_3_178_21-23.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

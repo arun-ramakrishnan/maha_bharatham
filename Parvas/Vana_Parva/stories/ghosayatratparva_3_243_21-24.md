@@ -85,8 +85,14 @@ Kumbhakonam Vulgate adhyāya 243, verses 21–24, correspond to BORI CE 3.243.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.243.24 (sim 0.868) — self-resonance: to Bhīmasena speaking thus in a harsh, discordant voice, the king replied: this is no time for bitter words.
+- 3.243.23 (sim 0.848) — self-resonance: unrighteousness was indeed committed by the one who devised this scheme; yet the sons of Kuntī are free from cruelty — this I declare to you face to face.
+- 3.243.22 (sim 0.848) — self-resonance: whoever follows the ways of that unrighteous, evil-souled Kaurava is bound to witness his own humiliation.
+- 3.243.15 (sim 0.829) — lead-in: to those aged ministers of Duryodhana, so distressed, piteous, and begging Yudhiṣṭhira for mercy, Bhīmasena spoke.
+- 3.36.21 (sim 0.856) — cross-echo: understanding these words, the fiercely indignant Bhīmasena grew calm, restrained by his elder brother's counsel.
+- 3.27.21 (sim 0.848) — cross-echo: beholding unyielding Bhīmasena performing menial tasks with his own hands — he who deserves ease, now plunged in misery — why do you look on indifferently?
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `43_ghosayatratparva_3_243_21-24.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

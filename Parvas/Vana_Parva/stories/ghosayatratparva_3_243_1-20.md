@@ -158,8 +158,15 @@ Kumbhakonam Vulgate adhyāya 243, verses 1–20, correspond to BORI CE 3.243.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.243.1 (sim 0.859) — self-resonance: when the mighty chariot-warrior Karṇa was broken by the Gandharvas, O great king, the entire host fled headlong right before Dhṛtarāṣṭra's son's eyes.
+- 3.243.6 (sim 0.829) — self-resonance: rushing upon Duryodhana as he fell chariotless to the earth, mighty-armed Citrasena seized him alive.
+- 3.243.12 (sim 0.830) — self-resonance: the soldiers cried: mighty-armed Pārthas! the handsome, mighty king, son of Dhṛtarāṣṭra, is being carried off by the Gandharvas — pursue him.
+- 3.242.18 (sim 0.835) — lead-in: then King Duryodhana, Śakuni son of Subala, Duḥśāsana, Vikarṇa, and the other sons of Dhṛtarāṣṭra assailed that host in chariots thundering like Garuḍa's wings.
+- 3.242.20 (sim 0.824) — lead-in: with a mighty array of chariots and swift chariot-maneuvers, the Gandharvas sought to surround Vaikartana and checked them; then all the Gandharvas swooped down upon the Kaurava.
+- 3.242.15 (sim 0.825) — lead-in: felling the heads of the Gandharvas, that great chariot-warrior scattered Citrasena's entire host in a single instant.
+- [kirmiravadhaparva_3_11_61-75.md](kirmiravadhaparva_3_11_61-75.md) § Storyline (katha sim 0.848) — cross-echo: perceiving him utterly exhausted, Vṛkodara binds him fast with his two arms.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `42_ghosayatratparva_3_243_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

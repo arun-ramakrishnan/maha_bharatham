@@ -140,8 +140,15 @@ Vulgate adhyāya 22 = BORI CE adhyāya 23 (one ahead), markers on Sanskrit pp. 3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.22.44 (sim 0.850) — self-resonance: having spoken thus to the Kuru king, mighty-armed radiant Puruṣottama, slayer of Madhu, took leave of the Pāṇḍavas to depart.
+- 3.22.47 (sim 0.840) — self-resonance: Kṛṣṇa placed Subhadrā and Abhimanyu upon his golden chariot and mounted it himself, revered by all the Pāṇḍavas.
+- 3.236.18 (sim 0.832) — cross-echo: Satyabhāmā ascended Śauri's chariot, and he, consoling Draupadī, bade farewell to the Pāṇḍavas and sped away.
+- 3.78.28 (sim 0.832) — cross-echo: Subhadrā carried off with Vasudeva's consent, after single-handedly defeating the assembled Yādavas in battle.
+- 3.121.22 (sim 0.833) — cross-echo: let Abhimanyu rule the earth until great-souled Yudhiṣṭhira completes the vow spoken at the dice-match.
+- 3.185.16 (sim 0.831) — lead-in: having duly honored the Pārthas, Kṛṣṇā and their priest, the slayer of Madhu sat beside King Yudhiṣṭhira and spoke in heartfelt praise.
+- [arjunabhigamanaparva_3_23_1-16.md](arjunabhigamanaparva_3_23_1-16.md) § Storyline (katha sim 0.884) — forward: when the lord of the Daśārhas had departed, Yudhiṣṭhira, Bhīma, Arjuna, the twins, Kṛṣṇā and their purohita mounted their chariots and set forth together.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added Śālva, Bhīma, Arjuna and Dhaumya character studies; corrected Yudhiṣṭhira study — Kṛṣṇa consoles him at v48 (removed "consoling host").

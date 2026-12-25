@@ -157,8 +157,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 192 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.192.41 (sim 0.863) — self-resonance: thus throughout this entire span of time I abide right here, O best of sages — ageless though wearing the form of a child — until Brahmā awakens.
+- 3.192.45 (sim 0.849) — self-resonance: therefore I swiftly sent you forth from my mouth, O Brahmin-sage, and revealed to you my own Self, hard to comprehend even for gods and Asuras.
+- 3.192.42 (sim 0.832) — self-resonance: in the form of Brahmā, well pleased again and again, I bestowed a boon upon you, O foremost of Brahmins.
+- 3.218.23 (sim 0.848) — cross-echo: in a former life I was indeed a Brahmin, son of a noble twice-born father, a devoted student of the Vedas, deeply skilled.
+- 3.219.37 (sim 0.832) — cross-echo: most wondrous is this incomparable narrative of righteousness, O Brahmin, which you have recounted.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `44_markandeyasamasyaparva_3_192_41-58.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

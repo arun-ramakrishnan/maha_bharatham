@@ -114,8 +114,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 173 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.173.24 (sim 0.858) — self-resonance: "Today, by a counter-illusion of divine weapons, I shall shatter this terrible sorcery of theirs and this fierce darkness — fear not, O charioteer, be steadfast!"
+- 3.173.25 (sim 0.858) — self-resonance: having spoken thus, O lord of men, I unleashed a weapon-illusion — the bewildering Mohinī — for the welfare of the dwellers of heaven.
+- 3.173.22 (sim 0.857) — self-resonance: hearing those words of his, I steadied myself by my own self, resolving to confound that vast sorcerous power of the Dānavas.
+- 3.173.23 (sim 0.857) — self-resonance: I spoke to the frightened Mātali: "Behold the strength of my two arms, the might of my celestial weapons, and the power of my bow Gāṇḍīva!"
+- 3.173.30 (sim 0.847) — self-resonance: while that battle spelling the doom of the Nivātakavacas raged on, all at once I could no longer see any of the Dānavas — every one of them shrouded in sorcery.
+- 3.172.29 (sim 0.845) — lead-in: their bodies cleft a hundredfold and the vigor of their weapons exhausted, the Nivātakavacas then began to fight me with sorcerous illusion.
+- 3.174.12 (sim 0.843) — forward: seeing that I was stricken with fear, he spoke these words to me: "Arjuna, O Arjuna, fear not! Unleash the Thunderbolt weapon!"
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `58_nivatakavacayuddhaparva_3_173_21-30.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -92,8 +92,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.130.17; v.22 = 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.132.3 (sim 0.838) — lead-in: behold this lovely, divine, and swift-flowing river, the Sarasvatī; and this, O lord of the people, is the place named Vinaśana.
+- 3.132.21 (sim 0.840) — self-resonance: here are the Jalā and Upajalā rivers on either side of the Yamunā, where Uśīnara sacrificed and surpassed even Vāsava.
+- 3.132.22 (sim 0.831) — self-resonance: to that god-like assembly of his, O lord of the people, both Vāsava and Agni came, O Bhārata.
+- 3.132.23 (sim 0.846) — self-resonance: wishing to prove the great-souled Uśīnara, those two givers of boons approached his sacrifice — Indra becoming a hawk.
+- 3.132.5 (sim 0.810) — self-resonance: and this is Camasodbheda, where the Sarasvatī becomes visible once more.
+- 3.132.18 (sim 0.807) — self-resonance: here is Lake Kuśavān, where grows the water-born lotus.
+- 3.200.6 (sim 0.851) — cross-echo: then the dove spoke to the king: in fear of the hawk I take refuge with you for the saving of my life.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `14_tirthayatratparva_3_132_21-24.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

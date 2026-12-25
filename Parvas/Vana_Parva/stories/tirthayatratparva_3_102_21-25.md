@@ -93,8 +93,13 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.101.13; v.22 = 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.102.21 (sim 0.861) — self-resonance: approaching that unshaken, great-souled son of Mitra and Varuṇa, a very storehouse of austerity abiding in his hermitage, the gods drew near.
+- 3.102.24 (sim 0.845) — self-resonance: when the world was enveloped in darkness and creatures were afflicted by death, reaching you alone as their protector, they were saved.
+- 3.102.22 (sim 0.835) — self-resonance: the gods said: of old you were the refuge of the worlds tormented by Nahuṣa; for the sake of the worlds that thorn in the side was removed by you.
+- 3.152.11 (sim 0.851) — cross-echo: Vaiśaṃpāyana said: seeing that wondrous and exceedingly awesome frame of Hanumān, towering like Mount Vindhya, Bhīmasena was filled with wonder.
+- 3.102.23 (sim 0.831) — cross-echo: Mount Vindhya, who swelled up in wrath into the sky to block the course of the sun, does not transgress your word, O sage.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `03_tirthayatratparva_3_102_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -130,8 +130,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 153 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.153.21 (sim 0.829) — self-resonance: remembering his brother's form and splendor unmatched on earth, and meditating on the majesty and might.
+- 3.153.25 (sim 0.824) — self-resonance: beholding along the path the forest alive with stags of darting glances accompanied by their does.
+- 3.153.26 (sim 0.835) — self-resonance: haunted by wild buffaloes, boars, and tigers, that mountain was fearlessly penetrated by Bhīma.
+- 3.153.32 (sim 0.826) — self-resonance: within that river the great-hearted hero beheld the vast Saugandhika lotus grove.
+- 3.153.29 (sim 0.789) — self-resonance: his mind and gaze lingering upon the blossoming mountain ridges, yet bearing Draupadī's words as his sole provision.
+- 3.24.20 (sim 0.829) — cross-echo: approaching the enchanting river Bhogavatī, he beheld in that forest — the dwelling of upholders of dharma — countless throngs.
+- 3.263.1 (sim 0.829) — cross-echo: Janamejaya said: while those great-souled Pāṇḍavas were dwelling thus in the forest, delighting in varied sacred narratives.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `08_tirthayatratparva_3_153_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

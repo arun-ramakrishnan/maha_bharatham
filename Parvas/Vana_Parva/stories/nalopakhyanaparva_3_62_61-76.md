@@ -160,8 +160,15 @@ BORI CE mapping per the spread collation: store vv.61–63 = CE 3.62.31–33; st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.62.61 (sim 0.865) — self-resonance: "Clad in a single cloth, following after him who was naked and senseless as one deranged, I passed many nights without ever closing my eyes in sleep."
+- 3.62.62 (sim 0.849) — self-resonance: "Then, after many days, leaving me asleep somewhere in the woods, he severed half of my garment and abandoned me, though I was blameless."
+- 3.62.63 (sim 0.830) — self-resonance: "Searching for that husband, burning with grief day and night, I cannot find my godlike beloved, the lord of my life."
+- 3.62.68 (sim 0.837) — self-resonance: hearing the queen-mother's words, Damayantī replied: "I can consent to dwell with you only upon fixed terms, O mother of heroes."
+- 3.62.59 (sim 0.846) — lead-in: "Covered in a single garment and distraught as though mad, I too followed my husband into the woods, consoling him as he went."
+- 3.62.64 (sim 0.847) — self-resonance: having spoken thus to the queen-mother, that faultless-limbed princess stood trembling and deeply afflicted, her eyes brimming with tears.
+- 3.62.75 (sim 0.815) — self-resonance: then Sunandā, filled with great delight, returned to her own apartments taking Damayantī with her, attended by her circle of companions.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_62_61-76.md`.

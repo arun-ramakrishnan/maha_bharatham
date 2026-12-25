@@ -151,8 +151,13 @@ Kumbhakonam Vulgate adhyāya 191, verses 101–120, correspond to BORI CE 3.186.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.191.102 (sim 0.851) — self-resonance: entered into His belly, he beheld the entire earth teeming with kingdoms and cities.
+- 3.191.107 (sim 0.844) — self-resonance: rivers in countless numbers flow over the earth — he beheld them wandering within the belly.
+- 3.191.106 (sim 0.839) — self-resonance: he saw the Vitastā, the Kāverī, the Tuṅgabhadrā, the Kṛṣṇaveṇī, the Kamalā, the Śoṇa.
+- 3.224.5 (sim 0.841) — cross-echo: the Child of the Waters, eater of beings, declared him lord of the earth.
+- 3.176.14 (sim 0.838) — cross-echo: behold the entire garlanded earth-goddess, conquered and delivered unto me by you, Kaunteya.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `39_markandeyasamasyaparva_3_191_101-120.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

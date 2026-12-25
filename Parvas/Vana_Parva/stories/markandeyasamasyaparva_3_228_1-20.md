@@ -161,8 +161,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 228): vv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.228.1 (sim 0.847) — self-resonance: Mārkaṇḍeya said: upon the birth of that great-spirited, mighty Mahāsena, dreadful portents of manifold forms arose on every side.
+- 3.228.8 (sim 0.886) — self-resonance: then the Seven Sages, hearing that a son of mighty splendor had been born, abandoned those six wives, sparing only Arundhatī.
+- 3.228.9 (sim 0.832) — self-resonance: again and again Svāhā said to the Seven Sages, O king: this child is my son — I am the cause, not thus as you believe!
+- 3.229.1 (sim 0.863) — cross-echo: Mārkaṇḍeya said: then, having adopted Skanda as their son, the host of Mothers departed: Kākī, Halimā, Mātā, and Halī.
+- 3.230.1 (sim 0.841) — cross-echo: Mārkaṇḍeya said: then the six goddesses, wives of the Seven Seers, approached Mahāsena, who was graced with splendour and radiance.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `06_markandeyasamasyaparva_3_228_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

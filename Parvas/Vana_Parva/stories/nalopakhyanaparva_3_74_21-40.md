@@ -165,8 +165,13 @@ BORI CE mapping per the spread collation: vv.21–30 = BORI CE 3.74.15–24 (the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.74.22 (sim 0.860) — self-resonance: that my kingdom was lost — I did not bring that about of my own will; it was Kali's doing, O timid one, and Kali possessed me.
+- 3.74.21 (sim 0.826) — self-resonance: I am Nala, O lady of ample hips, who departed leaving you behind; possessed by Kali, O gentle one, I wandered in misery.
+- 3.74.36 (sim 0.837) — self-resonance: and even so, O protector of the earth, let these two feet of yours accept my devotion; by this truth let me touch the ground in salutation.
+- 3.55.14 (sim 0.852) — cross-echo: I have no strength to restrain my wrath! I shall enter and dwell within Nala, O Dvāpara — thus Kali vowed in hatred of the happy king.
+- 3.76.21 (sim 0.857) — cross-echo: all this kingdom is mine, untroubled and cleared of thorns! You are not fit even to look upon Vaidarbhī, O vilest of kin.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 74 --lo 21 --hi 40`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

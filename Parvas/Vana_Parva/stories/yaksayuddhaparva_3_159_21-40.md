@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 159 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.159.21 (sim 0.805) — self-resonance: approaching that righteous royal sage Vṛṣaparvan, those subduers of foes, the Pāṇḍavas, free from fatigue.
+- 3.159.22 (sim 0.813) — self-resonance: that royal sage welcomed those bulls of the Bharatas as his own sons.
+- 3.159.24 (sim 0.840) — self-resonance: one by one they commended those Brāhmaṇas to Vṛṣaparvan, well-honored as kinsmen and held as a sacred trust.
+- 3.159.25 (sim 0.814) — self-resonance: then, O king, the Pāṇḍavas deposited their sacrificial vessels, jewels, and ornaments within the hermitage.
+- 3.159.26 (sim 0.817) — self-resonance: wise in past and future, skilled and knowing all Dharma, that righteous sage instructed those bulls of the Bharatas.
+- 3.159.29 (sim 0.806) — self-resonance: having escorted the sons of Kuntī, cheered them with blessings, and pointed out the path.
+- 3.97.36 (sim 0.834) — cross-echo: thus was the Brahmin-slaying, wicked-minded Vātāpi, scion of Prahlāda's line, destroyed by the great-souled Agastya, O king.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `21_yaksayuddhaparva_3_159_21-40.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

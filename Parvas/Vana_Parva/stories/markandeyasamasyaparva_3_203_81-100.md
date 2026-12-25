@@ -160,8 +160,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, pag
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.82 (sim 0.842) — self-resonance: purity of speech and action consists in devotion to the twice-born and in following the path of the good.
+- 3.203.81 (sim 0.837) — self-resonance: Yudhiṣṭhira asked: what is the purity of a brahmana, that he may forever be stainless and faultless?
+- 3.203.84 (sim 0.815) — self-resonance: purified, the goddess was freed from stain and did not sink down.
+- 3.219.37 (sim 0.839) — cross-echo: most wondrous is this incomparable narrative of righteousness, O Brahmin, which you have recounted.
+- 3.161.15 (sim 0.831) — cross-echo: the pure-souled, under strict vows, came to behold the Pāṇḍavas in the forest.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `09_markandeyasamasyaparva_3_203_81-100.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -131,8 +131,15 @@ Vulgate 3.19.1–20 = BORI CE 3.20.1–20 (chapter +1, verse numbers unchanged; 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.19.1 (sim 0.849) — self-resonance: the charioteer's son immediately spoke smooth and gentle words to Pradyumna in the midst of battle.
+- 3.19.2 (sim 0.845) — self-resonance: no fear troubles me as I guide the steeds; I too know the art of war of the Vṛṣṇis.
+- 3.19.17 (sim 0.821) — self-resonance: perceiving that mighty Daitya missile being invoked, Pradyumna cut it apart mid-air with a Brahmāstra.
+- 3.19.22 (sim 0.822) — forward: those two delivered the command of the dwellers in heaven: King Śālva is by no means to be slain by you.
+- 3.18.5 (sim 0.839) — cross-echo: son of a charioteer, why do you turn your face away? This is never declared the code of Vṛṣṇi heroes.
+- 3.17.1 (sim 0.852) — cross-echo: Rukmiṇī's son mounted his golden chariot yoked with armored steeds.
+- [arjunabhigamanaparva_3_18_1-20.md](arjunabhigamanaparva_3_18_1-20.md) § Storyline (katha sim 0.884) — lead-in: Pradyumna motionless, the Vṛṣṇis tremble with resolve shattered while Śālva exults, until his well-trained charioteer Dāruka steps in.
 ### Pipeline note
 
 Sources: store `Parvas/database/shlokas.duckdb` (`shlokas`, parva 3, adhyaya 19, vv. 1–20; Sanskrit pp. 320, 322, 324, 326); English/BORI spread `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md` pp. 321, 323, 325, 327; Sanskrit OCR chunks `Parvas/Vana_Parva/ocr_sanskrit/even_0306-0320.txt`, `even_0322-0336.txt`. Census: 20 verses in 4 groups; story_check and grammar gates run on this draft before stabilising. Bulk judge not run.

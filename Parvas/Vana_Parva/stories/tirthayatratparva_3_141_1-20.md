@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation (spreads 1–4, pages 2250–2257 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.141.1 (sim 0.825) — self-resonance: Lomaśa said: you have passed beyond Uśīrabīja, Maināka, and Mount Śveta, O Bhārata, as well as the dark peak Kālaśaila.
+- 3.141.4 (sim 0.835) — self-resonance: you shall behold this pleasure-ground of the gods, marked by battle-scars, for you have crossed beyond Mount Kālaśaila.
+- 3.141.5 (sim 0.837) — self-resonance: now we shall enter Mount Śveta and Mount Mandara, where dwell the yakṣa Māṇivara and Kubera himself, king of the yakṣas.
+- 3.141.11 (sim 0.819) — self-resonance: yonder stands Mount Kailāsa, O king, rising six hundred yojanas high, where the gods assemble.
+- 3.141.12 (sim 0.804) — self-resonance: countless are the yakṣas, rākṣasas, and kinnaras, O son of Kuntī, and the nāgas, suparṇas, and gandharvas.
+- 3.204.33 (sim 0.839) — cross-echo: his son, pure and self-controlled, shall be renowned as Kuvalāśva.
+- 3.292.49 (sim 0.828) — cross-echo: you have dispelled this sorrow of gods, Gandharvas, and Yakṣas, of mortals, Asuras, and serpents, O hero of true prowess.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `32_tirthayatratparva_3_141_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

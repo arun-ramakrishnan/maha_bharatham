@@ -169,8 +169,15 @@ BORI CE mapping per the spread collation: Adhyāya 115, Spreads 1–4 (3.115.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.115.1 (sim 0.816) — self-resonance: Vaiśampāyana said: departing then from the Kauśikī, O Janamejaya, the son of Pāṇḍu visited all the sacred sanctuaries in due sequence.
+- 3.115.2 (sim 0.837) — self-resonance: having reached the ocean at the confluence of the Gaṅgā, O king, he performed his ritual ablution amidst the five hundred rivers.
+- 3.115.3 (sim 0.830) — self-resonance: then that lord of the earth, the hero accompanied by his brothers, proceeded along the ocean shore toward the land of the Kaliṅgas, O Bhārata.
+- 3.115.4 (sim 0.873) — self-resonance: Lomaśa said: here lie the Kaliṅgas, O son of Kuntī, where flows the river Vaitaraṇī, where Dharma himself once offered sacrifice after taking refuge with the gods.
+- 3.115.14 (sim 0.819) — self-resonance: Vaiśampāyana said: thereupon all the Pāṇḍavas and Draupadī, those illustrious ones, descended into the Vaitaraṇī and offered libations to their ancestors.
+- 3.119.2 (sim 0.854) — cross-echo: bathing in them with his younger brothers, that virtuous son of Pāṇḍu, grandson of the son of the earth's lord, went to the most sacred, sea-bound river Praśastā.
+- 3.98.4 (sim 0.835) — cross-echo: Vaiśampāyana said: bathing there together with his brothers and Kṛṣṇā, O Bhārata, that son of Pāṇḍu offered libations to the gods and the ancestors.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `19_tirthayatratparva_3_115_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

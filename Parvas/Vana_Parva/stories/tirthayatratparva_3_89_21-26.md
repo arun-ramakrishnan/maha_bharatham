@@ -108,8 +108,13 @@ BORI CE mapping per the spread collation: store v.21 is Kumbhakonam-only (†); 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.89.21 (sim 0.868) — self-resonance: peerless in great battles, skilled in mighty warfare, a great bowman, heroic, master of great weapons, and radiant of form is Pārtha.
+- 3.89.25 (sim 0.851) — self-resonance: whatever intention you hold in your heart, O hero, regarding this pilgrimage to sacred fords, the great sage Lomaśa will surely declare it to you.
+- 3.89.24 (sim 0.849) — self-resonance: and whatever fear of Karṇa abides within your mind, O subduer of foes, that too I shall take away once Savyasācin returns in triumph.
+- 3.119.22 (sim 0.862) — cross-echo: with serene mind, he recounted to Kṛṣṇa all the doings of their foes, their dwelling in the forest, and how Pārtha had gone to Indra for weapons.
+- 3.155.20 (sim 0.863) — cross-echo: mighty, nobly begotten of the Wind upon Kuntī, valiant, impetuous, destroyer of foes, ever devoted to truth — so stands Bhīmasena.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `54_tirthayatratparva_3_89_21-26.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

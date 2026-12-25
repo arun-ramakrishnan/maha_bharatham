@@ -152,8 +152,14 @@ Kumbhakonam Vulgate adhyāya 192, verses 1–20, correspond to BORI CE 3.187.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.192.3 (sim 0.873) — self-resonance: the primal waters were called nārāḥ — that name was bestowed upon them by me; because they are ever my abiding-place (ayana), I am therefore proclaimed Nārāyaṇa.
+- 3.192.4 (sim 0.847) — self-resonance: I am named Nārāyaṇa, the eternal, imperishable source, the ordainer of all creatures and their destroyer too, O best of the twice-born.
+- 3.192.1 (sim 0.846) — self-resonance: the Lord said: truly, O Brahmin, even the gods do not know me in essence; yet out of affection for you, I shall declare how I send forth this universe.
+- 3.192.34 (sim 0.826) — forward: I am the Three-Pathed One, the Soul of the Universe, bringer of joy to all worlds — unconquered, all-pervading, infinite, Hṛṣīkeśa, the Wide-Striding One.
+- 3.273.43 (sim 0.852) — cross-echo: the primordial waters are called nārāḥ, being his very forms — such is the name of the waters we have heard; and because he abides upon them as his resting-place (ayanam), therefore is he celebrated.
+- 3.164.16 (sim 0.834) — cross-echo: he whom they call the eternal source of Nature itself for all beings — the god without beginning or end, the supreme Lord Nārāyaṇa.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `42_markandeyasamasyaparva_3_192_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

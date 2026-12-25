@@ -164,8 +164,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.81.118 (sim 0.813) — lead-in: and as he danced, whatever in the universe was stationary or moving, both began to dance together, O hero.
+- 3.81.120 (sim 0.823) — lead-in: O Lord, you ought to act so that this sage dances no more! Approaching the dancing sage with a mind filled with delight, for the welfare of the gods.
+- 3.81.121 (sim 0.821) — self-resonance: ho, ho, O great seer, knower of dharma! Why do you dance? What occasion for such joy have you today, O bull among sages?
+- 3.81.123 (sim 0.816) — self-resonance: seeing this, I have begun to dance, filled with great joy! Laughing at that sage bewildered by passion, the Lord spoke to him.
+- 3.81.124 (sim 0.812) — self-resonance: look at me, O Brahmin — for I feel no astonishment! Having spoken thus, O best of men, the wise Mahādeva.
+- 3.81.126 (sim 0.807) — self-resonance: seeing that, O king, the sage was filled with shame and fell at his feet; he deemed no god higher than Rudra.
+- 3.314.82 (sim 0.827) — cross-echo: Yudhiṣṭhira said: to a Brahmin one gives for dharma; to actors and dancers for fame.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.100, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

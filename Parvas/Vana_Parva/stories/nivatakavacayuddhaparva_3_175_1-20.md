@@ -158,8 +158,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 175 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.175.17 (sim 0.854) — self-resonance: Arjuna said: learning that it could not be slain by gods or Asuras, O lord of the people, I joyfully told Mātali: "Drive straightway to this city!"
+- 3.175.7 (sim 0.835) — self-resonance: Mātali said: a Daitya woman named Pulomā and the great Asurī Kālakā practiced supreme austerity for a thousand celestial years.
+- 3.175.1 (sim 0.825) — self-resonance: Arjuna said: as I was returning thence, I beheld another mighty city, celestial and moving at will, shining with the brilliance of fire and the sun.
+- 3.175.2 (sim 0.824) — self-resonance: adorned with jeweled trees and bright, variegated birds, it was inhabited by the ever-exultant Paulomas and Kālakeyas.
+- 3.175.13 (sim 0.822) — self-resonance: this great city is renowned by the name Hiraṇyapura, guarded by the Kālakeyas and the mighty Pauloma Asuras.
+- 3.175.9 (sim 0.823) — self-resonance: invincibility in battle against gods, Rākṣasas, and serpents, O foremost of kings, and this enchanting sky-roaming city of auspicious splendor.
+- 3.175.68 (sim 0.835) — forward: "The deed you have achieved is truly unbearable for gods and Asuras alike; not even the Lord of the Gods could perform this in battle! Surely Indra is pleased with you, O Dhanañjaya."
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `61_nivatakavacayuddhaparva_3_175_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

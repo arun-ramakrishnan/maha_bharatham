@@ -88,8 +88,14 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.134.23 (sim 0.867) — self-resonance: so those two, uncle and nephew, went to the prosperous sacrifice of King Janaka; meeting the king upon the road and being ordered aside, Aṣṭāvakra spoke these words.
+- 3.134.21 (sim 0.863) — self-resonance: "Let us both go to the sacrifice of King Janaka; his sacrifice is said to be full of wonders. There we shall hear the disputations of Brahmins."
+- 3.134.22 (sim 0.852) — self-resonance: skill and discernment too will become ours, for auspicious and gentle is the Vedic chant.
+- 3.134.3 (sim 0.851) — lead-in: in this age there were two sages, foremost among knowers of Brahman, uncle and nephew: Aṣṭāvakra, the son of Kahoḍa, and Śvetaketu, son of Uddālaka, renowned upon earth.
+- 3.134.12 (sim 0.844) — lead-in: accordingly he was born crooked, famed among mortals as Aṣṭāvakra; and his maternal uncle was Śvetaketu, who was equal to him in age.
+- 3.136.40 (sim 0.866) — forward: having honored his father and been duly honored in turn by those Brahmins, Aṣṭāvakra returned to his noble hermitage together with his maternal uncle.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `18_tirthayatratparva_3_134_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

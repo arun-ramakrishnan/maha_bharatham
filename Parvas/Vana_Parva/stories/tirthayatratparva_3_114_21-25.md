@@ -99,8 +99,13 @@ BORI CE mapping per the spread collation: Adhyāya 114, Spread 5 (3.114.21–25)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.114.22 (sim 0.895) — self-resonance: Ṛṣyaśṛṅga fulfilled that command and returned to where his father dwelt; and Śāntā waited upon him, O lord of men, devoted in service.
+- 3.114.21 (sim 0.871) — self-resonance: leaving his son there, that great sage of sun-and-fire splendor spoke: once a son is born to you, return to the forest, having fulfilled your purpose here.
+- 3.114.19 (sim 0.832) — cross-echo: honored by that bull among men, he beheld his son shining like Indra among the gods in heaven, and beheld there his daughter-in-law Śāntā radiant beside him.
+- 3.111.25 (sim 0.863) — cross-echo: and bring hither the sage's son Ṛṣyaśṛṅga, O lord of earth — that deer-born youth, wholly unacquainted with the world of men and women.
+- 3.111.11 (sim 0.850) — cross-echo: Lomaśa said: hear how the mighty son Ṛṣyaśṛṅga was born to the Brāhmaṇa-seer Vibhāṇḍaka, whose self was refined by austerity.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `18_tirthayatratparva_3_114_21-25.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

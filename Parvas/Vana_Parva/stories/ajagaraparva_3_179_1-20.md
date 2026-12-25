@@ -162,8 +162,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 179 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.179.2 (sim 0.819) — self-resonance: new delight at Kailāsa, cloud-bright mountain dear to Kubera.
+- 3.179.11 (sim 0.779) — self-resonance: a month's sport at Badarī before retracing their route into Kīra.
+- 3.179.7 (sim 0.772) — self-resonance: meeting King Vṛṣaparvan and recounting their auspicious sojourn.
+- 3.159.100 (sim 0.828) — cross-echo: heroes never tiring of gazing upon the lord of mountains.
+- 3.143.24 (sim 0.813) — cross-echo: the lofty yakṣa-haunted mountain where Viśālā Badarī, Nara-Nārāyaṇa's hermitage, lies.
+- [tirthayatratparva_3_145_1-20.md](tirthayatratparva_3_145_1-20.md) § Storyline (katha sim 0.873) — cross-echo: the Pāṇḍavas setting out armed with bows and swords, Brahmins in charge, on their mountain expedition.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `06_ajagaraparva_3_179_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

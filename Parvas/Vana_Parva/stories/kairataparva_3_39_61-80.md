@@ -139,8 +139,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.39.62 (sim 0.867) — self-resonance: crushed limb by limb and pinned motionless by the God of Gods, Phalguna rolled like a tight ball.
+- 3.39.61 (sim 0.861) — self-resonance: Mahādeva squeezed him hard, limbs pressed, radiant with wrath and bewildering to behold.
+- 3.39.64 (sim 0.853) — self-resonance: having regained consciousness, he rose up, his limbs drenched with blood.
+- 3.168.43 (sim 0.846) — cross-echo: casting aside the Kirāta guise, Maheśvara stood in his own divine form.
+- 3.41.2 (sim 0.841) — cross-echo: he beheld the Great God face to face, filled with supreme wonder.
+- [kairataparva_3_39_61-80.md](kairataparva_3_39_61-80.md) § Story Analysis (katha lex) — self-resonance: the recognition scene — crushed and swooning, he comes to himself blood-drenched before the god.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=39, verses 61–80; Sanskrit pp. 688, 690, 692, 694, English md spreads pp. 689, 691, 693, 695 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunks even_0674-0688.txt and even_0690-0704.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 39 = BORI CE adhyāya 40. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

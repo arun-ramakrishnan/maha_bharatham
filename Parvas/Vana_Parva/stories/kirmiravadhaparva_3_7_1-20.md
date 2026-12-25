@@ -181,8 +181,15 @@ BORI CE numbering runs one adhyāya ahead but, after verse 13, one verse behind 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.7.1 (sim 0.789) — self-resonance: hearing that Vidura had returned and been tenderly conciliated by the king, Dhṛtarāṣṭra's wicked-minded son burned with bitter anguish.
+- 3.7.2 (sim 0.804) — self-resonance: summoning Subala's son along with Karṇa and Duḥśāsana, the prince, plunged into darkness born of folly, spoke these words.
+- 3.7.3 (sim 0.804) — self-resonance: 'Here has returned that trusted minister of Dhṛtarāṣṭra — Vidura, the learned friend of the Pāṇḍavas, ever devoted to their welfare!'
+- 3.6.19 (sim 0.813) — lead-in: 'By good fortune have you returned, O knower of righteousness; by good fortune do you remember me, O sinless one,' the king's welcome home.
+- 3.4.23 (sim 0.831) — cross-echo: Dhṛtarāṣṭra brands Vidura's speech — spoken before in the assembly and now again concerning the Pāṇḍavas — wholesome for them and harmful to his own sons.
+- 3.4.21 (sim 0.807) — cross-echo: let Duryodhana, Śakuni and the charioteer's son wait upon the sons of Pāṇḍu with affection, and Duḥśāsana beg pardon of Bhīmasena and Drupada's daughter in the assembly.
+- [kirmiravadhaparva_3_6_21-25.md](kirmiravadhaparva_3_6_21-25.md) § Story Analysis (katha lex) — lead-in: the fifth and sixth adhyāyas as one movement in which Vidura returns from the Pāṇḍavas' hermitage not as a victor but as a brother.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 7, verses 1–20 (store cells verbatim; store census for the adhyāya: 24 verses, max 24) + md spread `Adhyayas_1_315.md` pages 127–133 (Spreads 1–4) + OCR chunk `even_0114-0128.txt` (pages 126, 128, 130, 132). Source extraction (`render_extract.py --parva 3 --adhyaya 7 --lo 1 --hi 20`) reports `missing_sk=[1, 19]`, `mismatch_vs_store=[5]`, `gloss_mismatch=[5]`: verses 1 and 19 lack an OCR marker on the even page but their store cells are present and used verbatim here; verse 5's `english` store column carries a neighbouring gloss, while the md translation and the store Sanskrit agree with each other. These are OCR/column artifacts, not store defects — no store repairs were made, and the printed corruptions listed in the Recension note are kept verbatim rather than corrected. Grammar gate on this file (`story_check.py --grammar --no-cache`): PASS, mismatch=0, coverage 99.6% (floor 90%), scored=252, agree=212, no_parse=28, lacuna=11, limitation=1, of-parsed=99.5%. The no_parse tokens are unresolved sandhi compounds, prefixed/OCR forms, and proper names the parser dictionary lacks (e.g. धृतराष्ट्रात्मजः, पर्यतप्यत, अबुद्धिजम्, सुहद्धिद्धान्हिते, पार्थनप्राप्तानिह, शख्खम्, पराङ्गेखः, परमक्नुद्ध) and are not defects; the 1 limitation is a recorded parser gap. One gate triage label fix was applied before the final run: गच्छाम (20) was relabelled from imperative 1 sg. to imperative 1 pl. of √गम् after the parser showed the form is plural (matching the md "let us march at once"). Blockquote audit (`render_resync.py --parva 3`): 0 drift in this file. Bulk judge not run; status stays draft.

@@ -82,8 +82,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 169 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.169.6 (sim 0.849) — lead-in: having spoken thus to me and embraced me again and again, O king, that Brahmin resplendent as the sun departed at his pleasure.
+- 3.169.19 (sim 0.829) — lead-in: and the blessed, illustrious Maghavan, causing me to ascend his radiant chariot, spoke to me as though smiling:
+- 3.169.33 (sim 0.820) — lead-in: Arjuna said: then I beheld Indra's chariot standing before me, yoked with bay steeds — divine, wondrous as magic, sacred, and guided by Mātali, O king.
+- 3.169.54 (sim 0.841) — lead-in: entering that divine city honored by gods and Gandharvas, I approached the thousand-eyed King of the Gods with palms joined in reverence.
+- 3.169.61 (sim 0.863) — self-resonance: then the mighty thousand-eyed Lord was deeply pleased with that desire of mine; and thus, O king, did this span of time pass for me while dwelling in heaven.
+- 3.168.3 (sim 0.882) — cross-echo: how, O Arjuna, did this time pass for you in heaven? And how were the celestial weapons obtained, and the king of the gods gratified?
+- 3.41.50 (sim 0.867) — cross-echo: and Arjuna, bull among men, having gained those divine weapons, was filled with joy and deemed himself fulfilled, his heart's longing completely satisfied.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `51_nivatakavacayuddhaparva_3_169_61-61.prompt.txt`, using the store cell verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

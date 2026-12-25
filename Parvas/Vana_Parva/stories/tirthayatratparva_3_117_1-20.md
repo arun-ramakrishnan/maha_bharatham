@@ -177,8 +177,13 @@ BORI CE mapping per the spread collation: Adhyāya 117 Spread 1 (3.117.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.117.4 (sim 0.823) — self-resonance: to her were born four sons with Rāma as the fifth; though born last of all, Rāma was inferior to none of his brothers in strength and splendor.
+- 3.117.1 (sim 0.822) — self-resonance: Akṛtavraṇa said: devoted to Vedic study, Jamadagni of great austerity performed penance and brought the gods under his sway through self-restraint.
+- 3.117.6 (sim 0.818) — self-resonance: coming back by chance, O king, Reṇukā beheld Citraratha, the king of Mārttikāvata, sporting with his wives upon the river bank.
+- 3.117.11 (sim 0.821) — cross-echo: then came the eldest son of Jamadagni, Rumaṇvat by name, followed by Suṣeṇa, Vasu, and Viśvāvasu, the other sons of the sage.
+- 3.117.5 (sim 0.815) — cross-echo: once, when all her sons had gone forth to gather wild fruits, Reṇukā, steadfast in her vows, went out alone to fetch water for the rite.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `04_tirthayatratparva_3_117_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

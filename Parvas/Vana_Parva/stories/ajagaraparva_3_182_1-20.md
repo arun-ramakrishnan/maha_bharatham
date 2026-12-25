@@ -161,8 +161,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 182 Sans
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.182.1 (sim 0.834) — self-resonance: Yudhiṣṭhira, drawing near his beloved brother tightly held in the coils, spoke to him.
+- 3.182.5 (sim 0.836) — self-resonance: 'Release my brother, O you of boundless valor, long-lived one; furnish other food and appease your hunger.'
+- 3.182.9 (sim 0.841) — self-resonance: 'Whether god, Daitya or serpent, speak the truth, O snake — Yudhiṣṭhira questions you.'
+- 3.179.19 (sim 0.834) — cross-echo: Yudhiṣṭhira became an island of refuge for Vṛkodara, delivering him whose limbs were coiled tight.
+- 3.47.9 (sim 0.832) — cross-echo: like dear sons and brothers and uterine kinsmen, the Dharma-king nourished them all.
+- 3.158.11 (sim 0.842) — cross-echo: carried off, King Dharma spoke: 'Your righteousness is perishing, O fool — you do not heed it.'
+- [kirmiravadhaparva_3_11_21-40.md](kirmiravadhaparva_3_11_21-40.md) § Storyline (katha sim 0.867) — cross-echo: with the illusion stripped away, the fiend is revealed assuming forms at will, and Yudhiṣṭhira addresses him — who are you.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `13_ajagaraparva_3_182_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -182,8 +182,15 @@ BORI CE mapping per the spread collation: KM vv.1–20 = BORI CE 3.80.22–41 on
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.1 (sim 0.864) — self-resonance: Pulastya said: by this humility, self-restraint, and truthfulness of yours, O knower of dharma, I am well pleased with you.
+- 3.80.2 (sim 0.840) — self-resonance: because of this dharma of yours, rooted in obedience to your father's word, O sinless son, you now behold me.
+- 3.80.3 (sim 0.811) — self-resonance: my sight is never fruitless, O Bhīma; speak — what shall I do for you? Whatever you ask, O foremost of Kurus, I shall grant it to you.
+- 3.80.8 (sim 0.824) — self-resonance: Pulastya said: come, I shall declare to you that which is the highest refuge of the seers; listen with one-pointed mind.
+- 3.80.17 (sim 0.825) — self-resonance: this is the supreme secret of the seers, O best of Bharatas: visiting sacred fords is holy.
+- 3.80.20 (sim 0.832) — self-resonance: among all sacred fords, O king of kings, the illustrious pilgrim should enter that ford renowned throughout the three worlds.
+- 3.203.64 (sim 0.845) — cross-echo: Yudhiṣṭhira said: again and again, O knower of dharma, O lord, do I long to hear sacred discourses grounded in dharma.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

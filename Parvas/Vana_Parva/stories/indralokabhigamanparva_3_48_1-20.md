@@ -177,8 +177,14 @@ Vulgate 48 is mixed against BORI CE: vv.1, 3, 4 are Kumbhakonam-only (omitted in
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.48.2 (sim 0.864) — self-resonance: sighing long and hot, Dhṛtarāṣṭra, son of Ambikā, addressed Sañjaya.
+- 3.48.1 (sim 0.852) — self-resonance: hearing of that wondrous, superhuman conduct, his soul was overcome with anxiety and grief.
+- 3.48.5 (sim 0.837) — self-resonance: the two sons of the gods, Nakula and Sahadeva, matching Śakra in splendor.
+- 3.6.19 (sim 0.849) — cross-echo: Dhṛtarāṣṭra to Vidura: by good fortune you have returned to me.
+- 3.1.2 (sim 0.848) — cross-echo: Janamejaya asks how the Pāṇḍavas, vanquished at dice, were provoked by the wicked sons of Dhṛtarāṣṭra.
+- [arjunabhigamanaparva_3_27_21-39.md](arjunabhigamanaparva_3_27_21-39.md) § Storyline (katha sim 0.886) — lead-in: Draupadī presses her question verse by verse, and Bhīma answers each charge in turn.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=48, verses 1–20; Sanskrit pp. 838–844; English md spreads pp. 839–845 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0834-0848.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: mixed as above (3.48.1–16 plus KM-only verses). story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

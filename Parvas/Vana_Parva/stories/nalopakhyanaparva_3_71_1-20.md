@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: vv.1–20 = BORI CE 3.71.1–20 one-to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.71.2 (sim 0.843) — self-resonance: at Bhīma's bidding, the king entered the city of Kuṇḍina, making all the quarters and intermediate directions resound with the roar of his chariot.
+- 3.71.1 (sim 0.841) — self-resonance: Bṛhadaśva said: when Ṛtuparṇa of unfailing prowess reached Vidarbha at eventide, the townsfolk announced his arrival to King Bhīma.
+- 3.71.19 (sim 0.840) — self-resonance: King Ṛtuparṇa stepped down from the chariot seat and approached the great King Bhīma of dreadful prowess.
+- 3.71.17 (sim 0.839) — self-resonance: there, in the middle courtyard, she beheld King Ṛtuparṇa seated upon his chariot together with Vārṣṇeya and Bāhuka.
+- 3.71.8 (sim 0.829) — self-resonance: Damayantī said: since yonder chariot-roar, seeming to fill the whole earth, gladdens my heart so deeply, this must surely be King Nala himself!
+- 3.71.7 (sim 0.833) — self-resonance: hearing that chariot-thunder, the elephants and peacocks lifted their heads and cried aloud, O king, as though beholding the rising of rain-clouds.
+- 3.71.20 (sim 0.832) — self-resonance: Bhīma received him with supreme honor and gladness; and thus honored by that monarch was King Ṛtuparṇa, lord of men.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 71 --lo 1 --hi 20`). The extract flagged `missing_sk=[11, 16]` (OCR marker gaps supplied as store-cell fallbacks, quoted verbatim with markers). No store or OCR edits were made in this session.

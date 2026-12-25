@@ -90,8 +90,14 @@ BORI CE mapping per the spread collation: Adhyāya 110, Spread 5 (3.110.21–23)
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.110.23 (sim 0.914) — self-resonance: Vaiśampāyana said: having bathed his limbs there together with his retinue, the king journeyed to the holy, lovely, cool-watered, auspicious river Kauśikī.
+- 3.110.22 (sim 0.898) — self-resonance: "Then, with your limbs bathed in the Nandā, you shall proceed to the Kauśikī, where Viśvāmitra practiced fierce and unsurpassed austerity."
+- 3.110.1 (sim 0.870) — lead-in: Vaiśampāyana said: thereafter the son of Kuntī proceeded in due course, O bull of the Bharatas, visiting the rivers Nandā and Aparanandā, which banish both sin and fear.
+- 3.110.21 (sim 0.855) — self-resonance: "For those who bathe here, O son of Kuntī, every sin is destroyed on the instant; therefore perform your ablution, O best of the Kurus."
+- 3.111.1 (sim 0.855) — forward: Lomaśa said: "This is the sacred celestial river Kauśikī, O bull of the Bharatas, and here shines forth the lovely hermitage of Viśvāmitra."
+- 3.87.9 (sim 0.862) — cross-echo: there flows that sacred-forded river of the royal sage, fashioned by Viśvāmitra through austerity and purifying all.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `11_tirthayatratparva_3_110_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

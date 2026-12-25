@@ -80,8 +80,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.32.62 (sim 0.899) — self-resonance: gently consoling me, he spoke it to me as well when I came on an errand and sat listening intently upon my father's lap, O Yudhiṣṭhira.
+- 3.32.61 (sim 0.843) — self-resonance: long ago he taught my brothers the statecraft proclaimed by Bṛhaspati; and I heard this entire teaching from them then in my father's house.
+- 3.32.60 (sim 0.799) — lead-in: of old, my father lodged a learned Brahmin in his house, and he expounded this entire doctrine to my father, O bull of the Bharatas.
+- 3.26.9 (sim 0.858) — cross-echo: now listen with single-minded attention, O Pārtha, together with your brothers, to the counsel I am about to speak to you.
+- 3.203.64 (sim 0.847) — cross-echo: again and again, O knower of dharma, do I long to hear sacred discourses grounded in dharma as narrated by you.
+- [arjunabhigamanaparva_3_32_41-60.md](arjunabhigamanaparva_3_32_41-60.md) § Story Analysis (katha lex) — lead-in: this file completes Draupadī's doctrine of success — a missing factor may reduce the fruit, but nothing at all comes from never beginning.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=32, verses 61–62; Sanskrit pp. 532, English md spreads pp. 533 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0530-0544.txt). Census: 2 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 32 = BORI CE adhyāya 33. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

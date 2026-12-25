@@ -154,8 +154,14 @@ Kumbhakonam Vulgate adhyāya 244, verses 21–38, correspond to BORI CE 3.244.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.244.21 (sim 0.886) — self-resonance: O mighty-armed Yudhiṣṭhira, foremost of all upholders of dharma! We, together with our sons and wives, are being carried off by force by the Gandharva.
+- 3.244.22 (sim 0.873) — self-resonance: O mighty-armed son of Pāṇḍu, enhancer of the Kauravas' renown, best of all who uphold dharma! Save me, O tiger among men, O illustrious Yudhiṣṭhira, as I am borne away by the Gandharva's might.
+- 3.244.25 (sim 0.867) — self-resonance: let the twins hasten after me armed to save me! Such immense disgrace has befallen the Kuru race — wipe it away, O Pāṇḍavas, by conquering the Gandharvas with your valor.
+- 3.244.5 (sim 0.844) — lead-in: by the forcible capture of Duryodhana in battle by a Gandharva, and by an outsider's laying hands upon our women, our whole lineage is slain.
+- 3.91.30 (sim 0.837) — forward: bearing weapons, girt with swords, equipped with quivers and arrows, the heroic Pāṇḍavas marched forth facing east, O Janamejaya.
+- 3.244.1 (sim 0.828) — lead-in: Yudhiṣṭhira said: how can you speak in such a manner, dear brother, to the Kauravas who have come to us in terror, seeking refuge in their hour of calamity.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `45_ghosayatratparva_3_244_21-38.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

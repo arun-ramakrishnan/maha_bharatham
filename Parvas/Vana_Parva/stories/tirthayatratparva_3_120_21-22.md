@@ -83,8 +83,13 @@ BORI CE mapping per the spread collation: Adhyāya 120 Spread 5 (3.120.19–22),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.120.21 (sim 0.911) — self-resonance: how is it that the sons of these very gods — of Dharma foremost of the triad, of the Wind, of the Lord of the Gods, and of the Aśvins — roam the forest in exile?
+- 3.120.22 (sim 0.905) — self-resonance: when the son of Dharma has been defeated and cast out with his wife, brothers, and followers, while Duryodhana prospers ever more — how can dharma stand?
+- 3.120.6 (sim 0.829) — self-resonance: Duryodhana rules the earth, and the ground does not open a chasm to swallow him; thus a man of little wit might doubt the very governance of the gods.
+- 3.237.18 (sim 0.855) — cross-echo: the son of Dharma will never harbor an evil thought, and Dhanañjaya will follow his lead; yet through this forest exile Bhīma's wrath swells ever greater.
+- 3.121.4 (sim 0.852) — cross-echo: why should these Pārthas with their brothers dwell in the forest when they have Rāma and Janārdana, and Pradyumna and Sātyaki, to protect them?
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `10_tirthayatratparva_3_120_21-22.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -110,8 +110,15 @@ Both units are attested in BORI CE 3.6.21–3.6.22. Verse 22 matches BORI CE ver
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass. The source-store bge leg is available; the katha leg is stale until arc closeout.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.5.21 (sim 0.830) — self-resonance: unboasting truth is supreme, and equal food shared with one's allies, the king not outstripping them in privilege, is how sovereignty flourishes.
+- 3.5.22 (sim 0.812) — self-resonance: Yudhiṣṭhira will act as instructed, attaining supreme discernment and remaining ever vigilant, asking what else befits time and place.
+- 3.5.20 (sim 0.815) — lead-in: wealth undivided with one's allies makes them sharers in sorrow too, the true method for winning allies.
+- 3.298.49 (sim 0.882) — cross-echo: by truth the righteous guide the sun across the sky, and by austerity uphold the earth, the good a refuge for all that has been and shall be.
+- 3.216.47 (sim 0.861) — cross-echo: to speak the truth is excellent, yet whatever is supremely beneficial to all beings is deemed the highest truth.
+- 3.314.115 (sim 0.868) — cross-echo: the speaker of kindly words becomes beloved, he who acts with deliberation achieves greater victory, and he who makes many friends dwells happily.
+- [kirmiravadhaparva_3_5_1-20.md](kirmiravadhaparva_3_5_1-20.md) § Storyline (katha sim 0.850) — lead-in: adhyāya 4 ended with Dhṛtarāṣṭra withdrawing and Vidura hurrying to the Pārthas with 'This house is no more,' and adhyāya 5 opens on the far side of that rupture.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3 adhyaya=5 vv.21–22 (store cells verbatim, page 114) + md spread `Adhyayas_1_315.md` page 114 (Adhyāya 5, Spread 5: 3.5.19–22) + OCR chunk `even_0114-0128.txt` page 114. No store or OCR repairs were made; printed corrupt forms are kept in the blockquotes and read forms glossed in the Word-by-word. Grammar gate run on this file; status moves from draft only after gate and review clear.

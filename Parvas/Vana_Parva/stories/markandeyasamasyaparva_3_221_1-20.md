@@ -170,8 +170,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 221 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.221.9 (sim 0.855) — self-resonance: Bṛhaspati's illustrious wife was Cāndramasī; she gave birth to six sacred Fires and to a single daughter as well.
+- 3.221.3 (sim 0.831) — self-resonance: among all those offspring, matchless in beauty, was the goddess named Bhānumatī, the first daughter of Aṅgiras.
+- 3.221.1 (sim 0.793) — self-resonance: Mārkaṇḍeya said: hear from me, O upholder of the Kuru line, of the progeny born to Brahmā's third son through his wife Vasudā.
+- 3.221.2 (sim 0.793) — self-resonance: Bṛhatkīrti, Bṛhajjyotis, Bṛhadbrahman, Bṛhanmanas, Bṛhanmantra, Bṛhadbhāsa, and likewise, O king, Bṛhaspati.
+- 3.220.17 (sim 0.810) — lead-in: Aṅgiras said: perform the meritorious work that leads creatures to heaven; be Agni, the dispeller of darkness — and make me, O god Agni, your firstborn son directly.
+- 3.223.9 (sim 0.817) — forward: Bhānu's wife, O great king, was Bṛhadbhāsā, daughter of Soma; she then bore six sons together with a daughter. Hear now the line of progeny of Bhānu Āṅgirasa.
+- 3.223.8 (sim 0.814) — forward: from Tapas Aṅgiras created the son Manu and likewise Bhānu; Brahmins who have mastered the Vedas call that Bhānu Bṛhadbhānu.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `52_markandeyasamasyaparva_3_221_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

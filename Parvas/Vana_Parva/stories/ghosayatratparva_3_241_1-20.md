@@ -153,8 +153,14 @@ Kumbhakonam Vulgate adhyāya 241, verses 1–20, correspond to BORI CE 3.241.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.241.1 (sim 0.834) — self-resonance: moving from place to place in the forest, King Duryodhana came near to the cattle-stations and made his encampment.
+- 3.241.6 (sim 0.833) — self-resonance: having completed the census and inspected the three-year-old bulls, the joy of the Kurus sported merrily surrounded by cowherds.
+- 3.241.5 (sim 0.823) — self-resonance: calves branded, young bulls ready for taming noted, and cows newly calved counted.
+- 3.240.4 (sim 0.818) — cross-echo: the cattle-stations are delightful tracts, O Kaurava; the time for counting herds and branding calves has arrived.
+- 3.240.29 (sim 0.815) — cross-echo: marching with mounts and vehicles toward Lake Dvaitavana, Duryodhana pitched camp at a distance of a single gavyūti.
+- [arjunabhigamanaparva_3_24_1-20.md](arjunabhigamanaparva_3_24_1-20.md) § Story Analysis (katha lex) — cross-echo: the choice of a forest home as a council of praise, the king listing what the place must be and a brother supplying the credentials of the named lake.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `38_ghosayatratparva_3_241_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

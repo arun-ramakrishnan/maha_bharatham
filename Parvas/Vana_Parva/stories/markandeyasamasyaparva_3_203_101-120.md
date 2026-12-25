@@ -159,8 +159,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, pag
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.102 (sim 0.852) — self-resonance: wicked deeds are never cleansed by fasting and the like; by fasting alone, only this body — a plastering of flesh and blood — grows weak and wastes away.
+- 3.203.101 (sim 0.833) — self-resonance: even while abiding at home, ever pure and well-adorned, a sage who practices compassion all his life is freed from every sin.
+- 3.203.104 (sim 0.848) — self-resonance: only through inner merit do men truly renounce the world, and only thus do fasts become pure — not by subsisting on roots and fruits, nor by silence, nor by feeding on wind.
+- 3.203.99 (sim 0.823) — lead-in: those who commit no sin in thought, word, deed, or intellect — those great-souled ones truly practice austerity, not the mere parching of the body.
+- 3.314.90 (sim 0.824) — cross-echo: austerity is abiding in one's own dharma; self-restraint is taming the mind; forbearance is enduring life's dualities.
+- 3.29.45 (sim 0.827) — cross-echo: the worlds of sacrificers are won by rites, yet higher still are those of the forbearing; a discerning man must ever practice forbearance — for when one forbears all things, then one attains Brahman itself.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `10_markandeyasamasyaparva_3_203_101-120.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

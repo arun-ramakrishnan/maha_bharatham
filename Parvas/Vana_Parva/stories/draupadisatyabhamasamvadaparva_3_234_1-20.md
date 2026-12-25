@@ -153,8 +153,14 @@ Kumbhakonam Vulgate adhyāya 234, verses 1–20, correspond to BORI CE 3.222.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.234.4 (sim 0.880) — self-resonance: then Satyabhāmā, daughter of Satrājit, slender-waisted and beloved queen of Kṛṣṇa, spoke in private to Yājñasenī these words.
+- 3.234.1 (sim 0.857) — self-resonance: while the Brahmins and the Pāṇḍavas sat together in assembly, Draupadī and Satyabhāmā entered together.
+- 3.234.62 (sim 0.836) — forward: hearing those words of Kṛṣṇā steeped in dharma, Satyā paid honor to the righteous Pāñcālī and spoke.
+- 3.185.11 (sim 0.851) — cross-echo: in like manner Satyabhāmā, Kṛṣṇa's beloved queen, warmly embraced Draupadī, the cherished wife of the Pāṇḍavas.
+- 3.236.3 (sim 0.843) — forward: thereupon Satyabhāmā embraced the daughter of Drupada and spoke to her heartfelt, measured words matching her own deep affection.
+- 3.12.131 (sim 0.851) — cross-echo: then Kṛṣṇa spoke to her in the midst of that assembly of heroes: thus indeed shall the women weep of those against whom you are enraged.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `24_draupadisatyabhamasamvadaparva_3_234_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -84,8 +84,14 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.100.18; store v
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.100.23 (sim 0.900) — self-resonance: thus all of them, fixed in their evil resolve and supremely delighted at the prospect of the world's ruin, took refuge in that great billowy fortress, the mine of gems.
+- 3.100.21 (sim 0.888) — self-resonance: "Those who are endowed with sacred learning and austerity — their destruction must be wrought first! For all the worlds are sustained by austerity; therefore let their slaughter be carried out swiftly."
+- 3.100.22 (sim 0.857) — self-resonance: whoever there are upon the earth — ascetics, knowers of dharma, and knowers of truth — let their slaughter be carried out swiftly; for once they are destroyed, the entire world is destroyed.
+- 3.205.19 (sim 0.859) — cross-echo: he lies there practicing terrible austerity for the destruction of the worlds — for the ruin of the thirty gods and all realms alike, O ruler of earth.
+- 3.207.9 (sim 0.851) — cross-echo: lay relying upon the power of his austerity for the destruction of the worlds, exhaling tongues of fire right beside Udaṅka's hermitage.
+- 3.298.49 (sim 0.849) — cross-echo: "By truth the righteous guide the sun across the sky; by austerity the righteous uphold the earth. The good are the refuge of all that has been and shall be."
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `75_tirthayatratparva_3_100_21-23.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

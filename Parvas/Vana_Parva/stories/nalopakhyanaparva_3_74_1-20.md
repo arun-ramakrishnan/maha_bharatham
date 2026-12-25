@@ -165,8 +165,15 @@ BORI CE mapping per the spread collation: vv.1–5 = BORI CE 3.74.1–5 one-to-o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.74.6 (sim 0.861) — self-resonance: granted leave by her father and her mother alike, O bull of the Bharatas, she — at their bidding — spoke these words to Keśinī, O scion of the Kurus.
+- 3.74.2 (sim 0.854) — self-resonance: then Damayantī, tormented by grief yet trembling with eager hope that he was Nala, dispatched Keśinī once more into her mother's presence.
+- 3.74.5 (sim 0.832) — self-resonance: thus entreated by the princess of Vidarbha, that queen spoke to Bhīma; and the monarch gladly consented to his daughter's desire.
+- 3.74.13 (sim 0.831) — self-resonance: then, clad in an ochre garment, with matted hair and limbs coated in dust and grime, Damayantī, O great king, spoke these words to Bāhuka.
+- 3.74.11 (sim 0.830) — self-resonance: the instant King Nala beheld Damayantī there before him, overcome by grief and anguish, his eyes brimmed over with tears.
+- 3.74.30 (sim 0.802) — forward: hearing that lament of Nala, Damayantī — folding her palms in reverence, trembling and filled with fear — spoke these words.
+- 3.74.48 (sim 0.815) — forward: beholding her husband restored to his own radiant shape, the blameless daughter of Bhīma cried out aloud and clasped sacred-famed Nala in her arms.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva Nalopākhyāna render, using the staged extract prepared on the host (`render_extract.py --parva 3 --adhyaya 74 --lo 1 --hi 20`). No marker gaps or store repairs in this range. No store, OCR, COVERAGE, nav or helper files were edited in this session.

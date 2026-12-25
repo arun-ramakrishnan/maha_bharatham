@@ -163,8 +163,15 @@ Vulgate adhyāya 12 = BORI CE adhyāya 13, verified from the md [BORI CE …] ma
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.123 (sim 0.848) — self-resonance: in a great house was I born by a divine rite, as all know — the beloved wife of the Pāṇḍavas, daughter-in-law of great-souled Pāṇḍu.
+- 3.12.124 (sim 0.838) — self-resonance: having suffered seizure by the hair before the very eyes of five Indra-like husbands, what woman like me could wish to live.
+- 3.12.121 (sim 0.840) — self-resonance: how could these lion-striding heroes, surpassing all others in valor, look on with indifference while I was tormented by inferior men.
+- 3.27.34 (sim 0.842) — cross-echo: born in the lineage of Drupada, daughter-in-law of great-souled Pāṇḍu, sister of Dhṛṣṭadyumna, devoted wife of heroes, beholding me exiled in the forest.
+- 3.61.24 (sim 0.841) — cross-echo: like a solitary doe separated from her herd, do you feel no tenderness for me as I weep.
+- 3.260.5 (sim 0.838) — cross-echo: remembering the harsh words of the sūta's son, the Pāṇḍava, given over to heavy sighs and dejection, nursed a potent poison of wrath.
+- [arjunabhigamanaparva_3_12_61-80.md](arjunabhigamanaparva_3_12_61-80.md) § Story Analysis (katha lex) — lead-in: Draupadī's speech moves in one unbroken arc from cosmology to courtroom, restating the premise her hymn has built.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): added character studies for Bhīmasena, Droṇa, Śikhaṇḍin, Duryodhana, Balarāma, the Pāṇḍavas and Dhārtarāṣṭras.

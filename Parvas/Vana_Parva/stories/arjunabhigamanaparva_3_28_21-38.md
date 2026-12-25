@@ -143,8 +143,15 @@ Vulgate adhyāya 28 = BORI CE adhyāya 29 (one ahead), markers on Sanskrit pp. 4
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.28.38 (sim 0.847) — self-resonance: the soft ruler is despised and the harsh one dreaded; wield both as the season arrives — that is the true king.
+- 3.28.28 (sim 0.839) — self-resonance: offenders through folly are to be forgiven; sound judgment is not everywhere attained.
+- 3.28.23 (sim 0.837) — self-resonance: there is no prosperity where the world recoils; when weakness is spied, the people are hostile.
+- 3.29.36 (sim 0.848) — cross-echo: reviled, struck and provoked by one stronger, yet forbearing — the best of men are victorious over wrath.
+- 3.29.45 (sim 0.840) — cross-echo: the worlds are won by sacrificers through their rites; higher are the forbearing's, and the forbearing attains Brahman.
+- 3.152.49 (sim 0.840) — cross-echo: favor shown to the good who seek refuge, and restraint laid upon unruly transgressors.
+- [arjunabhigamanaparva_3_28_1-20.md](arjunabhigamanaparva_3_28_1-20.md) § Storyline (katha sim 0.872) — lead-in: Draupadī cites the Prahlāda-Bali dialogue on this very point.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): inserted headings, store-verbatim blockquotes and Translations for vv.21–25 and 31–35.

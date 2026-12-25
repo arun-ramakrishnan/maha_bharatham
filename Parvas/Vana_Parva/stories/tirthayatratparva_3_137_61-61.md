@@ -83,8 +83,14 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.137.61 (sim 0.937) — self-resonance: Lomaśa said: having spoken thus smoothly to his father, Yavakrī, fearless of all, took supreme delight in tormenting other seers.
+- 3.137.41 (sim 0.881) — lead-in: Lomaśa said: Indra granted to that great ascetic the boons he had requested: "The Vedas shall shine forth as desired to you together with your father,"
+- 3.137.60 (sim 0.873) — lead-in: Yavakrīta said: "So shall I do; do not grieve, O father, in any way. Just as you are venerable to me, so too is Raibhya my father."
+- 3.137.42 (sim 0.865) — lead-in: along with whatever other wish you desire; now go your way, O Yavakrī!" Having obtained his wish, he went to his father and spoke these words.
+- 3.137.43 (sim 0.864) — lead-in: Yavakrīta said: "The Vedas shall indeed shine forth spontaneously to both myself and you, O father; moreover, we shall surpass others, for such boons have I obtained."
+- 3.137.9 (sim 0.856) — lead-in: and behold, O Pāṇḍava, the splendid hermitage of Raibhya shines before us, where Bharadvāja's learned son, the seer Yavakrīta, met his doom.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `27_tirthayatratparva_3_137_61-61.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

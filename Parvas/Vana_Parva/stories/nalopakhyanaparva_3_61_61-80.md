@@ -162,8 +162,13 @@ BORI CE mapping per the spread collation: store vv.61–64 = CE 3.61.57–60; st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.61.61 (sim 0.832) — self-resonance: having journeyed on for three days and nights, that peerless lady beheld an incomparable penance-grove, radiant as a celestial woodland.
+- 3.61.64 (sim 0.838) — self-resonance: clad in bark garments and deer-hides, those sense-subdued sages dwelt within a lovely cluster of hermitages in that grove.
+- 3.61.62 (sim 0.820) — self-resonance: it was graced by ascetics equal to Vasiṣṭha, Bhṛgu, and Atri — men of disciplined vows, restrained in diet, endowed with sacred lore.
+- 3.153.25 (sim 0.855) — cross-echo: beholding along the path the forest alive with stags of darting glances accompanied by their does, holding mouthfuls of grass.
+- 3.178.23 (sim 0.852) — cross-echo: instructed likewise by that sage Ārṣṭiṣeṇa, those foremost of men, the Pārthas, pressed onward, beholding lovely landscapes.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_61_61-80.md`.

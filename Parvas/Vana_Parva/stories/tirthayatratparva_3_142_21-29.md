@@ -123,8 +123,13 @@ BORI CE mapping per the spread collation (spreads 5–6, pages 2266–2269 of Ad
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.142.21 (sim 0.846) — self-resonance: Vaiśampāyana said: then lovely Kṛṣṇā spoke with a bright laugh: I shall go onward — let no anxiety be felt on my account, O Bhārata, for I am resolved.
+- 3.142.22 (sim 0.838) — self-resonance: Lomaśa said: only through austerity can Mount Gandhamādana be reached, and to austerity, O son of Kuntī, we are wholly devoted in this ascent.
+- 3.142.29 (sim 0.827) — self-resonance: the sons of Kuru of great prowess went onward on foot alone; rejoicing deeply, all those Pāṇḍavas pressed forward toward the mountain.
+- 3.142.24 (sim 0.854) — cross-echo: conversing thus, they beheld with joy the vast realm of Subāhu, O king, abounding in elephants and streams and pleasant groves along the way.
+- 3.134.1 (sim 0.843) — cross-echo: Lomaśa said: behold, O sons of Pāṇḍu, the hermitage of him who is famed on earth as Śvetaketu, son of Uddālaka, shining among the sacred woods.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `34_tirthayatratparva_3_142_21-29.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

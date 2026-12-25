@@ -120,8 +120,13 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.80.128 (sim 0.834) — self-resonance: where the sacrificial sessions of the seers came to their conclusion, O lord of men — reaching that final station, one attains the fruit of the sessions.
+- 3.80.126 (sim 0.829) — self-resonance: at that exceedingly holy confluence of the Sarasvatī, they wait upon Keśava, where Brahmā himself dwells in ancient austerity.
+- 3.82.78 (sim 0.844) — cross-echo: reaching Avimukta, O upholder of the Kurus, the devoted pilgrim is freed even from the sin of Brahmin-slaying by bathing there in faith.
+- 3.82.81 (sim 0.842) — cross-echo: next, reaching Gayā as a celibate and self-collected pilgrim, one obtains an Aśvamedha and uplifts one's ancestors to heaven.
+- 3.82.75 (sim 0.841) — cross-echo: next, O lord of kings, one should visit the unsurpassed Bhartṛsthāna; there a mortal reaps the fruit of the Aśvamedha by bathing in faith.
 ### Pipeline Note
 
 - Rendered 2026-12-22 as part of the Vana Parva render arc 3.76–3.82, using the staged extract prepared on the host. No edits to stores, OCR, COVERAGE.md, nav, Makefile or helpers.

@@ -115,8 +115,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, pag
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.124 (sim 0.858) — self-resonance: a gift given on sacred lunar days yields double fruit, at the change of a season tenfold, at the turn of the year tenfold, and at the equinox its fruit is endless.
+- 3.203.126 (sim 0.856) — self-resonance: tenfold, they say, is the fruit of a gift given at the turn of a season, surely a hundredfold at the solstices and their like, a thousandfold during an eclipse of the day-maker.
+- 3.203.121 (sim 0.855) — self-resonance: hear now the hidden secrets of charity declared in Śruti and Smṛti: an ancestral rite performed in the Elephant's Shadow, fanned by its leaves or ears.
+- 3.203.66 (sim 0.801) — lead-in: the merit won by gifting a tawny cow at the great pilgrimage of Jyeṣṭha-Puṣkara — that very same merit, O best of Bharatas, is won by washing the feet of brāhmaṇas.
+- 3.33.46 (sim 0.799) — cross-echo: charity, sacrifices, honoring the virtuous, upholding the Vedas, and uprightness — this, O king, is the highest dharma, bearing fruit both hereafter and here.
+- 3.189.15 (sim 0.800) — cross-echo: he who bestows a maiden in the Brāhma rite, makes a gift of land to a Brāhmaṇa, and gives charity according to sacred ordinance attains the realm of Purandara (Indra).
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `11_markandeyasamasyaparva_3_203_121-129.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

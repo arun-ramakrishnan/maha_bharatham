@@ -158,8 +158,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 207 page
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.207.1 (sim 0.848) — self-resonance: their son, O great king, was the radiant Dhundhu, of mighty vigor and prowess, who practiced great austerity.
+- 3.207.5 (sim 0.837) — self-resonance: having obtained that boon, Dhundhu of mighty vigor and prowess, remembering the slaying of his fathers, rushed swiftly against Viṣṇu.
+- 3.207.6 (sim 0.829) — self-resonance: conquering the gods together with the Gandharvas, the unforgiving Dhundhu repeatedly and grievously harassed them all — Viṣṇu and the gods alike.
+- 3.207.39 (sim 0.829) — forward: thus was that great Daitya named Dhundhu, son of Madhu and Kaiṭabha, slain by Kuvalāśva, O best of men.
+- 3.205.17 (sim 0.854) — cross-echo: there dwells beneath the earth, O king, a fierce lord of the Dānavas of mighty vigor and prowess, of boundless valor — the dreadful son of Madhu and Kaiṭabha, named Dhundhu.
+- 3.206.37 (sim 0.832) — cross-echo: beholding His own two uncovered thighs, that foremost of the gods, the illustrious Slayer of Madhu, O king, severed the heads of Madhu and Kaiṭabha with His razor-edged discus.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `18_markandeyasamasyaparva_3_207_1-20.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

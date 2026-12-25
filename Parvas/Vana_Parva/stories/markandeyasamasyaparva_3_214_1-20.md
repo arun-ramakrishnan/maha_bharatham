@@ -154,8 +154,15 @@ Kumbhakonam Vulgate adhyāya 214, verses 1–20, correspond to BORI CE 3.202.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.214.2 (sim 0.881) — self-resonance: the Hunter said: first the human mind goes forth in quest of cognition; having attained it, O best of the twice-born, it gives itself over to desire and anger.
+- 3.214.5 (sim 0.858) — self-resonance: in one overwhelmed by greed and stricken by attachment and aversion, no discernment for righteousness is born; instead he practices dharma only through deceit.
+- 3.214.1 (sim 0.844) — self-resonance: Mārkaṇḍeya said: addressed thus by the Brāhmaṇa, O Yudhiṣṭhira, Dharmavyādha answered the sage in words you shall now hear, O ruler of men.
+- 3.214.6 (sim 0.832) — self-resonance: through guile he observes dharma and through guile he craves wealth; as riches accrue by crooked means, O best of Brāhmaṇas.
+- 3.213.55 (sim 0.840) — lead-in: through the restraint of the senses, through truth, and through self-control, one attains the supreme abode of Brahman, O best of twice-born men.
+- 3.215.23 (sim 0.835) — forward: the body of man is beheld as a chariot, the Self as its controller, and the senses are called the steeds; heedful and skilled with those noble horses.
+- [kirmiravadhaparva_3_2_61-80.md](kirmiravadhaparva_3_2_61-80.md) § Storyline (katha sim 0.865) — cross-echo: the discourse on the householder's dharma continues from the perils of wealth (3.2.41–60) into the question of what a good life is made of.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `37_markandeyasamasyaparva_3_214_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

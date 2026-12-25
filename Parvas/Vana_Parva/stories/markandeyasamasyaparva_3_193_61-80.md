@@ -165,8 +165,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 193 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.193.65 (sim 0.860) — self-resonance: topsy-turvy and upside down shall this world become: men will worship bone-reliquary mounds and forsake the gods; and Śūdras, not the twice-born.
+- 3.193.61 (sim 0.836) — self-resonance: fleeing in terror, the twice-born will seek shelter in rivers, mountains, and rugged fastnesses, O upholder of the Kuru line.
+- 3.193.68 (sim 0.810) — self-resonance: when men are ever fierce, devoid of righteousness, eaters of flesh and drinkers of strong liquor, then shall the Yuga shrink to its end.
+- 3.193.89 (sim 0.830) — forward: then, while that tumultuous collision of the Yuga's decay is underway, the world headed by the twice-born will gradually begin to arise anew.
+- 3.194.5 (sim 0.852) — forward: extolled by foremost Brahmins and honoring the best of the twice-born, Kalki will range over the earth, ever devoted to the destruction of lawless dasyus.
+- 3.192.23 (sim 0.844) — cross-echo: the twice-born who duly study the Vedas and worship with manifold sacrifices — tranquil of spirit and masters of wrath — attain to me.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `48_markandeyasamasyaparva_3_193_61-80.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

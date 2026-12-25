@@ -170,8 +170,15 @@ BORI CE mapping per the spread collation in `Parvas/Vana_Parva/pdf_pipeline/Adhy
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.139.1 (sim 0.857) — self-resonance: Lomaśa said: having completed his daily Vedic recitation, O son of Kuntī, Bharadvāja took up a bundle of sacred fuel.
+- 3.139.2 (sim 0.831) — self-resonance: of old, all the sacred fires used to rise up to greet him at his sight; yet now those fires did not attend upon him.
+- 3.139.3 (sim 0.821) — self-resonance: observing this ominous change in the fire-sanctuary, that great ascetic spoke to the blind Śūdra doorkeeper.
+- 3.139.6 (sim 0.846) — self-resonance: the Śūdra said: surely this dull-witted son of yours went to Raibhya; for indeed he lies slain here by a mighty Rākṣasa.
+- 3.139.9 (sim 0.819) — self-resonance: Lomaśa said: hearing that deeply painful report from the Śūdra, Bharadvāja took up his lifeless son and wept.
+- 3.139.19 (sim 0.858) — self-resonance: Lomaśa said: having lamented thus in many ways, Bharadvāja cremated his son, and thereafter entered the well-kindled fire.
+- 3.134.1 (sim 0.839) — cross-echo: Lomaśa said: behold, O sons of Pāṇḍu, the hermitage of Śvetaketu, son of Uddālaka.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `29_tirthayatratparva_3_139_1-19.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

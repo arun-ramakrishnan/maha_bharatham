@@ -80,8 +80,14 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.31.41 (sim 0.873) — self-resonance: never revile the Lord, the Ordainer of all creatures; learn of Him, bow down to Him.
+- 3.31.42 (sim 0.879) — self-resonance: through whose grace His devotee, though mortal, attains immortality — never speak irreverently of that Supreme Deity.
+- 3.31.15 (sim 0.845) — lead-in: ill becomes you to revile or doubt the Ordainer or dharma with a mind clouded.
+- 3.32.21 (sim 0.857) — cross-echo: the Ordainer, the Supreme Lord, apportions to mortals the fruit of their own former deeds through instrumental causes.
+- 3.314.90 (sim 0.856) — cross-echo: austerity abiding in one's own dharma; self-restraint taming the mind; forbearance enduring what comes.
+- [arjunabhigamanaparva_3_31_21-40.md](arjunabhigamanaparva_3_31_21-40.md) § Story Analysis (katha lex) — lead-in: dharma as a raft, a vessel that carries the creature across the sea of existence, righteous conduct practiced as the crossing.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=31, verses 41–42; Sanskrit pp. 506, English md spreads pp. 507 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0498-0512.txt). Census: 2 verses, 1 group. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 31 = BORI CE adhyāya 32. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.

@@ -151,8 +151,15 @@ Kumbhakonam Vulgate adhyāya 210, verses 41–60, correspond to BORI CE 3.198.41
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.210.41 (sim 0.909) — self-resonance: those monarchs who live by their own duty, organize their forces rightly, depend upon no wrongful livelihood, and remain self-restrained and energetic — they truly are kings.
+- 3.210.42 (sim 0.854) — self-resonance: continual gifting of food according to one's means, patient endurance (titikṣā), constancy in righteousness, fitting honor toward each person, and compassion toward all living beings.
+- 3.210.32 (sim 0.853) — lead-in: for kings aspire to abundant prosperity solely through their own allotted duty; and the king truly stands as the protector of all the social orders.
+- 3.210.39 (sim 0.848) — lead-in: ever showing grace to all his subjects who remain devoted to their own duties, this King Janaka protects them like a father, O best of Brahmins.
+- 3.185.20 (sim 0.878) — cross-echo: charity, truth, and austerity, O king, forbearance, peace, self-control, and steadfastness — having won realms, treasures, and enjoyments, in these virtues alone lies your strength.
+- 3.314.90 (sim 0.858) — cross-echo: austerity is abiding in one's own dharma; self-restraint is taming the mind; forbearance is enduring life's dualities.
+- 3.186.34 (sim 0.855) — cross-echo: some things mortals attain through destiny, some through sudden force, and some directly through their own deeds, O king; let no other perplexity trouble your mind.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `28_markandeyasamasyaparva_3_210_41-60.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

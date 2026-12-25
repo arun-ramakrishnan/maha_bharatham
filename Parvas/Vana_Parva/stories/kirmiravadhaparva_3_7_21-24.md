@@ -120,8 +120,14 @@ All four units are attested in the BORI Critical Edition: Vulgate 21–24 map to
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.7.22 (sim 0.843) — self-resonance: having spoken thus, brimming with fury, they all sallied forth in their separate chariots together, firmly resolved.
+- 3.7.23 (sim 0.834) — self-resonance: perceiving that they had set out, the pure-souled Lord Kṛṣṇa Dvaipāyana, beholding all with his divine eye, arrived there.
+- 3.7.24 (sim 0.788) — self-resonance: halting them all, that blessed sage revered by the worlds hastened straight to the seated blind king.
+- 3.239.1 (sim 0.854) — cross-echo: hearing Karṇa's words, King Duryodhana was at first delighted, then grew dejected again, and spoke.
+- 3.290.29 (sim 0.848) — cross-echo: seeing that sinful resolve of the evil-minded king, Avindhya pacified the enraged monarch — hear by what reasoning.
+- [kirmiravadhaparva_3_7_1-20.md](kirmiravadhaparva_3_7_1-20.md) § Storyline (katha sim 0.898) — lead-in: Dhṛtarāṣṭra drew Vidura into his lap, asked forgiveness, and Vidura answered that a heart rooted in dharma naturally forgives.
 ### Pipeline note
 
 Rendered 2026-12-20 (agent.render/v1) from `shlokas.duckdb` parva=3, adhyāya 7, verses 21–24 (store cells verbatim; store census for the adhyāya: 24 verses, max 24) + md spread `Adhyayas_1_315.md` page 135 (Spread 5) + OCR chunk `even_0130-0144.txt` page 134. Source extraction (`render_extract.py --parva 3 --adhyaya 7 --lo 21 --hi 24`) reports `missing_sk=[]`, `mismatch_vs_store=[]`, `gloss_mismatch=[]`, `gaps: none`; all four store cells are present and mutually distinct, so there was no marker-loss duplication and no store repair, backup, or repair log. The md/OCR corruptions noted in the Recension note are left as printed and are not store defects. Grammar gate (`story_check.py --grammar --no-cache`): PASS, verses=2, mismatch=0, coverage 100.0% (floor 90%), scored=44, agree=34, no_parse=7, lacuna=3, limitation=0, of-parsed=100.0%, skipped=0; no label fixes or limitation entries were needed. The no_parse tokens are prefixed/OCR forms and proper names the parser dictionary lacks (e.g. प्रत्यूचुः, पृथक्पृथक्, निर्ययुः, परिज्ञाय, आजगाम, दृष्ट्वा, प्रतिषिध्य, अथ, अभ्येत्य) and are not defects. Blockquote audit (`render_resync.py --parva 3`): 0 drift in this file. Bulk judge not run; status stays draft.

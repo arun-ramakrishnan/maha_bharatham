@@ -156,8 +156,15 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 219 spre
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.219.1 (sim 0.850) — self-resonance: the hunter said: when I had thus been cursed by that seer, O noblest of the twice-born, I sought with gentle speech to appease that sage, so skilled in words.
+- 3.219.6 (sim 0.849) — self-resonance: having lived as a righteous hunter devoted to the service of your parents, once the term of the curse has fully expired, you shall become a Brahmin once more.
+- 3.219.7 (sim 0.847) — self-resonance: the hunter said: thus was I cursed of old by that seer of fierce radiance, and thus too was grace bestowed upon me by him, O best of mortals.
+- 3.219.18 (sim 0.842) — self-resonance: the hunter said: one should slay mental suffering through wisdom and bodily affliction through medicines; such is the power of discernment.
+- 3.219.15 (sim 0.828) — self-resonance: whereas a Śūdra who is ever steadfast in self-restraint, truth, and righteousness — him I deem a true Brahmin, for it is by conduct that one becomes twice-born!
+- 3.218.23 (sim 0.851) — cross-echo: in a former life I was indeed a Brahmin, son of a noble twice-born father, a devoted student of the Vedas, deeply skilled and having crossed to the farther shore of the Vedāṅgas.
+- 3.218.31 (sim 0.840) — cross-echo: then that seer, overwhelmed with fury, answered me with these words: you shall become a cruel hunter born in a Śūdra womb, O twice-born one!
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `48_markandeyasamasyaparva_3_219_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

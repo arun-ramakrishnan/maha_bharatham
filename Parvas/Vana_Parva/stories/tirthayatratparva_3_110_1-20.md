@@ -179,8 +179,15 @@ BORI CE mapping per the spread collation: Adhyāya 110 Spread 1 (3.110.1–5), p
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.110.1 (sim 0.805) — self-resonance: Vaiśampāyana said: thereafter the son of Kuntī proceeded in due course, O bull of the Bharatas, visiting the rivers Nandā and Aparanandā, which banish both sin and fear.
+- 3.110.2 (sim 0.827) — self-resonance: reaching the untroubled mountain Hemakūṭa, the king beheld many inconceivable and wondrous phenomena.
+- 3.110.3 (sim 0.802) — self-resonance: there, at the very sound of speech, clouds and thousands of stones would spring up, so that men, disheartened in mind, could not ascend it.
+- 3.110.10 (sim 0.821) — self-resonance: upon this peak called Ṛṣabhakūṭa there dwelt an ascetic named Ṛṣabha, whose life spanned many hundreds of years, a stern penitent exceedingly prone to wrath.
+- 3.179.1 (sim 0.836) — cross-echo: Vaiśampāyana said: forsaking that best of mountains, abounding in waterfalls and haunted by elephants of the quarters, Kinnaras, and birds, those bulls of the Bharatas felt no joy in leaving.
+- 3.159.100 (sim 0.825) — cross-echo: Vaiśampāyana spoke: glad at heart, those heroes, having reached that unsurpassed abode, could never take their fill of gazing upon the lord of mountains.
+- 3.58.23 (sim 0.822) — cross-echo: yonder rises the mighty Vindhya mountain, and flows the sea-bound river Payoṣṇī, alongside hermitages of great seers rich in roots and fruits.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `10_tirthayatratparva_3_110_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

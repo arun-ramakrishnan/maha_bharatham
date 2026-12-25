@@ -154,8 +154,13 @@ Kumbhakonam Vulgate adhyāya 232, verses 21–40, correspond to BORI CE 3.220.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.232.24 (sim 0.884) — self-resonance: bearing the banner, there marched in front a Rākṣasa-graha — Rudra's constant companion who ever haunts the cremation ground.
+- 3.232.26 (sim 0.862) — self-resonance: with righteous deeds mortals on earth worship that deity Rudra, whom they proclaim as Śiva, the Lord, Rudra, the Pināka-bearer.
+- 3.232.23 (sim 0.855) — self-resonance: there all the choirs of sacred hymns celebrated by poets, together with the gods led by Indra at the army's van, stood obedient.
+- 3.43.10 (sim 0.852) — cross-echo: then the gods together with the Gandharvas, the Siddhas, and the supreme sages joyfully paid homage.
+- 3.33.87 (sim 0.844) — cross-echo: heroes fierce as venomous serpents, even as Vṛtra's slayer marches with the Maruts, crushing your foes with fiery splendor as Indra crushed the Asuras.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `18_markandeyasamasyaparva_3_232_21-40.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

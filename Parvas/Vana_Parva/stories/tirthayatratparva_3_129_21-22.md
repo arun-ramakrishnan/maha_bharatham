@@ -84,8 +84,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.128.18; store v
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.129.21 (sim 0.877) — self-resonance: yonder shines his sacred hermitage right before us; dwelling here for six nights.
+- 3.129.22 (sim 0.856) — self-resonance: here too, O best of kings, we shall dwell free from feverish care for six nights, self-restrained.
+- 3.130.1 (sim 0.876) — cross-echo: having dwelt self-restrained for six nights with his brothers and companions at Somaka's sacred hermitage.
+- 3.114.25 (sim 0.863) — cross-echo: yonder shines his sacred hermitage, of holy renown, adorning this great lake.
+- 3.231.6 (sim 0.863) — cross-echo: from this day forward, virtuous men abiding on the righteous path shall offer it thus.
+- 3.229.13 (sim 0.859) — cross-echo: O Golden-Hued One, blessings upon you! Become the bringer of peace to all the worlds.
+- 3.297.6 (sim 0.859) — cross-echo: exceedingly severe is this observance you have undertaken, O princess; to abide fasting through three nights.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `08_tirthayatratparva_3_129_21-22.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -113,8 +113,15 @@ Kumbhakonam Vulgate adhyāya 189, verses 21–30, correspond to BORI CE 3.184.21
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.189.23 (sim 0.867) — self-resonance: Tārkṣya said: truly there is none equal to you! You shine beyond measure like Goddess Śrī herself; your form is divine and of boundless splendor, and you bear divine wisdom.
+- 3.189.22 (sim 0.860) — self-resonance: Sarasvatī said: out of the Agnihotra itself have I come forth to sever the doubts of the foremost Brāhmaṇas; through union with you, abiding in truth, I have declared it.
+- 3.189.24 (sim 0.849) — self-resonance: Sarasvatī said: the choicest offerings that wise men present in sacrifices — by those very offerings do I grow strong, nourished and endowed with beauty, O Brāhmaṇa.
+- 3.189.2 (sim 0.848) — lead-in: Tārkṣya said: what is the highest good for a mortal here, O gracious lady? Acting in what manner does one not fall from one's own righteousness? Tell me all, O fair-limbed one.
+- 3.314.92 (sim 0.832) — cross-echo: Yudhiṣṭhira said: knowledge is direct awakening to ultimate truth; tranquility is stillness of the heart; compassion is wishing the happiness of all.
+- 3.216.2 (sim 0.825) — cross-echo: the Brāhmaṇa said: declare to me truthfully and in due order, as I inquire here, the nature and attributes of sattva, rajas, and tamas.
+- 3.209.42 (sim 0.824) — cross-echo: knowers of righteousness declare truth and straightforwardness to be the highest duty; hard to fathom is eternal righteousness, and it stands firmly grounded in truth.
 ### Pipeline Note
 
 - Rendered 2026-12-24 from the self-contained prompt `30_markandeyasamasyaparva_3_189_21-30.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -172,8 +172,13 @@ Vulgate adhyāya 46 = BORI CE adhyāya 46, one-to-one (vv.21–40 = BORI CE 3.46
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.46.24 (sim 0.872) — self-resonance: and that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians revealed themselves.
+- 3.46.26 (sim 0.845) — self-resonance: he who was not worn down even when grappled body-to-body by Maheśvara — what mortal hero can dare to wear him down?
+- 3.46.21 (sim 0.831) — self-resonance: having heard those bitter-fruited taunts of Duḥśāsana and of Karṇa, O great king, they will never sleep in peace.
+- 3.313.29 (sim 0.842) — cross-echo: so saying, Pārtha, bull of the Bharatas, showered all the quarters with shafts consecrated by divine spells, displaying his mastery.
+- 3.170.4 (sim 0.832) — cross-echo: then the god spoke again, the hairs of his body bristling with joy: in weapon-warfare there shall never be your equal.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=46, verses 21–40; Sanskrit pp. 824–830; English md spreads pp. 825–831 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0801-0815.txt and adjacent). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: 3.46.21–40. story_check and grammar gates run on this file (results in the render report). Bulk judge not run.

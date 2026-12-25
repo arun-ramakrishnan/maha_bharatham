@@ -137,8 +137,15 @@ BORI CE mapping per the spread collation: store v.21 = BORI CE 3.88.19; store v.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.88.19 (sim 0.819) — lead-in: there rises that foremost of mountains, frequented by Gandharvas, Yakṣas, Rākṣasas, and Apsarases, the dwelling of Kirātas and Kinnaras.
+- 3.88.21 (sim 0.824) — self-resonance: there are Sanatkumāra, O scion of Kuru, and sacred Kanakhala, and the mountain named Puru, where Purūravas went.
+- 3.88.22 (sim 0.829) — self-resonance: where Bhṛgu practiced austerity, attended by hosts of great sages, that hermitage, O king, is renowned as the great mountain Bhṛgutuṅga.
+- 3.88.23 (sim 0.830) — self-resonance: he who is the past, the future, and the present, O bull of the Bharatas — Lord Nārāyaṇa, Viṣṇu.
+- 3.88.24 (sim 0.842) — self-resonance: by the sacred Viśālā near Badarī stands the holy hermitage of that infinitely glorious Lord, renowned throughout the three worlds.
+- 3.88.27 (sim 0.826) — self-resonance: where abides God Nārāyaṇa, the eternal Supreme Self, there abides the entire universe and all tīrthas.
+- 3.93.11 (sim 0.851) — cross-echo: there lies the divine peak Pavitrakūṭa, the sacred mountain, and that exceedingly holy ford, the incomparable Brahmasaras.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `52_tirthayatratparva_3_88_21-33.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -159,8 +159,14 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 203, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.203.41 (sim 0.861) — self-resonance: to him who gives a virtuous brāhmaṇa grain stored from wealth earned by honest labor, the Earth herself grows deeply pleased.
+- 3.203.42 (sim 0.839) — self-resonance: givers of food go first to heaven, the speaker of truth goes next, and the giver who gives unasked — these three persons ascend together.
+- 3.203.44 (sim 0.846) — self-resonance: what is the nature and what the measure of the road lying between the human world and the realm of Yama, O great sage? And by what means do mortals cross.
+- 3.203.40 (sim 0.834) — lead-in: those who dedicate great water-brimming tanks, step-wells, wells, and rest-houses, along with the gift of food and gentle speech.
+- 3.5.21 (sim 0.857) — cross-echo: unboasting truth is supreme, O Pāṇḍavas, and equal food shared together with one's allies; let not the king's own self outstrip them in privilege — thus does sovereignty flourish.
+- 3.260.37 (sim 0.852) — cross-echo: yet penniless sages endowed with faith have ascended to heaven; endowed with faith, Mudgala gave a single droṇa of rice at the right place and time.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `07_markandeyasamasyaparva_3_203_41-60.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -197,8 +197,15 @@ Kumbhakonam (Southern) adhyāya 12 corresponds to BORI CE adhyāya 13 with the o
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.12.22 (sim 0.830) — self-resonance: you, becoming Nārāyaṇa, were Hari — Brahmā, Soma, Sūrya, Dharma, Dhātṛ, Yama and Agni.
+- 3.12.26 (sim 0.832) — self-resonance: becoming the son of Aditi, you became renowned as Viṣṇu, all-pervading younger brother of Indra.
+- 3.12.39 (sim 0.831) — self-resonance: at the dawn of the age, from your navel-lotus Brahmā was born, preceptor of all moving and unmoving things.
+- 3.12.56 (sim 0.846) — forward: you are Lord of lords even of the Sādhyas and the auspicious gods, so Nārada declared of you.
+- 3.39.76 (sim 0.844) — cross-echo: homage to Śiva in the form of Viṣṇu and to Viṣṇu in the form of Śiva.
+- 3.3.42 (sim 0.837) — cross-echo: the Sun named Haṃsa, Savitṛ, Bhānu, Aṃśumālī and Vṛṣākapi, the same name-listing praise turned to Keśava.
+- [arjunabhigamanaparva_3_12_41-60.md](arjunabhigamanaparva_3_12_41-60.md) § Storyline (katha sim 0.849) — forward: the hymn that cooled Keśava's blaze concludes, is answered, and is taken up by a second voice.
 ### Pipeline note
 
 Bulk-judge fix (2026-12-21): fixed "thirteen names" → fourteen divine identifications (7 in v.22 + 7 in v.23); added Rukmiṇī (v.32) character study.

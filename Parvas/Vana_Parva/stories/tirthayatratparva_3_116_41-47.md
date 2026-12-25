@@ -95,8 +95,15 @@ BORI CE mapping per the spread collation: Adhyāya 116 Spread 9 (3.116.41–43),
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.116.45 (sim 0.859) — self-resonance: when the time arrived, she gave birth to a son, Jamadagni, that joy of the Bhārgavas, endowed with fiery splendor and radiance.
+- 3.116.36 (sim 0.845) — lead-in: Bhṛgu said: "When both you and your mother have bathed after your season for the conception of a male child, embrace two separate trees — she the aśvattha, and you the udumbara."
+- 3.116.41 (sim 0.842) — self-resonance: "The caru was eaten and the tree embraced in reverse, O auspicious one of fair brows — and you have been deceived by your mother!"
+- 3.116.43 (sim 0.836) — self-resonance: thereupon she propitiated her father-in-law again and again, pleading: "Let not my son be of such fierce nature — if it must be so, let my grandson be so!"
+- 3.116.42 (sim 0.831) — self-resonance: "A Kṣatriya of Brahmin conduct, mighty, of great valor, and steadfast in the path of the righteous, shall be born as your mother's great son."
+- 3.116.47 (sim 0.817) — self-resonance: and to him, O bull of the Bharatas, radiant as the sun, the entire science of archery and the fourfold celestial weapons were revealed.
+- 3.107.43 (sim 0.853) — cross-echo: to him was born a glorious son devoted to righteousness, famed as Bhagīratha, truthful in speech and free from malice.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `03_tirthayatratparva_3_116_41-47.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

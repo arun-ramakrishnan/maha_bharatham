@@ -106,8 +106,13 @@ BORI CE mapping per the spread collation (`Adhyayas_1_315.md`, Adhyāya 201, Spr
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.201.21 (sim 0.855) — self-resonance: the Brahmin seized his hand: you have conquered anger, O king, and received us well at your sacrifice.
+- 3.201.22 (sim 0.849) — self-resonance: Śibi beheld his son standing like a young god, adorned with all ornaments.
+- 3.201.26 (sim 0.867) — self-resonance: here ends the hundred and ninety-eighth chapter, in the Mārkaṇḍeyasamāsa, treating of the deeds of Śibi.
+- 3.197.2 (sim 0.871) — cross-echo: you have recounted the greatness of Brahmanas; now we wish to hear of the greatness of kings.
+- 3.197.6 (sim 0.844) — cross-echo: both of you alike are noble; now let whichever of you recognizes himself as the lesser step aside.
 ### Pipeline Note
 
 - Rendered 2026-12-25 from the self-contained prompt `02_markandeyasamasyaparva_3_201_21-26.prompt.txt`, using authoritative store cells verbatim from `Parvas/database/shlokas.duckdb` and the English spread from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

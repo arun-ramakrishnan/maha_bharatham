@@ -163,8 +163,13 @@ BORI CE mapping per the spread collation: store vv.21–34 are all marked Kumbha
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.62.21 (sim 0.844) — self-resonance: then those few who had escaped unscathed from the caravan gathered together and asked: of whose deed is this the fruit, this dreadful slaughter?
+- 3.62.28 (sim 0.825) — self-resonance: if we catch sight of that wicked caravan-slayer, bringer of manifold woes, with clods, dust, grass, sticks, and fists we shall assail her.
+- 3.62.35 (sim 0.839) — self-resonance: then, when the following day dawned, the men who had survived the slaughter emerged from the forest thickets and mourned the carnage.
+- 3.61.130 (sim 0.833) — cross-echo: save for you, O mortal lady, not a single human being do I see in this vast forest — so may Maṇibhadra, king of the Yakṣas, protect this caravan.
+- 3.62.36 (sim 0.833) — cross-echo: when the caravan was thus cut down in that forest, sweet-smiling Damayantī, standing in the company of the Brahmins, was not destroyed.
 ### Pipeline Note
 
 - Rendered 2026-12-22 with Hy4-flash (Render Lane A), from the self-contained staged extract; target `nalopakhyanaparva_3_62_21-40.md`.

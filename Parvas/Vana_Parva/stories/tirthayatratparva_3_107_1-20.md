@@ -174,8 +174,13 @@ BORI CE mapping per the spread collation: Spread 1 (3.107.1–5) Sanskrit p.1838
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.107.4 (sim 0.830) — self-resonance: that sage of immense splendor burned to ashes those dull-witted sons of Sagara — all sixty thousand of them at once, in a single moment.
+- 3.107.1 (sim 0.866) — self-resonance: Lomaśa said: beholding that horse, O king, their body-hairs bristling with delight, they paid no heed to the great-souled Kapila seated there.
+- 3.107.9 (sim 0.824) — self-resonance: sixty thousand sons of mine, of boundless prowess, encountered the fiery energy of Kapila and were reduced to ashes in an instant.
+- 3.207.27 (sim 0.848) — cross-echo: in a single instant, O tiger among kings, just as the mighty sage Kapila of old in his wrath incinerated the sons of Sagara to ashes.
+- 3.107.5 (sim 0.814) — cross-echo: seeing them reduced to ashes, Nārada, mighty in austerity, came into the presence of Sagara and reported the destruction to the king.
 ### Pipeline Note
 
 - Rendered 2026-12-23 from the self-contained prompt `03_tirthayatratparva_3_107_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

@@ -172,8 +172,15 @@ BORI CE mapping per the spread collation: store v.1 = BORI CE 3.84.1; store v.2 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.84.1 (sim 0.818) — self-resonance: Vaiśampāyana said: having ascertained the mind of his brothers and of the wise Nārada, King Yudhiṣṭhira spoke to Dhaumya, who was like the Grandsire.
+- 3.84.10 (sim 0.818) — self-resonance: and there is Karṇa, knower of divine weapons, the charioteer's son, a great warrior: his windforce is the speed of his weapons, his flames are his arrows, his roar is the slap of his bows.
+- 3.84.2 (sim 0.816) — self-resonance: "By me has that tiger among men, Jiṣṇu of unfailing prowess, mighty-armed and of boundless resolve, been sent away for the sake of celestial weapons."
+- 3.84.5 (sim 0.810) — self-resonance: Vāsudeva and Dhanañjaya are the two lotus-eyed lords of the three ages; Nārada too knows them thus, as he has ever declared to me.
+- 3.46.24 (sim 0.826) — cross-echo: and that hero of great splendor obtained the supreme Pāśupata weapon; there the World-Guardians revealed themselves before Arjuna, that bull of the Kurus.
+- 3.41.42 (sim 0.820) — cross-echo: thereupon mighty-armed Arjuna of great strength, delight of the Kurus, duly received that celestial weapon of Kubera.
+- 3.37.28 (sim 0.819) — cross-echo: having saluted him, those two heroes spoke to the son of Indra: 'All the divine weapons must be won from Vāsava; obtain the weapons, O Kaunteya — whatever your mind.
 ### Pipeline Note
 
 - Rendered 2026-12-22 from the self-contained prompt `44_tirthayatratparva_3_84_1-20.prompt.txt`, using store cells verbatim from `Parvas/database/shlokas.duckdb` and English spreads from `Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md`.

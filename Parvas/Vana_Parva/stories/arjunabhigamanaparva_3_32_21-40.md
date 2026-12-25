@@ -139,8 +139,15 @@ No store repairs in this range (no NULLs, no duplicate cells). Store cells are c
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 3.32.24 (sim 0.868) — self-resonance: appointing creatures to their various tasks, the Great Lord causes all beings to act, even though they lack autonomy.
+- 3.32.31 (sim 0.861) — self-resonance: precisely because of his agency a man is praised when a work succeeds and blamed when it fails; how then could action itself be declared void?
+- 3.32.33 (sim 0.841) — self-resonance: yet others hold an undertaking is not fulfilled by visible effort alone, for the unseen — destiny and chance — surely exists as well.
+- 3.32.51 (sim 0.842) — forward: either success or failure — otherwise only inaction; an undertaking succeeds through the convergence of many contributing factors.
+- 3.186.34 (sim 0.836) — cross-echo: some things mortals attain through destiny, some through sudden force, and some directly through their own deeds.
+- 3.213.10 (sim 0.845) — cross-echo: men self-restrained, capable and intelligent are nevertheless seen bereft of fruit, worn down though engaged in all their works.
+- [arjunabhigamanaparva_3_32_1-20.md](arjunabhigamanaparva_3_32_1-20.md) § Story Analysis (katha lex) — lead-in: Draupadī's reply begins with a disclaimer that is also a boundary — she does not despise dharma and does not revile the Lord, and asks to be heard with a quiet mind.
 ### Pipeline note
 
 Rendered 2026-12-21 from Parvas/database/shlokas.duckdb (table `shlokas`, parva=3, adhyaya=32, verses 21–40; Sanskrit pp. 516, 518, 520, 522, English md spreads pp. 517, 519, 521, 523 in Parvas/Vana_Parva/pdf_pipeline/Adhyayas_1_315.md; OCR chunk even_0514-0528.txt). Census: 20 verses, 4 groups. Sanskrit blockquotes are store cells verbatim; no store repairs in this range. BORI CE: Vulgate adhyāya 32 = BORI CE adhyāya 33. story_check --grammar --no-cache gate run on this file (results in the render report). Bulk judge not run.
