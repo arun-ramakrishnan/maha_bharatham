@@ -293,6 +293,11 @@ def _lexical_leg(rows, terms):
     return [kx for kx, _c in scored]
 
 
+def _has_embed_kind_col(db):
+    cols = {r[0] for r in db.execute("DESCRIBE sections").fetchall()}
+    return "embed_kind" in cols
+
+
 def _rrf_topk(legs, k, wlex=WLEX):
     """Reciprocal-rank fusion; legs[1] is the lexical leg (weighted)."""
     fused = {}
@@ -321,11 +326,28 @@ def cmd_semantic(q, k, parva, wlex, upaparva=None, adhyaya=None, filesub=None, k
               "list_cosine_similarity(CAST(embedding AS FLOAT[]), ?) AS sim "
               f"FROM sections WHERE embedding IS NOT NULL{tail}"
               " ORDER BY sim DESC LIMIT ?")
-    cos_rows = db.execute(cossql, [vec.tolist(), *params, ncut]).fetchall()
+    # Option-1 dual-kind legs: full-text vectors vs trunc1200 vectors are
+    # ranked separately and RRF-fused (never mixed raw cosine); a missing
+    # embed_kind column (pre-migration index) degrades to the single leg.
+    if _has_embed_kind_col(db):
+        full_sql = cossql.replace(
+            "WHERE embedding IS NOT NULL",
+            "WHERE embedding IS NOT NULL AND (embed_kind IS NULL OR embed_kind = 'full')")
+        trunc_sql = cossql.replace(
+            "WHERE embedding IS NOT NULL",
+            "WHERE embedding IS NOT NULL AND embed_kind = 'trunc1200'")
+        full_rows = db.execute(full_sql, [vec.tolist(), *params, ncut]).fetchall()
+        trunc_rows = db.execute(trunc_sql, [vec.tolist(), *params, ncut]).fetchall()
+    else:
+        full_rows = db.execute(cossql, [vec.tolist(), *params, ncut]).fetchall()
+        trunc_rows = []
+    cos_rows = full_rows + trunc_rows
     lex_rows = db.execute(base, params).fetchall()
 
     # hybrid fusion (sana_query parity): bge cosine leg + lexical leg
-    cos_leg = [(r[1], r[2]) for r in cos_rows]
+    full_leg = [(r[1], r[2]) for r in full_rows]
+    trunc_leg = [(r[1], r[2]) for r in trunc_rows]
+    cos_leg = [kx for kx, _s in _rrf_topk([full_leg, trunc_leg], ncut, 1.0)]
     sim_by_key = {(r[1], r[2]): r[6] for r in cos_rows}
     terms = set(re.findall(r"\w+", name_aliases.fold(q)))
     lex_leg = _lexical_leg(lex_rows, terms)[:ncut]

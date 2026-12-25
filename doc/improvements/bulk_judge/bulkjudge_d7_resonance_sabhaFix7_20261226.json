@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T03:58:47Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Sabha_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 7,
+  "verdicts": {
+   "PASS": 7
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_97_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6759c350b4f8f74137f576bd6ecdffd5cf1a737c4f6e130f92493137df4887dc",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/anudyutaparva_2_97_81-102.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "65db215077ebdbe9d3c8e4064d311ed416c78a6062d2faf1206c551e16bc372d",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_60_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0f87461cc5cf2043791c7b5932576748c23ba1be845cda228495f966eb3c0644",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_60_21-38.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0c239d3d455eb17a217abfd8699ab64cc92b041486811b8841f1c5295dc947d2",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_61_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e506caf6603c2e4d17f355c0daa3e695a321fac7d74bd8a2592244582f80eadf",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_61_21-34.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2684d9a047b11cf49b0f1d0fcace3783c9724685d4d3d223c990d20f66e2d777",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/arghaharanaparva_2_62_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "10ddd9e149bf14cc6450a52cc29f2f3dcd1acf48c362093acbd1dfd7850ea5e1",
+   "verdict_recorded_at": "2026-12-26T03:58:47Z",
+   "fail_history": [
+    "Sabha resonance FIX (7 files, 37 bullets: 35 sana/2 katha): sole prose-format (no-sim) sections in Sabha body-reset and re-curated from verified retrieval; story_check PASS; resonance_census strict clean corpus-wide (1526/1526 sim)."
+   ]
+  }
+ ]
+}

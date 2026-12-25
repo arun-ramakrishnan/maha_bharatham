@@ -146,6 +146,29 @@ enforcement truth; this document is the human index into them.
   (301 files / 888 lines), not by the Dec-17 Digvijaya list. The Dec-17 disclosure
   itself remains accurate as a historical note in those Pipeline files.
 
+### D11. Pre-sim resonance formats counted as filled (Sabha 7 no-sim) — CLOSED 2026-12-26 (gate remains)
+
+- **Was:** Resonance sections written before the sim-curation pass: hand-arrow
+  refs (`1.1.16–18 ↔ 1.3.1–10`, Adi 398) and prose close-out notes ("searched,
+  weak hits, not promoted", Adi 123; Sabha 7 with no sim bullets at all, plus
+  160 in the legacy `(sana sim ...)` label variant). Stub-based censuses
+  counted heading presence only, reporting these files as filled ("Sabha: 0
+  remaining") — the lacuna surfaced only when a format classifier was run for
+  the Adi-fix arc (2026-12-25). Adi's 521 were re-curated to sim format (FIX
+  complete 2026-12-25). Correction 2026-12-26: the first classifier draft
+  matched only the legacy `(sana sim ...)` label and read Sabha as 167 prose;
+  with both labels accepted the true no-sim remainder is 7.
+- **Gate (2026-12-26):** `story_check.resonance_format` classifies
+  missing|deferred|sim|arrow|prose (single shared classifier); arrow/prose
+  FAIL as `RESONANCE_FORMAT:<class>` (CHECK_VERSION 9; canonical bullet
+  `(sim 0.xxx)`, legacy `(sana sim 0.xxx)` both count); the explicit Deferred
+  stub stays legal. `helpers/resonance_census.py` productizes the census
+  (per-parva counts, `--list`, `--strict` exit-1 gate for closeouts).
+- **Disposition:** CLOSED 2026-12-26 — Sabha's 7 no-sim files re-curated
+  (37 bullets, ledger `bulkjudge_d7_resonance_sabhaFix7_20261226.json`);
+  `resonance_census --strict` clean corpus-wide (1526/1526 sim). Gate +
+  census remain as permanent operating mode, like the D1 containment gate.
+
 ## Appendix: resolved outside the registry
 
 - **CE 2.28.11 double-map (collation copy)** — stories and OCR apparatus were already
@@ -164,3 +187,4 @@ enforcement truth; this document is the human index into them.
 3. D2/D5/D7/D8/D9 are permanent operating modes — no arcs (D9 current census 0).
 4. D3/D4 remain closed; registry keeps them so the pattern (grandfather → repair →
    remove) stays precedent for D1.
+5. D11 — CLOSED 2026-12-26 (Sabha 7 re-curated; census strict clean).

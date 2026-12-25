@@ -65,6 +65,15 @@ RETRIES = 5
 # char sections lose their tails in the vector, query snippets keep the
 # full text.
 EMBED_MAX_CHARS = int(os.environ.get("KATHA_EMBED_MAX_CHARS", "15000"))
+# Option-1 truncation (operator decision 2026-12-25): NEW embeds embed only
+# the first EMBED_TRUNC_CHARS chars; older full-text vectors keep
+# embed_kind='full' and are never re-embedded. katha_query fuses the two
+# kinds by rank (RRF), never by mixed raw cosine.
+EMBED_TRUNC_CHARS = int(os.environ.get("KATHA_EMBED_TRUNC_CHARS", "1200"))
+EMBED_CLIENTS = int(os.environ.get("KATHA_EMBED_CLIENTS", "2"))
+EMBED_LIMIT = int(os.environ.get("KATHA_EMBED_LIMIT", "0"))
+EMBED_KIND_FULL = "full"
+EMBED_KIND_TRUNC = "trunc1200"
 
 
 def discover_stories():
@@ -123,8 +132,7 @@ def sectionize(path):
 
 
 def embed_texts(texts, batch_no=None, nbatches=None):
-    """Return np.ndarray of embeddings, one TEXT per POST, with retries and
-    flushed progress (same contract as embed_verses.py).
+    """Return np.ndarray of embeddings, one TEXT per POST, with retries.
 
     Per-text calls, not multi-input batches: llama.cpp's multi-input
     create_embedding accumulates every text into ONE decode, so a batch of
@@ -132,11 +140,14 @@ def embed_texts(texts, batch_no=None, nbatches=None):
     measured 4.5x slower than per-text on section mixes (findata
     local_embedder.py, embed_full_reembed S1 2026-09-06). BATCH now only
     sets the progress-log cadence.
+
+    Client parallelism: EMBED_CLIENTS (default 2) concurrent per-text
+    POSTs against the single :8734 server — measured best load config
+    (1.54 texts/s, 2026-12-25 trials); order preserved via map.
     """
-    outs = []
-    label = f" {batch_no}/{nbatches}" if batch_no is not None else ""
-    t0 = time.time()
-    for i, text in enumerate(texts):
+    from concurrent.futures import ThreadPoolExecutor
+
+    def _one(text):
         if len(text) > EMBED_MAX_CHARS:
             print(f"  embed: clipping {len(text)}-char text to {EMBED_MAX_CHARS} "
                   f"(model context cap 8192 tokens)", flush=True)
@@ -144,7 +155,8 @@ def embed_texts(texts, batch_no=None, nbatches=None):
         last_err = None
         for attempt in range(RETRIES):
             try:
-                r = SESSION.post(HTTP_URL, json={"input": [text]}, timeout=REQUEST_TIMEOUT)
+                r = requests.post(HTTP_URL, json={"input": [text]},
+                                  timeout=REQUEST_TIMEOUT)
                 r.raise_for_status()
                 data = r.json()["data"]
                 break
@@ -152,14 +164,17 @@ def embed_texts(texts, batch_no=None, nbatches=None):
                 last_err = e
                 if attempt == RETRIES - 1:
                     raise
-                print(f"  retry {attempt + 1}/{RETRIES} for batch{label} ({e})", flush=True)
+                print(f"  retry {attempt + 1}/{RETRIES} ({e})", flush=True)
         else:
             raise RuntimeError(f"embed retries exhausted: {last_err}")
-        outs.append(np.array([d["embedding"] for d in data]))
-        if (i + 1) % BATCH == 0 or i + 1 == len(texts):
-            print(f"  [{time.strftime('%H:%M:%S')}] batch{label} done "
-                  f"{i + 1}/{len(texts)} in {time.time() - t0:.1f}s", flush=True)
-            t0 = time.time()
+        return np.array([d["embedding"] for d in data])
+
+    label = f" {batch_no}/{nbatches}" if batch_no is not None else ""
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=EMBED_CLIENTS) as ex:
+        outs = list(ex.map(_one, texts))
+    print(f"  [{time.strftime('%H:%M:%S')}] batch{label} done "
+          f"{len(texts)}/{len(texts)} in {time.time() - t0:.1f}s", flush=True)
     return np.vstack(outs)
 
 
@@ -242,6 +257,14 @@ def _ensure_text_hash(con):
         )
 
 
+def _ensure_embed_kind(con):
+    """embed_kind: 'full' (pre-2026-12-25 vectors) vs 'trunc1200' (new)."""
+    cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
+    if "embed_kind" not in cols:
+        con.execute("ALTER TABLE sections ADD COLUMN embed_kind VARCHAR")
+        con.execute("UPDATE sections SET embed_kind = 'full' WHERE embedding IS NOT NULL")
+
+
 def _ensure_meta_columns(con):
     """Add the frontmatter columns to an index built before the story headers."""
     cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
@@ -322,9 +345,29 @@ def rebuild_story_citations(con):
 
 
 def _embed_new(shas_texts, cache, model, label, source=None):
-    """Embed the (sha, text) pairs not in cache; return sha -> vector."""
-    have = ec.lookup(cache, {s for s, _t in shas_texts}, model)
-    todo = [(s, t) for s, t in shas_texts if s not in have]
+    """Embed the (sha, text) pairs not cached; return (have, kinds).
+
+    Option-1 truncation: a full-text cache hit keeps kind 'full' (older
+    vectors untouched); a miss embeds only text[:EMBED_TRUNC_CHARS],
+    cached under the truncated text's sha, kind 'trunc1200'.
+    have/kinds are keyed by the FULL-text sha.
+    """
+    have, kinds = {}, {}
+    full_hit = ec.lookup(cache, {s for s, _t in shas_texts}, model)
+    for s, _t in shas_texts:
+        if s in full_hit:
+            have[s] = full_hit[s]
+            kinds[s] = EMBED_KIND_FULL
+    tmap, ttexts = {}, {}
+    for s, t in shas_texts:
+        if s in have:
+            continue
+        tt = t[:EMBED_TRUNC_CHARS]
+        ts = ec.text_sha(tt)
+        tmap[s] = ts
+        ttexts[ts] = tt
+    have_t = dict(ec.lookup(cache, set(ttexts), model)) if ttexts else {}
+    todo = [(ts, ttexts[ts]) for ts in ttexts if ts not in have_t]
     if todo:
         print(f"[{label}] embed start: {len(todo)} new texts at "
               f"{time.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
@@ -335,12 +378,16 @@ def _embed_new(shas_texts, cache, model, label, source=None):
             vecs = embed_texts([t for _s, t in chunk], i // BATCH + 1, nbatches)
             fresh = [(chunk[k][0], vecs[k].tolist()) for k in range(len(chunk))]
             ec.store(cache, fresh, model, source=source)
-            have.update(fresh)
+            have_t.update(fresh)
             print(f"  [{time.strftime('%H:%M:%S')}] [{label}] checkpoint "
                   f"{min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
         print(f"[{label}] embed end at {time.strftime('%Y-%m-%d %H:%M:%S')} — {done()}",
               flush=True)
-    return have
+    for s, ts in tmap.items():
+        if ts in have_t:
+            have[s] = have_t[ts]
+            kinds[s] = EMBED_KIND_TRUNC
+    return have, kinds
 
 
 def build(db_path, cache_path=None):
@@ -372,6 +419,7 @@ def build(db_path, cache_path=None):
             text VARCHAR,
             text_hash VARCHAR,
             embedding FLOAT[],
+            embed_kind VARCHAR,
             upaparva VARCHAR,
             adhyaya INTEGER
         )"""
@@ -395,11 +443,11 @@ def build(db_path, cache_path=None):
             for i, (p, rel, h, body) in enumerate(parsed)
         ],
     )
-    have = _embed_new(list(zip(shas, [b for _p, _r, _h, b in parsed])), cache, model, "katha",
+    have, kinds = _embed_new(list(zip(shas, [b for _p, _r, _h, b in parsed])), cache, model, "katha",
                       source="sections:embedding")
     con.executemany(
-        "UPDATE sections SET embedding = ? WHERE id = ?",
-        [(have[s], i) for i, s in enumerate(shas)],
+        "UPDATE sections SET embedding = ?, embed_kind = ? WHERE id = ?",
+        [(have[s], kinds[s], i) for i, s in enumerate(shas)],
     )
     con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
     citation_count = rebuild_story_citations(con)
@@ -430,6 +478,7 @@ def update(db_path, cache_path=None):
         _ensure_text_hash(con)
         _ensure_meta_columns(con)
         _ensure_kind_column(con)
+        _ensure_embed_kind(con)
         stored_list = con.execute(
             "SELECT id, parva, file, heading, verse_range, text, text_hash, embedding, "
             "upaparva, adhyaya FROM sections ORDER BY id"
@@ -471,7 +520,7 @@ def update(db_path, cache_path=None):
     if changed:
         con.executemany(
             "UPDATE sections SET parva = ?, section_kind = ?, verse_range = ?, "
-            "text = ?, text_hash = ?, embedding = NULL WHERE id = ?",
+            "text = ?, text_hash = ?, embedding = NULL, embed_kind = NULL WHERE id = ?",
             [
                 (
                     p,
@@ -511,14 +560,19 @@ def update(db_path, cache_path=None):
         "SELECT id, text, text_hash FROM sections WHERE embedding IS NULL"
     ).fetchall()
     want += [(r[2], r[1]) for r in nulls]
-    have = _embed_new(want, cache, model, "katha", source="sections:embedding")
+    if EMBED_LIMIT > 0:
+        want = want[:EMBED_LIMIT]
+    have, kinds = _embed_new(want, cache, model, "katha", source="sections:embedding")
     for (i, _p, _r, _h, _b, sha) in changed:
-        con.execute("UPDATE sections SET embedding = ? WHERE id = ?", (have[sha], i))
+        if sha in have:  # EMBED_LIMIT may leave rows for the next run (backfill repairs)
+            con.execute("UPDATE sections SET embedding = ?, embed_kind = ? WHERE id = ?", (have[sha], kinds[sha], i))
     for j, (_p, _r, _h, _b, sha) in enumerate(new):
-        con.execute("UPDATE sections SET embedding = ? WHERE id = ?",
-                    (have[sha], next_id + j))
+        if sha in have:
+            con.execute("UPDATE sections SET embedding = ?, embed_kind = ? WHERE id = ?",
+                        (have[sha], kinds[sha], next_id + j))
     for (i, _t, sha) in nulls:
-        con.execute("UPDATE sections SET embedding = ? WHERE id = ?", (have[sha], i))
+        if sha in have:
+            con.execute("UPDATE sections SET embedding = ?, embed_kind = ? WHERE id = ?", (have[sha], kinds[sha], i))
 
     # header-only changes: the section text is untouched, so the text diff
     # above never sees them — sync the frontmatter columns per file

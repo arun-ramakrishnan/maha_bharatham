@@ -142,6 +142,44 @@ def section_weight(body, head_re, stop_re):
     return len(parts)
 
 
+RESONANCE_HEAD_RE = re.compile(r"^#{0,3}\s*\**Embedding-confirmed resonances", re.M)
+RESONANCE_STOP_RE = re.compile(r"^#{1,3}\s", re.M)
+SIM_BULLET_RE = re.compile(r"\((?:sana |katha )?sim 0\.\d+\)")  # canonical "(sim 0.844)"; legacy Sabha "(sana sim 0.637)"
+DEFERRED_RE = re.compile(r"Deferred to the post-render embedding pass")
+ARROW_REF_RE = re.compile(r"\d+\.\d+\.\d+\s*(?:–|--|- |→|↔)\s*\d+\.\d+\.\d+")
+
+
+def resonance_section(text):
+    """Body of the LAST Embedding-confirmed resonances section, or None."""
+    hits = list(RESONANCE_HEAD_RE.finditer(text))
+    if not hits:
+        return None
+    rest = text[hits[-1].end():]
+    nxt = RESONANCE_STOP_RE.search(rest)
+    return rest[:nxt.start()] if nxt else rest
+
+
+def resonance_format(text):
+    """Classify the resonances section: missing|deferred|sim|arrow|prose.
+
+    Single classifier shared by story_check (gate) and
+    helpers/resonance_census.py (coverage). A heading with prose or
+    hand-arrow refs but no (sim ...) bullet is the pre-sim lacuna
+    class that stub-based censuses reported as 'filled' (Sabha 167,
+    defect D11). The explicit Deferred stub remains a legal state.
+    """
+    body = resonance_section(text)
+    if body is None:
+        return "missing"
+    if DEFERRED_RE.search(body):
+        return "deferred"
+    if SIM_BULLET_RE.search(body):
+        return "sim"
+    if ARROW_REF_RE.search(body):
+        return "arrow"
+    return "prose"
+
+
 def quality_deficits(text):
     """[{check, value, min}] for quality floors missed in the SA body."""
     body = sa_body(text)
@@ -202,6 +240,9 @@ def check_file(path):
     if echoes:
         worst = max(e["ratio"] for e in echoes)
         missing.append(f"ECHO:{len(echoes)}lines_max{worst:.2f}>{ECHO_MAX_RATIO}")
+    rfmt = resonance_format(text)
+    if rfmt in ("arrow", "prose"):
+        missing.append(f"RESONANCE_FORMAT:{rfmt}")
     return missing, field_deficit, nverses
 
 
@@ -211,7 +252,7 @@ def check_file(path):
 # size, content sha256, CHECK_VERSION). Only new/changed files are
 # re-judged; --changed limits the run to files dirty or new vs HEAD.
 
-CHECK_VERSION = "8"  # 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed) | 7: + containment metric (set containment>0.9 AND ordered LCS containment>0.9, >=8 unique tokens) catches shortened near-copies | 8: D1 repair arc complete (887 lines / 300 files), echo_legacy.json removed; containment gate strict corpus-wide
+CHECK_VERSION = "9"  # 9: resonance-format gate (arrow/prose FAIL, deferred legal; D11) | 6: echo gate applies to all adhyayas (legacy 1-51 repaired 2026-12-18; grandfather removed) | 7: + containment metric (set containment>0.9 AND ordered LCS containment>0.9, >=8 unique tokens) catches shortened near-copies | 8: D1 repair arc complete (887 lines / 300 files), echo_legacy.json removed; containment gate strict corpus-wide
 
 # --- Echo gate ----------------------------------------------------------
 # "What happens" must be a plain-language restatement, not a copy of the
