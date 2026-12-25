@@ -165,10 +165,12 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a188_1-20.txt` + `sto
 **KM page-boundary caution:** store cells 1.188.1–20 align with verse numbers; 1.188.11 disclosed above (even-page gap, store cell quoted).  
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (founding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
-**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_188_1-20.md`.  
-Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+- 1.188.20 (sim 0.852) — self-resonance: Tapatī said: "I am not mistress of myself, O king, for I am a maiden who has a father. If you truly bear affection for me, ask my father for my hand."
+- 1.188.1 (sim 0.814) — self-resonance: the Gandharva said: then, when she had vanished from sight, that king — bewildered by love, though the feller of hostile hosts — fell down upon the ground.
+- 1.188.19 (sim 0.810) — self-resonance: "Unite with me by the Gāndharva rite of marriage, O lovely woman; for among all forms of marriage, O fair-thighed one, the Gāndharva is declared the best."
+- 1.189.39 (sim 0.833) — cross-echo: then, upon that foremost of mountains frequented by gods and Gandharvas, that bull among men duly took Tapatī's hand in marriage according to the rites.
+- 1.189.1 (sim 0.824) — cross-echo: the Gandharva said: having spoken thus, the blameless maiden swiftly ascended upward, while the stricken king lamented, crying out, "Tapatī! Tapatī!"

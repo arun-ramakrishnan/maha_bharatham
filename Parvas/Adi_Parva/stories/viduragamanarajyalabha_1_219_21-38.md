@@ -366,6 +366,14 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.219.21 (opening of this range) ↔ 1.219.38 (close of this range) — the range's own arc.
-- 1.219.21 ↔ 1.219.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.219.14 (sim 0.840) — lead-in: meanwhile Vidura, hearing that the Pāṇḍavas had been chosen by Draupadī and that Dhṛtarāṣṭra's sons had returned shamed and with their pride shattered.
+- 1.219.21 (sim 0.861) — self-resonance: by good fortune, O king, they are safe and honored by Drupada. Vaiśampāyana said: hearing those words of Vidura.
+- 1.219.27 (sim 0.853) — self-resonance: just as they are Pāṇḍu's sons, they are even more so mine; this affection seems to me greater than any other, Vidura!
+- 1.182.4 (sim 0.850) — cross-echo: in that house, O great king, the exceedingly wicked man burned the unsuspecting Pāṇḍavas together with Pṛthā in the dead of night.
+- 1.162.13 (sim 0.849) — cross-echo: hearing that most grievous news of the destruction of Pāṇḍu's sons, King Dhṛtarāṣṭra lamented as though stricken with sorrow. Inwardly delighted, he concealed his joy.
+- 1.215.17 (sim 0.849) — cross-echo: having first gratified the brāhmaṇas with wealth, kine, and diverse gems, Yudhiṣṭhira and Kṛṣṇā held hands.
+- 1.186.59 (sim 0.848) — cross-echo: tell me the cause, O Gandharva: why were we — all knowers of the Veda, virtuous, subduers of foes, traveling by night — assailed by you?

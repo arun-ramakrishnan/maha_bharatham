@@ -379,8 +379,14 @@ No missing English; no store mismatch; no gloss mismatch; no gaps. The 1.69.53 s
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.69.53 ↔ 3.313.33** (later) — "like fire fed with clarified butter" restated in the Mārkaṇḍeya dialogue.
-- **1.69.59 ↔ 1.5.168** (earlier) — the Paurava naming foretold in the frame, granted here.
-- **1.69.47 ↔ 1.63.52** (earlier) — Pūru's acceptance, summarized in the vaṃśa genealogy.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.69.41 (sim 0.821) — self-resonance: still young and pursuing pleasures in the vigor of youth with young women, I wish to sport and enjoy myself; lend me your aid, dear sons!
+- 1.69.43 (sim 0.819) — self-resonance: Yayāti replied to him: let my old age be taken upon yourself; with your youth I would enjoy the objects of the senses.
+- 1.69.46 (sim 0.833) — self-resonance: Vaiśampāyana said: those sons headed by Yadu did not accept his old age. Then Pūru, the youngest, of true valor, spoke to him.
+- 1.69.47 (sim 0.830) — self-resonance: O king, roam as one in the prime of youth in a fresh body! Taking your old age upon myself, I shall abide in the kingdom at your command.
+- 1.69.49 (sim 0.903) — self-resonance: then, established in youth through Pūru's years, the king enjoyed life; while Pūru governed the kingdom in Yayāti's aged frame.
+- 1.69.50 (sim 0.817) — self-resonance: thereafter, for thousands of years, the unconquered Yayāti — that tiger among kings, equal to a tiger in prowess — remained in youthful vigor.
+- 1.69.58 (sim 0.842) — forward: then, at the end of a thousand years, the unconquered Yayāti — having restored youth to Pūru and consecrated him in the kingdom — still unsated in desires.

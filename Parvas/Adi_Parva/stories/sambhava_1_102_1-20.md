@@ -436,7 +436,13 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.102.5–6 (Gaṅgā's garment wind-blown; gods face-down, Mahābhiṣak gazes) ↔ 1.102.7–9 (internal) — the gaze answered at once by Brahmā's curse with its anger-release condition.
-- 1.102.15–17 (Vasiṣṭha's twilight curse; the Brahma-speaker's word irreversible) ↔ 1.102.23 (forward — the Surabhi seizure named as the Vasus' rush): the confession gains its cause in the next range.
-- 1.102.20 (Śāntanu named progenitor) ↔ 1.102.11 (internal — Pratīpa elected as father): the future husband is fixed by the cursed king's own election.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.102.7 (sim 0.825) — self-resonance: "He, Mahābhiṣak, was thereupon cursed by the blessed Brahmā, who said: 'Born among mortals, you shall once more regain these worlds. That very Gaṅgā by whom your mind has been captivated.'"
+- 1.102.1 (sim 0.823) — self-resonance: "[Chapter Synopsis: (1) The episode of King Mahābhiṣak. (2) The curse of Mahābhiṣak and Gaṅgā. (3) The dialogue between the Eight Vasus and Gaṅgā.]"
+- 1.64.1 (sim 0.846) — cross-echo: "(1) The episode of King Uparicara. (2) The account of the Indradhvaja festival. (3) The birth of Girikā and Uparicara's marriage to her. (4) While out hunting, the seed of Uparicara."
+- 1.248.17 (sim 0.845) — cross-echo: "Vaiśampāyana said: Taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends, sporting in Khāṇḍavaprastha."
+- 1.101.52 (sim 0.841) — cross-echo: "Of such noble nature, illustrious, godlike in form, and smiters of foes were those enhancers of the Aila lineage in that dynasty, O great king."
+- 1.104.3 (sim 0.840) — cross-echo: "Beholding that foremost of kings wandering along the riverbank, the blameless lady remembered her pact with the Vasus and approached him, desiring progeny."

@@ -317,10 +317,12 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (vv.1–20) into distinct restatements.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+- 1.198.1 (sim 0.842) — self-resonance: the Gandharva said: yet again did Śakti's son of mighty austerity and great splendour kindle a terrible fire, desiring to slay Viśvāmitra.
+- 1.198.3 (sim 0.834) — self-resonance: Arjuna said: for what reason did King Kalmāṣapāda appoint his own wife to his guru, the foremost of the knowers of Brahman?
+- 1.198.4 (sim 0.833) — self-resonance: why did that high-souled great sage Vasiṣṭha, who knew the supreme dharma, commit intercourse with a forbidden woman?
+- 1.31.16 (sim 0.869) — cross-echo: hearing this from the king of the gods, Prajāpati Kaśyapa went unto the Vālakhilyas and inquired concerning the affair in full.
+- 1.191.52 (sim 0.853) — cross-echo: "— screaming and distraught with terror, found no protector. Seeing this, Viśvāmitra, overcome with wrath, filled heaven and earth with his hosts."

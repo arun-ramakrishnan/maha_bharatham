@@ -416,8 +416,12 @@ Range 1.91.1–20 (2026-12-13, helpers/render_extract.py). No store repairs know
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.91.5 (exquisite hermitage beyond the waste) ↔ 1.91.20: the range is bookended by the same 'exquisite, heart-captivating hermitage' formula, first glimpsed across the waste, then beheld within the forest.
-- 1.91.3 (chase-absorption into another forest) ↔ 1.91.11 (the mighty archer enters): entry is stated twice under two aspects, carried and beholding.
-- 1.91.13 (trees clad in flower-garments) ↔ 1.91.16 (forest like Indra's banners): dress and banner similes dress the grove as royalty.
-Ādi echo/field repair (2026-12-19): paraphrased 9 flagged What-happens lines into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.91.1 (sim 0.859) — self-resonance: Vaiśampāyana said: then, having slain thousands of deer along with his army and mounts, [he beheld] there a forest dark as dense rain-clouds, frequented by Siddhas and Cāraṇas. He beheld t[hat forest].
+- 1.91.16 (sim 0.858) — self-resonance: with flowering trees whose branches intertwined with one another, resembling the great banners of Indra, that forest shone resplendently; thronged exceedingly by hosts of Siddhas and Cāraṇas.
+- 1.91.19 (sim 0.819) — self-resonance: endowed with such virtues, the king beheld that lovely forest sprung along the moist riverbanks, resembling raised banners.
+- 1.91.11 (sim 0.818) — self-resonance: that mighty archer entered that delightful, supreme forest; stirred by the breeze, the flower-branched trees there [swayed].
+- 1.90.14 (sim 0.849) — cross-echo: "He sallied forth with supreme delight to the forest, eager to hunt deer. Him, resembling the king of the gods, mounted upon the shoulder of a rutting elephant, Brahmins, Kṣatriyas, Vaiśyas [followed]."

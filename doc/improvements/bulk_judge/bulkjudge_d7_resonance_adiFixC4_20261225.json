@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T16:34:23Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Adi_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 41,
+  "verdicts": {
+   "PASS": 41
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_186_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "024abe12e7718b9d0b3fd7e129f4b6e98d0fa20bfa628ad47e1e88afcab70a9f",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_186_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6e57aff9b5a74533bb24681ea6b7111d4dec7b65c0cd8dbdd1d2bbcae2cf67a8",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_121-140.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "93a22dd8d0b3cba8538c68a604e42bd6702f62f7e2cd673cd57b3ed87903f575",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_68_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e7255bb7099d8d958682bed6dc99fb9bb4914c931ce480e651dfe3574306d7a7",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "42c05ca9e668a050e909d7f2e4249618b4a612dc969efaac282f7b39c019d02c",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_69_61-61.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "764237d172aeb6db6eaa9c46a8a46294b1c7fb4d909040249aff8a1716242334",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_70_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "1ac9d8aaa51e607a4f3bcaf898c4356f7042254f8ddfbeb1012d1bf0b2bf73ed",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_71_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a96f50e60fb417b75433a336896345ef34f7ea667cd758564718c6f2c79b22eb",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_72_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "168011be8f25a949dd6546f4563d08b01c95dd394375d0c945451a76f0c08cad",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_73_21-26.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "40ef4b0141bc4048355b1fadae03913fb7bfc44604696840bb47c76056992018",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_75_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "176e1919cd008703b0f3af8d1176196c573e67eeed912bba93b73d962a968c55",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_76_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8836859e0aadf044147fd47bee3b1d6fb21a839c99fdea00bd990cc16ba11510",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "30c913b4a495181d4e952f2815a0941bf5c88bd02eef9762f8713e24a22ebc29",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_77_61-65.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "17ffee58df4acc7bd08a631f8744d54b864ed3136bbc5e8538665c1046bc9be0",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_79_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c7d78d5d79df903bb99a1eeb56b9ebfc88a44d89e7d7f312f7e533e25b03a5d3",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_80_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e518a2a1cab33b60888cd1c0a36d830badd8ff4194986ec4c2db7d854ad877f5",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_82_1-13.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3dd2d3c34c583fad060fa071160fa50a1374a8be66423050623e8036603ee497",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_84_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "927b7c31a01633403c85b9548fb4ff607f85286f1af829a3a8f235b76b1f054b",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_85_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "09e9396250ccace177bacc3cfe9f2c35932d3536d70eec3fbe858d8f48a998b0",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_87_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b2c25e3ad8e2a9dc5cd3815d783d06976d66471e92112cd717cadf1da097e6ca",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_88_1-19.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "425c6427770daf99da1014622e6930eb60303ed6395f03793d0cffb5aaa09432",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_90_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "96ca210047443195cee371b1f911e686b52b3e186c3aeaa5176d6596790773c6",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_91_41-53.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e36848cfbf6dba61f4cc39517e15e511eee10e9722347f0189e5c75b6f094a5c",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_92_41-57.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d2fed06419e6405aec810c1c0f3d5dfc23a7d34207c58fd9e4f83941ea9ddf0c",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c548ad5dc26c9c734f268d2ee4c296b89854290fe73c5e50d6293d3d962c37d6",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_94_61-73.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "da08f65524aeea2586f0af482442bc97e50f18e49697fda68740882e700f93f9",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d606e04e4b3ff4c1c5f3de9860ce7c15509c6f162e407960c741a15be2c3f12f",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_96_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0be213560e435aeec9d16ea215f89351c949de0497354c7ea529c9fd8a9eddd3",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_97_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "55d674e35b5e632c3eea5eb06765244c06d2ef5a703112d9b88e938c9dab79a9",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_98_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "190886297d5af856be56dc02bbff276a2f8da751fe7c6565daff6c841611aaab",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_99_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "22566b2df660a9a299a9b39eb58d202a4f9aac0f5c16d65fe7881e4dedf2f3ad",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_201_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6e557db511163785ce96f48f4818b7363e339876afded9c1d97ddcdc13f43ede",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_202_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5b9bba85c3879abbb67e9d0344ea668672b32b198acc23b848efc8d7c4ba4367",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_203_21-37.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c33dbada44d26fd709fd133d5fcddde0c5c0ec5ebebc12a985446924fb1242cc",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_205_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a65f0d36b4c62dfcae4603b5676cc71cc1914eba1d2636e37855ebb1e7bbe6a6",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_205_61-69.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "59f9da191b74f2ec2dfb350b050e4ae64bfb25d153cf4f4cbb2d76519048f851",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_207_1-18.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "740ef7d5612ae5ec0e1efe2c78860a8feefa559bd2818d60c671f4732faaba3e",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "dc15dc7c13b93e6085819eb654df24635b55395efa0e90926415a1961b82ac84",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_61-76.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e678577dc1cc669d31f2117b194252b87a1dcfb720f4bb41c4044f6939643a44",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_220_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0a67220d0a121f5022fdfeed9592462fdb3aa8584ffba09553a96533532b50e1",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_221_21-25.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "20013a51326e2c492f9a97502a98359b960b8897e255ff3b56e0db89ee1730a2",
+   "verdict_recorded_at": "2026-12-25T16:34:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch C chunk4 (41 files, 255 bullets, sana-only): old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  }
+ ]
+}

@@ -418,8 +418,13 @@ missing_sk=[1, 11] is a slice-marker gap only; store cells are complete and are 
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.234.1 (opening of this range) ↔ 1.234.20 (close of this range) — the range's own arc.
-- 1.234.1 ↔ 1.234.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.2.112 (sim 0.852) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.2.163 (sim 0.850) — cross-echo: "To the high-souled Pāṇḍavas gone into forest exile, the tidings of Arjuna in heaven were recounted by Lomaśa."
+- 1.168.1 (sim 0.848) — cross-echo: Vaiśampāyana said: hearing Yudhiṣṭhira's words, she lifted Kuntī onto her shoulder, walked between Bhīma and Arjuna, and was led ahead by the twins.
+- 1.163.11 (sim 0.841) — cross-echo: tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further; they paused within that dreary, inhospitable forest.
+- 1.2.159 (sim 0.839) — cross-echo: "The journey of the diademed Arjuna to Mahendra's realm for weapons, whereupon immense anxiety arose in Dhṛtarāṣṭra."
+- 1.2.89 (sim 0.834) — cross-echo: "Also the forest exile of Arjuna, then the abduction of Subhadrā, the bringing of the bridal dowry, and the burning of the Khāṇḍava forest."

@@ -372,6 +372,15 @@ Chapter 61 is where the Mahābhārata actually starts talking. After the elabora
 
 KM ch 61 ↔ BORI CE ch 55. 1.61.3 is marked "Kumbhakonam Vulgate only" in the store. Store print artifacts quoted verbatim in the blockquotes (e.g. 1.61.1 *धार्तराष्टर्दुरात्मभिः*, 1.61.3 *महर्षॅर्विश्रुतस्य*, 1.61.4 *राजंस्वं*, 1.61.6 *त्तेऽहं*, 1.61.8 *नामृष्यन्*, 1.61.9 *कर्णश्च सहसौबलः* where the translation reads Karṇa, 1.61.12 *बद्धा*, 1.61.19 *सुतप्रियैषी तात्राजा*). Chapter header line and speaker cue are part of the store cell for 1.61.1. Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.61.1 (sim 0.817) — self-resonance: Vaiśampāyana is asked how the five heroic Pāṇḍava brothers came into conflict with the wicked-minded sons of Dhṛtarāṣṭra.
+- 1.61.9 (sim 0.820) — self-resonance: cruel Duryodhana, with Karṇa and the son of Subala, devises various plots for their capture and banishment.
+- 1.61.19 (sim 0.826) — self-resonance: Dhṛtarāṣṭra lodges the boundless-energy Pāṇḍavas, then to please his son sends them away out of hunger for royal enjoyment.
+- 1.2.221 (sim 0.845) — cross-echo: dull-witted Duryodhana chooses the army, while Dhanañjaya chooses the non-combatant Kṛṣṇa as counselor.
+- 1.226.32 (sim 0.842) — cross-echo: resplendent Mahārathas enter Hāstinapura as citizens eagerly adorn the city to behold the arriving Pāṇḍavas.
+- [anukramanika_1_1_141-160.md](anukramanika_1_1_141-160.md) § Story Analysis (katha lex) — thematic echo: the epic's first sustained human narrative, tracing how the Pāṇḍavas rise and the seeds of great conflict are sown.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.61.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

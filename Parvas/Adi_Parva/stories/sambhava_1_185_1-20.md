@@ -187,11 +187,13 @@ Yudhiṣṭhira accepts the invitation (1.185.21–22), and the party proceeds t
 - KM page-boundary caution: store cell 1.185.9 EN contamination (incl. 10) — quoted store SK verbatim; EN from extract. Early-verse contamination watch satisfied (cells 1–8, 10–20 checked; only cell 9 anomalous).
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** queried `helpers/sana_query.py` for distinctive phrases:
-  - "ayoni-jā kanyā" → (no new cross-file pair self-verified beyond recorded set).
-  - "nīlotpala-dyuti" → (none found beyond this adhyāya).
-  Stated as found: none new.
-- Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
-- Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.185.2 (sim 0.848) — self-resonance: on the road they saw bands of Brāhmaṇas traveling toward Pañcāla, and those Brāhmaṇas spoke to the Pāṇḍavas in their guise as Vedic students.
+- 1.185.1 (sim 0.840) — self-resonance: Vaiśampāyana said: when the blessed Vyāsa had departed, the Pāṇḍavas — tigers among men, scorchers of foes — set forth with glad hearts together with their mother.
+- 1.185.9 (sim 0.829) — self-resonance: fair to behold, of faultless limbs, delicate, and renowned — the sister of the mighty Dhṛṣṭadyumna, the foe of Droṇa, that hero, great chariot-warrior of the Somakas, who sprang forth from [the altar].
+- 1.2.112 (sim 0.874) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.2.108 (sim 0.865) — cross-echo: "Where their incognito sojourn is proclaimed, along with the destruction of Baka and the astonishment of the townsfolk..."
+- 1.148.7 (sim 0.855) — cross-echo: "then those bulls among men marched against the Pañcālas, striking them down, and began to crush the capital city of the mighty Drupada. Duryodhana and Karṇa, the mighty Yuyutsu, Duḥśāsana [followed]."

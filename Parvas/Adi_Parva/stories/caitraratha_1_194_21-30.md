@@ -188,9 +188,14 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 2 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+- 1.194.23 (sim 0.873) — self-resonance: "Within one of her thighs, that lovely-thighed lady, for the continuance of her husband's line. Discovering that embryo, another brahmin woman, overcome with terror."
+- 1.194.22 (sim 0.857) — self-resonance: "The Bhṛgu women fled to the inaccessible Himavat mountain. One among them, out of fear, concealed an embryo of mighty splendour."
+- 1.194.21 (sim 0.841) — self-resonance: "Cutting down the Bhṛgus even in the womb, they roamed over the entire earth. While the Bhṛgus were thus being exterminated, out of terror."
+- 1.194.27 (sim 0.835) — self-resonance: "Their purpose foiled and struck with terror, those kṣatriyas then sought refuge with that blameless brahmin woman for the restoration of their sight."
+- 1.194.25 (sim 0.832) — self-resonance: "They beheld the brahmin woman blazing with her own splendour; and just then that embryo split open her thigh and emerged."
+- 1.194.24 (sim 0.807) — self-resonance: "Went swiftly and informed the kṣatriyas in their presence. Thereupon those kṣatriyas set out, intent on slaying that unborn child."
+- 1.94.46 (sim 0.829) — cross-echo: "Then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father."

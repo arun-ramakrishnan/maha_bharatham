@@ -245,6 +245,16 @@ The council is still deliberating when Vyāsa arrives; in the next adhyāya he w
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells, and OCR spellings (गृह्लातु, हिशांपते, नाधरमें, भ्यासाद्) are kept as stored. The BORI CE placards mark recension divergences (including one [Kumbhakonam Vulgate only] verse). No EN-only dagger verses.
 
+**Embedding-confirmed resonances:**
+
+- 1.210.21 (sim 0.824) — self-resonance: Yudhiṣṭhira objects that he himself must contract a marriage before Arjuna.
+- 1.210.24 (sim 0.829) — self-resonance: Draupadī shall be the wedded queen of all five brothers, as their mother had said.
+- 1.210.27 (sim 0.839) — self-resonance: marrying out of order would gravely breach dharma, so she takes all their hands in order of seniority.
+- 1.210.28 (sim 0.824) — self-resonance: Drupada protests that many queens are ordained for one man, but never many husbands for one woman.
+- 1.206.16 (sim 0.865) — backward: the king's fear of dissension leading him to declare Draupadī the wife of all the brothers.
+- 1.211.23 (sim 0.847) — forward: Dvaipāyana relating to Drupada that one wife shared by many men is in truth dharma.
+- 1.215.4 (sim 0.883) — forward: Drupada consenting that the princes take her hand as Śaṅkara ordained.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.210.21–34)
 
 Range 1.210.21–34 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

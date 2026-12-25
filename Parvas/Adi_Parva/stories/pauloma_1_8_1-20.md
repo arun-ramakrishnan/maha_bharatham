@@ -508,6 +508,15 @@ KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the Ruru tale bel
 - 1.98.1 (sim 0.947) — the motionless-with-grief tableau, senseless as a pillar: "Addressed thus, the fair-hipped, high-minded lady stood as if abashed, nearly senseless with grief, motionless as a pillar."
 - 1.8.12 (sim 0.899) — in-chapter self-resonance: the rite verse following the adoption: "The birth-ceremony and all other rites for her ( _jātakādyāḥkriyāś cāsyāḥ_ ), according to scriptural ordinance in due order ( _vidhi-pūrvaṃyathā-kramam_ ), the illustrious great sage…"
 
+**Embedding-confirmed resonances:**
+
+- 1.8.2 (sim 0.855) — self-resonance: Pramati's son Ruru by Ghṛtācī, and Ruru's son Śunaka by Pramadvarā.
+- 1.8.11 (sim 0.806) — self-resonance: filled with compassion, Sthūlakeśa takes up the radiant abandoned infant and rears her as Pramadvarā.
+- 1.8.16 (sim 0.819) — self-resonance: her father bestows Pramadvarā upon Ruru, fixing the wedding under Bhaga's constellation.
+- 1.9.7 (sim 0.836) — forward: Ruru's truth-claim to Pramadvarā's lifelong self-control and vows, by which she rises restored.
+- 1.121.2 (sim 0.842) — cross-echo: Pṛthā's goodness, beauty and steadfast vows, a parallel portrait of the heroine's graces.
+- [pauloma_1_9_1-20.md](pauloma_1_9_1-20.md) § Story Analysis (katha lex) — forward: Ruru's escalating lament over Pramadvarā, whose loss this impending wedding foreshadows.
+
 ---
 
 ### Pipeline Note

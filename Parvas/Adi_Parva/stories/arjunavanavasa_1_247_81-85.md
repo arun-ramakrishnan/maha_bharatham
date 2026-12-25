@@ -146,6 +146,15 @@ The Pāṇḍavas’ settled rule and a summer excursion lead Kṛṣṇa and Ar
 
 The Sanskrit is quoted verbatim from store247.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.247.81 (sim 0.879) — self-resonance: Kṛṣṇā bears Sahadeva's son Śrutasena under the lunar mansion ruled by Fire.
+- 1.247.80 (sim 0.846) — lead-in: Nakula names his fame-enhancing son Śatānīka after the high-souled Kuru royal sage.
+- 1.247.84 (sim 0.841) — self-resonance: after steadfast Vedic study, the sons acquire all divine and human archery from Arjuna.
+- 1.247.85 (sim 0.837) — self-resonance: surrounded by those broad-chested, chariot-warrior sons like children of the gods, the Pāṇḍavas attain supreme delight.
+- 1.103.23 (sim 0.871) — naming echo: Śantanu is so named because he was born of one whose passions were stilled.
+- 1.142.23 (sim 0.849) — cross-echo: through devotion to weapon-science Arjuna became preeminent even where instruction was equal.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.247.81–85)
 
 Range 1.247.81–85 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

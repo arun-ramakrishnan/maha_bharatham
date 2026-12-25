@@ -439,9 +439,13 @@ Range 1.96.1–20 (2026-12-13, helpers/render_extract.py). No store repairs know
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.96.1 (superhuman deeds; time for crown-princeship) ↔ 1.95.32: the hermitage dwellers beholding his superhuman deeds bestowed his name — naming and coronation-time share the same perceived cause.
-- 1.96.1 ↔ 1.97.26 (forward): ‘let this son be consecrated by you in the office of crown prince… act as you promised in that hermitage’ — Kaṇva's reflection here becomes the envoy's demand there.
-- 1.96.4 (husband-service foremost, thought word deed) ↔ 1.96.67 (forward): ‘surely you shall become queen, and on this very day your son crown prince’ — the auspicious omens answer this instruction.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): PASS with nits — stale STOP-held production notes updated to past tense.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.96.1 (sim 0.911) — self-resonance: "Vaiśampāyana said: Beholding that boy and his superhuman deeds, that twice-born sage reflected, 'It is time for his consecration as crown prince.'"
+- 1.96.36 (sim 0.906) — forward-echo: "'It destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.' Vaiśampāyana said: Hearing her son praised in righteousness by Kāśyapa."
+- 1.96.51 (sim 0.850) — forward-echo: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta."
+- 1.94.52 (sim 0.885) — cross-echo: "Vaiśampāyana said: Then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested."
+- 1.115.31 (sim 0.873) — cross-echo: "Then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor."
+- 1.95.1 (sim 0.868) — cross-echo: "Vaiśampāyana said: After Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess."

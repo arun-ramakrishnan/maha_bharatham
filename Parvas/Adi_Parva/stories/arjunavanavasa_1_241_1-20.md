@@ -418,8 +418,14 @@ missing_sk=[11] is a genuine store gap for 1.241.11 (store cell SK: None); that 
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.241.1 (opening of this range) ↔ 1.241.20 (close of this range) — the range's own arc.
-- 1.241.1 ↔ 1.241.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.241.20 (sim 0.841) — self-resonance: watching Bhadrā delighting in playful sports amidst her circle of companions, Arjuna rejoiced like Fire gazing upon Svāhā.
+- 1.241.23 (sim 0.811) — forward-echo: and among the Vṛṣṇi bowmen, angry boasts and proud challenges continually revolved around Arjuna's prowess as their benchmark.
+- 1.241.1 (sim 0.807) — self-resonance: Vaiśampāyana said: Saying 'So be it,' Hari pledged his word and, having made his pact with the ascetic, Keśava was filled with great joy.
+- 1.5.18 (sim 0.835) — cross-echo: "But that Rākṣasa, O Brāhmaṇa, tormented by heart-born passion, rejoiced upon seeing her, O king [of sages], eager to carry off that blameless lady."
+- 1.203.34 (sim 0.827) — cross-echo: swaying as it were with emotion even without wine, speaking as it were through her glances without words, took up the white wedding garland and walked toward Kuntī's son with a proud, radiant smile.
+- 1.2.125 (sim 0.825) — cross-echo: "And at Dvārakā, the lovely Subhadrā was obtained by the diadem-wearing Arjuna, filled with longing, with the consent of Vāsudeva."
+- 1.242.34 (sim 0.814) — cross-echo: the great sage Kāśyapa served as the hotṛ priest, while Nārada and the others were the officiating sadasyas, all of them pronouncing sacred benedictions upon Arjuna.

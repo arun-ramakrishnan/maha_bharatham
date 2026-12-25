@@ -122,10 +122,14 @@ No BORI CE divergence placards in this range. Store print artifacts quoted verba
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.83.22 ↔ 1.82.4** — "how might I fall amidst the virtuous": bereft of Indra's worlds, Yayāti desires to fall in the midst of the virtuous (sana_query).
-- **1.83.21–22 ↔ 1.86.7** — merit exhausted and cast down: the world-guardians hastening the fall repeat the spent-merit descent (sana_query).
-- **1.83.23 ↔ 1.87.20** — the sacrificial ground witnessed: Yayāti suspended beholds the majesty of the sacrifice he descended to (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): PASS with nit — wording aligned to the filed genealogy.
+- 1.83.1 (sim 0.850) — lead-in: Yayāti said: I am Yayāti, son of Nahuṣa and father of Pūru; through disdain for all beings, cast down and fallen from the worlds of gods.
+- 1.83.12 (sim 0.836) — lead-in: having discerned the impermanence of pleasure and pain, why, O Aṣṭaka, should I yield to anguish?
+- 1.83.13 (sim 0.830) — lead-in: Vaiśampāyana said: to King Yayāti speaking thus, Aṣṭaka once more put a question — to his maternal grandfather, endowed with all virtues.
+- 1.83.21 (sim 0.841) — self-resonance: thus much is known to me, O lion among kings: thence I fell from Nandana, my merit spent; and in mid-air I heard the compassionate voices of the gods.
+- 1.83.22 (sim 0.865) — self-resonance: alas, the pity! With merit exhausted, yonder Yayāti falls — he of righteous deeds and sacred renown! Falling, I then asked them.
+- 1.80.12 (sim 0.854) — cross-echo: Vaiśampāyana said: come, I shall narrate to you the later story of Yayāti, sacred in its import both in heaven and on earth, and destroyer of all sins.
+- 1.84.3 (sim 0.848) — cross-echo: Aṣṭaka said: how do men become exhausted of merit in that realm? My mind is exceedingly bewildered at this.

@@ -393,6 +393,15 @@ The parva continues into “Fearless and invincible in battle” — the thread 
 
 The Sanskrit is quoted verbatim from store253.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 31 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.253.21 (sim 0.819) — self-resonance: Garutmat swoops down from the sky upon Kṛṣṇa and Pāṇḍava to strike with wings, beak and talons.
+- 1.253.30 (sim 0.840) — self-resonance: the slayer of Asuras seizes his thunderbolt, unleashes the Vajra missile and tells the gods the two are slain.
+- 1.23.11 (sim 0.841) — lead-in: Agni's earlier praise of mighty Garuḍa as his equal in fiery splendor, now arrayed against the heroes.
+- 1.2.158 (sim 0.836) — cross-echo: the catalogue's account of Arjuna's battle with Mahādeva as a Kirāta hunter and his winning of celestial weapons.
+- 1.94.11 (sim 0.832) — cross-echo: wrath slaying foes as Indra slays Asuras with his thunderbolt, while fire and sun burn in their own ways.
+- [khandavadaha_1_254_21-40.md](khandavadaha_1_254_21-40.md) § Storyline (katha sim 0.907) — forward: Indra's word that the gods should depart from here, following this battle's climax.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.253.21–40)
 
 Range 1.253.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[]

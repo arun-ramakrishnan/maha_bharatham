@@ -366,10 +366,13 @@ KM ch 76 ↔ BORI CE ch 77 (1.76.19 = BORI CE 1.77.10; 1.76.20 = BORI CE 1.77.11
 
 missing_sk=[11] is a slice-marker gap only (marker ११ misread on its PDF page); the store cell for 1.76.11 is complete and is quoted here. No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.76.14 ↔ 1.63.26** — "even so do I choose him": *vṛta* self-choice, Sarasvatī chose Antyanāra as husband (sana_query).
-- **1.76.13 ↔ 1.128.42** — ṛtu arrived, husband absent: the custom Śvetaketu's story will interrogate (sana_query).
-- **1.76.20 ↔ 1.76.13** (within-file) — the plea *ṛtuṃ dehi* collects the season-lament's three questions into one request.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): PASS with nit — grouping note added in fix pass.
+- 1.76.4 (sim 0.831) — self-resonance: "Accompanied by Devayānī, that king, son of Nahuṣa, filled with supreme affection, rejoiced for endless years."
+- 1.76.9 (sim 0.818) — self-resonance: "When a thousand years had passed, Śarmiṣṭhā, daughter of Vṛṣaparvan, attained youth, beheld her fertile season, and reflected: 'Purified and bathed, adorned with every ornament.'"
+- 1.76.1 (sim 0.809) — self-resonance: "Vaiśampāyana said: Reaching his own city, which resembled the city of great Indra, Yayāti entered the inner apartments and installed Devayānī there."
+- 1.76.22 (sim 0.807) — forward-echo: "'Ever since I first beheld you, O noble lady, I have thought of you unceasingly. Yet when I wedded Devayānī, Uśanas Kāvya commanded me.'"
+- 1.76.28 (sim 0.803) — forward-echo: "Śarmiṣṭhā said: 'Both are held equal, O king — one's own husband and one's friend's husband. Marriage is declared shared in common.'"
+- 1.72.31 (sim 0.891) — cross-echo: "Vaiśaṃpāyana said: Having taken leave of the fair-hipped maiden, Yayāti returned to his own city."

@@ -465,6 +465,13 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.140.17–19 (compassion-filled naming Kṛpa/Kṛpī) ↔ 1.140.21 (Kṛpa devoted to Dhanurveda — the compassion-named boy becoming the bow-master).
-- 1.140.9 (bow and arrows fell from hands) ↔ 1.140.15–16 (soldier seeing bow with arrows and skins — the dropped gear as identifying evidence).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.140.2 (sim 0.863) — self-resonance: "Vaiśampāyana said: The great sage Gautama had a son named Śaradvat, a Gautama by lineage, O mighty king, who was born together with arrows."
+- 1.140.1 (sim 0.840) — self-resonance: "Janamejaya said: You ought also to tell me, O Brahmin, of Kṛpa's origin — how he was born from a clump of reeds and how he acquired his divine weapons."
+- 1.140.57 (sim 0.842) — forward-echo: "Reaching Mount Mahendra, the great ascetic son of Bharadvāja beheld that slayer of Kṣatriyas and destroyer of foes, the delight of the Bhṛgus."
+- 1.140.5 (sim 0.834) — self-resonance: "Through his devotion to the science of archery and his vast austerity, that Gautama greatly tormented the king of the gods."
+- 1.147.15 (sim 0.850) — cross-echo: "'The preceptor Droṇa, foremost of weapon-bearers, was born from a water-pot; and in Gautama's lineage, Gautama Kṛpa was born from a clump of reeds!'"
+- 1.155.6 (sim 0.848) — cross-echo: "When the king judged that their curiosity had been awakened, the son of Ambikā approached the Pāṇḍavas and spoke to them."

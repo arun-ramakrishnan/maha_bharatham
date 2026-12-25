@@ -395,6 +395,15 @@ The parva continues into “wandered about for a while and then sat down togethe
 
 The Sanskrit is quoted verbatim from store260.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.260.4 (1.225.2); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.260.1 (sim 0.866) — self-resonance: Mandapāla tells the chicks he petitioned Agni for their deliverance and received his pledge.
+- 1.260.2 (sim 0.829) — self-resonance: trusting Agni's word, their mother's righteousness and their own power, he delayed his coming.
+- 1.260.5 (sim 0.822) — self-resonance: blazing Agni, aided by the two Kṛṣṇas, burned Khāṇḍava for the welfare of the world.
+- 1.7.26 (sim 0.837) — cross-echo: whatever Agni's flames consume becomes entirely pure, his supreme radiance.
+- 1.23.11 (sim 0.841) — cross-echo: Agni's praise of Garuḍa as his equal in fiery splendor.
+- [khandavadaha_1_255_1-20.md](khandavadaha_1_255_1-20.md) § Storyline (katha sim 0.902) — lead-in: Janamejaya's question why Agni did not burn the Śārṅgakas.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.260.1–20)
 
 Range 1.260.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

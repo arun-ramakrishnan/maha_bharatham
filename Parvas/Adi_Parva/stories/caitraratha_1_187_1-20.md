@@ -180,8 +180,12 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_1-20.txt` + `sto
 **KM page-boundary caution:** early-adhyāya store cells were sanity-checked against verse numbers; cells 1.187.1–20 align, with only print/OCR artifacts noted above.  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
-**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_1-20.md`.  
-Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.187.12 (sim 0.822) — self-resonance: now at that time, O Kaunteya, the mighty bull of the Kurus, King Saṃvaraṇa, son of Ṛkṣa, worshipped the Sun-god with austerity.
+- 1.187.15 (sim 0.819) — self-resonance: then Sūrya judged Saṃvaraṇa — grateful, knowing dharma, and unmatched on earth in beauty — to be a husband worthy of Tapatī.
+- 1.187.20 (sim 0.818) — self-resonance: to a king of such virtues and such conduct, O Kaurava, the Sun-god himself set his mind to give Tapatī in marriage.
+- 1.121.6 (sim 0.859) — cross-echo: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the assembly.
+- 1.1.174 (sim 0.839) — cross-echo: "When I heard that the King of the Gods, pouring forth rain, had been repelled by Arjuna with celestial shafts, and Agni consumed the forest."

@@ -84,6 +84,14 @@ Bulk-judge fix (2026-12-23): corrected What comes next to state the parva ends (
 
 The Sanskrit is quoted verbatim from store260.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.260.21 (sim 0.805) — self-resonance: all three wander about for a while, then sit down together on a lovely riverbank.
+- 1.2.295 (sim 0.802) — cross-echo: three chariot-warriors departing after addressing the king and reaching their resting place at sunset.
+- 1.136.17 (sim 0.806) — cross-echo: the brothers embracing one another in a charming woodland spot on the bank of the Gaṅgā.
+- 1.137.38 (sim 0.802) — cross-echo: climbing to Pramāṇakoṭi to rest at a cool, quiet place, overcome with drowsiness.
+- 1.232.10 (sim 0.805) — cross-echo: gathering karṇikāra blossoms along riverbanks and walking toward two seated Asuras.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.260.21–21)
 
 Range 1.260.21–21 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

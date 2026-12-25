@@ -337,7 +337,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.121.9 (blushing Kuntī placed the garland on the king's shoulders) ↔ 1.68.132 (Śūra gave that maiden, being his firstborn, as a daughter to Kuntibhoja — the giving that made her Pṛthā).
-- 1.121.2 (Pṛthā, broad-eyed daughter of Kuntibhoja) ↔ 1.163.32 (Kuntī, daughter of King Kuntibhoja, revered for every auspicious mark — named again in the forest books).
-- 1.121.11 (united as Maghavan with Paulomī) ↔ 1.63.65 (Kuntī begot sons by Dharma, Marut, and Indra — the gods her wedding's Indra-measure foreshadowed).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.121.2 (sim 0.934) — self-resonance: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja. Certain kings sought her hand.
+- 1.121.6 (sim 0.933) — self-resonance: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the royal assembly like a second Purandara.
+- 1.121.11 (sim 0.882) — self-resonance: that delight of the Kurus, of boundless good fortune, was united with Kuntibhoja's daughter even as Maghavan is united with Paulomī. Having celebrated the marriage of Kuntī and Pāṇḍu, [the kings departed].
+- 1.121.5 (sim 0.835) — self-resonance: thereupon that high-minded maiden beheld, standing in the midst of the assembly of those kings, Pāṇḍu, tiger among monarchs and foremost of the Bharatas.
+- 1.121.9 (sim 0.834) — self-resonance: the blushing Kuntī placed the garland upon the king's shoulders. Seeing Pāṇḍu thus chosen by Kuntī, all the monarchs [were amazed].

@@ -431,7 +431,14 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.107.1 (renowned as speaker of truth) ↔ 1.63.50 (Śantanu married Gaṅgā Bhāgīrathī; Devavrata-Bhīṣma born — the return toward which this portrait's still reign is only the prelude), and 1.99.32 (Truth outweighing a thousand horse-sacrifices in the balance — the chapter's truth-anchor in the epic's weighing scale).
-- 1.107.20 (speech anchored in truth; mind resting in charity and dharma) ↔ 1.107.5 (men settled by his conduct that dharma alone exceeds desire and wealth) — the portrait's thesis and its social effect, within-range frame.
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.107.1 (sim 0.860) — self-resonance: that wise King Śantanu, honored by the gods and royal sages, was righteous-souled and renowned throughout all the worlds as a speaker of truth.
+- 1.107.2 (sim 0.841) — self-resonance: I shall recount all the virtues of Śantanu: self-restraint, generosity, forbearance, intelligence, modesty, steadfastness, and supreme splendor.
+- 1.107.6 (sim 0.844) — self-resonance: such was the great-souled Śantanu, O bull of the Bharatas; no other earthly monarch was his equal in righteousness.
+- 1.107.8 (sim 0.830) — self-resonance: freed from grief, fear, and affliction, and sleeping and waking in happiness, the rulers of the earth obtained the protector of the Bharatas.
+- 1.107.10 (sim 0.825) — self-resonance: while the world was guarded by kings headed by Śantanu, righteousness prevailed supreme through the disciplined observance of all the social orders.
+- 1.107.16 (sim 0.848) — self-resonance: in a kingdom where sacred dharma stood foremost, the disciplined Śantanu ruled all beings impartially, free from lust and passion.
+- 1.103.33 (sim 0.914) — cross-echo: that wise King Śantanu, equal in splendor to the king of the gods, became esteemed by the entire world as a speaker of truth.

@@ -381,9 +381,14 @@ KM ch 100 ↔ BORI CE ch 69; 1.100.2 [Kumbhakonam Vulgate only]; 1.100.3 = 1.69.
 
 (1,100,15) duplicate of v11 replaced whole-cell from slice even_1746-1760:144 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). (1,100,17) half-cell completed whole-cell from slice even_1746-1760 PDF p.1758 via helpers/fix_sanskrit.py READING (संप्रृष्टो as printed; embedding nulled; arc-end re-embed). missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[11, 13] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.100.3 ↔ 1.98.89** (internal) — *satyam āha śakuntalā* from the sky answers the court's "women are untruthful" (KM98) point by point.
-- **1.100.13–14 ↔ 1.99.44** (internal) — the Bharata naming founds the lineage Mahendra's *cakravartin* prophecy foretold.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): PASS with nits — v17 gloss speaker corrected to match Translation, stray quote removed.
+- 1.100.1 (sim 0.853) — self-resonance: 1. the king's acceptance of Śakuntalā with her son upon hearing the celestial voice. 2. naming the son Bharata and consecrating him to the kingdom.
+- 1.100.3 (sim 0.891) — self-resonance: the mother is the bellows; the son belongs to the father — he by whom he is begotten is that very self! Cherish your son, the scion of Duṣyanta.
+- 1.100.9 (sim 0.844) — self-resonance: the son who bears his father's seed lifts him up from the abode of Yama, O lord of men; and you are the begetter of this embryo.
+- 1.100.11 (sim 0.835) — self-resonance: a wife gives birth to a son who is one's own self divided in two from one's limbs; therefore cherish, O king Duṣyanta, this son of Śakuntalā!
+- 1.100.32 (sim 0.861) — forward: having honoured her with garments, food, and drink, O Bhārata, he waited upon his mother and spoke to Rathantarī: a son has been born to me.
+- 1.100.41 (sim 0.819) — forward: named him Bharata, and consecrated him as Crown Prince; having placed the burden of rule upon Bharata, the king became one whose life's duty was fulfilled.
+- 1.99.43 (sim 0.854) — cross-echo: without needing ass's milk, my son shall drink sweet milk; and even without you, O Duṣyanta, my son shall rule this earth.

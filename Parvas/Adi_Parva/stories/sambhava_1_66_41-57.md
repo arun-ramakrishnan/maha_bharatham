@@ -332,6 +332,16 @@ The chapter's second half completes the census with softer families: serpents (1
 
 KM ch 66 ↔ BORI CE ch 59. Store print artifacts quoted verbatim (1.66.42 *धृतराष्ट्र्च*, 1.66.43 *सर्वविद्धशी*, 1.66.46 *सिन्द्धः*, 1.66.50 *तद्धन्मनोरमा*, 1.66.55 *आयुष्यश्ैव*, 1.66.57 *षट्दृष्टितम*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.66.13 (sim 0.816) — lead-in: Dakṣa's daughters Kadrū and Vinatā, whose sons and grandsons are beyond counting.
+- 1.66.48 (sim 0.817) — self-resonance: the Prādheya Devagandharvas and the auspicious-featured Apsarases.
+- 1.67.67 (sim 0.841) — forward: Surabhi's daughters Rohiṇī, Gandharvī, Vimalā and Analā, and cattle born of Rohiṇī.
+- 1.132.33 (sim 0.833) — cross-echo: the sons of Kadrū and Vinatā, Gandharvas and Apsarases in the host honoring Pārtha.
+- 1.101.52 (sim 0.829) — cross-echo: the Aila lineage in the same genealogical register.
+- [sambhava_1_132_41-60.md](sambhava_1_132_41-60.md) § Storyline (katha sim 0.870) — cross-echo: the muster of Gandharva singers Brahmacārī, Bahuguṇa, Suvarṇa, Viśvāvasu, Hāhā and Hūhū.
+- [sambhava_1_67_41-60.md](sambhava_1_67_41-60.md) § Storyline (katha sim 0.875) — forward: Bhṛgu born from Brahmā's heart, his son Kavi and Kavi's son Śukra.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.66.41–57)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The store cells at 1.66.52 and 1.66.53 are offset (they repeat the Dakṣa-daughters and Kadrū verses from the chapter's opening, with BORI markers); the English is translated from the md spread and the blockquotes are the store cells.

@@ -468,8 +468,12 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.146.14 (enjoy me and the Kuru kingdom) ↔ 1.146.41 (consecrated instantly on golden throne — the offer cashed as coronation).
-- 1.146.1 (Karṇa entered vast arena) ↔ sana hit 1.146.41 (great chariot-warrior Karṇa consecrated — entrance crowned by investiture).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule6 WCN synced.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.146.3 (sim 0.835) — self-resonance: "He was the maiden-born son of Pṛthā, wide-famed and large-eyed — a portion of the fierce-rayed Sun, Karṇa, destroyer of hostile throngs."
+- 1.146.1 (sim 0.833) — self-resonance: "Vaiśaṃpāyana said: At that very moment in that great assembly, as the men made way for him with eyes wide in wonder, Karṇa, conqueror of hostile cities, entered."
+- 1.146.41 (sim 0.821) — forward-echo: "At that very instant, that great chariot-warrior Karṇa, seated on a golden throne, was consecrated by mantra-knowing priests with golden pitchers filled with parched grain."
+- 1.121.6 (sim 0.871) — cross-echo: "Proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun."
+- 1.121.2 (sim 0.856) — cross-echo: "Vaiśampāyana said: Endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja."

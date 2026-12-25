@@ -319,6 +319,15 @@ Store cell for 1.213.11: वैशंपायन उवाच। सैवं �
 
 One honest note: the store cell at 1.213.15 duplicates 1.213.11, while the EN at 1.213.15 continues Rudra’s boon; the cell is quoted as stored at its stored number and the divergence is stated at the verse.
 
+**Embedding-confirmed resonances:**
+
+- 1.211.23 (sim 0.845) — lead-in: Vyāsa's ruling that one wife shared by many men is dharma.
+- 1.212.2 (sim 0.842) — lead-in: Yāja and Upayāja's fivefold wifehood won through austerities.
+- 1.214.67 (sim 0.836) — cross-echo: the celestial consort created by Self-Born Brahmā to be the single wife of five.
+- 1.215.4 (sim 0.849) — forward: the marriage as divinely ordained by Śaṅkara, free of fault.
+- 1.215.5 (sim 0.850) — forward: Draupadī as Lakṣmī herself, wife of the five by their former merit.
+- 1.2.117 (sim 0.837) — cross-echo: the parva catalogue's tale of the Five Indras and Draupadī's ordained marriage.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.213.1–20)
 
 Range 1.213.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

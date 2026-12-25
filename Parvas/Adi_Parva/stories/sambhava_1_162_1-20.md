@@ -324,11 +324,12 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on अन्तःशीतो बहिश्चोष्णो ग्रीष्मेऽगाधह्दो यथा, नूनं दुर्योधनेनेदं विहितं पापकर्मणा, खनकेन तु तेनैव वेश्म शोधयता बिलम् (parva 1, topk 5); self-hits ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *lake metaphor (cool within, hot without):* none found in top-k probes; arc-forward context ignored: 1.162.13–14 (Dhṛtarāṣṭra's performed grief), 1.162.77 (Bhīṣma and Vidura's secret rejoicing — the true cool within).
-  - *citizens' indictment:* none found in top-k probes; arc-forward context ignored: 1.162.78–80 (Droṇa and the townsfolk knowing the Pāṇḍavas live).
-  - *Niṣāda substitution:* none found in top-k probes; arc-forward context ignored: 1.162.9–11 (the fire's true victims), 1.162.16–19 (the funeral charge over strangers).
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 5 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,drona.
+- 1.162.2 (sim 0.839) — self-resonance: extinguishing the flames, those people then beheld that house of lac burned to ashes, together with the minister Purocana.
+- 1.162.4 (sim 0.836) — self-resonance: "'Without a doubt, Dhṛtarāṣṭra's son has burned the heirs of Pāṇḍu with Dhṛtarāṣṭra's full knowledge, for he never prevented it!'"
+- 1.162.1 (sim 0.836) — self-resonance: Vaiśampāyana said: when the night had passed, the entire body of townsfolk hurried to that spot, eager to see the sons of Pāṇḍu.
+- 1.162.12 (sim 0.835) — self-resonance: then those townsfolk sent messengers to Dhṛtarāṣṭra, reporting that the Pāṇḍavas had been consumed by fire along with the minister Purocana.
+- 1.162.19 (sim 0.834) — self-resonance: "'In this plight, whatever beneficial rites I am able to have performed for the Pāṇḍavas and Kuntī — let all of that be done with abundant wealth!'" Vaiśampāyana said: then all the Kauravas [assembled].

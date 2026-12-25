@@ -325,6 +325,16 @@ KM **1.3.41–60** corresponds to BORI CE roughly **1.3.46–69**, with signific
 - 1.3.51 ↔ 1.3.52 — the call and the answer from below: "O Upamanyu, where are you, dear child? Come!" (51) met by "Here am I, fallen into this well!" (52) — the same summons pattern that once drew Āruṇi from the dike.
 - 1.3.54 ↔ 1.3.60 — prescription and plea: "praise the Aśvins... they will make you sighted once again" (54) closes on "let me not despair" (60) — the cure commanded and the cure awaited.
 
+**Embedding-confirmed resonances:**
+
+- 1.3.46 (sim 0.819) — self-resonance: seeing Upamanyu still plump, the preceptor asks how he sustains himself without alms, begging, or milk.
+- 1.3.49 (sim 0.820) — self-resonance: barred from alms, milk and foam, tormented by hunger in the forest, he eats leaves of the arka plant.
+- 1.3.50 (sim 0.900) — self-resonance: those caustic, bitter, pungent, harsh, fiery leaves strike his eyes and make him blind.
+- 1.3.53 (sim 0.838) — self-resonance: he tells his preceptor that eating arka leaves made him blind and he stumbled into a well.
+- 1.3.54 (sim 0.817) — self-resonance: the preceptor tells him to praise the Aśvins, the twin divine physicians, who will restore his sight.
+- 1.3.113 (sim 0.819) — forward echo: Uttaṅka sees cold food containing a hair, deems it impure, and curses Pauṣya.
+- [poushya_1_3_141-160.md](poushya_1_3_141-160.md) § Story Analysis (katha sim 0.852) — forward echo: Uttaṅka's hymn to the Nāgas wins no earrings but a revelation in place of a gift.
+
 ---
 
 ### Pipeline note

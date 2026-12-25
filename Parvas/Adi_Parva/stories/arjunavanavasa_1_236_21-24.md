@@ -157,8 +157,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.236.21 (opening of this range) ↔ 1.236.24 (close of this range) — the range's own arc.
-- 1.236.21 ↔ 1.236.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.236.24 (sim 0.859) — self-resonance: then that brahmin, provoked to anger, cursed us, O bull of the kṣatriyas: having become crocodiles, you shall roam the waters for a hundred years!
+- 1.30.2 (sim 0.854) — cross-echo: having broken that mighty bough, smiling as he looked down upon it, he beheld the Vālakhilya sages hanging there.
+- 1.45.26 (sim 0.851) — cross-echo: whereby we hang suspended in this chasm, that too is the lone man devoted to austerity.
+- 1.30.3 (sim 0.848) — cross-echo: sages indeed hang here — let me not slay those ṛṣis! Seeing those Brahmarṣis devoted to austerity.
+- 1.45.12 (sim 0.846) — cross-echo: the Pitṛs said: whence are you, O celibate student, who desire to rescue us here?
+- 1.186.24 (sim 0.848) — cross-echo: unbarrable and unobstructed — why should we not touch at will, merely at your word, the sacred waters of the Bhāgīrathī?
+- 1.240.2 (sim 0.844) — cross-echo: and following Kṛṣṇa's counsel, that bull of the Bhāratas departed; intent on accomplishing his purpose, he took up his station in a pleasant place.

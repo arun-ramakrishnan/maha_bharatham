@@ -377,8 +377,14 @@ No missing English. missing_sk=[11] is a slice-marker gap only; the store cell f
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.75.8 ↔ 1.74.22** (earlier) — the foot-massage displays the maidservant-terms of the settlement.
-- **1.75.18 ↔ 1.72.44** (earlier) — destiny decreed, tales forbidden: the daughter's answer reverses the father's theodicy.
-- **1.75.20 ↔ 1.70.70** (earlier) — the Veda entering the ear-path echoes Kaca's nectar-into-ears doctrine of learning.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.75.7 (sim 0.878) — self-resonance: "Matchless in beauty among all those women, a lovely lady; and seated slightly below her throne, adorned with gold, he also saw the smiling, blameless daughter."
+- 1.75.13 (sim 0.864) — self-resonance: "Yayāti said: 'How is it that this fair-complexioned maiden, the lovely-browed daughter of the Asura king, is your companion and maid? Great indeed is my curiosity!'"
+- 1.75.47 (sim 0.848) — forward-echo: "Vaiśampāyana said: Thus addressed, King Yayāti circumambulated Śukra and celebrated the auspicious wedding according to the scriptural rites."
+- 1.75.23 (sim 0.842) — forward-echo: "Devayānī said: 'Together with two thousand maidens and my maid Śarmiṣṭhā, I am yours to command — blessings on you! Be my friend and husband.'"
+- 1.75.6 (sim 0.835) — self-resonance: "He saw them drinking and sporting, adorned with splendid ornaments; and seated upon a celestial, jewel-decked throne, he beheld sweet-smiling Devayānī."
+- 1.75.4 (sim 0.833) — self-resonance: "Eating varied delicacies and biting into fruits. Meanwhile, King Yayāti, son of Nahuṣa, eager for game, once more by chance."
+- 1.72.31 (sim 0.870) — cross-echo: "Vaiśaṃpāyana said: Having taken leave of the fair-hipped maiden, Yayāti returned to his own city."

@@ -212,7 +212,12 @@ Rendered 2026-12-14 from `helpers/render_extract.py` output (arc 2). Census: ver
 KM page-boundary caution: verse 33 SK carries a BORI CE placard; verse 21 SK has a typographic slip (अद्दस्यन्ती) in the extract; store cells quoted verbatim.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.194.1 (sim 0.861) — cross-echo: "The Gandharva said: Dwelling in the hermitage, Adṛśyantī then gave birth to a son, O king — the continuer of Śakti's lineage, like a second Śakti."
+- 1.129.88 (sim 0.857) — cross-echo: "A certain Vaiśya maiden waited upon the son of Ambikā [Dhṛtarāṣṭra], and King Dhṛtarāṣṭra united with her as chance brought them together."
+- 1.129.87 (sim 0.851) — cross-echo: "Were born over a hundred days, along with one daughter beyond the hundred. While Gāndhārī was distressed by her swelling womb, a certain Vaiśya maiden."
+- 1.63.12 (sim 0.849) — cross-echo: "Prācīnvān indeed married Aśmakī, a Yādava princess; in her was born to him Śasyāti. Śayyāti married Varāṅgī by name, the daughter of Triśaṅku."
+- 1.128.50 (sim 0.848) — cross-echo: "Madayantī went to the sage Vasiṣṭha, so we have heard; and from him that lovely lady obtained a son named Aśmaka."

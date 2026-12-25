@@ -444,7 +444,12 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.127.4–5 (heaven only in thy company; no other man even in thought) ↔ 1.1.133 (the two mothers' assent to the secret ordinance; by those mantras longing for sons she invoked Dharma, Vāyu, Indra — the refusal's sequel).
-- 1.127.2–3 (speak not thus to thy devoted wife; thou thyself righteously beget) ↔ 1.1.134 (Pṛthā, beloved of her husband, having heard that secret ordinance of dharma, by those invoked the gods longing for sons).
-- 1.127.20 (childless Bhadrā lamenting, hear her lament) ↔ 1.63.65 (Kuntī begot sons — Yudhiṣṭhira from Dharma, Bhīmasena from Marut, Arjuna from Indra — Bhadrā's lament answered in Kuntī's own bearing).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.127.1 (sim 0.852) — self-resonance: Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu — the bull among the Kurus, the hero, the lord of the earth, her husband.
+- 1.121.2 (sim 0.881) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja. Certain kings sought [her hand].
+- 1.133.9 (sim 0.861) — cross-echo: Vaiśampāyana said: then Pāṇḍu once more addressed Kuntī in private: "'O blessed one, bestow your grace upon the daughter of the Madra king as well; secure the continuity of my lineage and do not [refuse].'"
+- 1.134.36 (sim 0.862) — cross-echo: "'Though I wept, O noble lady, and repeatedly tried to hold him back, he could not restrain his own mind, bent as he was on making Destiny come true.' Hearing those words of hers, Kuntī [pondered]."
+- 1.121.6 (sim 0.867) — cross-echo: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the royal assembly like a second Purandara.

@@ -439,10 +439,14 @@ BORI CE numbering drifts: KM 11–15 ↔ CE 1.3.8–12; KM 16–20 ↔ CE 1.3.13
 
 ### Embedding-confirmed resonances
 
-Deferred — the chapter-3 embedding pass was never run (server saturated during the earlier embed5, and the Vana chain currently holds :8734); ch.3 anchors remain pending. The prior render recorded the same deferral.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.3.1 (sim 0.836) — self-resonance: Janamejaya, son of Parikṣit, attends a prolonged sacrificial session at Kurukṣetra with his three brothers, among them Śrutasena.
+- 1.3.7 (sim 0.836) — self-resonance: hearing that, his mother Saramā, afflicted with sorrow for her son, approaches the session where Janamejaya sits with his brothers.
+- 1.3.15 (sim 0.841) — self-resonance: having paid obeisance, Janamejaya asks the sage to let his son become the king's royal chaplain.
+- 1.3.16 (sim 0.826) — self-resonance: the sage replies that this son was born of a female serpent, mighty in austerity and rich in Vedic study.
+- 1.48.17 (sim 0.848) — cross-echo: in due season Vāsuki's sister gives birth to a boy resembling the child of a god.
+- 1.94.46 (sim 0.862) — family echo: Kaṇva returns to the hermitage, and bashful Śakuntalā slowly approaches her father.
 ### Pipeline Note
 
 Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 3 --lo 1 --hi 20` (missing_en=0; missing_sk=[10,11,13,18,19,20]; `mismatch_vs_store=[1..20]` — the store's SK for ch. 3 was corrected from even-page OCR and re-applied 2026-12-07, so translations follow the md spread; store compare skipped — Vana embed chain holds the shlokas write lock). The prior file grouped verses 1–2, 3–4, 5–8 and 9–10 under collective headings and had two separate Story Analysis blocks; this render restores the locked full template: one heading and all six layers per verse, one combined Story Analysis. No commits (operator owns stgit).

@@ -257,7 +257,13 @@ KM ch 97 ↔ BORI CE ch 68 (1.97.28 = BORI CE 1.68.15–16 and 1.68.17; 1.97.32 
 
 missing_sk=[31] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.97.26 ↔ 1.94.23** (internal) — "son born to me shall become your successor": the grove-condition cited back at the throne (sana_query).
-- **1.97.30 ↔ 1.97.27** (within-file) — "recall the compact" answered "I do not remember": memory-command and memory-denial paired.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.97.22 (sim 0.855) — self-resonance: "Clinging to a pillar, she said to the king, 'Be gracious!' Meanwhile Śakuntalā's son bowed to the king with joined palms."
+- 1.97.25 (sim 0.852) — self-resonance: "Śakuntalā said: 'Be gracious, O great king; I shall speak, O foremost of men. This boy, O king, scorcher of foes, is indeed your son, born of me.'"
+- 1.97.27 (sim 0.851) — self-resonance: "'Recall, O mighty-armed one, that solemn compact which you made earlier at the time of our union in the precincts of Kaṇva's hermitage.'"
+- 1.96.36 (sim 0.902) — cross-echo: "'It destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.' Vaiśampāyana said: Hearing her son praised in righteousness by Kāśyapa."
+- 1.94.52 (sim 0.898) — cross-echo: "Vaiśampāyana said: Then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested."
+- 1.96.1 (sim 0.881) — cross-echo: "Vaiśampāyana said: Beholding that boy and his superhuman deeds, that twice-born sage reflected, 'It is time for his consecration as crown prince.'"

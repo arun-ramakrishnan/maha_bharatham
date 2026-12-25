@@ -415,8 +415,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.244.21 (opening of this range) ↔ 1.244.40 (close of this range) — the range's own arc.
-- 1.244.21 ↔ 1.244.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.244.21 (sim 0.834) — self-resonance: then that bull among men swiftly descended from his splendid chariot, approached that tiger among men, and joyfully embraced him.
+- 1.244.41 (sim 0.834) — forward: those tigers among men, the mighty chariot-warriors of the Vṛṣṇis and Andhakas, took their seats by the hundreds upon those lion-thrones.
+- 1.240.2 (sim 0.847) — cross-echo: and following Kṛṣṇa's counsel, that bull of the Bhāratas departed; intent on accomplishing his purpose, he took up his station in a pleasure grove.
+- 1.240.16 (sim 0.846) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.246.17 (sim 0.846) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her: so be it!
+- 1.227.49 (sim 0.844) — cross-echo: Vaiśampāyana said: accepting his words and bowing down to him, all of them — accompanied by chariots, elephants, horses, and foot-soldiers — set out.
+- 1.62.11 (sim 0.844) — cross-echo: tell me all of this just as it happened, O rich in austerity, and everything that those great chariot-warriors accomplished in every place.

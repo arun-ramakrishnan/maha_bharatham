@@ -304,15 +304,17 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 ### Recension Note
 The parva-names are stable across KM and BORI CE; order identical through Udyoga's threshold. 42's dittography is digitized-KM-only (single verse in both editions' manuscripts). 54's Mārkaṇḍeya-session title and 57's Rāma–Sāvitrī pairing are KM-fullness BORI compresses; the earrings/fire-drill/Virāṭa sequence (58) and Kīcaka/cattle/wedding triptych (59) stand verbatim in both.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.48 ↔ 1.2.49 — the border-crossing inside the list itself: Sabhā, Mantra, Jarāsandha-vadha, Digvijaya (48) roll directly into Rājasūyika, arghābhiharaṇa, Śiśupāla-vadha (49) — the neighboring parva's books catalogued from inside Ādi.
-- 1.2.50 ↔ 1.2.51 — punishment flows into pilgrimage: the dice and the rematch hand the roll to the forest book (50), whose first wonder is the Lord's battle with Arjuna, the Kairāta (51).
-- 1.2.56 ↔ 1.2.57 — the upākhyāna cluster: seizure answered by release (Draupadī-haraṇa, Jayadratha-vimokṣaṇa, 56) sits beside the nested tales of Rāma and the devoted Sāvitrī (57) — the forest's story-worlds in two verses.
-- 1.2.41 ↔ 1.2.42 — the summary, twice: 42 repeats 41 verbatim (an exact dittography in the digitized Kumbhakonam text, per the store note) — the catalogue's music doubling itself.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.56 (sim 0.838) — self-resonance: the narrative of the measure of rice-grains, and likewise that of Indradyumna.
+- 1.2.58 (sim 0.845) — self-resonance: thereafter is declared here the sub-book of the taking of the earrings, then the sub-book of the fire-drill.
+- 1.2.78 (sim 0.849) — self-resonance: then comes the Śāntiparva, wherein lies the instruction on royal duty.
+- 1.2.86 (sim 0.869) — self-resonance: herein is declared this summary of the Bhārata, the Parvasaṅgraha [alongside the Anukramaṇī]; the Pauṣya, Pauloma, Āstīka.
+- 1.2.89 (sim 0.843) — self-resonance: also the forest exile of Arjuna, then the abduction of Subhadrā, the bringing of the bridal dowry.
+- 1.2.105 (sim 0.837) — self-resonance: here too is proclaimed the incineration of Purocana, and the Pāṇḍavas' encounter with Hiḍimbā in the dreadful forest.
+- 1.2.112 (sim 0.850) — self-resonance: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; verse 56 TR trimmed of DB spillover; 42 dittography flagged); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

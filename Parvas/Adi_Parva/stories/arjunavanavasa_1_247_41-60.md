@@ -372,6 +372,15 @@ COVERAGE's next row is `| 1.247.61–80 | ✅ | arjunavanavasa_1_247_61-80.md |`
 
 The Sanskrit is quoted verbatim from store247.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.247.54 (sim 0.841) — self-resonance: honored by the Kurus, the heroes set out again for Dvāravatī.
+- 1.247.55 (sim 0.838) — self-resonance: Rāma leads the Vṛṣṇi and Andhaka chariot-warriors bearing Kuru gifts of jewels.
+- 1.247.59 (sim 0.861) — self-resonance: Vāsudeva stays on at Śakraprastha with Arjuna for thirty-four days and nights.
+- 1.247.60 (sim 0.832) — self-resonance: the hero hunts deer and boars along the Yamunā banks alongside Arjuna.
+- 1.2.125 (sim 0.834) — forward: the parva-saṅgraha summary of Arjuna winning Subhadrā at Dvārakā with Vāsudeva's consent.
+- 1.239.12 (sim 0.840) — cross-echo: Kṛṣṇa's joyful visit to the Raivataka festival with his wives and gifts for Brahmins.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.247.41–60)
 
 Range 1.247.41–60 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

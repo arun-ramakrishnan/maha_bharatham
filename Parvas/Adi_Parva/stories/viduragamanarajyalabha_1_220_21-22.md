@@ -102,6 +102,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.220.21 (opening of this range) ↔ 1.220.22 (close of this range) — the range's own arc.
-- 1.220.21 ↔ 1.220.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.220.21 (sim 0.875) — self-resonance: "'Overcome they can be only [when] trust full not yet have established Drupada with — so long as, O bull among kings, thereafter cannot they be [overcome]!'"
+- 1.220.22 (sim 0.842) — self-resonance: "'Counsel my such, Father, suppression their at aimed — unrighteous or righteous whether think you do, Rādheya O, what?'"
+- 1.220.16 (sim 0.838) — lead-in: "'Or else come here they once [again]... command our to subject stand and destruction their out carry shall we, O king! Policy of treatises the according let certain men here speak, or [let them do as they will].'"
+- 1.221.1 (sim 0.891) — cross-echo: Karṇa said: "'Sound not [is] your judgment, Duryodhana, in my opinion — subdued by stratagem be cannot [the] Pāṇḍavas, O enhancer of the Kurus!'"
+- 1.219.21 (sim 0.859) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'" Vaiśampāyana said: hearing those words of Vidura, the king, in order to conceal his true demeanor, again exclaimed, "What [news?]"

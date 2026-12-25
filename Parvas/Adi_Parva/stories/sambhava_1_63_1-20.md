@@ -363,6 +363,15 @@ This is genealogy as ceremony. The chapter moves in a single breath from Brahmā
 
 KM ch 63 ↔ BORI CE ch 57; the store's BORI markers cite 1.90 (a different numbering). 1.63.2–4 carry "Kumbhakonam Vulgate only" markers in the store. Store print artifacts quoted verbatim (1.63.1 *पितृणां*, 1.63.3 *अक्षर्भ्यां*, 1.63.4 *कश्यपाद्धिवस्वान्*, 1.63.6 *ययातेद्धे भर्ये*, 1.63.7 *द्रद्युं*, 1.63.9 *चेष्ट्टा*, 1.63.13 *त्रिशङ्कोद्देहितरं*, 1.63.20 *आनयत्त्तस्य*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.63.7 (sim 0.828) — self-resonance: the genealogical verse — Devayānī bore Yadu and Turvasu; Śarmiṣṭhā, daughter of Vṛṣaparvan, bore Druhyu, Anu and Pūru.
+- 1.63.8 (sim 0.823) — self-resonance: from Yadu sprang the Yādavas, from Pūru the Pauravas; Pūru's wife Kausalyā bore Janamejaya.
+- 1.63.12 (sim 0.839) — self-resonance: Prācīnvān married the Yādava princess Aśmakī and begot Śasyāti, who married Varāṅgī and begot Ahaṃyāti.
+- 1.63.14 (sim 0.824) — self-resonance: Ahaṃyāti married Bhānumatī, daughter of Kṛtavīrya, and in her was born Sārvabhauma.
+- 1.79.39 (sim 0.833) — cross-echo: Nahuṣa's son consecrated his own son Pūru in the kingdom, having stationed Yadu and Turvasu.
+- 1.70.2 (sim 0.838) — frame echo: the request to recount in due order, one by one, the royal founders of the lineage.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). 1.63.1's store cell includes the chapter-header lines, which are therefore not quoted in the blockquote.

@@ -382,8 +382,12 @@ No missing English; no store mismatch; no gloss mismatch; no gaps. At 1.68.52 an
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (3 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.68.44 ↔ 1.5.13** (earlier) — Vṛtra named as a drought-serpent in the frame-tale, as Maṇimat's former self here.
-- **1.68.30 ↔ 1.68.56** (same adhyāya) — the golden-mountain king-name Pārvateya/Pārvatīya given twice, once to Kapaṭa's line, once to Kukṣi.
-- **1.68.59–60 ↔ 1.67.57** (earlier) — the Krodhavaśa host announced as a list, then rolled out as kings.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.68.41 (sim 0.842) — self-resonance: the foremost Asura among the four sons of Danāyus, the radiant Vikṣara by name, is remembered as King Vasumitra.
+- 1.68.44 (sim 0.820) — self-resonance: he who was the great Asura celebrated as Vṛtra, O king, became the royal sage and lord of men named Maṇimat.
+- 1.68.66 (sim 0.835) — cross-echo: "From the Krodhavaśa host this multitude of kings arose on earth, born of old, greatly fortunate, of great renown and great might. The mighty one among Dānavas renowned as Kālanemi became [known]."
+- 1.68.31 (sim 0.825) — lead-in: "'— he became the Bāhlīka lord of men named Prahlāda. And Candra, foremost of Diti's sons, resembling the lord of stars in the world — became the lord of the Kāmbojas renowned as Candravarman.'"
+- 1.63.58 (sim 0.837) — cross-echo: "From Dhṛtarāṣṭra a hundred sons were born in Gāndhārī through the boon of Dvaipāyana; and among those sons of Dhṛtarāṣṭra four were foremost: Duryodhana, Duḥśāsana, Vikarṇa, and Citrasena."

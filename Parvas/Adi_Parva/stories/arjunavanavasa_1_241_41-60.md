@@ -414,8 +414,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.241.41 (opening of this range) ↔ 1.241.60 (close of this range) — the range's own arc.
-- 1.241.41 ↔ 1.241.41 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.241.22 (sim 0.829) — lead-in: hearing even the roar of a thunderbolt, the wise Keśava too had previously narrated Arjuna's deeds in detail.
+- 1.241.41 (sim 0.838) — self-resonance: has Pārtha Arjuna been heard of or seen by your reverence? Hearing her words, he spoke to her as though smiling.
+- 1.241.46 (sim 0.831) — self-resonance: I am Arjuna! — thus Dhanañjaya spoke to her with delight. Just as your heart turned toward me from hearing of me, O lovely lady.
+- 1.241.55 (sim 0.841) — self-resonance: neither by night nor by day did she sleep, appearing as one distraught. Seeing Bhadrā thus sunk in sorrow, the queen then spoke to her: do not grieve.
+- 1.241.57 (sim 0.831) — self-resonance: Arjuna has come in the guise of an ascetic, deeply self-composed; entering the maiden quarters, he was joyfully worshiped by Bhadrā.
+- 1.241.63 (sim 0.834) — forward: seated alone with him in private, she said: Bhadrā is unwell, and we have heard that the glorious ascetic in the garden is Arjuna.
+- 1.2.125 (sim 0.854) — cross-echo: and at Dvārakā, the lovely Subhadrā was obtained by the diadem-wearing Arjuna, filled with longing.

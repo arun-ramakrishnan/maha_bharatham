@@ -291,6 +291,12 @@ missing_sk=[41] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.228.41 (opening of this range) ↔ 1.228.52 (close of this range) — the range's own arc.
-- 1.228.41 ↔ 1.228.41 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.228.41 (sim 0.827) — self-resonance: "A venerable sage arrived had that — to Kṛṣṇā word sent: 'He mind composed in, purified herself too [be].' Draupadī, hearing this, [was composed]."
+- 1.2.119 (sim 0.842) — cross-echo: "At Khāṇḍavaprastha, [in] residence their... establishment of covenant [is proclaimed], with half a kingdom grant along, regarding Draupadī, at Nārada's command."
+- 1.215.17 (sim 0.841) — cross-echo: "Having first gratified brāhmaṇas with kine, wealth, and diverse gems, Yudhiṣṭhira and Kṛṣṇā held hands [and] conducted them clockwise around the fire, while that master of the Vedas [chanted]."
+- 1.246.17 (sim 0.842) — cross-echo: "She uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, 'So be it!' Then Draupadī embraced the fair-faced daughter of the Vṛṣṇis, seated [beside her]."
+- 1.1.179 (sim 0.844) — cross-echo: "'When I heard... a single garment clad, afflicted, with tears choked throat, Draupadī in her monthly course dragged been had [to the assembly].'"

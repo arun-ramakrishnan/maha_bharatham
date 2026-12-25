@@ -417,8 +417,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.243.1 (opening of this range) ↔ 1.243.20 (close of this range) — the range's own arc.
-- 1.243.1 ↔ 1.243.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.243.1 (sim 0.822) — self-resonance: Vaiśampāyana said: having resolved to depart with her from that city of the Vṛṣṇis and Andhakas, Dhanañjaya then spoke these words to Subhadrā.
+- 1.243.12 (sim 0.818) — self-resonance: having loaded everything as instructed, along with the weapons, that fair lady, the auspicious Subhadrā, swiftly brought it and spoke to Arjuna.
+- 1.243.19 (sim 0.817) — self-resonance: casting aside that ascetic emblem and mendicant garb, the heroic Dhanañjaya donned his armor and lifted his mighty bow.
+- 1.243.20 (sim 0.837) — self-resonance: clad in white garments, wearing the diadem bestowed by Mahendra as well as his ornaments, Dhanañjaya ascended that best of chariots.
+- 1.2.125 (sim 0.842) — cross-echo: and at Dvārakā, the lovely Subhadrā was obtained by the diadem-wearing Arjuna, filled with longing.
+- 1.203.18 (sim 0.840) — cross-echo: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna.
+- 1.1.173 (sim 0.836) — cross-echo: when I heard that Subhadrā of Madhu's race had been forcibly carried off in Dvārakā and wedded by Arjuna.

@@ -422,6 +422,12 @@ Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_gro
 Gap disclosure: missing_sk=[11, 19] are KM page-boundary slice-marker gaps only; store cells verified vs EN and quoted verbatim above (1.154.11 garbled OCR forms सम्वेच्छाधमः/दग्धस्त्र correspond to EN "vilest of mlecchas … was burned"; kept as stored, not emended).  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** probe "निषादी पञ्चपुत्रा तु जातुषे" (episode-echo ↔): 1.160.10 (sim 0.800, the Niṣāda woman & five sons at the feast, Kuntī's friend), 1.162.9 (sim 0.792, her innocent body found with her five sons in the ashes), 1.2.104 (sim 0.784, parvasaṅgraha: the sleeping niṣādī with five sons burned in the jātu-veśmani), 1.160.9 (she was secretly employed by Purocana as inside spy on Kuntī), 1.161.11–13 (Niṣāda chieftain boatman on the Gaṅgā and Vidura's mleccha-speech token—the escape apparatus), 1.159.5 (Duryodhana's settled resolve to burn the Pāṇḍavas with their mother). Probes "तरङ्गपवनक्षमा" (boat) and "कीर्तिवंशप्रणाशनः" (lineage-destroyer): none found in top-k probes beyond the in-range verses (only generic noise; at most the thematic contrast 1.128.52, the Kuru line continued by Vyāsa's seed).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,karna,sakuni,bheeshma.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.156.1 (sim 0.835) — cross-echo: "Vaiśampāyana said: When the sons of Pāṇḍu had thus been dispatched by Dhṛtarāṣṭra, O Bharata, the wicked-souled Duryodhana felt supreme delight."
+- 1.1.277 (sim 0.849) — cross-echo: "Knowing that all things past, future, and those occurring in the present are fashioned by Time (kāla-nirmitān), you ought not to abandon them."
+- 1.134.81 (sim 0.845) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.'"
+- 1.2.102 (sim 0.834) — cross-echo: "The journey to Vāraṇāvata (vāraṇāvata-yātrā ca) and the conspiracy of Duryodhana, and the dispatch of a treacherous snare (kūṭasya preṣaṇam)."
+- 1.163.46 (sim 0.831) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"

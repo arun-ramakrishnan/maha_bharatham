@@ -416,7 +416,14 @@ missing_sk=[11, 18] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.108.17–18 (boy Vicitravīrya consecrated, ruling by Bhīṣma's word) ↔ 1.109.71 (Ambikā and Ambālikā bestowed as wives upon Vicitravīrya, the bridegroom-to-be of the next adhyāya).
-- 1.108.17–18 ↔ 1.109.62 (the elder brother presented the valor-won maidens to his younger brother Vicitravīrya — the Kāśī abduction that arms this consecration).
-- 1.108.18 (the ancestral realm ruled under Bhīṣma) ↔ 1.114.40 (with Bhīṣma's consent, sons to be begotten on Vicitravīrya's wives — the regency's long shadow).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.108.1 (sim 0.870) — self-resonance: "[Chapter Synopsis:] (1) The marriage of Śantanu and Satyavatī; (2) the birth of Citrāṅgada and Vicitravīrya; (3) the death of Śantanu; (4) the death of Citrāṅgada; (5) the consecration of Vicitravīrya."
+- 1.108.4 (sim 0.828) — self-resonance: "Thereupon a wise son of Śantanu was born to Satyavatī — the heroic and valiant Citrāṅgada, a lord among men."
+- 1.108.5 (sim 0.821) — self-resonance: "And thereafter the valiant sovereign begot upon Satyavatī another mighty bowman as his son, King Vicitravīrya."
+- 1.108.7 (sim 0.814) — self-resonance: "When Śantanu had gone to heaven, Bhīṣma, abiding by Satyavatī's counsel, established Citrāṅgada, subduer of foes, upon the throne."
+- 1.64.1 (sim 0.855) — cross-echo: "(1) The episode of King Uparicara. (2) The account of the Indradhvaja festival. (3) The birth of Girikā and Uparicara's marriage to her. (4) While out hunting, the seed of Uparicara."
+- 1.237.26 (sim 0.847) — cross-echo: "On her he had begotten a son, the royal Babhruvāhana; beholding him, the Pāṇḍava addressed King Citravāhana, O monarch: 'Accept Babhruvāhana as the bride-price for Citrāṅgadā.'"
+- 1.103.23 (sim 0.833) — cross-echo: "Because he was born as the offspring of one whose passions were stilled, he became known as Śantanu. For that newborn child, the mighty Pratīpa caused all natal rites to be performed."

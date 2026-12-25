@@ -283,9 +283,12 @@ Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_gro
 missing_sk: none in this range.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- none found (probes run; no cross-file self-verified pairs recorded for this slice).
-</arg_value>
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line into a distinct restatement.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.172.1 (sim 0.846) — self-resonance: the Brāhmaṇī said: "You ought never to yield to grief like an ordinary, unlearned man; for a scholar of your learning, this is no time for despair."
+- 1.172.4 (sim 0.846) — self-resonance: "This indeed is the highest, eternal duty of a woman in this world: that she should act for her husband's welfare even at the cost of her own life."
+- 1.172.26 (sim 0.881) — cross-echo: "'It is undesirable in this world to live on in dependence upon one's sons. Adorned with turmeric, collyrium, flowers, and every mark of auspicious wifehood, the devoted woman who meets [death before her husband is blessed].'"
+- 1.172.42 (sim 0.843) — cross-echo: "'For a man, death is certain; for a woman, death is uncertain. Therefore, O knower of Dharma, it is I whom you should send forth.'"
+- 1.172.25 (sim 0.842) — cross-echo: "'For women who have borne children, to attain the supreme goal before their husband is indeed the highest fortune — so say those who know Dharma.'"

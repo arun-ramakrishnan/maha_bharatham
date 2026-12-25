@@ -312,14 +312,17 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 ### Recension Note
 Forest-march verses (143–150) stand substantially in both recensions; the Surabhi-tale (148) and Maitreya-curse (149) are common inheritance. The Kṛṣṇa-pacification (151) and Draupadī-lament (152) order is stable; BORI's Āraṇyaka-index compresses the Dvaitavana dialogues (155) where KM keeps both. The weapons-quest (157–159) and Bṛhadaśva-frame (160) are undisputed — Nala needs his doorway in every telling.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.147 (the forest-murder plot) ↔ 1.2.149 (Maitreya's curse upon Duryodhana) — the scheme and its check: the plot entered, the sage's answer two verses later.
-- 1.2.152 (Pāñcālī's lament consoled by Kṛṣṇa) ↔ 1.227.42 (Dhṛtarāṣṭra, perceiving his sons' distress, speaks) — grief answered by a witness in both: lament and consoling speech.
-- 1.2.150 (Kirmīra slain in combat) ↔ 1.2.158 (the battle with Mahādeva in Kirāta form) — two forest combats indexed: one won by force, one by endurance.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.78 (sim 0.845) — self-resonance: then comes the Śāntiparva, wherein lies the instruction on royal duty.
+- 1.2.112 (sim 0.844) — self-resonance: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
+- 1.2.143 (sim 0.856) — self-resonance: when the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma.
+- 1.2.153 (sim 0.838) — self-resonance: likewise the narrative of the slaying of Saubha is told right here by the great sage; and the taking of Subhadrā.
+- 1.2.221 (sim 0.867) — self-resonance: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.2.254 (sim 0.841) — self-resonance: next is recited the wondrous Droṇaparva, rich in manifold episodes.
+- 1.2.282 (sim 0.841) — self-resonance: herein too is the death of Śalya at the hands of high-souled Dharmarāja, and the slaying of Śakuni right here by Sahadeva.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 143–149 march-quarters, 152 lament-spellings normalized); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

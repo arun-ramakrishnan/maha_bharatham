@@ -435,9 +435,17 @@ The doctrine itself is a rare philosophical passage inside the epic's story-tell
 
 BORI CE attests 261–269, 271–275, 277, and (partially) 270; the despairing consolation cluster 276, 278–280 is KM-only † (BORI moves from 1.1.190 to 1.1.191). Half-śloka shifts noted inline; BORI CE 1.1.189 is a 6-pāda verse merging KM 275–276.
 
-**Embedding-confirmed resonances:**
-- 1.1.266 ("Abandoning vast enjoyments… went to destruction") ↔ 1.79.23 (Bhīṣma's bed of arrows: the *śaratalpa* waits for the *uttarāyaṇa* — the same logic of kings who must let go).
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.1.1 (sim 0.820) — lead-in: having bowed unto Nārāyaṇa, and unto Nara the noblest of men, and likewise unto Goddess Sarasvatī and Vyāsa.
+- 1.1.25 (sim 0.820) — lead-in: of that foremost of narratives, distinguished by wondrous words and sections.
+- 1.1.179 (sim 0.832) — lead-in: when I heard that Draupadī, throat choked with tears, afflicted, clad in a single garment in her monthly course.
+- 1.1.236 (sim 0.824) — lead-in: when I heard of the sleeping Pāñcālas and sons of Draupadī slain by Droṇa's son and his companions — a loathsome and infamous deed.
+- 1.1.277 (sim 0.866) — self-resonance: knowing that all things past, future, and those occurring in the present are fashioned by Time.
+- 1.1.273 (sim 0.835) — self-resonance: no one ever oversteps the path ordained by the Disposer; all this has Time as its root.
+- 1.2.382 (sim 0.839) — cross-echo: a twice-born who may know the four Vedas together with their auxiliary limbs and Upaniṣads, yet does not know this narrative.
 ### Pipeline Note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed)
 
 Sanskrit for 261–280 recovered from OCR pages 108–114 (even_0098-0112.txt, even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len) — all 20 verses re-split and updated. BORI CE mapping per apparatus above; KM-only † flagged.

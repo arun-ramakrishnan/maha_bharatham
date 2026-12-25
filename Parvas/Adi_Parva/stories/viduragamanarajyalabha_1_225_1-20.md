@@ -402,7 +402,13 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.225.1 (opening of this range) ↔ 1.225.20 (close of this range) — the range's own arc.
-- 1.225.1 ↔ 1.225.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.225.9 (sim 0.864) — self-resonance: "Thus Vidura went, at the command of Dhṛtarāṣṭra, into the presence of Yajñasena and the Pāṇḍavas, O Bhārata, taking with him gems and varied treasures for Draupadī."
+- 1.225.18 (sim 0.855) — self-resonance: "Vidura said: 'O king, hear my words together with your ministers and sons! Dhṛtarāṣṭra, together with his sons, ministers, and kinsmen, rejoices at the welfare of the Pāṇḍavas.'"
+- 1.225.6 (sim 0.849) — self-resonance: "'By good fortune we all prosper! By good fortune Purocana is gone! By good fortune my supreme grief has been lifted, O greatly effulgent one! Go yourself, O Vidura, and convey the welcome.'"
+- 1.225.16 (sim 0.847) — self-resonance: "He bestowed them upon the Pāṇḍavas, Kuntī, and Draupadī, O lord of the people, as well as upon Drupada's sons, just as they had been sent by the Kauravas."
+- 1.225.17 (sim 0.842) — self-resonance: "Then he of boundless mind, imbued with humility, spoke courteous words to Drupada in the presence of the sons of Pāṇḍu and Keśava."
+- 1.219.21 (sim 0.867) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'"

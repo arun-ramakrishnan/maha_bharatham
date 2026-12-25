@@ -370,6 +370,15 @@ COVERAGE's next row is `| 1.247.21–40 | ✅ | arjunavanavasa_1_247_21-40.md |`
 
 The Sanskrit is quoted verbatim from store247.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 10, 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.247.1 (sim 0.841) — self-resonance: just after the Vṛṣṇi festival, Kṛṣṇa hears that Arjuna has carried off Bhadrā.
+- 1.247.7 (sim 0.841) — self-resonance: Keśava resolves to visit Khāṇḍavaprastha and takes counsel with King Āhuka and the elders.
+- 1.247.10 (sim 0.821) — self-resonance: with the Vṛṣṇi king's consent, Janārdana formally orders the host to be marshaled.
+- 1.247.22 (sim 0.823) — forward: the twins welcome the opulent Vṛṣṇi host as it enters Khāṇḍavaprastha with banners flying.
+- 1.239.12 (sim 0.847) — lead-in: the Raivataka festival graced by Vāsudeva and his wives, which has just concluded.
+- 1.200.21 (sim 0.838) — cross-echo: the Yādava hosts joining Vāsudeva and being honored by Drupada, the earlier Pāṇḍava–Vṛṣṇi alliance.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.247.1–20)
 
 Range 1.247.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[10, 11] mismatch_vs_store=[] gloss_mismatch=[]

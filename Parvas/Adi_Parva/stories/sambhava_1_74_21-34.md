@@ -286,8 +286,14 @@ No missing English. missing_sk=[31] is a slice-marker gap only; the store cell f
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.74.24 ↔ 1.74.31** (same adhyāya) — the father's ladder and the daughter's maxim state one sacrifice-doctrine twice.
-- **1.74.30 ↔ 1.72.10** (earlier) — the beggar/giver participles return as the settlement's irony.
-- **1.74.33 ↔ 1.72.38** (earlier) — "I shall enter the city" lifts the boycott declared at the feud's height.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.74.4 (sim 0.827) — lead-in: studious, benevolent, O king, forbearing and self-controlled — when you had that brāhmaṇa Kaca, son of Aṅgiras, slain — sinless, righteous, obedient, devoted.
+- 1.74.7 (sim 0.862) — lead-in: because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan.
+- 1.74.17 (sim 0.827) — lead-in: Śukra said: if I am the master of whatever wealth belongs to the Daitya lords, O great Asura, then let this Devayānī be propitiated!
+- 1.74.19 (sim 0.838) — lead-in: Devayānī said: if you are master of the king's wealth, O father Bhārgava, I do not know that directly — let the king himself say so.
+- 1.74.21 (sim 0.848) — self-resonance: Vṛṣaparvan said: your father is ever to be praised and venerated by me, O fair one; whatever wish you desire, O Devayānī of bright smile, that I shall grant.
+- 1.74.22 (sim 0.845) — self-resonance: Devayānī said: I desire Śarmiṣṭhā as my maidservant together with a thousand maidens; let her follow me wherever my father gives me in marriage.
+- 1.74.23 (sim 0.851) — self-resonance: Vṛṣaparvan said: arise, go, O nurse, bring Śarmiṣṭhā quickly! Whatever wish Devayānī desires, let her fulfill it.

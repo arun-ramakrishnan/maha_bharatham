@@ -374,9 +374,14 @@ KM ch 91 ↔ BORI CE ch 64; no BORI CE divergence placards in this range. Store 
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.91.24 ↔ 1.91.20** (just before this range) — "forest full of joyous birds… exquisite, charming hermitage": the grove's gladness continued (sana_query).
-- **1.91.23 ↔ 1.17.8** — "graced with rivers and trees, resounding with flocks of diverse, enchanting birds": river-grove resonance as the hermitage's element (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): PASS with nit — nested-quote artifact at v35 Translation cleaned.
+- 1.91.16 (sim 0.817) — lead-in: with flowering trees whose branches intertwined with one another, resembling the great banners of Indra, that forest shone resplendently.
+- 1.91.19 (sim 0.814) — lead-in: endowed with such virtues, the king beheld that lovely forest sprung along the moist riverbanks, resembling raised banners.
+- 1.91.23 (sim 0.844) — self-resonance: exceedingly resplendent with towering kaccha trees and vast groves, lying on both sides of the sacred, sweet-watered river Mālinī, O king.
+- 1.91.26 (sim 0.805) — self-resonance: he beheld the sacred-watered river clinging close to the hermitage, abiding there like the very mother of all living creatures.
+- 1.91.27 (sim 0.803) — self-resonance: with sandy banks frequented by cakravāka birds, carrying streams of flower-petals and foam, inhabited by bands of Kinnaras, and visited by monkeys.
+- 1.91.28 (sim 0.840) — self-resonance: resounding with sacred Vedic recitation, graced with sandbanks, and frequented by rutting elephants, tigers, and lordly serpents.
+- 1.29.44 (sim 0.846) — cross-echo: the sky-farer passed on to other trees of peerless form and limb.

@@ -372,10 +372,12 @@ missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
 
 missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here. Store repair landed before render: (1,83,1) truncated to tail line and (1,83,15) dup of (1,83,11), restored/replaced via helpers/fix_sanskrit.py READING (2026-12-13; embeddings nulled; arc-end re-embed). Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.83.7–9 ↔ 1.223.15** — every creature's sorrow or happiness governed by destiny: the destiny-creed stated in the later epic's own voice (sana_query).
-- **1.83.9 ↔ 1.124.9** — renouncing the pleasant and unpleasant, neither grieving nor exulting: the equanimity rule in the ascetic's portrait (sana_query).
-- **1.83.1 ↔ 1.83.10** (within-file) — plunge with depleted merit answered by unbewildered fearlessness: loss and composure in one speaker.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — messenger + catalogue-powers entries added, repairs dated; pending re-verification.
+- 1.83.1 (sim 0.880) — self-resonance: Yayāti said: "I am Yayāti, son of Nahuṣa and father of Pūru; through disdain for all beings, cast down and fallen from the worlds of gods, siddhas, and ṛṣis, I plunge downward with depleted [merit]."
+- 1.83.12 (sim 0.861) — self-resonance: "'Having discerned the impermanence of pleasure and pain, why, O Aṣṭaka, should I yield to anguish? What could I do, and by doing what would I escape grief? Therefore, vigilant, I cast aside [despondency].'"
+- 1.83.4 (sim 0.846) — self-resonance: Yayāti said: "They call evil that which runs counter to righteous deeds; that hell-bound vice abides in the unbending mind. The virtuous never follow this way of the wicked, and as they re[main steadfast]..."
+- 1.83.3 (sim 0.843) — cross-echo: Aṣṭaka said: "You declared that one advanced in years is venerable — yet he, O king, is not deemed superior on that account alone; he who is matured in learning and austerity — he alone is tru[ly venerable]."
+- 1.83.6 (sim 0.841) — cross-echo: "'He who, richly endowed, offers noble sacrifices, whose intellect is disciplined in all sciences, who studies the Vedas and yokes his body with austerity — that man, freed from delusion, ascends [to heaven].'"

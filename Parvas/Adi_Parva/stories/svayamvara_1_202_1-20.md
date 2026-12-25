@@ -405,8 +405,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.202.1 (opening of this range) ↔ 1.202.20 (close of this range) — the range's own arc.
-- 1.202.1 ↔ 1.202.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.19.8 (sim 0.838) — cross-echo: that mighty head of the Dānava, resembling a mountain peak, cut off by the discus.
+- 1.246.17 (sim 0.831) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.75.39 (sim 0.831) — cross-echo: Devayānī said: father, this King Nāhuṣa grasped my hand when I was in peril — a hand never grasped by another before, whereby he freed me from fear.
+- 1.36.25 (sim 0.829) — cross-echo: and the blessed Grandsire, foremost of immortals, then gave Suparṇa, the son of Vinatā, unto Ananta.
+- 1.25.17 (sim 0.828) — cross-echo: by Brāhmaṇas art Thou ever worshipped here for the sake of fruit, and in the Vedāṅgas art Thou sung.
+- 1.18.42 (sim 0.828) — cross-echo: save for the god Nārāyaṇa, all the other gods and Dānavas are spent; and long ago indeed was this churning of the ocean.
+- 1.70.52 (sim 0.826) — cross-echo: grieve not thus, weep not, O Devayānī! One like you does not mourn for a mortal — you before whom the Veda and Brāhmaṇas, the gods with Indra.

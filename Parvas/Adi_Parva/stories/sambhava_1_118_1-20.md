@@ -453,7 +453,12 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.118.1 (three princes born; the triad prospered) ↔ 1.63.57 (Vyāsa begot three sons: Dhṛtarāṣṭra, Pāṇḍu, and Vidura — the begetting this prosperity answers).
-- 1.118.13–14 (Bhīṣma-protected land; his wheel of dharma rolling) ↔ 1.96.59 (a city surrounded by lotus-ponds and parks, inhabited by people abiding in their duties, absorbed in perpetual festivals — the epic's other prosperity-catalogue).
-- 1.118.17 (cherished from birth by Bhīṣma as sons) ↔ 1.115.43 (Vidura born, son of Kṛṣṇa Dvaipāyana, brother of Dhṛtarāṣṭra and Pāṇḍu — the birth this cherishing follows).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.118.1 (sim 0.876) — self-resonance: "Vaiśampāyana said: When these three great-souled princes — Dhṛtarāṣṭra, Pāṇḍu, and Vidura — were born, this triad prospered: Kurujāṅgala, the Kurus, and Kurukṣetra."
+- 1.118.24 (sim 0.814) — forward-echo: "Pāṇḍu, valorous with the bow, surpassed all men; while Dhṛtarāṣṭra, lord of the earth, excelled all others in physical strength. And even while still a youth, Vidura was appointed."
+- 1.118.27 (sim 0.812) — forward-echo: "In all the three worlds there was none equal to Vidura — ever steadfast in dharma, O king, and having attained the supreme realization of dharma."
+- 1.96.51 (sim 0.852) — cross-echo: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta."
+- 1.95.1 (sim 0.845) — cross-echo: "Vaiśampāyana said: After Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess."

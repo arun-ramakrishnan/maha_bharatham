@@ -260,9 +260,14 @@ Kumbhakonam vulgate supplies the full Sanskrit; cells 1.170.3, 10, 12–14 are V
 Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render175/a170_1-16.txt` + `store170.txt` via helpers/render_extract.py (range 1.170.1–16).  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found in this pass (probes not run for this stem).  
-**Census:** missing_sk=[15].
+### Embedding-confirmed resonances
 
-**Bulk-judge (§8.2):** pending.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+- 1.170.2 (sim 0.842) — self-resonance: twisting their hair into matted locks and clad in bark garments and deer-skins, all those high-souled heroes, together with Kuntī, assumed the guise of ascetics.
+- 1.170.5 (sim 0.843) — self-resonance: passing between the lands of the Matsyas, Trigartas, Pāñcālas, and Kīcakas, they beheld enchanting forest tracts and lakes.
+- 1.170.8 (sim 0.842) — self-resonance: having saluted the high-souled Kṛṣṇa Dvaipāyana, all those scorchers of foes stood before him with joined palms, together with their mother.
+- 1.170.11 (sim 0.857) — self-resonance: Vaiśampāyana said: having thus consoled those foe-subduing Pārthas, the mighty Vyāsa comforted Kuntī as she arrived at Ekacakrā.
+- 1.240.16 (sim 0.878) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.248.17 (sim 0.876) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
+- 1.134.81 (sim 0.871) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.

@@ -100,7 +100,14 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.195.14 (sim 0.836) — lead-in: O Aurva, we have beheld the power of your fierce austerity, dear son! Show grace to the worlds and restrain your own anger.
+- 1.195.15 (sim 0.820) — lead-in: it was not out of helplessness, O child, that the self-perfected Bhṛgus overlooked their slaughter by the violent kṣatriyas.
+- 1.195.16 (sim 0.822) — lead-in: when weariness came upon us from an exceedingly prolonged span of life, O child, we ourselves desired death at the hands of the kṣatriyas.
+- 1.195.20 (sim 0.826) — lead-in: for a man who slays himself, O child, does not attain auspicious worlds; considering this, we did not strike ourselves down by our own hand.
+- 1.195.21 (sim 0.869) — self-resonance: nor is this pleasing to us, dear son, which you now desire to do; restrain your mind from the sin of destroying all the worlds.
+- 1.195.22 (sim 0.944) — self-resonance: do not slay the kṣatriyas, O child, nor the seven worlds, my son! Slay instead this arisen anger that taints the radiance of your austerity!
+- 1.42.6 (sim 0.839) — cross-echo: these worlds would perish, and forbearance is its remedy.

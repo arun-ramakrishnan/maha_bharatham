@@ -421,6 +421,12 @@ Repair: (1,105,5) duplicate of v1 replaced whole-cell from slice even_1826-1840 
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (rule4: frame narrator Vaiśampāyana without character entry); adjudicated rubric artifact per §8.2 refinement — no defect, no edit.
 
-**Embedding-confirmed resonances:**
-- 1.105.12 (dwelling ended "according to the pact we made") ↔ 1.104.1 (the marriage preceded by a binding agreement — the pact's heading), 1.68.113 (a pact sworn never to be transgressed, the epic's parallel samaya), and 1.47.8 (a sage's compact with his wife: nothing displeasing done or spoken — the same stipulative form, happily kept there).
-- 1.105.13–14 (Gaṅgā revealed; the eight Vasus freed from Vasiṣṭha's curse) ↔ 1.63.50 (Śantanu married Gaṅgā Bhāgīrathī; in her was born Devavrata, called Bhīṣma — the spared eighth son's future name, anticipated in the genealogy).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.105.6 (sim 0.892) — self-resonance: the monarch remained silent, fearing lest, abandoning the woman, the origins of his son be scrutinized — the silence of Śantanu at Gaṅgā's condition.
+- 1.105.1 (sim 0.842) — self-resonance: his sporting years slipped away uncounted while he consorted with Gaṅgā.
+- 1.105.7 (sim 0.838) — self-resonance: he slew seven sons, plunging each newborn into the waters as Gaṅgā demanded.
+- 1.105.5 (sim 0.837) — self-resonance: Śantanu, displeased, saw her plunge the child into the Gaṅgā and cried out against her.
+- 1.105.9 (sim 0.834) — self-resonance: the eighth son smiled; and the king spoke: save the child.

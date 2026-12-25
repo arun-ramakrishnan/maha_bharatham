@@ -214,4 +214,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** not run in this inline trial.
 
-**Embedding-confirmed resonances:** not consulted in this inline trial (embedding service not queried); no resonance claims are made.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.206.21 (sim 0.823) — self-resonance: reflecting upon those words of their eldest brother, all the sons of Pāṇḍu remained there at that time, meditating on that very matter in their minds.
+- 1.206.23 (sim 0.827) — self-resonance: there Kṛṣṇa, accompanied by the son of Rohiṇī, beheld the broad- and long-armed Ajātaśatru seated.
+- 1.206.24 (sim 0.852) — self-resonance: then Vāsudeva approached Kuntī's son, foremost of the upholders of dharma; clasping the feet of King Yudhiṣṭhira of the Ājamīḍha line.
+- 1.206.25 (sim 0.833) — self-resonance: and in the very same manner the son of Rohiṇī followed him, and the delighted Kurus greeted them both warmly.
+- 1.206.29 (sim 0.831) — self-resonance: may whatever good lies hidden in the secret recess of your hearts come to pass for you! Grow mighty like blazing fires fed with fuel!
+- 1.215.17 (sim 0.859) — cross-echo: having first gratified the brāhmaṇas with wealth, kine, and diverse gems, Yudhiṣṭhira and Kṛṣṇā held hands.
+- 1.202.39 (sim 0.854) — cross-echo: in that bewildered assembly, when the lords of men had abandoned all their boasts, Kuntī's heroic son Jiṣṇu resolved to string that bow and fit it with an arrow.

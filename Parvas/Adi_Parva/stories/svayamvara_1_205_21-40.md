@@ -404,8 +404,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.205.21 (opening of this range) ↔ 1.205.40 (close of this range) — the range's own arc.
-- 1.205.21 ↔ 1.205.21 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.205.23 (sim 0.841) — self-resonance: "'Stand today, conquer [me] in battle, O hero! Otherwise, defeated am I — declare [it] at your ease, [and] depart.'"
+- 1.205.24 (sim 0.837) — self-resonance: Vaiśampāyana said: "Karṇa's bow was severed by the Pāṇḍava, having thus spoken. Taking up another bow, Karṇa, fitted with an arrow, [advanced] to fight."
+- 1.205.19 (sim 0.830) — lead-in: "'Śacī's lord himself — no other man — than the diadem-crowned Pāṇḍava! Or enraged am I when in battle; a match able to [stand against] me is none.'"
+- 1.205.16 (sim 0.819) — lead-in: Karṇa said: "'O foremost of Brāhmaṇas, I am pleased with your prowess in arms in battle, this unflinching composure, and your mastery of weapons and missiles with [skill].'"
+- 1.203.18 (sim 0.832) — cross-echo: "'the bow... beside stood Arjuna like an immovable mountain. Dhṛṣṭadyumna addressed the Pāṇḍavas, foremost of [men]; Arjuna then, permitted — "Indeed, is it [permitted]?" — to string this bow for Brāhmaṇas [he asked].'"

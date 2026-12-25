@@ -415,8 +415,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.242.21 (opening of this range) ↔ 1.242.40 (close of this range) — the range's own arc.
-- 1.242.21 ↔ 1.242.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.242.21 (sim 0.822) — self-resonance: Vaiśampāyana said: hearing Arjuna's words, Subhadrā silently thought of Janārdana and spoke not a single word, her eyes clouded with tears.
+- 1.242.34 (sim 0.821) — self-resonance: the great sage Kāśyapa served as the hotṛ priest, while Nārada and the others were the officiating sadasyas, all of them pronouncing sacred benedictions upon Arjuna.
+- 1.242.40 (sim 0.820) — self-resonance: having taken her hand (pāṇigrahaṇa) with Vedic mantras preceded by fire-offerings (homa), Jiṣṇu shone resplendent beside Subhadrā like Śacī's lord beside Śacī.
+- 1.242.33 (sim 0.818) — self-resonance: together with celestial women, performed all the auspicious bridal rites for Subhadrā, and likewise performed all blessed ceremonies for Arjuna.
+- 1.243.22 (sim 0.835) — cross-echo: beholding the newlywed groom Pārtha bearing arrows, sword, and bow, and the shapely Subhadrā standing in the chariot beside Arjuna with the reins in her hand.
+- 1.215.17 (sim 0.827) — cross-echo: having first gratified the brāhmaṇas with wealth, kine, and diverse gems, Yudhiṣṭhira and Kṛṣṇā held hands while that master of the Vedas conducted them clockwise around the fire.
+- 1.2.125 (sim 0.825) — cross-echo: "And at Dvārakā, the lovely Subhadrā was obtained by the diadem-wearing Arjuna, filled with longing, with the consent of Vāsudeva."

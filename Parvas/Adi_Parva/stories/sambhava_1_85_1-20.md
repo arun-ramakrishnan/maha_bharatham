@@ -367,8 +367,14 @@ missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 
 Store repair landed before render: (1,85,6) and (1,85,7) truncated to tail lines, restored whole-verse via helpers/fix_sanskrit.py READING (embeddings nulled; arc-end re-embed). Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.85.1 ↔ 1.3.79** — studentship completed under the preceptor, then entry into the householder's stage: the āśrama-sequence this question surveys (sana_query).
-- **1.85.9–13 ↔ 1.86.2** (forward) — the homeless mendicant dwelling even amidst householders, self-restrained, arriving first: the village-sage paradox actioned (sana_query).
-- **1.85.1 ↔ 1.85.20** (within-file) — duties of the four orders asked; how they eat without sin asked in return.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.85.1 (sim 0.876) — self-resonance: how does the householder, conducting himself aright, fulfill his duties? How does the mendicant, how the student serving his preceptor.
+- 1.85.2 (sim 0.861) — self-resonance: Yayāti said: studying when summoned, needing no urging in service to his preceptor, rising first and retiring last, gentle, self-controlled, steadfast in vows.
+- 1.85.3 (sim 0.821) — self-resonance: acquiring wealth by righteous means, let him offer sacrifices, give charity constantly, feed guests, and never take what has not been given by others.
+- 1.85.4 (sim 0.817) — self-resonance: living by his own exertion, turned away from sin, generous to others and causing pain to none — such a sage, dwelling in the forest with regulated diet.
+- 1.85.5 (sim 0.815) — self-resonance: not living by any craft, ever virtuous, with senses conquered, detached from all sides, sleeping wherever night falls without a home, unencumbered.
+- 1.85.6 (sim 0.817) — self-resonance: on the very night when the worlds, mastered desires, and worldly pleasures are conquered by him, on that very night the wise, self-controlled man should meditate.
+- 1.85.9 (sim 0.821) — self-resonance: Yayāti said: he for whom, while dwelling in the forest, the village lies behind his back.

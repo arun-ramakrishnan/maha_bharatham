@@ -134,4 +134,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** not run in this inline trial.
 
-**Embedding-confirmed resonances:** not consulted in this inline trial (embedding service not queried); no resonance claims are made.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.201.24 (sim 0.831) — self-resonance: "kṣatriyas renowned throughout the earth, have come for thy sake, O blessed one! These valiant kings shall strive to pierce the supreme target for thee; whoever pierces this target today, O a[uspicious one]..."
+- 1.201.6 (sim 0.813) — lead-in: "all these sons of the king of Gandhāra have assembled here. Aśvatthāman and Bhoja, foremost of all wielders of weapons, [have come]."
+- 1.200.17 (sim 0.826) — cross-echo: "He also caused an artificial aerial contrivance to be built, O king, and together with that contrivance, a golden target. Drupada said: 'Whoever, having strung this bow and used [it]...'"
+- 1.182.29 (sim 0.826) — cross-echo: "'upon hearing of the svayaṃvara, O king, they will undoubtedly come together here! Therefore, O king, let the svayaṃvara be proclaimed; make no delay!'"
+- 1.144.34 (sim 0.827) — cross-echo: "Then, in order of seniority with Yudhiṣṭhira at their head, those greatly mighty princes displayed astonishing feats of arms. Arrows fell onto the garlands of some, O King, while shafts [fell elsewhere]."

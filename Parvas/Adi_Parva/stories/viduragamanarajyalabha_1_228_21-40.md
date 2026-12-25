@@ -412,6 +412,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.228.21 (opening of this range) ↔ 1.228.40 (close of this range) — the range's own arc.
-- 1.228.21 ↔ 1.228.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.228.39 (sim 0.846) — self-resonance: "To the celestial sage thus seated, the wise Yudhiṣṭhira personally offered the guest-offering (arghya) according to ordinance and placed his kingdom at his disposal."
+- 1.233.28 (sim 0.856) — cross-echo: "'Then he spoke thus to King Yudhiṣṭhira the Just: Ordain my vow, O lord! I have transgressed our compact by coming into your presence.'"
+- 1.2.350 (sim 0.851) — cross-echo: "And so too did the learned, self-controlled Sañjaya, son of Gavalgaṇa, together with the ministers (attain that blessed goal); and wherein King Yudhiṣṭhira, son of Dharma, attained it."
+- 1.227.82 (sim 0.851) — cross-echo: "Thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman."
+- 1.208.23 (sim 0.843) — cross-echo: "Vaiśampāyana said: Bhīma then carried this out, O lord of men; and when the priest had gladly accepted that homage and was comfortably seated, Yudhiṣṭhira spoke thus."

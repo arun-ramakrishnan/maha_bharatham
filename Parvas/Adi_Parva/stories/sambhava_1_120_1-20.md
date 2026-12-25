@@ -305,9 +305,12 @@ missing_sk=[18] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.120.14 (wearing my own solar earrings and armor) ↔ 1.120.31 (innate mail borne, face illuminated by earrings) — the fashioned equipment arriving with the child.
-- 1.120.9 (while still a maiden, invoked Arka from curiosity) ↔ 1.129.15 (Kuntī recited Durvāsas's mantra to obtain a son) — the test-invocation remembered as deliberate.
-- 1.120.20 (I know all this — Durvāsas's boon) ↔ 1.120.13 (summoned and impelled by the sage's mantra) — compulsion stated at arrival and at demand.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.120.11 (sim 0.864) — self-resonance: she beheld the radiant Sun, creator of the worlds, approaching, and the faultless-limbed maiden was filled with wonder at seeing that great marvel. She said: "O blessed one, who are you?"
+- 1.120.1 (sim 0.855) — self-resonance: Vaiśampāyana said: there was a foremost Yadu named Śūra, the father of Vasudeva; he had a daughter named Pṛthā, peerless in beauty upon the earth.
+- 1.120.9 (sim 0.849) — self-resonance: thus addressed by that Brāhmaṇa, the illustrious Kuntī, filled with curiosity while still a maiden, invoked the Sun god Arka. Thereupon, making his path through the midst of the clouds, [he came].
+- 1.120.7 (sim 0.839) — self-resonance: at the end of a year, Durvāsas bestowed an unsurpassed mantra upon the illustrious Pṛthā, foreseeing a future crisis in dharma — a mantra joined with compelling power — and the sage spoke to her.
+- 1.121.2 (sim 0.875) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja. Certain kings sought [her hand].

@@ -229,7 +229,14 @@ missing_sk=[1] — those verses have no even-page Sanskrit in the extract; store
 KM page-boundary caution: store cell 1.192.5 carries verse 1's Sanskrit (KM page-boundary); verse 1 itself has no even-page Sanskrit (missing_sk). Store cell 1.192.12's EN line bundles verses 12–15 (extract convention); the SK cell holds verse 12 only. Both quoted verbatim.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes and Arjuna study.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.192.1 (sim 0.864) — self-resonance: Arjuna said: tell me in full, O lord of Gandharvas, on what account enmity arose between the two sages Viśvāmitra and Vasiṣṭha.
+- 1.192.9 (sim 0.841) — self-resonance: now the mighty Viśvāmitra coveted that king as his sacrificial patron; meanwhile the king, encountering that foremost of sages, Vasiṣṭha.
+- 1.192.17 (sim 0.816) — self-resonance: then that foremost of kings, in delusion, struck the sage who would not yield the path with his whip, like a Rākṣasa.
+- 1.192.18 (sim 0.819) — self-resonance: struck by the blow of the whip, that foremost of sages, Vasiṣṭha's son, overcome with rage, cursed that best of kings.
+- 1.192.19 (sim 0.818) — self-resonance: since you strike an ascetic like a Rākṣasa, O vilest of kings, therefore from this very day you shall become a devourer of men!
+- 1.192.20 (sim 0.815) — forward: addicted to human flesh, you shall roam this earth! Begone, O wretch of a king! — thus was he cursed by Śakti.
+- 1.191.1 (sim 0.833) — cross-echo: Arjuna said: for what cause did enmity arise between Viśvāmitra and Vasiṣṭha while dwelling in the divine hermitage? Tell us all of that!

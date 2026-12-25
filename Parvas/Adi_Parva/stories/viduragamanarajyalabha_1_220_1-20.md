@@ -405,7 +405,12 @@ missing_sk=[18] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.220.1 (opening of this range) ↔ 1.220.20 (close of this range) — the range's own arc.
-- 1.220.1 ↔ 1.220.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies and removed out-of-span theme citation.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.220.5 (sim 0.832) — self-resonance: "Duryodhana said: 'Today, through skilled, discreet, and trustworthy brahmins, let us sow dissension between Kuntī's sons and the two sons of Mādrī!'"
+- 1.220.11 (sim 0.829) — self-resonance: "'Or else, O king, let Bhīmasena's death be contrived by covert men skilled in stratagem, for he is the strongest among them!'"
+- 1.162.63 (sim 0.854) — cross-echo: "Vidura said: 'By Dhṛtarāṣṭra, by Śakuni, and by Prince Duryodhana, a firm conspiracy was forged for the destruction of the sons of Pāṇḍu.'"
+- 1.180.21 (sim 0.851) — cross-echo: "'Pṛṣata's son, Drupada by name, is king in Chatravatī; wrest that kingdom from him and deliver it to me swiftly.'"
+- 1.156.1 (sim 0.851) — cross-echo: "Vaiśampāyana said: When the sons of Pāṇḍu had thus been dispatched by Dhṛtarāṣṭra, O Bharata, the wicked-souled Duryodhana felt supreme delight."

@@ -395,6 +395,16 @@ The parva continues into “yearning for her sons” — the thread left by 1.25
 
 The Sanskrit is quoted verbatim from store259.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11, 19 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.259.1 (sim 0.813) — self-resonance: Mandapāla still worries for his little sons despite speaking to fierce-rayed Agni, and finds no peace.
+- 1.259.2 (sim 0.817) — self-resonance: tormented for his sons, he asks Lapitā how the little ones can flee to safety.
+- 1.259.9 (sim 0.840) — self-resonance: Lapitā reminds him he entrusted their sons to Agni before her, and a Guardian of the World will not make his word false.
+- 1.259.16 (sim 0.814) — self-resonance: Mandapāla points to the blazing fire licking up the forest trees and the anguish it wakes in his heart.
+- 1.259.23 (sim 0.830) — forward: Mandapāla arrives suddenly, yet none of the sons greets him, out of respect for his seniority as father.
+- 1.171.57 (sim 0.825) — cross-echo: a father's refusal to forsake his son, in whom he longs for joy and the fruits of heaven.
+- [khandavadaha_1_255_21-36.md](khandavadaha_1_255_21-36.md) § Storyline (katha sim 0.925) — lead-in: Mandapāla's sight of Agni approaching Khāṇḍava and his plea that his sons be spared.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.259.1–20)
 
 Range 1.259.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11, 19] mismatch_vs_store=[] gloss_mismatch=[]

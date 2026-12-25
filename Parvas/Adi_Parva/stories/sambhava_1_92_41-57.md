@@ -380,9 +380,12 @@ Range 1.92.41–57 (2026-12-13, helpers/render_extract.py). No store repairs kno
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.92.42 (Vasiṣṭha bereaved of his sons) ↔ 1.192.50: ‘Vasiṣṭha bore that sorrow as a mighty mountain bears the earth’ — the same bereavement remembered from the sufferer's side, one epic apart in telling.
-- 1.92.42 ↔ 1.192.48–49: Viśvāmitra directing the Rākṣasa against Vasiṣṭha's remaining sons — Menakā's charge-sheet matches the later narrative's record.
-- 1.92.43 (the Kauśikī made for purification) ↔ 1.93.22 (forward): ‘your friend has departed for the Kauśikī’ — the river returns as the place of the spent sage.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Wind/Manmatha entries + census grouping added; pending re-verification.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.92.47 (sim 0.854) — self-resonance: "In wrath he created another world with a wealth of constellations, and fashioned counter-constellations headed by Śravaṇa; and he gave refuge even to Triśaṅku."
+- 1.191.52 (sim 0.849) — cross-echo: "'Screaming and distraught with terror, found no protector. Seeing this, Viśvāmitra, overcome with wrath, filled heaven and earth — and rained showers of arrows upon them.'"
+- 1.98.66 (sim 0.838) — cross-echo: "Among them, the foremost Apsaras named Menakā, sprung from Brahmā, descended from heaven to earth and conceived me from Viśvāmitra."
+- 1.1.32 (sim 0.838) — cross-echo: "I shall expound the sacred doctrine of that high-souled great sage Vyāsa of wondrous deeds, worshipped here by all."
+- 1.115.31 (sim 0.837) — cross-echo: "Then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor."

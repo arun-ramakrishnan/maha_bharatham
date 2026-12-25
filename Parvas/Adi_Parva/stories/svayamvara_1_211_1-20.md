@@ -318,6 +318,16 @@ In a private chamber, Vyāsa explains to Drupada that Draupadī was Nālāyanī,
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells, and OCR spellings (सरवें, पत्री, विरुद्द्धो, नाधरमें, अस्मद्धिधै्ब्रह्मन्) are kept as stored. One honest observation: the stored cell for 1.211.19 preserves only the verse’s closing line, while the EN translates the fuller verse; the cell is quoted as stored and the EN is left untouched. The BORI CE placards mark recension divergences. No EN-only dagger verses.
 
+**Embedding-confirmed resonances:**
+
+- 1.211.5 (sim 0.810) — self-resonance: “How can one woman belong to many men without confusion of dharma? May the Blessed Lord declare all this to me exactly as it is!”
+- 1.211.7 (sim 0.810) — self-resonance: Drupada judges this adharma, opposed to custom and Veda, since nowhere is a single wife found for many men.
+- 1.211.14 (sim 0.816) — self-resonance: Vyāsa cites the Purāṇa — Jaṭilā of the Gotama lineage lived as wife with seven ṛṣis, and Vārkṣī, the sage's daughter, was united with many.
+- 1.211.19 (sim 0.815) — self-resonance: Vyāsa assures the lady she shall be freed from untruth, for this is eternal dharma, yet he will not speak of it before all; he tells Pāñcāla to hear it in private.
+- 1.211.23 (sim 0.824) — resolution: Dvaipāyana relates to the monarch that the sharing of one wife by many men is in truth dharma, as when the sovereign gods, Dharma and the rest, were pleased.
+- 1.206.16 (sim 0.839) — cross-echo: the king tells his assembled brothers, fearing dissension, “The auspicious Draupadī shall indeed be the wife of us all!”
+- [svayamvara_1_210_21-34.md](svayamvara_1_210_21-34.md) § Storyline (katha sim 0.912) — adjacent-range echo: Drupada wants Arjuna to marry Kṛṣṇā, but Yudhiṣṭhira insists on marrying first and Drupada offers the bride to whichever brother he designates.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.211.1–20)
 
 Range 1.211.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

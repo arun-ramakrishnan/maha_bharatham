@@ -390,9 +390,12 @@ KM ch 94 ↔ BORI CE ch 67; no BORI CE divergence placards in this range. Store 
 
 (1,94,31) NULL sanskrit and (1,94,35) holding v31 text (attach followed slice marker ३५ for ३१, PDF p.1612); 31 filled and 35 re-seated from slice even_1602-1616 via helpers/fix_sanskrit.py READING (embeddings nulled; arc-end re-embed). missing_sk=[31] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.94.23 ↔ 1.97.26** — "be consecrated by you in office of crown prince; act as you promised in that hermitage": the grove-condition recalled at court (sana_query).
-- **1.94.24 ↔ 1.96.67** — "you shall become queen, your son shall become crown prince": the omen-form of her term (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (what-comes-next) — retargeted to the actually-next ranges 1.94.41–60/61–73 first, 1.95 as later payoff; pending re-verification.
+- 1.94.31 (sim 0.876) — self-resonance: "'in a manner worthy of you, O fair-hipped one — what you deem fitting, that I promise you.'" Having spoken thus to that maiden of faultless gait, he summoned his royal priest and spoke th[ese words].
+- 1.94.36 (sim 0.851) — self-resonance: "Having reassured her, he set out and said again and again: 'I shall dispatch for your sake a fourfold royal escort, accompanied by elders learned in the threefold Veda, together with diver[s gifts].'"
+- 1.94.24 (sim 0.842) — self-resonance: "'the crown prince, O great king! This truth I speak to you. If it shall be so, Duṣyanta, then let my union with you take place.'" Vaiśampāyana said: hearing all that she had spoken, that lor[d replied]...
+- 1.94.1 (sim 0.858) — lead-in: Duṣyanta said: "'It is unmistakable from the way you speak, O blessed one, that you are a king's daughter! Become my wife, O fair-hipped maiden; tell me, what may I do for you?'"
+- 1.94.52 (sim 0.881) — cross-echo: Vaiśampāyana said: then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested. Having massaged the feet of the rested [king]...

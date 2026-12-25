@@ -404,6 +404,14 @@ missing_sk=[10, 12] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.223.1 (opening of this range) ↔ 1.223.20 (close of this range) — the range's own arc.
-- 1.223.1 ↔ 1.223.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.223.1 (sim 0.841) — self-resonance: Droṇa said: by those summoned for counsel who desire your welfare, O King Dhṛtarāṣṭra, what is righteous, beneficial, and fame-bringing must be spoken.
+- 1.223.9 (sim 0.841) — self-resonance: having given those precious gifts, delight the Pāṇḍavas! Having thus addressed Drupada together with the Pāṇḍavas in conciliatory words, let him next present himself.
+- 1.118.24 (sim 0.856) — cross-echo: Pāṇḍu, valorous with the bow, surpassed all men; while Dhṛtarāṣṭra, lord of the earth, excelled all others in physical strength.
+- 1.134.81 (sim 0.852) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.
+- 1.180.24 (sim 0.852) — cross-echo: then the five sons of Pāṇḍu vanquished Drupada in battle, bound him together with his ministers, and presented him before Droṇa.
+- 1.246.17 (sim 0.852) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.133.9 (sim 0.851) — cross-echo: Vaiśampāyana said: then Pāṇḍu once more addressed Kuntī in private: O blessed one, bestow your grace upon the daughter of the Madra king as well.

@@ -304,14 +304,17 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 ### Recension Note
 Sāvitrī–Karṇa–Āraṇeya close (201–203) and Āraṇyaka colophon (204–205) are stable; Vairāṭa-opening (206–207: śamī, disguise) is common inheritance. Kīcaka (208) and spy-passages (209–210) stand in both; double-gograha (211–213) order is undisputed. Uttarā-wedding (214) and Vairāṭa colophon (215–217) likewise; Udyoga-opening (218–220: Upaplāvya, the offer) is common to all tellings.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.203–205 — Āraṇyaka sealed and counted: textual parallels to the late-Vana apparatus colophons.
-- 1.2.206–213 — śamī, disguise, Kīcaka, cattle-raids: parallels to the Virāṭa apparatus chapter-titles.
-- 1.2.218–220 — Upaplāvya, the offer: self-resonance with the Udyoga apparatus embassy-legs.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.112 (sim 0.860) — self-resonance: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
+- 1.2.203 (sim 0.839) — self-resonance: where the Pāṇḍavas, having obtained boons, departed toward the western quarter.
+- 1.2.208 (sim 0.856) — self-resonance: where occurred the slaying by Vṛkodara (Bhīma) of the wicked-souled Kīcaka, whose mind was afflicted by lust.
+- 1.2.221 (sim 0.857) — self-resonance: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.2.232 (sim 0.836) — self-resonance: and the rejection by King Duryodhana of Kṛṣṇa, who was pleading for peace beneficial to both sides.
+- 1.2.254 (sim 0.836) — self-resonance: next is recited the wondrous Droṇaparva, rich in manifold episodes.
+- 1.2.294 (sim 0.842) — self-resonance: without slaying all the Pāñcālas led by Dhṛṣṭadyumna, and the Pāṇḍavas together with their ministers.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 201–203 forest-close, 204–217 colophons, 218–220 embassy-quarters); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

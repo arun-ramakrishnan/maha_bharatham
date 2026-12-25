@@ -425,7 +425,12 @@ Range 1.98.1–20 (2026-12-13, helpers/render_extract.py). (1,98,5) duplicate of
 Census: missing_en=[] missing_sk=[1, 11, 12] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.98.6–8 (heart knows truth and falsehood; ancient Sage reclining within knows every wicked deed) ↔ 1.99.37 ('your own heart knows both truth and falsehood — therefore look upon us with auspicious favour') and 1.76.25 ('a man falls by falsehood when questioned as a witness') — the inner-witness doctrine stated, then applied, then remembered from Yayāti's age.
-- 1.98.7 (thief who steals his own Self) ↔ 1.92.30 ('deadly is he who, enveloped in sin, is a thief who steals his own self') — the same figure wielded earlier in the same speech-cycle against the same king.
-- 1.98.11 (sun, moon, fire, heart, Yama, Dharma know a mortal's conduct) ↔ 1.7.3 ('a witness speaking otherwise destroys seven ancestors before himself and seven after') — the cosmic witness-roll and its ancestral penalty, stated here as knowledge, there as consequence.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.98.1 (sim 0.843) — self-resonance: addressed thus, the fair-hipped, high-minded lady stood as if abashed, nearly senseless with grief, motionless as a pillar.
+- 1.98.4 (sim 0.837) — self-resonance: after reflecting for a brief moment, filled with both sorrow and righteous indignation, she fixed her gaze upon her husband and spoke words consonant with justice.
+- 1.98.8 (sim 0.832) — self-resonance: "'You imagine, "I am all alone," and do not recognize the ancient Sage reclining within your heart; he knows every wicked deed, and right before his presence you commit this wrong!'"
+- 1.98.5 (sim 0.831) — self-resonance: "'Knowing full well, O great king, why do you speak thus — declaring without a trace of scruple, "I do not know," just like some common, vulgar man?'"
+- 1.92.18 (sim 0.847) — cross-echo: "'By the very sight of you, O auspicious one, my heart has been stolen away! I wish to know you; tell me that, O fair one.'"

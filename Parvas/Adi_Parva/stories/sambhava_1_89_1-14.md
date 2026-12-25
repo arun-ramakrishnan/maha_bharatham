@@ -285,8 +285,12 @@ missing_en=[] missing_sk=[12] mismatch_vs_store=[] gloss_mismatch=[]
 
 missing_sk=[12] is a slice-marker gap only; store cells are complete and are quoted here. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.89.2 ↔ 1.88.5** — the four-ocean protector formula, borne by Duṣyanta's father Manasyu one generation earlier (sana_query).
-- **1.89.7 ↔ 1.101.24** — the inverted portrait: a kingdom ruined by hunger, death, drought, and diseases, when such fears return (sana_query).
-- **1.89.2 ↔ 1.99.43** (forward) — the same four-ocean earth claimed for Bharata in Śakuntalā's speech to come (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.89.2 (sim 0.839) — self-resonance: Vaiśaṃpāyana said: there was a mighty perpetuator of the Paurava lineage named Duṣyanta, O best of the Bharatas, who was the protector of the earth bounded by the four oceans.
+- 1.95.1 (sim 0.839) — cross-echo: Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess, brooding over the king because of the gravity [of separation].
+- 1.100.14 (sim 0.833) — cross-echo: "From Bharata arose the Bhārata renown, by whom this became the Bhārata lineage; those who came after him — and even those before — became celebrated as the Bhāratas." Vaiśampāyana said: having [heard]...
+- 1.96.51 (sim 0.832) — cross-echo: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta. Conducting Śakuntalā, those sages devoted to righteousness [accompanied them]."
+- 1.114.2 (sim 0.832) — cross-echo: "'Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.'" Vaiśaṃpāyana said: hearing Bhīṣma's speech, which was united with both dharma and [reason], [they reflected].

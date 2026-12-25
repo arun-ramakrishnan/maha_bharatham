@@ -424,6 +424,14 @@ The parva continues into “what you have uttered is Brahman itself! I shall ful
 
 The Sanskrit is quoted verbatim from store258.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.258.2 (marker), 1.258.3 (1.223.2), 1.258.4 (1.223.3), 1.258.5 (marker), 1.258.7 (1.223.6), 1.258.9 (1.223.8), 1.258.15 (1.223.11); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.163.46 (sim 0.847) — cross-echo: afflicted refugees of a conflagration ask which way they can turn after taking refuge beneath a tree.
+- 1.1.277 (sim 0.836) — foresight echo: knowing all things are fashioned by Time, one should not abandon presence of mind.
+- 1.23.24 (sim 0.829) — bird-and-fire echo: Garuḍa, lord of birds and ranger of the skies, equal to fire in splendor.
+- [khandavadaha_1_255_21-36.md](khandavadaha_1_255_21-36.md) § Storyline (katha sim 0.904) — prior-range lead-in: Mandapāla beholds Agni approaching to burn down Khāṇḍava and reads his resolve.
+- [khandavadaha_1_255_1-20.md](khandavadaha_1_255_1-20.md) § Storyline (katha sim 0.896) — prior-range context: Janamejaya asks why Agni did not burn the Śārṅgakas, and Aśvasena answers.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.258.1–20)
 
 Range 1.258.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

@@ -365,6 +365,15 @@ This range turns the golden age inside out. The first six verses continue the K�
 
 KM ch 65 ↔ BORI CE ch 58. Store print artifacts quoted verbatim (1.65.23 *धरमोंपेतानि*, 1.65.24 *धर्मों न हसते*, 1.65.26 *कृत्त्रा*, 1.65.29 *जज्जिरे*, 1.65.32 *महीपालाः*, 1.65.35 *अभिनिच्नन्तः*, 1.65.37 *राजन्त्रह्माणमुपचक्रमे*, 1.65.40 *देवद्धिजमहर्षिभिः*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.65.21 (sim 0.796) — self-resonance: Vaiśyas practice agriculture with cattle but do not yoke cows to the plough, and sustain even the emaciated ones.
+- 1.65.25 (sim 0.802) — self-resonance: in due season cows and women brought forth young, and trees bore blossoms and fruits at their proper times.
+- 1.65.27 (sim 0.814) — self-resonance: while the human world flourished in joy, Asuras were born in the lineages of kings.
+- 1.65.29 (sim 0.805) — self-resonance: desiring godlike dominion among men, those proud Asuras were born on earth among various creatures.
+- 1.65.37 (sim 0.799) — self-resonance: puffed up with valor and might, the great Asuras sorely oppress the Earth, and she approaches Brahmā.
+- 1.113.59 (sim 0.808) — cross-echo: many mighty-bowed Kṣatriyas born on earth from Brāhmaṇas, heroic and supreme knowers of dharma.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.65.21–40)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

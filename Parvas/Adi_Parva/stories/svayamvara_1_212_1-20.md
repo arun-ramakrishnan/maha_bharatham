@@ -323,6 +323,16 @@ Store cell for 1.212.19: रस्मिजालेषु चन्द्रस
 
 One further honest note: in this range several store cells are offset or duplicated against the English (the cell at 1.212.5 carries the “let there be no grief” lines that answer 1.212.1, and the cell at 1.212.15 repeats 1.212.11). The cells are quoted as stored, at their stored verse numbers, and the verse fields say where they diverge from the EN; nothing is moved or silently corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.212.1 (sim 0.850) — self-resonance: Vyāsa bids Drupada not grieve over a daughter with five husbands, since her mother had prayed for it.
+- 1.212.2 (sim 0.865) — self-resonance: Yāja and Upayāja ordained her fivefold wifehood by austerities, and the five sons of Pāṇḍu have won her.
+- 1.212.3 (sim 0.849) — self-resonance: Vyāsa assures the unassailable king and offers to tell how this fivefold wifehood came to be.
+- 1.212.13 (sim 0.827) — self-resonance: Maudgalya became fivefold to delight Nālāyanī, the ancient precedent Vyāsa recites.
+- 1.211.24 (sim 0.849) — backward: the sovereign gods granting the princess the boon of five husbands.
+- 1.2.117 (sim 0.845) — cross-echo: the catalogue's notice of the Five Indras and Draupadī's divinely ordained marriage.
+- 1.215.5 (sim 0.861) — forward: Vyāsa's ruling that this is no human marriage rule, for Draupadī is Lakṣmī herself.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.212.1–20)
 
 Range 1.212.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1, 11, 18, 19] mismatch_vs_store=[] gloss_mismatch=[]

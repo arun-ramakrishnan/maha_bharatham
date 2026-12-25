@@ -151,8 +151,14 @@ KM ch 77 ↔ BORI CE ch 78 (1.77.62 = BORI CE 1.78.37; 1.77.63 = BORI CE 1.78.38
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Store repair landed before render: (1,77,64) truncated to tail line, restored whole-verse via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.77.62–65 ↔ 1.69.48** — the precedent mechanism: a royal sage, relying on austerity's power, transferred his old age into his high-souled son (sana_query).
-- **1.77.65 ↔ 1.79.18** — the mechanism's end: Yayāti takes back his old age and Pūru receives back his own youth (sana_query).
-- **1.77.62 ↔ 1.78.8** (forward) — "choose another among them to accept your old age": the transfer licence is actioned among the sons in the next adhyāya (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.77.63 (sim 0.883) — self-resonance: "Yayāti said: 'May that son who gives me his youth share in the kingdom, merit, and fame, O Brahmin — pray grant your consent to that!'"
+- 1.77.61 (sim 0.878) — self-resonance: "Yayāti said: 'I am still unsated of youth with Devayānī, O scion of Bhṛgu! Show grace to me, O Brahmin, so that this old age may not enter me!'"
+- 1.77.60 (sim 0.863) — lead-in: "Vaiśampāyana said: Cursed by the enraged Uśanas, Yayāti son of Nahuṣa instantly abandoned his prime of youth and was overtaken by old age."
+- 1.77.62 (sim 0.855) — self-resonance: "Śukra said: 'I do not speak falsely — you have already incurred old age, O lord of the earth. However, transfer this old age onto another, if you wish.'"
+- 1.77.64 (sim 0.843) — self-resonance: "Śukra said: 'You shall transfer your old age at will, O son of Nahuṣa; meditating on me with devotion, you shall incur no sin.'"
+- 1.77.11 (sim 0.841) — lead-in: "Devayānī said: 'If this is so, Śarmiṣṭhā, I harbor no anger — if your child was obtained from an elder and foremost twice-born.'"
+- 1.78.17 (sim 0.853) — cross-echo: "Yayāti said: 'O Druhyu, take upon yourself this old age that destroys complexion and beauty for a thousand years, and give me your youth.'"

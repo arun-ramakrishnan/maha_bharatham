@@ -378,8 +378,13 @@ No missing English; no store mismatch; no gloss mismatch. missing_sk=[11, 13] is
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.69.11 ↔ 1.68.122** (earlier) — directed "to their undoing": the sons' errand here, Soma's son's rejoinng there: two progeny-fates in one adhyāya-pair.
-- **1.69.12 ↔ 1.67.66–67** (earlier) — Dakṣa's daughters given to Dharma/Kaśyapa/Soma, where the earlier genealogy married them downward into beasts and trees.
-- **1.69.16 ↔ 1.68.166** (earlier) — "in whom the lineage was established": Manu's standing against the knower's not-sinking, two closing verses apart in theme.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.69.2 (sim 0.870) — self-resonance: "Now, O twice-born sage, I wish to hear from you once again the lineage of the Kurus from its very beginning, narrated in the presence of this assembly of Brāhmaṇa-seers."
+- 1.69.11 (sim 0.847) — self-resonance: "He directed them to tasks of exploring the ends of the directions, to their undoing. Thereupon Prajāpati Dakṣa, eager to create offspring, O Janamejaya, begot fifty daughters."
+- 1.69.27 (sim 0.832) — forward-echo: "Brought down the fires dwelling in the Gandharva world, duly divided threefold for sacrificial rites. Six sons were born to Aila: the wise Āyus, Dhīmat, Amāvasu."
+- 1.115.31 (sim 0.863) — cross-echo: "Then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor."
+- 1.68.1 (sim 0.859) — cross-echo: "[Kumbhakonam topical index: The births of Jarāsandha and others (1), Droṇa and others (2), Dhṛtarāṣṭra and others (3), Duryodhana and others (4), Yudhiṣṭhira and others.]"
+- 1.240.16 (sim 0.853) — cross-echo: "Vaiśampāyana said: He recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata."

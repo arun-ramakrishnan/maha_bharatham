@@ -353,9 +353,14 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on कृष्णपक्षे चतुर्दश्यां रात्रावस्यां पुरोचनः, विश्वस्तवदविश्वस्ता वञ्चयन्तः पुरोचनम्, अतुष्टास्तुष्टवद्राजन्नूषुः परमविस्मिताः (parva 1, topk 5); self-hits and in-arc deed echoes (1.160.x, 1.61.24, 1.182.4, 1.162.x, 1.204.25) ignored as arc-forward context.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *fire-date verse:* moderate — 1.161.15 ("on this fourteenth lunar night, not far from the Gaṅgā, I have been searching for you with scouts" — the same caturdaśī recurring as the escape/search night: the date-motif crosses into Vidura's own flight); weak-moderate — 1.142.34 (Arjuna practicing archery even by night — vigilance-practice echo); arc-forward context ignored: 1.160.7 (Kuntī's Brahmin-feast pretext on the escape night), 1.163.12 (flight-night, 24 yojanas).
-  - *feigning-trust verse:* none found in top-k probes (lex-noise only); arc-forward deed echoes ignored as context: 1.160.6 (Bhīma's burn-Purocana-and-flee plan), 1.61.24 (Vyāsa-summary of the deed), 1.182.4 (false-funeral summary), 1.162.2/12, 1.204.25.
-  - *unhappy-yet-content verse:* none found in top-k probes; frame-noise only (Vasu genealogies, serpent-sacrifice frames); noted prolepsis: 1.1.241 (Sauti: "the Pāṇḍaveyas attained the kingdom" — end-state glimpse).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.159.1 (sim 0.816) — self-resonance: Vaiśampāyana said: then a certain friend of Vidura, a skilled miner, met the Pāṇḍavas somewhere in private, O king, and spoke these words.
+- 1.159.2 (sim 0.806) — self-resonance: I am a skilled miner dispatched by Vidura with the command, the welfare of the Pāṇḍavas must be accomplished — what service shall I perform for you?
+- 1.159.14 (sim 0.804) — self-resonance: that very calamity which Kṣattṛ (Vidura) foresaw of old has now arrived; deliver us secretly without Purocana's knowledge!
+- 1.163.46 (sim 0.850) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.160.1 (sim 0.846) — cross-echo: Vaiśampāyana said: seeing them cheerful in mind after they had dwelt there for a full year, and judging them to be wholly lulled into trust.
+- 1.163.11 (sim 0.843) — cross-echo: tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further.
+- 1.96.51 (sim 0.835) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.

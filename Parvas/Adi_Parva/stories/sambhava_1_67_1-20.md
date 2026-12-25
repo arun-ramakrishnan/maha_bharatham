@@ -366,6 +366,16 @@ This opening range is a second branch of the great tree, but it keeps catching f
 
 KM ch 67 ↔ BORI CE ch 60. Store print artifacts quoted verbatim (1.67.2 *अहिर्बिध्यः*, 1.67.7 *मनुजव्याघ्र*, 1.67.8 *राजज्शरभाश्च*, 1.67.9 *सत्यन्रत*, 1.67.11 *वामादजायताङ्ग्ाद्धार्या*, 1.67.14 *श्रद्ध्रा*, 1.67.19 *भ्रुवस्तथा*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.67.1 (sim 0.835) — self-resonance: the six mind-born sages of Brahmā and the eleven supremely splendid sons of Sthāṇu.
+- 1.67.4 (sim 0.813) — self-resonance: Marīci, Aṅgiras, Atri, Pulastya, Pulaha and Kratu named as Brahmā's powerful sons.
+- 1.67.5 (sim 0.818) — self-resonance: Aṅgiras' three famous sons Bṛhaspati, Utathya and Saṃvarta, firm in their vows.
+- 1.67.7 (sim 0.814) — self-resonance: Rākṣasas, Vānaras, Kinnaras and Yakṣas born of Pulastya.
+- 1.67.17 (sim 0.830) — self-resonance: these beings linked to the lunar mansions for ordering the course of the world.
+- 1.66.10 (sim 0.826) — backward: the preceding chapter's parallel list of Brahmā's six mind-born sons.
+- [sambhava_1_69_1-20.md](sambhava_1_69_1-20.md) § Storyline (katha sim 0.910) — forward: Janamejaya's turn from the descents to the genealogy of gods, Dānavas and Rākṣasas.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.67.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The OCR text was absent for 1.67.19; its Sanskrit blockquote is the store cell.

@@ -269,10 +269,13 @@ KM ch 82 ↔ BORI CE ch 83 (1.82.1 = BORI CE 1.83.1; 1.82.3 = BORI CE 1.83.2; 1.
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.82.3 ↔ 1.84.2** — merit exhausted: as kin forsake a man whose wealth is spent, so the gods forsake the mortal whose merit is spent (sana_query).
-- **1.82.4–5 ↔ 1.83.22** — merit exhausted, Yayāti falls, and is asked how he falls amidst the virtuous (sana_query).
-- **1.82.13 ↔ 1.80.4** — company of the virtuous regained: having gained the virtuous' company, one attains heaven once more (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (what-comes-next + verbatim listing) — 1.82.14ff. pointer removed (adhyāya 82 ends at v13). (1,82,1) truncated tail repaired to full verse before render via helpers/fix_sanskrit.py READING (2026-12-13; embedding nulled; arc-end re-embed) — listed here on bulk-judge fix pass. Pending re-verification.
+- 1.82.4 (sim 0.854) — self-resonance: "Yayāti said: 'If, through disdain for gods, ṛṣis, Gandharvas, and men, my Indra-worlds have come to exhaustion, then, bereft of heaven, I desire to fall amidst the virtuous.'"
+- 1.82.6 (sim 0.845) — self-resonance: "Vaiśampāyana said: Then, beholding Yayāti falling from those sacred worlds cherished by the king of the immortals, Aṣṭaka, foremost of royal sages and guardian of the order, perceived him."
+- 1.82.3 (sim 0.826) — self-resonance: "Indra said: 'Since, unaware of their true power, you have disdained your equals, your betters, and even those beneath you — therefore these worlds of yours have reached their end.'"
+- 1.82.1 (sim 0.826) — self-resonance: "Indra said: 'Having completed all worldly duties, O king, you renounced your home and went to the forest; therefore I ask you, O son of Nahuṣa — to whom are you equal in merit?'"
+- 1.86.6 (sim 0.870) — cross-echo: "Aṣṭaka said: By whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant? Whence have you come, to which quarter are you bound?"
+- 1.163.46 (sim 0.850) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"

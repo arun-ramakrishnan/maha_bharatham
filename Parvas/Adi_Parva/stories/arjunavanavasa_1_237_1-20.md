@@ -420,8 +420,13 @@ missing_sk=[1, 11, 13] is a slice-marker gap only; store cells are complete and 
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.237.1 (opening of this range) ↔ 1.237.20 (close of this range) — the range's own arc.
-- 1.237.1 ↔ 1.237.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.237.1 (sim 0.833) — self-resonance: Vargā said: 'Then, deeply distressed, we all took refuge, O best of the Bharatas, in that unshakable brahmin whose wealth was austerity.'
+- 1.237.21 (sim 0.830) — forward-echo: Vaiśampāyana said: then that foremost of the Pāṇḍavas, O lord of the people, plunging into each tīrtha, was seized by the female crocodiles one after another.
+- 1.34.28 (sim 0.831) — cross-echo: thereupon the serpents, eager for the Soma, came back to that spot, bathed, having performed silent prayers.
+- 1.31.9 (sim 0.830) — cross-echo: "Emaciated as though sunken into their own limbs, fasting, rich in austerity, and of feeble strength, they were toiling in distress."
+- 1.30.3 (sim 0.823) — cross-echo: "'Sages indeed hang here — let me not slay those ṛṣis!' Seeing those Brahmarṣis devoted to austerity suspended there."
+- 1.26.7 (sim 0.832) — cross-echo: "The earth too was filled on every side with water, and cool, stainless water reached all the way down to Rasātala."

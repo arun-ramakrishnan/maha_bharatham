@@ -354,8 +354,12 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.72.48 ↔ 1.72.10** (earlier) — the insult requoted verbatim into the deposition.
-- **1.72.53 ↔ 1.72.24** (earlier) — "King Nāhuṣa knows this": naming Yayāti as witness to the power just before demanding him as son-in-law.
-- **1.72.56 ↔ 1.70.74** (earlier) — forgiveness-essence counselled by the same mouth that legislated the surā curse.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.72.42 (sim 0.826) — self-resonance: Kāvya hurried forth in grief, searching for his daughter in the forest. Then, beholding his daughter Devayānī in the forest, [he spoke].
+- 1.72.46 (sim 0.822) — self-resonance: "'Hear what was said to me by Śarmiṣṭhā, the daughter of Vṛṣaparvan! She declared it to be the truth that you are merely a hired singer of the Daityas!'"
+- 1.72.41 (sim 0.810) — self-resonance: "by Śarmiṣṭhā, O greatly fortunate one, the daughter of Vṛṣaparvan. Hearing that his daughter had been assaulted there by Śarmiṣṭhā, [Kāvya was enraged]."
+- 1.72.31 (sim 0.842) — lead-in: Vaiśaṃpāyana said: having taken leave of the fair-hipped maiden, Yayāti returned to his own city. When the son of Nahuṣa had departed, the blameless Devayānī, walking a little way while [watching him go]...
+- 1.74.7 (sim 0.847) — cross-echo: "'Because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan: I shall forsake you together with your kinsmen; I cannot stay in your kingdom.'"

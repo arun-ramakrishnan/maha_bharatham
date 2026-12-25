@@ -117,6 +117,15 @@ Vyāsa’s private explanation continues in 1.212, where he tells of Nālāyanī
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells, and OCR spellings (धृष्टद्युम्श्च, एकप्निता, पञ्चपत्रीत्वम्) are kept as stored. No BORI CE divergence placards in this range. No EN-only dagger verses.
 
+**Embedding-confirmed resonances:**
+
+- 1.211.21 (sim 0.865) — self-resonance: Vyāsa takes the king by the hand into the royal inner chamber.
+- 1.211.23 (sim 0.889) — self-resonance: Dvaipāyana declares that one wife shared by many men is in truth dharma.
+- 1.211.24 (sim 0.873) — self-resonance: the sovereign gods, pleased with the princess's austerity, grant the boon of five husbands.
+- 1.215.4 (sim 0.863) — forward: the shared marriage as ordained by Śaṅkara and therefore blameless.
+- 1.214.51 (sim 0.846) — cross-echo: Auśīnarī Bhaumāśvī, sole wife of five kings, as the precedent.
+- 1.2.116 (sim 0.850) — cross-echo: the parva catalogue's note of Drupada's deliberation over one wife for five.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.211.21–24)
 
 Range 1.211.21–24 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

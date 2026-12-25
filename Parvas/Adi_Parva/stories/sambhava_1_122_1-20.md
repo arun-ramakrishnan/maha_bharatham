@@ -444,7 +444,14 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.122.6 (your virtuous illustrious sister Mādrī) ↔ 1.68.161 (Siddhi and Dhṛti born as Kuntī and Mādrī, the two mothers of the five Pāṇḍavas — the goddesses behind the wooing).
-- 1.122.20 (sports with Kuntī and Mādrī as wished) ↔ 1.63.59 (Pāṇḍu had two jewels among women as wives, Kuntī and Mādrī — before the hunting curse).
-- 1.122.18 (Pāṇḍu took Mādrī's hand by rule) ↔ 1.133.9 (Pāṇḍu asks Kuntī to secure the lineage through Mādrī as well — the marriage's later necessity).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.122.1 (sim 0.857) — self-resonance: Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind upon arranging a second marriage for the illustrious King Pāṇḍu.
+- 1.122.5 (sim 0.843) — self-resonance: Bhīṣma, upholder of the Kurus, answered the king of Madra: know me, O subduer of foes, to have come as a suitor seeking a maiden.
+- 1.122.8 (sim 0.843) — self-resonance: to Bhīṣma speaking thus, the king of Madra replied: in my judgment, there is no better bridegroom for my family than one chosen by you.
+- 1.122.12 (sim 0.814) — self-resonance: to the king of Madra, that lord of men Bhīṣma replied: this indeed is a high dharma, O king, declared by the Self-Existent himself.
+- 1.122.17 (sim 0.814) — self-resonance: taking Mādrī with him, the wise Bhīṣma, son of the Ocean-going river, returned and entered the city named after the elephant.
+- 1.122.18 (sim 0.872) — self-resonance: then, when a favorable day and an auspicious hour approved by the virtuous arrived, Bhīṣma caused the wedding of the high-souled Pāṇḍu to be performed.
+- 1.121.11 (sim 0.849) — cross-echo: that delight of the Kurus, of boundless good fortune, was united with Kuntibhoja's daughter even as Maghavan is united with Paulomī.

@@ -435,6 +435,14 @@ Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_gro
 Gap disclosure: missing_sk=[14, 19] are KM page-boundary slice-marker gaps only; store cells verified vs EN and quoted verbatim above.  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** probes on "उपस्थितः पशुपतेर्नगरे वारणावते" (festival), "सगणाः सान्वयाश्चैव विहरध्वं यथाऽमराः" (sport like immortals), "आत्मनश्चासहायत्वं तथेति प्रत्युवाच तम्" (so be it) — none found in top-k probes beyond the in-range verses and formula echoes (tatheti-assent formulas; yathā'mara epithet echoes at 1.134.18, 1.232.5). Episode-echoes surfaced: 1.156.8 (Dhṛtarāṣṭra sends Vidura to Vāraṇāvata this very day), 1.158.3 (the citizens blessing the arriving Pāṇḍavas), 1.158.37 (Yudhiṣṭhira: dwell together like the dart lodged in his mind; no terrified separate flights), 1.167.29 (Vyāsa's prophecy: "your exile by Dhṛtarāṣṭra's son, the burning at Vāraṇāvata"), 1.2.102 (parvasaṅgraha: the Vāraṇāvata journey and the treacherous snare).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: drona,bheeshma.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.155.1 (sim 0.826) — self-resonance: Vaiśampāyana said: then Prince Duryodhana, together with his younger brothers — setting aside only his brother Yuyutsu, son of Dhṛtarāṣṭra.
+- 1.155.6 (sim 0.848) — self-resonance: when the king judged that their curiosity had been awakened, the son of Ambikā approached the Pāṇḍavas and spoke to them.
+- 1.96.51 (sim 0.873) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.2.221 (sim 0.863) — cross-echo: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.2.112 (sim 0.859) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers.
+- 1.227.82 (sim 0.854) — cross-echo: thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman.
+- 1.2.254 (sim 0.854) — cross-echo: next is recited the wondrous Droṇaparva, rich in manifold episodes, wherein the mighty preceptor.

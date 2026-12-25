@@ -321,8 +321,14 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 - Store contamination: 1.191.42, 1.191.44, 1.191.48, 1.191.52 cells carry _†_ markers appending following verses; 1.191.45 cell carries Devanāgarī repeating 1.191.41 with mismatched EN gloss. All disclosed in Recension Note; verses quoted separately. (Judge fix: 1.191.56 quote restored to the clean store cell; the extract SK56 contamination was superseded.)
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (founding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The bovine cosmogony and the celestial-weapon contest are local to this adhyāya. (The smiling repulsion at 1.191.58 echoes the forbearance theme of 1.190.8–10 and 1.191.36, but no verbatim repetition.)
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes and removed outside-span citations.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.191.42 (sim 0.849) — self-resonance: "'Like the midday sun, her body blazed with rage as she repeatedly showered a mighty rain of glowing embers from her tail.' 'From her tail she created.'"
+- 1.191.52 (sim 0.849) — self-resonance: "'—screaming and distraught with terror, found no protector. Seeing this, Viśvāmitra, overcome with wrath, filled heaven and earth—' '—and rained.'"
+- 1.191.48 (sim 0.840) — self-resonance: "'Smitten by a mighty rain of missiles, that army broke in terror on every side as Viśvāmitra looked on.' 'That fourfold army of his, exceedingly hard to withstand.'"
+- 1.191.44 (sim 0.835) — self-resonance: "'From her urine she created certain Śabaras and from her flanks still more — Pauṇḍras, Kirātas, Yavanas, Siṃhalas, Barbaras, and Khasas.' 'Cibukas, Pulindas.'"
+- 1.191.43 (sim 0.812) — self-resonance: "'From her tail she created the Pahlavas, from her udder the Drāviḍas and Śakas, from her womb the Yavanas, and from her dung numerous Śabaras.'"
+- 1.191.40 (sim 0.811) — lead-in: "'With eyes reddened in wrath and a lowing deep as thunderclouds, that cow scattered Viśvāmitra's entire army in every direction.'"
+- 1.23.11 (sim 0.838) — cross-echo: Agni said: "'It is not so as you suppose, O crushers of the Asuras! This is mighty Garuḍa, my equal in fiery splendor.'"

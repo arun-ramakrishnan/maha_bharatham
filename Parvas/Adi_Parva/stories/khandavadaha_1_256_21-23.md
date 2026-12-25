@@ -111,6 +111,16 @@ Jaritā reports that the mouse has been seized by a hawk.
 
 The Sanskrit is quoted verbatim from store256.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.256.21 (sim 0.871) — self-resonance: weighing a mouse's burrow against the open blaze, the chicks judge burning far better.
+- 1.256.22 (sim 0.904) — self-resonance: shameful to be devoured by a mouse in a hole; surrender to the Sacred Fire is commended.
+- 1.256.23 (sim 0.855) — self-resonance: death by fire ensures a sure passage to the world of Brahman.
+- 1.256.19 (sim 0.846) — lead-in: the unfledged nestlings' fear that a carnivorous mouse will destroy them.
+- 1.256.16 (sim 0.832) — lead-in: Jaritā pointing to the mouse's burrow in the ground near the tree.
+- 1.255.1 (sim 0.839) — lead-in: Janamejaya's question why Agni did not burn the Śārṅgakas.
+- 1.258.25 (sim 0.838) — forward: the Fire-god takes leave of the chicks and resumes burning Khāṇḍava.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.256.21–23)
 
 Range 1.256.21–23 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

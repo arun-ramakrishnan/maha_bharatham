@@ -350,8 +350,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.245.21 (opening of this range) ↔ 1.245.36 (close of this range) — the range's own arc.
-- 1.245.21 ↔ 1.245.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.245.7 (sim 0.815) — lead-in: this alliance is wholly fitting, for Subhadrā is illustrious, and Pārtha too is such a peerless hero — that is why he seized her by force.
+- 1.245.13 (sim 0.834) — lead-in: your fame would perish in an instant; whereas in conciliation there is no defeat! My father's sister's son deserves no enmity from us.
+- 1.245.18 (sim 0.816) — lead-in: having spoken thus to his beloved, the mighty Pārtha turned his chariot around. Seeing him turn back, Subhadrā was seized with terror.
+- 1.203.18 (sim 0.849) — cross-echo: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna.
+- 1.203.23 (sim 0.841) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.
+- 1.1.173 (sim 0.839) — cross-echo: when I heard that Subhadrā of Madhu's race had been forcibly carried off in Dvārakā and wedded by Arjuna.
+- 1.2.112 (sim 0.845) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.

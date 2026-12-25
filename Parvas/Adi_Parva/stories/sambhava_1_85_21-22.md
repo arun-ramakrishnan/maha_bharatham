@@ -106,7 +106,14 @@ KM ch 85 ↔ BORI CE ch 86 (1.85.21 Kumbhakonam Vulgate only). Store print artif
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.85.21 ↔ 1.85.20** (within-file) — the morsel measures answer Aṣṭaka's question on eating daily without sin (sana_query "eight morsels ascetic sixteen forest householder", 1.85.20, sim 0.712).
-- **1.85.21 ↔ 1.124.36** — forest-dwelling ascetics stand at the far end of the eating scale: "Even toward forest-dwelling ascetics who live in hermitage households I shall never do anything unpleasant— how much less toward village-dwellers!" (sana_query, 1.124.36, sim 0.734).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.85.21 (sim 0.892) — self-resonance: "Eight morsels are prescribed for the wandering ascetic, sixteen for the forest-dweller, thirty-two for the householder, and an unmeasured amount for the celibate student."
+- 1.85.19 (sim 0.879) — lead-in: "As the common dharma for all is freedom from anger, greed, malice, and intolerance: casting aside envy, deceit, arrogance, hypocrisy, and slander."
+- 1.85.2 (sim 0.848) — lead-in: "Yayāti said: 'Studying when summoned, needing no urging in service to his preceptor, rising first and retiring last, gentle, self-controlled, steadfast, vigilant.'"
+- 1.85.20 (sim 0.845) — lead-in: "How may the student, householder, forest-dweller, and ascetic — eating daily — avoid incurring sin through eating? Tell me here as I ask."
+- 1.85.1 (sim 0.822) — lead-in: "How does the householder, conducting himself aright, fulfill his duties? How does the mendicant, how the student serving his preceptor, and how the forest-dweller establish himself?"
+- 1.85.8 (sim 0.818) — lead-in: "Aṣṭaka said: 'How many kinds of sages (munis) are there, and how many kinds of silent austerity (maunas)? Declare this to us, for we wish to hear.'"
+- 1.79.11 (sim 0.846) — cross-echo: "Yayāti said: 'According to desire, vigor, and season, O subduer of foes, I have enjoyed the pleasures of the senses, O son, with your youth.'"

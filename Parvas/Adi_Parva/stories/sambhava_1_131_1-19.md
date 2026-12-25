@@ -427,7 +427,14 @@ missing_sk=[10] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Arc intro misdescribed 1.130); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.131.17–18 (brides selected for all; Duḥśalā given to Jayadratha) ↔ 1.63.58 (from Dhṛtarāṣṭra a hundred sons born in Gāndhārī through the boon of Dvaipāyana — the hundred whose roll this is).
-- 1.131.19 (Yuyutsu beyond the hundred accurately told) ↔ 1.68.90 (Yuyutsu, son of a Vaiśyā woman, was the one-hundred-and-first son of Dhṛtarāṣṭra).
-- 1.131.2 (Duryodhana named first of the roll) ↔ 1.135.17 (the sons of Dhṛtarāṣṭra, numbering a hundred and led by Duryodhana, adorned with varied ornaments, issued forth).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.131.2 (sim 0.837) — self-resonance: Vaiśampāyana said: Duryodhana and Yuyutsu, O king, and Duḥśāsana, Duḥsaha, Duḥśala, Jalasandha, Sama, and Saha.
+- 1.131.17 (sim 0.848) — self-resonance: for all of them, O lord of the earth, Dhṛtarāṣṭra in due time carefully selected suitable brides and had them wedded according to proper rite, O king.
+- 1.68.1 (sim 0.851) — cross-echo: [Kumbhakonam topical index: the births of Jarāsandha and others (1), Droṇa and others (2), Dhṛtarāṣṭra and others (3), Duryodhana and others (4).]
+- 1.2.221 (sim 0.850) — cross-echo: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.2.112 (sim 0.844) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
+- 1.219.21 (sim 0.842) — cross-echo: by good fortune, O king, they are safe and honored by Drupada. Vaiśampāyana said: hearing those words of Vidura.
+- 1.64.1 (sim 0.841) — cross-echo: (1) the episode of King Uparicara. (2) the account of the Indradhvaja festival. (3) the birth of Girikā and Uparicara's marriage to her.

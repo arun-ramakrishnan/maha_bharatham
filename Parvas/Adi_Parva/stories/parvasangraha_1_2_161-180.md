@@ -319,15 +319,17 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 ### Recension Note
 Nala-frame (160–162) and pilgrimage-list (163–166) order is stable across recensions; the Agastya–Ṛśyaśṛṅga–Rāma cluster (167–169) is common inheritance. Sukanyā (170–171) and Jantu (172) stand in both; Śibi (173) and Aṣṭāvakra (174–176) likewise. Gandhamādana–Hanumān–Jaṭāsura (177–180) is undisputed — the epics meet in every telling.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.161 (the Nala-tale entered in the index) ↔ 1.2.160 (Bṛhadaśva's visit and Yudhiṣṭhira's lament) — the frame-visit and the tale it dispenses, adjacent verses.
-- 1.2.167 (Agastya devours Vātāpi) ↔ 1.2.170 (Cyavana makes the Aśvins Soma-drinkers) — two tīrtha-legends of sage-power remaking the rules.
-- 1.2.173 (Indra, Agni, and Dharma test Śibi) ↔ 1.2.175 (Aṣṭāvakra defeats Bandin) — two tests won against examiners: one by self-giving, one by argument.
-- 1.2.178 (the lotus pond raided for Mandāra flowers) ↔ 1.2.179 (the mighty battle with Rākṣasas and Yakṣas) — the raid and the war it wakes, consecutive verses.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.161 (sim 0.885) — self-resonance: "Right here is the righteous and pathos-evoking narrative of Nala, wherein are shown the steadfastness of Damayantī."
+- 1.2.163 (sim 0.868) — self-resonance: "To the high-souled Pāṇḍavas gone into forest exile, the tidings of Arjuna in heaven were recounted by Lomaśa."
+- 1.2.143 (sim 0.866) — lead-in: "When the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma."
+- 1.2.191 (sim 0.857) — forward-echo: "All the sub-narratives in the session with Mārkaṇḍeya, wherein the narrative of Pṛthu son of Vena was told by the supreme sage."
+- 1.2.112 (sim 0.855) — lead-in: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.2.272 (sim 0.851) — forward-echo: "Herein too is the harsh exchange between Karṇa and Śalya upon setting out, and the fable of the Swan and the Crow."
+- 1.67.67 (sim 0.864) — cross-echo: "Likewise, O king, Surabhi bore two daughters: Rohiṇī — blessings upon you — and the renowned Gandharvī; and Vimalā too — blessings upon you — and Analā, O Bhārata. In Rohiṇī were born cattle."
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 164 single-quarter second half, 167–180 regular); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

@@ -447,8 +447,13 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.139.25 (ten thousand elephants' strength from elixir) ↔ sana hit 1.139.25 (self-echo: this range's own gift the snake-king bestows) and 1.176.20 (equal to ten thousand elephants — by which you were carried safely out of Vāraṇāvata).
-- 1.139.1 (cast into venomous-serpent pool) ↔ 1.62.6 (Vṛkodara of ten-thousand-elephant strength restrained wrath amid torment — the pool's long aftermath rehearsed).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): removed next-range 1.139.21 quote from Storyline (Rule 9).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.139.1 (sim 0.844) — self-resonance: "Vaiśampāyana said: Having cast Bhīma into the pool of venomous serpents, the sinful-souled Duryodhana deemed himself to have accomplished his purpose."
+- 1.139.9 (sim 0.839) — self-resonance: "'For I cannot believe Bhīma is merely asleep — rather, he has been slain!' Thus addressed by the wise King of Dharma, Kuntī."
+- 1.139.4 (sim 0.826) — self-resonance: "Approaching his mother, that brother-loving Pārtha bowed to Kuntī and asked: 'Mother, has Bhīma come here?'"
+- 1.205.36 (sim 0.870) — cross-echo: "When Śalya was felled by Bhīmasena and Karṇa stood apprehensive, supreme wonder arose among all the onlookers."
+- 1.163.46 (sim 0.863) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"
+- 1.109.7 (sim 0.858) — cross-echo: "While the names of the kings were being proclaimed on all sides, they beheld Bhīṣma, the aged son of Śantanu, standing there all alone."

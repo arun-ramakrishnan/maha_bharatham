@@ -324,6 +324,16 @@ Store cell for 1.214.31: None
 
 One honest note: the store cell for 1.214.32 carries a stray verse marker “॥ ३9 ॥” between its two halves; it is quoted verbatim as stored.
 
+**Embedding-confirmed resonances:**
+
+- 1.214.20 (sim 0.814) — lead-in: Indra seeing four beings of equal splendor and fearing to become like them.
+- 1.214.21 (sim 0.809) — self-resonance: the mountain Lord in wrath sends Śatakratu into the cavern for his scorn.
+- 1.214.23 (sim 0.813) — self-resonance: trembling Indra hails Bhava as the primordial Lord.
+- 1.214.27 (sim 0.816) — self-resonance: the former Indras ask that Dharma, Vāyu, Maghavan and the Aśvins beget them as mortals.
+- 1.214.28 (sim 0.822) — self-resonance: Indra promises the Supreme God his own seed to furnish a fifth hero.
+- 1.214.34 (sim 0.809) — self-resonance: the Indra-forms confined in the northern cavern are the Pāṇḍavas, Arjuna being Śakra's own portion.
+- 1.115.31 (sim 0.838) — cross-echo: the queen's son as ancestor of the five Pāṇḍavas.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.214.21–40)
 
 Range 1.214.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[]

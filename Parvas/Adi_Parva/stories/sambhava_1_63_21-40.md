@@ -407,6 +407,16 @@ This range is the epic's genealogical heart, and its craft is selective compress
 
 KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses (22–24, 30, 34, 36, 38–39) carry BORI markers in the store. Store print artifacts quoted verbatim (1.63.27 *त्रख्नुं*, 1.63.28 *त्रख्रुं ... कालिन्द्यांत्रस्कुरात्मजम्*, 1.63.32 *माता भख्रा*, 1.63.34 *भुमन्युः*, 1.63.37 *तस्माद्धास्तिनपुरत्वम्*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.63.19 (sim 0.818) — lead-in: Mahābhauma's marriages and the ten-thousand-man Puruṣamedha sacrifice.
+- 1.63.21 (sim 0.835) — self-resonance: Ayutānāyī weds Bhāsā, daughter of Pṛthuśravas, and begets Akrodhana.
+- 1.63.23 (sim 0.830) — self-resonance: Devātithi's marriage to Maryādā of Vidarbha, and Ṛca's son Ṛkṣa by Vāmadevī.
+- 1.63.29 (sim 0.791) — self-resonance: Ilila's five sons headed by Duṣyanta, whose son by Lākṣī is Janamejaya.
+- 1.63.34 (sim 0.826) — self-resonance: the naming of Bharata, who marries Sunandā of Kāśī and begets Bhumanyu.
+- 1.63.36 (sim 0.804) — self-resonance: Suhotra's marriage to Jayantī of the Ikṣvāku line and their son Hastin, builder of the city.
+- 1.100.9 (sim 0.821) — cross-echo: a son bearing his father's seed lifts him up from Yama's abode.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.21–40)
 
 Extract stopped with `mismatch_vs_store=[29]` (a preflight gap, not a missing verse). Cause: the store's 1.63.29 sanskrit cell ends with the verse marker `॥ २९ ॥`, which the extractor strips, so the raw cell differs from the shown text. The text itself is complete and identical otherwise (इलिलस्तु रथन्तर्यां दुष्यन्तादीन्पञ्च पुत्रानजीजनत्). No missing English; no missing Sanskrit; no gloss mismatch. Preflight: parva 1 at/under baseline.

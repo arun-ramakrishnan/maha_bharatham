@@ -274,7 +274,12 @@ Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_gro
 missing_sk=[13] is a slice-marker gap only; store173.13 cell complete and quoted verbatim.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- none found (probes run; no cross-file self-verified pairs recorded for this slice).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.173.18 (sim 0.862) — self-resonance: "'Though we have heard that in such a giving, neither gods nor forefathers are pleased, yet through the water-libations you offer, they shall indeed turn to our good. Weighing both sides, O [father]...'"
+- 1.173.1 (sim 0.856) — self-resonance: Vaiśampāyana said: hearing the exceeding lamentation of those two afflicted parents, their daughter, her whole frame overcome with sorrow, spoke to them both.
+- 1.173.6 (sim 0.845) — self-resonance: "'Our forefathers ever look to me in hope of a daughter's sons; I myself, by saving my father's life, shall rescue them directly.'"
+- 1.173.5 (sim 0.840) — self-resonance: "'Whether one rescues a parent from peril in this world or in the hereafter, O Bhārata, a child who delivers in every way is called putra by the wise.'"
+- 1.173.11 (sim 0.834) — self-resonance: "'A son is one's own self, a wife is a friend, and a daughter, they say, is a source of sorrow; therefore, free yourself from sorrow and appoint me to this Dharma!'"

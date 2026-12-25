@@ -309,7 +309,14 @@ KM ch 95 ↔ BORI CE ch 68; no BORI CE divergence placards in this range. Store 
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.95.32–33 ↔ 1.96.1** — "Beholding that boy and his superhuman deeds… It is time for his consecration as crown prince": the naming-beholding becomes the consecration reflection (sana_query).
-- **1.95.34 ↔ 1.95.20** (within-file) — "still Duṣyanta sent no summons" collects the remembering-yet-delaying refrain (sana_query/internal).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.95.1 (sim 0.810) — lead-in: Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess.
+- 1.95.20 (sim 0.801) — lead-in: that boy, shining like the offspring of a god, grew swiftly there; meanwhile Duṣyanta, though remembering, did not summon her then.
+- 1.95.21 (sim 0.801) — self-resonance: as a long time passed, the king no longer thought of that ascetic lady; then, at six years of age, the boy, near Kaṇva's hermitage grounds.
+- 1.95.22 (sim 0.802) — self-resonance: struck down with his feet tigers, lions, boars, wolves, buffaloes, and savage bears that harassed the hermitage.
+- 1.95.23 (sim 0.829) — self-resonance: seizing them forcibly with his arms and subduing them by his might, Duṣyanta's son tied them to trees all around the hermitage.
+- 1.95.24 (sim 0.826) — self-resonance: he climbed the trees and ran about in play, churning up the forest thronged with prides of lions and tigers.
+- 1.95.25 (sim 0.800) — self-resonance: and then, slaying in bare-handed fist-fights all the Rākṣasas, Piśācas, and foes in battle, he pleased the ṛṣis.

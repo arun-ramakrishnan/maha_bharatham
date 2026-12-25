@@ -255,7 +255,13 @@ Repair: (1,111,9) stray line from 1.110.11cd removed whole-cell via helpers/fix_
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.111.6 (seven years sporting, seized by consumption) ↔ 1.63.54 (Vicitravīrya married Ambikā and Ambālikā yet attained the bodiless state without offspring — the genealogy's own summary of this empty reign).
-- 1.111.2 (wedded before the fire, hands taken) ↔ 1.109.71 (Bhīṣma bestowed Ambikā and Ambālikā as wives upon his younger brother Vicitravīrya by the prescribed rites — the abduction's wedding, there promised, here performed).
-- 1.111.9 (rites per Satyavatī's counsel) ↔ 1.108.18 (Vicitravīrya ruling the ancestral realm abiding by Bhīṣma's word — the boy consecrated three adhyāyas ago, now buried by the same counsel-structure).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.111.2 (sim 0.873) — self-resonance: "Having wedded Ambikā and Ambālikā in the presence of the sacred fire and taken their hands, that scion of the Kurus, proud of his beauty — the righteous Vicitravīrya — became wholly given to the pleasures of love with those lovely women."
+- 1.111.1 (sim 0.848) — self-resonance: "Vaiśampāyana said: After Ambā had departed, Bhīṣma, the son of Śāntanu, had the king's wedding rites performed in strict accordance with sacred law."
+- 1.111.4 (sim 0.824) — self-resonance: "Convinced that they had gained a husband worthy of themselves, those two auspicious, blessed princesses honored Vicitravīrya with devotion."
+- 1.109.72 (sim 0.873) — cross-echo: "Having taken the hands of those two, the righteous Vicitravīrya, proud of his beauty and youth, had no desire whatsoever for Ambā. Seeing the lovely Ambā proclaiming herself as beloved."
+- 1.63.54 (sim 0.859) — cross-echo: "Vicitravīrya indeed married Ambikā and Ambālikā, the two daughters of the king of Kāśī; yet Vicitravīrya attained the bodiless state without having begotten any offspring. Then Satyavatī reflected."
+- 1.109.71 (sim 0.844) — cross-echo: "Bhīṣma bestowed Ambikā and Ambālikā as wives upon his younger brother Vicitravīrya in accordance with the prescribed rites."

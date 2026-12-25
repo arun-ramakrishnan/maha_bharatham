@@ -349,6 +349,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.233.21 (opening of this range) ↔ 1.233.36 (close of this range) — the range's own arc.
-- 1.233.21 ↔ 1.233.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.233.21 (sim 0.844) — self-resonance: having thus resolved, Dhanañjaya, son of Kuntī, entered where the king was and took leave of him, O lord of the people.
+- 1.203.18 (sim 0.842) — cross-echo: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna.
+- 1.68.112 (sim 0.836) — cross-echo: became Abhimanyu of great renown, the son of Arjuna — at whose descent, O king, Soma spoke these words to the gods.
+- 1.2.294 (sim 0.835) — cross-echo: without slaying all the Pāñcālas led by Dhṛṣṭadyumna, and the Pāṇḍavas together with their ministers, I shall not unfasten my hair.
+- 1.163.46 (sim 0.831) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.2.163 (sim 0.829) — cross-echo: to the high-souled Pāṇḍavas gone into forest exile, the tidings of Arjuna in heaven were recounted by Lomaśa.
+- 1.203.23 (sim 0.829) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.

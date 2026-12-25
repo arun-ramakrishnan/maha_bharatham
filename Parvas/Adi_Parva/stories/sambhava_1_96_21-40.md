@@ -422,8 +422,12 @@ Range 1.96.21–40 (2026-12-13, helpers/render_extract.py). Store repair landed 
 Census: missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.96.24 (bare-armed elephant-wrestling; lion-forest tossed) ↔ 1.90.30–32: the tiger-lion forest and rutting elephants of the hunt — the boy's play replays the king's hunt.
-- 1.96.32 (heart longs, words dissent) ↔ 1.96.20 (back): her tears and his clinging — the family's wordless reluctance diagnosed here in her.
-- 1.96.35 (prolonged kin-stay unseemly) ↔ 1.96.23 (back): ‘one faults, many suffer’ — consequences of staying versus going frame the whole argument.
-Ādi echo/field repair (2026-12-19): paraphrased 16 flagged What-happens lines into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.96.36 (sim 0.877) — self-resonance: "'it destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.'" Vaiśampāyana said: hearing her son praised in righteousness by Kāśyapa and receiving Kāśyapa's [blessing]...
+- 1.96.31 (sim 0.831) — self-resonance: Vaiśampāyana said: having spoken thus to Śakuntalā, he next addressed Śakuntalā's son: "You are my daughter's son, and the grandson of the great-souled Ilila."
+- 1.96.27 (sim 0.823) — self-resonance: Vaiśampāyana said: having spoken thus, weeping, she fell at the sage's feet. Consoling her with reasoned arguments as she lamented thus, the venerable Kaṇva again spoke salutary words out of [compassion].
+- 1.96.1 (sim 0.851) — lead-in: Vaiśampāyana said: beholding that boy and his superhuman deeds, that twice-born sage reflected, "It is time for his consecration as crown prince." Summoning Śakuntalā, Kaṇva spoke these wo[rds].
+- 1.94.52 (sim 0.882) — cross-echo: Vaiśampāyana said: then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested. Having massaged the feet of the rested [king]...

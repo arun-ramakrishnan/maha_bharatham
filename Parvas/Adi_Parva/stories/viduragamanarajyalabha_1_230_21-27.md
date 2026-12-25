@@ -205,6 +205,14 @@ missing_sk=[21] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.230.21 (opening of this range) ↔ 1.230.27 (close of this range) — the range's own arc.
-- 1.230.21 ↔ 1.230.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.230.21 (sim 0.849) — self-resonance: becoming lions, and again tigers, and again vanishing from sight, those two cruel ones slew the sages by various stratagems wherever they spied them.
+- 1.30.2 (sim 0.850) — cross-echo: having broken that mighty bough, smiling as he looked down upon it, he beheld the Vālakhilya sages hanging there upside down.
+- 1.96.51 (sim 0.841) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.90.14 (sim 0.839) — cross-echo: he sallied forth with supreme delight to the forest, eager to hunt deer. Him, resembling the king of the gods, Pāṇḍu beheld seated on the shoulder of a rutting elephant.
+- 1.19.8 (sim 0.837) — cross-echo: that mighty head of the Dānava, resembling a mountain peak, cut off by the discus, fell down shaking.
+- 1.109.33 (sim 0.837) — cross-echo: displaying his prowess, he pierced each of them back with two shafts apiece; that battle became tumultuous and dreadful, like the war between the gods and the Asuras.
+- 1.18.36 (sim 0.837) — cross-echo: it consumed the elephants there and the lions rushing out, and rendered lifeless those who approached it through craving.

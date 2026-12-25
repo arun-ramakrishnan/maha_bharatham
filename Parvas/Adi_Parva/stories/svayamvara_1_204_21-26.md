@@ -169,4 +169,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** not run in this inline trial.
 
-**Embedding-confirmed resonances:** not consulted in this inline trial (embedding service not queried); no resonance claims are made.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.204.19 (sim 0.825) — lead-in: taking up that tree, the crusher of foes stood close beside Pārtha, bull among men — broad- and long-armed, like fierce Yama, lord of the ancestors.
+- 1.204.25 (sim 0.851) — self-resonance: and those two youths like twin Kārtikeyas — I surmise they are the twin sons of the Aśvins.
+- 1.204.26 (sim 0.837) — self-resonance: Vaiśampāyana said: to him Halāyudha, radiant as a rainless cloud, replied joyfully to his younger brother.
+- 1.95.23 (sim 0.835) — cross-echo: seizing them forcibly with his arms and subduing them by his might, Duṣyanta's son tied them to trees all around the hermitage.
+- 1.142.56 (sim 0.831) — cross-echo: Vaiśampāyana said: having learned the truth about him, the Pāṇḍavas returned and reported to Droṇa the entire wondrous occurrence in the forest.
+- 1.142.86 (sim 0.831) — cross-echo: after a moment Droṇa spoke to him again: now, do you also see this tree, or me, or your brothers?
+- 1.203.23 (sim 0.831) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.

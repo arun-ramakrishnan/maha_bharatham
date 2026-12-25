@@ -241,8 +241,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.208.21 (opening of this range) ↔ 1.208.30 (close of this range) — the range's own arc.
-- 1.208.21 ↔ 1.208.21 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.208.13 (sim 0.835) — lead-in: without a doubt they are foremost among Kṣatriyas, O king, from the way they speak of war!
+- 1.208.20 (sim 0.833) — lead-in: indeed, this longing has ever dwelt in King Drupada's heart, O faultless-limbed heroes: may the broad- and long-armed Arjuna rightfully win this daughter.
+- 1.215.1 (sim 0.833) — cross-echo: Drupada said: before hearing these words of yours, O great seer, I strove earlier to arrange things otherwise.
+- 1.233.28 (sim 0.833) — cross-echo: then he spoke thus to King Yudhiṣṭhira the Just: ordain my vow, O lord!
+- 1.246.3 (sim 0.832) — cross-echo: Kṛṣṇā is outspoken in her speech — let my counsel find favour with you: should she see you arriving there together with me.
+- 1.58.32 (sim 0.831) — cross-echo: just as I heard that speech, even so have I recounted it from the beginning, O Brāhmaṇa — the auspicious career of the wise sage Āstīka.
+- 1.226.1 (sim 0.830) — cross-echo: Drupada said: it is just so, O greatly wise Vidura, as you have told me today; I too feel supreme joy in this alliance that has been formed, O lord.

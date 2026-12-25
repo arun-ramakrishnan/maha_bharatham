@@ -305,15 +305,15 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 ### Recension Note
 Kailāsa–Kubera–Arjuna-return (182–183) and Daitya-wars (184–185) are common inheritance; the weapon-display and Nārada's veto (186–187) stand in both. Nahuṣa (188–189) and Mārkaṇḍeya's Pṛthu–Matsya cluster (191–192) are stable; the Indradyumna/Āṅgirasa doublet (193–194 repeats Āṅgirasa) is KM's own — BORI tidies it, KM keeps both. Ghoṣayātrā (195–196) and Jayadratha (198–199) order is undisputed; Rāmāyaṇa (200) closes the movement in every telling.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.183 ↔ 1.2.190 — the forest as meeting-place: the Pāṇḍavas meet Vaiśravaṇa and Arjuna rejoins his brothers (183); Vāsudeva arrives "to see once again those bulls among men" (190) — heaven and kin both come to the exiles.
-- 1.2.188 ↔ 1.2.195 — two seizures, two rescues: the serpent-king's coils take Bhīma (188) as the Gandharvas' bonds take Suyodhana (195) — each captive freed by another's virtue (answers, 189; valor, 196).
-- 1.2.198 ↔ 1.2.199 — the crime and its signature: Jayadratha's abduction of Draupadī from the hermitage (198) answered by Bhīma shaving him into five tufts (199).
-- 1.2.194 ↔ 1.2.200 — fidelity's stories for the forest: the devoted wife's narrative beside Draupadī–Satyabhāmā's dialogue (194) and the Rāmāyaṇa where Rāma slays Rāvaṇa (200) — Sītā's war told where Sītā's like was seized.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
----
-
+- 1.2.112 (sim 0.881) — lead-in: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas.
+- 1.2.179 (sim 0.873) — lead-in: where his mighty battle took place with Rākṣasas and likewise with immensely powerful Yakṣas headed by Maṇimat; and the slaying of the Rākṣasa Jaṭāsura by Vṛkodara.
+- 1.2.169 (sim 0.865) — lead-in: wherein the slaying of Kārtavīrya and of the Haihayas is described, and the meeting of the Pāṇḍavas with the Vṛṣṇis at Prabhāsa-tīrtha.
+- 1.2.282 (sim 0.872) — cross-echo: herein too is the death of Śalya at the hands of high-souled Dharmarāja, and the slaying of Śakuni right here by Sahadeva in battle.
+- 1.2.208 (sim 0.869) — cross-echo: where occurred the slaying by Vṛkodara Bhīma of the wicked-souled Kīcaka, whose mind was afflicted by lust, soliciting Pāñcālī.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 181–183 sojourn-quarters, 194 Āṅgirasa doublet kept as found); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

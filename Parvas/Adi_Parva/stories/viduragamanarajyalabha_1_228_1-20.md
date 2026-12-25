@@ -418,6 +418,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.228.1 (opening of this range) ↔ 1.228.20 (close of this range) — the range's own arc.
-- 1.228.1 ↔ 1.228.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.228.1 (sim 0.846) — self-resonance: Janamejaya said: having thus obtained that kingdom at Indraprastha, O wealth of asceticism, what did those tigers among men, the Pāṇḍavas, do thereafter?
+- 1.2.112 (sim 0.848) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, that high-souled king stands spoken of among men.
+- 1.246.17 (sim 0.847) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.3.108 (sim 0.845) — cross-echo: he said to her: you ought to give me these two earrings begged for my preceptor's sake. Pleased by his noble sincerity, the goddess then gave him the earrings.
+- 1.2.254 (sim 0.842) — cross-echo: next is recited the wondrous Droṇaparva, rich in manifold episodes, wherein the mighty preceptor was slain by the son of Drupada.
+- 1.53.14 (sim 0.842) — cross-echo: meanwhile that lord of Nāgas, Takṣaka, the moment he heard that King Janamejaya had been consecrated, fled and disappeared into the earth.
+- 1.203.23 (sim 0.841) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.

@@ -297,10 +297,14 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Parāśara satra vv.1–20) into distinct restatements.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 6 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+- 1.197.2 (sim 0.890) — self-resonance: then Śakti's son Parāśara, the sage of great splendour and foremost of all knowers of the Vedas, performed a Rākṣasa-sacrifice.
+- 1.197.3 (sim 0.847) — self-resonance: remembering the slaughter of Śakti, that great sage burned Rākṣasas — both old and young — in that extended sacrifice.
+- 1.197.4 (sim 0.827) — self-resonance: Vasiṣṭha did not restrain him from slaying the Rākṣasas, resolved in his mind: let me not break his second vow.
+- 1.197.16 (sim 0.819) — self-resonance: for no Rākṣasa, O sage, was capable of devouring him; Vasiṣṭha's son was devoured by a Rākṣasa loosed by Kauśika.
+- 1.197.21 (sim 0.853) — forward: you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha's line. Therefore abandon this sacrifice — may all be well with you.
+- 1.197.22 (sim 0.835) — forward: thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close.
+- 1.55.1 (sim 0.839) — cross-echo: Āstīka said: like the sacrifice of Soma, the sacrifice of Varuṇa, and the sacrifice of Prajāpati that took place at Prayāga.

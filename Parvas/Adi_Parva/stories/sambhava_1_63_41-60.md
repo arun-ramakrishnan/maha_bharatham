@@ -381,6 +381,16 @@ This range completes the epic's genealogical spine and lands, finally, on the ge
 
 KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses (47–54) carry BORI markers in the store. Store print artifacts quoted verbatim (1.63.41 etc. *तस्मामस्य ज्ञे* for *जज्ञे*, 1.63.42 *दाशारहीमुपयेमे*, 1.63.53 *विचित्रवीरयों*, 1.63.57 *त्रीन्युत्रान्*, 1.63.58 *धृतराष्ट्रत्युत्रशतं*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.63.41 (sim 0.816) — self-resonance: Saṃvaraṇa marries Vivasvān's daughter Tapatī, and she bears Kuru.
+- 1.63.47 (sim 0.823) — self-resonance: Pratīpa marries Sunandī of the Śibis and begets Devāpi, Śantanu and Bāhlīka.
+- 1.63.52 (sim 0.831) — self-resonance: Dvaipāyana was conceived in maiden Satyavatī by Parāśara; she later bears Śantanu's sons Citrāṅgada and Vicitravīrya.
+- 1.63.54 (sim 0.841) — self-resonance: Vicitravīrya marries Ambikā and Ambālikā, yet attains the bodiless state without offspring.
+- 1.63.58 (sim 0.826) — self-resonance: Gāndhārī bears Dhṛtarāṣṭra a hundred sons through Dvaipāyana's boon, four of them foremost.
+- 1.103.23 (sim 0.835) — cross-echo: the etymology of Śantanu's name, born of one whose passions were stilled, and Pratīpa's natal rites.
+- [sambhava_1_67_41-60.md](sambhava_1_67_41-60.md) § Storyline (katha sim 0.867) — forward: the continuation of the Bhṛgu genealogy after this Kuru-line roll.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.41–60)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

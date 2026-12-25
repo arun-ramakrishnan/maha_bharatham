@@ -286,4 +286,14 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py (parva 1, topk 5); self-hits ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found in top-k probes.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.164.1 (sim 0.841) — self-resonance: Vaiśampāyana said: while they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a śāla tree not far from that stretch of forest.
+- 1.164.2 (sim 0.831) — self-resonance: cruel, a devourer of human flesh, of immense prowess and valor, dark as a monsoon raincloud, tawny-eyed, and dreadful in form.
+- 1.163.11 (sim 0.829) — cross-echo: tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further.
+- 1.165.12 (sim 0.817) — cross-echo: today you shall witness my prowess, like that of Indra, O fair one. Do not underestimate me, O broad-hipped lady, thinking me a mere mortal here.
+- 1.165.1 (sim 0.816) — cross-echo: Vaiśampāyana said: realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas, climbed down from that tree.
+- 1.163.46 (sim 0.823) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.205.36 (sim 0.817) — cross-echo: when Śalya was felled by Bhīmasena and Karṇa stood apprehensive, supreme wonder arose among all the onlookers.

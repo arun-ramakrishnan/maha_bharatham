@@ -390,6 +390,15 @@ Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 
 
 KM ch 62 ↔ BORI CE ch 56. 1.62.28 in the store carries BORI CE 1.56.33 (twice) and "Kumbhakonam Vulgate only" markers plus BORI CE 1.56.22 before the text; 1.62.29's store cell begins with a spaced BORI CE 1.56.24 marker; 1.62.40's store cell is three "Kumbhakonam Vulgate only" markers followed by the text. Store print artifacts quoted verbatim (1.62.23 *शत्रंश्चापि*, 1.62.25 *धर्मशास्रम्*/*अर्थशाख्मिदं*/*मोक्षशाख्मिदं*, 1.62.26 *धमें चारथे*, 1.62.28 *भरतानां*, 1.62.32 *ब्राह्मणाञ्छुचीन्*, 1.62.36 *ब्रहार्षयः*, 1.62.39 *श्रावयेद्धिद्धान्त्राह्मणान्*, 1.62.40 *श्रावयेद्भाह्मणाञ्श्राद्द्रे*/*तच्छ्राद्धरम्*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.62.21 (sim 0.811) — self-resonance: even a terrible sinner casts off embryo-slaying guilt upon hearing this history.
+- 1.62.31 (sim 0.892) — self-resonance: the work composed to spread the Pāṇḍavas' renown and wealthy kṣatriyas' fame.
+- 1.62.33 (sim 0.832) — self-resonance: hearing this sacred composition wins eternal dharma and celebrates the Kuru line.
+- 1.62.51 (sim 0.856) — forward: ocean and Meru as treasuries of jewels, with the Bhārata equal to the Vedas.
+- 1.2.392 (sim 0.867) — cross-echo: the purifying, sin-destroying narrative from Dvaipāyana's lips.
+- 1.1.281 (sim 0.844) — cross-echo: the sanctity of studying the Bhārata and the merit of reciting even a quarter.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.62.21–40)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). Verses 28, 29, and 40 carry BORI/Kumbhakonam markers inside the store cells.

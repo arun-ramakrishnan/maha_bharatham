@@ -143,6 +143,12 @@ missing_sk=[41] — those verses have no even-page Sanskrit in the extract; stor
 KM page-boundary caution: extract verse 45 SK is verse 41's Sanskrit (KM page-boundary contamination); verse 41 itself is missing_sk and supplied from the store cell.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.193.49 (sim 0.861) — self-resonance: thereupon, in the twelfth year, that bull among men was born — the royal sage named Aśmaka, who founded the city of Paudanya and ruled there.
+- 1.193.41 (sim 0.806) — self-resonance: the dwellers of Ayodhyā beheld that protector of the earth accompanied by his purohita, like the newly risen sun entering the city.
+- 1.193.38 (sim 0.809) — lead-in: then in due time Vasiṣṭha returned together with him to this city renowned throughout the worlds as Ayodhyā, O lord of men.
+- 1.63.8 (sim 0.828) — cross-echo: among them, from Yadu came the Yādavas, and from Pūru the Pauravas. Pūru's wife was Kausalyā; in her was born to him Janamejaya.
+- 1.70.2 (sim 0.819) — cross-echo: "I wish to hear this in full detail, O ascetic rich in penance; recount to me in due order, one by one, the royal founders of our lineage."

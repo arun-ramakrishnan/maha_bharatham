@@ -368,6 +368,16 @@ This range is one of the epic's densest narrative knots, and its craft is rapid 
 
 KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses carry BORI/Kumbhakonam markers in the store. Store print artifacts quoted verbatim (1.63.65 *युधिष्टठिरं*/*ीमसेनम्*, 1.63.67 *रष्ट्रा*, 1.63.70 *धृतराष्ट्रिविदुरयोः*, 1.63.73 *इन्द्रप्रस्थनिवासिनस्तस्यां ... द्रौंपद्याम्*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.63.65 (sim 0.828) — self-resonance: Kuntī bore Yudhiṣṭhira from Dharma, Bhīmasena from Marut and Arjuna from Indra; Pāṇḍu asks her to impart the rite to childless, bashful Mādrī.
+- 1.63.66 (sim 0.815) — self-resonance: Kuntī agrees and teaches Mādrī the sacred rite; the twins Nakula and Sahadeva are born to her from the Aśvins.
+- 1.63.68 (sim 0.814) — self-resonance: Mādrī mounts Pāṇḍu's funeral pyre and charges Kuntī, “My noble sister must be ever watchful over the twins.”
+- 1.63.58 (sim 0.830) — prior-range echo: through Dvaipāyana's boon Gāndhārī bore Dhṛtarāṣṭra a hundred sons, four foremost among them Duryodhana, Duḥśāsana, Vikarṇa and Citrasena.
+- 1.134.81 (sim 0.840) — cross-echo: the charge to be ever vigilant over the boys, “beyond this, I see no other counsel for your good”.
+- 1.115.31 (sim 0.839) — cross-echo: the queen's son blazing with royal splendor; the five Pāṇḍavas, wielders of mighty bows.
+- [sambhava_1_134_61-80.md](sambhava_1_134_61-80.md) § Story Analysis (katha lex) — thematic echo: five laments and two claims over contested inheritance, with sons pricing the fruit and wives bidding for the pyre.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.61–80)
 
 Extract stopped with `missing_sk=[73]`: the store's 1.63.73 sanskrit cell is `MISSING-IN-OCR` (only the English is present). The Sanskrit is not quoted for that verse; the English is rendered and the gap recorded, per `doc/procedures/story_render.md` §6. All other verses: no missing English, no store mismatch, no gloss mismatch. Preflight: parva 1 at/under baseline.

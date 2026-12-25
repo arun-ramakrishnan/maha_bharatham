@@ -286,7 +286,14 @@ missing_sk: none in this range.
 BORI CE divergence placard: vv2–3 Kumbhakonam Vulgate only (BORI CE 1.148.1–2).
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- none found (probes run; no cross-file self-verified pairs recorded for this slice).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.174.4 (sim 0.895) — self-resonance: "Near this city dwells a Rākṣasa named Baka; at the distance of a single gavyūti from here, in a cavern beside the Yamunā, lies his cave."
+- 1.174.8 (sim 0.877) — self-resonance: "'Through him we have no fear of hostile armies or of any other beings; yet we are devoured by that fierce, wicked-souled man-eater.'"
+- 1.174.2 (sim 0.843) — self-resonance: "The Brāhmaṇa said: 'What you say is altogether worthy of the virtuous, O woman rich in austerity; yet this sorrow cannot be dispelled by any human being.'"
+- 1.174.5 (sim 0.839) — self-resonance: "'In that cave dwells that dreadful, murderous man-eater, the wicked-souled creature named Baka, the vilest of the Rākṣasa race.'"
+- 1.174.6 (sim 0.836) — self-resonance: "'That mighty lord of this district and city, fattened on human flesh, is a wicked-minded man-eater.'"
+- 1.174.30 (sim 0.832) — forward-echo: "'Today I shall go to the Rākṣasa together with all these kinsmen of mine; then let that vile wretch devour us all together.'"
+- 1.170.11 (sim 0.850) — cross-echo: "'Having thus consoled those foe-subduing Pārthas, the mighty Vyāsa comforted Kuntī as she arrived at Ekacakrā.'"

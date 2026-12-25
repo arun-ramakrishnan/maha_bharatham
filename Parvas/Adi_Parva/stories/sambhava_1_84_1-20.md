@@ -372,8 +372,14 @@ missing_en=[] missing_sk=[11, 19] mismatch_vs_store=[] gloss_mismatch=[]
 
 missing_sk=[11, 19] is a slice-marker gap only; store cells are complete and are quoted here. Store repair landed before render: (1,84,15) dup of (1,84,11), replaced from slice even_1458-1472:129 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.84.10–14 ↔ 1.113.15** — seed released, the one abiding in the womb speaking: the womb-discourse's other great scene (sana_query).
-- **1.84.14 ↔ 1.84.10** (within-file) — flower-and-fruit seed at emission returns as the wind-drawn seed in season: one embryology in two verses.
-- **1.84.2 ↔ 1.84.18** (within-file) — forsaken when merit is spent; departing with breaths and deeds: the fall and its mechanism.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.84.3 (sim 0.915) — self-resonance: "Aṣṭaka said: 'How do men become exhausted of merit in that realm? My mind is exceedingly bewildered at this.'"
+- 1.84.1 (sim 0.915) — self-resonance: "Aṣṭaka said: 'When you dwelt in the Nandana grove, assuming forms at will for ten thousand centuries, for what reason, O foremost among the men of the Kṛta age, did you fall?'"
+- 1.84.16 (sim 0.852) — self-resonance: "With the nose it knows scent, with the tongue flavor, with the skin touch, and with the mind mental states; know, O Aṣṭaka, that all this is superposed upon the body of the embodied."
+- 1.84.8 (sim 0.836) — self-resonance: "For sixty thousand and eighty thousand years they dwell in heaven before they fall; and as they plunge down the precipice, dreadful, sharp-fanged earthly demons torment them."
+- 1.84.13 (sim 0.835) — self-resonance: "And by what means does it acquire the full growth of its corporeal frame, eyes and ears, and conscious awareness? Declare this entire truth to me as asked, O sire."
+- 1.84.4 (sim 0.831) — self-resonance: "They all fall into this earthly hell, O king of men, lamenting bitterly; their merit spent, they wander about in manifold ways merely to nourish bodies destined to be food."
+- 1.86.6 (sim 0.877) — cross-echo: "Aṣṭaka said: By whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant? Whence have you come, to which quarter are you bound?"

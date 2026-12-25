@@ -137,7 +137,12 @@ no BORI CE divergence placards in this range. Store print artifacts quoted verba
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.96.82 ↔ 1.94.36** (internal) — "I shall dispatch a fourfold royal escort": the promised escort the sages now refuse to embody (sana_query).
-- **1.96.83 ↔ 1.96.81** (within-file) — confluence-forest return collects the command's logic into departure.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.96.83 (sim 0.878) — self-resonance: "Therefore let us return to the forest at the confluence of the Gaṅgā and Yamunā!" Having spoken thus, the companies of sages went back by the way they had come.
+- 1.96.81 (sim 0.847) — self-resonance: "'We have failed to keep the word spoken by our truth-speaking Master — his command that we should not enter the city here!'"
+- 1.96.82 (sim 0.823) — self-resonance: "'For what reason should we enter a town filled with wicked people? And what business has a sage who has renounced all attachment inside a city?'"
+- 1.96.51 (sim 0.836) — lead-in: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta. Conducting Śakuntalā, those sages devoted to righteousness [accompanied them]."
+- 1.192.12 (sim 0.846) — cross-echo: "'Move out of our way!' thus spoke the king; and the sage replied to him with gentle, conciliatory words: 'The path is mine, O great king — such is the eternal Dharma! To the aged, the timid... [give way].'"

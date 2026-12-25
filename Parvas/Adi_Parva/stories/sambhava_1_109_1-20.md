@@ -306,9 +306,12 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.109.17 (the eighth form of marriage, esteemed by the wise) ↔ 1.94.15 (eight forms of marriage declared in brief: brāhma, daiva, ārṣa, prājāpatya, āsura... — the systematic list of which vv14–18 are the narrative abridgement).
-- 1.109.18 (the maiden carried off overpowering rivals declared highest) ↔ 1.188.19 and 1.94.4 (the Gāndharva form declared highest — rival superlatives for rival occasions, the epic arguing marriage-rank case by case).
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens line(s) into distinct restatements.
+- 1.109.7 (sim 0.895) — self-resonance: the names were proclaimed: Bhīṣma, aged among men, alone — the name arising from his terrible vow.
+- 1.109.2 (sim 0.858) — self-resonance: Vicitravīrya in his youth set his mind on marriage, as the Kuru line required an heir.
+- 1.109.3 (sim 0.855) — self-resonance: the three daughters of Kāśī were held in svayaṃvara, their Time appointed for the choosing of husbands.
+- 1.109.14 (sim 0.849) — self-resonance: he lifted the maidens upon his chariot, summoning every worthy suitor, in the form of marriage by seizure.
+- 1.114.2 (sim 0.866) — cross-echo: "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya."

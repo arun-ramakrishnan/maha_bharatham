@@ -421,7 +421,14 @@ missing_sk=[16, 19] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.226.1 (opening of this range) ↔ 1.226.20 (close of this range) — the range's own arc.
-- 1.226.1 ↔ 1.226.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.226.20 (sim 0.836) — forward: the Pāṇḍavas, Kṛṣṇa, and the greatly wise Vidura, taking Kṛṣṇā Draupadī and the illustrious Kuntī, prepared to depart.
+- 1.2.112 (sim 0.870) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, that high-souled king stands spoken of among men.
+- 1.246.17 (sim 0.867) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.219.21 (sim 0.867) — cross-echo: by good fortune, O king, they are safe and honored by Drupada. Vaiśampāyana said: hearing those words of Vidura.
+- 1.134.81 (sim 0.862) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.
+- 1.2.221 (sim 0.858) — cross-echo: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.2.232 (sim 0.854) — cross-echo: and the rejection by King Duryodhana of Kṛṣṇa, who was pleading for peace beneficial to both sides.

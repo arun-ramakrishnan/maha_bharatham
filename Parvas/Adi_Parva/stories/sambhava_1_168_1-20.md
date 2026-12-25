@@ -277,6 +277,14 @@ Rendered 2026-12-14 from extract a168_1-20.txt + store168.txt via helpers/render
 
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (4 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: arjuna,yudhishthira.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.168.2 (sim 0.882) — self-resonance: "While Yudhiṣṭhira walked alongside, Hiḍimbā, moving with dreadful swiftness in search of water, reached the lovely lake of Śālihotra."
+- 1.168.31 (sim 0.842) — forward-echo: "Delighting Bhīma here and there, swift as thought, she rejoiced with him in rapture, ever renewed in satisfaction."
+- 1.168.41 (sim 0.831) — forward-echo: "'Out of affection I wish to do what is beneficial for you; hear it: dwell here in disguise, awaiting my return.'"
+- 1.168.8 (sim 0.829) — self-resonance: "The princess Kuntī spoke these words to Bhīmasena: 'Just as Pāṇḍu is venerable to you, so is your eldest brother Yudhiṣṭhira.'"
+- 1.168.1 (sim 0.829) — self-resonance: "Vaiśampāyana said: Hearing Yudhiṣṭhira's words, she lifted Kuntī onto her shoulder, walked between Bhīma and Arjuna, and was led ahead by the twins."
+- 1.168.42 (sim 0.828) — forward-echo: "This lake was fashioned by the austerity of Śālihotra; its lovely water dispels hunger, thirst, and weariness."
+- 1.167.8 (sim 0.862) — cross-echo: "Vaiśampāyana said: Then Hiḍimbā bowed with joined palms to Kuntī, and addressed Yudhiṣṭhira, son of Kuntī, with these words."

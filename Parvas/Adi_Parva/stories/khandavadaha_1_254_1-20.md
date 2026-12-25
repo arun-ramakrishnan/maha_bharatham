@@ -392,6 +392,16 @@ The parva continues into “it is fitting that you depart from here together wit
 
 The Sanskrit is quoted verbatim from store254.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 1 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.254.1 (sim 0.824) — self-resonance: Dānavas, Rākṣasas, Nāgas and beasts of Khāṇḍava panic at a falling mountain crag.
+- 1.254.4 (sim 0.817) — self-resonance: seeing the forest ablaze on every side and Kṛṣṇa with weapon upraised, they raise a fierce outcry.
+- 1.249.11 (sim 0.824) — lead-in: the two weapon-masters' task of warding off water streams and creatures trying to flee.
+- 1.23.11 (sim 0.825) — cross-echo: Agni's praise of Garuḍa as his equal in fiery splendor.
+- 1.19.24 (sim 0.826) — cross-echo: the fearful blazing weapon hurled by imperishable Acyuta.
+- [khandavadaha_1_252_1-20.md](khandavadaha_1_252_1-20.md) § Storyline (katha sim 0.924) — lead-in: the two foremost chariot-warriors wreaking mighty slaughter in every quarter.
+- [khandavadaha_1_255_1-20.md](khandavadaha_1_255_1-20.md) § Storyline (katha sim 0.902) — forward: Janamejaya's question why Agni did not burn the Śārṅgakas.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.254.1–20)
 
 Range 1.254.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[]

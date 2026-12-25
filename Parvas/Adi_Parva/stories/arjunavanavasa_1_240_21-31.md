@@ -270,8 +270,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.240.21 (opening of this range) ↔ 1.240.31 (close of this range) — the range's own arc.
-- 1.240.21 ↔ 1.240.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.240.14 (sim 0.830) — lead-in: reporting that all was well everywhere, Baladeva spoke these words: show me favor, O Brahmin — whence have you come?
+- 1.240.16 (sim 0.852) — lead-in: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.240.21 (sim 0.837) — self-resonance: this learned Brahmin wearing the emblems of an ascetic is a guest from afar who has come to our city to spend the monsoon months.
+- 1.240.22 (sim 0.823) — self-resonance: Śrī Kṛṣṇa said: while you are present, O noble one, I am subject to your authority by dharma.
+- 1.240.29 (sim 0.835) — self-resonance: Baladeva said: this illustrious guest from afar is foremost among upholders of dharma — steadfast, humble, truthful, and master of his senses.
+- 1.240.31 (sim 0.827) — self-resonance: present him to Subhadrā at my command, and honor him with choice foods, dishes, drinks, and whatever delicacies he desires.
+- 1.244.24 (sim 0.841) — cross-echo: having arrived in the guise of an ascetic and been lodged here, O Dhanañjaya, you are now bound in kinship with Balarāma.

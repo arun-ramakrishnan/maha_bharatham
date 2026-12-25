@@ -121,8 +121,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.238.41 (opening of this range) ↔ 1.238.42 (close of this range) — the range's own arc.
-- 1.238.41 ↔ 1.238.41 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.238.41 (sim 0.884) — self-resonance: urged onward with marks of honor on every side by the young princes, that hero embraced all his peers again and again. Then the mighty Kṛṣṇa entered.
+- 1.238.42 (sim 0.845) — self-resonance: then the mighty Kṛṣṇa entered his own delightful palace, and all his queens worshiped Kṛṣṇa upon his return from Prabhāsa.
+- 1.238.23 (sim 0.815) — lead-in: and Kṛṣṇa and the Pāṇḍava beheld each other at Prabhāsa, having come together after long wandering.
+- 1.241.2 (sim 0.829) — cross-echo: having roamed the mountain at will, Kṛṣṇa and the Pāṇḍava entered the city, Kṛṣṇa taking the Pāṇḍava by the hand, and stepped into his lovely palace.
+- 1.2.134 (sim 0.831) — cross-echo: the liberation by Kṛṣṇa of the kings imprisoned at Girivraja, and right here is proclaimed the release of those captive rulers.

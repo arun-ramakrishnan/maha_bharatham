@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T16:36:23Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Adi_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 10,
+  "verdicts": {
+   "PASS": 10
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_223_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2fd4cde5b987d51f7fe4dda4e864945590a0f1e97042b074ce93c2a4174ff448",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_224_21-32.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "42a6de49b3546acc3c4ca2b1fd55a721bb10f01acebac365af0ea959aa1fb336",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_226_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a4dcc4464379480df699a480d7934c92633fc9c5a9027399241adca5e3024667",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "25e067fbcbffd591914c07ed8f6f01ce146e5d0a0571a4cf270b8b94d9d23956",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "13b30afa465456e638c942c60fca2d06b4bb3bbd8a01ee7dc4ac3c8c9e1efdc5",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "319ed48984b68034b66482885a94780d7302bd9d5cb399e91f8b224381b6f57d",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_229_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5a52b8aa6b1d3ed8c38b182b1141e725b48b9d138c6d0a7b3a61f8146f79e027",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_230_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a9dd33d4300c7b324f49eff540aca023d46483085b29b7e1d0665a17423a9500",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_232_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "142a67d804fa092d1b0e1fe330861c87b029f157855e605765cb61e25e8886bd",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_233_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8378cd4c45f4874aa3bb071457774721c37b2aae6104983aea527bf9adef2a5a",
+   "verdict_recorded_at": "2026-12-25T16:36:23Z",
+   "fail_history": [
+    "Adi resonance FIX batch B chunk5 FINAL (10 files, 70 bullets, sana-only) — batch B complete 174 stems: old sections body-reset and re-curated from verified retrieval; story_check PASS."
+   ]
+  }
+ ]
+}

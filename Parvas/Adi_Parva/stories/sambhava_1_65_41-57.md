@@ -325,6 +325,16 @@ This range is the epic's theological engine room. Earth pleads (1.65.42), but Br
 
 KM ch 65 ↔ BORI CE ch 58. From 1.65.47 the store cells carry BORI markers and ka-vulgate-only lines (1.65.48). Store print artifacts quoted verbatim (1.65.53 *सर्वशोऽंशैः*, 1.65.54 *चार्वज्चितेक्षणः*, 1.65.55 *हषीकेशः*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.65.39 (sim 0.819) — lead-in: Earth, bowed under her burden, seeks refuge with the Grandsire.
+- 1.65.42 (sim 0.808) — self-resonance: Earth lays her plea before Brahmā among the world guardians.
+- 1.65.43 (sim 0.818) — self-resonance: the Self-Born Parameṣṭhin had known Earth's mission beforehand.
+- 1.65.46 (sim 0.813) — self-resonance: Brahmā will commission all heaven's dwellers for Earth's relief and bids her rise.
+- 1.65.48 (sim 0.817) — self-resonance: Brahmā dismisses Earth and issues his command to all the gods.
+- 1.65.56 (sim 0.844) — self-resonance: Indra asks the Supreme Person to descend by a portion; Hari answers 'So be it!'
+- 1.36.21 (sim 0.815) — cross-echo: Brahmā's charge to Śeṣa to go beneath the Earth and uphold her.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.65.41–57)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). 1.65.48 and 1.65.57 are ka-vulgate-only cells with BORI markers inline.

@@ -375,8 +375,14 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (2 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.71.13 ↔ 1.70.58** (earlier) — "in Kāvya's belly I dwelt" answers the belly-voice of the extraction.
-- **1.71.16 ↔ 1.70.10** (earlier) — the Sañjīvinī whose absence broke the gods is cursed fruitless by the house it saved.
-- **1.71.20 ↔ 1.75.28** (later) — the teaching exception returns as the mechanism of Śukra's revenge on the gods.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.71.12 (sim 0.855) — self-resonance: "Kaca said: 'You ought not, O Devayānī, to urge me to an unlawful union; be gracious to me, O fair-browed and auspicious one, you who are even more venerable than my guru.'"
+- 1.71.17 (sim 0.843) — self-resonance: "Kaca said: 'It is solely because you are my guru's daughter that I decline you, not from any fault in you — and I am not permitted by my guru; curse me thus if you will.'"
+- 1.71.8 (sim 0.833) — self-resonance: "'Just as your father Śukra, my guru, is always to be honored by me, so too are you, O Devayānī; you ought not to speak to me thus.'"
+- 1.71.16 (sim 0.833) — self-resonance: "Devayānī said: 'If, though entreated by me for the sake of dharma and love, you reject me, then, O Kaca, this lore of yours shall never attain fruition!'"
+- 1.71.1 (sim 0.831) — self-resonance: "Vaiśaṃpāyana said: When Kaca had completed his vow, been given leave by his preceptor, and was setting out for the abode of the thirty gods, Devayānī spoke these words to him."
+- 1.71.9 (sim 0.828) — self-resonance: "Devayānī said: 'You are the son of my father's preceptor's son, not a son of my own father; therefore, O best of the twice-born, you too are worthy of my worship and esteem.'"
+- 1.70.58 (sim 0.868) — cross-echo: "And Kaca too, O king, that great-souled and noble one, regaining consciousness by the power of the lore, yet fearful of his preceptor when summoned by the vidyā, spoke thus."

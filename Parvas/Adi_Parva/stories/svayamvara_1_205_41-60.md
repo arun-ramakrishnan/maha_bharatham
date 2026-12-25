@@ -404,8 +404,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.205.41 (opening of this range) ↔ 1.205.60 (close of this range) — the range's own arc.
-- 1.205.41 ↔ 1.205.41 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.205.36 (sim 0.851) — lead-in: when Śalya was felled by Bhīmasena and Karṇa stood apprehensive, supreme wonder arose among all the onlookers.
+- 1.205.58 (sim 0.829) — forward: for Brāhmaṇas must always be protected, even when at fault. Then, once we have discovered who these men are, we shall fight again gladly.
+- 1.19.8 (sim 0.844) — cross-echo: that mighty head of the Dānava, resembling a mountain peak, cut off by the discus.
+- 1.30.2 (sim 0.842) — cross-echo: having broken that mighty bough, smiling as he looked down upon it, he beheld the Vālakhilya sages hanging there upside down.
+- 1.86.13 (sim 0.837) — cross-echo: never should a non-brāhmaṇa live as a wretched beggar, nor his non-brāhmaṇa wife, the consort of a hero; how then could I ever do what was never done.
+- 1.75.39 (sim 0.836) — cross-echo: Devayānī said: father, this King Nāhuṣa grasped my hand when I was in peril — a hand never grasped by another before, whereby he freed me from fear.
+- 1.1.77 (sim 0.835) — cross-echo: the Blessed Sage likewise proclaimed the supreme majesty of Vāsudeva.

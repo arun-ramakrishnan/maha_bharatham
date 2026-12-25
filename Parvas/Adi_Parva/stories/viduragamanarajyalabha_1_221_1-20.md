@@ -402,7 +402,14 @@ missing_sk=[10, 11] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.221.1 (opening of this range) ↔ 1.221.20 (close of this range) — the range's own arc.
-- 1.221.1 ↔ 1.221.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): removed out-of-span theme citation and replaced with in-span evidence.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.221.1 (sim 0.871) — self-resonance: Karṇa said: Duryodhana, your judgment is not sound, in my opinion; the Pāṇḍavas cannot be subdued by stratagem, O enhancer of the Kurus!
+- 1.221.15 (sim 0.862) — self-resonance: before Vārṣṇeya arrives, leading the Yādava army to the Pāñcāla's palace for the sake of the Pāṇḍavas' kingdom!
+- 1.221.19 (sim 0.848) — self-resonance: therefore, with a mighty fourfold army, O king, let us crush Drupada swiftly and bring the Pāṇḍavas here!
+- 1.218.51 (sim 0.870) — cross-echo: then, when Karṇa was defeated and they beheld the Pāṇḍavas towering in might, great terror entered the Dhārtarāṣṭras.
+- 1.218.63 (sim 0.869) — cross-echo: all hailed the well-vowed Pāṇḍavas and praised the well-chosen bride; they declared Drupada and Dhṛṣṭadyumna Pārṣata fulfilled in their aim.
+- 1.217.1 (sim 0.864) — cross-echo: Vaiśampāyana said: then trusted spies brought news to the kings that the auspicious Draupadī had been won by the Pāṇḍavas as her husbands.
+- 1.215.4 (sim 0.860) — cross-echo: if this has indeed been ordained by Śaṅkara, whether it be dharma or adharma, no fault attaches to me; let these princes duly take her hand as they desire.

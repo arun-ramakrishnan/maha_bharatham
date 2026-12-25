@@ -253,8 +253,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.241.81 (opening of this range) ↔ 1.241.90 (close of this range) — the range's own arc.
-- 1.241.81 ↔ 1.241.81 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.241.90 (sim 0.830) — self-resonance: delighting then in fine dance, song, and instrumental music. Meanwhile, once the bull of the Daśārhas, wielder of the Śārṅga bow, had departed, Pārtha remained.
+- 1.241.82 (sim 0.827) — self-resonance: Vaiśampāyana said: having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettle-drums.
+- 1.241.57 (sim 0.812) — cross-echo: "Arjuna has come in the guise of an ascetic, deeply self-composed; entering the maiden quarters, he was joyfully worshiped by Bhadrā."
+- 1.203.23 (sim 0.833) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.
+- 1.144.24 (sim 0.832) — cross-echo: with Vyāsa's approval, that foremost of the mighty offered the ritual oblation, and had learned Brāhmaṇas well-versed in mantras perform auspicious rites.

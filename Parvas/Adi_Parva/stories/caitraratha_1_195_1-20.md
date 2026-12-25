@@ -300,10 +300,12 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Aurva vv.1–20) into distinct restatements.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+- 1.195.8 (sim 0.860) — self-resonance: by that very name, 'Aurva,' that foremost of brahmin-seers became famous throughout the worlds, because he was born by splitting open his mother's thigh.
+- 1.195.1 (sim 0.848) — self-resonance: the brahmin woman said: "I have not taken away your eyesight, my sons, nor am I filled with anger; it is surely this thigh-born Bhārgava who is enraged."
+- 1.195.6 (sim 0.816) — self-resonance: "'Entreat this very Aurva, my noble son; pleased by your humble prostration, he will restore your eyesight to you, O exiled sages.'"
+- 1.194.23 (sim 0.844) — cross-echo: within one of her thighs, that lovely-thighed lady, for the continuance of her husband's line. Discovering that embryo, another brahmin woman, overcome with rage, spoke.
+- 1.115.31 (sim 0.864) — cross-echo: then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor, unto whom were born five sons.

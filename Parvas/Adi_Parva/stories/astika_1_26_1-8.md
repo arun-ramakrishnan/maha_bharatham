@@ -208,8 +208,12 @@ KM 1.26 is the short narrative bridge between Kadrū's hymn (KM/BORI 1.21 region
 
 verse 1 कद्वा→कद्र्वा; 2 वर्षध्म→वर्षध्वं and विद्युदुळ्वलाः→विद्युदुज्ज्वलाः; 3 सुमहाद्धुतैः→सुमहाद्भुतैः; 4 सृजद्धिरतुलं→सृजद्भिरतुलं; 5 तैमेंघैः→तैर्मेघैः. Each is a non-word or print artifact whose intended reading is given by the italicised gloss in the English cell. Also recorded: the OCR markdown's Sanskrit for verse 1 was lost to page-misalignment; the store's cell is intact and is the blockquote's source. Kept: verse 6's locative वासवे ("when Vāsava rains") — grammatical, not a garble.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.26.6 ↔ 1.120.10** ( _sim 0.807_ ) — "the Sun god, making his path through the midst of the clouds, descended and stood before that broad-eyed maiden Pṛthā" — the Sun and the cloud-host recur in Kuntī's conception-scene: the sky that hides the Sun here becomes the route by which another sun takes a human form.
-- **1.26.6 ↔ 1.205.65** ( _sim 0.797_ ) — "like the moon and sun risen free of clouds on a full-moon night" — the inverse image: moon and sun _hidden_ here, _unclouded_ there; two chapters measure joy by the visibility of the lights.
-Bulk-judge fix (2026-12-23): removed out-of-span 1.25.6 paraphrase and citation per round-1 findings.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.26.7 (sim 0.875) — self-resonance: the earth too was filled on every side with water, and cool, stainless water reached all the quarters, gladdening every creature.
+- 1.26.1 (sim 0.857) — self-resonance: Sauti said: thus praised then by Kadrū, the Blessed Lord drawn by bay steeds overspread the sky with his illusion of rain-clouds.
+- 1.26.2 (sim 0.838) — self-resonance: he commanded the clouds: "Pour forth auspicious nectar-like rain!" Blazing with light, they obeyed the Lord's command.
+- 1.3.131 (sim 0.859) — cross-echo: there he praised those Nāgas with these verses: "Those serpents whose king is Airāvata, radiant in battle-assemblies, I praise with joined palms."
+- 1.25.15 (sim 0.850) — cross-echo: "Thou art the supreme Earth with her mountains and forests, and likewise the darkness-free Sky with the sun and moon illumining it."

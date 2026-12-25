@@ -451,7 +451,13 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.138.16–17 (nectar speech; fed by his own hand unknowing) ↔ 1.137.48 (eating even that, digested disorderless — the feeding's failure foretold).
-- 1.138.2 (cast asleep into spiked water) ↔ 1.137.31 (opening-watcher against high-souled Bhīma — the resolve from which this council descends).
-- 1.138.9 (lions entering a mountain cave) ↔ 1.18.16 (Asuras clinging to Vāsuki's front hurled the serpent's head down again and again — serpents and violence at the cave-mouth of myth).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.138.3 (sim 0.875) — self-resonance: "Then, O Bhārata, for the sake of water-sports, he caused a pleasure-pavilion to be built, having chosen a certain spot on the bank at Pramāṇakoṭi."
+- 1.138.23 (sim 0.854) — forward-echo: "Then Duryodhana himself bound Bhīma with cords of creepers, and swiftly planted sharp spikes in the water a span apart."
+- 1.138.1 (sim 0.834) — self-resonance: "Vaiśampāyana said: Then those led by Duryodhana took counsel together: 'Vṛkodara is full of vigor, valorous, and firmly established in mighty heroism.'"
+- 1.138.20 (sim 0.828) — self-resonance: "Those heroes chose to stay in the pleasure-pavilions themselves; but mighty Bhīma, having eaten, exerted himself excessively in the water."
+- 1.248.17 (sim 0.874) — cross-echo: "Vaiśampāyana said: Taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends."
+- 1.227.82 (sim 0.858) — cross-echo: "Thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman."

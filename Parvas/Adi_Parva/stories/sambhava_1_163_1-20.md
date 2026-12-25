@@ -320,9 +320,14 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on ऊरुवेगसमीरितम् वनं सवृक्षविटपं व्याघूर्णितमिवाभवत्, ताक्ष्यमारुतरंहसः भीमस्य पाण्डुपुत्राणां मूच्छेव समजायत, अन्यो रथो न मेऽस्तीह भीमसेनादृते भुवि (parva 1, topk 5); self-hits ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *thigh-gale march:* none found in top-k probes; arc-forward context ignored: 1.163.1–5 (the superhuman march), 1.166.x (Hidimba flight-night — the Vāyu-line's next service).
-  - *Kuntī's "protectorless" speech:* none found in top-k probes; arc-forward context ignored: 1.163.13–16 (the mother's voice), 1.162.49 (Bhīṣma's "lodged grief" — the same mother).
-  - *the banyan shelter:* none found in top-k probes; arc-forward context ignored: 1.163.19–20 (shade found), 1.163.26–28 (the sleepers and the ghosts).
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 10 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.163.1 (sim 0.863) — self-resonance: Vaiśampāyana said: as Bhīma strode forth, the forest with all its trees and branches seemed to reel and whirl, driven by the rush of wind from his thighs.
+- 1.163.5 (sim 0.816) — self-resonance: such was the speed of Bhīma — swift as Garuḍa and the Wind — that the sons of Pāṇḍu almost fell into a swoon as he bore them onward.
+- 1.163.7 (sim 0.800) — self-resonance: with great effort Bhīma carried his delicate, illustrious mother upon his back over steep embankments and rugged, uneven ground.
+- 1.163.8 (sim 0.801) — self-resonance: by evening, O bull of the Bharatas, he reached a terrible stretch of forest scant in roots, fruits, and water, teeming with fierce birds and beasts.
+- 1.163.9 (sim 0.810) — self-resonance: twilight fell dreadful and menacing; wild beasts and birds grew ferocious, and every quarter of the sky was shrouded in darkness by violent, unseasonable storms.
+- 1.163.11 (sim 0.834) — self-resonance: tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further.
+- 1.163.46 (sim 0.820) — self-resonance: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?

@@ -448,6 +448,14 @@ missing_sk=[12] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.106.1 (who is Āpava? what was the Vasus' transgression?) ↔ 1.105.12 (Gaṅgā: the pact fulfilled, dwelling ended — the revelation that prompts these questions, next chapter back) and 1.63.50 (Śantanu married Gaṅgā Bhāgīrathī; Devavrata-Bhīṣma born to her — the saved eighth son's future name, toward which this whole inquiry bends).
-- 1.106.5 (Vasiṣṭha renowned also as Āpava) ↔ 1.105.14–17 (the Vasus freed from Āpava's curse by Gaṅgā's drownings — the revelation this chapter unpacks).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.106.1 (sim 0.852) — self-resonance: Śantanu said: who indeed is this Āpava, and what was the transgression of the Vasus, O auspicious and fair-faced lady.
+- 1.106.3 (sim 0.835) — self-resonance: the Vasus are indeed lords of the entire universe; how then did they come to be born among men? Tell me this, O Jāhnavī.
+- 1.106.9 (sim 0.837) — self-resonance: for the welfare of the world — an incomparable cow yielding every desire. That righteous son of Varuṇa obtained her as his sacrificial cow.
+- 1.106.18 (sim 0.830) — self-resonance: spoke to that goddess, praising her beauty and virtues: this supreme, dark-eyed cow belongs to the son of Varuṇa.
+- 1.126.12 (sim 0.860) — cross-echo: Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon. She chose for herself a hundred sons equal to her husband.
+- 1.121.2 (sim 0.858) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows.
+- 1.67.67 (sim 0.853) — cross-echo: likewise, O king, Surabhi bore two daughters: Rohiṇī — blessings upon you — and the renowned Gandharvī.

@@ -414,8 +414,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.246.1 (opening of this range) ↔ 1.246.20 (close of this range) — the range's own arc.
-- 1.246.1 ↔ 1.246.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.246.17 (sim 0.862) — self-resonance: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, "So be it!" Then Draupadī embraced the fair-faced daughter of the Vṛṣṇis.
+- 1.246.1 (sim 0.828) — self-resonance: Vaiśampāyana said: at a distance of one krośa from the city lay a lovely cowherd station belonging to Pārtha; going there, Bībhatsu halted with the Yadu maiden.
+- 1.246.8 (sim 0.828) — self-resonance: "let them all come and accompany Bhadrā as she goes into the noble city of Indraprastha to behold the illustrious Kṛṣṇā [Draupadī]!"
+- 1.246.31 (sim 0.815) — forward-echo: that serene, ever-honourable Subhadrā, enhancer of joy and sister of Kṛṣṇa, the Pāṇḍavas regarded as the goddess Śrī herself in visible form.
+- 1.227.82 (sim 0.840) — cross-echo: thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman.
+- 1.237.26 (sim 0.826) — cross-echo: on her he had begotten a son, the royal Babhruvāhana; beholding him, the Pāṇḍava addressed King Citravāhana, O monarch: 'Accept Babhruvāhana as the bride-price for Citrāṅgadā'.
+- 1.245.18 (sim 0.823) — cross-echo: having spoken thus to his beloved, the mighty Pārtha turned his chariot around; seeing him turn back, Subhadrā was seized with terror.

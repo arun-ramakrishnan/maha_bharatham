@@ -413,7 +413,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.226.21 (opening of this range) ↔ 1.226.40 (close of this range) — the range's own arc.
-- 1.226.21 ↔ 1.226.21 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.226.21 (sim 0.877) — self-resonance: "Journeyed happily and leisurely toward the city named after the elephant. (Drupada bestowed elephants) adorned with golden girths and neck-chains, decked with golden goad-sticks."
+- 1.226.32 (sim 0.864) — self-resonance: "Surrounded by those heroes, the resplendent Mahārathas slowly entered the city of Hāstinapura. Hearing that the Pāṇḍavas had arrived, the citizens in eager curiosity assembled."
+- 1.226.36 (sim 0.836) — self-resonance: "The city seemed filled to overflowing with eager excitement, where those tigers among men — who had endured grief and sorrow, and who had earlier departed the city harassed — had returned."
+- 1.226.43 (sim 0.827) — forward-echo: "'That our heroic protectors, the sons of Kuntī, have returned! If we have ever given alms, offered sacrifice, or practiced austerity, by that merit may the Pāṇḍavas dwell here in welfare!'"
+- 1.246.17 (sim 0.856) — cross-echo: "She uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, 'So be it!'"
+- 1.219.21 (sim 0.851) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'"

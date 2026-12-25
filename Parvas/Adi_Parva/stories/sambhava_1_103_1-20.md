@@ -459,6 +459,14 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.103.12 (become my daughter-in-law, son-for I choose you) ↔ sana hit 1.103.12 (self-echo: this range's own betrothal the query retrieves first).
-- 1.103.10–12 (right-thigh kin-seat; daughter-in-law chosen) ↔ 1.105.12 (pact end declared at the son's questioning — the terms cashed at price).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.103.1 (sim 0.859) — self-resonance: Vaiśampāyana said: thereafter King Pratīpa, ever devoted to the welfare of all beings, sat for many years at Gaṅgādvāra, engaged in silent prayer.
+- 1.103.3 (sim 0.825) — self-resonance: while the royal sage was engaged in Vedic recitation, that high-minded, fair-faced goddess of celestial beauty seated herself upon his right thigh.
+- 1.103.4 (sim 0.835) — self-resonance: king Pratīpa, foremost of eloquent speakers and knower of the true essence of settled dharma, spoke to that illustrious lady.
+- 1.103.6 (sim 0.832) — self-resonance: Pratīpa said: O fair-complexioned one, I never approach another man's wife out of desire, nor a woman of an incompatible class, O auspicious one.
+- 1.103.33 (sim 0.831) — forward: that wise King Śantanu, equal in splendor to the king of the gods, became esteemed by the entire world as a speaker of truth.
+- 1.103.56 (sim 0.840) — forward: and she too, the graceful lady, upon beholding that king of great splendor roaming there, felt affection well up within her heart.
+- 1.121.2 (sim 0.870) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows.

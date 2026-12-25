@@ -375,6 +375,15 @@ The parva continues into “The wise man stays vigilant before the hour of crisi
 
 The Sanskrit is quoted verbatim from store257.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.257.2 (1.222.1), 1.257.3 (1.222.2), 1.257.5 (1.222.4), 1.257.12 (1.222.11); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.257.1 (sim 0.832) — self-resonance: Jaritā tells her sons a hawk seized the mouse darting from the burrow and flew away, so there is no danger.
+- 1.257.4 (sim 0.825) — self-resonance: the chicks answer that an uncertain death beats a certain one and bid their mother roam the sky for other noble sons.
+- 1.257.5 (sim 0.808) — self-resonance: Jaritā insists she saw with her own eyes the foremost of birds snatch the mouse from the burrow.
+- 1.257.10 (sim 0.802) — self-resonance: the Śārṅgakas decline to enter the hole without certain knowledge of the hawk's deed.
+- 1.257.11 (sim 0.831) — self-resonance: Jaritā repeats her certainty and tells her sons to do as she says.
+- 1.29.6 (sim 0.826) — cross-echo: the King of Birds spreading his wings, swift as thought, another swift raptor in the epic's bird lore.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.257.1–18)
 
 Range 1.257.1–18 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

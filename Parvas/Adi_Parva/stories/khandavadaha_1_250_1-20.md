@@ -394,6 +394,15 @@ The parva continues into “Whatever is to be achieved by human valour” — th
 
 The Sanskrit is quoted verbatim from store250.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.250.7 (sim 0.824) — self-resonance: Brahmā tells Agni how to consume the Khāṇḍava forest this very day with Indra looking on.
+- 1.249.11 (sim 0.829) — lead-in: the two weapon-masters warding off water streams and fleeing creatures, prompting Janamejaya's question.
+- 1.251.33 (sim 0.829) — forward: the call to surround the forest on every side and blaze forth against Indra's hosts.
+- 1.254.4 (sim 0.831) — cross-echo: creatures beholding the forest burning on every side and Kṛṣṇa with weapon upraised.
+- 1.24.15 (sim 0.829) — cross-echo: gods and sages asking the Grandsire about the mighty blaze.
+- [khandavadaha_1_253_1-20.md](khandavadaha_1_253_1-20.md) § Storyline (katha sim 0.907) — forward: Arjuna checking Indra's downpour with arrows as the burning unfolds.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.250.1–20)
 
 Range 1.250.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

@@ -304,9 +304,13 @@ Probes (2): "एतच्छुत्वा सुसंहृष्टो ध�
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.182.15 (कालो हि दुरतिक्रमः — Time insurmountable) ↔ 1.1.276–277 (कालः सुप्तेषु जागर्ति कालो हि दुरतिक्रमः; all things past, future, present are kāla-nirmitān — fashioned by Time) — the identical duratikrama formula in the frame-dialogue, spoken to the other deceived father (Dhṛtarāṣṭra) as consolation where Drupada speaks it as despair (lex hit, exact phrase recurrence).
-- 1.182.2 (the heinous plot of the Dhārtarāṣṭras) ↔ 1.1.77 (the Blessed Sage proclaimed the Pāṇḍavas' truthfulness and the wicked conduct of the sons of Dhṛtarāṣṭra — lex hit) — the epic's opening verdict is the same one the Brāhmaṇas' report delivers to Pañcāla.
-- No further hits in top-k probes beyond noise and the probe's self-match (1.182.5).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,arjuna.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.182.1 (sim 0.851) — self-resonance: "The Brāhmaṇa said: Having heard what transpired at the house of lac, Brāhmaṇas of strict vows approached Drupada, the king of Pañcāla, and spoke these words."
+- 1.182.2 (sim 0.821) — self-resonance: "'Taking counsel together with their ministers, the sons of Dhṛtarāṣṭra devised a most heinous plot for the destruction of the Pāṇḍavas.'"
+- 1.182.3 (sim 0.814) — self-resonance: "Dispatched by Duryodhana, the well-known Purocana went to Vāraṇāvata and constructed a great house of lac."
+- 1.160.14 (sim 0.841) — cross-echo: "Bhīma set fire to the place where Purocana lay sleeping; next the son of Pāṇḍu ignited the very doorway of the lacquer house."
+- 1.138.23 (sim 0.841) — cross-echo: "Then Duryodhana himself bound Bhīma with cords of creepers, and swiftly planted sharp spikes in the water a span apart."
+- 1.2.112 (sim 0.842) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded onwards."

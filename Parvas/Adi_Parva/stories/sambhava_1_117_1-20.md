@@ -442,8 +442,14 @@ Repair: (1,117,15) whole-cell restored from slice even_2082-2096 via helpers/fix
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.117.12 (grass-stalks thrust into little insects' tails) ↔ 1.117.19 (Dharma born in a śūdra womb in Vidura's form — the sentence and its execution in one range).
-- 1.117.17–19 (born mortal in a śūdra womb; Dharma as Vidura) ↔ 1.2.100 (the birth of Dharma among mortals, born of the curse of Aṇīmāṇḍavya — the frame's own index entry).
-- 1.117.6–7 (stake cut at base; wandering with barb lodged) ↔ 1.116.17 (the great soul atop the stake's point, drawing sages near — the impalement this range relieves).
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.117.1 (sim 0.903) — self-resonance: Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in austerity.
+- 1.117.5 (sim 0.853) — self-resonance: Vaiśampāyana said: addressed thus by the king, the sage showed him grace; and when the sage had granted his pardon, the king had him lowered.
+- 1.40.22 (sim 0.871) — cross-echo: he spoke nothing unto him, neither good nor ill. Casting off his anger and filled with remorse.
+- 1.163.46 (sim 0.864) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.50.21 (sim 0.863) — cross-echo: Takṣaka said: why do you wish to revive one bitten by me? I am that Takṣaka, O Brāhmaṇa — behold my wondrous might.
+- 1.107.62 (sim 0.862) — cross-echo: all is well with you on every side, and all kings are obedient to your will; why then do you grieve incessantly here in sorrow?
+- 1.50.32 (sim 0.859) — cross-echo: having heard this humiliation of the king and also of this sage Udaṅka [Uttaṅka], O best of men, ordain whatever should follow.

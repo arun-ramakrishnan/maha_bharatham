@@ -361,6 +361,15 @@ The parva continues into “those two foremost of chariot-warriors wrought a mig
 
 The Sanskrit is quoted verbatim from store251.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.251.28 (1.216.24); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.251.33 (sim 0.824) — self-resonance: Kṛṣṇa and Arjuna urge Agni to surround the forest and blaze forth, promising aid against Indra.
+- 1.251.35 (sim 0.820) — self-resonance: addressed by the two heroes, the blessed Lord assumes his fiery form and burns the forest.
+- 1.249.11 (sim 0.846) — lead-in: their task of warding off water streams and fleeing creatures during the fire.
+- 1.23.11 (sim 0.862) — cross-echo: Agni's claim that Garuḍa equals him in fiery splendor.
+- [khandavadaha_1_255_21-36.md](khandavadaha_1_255_21-36.md) § Storyline (katha sim 0.925) — forward: Mandapāla beholding Agni approach to burn Khāṇḍava.
+- [khandavadaha_1_253_21-40.md](khandavadaha_1_253_21-40.md) § Storyline (katha sim 0.921) — forward: Garutmat swooping down upon Kṛṣṇa and the Pāṇḍava.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.251.21–38)
 
 Range 1.251.21–38 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

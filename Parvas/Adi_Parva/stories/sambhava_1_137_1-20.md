@@ -458,7 +458,13 @@ Repair: (1,137,5) and (1,137,15) whole cells restored from slices even_2434-2448
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.137.18 (one alone restrains one hundred and one) ↔ 1.1.228 (Bhīma was checked by no one whatsoever — the nursery arithmetic matured).
-- 1.137.22–23 (fruit, boys tumbling; bruised heads and chests) ↔ sana hit 1.137.23 (brothers fell tormented by Bhīmasena's limbs — the play's harvest one verse-cluster later).
-- 1.137.16–20 (play overwhelming) ↔ 1.2.211 (he was rescued by Bhīma — strength in its protective register).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.137.1 (sim 0.835) — self-resonance: "Vaiśaṃpāyana said: Then Vidura, Bhīṣma, Vyāsa, and King Dhṛtarāṣṭra, together with their kinsmen, offered Pāṇḍu's śrāddha filled with nectar-like svadhā oblations."
+- 1.121.2 (sim 0.863) — cross-echo: "Vaiśampāyana said: Endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja."
+- 1.2.143 (sim 0.861) — cross-echo: "When the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma."
+- 1.134.81 (sim 0.853) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"
+- 1.162.19 (sim 0.852) — cross-echo: "'In this plight, whatever beneficial rites I am able to have performed for the Pāṇḍavas and Kuntī — let all of that be done with abundant wealth!'"
+- 1.246.17 (sim 0.851) — cross-echo: "She uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, 'So be it!'"

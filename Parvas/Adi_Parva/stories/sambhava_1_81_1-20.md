@@ -375,8 +375,12 @@ KM ch 81 ↔ BORI CE ch 82 (1.81.4 = BORI CE 1.82.1–3; 1.81.14–15 Kumbhakona
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.81.15 ↔ 1.73.6–7** — the unangry superior to the wrathful: the non-angry man's sacrifice, austerity, and charity bear fruit, the wrathful's do not (sana_query).
-- **1.81.20 ↔ 1.73.24–26** — word-arrows striking vital spots: a weapon's cut heals, but the wound of harsh speech never heals while embodied (sana_query).
-- **1.81.16 ↔ 1.73.4** — casting off anger through forbearance, as a serpent sheds its slough (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.81.3 (sim 0.862) — self-resonance: once that noblest of monarchs, Yayāti, went to wait upon Śakra; and at the close of their converse there, the lord of earth was questioned by Śakra.
+- 1.81.5 (sim 0.837) — self-resonance: Yayāti said: "The entire realm lying between the Gaṅgā and the Yamunā is yours; you are king in the heart of the earth, while your brothers are rulers of the borderlands."
+- 1.81.1 (sim 0.834) — self-resonance: Vaiśampāyana said: having ascended to heaven, that foremost of kings dwelt in the celestial abode, honored by the Thirty gods, the Sādhyas, the Maruts, and the Vasus alike.
+- 1.81.2 (sim 0.833) — self-resonance: moving freely between the world of the gods and the realm of Brahmā, self-mastered and rich in merit, the protector of the earth abode there for a long age — so runs the sacred tradition.
+- 1.86.6 (sim 0.870) — cross-echo: Aṣṭaka said: "By whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant? Whence have you come, to which quarter are you bound, or do you have another [destination]?"

@@ -413,6 +413,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.227.21 (opening of this range) ↔ 1.227.40 (close of this range) — the range's own arc.
-- 1.227.21 ↔ 1.227.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.227.40 (sim 0.826) — self-resonance: "Like the great Indra, the king shone, beloved of all among the gods. The city [was] circumambulated then — the elephant-named [city] Hāstinapura [afterwards]."
+- 1.227.17 (sim 0.829) — lead-in: "'By Arjuna, by Pārtha protected are you — thunderbolt-wielding [one] by guarded gods as even. Kingdom half receive, Khāṇḍavaprastha enter — approves Keśava if this.'"
+- 1.227.12 (sim 0.827) — lead-in: Dhṛtarāṣṭra said: "'O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu, and the world was protected by Pāṇḍu. Acting under my command...'"
+- 1.227.58 (sim 0.825) — cross-echo: Vaiśampāyana said: "On a sacred auspicious site, [the] great chariot-warriors performed the rites of peace, propitiatory; then benediction traditional pronounced: 'Indraprastha be [prosperous].'"
+- 1.227.82 (sim 0.861) — cross-echo: "Thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman. Then Yudhiṣṭhira, son of Kuntī and sovereign of the Pauravas, acc[epted rule]."

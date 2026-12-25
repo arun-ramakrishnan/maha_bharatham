@@ -420,9 +420,12 @@ Range 1.86.1–20 (2026-12-13, helpers/render_extract.py). Store repairs landed 
 Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.86.2 (homeless mendicant first) ↔ 1.85.1, the previous arc's opening question on householder, mendicant, student, forest-dweller — the doctrine applied here was posed there.
-- 1.86.2 ↔ 1.124.36: even toward forest ascetics nothing unpleasant, 'how much less toward village-dwellers' — the village as the mendicant's proper field.
-- 1.86.12 (never lives by pratigraha) ↔ 1.87.3, where Vasumanas offers the worlds 'even for a blade of grass' if accepting a gift is tainted — the refusal's loophole is tried next chapter.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Śakra/guardians entries added; pending re-verification.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.86.6 (sim 0.876) — self-resonance: Aṣṭaka said: "By whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant? Whence have you come, to which quarter are you bound, or do you have another [destination]?"
+- 1.86.13 (sim 0.851) — self-resonance: "Never should a non-brāhmaṇa live as a wretched beggar, nor his non-brāhmaṇa wife, the consort of a hero; how then could I ever do what was never done before — even wishing to perform it, what [could I obtain]?"
+- 1.86.9 (sim 0.848) — self-resonance: Aṣṭaka said: "I ask you — do not plunge down the precipice! — whether worlds exist for me here, O prince, whether in the mid-air or established in heaven; for I hold you to be a knower of [the truth]."
+- 1.86.16 (sim 0.839) — self-resonance: Pratardana said: "Let me give them to you — do not plunge down the precipice! — may whatever worlds are mine become yours indeed; whether resting in mid-air or in heaven, ascend them swiftly."
+- 1.83.12 (sim 0.844) — cross-echo: "'Having discerned the impermanence of pleasure and pain, why, O Aṣṭaka, should I yield to anguish? What could I do, and by doing what would I escape grief? Therefore, vigilant, I cast aside [despondency].'"

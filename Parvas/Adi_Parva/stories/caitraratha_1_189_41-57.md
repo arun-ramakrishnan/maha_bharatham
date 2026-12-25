@@ -289,8 +289,14 @@ Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR a
 - Store contamination: 1.189.44 cell appends 1.189.45 (_†_); 1.189.56 cell appends 1.189.57 (_†_). Disclosed in Recension Note; verses quoted separately.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The twelve-year symmetry and the city-of-the-dead simile are local to this adhyāya.
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.189.43 (sim 0.825) — self-resonance: thereafter, for twelve full years, the king reveled in the woods and groves upon that mountain in the company of his wife.
+- 1.189.44 (sim 0.858) — self-resonance: during those twelve years, O best of men, the thousand-eyed Indra did not send rain upon that king's city or throughout his kingdom, O Bhārata.
+- 1.189.51 (sim 0.843) — self-resonance: he brought that tiger among kings back to his capital together with Tapatī, O king, when the twelfth year had passed.
+- 1.189.52 (sim 0.818) — self-resonance: the very moment that tiger among kings re-entered his city, the thousand-eyed Lord poured down rain, bringing forth abundant crops.
+- 1.189.54 (sim 0.818) — self-resonance: thereafter, for twelve years, that lord of men performed sacrifices once more together with his wife Tapatī.
+- 1.79.41 (sim 0.855) — cross-echo: having bestowed the kingdom upon Pūru, that king, consecrated for forest life, departed from the city together with Brāhmaṇas and ascetics.
+- 1.96.51 (sim 0.854) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.

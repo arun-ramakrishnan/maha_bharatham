@@ -296,8 +296,14 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.148.5 (having seized Drupada, bring him here — that shall be my supreme gurudakṣiṇā) ↔ 1.44.10 (my debt to the preceptor, which shall be paid) — fee-debt language returning as capture-errand.
-- 1.148.18 (though on a single chariot, fancied many by the terrified Kauravas) ↔ 1.119.13 (stirring up the town, with a mighty roar, Karṇa descended to the contest) — arena acoustics recalled on campaign.
+### Embedding-confirmed resonances
 
-Ādi echo/field repair (2026-12-19): paraphrased 5 flagged What-happens lines into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.148.1 (sim 0.855) — self-resonance: Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra fully accomplished in the science of arms.
+- 1.148.3 (sim 0.835) — self-resonance: I desire that you together grant me my supreme fee. Thus addressed, all the pupils spoke to Droṇa: O revered master, what shall we give?
+- 1.148.4 (sim 0.828) — self-resonance: then, O lord of the earth, having summoned all his disciples without exception, the preceptor Droṇa urged them for the sake of his teacher's fee.
+- 1.148.5 (sim 0.835) — self-resonance: having seized Drupada, the king of the Pañcālas, in the forefront of battle, bring him here to me — blessings upon you!
+- 1.148.7 (sim 0.895) — self-resonance: then those bulls among men marched against the Pañcālas, striking them down, and began to crush the capital city of the mighty Drupada.
+- 1.148.66 (sim 0.824) — forward: Arjuna said: Drupada, best of kings, is a kinsman of the Kuru heroes; do not slaughter his army, O Bhīma! Let the preceptor's fee simply be delivered.
+- 1.148.69 (sim 0.832) — forward: beholding him with his pride broken, his wealth stripped away, and brought thus into his power, Droṇa called to mind their old enmity and spoke to Drupada.

@@ -96,6 +96,16 @@ Arjuna answers the downpour with an arrow-roof and the Vāyavya weapon.
 
 The Sanskrit is quoted verbatim from store252.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.252.21 (sim 0.900) — self-resonance: Indra, slayer of Namuci, fiercely angered by the blazing Fire, once more pours abundant water from huge storm-clouds.
+- 1.252.22 (sim 0.882) — self-resonance: tangled with tongues of flame and streams of rain, choked with smoke and lightning and roaring with thunder, the forest becomes terrifying to see.
+- 1.252.20 (sim 0.795) — prior-range echo: before reaching the ground, those torrents evaporated in the sky through Jātavedas' fiery energy, and no drop reached the fire.
+- 1.252.1 (sim 0.812) — prior-range echo: stationed in their two chariots on either side of the forest fire, the two foremost chariot-warriors wrought a mighty slaughter.
+- 1.249.82 (sim 0.815) — cross-echo: enraged elephants in hundreds and thousands drew up water in their trunks and sprayed it upon the Fire.
+- 1.18.29 (sim 0.817) — weather echo: masses of smoke turned into lightning-flashing cloud clusters and rained down on the toiling gods.
+- [astika_1_37_21-34.md](astika_1_37_21-34.md) § Story Analysis (katha lex) — thematic echo: rain becomes lightning-clouds to quench the kindled Fire-god with torrents.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.252.21–22)
 
 Range 1.252.21–22 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

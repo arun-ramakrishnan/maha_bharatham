@@ -305,15 +305,15 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 ### Recension Note
 Choice-passages (221–223: army, Śalya) and embassy-opening (224–226) are common inheritance; Prajāgara-night (227–230) order is stable in both recensions. Peace-mission and refusal (231–232) stand everywhere; inset-tales (233–234) cluster identically. Theophany and chariot-counsel (235–236) are undisputed; muster-close (237–240: report, gear, march, Ulūka) is common to all tellings.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.221 ↔ 1.2.222–223 — allegiance as purchase: Dhanañjaya takes the non-combatant counselor (221) as Suyodhana buys Śalya's pledge with feasts on the road (222–223) — both sides recruiting by gift.
-- 1.2.228 ↔ 1.2.229 — two night-teachers for one sleepless king: Vidura's wondrous wholesome words (228), then Sanatsujāta's unsurpassed adhyātma into grief (229).
-- 1.2.232 ↔ 1.2.236 — two refusals of one visitor: Duryodhana rejects peace "beneficial to both sides" (232) as Karṇa declines the chariot-counsel out of heroic pride (236).
-- 1.2.238 ↔ 1.2.239 — deliberation and march: the Pāṇḍavas ready all war-gear (238) as Hastināpura's columns go forth with their enumeration (239).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
----
-
+- 1.2.221 (sim 0.946) — self-resonance: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counselor.
+- 1.2.222 (sim 0.849) — self-resonance: and where Suyodhana, having deceived on the very road with lavish hospitality the king of Madra Śalya who was marching toward the Pāṇḍavas.
+- 1.2.224 (sim 0.847) — self-resonance: where that king Śalya narrated the Indravijaya with words of comfort, and the dispatch of the royal priest by the Pāṇḍavas to the Kauravas.
+- 1.2.208 (sim 0.831) — lead-in: where occurred the slaying by Vṛkodara Bhīma of the wicked-souled Kīcaka, whose mind was afflicted by lust, soliciting Pāñcālī.
+- 1.240.2 (sim 0.847) — cross-echo: Vaiśampāyana said: then in due course he came to the place of pilgrimage called Prabhāsa.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 221–223 choice-quarters, 227–230 night-counsel, 236 chariot-counsel regular); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

@@ -177,6 +177,16 @@ At the Gaṅgā she will meet Indra, and in 1.214 Vyāsa tells Drupada how the f
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells, and OCR spellings (नायों, सिन्द्रिशच, सिन्धिः, वर्धकी) are kept as stored. The [Kumbhakonam Vulgate only] placard marks recension divergence. No EN-only dagger verses.
 
+**Embedding-confirmed resonances:**
+
+- 1.213.21 (sim 0.839) — self-resonance: her legal objection that a third husband requires expiation, a fourth makes a woman fallen, and a fifth a harlot.
+- 1.213.23 (sim 0.810) — self-resonance: Maheśvara ruling that women of old were unrestrained, are purified monthly, and carry no dharma fault here.
+- 1.213.24 (sim 0.822) — self-resonance: her wish for mutual delight with all five and renewal of maidenhood at each union.
+- 1.213.25 (sim 0.811) — self-resonance: she won spiritual perfection by serving her husband, yet still yearned for enjoyment.
+- 1.213.26 (sim 0.839) — self-resonance: Rudra granting her both pleasure and perfection through yogic power, though they seldom abide together.
+- 1.213.29 (sim 0.818) — self-resonance: she circumambulates Rudra and sets out toward the three-path Gaṅgā on his errand.
+- [svayamvara_1_210_21-34.md](svayamvara_1_210_21-34.md) § Storyline (katha sim 0.878) — backward: the earlier dispute in which Yudhiṣṭhira and Drupada argue fivefold marriage as dharma or adharma.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.213.21–29)
 
 Range 1.213.21–29 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

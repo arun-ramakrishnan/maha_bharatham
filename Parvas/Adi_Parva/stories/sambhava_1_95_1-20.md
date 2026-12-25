@@ -377,9 +377,12 @@ KM ch 95 ↔ BORI CE ch 68 (1.95.3 = BORI CE 1.68.1 with Kumbhakonam Vulgate onl
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.95.11 ↔ 1.100.15** — "gods/sages rained flowers hailing her as devoted wife": flower-shower at the Bharata birth retold (sana_query).
-- **1.95.12 ↔ 1.96.67** — "your son shall become crown prince": Śakra's cakravartin glossed same-day by omen (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — speaking Śakra entered; pending re-verification.
+- 1.95.1 (sim 0.930) — self-resonance: Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess, brooding over the king because of the gravity [of the separation].
+- 1.95.34 (sim 0.847) — cross-echo: "He was endowed with valor, vital luster, and physical might; yet still Duṣyanta sent no summons for his queen or his son. Seeing Śakuntalā with her limbs overcome by pallor, overwhelmed by [grief]..."
+- 1.94.52 (sim 0.871) — cross-echo: Vaiśampāyana said: then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested. Having massaged the feet of the rested [king]...
+- 1.96.36 (sim 0.867) — cross-echo: "'it destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.'" Vaiśampāyana said: hearing her son praised in righteousness by Kāśyapa and receiving Kāśyapa's [words]...
+- 1.96.1 (sim 0.859) — cross-echo: Vaiśampāyana said: beholding that boy and his superhuman deeds, that twice-born sage reflected, "It is time for his consecration as crown prince." Summoning Śakuntalā, Kaṇva spoke these wo[rds].

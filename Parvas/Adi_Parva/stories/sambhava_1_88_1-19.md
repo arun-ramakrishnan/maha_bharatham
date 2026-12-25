@@ -366,10 +366,14 @@ KM ch 88 ↔ BORI CE ch 89 (1.88.3 Kumbhakonam Vulgate only); no BORI CE diverge
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.88.18–19 ↔ 1.101.7** — "King Bharata, son of Duṣyanta and Śakuntalā… mighty fame of the Bhārata lineage spread far and wide": the same closing verse restated (sana_query).
-- **1.88.18 ↔ 1.2.96** — "Unto Śakuntalā by Duṣyanta was born Bharata, by whose name this Bhārata dynasty became renowned": the birth that names the people (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Bharata/Śakuntalā/Lakṣaṇā/Pravīra entries + grouped line added; pending re-verification.
-Bulk-judge fix (2026-12-23): added Bhīma study (1.88.17); corrected Lakṣaṇā to Janamejaya's mother (v18).
+- 1.88.17 (sim 0.858) — self-resonance: "Duṣyanta, Śūra and Bhīma, Pravasu, and Vasu as well; foremost among them was King Duṣyanta, invincible in battle. From Duṣyanta by Lakṣaṇā was born Janamejaya."
+- 1.88.1 (sim 0.855) — self-resonance: "Janamejaya said: 'Tell me of Yayāti's son Pūru, foremost of upholders of Dharma, and in due succession of all the others who multiplied the dynasty of Pūru.'"
+- 1.88.4 (sim 0.839) — self-resonance: "To Pūru by Pauṣṭī were born three great chariot-warriors — Pravīra, Īśvara, and Raudrāśva; of them, Pravīra became the perpetuator of the line."
+- 1.88.6 (sim 0.838) — self-resonance: "Śakta, Saṃhanana, and Vāgmī — the three sons of Sauvīrī — were born to Manasyu, all of them heroic great chariot-warriors."
+- 1.88.3 (sim 0.830) — self-resonance: "Vaiśampāyana said: 'Pūru, that tiger among kings, stood ever steadfast in Dharma upon his throne just like his father, O king, equal to Śakra in prowess.'"
+- 1.88.2 (sim 0.825) — self-resonance: "'Recount once more in full detail, O best of twice-born sages, how King Bharata arose in the line alongside Duṣyanta's son Janamejaya.'"
+- 1.121.2 (sim 0.865) — cross-echo: "Vaiśampāyana said: Endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja."

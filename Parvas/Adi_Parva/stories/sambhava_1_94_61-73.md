@@ -310,11 +310,14 @@ Range 1.94.61–73 (2026-12-13, helpers/render_extract.py). No store repairs kno
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.94.62 (gāndharva declared highest for a Kṣatriya) ↔ 1.94.4: Duṣyanta's own earlier courtship formula, ‘among all forms of marriage the Gāndharva is declared the highest’ — father's doctrine ratifies suitor's plea.
-- 1.94.62 ↔ 1.188.19: ‘Unite with me by the Gāndharva rite… the Gāndharva is declared the highest’ — the same verse-formula recurs as the epic's standard union-offer.
-- 1.94.65 (enjoy the whole ocean-rimmed earth) ↔ 1.65.13: the Kṣatriya order ruling the ocean-bordered earth — the son's prophesied extent matches the order's remembered extent.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): PASS with nits — stale STOP-held production notes updated to past tense.
-Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens lines into distinct restatements.
-Bulk-judge fix (2026-12-23): added Duṣyanta study (vv63, 68); removed previous-span 1.94.52 citation and pipeline meta remark from Story Analysis.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.94.52 (sim 0.860) — lead-in: "Vaiśampāyana said: Then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested."
+- 1.94.36 (sim 0.834) — lead-in: "Having reassured her, he set out and said again and again: 'I shall dispatch for your sake a fourfold royal escort, accompanied by elders learned in the threefold Veda.'"
+- 1.94.72 (sim 0.832) — self-resonance: "Kaṇva said: 'From this day onward you are the queen of the great-souled Duṣyanta; uphold faithfully the conduct of devoted wives.'"
+- 1.94.62 (sim 0.831) — self-resonance: "For a Kṣatriya, the gāndharva marriage is declared the highest: a union of a desiring woman with a desiring man, even without mantras, is declared the best."
+- 1.94.46 (sim 0.827) — lead-in: "Then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father."
+- 1.94.31 (sim 0.822) — lead-in: "In a manner worthy of you, O fair-hipped one — what you deem fitting, that I promise you.' Having spoken thus to that maiden of faultless gait, he summoned his royal priest."
+- 1.134.81 (sim 0.850) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"

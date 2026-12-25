@@ -166,8 +166,13 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.73.25 ↔ 1.73.1** (same adhyāya) — the unhealable speech-wound answers the titikṣā thesis: endurance is prescribed for insults precisely because they cannot be unspoken.
-- **1.73.26 ↔ 12.329.44** (later) — arrow- and axe-wounds healing while speech-wounds do not is restated in the Śānti wound-doctrines.
-- **1.73.21 ↔ 1.72.41** (earlier) — the churned heart replays the report Ghūrṇikā delivered: the words still work in the chest.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.73.22 (sim 0.889) — self-resonance: "Nothing, I deem, is harder to endure even in all the three worlds than when one of diminished fortune must wait upon a rival's blazing splendor."
+- 1.73.25 (sim 0.833) — self-resonance: "What is severed by weapons heals, and what is burned by fire heals; but a wound dealt by speech never heals as long as embodied beings live."
+- 1.73.26 (sim 0.831) — self-resonance: "What is pierced by arrows heals, and a forest felled by an axe grows back; yet a loathsome wound inflicted by harsh speech never heals."
+- 1.73.21 (sim 0.820) — self-resonance: "The dreadful, harsh speech of Vṛṣaparvan's daughter churns my heart as one seeking fire churns the kindling-wood."
+- 1.73.24 (sim 0.816) — self-resonance: "Harsh words issue from the mouth, struck by which a person grieves day and night; they pierce another's very vital spots — therefore a wise man should never loose them."
+- 1.73.12 (sim 0.816) — lead-in: "Devayānī said: 'Even though I am young, father, I know the distinction among dharmas here, and I know the relative strength and weakness in non-anger and in harsh abuse.'"

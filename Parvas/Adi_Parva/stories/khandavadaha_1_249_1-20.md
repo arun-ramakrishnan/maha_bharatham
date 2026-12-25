@@ -371,6 +371,16 @@ Janamejaya’s question (12–14) marks the narrative’s reflexive shift: the l
 
 The Sanskrit is quoted verbatim from store249.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.249.5 (1.215.1), 1.249.12 (marker); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.249.5 (sim 0.833) — self-resonance: the beggar reveals himself as Pāvaka, Fire, and asks for food befitting his nature.
+- 1.249.11 (sim 0.867) — self-resonance: he chooses the two foremost masters of weapons to ward off the water and the creatures trying to flee.
+- 1.249.12 (sim 0.848) — self-resonance: Janamejaya asks why Agni desired to burn Khāṇḍava, guarded by Mahendra and filled with creatures.
+- 1.250.7 (sim 0.854) — forward: Brahmā explains how Agni shall consume Khāṇḍava that very day even with Śacī's lord looking on.
+- 1.250.10 (sim 0.850) — forward: Brahmā tells him to beg the heroes' assistance so he may burn the forest despite the gods' guard.
+- 1.1.174 (sim 0.855) — cross-echo: the later report that Arjuna's celestial shafts repelled Indra's rain and Agni was satiated in Khāṇḍava.
+- [pauloma_1_7_1-20.md](pauloma_1_7_1-20.md) § Storyline (katha sim 0.856) — cross-echo: the cursed Agni answering Bhṛgu with a defense of his dharma, background to this insatiable Fire.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.249.1–20)
 
 Range 1.249.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

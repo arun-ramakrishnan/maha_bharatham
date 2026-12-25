@@ -446,10 +446,15 @@ The psychology is precise: the king's despair is answered not by argument but by
 
 All of 241–260 are BORI CE-attested (with partial attestations at 246, 249–251, 254). The roll of kings is one of the most stable passages in the chapter.
 
-**Embedding-confirmed resonances:** 1.1.256 (Nārada consoles Śvaitya, scorched by grief for his son) ↔ 1.227.42 (Dhṛtarāṣṭra, perceiving his sons' distress, speaks) — both seat grief in a father watching his sons. (The earlier labels "sanjaya consoles king" → 1.128.31 and "dhritarashtra laments" → 1.129.8 failed store verification — those verses are Śvetaketu defending his mother and Mādrī invoking Dharma — so the pair was replaced.)
+### Embedding-confirmed resonances
 
----
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.1.241 (sim 0.831) — self-resonance: pitiable is Gāndhārī, stripped of sons and grandsons, together with her daughter-in-law and widowed kin bereft of fortune and refuge.
+- 1.1.256 (sim 0.808) — self-resonance: thus these twenty-four kings were recounted of old by the divine sage Nārada unto Śveta, and the number of the slain was told in full.
+- 1.1.236 (sim 0.805) — self-resonance: when I heard of the sleeping Pāñcālas and sons of Draupadī slain by Droṇa's son and his companions — a loathsome and infamous deed.
+- 1.126.12 (sim 0.845) — cross-echo: Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon. She chose for herself a hundred sons equal to her husband.
+- 1.119.21 (sim 0.833) — cross-echo: gratifying all those elders through her conduct, wholly devoted to her husband, that woman of noble vows never even uttered the names of other men.
 ### Pipeline Note
 
 Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).

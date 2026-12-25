@@ -352,6 +352,16 @@ The parva continues into “I myself petitioned the Fire-god for your deliveranc
 
 The Sanskrit is quoted verbatim from store259.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 31 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.259.29 (1.224.23); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.259.21 (sim 0.819) — self-resonance: Jaritā, yearning for her sons, speaks tenderly and goes up to each crying little son one by one.
+- 1.259.23 (sim 0.819) — self-resonance: Mandapāla arrives suddenly, yet none of the sons greets or welcomes him, out of respect for his seniority as father and his austerity.
+- 1.259.25 (sim 0.790) — self-resonance: the great ascetic Gautama greets the boys, embraces them, kisses their crowns, and calls his sons to himself.
+- 1.259.28 (sim 0.806) — self-resonance: Mandapāla asks why they do not answer him in such distress and gently touches her.
+- 1.259.2 (sim 0.795) — lead-in: tormented for his sons' sake, he asks Lapitā how his little sons can flee to safety.
+- 1.134.81 (sim 0.821) — cross-echo: the charge to be ever vigilant over the boys, “beyond this, I see no other counsel for your good”.
+- [khandavadaha_1_255_21-36.md](khandavadaha_1_255_21-36.md) § Storyline (katha sim 0.883) — prior-range lead-in: Mandapāla beholds Agni approaching to burn down Khāṇḍava and discerns his resolve.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.259.21–37)
 
 Range 1.259.21–37 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[]

@@ -375,8 +375,12 @@ missing_sk=[11] is a slice-marker gap only (marker ११ misread on its PDF pag
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.70.1 ↔ 1.69.3** (earlier) — the question that opens Kaca's episode answers 1.69's closing enumeration of Yayāti's marriages.
-- **1.70.10 ↔ 1.70.35** (later) — the Sañjīvinī named in despair here is applied by Śukra to raise Kaca later in the adhyāya.
-- **1.70.19 ↔ 1.1.95** (earlier) — Kaca's self-pedigree recites the Āṅgirasa line the frame genealogy established.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.70.2 (sim 0.865) — self-resonance: "'I wish to hear this in full detail, O ascetic rich in penance; recount to me in due order, one by one, the royal founders of our lineage.'" Vaiśampāyana said: "'Yayāti was a king [radiant as the lord of the gods]...'"
+- 1.70.3 (sim 0.842) — self-resonance: "'Yayāti was a king radiant as the lord of the gods; of old, both Śukra and Vṛṣaparvan chose him [as son-in-law].'"
+- 1.70.1 (sim 0.835) — self-resonance: "'Our ancestor Yayāti, tenth in descent from Prajāpati — how did he obtain the exceedingly rare daughter of Śukra?'"
+- 1.70.16 (sim 0.838) — self-resonance: "'By good character, courtesy, sweetness, right conduct, and self-restraint — once Devayānī is pleased, you shall surely obtain that lore.'" Vaiśampāyana said: "'Saying "So be it," [he set out].'"
+- 1.75.13 (sim 0.856) — cross-echo: Yayāti said: "How is it that this fair-complexioned maiden, the lovely-browed daughter of the Asura king, is your companion and maid? Great indeed is my curiosity! Neither goddess nor Gandharva [is she]."

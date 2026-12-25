@@ -418,8 +418,12 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.244.1 (opening of this range) ↔ 1.244.20 (close of this range) — the range's own arc.
-- 1.244.1 ↔ 1.244.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.244.1 (sim 0.875) — self-resonance: Vaiśampāyana said: by the command of the lord of men, the mighty Vipṛthuśravas was stationed permanently with a great army on Mount Raivataka.
+- 1.244.3 (sim 0.835) — self-resonance: learning of the Pāṇḍava's departure and hearing the commotion within the city, Vipṛthuśravas marched forth and urged his own host forward.
+- 1.245.13 (sim 0.858) — cross-echo: "your fame would perish in an instant; whereas in conciliation there is no defeat! My father's sister's son deserves no enmity from us," hearing Vāsudeva spoke thus.
+- 1.247.19 (sim 0.853) — cross-echo: came to Khāṇḍavaprastha bearing abundant bridal wealth, carrying gifts, with Pṛthu and the Vṛṣṇis at their head. They marched forth with lion-roars.
+- 1.2.112 (sim 0.864) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his followers, the tale of the wedding party proceeds.

@@ -419,8 +419,14 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 Census: missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.98.27–28 (devoted wife follows husband even into the hereafter's treacherous paths; waits beyond or follows after) ↔ 1.135.42 ('gone with him alone to the world of husbands'), 1.134.71 ('I myself shall follow my husband who has passed under the sway of the Lord of the Dead') — the afterlife-following doctrine restated from the wife's own side elsewhere.
-- 1.98.30–31 (son the Self begotten by the Self; ever called everyone's inner Self) ↔ 1.63.32 ('Support your son, O descendant of Duṣyanta; Śakuntalā has spoken truth') and 1.100.9 ('a son who bears his father's seed lifts him from the abode of Yama; Śakuntalā has spoken the truth') — same doctrine, same speaker, judgment rendered.
-- 1.98.37 (own seed never hated; son never hates father or begetter) ↔ 1.99.14 ('he who begets a son in his own likeness and then disowns him — the gods destroy his fortune') — the reciprocal warning against the king's present course.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.98.22 (sim 0.819) — self-resonance: she is a true wife who is skilled in the household; she is a true wife who bears progeny; she is a true wife whose very life is her husband.
+- 1.98.23 (sim 0.819) — self-resonance: a wife is half of a man; a wife is his finest friend; a wife is the root of the threefold goal of life; he who has a wife possesses true kin.
+- 1.98.24 (sim 0.813) — self-resonance: men with wives are men capable of sacred rites; men with wives are true householders; men with wives rejoice in gladness.
+- 1.98.26 (sim 0.818) — self-resonance: even in desolate wildernesses she is a resting-place for the traveler along the way — for whom indeed is she not?
+- 1.98.27 (sim 0.816) — self-resonance: when a husband wanders on into the hereafter, falling alone into treacherous paths, it is the devoted wife alone who constantly follows him.
+- 1.98.31 (sim 0.830) — self-resonance: therefore a husband should regard his wife, the mother of his son, as his very own mother; for a son is ever called the inner Self of every man.
+- 1.98.34 (sim 0.812) — self-resonance: the father rejoices as a righteous man rejoices on attaining heaven.

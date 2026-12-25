@@ -511,10 +511,17 @@ Then the myth of the weighing: the gods set the four Vedas (with their mysteries
 
 BORI CE attests 282–290, 291, 293–298, 300 (partial), 301–302; KM-only † units: 281a, 292, 299, 300a, 303, 304. Half-śloka phase shift across 292–300 (KM inserts 292; BORI condenses the weighing into 1.1.208).
 
-**Embedding-confirmed resonances:**
-- 1.1.283–285 (Vāsudeva as truth/ambrosia/Supreme Brahman) ↔ 1.79.23 and 1.5.1 (the hymn-like praise registers cluster around the same vocabulary of *sanātana*, *paramam*, *jyotiḥ*).
-- 1.1.302 (no act is a defilement, only the tainted intention) ↔ 1.5.31–36 (Agni's dilemma: he accepts the curse rather than taint his truth — the same intentionalist logic).
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.1.1 (sim 0.864) — lead-in: having bowed unto Nārāyaṇa, and unto Nara the noblest of men, and likewise unto Goddess Sarasvatī [and Vyāsa], let one thereafter proclaim the triumphal epic Jaya.
+- 1.1.77 (sim 0.863) — lead-in: the Blessed Sage likewise proclaimed the supreme majesty of Vāsudeva, the truthfulness of the Pāṇḍavas, and the wicked conduct of the sons of Dhṛtarāṣṭra.
+- 1.1.281 (sim 0.854) — self-resonance: it is recounted in the world within ancient lore by learned men, the foremost sage-poets; the study of the Bhārata is sacred: of one who with faith recites even a single quarter.
+- 1.1.298 (sim 0.847) — self-resonance: that man attains long life, renown, and heavenly ascent. On one side were placed the four Vedas, and on the other side this Bhārata: of old, indeed, all the gods assembled.
+- 1.1.283 (sim 0.843) — self-resonance: and herein is celebrated the eternal Blessed Lord Vāsudeva; for He indeed is Truth, Cosmic Order, the Purifier.
+- 1.1.282 (sim 0.833) — self-resonance: herein are celebrated the gods, the divine seers, and the spotless Brahmarṣis, all of auspicious deeds, as well as the Yakṣas and great serpents.
+- 1.1.299 (sim 0.824) — self-resonance: of old, indeed, all the gods assembled and held them upon a balance; when it proved heavier than the four Vedas together with their Upaniṣadic mysteries.
 ### Pipeline Note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed)
 
 Sanskrit for 281–304 recovered from OCR pages 116–124 (even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len across adjacent verses) — all 24 verses re-split and updated. BORI CE mapping per apparatus; KM-only † flagged. ch.1 (Anukramaṇikāparva) now fully covered: 1.1.1–304 ✅.

@@ -371,6 +371,15 @@ The dower swells to elephants, gold and horses before the Vṛṣṇis return to
 
 The Sanskrit is quoted verbatim from store247.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.247.27 (sim 0.826) — self-resonance: Yudhiṣṭhira greets Rāma by due custom, kisses Keśava on the crown, and embraces him with both arms.
+- 1.247.36 (sim 0.825) — self-resonance: a supreme wedding festival honoring Subhadrā is celebrated for seven nights.
+- 1.247.53 (sim 0.820) — forward: Kurus and Vṛṣṇis revel amid loud cheers, music and clapping, as affection prompts.
+- 1.247.55 (sim 0.815) — forward: with Rāma at their head, the Vṛṣṇi and Andhaka chariot-warriors depart bearing jewels gifted by the foremost Kurus.
+- 1.242.38 (sim 0.832) — cross-echo: Yādava women with joyful Apsarases perform Bhadrā's wedding rites and adorn her with her own ornaments.
+- 1.215.17 (sim 0.827) — cross-echo: after gratifying brāhmaṇas, Yudhiṣṭhira and Kṛṣṇā hold hands and are led clockwise around the fire.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.247.21–40)
 
 Range 1.247.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

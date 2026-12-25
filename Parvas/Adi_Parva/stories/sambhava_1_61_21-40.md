@@ -369,6 +369,16 @@ This range is the epic's fast-forward: in twenty verses the Pāṇḍavas escape
 
 KM ch 61 ↔ BORI CE ch 55. 1.61.29 carries repeated "Kumbhakonam Vulgate only" markers in the store. Store print artifacts quoted verbatim (e.g. 1.61.27 *संशितन्रताः*, 1.61.32 *लब्वा*, 1.61.34 *युष्मद्धासोऽनुचिन्तितः*, 1.61.35 *वचनाञ्चग्मुः* for *vacanāc cagmuḥ*, 1.61.40 *सूर्यसङ्कारैः*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.61.21 (sim 0.804) — self-resonance: saved from the house of lac, the Pāṇḍavas flee at midnight into the forest.
+- 1.61.22 (sim 0.804) — self-resonance: dwelling with their mother under Dhṛtarāṣṭra's command in the lac house.
+- 1.61.25 (sim 0.805) — self-resonance: at a forest waterfall they meet the terrible rākṣasa Hiḍimba, whom Bhīma slays.
+- 1.61.26 (sim 0.828) — self-resonance: Pṛthā's sons flee by night, and Bhīma wins Hiḍimbā, mother of Ghaṭotkaca.
+- 1.2.106 (sim 0.842) — cross-echo: the Parvasaṅgraha's tally of Bhīma's slaying of Hiḍimba and Ghaṭotkaca's birth.
+- 1.2.112 (sim 0.834) — forward: the parva catalogue's entry for Arjuna's forest exile and Subhadrā's abduction.
+- [sambhava_1_157_1-20.md](sambhava_1_157_1-20.md) § Storyline (katha sim 0.849) — forward: exile becomes a road as the Pāṇḍavas mount chariots and take leave of Bhīṣma in sorrow.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.61.21–40)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

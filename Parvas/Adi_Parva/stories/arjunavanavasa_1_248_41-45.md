@@ -141,6 +141,15 @@ The Brāhmaṇa declares his unmeasured hunger and asks for one full satisfactio
 
 The Sanskrit is quoted verbatim from store248.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.248.42 (sim 0.839) — self-resonance: as the two rejoice like the twin Aśvins in heaven, a Brāhmaṇa approaches Vāsudeva and Dhanañjaya.
+- 1.248.43 (sim 0.864) — self-resonance: tall as a great śāla tree and golden-bright, he has a tawny frame, blazing beard and perfectly formed limbs.
+- 1.248.44 (sim 0.835) — self-resonance: like the newly risen sun, in bark garments and matted locks, lotus-faced and golden-brown, he blazes with fiery splendor.
+- 1.248.45 (sim 0.873) — self-resonance: desiring to burn the Khāṇḍava forest, he approaches Kṛṣṇa and Pārtha, who leap up and stand in reverence.
+- 1.120.40 (sim 0.848) — cross-echo: Āditya likewise appears to Karṇa in a Brāhmaṇa's form and opens with “Hear my words, O hero!”
+- 1.249.11 (sim 0.842) — forward: the same visitor asks the two chief masters of weapons to ward off water streams and fleeing creatures.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.248.41–45)
 
 Range 1.248.41–45 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

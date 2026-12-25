@@ -398,6 +398,16 @@ The parva continues into “beheld Agni approaching to burn down Khāṇḍava�
 
 The Sanskrit is quoted verbatim from store255.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11, 13 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.255.4 (1.220.2); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.255.1 (sim 0.817) — self-resonance: Janamejaya asks why Agni did not burn the Śārṅgakas in the general conflagration.
+- 1.255.2 (sim 0.815) — self-resonance: the sparing of Aśvasena and Dānava Maya is told, but not yet the Śārṅgakas.
+- 1.255.4 (sim 0.806) — self-resonance: Vaiśampāyana promises to recount the reason in full.
+- 1.255.9 (sim 0.802) — self-resonance: Mandapāla laments that worlds earned by his austerity are closed to him.
+- 1.249.11 (sim 0.837) — lead-in: the two masters of weapons warding off water streams and fleeing creatures.
+- 1.23.11 (sim 0.844) — cross-echo: Agni's praise of Garuḍa as his equal in fiery splendor.
+- [khandavadaha_1_259_1-20.md](khandavadaha_1_259_1-20.md) § Storyline (katha sim 0.917) — forward: Mandapāla and Lapitā, and the flight of her little sons.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.255.1–20)
 
 Range 1.255.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11, 13] mismatch_vs_store=[] gloss_mismatch=[]

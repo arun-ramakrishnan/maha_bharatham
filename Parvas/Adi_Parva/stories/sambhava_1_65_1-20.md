@@ -378,6 +378,15 @@ This opening range is a diptych: the aftermath of absence and the portrait of pe
 
 KM ch 65 ↔ BORI CE ch 58. Store print artifacts quoted verbatim (1.65.8 *तद्भाह्मणैः*, 1.65.9 *वृद्द्धं*/*सुदीर्ेण*, 1.65.12 *धर्मन्रत*, 1.65.23 *चक्कर्धर्म*, 1.65.24 *हसते*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.65.8 (sim 0.815) — self-resonance: the Kṣatriya order is renewed through boys and girls born to Kṣatriya women by ascetic Brāhmaṇas.
+- 1.114.2 (sim 0.830) — cross-echo: Bhīṣma's summons of a virtuous Brāhmaṇa to beget offspring on Vicitravīrya's wives, the same dharma-bound remedy for an empty royal line.
+- 1.113.59 (sim 0.827) — cross-echo: the account of many mighty Kṣatriyas born on earth from Brāhmaṇas, of whom this chapter gives the primordial instance.
+- 1.62.31 (sim 0.858) — cross-echo: Vyāsa composing the epic to spread the renown of the Pāṇḍavas and other Kṣatriyas whose origin this chapter explains.
+- 1.1.1 (sim 0.854) — cross-echo: the invocation of Nārāyaṇa, Nara and Sarasvatī before proclaiming the triumphal epic.
+- [sambhava_1_128_1-20.md](sambhava_1_128_1-20.md) § Storyline (katha sim 0.857) — forward: Pāṇḍu's dharma-argued leave for his wives to seek sons by another, the later working of this same dispensation.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.65.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). 1.65.1's store cell also carries the chapter header and the speaker line; 1.65.3's carries BORI CE markers.

@@ -267,6 +267,15 @@ The parva continues into “Terrified by that falling mountain crag” — the t
 
 The Sanskrit is quoted verbatim from store253.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.253.43 (1.218.39), 1.253.44 (marker); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.253.49 (sim 0.814) — self-resonance: Śakra tears a huge tree-clad peak from Mount Mandara with both hands and hurls it, eager to slay the son of Pāṇḍu.
+- 1.253.1 (sim 0.833) — prior-range echo: Bībhatsu checked Indra's downpour of water with a shower of arrows and covered all Khāṇḍava with shafts.
+- 1.1.174 (sim 0.850) — frame echo: Sañjaya reports that the King of Gods pouring rain was repelled by Arjuna's celestial shafts, and Agni was satiated in Khāṇḍava.
+- 1.249.11 (sim 0.835) — cross-echo: the two foremost masters of weapons ward off on every side the streams of water and the creatures trying to flee.
+- 1.251.33 (sim 0.829) — cross-echo: the two tell the mighty Lord to surround the forest and blaze at will, ready if Great Indra comes with his hosts.
+- [khandavadaha_1_253_21-40.md](khandavadaha_1_253_21-40.md) § Storyline (katha sim 0.923) — adjacent-file lead-in: Garutmat swoops down from the sky upon Kṛṣṇa and Pāṇḍava as hosts of blazing-mouthed serpents rush on.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.253.41–52)
 
 Range 1.253.41–52 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

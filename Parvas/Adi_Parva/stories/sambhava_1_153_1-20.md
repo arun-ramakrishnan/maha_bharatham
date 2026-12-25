@@ -316,7 +316,11 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Fix pass (2026-12-14, judge-A findings): v5 and v15 were silent — the extract slices read the OCR garbles तेभ्यख्रसामहे (v5) and दद्याद्द्रीनाय तद्द्धनम् (v15), while the store cells (store153.txt L14, L44) read तेभ्यस्त्रस्यामहे and दद्याद्दीनाय तद्धनम्; the blockquotes already quoted the store cells verbatim (store-preferred convention) and the extract/store divergences are now disclosed in the Recension Note. The Recension Note's earlier listing of तेभ्यस्त्रस्यामहे/दद्याद्दीनाय as "print-artifact spellings kept as stored" was inaccurate — they are the store's forms, not kept garbles — and has been corrected. No Sanskrit text was changed.
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (4 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
-  - *rod-doctrine phrase:* none found in top-k probes beyond in-arc echoes already recorded; contextual motif echoes worth keeping: banishment-for-royal-enjoyment 1.61.19–20 (राज्यभोगबुभुक्षया) and the burn-cycle 1.139.41 (Duryodhana "sighed, brooded, burned day after day" at the Pāṇḍavas' survival).
-  - *chidra-doctrine enactment:* 1.137.43 — Duryodhana has venomous serpents bite the sleeping Bhīma "in all the joints of his limbs (सर्वेष्वेवाङ्गसन्धिषु)" — the tortoise/weak-spot maxim (1.153.11) enacted literally in the childhood plots; forward echo 1.158.40 (Purocana under Suyodhana's sway, fearing neither censure nor adharma).
-  - *thorn-doctrine echoes:* epithet-pair recurrence 1.142.77 ("प्राणाधिकं भीमसेनं… कृतविद्यं धनञ्जयम्" — the very phrasing of 1.152.1); burn→plot template 1.137.26 (दुष्टभावमदर्शयत्); consent-to-burn chain 1.154.2 ("having obtained the consent of the Kaurava king… they set their minds upon burning Kuntī together with her sons"); innocence counter-frame 1.157.8 ("the sinless Pāṇḍava would never countenance evil"); Parvasaṅgraha meta-echo 1.2.72 (the "hair-raising slaying of Droṇa" sub-book — the arc's guru-fee compact already indexed by the epic's own table of contents).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.153.3 (sim 0.862) — self-resonance: "'The Pāṇḍavas are ever ascendant, O best of twice-born; I bear envy toward them. Tell me, O Kaṇika, the most decisive ground for peace or war concerning them.'"
+- 1.134.81 (sim 0.875) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"
+- 1.227.12 (sim 0.873) — cross-echo: "Dhṛtarāṣṭra said: 'O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu, and the world was protected by Pāṇḍu.'"
+- 1.155.6 (sim 0.871) — cross-echo: "When the king judged that their curiosity had been awakened, the son of Ambikā approached the Pāṇḍavas and spoke to them: 'All the scriptures have been studied by you.'"

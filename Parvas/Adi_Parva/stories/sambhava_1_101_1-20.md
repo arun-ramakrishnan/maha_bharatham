@@ -454,7 +454,14 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (rule4: frame narrator Vaiśampāyana without character entry); adjudicated rubric artifact per §8.2 refinement — no defect, no edit.
 
-**Embedding-confirmed resonances:**
-- 1.101.5 (Govitata horse-sacrifice; thousand padmas to Kaṇva) ↔ 1.101.56 (again a thousand padmas of Jāmbūnada gold to Kaṇva — the chapter's own echo, third range), 1.98.55 and 1.95.13–14 (the hundred horse-sacrifices and boundless-fee rites prophesied for this Paurava), and 1.99.32 (Truth alone outweighing a thousand horse-sacrifices in the balance).
-- 1.101.6 (aśvamedhas by the hundred along Yamunā, Sarasvatī, Gaṅgā) ↔ 1.101.54–55 (the returning sacrificer in the third range weighing thousands of aśvamedhas and hundreds of vājapeyas) — the river-bank sacrifice-geography resumed.
-- 1.101.11 (Bhumanyu consecrated crown prince) ↔ 1.100.41 (Bharata named and consecrated with the burden placed — father and son receiving the same yauvarājya formula in successive chapters).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.101.1 (sim 0.845) — self-resonance: Vaiśampāyana said: that Bharata duly obtained the kingdom from Duṣyanta; and the renowned wheel of sovereign action of that high-souled monarch.
+- 1.101.7 (sim 0.878) — self-resonance: king Bharata, son of Duṣyanta and Śakuntalā, worshiped with sacrifices; from him the mighty fame of the Bhārata lineage spread far and wide.
+- 1.101.10 (sim 0.839) — self-resonance: then Bharata, worshiping with great sacrifices, obtained from Bharadvāja a son named Bhumanyu, O scion of Bharata.
+- 1.101.11 (sim 0.850) — self-resonance: then, knowing himself to be blessed with a son, that delight of the Pauravas consecrated Bhumanyu as crown prince, O best of Bhāratas.
+- 1.101.49 (sim 0.828) — forward: to Pratīpa were born three sons, O bull of the Bhāratas: Devāpi, Śantanu, and the mighty chariot-warrior Bāhlīka.
+- 1.101.51 (sim 0.865) — forward: these descendants of Bharata were godlike mighty chariot-warriors, and many among them were like Brahmā, foremost of kings.
+- 1.101.55 (sim 0.850) — forward: and with thousands of well-provisioned Vājapeyas, Iṣṭis, and Sattras; having sacrificed, King Bharata, son of Śakuntalā, gratified the twice-born.

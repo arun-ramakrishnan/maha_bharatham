@@ -325,6 +325,15 @@ The extract flagged `missing_sk=[10, 11]`: the OCR slice carries no Sanskrit for
 
 Honest notes on the stored text: several cells are OCR-damaged and are glossed with their printed forms, for example 1.217.2 त्द्धनुरादाय and वि्द्धं, 1.217.3 प्रोत्क्रिप्यापातयद्धली, 1.217.19 प्राप्रुवन्ति (read प्राप्नुवन्ति), and 1.217.20 जतुगृहाद्ीमात् (read जतुगृहाद् भीमात्). The word अञ्चलताम् in 1.217.19 is uncertain; the EN renders the sense as “agitation.” In 1.217.15 the stored SK cell repeats 1.217.11 exactly while the EN gives different content; the cell is quoted as stored at its stored number.
 
+**Embedding-confirmed resonances:**
+
+- 1.206.16 (sim 0.864) — lead-in: the brothers' resolved sharing of Draupadī as their common wife.
+- 1.217.1 (sim 0.848) — self-resonance: trusted spies report to the kings that the Pāṇḍavas have won auspicious Draupadī as husbands.
+- 1.217.4 (sim 0.823) — self-resonance: identifying the unagitated Bhīma and the king who once overcame Duryodhana.
+- 1.1.176 (sim 0.862) — cross-echo: Sañjaya's report of Arjuna winning Draupadī in the arena and the Pāñcālas allying with the Pāṇḍavas.
+- 1.2.112 (sim 0.875) — cross-echo: the parva catalogue's entry for the journey toward the Pañcālas.
+- 1.219.21 (sim 0.859) — cross-echo: Vidura's reassurance that the Pāṇḍavas are safe and honored by Drupada.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.217.1–20)
 
 Range 1.217.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[10, 11] mismatch_vs_store=[] gloss_mismatch=[]

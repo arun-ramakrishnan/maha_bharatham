@@ -208,6 +208,14 @@ Rendered 2026-12-14 from `helpers/render_extract.py` output (arc 2). Census: ver
 KM page-boundary caution: verse 1 SK in the extract carries the KM placard; the store cell is clean and quoted verbatim.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.193.6 (sim 0.836) — self-resonance: freed from his ropes, that great sage climbed out upon the bank, and the great sage gave that river the name Vipāśā.
+- 1.193.7 (sim 0.840) — self-resonance: from the word of that truth-speaking sage, O tiger among men, that river became renowned throughout the worlds as Vipāśā, O Bhārata.
+- 1.193.11 (sim 0.824) — self-resonance: then seeing himself once more cast upon dry ground, he said to himself, I cannot die, and set out again toward his hermitage.
+- 1.193.16 (sim 0.839) — self-resonance: Vasiṣṭha said: daughter, whose is this sound of chanting the Veda with its limbs, heard by me just like Śakti's own chanting of the Veda with its limbs?
+- 1.193.17 (sim 0.843) — self-resonance: Adṛśyantī said: O sage, this is the child of your son Śakti, conceived in my womb; for twelve years now he has been studying the Vedas here.
+- 1.193.18 (sim 0.827) — self-resonance: delighted at these words of hers, Vasiṣṭha, that foremost of blessed sages, exclaimed, there is an heir!
+- 1.197.2 (sim 0.843) — cross-echo: then Śakti's son Parāśara, the sage of great splendour and foremost of all knowers of the Vedas, performed a Rākṣasa-sacrifice.

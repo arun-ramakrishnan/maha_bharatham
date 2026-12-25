@@ -379,6 +379,16 @@ Embedding probes deferred (Sabhā embed server saturated). Structural resonances
 
 Kumbhakonam (Southern) recension. BORI CE apparatus: 321–325 ↔ BORI CE 1.2.201–205; 326–330 ↔ 1.2.206–210; 331–335 ↔ mixed with 331 KM-only †; 336–340 ↔ BORI CE 1.2.196–199 (drift across recensions). Verse 331 is Kumbhakonam-only † with no even-page Sanskrit recovered, rendered from English per the header apparatus.
 
+**Embedding-confirmed resonances:**
+
+- 1.2.312 (sim 0.863) — lead-in: Sauptika and Aiṣīka paired, then Strīparva awakening profound pathos.
+- 1.2.321 (sim 0.879) — self-resonance: obsequies and water-libations for fallen kings, and Pṛthā's disclosure of Karṇa's secret birth.
+- 1.2.322 (sim 0.847) — self-resonance: the eleventh book as the vessel of grief and emotional overwhelm.
+- 1.2.325 (sim 0.880) — self-resonance: the twelfth Śāntiparva enlarging the intellect after Yudhiṣṭhira's deep remorse.
+- 1.2.329 (sim 0.848) — self-resonance: the twelfth book, dear to the wise, counted at three hundred plus twenty-nine chapters.
+- 1.2.78 (sim 0.860) — cross-echo: Śāntiparva's instruction on royal duty, Āpaddharma and Mokṣadharma.
+- [parvasangraha_1_2_81-100.md](parvasangraha_1_2_81-100.md) § Storyline (katha sim 0.883) — cross-echo: the earlier catalogue closing the war-books and opening the supplement.
+
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

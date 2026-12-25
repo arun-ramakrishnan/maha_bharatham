@@ -376,7 +376,12 @@ KM ch 92 ↔ BORI CE ch 65 (1.92.14 = BORI CE 1.65.7–8 with Kumbhakonam Vulgat
 
 missing_sk=[12] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[12] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.92.4 ↔ 1.188.6** — "beheld that broad-hipped maiden standing right before him… addressed the dark-eyed beauty": dark-eyed maiden-beholding echoed (sana_query).
-- **1.92.7 ↔ 1.92.4** (internal) — "Welcome to you!"… seat, foot-water, guest-offering: the pleased glance formalized into rite (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.92.4 (sim 0.829) — self-resonance: as soon as the dark-eyed maiden saw King Duṣyanta, she was deeply pleased at the arrival of that venerable lord as a guest. Endowed with beauty and youth, possessed of noble co[mpany]...
+- 1.92.18 (sim 0.814) — self-resonance: "'By the very sight of you, O auspicious one, my heart has been stolen away! I wish to know you; tell me that, O fair one.'" "'I stand here, O lady of boundless fortune, and I wish to speak [with you].'"
+- 1.92.2 (sim 0.811) — self-resonance: not seeing the sage and beholding the hermitage empty, he called out loudly, "Who is here?", making the forest resound as it were.
+- 1.94.52 (sim 0.859) — cross-echo: Vaiśampāyana said: then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested. Having massaged the feet of the rested [king]...
+- 1.94.41 (sim 0.832) — cross-echo: Vaiśampāyana said: having spoken thus to that maiden of faultless gait, the royal sage embraced her with both arms and looked upon her with a gentle smile. Having walked reverently around [the fire]...

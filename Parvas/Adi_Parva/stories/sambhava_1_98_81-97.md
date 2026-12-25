@@ -331,7 +331,14 @@ KM ch 98 ↔ BORI CE ch 69; no BORI CE divergence placards in this range. Store 
 
 (1,98,86) NULL sanskrit filled whole-cell from slice even_1714-1728 PDF p.1726 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[86] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[86] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.98.86 ↔ 1.98.62** (within-file) — śāla-trunk growth mocks the second-self moon-in-pool likeness argued two verses earlier in her plea (sana_query).
-- **1.98.97 ↔ 1.92.4** (internal) — "I have no wish to look upon thee" reverses the first beholding at the hermitage (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.98.43 (sim 0.837) — lead-in: what power have even the great seers to bring forth offspring without a woman? What power have even the gods to bring about their own origin?
+- 1.98.83 (sim 0.877) — self-resonance: Duṣyanta said: I know of no son born to me of thee, O Śakuntalā. Women are speakers of untruth — who will put faith in thy word?
+- 1.98.88 (sim 0.848) — self-resonance: all that thou sayest, O ascetic woman, is utterly beyond my knowledge. All women in this world are perverse; all are given over to lust.
+- 1.98.89 (sim 0.825) — self-resonance: all women are unruly and ever agitated by wrath; all women are declared untruthful — thou hast no right to invoke Kaṇva!
+- 1.100.3 (sim 0.863) — cross-echo: the mother is the bellows; the son belongs to the father — he by whom he is begotten is that very self! Cherish your son, the scion of Duṣyanta.
+- 1.99.43 (sim 0.854) — cross-echo: without needing ass's milk, my son shall drink sweet milk; and even without you, O Duṣyanta, my son shall rule this earth, crowned with the king of mountains.
+- 1.172.26 (sim 0.857) — cross-echo: it is undesirable in this world to live on in dependence upon one's sons.

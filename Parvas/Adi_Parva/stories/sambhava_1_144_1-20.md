@@ -304,7 +304,12 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.144.1 (seeing the sons fully accomplished in arms) ↔ 1.140.32 (in a very short time both became skilled in all weapons) — sana hit pairs certification with its cause.
-- 1.144.7 (I envy men endowed with sight) ↔ 1.144.47 (Vidura reported all feats to Dhṛtarāṣṭra) — prosthetic sight promised and later supplied.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.144.1 (sim 0.850) — self-resonance: Vaiśaṃpāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pāṇḍu fully accomplished in arms, O Bhārata, Droṇa addressed King Dhṛtarāṣṭra, lord of men.
+- 1.144.24 (sim 0.842) — cross-echo: with Vyāsa's approval, that foremost of the mighty offered the ritual oblation, and had learned Brāhmaṇas well-versed in mantras perform auspicious rites. The king bestowed gold, gems, [and gifts].
+- 1.141.1 (sim 0.883) — cross-echo: Vaiśaṃpāyana said: approaching Drupada, the valiant son of Bharadvāja addressed the king: "O monarch, know me here as your friend." Addressed thus in affection by his former friend, [Drupada responded].
+- 1.140.57 (sim 0.871) — cross-echo: reaching Mount Mahendra, the great ascetic son of Bharadvāja beheld that slayer of Kṣatriyas and destroyer of foes, the delight of the Bhṛgus. Surrounded by his disciples, Droṇa approached [Paraśurāma].
+- 1.145.4 (sim 0.870) — cross-echo: "'Restrain both of these greatly mighty, thoroughly trained heroes! Let no riot erupt in this arena born of Bhīma and Duryodhana!'" Vaiśaṃpāyana said: rising swiftly, Aśvatthāman checked [them].

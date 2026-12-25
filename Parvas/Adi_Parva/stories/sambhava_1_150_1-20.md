@@ -311,7 +311,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.150.1 (how he was born and how he acquired his weapons) ↔ 1.150.17 (studied the Vedas … and the science of archery) — the twin question answered.
-- 1.150.12 (overcome with bashfulness, himself stepped upon it with his feet — from that, Drupada came into being) ↔ 1.150.14 (let him be called Drupada) — mechanism becomes name.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.150.1 (sim 0.834) — self-resonance: Janamejaya said: O Brahmin sage, I wish to hear of the origin of Drupada as well — how he was born and how he acquired his weapons.
+- 1.150.3 (sim 0.846) — self-resonance: Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, went to the forest for the sake of offspring and performed exceedingly severe austerities.
+- 1.141.1 (sim 0.879) — cross-echo: Vaiśaṃpāyana said: approaching Drupada, the valiant son of Bharadvāja addressed the king: O monarch, know me here as your friend.
+- 1.248.17 (sim 0.872) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
+- 1.163.46 (sim 0.868) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.121.2 (sim 0.867) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā.
+- 1.2.143 (sim 0.867) — cross-echo: when the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma.

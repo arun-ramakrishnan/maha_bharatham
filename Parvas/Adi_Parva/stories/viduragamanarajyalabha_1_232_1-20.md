@@ -420,6 +420,14 @@ missing_sk=[10, 11, 13] is a slice-marker gap only; store cells are complete and
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.232.1 (opening of this range) ↔ 1.232.20 (close of this range) — the range's own arc.
-- 1.232.1 ↔ 1.232.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.232.1 (sim 0.835) — self-resonance: Nārada said: having conquered the earth, free of rivals and rid of all anxiety, those two Daityas, having brought the three worlds under undisputed sway, fell into delusion.
+- 1.232.20 (sim 0.826) — self-resonance: their limbs drenched in blood, like two suns fallen from the sky. Then those women fled in panic, and so too did the Daitya host.
+- 1.232.28 (sim 0.816) — self-resonance: Vaiśampāyana said: thus addressed by the great sage Nārada, those great-souled ones, yielding to one another's goodwill, established a covenant in the former time.
+- 1.232.31 (sim 0.823) — forward: thus in former times was that covenant made by them at Nārada's urging, and none of them ever fell into division with one another, O Bhārata.
+- 1.19.8 (sim 0.839) — cross-echo: that mighty head of the Dānava, resembling a mountain peak, cut off by the discus, fell down shaking.
+- 1.2.112 (sim 0.837) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, that high-souled king stands spoken of among men.
+- 1.1.198 (sim 0.834) — cross-echo: when I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are the eternal Nara and Nārāyaṇa, saying I myself behold them truly in Brahmaloka.

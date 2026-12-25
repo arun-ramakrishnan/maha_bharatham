@@ -370,8 +370,12 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.234.21 (opening of this range) ↔ 1.234.37 (close of this range) — the range's own arc.
-- 1.234.21 ↔ 1.234.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.234.21 (sim 0.851) — self-resonance: Arjuna said: "This vow of celibacy for twelve months has been enjoined upon me by King Yudhiṣṭhira the Just, O auspicious one; I am not master of myself."
+- 1.234.35 (sim 0.847) — self-resonance: the illustrious Irāvān of great strength and prowess. When the sun rose, he departed from Kauravya's abode, having come back again to Gaṅgādvāra.
+- 1.234.24 (sim 0.820) — self-resonance: Ulūpī said: "I know well, O son of Pāṇḍu, why you wander the earth, and how your elder enjoined this vow of celibacy upon you for twelve months."
+- 1.61.43 (sim 0.853) — cross-echo: Arjuna, tiger among men, steadfast of soul and rich in virtues. Dwelling in the forest for a full year and one month, he performed a pilgrimage of tīrthas.
+- 1.142.23 (sim 0.834) — cross-echo: and through devotion to the science of weapons, Arjuna became preeminent — even when instruction in weapon-use was equal, he excelled in swiftness.

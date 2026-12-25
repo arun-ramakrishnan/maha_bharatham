@@ -364,9 +364,14 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 - Store contamination: 1.191.31 cell appends 1.191.32 (_†_). Disclosed in Recension Note.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The tejas/kṣamā formula (1.191.36) is local to this adhyāya. (Note: a similar forbearance theme appears at 1.190.8–10, but no verbatim repetition.)
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): added verse citations to themes and removed outside-span citations.
+- 1.191.9 (sim 0.816) — lead-in: then the wish-granting cow of that great-souled Vasiṣṭha, told bestow all desires!, milked forth every desired thing.
+- 1.191.22 (sim 0.838) — self-resonance: Viśvāmitra said: this is indeed a jewel, O blessed one, and a king is the taker of jewels!
+- 1.191.28 (sim 0.841) — self-resonance: seized that cow Nandinī, bright as a swan and the moon; and as she was forcibly carried off by Viśvāmitra's troops, driven with whips and staves.
+- 1.191.31 (sim 0.857) — self-resonance: Vasiṣṭha said: I hear your cry, O gentle one, as you low again and again — you are being carried off by force, O blessed Nandinī, by Viśvāmitra.
+- 1.191.32 (sim 0.827) — self-resonance: you are being carried off by force, O blessed Nandinī, by Viśvāmitra. What can I do in this matter? For I am a forgiving Brahmin!
+- 1.191.33 (sim 0.836) — self-resonance: the Gandharva said: out of fear of those troops, O bull of the Bharatas, distressed by terror of Viśvāmitra, Nandinī drew near to Vasiṣṭha.
+- 1.191.34 (sim 0.828) — self-resonance: the cow said: struck by whip-tips and staves, crying out like one without a protector, why do you overlook me, O blessed one?

@@ -415,6 +415,12 @@ missing_sk=[18] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.233.1 (opening of this range) ↔ 1.233.20 (close of this range) — the range's own arc.
-- 1.233.1 ↔ 1.233.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.233.1 (sim 0.843) — self-resonance: Vaiśampāyana said: "Established compact thus having, Pāṇḍavas there peace in dwelt — sway their under kings other bringing, arms their might by."
+- 1.233.21 (sim 0.830) — cross-echo: "Resolved thus having, Dhanañjaya, Kuntī's son, the king where entered, people's lord O — leave took him of, covered closely face upper garment his with, saluted him, Arjuna."
+- 1.2.112 (sim 0.857) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.203.18 (sim 0.856) — cross-echo: "Beside the bow stood Arjuna like an immovable mountain. Dhṛṣṭadyumna addressed the Pāṇḍavas, foremost of [men]; Arjuna then, permitted — 'Indeed, is it [permitted]?' — to string this bow for Brāhmaṇas [he asked]."
+- 1.245.13 (sim 0.850) — cross-echo: "'Your fame would perish in an instant; whereas in conciliation there is no defeat! My father's sister's son deserves no enmity from us.' Hearing Vāsudeva's words, O lord of men, to act accord[ingly]..."

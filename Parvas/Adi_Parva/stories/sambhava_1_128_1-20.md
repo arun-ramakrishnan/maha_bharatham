@@ -304,8 +304,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.128.13 (by Śvetaketu was this righteous boundary instituted) ↔ 1.128.11 (this moral boundary has existed only a short time) — inventor matched to novelty.
-- 1.128.2 (Vyuṣitāśva acted just so, equal of immortals) ↔ 1.128.7 (respected among Northern Kurus today) — precedent and surviving practice paired.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
+- 1.128.7 (sim 0.884) — self-resonance: "This law, seen in authoritative tradition, is honored by great sages; even today, O fair-thighed one, it is respected among the Northern Kurus."
+- 1.128.1 (sim 0.846) — self-resonance: "Vaiśampāyana said: Thus addressed by her, the king, a knower of dharma, spoke again to that queen these excellent words imbued with righteousness."
+- 1.128.55 (sim 0.836) — forward-echo: "Good men declare this to be the ancient dharma. Whatever a husband tells his wife, O princess — whether righteous or seemingly unrighteous."
+- 1.128.5 (sim 0.834) — self-resonance: "When they strayed from their husbands even from maidenhood, O fortunate one, no unrighteousness attached to them, O lovely-hipped queen; for such was the dharma of old."
+- 1.94.41 (sim 0.860) — cross-echo: "Vaiśampāyana said: Having spoken thus to that maiden of faultless gait, the royal sage embraced her with both arms and looked upon her with a gentle smile."

@@ -347,6 +347,15 @@ The chapter closes by completing the natural world: beasts (1.67.61–66), cattl
 
 KM ch 67 ↔ BORI CE ch 60. Store print artifacts quoted verbatim (1.67.64 *गोलाङ्ग्लांश्च*/*हर्याः पुत्रन्प्रचक्षते*, 1.67.65 *प्रज्ञे*, 1.67.66 *मातङ्जपि*/*मातङ्गनपत्यानि*, 1.67.68 *जज्जिरे*, 1.67.69–72 leading *।*/*|*, 1.67.76 *सम्यङ्गया*, 1.67.77 *सम्यङ्गक्तो*/*रतिमग्यां*, 1.67.78 *॥।*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.67.67 (sim 0.890) — self-resonance: Surabhi bears Rohiṇī, Gandharvī, Vimalā and Analā; cattle spring from Rohiṇī and horses from Gandharvī.
+- 1.67.64 (sim 0.809) — self-resonance: Harī's offspring are monkeys, swift vānaras and golāṅgūlas.
+- 1.67.66 (sim 0.809) — self-resonance: Mātaṅgī's elephants and Śvetā's swift elephant of the quarters named Śveta.
+- 1.67.71 (sim 0.804) — self-resonance: Latā's vanaspatis, trees fruiting without visible blossom, and Ruhā's trees that fruit through blossoms.
+- 1.67.60 (sim 0.805) — backward: Krodhavaśā's nine daughters born of wrath, whose progeny this range completes.
+- [sambhava_1_68_61-80.md](sambhava_1_68_61-80.md) § Storyline (katha sim 0.869) — forward: the Krodhavaśa host rolling out by name, continuing this progeny catalogue.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.67.61–78)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). 1.67.75 is a ka-vulgate-only cell (three lines marked Kumbhakonam Vulgate only).

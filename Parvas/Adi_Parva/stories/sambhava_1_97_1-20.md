@@ -379,7 +379,14 @@ KM ch 97 ↔ BORI CE ch 68 (1.97.2 Kumbhakonam Vulgate only). Store print artifa
 
 missing_sk=[12, 19] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[12, 19] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.97.13 ↔ 1.95.19** (internal) — discus-marked, second-Viṣṇu boy now read by citizens as Duṣyanta's image (sana_query).
-- **1.97.15 ↔ 1.97.1** (within-file) — followed like kin collects the deserted hand-taking: adoption replaces escort.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.97.1 (sim 0.836) — self-resonance: Vaiśampāyana said: seeing the host of sages depart, she took her son by the hand; just as children grieve when separated from their mother and father.
+- 1.97.2 (sim 0.818) — self-resonance: so too that distressed, radiant lady, her limbs overcome with sorrow, steadied herself with resolve and, once those Brāhmaṇas had gone.
+- 1.97.3 (sim 0.822) — self-resonance: with her son as her sole companion, she walked slowly on; and the Paurava boy, gazing along the royal avenue at sights never seen before.
+- 1.97.5 (sim 0.826) — self-resonance: beholding her, all the people exclaimed that she was like Śrī herself without her lotus, like a lioness in her gait, and equal to the cuckoo in her voice.
+- 1.97.6 (sim 0.819) — self-resonance: her face is like the moon, her radiance like that of lotus-dwelling Lakṣmī; her smile is like jasmine blossoms, and her complexion like the inner petals of a lotus.
+- 1.97.7 (sim 0.831) — self-resonance: her eyes are wide as lotus petals, her luster like burnished river-gold; her waist can be spanned by a hand, her hair is lovely.
+- 1.75.13 (sim 0.861) — cross-echo: Yayāti said: how is it that this fair-complexioned maiden, the lovely-browed daughter of the Asura king, is your companion and maid?

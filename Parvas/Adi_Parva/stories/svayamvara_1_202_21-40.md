@@ -403,8 +403,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.202.21 (opening of this range) ↔ 1.202.40 (close of this range) — the range's own arc.
-- 1.202.21 ↔ 1.202.21 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.202.36 (sim 0.819) — self-resonance: "'Even he has been flung back by the bow!' — at this, all were seized with dread; thus, with Karṇa repulsed by the bow, those foremost kings stood downcast."
+- 1.202.26 (sim 0.813) — self-resonance: "Approaching the bow, he stood immovable as a mountain; yet as he tried to string it, the bow struck him back within a mustard-seed's breadth."
+- 1.200.12 (sim 0.842) — cross-echo: "Seeking out the sons of Kuntī, O Janamejaya, that Pañcāla king had a stout, unbendable bow fashioned, O Bhārata."
+- 1.30.2 (sim 0.836) — cross-echo: "Having broken that mighty bough, smiling as he looked down upon it, he beheld the Vālakhilya sages hanging there upside down."
+- 1.229.14 (sim 0.835) — cross-echo: "Fleeing in terror and being struck down by a spear-bearing Rākṣasa, with their ornaments and hair disheveled and their jewels and garments torn away."

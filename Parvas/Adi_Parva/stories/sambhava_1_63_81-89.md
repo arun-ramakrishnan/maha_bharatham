@@ -207,6 +207,16 @@ Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 
 
 KM ch 63 ↔ BORI CE ch 57; store markers cite BORI 1.90. Several verses carry BORI/Kumbhakonam markers in the store. Store print artifacts quoted verbatim (1.63.81 *बभ्चुवाहनं*, 1.63.82 *परासुर्गभः*, 1.63.86 *भवाञ्चनमेजयः*, 1.63.87 *पुत्रौी*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.63.77 (sim 0.852) — lead-in: Arjuna's marriage to Subhadrā and the birth of Abhimanyu.
+- 1.63.81 (sim 0.863) — self-resonance: Arjuna begets Babhruvāhana on Citrāṅgadā; thirteen sons born to the Pāṇḍavas.
+- 1.63.82 (sim 0.870) — self-resonance: Abhimanyu weds Virāṭa's daughter Uttarā, who bears a lifeless child.
+- 1.63.83 (sim 0.878) — self-resonance: Pṛthā takes the child on her lap as Vāsudeva pledges to revive him by his foot's touch.
+- 1.63.84 (sim 0.863) — self-resonance: the boy comes to life at Vāsudeva's touch and Subhadrā names him.
+- 1.63.85 (sim 0.832) — self-resonance: Uttarā's son, born when the dynasty seemed spent, becomes Parikṣit.
+- 1.63.88 (sim 0.840) — self-resonance: Śatānīka's marriage to the Videha princess and their son Aśvamedhadatta.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.63.81–89)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

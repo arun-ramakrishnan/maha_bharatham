@@ -414,8 +414,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.238.21 (opening of this range) ↔ 1.238.40 (close of this range) — the range's own arc.
-- 1.238.21 ↔ 1.238.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.238.21 (sim 0.841) — self-resonance: Madhusūdana heard that the unconquered Bībhatsu had reached the region of Prabhāsa while wandering among the sacred tīrthas.
+- 1.238.41 (sim 0.831) — forward-echo: urged onward with marks of honor on every side by the young princes, that hero embraced all his peers again and again; then the mighty Kṛṣṇa entered his own delightful palace.
+- 1.238.2 (sim 0.830) — lead-in: having visited all the tīrthas and holy sanctuaries along the western ocean, he arrived at Prabhāsa; there at night he recalled what Gada had formerly told him — the sweetness.
+- 1.238.23 (sim 0.816) — self-resonance: and Kṛṣṇa and the Pāṇḍava beheld each other at Prabhāsa.
+- 1.240.16 (sim 0.848) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.239.26 (sim 0.824) — cross-echo: they sent word of all this to King Dharma (Yudhiṣṭhira) at Indraprastha; and immediately upon hearing it, the mighty-armed king, together with his mother, gave his consent.
+- 1.248.17 (sim 0.833) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.

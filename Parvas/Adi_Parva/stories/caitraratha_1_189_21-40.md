@@ -343,9 +343,12 @@ Devanāgarī quotes are the store cells verbatim (store189.txt), print and OCR a
 - BORI placards: 1.189.29 = BORI CE 1.163.1; 1.189.30 = BORI CE 1.163.2; 1.189.27–28 = Kumbhakonam Vulgate only.
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (founding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The hymn's trinity (aja/Vivasvat/Savitṛ) and the "foremost of kings/sages/women" superlative (1.189.31) are local to this adhyāya.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
-Bulk-judge fix (2026-12-23): added verse citations to themes and removed outside-span citations.
+- 1.189.24 (sim 0.868) — self-resonance: Vasiṣṭha said: "Obeisance to the Unborn, the Purifier of the three worlds, the Soul of all beings, the Lord of rays, the Bull of dharma, to Sūrya, the maker of day!"
+- 1.189.26 (sim 0.857) — self-resonance: "Obeisance to Savitṛ, the sole eye of the universe, the cause of the birth, maintenance, and destruction of the worlds, the embodiment of the three guṇas."
+- 1.189.25 (sim 0.856) — self-resonance: "Obeisance to Vivasvat, bearer of wisdom, the Indwelling Self, the Lamp of the universe, the Well-wisher of all worlds, to the Self-existent One, the Sun-god."
+- 1.120.11 (sim 0.874) — cross-echo: she beheld the radiant Sun, creator of the worlds, approaching, and the faultless-limbed maiden was filled with wonder at seeing that great marvel.
+- 1.23.17 (sim 0.861) — cross-echo: the gods said: "Thou art the Seer, thou art the greatly blessed one, thou art the shining God, Lord of birds, praised by the hosts of sages."

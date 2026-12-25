@@ -168,6 +168,14 @@ Drupada asks how Nālāyanī came to be born as Kṛṣṇā in his sacrifice; V
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells, and OCR spellings (एकपत्री, जज्ञे, भूद्धुद्धिरन्यथा) are kept as stored. No BORI CE divergence placards in this range. No EN-only dagger verses.
 
+**Embedding-confirmed resonances:**
+
+- 1.212.23 (sim 0.849) — self-resonance: at length the blessed best of sages, gracious toward her, desists; through the turn of destiny that radiant lady is parted from the union.
+- 1.212.25 (sim 0.863) — self-resonance: like Arundhatī and like Sītā she became a supremely devoted wife, surpassing in excellence even her mother Damayantī.
+- 1.2.161 (sim 0.841) — cross-echo: the Nalopākhyāna displays the steadfastness of Damayantī and the conduct of Nala.
+- 1.198.28 (sim 0.843) — cross-echo: recalling the curse and grieving, the king, afflicted by the flaw of the curse, appoints Vasiṣṭha to his own wife.
+- 1.172.26 (sim 0.849) — cross-echo: the devoted woman adorned with turmeric, collyrium, flowers and every mark of auspicious wifehood.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.212.21–28)
 
 Range 1.212.21–28 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

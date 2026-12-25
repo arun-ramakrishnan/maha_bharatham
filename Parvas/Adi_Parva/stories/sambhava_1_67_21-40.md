@@ -365,6 +365,14 @@ This range keeps the genealogical engine running but pauses twice on the maker. 
 
 KM ch 67 ↔ BORI CE ch 60. Store print artifacts quoted verbatim (1.67.21 *शान्तोमुनिस्तथा*, 1.67.23 *अह्हः*, 1.67.27 *योगसिन्द्धा*, 1.67.34 *जज्जिरे*, 1.67.36 *विष्णुर्त्र लोकाः*, 1.67.40 *गुह्यकान्विन्द्धि*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.67.17 (sim 0.811) — lead-in: all these are linked to the lunar mansions for ordering the world; the sage-god sprung from the Grandsire had Prajāpati as kin, whose eight sons are the Vasus.
+- 1.67.21 (sim 0.828) — self-resonance: Dhara's sons Draviṇa and Hutahavyavaha; Āpa's Vaitaṇḍya, Śrama, Śānta and Muni; Dhruva's son the blessed Kāla, impeller of the worlds.
+- 1.67.36 (sim 0.804) — self-resonance: twelve are the sons of Aditi headed by Śakra, and the youngest of them is Viṣṇu, in whom the worlds are established.
+- 1.67.67 (sim 0.827) — forward: Surabhi bore Rohiṇī, Gandharvī, Vimalā and Analā, and in Rohiṇī were born cattle.
+- 1.69.27 (sim 0.816) — cross-echo: six sons were born to Aila, the wise Āyus, Dhīmat, Amāvasu and others.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.67.21–40)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

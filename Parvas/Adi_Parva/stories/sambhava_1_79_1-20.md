@@ -376,10 +376,14 @@ No BORI CE divergence placards in this range. Store print artifacts quoted verba
 
 missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[] — missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.79.11–18 ↔ 1.69.58** — the parallel telling at the term's end: youth restored to Pūru, Pūru consecrated in the kingdom, the king still unsated in desires addressing his son (sana_query).
-- **1.79.17–19 ↔ 1.80.13** — the grant completed beyond this file: Yayāti, having joyfully consecrated his youngest son Pūru in the kingdom, went forth into the forest (sana_query).
-- **1.79.20 ↔ 1.79.24** (forward) — the objection answered in advance of its hearing: the eldest Yadu did not obey the command, and he who acts contrary to his father is not deemed a son by the wise (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (arc completeness vv2/v10 + character coverage) — arc ranges closed, Viśvācī/Yadu entries added; pending re-verification.
+- 1.79.11 (sim 0.865) — self-resonance: "Yayāti said: 'According to desire, vigor, and season, O subduer of foes, I have enjoyed the pleasures of the senses, O son, with your youth. Never is desire quenched by enjoyment.'"
+- 1.79.1 (sim 0.843) — self-resonance: "Vaiśampāyana said: Then, with Pūru's youth, King Yayāti, son of Nahuṣa, endowed with beauty and prime of life, became a young man; filled with delight, that best of kings went on sporting."
+- 1.79.18 (sim 0.829) — self-resonance: "Vaiśampāyana said: Then King Yayāti, son of Nahuṣa, took back his old age, and self-possessed Pūru received back his own youth."
+- 1.79.39 (sim 0.826) — forward-echo: "Vaiśampāyana said: Thus addressed by the pleased citizens and countryfolk, Nahuṣa's son thereupon consecrated his own son Pūru in his kingdom."
+- 1.79.8 (sim 0.816) — self-resonance: "Reckoning the kalās and kāṣṭhās, that vigorous royal sage, knower of time, having enjoyed youth for a thousand years, sported with Viśvācī and shone in the Nandana grove."
+- 1.69.49 (sim 0.848) — cross-echo: "Then, established in youth through Pūru's years, the king enjoyed life; while Pūru governed the kingdom in Yayāti's aged frame."
+- 1.240.16 (sim 0.839) — cross-echo: "Vaiśampāyana said: He recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata."

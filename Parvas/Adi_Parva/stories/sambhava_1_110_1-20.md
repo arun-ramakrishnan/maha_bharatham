@@ -450,8 +450,12 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.110.4 (no kṣatriya became her refuge, for Bhīṣma-born fear) ↔ 1.200.8 (Yajñasena, knowing he had given offence to Bhīṣma and Droṇa, devising a fitting protection — the same fear, institutionalized).
-- 1.110.12–16 (Yajñasena's refusal: dharma follows power) ↔ 1.204.14 (Drupada, seeing kings charging with bows in hand, in alarm sought refuge among the Brāhmaṇas — the refuser become refugee).
-- 1.110.2 (this garland shall slay Bhīṣma) ↔ 1.109.89 (Ambā to Bhīṣma: wed me, who was conquered by you — the garland's claim first spoken face to face).
-Ādi echo/field repair (2026-12-19): paraphrased 4 flagged What-happens line(s) into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.110.2 (sim 0.865) — self-resonance: "Husbandless, I cry out on every side to all Kṣatriyas: O Kṣatriyas, here is this garland for you — the very garland that shall slay Bhīṣma!"
+- 1.110.6 (sim 0.857) — self-resonance: the fair-armed maiden cried out to the king of the Pāñcālas, lifting both arms: "I am being destroyed by Bhīṣma, as though sinking in a deep lake!"
+- 1.110.4 (sim 0.851) — self-resonance: out of fear born of Bhīṣma, not a single Kṣatriya became her refuge. Then Ambā went to the illustrious Somaka among the Pāñcālas.
+- 1.110.1 (sim 0.840) — self-resonance: Ambā said: "Thinking me already claimed by another, the foolish Śālva does not welcome me. Thus I am bereft of both dharma and desire, bearing only sorrow."
+- 1.110.3 (sim 0.829) — self-resonance: "And I shall become the wife of whoever brings about Bhīṣma's death." Five full years passed as she wandered thus from place to place.

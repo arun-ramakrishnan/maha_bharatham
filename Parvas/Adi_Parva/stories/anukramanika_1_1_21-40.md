@@ -461,12 +461,15 @@ The block closes with the epic's theory of its own transmission. Poets past, pre
 
 ### Embedding-confirmed resonances
 
-- 1.1.27 ↔ 1.1.16–18 — the request names the very scene the frame told: "which Vaiśampāyana accurately recited for King Janamejaya when questioned at the sacrificial session by Dvaipāyana's command" (1.1.27) restates the frame's sarpa-satra recitation (1.1.16–18).
-- 1.1.29–31 ↔ 1.1.2 — the Vedāntic invocation of the Primeval Person beyond being and non-being echoes the opening hymn to Nārāyaṇa, "untouched by the three guṇas... unborn, all-pervading" (1.1.2) — the same transcendent Lord saluted twice.
-- 1.1.40 ↔ 1.1.8 — Vyāsa's composition scene on the darbha mat at the Himālaya's foot is the origin of what Sauti credentials himself with: "I know all the narratives composed by Vyāsa" (1.1.8).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.1.1 (sim 0.848) — self-resonance: having bowed unto Nārāyaṇa, and unto Nara the noblest of men, and likewise unto Goddess Sarasvatī and Vyāsa, let one thereafter proceed.
+- 1.1.7 (sim 0.838) — self-resonance: having reached that hermitage, he addressed all those sages dwelling in the Naimiṣa forest: blessed am I today by your sight.
+- 1.1.8 (sim 0.827) — self-resonance: I know all the narratives composed by Vyāsa, united with dharma and artha.
+- 1.1.13 (sim 0.842) — self-resonance: whence do you arrive, O Sauti, and where has this time been passed by you?
+- 1.1.27 (sim 0.831) — self-resonance: which the sage Vaiśampāyana accurately recited for King Janamejaya when questioned at the sacrificial session.
+- 1.1.32 (sim 0.843) — self-resonance: I shall expound the sacred doctrine of that high-souled great sage Vyāsa of wondrous deeds.
+- 1.2.392 (sim 0.858) — cross-echo: issuing from the chalice of Dvaipāyana's lips, immeasurable, meritorious, purifying, sin-destroying.
 ### Pipeline Note
 
 Verses 21–23, 26–28, 31–35, 36–40 were concatenated in the DB (OCR marker-loss on pages 12–18); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 5–8. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

@@ -464,7 +464,12 @@ missing_sk=[15] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.133.16–18 (think once upon a deity; Mādrī went by mind to the twin Aśvins) ↔ 1.63.66 (Kuntī imparted the sacred rite to Mādrī; thereupon the twins Nakula and Sahadeva were born from the Aśvins — the imparting summarized).
-- 1.133.18 (twin sons, matchless in beauty) ↔ 1.1.135 (Mādrī, imparted that secret lore, invoked the twin Aśvins; all the Pārthas born through sacred mantra — the frame's summary).
-- 1.133.20 (these two surpass even the Aśvins) ↔ 1.135.37 (from the twin Aśvins — here stand Nakula and Sahadeva, both of immeasurable splendor — the prophecy borne out in presentation).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.133.9 (sim 0.873) — self-resonance: Vaiśampāyana said: then Pāṇḍu once more addressed Kuntī in private: "'O blessed one, bestow your grace upon the daughter of the Madra king as well; secure the continuity of my lineage.'"
+- 1.133.1 (sim 0.862) — self-resonance: Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣṭra had been born, the daughter of the Madra king spoke these words to Pāṇḍu in private.
+- 1.133.7 (sim 0.828) — self-resonance: Pāṇḍu said: "'O Mādrī, this very thought has always turned in my heart, yet I could not bring myself to speak to you, uncertain whether you would view it favorably or unfavorably.'"
+- 1.133.23 (sim 0.834) — cross-echo: and with delighted hearts those Brāhmaṇas named the elder of Mādrī's sons Nakula and the younger Sahadeva. Though born in successive years, those foremost of the Kurus, the sons of Pāṇḍu, [grew].
+- 1.126.12 (sim 0.876) — cross-echo: Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon. She chose for herself a hundred sons equal to her husband. Then in due course she conceived a pregnancy from him.

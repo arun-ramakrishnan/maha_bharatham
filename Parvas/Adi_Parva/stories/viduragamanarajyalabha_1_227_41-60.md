@@ -414,7 +414,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.227.41 (opening of this range) ↔ 1.227.60 (close of this range) — the range's own arc.
-- 1.227.41 ↔ 1.227.41 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.227.53 (sim 0.820) — self-resonance: began to adorn that city as though it had descended from heaven. Then Vāsudeva, Lord of the universe, called Vāsava to mind.
+- 1.227.78 (sim 0.811) — self-resonance: there too were many charming lotus-ponds bordered by groves, and numerous vast, delightful reservoirs.
+- 1.227.82 (sim 0.864) — forward: thus did Indraprastha shine like Triviṣṭapa, a city endowed with every excellence and fashioned by Viśvakarman.
+- 1.96.51 (sim 0.850) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.2.112 (sim 0.837) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, that high-souled king stands spoken of among men.
+- 1.246.17 (sim 0.837) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.226.32 (sim 0.832) — cross-echo: surrounded by those heroes, the resplendent Mahārathas slowly entered the city of Hāstinapura.

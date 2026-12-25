@@ -337,9 +337,12 @@ missing_sk=[1, 19] is a slice-marker gap only; store cells are complete and are 
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.136.5 (Vidura, together with Bhīṣma, arranged for Pāṇḍu's cremation) ↔ 1.118.17 (Dhṛtarāṣṭra, Pāṇḍu, and Vidura cherished by Bhīṣma as sons) — foster-brothers arranging the funeral.
-- 1.136.9 (carried that lion among men, well shrouded, together with Mādrī) ↔ 1.136.3 (neither wind nor sun beholds her, kept well veiled) — shrouded pair, veiling kept.
-- 1.136.14 (Brāhmaṇas, Kṣatriyas, Vaiśyas, Śūdras by thousands followed, weeping) ↔ 1.135.14 (mingling of Vaiśya and Śūdra throngs, no envy) — city turnout repeated as funeral cortege.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.136.1 (sim 0.856) — self-resonance: Dhṛtarāṣṭra said: "'O Vidura, have all the funeral rites of that lion among kings, Pāṇḍu, performed in royal fashion, and especially those of Mādrī.'"
+- 1.136.5 (sim 0.821) — self-resonance: Vaiśampāyana said: saying "So be it" to him, Vidura, together with Bhīṣma, O Bhārata, arranged for Pāṇḍu's cremation in a most revered place.
+- 1.136.6 (sim 0.816) — self-resonance: then, O king, Pāṇḍu's blazing sacred fires, preceded by clarified butter and fragrances, were swiftly brought out from the city by the royal priests.
+- 1.134.81 (sim 0.863) — cross-echo: "'— be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for your good.'"
+- 1.134.36 (sim 0.845) — cross-echo: "'Though I wept, O noble lady, and repeatedly tried to hold him back, he could not restrain his own mind, bent as he was on making Destiny come true.' Hearing those words of hers, Kuntī [answered]."

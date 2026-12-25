@@ -288,7 +288,13 @@ KM ch 91 ↔ BORI CE ch 64 (1.91.45 Kumbhakonam Vulgate only, [BORI CE 1.64.32] 
 
 missing_sk=[51] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[51] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.91.43 ↔ 1.15.8** — "through manifold vows and Vedic recitation he became free of debt… gratified the gods with sacrifices": recitation's debt-clearing resonance (sana_query).
-- **1.91.42 ↔ 1.91.39** (just before this range) — *pada* and *krama* urged forth by Ṛgvedic scholars: the discipline continued into the Atharvan Saṃhitā (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.91.41 (sim 0.860) — self-resonance: "With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the Atharvaśiras, that hermitage shone with self-controlled, disciplined sages."
+- 1.91.42 (sim 0.860) — self-resonance: "Foremost masters of the Atharvaveda and singers of the Pūgayajñiya Sāmans chanted the Saṃhitā complete with pada and krama recitations."
+- 1.91.46 (sim 0.847) — self-resonance: "By those who had attained supreme mastery of thesis, objection, and conclusion, by masters of grammar, metrics, and etymology, and by experts in astronomy and time-reckoning."
+- 1.91.28 (sim 0.831) — lead-in: "Resounding with sacred Vedic recitation, graced with sandbanks, and frequented by rutting elephants, tigers, and lordly serpents. Upon its bank stood the charming, foremost hermitage."
+- 1.91.43 (sim 0.825) — self-resonance: "Resounding with other Brahmins speaking with perfected phonetic articulation, that illustrious hermitage shone like a second Brahmā-world."
+- 1.1.1 (sim 0.857) — cross-echo: "Having bowed unto Nārāyaṇa, and unto Nara the noblest of men, and likewise unto Goddess Sarasvatī (and Vyāsa), let one thereafter proclaim the triumphal song."

@@ -321,9 +321,12 @@ missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.134.8 (Yudhiṣṭhira's span was one hundred and eight years) ↔ 1.134.2 (Yudhiṣṭhira was sixteen when he went to Hāstinapura) — entry age and total lifespan paired.
-- 1.134.11 (wise Phalguna had completed his fourteenth year) ↔ 1.134.12 (on that very asterism Uttaraphalgunī under which Pārtha was born) — birthday synchronicity.
-- 1.134.13 (Kuntī unmindful of guarding Pāṇḍu in brahmin-feeding) ↔ 1.134.23 (he paid no heed to that curse) — lapse above, failure below (next range).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: krishna,balarama,kesava.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.134.1 (sim 0.882) — self-resonance: "At what age did the Pāṇḍavas arrive in the Elephant-named City (Hāstinapura)? Born as they were from the gods, what too was the full span of their lives?"
+- 1.134.2 (sim 0.867) — self-resonance: "Hear, O delight of the Kurus, the full lifespan of the Pāṇḍavas as told here: Yudhiṣṭhira was sixteen years old when he went to Hāstinapura."
+- 1.134.8 (sim 0.829) — self-resonance: establishing Parīkṣit upon the throne and attaining their destined celestial goal. Thus, Yudhiṣṭhira's full span of life was one hundred and eight years.
+- 1.134.3 (sim 0.811) — self-resonance: Bhīmasena was fifteen, Bībhatsu (Arjuna) was fourteen, and the twin brothers were thirteen years old when they journeyed to the Elephant-named City.
+- 1.227.82 (sim 0.861) — cross-echo: thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman. Then Yudhiṣṭhira, son of Kuntī and sovereign of the Pauravas, [ruled there].

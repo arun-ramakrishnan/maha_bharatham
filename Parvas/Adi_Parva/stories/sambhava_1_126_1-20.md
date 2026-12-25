@@ -455,8 +455,12 @@ missing_sk=[11, 19] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): empty resonance placeholder); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.126.12 (Gāndhārī, having gratified the sage, chose a hundred sons equal to her husband) ↔ 1.119.10 (the auspicious Gāndhārī had indeed obtained the boon of a hundred sons) — the chosen boon reported as obtained.
-- 1.126.17–20 (born indebted to ancestors, gods, men and sages; freed from three, the ancestors' debt outstanding and surpassing) ↔ 1.255.11 (humans are born in debt through rites, celibate study and progeny) — two ledgers of the same innate debts, discharged by sons.
-- 1.126.14 (embryo placed in Gāndhārī; Pāṇḍu fell into supreme sorrow for offspring) ↔ 1.133.4 (her great grief that she was childless though equal in status; lineage now continued through Kuntī) — rival fertility mirrored as the co-wife's grief.
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.126.12 (sim 0.898) — self-resonance: Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon. She chose for herself a hundred sons equal to her husband. Then in due course she conceived a pregnancy from him.
+- 1.126.1 (sim 0.871) — self-resonance: Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of King Devaka's maiden daughter born of a Śūdra mother, endowed with beauty and youth.
+- 1.126.7 (sim 0.849) — self-resonance: how too was that one son of Dhṛtarāṣṭra born in a Vaiśya woman? And why did Dhṛtarāṣṭra pass over his fitting, righteous wife Gāndhārī?
+- 1.126.4 (sim 0.845) — self-resonance: then, O Janamejaya, a hundred sons were born to Dhṛtarāṣṭra from Gāndhārī, and one more beyond the hundred from a Vaiśya woman.
+- 1.63.58 (sim 0.884) — cross-echo: from Dhṛtarāṣṭra a hundred sons were born in Gāndhārī through the boon of Dvaipāyana; and among those sons of Dhṛtarāṣṭra four were foremost: Duryodhana, Duḥśāsana, Vikarṇa, and Citrasena.

@@ -184,6 +184,16 @@ The parva continues into “Why did Agni not burn the Śārṅgakas when that fo
 
 The Sanskrit is quoted verbatim from store254.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.254.46 (1.219.39); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.254.42 (sim 0.849) — self-resonance: Vāsudeva stands poised with discus upraised, intent on slaying him, while the Fire-god is eager to consume him.
+- 1.254.43 (sim 0.821) — self-resonance: Maya cries out to Arjuna for rescue, and Dhanañjaya answers, “Have no fear!”
+- 1.254.45 (sim 0.841) — self-resonance: once Pārtha grants sanctuary to Maya, brother of Namuci, neither Dāśārha wishes to slay him nor Fire to burn him.
+- 1.254.46 (sim 0.813) — self-resonance: guarded from Pākaśāsana by Kṛṣṇa and Pārtha, the wise Fire-god burns that forest for fifteen days.
+- 1.254.47 (sim 0.814) — self-resonance: while the forest burns, Agni spares six beings — Aśvasena, Maya, and four Śārṅgaka birds.
+- 1.2.128 (sim 0.842) — catalog echo: the gaining of discus and bow, the Khāṇḍava burning, Maya's rescue from the flames, and the serpent's escape.
+- [khandavadaha_1_255_1-20.md](khandavadaha_1_255_1-20.md) § Storyline (katha sim 0.899) — adjacent-file forward: Janamejaya asks why Agni did not burn the Śārṅgakas, and Aśvasena gives the reason.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.254.41–47)
 
 Range 1.254.41–47 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

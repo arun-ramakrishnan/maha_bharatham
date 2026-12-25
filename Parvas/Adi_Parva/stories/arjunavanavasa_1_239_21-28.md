@@ -224,8 +224,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.239.21 (opening of this range) ↔ 1.239.28 (close of this range) — the range's own arc.
-- 1.239.21 ↔ 1.239.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.239.12 (sim 0.841) — lead-in: surrounded each by women and Gandharvas, these heroes graced that festival upon Mount Raivataka; Vāsudeva (Kṛṣṇa) went there joyfully with his wives; after bestowing gifts upon the twice.
+- 1.239.16 (sim 0.822) — lead-in: the moment he beheld her, desire arose in Arjuna; and Kṛṣṇa noticed Pārtha with his mind fixed singlepointedly upon her.
+- 1.2.125 (sim 0.847) — cross-echo: "And at Dvārakā, the lovely Subhadrā was obtained by the diadem-wearing Arjuna, filled with longing, with the consent of Vāsudeva."
+- 1.238.16 (sim 0.834) — cross-echo: "'Thinking only of that auspicious maiden, Arjuna has assumed the guise of an ascetic, resolving: 'Concealed in an ascetic's form, I shall enter Mādhava's Dvārakā.'"
+- 1.1.173 (sim 0.829) — cross-echo: "When I heard that Subhadrā of Madhu's race had been forcibly carried off in Dvārakā and wedded by Arjuna, and that the two Vṛṣṇi heroes [Balarāma and Kṛṣṇa] had journeyed in amity."
+- 1.247.1 (sim 0.829) — cross-echo: Vaiśampāyana said: then, when the great festival of the Vṛṣṇis had concluded, the wielder of conch, discus, and mace heard that Bhadrā had been carried off by Arjuna.

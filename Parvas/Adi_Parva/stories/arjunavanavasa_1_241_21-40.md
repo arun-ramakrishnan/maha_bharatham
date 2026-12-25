@@ -416,8 +416,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.241.21 (opening of this range) ↔ 1.241.40 (close of this range) — the range's own arc.
-- 1.241.21 ↔ 1.241.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.241.40 (sim 0.819) — self-resonance: where indeed does Pārtha wander today, dwelling in lodgings abroad — that long-armed subduer of foes, accustomed to comfort and undeserving of hardship?
+- 1.238.2 (sim 0.854) — cross-echo: having visited all the tīrthas and holy sanctuaries along the western ocean, he arrived at Prabhāsa. There at night he recalled what Gada had told him.
+- 1.203.23 (sim 0.844) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.
+- 1.214.34 (sim 0.839) — cross-echo: those very Indra-forms who were formerly confined in that cavern of the northern mountain are these mighty Pāṇḍavas here, and the ambidextrous Pārtha among them.
+- 1.203.18 (sim 0.841) — cross-echo: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna: "Is it indeed permitted for me?"

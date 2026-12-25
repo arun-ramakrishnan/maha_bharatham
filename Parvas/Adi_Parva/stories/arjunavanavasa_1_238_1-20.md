@@ -418,8 +418,14 @@ missing_sk=[10] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.238.1 (opening of this range) ↔ 1.238.20 (close of this range) — the range's own arc.
-- 1.238.1 ↔ 1.238.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.238.1 (sim 0.831) — self-resonance: Vaiśampāyana said: then that hero of boundless prowess visited in due order all the sacred tīrthas and shrines along the western coast.
+- 1.238.2 (sim 0.824) — self-resonance: having visited all the tīrthas and holy sanctuaries along the western ocean, he arrived at Prabhāsa.
+- 1.238.41 (sim 0.834) — forward: urged onward with marks of honor on every side by the young princes, that hero embraced all his peers again and again.
+- 1.240.16 (sim 0.854) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.248.17 (sim 0.843) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
+- 1.1.182 (sim 0.841) — cross-echo: when I heard of the various ominous gestures made there by the righteous Pāṇḍavas as they set out for the forest.
+- 1.38.16 (sim 0.840) — cross-echo: the gods said: that foremost of sages, O Brahmā — Jaratkāru of great austerity, endowed with vigor.

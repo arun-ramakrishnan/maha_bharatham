@@ -450,8 +450,12 @@ missing_sk=[11, 13] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (2 finding(s): resonance provenance; Durvāsas entry); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.129.15 (rule-wise recited the recitation, Durvāsas-given of old) ↔ 1.120.7 (Durvāsas bestowed an unsurpassed mantra on Pṛthā, foreseeing a future crisis in dharma — the gift's origin).
-- 1.129.18 (smiling, "what shall I give you?" — "Give me a son") ↔ 1.63.65 (Kuntī begot sons: Yudhiṣṭhira from Dharma, Bhīmasena from Marut, Arjuna from Indra — the outcome summarized).
-- 1.129.6 (for son-gain and my continuance) ↔ 1.13.28 (strive for the continuation of our lineage, for your sake and ours — the ancestors' charge echoed).
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.129.18 (sim 0.876) — self-resonance: the blessed Lord Dharma appeared for the sake of progeny for Pāṇḍu; smiling, he spoke to her: "'O Kuntī, what shall I give you?' Smiling back at him, she spoke these words: 'Give me a son.'"
+- 1.129.1 (sim 0.868) — self-resonance: Kuntī said: "'If one desiring offspring thinks, "Thus may a child be born to me," she may approach a god or a virtuous brahmin devoted to the welfare of all beings.'"
+- 1.129.4 (sim 0.857) — self-resonance: "'Which deity shall I invoke, and when, O bull among the Bhāratas? Know me to be awaiting your command in this desired undertaking.'" Pāṇḍu said: "'Blessed am I, and favored am I, for you are [willing].'"
+- 1.129.14 (sim 0.841) — self-resonance: when Gāndhārī's pregnancy had lasted a full year, O Janamejaya, Kuntī then invoked the imperishable Dharma for the sake of conception.
+- 1.1.133 (sim 0.888) — cross-echo: "And there was the assent of the two mothers unto the secret ordinance of dharma; by those [mantras], longing for sons, she invoked [the gods]."

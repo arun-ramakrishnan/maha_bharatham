@@ -446,10 +446,15 @@ The emotional center is Abhimanyu (214–216): the boy's lone breach, his death 
 
 207 is KM-only †; 203 is partially attested; all of 211–220 are BORI CE-attested. The block is among the most stable in the chapter.
 
-**Embedding-confirmed resonances:** the war motifs here return only moderate hits; closest: "bhishma bed of arrows" → 1.163.54 (0.812), "abhimanyu killed" → 1.247.62 (0.763). Kept as marginal, not promoted.
+### Embedding-confirmed resonances
 
----
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.1.206 (sim 0.851) — self-resonance: when I heard that Bhīṣma, tormentor of foes, though slaying ten thousand chariot-warriors daily in battle, yet lay struck down upon the field.
+- 1.1.208 (sim 0.838) — self-resonance: when I heard that the supremely heroic Bhīṣma, invincible in combat, had been struck down by Pārtha after planning the war's course.
+- 1.1.210 (sim 0.835) — self-resonance: when I heard that, as Śāntanu's son lay there and urged Arjuna for water, Arjuna pierced the earth and quenched his thirst with a shaft.
+- 1.109.7 (sim 0.840) — cross-echo: while the names of the kings were being proclaimed on all sides, they beheld Bhīṣma, the aged son of Śantanu, standing there all alone.
+- 1.205.36 (sim 0.838) — cross-echo: when Śalya was felled by Bhīmasena and Karṇa stood apprehensive, supreme wonder arose among all the onlookers before the watching assembly.
 ### Pipeline Note
 
 Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).

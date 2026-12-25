@@ -395,6 +395,16 @@ The parva continues into “Garutmat swooped down from the sky upon Kṛṣṇa 
 
 The Sanskrit is quoted verbatim from store253.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.253.2 (1.218.1); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.253.1 (sim 0.826) — self-resonance: Bībhatsu checks Indra's downpour with a shower of arrows and covers Khāṇḍava.
+- 1.253.12 (sim 0.812) — self-resonance: recalling the deception, Jiṣṇu fills the sky with swift arrows and battles thousand-eyed Indra.
+- 1.249.11 (sim 0.838) — lead-in: the pair's pledged task of holding off water streams and fleeing creatures.
+- 1.1.174 (sim 0.835) — cross-echo: the frame-report of Arjuna repelling Indra's rain and Agni's satiation in Khāṇḍava.
+- 1.142.23 (sim 0.835) — cross-echo: Arjuna's preeminence in weapons, swiftness and grace of posture.
+- [khandavadaha_1_253_41-52.md](khandavadaha_1_253_41-52.md) § Storyline (katha sim 0.944) — forward: the fearless hero striking back in wrath with arrows like thunderbolts.
+- [khandavadaha_1_253_21-40.md](khandavadaha_1_253_21-40.md) § Storyline (katha sim 0.929) — forward: Garutmat's swoop on Kṛṣṇa and Pāṇḍava amid serpents with blazing mouths.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.253.1–20)
 
 Range 1.253.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

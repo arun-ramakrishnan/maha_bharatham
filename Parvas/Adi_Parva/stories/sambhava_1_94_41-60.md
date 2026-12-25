@@ -424,7 +424,14 @@ Range 1.94.41–60 (2026-12-13, helpers/render_extract.py). Store repair landed 
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.94.46 (Kaṇva returns; she does not go forward) ↔ 1.92.14: ‘wait a moment, and you shall see him when he returns’ — the awaited return arrives, inverted by bashfulness.
-- 1.94.47–53 (burden, seat, feet, massage) ↔ 1.96.34 (forward): the escort order that follows the confession service-sequence.
-- 1.94.53 (massaged feet of the rested sage) ↔ 1.98.73: Kaṇva beholding her smiling and returning to his hermitage — the adoptive father's recurring gaze.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.94.31 (sim 0.836) — lead-in: in a manner worthy of you, O fair-hipped one — what you deem fitting, that I promise you.
+- 1.94.36 (sim 0.857) — lead-in: having reassured her, he set out and said again and again: I shall dispatch for your sake a fourfold royal escort.
+- 1.94.41 (sim 0.890) — self-resonance: Vaiśampāyana said: having spoken thus to that maiden of faultless gait, the royal sage embraced her with both arms and looked upon her with a gentle smile.
+- 1.94.42 (sim 0.833) — self-resonance: having walked reverently around her, he embraced that queenly maiden once more; and fair-faced Śakuntalā fell at the king's feet.
+- 1.94.46 (sim 0.904) — self-resonance: then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father.
+- 1.94.49 (sim 0.837) — self-resonance: bashful, Śakuntalā spoke not a word to the sage; feeling she had slipped from her maidenly duty, she stood afraid, O bull of the Bharatas.
+- 1.94.52 (sim 0.910) — self-resonance: Vaiśampāyana said: then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested.

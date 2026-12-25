@@ -398,6 +398,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.218.1 (opening of this range) ↔ 1.218.20 (close of this range) — the range's own arc.
-- 1.218.1 ↔ 1.218.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.218.51 (sim 0.843) — forward-echo: "Then, when Karṇa was defeated and they beheld the Pāṇḍavas towering in might, great terror entered the Dhārtarāṣṭras."
+- 1.218.33 (sim 0.841) — forward-echo: "Karṇa's son, a mighty bowman, from his chariot-seat. Seeing their two sons slain, those two impetuous lions among kings rushed forward."
+- 1.218.45 (sim 0.838) — forward-echo: "The tigers among men, the chariot-warriors headed by Arjuna, rushed to his aid — Dhṛṣṭadyumna, Śikhaṇḍin, and the twins invincible in battle."
+- 1.218.13 (sim 0.833) — self-resonance: "Vaiśampāyana said: Hearing Karṇa's words, the kings who sought the pleasure of the Dhārtarāṣṭras marched forth, shaking the foes in battle."
+- 1.218.53 (sim 0.833) — forward-echo: "Then by all the Dhārtarāṣṭras headed by Duryodhana, that army, though sorely pressed by the Pārthas, was once more held firm."
+- 1.162.20 (sim 0.860) — cross-echo: "Vaiśampāyana said: Then all the Kauravas assembled together with Bhīṣma, and Dhṛtarāṣṭra with his sons, went forth facing the Gaṅgā."

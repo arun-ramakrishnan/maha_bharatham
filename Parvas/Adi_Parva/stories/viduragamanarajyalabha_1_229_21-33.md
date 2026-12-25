@@ -300,6 +300,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.229.21 (opening of this range) ↔ 1.229.33 (close of this range) — the range's own arc.
-- 1.229.21 ↔ 1.229.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.229.21 (sim 0.830) — self-resonance: "Brahmā said: 'Except for immortality, everything you have spoken shall come to pass; choose some other condition of death that makes you equal to the immortals.'"
+- 1.229.25 (sim 0.823) — self-resonance: "The Grandsire said: 'What you have asked and spoken — this wish I grant you; and this condition of your death shall come to pass precisely as stated.'"
+- 1.229.33 (sim 0.823) — self-resonance: "Amid those manifold pastimes of the shape-shifting Daityas, whole years passed for them in their revelry as though they were a single day."
+- 1.229.3 (sim 0.821) — lead-in: "To him were born two sons of great prowess and terrible valor — the Daitya lords Sunda and Upasunda, dread and cruel-minded. Those two Daityas were of one resolve and agreement."
+- 1.229.26 (sim 0.819) — self-resonance: "Nārada said: 'Having granted them this boon and turned them back from their austerity, the Grandsire then departed to the world of Brahmā.'"
+- 1.19.33 (sim 0.842) — cross-echo: "Then the gods, attaining abundant joy (parāṃmudam abhigamya puṣkalām), placed the nectar in secure safekeeping (amṛtaṃsunihitam eva cakrire)."

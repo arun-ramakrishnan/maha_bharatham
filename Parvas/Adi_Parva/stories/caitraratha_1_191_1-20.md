@@ -338,8 +338,12 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 - Store contamination: 1.191.9 cell appends 1.191.10 (_†_). Disclosed in Recension Note.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The hospitality formulas and the wish-granting cow motif are local to this adhyāya.
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.191.9 (sim 0.834) — self-resonance: "Then the wish-granting cow of that great-souled Vasiṣṭha, told 'Bestow all desires!', milked forth every desired thing. Mountains of steaming rice arose."
+- 1.191.1 (sim 0.821) — self-resonance: Arjuna said: "For what cause did enmity arise between Viśvāmitra and Vasiṣṭha while dwelling in the divine hermitage? Tell us all of that!"
+- 1.191.52 (sim 0.832) — cross-echo: "— screaming and distraught with terror, found no protector. Seeing this, Viśvāmitra, overcome with wrath, filled heaven and earth with his hosts."
+- 1.240.16 (sim 0.834) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.31.16 (sim 0.831) — cross-echo: "Hearing this from the king of the gods, Prajāpati Kaśyapa went unto the Vālakhilyas and inquired concerning the affair in full."

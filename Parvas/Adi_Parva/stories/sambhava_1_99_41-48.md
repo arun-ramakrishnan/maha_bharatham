@@ -203,9 +203,14 @@ No BORI CE divergence placards in this range. Store print artifacts quoted verba
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.99.42 ↔ 1.98.62** (internal, within-arc) — the living-image likeness reprises her second-self moon-in-pool argument closing the first plea.
-- **1.99.47–48 ↔ 1.100.2** (internal) — the restrained wrath-fire departure is answered next file by the bodiless voice from the mid-sky.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Mahendra entered; pending re-verification.
+- 1.99.43 (sim 0.916) — self-resonance: without needing ass's milk, my son shall drink sweet milk; and even without you, O Duṣyanta, my son shall rule this earth, crowned with the king of mountains.
+- 1.99.44 (sim 0.849) — self-resonance: O Śakuntalā, your son shall become a universal sovereign — thus was it proclaimed by Mahendra himself, and so shall it come to pass, never otherwise.
+- 1.99.47 (sim 0.894) — self-resonance: Vaiśampāyana said: having spoken these words, Śakuntalā turned to depart; and a smoky fire born of her wrath became visible blazing upon her head.
+- 1.99.48 (sim 0.845) — self-resonance: then, restraining within her own limbs that fire of wrath sprung from herself, the faultless-limbed queen set out with her son for the forest.
+- 1.100.3 (sim 0.877) — cross-echo: the mother is the bellows; the son belongs to the father — he by whom he is begotten is that very self! Cherish your son, the scion of Duṣyanta.
+- 1.100.32 (sim 0.870) — cross-echo: having honoured her with garments, food, and drink, O Bhārata, he waited upon his mother and spoke to Rathantarī.
+- 1.115.31 (sim 0.861) — cross-echo: then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor.

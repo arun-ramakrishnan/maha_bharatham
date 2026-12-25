@@ -401,9 +401,13 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on षट्राणिनो निधायेह द्रवामोऽनभिलक्षिताः, सुष्वाप विगतज्ञाना मृतकल्पा नराधिप, दुर्योधनप्रयुक्तेन पापेनाकृतबुद्धिना (parva 1, topk 5); self-hits ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *six-living-beings verse:* none found in top-k probes (ṣaṭ-lex noise only); arc-forward context ignored: 1.163.4 ("the Niṣāda and her five sons burned there — consumed along with Purocana" — the corpse-count's post-deed confirmation), 1.161.19, 1.163.6, 1.166.26.
-  - *slept-as-if-dead verse:* none found in top-k probes (lex noise only).
-  - *citizens' verdict verse:* none found in top-k probes; arc-forward context ignored: 1.166.9 (Hidimba's grief retells the boomerang: "Duryodhana caused the Pāṇḍavas to be burned in the lac house — and so caused his own confusion"), 1.182.3 (false-funeral summary).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana,arjuna.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.160.1 (sim 0.877) — self-resonance: "Vaiśampāyana said: Seeing them cheerful in mind after they had dwelt there for a full year, and judging them to be wholly lulled into trust, Purocana rejoiced."
+- 1.160.8 (sim 0.849) — self-resonance: "Having enjoyed themselves at will, eaten, and drunk, O Bhārata, they returned in the night to their own homes after taking leave of Mādhavī (Kuntī)."
+- 1.160.11 (sim 0.832) — self-resonance: "Bringing honey, roots, and various fruits, desirous of food she arrived with her sons, impelled by Fate — that very sinful woman of five sons who was reckoned Pṛthā's companion."
+- 1.160.4 (sim 0.831) — self-resonance: "Seeing Purocana thus exultant, Kuntī's son Yudhiṣṭhira, knower of Dharma, spoke to Bhīmasena, Arjuna, and both of the twins."
+- 1.163.11 (sim 0.848) — cross-echo: "Tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further."
+- 1.134.81 (sim 0.844) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"

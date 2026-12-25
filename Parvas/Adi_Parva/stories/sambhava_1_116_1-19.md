@@ -286,9 +286,12 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.116.1 (by what act did Dharma incur the curse; Brahmarṣi born in Śūdra womb) ↔ 1.2.100 (birth of Dharma among mortals born of the curse of Aṇīmāṇḍavya) — frame question answered by the epic's own index.
-- 1.116.19 (what sin have you committed, for this stake-misery?) ↔ 1.116.14 (by those guards, not recognized, impaled) — causal audit demanded of the bureaucratic error.
-- 1.116.14 (sentence to death with the thieves) ↔ 1.115.44 (Dharma himself in Vidura-form through Māṇḍavya's curse) — the impalement this range narrates is the curse 1.115 announced.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.116.2 (sim 0.838) — self-resonance: Vaiśampāyana said: there was a certain Brāhmaṇa renowned by the name of Māṇḍavya — steadfast, knower of all dharmas, firmly established in truth and austerity. Wandering on pilgrimage, he [dwelt in the hermitage].
+- 1.116.1 (sim 0.834) — self-resonance: Janamejaya said: "What deed did Dharma commit whereby he incurred a curse? And through the curse of which Brahmarṣi was he born in a Śūdra womb?"
+- 1.240.16 (sim 0.866) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata. Hearing those sacred tales of dharma, the delighted Vṛṣṇis [listened].
+- 1.163.46 (sim 0.865) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn? Have your wish, you dim-witted, shortsighted son of [the king].'"
+- 1.56.11 (sim 0.857) — cross-echo: Janamejaya said: "If that serpent Takṣaka is in Indra's abode, O Brāhmaṇas, cast him into the sacred fire together with Indra himself."

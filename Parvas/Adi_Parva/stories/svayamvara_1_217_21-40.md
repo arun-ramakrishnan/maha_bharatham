@@ -333,6 +333,15 @@ No verse in this range is missing Sanskrit. No missing English, no store mismatc
 
 Honest notes on the stored text: several cells are OCR-damaged and are glossed with their printed forms, for example 1.217.25 षङ्गकिधान्स (read षड्गुणान्), 1.217.28 रमयत्पर्जुनो (read रमयन् अर्जुनः), 1.217.31 संपन्नात्राजलक्षणैः (read संपन्नैः राजलक्षणैः), 1.217.35 भुङ्गे (read भुङ्क्ते), 1.217.37 स्वैंः (read सर्वैः), and 1.217.40 शतप्रीशतसंकुलम् (the EN gives “hundreds of śataghnī engines”). The word असक्तम् in 1.217.30 is uncertain; the EN renders it “unattached.”
 
+**Embedding-confirmed resonances:**
+
+- 1.217.4 (sim 0.822) — backward: Bhīma, unagitated in battle and terrible to foes, who overcame Duryodhana—part of the Pāṇḍava strength here weighed.
+- 1.245.13 (sim 0.839) — cross-echo: Vāsudeva's counsel that in conciliation there is no defeat and the Pāṇḍava kinsman deserves no enmity.
+- 1.2.221 (sim 0.870) — cross-echo: Duryodhana choosing the army while Arjuna chose the non-combatant Kṛṣṇa as counselor, the split behind this war council.
+- 1.227.12 (sim 0.843) — cross-echo: Dhṛtarāṣṭra's address to Yudhiṣṭhira recalling the kingdom expanded and protected by Pāṇḍu.
+- 1.219.21 (sim 0.849) — cross-echo: Vidura's tidings that the Pāṇḍavas are safe and honored by Drupada, the alliance strengthening their position.
+- 1.135.33 (sim 0.851) — cross-echo: the prophecy that Yudhiṣṭhira shall conquer even invincible foes through his brothers' valor.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.217.21–40)
 
 Range 1.217.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

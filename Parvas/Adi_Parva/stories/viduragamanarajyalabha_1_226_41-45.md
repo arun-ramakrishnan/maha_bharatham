@@ -170,7 +170,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.226.41 (opening of this range) ↔ 1.226.45 (close of this range) — the range's own arc.
-- 1.226.41 ↔ 1.226.41 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.226.43 (sim 0.854) — self-resonance: "'Our protectors heroic that returned — Kuntī's sons have — merit that by, city this in dwell Pāṇḍavas may. Hundred for a sacrifice offered ever have we, if alms given ever, if austerity practiced ever, if [these merits stand].'"
+- 1.226.41 (sim 0.852) — self-resonance: "'Heart's desire our work to comes — forest the from as though himself Pāṇḍu the King today. Kinsmen own his like righteously us protects who [have come].'"
+- 1.227.12 (sim 0.868) — cross-echo: Dhṛtarāṣṭra said: "'O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu, and the world was protected by Pāṇḍu. Acting under my command...'"
+- 1.219.21 (sim 0.860) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'" Vaiśampāyana said: hearing those words of Vidura, the king, in order to conceal his true demeanor, again exclaimed, "What [news?]"
+- 1.134.81 (sim 0.867) — cross-echo: "'— be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for your good.'"

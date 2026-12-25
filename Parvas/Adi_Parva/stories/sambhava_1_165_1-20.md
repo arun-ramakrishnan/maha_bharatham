@@ -312,5 +312,14 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py (parva 1, topk 5); self-hits ignored.
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (3 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** none found in top-k probes.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.165.1 (sim 0.893) — self-resonance: Vaiśampāyana said: realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas, climbed down from that tree.
+- 1.165.2 (sim 0.843) — self-resonance: red-eyed, mighty-armed, with hair standing erect and a gaping maw, his body was dark and massive as a bank of storm-clouds, with sharp fangs.
+- 1.165.5 (sim 0.856) — self-resonance: Vaiśampāyana said: seeing him rushing forward in that hideous form, the terrified Hiḍimbā spoke these words to Bhīmasena.
+- 1.165.8 (sim 0.857) — self-resonance: wake these sleeping brothers and your mother, O scorcher of foes; taking all of you, I shall fly away through the heavens.
+- 1.165.12 (sim 0.856) — self-resonance: today you shall witness my prowess, like that of Indra, O fair one. Do not underestimate me, O broad-hipped lady, thinking me a mere mortal here.
+- 1.165.21 (sim 0.866) — forward: those on whose account you have done me this grievous wrong — all of them I shall slay today, along with you!
+- 1.165.36 (sim 0.854) — forward: once you are slain by me, O disgrace to the rākṣasas, men who roam the woods shall wander through this forest free from all harm!

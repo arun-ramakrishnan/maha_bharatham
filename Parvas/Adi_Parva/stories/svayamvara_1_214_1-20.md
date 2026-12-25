@@ -328,6 +328,15 @@ Store cell for 1.214.16: क्रुद्धं च शक्रं प्र�
 
 One honest note: the store cell for 1.214.7 preserves only the verse’s closing line, while the EN translates the fuller verse; the cell is quoted as stored.
 
+**Embedding-confirmed resonances:**
+
+- 1.214.1 (sim 0.845) — self-resonance: Vyāsa recounts that of old in the Naimiṣa forest the gods held a long sacrificial session, with Yama Vaivasvata as sacrificial immolator.
+- 1.214.7 (sim 0.838) — self-resonance: the Blessed Lord says Vaivasvata is occupied with the session, so humans do not die; once he finishes his office with single-minded care, their hour of death will come.
+- 1.214.9 (sim 0.821) — self-resonance: hearing the primeval First-Born Deity, they return to the gods sacrificing and see a lotus floating down the Bhāgīrathī.
+- 1.214.20 (sim 0.818) — self-resonance: uncovering that mountain cavern, Indra sees four others of equal splendour and grows distressed: “Shall I too become like these?”
+- 1.214.27 (sim 0.816) — forward resolution: the former Indras say they will depart from the gods' world for the mortal realm, where liberation is hard to attain, and ask Dharma, Vāyu, Maghavan and the Aśvins to beget them.
+- 1.1.32 (sim 0.844) — frame echo: the exposition of the sacred doctrine of Vyāsa of wondrous deeds, worshipped here by all the worlds.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.214.1–20)
 
 Range 1.214.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11, 16] mismatch_vs_store=[] gloss_mismatch=[]

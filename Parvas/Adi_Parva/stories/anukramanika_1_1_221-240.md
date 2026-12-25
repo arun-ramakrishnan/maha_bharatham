@@ -452,10 +452,16 @@ The killing of Duryodhana (233–235) is the emotional pivot: the father's accou
 
 228 is KM-only †; 226, 239–240 are partially attested; the rest are BORI CE-attested.
 
-**Embedding-confirmed resonances:** "gandhari lamenting" → 1.227.42 (0.835) and "sanjaya consoles" → 1.128.31 (0.762) cluster near this block's aftermath; retained as marginal echoes.
+### Embedding-confirmed resonances
 
----
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
+- 1.1.227 (sim 0.874) — self-resonance: when, upon Droṇa's slaying, Droṇa's son unleashed the celestial Nārāyaṇa missile yet failed to make an end of those Pāṇḍavas — then, O Sañjaya, I lost all hope of victory.
+- 1.1.222 (sim 0.840) — self-resonance: when Droṇa, Kṛtavarman, and Kṛpa, Karṇa, Droṇa's son [Aśvatthāman], and the heroic king of Madra [Śalya] passively endured Saindhava being slain — then, O Sañjaya, I lost hope.
+- 1.1.236 (sim 0.840) — self-resonance: when I heard of the sleeping Pāñcālas and sons of Draupadī slain by Droṇa's son and his companions — a loathsome and infamous deed wrought by them — then, O Sañjaya, I lost hope.
+- 1.1.221 (sim 0.835) — self-resonance: when I heard that Bhīma, though having come into Karṇa's reach, was spared from death by Karṇa — who merely reviled the hero with taunts and prodded him with the tip.
+- 1.1.206 (sim 0.833) — lead-in: "When I heard that Bhīṣma, tormentor of foes, though slaying ten thousand chariot-warriors daily in battle, slew not a single renowned prince among them."
+- 1.1.225 (sim 0.831) — self-resonance: when I heard that the preceptor Droṇa, standing alone and entered upon a yogic fast unto death on his chariot-deck, was beheaded by Dhṛṣṭadyumna who transgressed dharma.
 ### Pipeline Note
 
 Verses 221–225, 226–228, 229–230, 231–235, 237–238, 239–240 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 90–94). English from DB. BORI CE tags per apparatus (see header).

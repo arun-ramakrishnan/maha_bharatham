@@ -414,8 +414,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.245.1 (opening of this range) ↔ 1.245.20 (close of this range) — the range's own arc.
-- 1.245.1 ↔ 1.245.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.245.13 (sim 0.858) — self-resonance: "your fame would perish in an instant; whereas in conciliation there is no defeat! My father's sister's son deserves no enmity from us," hearing Vāsudeva counselled peace.
+- 1.245.1 (sim 0.856) — self-resonance: Vaiśampāyana said: when all the Vṛṣṇis had repeatedly spoken according to their martial pride, Vāsudeva then uttered words rooted in both dharma and artha.
+- 1.246.17 (sim 0.844) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, "So be it!" Then Draupadī embraced the new bride.
+- 1.1.198 (sim 0.848) — cross-echo: "When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are the eternal Nara and Nārāyaṇa, saying 'I myself behold them truly in Brahmaloka.'"
+- 1.240.16 (sim 0.844) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.

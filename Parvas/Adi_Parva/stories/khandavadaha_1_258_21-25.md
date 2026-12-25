@@ -150,6 +150,15 @@ Mandapāla, still anxious, quarrels with Lapitā and returns to his first family
 
 The Sanskrit is quoted verbatim from store258.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.258.24 (1.223.21), 1.258.25 (1.223.22); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.258.21 (sim 0.833) — self-resonance: Agni hails Droṇa as a true sage whose word is Brahman and promises to grant his wish.
+- 1.258.22 (sim 0.842) — self-resonance: Agni recalls Mandapāla's ancient charge to spare his little sons.
+- 1.258.24 (sim 0.851) — self-resonance: Droṇa asks Agni to burn the wild cats together with all their kin.
+- 1.258.25 (sim 0.808) — self-resonance: taking leave of the Śārṅgaka chicks, the blazing Fire-god resumes burning Khāṇḍava.
+- 1.255.35 (sim 0.849) — lead-in: Mandapāla with joined palms asking Agni to spare his sons amid the burning.
+- 1.257.16 (sim 0.840) — cross-echo: Śārṅgī leaving her sons in Khāṇḍava and flying off to safety.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.258.21–25)
 
 Range 1.258.21–25 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

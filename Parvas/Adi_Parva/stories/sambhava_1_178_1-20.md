@@ -320,6 +320,12 @@ Probes (2): "ततः स भग्नपार्शाङ्गो नदि�
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- Probe A (Baka's death-cry, 1.178.1) returned only its self-match and noise — no cross-file resonance in top-k.
-- Probe B (the drag to the gate, 1.178.8) returned only its self-match and noise — no cross-file resonance in top-k.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.178.2 (sim 0.892) — self-resonance: terrified by that cry, the kinsfolk of that Rākṣasa rushed forth from his dwelling, O king, together with his attendants. Baka's younger brother then sought refuge with Bhīma, O king.
+- 1.178.8 (sim 0.883) — self-resonance: then Bhīma took up that lifeless man-eater — with ears, eyes, and tongue burst out, senseless from the crushing of his throat — making playful gestures, and dragged him to the city gate.
+- 1.178.3 (sim 0.872) — self-resonance: Baka's younger brother then sought refuge with Bhīma, O king; and seeing the mighty lord of Rākṣasas slain, the Rākṣasas, exceedingly frightened, came to Bhīma for shelter.
+- 1.178.7 (sim 0.853) — self-resonance: accompanied by his followers, Baka's brother bowed to the Pāṇḍava. From that day onward, O Bhārata, the Rākṣasas were seen by the townsfolk in that city to be gentle.
+- 1.178.1 (sim 0.838) — self-resonance: Vaiśampāyana said: then, with his ribs and limbs shattered, Baka — resembling a king of mountains — uttered a terrifying roar and gave up his life.

@@ -374,6 +374,13 @@ No missing English; no store mismatch; no gloss mismatch; no gaps. Preflight: pa
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (3 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-(pending — filled by resonance_refresh)
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.68.31 (sim 0.847) — self-resonance: "He became the Bāhlīka lord of men named Prahlāda. And Candra, foremost of Diti's sons, resembling the lord of stars in the world — became the lord of the Kāmbojas renown."
+- 1.68.21 (sim 0.834) — self-resonance: "Became the king named Nagnajit, celebrated on earth for his valor. And he who was the great Asura renowned as Ekacakra."
+- 1.68.25 (sim 0.825) — self-resonance: "Became the king famed on earth by the name Bāhlika. And he who was the foremost Asura Nicandra, with a moon-like face."
+- 1.68.40 (sim 0.816) — self-resonance: "Became the king of Kāśi celebrated on earth, O lord of the earth. And the planet-demon whom Siṃhikā bore, the crusher of the sun and moon, he became the lord of men reno."
+- 1.68.28 (sim 0.815) — self-resonance: "Became the royal sage and best of men named Paurava. And the greatly valiant, illustrious great Asura Kupaṭa, O king — was born on earth as the monarch renowned."
+- 1.19.33 (sim 0.837) — cross-echo: "Then the gods, attaining abundant joy (parāṃmudam abhigamya puṣkalām), placed the nectar in secure safekeeping (amṛtaṃsunihitam eva cakrire); and Indra, slayer of foes."

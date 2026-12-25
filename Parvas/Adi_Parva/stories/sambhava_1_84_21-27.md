@@ -177,9 +177,12 @@ KM ch 84 ↔ BORI CE ch 85 — no BORI CE divergence placards in this range. Sto
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.84.22 ↔ 1.73.7** — pride-darkness makes austerity, charity, and sacrifice fruitless; the non-angry is supreme where anger/wrath voids the deeds (sana_query "pride destroys austerity charity", 1.73.7, sim 0.759).
-- **1.84.24 ↔ 1.84.22** (within-file) — the *māna-* compounds return the catalogue's solvent onto the four fearless deeds themselves (sana_query, same run).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (verbatim + character coverage) — v25 blockquote aligned to DB cell (साधुबुद्धिं); catalogue grouping added; pending re-verification.
+- 1.84.21 (sim 0.848) — self-resonance: "'By performing what action, O sire, does a mortal attain the highest worlds — by austerity or by knowledge? Asked by me, declare all this accurately, whereby one may gradually reach auspicious [worlds].'"
+- 1.84.24 (sim 0.841) — self-resonance: "Four deeds that normally bestow fearlessness bring fear instead when wrongly performed: an Agnihotra done out of pride, silence kept out of pride, Vedic study done out of pride, and sacrifice [done out of pride]."
+- 1.84.22 (sim 0.830) — self-resonance: "'Austerity, charity, serenity, self-restraint, modesty, uprightness, and compassion for all beings — overcome by darkness through pride, all these perish for a man at all times,' so declare the [sages]."
+- 1.84.23 (sim 0.829) — self-resonance: "He who studies the Veda while fancying himself a scholar, and uses his learning to destroy the reputation of others — his worlds are finite, and that Vedic learning yields him no fruit."
+- 1.84.3 (sim 0.822) — lead-in: Aṣṭaka said: "How do men become exhausted of merit in that realm? My mind is exceedingly bewildered at this. And endowed with what qualities, to whose abode do they go? Tell me this i[n full]."

@@ -368,8 +368,14 @@ No missing English. missing_sk=[19] is a slice-marker gap only; the store cell f
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.73.1 ↔ 1.72.53** (earlier) — "by him this whole world is conquered" answers Śukra's own cosmic-power claim with its restraint-face.
-- **1.73.11 ↔ 1.72.7** (earlier) — the quarrel dismissed as children's enmity recalls its origin in a wind-shuffled garment.
-- **1.73.18 ↔ 1.71.9** (earlier) — caṇḍāla-by-conduct doctrine echoes Devayānī's earlier genealogy-move: status argued, never merely inherited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.73.1 (sim 0.863) — self-resonance: Śukra said: the person who constantly endures the harsh insults of others — know, O Devayānī, that by him this entire world has been conquered.
+- 1.73.2 (sim 0.861) — self-resonance: he who reins in anger once it has sprung up, as one curbs a horse, is called a true charioteer by the wise — not one who merely clings to the reins.
+- 1.73.3 (sim 0.858) — self-resonance: he who dispels arisen anger through non-anger — know, O Devayānī, that by him this entire world has been conquered.
+- 1.73.6 (sim 0.908) — self-resonance: between one who sacrifices tirelessly month after month for a hundred years, and one who grows angry at no one, the non-angry person is superior.
+- 1.73.7 (sim 0.854) — self-resonance: therefore the non-angry person is supreme; desire and anger are condemned. For the wrathful, charity, sacrifice, and austerity are utterly fruitless.
+- 1.73.9 (sim 0.853) — self-resonance: neither ascetic, nor performer of austerity, nor sacrificer, nor sharer in dharma — whoever falls under anger's sway has neither of the two worlds.
+- 1.73.10 (sim 0.840) — self-resonance: son, servant, friend, brother, wife, dharma, and truthfulness — all these surely depart from one who is prone to anger.

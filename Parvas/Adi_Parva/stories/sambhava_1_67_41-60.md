@@ -315,6 +315,15 @@ This range turns the genealogy toward the fierce and the fecund. Bhṛgu's line 
 
 KM ch 67 ↔ BORI CE ch 60. Store print artifacts quoted verbatim (1.67.42 *भूगोः*/*विद्धाऽ्छुक्रः*, 1.67.43 *योगाचारयों*/*यत्रतः*, 1.67.45 *मृत्ुर्भूतान्तकस्तथा* in 1.67.55's cell *मृत्ु*, 1.67.54 *नैरक्रता*, 1.67.58 *हंसांश्च*, 1.67.60 *भद्रमना*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.67.5 (sim 0.813) — lead-in: Aṅgiras's three sons Bṛhaspati, Utathya and Saṃvarta.
+- 1.67.9 (sim 0.812) — lead-in: Kratu's sons, companions of the sun.
+- 1.67.21 (sim 0.811) — lead-in: Dhara's sons Draviṇa and Hutahavyavaha.
+- 1.67.42 (sim 0.857) — self-resonance: Bhṛgu's son Kavi, whose son is the planet Śukra, set over rain and drought, fear and security.
+- 1.67.67 (sim 0.827) — forward: Surabhi's daughters Rohiṇī, Gandharvī, Vimalā and Analā, and cattle born of Rohiṇī.
+- 1.5.7 (sim 0.833) — cross-echo: Bhṛgu's creation by Self-Existent Brahmā, the root of this lineage.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.67.41–60)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The OCR text was absent for 1.67.41; its Sanskrit blockquote is the store cell. The store cell at 1.67.59 repeats the Dhūmrā-Vasu verse (1.67.19) and is offset; the English is from the md spread and the blockquote is the store cell.

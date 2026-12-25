@@ -301,9 +301,12 @@ The Kumbhakonam (Southern) text carries a BORI CE placard at 1.156.2 ([BORI CE 1
 
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (3 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** the mule-chariot formula "रासभयुक्तेन स्यन्दनेनाशुगामिना" confirms an in-range frame pair (1.156.8 command ↔ 1.156.20 compliance, sim 0.757 / lex rrf 0.0282) — recorded as structure, not cross-reference; "दग्धानेवं स्वके गेहे दाहिताः पाण्डवा इति" (burned in their own house) resonates with the arc's own future: 1.162.22 (Dhṛtarāṣṭra offers water libations for the "burned" sons of Pāṇḍu — the alibi of 1.156.19 believed by the world), 1.161.12 (torch-lit search for the escaped Pāṇḍavas), 1.182.2 (retrospective frame: "the Dhārtarāṣṭras with ministers took counsel for the destruction of the Pāṇḍavas"), 1.220.8 (the later engineered-perception stratagem echo), 1.136.33 (the earlier libation-consolation formula); the incendiary-materials probe ("शणसर्जरसादीनि") found none beyond generic fire-imagery fillers.
-Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
-Fix pass (2026-12-14, judge-A findings): v2 was silent — the extract's v2 slice carries the verse-initial pāda `ततः सुबलपुत्रश्च कर्णदुर्योधनावपि।` while the store cell (store156.txt, cell 1.156.2-2) holds only the closing couplet; the blockquote already quoted the store cell verbatim (store-preferred convention) and the extract/store divergence is now disclosed in the Recension Note. No Sanskrit text was changed.
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.156.1 (sim 0.844) — self-resonance: Vaiśampāyana said: when the sons of Pāṇḍu had thus been dispatched by Dhṛtarāṣṭra, O Bharata, the wicked-souled Duryodhana felt supreme delight. Then the son of Subala, Karṇa, and [others rejoiced].
+- 1.2.221 (sim 0.850) — cross-echo: "Where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counselor; and where Suyodhana [did likewise]..."
+- 1.134.81 (sim 0.844) — cross-echo: "'— be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for your good.'"
+- 1.1.277 (sim 0.840) — cross-echo: "Knowing that all things past, future, and those occurring in the present are fashioned by Time, you ought not to abandon your presence of mind."
+- 1.96.51 (sim 0.840) — cross-echo: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta. Conducting Śakuntalā, those sages devoted to righteousness [accompanied them]."

@@ -284,8 +284,14 @@ Rendered 2026-12-14 from extract a167_1-20.txt + store167.txt via helpers/render
 
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (3 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): removed next-span 1.167.27–30 import from Storyline (Rule 9).
+- 1.167.6 (sim 0.853) — self-resonance: "Yudhiṣṭhira said: 'Even in anger, O tiger among men, Bhīma, do not slay a woman! Guard dharma even above the protection of your own body, O Pāṇḍava.'"
+- 1.167.1 (sim 0.848) — self-resonance: "Vaiśampāyana said: That sister of the Rākṣasa, Hiḍimbā, swiftly hastened after the Pāṇḍavas, addressing them."
+- 1.167.5 (sim 0.844) — self-resonance: "Bhīmasena said: 'Rākṣasas remember enmity and resort to deluding magic. O Hiḍimbā, walk this very path trodden by your brother!'"
+- 1.167.8 (sim 0.843) — self-resonance: "Vaiśampāyana said: Then Hiḍimbā bowed with joined palms to Kuntī, and addressed Yudhiṣṭhira, son of Kuntī, with these words."
+- 1.167.2 (sim 0.828) — self-resonance: "Bowing to Kuntī and to King Yudhiṣṭhira the Pāṇḍava, and honouring them all, she spoke to Bhīmasena."
+- 1.167.14 (sim 0.828) — self-resonance: "'O blessed one, unite me with this son of yours as my husband! Taking this god-like one with me, I shall roam at will and bring him back again — put your trust in me.'"
+- 1.165.1 (sim 0.853) — cross-echo: "Vaiśampāyana said: Realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas, climbed down from that tree and came swiftly toward the Pāṇḍavas."

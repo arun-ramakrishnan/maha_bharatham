@@ -375,7 +375,12 @@ KM ch 98 ↔ BORI CE ch 69; no BORI CE divergence placards in this range. Store 
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.98.63 ↔ 1.98.62** (within-file) — Āhavanīya-from-Gārhapatya collects the lake-moon second-self simile into ritual derivation (sana_query).
-- **1.98.66 ↔ 1.93.22** (internal) — Menakā conceiving from Viśvāmitra retells the deposit-entrustment birds announced (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.98.66 (sim 0.896) — self-resonance: "Among them, the foremost Apsaras named Menakā, sprung from Brahmā, descended from heaven to earth and conceived me from Viśvāmitra. A glorious sage devoted to Dharma, like a second Vaiśvānara [fire]..."
+- 1.98.63 (sim 0.864) — self-resonance: "'Even as the sacrificial Āhavanīya fire is led forth from the domestic Gārhapatya hearth, so has this child been brought forth from thee — thou thyself, being one, made twofold.'"
+- 1.98.67 (sim 0.845) — self-resonance: "A glorious sage devoted to Dharma, like a second Vaiśvānara fire, sprung from Brahmā and named Kuśa, was the grandfather of Viśvāmitra."
+- 1.100.3 (sim 0.869) — cross-echo: "'The mother is the bellows; the son belongs to the father — he by whom he is begotten is that very self! Cherish your son, the scion of Duṣyanta; Śakuntalā has spoken the truth!'"
+- 1.70.67 (sim 0.873) — cross-echo: "'Becoming my son and emerging from my body, O dear one, bring me back to life as one brought to life by me; having received the lore from your preceptor and become learned, keep a righteous [course].'"

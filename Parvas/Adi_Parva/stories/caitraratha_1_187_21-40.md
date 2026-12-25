@@ -159,8 +159,14 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_21-40.txt` + `st
 **KM page-boundary caution:** store cells 1.187.21–40 align with verse numbers; the † marker at 1.187.39 is disclosed above.  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
-**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_21-40.md`.  
-Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.187.11 (sim 0.815) — lead-in: beholding his daughter attained to youth and ready to be given in marriage — that dark-eyed, sixteen-year-old maiden of peerless beauty.
+- 1.187.15 (sim 0.829) — lead-in: then Sūrya judged Saṃvaraṇa — grateful, knowing dharma, and unmatched on earth in beauty — to be a husband worthy of Tapatī.
+- 1.187.23 (sim 0.821) — self-resonance: wandering on foot upon the mountain after his horse had died, O Pārtha, the king beheld a maiden with elongated eyes, peerless in the world.
+- 1.187.25 (sim 0.829) — self-resonance: from her beauty the king first deemed her to be Śrī herself, and then again he took her for a beam of splendor fallen from the Sun.
+- 1.187.33 (sim 0.821) — self-resonance: thus reflected King Saṃvaraṇa upon that maiden, peerless in the world in her wealth of beauty and ornament.
+- 1.187.35 (sim 0.823) — self-resonance: scorched by the fierce fire of Manmatha, that bold king then spoke charming words to the shy and captivating maiden.
+- 1.189.31 (sim 0.838) — cross-echo: Saṃvaraṇa is the foremost of kings, you are the foremost of sages, O Muni, and Tapatī is the foremost of women.

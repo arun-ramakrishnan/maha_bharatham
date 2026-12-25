@@ -286,7 +286,13 @@ Devanāgarī quotes are the store cells verbatim (store190.txt), print and OCR a
 - Store contamination: 1.190.6 cell appends 1.190.7 (_†_); 1.190.15 store SK differs from extract SK (extract contamination). Disclosed in Recension Note.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The forbearance formulas (Kuśikas spared, Fate not transgressed) are local to this adhyāya.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.190.5 (sim 0.875) — self-resonance: "The Gandharva said: 'Vasiṣṭha, the mind-born son of Brahmā and husband of Arundhatī, perpetually conquered through austerity those two who are unconquerable even by the immortals.'"
+- 1.114.2 (sim 0.862) — cross-echo: "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.' Vaiśaṃpāyana said: Hearing Bhīṣma's speech, which was united with both dharma and policy."
+- 1.2.112 (sim 0.861) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.246.17 (sim 0.853) — cross-echo: "She uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, 'So be it!' Then Draupadī embraced the fair-faced daughter of the Vṛṣṇis."
+- 1.98.66 (sim 0.850) — cross-echo: "Among them, the foremost Apsaras named Menakā, sprung from Brahmā, descended from heaven to earth and conceived me from Viśvāmitra."
+- 1.240.16 (sim 0.849) — cross-echo: "Vaiśampāyana said: He recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata."

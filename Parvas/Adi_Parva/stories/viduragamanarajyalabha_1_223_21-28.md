@@ -203,6 +203,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.223.21 (opening of this range) ↔ 1.223.28 (close of this range) — the range's own arc.
-- 1.223.21 ↔ 1.223.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.223.1 (sim 0.854) — lead-in: "Droṇa said: 'By those summoned for counsel who desire your welfare, O King Dhṛtarāṣṭra, what is righteous, beneficial, and fame-bringing must be spoken — so have we heard.'"
+- 1.223.27 (sim 0.849) — self-resonance: "'Yet, O Karṇa, I speak the supreme good that promotes the Kuru lineage; if you consider it wicked, then speak what is the supreme good!'"
+- 1.221.1 (sim 0.855) — cross-echo: "Karṇa said: 'Duryodhana, your judgment is not sound, in my opinion; the Pāṇḍavas cannot be subdued by stratagem, O enhancer of the Kurus!'"
+- 1.219.21 (sim 0.849) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'"
+- 1.219.19 (sim 0.848) — cross-echo: "'Only afterward did Vidura tell the son of Ambikā: Do not, from the general term 'Kauravyas,' suppose it to be your own sons! By my words 'they prosper,' it is Pāṇḍu's sons I mean.'"

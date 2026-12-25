@@ -377,6 +377,15 @@ The Southern tradition keeps the Svargārohaṇa at five chapters and 209 verses
 Deferred (server saturated during embed5); in-chapter parallels used instead, all members store verses in this range: 1.2.361 ↔ 1.2.362 (the weapons' silence and the counsel of renunciation it produces, consecutive verses); 1.2.370 ↔ 1.2.371 (refusal stated, then refusal's reason — heaven declined for a dog's sake); 1.2.378 ↔ 1.2.379 (the count and its remainder: eighteen books sealed, then the Khila material counted after).
 
 _Provenance: Parvasaṅgrahaparva 1.2.361–380 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild)._
+**Embedding-confirmed resonances:**
+
+- 1.2.363 (sim 0.852) — self-resonance: the sixteenth book, Mausalaparva, with eight adhyāyas and three hundred ślokas plus twenty more.
+- 1.2.364 (sim 0.823) — self-resonance: next is remembered the seventeenth book, Mahāprasthānikaparva.
+- 1.2.367 (sim 0.829) — self-resonance: the surrender of the celestial bow Gāṇḍīva, and Yudhiṣṭhira beholding his fallen brothers and Draupadī.
+- 1.2.392 (sim 0.840) — catalogue echo: the immeasurable, purifying, sin-destroying narrative issuing from Dvaipāyana's lips.
+- 1.56.11 (sim 0.868) — frame echo: Janamejaya's charge to cast Takṣaka into the sacred fire even in Indra's abode.
+- [parvasangraha_1_2_81-100.md](parvasangraha_1_2_81-100.md) § Storyline (katha sim 0.858) — sibling-range echo: the catalogue closes the war books and opens the supplements — Mausala, the Great Departure, and the ascent to heaven.
+
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

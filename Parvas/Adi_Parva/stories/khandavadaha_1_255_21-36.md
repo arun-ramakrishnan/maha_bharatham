@@ -332,6 +332,15 @@ The parva continues into “those Śārṅgaka chicks were plunged into deep dis
 
 The Sanskrit is quoted verbatim from store255.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.255.25 (1.220.20), 1.255.35 (1.220.28), 1.255.36 (1.220.29); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.255.21 (sim 0.811) — self-resonance: the sage Mandapāla, wandering through the forest with Lapitā, sees Agni approaching to burn Khāṇḍava.
+- 1.255.35 (sim 0.814) — self-resonance: with palms joined, Mandapāla begs the Bearer of Oblations to spare his sons as he burns the forest.
+- 1.255.4 (sim 0.799) — lead-in: Janamejaya's question why Agni did not burn the Śārṅgakas, which this episode answers.
+- 1.260.1 (sim 0.816) — forward: Mandapāla recalls petitioning the Fire-god for his sons' deliverance and Agni's pledge, 'So shall it be!'
+- 1.132.24 (sim 0.817) — cross-echo: the oblation-bearer winning supreme satiety from the fat of creatures in Khāṇḍava, the purpose of this fire.
+- [khandavadaha_1_259_21-37.md](khandavadaha_1_259_21-37.md) § Storyline (katha sim 0.882) — forward: Jaritā tending her crying little sons one by one, the bird family whose father's plea this block opens.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.255.21–36)
 
 Range 1.255.21–36 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

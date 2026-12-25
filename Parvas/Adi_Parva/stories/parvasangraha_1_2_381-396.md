@@ -336,6 +336,15 @@ Verse 391 is Kumbhakonam-only † with no recovered Sanskrit. The *māhātmya* v
 Deferred (server saturated during embed5); in-chapter parallels used instead: the eighteen/eighteen symmetry (381) echoes the eighteen-parva count sealed at 1.2.378; *dharma* as the only kin (391) answers the *anityatā* of 1.2.361 and the abdications of 1.2.345–349; the ship/ocean image (396) answers the "ocean of slaughter" (*vadha-arṇava*) of 1.2.319.
 
 _Provenance: Parvasaṅgrahaparva 1.2.381–396 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). Verse 391 KM-only †; store drift at 382/392 flagged._
+**Embedding-confirmed resonances:**
+
+- 1.2.381 (sim 0.809) — self-resonance: the tally of eighteen akṣauhiṇīs and the eighteen-day war.
+- 1.2.382 (sim 0.824) — self-resonance: the four Vedas with aṅgas and Upaniṣads without this narrative are not true wisdom.
+- 1.2.384 (sim 0.820) — self-resonance: having heard it, nothing else delights, like the cuckoo's song beside a crow's caw.
+- 1.2.392 (sim 0.867) — self-resonance: the immeasurable, sin-destroying narrative issuing from Dvaipāyana's lips.
+- 1.2.396 (sim 0.835) — self-resonance: the unsurpassed tale made known through the Parvasaṅgraha.
+- 1.62.51 (sim 0.843) — cross-echo: the Bhārata as a treasury of jewels equal to the Vedas.
+
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

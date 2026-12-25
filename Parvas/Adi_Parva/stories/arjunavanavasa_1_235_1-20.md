@@ -418,8 +418,14 @@ missing_sk=[10, 16] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.235.1 (opening of this range) ↔ 1.235.20 (close of this range) — the range's own arc.
-- 1.235.1 ↔ 1.235.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.235.19 (sim 0.829) — self-resonance: approaching the king, he declared his purpose: bestow this maiden upon me, O king, a high-souled kṣatriya!
+- 1.203.18 (sim 0.854) — cross-echo: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna.
+- 1.68.112 (sim 0.853) — cross-echo: became Abhimanyu of great renown, the son of Arjuna — at whose descent, O king, Soma spoke these words to the gods.
+- 1.155.6 (sim 0.845) — cross-echo: when the king judged that their curiosity had been awakened, the son of Ambikā approached the Pāṇḍavas and spoke to them.
+- 1.1.195 (sim 0.841) — cross-echo: when I heard that the Matsya king had honored him and bestowed his daughter Uttarā upon Arjuna.
+- 1.241.25 (sim 0.839) — cross-echo: and taking their newborn sons in their arms, the Vṛṣṇis would pronounce this blessing: become an archer equal to Arjuna in valor, my boy!
+- 1.203.23 (sim 0.843) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.

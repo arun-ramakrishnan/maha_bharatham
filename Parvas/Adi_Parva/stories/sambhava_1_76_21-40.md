@@ -379,10 +379,12 @@ KM ch 76 ↔ BORI CE ch 77 (1.76.24 → BORI CE 1.77.14/1.77.15 + Kumbhakonam Vu
 
 Store repair landed before render: (1,76,39) truncated to tail line, restored whole-verse via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[32] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[32] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.76.24 ↔ 1.100.30** — "whatever untruth... through forbearance toward husband, women attain": women as the field where untruth is reclassified (sana_query).
-- **1.76.31 ↔ 1.173.11** — "A son is one's own self... appoint me to this Dharma": son-gift as self-gift (sana_query).
-- **1.76.22 ↔ 1.75.43** (just before this range) — Śukra absolves Yayāti from transgression in marriage; the ban whose terms this debate renegotiates (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): PASS with nit — grouping note added in fix pass.
+- 1.76.28 (sim 0.891) — self-resonance: Śarmiṣṭhā said: "Both are held equal, O king — one's own husband and one's friend's husband. Marriage is declared shared in common; since my friend chose you, you are my husband too. I was given [to you with her]."
+- 1.76.24 (sim 0.862) — self-resonance: Śarmiṣṭhā said: "Untruth spoken in jest does not injure, nor to women, O king, nor at the time of marriage, nor in mortal peril, nor when all one's wealth is being seized — these five falsehoods [are permitted]."
+- 1.76.22 (sim 0.852) — self-resonance: "'Ever since I first beheld you, O noble lady, I have thought of you unceasingly. Yet when I wedded Devayānī, Uśanas Kāvya commanded me: "This daughter of Vṛṣaparvan must never [be taken as wife]."'"
+- 1.76.26 (sim 0.850) — self-resonance: "'Untruth is no untruth regarding women, in jest or at weddings, or when one's own life or wealth is threatened — indeed, it becomes the highest good.'"
+- 1.5.32 (sim 0.869) — cross-echo: "'Yet if I utter falsehood, I shall surely fall into the hells!' Thus fearful alike of untruth and of Bhṛgu's curse, he spoke [the truth]."

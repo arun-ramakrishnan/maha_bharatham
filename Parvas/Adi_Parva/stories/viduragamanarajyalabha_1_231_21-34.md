@@ -321,6 +321,12 @@ missing_sk=[31] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.231.21 (opening of this range) ↔ 1.231.34 (close of this range) — the range's own arc.
-- 1.231.21 ↔ 1.231.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.231.34 (sim 0.876) — self-resonance: "Tilottamā gone had when, worlds Creator, glorious Grandsire — 'Task accomplished is' — declared. Gods all dismissed, sages hosts of [went their ways]."
+- 1.231.21 (sim 0.842) — self-resonance: "To Brahmā bowing, palms joined with, words these spoke she: 'Lord Beings of O, mine task what today here created been have I, for which [purpose have I come]? '"
+- 1.231.24 (sim 0.823) — self-resonance: Nārada said: "'So be it' assented having, Grandsire the to bowed, circumambulation clockwise performed, assembly gods of around then she [went]."
+- 1.231.32 (sim 0.819) — self-resonance: "Ones great-souled those all nearly of gaze, form her upon fell — Grandsire only save, the god [Brahmā, remained unmoved]."
+- 1.92.47 (sim 0.837) — cross-echo: "'In wrath constellations counter-fashioned constellations... a world another created wealth a with... Śravaṇa by headed refuge gave Triśaṅku, smitten even guru's curse by.'"

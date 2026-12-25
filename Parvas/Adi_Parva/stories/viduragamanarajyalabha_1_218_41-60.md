@@ -401,6 +401,14 @@ missing_sk=[41] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.218.41 (opening of this range) ↔ 1.218.60 (close of this range) — the range's own arc.
-- 1.218.41 ↔ 1.218.41 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.218.39 (sim 0.842) — lead-in: Saubala (Śakuni) and Somadatti — scorches of foes — closed in upon him.
+- 1.218.45 (sim 0.850) — self-resonance: the tigers among men, the chariot-warriors headed by Arjuna, rushed to his aid — Dhṛṣṭadyumna, Śikhaṇḍin, and the twins invincible in battle.
+- 1.218.47 (sim 0.826) — self-resonance: that battle raged for a long time as though evenly matched; then the mighty-armed Arjuna with his chariot scattered them once more.
+- 1.218.50 (sim 0.830) — self-resonance: struck by those arrows, Karṇa leaned against his banner-staff, and his charioteer swiftly bore the conqueror of hostile cities away from the fray in haste.
+- 1.218.57 (sim 0.831) — self-resonance: he rushed upon the foes in battle like the Thunderbolt-wielder upon the asuras. Terrified by Bhīmasena and battered by Phalguna, they fled.
+- 1.218.59 (sim 0.841) — self-resonance: Bhīma drove them in all directions as the wind drives clouds across the sky.
+- 1.109.32 (sim 0.854) — cross-echo: he then pierced each of the kings with three shafts apiece; and each one of them in turn, O king, pierced Bhīṣma with five.

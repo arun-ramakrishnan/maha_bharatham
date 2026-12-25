@@ -466,14 +466,17 @@ The block is thus a compressed version of the epic's whole moral argument: prosp
 
 Only 155 is KM-only † (App. I No. 1) in this block; all other verses are BORI CE-attested (141–154, 156–160), with noted variants at 141, 143, 146, 148, 157, 158.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.1.129–130 — the twin trees: Duryodhana's wrath-tree with Karṇa trunk, Śakuni branches, Duḥśāsana blossoms (129) and Yudhiṣṭhira's dharma-tree rooted in Kṛṣṇa, Brahmā, and the Brāhmaṇas (130) — the moral diagram this block enacts, envy under the blind root, empire under the divine root.
-- 1.1.149 ↔ 1.218.69 — the svayamvara feat won before all the kings (149) echoes where it matters later: "They report that in the assembly they have won lotus-eyed Draupadī, a match for themselves in all virtues, conduct, and steadfastness" (1.218.69).
-- 1.129.19 ↔ 1.1.141–145 — the forest origin — "In that forest abounding in deer, upon the peerless mountain Śataśṛṅga, the illustrious Kuntī approached Dharma for Pāṇḍu's sake" (1.129.19) — stands behind the city's wonder when those hermitage princes enter Hastināpura and the sound shakes the quarters (141–145).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.1.130 (sim 0.817) — lead-in: Yudhiṣṭhira is a mighty tree made of righteousness; Arjuna is its trunk, Bhīmasena its branches.
+- 1.1.151 (sim 0.837) — self-resonance: having conquered all the kings of the earth and all the mighty confederate republics.
+- 1.1.153 (sim 0.825) — self-resonance: through the wise policy of Vāsudeva and the might of Bhīma and Arjuna.
+- 1.1.176 (sim 0.826) — forward: when I heard that Draupadī had been won in the arena by Arjuna after piercing the mark.
+- 1.1.174 (sim 0.826) — forward: when I heard that the King of the Gods, pouring forth rain, had been repelled by Arjuna with celestial shafts.
+- 1.1.191 (sim 0.816) — forward: when I heard, O Sūta, that Dharma himself in the guise of a Yakṣa had met with the King of Dharma and rightly discoursed.
+- 1.2.112 (sim 0.876) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
 ### Pipeline Note
 
 Verses 141–145, 146–148, 153, 155, and 156–160 were concatenated in the DB (OCR marker-loss on pages 60–66); 149–152, 154 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0050-0064.txt pages 60/62/64; even_0066-0080.txt page 66). English from md spreads 29–32. BORI CE tags per the edition's apparatus (all BORI CE-attested except 155 KM-only †).

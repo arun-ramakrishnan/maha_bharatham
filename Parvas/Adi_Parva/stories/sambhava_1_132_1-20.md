@@ -446,7 +446,13 @@ missing_sk=[1, 18] is a slice-marker gap only; store cells are complete and are 
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.132.17 (the king of the gods arrived and begot Arjuna) ↔ 1.68.115 (Nara shall be born as Indra's son, with Nārāyaṇa as his companion; renowned as Arjuna, mighty son of Pāṇḍu — the birth foretold in the Nara-Nārāyaṇa account).
-- 1.132.18 (born under the Phalgunīs, remembered as Phalguna) ↔ 1.145.17 (it is Pārtha, Phālguna, son of Pāṇḍu, who has descended into the arena clad in armor — the birth-name shouted at the tournament).
-- 1.132.5 (non-humans and humans he shall slay) ↔ 1.135.31 (from Purandara was born of Kuntī this hero of unfailing prowess, Arjuna — the slayer's pedigree restated).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.132.1 (sim 0.877) — self-resonance: "Vaiśampāyana said: After the foremost of the strong was born, Pāṇḍu became absorbed in thought: 'How might another son of mine become the foremost in the world?'"
+- 1.132.59 (sim 0.849) — forward-echo: "Seeing that great marvel, the best of sages were filled with wonder, and thenceforth showed even greater reverence toward the Pāṇḍavas."
+- 1.132.13 (sim 0.848) — self-resonance: "Spoke to Kuntī, remembering the words of the king of the gods: 'O auspicious one, your good fortune has arrived — the lord of the hosts of gods is pleased!'"
+- 1.121.2 (sim 0.882) — cross-echo: "Vaiśampāyana said: Endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja."
+- 1.227.12 (sim 0.875) — cross-echo: "Dhṛtarāṣṭra said: 'O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu, and the world was protected by Pāṇḍu.'"
+- 1.121.6 (sim 0.870) — cross-echo: "Proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the royal assembly like a second Puraṃdara."

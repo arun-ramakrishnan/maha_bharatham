@@ -315,6 +315,15 @@ Yudhiṣṭhira raises the problem of precedence: he and Bhīma are still unmarr
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells; OCR spellings (ब्राह्लेण, सिन्द्धान्, विद्द्धि and the like) are kept as stored rather than silently normalized. The BORI CE placards mark the verses with recension divergences ([BORI CE 1.187.1], [1.187.6], [1.187.7]). No EN-only dagger verses in this range.
 
+**Embedding-confirmed resonances:**
+
+- 1.206.16 (sim 0.856) — lead-in: the brothers' fear of dissension and the decision that Draupadī be wife of them all.
+- 1.210.9 (sim 0.819) — self-resonance: the Pāṇḍavas disclose themselves to Drupada as Kuntī's sons, two of whom won his daughter.
+- 1.210.17 (sim 0.835) — self-resonance: Drupada comforts Yudhiṣṭhira and pledges to restore his kingdom.
+- 1.210.18 (sim 0.818) — self-resonance: Kuntī, Kṛṣṇā, Bhīma, Arjuna and the twins settle in the palace assigned by the king.
+- 1.215.17 (sim 0.861) — forward: Yudhiṣṭhira and Kṛṣṇā clasping hands as they circle the sacrificial fire.
+- 1.219.21 (sim 0.852) — cross-echo: Vidura's assurance that the exiles are safe and honored by Drupada.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.210.1–20)
 
 Range 1.210.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

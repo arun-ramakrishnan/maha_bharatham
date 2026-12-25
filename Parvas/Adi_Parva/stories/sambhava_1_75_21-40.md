@@ -375,8 +375,12 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.75.29 ↔ 1.72.27** (earlier) — "you first took my hand" restates the well-rescue as binding precedent.
-- **1.75.33 ↔ 1.71.19–20** (earlier) — the kingdom-killing brāhmaṇa answers the curse-logic of Kaca's curse on Devayānī, now turned as Śukra's caution.
-- **1.75.40 ↔ 1.71.19** (earlier) — no sage's son shall take her hand: the curse that barred others now marries her to the one hand-taker.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.75.23 (sim 0.871) — self-resonance: Devayānī said: "Together with two thousand maidens and my maid Śarmiṣṭhā, I am yours to command — blessings on you! Be my friend and husband." Vaiśampāyana said: gazing upon the Asura king's [daughter]...
+- 1.75.25 (sim 0.864) — self-resonance: Yayāti said: "Know this, O daughter of Uśanas — blessings on you, O passionate lady — I am not worthy of you; kings are not eligible to wed from your father's house, O Devayānī."
+- 1.75.39 (sim 0.857) — self-resonance: Devayānī said: "Father, this King Nāhuṣa grasped my hand when I was in peril — a hand never grasped by another before, whereby he freed me from fear. Salutations to you — bestow me [on him]."
+- 1.75.13 (sim 0.856) — lead-in: Yayāti said: "How is it that this fair-complexioned maiden, the lovely-browed daughter of the Asura king, is your companion and maid? Great indeed is my curiosity! Neither goddess nor Gandharva [is she]."
+- 1.76.28 (sim 0.875) — cross-echo: Śarmiṣṭhā said: "Both are held equal, O king — one's own husband and one's friend's husband. Marriage is declared shared in common; since my friend chose you, you are my husband too. I was given [to you]."

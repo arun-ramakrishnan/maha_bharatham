@@ -328,14 +328,17 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 ### Recension Note
 Numerals are invariant: 21,870 / 21,870 / 109,350 / 65,610 and the eighteen stand identically in KM and BORI CE. BORI CE merges 33–34 into 1.2.29 (frame kept, opening titles dropped); relocates 37 → 1.2.240 and 38 → 1.2.241 (mid-parva-list); keeps 40's second half as 1.2.33 (†). The Southern text alone preserves the praise-cluster whole (35–40 unbroken) and the three doorway titles (Pauṣya, Pauloma, Āstīka) at 34.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.30 ↔ 1.2.31 — the command ledger's dying pulse: Bhīṣma's ten days and Droṇa's five (30) shrink to Karṇa's two, Śalya's half, then the mace-duel (31).
-- 1.2.14 (0.785) with payoff 1.2.381 (0.825) — carried forward: the eighteen-count proved here returns in the recapitulation.
-- Widow/fig comparisons (1.95.13, 1.57.35, 1.59.1) all ≤0.78 — dropped as thin; the food/praise verses echo only each other.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.18 (sim 0.836) — lead-in: "'Tell us accurately the exact measure of an Akṣauhiṇī in men, horses, chariots, and elephants, for everything is known.'"
+- 1.2.221 (sim 0.854) — forward-echo: "Where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counselor."
+- 1.2.112 (sim 0.847) — forward-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.2.56 (sim 0.844) — forward-echo: "The narrative of the measure of rice-grains, and likewise that of Indradyumna; the sub-book of the abduction of Draupadī."
+- 1.2.259 (sim 0.842) — forward-echo: "Having slaughtered seven akṣauhiṇīs, slew King Jayadratha; wherein mighty-armed Bhīma and the great chariot-warrior Sātyaki."
+- 1.2.55 (sim 0.841) — forward-echo: "Then follows the sub-book of the dialogue between Draupadī and Satyabhāmā, then the cattle-station expedition."
+- 1.209.3 (sim 0.855) — cross-echo: "Vaiśaṃpāyana said: thereupon those bulls of the Kurus, having sent the priest on ahead, all set out, ascending those grand vehicles, with Kuntī and Kṛṣṇā riding together in a single chariot."
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; BORI 24-variant and relocation tags from source); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

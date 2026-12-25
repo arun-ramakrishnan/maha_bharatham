@@ -383,9 +383,12 @@ KM ch 78 ↔ BORI CE ch 79 (1.78.2 = BORI CE 1.79.1; 1.78.5 = BORI CE 1.79.2–4
 
 Store repair landed before render: (1,78,15) dup of (1,78,11), replaced from slice even_1394-1408:87 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.78.2 ↔ 1.77.60** — "Cursed by the enraged Uśanas, Yayāti… instantly abandoned his prime of youth and was overtaken by old age": the curse whose aftermath this chapter petitions against (sana_query).
-- **1.78.2 ↔ 1.78.29** (later in this adhyāya) — "through the curse of Kāvya Uśanas, yet I am not satiated with youth. O Pūru, take upon yourself…": the same plea, answered by the fourth son (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Uśanas/Śarmiṣṭhā entries added; pending re-verification.
+- 1.78.2 (sim 0.876) — self-resonance: Yayāti said: "O dear son, old age, wrinkles, and grey hairs have come upon me through the curse of Kāvya Uśanas, yet I am not satiated with youth."
+- 1.78.1 (sim 0.861) — self-resonance: Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his own capital and spoke these words to Yadu, his eldest and foremost son.
+- 1.78.4 (sim 0.855) — self-resonance: "'When a full thousand years have elapsed, I shall return your youth to you and take back my own affliction along with old age.'" Yadu said: "In old age there are many ills brought on by eating [and weakness]..."
+- 1.78.17 (sim 0.842) — self-resonance: Yayāti said: "O Druhyu, take upon yourself this old age that destroys complexion and beauty for a thousand years, and give me your youth. When a full thousand years have elapsed, I shall re[take my age]."
+- 1.79.11 (sim 0.857) — cross-echo: Yayāti said: "According to desire, vigor, and season, O subduer of foes, I have enjoyed the pleasures of the senses, O son, with your youth. Never is desire quenched by the enjoyment of des[ire]."

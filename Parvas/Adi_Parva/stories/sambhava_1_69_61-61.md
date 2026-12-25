@@ -122,7 +122,14 @@ No missing English; no store mismatch; no gloss mismatch; no gaps. Preflight: pa
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.69.61 ↔ 12.329.44** (later) — the death-fast unto heaven restated in the Śānti discussions of prāya.
-- **1.69.61 ↔ 1.69.57** (same adhyāya) — old age resumed by discernment, surrendered by fast: the year's two voluntary acts bookending the close.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.69.58 (sim 0.842) — lead-in: "Then, at the end of a thousand years, the unconquered Yayāti — having restored youth to Pūru and consecrated him in the kingdom — still unsated in desires, spoke to his son Pūru."
+- 1.69.35 (sim 0.841) — lead-in: "While Yayāti, son of Nahuṣa, became a universal emperor of true valor; he protected the earth and worshipped with many sacrifices."
+- 1.69.36 (sim 0.841) — lead-in: "Worshipping the Pitṛs and the gods with supreme devotion, ever self-restrained, the unconquered Yayāti cherished all his subjects."
+- 1.69.49 (sim 0.832) — lead-in: "Then, established in youth through Pūru's years, the king enjoyed life; while Pūru governed the kingdom in Yayāti's aged frame."
+- 1.69.52 (sim 0.827) — lead-in: "Yet that illustrious king found no satiety in desires; realizing this in his mind, O king, he then sang this verse."
+- 1.69.61 (sim 0.824) — self-resonance: "And after a long time met the law of time; observing a ritual fast unto death, he attained heaven together with his wives."
+- 1.86.6 (sim 0.856) — cross-echo: "Aṣṭaka said: By whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant? Whence have you come, to which quarter are you bound?"

@@ -159,11 +159,14 @@ The Pāṇḍavas travel to Pañcāla and arrive for the *svayaṃvara* (1.184�
 - KM page-boundary caution: adhyāya 183 is short (12 ślokas); store cells numbered 1–12, no contamination observed (cell numbers match verse numbers).
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** queried `helpers/sana_query.py` for distinctive phrases:
-  - "anaṅga-śara-pīḍita" → (no new cross-file pair self-verified beyond recorded set).
-  - "su-bhikṣāḥ eva pañcālāḥ" → (no new cross-file pair; hospitality catalogue already attested in 1.182).
-  Stated as found: none new.
-- Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
-- Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: draupadi; Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.183.1 (sim 0.834) — self-resonance: Vaiśampāyana said: hearing this, O bull of the Bharatas, all the Pāṇḍavas went in mind to Draupadī, pierced by the arrows of the bodiless God of Love.
+- 1.2.112 (sim 0.888) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers.
+- 1.121.11 (sim 0.864) — cross-echo: that delight of the Kurus, of boundless good fortune, was united with Kuntibhoja's daughter even as Maghavan is united with Paulomī.
+- 1.168.31 (sim 0.858) — cross-echo: delighting Bhīma here and there, swift as thought, she rejoiced with him in rapture, ever renewed in satisfaction.
+- 1.2.221 (sim 0.852) — cross-echo: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.96.51 (sim 0.849) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.134.81 (sim 0.847) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.

@@ -369,8 +369,12 @@ No missing English. missing_sk=[11, 13, 19] is slice-marker gaps only; store cel
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.74.2 ↔ 1.73.19** (earlier) — adharma ripening slowly, roots cut at last, answers Devayānī's gradual-humiliation doctrine.
-- **1.74.8 ↔ 1.72.38** (earlier) — "her course is my course" enacts the daughter's boycott as the father's policy.
-- **1.74.16 ↔ 1.72.10** (earlier) — "of that and of me you are lord" reverses the beggar/giver insult by deed.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.74.7 (sim 0.899) — self-resonance: "'Because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan: I shall forsake you together with your kinsmen; I cannot stay in your kingdom.'"
+- 1.74.4 (sim 0.889) — self-resonance: "'Studious, benevolent, O king, forbearing and self-controlled — when you had that brāhmaṇa Kaca, son of Aṅgiras, slain — sinless, righteous, obedient, devoted to my household; and now Devayānī...'"
+- 1.74.1 (sim 0.884) — self-resonance: Vaiśampāyana said: then Kāvya, foremost of the Bhṛgus, filled with wrath, approached the seated Vṛṣaparvan and spoke without hesitation. "Unrighteousness once committed, O king, does not bear [fruit]..."
+- 1.74.19 (sim 0.842) — self-resonance: Devayānī said: "If you are master of the king's wealth, O father Bhārgava, I do not know that directly — let the king himself say so." Vaiśampāyana said: hearing Śukra's words, Vṛṣaparvan [answered].
+- 1.70.62 (sim 0.886) — cross-echo: "'By the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya. While you stand here, how could Brāhmī māyā or Āsurī māyā ever prevail over you?'"

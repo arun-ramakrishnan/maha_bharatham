@@ -382,8 +382,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.243.21 (opening of this range) ↔ 1.243.38 (close of this range) — the range's own arc.
-- 1.243.21 ↔ 1.243.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.243.38 (sim 0.830) — self-resonance: having churned that foremost of cities even as Garuḍa churns the ocean, that bull of the Bharatas sallied forth, gazing toward the Raivataka gate.
+- 1.243.22 (sim 0.825) — self-resonance: beholding the newlywed groom Pārtha bearing arrows, sword, and bow, and the shapely Subhadrā standing in the chariot beside Arjuna with the reins in her hand.
+- 1.243.30 (sim 0.819) — self-resonance: like the rolling of rain-clouds in the sky; standing upon that supreme chariot driven skillfully by Subhadrā, Arjuna.
+- 1.243.12 (sim 0.819) — lead-in: having loaded everything as instructed, along with the weapons, that fair lady, the auspicious Subhadrā, swiftly brought it and spoke to Arjuna:
+- 1.247.59 (sim 0.833) — cross-echo: Vāsudeva, however, remained right there in the lovely city of Śakraprastha with the high-souled Pārtha, O Bhārata — delighting for thirty-four days and nights, the mighty Lord.
+- 1.209.3 (sim 0.831) — cross-echo: Vaiśaṃpāyana said: thereupon those bulls of the Kurus, having sent the priest on ahead, all set out, ascending those grand vehicles, with Kuntī and Kṛṣṇā riding together in a single chariot.
+- 1.1.173 (sim 0.831) — cross-echo: "When I heard that Subhadrā of Madhu's race had been forcibly carried off in Dvārakā and wedded by Arjuna, and that the two Vṛṣṇi heroes [Balarāma and Kṛṣṇa] had journeyed in amity."

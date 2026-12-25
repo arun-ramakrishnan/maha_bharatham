@@ -109,7 +109,14 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.70.81 ↔ 1.69.61** (earlier) — colophon verses bookend the Saṃbhava adhyāyas as Yayāti yields to Kaca.
-- **1.70.81 ↔ 1.71.1** (later) — the sealed adhyāya hands the narrative directly to Devayānī's curse at the head of the next.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.70.33 (sim 0.837) — lead-in: clearly Kaca must have been slain or died, O father; without him I could not live — this truth I tell you.
+- 1.70.52 (sim 0.835) — lead-in: grieve not thus, weep not, O Devayānī! One like you does not mourn for a mortal — you before whom the Veda and Brāhmaṇas, the gods with Indra.
+- 1.70.58 (sim 0.844) — lead-in: and Kaca too, O king, that great-souled and noble one, regaining consciousness by the power of the lore.
+- 1.70.62 (sim 0.840) — lead-in: by the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya.
+- 1.70.69 (sim 0.835) — lead-in: beholding that fallen mass of Vedic splendor lying dead, Kaca too raised him up; having mastered that efficacious lore and saluted him, Kaca then spoke.
+- 1.70.77 (sim 0.845) — lead-in: I tell you, O Dānavas, you are fools! Kaca has attained perfection and shall dwell by my side.
+- 1.70.81 (sim 0.851) — colophon: thus ends the seventieth adhyāya in the Sambhavaparva of the Ādiparva of the illustrious Mahābhārata.

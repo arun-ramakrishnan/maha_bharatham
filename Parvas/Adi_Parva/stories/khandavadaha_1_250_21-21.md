@@ -79,6 +79,15 @@ Agni seeks out Varuṇa to obtain Gāṇḍīva, the quivers and the ape-bannere
 
 The Sanskrit is quoted verbatim from store250.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.250.21 (sim 0.910) — self-resonance: Arjuna will do whatever human valor can achieve and asks Pāvaka to grant capable instruments.
+- 1.250.15 (sim 0.834) — lead-in: Arjuna's claim to many supreme divine weapons with which he could face thunderbolt-wielders.
+- 1.250.20 (sim 0.828) — lead-in: his plea that Agni declare the means to check Indra as he pours rain on the forest.
+- 1.251.20 (sim 0.848) — forward: receiving the Gāṇḍīva, Arjuna places Agni before him in honor and takes up the bow.
+- 1.251.32 (sim 0.837) — forward: with Gāṇḍīva and two inexhaustible quivers, Arjuna tells Pāvaka he can conquer the worlds in battle.
+- 1.260.10 (sim 0.847) — cross-echo: Śiva's promise to bestow all celestial weapons once Mahādeva is pleased with the Pāṇḍava.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.250.21–21)
 
 Range 1.250.21–21 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

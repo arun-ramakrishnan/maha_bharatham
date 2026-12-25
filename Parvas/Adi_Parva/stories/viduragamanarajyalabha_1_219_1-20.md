@@ -407,7 +407,12 @@ missing_sk=[11, 17, 19] is a slice-marker gap only; store cells are complete and
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.219.1 (opening of this range) ↔ 1.219.20 (close of this range) — the range's own arc.
-- 1.219.1 ↔ 1.219.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.219.2 (sim 0.863) — self-resonance: "King Duryodhana turned back, despondent, with his brothers, Aśvatthāman, his maternal uncle Śakuni, Karṇa, and Kṛpa."
+- 1.219.19 (sim 0.853) — self-resonance: "'Afterward only to Ambikā's son told Vidura: "Your own sons be — to suppose the Kauravyas [as such]... Do not [say] general term the from! Prosper they — words my by — sons Pāṇḍu's it is who prosper."'"
+- 1.219.14 (sim 0.845) — self-resonance: "meantime Vidura, chosen by Draupadī, hearing that the Pāṇḍavas [had won her], the sons of Dhṛtarāṣṭra returned, their pride shattered, with [faces] shamed and [downcast]."
+- 1.219.3 (sim 0.839) — self-resonance: "having seen Arjuna Śvetavāhana chosen by Draupadī, he withdrew with tone halting and hushed, and to him spoke Duḥśāsana the shameless."
+- 1.1.174 (sim 0.854) — cross-echo: "'When I heard, O Sūta, that Dharma himself in the guise of a Yakṣa had met with the King of Dharma and rightly discoursed upon certain searching questions...'"

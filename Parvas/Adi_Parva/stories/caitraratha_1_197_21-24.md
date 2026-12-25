@@ -121,7 +121,14 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.197.21 (sim 0.914) — self-resonance: "You too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha's line. Therefore abandon this sacrifice — may all be well with you; let it be concluded!'"
+- 1.197.23 (sim 0.887) — self-resonance: "The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat."
+- 1.197.22 (sim 0.880) — self-resonance: "Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close."
+- 1.197.2 (sim 0.873) — lead-in: "Then Śakti's son Parāśara, the sage of great splendour and foremost of all knowers of the Vedas, performed a Rākṣasa-sacrifice (rākṣasa-satra)."
+- 1.197.3 (sim 0.857) — lead-in: "Remembering the slaughter of Śakti, that great sage burned Rākṣasas — both old and young — in that extended sacrifice."
+- 1.197.24 (sim 0.852) — self-resonance: "There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change (parvan)."
+- 1.31.6 (sim 0.861) — cross-echo: "'Therein Śakra was appointed by Kaśyapa to bring sacrificial fuel, along with the Vālakhilya sages and all the others.'"

@@ -372,7 +372,14 @@ KM ch 94 ↔ BORI CE ch 67 (1.94.5 = BORI CE 1.67.1; 1.94.10 and 1.94.13 Kumbhak
 
 missing_sk=[12, 19] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[12, 19] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.94.20 ↔ 1.239.22** — "svayaṃvara proper for Kṣatriyas; forcible abduction praised for Kṣatriyas": varṇa-scoped marriage permissions echoed (sana_query).
-- **1.94.20 ↔ 1.109.18** — "Kṣatriyas praise svayaṃvara; maiden carried off by rivals highest": martial forms ranked for the warrior order (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.94.52 (sim 0.877) — forward-echo: "Vaiśampāyana said: Then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested."
+- 1.94.1 (sim 0.867) — self-resonance: "Duṣyanta said: 'It is unmistakable from the way you speak, O blessed one, that you are a king's daughter! Become my wife, O fair-hipped maiden; tell me, what may I do for you?'"
+- 1.94.36 (sim 0.866) — forward-echo: "Having reassured her, he set out and said again and again: 'I shall dispatch for your sake a fourfold royal escort, accompanied by elders learned in the threefold Veda.'"
+- 1.94.68 (sim 0.855) — forward-echo: "Śakuntalā said: 'This foremost of men, Duṣyanta, whom I have chosen as my husband — and who has been beheld as my husband in the presence of the gods — to him and to his ministers I entrust myself.'"
+- 1.94.31 (sim 0.852) — forward-echo: "In a manner worthy of you, O fair-hipped one — what you deem fitting, that I promise you.' Having spoken thus to that maiden of faultless gait, he summoned his royal priest."
+- 1.94.4 (sim 0.848) — self-resonance: "Come to me, O timid beauty, through the gāndharva form of marriage; for among all forms of marriage, O maiden with thighs like plantain-stems, the gāndharva is declared the highest."
+- 1.92.18 (sim 0.868) — cross-echo: "'By the very sight of you, O auspicious one, my heart has been stolen away! I wish to know you; tell me that, O fair one.'"

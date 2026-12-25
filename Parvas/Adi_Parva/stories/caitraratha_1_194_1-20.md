@@ -214,7 +214,14 @@ Rendered 2026-12-14 from `helpers/render_extract.py` output (arc 2). Census: ver
 KM page-boundary caution: verse 1 SK in the extract carries the KM placard; verse 10 SK has a typographic slip (ऋषि्ब्रह्मविदां); verse 15 SK carries a BORI CE placard; store cells quoted verbatim.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.194.1 (sim 0.846) — self-resonance: the Gandharva said: dwelling in the hermitage, Adṛśyantī then gave birth to a son, O king — the continuer of Śakti's lineage, like a second Śakti.
+- 1.194.5 (sim 0.837) — self-resonance: he addressed the brahmin-seer Vasiṣṭha as father, O son of Kuntī, right in the presence of his mother Adṛśyantī, O scorcher of foes.
+- 1.194.21 (sim 0.824) — forward: cutting down the Bhṛgus even in the womb, they roamed over the entire earth.
+- 1.190.5 (sim 0.846) — cross-echo: the Gandharva said: Vasiṣṭha, the mind-born son of Brahmā and husband of Arundhatī, perpetually conquered through austerity those two who are unconquerable.
+- 1.101.21 (sim 0.843) — cross-echo: the wise know heroic Saṃvaraṇa as Ṛkṣa's son by Rāthantarī. Likewise all these Pañcālas are descendants of Duṣyanta and Parameṣṭhin.
+- 1.140.57 (sim 0.842) — cross-echo: reaching Mount Mahendra, the great ascetic son of Bharadvāja beheld that slayer of Kṣatriyas and destroyer of foes, the delight of the Bhṛgus.
+- 1.67.39 (sim 0.841) — cross-echo: Garuḍa son of Vinatā, the mighty Aruṇa, and the blessed Bṛhaspati are reckoned among the Ādityas themselves.

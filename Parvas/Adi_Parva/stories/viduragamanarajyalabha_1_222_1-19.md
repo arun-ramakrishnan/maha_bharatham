@@ -386,6 +386,12 @@ missing_sk=[1, 12] is a slice-marker gap only; store cells are complete and are 
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.222.1 (opening of this range) ↔ 1.222.19 (close of this range) — the range's own arc.
-- 1.222.1 ↔ 1.222.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.222.1 (sim 0.901) — self-resonance: Bhīṣma said: "War against Pāṇḍu's sons does not please me in the least, without doubt. So too [it was] with Pāṇḍu [and] Dhṛtarāṣṭra, just as [with us]."
+- 1.162.60 (sim 0.885) — cross-echo: "Bhīṣma said: 'How are Pāṇḍu's mighty sons alive, O dear one? Pāṇḍu on our side was struck down — how was he not [slain]?'"
+- 1.224.2 (sim 0.873) — cross-echo: "Bhīṣma, Śantanu's son, [spoke]... speech... foremost of the Kurus — accept [it], O king; do not [refuse] yet, salutary and pleasant both, O King."
+- 1.142.1 (sim 0.871) — cross-echo: "Bhīṣma... received a preceptor... the sons of Pāṇḍu together with [his own]... brought forward those grandsons with wealth of various kinds."
+- 1.135.31 (sim 0.866) — cross-echo: "'Vāyu bestowed the son named Bhīma, of mighty strength; and from Purandara was born of Kuntī this hero of unfailing prowess [Arjuna].' When this great bowman was born, Indra then spoke to [her]."

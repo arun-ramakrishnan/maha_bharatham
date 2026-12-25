@@ -94,8 +94,14 @@ No BORI divergence placards and no missing-SK markers in this slice; all Sanskri
 Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_41-44.txt` + `store187.txt` via `helpers/render_extract.py` range 1.187.41–44.  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
-**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_41-44.md`.  
-Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.187.41 (sim 0.853) — self-resonance: "Thus did that monarch speak to her, but she spoke not a single word in reply to the love-smitten king in that lonely forest."
+- 1.187.44 (sim 0.823) — self-resonance: "Unable to find her, after lamenting long and bitterly there, that foremost of kings stood utterly motionless for a space of time."
+- 1.187.43 (sim 0.818) — self-resonance: "Searching for that lotus-petal-eyed maiden, the king roamed all about the forest, wandering everywhere like one bereft of reason."
+- 1.187.42 (sim 0.812) — self-resonance: "Then, even as the king lamented, the wide-eyed maiden vanished right there, like a flash of lightning amidst the clouds."
+- 1.42.24 (sim 0.821) — cross-echo: "And hearing that that foremost of sages in the forest had been under a vow of silence, the king became all the more anguished in mind with grief."
+- 1.142.53 (sim 0.819) — cross-echo: "Then, searching for that forest-dweller in the woods, O king, the Pāṇḍavas beheld him discharging arrows without pause."
+- 1.124.46 (sim 0.819) — cross-echo: "Having heard from them all that had transpired in the great forest, Dhṛtarāṣṭra, foremost of men, grieved solely for Pāṇḍu."

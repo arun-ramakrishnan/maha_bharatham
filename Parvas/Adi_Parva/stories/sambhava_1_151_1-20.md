@@ -317,10 +317,12 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Fix pass (2026-12-14, judge-A findings): (1) v8 had no **Translation:** line — inserted the extract's EN verbatim ("Phālguna became an accomplished wielder of straight, curved, and wide-bladed missiles; in agility and grace of posture, no other archer existed like him."). (2) v14 was silent: the extract slice reads the OCR garble शख्रेण while the store cell (store151.txt L41) reads शस्त्रेण; the blockquote already quoted the store cell verbatim (store-preferred convention), and the extract/store divergence is now disclosed in the Recension Note. No Sanskrit text was changed.
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (4 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
-  - *astra-transmission/Bhāradvāja lineage:* 1.140.41 — Kāśyapa receives Agni's weapon and Bharadvāja "learns it for the gods' work"; a direct ancestor-image of Droṇa (Bhāradvāja) moving the Brahmaśiras to Arjuna (1.151.10–15). Weak lexeme echo: 1.17.3 (अमोघ epithet of Uccaiḥśravas).
-  - *dakṣiṇā-demand echo:* 1.148.4 and 1.148.6 — Droṇa's first fee demand (the Drupada episode) prefigures this public demand (1.151.15); the fee-motif is a running structural rhyme.
-  - *'I shall give' nīti echo:* 1.153.109 (आदावेव ददानीति प्रियं ब्रूयान्निर्थकम् — "at the outset one says sweetly and emptily, 'I shall give!'") with 1.153.81 (folded palms, oaths, gentle words) — a later, wry mirror of Arjuna's ददानीति pledge (1.151.16).
-  - *equality-denial formula:* 1.1.35 (नास्ति नारायणसमं न भूतं न भविष्यति), 1.82.2 (Yayāti's "among gods and mortals none is my equal"), 1.107.101 ("no one equal to me, none born, none shall be born") — the no-equal ladder that 1.151.20 leaves open finds its named apex in Kṛṣṇa from 1.151.21 onward.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.155.6 (sim 0.852) — cross-echo: "When the king judged that their curiosity had been awakened, the son of Ambikā approached the Pāṇḍavas and spoke to them: 'All the scriptures have been studied by you here in their entirety?'"
+- 1.142.23 (sim 0.857) — cross-echo: "and through devotion to the science of weapons, Arjuna became preeminent — even when instruction in weapon-use was equal, he excelled in swiftness and grace of posture. Arjuna rose above [them all]."
+- 1.2.112 (sim 0.859) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.202.39 (sim 0.850) — cross-echo: "In that bewildered assembly, when the lords of men had abandoned all their boasts, Kuntī's heroic son Jiṣṇu resolved to string that bow and fit it with arrows. Then the foremost of gods [was invoked]."
+- 1.203.23 (sim 0.849) — cross-echo: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise. Bowing his head to the boon-giving Lord Īśāna, [he addressed the bow].

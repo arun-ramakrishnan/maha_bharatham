@@ -254,6 +254,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.227.101 (opening of this range) ↔ 1.227.110 (close of this range) — the range's own arc.
-- 1.227.101 ↔ 1.227.101 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.227.12 (sim 0.870) — lead-in: "Dhṛtarāṣṭra said: 'O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu, and the world was protected by Pāṇḍu.'"
+- 1.227.101 (sim 0.861) — self-resonance: "What can the wicked sons of Dhṛtarāṣṭra do against the Pāṇḍavas? Rule the earth as you please and ever bear the yoke of dharma!"
+- 1.227.110 (sim 0.848) — self-resonance: "Having thus established the Kauravas (Pāṇḍavas), that hero, accompanied by Rāma (Balarāma), departed for Dvāravatī, O king, with the Pāṇḍavas' consent."
+- 1.227.82 (sim 0.848) — lead-in: "Thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman. Then Yudhiṣṭhira, son of Kuntī and sovereign of the Kauravas, entered it."
+- 1.163.46 (sim 0.860) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"
+- 1.134.81 (sim 0.856) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"

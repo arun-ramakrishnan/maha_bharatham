@@ -300,9 +300,13 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.113.4 (twenty-one times rendered the earth devoid of Kṣatriyas) ↔ 1.112.26 (that ancient Kṣatriya dharma I shall now expound — the promise this exposition fulfils).
-- 1.113.13 (no room here for two; desist today) ↔ 1.113.16 (no room here for two; space is small, I arrived here first) — mother's brief and womb-child's, within-range echo.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.
+- 1.113.2 (sim 0.837) — self-resonance: "The ten hundred arms of Arjuna (Kārtavīrya) were severed; by him (Rāma) was performed a deed of dharma exceedingly difficult to accomplish in the world."
+- 1.113.59 (sim 0.837) — forward-echo: "In this manner were many other mighty-bowed Kṣatriyas born on earth from Brāhmaṇas — supreme knowers of dharma, heroic, and of great strength. Having heard this, O mother, do you too."
+- 1.113.1 (sim 0.825) — self-resonance: "Bhīṣma said: Formerly, Rāma, the son of Jamadagni, unable to bear the slaying of his father, struck down with his axe the king who was lord of the Haihayas."
+- 1.114.2 (sim 0.870) — cross-echo: "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.' Vaiśaṃpāyana said: Hearing Bhīṣma's speech, which was united with both dharma and policy."
+- 1.109.7 (sim 0.850) — cross-echo: "While the names of the kings were being proclaimed on all sides, they beheld Bhīṣma, the aged son of Śantanu, standing there all alone. Beholding him, those exceedingly lovely maidens."
+- 1.109.67 (sim 0.845) — cross-echo: "Addressed thus by that maiden in the assembly of Brahmins, the heroic Bhīṣma fell into deep thought befitting that very occasion. He reflected: 'This eldest maiden Ambā, though won.'"

@@ -416,6 +416,12 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.231.1 (opening of this range) ↔ 1.231.20 (close of this range) — the range's own arc.
-- 1.231.1 ↔ 1.231.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.231.1 (sim 0.833) — self-resonance: "Nārada said: Then all the celestial seers, Siddhas, and supreme sages were filled with utmost anguish on beholding that great carnage."
+- 1.231.20 (sim 0.819) — self-resonance: "Because she was fashioned by gathering together every sesame-grain particle of jewels, the Grandsire gave her the name 'Tilottamā.'"
+- 1.231.34 (sim 0.820) — forward-echo: "When Tilottamā had gone, the Creator of the worlds, the glorious Grandsire, declared 'The task is accomplished,' and dismissed all those gods and hosts of sages."
+- 1.36.23 (sim 0.837) — cross-echo: "Brahmā said: 'You are Śeṣa, O best of Nāgas, the very God of Dharma (śeṣo 'si nāgottama dharma-devo), since alone you uphold this Earth.'"
+- 1.36.25 (sim 0.836) — cross-echo: "And the blessed Grandsire, foremost of immortals, then gave Suparṇa, the son of Vinatā, unto Ananta as his companion and ally."

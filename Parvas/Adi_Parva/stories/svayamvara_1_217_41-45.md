@@ -130,6 +130,15 @@ No verse in this range is missing Sanskrit. No missing English, no store mismatc
 
 Honest note on the stored text: 1.217.41’s cell is corrupt at नुगर्भस्त्र, and the gloss follows the EN’s sense rather than inventing a Sanskrit reading. 1.217.43 has प्रतिरुद्रान् for प्रतिरुद्धान्, and 1.217.42 द्वुपदस्य for द्रुपदस्य.
 
+**Embedding-confirmed resonances:**
+
+- 1.217.41 (sim 0.843) — self-resonance: the warrior-defended rampart is praised by heroic builders of fortifications; the city shines with a white wall filled with warriors.
+- 1.217.44 (sim 0.836) — self-resonance: the Dāśārhas, or Yādavas, will march forth with weapons raised high; therefore make peace between the Dhārtarāṣṭras and the Pāṇḍavas.
+- 1.217.4 (sim 0.828) — prior speech: “in whom there was no agitation whatsoever — that is Bhīma, terrible to encounter, the feller of hostile army divisions.”
+- 1.217.5 (sim 0.825) — prior speech: “he who, fighting in battle, overcame Duryodhana — that is the king, foremost of the Pāṇḍavas.”
+- 1.204.14 (sim 0.840) — cross-echo: seeing furious kings charge with bows in hand, Drupada in alarm seeks refuge among the Brāhmaṇas.
+- 1.2.232 (sim 0.838) — cross-echo: Duryodhana's rejection of Kṛṣṇa, who pleaded for peace beneficial to both sides.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.217.41–45)
 
 Range 1.217.41–45 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

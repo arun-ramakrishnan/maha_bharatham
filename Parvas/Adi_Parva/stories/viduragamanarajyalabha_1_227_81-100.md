@@ -413,7 +413,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.227.81 (opening of this range) ↔ 1.227.100 (close of this range) — the range's own arc.
-- 1.227.81 ↔ 1.227.81 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.227.82 (sim 0.843) — self-resonance: "Thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman. Then Yudhiṣṭhira, son of Kuntī and sovereign of the Pauravas, acc[epted rule over it]."
+- 1.227.81 (sim 0.835) — self-resonance: "Inhabited ever by noble people, filled with throngs of women and men, stocked with cattle, elephants, horses, donkeys, goats, and camels..."
+- 1.227.49 (sim 0.827) — lead-in: Vaiśampāyana said: "Words accepting his, bowing him down to, all accompanied [him] — chariots, elephants, horses, foot-soldiers set out splendid, thunderous chariots in, seeing [the city]..."
+- 1.209.3 (sim 0.838) — cross-echo: Vaiśaṃpāyana said: thereupon those bulls of the Kurus, having sent the priest on ahead, all set out, ascending those grand vehicles, with Kuntī and Kṛṣṇā riding together in a single chariot.
+- 1.107.8 (sim 0.838) — cross-echo: "Freed from affliction, fear, and grief, in happiness waking and sleeping, [their] lord Bharatas' protector obtained; earth rulers of instructed illustrious that by..."

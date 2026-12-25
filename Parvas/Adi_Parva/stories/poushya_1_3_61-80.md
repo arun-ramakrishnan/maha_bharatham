@@ -334,6 +334,16 @@ KM **1.3.61–80** maps to BORI CE roughly **1.3.70–83**: 66→CE 1.3.70, 70�
 - 1.3.77 ↔ 1.3.79 — the yoke and the refusal to yoke: "yoked by his preceptor to burdens like an ox... enduring cold, heat, hunger and thirst" (77) becomes "he did not wish to yoke his pupils to hardship" (79).
 - 1.3.31 ↔ 1.3.75 — the identical *pratibhā* blessing: "all the Vedas shall shine forth spontaneously unto you, and all the Dharmaśāstras as well" spoken over Uddālaka (31) and repeated over Upamanyu (75).
 
+**Embedding-confirmed resonances:**
+
+- 1.3.61 (sim 0.826) — self-resonance: hymn to the Aśvins, who hid immortal Soma in the Dāsapatnī waters.
+- 1.3.63 (sim 0.816) — self-resonance: the Aśvins fashioning manifold colors that pervade the worlds.
+- 1.3.69 (sim 0.830) — self-resonance: the cake the Aśvins once gave, eaten by the preceptor without sharing it.
+- 1.3.71 (sim 0.864) — self-resonance: the Aśvins pleased by devotion to the guru, whose teeth are black iron.
+- 1.3.74 (sim 0.829) — self-resonance: the Aśvins' blessing that the Vedas shine forth of themselves.
+- 1.3.76 (sim 0.839) — forward: Āpoda Dhaumya ordering his disciple Baida to dwell in his house.
+- [poushya_1_3_41-60.md](poushya_1_3_41-60.md) § Story Analysis (katha sim 0.885) — lead-in: the drama of escalating subtraction, each answer met by a moral prohibition.
+
 ---
 
 ### Pipeline note

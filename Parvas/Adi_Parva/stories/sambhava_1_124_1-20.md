@@ -295,8 +295,14 @@ missing_sk=[10] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.124.2 (deluded by the net of desire, meet ruin through their deeds) ↔ 1.123.13 (stained by desire's influence, killed by the sage's stick) — proverb and corpse paired.
-- 1.124.6 (I shall resolve upon liberation alone) ↔ 1.124.5 (forsaken by the gods through folly while chasing the hunt) — resolve answering folly in the next breath.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
+- 1.124.1 (sim 0.836) — self-resonance: Vaiśampāyana said: approaching that departed sage as though he were his own kinsman, the afflicted king, together with his wives, wept aloud in grief.
+- 1.124.2 (sim 0.831) — self-resonance: Pāṇḍu said: alas! Even men born in noble families, if undisciplined in self and deluded by the net of desire, meet with ruin through their own deeds.
+- 1.124.38 (sim 0.831) — forward: Vaiśampāyana said: having spoken thus to his two wives, that king, the delight of the Kurus, then took off his crest-jewel, his golden necklace.
+- 1.163.46 (sim 0.876) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.219.21 (sim 0.863) — cross-echo: by good fortune, O king, they are safe and honored by Drupada. Vaiśampāyana said: hearing those words of Vidura.
+- 1.163.11 (sim 0.859) — cross-echo: tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further.
+- 1.107.62 (sim 0.857) — cross-echo: all is well with you on every side, and all kings are obedient to your will; why then do you grieve incessantly here in sorrow?

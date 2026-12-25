@@ -89,4 +89,12 @@ Extract complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=
 Range 1.202.41–41 (2026-12-14). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
 
-**Embedding-confirmed resonances:** not consulted in this inline trial (embedding service not queried); no resonance claims are made.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.202.41 (sim 0.913) — self-resonance: "but none of the other kings [recognized them], chief of Brāhmaṇas! In disguise, Pāṇḍu's sons were recognized by none save the two heroic Yadu brothers, together with Dhaumya [and] Dharma and his other brothers."
+- 1.202.39 (sim 0.873) — lead-in: "In that bewildered assembly, when the lords of men had abandoned all their boasts, Kuntī's heroic son Jiṣṇu resolved to string that bow and fit it with arrows. Then the foremost of gods [was invoked]."
+- 1.200.7 (sim 0.854) — cross-echo: "'brāhmaṇas adopting the livelihood of alms-gathering have arrived there, heroes; let nobody know where they came [from].' The mighty Drupada Yajñasena meanwhile, knowing himself gifted, [prepared the svayaṃvara]."
+- 1.137.52 (sim 0.853) — cross-echo: "the Vaiśyā's son Yuyutsu [then] revealed to the Pārthas that they were concerned for their welfare out of [his] concern... those subjugators of foes disclosed [themselves to nobody] in public; yet all [the court] knew [them]."
+- 1.210.1 (sim 0.850) — cross-echo: "with splendour great, the king of Pāñcāla summoned Yudhiṣṭhira the prince and received [him] with hospitality befitting a Brāhmaṇa."

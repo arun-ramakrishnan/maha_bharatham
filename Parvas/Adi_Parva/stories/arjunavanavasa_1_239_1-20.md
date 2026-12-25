@@ -415,8 +415,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.239.1 (opening of this range) ↔ 1.239.20 (close of this range) — the range's own arc.
-- 1.239.1 ↔ 1.239.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.239.1 (sim 0.831) — self-resonance: Vaiśampāyana said: after a few days, O best of kings, a grand festival of the Vṛṣṇis and Andhakas took place upon that Mount Raivataka.
+- 1.239.12 (sim 0.853) — self-resonance: surrounded each by women and Gandharvas, these heroes graced that festival upon Mount Raivataka. Then Vāsudeva went there joyfully with his wives.
+- 1.2.112 (sim 0.858) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
+- 1.2.56 (sim 0.853) — cross-echo: the narrative of the measure of rice-grains, and likewise that of Indradyumna.
+- 1.240.16 (sim 0.845) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.246.17 (sim 0.843) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her: so be it!
+- 1.248.17 (sim 0.842) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.

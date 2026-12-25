@@ -356,8 +356,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.203.21 (opening of this range) ↔ 1.203.37 (close of this range) — the range's own arc.
-- 1.203.21 ↔ 1.203.21 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.203.18 (sim 0.860) — lead-in: "Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna: 'Is it indeed permitted for Brāhmaṇas to string this bow?'"
+- 1.203.23 (sim 0.846) — self-resonance: "Vaiśampāyana said: Thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise."
+- 1.203.2 (sim 0.824) — lead-in: "The chief Brāhmaṇas raised a great clamour and waved their deerskins upon seeing Pārtha set forth, radiant as the banner of Indra."
+- 1.203.33 (sim 0.824) — self-resonance: "Seeing the target pierced and beholding Pārtha like Śakra himself, Kṛṣṇā — whose beauty, though familiar, seemed ever new, and who seemed to smile even without laughing — rejoiced."
+- 1.203.14 (sim 0.824) — lead-in: "Pleasant or painful, great or small, that presents itself. By Rāma, son of Jamadagni, the Kṣatriyas were conquered in battle; by Agastya the unfathomable ocean was drunk."
+- 1.205.23 (sim 0.843) — cross-echo: "'I stand here today to conquer you in battle — stand firm, O hero! Or else declare 'I am defeated,' and depart at your ease!'"

@@ -155,6 +155,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.221.21 (opening of this range) ↔ 1.221.25 (close of this range) — the range's own arc.
-- 1.221.21 ↔ 1.221.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.221.1 (sim 0.862) — lead-in: "Karṇa said: 'Duryodhana, your judgment is not sound, in my opinion; the Pāṇḍavas cannot be subdued by stratagem, O enhancer of the Kurus!'"
+- 1.221.25 (sim 0.856) — self-resonance: "Then the greatly renowned King Dhṛtarāṣṭra summoned all those counselors and took counsel with them."
+- 1.221.24 (sim 0.848) — self-resonance: "'Yet once more let Bhīṣma, Droṇa, Vidura, and you two together form a judgment that may bring us a happy outcome.'"
+- 1.221.15 (sim 0.836) — lead-in: "Before Vārṣṇeya (Kṛṣṇa) arrives, leading the Yādava army to the Pāñcāla's palace for the sake of the Pāṇḍavas' kingdom!"
+- 1.223.1 (sim 0.857) — cross-echo: "Droṇa said: 'By those summoned for counsel who desire your welfare, O King Dhṛtarāṣṭra, what is righteous, beneficial, and fame-bringing must be spoken — so have we heard.'"
+- 1.154.20 (sim 0.857) — cross-echo: "Vaiśampāyana said: Then Prince Duryodhana spoke to Dhṛtarāṣṭra: 'Lest danger come upon us from the Pāṇḍavas, banish them by a clever expedient to the city of Vāraṇāvata.'"

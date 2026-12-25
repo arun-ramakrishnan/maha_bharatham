@@ -449,10 +449,16 @@ The block closes at the war's threshold: Kṛṣṇa's peace mission among the K
 
 184, 186–188, 192–193, 199 are KM-only †; 188 is unique to KM (Bṛhadaśva episode); 200's pāda a comes from BORI CE 1.1.119. Partial attestations: 189, 196. BORI CE renumbers 197/198 in the reverse order (1.1.118/117).
 
-**Embedding-confirmed resonances:** queries for these motifs returned only weak-to-moderate hits (<0.84), none meeting the strong-resonance bar; the closest were "gandhari lamenting" → 1.227.42 (0.835) and "bhishma bed of arrows" → 1.79.23 (0.812), which are kept as marginal echoes but not promoted to the reading.
+### Embedding-confirmed resonances
 
----
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
+- 1.1.191 (sim 0.878) — self-resonance: "When I heard, O Sūta, that Dharma himself in the guise of a Yakṣa had met with the King of Dharma and rightly discoursed upon certain searching questions — then, Sañjaya, I had no hope."
+- 1.1.198 (sim 0.872) — self-resonance: "When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are the eternal Nara and Nārāyaṇa, saying 'I myself behold them truly in Brahmaloka' — then, Sañjaya, I had no hope."
+- 1.1.174 (sim 0.872) — lead-in: "When I heard that the King of the Gods [Indra], pouring forth rain, had been repelled by Arjuna with celestial shafts, and Agni satiated in the Khāṇḍava forest — then, Sañjaya, I had no hope of victory."
+- 1.1.183 (sim 0.855) — self-resonance: "When I heard that the King of Dharma, dwelling in the forest, was followed by thousands of high-souled Brāhmaṇa snātakas subsisting on alms — then, Sañjaya, I had no hope."
+- 1.1.186 (sim 0.848) — self-resonance: "When I heard that those Kālakeyas and Paulomas, swollen with pride through boons and unconquerable even by the gods, were vanquished by Arjuna — then, Sañjaya, I had no hope."
+- 1.1.200 (sim 0.838) — self-resonance: "[When I heard that by Karṇa and Duryodhana] a plot had been formed to seize Keśava, and that he manifested himself in manifold cosmic forms."
 ### Pipeline Note
 
 Verses 181–183, 184–185, 188–190, 191–195, 196–198, 199–200 were concatenated in the DB (OCR marker-loss on pages 76–80); corrected 2026-12-07 by splitting raw OCR lines into per-verse Sanskrit. English from DB (BORI-CE-style). BORI CE tags per apparatus (see header).

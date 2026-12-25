@@ -466,8 +466,13 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.147.2 (consecration-wet head bowed) ↔ 1.146.41 (consecrated with golden pitchers — the wetting moments apart, ritual then filial).
-- 1.147.17 (worthy of whole earth) ↔ 1.146.38 (consecrated in Aṅga realm — the gift outbid by its giver's praise).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: drona.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.147.4 (sim 0.847) — self-resonance: "Embracing him and overwhelmed with tenderness, he bathed Karṇa's head — already moist from his consecration as King of Aṅga — once again with his tears."
+- 1.147.2 (sim 0.839) — self-resonance: "Beholding him, Karṇa laid aside his bow and, bound by filial reverence, bowed his head — still wet with the waters of consecration — down to his feet."
+- 1.147.1 (sim 0.837) — self-resonance: "Vaiśaṃpāyana said: Then, with his upper garment slipping off, perspiring and trembling, Adhiratha entered the arena, leaning on his staff as his sole support."
+- 1.121.6 (sim 0.862) — cross-echo: "Proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun."
+- 1.134.36 (sim 0.861) — cross-echo: "'Though I wept, O noble lady, and repeatedly tried to hold him back, he could not restrain his own mind, bent as he was on making Destiny come true.'"
+- 1.146.38 (sim 0.860) — cross-echo: "'If this Phālguna is unwilling to fight in battle with one who is not a king, then I hereby consecrate this hero in the kingship of the Aṅga realm!'"

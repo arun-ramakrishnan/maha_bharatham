@@ -372,8 +372,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.207.1 (opening of this range) ↔ 1.207.18 (close of this range) — the range's own arc.
-- 1.207.1 ↔ 1.207.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.207.1 (sim 0.833) — self-resonance: "Vaiśampāyana said: Meanwhile, Dhṛṣṭadyumna the Pañcāla prince secretly followed behind those two scions of Kuru as they went to the potter's dwelling."
+- 1.207.13 (sim 0.817) — self-resonance: "Prince Dhṛṣṭadyumna, having heard all their conduct and all that they spoke during the night, hastened back to report everything in full to King Drupada."
+- 1.207.14 (sim 0.809) — self-resonance: "Meanwhile, the great-souled Pañcāla king, dejected in aspect because he could not ascertain who the Pāṇḍavas were, questioned Dhṛṣṭadyumna: 'Where has Kṛṣṇā gone, and by whom has she been taken?'"
+- 1.235.19 (sim 0.832) — cross-echo: "'Approaching the king, he declared his purpose: Bestow this maiden upon me, O king, a high-souled kṣatriya!' Hearing that, the king asked, 'Whose son are you, and what is your lineage?'"
+- 1.153.1 (sim 0.828) — cross-echo: "Vaiśampāyana said: Hearing that the sons of Pāṇḍu were heroic, overflowing with strength, and of mighty splendor, King Dhṛtarāṣṭra fell into anxious brooding, stricken with grief."

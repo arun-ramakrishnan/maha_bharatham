@@ -365,9 +365,14 @@ KM ch 80 ↔ BORI CE ch 81 (1.80.5 = BORI CE 1.81.1–3 + Kumbhakonam Vulgate on
 
 Store repair landed before render: (1,80,15) dup of (1,80,11), replaced from slice even_1426-1440:86 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.80.6 ↔ 1.58.6** — "He remained suspended in the mid-space… like a man hanging midway between heaven and earth": the between-worlds station (sana_query).
-- **1.80.8 ↔ 1.86.16** — Pratardana: "whether resting in mid-air or in heaven, ascend them swiftly": the assembly-king's worlds offered upward (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Śakra/kings/Yadu entries added; pending re-verification.
+- 1.80.1 (sim 0.859) — self-resonance: "Vaiśampāyana said: Thus having consecrated his beloved son in the kingdom, that king Yayāti, son of Nahuṣa, joyful at heart, became a forest-dwelling sage."
+- 1.80.3 (sim 0.842) — self-resonance: "Having reached that heavenly abode and dwelling there joyful and happy, after no very long time he was cast down again by Śakra (Indra)."
+- 1.80.5 (sim 0.834) — self-resonance: "Janamejaya said: Having gone to heaven and dwelling in the abode of the gods, O Brāhmaṇa, how was he cast down by Śakra after no very long time?"
+- 1.80.2 (sim 0.830) — self-resonance: "Having dwelt in the forest with Brāhmaṇas, firm in his vows, subsisting on fruits and roots and self-restrained, he went from here to heaven."
+- 1.80.12 (sim 0.820) — self-resonance: "Vaiśampāyana said: Come, I shall narrate to you the later story of Yayāti, sacred in its import both in heaven and on earth, and destroyer of all sins."
+- 1.80.13 (sim 0.817) — self-resonance: "King Yayāti, son of Nahuṣa, having joyfully consecrated his youngest son Pūru in the kingdom, thereupon went forth into the forest."
+- 1.86.6 (sim 0.852) — cross-echo: "Aṣṭaka said: By whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant? Whence have you come, to which quarter are you bound?"

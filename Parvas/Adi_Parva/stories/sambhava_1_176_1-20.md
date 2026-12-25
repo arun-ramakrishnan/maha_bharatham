@@ -319,11 +319,13 @@ Devanāgarī quotes are the store cells verbatim (store176.txt), print and OCR a
 - Extract EN lines for 1.176.2, 3, 7, 16, 18 carry leading "- " print bullets; stripped as OCR artifacts — translation text otherwise verbatim; gloss parentheticals stripped per header rule.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - 1.176.17–18 (a good deed done to him is never lost; repay many times over) ↔ 1.171.29 (एतावान्पुरुषस्तात कृतं यस्मिन्न नश्यति। यावच्च कुर्यादन्योऽस्य कुर्यादभ्यधिकं ततः) — verbatim maxim repetition (KM print drift: नझ्यति/कुर्याद्धहुगुणं here vs नश्यति/कुर्यादभ्यधिकं there).
-  - 1.176.8 (the righteous never praise the abandonment of a son) ↔ 1.29.23 (तस्माद्धिभागं भ्रातृणां न प्रशंसन्ति साधवः, Supratīka's brother-division) — formula echo (sādhavaḥ-censure).
-  - 1.176.15 (you must feel no distress) ↔ 1.54.24 (न सन्तापस्त्वया कार्यः, Āstīka pacifying Vāsuki) — formula echo (santāpa-pacification).
-  - 1.176.20 (arms equal to ten thousand elephants) ↔ 1.115.12 (नागायुतसमप्राणो, Janamejaya birth-prophecy) — hyperbole formula (nāgāyuta-sama).
-  - Remaining top-k in all three probes: non-resonant filler (parvan-list and serpent-name lexical matches); none recorded.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.176.1 (sim 0.869) — self-resonance: "Vaiśampāyana said: When Bhīma had thus pledged, 'I shall do it,' O Bhārata, all the other Pāṇḍavas then arrived, bringing the alms they had gathered."
+- 1.176.6 (sim 0.857) — self-resonance: "Kuntī said: At my very bidding this scorcher of foes will perform a great deed for the Brāhmaṇa's sake and for the deliverance of the city."
+- 1.176.7 (sim 0.838) — self-resonance: "Let Bhīma, son of austerity, openly enjoy for a single day the grand, choicest tribute prepared for Baka, O son."
+- 1.114.2 (sim 0.878) — cross-echo: "'Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.'"
+- 1.109.67 (sim 0.870) — cross-echo: "Addressed thus by that maiden in the assembly of Brahmins, the heroic Bhīṣma fell into deep thought befitting that very occasion."
+- 1.163.46 (sim 0.868) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"

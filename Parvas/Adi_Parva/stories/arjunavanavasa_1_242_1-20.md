@@ -413,8 +413,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.242.1 (opening of this range) ↔ 1.242.20 (close of this range) — the range's own arc.
-- 1.242.1 ↔ 1.242.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.242.33 (sim 0.824) — forward: together with celestial women, performed all the auspicious bridal rites for Subhadrā, and likewise performed all blessed ceremonies for Arjuna.
+- 1.242.43 (sim 0.825) — forward: having thus established them in matrimony, those gods, together with the Gandharvas and hosts of Apsarases, took leave of all the Yādavas and departed.
+- 1.68.112 (sim 0.852) — cross-echo: became Abhimanyu of great renown, the son of Arjuna — at whose descent, O king, Soma spoke these words to the gods.
+- 1.203.18 (sim 0.846) — cross-echo: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna.
+- 1.246.17 (sim 0.845) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her: so be it!
+- 1.63.77 (sim 0.844) — cross-echo: Arjuna indeed went to Dvāravatī and married Subhadrā by name, the sister of the Blessed Lord Vāsudeva; in her he begot a son named Abhimanyu.
+- 1.3.27 (sim 0.842) — cross-echo: having gone there, he raised his voice to summon him: O Āruṇi of Pañcāla, where are you? Come, my dear son!

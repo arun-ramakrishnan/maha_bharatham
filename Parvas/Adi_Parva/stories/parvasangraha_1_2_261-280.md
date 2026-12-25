@@ -370,6 +370,16 @@ The batch mixes attested and Southern-only verses. Attested (BORI CE): 264 (1.2.
 
 Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.261 ↔ 1.2.262 — the annihilation and its dispatch: nine crores of Saṃśaptaka heroes (261) are sent to Yama's abode by the diademed Arjuna (262) — the number and its consequence in consecutive verses. 1.2.265 ↔ 1.2.273 — one wrath, two registers: when Droṇa falls, the indignant Aśvatthāman unleashes the fierce Nārāyaṇa weapon (265); the same high-souled one later slays Pāṇḍya, Daṇḍasena and Daṇḍa (273). 1.2.271 ↔ 1.2.272 — the appointment and the friction it breeds: Śalya is made charioteer (271) and is at once the taunting voice in the harsh exchange and the Swan-Crow fable (272). 1.2.276 ↔ 1.2.277 — the vow and its neighbor: Bhīma, true to his vow, tears open Duḥśāsana's chest and drinks his blood (276); the very next verse closes the book on Karṇa slain in single combat by Pārtha (277) — the two promised deaths back to back.
 
+**Embedding-confirmed resonances:**
+
+- 1.2.254 (sim 0.820) — lead-in: the wondrous Droṇaparva, with the preceptor consecrated supreme commander.
+- 1.2.261 (sim 0.818) — self-resonance: the remnant of the Saṃśaptakas, nine crores strong, wiped out by diademed Arjuna.
+- 1.2.264 (sim 0.818) — self-resonance: Saumadatti, Virāṭa, Drupada and Ghaṭotkaca slain within Droṇaparva.
+- 1.2.272 (sim 0.809) — self-resonance: the harsh Karṇa–Śalya exchange and the Swan-and-Crow fable.
+- 1.2.277 (sim 0.823) — self-resonance: Karṇa slain by Pārtha in single chariot combat, closing the eighth book.
+- 1.1.212 (sim 0.821) — cross-echo: Droṇa displaying celestial weapons yet slaying none of the foremost Pāṇḍavas.
+- [anukramanika_1_1_201-220.md](anukramanika_1_1_201-220.md) § Story Analysis (katha lex) — cross-echo: the Anukramaṇikā's war catalogue telescoping omens, the preceptor's restraint and the annihilation into a refrain.
+
 ### Pipeline note [Parvasaṅgrahaparva]
 
 Sanskrit for 1.2.261–280 synced from the OCR extraction map (ocr_verses_221_300.json, pages 264–282); 20/20 rows updated, zero null/empty. English and apparatus from the en_221_300.json / bori_map_221_300.json maps. Blockquotes verified against the DB verbatim.

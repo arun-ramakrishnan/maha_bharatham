@@ -377,9 +377,12 @@ KM ch 87 ↔ BORI CE ch 88 (1.87.37 = BORI CE 1.88.15; 1.87.39 = BORI CE 1.88.16
 
 Store repair landed before render: (1,87,39) truncated to tail fragment, restored whole-verse via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.87.28 ↔ 1.87.51** (in the next range) — "delivered by my daughter and by my great-souled daughter's sons": the rescue's closing restatement (sana_query).
-- **1.87.29 ↔ 1.173.8** — ancestral *piṇḍa*-offerings cut off when father gone to heaven: why the daughter's son's purifier-status matters (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Pratardana entry added; pending re-verification.
+- 1.87.21 (sim 0.857) — self-resonance: recognizing her heaven-dwelling father who had arrived there, she bowed before him then; thereupon Vasumanas questioned his ascetic mother.
+- 1.87.26 (sim 0.845) — self-resonance: Mādhavī spoke to her father, surrounded by his daughter's sons: "'Accept, O father, the worlds I myself have conquered through austerity.'"
+- 1.87.27 (sim 0.840) — self-resonance: "'The wealth lawfully won through Dharma by sons and grandsons is declared by sages versed in Dharma to be as one's very own; therefore, by our charity and austerity, ascend to heaven!'"
+- 1.87.23 (sim 0.839) — self-resonance: Mādhavī said: "Listen together, O my sons: this son of Nahuṣa is my father; Yayāti is remembered as the maternal grandfather of all my sons."
+- 1.87.45 (sim 0.847) — cross-echo: Yayāti said: "I am Yayāti, son of Nahuṣa and father of Pūru; once I was universal sovereign on earth. To my own kin I disclose this hidden truth openly: I am your maternal grandfather."

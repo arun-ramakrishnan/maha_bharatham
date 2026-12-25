@@ -401,7 +401,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.224.1 (opening of this range) ↔ 1.224.20 (close of this range) — the range's own arc.
-- 1.224.1 ↔ 1.224.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.224.3 (sim 0.873) — self-resonance: "Droṇa likewise [said]: the good [is] highest, ways many spoken has Karṇa, Rādhā's son — good your for be to consider not does yet."
+- 1.224.1 (sim 0.868) — self-resonance: Vidura said: "O King, without doubt to your kinsmen tell must [I] the good highest your for what — words good yet ears refuse one in [them] abide not do."
+- 1.224.2 (sim 0.861) — self-resonance: "Bhīṣma, Śantanu's son, [spoke]... speech... foremost of the Kurus — accept [it], O king; do not [refuse] yet, salutary and pleasant both, O King."
+- 1.224.5 (sim 0.853) — self-resonance: "'Two these venerable — years in, wisdom in, learning sacred in — are; for impartial you toward, O lord of kings, likewise Pāṇḍu's sons toward [be impartial].'"
+- 1.224.31 (sim 0.852) — cross-echo: "Duryodhana... Karṇa... Subala's son Śakuni — words their heed not do [they counsel], childish, evil-minded, unrighteous [counsels]."

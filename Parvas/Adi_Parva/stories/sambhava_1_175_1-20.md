@@ -287,7 +287,14 @@ missing_sk=[11] is a slice-marker gap only; store175.11 cell complete and quoted
 BORI CE divergence placard: 1.175.4 Kumbhakonam Vulgate only (BORI CE 1.149.1).
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- none found (probes run; no cross-file self-verified pairs recorded for this slice).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.175.3 (sim 0.841) — self-resonance: I have five sons, O Brāhmaṇa; one of them shall go in your stead, carrying the tribute for that wicked Rākṣasa.
+- 1.175.5 (sim 0.842) — self-resonance: not even among ignoble or unrighteous folk is such a thing found — rather, it is my own duty to sacrifice myself, and even my son, for a Brāhmaṇa's sake.
+- 1.175.6 (sim 0.840) — self-resonance: my own death is to be recognized as the better course — thus I judge; between the slaying of a Brāhmaṇa and my own death, my own death is preferable to me.
+- 1.175.7 (sim 0.854) — self-resonance: the slaying of a Brāhmaṇa is the supreme sin, for which no expiation exists; even if committed unwittingly, grave spiritual harm ensues.
+- 1.175.9 (sim 0.840) — self-resonance: were I to give deliberate consent to the slaying of a Brāhmaṇa, I see no atonement for it — it would be cruel and utterly base.
+- 1.175.13 (sim 0.843) — self-resonance: Kuntī said: this too is my firm conviction, O Brāhmaṇa, that Brāhmaṇas must be protected; nor would any son of mine be unwanted, even if I had a hundred sons.
+- 1.134.81 (sim 0.858) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.

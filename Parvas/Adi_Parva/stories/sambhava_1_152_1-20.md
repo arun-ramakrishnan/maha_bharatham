@@ -337,9 +337,12 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on अनेकैरभ्युपायैस्ते जिघांसन्ति स्म पाण्डवान्, परपिण्डोपजीविनः, पौरानुरागसंतप्तः (parva 1, topk 5); self-hits (1.152.18; 1.152.8) ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *stratagem-council echo:* 1.61.10 ("cruel Duryodhana tormented the Pāṇḍavas by diverse stratagems विविधोपायै for the sake of the kingdom") and 1.220.8 (the Vāraṇāvata estrangement council: "depict living here as fraught with perils, so the Pāṇḍavas set their hearts on staying there") — the plot-grammar of 1.152.2 recurring; antagonist trio Duryodhana–Karṇa–Śakuni named together at 1.1.163.
-  - *nīti-council echo (forward):* 1.153.25–26 ("slay a foe by gifts… sever the very root of the rival faction first मूलमेवादितश्छिन्द्यात्परपक्षस्य") and 1.153.112 ("conduct yourself toward the Pāṇḍavas… so that you do not sink") — the nīti-manual answering the nīti-request of 1.152.18; weak lexeme echo 1.157.20 (enemy's design per nītiśāstra).
-  - *citizens'-devotion plot-echo (forward):* 1.158.8 ("अर्चिताश्च नरैः पौरैः पाण्डवा" — worshiped by the citizens at Vāraṇāvata) and 1.159.18 ("feigning trust while utterly distrustful, outwitting Purocana") — the paura-anurāga of 1.152.4–5 persisting into the forest episode and justifying 1.152.3's silent vigilance; Vidura-protector motif 1.61.16; endurance echo 1.62.5.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: arjuna,bheema; Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.134.81 (sim 0.877) — cross-echo: "'— be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for your good.'"
+- 1.115.31 (sim 0.869) — cross-echo: "then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor, unto whom were born the five Pāṇḍavas, wielders of mighty bows."
+- 1.2.112 (sim 0.865) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.95.1 (sim 0.862) — cross-echo: Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess, brooding over the king because of the grief [of separation].
+- 1.141.1 (sim 0.859) — cross-echo: Vaiśaṃpāyana said: approaching Drupada, the valiant son of Bharadvāja addressed the king: "O monarch, know me here as your friend." Addressed thus in affection by his former friend, [Drupada answered].

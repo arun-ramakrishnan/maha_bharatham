@@ -348,6 +348,16 @@ Bulk-judge fix (2026-12-23): synced What Comes Next to exact COVERAGE row (Rule 
 
 KM chapter 61 (Vaiśaṃpāyana's epitome) corresponds to BORI CE chapter 90. The extract slice for 1.61.41–58 carries no per-verse BORI markers and no KM-only flags; the run parallels BORI's ninetieth chapter verse-for-verse in this stretch. Several store cells carry print-level artifacts quoted verbatim: leading verse-numerals (`1 ` in 1.61.42), leading `। `/`| ` punctuation (1.61.43–44, 56–57), and mid-verse `| ` (1.61.44). The md-spread English also carries inter-verse `_†_` markers (after 1.61.41 and 1.61.43) — spread-level apparatus remnants, not verse content; they do not appear in the blockquotes.
 
+**Embedding-confirmed resonances:**
+
+- 1.61.41 (sim 0.845) — self-resonance: the earth seems to have six suns from the Pāṇḍavas' truthful valor, and Yudhiṣṭhira sends Arjuna to the forest.
+- 1.61.43 (sim 0.835) — self-resonance: Arjuna dwells a year and a month in the forest, makes a pilgrimage to sacred waters and wins a nāga maiden.
+- 1.2.89 (sim 0.857) — cross-echo: the catalogue's summary of Arjuna's forest exile, the abduction of Subhadrā and the bridal dowry.
+- 1.1.173 (sim 0.852) — cross-echo: the report of Subhadrā of Madhu's race carried off from Dvārakā and wedded by Arjuna.
+- 1.2.294 (sim 0.861) — cross-echo: Aśvatthāman's vow not to unfasten his armor before slaying the Pāṇḍavas and Pāñcālas, the war this foresight reaches.
+- 1.2.163 (sim 0.865) — cross-echo: Lomaśa recounting to the exiled Pāṇḍavas the tidings of Arjuna in heaven.
+- [anukramanika_1_1_141-160.md](anukramanika_1_1_141-160.md) § Story Analysis (katha lex) — cross-echo: the epic's first sustained human narrative of the Pāṇḍavas' rise, which this epitome compresses.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.61.41–58)
 
 `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` — gaps: none; extract preflight at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). Blockquotes are store cells verbatim (including the print artifacts above). EN for 1.61.41 begins lowercase ("the earth became…") in the md spread — kept as given. Store: 58 rows for chapter 61, no NULLs in 41–58.

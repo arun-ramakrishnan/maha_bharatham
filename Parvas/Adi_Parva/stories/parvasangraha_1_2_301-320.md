@@ -383,6 +383,14 @@ Embedding probes deferred (Sabhā embed server saturated). Structural resonances
 
 Kumbhakonam (Southern) recension. BORI CE apparatus: 301–310 ↔ BORI CE 1.2.185–193 (309 KM-only †); 311–320 drift across recensions in the Parvasaṅgraha catalogue. Verses 311, 313–314, 319 are Kumbhakonam-only † with no even-page Sanskrit recovered, rendered from English per the header apparatus.
 
+**Embedding-confirmed resonances:**
+
+- 1.2.302 (sim 0.850) — self-resonance: Sātyaki's great archery, and the slaughter of the sleeping Pāñcālas by Droṇa's son.
+- 1.2.308 (sim 0.851) — self-resonance: the treacherous intent of Droṇa's son, and the mutual curses uttered by Droṇa's son, Dvaipāyana and the others.
+- 1.2.309 (sim 0.847) — self-resonance: the crest-jewel wrested from Droṇa's son and presented to Draupadī.
+- 1.2.297 (sim 0.837) — prior-range echo: Droṇa's son, possessed by wrath over his father's slaying, plans the slaughter of the sleeping Pāñcālas.
+- 1.1.236 (sim 0.851) — cross-echo: Dhṛtarāṣṭra grieves to hear of the sleeping Pāñcālas and Draupadī's sons slain, a loathsome and infamous deed.
+
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

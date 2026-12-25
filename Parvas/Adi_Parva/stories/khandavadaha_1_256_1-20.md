@@ -398,6 +398,16 @@ The parva continues into “while from the fire lies peril for creatures of the 
 
 The Sanskrit is quoted verbatim from store256.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11, 13 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.256.3 (1.221.2), 1.256.12 (marker), 1.256.19 (1.221.17); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.256.1 (sim 0.826) — self-resonance: as the fire blazes fiercely, the Śārṅgaka chicks are plunged into deep distress and see no refuge.
+- 1.256.12 (sim 0.824) — self-resonance: the chicks tell their mother to cast aside affection and fly where the Fire-god cannot reach.
+- 1.163.46 (sim 0.837) — cross-echo: “Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?”
+- 1.29.6 (sim 0.848) — bird-flight echo: the King of Birds, swift as thought, spreads his wings and soars into the sky.
+- 1.54.25 (sim 0.828) — reassurance echo: the dread brahma-daṇḍa, fierce as cosmic fire, will be neutralized — “entertain no fear”.
+- [khandavadaha_1_255_1-20.md](khandavadaha_1_255_1-20.md) § Storyline (katha sim 0.906) — adjacent-file lead-in: Janamejaya's question why Agni spared the Śārṅgakas, and Aśvasena's explanation.
+- [sambhava_1_173_1-20.md](sambhava_1_173_1-20.md) § Storyline (katha lex) — distress echo: a daughter addresses her two afflicted parents as they lament bitterly.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.256.1–20)
 
 Range 1.256.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11, 13] mismatch_vs_store=[] gloss_mismatch=[]

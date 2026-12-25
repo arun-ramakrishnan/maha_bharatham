@@ -378,8 +378,14 @@ No missing English. missing_sk=[11, 13, 19] is slice-marker gaps only; store cel
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.72.1 ↔ 1.71.20** (earlier) — the lore learned by the gods, exempted by Kaca's exception-clause.
-- **1.72.6 ↔ 1.71.19** (earlier) — the garment taken in confusion answers the counter-curse: no sage's son will take her hand, a disciple's confusion takes her cloth.
-- **1.72.20 ↔ 1.70.8** (earlier) — "revives the slain Daityas" recites the asymmetry that started Kaca's mission.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.72.8 (sim 0.841) — self-resonance: Devayānī said: why do you take my garment, O Asura girl, being my disciple? It will not go well for you, devoid as you are of proper conduct!
+- 1.72.31 (sim 0.838) — forward: Vaiśaṃpāyana said: having taken leave of the fair-hipped maiden, Yayāti returned to his own city.
+- 1.70.36 (sim 0.874) — cross-echo: tearing open the bodies of the wolves, he came forth; summoned by the lore, Kaca then appeared joyful.
+- 1.70.62 (sim 0.873) — cross-echo: by the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya.
+- 1.70.16 (sim 0.858) — cross-echo: by good character, courtesy, sweetness, right conduct, and self-restraint — once Devayānī is pleased, you shall surely obtain that lore.
+- 1.74.7 (sim 0.855) — cross-echo: because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan.
+- 1.70.58 (sim 0.854) — cross-echo: and Kaca too, O king, that great-souled and noble one, regaining consciousness by the power of the lore.

@@ -208,6 +208,14 @@ Rendered 2026-12-14 from `helpers/render_extract.py` output (arc 2). Census: ver
 KM page-boundary caution: verse 33 SK opens with a danda in the extract (KM page-boundary); store cell quoted verbatim.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.192.27 (sim 0.877) — self-resonance: "By that Brāhmaṇa-sage's curse and by Viśvāmitra's command, a Rākṣasa named Kiṅkara entered the king at that moment."
+- 1.192.21 (sim 0.861) — self-resonance: "Now enmity already existed between Viśvāmitra and Vasiṣṭha over that royal patron, and Viśvāmitra had been following the king closely."
+- 1.192.9 (sim 0.859) — lead-in: "Now the mighty Viśvāmitra coveted that king as his sacrificial patron; meanwhile the king, encountering that foremost of sages, Vasiṣṭha's high-souled son."
+- 1.192.26 (sim 0.856) — self-resonance: "Perceiving that king's intent, O best of Kurus, Viśvāmitra thereupon commanded a Rākṣasa to enter the king."
+- 1.192.38 (sim 0.848) — self-resonance: "But the king, possessed by the Rākṣasa, spoke to the cook without a tremor: 'Feed him even with human flesh!' he ordered again and again."
+- 1.192.28 (sim 0.839) — self-resonance: "Knowing that he was seized by the Rākṣasa, O subduer of foes, the foremost sage Viśvāmitra departed from that place."
+- 1.177.69 (sim 0.852) — cross-echo: "Grabbing the Rākṣasa around the middle, the mighty hero hoisted him up; and crushing one another, the man-eater and Vṛkodara."

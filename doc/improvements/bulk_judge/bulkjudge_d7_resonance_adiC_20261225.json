@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T13:48:00Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Adi_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 10,
+  "verdicts": {
+   "PASS": 10
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_63_81-89.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5855a63b57e6a91804941e305da1aed6a39265e990839d6aa7575bfa49f74044",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_65_41-57.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "15d8fc15ced15970227663774e4e90235dce36e28f0b35cbbe73fc07869c6d2c",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_66_41-57.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0e0b7c1a71ea30e0ab9442b3db2f40295ad7e6b0ade15c500c1653ed3552f4cb",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_67_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "47847617d76b20e4510c46e526b08c1779435666b3de994169be4a498edd646f",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_210_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "88606793715eb3c41dda49fdab2eed58d8824928d78679b462ff670b16785c9c",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_211_21-24.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "b9cd2ebf86a2c147cb8395f48b40279da46738102663e16ad83a453fd0737146",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_213_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e3d1a287c876907b20edc7acf2b7adb72ebcafc9e75443f978200a650e6f50f8",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_214_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "e321e2fbab56920faa420ca83785f8dad350fa353e0fdfff74edf2c4d4e3e3ff",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_215_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ddb313630f6e38798ccb3b507723e26d20b2ccd205013340f2945a24f3f7976b",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  },
+  {
+   "file": "Parvas/Adi_Parva/stories/svayamvara_1_217_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "8eb0925dc40f36a7df72df9b9d06eb40eecc957270339ebf71e787d4b04aa10a",
+   "verdict_recorded_at": "2026-12-25T13:48:00Z",
+   "fail_history": [
+    "D7 Adi batch C tranche (hy4 lane ses_d53e1f976ffeRDO0Q71YOWyQpa specs, host apply 2026-12-25): resonances filled, story_check PASS; prior PASS retained."
+   ]
+  }
+ ]
+}

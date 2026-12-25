@@ -217,7 +217,14 @@ KM ch 93 ↔ BORI CE ch 66 (1.93.25 = BORI CE 1.66.12 with Kumbhakonam Vulgate o
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.93.22 ↔ 1.98.72** — "birds entrusted me, like a sacred deposit, to the compassionate sage": the *nyāsa* entrustment retold (sana_query).
-- **1.93.26 ↔ 1.100.34** — "daughter of Viśvāmitra, reared by Kaṇva, is your daughter-in-law": bird-reared fosterage named to the king (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.93.21 (sim 0.886) — self-resonance: in the lonely, lovely forest, surrounded by birds. On seeing me, those birds approached and fell at my feet.
+- 1.93.27 (sim 0.822) — self-resonance: thus know Śakuntalā to be my daughter, O Brāhmaṇa; and blameless Śakuntalā regards me as her father.
+- 1.93.28 (sim 0.837) — self-resonance: Śakuntalā said: thus, when questioned, he recounted my birth to that great sage; know me thus as the daughter of Kaṇva, O lord of men!
+- 1.100.32 (sim 0.870) — cross-echo: having honoured her with garments, food, and drink, O Bhārata, he waited upon his mother and spoke to Rathantarī.
+- 1.29.6 (sim 0.864) — cross-echo: when that Brāhmaṇa had emerged together with his wife, the King of Birds, swift as thought.
+- 1.96.36 (sim 0.862) — cross-echo: it destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.
+- 1.94.46 (sim 0.861) — cross-echo: then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father.

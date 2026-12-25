@@ -188,6 +188,16 @@ No verse in this range is missing Sanskrit. The store cell for 1.215.23 is a ver
 
 One honest note: in the stored Sanskrit, 1.215.25’s श्वशुरता is literally “father-in-law-ness,” though the EN renders it “elder-brother-in-lawship”; the gloss above records both the literal and the EN reading.
 
+**Embedding-confirmed resonances:**
+
+- 1.215.21 (sim 0.816) — self-resonance: Drupada welcomes the priest's words and orders the other princes to take the king's daughter's hand.
+- 1.215.22 (sim 0.813) — self-resonance: with the royal priest's approval the remaining sons take her hand in due order.
+- 1.215.24 (sim 0.825) — self-resonance: Vyāsa's proclamation that she became a maiden anew each day, and the resulting threefold family relationships.
+- 1.215.26 (sim 0.838) — self-resonance: Drupada's gifts of a hundred gold-garlanded chariots, golden elephants, and maidservants after the wedding.
+- 1.215.29 (sim 0.837) — self-resonance: the mighty Pāṇḍavas sporting in the Pāñcāla city, having obtained a jewel-laden Śrī.
+- 1.215.4 (sim 0.838) — backward: Drupada's consent that the princes take her hand as Śaṅkara ordained.
+- [pancaka_1_200_21-40.md](pancaka_1_200_21-40.md) § Story Analysis (katha sim 0.861) — backward: the proclaimed svayaṃvara gathering of kings and hosts that led to this wedding.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.215.21–29)
 
 Range 1.215.21–29 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

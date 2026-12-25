@@ -368,6 +368,16 @@ The batch mixes attested and Southern-only verses. Attested (BORI CE): 281 (1.2.
 
 Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.282 ↔ 1.2.287–288 — the war's last duels: Śalya falls to Yudhiṣṭhira and Śakuni to Sahadeva (282), as the mace-duel ends with Duryodhana's thighs shattered (287–288) — the leaders falling one by one. 1.2.283 ↔ 1.2.284–285 — the concealment and its breach: Suyodhana enters the lake and congeals the waters (283), until the hunters' tidings and the taunting words of Dharmarāja bring him up from it (284–285). 1.2.293–294 ↔ 1.2.300 — the vow and its dark keeping: Droṇa's son, firm in fury, vows not to unfasten his armor until the Pāñcālas and Pāṇḍavas fall (293–294), and the sleeping, trusting Pāñcālas led by Dhṛṣṭadyumna and the sons of Draupadī are slain (300) — the oath kept in the worst way. 1.2.296 ↔ 1.2.297 — the omen and the resolve: many crows slain by an owl in the night (296); brooding on his father's slaying, Droṇa's son sets his mind on the sleeping Pāñcālas (297) — the parable become plan.
 
+**Embedding-confirmed resonances:**
+
+- 1.2.281 (sim 0.850) — self-resonance: the battles that took place recounted in due sequence, with the destruction of the foremost Kurus.
+- 1.2.282 (sim 0.831) — self-resonance: Śalya slain by high-souled Dharmarāja, and Śakuni by Sahadeva.
+- 1.2.285 (sim 0.836) — self-resonance: the intensely wrathful son of Dhṛtarāṣṭra rises from the lake and fights the mace-duel.
+- 1.2.288 (sim 0.842) — self-resonance: both his thighs violently shattered in battle by Bhīma's terrible mace, closing the ninth book.
+- 1.2.292 (sim 0.809) — self-resonance: with the Pāṇḍavas gone, three chariot-warriors—Kṛtavarman, Kṛpa and Aśvatthāman—remain.
+- 1.2.310 (sim 0.841) — forward: the tenth book, the Sauptikaparva, declared to have eighteen chapters.
+- [anukramanika_1_1_201-220.md](anukramanika_1_1_201-220.md) § Story Analysis (katha lex) — cross-echo: war telescoped into the catalogue's refrain, matching this compressed account of Śalya and Sauptika.
+
 ### Pipeline note [Parvasaṅgrahaparva]
 
 Sanskrit for 1.2.281–300 synced from the OCR extraction map (ocr_verses_221_300.json, pages 282–302); 20/20 rows updated, zero null/empty. English and apparatus from the en_221_300.json / bori_map_221_300.json maps. Blockquotes verified against the DB verbatim.

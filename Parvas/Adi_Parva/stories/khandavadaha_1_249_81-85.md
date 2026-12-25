@@ -150,6 +150,16 @@ The parva continues into “the fire-god (bearer of oblations) approached the Gr
 
 The Sanskrit is quoted verbatim from store249.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.249.81 (sim 0.801) — self-resonance: seeing Khāṇḍava ablaze, all the creatures living there strive with all their might to put out the Fire.
+- 1.249.82 (sim 0.836) — self-resonance: enraged elephants in hundreds and thousands draw water up in their trunks and spray it upon the Fire.
+- 1.249.83 (sim 0.794) — self-resonance: multi-headed Nāgas, blinded with fury, pour continuous torrents of water from their hoods near the flames.
+- 1.249.84 (sim 0.850) — self-resonance: other creatures with varied weapons and efforts swiftly extinguish the Fire as well.
+- 1.249.85 (sim 0.807) — self-resonance: though it flares up again and again, the bearer of oblations is put out seven times over in the Khāṇḍava forest.
+- 1.18.37 (sim 0.818) — cross-echo: Indra fully quenches a fire blazing on every side with water born of clouds.
+- [khandavadaha_1_250_1-20.md](khandavadaha_1_250_1-20.md) § Storyline (katha sim 0.905) — adjacent-file forward: the fire-god, bearer of oblations, approaches the Grandfather.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.249.81–85)
 
 Range 1.249.81–85 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

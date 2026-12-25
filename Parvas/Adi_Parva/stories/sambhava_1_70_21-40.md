@@ -375,8 +375,14 @@ No missing English; no missing Sanskrit. mismatch_vs_store=[35, 38]: OCR slices 
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (2 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.70.34 ↔ 1.70.10** (same adhyāya) — the Sañjīvinī whose absence broke the gods now spends itself on Śukra's own summoning formula.
-- **1.70.36 ↔ 1.70.30** (same adhyāya) — torn from the wolves' bodies, the exact disposal the murderers chose becomes the exit.
-- **1.70.33 ↔ 1.75.7** (later) — Devayānī's "without him I could not live" avowal returns as the household's binding oath in the curse exchange.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.70.31 (sim 0.838) — self-resonance: seeing the kine come back from the forest without Kaca, Devayānī then spoke a timely word to Śukra, O Bhārata.
+- 1.70.33 (sim 0.817) — self-resonance: clearly Kaca must have been slain or died, O father; without him I could not live — this truth I tell you.
+- 1.70.36 (sim 0.866) — self-resonance: tearing open the bodies of the wolves, he came forth; summoned by the lore, Kaca then appeared joyful.
+- 1.70.46 (sim 0.818) — forward: then, slaying him a third time, burning him, and reducing him to fine powder, the Asuras gave him in wine to the Brāhmaṇa himself.
+- 1.70.49 (sim 0.816) — forward: clearly Kaca must have been slain or died, O father; without Kaca I could not live — this truth I tell you.
+- 1.70.52 (sim 0.819) — forward: grieve not thus, weep not, O Devayānī! One like you does not mourn for a mortal — you before whom the Veda and Brāhmaṇas, the gods with Indra.
+- 1.70.62 (sim 0.864) — forward: by the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya.

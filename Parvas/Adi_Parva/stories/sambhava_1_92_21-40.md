@@ -424,10 +424,14 @@ Range 1.92.21–40 (2026-12-13, helpers/render_extract.py). Store repair landed 
 Census: missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.92.25–26 (Kaṇva's daughter, not independent) ↔ 1.93.27 (forward): ‘know Śakuntalā to be my daughter… she regards me as her father’ — Kaṇva's own telling completes her claim.
-- 1.92.26 (not independent; ask Kāśyapa) ↔ 1.94.46 (forward): she cannot go to meet her father for bashfulness — the non-independence she asserts here becomes silence there.
-- 1.92.31 (the precedent birth-question) ↔ 1.93.20–26 (forward): Kaṇva's water-rite discovery and naming answer the question this verse poses.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Menakā/Kaṇva entries + grouping line added; pending re-verification.
-Ādi echo/field repair (2026-12-19): paraphrased 6 flagged What-happens lines into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.94.52 (sim 0.872) — cross-echo: Vaiśampāyana said: then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested.
+- 1.95.34 (sim 0.865) — cross-echo: he was endowed with valor, vital luster, and physical might; yet still Duṣyanta sent no summons for his queen or his son.
+- 1.2.221 (sim 0.864) — cross-echo: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.96.36 (sim 0.863) — cross-echo: it destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.
+- 1.219.21 (sim 0.859) — cross-echo: by good fortune, O king, they are safe and honored by Drupada. Vaiśampāyana said: hearing those words of Vidura.
+- 1.94.46 (sim 0.857) — cross-echo: then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father.
+- 1.95.1 (sim 0.857) — cross-echo: Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess.

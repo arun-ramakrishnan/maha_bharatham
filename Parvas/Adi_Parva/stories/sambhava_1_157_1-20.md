@@ -340,9 +340,12 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on प्राज्ञः प्राज्ञं प्रलापज्ञः प्रलापज्ञमिदं वचः, अशङ्कमानैस्तत्कार्यमस्माभिरिति नो व्रतम्, वयमेतदनिच्छन्तः सर्व एव पुरोत्तमात् (parva 1, topk 5); self-echoes (1.157.13/11/15) and in-arc continuations (1.158.19/37, 1.159.14, 1.154.34, 1.220.8) ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *enigma formula:* none found in top-k probes; nearest contextual echo is arc-internal (1.220.8 — the plotters' perception-shaping clause, already recorded in the 1.152.1–20 note).
-  - *suspicionless vow:* weak-moderate — 1.73.7/1.73.8 (the non-angry supreme; for the wrathful, dāna-yajña-tapas utterly fruitless — the doctrine underwriting suspicionless obedience as krodha-proof piety); weak — 1.42.2 (Takṣaka's vow-declaration template "iti naḥ vratam"-structure).
-  - *citizens' pledge:* weak-moderate structural mirror — 1.219.38 ("let us deliberate… so that they do not swallow us up together with our sons, armies and kinsmen" — the enemy's devour-us vow answering the city's follow-him pledge).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: drona,arjuna,bheema.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.157.1 (sim 0.840) — self-resonance: "Vaiśampāyana said: Then the Pāṇḍavas, mounting chariots yoked with noble steeds swift as the wind, clasped the feet of Bhīṣma in sorrow."
+- 1.134.81 (sim 0.887) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"
+- 1.163.46 (sim 0.877) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"
+- 1.163.11 (sim 0.873) — cross-echo: "Tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further."
+- 1.162.19 (sim 0.860) — cross-echo: "'In this plight, whatever beneficial rites I am able to have performed for the Pāṇḍavas and Kuntī — let all of that be done with abundant wealth!'"

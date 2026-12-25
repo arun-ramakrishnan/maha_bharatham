@@ -452,6 +452,16 @@ The pāda division and numbering of ch. 7 are stable; the witness-law (3–4), t
 - 1.7.13 ↔ 1.7.14 — the withdrawal and its signature: "the Fire-god then effected the withdrawal of himself" (13), spelled out as rites "bereft of Oṃkāra and Vaṣaṭkāra, devoid of Svadhā and Svāhā" (14) — an absence measured in missing formulas.
 - 1.7.2 ↔ 1.7.5 — defense and restraint in one breath: "when questioned, I declared the truth; what transgression of mine is there?" (2); "I too have the power to curse you in return, yet Brāhmaṇas are ever venerable to me" (5) — the law invoked and the retaliation declined.
 
+**Embedding-confirmed resonances:**
+
+- 1.7.1 (sim 0.837) — self-resonance: Agni's indignation at the Brāhmaṇa's rash violence against him.
+- 1.7.16 (sim 0.836) — self-resonance: Fire's disappearance and the breakdown of rites throw the three worlds into confusion.
+- 1.7.17 (sim 0.864) — self-resonance: sages and gods approach Brahmā to report the curse and the cessation of rites.
+- 1.7.18 (sim 0.843) — self-resonance: Bhṛgu's curse upon Agni, mouth of the gods and first partaker of oblations.
+- 1.7.31 (sim 0.832) — forward: the ancient history that has its origin in Agni's curse.
+- 1.7.26 (sim 0.809) — forward: whatever Agni's flames consume is made altogether pure.
+- [pauloma_1_7_21-31.md](pauloma_1_7_21-31.md) § Story Analysis (katha lex) — forward: Brahmā resolving the dharma collision by re-describing rather than pardoning the curse.
+
 ---
 
 ### Pipeline Note

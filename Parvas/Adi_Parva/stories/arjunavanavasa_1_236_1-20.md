@@ -416,8 +416,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.236.1 (opening of this range) ↔ 1.236.20 (close of this range) — the range's own arc.
-- 1.236.1 ↔ 1.236.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.236.1 (sim 0.867) — self-resonance: Vaiśampāyana said: next, that bull of the Bharatas approached the supremely sacred tīrthas along the southern ocean, adorned by ascetics.
+- 1.236.3 (sim 0.846) — self-resonance: these were Agastya-tīrtha, Saubhadra, the deeply purifying Pauloma, and the serene Kārandhama, which confers the fruit of a horse-sacrifice.
+- 1.240.16 (sim 0.854) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.248.17 (sim 0.850) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
+- 1.186.24 (sim 0.855) — cross-echo: "Unbarrable and unobstructed — why should we not touch at will, merely at your word, the sacred waters of the Bhāgīrathī?"

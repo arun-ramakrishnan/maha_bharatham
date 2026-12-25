@@ -430,7 +430,14 @@ Range 1.98.41–60 (2026-12-13, helpers/render_extract.py). (1,98,52) duplicate 
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.98.41–42 (wife the Vedic half who safeguards all; women the sacred field of rebirth) ↔ 1.98.23 ('a wife is half of a man… root of the threefold goal') — the half-doctrine stated, then grounded in her safeguarding inventory.
-- 1.98.50–51 (child's embrace cooler than Malaya sandalwood; no touch dearer than a son's) ↔ 1.100.5 ('Protect this son, your own self engendered by yourself') — heaven's later ratification of the touch she here prescribes.
-- 1.98.58–60 (birth-mantra: limb-born, heart-sprung, 'live a hundred autumns') ↔ 1.100.3 (heavenly voice: 'Śakuntalā has spoken truth; protect yourself') — the benediction she quotes, the verdict heaven returns.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.98.43 (sim 0.883) — self-resonance: "What power have even the great seers to bring forth offspring without a woman? What power have even the gods to bring about their own origin? Even for the wisest sage in all the worlds, creation rests in women."
+- 1.98.42 (sim 0.853) — self-resonance: "The body, the course of worldly life, righteousness, heaven, the seers, and the ancestors. Pure and eternal women are the sacred field of one's own rebirth."
+- 1.98.44 (sim 0.845) — self-resonance: "Even for the wisest sage in all the worlds, creation rests in women; indeed, certain seers were born from seers even through Caṇḍāla women!"
+- 1.98.31 (sim 0.844) — lead-in: "Therefore a husband should regard his wife, the mother of his son, as his very own mother; for a son is ever called the inner Self of every man."
+- 1.98.34 (sim 0.843) — lead-in: "The father rejoices as a righteous man rejoices on attaining heaven. By contrast, women wearing only the guise of devoted wives, through receiving another's seed, destroy the lineage."
+- 1.98.41 (sim 0.838) — self-resonance: "Recognizing that delight, affection, and righteousness all depend upon her. 'Half of oneself,' declares the Veda; she safeguards wealth and progeny."
+- 1.172.26 (sim 0.872) — cross-echo: "'It is undesirable in this world to live on in dependence upon one's sons. Adorned with turmeric, collyrium, flowers, and every mark of auspicious wifehood, the devoted wife.'"

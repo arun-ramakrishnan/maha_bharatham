@@ -366,6 +366,15 @@ This short chapter is pure frame and colophon: no events, only the king's hunger
 
 KM ch 62 ↔ BORI CE ch 56. 1.62.3 in the store carries BORI CE markers (1.56.1–2) instead of the KM cell; the store text follows (स भवान्विस्तरेणेमां…). Store print artifacts quoted verbatim (1.62.4 *जच्नुः* for *jaghnuḥ*, 1.62.5 *संक्रेशान्*, 1.62.6 *परिक्निश्यन्*, 1.62.9 *अन्हः परमं क्ेशं*, 1.62.12 leading dandas and pipes, 1.62.16 *सह्स्रे*/*श्वोकानां*, 1.62.18 *शराव्याणाम्*, 1.62.20 *विद्धाञ्छ्रावयित्वाऽर्थमश्चुते*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.62.11 (sim 0.841) — self-resonance: Janamejaya asks to hear everything just as it happened, and all that the great chariot-warriors accomplished in every place.
+- 1.62.14 (sim 0.848) — self-resonance: this work of a hundred thousand verses of meritorious deeds was expounded here by the son of Satyavatī, with its sub-narratives.
+- 1.62.31 (sim 0.857) — forward: he composed it spreading through the world the renown of the great-souled Pāṇḍavas and wealthy, splendid kṣatriyas.
+- 1.1.77 (sim 0.880) — cross-echo: the Blessed Sage proclaimed Vāsudeva's supreme majesty, the Pāṇḍavas' truthfulness, and the wicked conduct of Dhṛtarāṣṭra's sons.
+- 1.2.392 (sim 0.856) — self-description echo: the immeasurable, purifying, sin-destroying narrative issuing from Dvaipāyana's lips.
+- [anukramanika_1_1_61-80.md](anukramanika_1_1_61-80.md) § Story Analysis (katha lex) — frame echo: the epic's self-definition and textual history, Sauti declaring its scope.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.62.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). Verse 3 store cell carries BORI CE markers; the BORI cell follows inside the same store cell.

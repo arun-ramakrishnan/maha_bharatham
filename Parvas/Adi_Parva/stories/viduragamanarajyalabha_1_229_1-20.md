@@ -416,6 +416,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.229.1 (opening of this range) ↔ 1.229.20 (close of this range) — the range's own arc.
-- 1.229.1 ↔ 1.229.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.229.1 (sim 0.844) — self-resonance: Nārada said: listen to me, O Pārtha Yudhiṣṭhira, together with your brothers, as I relate in full detail this ancient history exactly as it occurred.
+- 1.163.46 (sim 0.834) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.160.1 (sim 0.833) — cross-echo: Vaiśampāyana said: seeing them cheerful in mind after they had dwelt there for a full year, and judging them to be wholly lulled into trust, Purocana kept his watch.
+- 1.227.12 (sim 0.832) — cross-echo: Dhṛtarāṣṭra said: O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu.
+- 1.19.33 (sim 0.832) — cross-echo: then the gods, attaining abundant joy, placed the nectar in secure safekeeping with their own protection.
+- 1.215.17 (sim 0.832) — cross-echo: having first gratified the brāhmaṇas with wealth, kine, and diverse gems, Yudhiṣṭhira and Kṛṣṇā held hands.
+- 1.3.123 (sim 0.828) — cross-echo: saying let us conclude and depart then, Uttaṅka set out taking those two earrings. Presently he saw upon the road a naked man who had just appeared.

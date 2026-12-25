@@ -379,8 +379,14 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (2 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.70.46 ↔ 1.70.30** (same adhyāya) — the wolves of the first disposal return as the wine-cup of the third.
-- **1.70.55 ↔ 1.71.19** (later) — the fast that forces Śukra's hand here becomes the curse-logic Devayānī turns on Kaca in 1.71.19–20: the same woman, the same withheld appetite as weapon.
-- **1.70.56 ↔ 12.329.44** (later) — brahmahatyā as the sin that burns even Indra is restated in the Śānti discussions of prāya.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.70.62 (sim 0.893) — forward-echo: "'By the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya. While you stand here, how could Brāhmī māyā or Āsurī māyā ever prevail over you?'"
+- 1.70.36 (sim 0.883) — lead-in: "'Tearing open the bodies of the wolves, he came forth; summoned by the lore, Kaca then appeared joyful. Asked 'Why were you delayed?' he spoke to Bhārgavī (Devayānī).'"
+- 1.70.49 (sim 0.866) — self-resonance: "'Clearly Kaca must have been slain or died, O father; without Kaca I could not live — this truth I tell you.'"
+- 1.70.46 (sim 0.859) — self-resonance: "'Then, slaying him a third time, burning him, and reducing him to fine powder, the Asuras gave him in wine to the Brāhmaṇa (Śukra) himself.'"
+- 1.70.58 (sim 0.856) — self-resonance: "'And Kaca too, O king, that great-souled and noble one, regaining consciousness by the power of the lore, yet fearful of his preceptor when summoned by the vidyā, spoke thus.'"
+- 1.70.33 (sim 0.856) — lead-in: "'Clearly Kaca must have been slain or died, O father; without him I could not live — this truth I tell you.'"
+- 1.134.81 (sim 0.837) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"

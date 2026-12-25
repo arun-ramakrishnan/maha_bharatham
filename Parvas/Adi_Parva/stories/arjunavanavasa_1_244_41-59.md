@@ -402,8 +402,13 @@ missing_sk=[51] is a genuine store gap for 1.244.51 (store cell SK: None); that 
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.244.41 (opening of this range) ↔ 1.244.59 (close of this range) — the range's own arc.
-- 1.244.41 ↔ 1.244.41 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.244.41 (sim 0.842) — self-resonance: those tigers among men, the mighty chariot-warriors of the Vṛṣṇis and Andhakas, took their seats by the hundreds upon those lion-thrones, like sacrificial fires upon their hearths.
+- 1.244.39 (sim 0.827) — lead-in: aroused by that thunderous sound, the Bhojas, Vṛṣṇis, and Andhakas sprang up at once together from Antardvīpa, and abandoning their food and drink, rushed in from every side.
+- 1.244.47 (sim 0.822) — self-resonance: then Balarāma, wearing his garland of wild flowers, flushed with wine, towering like a peak of Mount Kailāsa, clad in blue garments and brimming with spirited pride, spoke these words:
+- 1.247.19 (sim 0.833) — cross-echo: came to Khāṇḍavaprastha bearing abundant bridal wealth, carrying gifts, with Pṛthu and the Vṛṣṇis at their head; they marched forth with lion-roars, eager to behold Subhadrā.
+- 1.245.13 (sim 0.834) — cross-echo: "your fame would perish in an instant; whereas in conciliation there is no defeat! My father's sister's son deserves no enmity from us." Hearing Vāsudeva's words, O lord of men, to act accordingly.
+- 1.240.16 (sim 0.848) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.

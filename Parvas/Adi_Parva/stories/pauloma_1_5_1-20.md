@@ -455,6 +455,16 @@ KM 1.5.1 is a six-quarter verse whose middle line is vulgate-only (†); BORI CE
 - 1.5.13 ↔ 1.5.15 — the pregnancy and the absence: the embryo conceived in Pulomā (13) is the state Bhṛgu leaves unguarded when he goes out for his ablution (15) — the vulnerability the plot exploits.
 - 1.5.17 ↔ 1.5.19 — the welcome and the claim: Pulomā graciously welcomes the guest with forest fare (17); the guest answers with a rankling prior choice of her (19) — hospitality repaid with litigation.
 
+**Embedding-confirmed resonances:**
+
+- 1.5.1 (sim 0.821) — self-resonance: Śaunaka recalls that Romaharṣaṇa studied the entire Purāṇa and Bhārata from Kṛṣṇa Dvaipāyana.
+- 1.5.7 (sim 0.854) — self-resonance: Sauti agrees to proclaim the Bhṛgu lineage joined with the foundational lore of the Purāṇas.
+- 1.5.8 (sim 0.832) — self-resonance: Bhṛgu born from the fire at Varuṇa's sacrifice, and his son Cyavana.
+- 1.5.12 (sim 0.824) — self-resonance: Śaunaka asks how the name Cyavana became celebrated for that great-souled Bhārgava.
+- 1.5.13 (sim 0.818) — self-resonance: Bhṛgu's dearly beloved wife Pulomā conceives the embryo that will be Cyavana.
+- 1.5.32 (sim 0.862) — forward: Puloman's dread of falsehood and Bhṛgu's curse, the fear that drives his deception.
+- [pauloma_1_6_1-14.md](pauloma_1_6_1-14.md) § Story Analysis (katha lex) — forward: the name-story of Cyavana and his violent nativity, answering Śaunaka's question.
+
 ---
 
 ### Pipeline Note

@@ -330,6 +330,16 @@ Store cell for 1.215.11: ततो राजा यज्ञसेनः सप�
 
 One honest note: in this range the store cells for 1.215.1–5 repeat cells from 1.211 and the cell at 1.215.15 repeats 1.215.11, while the EN carries the actual continuation; the cells are quoted as stored at their stored numbers and the divergence is stated at each verse.
 
+**Embedding-confirmed resonances:**
+
+- 1.206.16 (sim 0.855) — lead-in: fearing dissension, the brothers agree that Draupadī shall be wife of them all.
+- 1.215.5 (sim 0.851) — self-resonance: Vyāsa's ruling that they are gods and Draupadī is Lakṣmī herself, wife of all five.
+- 1.215.4 (sim 0.879) — self-resonance: the union ordained by Śaṅkara incurs no fault.
+- 1.215.8 (sim 0.836) — self-resonance: Vyāsa's counsel to Yudhiṣṭhira to take Kṛṣṇā's hand first on the auspicious Puṣya day.
+- 1.215.17 (sim 0.875) — self-resonance: Yudhiṣṭhira and Kṛṣṇā join hands and circle the fire in the wedding rite.
+- 1.215.18 (sim 0.824) — self-resonance: before the sacrificial fire offered by Dhaumya, the king takes Drupada's daughter's hand.
+- 1.2.117 (sim 0.837) — cross-echo: the parva catalogue's account of the Five Indras and Draupadī's divinely ordained marriage.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.215.1–20)
 
 Range 1.215.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1, 11] mismatch_vs_store=[] gloss_mismatch=[]

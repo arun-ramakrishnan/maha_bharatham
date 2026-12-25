@@ -159,6 +159,16 @@ Drupada consents, and 1.215 narrates the wedding: Draupadī is adorned, the five
 
 The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells, and OCR spellings (द्रुपदैषा, मौद्रल्यं, कुरुष्च) are kept as stored. No BORI CE divergence placards in this range. No EN-only dagger verses.
 
+**Embedding-confirmed resonances:**
+
+- 1.214.61 (sim 0.837) — self-resonance: the God of Gods speaks auspicious words, “Five times have you said to me, ‘Grant me a husband!’”
+- 1.214.63 (sim 0.863) — self-resonance: Vyāsa tells Drupada that that very maiden is born as his goddess-like daughter, blameless Kṛṣṇā Pārṣatī, ordained to be the wife of the five.
+- 1.214.67 (sim 0.897) — self-resonance: the radiant goddess cherished by the gods was created by Self-Born Brahmā as a celestial consort to be the one wife of the five through her own former deed.
+- 1.214.48 (sim 0.850) — prior tale: at her svayaṃvara, Śibi's daughter Bhaumāśvī obtained the five heroic Naitantava lords of men as her husbands.
+- 1.215.5 (sim 0.888) — cross-echo: Vyāsa says this is no rule for human marriages; they are truly gods and Draupadī is Lakṣmī herself, wife of all five by the Pāṇḍavas' former merit and the God of Gods' grace.
+- 1.184.11 (sim 0.839) — cross-echo: Lord Īśāna answered the maiden, “Five husbands, O blessed maiden, shall be yours!”
+- [sambhava_1_184_1-17.md](sambhava_1_184_1-17.md) § Storyline (katha sim 0.894) — source-scene echo: while the Pāṇḍavas dwell in disguise, Vyāsa comes to see them and recounts this boon.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.214.61–67)
 
 Range 1.214.61–67 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

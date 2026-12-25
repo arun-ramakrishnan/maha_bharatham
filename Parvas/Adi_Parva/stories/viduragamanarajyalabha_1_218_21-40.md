@@ -397,6 +397,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.218.21 (opening of this range) ↔ 1.218.40 (close of this range) — the range's own arc.
-- 1.218.21 ↔ 1.218.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.218.31 (sim 0.859) — self-resonance: "as even Arjuna slew Karṇa — and Jayadratha, Priyadarśana, and Sumitra [were] slain — beholding Arjuna [in battle]."
+- 1.218.30 (sim 0.855) — self-resonance: "they then fought in single combats, placing death before them in that battle, [and] slew Priyadarśana and Sumitra."
+- 1.218.45 (sim 0.847) — cross-echo: "rushed to his aid the tigers among men, the chariot-warriors headed by Arjuna, the twins, Dhṛṣṭadyumna, Śikhaṇḍin [and others], invincible in battle."
+- 1.151.44 (sim 0.870) — cross-echo: "the king of the Sauvīras was slain in battle, who had performed a three-year sacrifice [and raided] during a Gandharva raid, uninterrupted even, by the Pārthas headed by Arjuna."
+- 1.180.21 (sim 0.862) — cross-echo: "'Pṛṣata's son, Drupada by name, is king in Chatravatī; wrest that kingdom from him and deliver it to me swiftly.'"

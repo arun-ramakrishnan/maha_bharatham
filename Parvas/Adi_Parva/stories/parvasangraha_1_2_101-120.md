@@ -304,15 +304,17 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 ### Recension Note
 Early verses stand in both recensions through the Ekacakrā block; divergences cluster at the wedding: 107's second quarter, 109, 111, 116–117 (Five Indras), and 119–120 († Sunda) are KM fullness BORI compresses or drops. 104's *jatuveśma* (KM) against *jatugṛha* (BORI) is the block's cleanest synonym-variant — same house, different word. 115's quarter-variants are orthographic, not doctrinal.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.104–106 — tunnel, sleepers, Hiḍimba's fall: self-resonance with the Jatugṛha apparatus spreads; the escape sequence echoes as one unit.
-- 1.2.113–114 — target and rout: textual parallels to the Svayaṃvara apparatus commentary; Karṇa's unrecognized defeat resonates with his later duels.
-- 1.2.117/119–120 — Indras, covenant, Sunda: parallels to the Vivāha apparatus notes; the administered-marriage cluster is local to Ādi.
-- Frame echoes (101↔34, 119↔46) ≤0.79 — dropped; the recap's self-quotations score below the threshold.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.112 (sim 0.898) — self-resonance: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.2.108 (sim 0.877) — self-resonance: "Where their incognito sojourn is proclaimed, along with the destruction of Baka and the astonishment of the townsfolk."
+- 1.2.221 (sim 0.869) — forward-echo: "Where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counselor."
+- 1.2.106 (sim 0.859) — self-resonance: "Right there too are celebrated the slaying of Hiḍimba by mighty Bhīma and the birth of Ghaṭotkaca."
+- 1.2.143 (sim 0.859) — forward-echo: "When the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma."
+- 1.2.247 (sim 0.856) — forward-echo: "Born of delusion, through arguments revealing liberation; and where Adhokṣaja (Kṛṣṇa), devoted to Yudhiṣṭhira's welfare, swiftly observed."
+- 1.115.31 (sim 0.862) — cross-echo: "Then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor."
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 107 q2 and 109/111/116–117/119–120 KM-only flags, 104 synonym-variant from source); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

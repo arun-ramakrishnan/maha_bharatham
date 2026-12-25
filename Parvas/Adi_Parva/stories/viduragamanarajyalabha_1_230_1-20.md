@@ -414,6 +414,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.230.1 (opening of this range) ↔ 1.230.20 (close of this range) — the range's own arc.
-- 1.230.1 ↔ 1.230.1 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.230.20 (sim 0.834) — self-resonance: "[...] rutting elephants into themselves transforming, temples [split] by ichor — abode Yama's to sent sage any even, fastnesses mountain hidden lay who [shall be sent]."
+- 1.230.1 (sim 0.828) — self-resonance: Nārada said: "Festival concluded scarcely had, worlds three coveting two the together counsel took — army their orders gave then [to march]."
+- 1.31.13 (sim 0.828) — cross-echo: "'Deva-sarva Indra, another gods the over arise may — will-at prowess possessing, will-at movement, terror striking [shall he be].'"
+- 1.2.112 (sim 0.833) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.19.33 (sim 0.827) — cross-echo: "Then the gods, attaining abundant joy, placed the nectar in secure safekeeping together with Indra, the slayer of Bala."

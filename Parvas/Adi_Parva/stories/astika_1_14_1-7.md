@@ -213,7 +213,14 @@ Adhyāya 14 in the KM vulgate maps onto the tail of BORI CE 1.13: 1.14.1→1.13.
 
 six of seven DB rows carried OCR garbles invisible to the four gated ingest metrics; all fixed against raw OCR pages + BORI CE md blocks + English glosses as witnesses, backup `db-backups/history/shlokas_20261210_120615.db.zst`, re-embed parva 1 (embedding_missing=0): **v2** duplication artifact stripped (row carried a v1 copy + doubled marker) and धनं→वनं; **v3** सनाम्रीति→सनाम्नीति; **v4** गृह्लीयामिति→गृह्णीयामिति, भवञ्चरत्कारोर्म→भवज्जरट्कारोर्म; **v5** किंनाम्री→किंनाम्नी; **v6** प्रतिगृह्लीष्व→प्रतिगृह्णीष्व, भार्याथे→भार्यार्थे; **v7** प्रादाद्धार्यार्थे→प्रादाद् भार्यार्थे. v1 needed no change.
 
-**Embedding-confirmed resonances:**
-- **The samaya fulfilled (1.13.33–34 → 1.14.4–6, sim=0.733):** the clause *sanāmnī yā bhavitrī me*, sworn to the ancestors in the pit, is quoted verbatim in 1.14.4 (*iti*) and satisfied by name in 1.14.6 — the retrieval surfaces the two halves of the contract as nearest neighbors, the vow and its payoff.
-- **The epithet recurs (1.8.17, sim=0.771):** a maiden *varavarṇinī* near her wedding in the earlier Bhārgava narrative carries the same beauty-epithet 1.14.7 gives Jaratkāru's bride — the type-scene of the marriageable maiden shares its formulaic dress across upaparvas.
-- **The son as instrument (1.181.31, lex):** a son sought to be the *slayer of Droṇa* — like Āstīka sought *tāraṇāya*, for the ancestors' deliverance — echoes the epic's recurring pattern of children conceived as instruments of a purpose, not merely of continuance.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.14.3 (sim 0.802) — self-resonance: then Vāsuki came forward to meet him, presenting his sister.
+- 1.14.4 (sim 0.800) — self-resonance: for the mind of the great-souled Jaratkāru was firmly fixed on this resolve.
+- 1.9.7 (sim 0.830) — cross-echo: and inasmuch as from my very birth I have been self-controlled and steadfast in my vows.
+- 1.121.6 (sim 0.828) — cross-echo: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun.
+- 1.31.16 (sim 0.826) — cross-echo: hearing this from the king of the gods, Prajāpati Kaśyapa went unto the Vālakhilyas.
+- 1.94.36 (sim 0.821) — cross-echo: having reassured her, he set out and said again and again: I shall dispatch for your sake a fourfold royal escort.
+- 1.56.11 (sim 0.819) — cross-echo: Janamejaya said: if that serpent Takṣaka is in Indra's abode, O Brāhmaṇas.

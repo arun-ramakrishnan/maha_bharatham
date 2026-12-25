@@ -421,7 +421,14 @@ Range 1.96.41–60 (2026-12-13, helpers/render_extract.py). No store repairs kno
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.96.42 (Kaṇva shed tears from human affection) ↔ 1.96.20 (back): her tears at his feet, his tears at her apology — grief reciprocated across the farewell.
-- 1.96.48 (Gaṅgā-Yamunā confluence city) ↔ 1.96.83 (forward): ‘let us return to the forest at the confluence’ — the same sacred geography bounds the journey.
-- 1.96.50 (Śakuntalā placed at their head) ↔ 1.96.34 (back): the escort order executed, the bride leading her conductors.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.96.1 (sim 0.838) — self-resonance: Vaiśampāyana said: beholding that boy and his superhuman deeds, that twice-born sage reflected, it is time for his consecration as crown prince.
+- 1.96.36 (sim 0.870) — self-resonance: it destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.
+- 1.96.51 (sim 0.896) — self-resonance: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.100.32 (sim 0.857) — cross-echo: having honoured her with garments, food, and drink, O Bhārata, he waited upon his mother and spoke to Rathantarī.
+- 1.99.43 (sim 0.847) — cross-echo: without needing ass's milk, my son shall drink sweet milk; and even without you, O Duṣyanta, my son shall rule this earth, crowned with the king of mountains.
+- 1.163.11 (sim 0.856) — cross-echo: tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further.
+- 1.240.16 (sim 0.848) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.

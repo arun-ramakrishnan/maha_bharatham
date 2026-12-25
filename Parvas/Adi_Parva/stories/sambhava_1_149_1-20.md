@@ -291,6 +291,12 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.149.16 (I am not a seeker of material fruits … go to one who desires them) ↔ 1.149.25 (by the eye of inference, I judge him to be one who desires fruits) — referral cashed as profile.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.149.2 (sim 0.867) — self-resonance: knowing himself inferior even in brahminical power, the wrathful King Drupada sought out foremost twice-born sages perfected in ritual action.
+- 1.149.4 (sim 0.836) — self-resonance: he was given over to deep sighs in his longing to retaliate against Droṇa: "I have no true allies, nor is there any hero of sufficient valor in this world." Desiring the birth of a son, he [sought a rite].
+- 1.149.36 (sim 0.843) — cross-echo: "he stands poised as if ordained for the extermination of the kṣatriyas, like the son of Jamadagni. I deem the illustrious son of Bharadvāja to be endowed right now with both kṣatriya impulse [and brahmin power]."
+- 1.149.43 (sim 0.865) — cross-echo: Vaiśampāyana said: saying "So be it," Yāja set about arranging the sacrifice for him, and — declaring it a weighty undertaking — urged the reluctant Upayāja to assist. And to the great king [he spoke].
+- 1.141.1 (sim 0.868) — cross-echo: Vaiśaṃpāyana said: approaching Drupada, the valiant son of Bharadvāja addressed the king: "O monarch, know me here as your friend." Addressed thus in affection by his former friend, [Drupada answered].

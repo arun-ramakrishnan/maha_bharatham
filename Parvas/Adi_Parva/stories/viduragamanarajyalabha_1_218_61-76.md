@@ -344,7 +344,14 @@ missing_sk=[71] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.218.61 (opening of this range) ↔ 1.218.76 (close of this range) — the range's own arc.
-- 1.218.61 ↔ 1.218.61 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): removed out-of-span theme citation and replaced with in-span evidence.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.218.74 (sim 0.861) — self-resonance: "They gladdened the Pāṇḍavas and honored them, and were themselves duly honored by the high-souled King Drupada."
+- 1.218.61 (sim 0.856) — self-resonance: "The others (the Pāṇḍavas and Pāñcālas) too returned joyfully to the city, bringing gladness to the citizens. Only for a brief space had their battle with the Pāṇḍavas lasted."
+- 1.218.63 (sim 0.849) — self-resonance: "All hailed the well-vowed (Pāṇḍavas) and praised the well-chosen bride; they declared Drupada and Dhṛṣṭadyumna Pārṣata fulfilled in their aim."
+- 1.218.75 (sim 0.848) — self-resonance: "All the Yādavas, honored by the high-souled Pāṇḍavas, rejoiced there in the city of Pāñcāla together with the Pāṇḍavas."
+- 1.218.66 (sim 0.841) — self-resonance: "Even before the siege of the city, horsemen had been dispatched by the Pāṇḍavas with the message: 'Go and report to Śauri (Kṛṣṇa) that we are safe and unscathed!'"
+- 1.218.71 (sim 0.840) — self-resonance: "Then Mādhava mobilized a fourfold army and swiftly led the host toward the city of Pāñcāla."
+- 1.247.19 (sim 0.860) — cross-echo: "Came to Khāṇḍavaprastha bearing abundant bridal wealth, carrying gifts, with Pṛthu and the Vṛṣṇis at their head. They marched forth with lion-roars, eager to behold Subhadrā."

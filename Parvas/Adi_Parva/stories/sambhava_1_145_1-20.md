@@ -302,8 +302,12 @@ missing_sk=[12, 19] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.145.20 (with the Āgneya he conjured fire; Vāruṇa water; Vāyavya wind; Pārjanya rain) ↔ 1.260.12 (all weapons of Agni, Vāyu, and mine you shall receive) — sana hit pairs arena conjuring with heaven's grant.
-- 1.145.19 (Bībhatsu displayed before his preceptor his supreme dexterity) ↔ 1.148.2 (Bhāradvāja addressed the princes assembled at the arena gate) — performance recalled at the next assembly.
+### Embedding-confirmed resonances
 
-Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens lines into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.145.4 (sim 0.908) — self-resonance: "'Restrain both of these greatly mighty, thoroughly trained heroes! Let no riot erupt in this arena born of Bhīma and Duryodhana!'" Vaiśaṃpāyana said: rising swiftly, Aśvatthāman checked them [both].
+- 1.145.1 (sim 0.852) — self-resonance: Vaiśaṃpāyana said: with the Kuru prince and Bhīma, foremost of the strong, standing in the arena, the assembly split as it were in two, their affection driven by partisanship.
+- 1.145.5 (sim 0.846) — self-resonance: Vaiśaṃpāyana said: rising swiftly, Aśvatthāman checked them both, saying: "'It is the preceptor's command, O Bhīma! O son of Gāndhārī, it is the guru's decree! Enough of this display of training.'"
+- 1.141.1 (sim 0.857) — cross-echo: Vaiśaṃpāyana said: approaching Drupada, the valiant son of Bharadvāja addressed the king: "O monarch, know me here as your friend."
+- 1.129.66 (sim 0.854) — cross-echo: beholding the pulverized rock, he was filled with utmost astonishment; at Bhīma's birth, hearing a loud roar being sounded, that tiger-like hero had seen a tiger perched upon [the rock].

@@ -409,8 +409,12 @@ missing_sk=[1, 11] is a slice-marker gap only; store cells are complete and are 
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.205.1 (opening of this range) ↔ 1.205.20 (close of this range) — the range's own arc.
-- 1.205.1 ↔ 1.205.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.205.19 (sim 0.851) — self-resonance: "'For no man other than Śacī's lord himself, or the diadem-crowned Pāṇḍava, is able to match me in battle when I am enraged!'"
+- 1.205.1 (sim 0.822) — self-resonance: "Vaiśampāyana said: Waving their deerskins and water-pots, the foremost Brāhmaṇas cried out: 'Have no fear! We shall fight the foes!'"
+- 1.205.23 (sim 0.820) — forward-echo: "'I stand here today to conquer you in battle — stand firm, O hero! Or else declare 'I am defeated,' and depart at your ease!'"
+- 1.203.23 (sim 0.845) — cross-echo: "Vaiśampāyana said: Thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise."
+- 1.203.18 (sim 0.844) — cross-echo: "Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna."

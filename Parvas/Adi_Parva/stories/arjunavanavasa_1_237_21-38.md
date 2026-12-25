@@ -382,8 +382,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.237.21 (opening of this range) ↔ 1.237.38 (close of this range) — the range's own arc.
-- 1.237.21 ↔ 1.237.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.237.21 (sim 0.870) — self-resonance: Vaiśampāyana said: then that foremost of the Pāṇḍavas, O lord of the people, plunging into each tīrtha, was seized by the female crocodiles one after another.
+- 1.237.26 (sim 0.833) — self-resonance: on her he had begotten a son, the royal Babhruvāhana; beholding him, the Pāṇḍava addressed King Citravāhana, O monarch: "Accept Babhruvāhana."
+- 1.237.38 (sim 0.831) — self-resonance: the primordial seat of Paśupati, which grants liberation by its very sight, where even a sinful mortal attains the abode that bestows fearlessness.
+- 1.2.143 (sim 0.837) — cross-echo: when the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma went with them.
+- 1.135.22 (sim 0.837) — cross-echo: "That scion of the Kurus, the king named Pāṇḍu, who renounced sensual enjoyments and departed hence to Mount Śataśṛṅga, abandoning all worldly ties."

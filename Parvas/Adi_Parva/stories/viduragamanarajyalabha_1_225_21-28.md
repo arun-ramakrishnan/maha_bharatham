@@ -206,7 +206,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.225.21 (opening of this range) ↔ 1.225.28 (close of this range) — the range's own arc.
-- 1.225.21 ↔ 1.225.21 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.225.28 (sim 0.846) — self-resonance: "'The great-souled Pāṇḍavas, once leave given you by, O king, messengers swift send shall I to Dhṛtarāṣṭra to announce to: Kuntī with along the Kaunteyas coming are, Kṛṣṇā and [the others].'"
+- 1.225.22 (sim 0.844) — self-resonance: "'Alliance marital into entered having you with, O Pañcālya, fulfilled deems himself Dhṛtarāṣṭra — Kauravas all do so too.'"
+- 1.225.16 (sim 0.849) — lead-in: "'The Pāṇḍavas [to whom] bestowed he Draupadī and Kuntī, O lord of people — sent been had as [messengers] by the Kauravas just [now].'"
+- 1.225.6 (sim 0.842) — lead-in: "'By good fortune prosper all we; by good fortune gone Purocana is; by good fortune lifted grief supreme my, O effulgent greatly [one]! Vidura go yourself — bring here them with [you].'"
+- 1.121.11 (sim 0.865) — cross-echo: "That delight of the Kurus, of boundless good fortune, was united with Kuntibhoja's daughter even as Maghavan is united with Paulomī. Having celebrated the marriage of Kuntī and Pāṇḍu, O..."

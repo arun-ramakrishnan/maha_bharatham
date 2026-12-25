@@ -419,8 +419,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.240.1 (opening of this range) ↔ 1.240.20 (close of this range) — the range's own arc.
-- 1.240.1 ↔ 1.240.1 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.240.16 (sim 0.843) — self-resonance: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.240.1 (sim 0.863) — self-resonance: Vaiśampāyana said: when that message had been conveyed by envoys and Yudhiṣṭhira had given his consent, Arjuna, permitted by Vāsudeva, set out.
+- 1.240.2 (sim 0.833) — self-resonance: and following Kṛṣṇa's counsel, that bull of the Bhāratas departed; intent on accomplishing his purpose, he took up his station in a pleasure grove.
+- 1.247.7 (sim 0.847) — cross-echo: that Arjuna, best of the Pāṇḍavas, had arrived at Indraprastha. Desiring to travel to Khāṇḍavaprastha, Keśava took counsel, first honoring King Yudhiṣṭhira.
+- 1.2.275 (sim 0.843) — cross-echo: and the mutual wrath of Yudhiṣṭhira and the diademed Arjuna, and wherein Mādhava's gentle conciliation of Arjuna is told in full.

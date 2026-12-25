@@ -404,8 +404,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.206.1 (opening of this range) ↔ 1.206.20 (close of this range) — the range's own arc.
-- 1.206.1 ↔ 1.206.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.206.7 (sim 0.824) — self-resonance: "'Phālguna, O [son], by you Yājñasenī has been won alone! With you, in splendour, this princess will shine. Let the sacred fire be kindled; O crusher of foes, take her hand [in marriage] according to [the rite].'"
+- 1.206.16 (sim 0.811) — self-resonance: "the king [spoke] to his assembled brothers: 'The auspicious Draupadī shall indeed be the wife of us all!'" Janamejaya said: "'Why did Keśava, though present and fu[lly knowing, not speak?]'"
+- 1.206.1 (sim 0.809) — self-resonance: "Having gone to that potter's workshop, the two great-souled sons of Pṛthā, in delight supreme, approached Pṛthā and announced Yājñasenī to her as alms."
+- 1.155.6 (sim 0.825) — cross-echo: "When the king judged that their curiosity had been awakened, the son of Ambikā approached the Pāṇḍavas and spoke to them: 'All the scriptures have been studied by you here in their entirety?'"
+- 1.86.13 (sim 0.824) — cross-echo: "Never should a non-brāhmaṇa live as a wretched beggar, nor his non-brāhmaṇa wife, the consort of a hero; how then could I ever do what was never done before — even wishing to perform it, what [would follow]?"

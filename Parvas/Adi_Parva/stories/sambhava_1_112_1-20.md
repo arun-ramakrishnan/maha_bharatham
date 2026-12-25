@@ -296,9 +296,12 @@ missing_sk=[19] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.112.15 (renounce three worlds and divine sovereignty, never truth) ↔ 1.109.10 (breaker of vows, famed celibate in vain — the scoffers' taunt this litany answers in advance).
-- 1.112.16 (earth abandon fragrance, water taste) ↔ 1.112.18 (Vṛtra-slayer abandon valor, Dharma-king dharma) — element-liturgy and god-liturgy framing the refusal, within-range.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.
+- 1.112.2 (sim 0.831) — self-resonance: and having consoled those two daughters-in-law overwhelmed by sorrow for their husband, the noble, illustrious lady reflected upon dharma, the paternal lineage, and the maternal lineage, and spoke to Gaṅgā.
+- 1.114.2 (sim 0.879) — cross-echo: "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya." Vaiśampāyana said: hearing Bhīṣma's speech, united with dharma, they reflected.
+- 1.64.1 (sim 0.861) — cross-echo: "(1) The episode of King Uparicara. (2) The account of the Indradhvaja festival. (3) The birth of Girikā and Uparicara's marriage to her. (4) While out hunting, the seed of Uparicara — shed upon remembering his wife."
+- 1.109.7 (sim 0.861) — cross-echo: while the names of the kings were being proclaimed on all sides, they beheld Bhīṣma, the aged son of Śantanu, standing there all alone. Beholding him, those exceedingly lovely maidens grew radiant.
+- 1.114.12 (sim 0.856) — cross-echo: "Act in such a way that neither our lineage nor dharma perishes, and that our well-wishers may be gladdened." Bhīṣma said: "You alone are the elder matriarch of this house, and supreme ruler here."

@@ -301,8 +301,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.142.12 (a cherished purpose revolves within my heart) ↔ 1.141.79 (having sworn that vow which I shall fulfill before long) — the vow invoiced as tuition's hidden clause.
-- 1.142.3 (if I remain here, that Brāhmaṇa will fall into resentment) ↔ 1.142.6 (let Kṛpa remain here, honored and ever maintained by me) — fear and settlement as paired verses.
+### Embedding-confirmed resonances
 
-Ādi echo/field repair (2026-12-19): paraphrased 7 flagged What-happens lines into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.142.2 (sim 0.928) — self-resonance: "He formally offered them to Droṇa, O king, saying, 'These are your disciples.'"
+- 1.142.1 (sim 0.866) — self-resonance: "Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu; bringing forward all those grandsons along with various kinds of wealth."
+- 1.142.5 (sim 0.854) — self-resonance: "When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, addressed Droṇa, chief of preceptors and foremost of those learned in weapons."
+- 1.142.8 (sim 0.852) — self-resonance: "When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches."
+- 1.142.7 (sim 0.832) — self-resonance: "Vaiśampāyana said: Then Droṇa, foremost of men, duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus."
+- 1.180.17 (sim 0.875) — cross-echo: "When he arrived, Bhīṣma took his grandsons by the hand and, along with manifold riches, entrusted them as disciples to the sagacious Droṇa."
+- 1.114.2 (sim 0.870) — cross-echo: "'Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.'"

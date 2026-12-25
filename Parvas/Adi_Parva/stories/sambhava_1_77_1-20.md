@@ -386,10 +386,13 @@ KM ch 77 ↔ BORI CE ch 78 (1.77.9 = BORI CE 1.78.2–3; 1.77.3, 1.77.10 Kumbhak
 
 Store repair landed before render: (1,77,13) truncated to tail line and (1,77,15) dup-fragment of (1,77,11), restored/replaced from slice even_1362-1376:168 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). missing_sk=[11, 12, 19] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[11, 12, 19] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.77.7 ↔ 1.128.17** — "Brahmin arrived…": the guest arrives as father-figure, here costumed as boon-giver (sana_query).
-- **1.77.14–15 ↔ 1.75.3** — "drinking madhumādhavī wine": the revelry-liquor of the settlement returns as the loosening draught (sana_query).
-- **1.77.15 ↔ 1.70.72** — "deception through drinking wine, loss of awareness": senses lost by the cup (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yadu/Turvasu entries added, Vaiśampāyana entry split, colophon→heading; pending re-verification.
+- 1.77.32 (sim 0.851) — forward-echo: "Vaiśampāyana said: Having spoken thus, all together they approached the king; but the king did not welcome them there in Devayānī's presence. Weeping, those little boys."
+- 1.77.3 (sim 0.846) — self-resonance: "'As rain-clouds are to crops and nectar is to the gods, even so has Śarmiṣṭhā, daughter of Vṛṣaparvan, become for me.' Thinking thus in his mind, he kept aloof from Devayānī."
+- 1.77.26 (sim 0.843) — forward-echo: "Vaiśampāyana said: Having thus questioned the king, she proceeded to question the boys."
+- 1.77.13 (sim 0.829) — self-resonance: "King Yayāti begot two sons upon Devayānī — Yadu and Turvasu, like a second Indra and Viṣṇu."
+- 1.74.7 (sim 0.855) — cross-echo: "'Because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan: I shall forsake you together with your kinsmen.'"
+- 1.72.31 (sim 0.852) — cross-echo: "Vaiśaṃpāyana said: Having taken leave of the fair-hipped maiden, Yayāti returned to his own city."

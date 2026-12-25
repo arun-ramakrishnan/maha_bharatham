@@ -373,7 +373,12 @@ KM ch 99 ↔ BORI CE ch 69; 1.99.2 [Kumbhakonam Vulgate only]; 1.99.3 [BORI CE 1
 
 missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.99.2 ↔ 1.151.52** (sana_query, sim 0.72) — mustard/bilva fault-espied answered by the fault-seizing Dhṛtaraṣṭra sons in the later court.
-- **1.99.14–15 ↔ 1.99.20** (internal) — Kali entering the son-disowner glossed by the pained/exulting speech-diagnostic closing the passage.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.99.43 (sim 0.870) — forward-echo: "'Without needing ass's milk, my son shall drink sweet milk; and even without you, O Duṣyanta, my son shall rule this earth, crowned with the king of mountains and bounded by the sea!'"
+- 1.99.2 (sim 0.834) — self-resonance: "Śakuntalā said: 'O king, you espy the faults of others though they be tiny as mustard seeds; yet your own faults, vast as bilva fruits, you see and still refuse to see!'"
+- 1.163.46 (sim 0.869) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?'"
+- 1.96.51 (sim 0.854) — cross-echo: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta."
+- 1.94.52 (sim 0.851) — cross-echo: "Vaiśampāyana said: Then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested."

@@ -370,6 +370,15 @@ A radiant Brāhmaṇa, desiring Khāṇḍava’s burning, approaches the seated
 
 The Sanskrit is quoted verbatim from store248.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.248.23 (sim 0.809) — self-resonance: Takṣaka's dwelling in Khāṇḍava, adorned with bamboo, silk-cotton, bilva, rose-apple, mango and campaka trees.
+- 1.248.29 (sim 0.839) — self-resonance: Madhusūdana foresees the forest's destruction with its trees, Yakṣas, hosts of spirits and birds.
+- 1.248.45 (sim 0.819) — forward: Agni approaches Kṛṣṇa and Pārtha desiring to burn Khāṇḍava, and the two Kṛṣṇas leap up to greet him.
+- 1.249.11 (sim 0.829) — forward: the two foremost masters of weapons are asked to ward off the water and the fleeing creatures during the burning.
+- 1.2.128 (sim 0.825) — cross-echo: the parva catalogue's summary of Khāṇḍava's burning, Maya's rescue from the flames and the serpent's escape.
+- [sambhava_1_91_21-40.md](sambhava_1_91_21-40.md) § Story Analysis (katha sim 0.858) — cross-echo: a royal arrival slowing into a liturgy of seeing trees and blazing fires, matching this reverent inventory of Khāṇḍava.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.248.21–40)
 
 Range 1.248.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

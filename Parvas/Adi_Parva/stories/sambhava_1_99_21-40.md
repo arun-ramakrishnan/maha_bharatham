@@ -428,8 +428,12 @@ Range 1.99.21–40 (2026-12-13, helpers/render_extract.py). No store repairs kno
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.99.21–24 (fools serene reviling the virtuous; wicked denouncing virtuous most laughable) ↔ 1.99.20 ('the righteous are pained speaking ill, the wicked exults') and 1.81.16 ('reviled, do not revile back; the forbearing man's indignation burns the reviler and wins his merit') — the denouncer-typology answered by forbearance-doctrine elsewhere.
-- 1.99.31–34 (Truth better than a hundred sons; outweighs a thousand horse-sacrifices; no dharma equal, no sin terribler than falsehood) ↔ 1.98.9 ('righteousness alone is the source of welfare… never brings forth sorrow') and 1.76.27 ('the king is the standard of truth; perishes by speaking falsely') — the Truth-supremacy restated from her doctrine and remembered from Yayāti's age.
-- 1.99.40 (discern sonship by gait, voice, memory, strength, character, learning, valour) ↔ 1.98.32 ('gait, form, gestures, whorls, marks seen in fathers abide in sons') — the resemblance-proof she earlier stated as doctrine, now offered as the court's own test.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines into distinct restatements.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.99.26 (sim 0.850) — self-resonance: "He is the highest of all dharmas; therefore one must never abandon a son. Those born of one's own wife, those acquired, those adopted by rite, those nurtured by covenant..."
+- 1.99.25 (sim 0.836) — self-resonance: "From grievous worldly affliction such a sinner reaps certain misery; for the ancestors have declared a son to be the very foundation of family and lineage."
+- 1.99.28 (sim 0.823) — self-resonance: "Bearers of men's sacred rites and enhancers of the heart's delight, sons once born become rafts of dharma that rescue their fathers from hell."
+- 1.99.14 (sim 0.852) — lead-in: "He who begets a son in his own likeness and then disowns him — the gods destroy his fortune, and right there Kali enters into him. For Kali swiftly possesses the wretched, the untruthful..."
+- 1.79.29 (sim 0.857) — cross-echo: "He who does good in this world and the next is the rightful taker of the eldest's share; a virtuous son is superior — he is a true son, not the other in vain. Thus knowers of dharma declare [it]."

@@ -214,4 +214,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** not run in this inline trial.
 
-**Embedding-confirmed resonances:** not consulted in this inline trial (embedding service not queried); no resonance claims are made.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.205.62 (sim 0.858) — self-resonance: "'The arena has ended in Brāhmaṇa triumph — Pāñcālī has been won by Brāhmaṇas!' Saying this, those who had assembled departed."
+- 1.205.60 (sim 0.827) — lead-in: "Beholding that deed of Bhīma and discerning those two to be the sons of Kuntī, Kṛṣṇa restrained all those monarchs, conciliating them with the words: 'She has been won rightly.'"
+- 1.205.69 (sim 0.824) — self-resonance: "Late in the afternoon, like the sun surrounded by clouds, Jiṣṇu, surrounded by Brāhmaṇas, entered that potter's house."
+- 1.205.6 (sim 0.821) — lead-in: "Those kings eager for battle uttered harsh words: 'In combat, even the slaying of a Brāhmaṇa who comes to fight is sanctioned!'"
+- 1.205.19 (sim 0.821) — lead-in: "'For no man other than Śacī's lord himself, or the diadem-crowned Pāṇḍava, is able to match me in battle when I am enraged!'"
+- 1.205.51 (sim 0.817) — lead-in: "Having attained victory, the Brāhmaṇas set out taking the maiden; when Śalya was defeated by Bhīmasena and Karṇa was vanquished."
+- 1.1.176 (sim 0.844) — cross-echo: "'When I heard that Draupadī had been won in the arena by Arjuna after piercing the mark, and that the valiant Pāñcālas were allied with the sons of Pāṇḍu — the whole matter was then recounted to me.'"

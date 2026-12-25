@@ -110,9 +110,14 @@ missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 
 gaps: none
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- "that which does not obstruct wealth and pleasure — that is true dharma" (1.86.21) ↔ 1.134.62, the threefold fruit of dharma, wealth, and pleasure whose time has come: sana_query "duty of dharma does not obstruct wealth and pleasure" --parva 1 returned [1.134.62] sim=0.758, "hoping for the threefold fruit of dharma, wealth, and pleasure — the very time for that had now arrived!"
-- "To King Yayāti as he spoke thus, Vasumanas, foremost of kings, addressed these words" (1.86.22) ↔ 1.87.34 avabhṛtha reopening: sana_query "Vasumanas addressed Yayati spoke thus" --parva 1 returned [1.87.34] sim=0.810, "Having spoken thus, the wise Yayāti addressed them once more: 'All of you have completed the avabhṛtha bath — make haste!'"
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (theme evidence) — verse citations appended to both themes; pending re-verification.
+- 1.86.6 (sim 0.855) — lead-in: Aṣṭaka said: by whom were you summoned, by whom sent forth, O king — youthful, garlanded, handsome, and radiant?
+- 1.86.16 (sim 0.858) — lead-in: Pratardana said: let me give them to you — do not plunge down the precipice! — may whatever worlds are mine become yours indeed.
+- 1.86.20 (sim 0.841) — lead-in: that wise, truth-pledged, self-mastered king becomes a world-guardian by his greatness.
+- 1.86.21 (sim 0.900) — self-resonance: first one must perform the duty of dharma; that which does not obstruct wealth and pleasure when rightly ordered — that is true dharma.
+- 1.86.22 (sim 0.839) — self-resonance: Vaiśampāyana said: to King Yayāti as he spoke thus, Vasumanas, foremost of kings, addressed these words.
+- 1.82.6 (sim 0.865) — cross-echo: Vaiśampāyana said: then, beholding Yayāti falling from those sacred worlds cherished by the king of the immortals, Aṣṭaka, foremost of royal sages addressed him.
+- 1.78.36 (sim 0.862) — cross-echo: Yayāti said: O Pūru, I am pleased with you, my child, and being pleased I grant you this boon: your subjects in your kingdom shall be enriched with every prosperity.

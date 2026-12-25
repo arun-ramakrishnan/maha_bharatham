@@ -114,7 +114,12 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.196.21 (sim 0.936) — self-resonance: Vasiṣṭha said: thereupon, O child, Aurva cast that fire born of wrath into the abode of Varuṇa; and it continually consumes the waters in the great ocean.
+- 1.196.22 (sim 0.913) — self-resonance: assuming the form of a vast mare's head — which the knowers of the Veda recognize — it emits that fire from its mouth and drinks up the waters in the great deep.
+- 1.196.23 (sim 0.844) — self-resonance: therefore you too, O Parāśara — may blessings attend you! — must not destroy the worlds, knowing as you do the higher worlds, O foremost of the wise.
+- 1.198.2 (sim 0.865) — cross-echo: that fire kindled by Vasiṣṭha's grandson was swallowed by the wise Skanda, equal to fire in splendour, who wished well to Viśvāmitra and to the worlds.
+- 1.18.17 (sim 0.860) — cross-echo: then from the mouth of the serpent Vāsuki, suddenly tugged by the Asuras, blasts fraught with smoke and flames poured forth in the churning of the ocean.

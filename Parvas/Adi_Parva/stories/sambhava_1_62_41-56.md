@@ -307,6 +307,16 @@ These sixteen verses are the epic's coda of praise, and their craft is that of a
 
 KM ch 62 ↔ BORI CE ch 56. Store print artifacts quoted verbatim (1.62.41 *अह्वा*, 1.62.44 *त्रिभिर्वर्षर्महाभागः*, 1.62.48 *सिन्द्धिमवाप्रुयात्*, 1.62.50 *श्राद्द्धः*, 1.62.51 *रत्रनिधी*, 1.62.55 *त्रिभिर्व्षैः सदोत्थायी*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.62.43 (sim 0.884) — self-resonance: knowing the etymology—the great birth of the Bharatas—frees a man from all sins.
+- 1.62.50 (sim 0.832) — self-resonance: hearing and reciting the work with faith and virtue wins the merit of Rājasūya and Aśvamedha.
+- 1.62.51 (sim 0.887) — self-resonance: just as ocean and Meru are famed treasuries of jewels, so is the Bhārata declared to be.
+- 1.62.55 (sim 0.834) — self-resonance: Kṛṣṇa Dvaipāyana composed the wondrous Mahābhārata in three years of unremitting diligence.
+- 1.2.392 (sim 0.901) — cross-echo: the epic issuing from Dvaipāyana's lips, immeasurable, purifying and sin-destroying.
+- 1.1.281 (sim 0.857) — cross-echo: the study of the Bhārata declared sacred, meritorious for one who hears with faith.
+- [sambhava_1_62_21-40.md](sambhava_1_62_21-40.md) § Storyline (katha sim 0.909) — lead-in: the preceding promises of benefit from hearing this history, which this praise concludes.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.62.41–56)
 
 No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).

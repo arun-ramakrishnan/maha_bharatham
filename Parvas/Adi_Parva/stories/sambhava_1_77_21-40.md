@@ -366,9 +366,12 @@ KM ch 77 ↔ BORI CE ch 78 (1.77.28 = BORI CE 1.78.14; 1.77.38 = BORI CE 1.78.17
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.77.40 ↔ 1.76.28** — the friend's-husband doctrine, first argued to the king in the grove, redeployed against the friend herself (sana_query).
-- **1.77.40 ↔ 1.77.39** (within-file) — literal truth ("a sage") collects into the dharma-claim that a friend's husband is one's own.
-- **1.77.25 ↔ 1.77.31** (within-file) — resemblance asked as a question returns as a pointing finger for an answer.
-Ādi echo/field repair (2026-12-19): paraphrased 3 flagged What-happens line(s) into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.77.26 (sim 0.883) — self-resonance: Vaiśampāyana said: having thus questioned the king, she proceeded to question the boys. Hearing that at that moment, their nurse spoke these words: "Why do you not name your father, O boys?"
+- 1.77.32 (sim 0.872) — self-resonance: Vaiśampāyana said: having spoken thus, all together they approached the king; but the king did not welcome them there in Devayānī's presence. Weeping, those little boys then ran back to Śarmiṣṭhā.
+- 1.77.28 (sim 0.840) — self-resonance: the boys said: "'A ṛṣi, a Brahmin, a twice-born is our father! Śarmiṣṭhā does not speak an untruth — forgive us, O Devayānī!'"
+- 1.77.22 (sim 0.831) — self-resonance: from that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, gave birth to three sons — Druhyu, Anu, and Pūru.
+- 1.72.31 (sim 0.868) — cross-echo: Vaiśaṃpāyana said: having taken leave of the fair-hipped maiden, Yayāti returned to his own city. When the son of Nahuṣa had departed, the blameless Devayānī, walking a little way while [he went]...

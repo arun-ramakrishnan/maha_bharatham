@@ -407,8 +407,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.208.1 (opening of this range) ↔ 1.208.20 (close of this range) — the range's own arc.
-- 1.208.1 ↔ 1.208.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.208.18 (sim 0.831) — self-resonance: "'...in the order of your lineage declare; upon the heads of your foes, O kinsmen, your foot set, gladden my heart — together with my [retinue], O king of Pañcāla, and the king [Drupada].'"
+- 1.208.20 (sim 0.829) — self-resonance: "this longing indeed dwelt in Drupada's heart: 'O King, O faultless-limbed heroes, may my daughter rightfully win long-broad-armed Arjuna!'"
+- 1.208.15 (sim 0.820) — self-resonance: Vaiśampāyana said: delight filled [them] thereupon. King Drupada dispatched his royal priest to them, instructing him: "'You who perchance are the sons of Pāṇḍu — we wish to know; say [who you are].'"
+- 1.208.13 (sim 0.819) — self-resonance: "'Undoubtedly they are the foremost Kṣatriyas, O king! From the way of war speak [and]! Fulfilled is our hope this clearly, for we hear the Pārthas escaped the conflagration.'"
+- 1.219.21 (sim 0.839) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'" Vaiśampāyana said: hearing those words of Vidura, the king, in order to conceal his true demeanor, again exclaimed, "What [news?]"

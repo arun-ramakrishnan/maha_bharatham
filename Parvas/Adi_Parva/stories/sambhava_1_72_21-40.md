@@ -378,9 +378,12 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.72.27 ↔ 1.71.19** (earlier) — "taken by the hand... you shall be my husband" fulfills the hand-taking Kaca's counter-curse forbade to sage-sons; Yayāti, a kṣatriya king, slips its letter.
-- **1.72.29 ↔ 1.72.8** (earlier) — fear of the world's guru answers the disciple-guru hierarchy of the quarrel's opening.
-- **1.72.38 ↔ 1.70.33** (earlier) — "I shall not enter the city" restates Devayānī's household leverage: presence withheld until satisfied.
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.72.31 (sim 0.896) — self-resonance: "Vaiśaṃpāyana said: Having taken leave of the fair-hipped maiden, Yayāti returned to his own city. When the son of Nahuṣa had departed, the blameless Devayānī, walking."
+- 1.72.30 (sim 0.826) — self-resonance: "Devayānī said: 'If at my own word you do not desire me today, O lord of men, I shall choose you through my father — then you shall obtain me; go now!'"
+- 1.72.26 (sim 0.825) — self-resonance: "Yayāti said: 'Go freely as you wish, O blessed lady; no danger remains for you.' Thus addressed, Devayānī gave this reply to the king."
+- 1.75.39 (sim 0.876) — cross-echo: "Devayānī said: 'Father, this King Nāhuṣa grasped my hand when I was in peril — a hand never grasped by another before, whereby he freed me from fear.'"
+- 1.74.7 (sim 0.861) — cross-echo: "'Because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan: I shall forsake you together with your kinsmen.'"

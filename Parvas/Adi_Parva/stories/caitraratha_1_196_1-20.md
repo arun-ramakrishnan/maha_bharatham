@@ -298,8 +298,13 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
-Ādi echo/field repair (2026-12-19): paraphrased 20 flagged What-happens lines (Aurva vv.1–20) into distinct restatements.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.196.1 (sim 0.861) — self-resonance: "Aurva said: That vow which I once uttered in anger for the destruction of all worlds, O fathers, must not prove false for me."
+- 1.196.6 (sim 0.853) — self-resonance: "When the extermination of the Bhṛgus even down to the womb by those vilest kṣatriyas was tolerated by the world together with the immortals, then wrath."
+- 1.196.2 (sim 0.836) — self-resonance: "I cannot bear to live with a vow of wrath made in vain; for unfulfilled anger would consume me myself, just as fire consumes the kindling-wood."
+- 1.163.46 (sim 0.866) — cross-echo: "'Freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn? Have your wish.'"
+- 1.20.11 (sim 0.859) — cross-echo: "'For these fierce-biting serpents are of virulent venom and mighty strength; indeed, because of their sharp poison and for the welfare of all creatures.'"
+- 1.163.11 (sim 0.858) — cross-echo: "Tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further. They paused within that dreary, inhospitable forest."

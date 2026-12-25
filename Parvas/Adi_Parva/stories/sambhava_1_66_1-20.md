@@ -370,6 +370,16 @@ The chapter's opening is a hinge between action and lore. In ten verses the gods
 
 KM ch 66 ↔ BORI CE ch 59. Store print artifacts quoted verbatim (1.66.4 *जज्िरे*/*दिवौंकसः*, 1.66.8 *कृत्त्रम्*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.66.10 (sim 0.828) — self-resonance: Brahmā's six mind-born sons are named as Marīci, Atri, Aṅgiras, Pulastya, Pulaha and Kratu.
+- 1.66.11 (sim 0.832) — self-resonance: Marīci's son Kaśyapa, from whom all these creatures were born, and the thirteen daughters of Dakṣa.
+- 1.67.67 (sim 0.838) — forward: Surabhi's daughters Rohiṇī, Gandharvī, Vimalā and Analā in the next chapter's cosmogony.
+- 1.67.21 (sim 0.837) — forward: the sons of Dhara, Āpa and Dhruva extending this account of created beings.
+- 1.68.112 (sim 0.839) — forward: Soma's words at the descent of his son Abhimanyu, one of the god-born heroes announced here.
+- 1.38.16 (sim 0.834) — cross-echo: the gods asking Jaratkāru in whom he shall beget a high-souled son, another compact of gods and sages.
+- [sambhava_1_69_1-20.md](sambhava_1_69_1-20.md) § Storyline (katha sim 0.889) — forward: Janamejaya turning from the descents to the genealogy of gods, Dānavas and Rākṣasas.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.66.1–20)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The OCR text was absent for 1.66.12, 1.66.13, 1.66.19; their Sanskrit blockquotes are the store cells.

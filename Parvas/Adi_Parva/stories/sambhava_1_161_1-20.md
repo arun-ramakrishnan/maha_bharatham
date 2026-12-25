@@ -376,9 +376,14 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on कक्षघ्नः शिशिरघ्नश्च महाकक्षे बिलौकसः, सोऽहं चतुर्दशीमद्य गङ्गया अविदूरतः, अरिष्टं गच्छताव्यग्राः पन्थानमिति चाब्रवीत् (parva 1, topk 5); self-hits ignored.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-  - *riddle-restated verse:* strong in-arc — 1.157.22 (the ORIGINAL arka/bila riddle-verse: here restated verbatim as the boatman's password — same śloka re-functioned as credential); lex-noise: 1.3.126 (Takṣaka's mahābilam), 1.45.26, 1.13.18; arc-forward context ignored: 1.161.25 (weary-thirsty-hungry, same adhyāya), 1.162.20 (Kauravas to the Gaṅgā), 1.162.62/73/77 (Vidura's report to Bhīṣma; the two secretly rejoicing over the lac-fire deliverance).
-  - *fourteenth-night-search verse:* none found in top-k probes (self-hit 1.161.15; caturdaśī-lex noise: 1.66.44, 1.127.34, 1.241.71; arc lex: 1.156.9).
-  - *kiss-farewell verse:* none found in top-k probes (self-hit 1.161.19; frame/genealogy sim-noise: 1.24.3, 1.58.1, 1.101.38, 1.132.57, 1.192.22; arc-forward context ignored: 1.166.13, 1.169.19).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: karna,sakuni.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.161.1 (sim 0.814) — self-resonance: Vaiśampāyana said: at that very time, according to their prior agreement, the wise Vidura dispatched a pure and trustworthy man to that forest.
+- 1.161.3 (sim 0.810) — self-resonance: going to the appointed spot, he beheld the Pāṇḍavas in the forest with their mother, and led those scions of Kuru down to the bank of the Jāhnavī.
+- 1.161.5 (sim 0.818) — self-resonance: therefore, dispatched at that hour by Vidura, the learned emissary showed the Pārthas a vessel swift as thought and wind.
+- 1.161.8 (sim 0.818) — self-resonance: the fire that consumes dry grass and dispels the cold does not slay dwellers in holes within a great thicket; he who guards himself thus lives.
+- 1.161.14 (sim 0.825) — self-resonance: the boatman said: I was commissioned by Vidura, who bestowed abundant, great wealth upon me.
+- 1.161.22 (sim 0.811) — forward: and the magnanimous Pāṇḍavas, sending a return message to the wise Vidura, crossed the Gaṅgā and hurried away in secrecy, unobserved.
+- 1.154.9 (sim 0.848) — cross-echo: then, following Vidura's words, the Pāṇḍavas abandoned the boat, took the wealth given by them, and entered the forest unharmed.

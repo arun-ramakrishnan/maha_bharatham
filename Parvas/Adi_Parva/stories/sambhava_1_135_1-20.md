@@ -320,9 +320,12 @@ Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_gro
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.135.3 (entrusted as a sacred deposit, Pāṇḍu departed to heaven) ↔ 1.135.6 (deliver the Pāṇḍavas to Bhīṣma and Dhṛtarāṣṭra) — deposit and delivery paired.
-- 1.135.8 (long road yet deemed short) ↔ 1.135.5 (placing Pāṇḍu's sons at their fore) — devotion contracting distance, children leading it.
-- 1.135.17 (hundred sons led by Duryodhana issued forth) ↔ 1.135.14 (no one felt envy, all fixed in dharma) — counter-host displayed, harmony asserted.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.135.3 (sim 0.870) — self-resonance: "Having entrusted to you here his newly born sons and his wives as a sacred deposit, King Pāṇḍu has departed hence to heaven. Taking these sons of that supremely noble soul, along with his [widows, go]."
+- 1.135.5 (sim 0.837) — self-resonance: Vaiśampāyana said: having thus conferred with one another, those godlike great sages set out toward the elephant-named city, placing Pāṇḍu's sons at their fore.
+- 1.135.22 (sim 0.883) — cross-echo: "'That scion of the Kurus, the king named Pāṇḍu, who renounced sensual enjoyments and departed hence to Mount Śataśṛṅga, that king, abandoning all pleasures, became an ascetic.'"
+- 1.121.2 (sim 0.866) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja. Certain kings sought [her hand].
+- 1.121.6 (sim 0.866) — cross-echo: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the royal assembly like a second Purandara.

@@ -367,8 +367,14 @@ missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.90.13 ↔ 1.18.30** — flower-showers loosed from on high over the honoured figure, here the women's rain on the king's head (sana_query).
-- **1.90.11 ↔ 1.90.14** (within-file) — the women's Indra-guess returns as the narrator's god-king likeness on the rutting elephant.
-- **1.90.17 ↔ 1.90.7** (within-file) — the Garuḍa chariot's heaven-filling roar answers the departure's lion-roars and drums.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.90.11 (sim 0.803) — self-resonance: beholding him there, the throngs of women took him for Indra, wielder of the thunderbolt: this is that tiger among men, of Vasu-like prowess in battle.
+- 1.90.14 (sim 0.827) — self-resonance: he sallied forth with supreme delight to the forest, eager to hunt deer.
+- 1.248.17 (sim 0.847) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
+- 1.2.112 (sim 0.843) — cross-echo: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers.
+- 1.96.51 (sim 0.841) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.56.11 (sim 0.838) — cross-echo: Janamejaya said: if that serpent Takṣaka is in Indra's abode, O Brāhmaṇas, cast him into the sacrifice.
+- 1.94.36 (sim 0.836) — cross-echo: having reassured her, he set out and said again and again: I shall dispatch for your sake a fourfold royal escort.

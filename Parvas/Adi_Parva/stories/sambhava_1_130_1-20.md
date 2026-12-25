@@ -333,9 +333,13 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.130.15 (as the jars were being counted, when the full hundred had been reached) ↔ 1.130.16 (yet another fragment remained in his left hand) — count completed, remainder surviving.
-- 1.130.9 (out of reverence she said nothing; thought in her mind) ↔ 1.130.18 (this shall become your fortunate daughter, just as you desired) — silent wish ratified as spoken.
-- 1.130.11 (one girl beyond the hundred will be the youngest) ↔ 1.130.20 (in due course she was born, the youngest of them all) — forecast and fulfilment paired.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
+- 1.130.1 (sim 0.874) — self-resonance: "Janamejaya said: You have recounted from the beginning the birth of Dhṛtarāṣṭra's hundred sons through the sage's grace, yet no daughter was then proclaimed."
+- 1.130.2 (sim 0.868) — self-resonance: "You spoke of Yuyutsu, the Vaiśyā's son, and one daughter beyond the hundred; yet the princess of Gandhāra, O sinless one, was declared the mother of a hundred sons."
+- 1.130.17 (sim 0.828) — self-resonance: "Vyāsa said: Here is your full hundred of sons; no false word has been spoken. Yet by the working of destiny, one single portion remains left over beyond the hundred."
+- 1.130.9 (sim 0.822) — self-resonance: "Reflecting upon the bond of affection for a daughter, that fair-limbed, illustrious woman said nothing to the sage out of reverence; yet the noble lady thought in her mind."
+- 1.100.3 (sim 0.859) — cross-echo: "'The mother is the bellows; the son belongs to the father — he by whom he is begotten is that very self! Cherish your son, the scion of Duṣyanta.'"
+- 1.129.87 (sim 0.849) — cross-echo: "Were born over a hundred days, along with one daughter beyond the hundred."

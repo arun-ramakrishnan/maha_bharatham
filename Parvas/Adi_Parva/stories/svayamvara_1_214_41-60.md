@@ -331,6 +331,16 @@ The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs
 
 One honest note: the store cell at 1.214.56 duplicates 1.214.16, while the EN at 1.214.56 begins the sage’s-daughter story; the cell is quoted as stored at its stored number and the divergence is stated at the verse.
 
+**Embedding-confirmed resonances:**
+
+- 1.214.41 (sim 0.832) — self-resonance: Drupada beholds the handsome former Indras and is thrilled by the immeasurable divine marvel.
+- 1.214.43 (sim 0.880) — self-resonance: he clasps Vyāsa's feet and tells the supreme seer that nothing in him is astonishing.
+- 1.214.48 (sim 0.851) — self-resonance: at her svayaṃvara Śibi's daughter Bhaumāśvī won the five heroic Naitantava lords as husbands.
+- 1.214.51 (sim 0.836) — self-resonance: the auspicious Auśīnarī Bhaumāśvī was the single wife of those five kings.
+- 1.214.55 (sim 0.872) — self-resonance: Vyāsa's conclusion that Kṛṣṇā Pārṣatī, like Bhaumāśvī, is ordained wife of the five.
+- 1.214.59 (sim 0.834) — self-resonance: Śaṅkara granting the sage's daughter the boon of five husbands.
+- 1.2.117 (sim 0.857) — cross-echo: the catalogue's summary of the Five Indras and Draupadī's divinely ordained marriage.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.214.41–60)
 
 Range 1.214.41–60 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

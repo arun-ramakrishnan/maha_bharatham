@@ -418,7 +418,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.227.1 (opening of this range) ↔ 1.227.20 (close of this range) — the range's own arc.
-- 1.227.1 ↔ 1.227.1 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.227.1 (sim 0.849) — self-resonance: Vaiśampāyana said: then Duryodhana's queen, the daughter of the king of Kāśī, accompanied by the daughters-in-law of Dhṛtarāṣṭra's sons, went to see the city.
+- 1.227.12 (sim 0.827) — self-resonance: Dhṛtarāṣṭra said: O son of Kuntī, together with your brothers, hear these words of mine. This kingdom was expanded by Pāṇḍu.
+- 1.227.82 (sim 0.857) — forward: thus did Indraprastha shine like Triviṣṭapa, a city endowed with every excellence and fashioned by Viśvakarman.
+- 1.246.17 (sim 0.855) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.2.232 (sim 0.855) — cross-echo: and the rejection by King Duryodhana of Kṛṣṇa, who was pleading for peace beneficial to both sides.
+- 1.134.81 (sim 0.851) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.
+- 1.96.51 (sim 0.851) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.

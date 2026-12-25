@@ -311,6 +311,15 @@ The extract flagged `missing_sk=[11, 16, 19]`: the OCR slice carries no Sanskrit
 
 Honest notes on the stored text: several cells are OCR-damaged and are glossed with their printed forms, for example 1.216.2 नारयों for नार्यः, 1.216.7 जीवसूर्वीर सूर्भद्र for जीवसूः वीरसूः भद्रा, 1.216.8 शश्वद्रच्छन्तु (uncertain; the EN renders “may your years pass”), 1.216.13 पाण्डुभ्यः for पाण्डवेभ्यः, and 1.216.17 मद्रांच for भद्रांश्च. In 1.216.1 the particle ह was previously misglossed as a letter of the alphabet; it is the emphatic particle “indeed.”
 
+**Embedding-confirmed resonances:**
+
+- 1.246.17 (sim 0.877) — cross-echo: Draupadī utters supreme blessings of spiritual potency, Bhadrā replies “So be it!”, and Draupadī embraces the fair-faced daughter of the Vṛṣṇis.
+- 1.207.4 (sim 0.848) — cross-echo: generous Kuntī counsels Drupada's daughter to take the foremost portion first, perform the bali offering, and give alms to a Brāhmaṇa.
+- 1.203.34 (sim 0.866) — cross-echo: Kṛṣṇā takes the white wedding garland and walks toward Kuntī's son with a proud, radiant smile.
+- 1.215.17 (sim 0.855) — cross-echo: Yudhiṣṭhira and Kṛṣṇā hold hands while the master of the Vedas conducts them clockwise around the fire.
+- 1.209.3 (sim 0.865) — cross-echo: Kuntī and Kṛṣṇā ride together in a single chariot as the Kurus set out on grand vehicles.
+- 1.247.19 (sim 0.847) — cross-echo: bridal wealth and gifts borne to Khāṇḍavaprastha with Pṛthu and the Vṛṣṇis at their head.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.216.1–19)
 
 Range 1.216.1–19 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11, 16, 19] mismatch_vs_store=[] gloss_mismatch=[]

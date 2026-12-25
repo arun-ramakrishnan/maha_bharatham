@@ -390,6 +390,15 @@ The parva continues into “all the creatures who dwelt there exerted their utmo
 
 The Sanskrit is quoted verbatim from store249.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.249.61 (sim 0.812) — self-resonance: the high-souled king's sacrificial session proceeds in due order, at the proper time, with abundant gifts.
+- 1.249.11 (sim 0.827) — lead-in: Agni's request that the two weapon-masters ward off water and fleeing creatures, the remedy Brahmā now appoints.
+- 1.87.13 (sim 0.837) — cross-echo: five golden chariots blazing like tongues of fire at Yayāti's Aśvamedha, another royal rite steeped in fire.
+- 1.31.16 (sim 0.829) — cross-echo: Kaśyapa inquiring of the Vālakhilyas about the accomplishment of their rite, another dialogue on ritual completion.
+- [khandavadaha_1_249_41-60.md](khandavadaha_1_249_41-60.md) § Storyline (katha sim 0.923) — lead-in: Śvetakī's six-month concentration, the sacrificial session this block brings to a close.
+- [khandavadaha_1_250_1-20.md](khandavadaha_1_250_1-20.md) § Storyline (katha sim 0.931) — forward: the fire-god approaching the Grandfather Brahmā, whose counsel sends Agni back to Khāṇḍava.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.249.61–80)
 
 Range 1.249.61–80 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

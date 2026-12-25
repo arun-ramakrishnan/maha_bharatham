@@ -407,8 +407,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.203.1 (opening of this range) ↔ 1.203.20 (close of this range) — the range's own arc.
-- 1.203.1 ↔ 1.203.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.203.2 (sim 0.823) — self-resonance: the chief Brāhmaṇas raised a great clamour and waved their deerskins upon seeing Pārtha set forth, radiant as the banner of Indra.
+- 1.203.7 (sim 0.822) — self-resonance: whether he has set out to bend the bow from pride, excitement, or Brāhmaṇical impetuosity, let him be gently restrained — let him not go!
+- 1.203.18 (sim 0.856) — self-resonance: Arjuna stood beside the bow, immovable as a mountain. Then Arjuna, foremost of the Pāṇḍavas, addressed Dhṛṣṭadyumna.
+- 1.203.23 (sim 0.819) — forward: Vaiśampāyana said: thereupon the Pāṇḍava of great splendor, unconquerable in battle, walked around that bow and circumambulated it clockwise.
+- 1.30.2 (sim 0.838) — cross-echo: having broken that mighty bough, smiling as he looked down upon it, he beheld the Vālakhilya sages hanging there upside down.
+- 1.177.43 (sim 0.836) — cross-echo: having sipped water in purification, he stood rejoicing like a second mountain. Beholding him advancing, dreadful to see, whirling a huge tree.
+- 1.70.60 (sim 0.836) — cross-echo: Śukra spoke to him: by what path were you brought here, that you stand inside my belly? Tell me, O Brāhmaṇa!

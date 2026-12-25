@@ -359,11 +359,14 @@ Store cells are quoted verbatim in the blockquotes above; print-artifact spellin
 - Probes run: helpers/sana_query.py on जिघ्राणोऽस्य वसागन्धं सर्पिर्जतुविमिश्रितम्, निवेदयामास गृहं शिवाख्यमशिवं तदा, विश्वस्तं मामयं पापो दग्धुकामः पुरोचनः (parva 1, topk 5); self-hits and arc-forward continuations (1.160.14–15, 1.61.18, 1.154.11) ignored as context.
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (5 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
-  - *smell-decode phrase:* moderate thematic echo — 1.2.32 (प्रसुप्तं निशि विश्वस्तम् — the trusting sleeping army slain at night: the trust the house was built to exploit returns as the war's night-raid blueprint); weak: 1.43.5 (serpent-poison makes the tree blaze — poison/fire merge lexeme); arc context noted: 1.137.48 (Bhīma digested the poisoned sweetmeat — the poison-clause's one immune brother).
-  - *Śiva-named-house verse:* moderate-strong retrospective — 1.227.105 (Kuntī: "the affliction I suffered when we came upon the house of lac" — जातुगृहमासाद्य); moderate arc-forward-byword — 1.176.19 (Bhīma's prowess at the lac house cited as later counsel's ground of trust); arc-forward context ignored: 1.160.14–15 (the deed), 1.61.18 (the order for the lac house).
-  - *trust-trigger verse:* moderate-strong retrospective — 1.160.22 (verbatim lexeme echo पापो पुरोचनः + viśvasta: "burned even as he burned them—he who incinerated those blameless, trusting, foremost of men" — the trust-clause of 1.158.17 returns as just-desert); moderate thematic — 1.2.32 (trust-exploitation pattern repeat).
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana.
+- 1.158.1 (sim 0.827) — self-resonance: Vaiśampāyana said: then all the citizens and officials of the city of Vāraṇāvata, bearing every auspicious article, came forth untiringly.
+- 1.158.5 (sim 0.833) — self-resonance: honored by the townsfolk and honoring the townsfolk in return, O sinless one, they entered the adorned and thronged city of Vāraṇāvata.
+- 1.226.32 (sim 0.869) — cross-echo: surrounded by those heroes, the resplendent Mahārathas slowly entered the city of Hāstinapura. Hearing that the Pāṇḍavas had arrived, the citizens rejoiced.
+- 1.96.51 (sim 0.861) — cross-echo: taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta.
+- 1.227.82 (sim 0.861) — cross-echo: thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman.
+- 1.246.17 (sim 0.849) — cross-echo: she uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, so be it!
+- 1.56.11 (sim 0.847) — cross-echo: Janamejaya said: if that serpent Takṣaka is in Indra's abode, O Brāhmaṇas.

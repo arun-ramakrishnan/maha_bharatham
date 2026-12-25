@@ -100,8 +100,14 @@ No BORI divergence placards and no missing-SK markers in this slice; all Sanskri
 Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a188_21-26.txt` + `store188.txt` via `helpers/render_extract.py` range 1.188.21–26.  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
-**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_188_21-26.md`.  
-Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.188.20 (sim 0.851) — lead-in: Tapatī said: I am not mistress of myself, O king, for I am a maiden who has a father. If you truly bear affection for me, ask my father for my hand.
+- 1.188.26 (sim 0.895) — self-resonance: for I am Tapatī by name, younger sister of Sāvitrī, the daughter of this Savitṛ, the lamp of the worlds, O bull of Kṣatriyas.
+- 1.189.28 (sim 0.882) — cross-echo: Vasiṣṭha said: this daughter of yours named Tapatī, younger sister of Sāvitrī — her I ask of you for Saṃvaraṇa's sake, O Radiant One!
+- 1.187.7 (sim 0.855) — cross-echo: she was the younger sister of Sāvitrī, daughter of the god Vivasvat, O mighty one, renowned throughout the three worlds as Tapatī.
+- 1.87.26 (sim 0.844) — cross-echo: Mādhavī spoke to her father, surrounded by his daughter's sons: accept, O father, the worlds I myself have conquered through austerity.
+- 1.189.32 (sim 0.842) — cross-echo: then Tapana himself bestowed the wholly faultless Tapatī upon the great-souled Vasiṣṭha for the sake of Saṃvaraṇa.
+- 1.3.27 (sim 0.848) — cross-echo: having gone there, he raised his voice to summon him: O Āruṇi of Pañcāla, where are you? Come, my dear son!

@@ -305,14 +305,17 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 ### Recension Note
 BORI CE condenses the whole ancestor-encounter into a single verse (BORI CE 1.2.6), omitting Kumbhakonam's 1.2.7–9 (†); it compresses 1.2.16's opening hemistich and keeps 1.2.15's second half as BORI CE 1.2.11. The five-lakes narrative, the boon, and the name-etymology survive in both recensions — the divergence is the *moral elaboration* (remorse, grace, restraint), preserved in full only by the Southern text.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.5 ↔ 1.2.11 — the five blood-lakes and their sanctification (in-chapter), echoed beyond it by 1.237.17: "On the southern ocean shore there are five tīrthas, sacred and delightful" — the same pañca-tīrtha motif sounding on another shore.
-- 1.2.19 ↔ 1.2.20 — the Patti brick and its first use: one chariot, one elephant, five foot, three horse (19) triples into Senāmukha and Gulma (20) — the definition immediately applied.
-- 1.2.14 ↔ 1.2.381 — the eighteen-Akṣauhiṇī count set here ("eighteen Akṣauhiṇīs of Kurus and Pāṇḍavas assembled", 14) is confirmed at the chapter's recapitulation: "Eighteen akṣauhiṇīs assembled with the desire to fight... that exceedingly dreadful war lasted for eighteen days" (1.2.381).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.6 (sim 0.851) — self-resonance: then his ancestors, headed by Ṛcīka, approached Rāma and said: O Rāma, O Rāma of great fortune, O Bhārgava.
+- 1.2.56 (sim 0.846) — self-resonance: the narrative of the measure of rice-grains, and likewise that of Indradyumna.
+- 1.2.63 (sim 0.837) — self-resonance: the legends of Sāvitrī, Vāmadeva, and Vainya [Pṛthu], the narrative of Jāmadagnya [Paraśurāma].
+- 1.2.112 (sim 0.848) — self-resonance: the supreme narratives of Tapatī, Vasiṣṭha, and Aurva.
+- 1.2.221 (sim 0.835) — self-resonance: where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counsellor.
+- 1.2.259 (sim 0.835) — self-resonance: having slaughtered seven akṣauhiṇīs, slew King Jayadratha.
+- 1.2.282 (sim 0.845) — self-resonance: herein too is the death of Śalya at the hands of high-souled Dharmarāja, and the slaying of Śakuni right here by Sahadeva.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK, verse 6 TR trimmed of DB spillover), BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

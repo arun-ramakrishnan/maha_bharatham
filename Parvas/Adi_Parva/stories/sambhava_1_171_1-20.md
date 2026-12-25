@@ -282,11 +282,13 @@ The store cells supply the full Sanskrit, quoted verbatim. Cells 1.171.2 and 1.1
 Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render175/a171_1-20.txt` + `store171.txt` via helpers/render_extract.py (range 1.171.1–20).  
 **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (2 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** none found in this pass (probes not run for this stem).  
-**Census:** missing_sk=[11].
-- BORI: [BORI CE 1.145.1] on 1.171.2 (a171_1-20.txt:11); [BORI CE 1.145.1–2] on 1.171.4 (:21). Extract-side only.
-- Fix (post-judge): the header's 'Kumbhakonam Vulgate-only cells at several' and the Recension Note's 'cells 1.171.2 and 4 are Vulgate-only in the extract' were both false — the extract contains zero Vulgate-only markers, and verses 2/4 carry BORI CE divergence placards (already disclosed as such in the header's placard list); both claims are corrected above. No blockquote text changed.
+### Embedding-confirmed resonances
 
-**Bulk-judge (§8.2):** pending.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): Rule4 studies: yudhishthira; Rule5 themes verse-cited.
+- 1.171.17 (sim 0.848) — self-resonance: "As those high-souled heroes dwelt there in that manner, O King, a very considerable period of time passed by, O bull of the Bharatas."
+- 1.171.10 (sim 0.833) — self-resonance: "Observing a vow of silence, the Pāṇḍavas accepted the alms; meanwhile their mother, perceiving them gone for a long time, grieved anxiously for her sons."
+- 1.171.14 (sim 0.828) — self-resonance: "Half of the food was eaten by those foe-scorching brothers together with their mother (five in all), while the mighty Bhīma alone consumed the other half of all the alms."
+- 1.171.1 (sim 0.824) — self-resonance: "Janamejaya said: 'Having arrived at Ekacakrā, O foremost of the twice-born, what did those great chariot-warriors, the Pāṇḍava sons of Kuntī, do thereafter?'"
+- 1.168.31 (sim 0.853) — cross-echo: "Delighting Bhīma here and there, swift as thought, she rejoiced with him in rapture, ever renewed in satisfaction."
+- 1.2.143 (sim 0.851) — cross-echo: "When the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma."

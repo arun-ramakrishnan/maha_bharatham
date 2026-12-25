@@ -391,6 +391,16 @@ The parva continues into “Then the sacrificial session of that high-souled kin
 
 The Sanskrit is quoted verbatim from store249.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.249.41 (sim 0.815) — self-resonance: arms raised, unblinking, motionless as a pillar for six months.
+- 1.249.50 (sim 0.819) — self-resonance: Rudra promises Śvetakī whatever desire he asks.
+- 1.249.59 (sim 0.823) — self-resonance: Rudra summons Durvāsas, naming the illustrious king Śvetakī.
+- 1.203.18 (sim 0.828) — cross-echo: Arjuna standing immovable as a mountain beside his bow, a parallel of fixed stillness.
+- 1.30.2 (sim 0.827) — cross-echo: the Vālakhilyas suspended upside down in their austerity.
+- 1.56.7 (sim 0.839) — cross-echo: Indra's boon granting safe concealment in his presence.
+- [khandavadaha_1_249_61-80.md](khandavadaha_1_249_61-80.md) § Storyline (katha sim 0.923) — forward: the king's sacrificial session carried out in due order.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.249.41–60)
 
 Range 1.249.41–60 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

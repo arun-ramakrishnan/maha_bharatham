@@ -302,6 +302,11 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.232.21 (opening of this range) ↔ 1.232.33 (close of this range) — the range's own arc.
-- 1.232.21 ↔ 1.232.21 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.232.21 (sim 0.820) — self-resonance: "All of them fled to Pātāla, trembling with dejection and fear. Then the Grandsire arrived there together with the gods and great sages."
+- 1.2.112 (sim 0.846) — cross-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva (tāpatyam atha vāsiṣṭham aurvaṃcākhyānam uttamam); then, accompanied by all his brothers, he proceeded onwards."
+- 1.204.14 (sim 0.831) — cross-echo: "Seeing those many furious kings charging with bows in hand, Drupada in alarm sought refuge among the Brāhmaṇas."
+- 1.2.55 (sim 0.830) — cross-echo: "Then follows the sub-book of the dialogue between Draupadī and Satyabhāmā (draupadī-satyabhāmayoḥsaṃvādaḥ), then the cattle-station expedition (ghoṣayātrā)."

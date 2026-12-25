@@ -390,6 +390,15 @@ The parva continues into “King Śvetakī remained deeply concentrated for six 
 
 The Sanskrit is quoted verbatim from store249.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.249.26 (sim 0.811) — self-resonance: when the high-souled king wished to hold a sacrificial session lasting a full hundred years, no priests would agree to officiate.
+- 1.249.35 (sim 0.820) — self-resonance: the priests, filled with anger, tell the foremost of monarchs that his sacrifices go on without intermission.
+- 1.249.61 (sim 0.818) — forward: the king's sacrificial session at last takes place in due order, at the proper time, by scriptural rule and with abundant gifts.
+- 1.51.9 (sim 0.832) — cross-echo: another king tells the mantra-knowing Brāhmaṇas he will perform his sacrificial session and asks for the requisites.
+- 1.149.12 (sim 0.826) — cross-echo: a priest is honored with water for the feet, a seat, an arghya offering and fruits before being asked his purpose.
+- [khandavadaha_1_249_41-60.md](khandavadaha_1_249_41-60.md) § Storyline (katha sim 0.898) — adjacent-file forward: King Śvetakī remains deeply concentrated for six months.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.249.21–40)
 
 Range 1.249.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

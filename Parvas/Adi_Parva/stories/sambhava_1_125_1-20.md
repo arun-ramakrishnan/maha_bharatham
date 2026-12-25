@@ -316,8 +316,14 @@ missing_sk=[10, 11] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.125.16 (for a childless man there is no doorway into heaven) ↔ 1.124.20 (body to final rest upon the fearless path) — the vow's destination re-specified as progeny-gated.
-- 1.125.20 (bring about what destiny ordained) ↔ 1.125.16 (no doorway for the childless) — lock and key paired in one exchange.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
+- 1.125.4 (sim 0.861) — self-resonance: in the course of a long time, having attained spotless austerity, Pāṇḍu became equal to a Brahmarṣi, O bull of the Bharatas.
+- 1.135.22 (sim 0.866) — cross-echo: that scion of the Kurus, the king named Pāṇḍu, who renounced sensual enjoyments and departed hence to Mount Śataśṛṅga.
+- 1.240.16 (sim 0.885) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
+- 1.114.2 (sim 0.871) — cross-echo: let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.
+- 1.121.6 (sim 0.869) — cross-echo: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the royal assembly.
+- 1.121.2 (sim 0.867) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows.
+- 1.29.6 (sim 0.874) — cross-echo: when that Brāhmaṇa had emerged together with his wife, the King of Birds, swift as thought, approached.

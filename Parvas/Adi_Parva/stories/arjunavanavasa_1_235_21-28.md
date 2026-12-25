@@ -221,8 +221,13 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.235.21 (opening of this range) ↔ 1.235.28 (close of this range) — the range's own arc.
-- 1.235.21 ↔ 1.235.21 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.235.28 (sim 0.824) — self-resonance: pledging "So be it" and accepting that maiden, Pārtha performed the marriage rites in the thirteenth month and dwelt in that city with her for three months.
+- 1.235.19 (sim 0.820) — lead-in: approaching the king, he declared his purpose: "Bestow this maiden upon me, O king, a high-souled kṣatriya!"
+- 1.61.43 (sim 0.835) — cross-echo: Arjuna, tiger among men, steadfast of soul and rich in virtues; dwelling in the forest for a full year and one month, he performed a pilgrimage to sacred waters and won the nāga maiden.
+- 1.181.12 (sim 0.829) — cross-echo: "and a fair-complexioned daughter who shall become the wife of Arjuna? Once that rite is performed, O Upayāja, I shall bestow upon you a hundred million cows."
+- 1.215.29 (sim 0.828) — cross-echo: their wedding thus accomplished, having obtained that Śrī laden with abundant jewels, the mighty, Indra-like Pāṇḍavas sported happily in the city of that Pāñcāla king.
+- 1.208.20 (sim 0.826) — cross-echo: "Indeed, this longing has ever dwelt in King Drupada's heart, O faultless-limbed heroes: 'May the broad- and long-armed Arjuna rightfully win this daughter of mine!'"

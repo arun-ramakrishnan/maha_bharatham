@@ -290,7 +290,14 @@ Rendered 2026-12-14 from extract a166_1-20.txt + store166.txt via helpers/render
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none recorded for this stem (no cross-file pair self-verified in this batch).
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens lines into distinct restatements.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: yudhishthira; Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.166.23 (sim 0.843) — forward-echo: "Arjuna said: 'You were engaged by this cruel Rākṣasa in the first watch of the night, Bhīma; the night has now worn away, yet this great battle has not ended!'"
+- 1.166.41 (sim 0.842) — forward-echo: "Seeing that Rākṣasa slain in combat, Hiḍimbā, together with the unseen sky-dwellers assembled there with sages and Cāraṇas."
+- 1.166.1 (sim 0.840) — self-resonance: "Vaiśaṃpāyana said: Awakened, those tiger-like men together with Pṛthā beheld the superhuman beauty of Hiḍimbā and were filled with wonder."
+- 1.166.31 (sim 0.836) — forward-echo: "Then in fury Bhīma lifted the body of that cloud-dark Rākṣasa and whirled it swiftly a hundredfold."
+- 1.168.31 (sim 0.858) — cross-echo: "Delighting Bhīma here and there, swift as thought, she rejoiced with him in rapture, ever renewed in satisfaction."
+- 1.167.1 (sim 0.855) — cross-echo: "Vaiśampāyana said: That sister of the Rākṣasa, Hiḍimbā, swiftly hastened after the Pāṇḍavas, addressing them."
+- 1.224.17 (sim 0.853) — cross-echo: "Mighty-armed Bhīmasena, great and possessing the strength of ten thousand elephants — terror of the rākṣasas, mighty-armed, of great strength — by whom Hiḍimba was slain."

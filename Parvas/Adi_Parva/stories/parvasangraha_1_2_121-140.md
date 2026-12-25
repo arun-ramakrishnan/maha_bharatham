@@ -314,13 +314,14 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 ### Recension Note
 The Ādi-colophon numbers (130–131) vary by recension and manuscript — KM's 227/8,884 against BORI's differing tallies; the counts are tradition-specific, not doctrinal. The Sabhā-index (132–140) is stable across recensions in sequence; 138–139's rescue-split (sentence across the verse-break) is common to both. KM's *mahātmanā*-seals (129, 140) frame each book identically — the colophon habit is Southern-regular, BORI-irregular.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.125 (Subhadrā won) ↔ 1.247.62 (Subhadrā brings forth the hero Abhimanyu) — the winning and the heir it produces.
-- 1.2.136 (mocked on the hall floor) ↔ 1.2.140 (beaten, exiled) — the insult and the exile it detonates: the Sabhā-index opened and closed by one man's pride.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
----
-
+- 1.2.128 (sim 0.844) — self-resonance: the acquisition of the discus and the bow, and the burning of the Khāṇḍava forest, the rescue of Maya from the flames, and the escape of the serpent.
+- 1.2.62 (sim 0.841) — lead-in: then comes the sub-book of the peace-negotiation, and the journey of the Blessed Lord Kṛṣṇa, the narrative of Mātali, and the career of Gālava.
+- 1.2.143 (sim 0.841) — cross-echo: when the great-souled Pāṇḍavas had set out for forest exile, the following of the citizens behind the wise son of Dharma.
+- 1.2.123 (sim 0.839) — self-resonance: his pilgrimage along sacred fords and the birth of Babhruvāhana; right there too he liberated five auspicious Apsarases who had been reduced to crocodile form.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 121 syncopated opening, 138–139 cross-verse sentence kept whole); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

@@ -162,9 +162,14 @@ Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sa
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): replaced generic Story Analysis, Arc, Character studies and Themes with evidence-only synthesis and verse-cited themes.
+- 1.198.22 (sim 0.825) — self-resonance: shall instantly yield up your life the moment you approach your wife in her fertile season! Placated by him, she then showed grace.
+- 1.198.24 (sim 0.826) — self-resonance: having thus cursed the king, that auspicious woman of the Āṅgirasa line entered the blazing fire right in his presence.
+- 1.198.25 (sim 0.817) — self-resonance: and the illustrious Vasiṣṭha beheld all of this through his mighty yoga of knowledge and ascetic austerity, O scorcher of foes.
+- 1.198.28 (sim 0.861) — self-resonance: and recalling that curse, he grieved exceedingly then. For this reason, O best of men, afflicted by the flaw of the curse, the king appointed Vasiṣṭha.
+- 1.31.16 (sim 0.842) — cross-echo: hearing this from the king of the gods, Prajāpati Kaśyapa went unto the Vālakhilyas.
+- 1.163.46 (sim 0.841) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?
+- 1.126.12 (sim 0.838) — cross-echo: Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon. She chose for herself a hundred sons equal to her husband.

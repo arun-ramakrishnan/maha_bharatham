@@ -394,6 +394,15 @@ The parva continues into “Assuming a bodily form with matted locks and roaring
 
 The Sanskrit is quoted verbatim from store254.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.254.21 (sim 0.806) — self-resonance: Indra is told to depart for heaven with the gods, encircled by Yakṣas, Rākṣasas, Gandharvas, men, Kinnaras and serpents.
+- 1.254.22 (sim 0.804) — self-resonance: he recognizes that this destruction of Khāṇḍava is ordained by fate.
+- 1.254.39 (sim 0.816) — self-resonance: Madhusūdana, grown joyful and content, catches sight of an Asura named Maya.
+- 1.254.4 (sim 0.803) — lead-in: creatures struck with terror by the thunderous portents, the burning forest and Kṛṣṇa's upraised weapon.
+- 1.29.44 (sim 0.834) — cross-echo: the sky-farer Garuḍa passing by peerless shining trees, another aerial journey among great trees.
+- [khandavadaha_1_253_21-40.md](khandavadaha_1_253_21-40.md) § Storyline (katha sim 0.907) — lead-in: Garutmat's swoop and Indra's Vajra missile, the assault that prompts this departure.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.254.21–40)
 
 Range 1.254.21–40 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

@@ -380,6 +380,13 @@ missing_sk=[16] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (rule4: frame narrator Vaiśampāyana without character entry); adjudicated rubric artifact per §8.2 refinement — no defect, no edit.
 
-**Embedding-confirmed resonances:**
-- 1.104.1 (marriage preceded by a binding agreement) ↔ 1.105.12 ("this dwelling of mine with you has now come to its end, according to the pact we made" — the pact made and expired, in the next chapter's revelation), 1.68.113 (a pact sworn never to be transgressed — the epic's other great samaya), and 1.47.8 (a sage's solemn compact with his wife: nothing displeasing to be done or spoken — the same stipulative form).
-- 1.104.6 (obedient chief queen; identity never to be sought) ↔ 1.63.50 (Śantanu married Gaṅgā Bhāgīrathī; in her was born Devavrata, called Bhīṣma — the one son this pact-marriage spares, named ahead in the epic's genealogy).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.104.3 (sim 0.855) — self-resonance: "Beholding that foremost of kings wandering along the riverbank, the blameless lady remembered her pact with the Vasus and approached him, desiring progeny."
+- 1.104.1 (sim 0.822) — self-resonance: "[Chapter Synopsis:] The marriage of Gaṅgā and Śantanu preceded by a binding agreement."
+- 1.104.8 (sim 0.820) — self-resonance: "'So long as you conduct yourself thus, O lord of the earth, I shall dwell with you; the moment I am restrained or spoken to unkindly, I shall without doubt abandon you.'"
+- 1.119.21 (sim 0.861) — cross-echo: "Gratifying all those elders through her conduct, wholly devoted to her husband, that woman of noble vows never even uttered the names of other men in speech."
+- 1.96.1 (sim 0.854) — cross-echo: "Vaiśampāyana said: Beholding that boy and his superhuman deeds, that twice-born sage reflected, 'It is time for his consecration as crown prince.' Summoning Śakuntalā, Kaṇva spoke."
+- 1.76.28 (sim 0.854) — cross-echo: "Śarmiṣṭhā said: Both are held equal, O king — one's own husband and one's friend's husband. Marriage is declared shared in common; since my friend chose you, you are my husband too."

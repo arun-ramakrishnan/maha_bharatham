@@ -251,8 +251,14 @@ missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.90.32 ↔ 1.192.7** — the king gone forth from his city to the forest to hunt, piercing deer and wild boars: the hunt-archetype this passage inflates (sana_query).
-- **1.90.21 ↔ 1.91.3** (forward) — pursuing the deer at full speed into another forest: the chase's continuation and its hermitage consequence (sana_query).
-- **1.90.25 ↔ 1.170.4** — forest to forest slaying herds of deer: the army-hunt formula at epic scale (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.90.21 (sim 0.878) — self-resonance: "Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer; and many prides of tigers that came within arrow-range there."
+- 1.90.32 (sim 0.851) — self-resonance: "Those mighty wild elephants trampled many men there. Enveloped by the cloud of the army pouring down showers of arrows, that forest — strewn with deer and with its lions slain."
+- 1.90.14 (sim 0.848) — lead-in: "He sallied forth with supreme delight to the forest, eager to hunt deer. Him, resembling the king of the gods, mounted upon the shoulder of a rutting elephant, Brahmins saluted with blessings."
+- 1.90.26 (sim 0.837) — self-resonance: "The monarchs of the beasts abandoned that great forest as it was being churned up; and there, with herds scattered and their herd-leaders slain."
+- 1.90.25 (sim 0.829) — self-resonance: "He moved about slaying the wild beasts and birds of the forest there. By the king of wondrous prowess and his battle-loving warriors."
+- 1.90.22 (sim 0.829) — self-resonance: "Duṣyanta felled and pierced through with his shafts. Some distant beasts that lord of men pierced with his arrows."
+- 1.95.24 (sim 0.839) — cross-echo: "He climbed the trees and ran about in play, churning up the forest thronged with prides of lions and tigers."

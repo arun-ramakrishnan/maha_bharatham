@@ -196,7 +196,12 @@ Rendered 2026-12-14 from `helpers/render_extract.py` output (arc 2). Census: ver
 KM page-boundary caution: none beyond standard KM page markers.
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found (no cross-file pairs verified in this batch)
-Ādi echo/field repair (2026-12-19): added missing verse-field lines (Imagery / human moment / Significance) per numbered section.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.192.48 (sim 0.867) — self-resonance: seeing Śakti slain, Viśvāmitra again and again directed that Rākṣasa against the remaining sons of Vasiṣṭha to devour them.
+- 1.192.49 (sim 0.842) — self-resonance: enraged, he devoured all those younger sons of high-souled Vasiṣṭha, like a lion devouring small deer before the sacrificial fire.
+- 1.192.50 (sim 0.834) — self-resonance: hearing that his sons had been slaughtered through Viśvāmitra's instigation, Vasiṣṭha bore that sorrow as a mighty mountain bears the earth.
+- 1.197.16 (sim 0.849) — cross-echo: for no Rākṣasa was capable of devouring him; Vasiṣṭha's son was devoured by a Rākṣasa loosed by Kauśika, yet they uttered no curse then nor spoke in anger.
+- 1.198.7 (sim 0.839) — cross-echo: "I have already related to you all about how that king was cursed by the high-souled Śakti, son of Vasiṣṭha, O best of the Bharatas, in former days."

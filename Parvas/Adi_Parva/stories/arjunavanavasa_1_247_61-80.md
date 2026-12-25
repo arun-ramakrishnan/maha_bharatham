@@ -371,6 +371,15 @@ The five Draupadeyas are deliberately paired with their fathers (73–76), then 
 
 The Sanskrit is quoted verbatim from store247.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.247.63 (sim 0.799) — self-resonance: the crusher of enemies is named Abhimanyu for his fearlessness and fiery spirit.
+- 1.247.70 (sim 0.838) — self-resonance: Arjuna trains his son to equal himself in scripture and practice, and rejoices to behold him.
+- 1.247.85 (sim 0.843) — forward: the Pāṇḍavas' delight in their broad-chested sons, like children of the gods, closes the birth list.
+- 1.63.65 (sim 0.847) — cross-echo: Kuntī's sons begotten from Dharma, Marut and Indra, the divine-sire motif behind the śamī-fire simile.
+- 1.142.23 (sim 0.852) — cross-echo: Arjuna's preeminence in swiftness and grace even where weapon instruction was equal, the mastery he passes to his son.
+- [sambhava_1_149_61-78.md](sambhava_1_149_61-78.md) § Story Analysis (katha lex) — cross-echo: the sacrifice's second twin and both children's manufacture into fate-agents, answering this block's ritual-fire paternity.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.247.61–80)
 
 Range 1.247.61–80 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]

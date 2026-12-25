@@ -448,7 +448,14 @@ missing_sk=[10] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.123.13 (pierced stag and doe with five arrows) ↔ 1.63.59 (while hunting, he struck with an arrow a sage in deer-form engaged in union — the summary's version of this shot).
-- 1.123.15 (fallen, lamenting in human speech) ↔ 1.63.62 (cursed by the sage observing the deer-vow, Pāṇḍu avoided his wives — the fall's consequence).
-- 1.123.6–7 (lethargy shaken; palace abandoned for the chase) ↔ 1.1.131 (King Pāṇḍu, devoted to the hunt, dwelt in the forest — the frame's index entry).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.123.1 (sim 0.837) — self-resonance: Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth won by the might of his arms to Bhīṣma, to Satyavatī, and to his mother.
+- 1.123.6 (sim 0.842) — self-resonance: then, united with Kuntī and Mādrī, O bull among the Bharatas, Pāṇḍu shook off all lethargy and became a dweller in the forests.
+- 1.248.17 (sim 0.868) — cross-echo: Vaiśampāyana said: taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
+- 1.121.2 (sim 0.864) — cross-echo: Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows.
+- 1.162.19 (sim 0.860) — cross-echo: in this plight, whatever beneficial rites I am able to have performed for the Pāṇḍavas and Kuntī — let all of that be done with abundant wealth!
+- 1.134.81 (sim 0.858) — cross-echo: —be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.
+- 1.219.21 (sim 0.856) — cross-echo: by good fortune, O king, they are safe and honored by Drupada. Vaiśampāyana said: hearing those words of Vidura.

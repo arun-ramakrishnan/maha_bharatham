@@ -141,8 +141,12 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.71.23 ↔ 1.70.13** (earlier) — "sharer in our sacrificial portion" promised at the embassy's launch, granted at its close.
-- **1.71.23 ↔ 1.70.78** (earlier) — Śukra's verdict (fame undying, sacrifice-worthy) ratified word for word by the gods.
-- **1.71.21 ↔ 1.71.16** (same adhyāya) — the swift departure escapes the curse's speaker but not its sentence.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.71.21 (sim 0.872) — self-resonance: Vaiśaṃpāyana said: having spoken thus to Devayānī, Kaca, best of the twice-born and foremost of Brahmins, went swiftly to the abode of the lord of the thirty gods.
+- 1.71.22 (sim 0.821) — self-resonance: seeing him returned, the gods with Indra at their head paid honor to Bṛhaspati and addressed these words to Kaca.
+- 1.71.1 (sim 0.852) — lead-in: Vaiśampāyana said: when Kaca had completed his vow, been given leave by his preceptor, and was setting out for the abode of the thirty gods, Devayānī spoke these words to him.
+- 1.71.12 (sim 0.840) — lead-in: Kaca said: "'You ought not, O Devayānī, to urge me to an unlawful union; be gracious to me, O fair-browed and auspicious one, you who are even more venerable than my guru.'"
+- 1.70.16 (sim 0.856) — cross-echo: "'By good character, courtesy, sweetness, right conduct, and self-restraint — once Devayānī is pleased, you shall surely obtain that lore.'" Vaiśampāyana said: "'Saying "So be it," [he served].'"

@@ -447,12 +447,13 @@ Then the vision turns genealogical. The Sun's sons, Vivasvat's line, Manu the yo
 
 ### Embedding-confirmed resonances
 
-- 1.1.29–31 — the earlier invocation to the Primeval Person, echoed here in the cosmogonic vision.
-- 1.1.54 — the wheel of time, the image that frames the epic's age-cycles.
-- 1.1.60 — the Kuru lineage, the genealogical anchor of the whole epic.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
----
-
+- 1.1.46 (sim 0.819) — self-resonance: within which Egg was born the Grandsire, the one Sovereign Lord of creatures, Brahmā, the first lord of all that lives.
+- 1.1.44 (sim 0.813) — self-resonance: that they proclaim to be the great, divine originating cause at the dawn of the cosmic age, the first cause whence all proceeded.
+- 1.1.43 (sim 0.800) — self-resonance: in this universe devoid of splendor, bereft of light, enveloped on every side by darkness, the Grandsire arose in waters.
+- 1.2.392 (sim 0.817) — cross-echo: issuing from the chalice of Dvaipāyana's lips, immeasurable, meritorious, purifying, sin-destroying is this sacred lore of the Bhārata.
+- 1.115.31 (sim 0.828) — cross-echo: then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor.
 ### Pipeline Note
 
 Verses 41–44, 46–50, 51–52, 54–55, 56–58, 59–60 were concatenated in the DB (OCR marker-loss on pages 20–26); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 9–11. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

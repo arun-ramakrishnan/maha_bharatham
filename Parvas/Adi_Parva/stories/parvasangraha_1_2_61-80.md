@@ -321,13 +321,17 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 ### Recension Note
 War-book titles and numerals stand identically in KM and BORI CE. BORI CE's Udyoga–Bhīṣma–Droṇa–Karṇa–Śalya–Sauptika–Strī–Śānti–Anuśāsana sequence matches KM's order throughout; divergences are compressional (six-quarter musters folded) rather than doctrinal. 70's divine-eye grant and Gītā-naming appear in both; 78's *I*-marked colophon in the KM digitization is a copyist's flourish, not a verse-variant.
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.70 (the index's divine-eye grant, Gītā, and Bhīṣma's fall) ↔ 1.163.54 (Bhīṣma on the bed of arrows, water resolved) — the entry and the scene it indexes: the fall and the bed it leaves him on.
-- 1.2.71 (the index's slaying of Abhimanyu) ↔ 1.247.62 (Subhadrā brings forth the hero Abhimanyu) — the catalogue's death-entry and the birth-verse of the same boy.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.2.63 (sim 0.847) — self-resonance: "The legends of Sāvitrī, Vāmadeva, and Vainya [Pṛthu], the narrative of Jāmadagnya [Paraśurāma], and the sub-book of the sixteen kings."
+- 1.2.78 (sim 0.846) — self-resonance: "Then comes the Śāntiparva, wherein lies the instruction on royal duty; the sub-book declared as Āpaddharma [conduct in crisis], and thereafter Mokṣadharma."
+- 1.2.221 (sim 0.877) — forward-echo: "Where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counselor."
+- 1.2.282 (sim 0.863) — forward-echo: "Herein too is the death of Śalya at the hands of high-souled Dharmarāja, and the slaying of Śakuni right here by Sahadeva in battle."
+- 1.2.232 (sim 0.851) — forward-echo: "And the rejection by King Duryodhana of Kṛṣṇa, who was pleading for peace beneficial to both sides."
+- 1.2.112 (sim 0.847) — forward-echo: "The supreme narratives of Tapatī, Vasiṣṭha, and Aurva; then, accompanied by all his brothers, he proceeded toward the Pañcālas."
+- 1.64.1 (sim 0.852) — cross-echo: "(1) The episode of King Uparicara. (2) The account of the Indradhvaja festival. (3) The birth of Girikā and Uparicara's marriage to her. (4) While out hunting, the seed of Uparicara."
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; six-quarter verses kept whole; 78 colophon-mark flagged); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

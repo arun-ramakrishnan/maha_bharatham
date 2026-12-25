@@ -337,10 +337,14 @@ KM ch 78 ↔ BORI CE ch 79 (1.78.23 = BORI CE 1.79.19, with two [Kumbhakonam Vul
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.78.31 ↔ 1.79.24** — the two sons weighed: Pūru's "whatever you say to me, that word of yours I shall carry out" against Yadu the eldest, whose command was not obeyed and who, acting contrary to his father, is no son by the wise (sana_query).
-- **1.78.37 ↔ 1.69.48** — the transfer mechanism in the parallel telling: a royal sage, relying on the power of his austerity, transferred his old age into his high-souled son (sana_query).
-- **1.78.31 → 1.78.37** (within-file) — the plain vow and its fulfilment six verses later: straight speech first, then the crossing of age from father to son.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yadu/Kāvya entries added; pending re-verification.
+- 1.78.4 (sim 0.794) — lead-in: when a full thousand years have elapsed, I shall return your youth to you and take back my own affliction along with old age.
+- 1.78.19 (sim 0.801) — lead-in: Druhyu said: an old man cannot enjoy an elephant, a chariot, a horse, or a woman, and his speech breaks down; such old age I do not desire.
+- 1.78.26 (sim 0.824) — self-resonance: your offspring, O Anu, shall perish upon reaching youth, and you yourself shall become one who neglects the sacred fires.
+- 1.78.31 (sim 0.800) — self-resonance: Vaiśampāyana said: thus addressed, Pūru replied straightforwardly to his father: O great king, whatever you say to me, that word of yours I shall carry out.
+- 1.78.36 (sim 0.795) — self-resonance: Yayāti said: O Pūru, I am pleased with you, my child, and being pleased I grant you this boon: your subjects in your kingdom shall be enriched with every prosperity.
+- 1.134.81 (sim 0.839) — cross-echo: be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you.
+- 1.163.46 (sim 0.831) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?

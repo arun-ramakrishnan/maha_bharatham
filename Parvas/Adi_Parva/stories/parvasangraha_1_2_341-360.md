@@ -382,6 +382,14 @@ This stretch carries the batch's worst catalogue drift: the Sanskrit and English
 Deferred (server saturated during embed5); in-chapter textual parallels used instead, all members store verses in this range: 1.2.341–342 ↔ 1.2.360 (the invincible hero diminished twice — by his own son, then by his own bow); 1.2.355 ↔ 1.2.356 (the self-slaughter of the drinking-hall and the consent that refuses to overstep Time, consecutive verses); 1.2.357 ↔ 1.2.358 (despondency in the empty city, then the funeral rites that answer it).
 
 _Provenance: Parvasaṅgrahaparva 1.2.341–360 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). Drift at 353–355/359 recorded, not smoothed._
+**Embedding-confirmed resonances:**
+
+- 1.2.351 (sim 0.820) — self-resonance: Yudhiṣṭhira hears from Nārada of the great slaughter of the Vṛṣṇis, closing the Āśramavāsa summary.
+- 1.2.360 (sim 0.820) — self-resonance: Arjuna leads Dvāravatī's people, aged and children, away and witnesses the defeat of his bow in dire calamity.
+- 1.2.312 (sim 0.839) — lead-in: the preceding book's pairing of Sauptika and Aiṣīka and the Strīparva's profound pathos.
+- 1.2.392 (sim 0.825) — forward: the Bhārata issuing from Dvaipāyana's lips, immeasurable and sin-destroying.
+- [anukramanika_1_1_221-240.md](anukramanika_1_1_221-240.md) § Story Analysis (katha lex) — cross-echo: the catalogue carrying the war to its end and aftermath, as this batch does for its close.
+
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

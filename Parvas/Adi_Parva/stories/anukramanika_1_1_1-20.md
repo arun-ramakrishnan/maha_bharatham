@@ -450,14 +450,15 @@ The block is thus a triple frame: the epic as a *jaya* (victory-utterance) bless
 
 Verses 2–4, 8, 14–15 are KM-only † (omitted in BORI CE). The Kumbhakonam recension preserves the fuller theological overture and the narrator's credential; BORI CE opens leaner. The BORI CE collation for 1–5 is given in the edition's apparatus (1→1.1.0; 5→1.1.1 with line 1 KM-only).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.1.16–18 ↔ 1.3.1–10 — the snake-sacrifice frame (Janamejaya's sarpa-satra, where Sauti heard Vaiśampāyana recite) meets the satra frame again at Kurukṣetra: the beating of Saramā's guiltless son and her parting word — "an unforeseen terror shall come upon you" (1.3.9) — is the seed of the whole telling.
-- 1.1.16 ↔ 1.3.7–9 — the satra whose cause the frame verse anticipates: Saramā, wrathful, confronts the sacrifice where her son was beaten, and her curse is the summons that will bring Janamejaya's snake-sacrifice into being.
-- 1.1.16 ↔ 1.3.182 — wrath against Takṣaka made concrete at the Pauṣya close: "the king blazed with wrath against Takṣaka, kindled by the oblation of Uttaṅka's words" — the anger the snake-sacrifice of verse 16 will answer.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
----
-
+- 1.1.7 (sim 0.844) — self-resonance: having reached that hermitage, he addressed all those sages dwelling in the Naimiṣa forest: "Blessed am I today by your presence here."
+- 1.1.1 (sim 0.839) — self-resonance: having bowed unto Nārāyaṇa, and unto Nara the noblest of men, and likewise unto Goddess Sarasvatī and Vyāsa, let one thereafter recite the tale.
+- 1.1.5 (sim 0.836) — self-resonance: Ugraśravas, son of Romaharṣaṇa, the Sauti versed in the Purāṇas, in the Naimiṣa forest addressed those sages sitting in session.
+- 1.4.1 (sim 0.846) — cross-echo: that Paurāṇika bard, deeply schooled in the Purāṇas, stood with joined palms and addressed them: "I have recounted in full that sacred lore."
+- 1.240.16 (sim 0.845) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata.
 ### Pipeline Note
 
 Verses 6–15 were concatenated/garbled in the DB (OCR marker-loss on pages 6–10); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit (1.1.6–15). BORI CE mapping per the edition's apparatus. English from md spreads 1–4.

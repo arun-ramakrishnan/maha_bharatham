@@ -193,13 +193,13 @@ The Pāṇḍavas, now knowing Draupadī is their ordained wife, set out for Pa�
 - KM page-boundary caution: store cells 1.184.11 (EN contamination incl. 12), 1.184.13 (partial SK), 1.184.15 (duplicated SK), 1.184.16 (partial SK) — all quoted verbatim; EN taken from extract where store EN is contaminated.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** queried `helpers/sana_query.py` for distinctive phrases:
-  - "pa\u00f1ca te patayaḥ" → (no new cross-file pair self-verified beyond recorded set).
-  - "deham anyam gatāyāḥ" → (none found beyond this adhyāya).
-  Stated as found: none new.
-- Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
-- Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+### Embedding-confirmed resonances
 
-- S1 blockquote repair (2026-12-19): restored 1 verse blockquote(s) to store-verbatim via helpers/render_resync.py --apply and the shared story_quotes parser; documented printed readings preserved per Parvas/Adi_Parva/story_quote_exceptions.json.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+- 1.184.1 (sim 0.847) — self-resonance: "Vaiśampāyana said: While those high-souled Pāṇḍavas were dwelling in disguise, Vyāsa, the son of Satyavatī, came there to see them."
+- 1.184.6 (sim 0.842) — self-resonance: "Vyāsa said: 'In a penance grove there lived the daughter of a certain high-souled sage — slender-waisted, fair-hipped, with lovely brows, and endowed with every virtue.'"
+- 1.184.11 (sim 0.842) — self-resonance: "Then the Lord Īśāna, foremost of speakers, answered her, O Bharatas: 'Five husbands, O blessed maiden, shall be yours!'"
+- 1.115.31 (sim 0.880) — cross-echo: "Then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor."
+- 1.94.52 (sim 0.871) — cross-echo: "Vaiśampāyana said: Then, having washed his feet and laid aside the sage's roots and fruits at his pleasure, she spoke once more to him as he rested."
+- 1.214.43 (sim 0.866) — cross-echo: "Seeing that great wonder, he clasped the feet of Satyavatī's son and, serene of mind, addressed him: 'Nothing is astonishing in you, O supreme seer!'"

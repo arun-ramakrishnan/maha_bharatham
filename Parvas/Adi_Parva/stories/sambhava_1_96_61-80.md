@@ -421,10 +421,13 @@ Range 1.96.61–80 (2026-12-13, helpers/render_extract.py). No store repairs kno
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.96.72 (goddess-Śrī acclamation) ↔ 1.96.66 (back): the omen-hearing sages and the acclaiming citizens read the same arrival in two registers, augury and praise.
-- 1.96.67 (today crown-prince by omen) ↔ 1.96.1 (back): ‘time for his consecration’ perceived by Kaṇva — the birds now date what the sage foresaw.
-- 1.96.69 (onlookers praise the entering son) ↔ 1.96.75 (forward within range): acclaim at the gate becomes procession-like following within verses.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — entering principals entered; pending re-verification.
-Ādi echo/field repair (2026-12-19): paraphrased 8 flagged What-happens lines into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.96.51 (sim 0.872) — lead-in: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta."
+- 1.96.72 (sim 0.838) — self-resonance: "The citizens said: 'Like a goddess, like Śrī herself arrived in person, she shines before the throng — like Paulomī come down from Indra's heaven together with Jayanta!'"
+- 1.96.36 (sim 0.838) — lead-in: "'It destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.' Vaiśampāyana said: Hearing her son praised in righteousness by Kāśyapa."
+- 1.96.1 (sim 0.833) — lead-in: "Vaiśampāyana said: Beholding that boy and his superhuman deeds, that twice-born sage reflected, 'It is time for his consecration as crown prince.'"
+- 1.96.62 (sim 0.830) — self-resonance: "Thronged with such citizens, it resembled a second realm of Indra. In the very center of that city stood the royal palace."
+- 1.226.32 (sim 0.862) — cross-echo: "Surrounded by those heroes, the resplendent Mahārathas slowly entered the city of Hāstinapura. Hearing that the Pāṇḍavas had arrived, the citizens in eager curiosity gathered."

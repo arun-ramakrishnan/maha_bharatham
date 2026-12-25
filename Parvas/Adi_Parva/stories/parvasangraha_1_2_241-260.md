@@ -368,6 +368,16 @@ The batch mixes attested and Southern-only verses. Attested (BORI CE): 241 (1.2.
 
 Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.245 ↔ 1.2.246–247 — the dejection and its cure: Yudhiṣṭhira's army falls into supreme dejection (245) just as Vāsudeva dispels Pārtha's delusion-born despondency through liberation-showing arguments (246–247). 1.2.248 ↔ 1.2.250 — the rage and its instrument: Kṛṣṇa leaps from the chariot, whip in hand, to slay Bhīṣma (248); Arjuna, with Śikhaṇḍin placed at the fore, fells him from his chariot (250). 1.2.256 ↔ 1.2.257 — warrior and mount fall together: Bhagadatta, Indra's equal in combat (256), is laid to rest along with his elephant Supratīka by the diademed one (257). 1.2.257 ↔ 1.2.259 — the many against the one, answered by the one against the many: many great chariot-warriors slay Abhimanyu fighting alone (257), and the enraged Pārtha, having slaughtered seven akṣauhiṇīs, reaches Jayadratha (259).
 
+**Embedding-confirmed resonances:**
+
+- 1.2.241 (sim 0.839) — self-resonance: the enumeration of Rathas and Atirathas and the Ambā episode are counted as the fifth book.
+- 1.2.254 (sim 0.822) — self-resonance: the wondrous Droṇaparva, in which the mighty preceptor is consecrated to supreme command.
+- 1.2.259 (sim 0.842) — self-resonance: seven akṣauhiṇīs are slain, Jayadratha is slain, and Bhīma and Sātyaki act by Yudhiṣṭhira's command.
+- 1.2.78 (sim 0.830) — catalogue echo: the Śāntiparva's instruction on royal duty, conduct in crisis, and the law of liberation.
+- 1.2.392 (sim 0.819) — self-description echo: the immeasurable, purifying, sin-destroying narrative issuing from Dvaipāyana's lips.
+- 1.2.281 (sim 0.816) — catalogue echo: the sequence of battles and the destruction of the foremost Kurus.
+- [parvasangraha_1_2_41-60.md](parvasangraha_1_2_41-60.md) § Storyline (katha sim 0.849) — sibling-range echo: the catalogue begins naming itself with its own table of contents and summary.
+
 ### Pipeline note [Parvasaṅgrahaparva]
 
 Ādi echo/field repair (2026-12-19): paraphrased flagged What-happens lines (echo gate).

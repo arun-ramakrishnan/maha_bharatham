@@ -294,6 +294,15 @@ The extract flagged `missing_sk=[1]`: the OCR slice carries no Sanskrit for 1.20
 
 Store cell for 1.209.1: जन्यार्थमन्नं द्रपदेन राज्ञा विवाहहेतोरुपसंस्कृतं च। तदाप्रुवध्वं कृतसर्वकार्याः कृष्णा च त्रैतु चिरं न कार्यम् ॥ १ ॥
 
+**Embedding-confirmed resonances:**
+
+- 1.209.1 (sim 0.854) — self-resonance: the messenger says Drupada has prepared a feast for the bridegroom's party; come once the rites are done, and let Kṛṣṇā come too.
+- 1.209.2 (sim 0.796) — self-resonance: chariots adorned with golden lotuses and yoked with fine steeds await, fit for lords of the earth, to carry them to the Pañcāla king's palace.
+- 1.209.3 (sim 0.848) — self-resonance: sending the priest on ahead, the bulls of the Kurus set out on grand vehicles, with Kuntī and Kṛṣṇā riding together in one chariot.
+- 1.209.18 (sim 0.839) — self-resonance: Drupada's sons and the king with his chief ministers approach joyfully and deem Kuntī's sons truly of royal blood.
+- 1.203.34 (sim 0.839) — cross-echo: Kṛṣṇā takes up the white wedding garland and walks toward Kuntī's son with a proud, radiant smile.
+- 1.215.17 (sim 0.854) — cross-echo: Yudhiṣṭhira and Kṛṣṇā hold hands while the master of the Vedas leads them clockwise around the fire.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.209.1–18)
 
 Range 1.209.1–18 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[]

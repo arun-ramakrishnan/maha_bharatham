@@ -293,5 +293,14 @@ Probes (2): "उपपन्नमिदं मातस्त्वया य�
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- None found in top-k probes beyond self-matches (probe 1 returned 1.177.1's own cell; probe 2 returned noise and an apparatus-commentary hit only) — the Ekacakrā tribute-feast material is locally unique in parva 1's embedding space.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.177.1 (sim 0.881) — self-resonance: Yudhiṣṭhira said: rightly and deliberately, O mother, have you done this out of compassion for this distressed Brāhmaṇa.
+- 1.177.2 (sim 0.825) — self-resonance: surely this Bhīma will return after slaying the man-eating demon, since in every way you are filled with compassion for the Brāhmaṇa's sake.
+- 1.177.3 (sim 0.874) — self-resonance: yet this Brāhmaṇa must be instructed and bound carefully by pledge, so that the townsmen may not learn of this.
+- 1.177.6 (sim 0.824) — self-resonance: I shall deliver you from calamity along with your dear son, O Brāhmaṇa; do not fear that Rākṣasa — offer me as the tribute!
+- 1.177.7 (sim 0.828) — self-resonance: endeavor to have me fed just once here in your house, and then I shall offer myself to that dreadful Rākṣasa.
+- 1.177.9 (sim 0.834) — self-resonance: Vaiśampāyana said: addressed thus by Bhīma, O bull of the Bharatas, that Brāhmaṇa informed his friends and gave him finely prepared food.
+- 1.177.42 (sim 0.841) — forward: Bhīmasena — laughing all the while as he ate and then let go of the Rākṣasa — drank full jars of curds and hundreds upon hundreds of pots of ghee.

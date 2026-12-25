@@ -394,6 +394,15 @@ The parva continues into “exerting his strength” — the thread left by 1.25
 
 The Sanskrit is quoted verbatim from store251.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. The extract carries BORI CE offset markers at 1.251.3 (1.216.1); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.251.1 (sim 0.792) — self-resonance: the blessed, smoke-bannered fire-god thinks of Varuṇa, guardian of the world, wishing to see him.
+- 1.249.11 (sim 0.826) — prior-range echo: Arjuna and Kṛṣṇa are to ward off streams of water and creatures trying to flee from Khāṇḍava.
+- 1.203.18 (sim 0.830) — weapon echo: Arjuna stands beside the bow, immovable as a mountain, asking whether Brāhmaṇas may string it.
+- 1.203.23 (sim 0.827) — weapon echo: the resplendent Pāṇḍava walks clockwise around that bow and bows to the boon-giving Lord Īśāna.
+- 1.142.23 (sim 0.833) — cross-echo: through devotion to weapon-science Arjuna excelled even where instruction in arms was equal.
+- [khandavadaha_1_251_21-38.md](khandavadaha_1_251_21-38.md) § Storyline (katha sim 0.919) — adjacent-file forward: Arjuna exerts his strength with his two inexhaustible great quivers.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.251.1–20)
 
 Range 1.251.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

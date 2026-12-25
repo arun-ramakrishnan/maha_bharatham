@@ -296,8 +296,14 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.119.10 (boon of a hundred sons obtained) ↔ 1.115.13 (a hundred sons shall be born; born blind through mother's fault) — the quantity answering the defect prophesied a range-set earlier.
-- 1.119.20 (complete equality attained by withdrawing sight) ↔ 1.119.14 (folding cloth many times, bound her own eyes) — gesture and doctrine locking pair-in-range.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added Satyavatī and Kṛṣṇa Dvaipāyana/Vyāsa studies at 1.119.3 (Rule 4).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.119.1 (sim 0.837) — self-resonance: Bhīṣma said: this renowned lineage of ours, richly endowed with every virtue, has held paramount sovereignty on earth above all other kings.
+- 1.119.9 (sim 0.865) — self-resonance: Vaiśampāyana said: then Bhīṣma, grandsire of the Kurus, heard from brāhmaṇas concerning Gāndhārī, the daughter of Subala.
+- 1.119.21 (sim 0.862) — forward: gratifying all those elders through her conduct, wholly devoted to her husband, that woman of noble vows never even uttered the names of other men.
+- 1.114.2 (sim 0.887) — cross-echo: let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.
+- 1.109.7 (sim 0.876) — cross-echo: while the names of the kings were being proclaimed on all sides, they beheld Bhīṣma, the aged son of Śantanu, standing there all alone.
+- 1.115.31 (sim 0.875) — cross-echo: then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor.
+- 1.237.26 (sim 0.865) — cross-echo: on her he had begotten a son, the royal Babhruvāhana; beholding him, the Pāṇḍava addressed King Citravāhana, O monarch.

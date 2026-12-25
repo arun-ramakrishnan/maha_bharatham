@@ -172,11 +172,13 @@ The confrontation continues in 1.186.21–40: a fight, Aṅgāraparṇa's defeat
 - KM page-boundary caution: store cell 1.186.1 SK recovered from store (extract missing); cell 1.186.5 SK duplicated from cell 1; cell 1.186.15 EN carries † marker. Early-verse contamination watch satisfied (cells 1–5 checked; anomalies disclosed).
 - **bulk_judge 2026-12-14 (§8.2):** FAIL on first pass (founding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:** queried `helpers/sana_query.py` for distinctive phrases:
-  - "aśītibhiḥ lavaiḥ" → (no new cross-file pair self-verified beyond recorded set).
-  - "sapta-dhā samapadyata" → (none found beyond this adhyāya).
-  Stated as found: none new.
-- Gate: `.venv/bin/python3 helpers/story_check.py <file>` (POSITIONAL) → see run output.
-- Forbidden ops: no COVERAGE edits, git/stg, fresh/embed, katha/search rebuilds.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule5 themes verse-cited.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.186.2 (sim 0.840) — self-resonance: "Traveling day and night toward the city of Pāñcāla, they approached the world-river, the Gaṅgā Bhāgīrathī."
+- 1.186.4 (sim 0.834) — self-resonance: "Those tiger-like sons of Pāṇḍu reached the Gaṅgā. Raising a blazing firebrand, Dhanañjaya went ahead of them."
+- 1.186.5 (sim 0.830) — self-resonance: "The great chariot-warrior, both to give light and to guard them. There, in the lovely, secluded waters of the Gaṅgā, sporting with his women."
+- 1.186.59 (sim 0.828) — forward-echo: "'Tell me the cause, O Gandharva: why were we — all knowers of the Veda, virtuous, subduers of foes, traveling by night — assailed by you?'"
+- 1.248.17 (sim 0.868) — cross-echo: "Vaiśampāyana said: Taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends."
+- 1.96.51 (sim 0.864) — cross-echo: "Taking along the lotus-eyed boy who resembled an immortal, they came from the forest to the delightful city inhabited by Duṣyanta."

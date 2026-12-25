@@ -180,8 +180,14 @@ Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a189_1-20.txt` + `sto
 **KM page-boundary caution:** store cells 1.189.1–20 align with verse numbers; the BORI/Kumbhakonam placard at 1.189.3 is disclosed above.  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
-**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_189_1-20.md`.  
-Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.189.51 (sim 0.824) — forward-echo: "He brought that tiger among kings back to his capital together with Tapatī, O king, when the twelfth year had passed; thereupon the slayer of the Asuras."
+- 1.189.13 (sim 0.819) — self-resonance: "Then upon that noble mountain, having purified himself, with palms joined in reverence, desirous of propitiating the Sun, he stood upon the ground."
+- 1.134.36 (sim 0.867) — cross-echo: "'Though I wept, O noble lady, and repeatedly tried to hold him back, he could not restrain his own mind, bent as he was on making Destiny come true.' Hearing those words of hers, Kuntī."
+- 1.203.34 (sim 0.845) — cross-echo: "Swaying as it were with emotion even without wine, speaking as it were through her glances without words, took up the white wedding garland and walked toward Kuntī's son with a proud, radiant smile."
+- 1.2.221 (sim 0.840) — cross-echo: "Where the dull-witted, evil-minded Duryodhana chose the army, while Dhanañjaya chose the non-combatant Kṛṣṇa as his counselor."
+- 1.50.21 (sim 0.839) — cross-echo: "'Why do you wish to revive one bitten by me? I am that Takṣaka, O Brāhmaṇa — behold my wondrous might!'"
+- 1.95.1 (sim 0.838) — cross-echo: "Vaiśampāyana said: After Duṣyanta had departed having given his pledge, day by day the embryo of that great-souled king grew within the princess."

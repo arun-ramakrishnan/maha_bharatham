@@ -402,8 +402,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.201.1 (opening of this range) ↔ 1.201.20 (close of this range) — the range's own arc.
-- 1.201.1 ↔ 1.201.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.201.18 (sim 0.847) — self-resonance: "Akrūra, Sātyaki, the great-minded Uddhava, Kṛtavarman son of Hṛdika, Pṛthu, and Vipṛthu; Vidūratha, Kaṅka, Śaṅku with Gaveṣaṇa, Āśāvaha, Aniruddha, Samīka, and Sārimeja."
+- 1.201.20 (sim 0.833) — self-resonance: "The heroic Vātapati, Jhillī, Piṇḍāraka, and the valiant Uśīnara — these are proclaimed as the Vṛṣṇis."
+- 1.201.17 (sim 0.831) — self-resonance: "Saṅkarṣaṇa (Balarāma), Vāsudeva (Kṛṣṇa), the heroic son of Rukmiṇī (Pradyumna), Sāmba, Cārudeṣṇa, Pradyumna's son, and Gada."
+- 1.219.21 (sim 0.856) — cross-echo: "'By good fortune, O king, they are safe and honored by Drupada.'"
+- 1.246.17 (sim 0.849) — cross-echo: "She uttered many supreme blessings, full of spiritual potency; and the delighted Bhadrā replied to her, 'So be it!'"

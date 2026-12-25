@@ -452,7 +452,14 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.114.2 (a virtuous Brāhmaṇa invited to beget on Vicitravīrya's wives) ↔ 1.109.71 (Bhīṣma bestowed Ambikā and Ambālikā as wives upon Vicitravīrya by the prescribed rites — the wives whose field is now disputed).
-- 1.114.8 (fulfil dharma with these two at my command) ↔ 1.109.62 (the elder brother presented the valor-won maidens to his younger brother Vicitravīrya — the abduction that created this queenship).
-- 1.114.16–20 (her shy disclosure; "you have heard of King Vasu") ↔ 1.112.20 (Mother Satyavatī, addressed by her son, spoke again to Bhīṣma — the debate's previous turn, resumed here toward confession).
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.114.2 (sim 0.945) — self-resonance: "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya.' Vaiśaṃpāyana said: Hearing Bhīṣma's speech, which was united with both dharma and policy."
+- 1.114.1 (sim 0.879) — self-resonance: "Bhīṣma said: 'Once again, O mother, I shall declare to you a sure means for increasing the progeny of the Bharata lineage; listen to me as I speak it.'"
+- 1.114.3 (sim 0.873) — self-resonance: "Vaiśampāyana said: Hearing Bhīṣma's speech, which was united with both dharma and practical purpose, his mother Satyavatī addressed Bhīṣma once more."
+- 1.114.12 (sim 0.852) — self-resonance: "Act in such a way that neither our lineage nor dharma perishes, and that our well-wishers may be gladdened.' Bhīṣma said: 'You alone are the elder matriarch of this house.'"
+- 1.114.9 (sim 0.847) — self-resonance: "Bhīṣma said: 'Undoubtedly, O mother, the highest dharma has been proclaimed by you; yet you also know this solemn vow that abides in me. Neither for the sake of immortality nor for kingdom.'"
+- 1.114.55 (sim 0.842) — forward-echo: "So too, O Brahmarṣi, is Vicitravīrya my younger son. Just as Bhīṣma is his brother on the father's side, so are you on the mother's side."
+- 1.114.7 (sim 0.838) — self-resonance: "Here are his two queens, both daughters of the king of Kāśī, endowed with beauty and youth and eager for sons, O Bhārata. Recognizing this to be the highest duty for the continuation."

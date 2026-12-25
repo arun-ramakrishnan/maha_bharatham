@@ -370,6 +370,15 @@ This range is the dense heart of the Asura census. It moves in stages: the forty
 
 KM ch 66 ↔ BORI CE ch 59. Store print artifacts quoted verbatim (1.66.30 *असङ्ोेयाः*). Not corrected.
 
+**Embedding-confirmed resonances:**
+
+- 1.66.21 (sim 0.819) — self-resonance: Mahākāla, the illustrious attendant of Rudra, and forty sons of Danu famed everywhere.
+- 1.66.26 (sim 0.822) — self-resonance: Nicandra, Nikumbha, Kupaṭa, Kapaṭa, Śarabha, Śalabha, Sūrya and Candramas are celebrated as Dānavas in Danu's lineage.
+- 1.66.28 (sim 0.815) — self-resonance: ten renowned, spirited, mighty sons of Danu became founders of famous dynasties.
+- 1.66.33 (sim 0.834) — self-resonance: Danāyu had four sons, bulls among the Asuras — Vikṣara, Bala, Vīra, and the great Asura Vṛtra.
+- 1.66.34 (sim 0.815) — self-resonance: the sons of Kālā, strikers like Time itself, famed for great prowess as tormentors of foes among the Dānavas.
+- 1.67.21 (sim 0.829) — catalogue echo: Dhara's sons Draviṇa and Hutahavyavaha, Āpa's Vaitaṇḍya, Śrama, Śānta and Muni, and Dhruva's son Kāla, impeller of the worlds.
+
 ### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.66.21–40)
 
 No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). The OCR text was absent for 1.66.31; its Sanskrit blockquote is the store cell.

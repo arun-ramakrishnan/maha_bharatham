@@ -358,14 +358,15 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 ### Recension Note
 The coda-block (81–85) stands in both recensions (BORI CE 1.2.67–71); KM's seconds halves at 83 (Kaṃsa) and 86 (second-pass opening) are Southern fullness. The recap-block (86–100) is KM's own composition: BORI keeps scattered parallels (88 → 1.2.37; 89-l2 → 1.2.38; 90 → 1.2.72–73; 92 → 1.2.74–75; 93 → 1.2.75–76; 94 → 1.2.76–77; 97 → 1.2.78 verbatim; 98 → 1.2.79; 99 → 1.2.80; 100 → 1.2.81) but no continuous recap — BORI omits 87, 91, 96 outright and relocates the rest. Spurious alignments flagged inline (86, 89-Maya).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- 1.2.84 (the hundred sub-books sealed) ↔ 1.2.85 (eighteen books duly told at Naimiṣa) — consecutive seal-verses: the count sealing the count.
-- 1.2.89 (Subhadrā seized, dowry fetched) ↔ 1.247.62 (Subhadrā brings forth the hero Abhimanyu) — the abduction entered in the index and the birth it yields.
-- 1.2.97 (the Vasus reborn in Bhāgīrathī) ↔ 1.2.98 (Bhīṣma born of pooled fiery portions) — adjacent birth-verses: the river's womb and the fire's confluence.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
----
-
+- 1.2.86 (sim 0.875) — self-resonance: herein is declared this summary of the Bhārata, the Parvasaṅgraha alongside the Anukramaṇī; the Pauṣya, Pauloma, Āstīka, and the primal Aṃśāvataraṇa, descent of divine portions.
+- 1.2.83 (sim 0.853) — self-resonance: thereafter comes the Harivaṃśa sub-book, the Purāṇa designated as the Khila supplement, the Viṣṇuparva — the childhood deeds of Viṣṇu and likewise the slaying of Kaṃsa.
+- 1.2.63 (sim 0.865) — lead-in: the legends of Sāvitrī, Vāmadeva, and Vainya Pṛthu, the narrative of Jāmadagnya Paraśurāma, and the sub-book of the sixteen kings.
+- 1.2.106 (sim 0.857) — cross-echo: right there too are celebrated the slaying of Hiḍimba by mighty Bhīma and the birth of Ghaṭotkaca.
+- 1.64.1 (sim 0.856) — cross-echo: Vaiśampāyana said: thus in many ways was the history of the Kurus recounted.
 ### Pipeline note
 
 Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; six-quarter 89 and syncopated 91 kept whole; recension tags from source); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.

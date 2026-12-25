@@ -154,11 +154,14 @@ KM ch 79 ↔ BORI CE ch 80: no BORI CE divergence placards in this range. Store 
 
 missing_sk=[41] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[41] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.79.43 ↔ 1.63.8** — "from Yadu came the Yādavas, and from Pūru the Pauravas": the same five-son genealogy stated earlier in compact form (sana_query).
-- **1.79.42 ↔ 1.63.6** — "Yayāti had two wives: Devayānī … and Śarmiṣṭhā": the paired wives who depart together here are introduced as a pair there (sana_query).
-- **1.79.44 ↔ 1.1.60** — "from them sprang this lineage of the Kurus … and those of the Yadus and of Bharata": the Paurava line's thousand-year mandate echoes the epic's opening lineage claim (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — wives + four-sons entries added; pending re-verification.
-Ādi echo/field repair (2026-12-19): paraphrased 1 flagged What-happens line(s) into distinct restatements.
+- 1.79.20 (sim 0.854) — lead-in: how, O lord, can you pass over Yadu — your eldest son, the grandson of Śukra and child of Devayānī — and bestow the kingdom upon Pūru?
+- 1.79.39 (sim 0.864) — lead-in: Vaiśampāyana said: thus addressed by the pleased citizens and countryfolk, Nahuṣa's son thereupon consecrated his own son Pūru in his kingdom.
+- 1.79.41 (sim 0.910) — self-resonance: having bestowed the kingdom upon Pūru, that king, consecrated for forest life, departed from the city together with Brāhmaṇas and ascetics.
+- 1.79.42 (sim 0.844) — self-resonance: accompanied by Devayānī and Śarmiṣṭhā, O Bhārata, the king performed supreme austerity in the forest together with his wives.
+- 1.79.44 (sim 0.861) — self-resonance: from Pūru sprang the Paurava lineage, in which you have been born, O lord of earth, self-controlled, to rule this kingdom for a thousand years.
+- 1.80.14 (sim 0.859) — cross-echo: having settled his sons headed by Yadu in the outlying borderlands, that king lived long in the forest subsisting on fruits and roots.
+- 1.131.17 (sim 0.865) — cross-echo: for all of them, O lord of the earth, Dhṛtarāṣṭra in due time carefully selected suitable brides and had them wedded according to proper rite, O king.

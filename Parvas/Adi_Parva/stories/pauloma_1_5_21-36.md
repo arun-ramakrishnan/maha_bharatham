@@ -383,6 +383,16 @@ BORI CE maps KM 21–36 onto CE 1.5.17–32 with several KM-only † units (nota
 - 1.5.31 ↔ 1.5.32 — the dilemma in parallel: "if I speak the truth, a curse from the foremost knower of Brahman" (31); "if I utter falsehood, I shall surely fall into the hells" (32) — two duties, equal ruin.
 - 1.5.33 ↔ 1.5.34 — the concession and its reversal: "this Pulomā was indeed chosen by you first" conceded (33), then out-ranked — her father "did not give her unto you, out of desire for a nobler bridegroom" (34) — the fact kept, its meaning re-scoped.
 
+**Embedding-confirmed resonances:**
+
+- 1.5.21 (sim 0.819) — self-resonance: the Rākṣasa sees his opportunity, resolves to carry her off, and beholds the blazing Jātavedas in the fire-sanctuary.
+- 1.5.22 (sim 0.837) — self-resonance: he asks the blazing Purifier, by cosmic truth, whose wife the woman is.
+- 1.5.29 (sim 0.810) — self-resonance: he declares that his former wife was carried off by Bhṛgu, a doer of falsehood, and demands the truth.
+- 1.5.31 (sim 0.795) — self-resonance: the Seven-Flamed One is distressed, for speaking the truth will bring a curse from that knower of Brahman.
+- 1.5.32 (sim 0.869) — self-resonance: “Yet if I utter falsehood, I shall surely fall into the hells!” — fearful of untruth and Bhṛgu's curse, he speaks slowly.
+- 1.7.31 (sim 0.838) — forward: Agni received that curse from Bhṛgu of old, the ancient history born of his curse.
+- [pauloma_1_7_1-20.md](pauloma_1_7_1-20.md) § Storyline (katha sim 0.891) — forward: cursed by Bhṛgu, Agni answers in kind, defending himself by the law of witnesshood and truthful testimony.
+
 ---
 
 ### Pipeline Note

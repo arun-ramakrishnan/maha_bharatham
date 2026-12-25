@@ -467,12 +467,15 @@ The block closes with the work's moral and textual architecture. The exemplars a
 
 ### Embedding-confirmed resonances
 
-- 1.1.69 ↔ 1.1.39 — the composition formula repeated: "having divided the eternal Veda through austerity and celibate discipline... the son of Satyavatī composed this holy chronicle" (1.1.39) returns at 69 with tapas and brahmacarya named.
-- 1.1.74–75 ↔ 1.1.16–18 — the frame's recitation given its mechanism: the sarpa-satra where "Vaiśampāyana recited in proper order" (1.1.16–18) is here explained — Janamejaya's question, the Brāhmaṇas' thousandfold asking, and Vyāsa's command to Vaiśampāyana (74–75).
-- 1.1.76 ↔ 1.1.60 — the Kuru lineage's two ends: from the sons of Sahasrajyoti "sprang this lineage of the Kurus, and those of the Yadus and of Bharata" (1.1.60) — the expansion Dvaipāyana recounts in detail at 76.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
----
-
+- 1.1.1 (sim 0.845) — self-resonance: having bowed unto Nārāyaṇa, and unto Nara the noblest of men, and likewise unto Goddess Sarasvatī and Vyāsa, let one thereafter proceed.
+- 1.1.13 (sim 0.840) — self-resonance: whence do you arrive, O Sauti, and where has this time been passed by you?
+- 1.1.32 (sim 0.844) — self-resonance: I shall expound the sacred doctrine of that high-souled great sage Vyāsa of wondrous deeds.
+- 1.1.39 (sim 0.850) — self-resonance: having divided the eternal Veda through austerity and celibate discipline.
+- 1.1.77 (sim 0.858) — self-resonance: the Blessed Sage likewise proclaimed the supreme majesty of Vāsudeva, the truthfulness of the Pāṇḍavas.
+- 1.1.122 (sim 0.839) — forward: this introductory Anukramaṇikā chapter, summarizing the events of all the Parvas, Dvaipāyana first taught.
+- 1.2.254 (sim 0.867) — cross-echo: next is recited the wondrous Droṇaparva, rich in manifold episodes, wherein the mighty preceptor.
 ### Pipeline Note
 
 Verses 62–65, 67–70, 72–75, 77–80 were concatenated in the DB (OCR marker-loss on pages 28–34); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 12–16. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

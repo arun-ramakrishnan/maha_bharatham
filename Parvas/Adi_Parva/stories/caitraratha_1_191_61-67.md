@@ -179,7 +179,12 @@ Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR a
 - Store contamination: 1.191.66 cell appends 1.191.67 (_†_); 1.191.62 cell carries partial Devanāgarī. Disclosed in Recension Note.
 - **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
-  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The conversion formula (Kṣatriya strength → Brahma-splendor strength; austerity as supreme strength) is local to this adhyāya. (The forbearance theme echoes 1.190.8–10 and 1.191.36, but no verbatim repetition.)
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): added verse citations to themes.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.191.62 (sim 0.869) — self-resonance: "Beholding that great wonder born of Brahma-splendor, Viśvāmitra, disgusted with Kṣatriya-hood, spoke these words: 'Fie upon Kṣatriya strength! The strength of Brahmins is true strength!'"
+- 1.191.66 (sim 0.858) — self-resonance: "blazing with energy, he heated all the worlds and attained Brahminhood; and Kauśika then drank Soma together with Indra. Thus that royal sage became a Brahmarṣi."
+- 1.191.52 (sim 0.865) — lead-in: "— screaming and distraught with terror, found no protector. Seeing this, Viśvāmitra, overcome with wrath, filled heaven and earth — and rained showers of arrows."
+- 1.192.2 (sim 0.856) — cross-echo: "Tell too of Vasiṣṭha's greatness and the Brāhmaṇahood of that sage of Brahman-splendor, as well as the greatness of Viśvāmitra and of high-souled Kṣatriya turned sage."
+- 1.1.97 (sim 0.856) — cross-echo: Brahmā said: "Even above Vasiṣṭha, bull among sages and preeminent in austerity, I deem you the most exalted, because of your penance and Brahminhood attained."

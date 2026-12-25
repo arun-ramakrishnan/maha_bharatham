@@ -373,8 +373,12 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (2 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.70.68 ↔ 1.70.36** (same adhyāya) — Kaca torn from the wolves' bodies, now born from the guru's belly: two emergences, two births.
-- **1.70.74 ↔ 1.70.56** (same adhyāya) — brahmahatyā invoked as threat becomes brahmahatyā legislated as penalty for surā.
-- **1.70.80 ↔ 1.70.20** (same adhyāya) — the thousand years requested in the petition are exactly the thousand years served.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.70.62 (sim 0.930) — self-resonance: "'By the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya. While you stand here, how could Brāhmī māyā or Āsurī māyā ever prevail over you?'"
+- 1.70.67 (sim 0.881) — self-resonance: "'Becoming my son and emerging from my body, O dear one, bring me back to life as one brought to life by me; having received the lore from your preceptor and become learned, keep a righteous [course].'"
+- 1.70.63 (sim 0.870) — self-resonance: "'What favor can I do for you today, my child? Kaca's life can come only through my death; save by splitting open my belly, Kaca — now inside me — cannot be seen, O Devayānī!'"
+- 1.70.58 (sim 0.892) — lead-in: "And Kaca too, O king, that great-souled and noble one, regaining consciousness by the power of the lore, yet fearful of his preceptor when summoned by the vidyā, spoke softly from within [his belly]."
+- 1.70.59 (sim 0.874) — lead-in: "'Be gracious to me, O revered one! I am Kaca; I salute you. Look upon me as you would upon a deeply cherished son.'" Vaiśampāyana said: "'[Śukra] spoke to him: "By what path were [you born]?"'"

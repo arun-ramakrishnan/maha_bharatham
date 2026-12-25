@@ -350,6 +350,16 @@ KM **1.3.21** expands the opening before BORI CE **1.3.19**; the CE mapping for 
 - 1.3.30 ↔ 1.3.31 — the name and the promise: "you shall indeed be known by the name Uddālaka" for bursting the dike (30) is followed at once by "all the Vedas shall shine forth spontaneously unto you" (31) — the deed rewarded twice over.
 - 1.3.35 ↔ 1.3.39 — the repeated puzzle: the guru finds him plump and asks how he sustains himself (35), takes all his alms, finds him plump again and asks again (39) — the same question returns as the test tightens.
 
+**Embedding-confirmed resonances:**
+
+- 1.3.21 (sim 0.824) — self-resonance: the sage Āpoda Dhaumya has three disciples, Upamanyu, Āruṇi and Baida.
+- 1.3.22 (sim 0.836) — self-resonance: he sends Āruṇi of Pañcāla to mend the breach in the field-dike.
+- 1.3.29 (sim 0.826) — self-resonance: Āruṇi reports that he lay down inside the dike to block the irrepressible outflowing water.
+- 1.3.30 (sim 0.831) — self-resonance: the preceptor names him Uddālaka because he rose by bursting open the field-dike.
+- 1.3.33 (sim 0.829) — self-resonance: Dhaumya next sends his disciple Upamanyu to tend the cattle.
+- 1.3.39 (sim 0.829) — self-resonance: seeing Upamanyu still plump after taking all his alms, the preceptor questions him.
+- [poushya_1_3_41-60.md](poushya_1_3_41-60.md) § Story Analysis (katha sim 0.880) — forward: the escalating prohibitions Upamanyu's alms-answer provokes next.
+
 ---
 
 ### Pipeline note

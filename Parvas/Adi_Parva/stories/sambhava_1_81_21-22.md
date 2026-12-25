@@ -125,8 +125,14 @@ KM ch 81 ↔ BORI CE ch 82: no BORI CE divergence placards in this range. Store 
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.81.21 ↔ 1.84.22** — compassion for all beings listed among austerity, charity, serenity, self-restraint: virtues that perish through pride-darkness (sana_query).
-- **1.81.22 ↔ 1.248.11** — a wise man's speech ever gracious: no improper, untruthful, or displeasing word ever issues (sana_query).
-- **1.81.21–22 ↔ 1.73.24** (within-doctrine) — sweet speech set against the mouth's harsh words that pierce vital spots (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.81.3 (sim 0.818) — lead-in: once that noblest of monarchs, Yayāti, went to wait upon Śakra; and at the close of their converse there, the lord of earth was questioned by Śakra.
+- 1.81.21 (sim 0.891) — self-resonance: no captivating charm like this exists in all the three worlds: compassion, amity toward all beings, generosity, and sweet speech.
+- 1.81.22 (sim 0.823) — self-resonance: therefore soothing words must always be spoken, and harsh speech never anywhere; one should honor those worthy of reverence, give freely, and never be harsh.
+- 1.87.7 (sim 0.851) — cross-echo: Yayāti said: because neither in speech nor in heart have you ever disdained noble supplicants, O lord of men, therefore infinite worlds rest ready for you.
+- 1.78.32 (sim 0.849) — cross-echo: the command of a guru is sacred, heaven-bestowing, and life-giving for men; it was through the grace of his guru that Indra of a hundred sacrifices.
+- 1.23.27 (sim 0.841) — cross-echo: therefore be not wrathful! Show supreme compassion unto the world.
+- 1.80.12 (sim 0.841) — cross-echo: Vaiśampāyana said: come, I shall narrate to you the later story of Yayāti, sacred in its import both in heaven and on earth, and destroyer of all sins.

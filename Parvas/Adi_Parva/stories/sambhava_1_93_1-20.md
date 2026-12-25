@@ -415,10 +415,12 @@ Range 1.93.1–20 (2026-12-13, helpers/render_extract.py). No store repairs know
 Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.93.3 (Wind carries the garment; sport before the sage) ↔ 1.180.3 / 1.140.38: ‘wind swept her garment; seeing her unclothed, the sage desired her’ — the later tellings rerun this stratagem, garment-theft as seduction mechanism.
-- 1.93.19–20 (birds protect the infant; Kaṇva finds her) ↔ 1.93.26 (forward): ‘because surrounded by birds in the lonely forest, I named her Śakuntalā’ — the naming verse completes what this range sets up.
-- 1.93.20 (forest full of birds at the hermitage edge) ↔ 1.91.20: Duṣyanta's hermitage-forest ‘full of joyous birds’ — the same bird-populated threshold guards both arrival and abandonment.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Śakra/Wind/birds entries added; pending re-verification.
-Ādi echo/field repair (2026-12-19): paraphrased 11 flagged What-happens lines into distinct restatements.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.93.1 (sim 0.848) — self-resonance: Kaṇva said: "Thus addressed by her, Śakra instructed the ever-moving Wind; and at the appointed time Menakā set out together with Vāyu."
+- 1.93.2 (sim 0.844) — self-resonance: then the fair-hipped, timid Menakā beheld Viśvāmitra in the hermitage, his sins burned away by austerity, deeply engaged in penance.
+- 1.93.4 (sim 0.831) — self-resonance: hurriedly she darted toward the ground, eager to catch that garment, chiding the Wind-god as it were in bashfulness, that fair-complexioned lady — even as that royal sage, equal to fi[re]...
+- 1.93.14 (sim 0.828) — self-resonance: saying, "'It is not yet right to leave,'" Menakā, having bathed after her season, went to the side of the sage overcome by passionate desire.
+- 1.240.16 (sim 0.856) — cross-echo: Vaiśampāyana said: he recounted to them those tales of his visits to sacred tīrthas, mountains, rivers, and forests, O Bhārata. Hearing those sacred tales of dharma, the delighted Vṛṣṇis [listened].

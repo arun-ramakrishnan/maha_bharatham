@@ -260,9 +260,14 @@ KM ch 87 ↔ BORI CE ch 88 (1.87.43 = BORI CE 1.88.19). Store print artifacts qu
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.87.47 ↔ 1.216.10** — "The entire earth conquered by your mighty husbands… make it over to the brāhmaṇas": earth won, then given (sana_query).
-- **1.87.48 ↔ 1.61.41** — "earth became as if it had six suns through the Pāṇḍavas of truthful valor": truth as world-lighting firmness (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Pratardana entry added; pending re-verification.
+- 1.87.7 (sim 0.835) — lead-in: Yayāti said: because neither in speech nor in heart have you ever disdained noble supplicants, O lord of men, therefore infinite worlds rest ready for you.
+- 1.87.9 (sim 0.837) — lead-in: Yayāti said: just as you possess Indra-like majesty and yours are indeed infinite worlds, O lord of men, even so I take no delight today in a realm.
+- 1.87.40 (sim 0.834) — lead-in: Yayāti said: whatever wealth he ever acquired, he gave away to every supplicant; therefore this son of Uśīnara, Śibi, stands foremost among you all.
+- 1.87.41 (sim 0.841) — self-resonance: charity, austerity, Truth, and Dharma too, moral modesty, splendour, forbearance, gentleness, and the will to cherish all.
+- 1.87.45 (sim 0.861) — forward: Yayāti said: I am Yayāti, son of Nahuṣa and father of Pūru; once I was universal sovereign on earth. To my own kin I disclose this hidden truth openly.
+- 1.69.35 (sim 0.854) — cross-echo: while Yayāti, son of Nahuṣa, became a universal emperor of true valor; he protected the earth and worshipped with many sacrifices.
+- 1.103.33 (sim 0.851) — cross-echo: that wise King Śantanu, equal in splendor to the king of the gods, became esteemed by the entire world as a speaker of truth.

@@ -298,8 +298,12 @@ missing_sk=[11] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.141.10 (only between those whose wealth is equal and learning equal can friendship exist) ↔ 1.141.6 (friendships grow worn out; mine was bound by mutual utility) — equality doctrine and decay doctrine stated as one law.
-- 1.141.73 (desire tears it apart, or anger sunders it — in Droṇa's later retelling) ↔ 1.141.7 — Drupada's doctrine quoted back verbatim at Bhīṣma's court.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: ajatasatru.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.141.1 (sim 0.914) — self-resonance: "Vaiśampāyana said: approaching Drupada, the Bharadvāja's son addressed the king: 'Know me, O friend! I am your friend, come here out of affection; I am a former friend of yours — addressed [with affection?]'.'"
+- 1.141.2 (sim 0.833) — self-resonance: "addressed with affection by the Pāñcāla king, [Droṇa] could not endure his words."
+- 1.141.6 (sim 0.832) — self-resonance: "'But friendships are worn away by time, and mutual utility. There is no ageless friendship — so it is said by the wise.'"
+- 1.219.21 (sim 0.866) — cross-echo: "'safe and honored, O Drupada, by Vidura, the king [said?]... conceal your demeanor,' exclaimed [the king]."
+- 1.237.26 (sim 0.853) — cross-echo: "'On her [Citrapriya?] he had begotten a son, the royal Babhruvāhana; beholding him, the Pāṇḍava addressed King Citravāhana... Accept Babhruvāhana as the bride-price for Citrāṅgadā [?].'"

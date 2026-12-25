@@ -369,10 +369,14 @@ KM ch 77 ↔ BORI CE ch 78 (1.77.44 = BORI CE 1.78.21, flagged Kumbhakonam Vulga
 
 missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.77.55 ↔ 1.128.42** — the begged fertile season: the custom that when the season arrived women did not forsake their husbands, which Śvetaketu will interrogate (sana_query).
-- **1.77.55–56 ↔ 1.65.6** — union strictly in the fertile season, never out of lust nor out of season: the regulated *ṛtu* behind the embryo-slayer plea (sana_query).
-- **1.77.50 ↔ 1.1.225** — dharma transgressed: Droṇa beheaded having transgressed dharma, the Mahābhārata's other great boundary-killing (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): PASS with nit — grouping note added in fix pass.
+- 1.77.3 (sim 0.828) — lead-in: as rain-clouds are to crops and nectar is to the gods, even so has Śarmiṣṭhā, daughter of Vṛṣaparvan, become for me.
+- 1.77.26 (sim 0.850) — lead-in: Vaiśampāyana said: having thus questioned the king, she proceeded to question the boys.
+- 1.77.32 (sim 0.867) — lead-in: Vaiśampāyana said: having spoken thus, all together they approached the king; but the king did not welcome them there in Devayānī's presence.
+- 1.77.36 (sim 0.833) — lead-in: and having understood the truth of the matter, the queen spoke thus to Śarmiṣṭhā: you told me, some sage visits me!
+- 1.77.43 (sim 0.831) — self-resonance: Vaiśampāyana said: hearing those words of hers, Devayānī spoke thus to Yayāti: sport here at your pleasure with Queen Śarmiṣṭhā!
+- 1.77.44 (sim 0.866) — self-resonance: O King, I shall not dwell here from this day onward, for you have done what is hateful to me! So saying, Devayānī blazed fiercely with wrath.
+- 1.77.50 (sim 0.848) — self-resonance: Devayānī said: dharma has been conquered by adharma, and high and low have been inverted! I have been overstepped by Śarmiṣṭhā, the daughter of Vṛṣaparvan.

@@ -424,11 +424,14 @@ Range 1.87.1–20 (2026-12-13, helpers/render_extract.py). Store repair landed b
 Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
 Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
 
-**Embedding-confirmed resonances:**
-- 1.87.12–13 (five golden chariots, fire-tongues) ↔ 1.202.9: five elephant-forms 'like sacred fires veiled in ashes' — the fivefold fiery apparition recurs as a vision-form.
-- 1.87.12 ↔ 1.247.38: a thousand golden chariots with bell-garlands — the golden chariot as heaven's vehicle class.
-- 1.87.3 (purchase for a blade of grass) ↔ 1.86.12: the pratigraha refusal it tries to circumvent, stated one chapter earlier.
+### Embedding-confirmed resonances
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yayāti/Brahmā entries added; pending re-verification.
-Ādi echo/field repair (2026-12-19): paraphrased 2 flagged What-happens lines into distinct restatements.
-Bulk-judge fix (2026-12-23): added Aṣṭaka study (1.87.10, 1.87.12).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.87.13 (sim 0.875) — self-resonance: "Yayāti said: 'These five golden chariots will bear you all aloft; poised on high, they blaze forth like tongues of fire.'"
+- 1.87.7 (sim 0.848) — self-resonance: "Yayāti said: 'Because neither in speech nor in heart have you ever disdained noble supplicants, O lord of men, therefore infinite worlds rest ready for you in heaven.'"
+- 1.87.48 (sim 0.846) — forward-echo: "'By my Truth stand firm both heaven and earth, and by it fire blazes among mortals; never have I uttered a word in vain, for the virtuous ever revere Truth.'"
+- 1.87.21 (sim 0.834) — forward-echo: "Recognizing her heaven-dwelling father who had arrived there, she bowed before him then; thereupon Vasumanas questioned his ascetic mother."
+- 1.87.1 (sim 0.832) — self-resonance: "Vasumanas said: 'I ask you, O lord of men — I am Vasumanas, son of Oṣadaśva — whether I have a world renowned in heaven or in the mid-region, O great-souled one.'"
+- 1.87.3 (sim 0.829) — self-resonance: "Vasumanas said: 'Those very worlds I give to you — fall not into the abyss! Let whatever worlds are mine become yours.'"
+- 1.134.81 (sim 0.853) — cross-echo: "'Be cremated, well and modestly covered; do me this favor, O noble sister! Be ever vigilant over the boys, as I have besought you; beyond this, I see no other counsel to leave for you.'"

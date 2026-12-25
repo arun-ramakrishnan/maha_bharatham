@@ -287,8 +287,12 @@ missing_sk=[10, 19] is a slice-marker gap only; store cells are complete and are
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.115.12 (strength of ten thousand elephants) ↔ 1.176.20 (Bhīma's arm-strength equal to ten thousand elephants — the same measure later carried by the blind king's nephew).
-- 1.115.13 (through his mother's fault, born blind; a hundred sons) ↔ 1.115.14 (a blind man is not a fitting king for Kurus) — defect and verdict, within-range frame.
+### Embedding-confirmed resonances
 
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
 
+- 1.115.19 (sim 0.832) — self-resonance: once again, having spoken to and instructed her daughter-in-law, that queen Satyā (Satyavatī) invoked the sage just as before, O scorcher of foes. Summoning Ambālikā, Satyavatī appointed [him to her].
+- 1.115.31 (sim 0.868) — cross-echo: then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor, unto whom were born the five Pāṇḍavas, wielders of mighty bows.
+- 1.94.46 (sim 0.854) — cross-echo: then, when a brief while had passed, Kaṇva too returned to the hermitage; and Śakuntalā, overcome with bashfulness, did not go forward to meet her father. Apprehensive, she slowly approached [him].
+- 1.121.6 (sim 0.850) — cross-echo: proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun, he stood in the royal assembly like a second Purandara.
+- 1.95.34 (sim 0.848) — cross-echo: he was endowed with valor, vital luster, and physical might; yet still Duṣyanta sent no summons for his queen or his son. Seeing Śakuntalā with her limbs overcome by pallor.

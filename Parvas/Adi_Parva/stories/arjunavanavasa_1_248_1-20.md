@@ -369,6 +369,15 @@ Inside Khāṇḍava, beauty and danger are surveyed before a radiant Brahmin ar
 
 The Sanskrit is quoted verbatim from store248.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.248.1 (sim 0.828) — self-resonance: dwelling at Indraprastha, they subdued monarchs at Dhṛtarāṣṭra's and Bhīṣma's command.
+- 1.248.17 (sim 0.870) — self-resonance: taking leave of Dharmarāja, Pārtha and Govinda depart surrounded by friends.
+- 1.248.18 (sim 0.850) — self-resonance: sporting in Khāṇḍavaprastha's groves, Mādhava beholds the blossom-bordered Yamunā.
+- 1.247.7 (sim 0.840) — lead-in: Arjuna's arrival at Indraprastha and Keśava's counsel to journey to Khāṇḍavaprastha.
+- 1.227.82 (sim 0.841) — cross-echo: Indraprastha shining like Triviṣṭapa, fashioned by Viśvakarman with every excellence.
+- 1.253.1 (sim 0.833) — forward: Bībhatsu checking Indra's downpour with arrows above Khāṇḍava, the mission this outing precedes.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.248.1–20)
 
 Range 1.248.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

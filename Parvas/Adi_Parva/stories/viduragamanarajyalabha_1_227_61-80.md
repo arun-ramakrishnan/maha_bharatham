@@ -411,6 +411,14 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.227.61 (opening of this range) ↔ 1.227.80 (close of this range) — the range's own arc.
-- 1.227.61 ↔ 1.227.61 — internal echo within Vidurāgamanarājyalābhaparva.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.227.82 (sim 0.851) — forward-echo: "Thus did Indraprastha shine like Triviṣṭapa (heaven), a city endowed with every excellence and fashioned by Viśvakarman. Then Yudhiṣṭhira, son of Kuntī and sovereign of the Kauravas, entered it."
+- 1.227.53 (sim 0.843) — lead-in: "Began to adorn that city as though it had descended from heaven. Then Vāsudeva, Lord of the universe, called Vāsava (Indra) to mind. Summoned by his thought, O king, great Indra came."
+- 1.227.66 (sim 0.835) — self-resonance: "Resplendent with diverse white-plastered palaces of surpassing beauty, Indraprastha shone like Triviṣṭapa (Indra's heaven)."
+- 1.227.61 (sim 0.833) — self-resonance: "Bright as white clouds and lustrous as the cool-rayed moon; that foremost of cities shone like Bhogavatī guarded by the Nāgas."
+- 1.227.78 (sim 0.829) — self-resonance: "There too were many charming lotus-ponds bordered by groves, and numerous vast, delightful reservoirs. A river named Nandinī fondly embraced that city, which was thronged with people."
+- 1.227.17 (sim 0.818) — lead-in: "Protected as you are by Pārtha (Arjuna), even as the gods are guarded by the wielder of the thunderbolt. Receive half the kingdom and enter Khāṇḍavaprastha."
+- 1.226.32 (sim 0.834) — cross-echo: "Surrounded by those heroes, the resplendent Mahārathas slowly entered the city of Hāstinapura. Hearing that the Pāṇḍavas had arrived, the citizens in eager curiosity assembled."

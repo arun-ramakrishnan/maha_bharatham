@@ -275,7 +275,14 @@ missing_sk=[27] is a slice-marker gap only; store cells are complete and are quo
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.224.21 (opening of this range) ↔ 1.224.32 (close of this range) — the range's own arc.
-- 1.224.21 ↔ 1.224.21 — internal echo within Vidurāgamanarājyalābhaparva.
-Bulk-judge fix (2026-12-23): added missing verse-cited character studies.
+### Embedding-confirmed resonances
+
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.224.31 (sim 0.864) — self-resonance: Duryodhana, Karṇa, and Śakuni son of Subala — unrighteous, evil-minded, and childish — do not heed their words!
+- 1.160.1 (sim 0.889) — cross-echo: Vaiśampāyana said: seeing them cheerful in mind after they had dwelt there for a full year, and judging them to be wholly lulled into trust, Purocana kept his watch.
+- 1.135.33 (sim 0.877) — cross-echo: without doubt he will conquer even invincible foes, gods and others; his fame will outshine all great bowmen.
+- 1.162.63 (sim 0.870) — cross-echo: Vidura said: by Dhṛtarāṣṭra, by Śakuni, and by Prince Duryodhana, a firm conspiracy was forged for the destruction of the sons of Pāṇḍu.
+- 1.138.1 (sim 0.870) — cross-echo: Vaiśampāyana said: then those led by Duryodhana took counsel together: Vṛkodara is full of vigor, valorous, and firmly established in mighty heroism.
+- 1.153.4 (sim 0.865) — cross-echo: Vaiśampāyana said: meanwhile Duryodhana, Śakuni, Karṇa, and Duḥśāsana as well approached Kaṇika, the minister of Subala's son.
+- 1.135.35 (sim 0.862) — cross-echo: he shall conquer Duryodhana and the other Kauravas as well; through the heroic exploits of this warrior, Dharma's son Yudhiṣṭhira will prosper.

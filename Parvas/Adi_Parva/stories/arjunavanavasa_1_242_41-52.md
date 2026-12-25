@@ -286,8 +286,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.242.41 (opening of this range) ↔ 1.242.52 (close of this range) — the range's own arc.
-- 1.242.41 ↔ 1.242.41 — internal echo within Arjunavanavāsaparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): replaced legacy boilerplate Story Analysis/Arc/Character studies/Themes with concise evidence-only synthesis from store verses; What-comes-next synced to exact COVERAGE row.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 3) and `katha_query.py` (partial katha index, embedded core sections through 3.150):
+
+- 1.242.47 (sim 0.825) — self-resonance: Vaiśampāyana said: having spoken thus, Janārdana set out for Antardvīpa. Having completed his marriage, Pārtha then felt his purpose wholly fulfilled.
+- 1.242.52 (sim 0.822) — self-resonance: and that illustrious lady, deeply enamored of that tiger among men, remained within the maidens' quarters wholly devoted to him.
+- 1.242.40 (sim 0.822) — lead-in: having taken her hand with Vedic mantras preceded by fire-offerings, Jiṣṇu shone resplendent beside Subhadrā like Śacī beside Śakra.
+- 1.243.22 (sim 0.858) — cross-echo: beholding the newlywed groom Pārtha bearing arrows, sword, and bow, and the shapely Subhadrā standing in the chariot beside Arjuna with the reins.
+- 1.2.125 (sim 0.852) — cross-echo: and at Dvārakā, the lovely Subhadrā was obtained by the diadem-wearing Arjuna, filled with longing, as the account proclaims.

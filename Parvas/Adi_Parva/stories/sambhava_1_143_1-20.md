@@ -450,8 +450,14 @@ missing_sk=[1] is a slice-marker gap only; store cells are complete and are quot
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
 
-**Embedding-confirmed resonances:**
-- 1.143.7 (head of vulture, not body) ↔ sana hit 1.143.7 (self-echo: joy-haired release follows the head-only report) and 1.208.2 (youth stringing foremost bow, target crashing — the later tournament rhyming the vulture test).
-- 1.143.19–20 (clay porpoise, blindfolded) ↔ 1.143.21 (ten swift shafts in two volleys of five — executed first by Bībhatsu).
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): Rule4 studies: duryodhana.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.143.1 (sim 0.844) — self-resonance: Vaiśampāyana said: then Droṇa, smiling, spoke to Dhanañjaya: now you must strike; behold this target.
+- 1.143.4 (sim 0.863) — self-resonance: after a moment, Droṇa addressed him in the very same manner: do you see this vulture perched here, the tree, and also me, O Arjuna?
+- 1.143.8 (sim 0.860) — self-resonance: thus addressed by Arjuna, Droṇa, with his hair standing on end in joy, said to Pārtha, release! — and without hesitating, he let fly.
+- 1.143.17 (sim 0.833) — self-resonance: the crocodile met its fivefold dissolution, releasing the great-souled teacher's leg.
+- 1.143.22 (sim 0.827) — forward: seeing all those feats, Droṇa esteemed the Pāṇḍava superior to all his pupils and was filled with joy; then Bhāradvāja spoke to that great-souled charioteer.
+- 1.141.1 (sim 0.859) — cross-echo: Vaiśaṃpāyana said: approaching Drupada, the valiant son of Bharadvāja addressed the king: O monarch, know me here as your friend.
+- 1.163.46 (sim 0.859) — cross-echo: freed from that conflagration, we have taken refuge beneath this tree; overwhelmed by unmatched affliction, which way shall we turn?

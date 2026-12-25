@@ -323,9 +323,12 @@ Kumbhakonam vulgate supplies the full Sanskrit; cells 1.169.3–4 are Vulgate-on
 Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render175/a169_1-20.txt` + `store169.txt` via helpers/render_extract.py (range 1.169.1–20).  
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:** none found in this pass (probes not run for this stem).  
-**Census:** missing_sk=[11].
+### Embedding-confirmed resonances
 
-**Bulk-judge (§8.2):** pending.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk-judge fix (2026-12-23): Rule4 studies: karna; Rule5 themes verse-cited.
+- 1.169.3 (sim 0.884) — self-resonance: "Swift as thought, ever delighting Bhīma here and there, wearing celestial ornaments, garments, garlands, and fragrant unguents — thus for seven months did that shape-shifting rākṣasī dwell."
+- 1.169.4 (sim 0.852) — self-resonance: "Thus for seven months did that shape-shifting rākṣasī Hiḍimbā shelter the Pāṇḍava brothers in the forest for Bhīmasena's sake."
+- 1.169.6 (sim 0.841) — self-resonance: "Still unsated by Bhīmasena after seven months of union, the rākṣasī gave birth to a son by the mighty Bhīmasena."
+- 1.115.31 (sim 0.877) — cross-echo: "Then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor."
+- 1.126.12 (sim 0.866) — cross-echo: "Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon. She chose for herself a hundred sons equal to her husband."

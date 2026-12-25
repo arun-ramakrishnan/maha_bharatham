@@ -215,8 +215,14 @@ No missing English; no missing Sanskrit; no store mismatch; no gloss mismatch; g
 
 **bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.75.41 ↔ 1.75.35** (earlier) — "bestowed by me" executes the solvent-clause: accepted, not solicited.
-- **1.75.45 ↔ 1.72.22** (earlier) — the quarantine terms answer the maidservant-demand that began the settlement.
-- **1.75.49 ↔ 1.70.1** (earlier) — the permitted, joyful departure home closes Janamejaya's opening question in full.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
+
+- 1.75.13 (sim 0.846) — lead-in: Yayāti said: how is it that this fair-complexioned maiden, the lovely-browed daughter of the Asura king, is your companion and maid?
+- 1.75.23 (sim 0.863) — lead-in: Devayānī said: together with two thousand maidens and my maid Śarmiṣṭhā, I am yours to command — blessings on you! Be my friend and husband.
+- 1.75.25 (sim 0.846) — lead-in: Yayāti said: know this, O daughter of Uśanas — blessings on you, O passionate lady — I am not worthy of you; kings are not eligible to wed from your father's line.
+- 1.75.39 (sim 0.872) — lead-in: Devayānī said: father, this King Nāhuṣa grasped my hand when I was in peril — a hand never grasped by another before, whereby he freed me from fear.
+- 1.75.41 (sim 0.847) — self-resonance: you have been chosen as husband, O hero, by this my beloved daughter. Taking a Brāhmaṇa woman on one's own incurs great sin from mixture of castes.
+- 1.75.43 (sim 0.840) — self-resonance: Śukra said: I absolve you from all transgression — hear and accept your desired boon! Do not falter in this marriage; I myself dispel your sin.
+- 1.75.45 (sim 0.838) — self-resonance: and this maiden Śarmiṣṭhā, daughter of Vṛṣaparvan, should always be honored by you, O king — yet never invite her to your bed!

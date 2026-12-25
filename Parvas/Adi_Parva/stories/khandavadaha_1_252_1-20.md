@@ -392,6 +392,15 @@ The parva continues into “once more poured forth abundant waters from huge sto
 
 The Sanskrit is quoted verbatim from store252.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract marks verse(s) 11 as MISSING-IN-OCR (KM page-boundary slice-marker gaps); the store cells are complete and are quoted verbatim above. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
 
+**Embedding-confirmed resonances:**
+
+- 1.252.1 (sim 0.823) — self-resonance: stationed in two chariots flanking the forest fire, the two foremost chariot-warriors slaughter creatures in every quarter.
+- 1.252.4 (sim 0.788) — self-resonance: as Khāṇḍava burns, thousands of creatures spring upward on every side with terrifying cries.
+- 1.249.11 (sim 0.849) — lead-in: Agni's charge that the heroes ward off the water and the fleeing creatures, the task they now perform.
+- 1.177.72 (sim 0.825) — cross-echo: two heroes in fury pulverizing trees and creepers while the earth quakes beneath them.
+- 1.23.11 (sim 0.827) — cross-echo: Agni calling Garuḍa mighty and his equal in fiery splendor, another figure of blazing power.
+- [khandavadaha_1_254_1-20.md](khandavadaha_1_254_1-20.md) § Storyline (katha sim 0.924) — forward: the continuing destruction of the forest, opening with creatures terrified by a falling mountain crag.
+
 ### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.252.1–20)
 
 Range 1.252.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]

@@ -404,8 +404,12 @@ Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marke
 
 **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
 
-**Embedding-confirmed resonances:**
-- 1.204.1 (opening of this range) ↔ 1.204.20 (close of this range) — the range's own arc.
-- 1.204.1 ↔ 1.204.1 — internal echo within Svayaṃvaraparva.
+### Embedding-confirmed resonances
 
-Bulk-judge fix (2026-12-23): synced What Comes Next to the exact COVERAGE next row (removed generic stub).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.204.19 (sim 0.829) — self-resonance: "Taking that tree, the Pārtha, crusher of foes, stood beside [Bhīma], close; among men a bull, armed with long, broad [arms], like Yama fierce to behold, wielding his dread staff, beholding tha[t tree]..."
+- 1.204.18 (sim 0.822) — self-resonance: "Bhīma's deeds [were] terrible and wondrous thereupon; like a thunderbolt firm and mighty, with both arms he uprooted [the tree], like a lordly elephant, and stripped it of leaves."
+- 1.177.43 (sim 0.835) — cross-echo: "Having sipped water in purification, he stood rejoicing like a second mountain. Beholding him advancing, dreadful to see, whirling a huge tree, the hero rose up for battle and let out a [roar]."
+- 1.165.8 (sim 0.825) — cross-echo: "'...your brothers sleeping wake, your mother [wake]; O scorcher of foes, away fly through the heavens taking all with you; I will shall [not abandon them].'"
+- 1.163.11 (sim 0.824) — cross-echo: "Tormented by exhaustion and thirst, and overcome by heavy sleep, those scions of Kuru could go no further. They paused within that dreary, inhospitable forest, having swiftly covered twenty [yojanas]."

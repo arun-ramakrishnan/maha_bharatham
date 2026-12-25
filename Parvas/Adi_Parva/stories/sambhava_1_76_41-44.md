@@ -152,10 +152,14 @@ KM ch 76 ↔ BORI CE ch 77: no BORI CE divergence placards in this range. Store 
 
 missing_sk=[41] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[41] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.76.44 ↔ 1.120.31** — "a divine child amid splendor": *deva-garbhābha*, the god-radiant son (sana_query).
-- **1.76.41 ↔ 1.128.7** — "law honored by great sages... eternal dharma": *dharma* honoured and established (sana_query).
-- **1.76.41 ↔ 1.76.36** (just before this range) — "Save me from unrighteousness... establish me in dharma": her plea answered by *dharmaṃ ca pratyapādayat* (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (katha index, parva 1):
 
-Bulk judge (2026-12-13, §8.2): PASS with nit — grouping note added in fix pass.
+- 1.76.9 (sim 0.858) — lead-in: when a thousand years had passed, Śarmiṣṭhā, daughter of Vṛṣaparvan, attained youth, beheld her fertile season, and reflected.
+- 1.76.41 (sim 0.860) — self-resonance: Vaiśampāyana said: thus addressed, the king recognized her words as true; he honored Śarmiṣṭhā and fulfilled her dharma.
+- 1.76.43 (sim 0.867) — self-resonance: from that very union, lovely-browed, sweet-smiling Śarmiṣṭhā conceived her first child by that best of kings.
+- 1.76.44 (sim 0.860) — self-resonance: and in due time, O king, the lotus-eyed lady gave birth to a son radiant as a child of the gods, with eyes resembling lotuses.
+- 1.96.1 (sim 0.885) — cross-echo: Vaiśampāyana said: beholding that boy and his superhuman deeds, that twice-born sage reflected, it is time for his consecration as crown prince.
+- 1.100.20 (sim 0.872) — cross-echo: Vaiśampāyana said: having thus vindicated her through the testimony of the gods and great sages, the king, overjoyed and radiant, received that son.
+- 1.100.32 (sim 0.871) — cross-echo: having honoured her with garments, food, and drink, O Bhārata, he waited upon his mother and spoke to Rathantarī.

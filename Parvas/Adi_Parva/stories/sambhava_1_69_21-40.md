@@ -379,8 +379,12 @@ No missing English; no store mismatch; no gloss mismatch; no gaps. Preflight: pa
 
 **bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (2 finding(s)); fixed and re-judged PASS by keep-alive subagent reviewers (max 2, batched).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.69.33 ↔ 5.10** (later) — Nahuṣa the python, cursed here, visited by Yudhiṣṭhira in the forest parvan.
-- **1.69.27 ↔ 3.45** (later) — the threefold fires brought down from the Gandharva world, explained in the Vana fire-tale.
-- **1.69.34 ↔ 1.63.48** (earlier) — Yayāti's line carried by sons here, enumerated in the vaṃśa genealogy there.
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
+
+- 1.69.27 (sim 0.840) — self-resonance: brought down the fires dwelling in the Gandharva world, duly divided threefold for sacrificial rites. Six sons were born to Aila: the wise Āyus, Dhīmat, Amāvasu, [and others].
+- 1.69.29 (sim 0.816) — self-resonance: these five sons born of Svarbhānavī are proclaimed as the sons of Āyus. Āyus's son Nahuṣa, wise and of true valor, [became king].
+- 1.115.31 (sim 0.859) — cross-echo: "then in due time that queen gave birth to a son endowed with pale markings, yet blazing as it were with royal splendor, unto whom were born the five Pāṇḍavas, wielders of mighty bows."
+- 1.101.52 (sim 0.829) — cross-echo: "Of such noble nature, illustrious, godlike in form, and smiters of foes were those enhancers of the Aila lineage in that dynasty, O great king. Having repaired to the bank of the Gaṅgā..."
+- 1.64.1 (sim 0.836) — cross-echo: "(1) The episode of King Uparicara. (2) The account of the Indradhvaja festival. (3) The birth of Girikā and Uparicara's marriage to her. (4) While out hunting, the seed of Uparicara — shed upon [the earth]..."

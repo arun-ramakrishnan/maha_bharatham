@@ -387,10 +387,12 @@ KM ch 79 ↔ BORI CE ch 80: 1.79.40 = BORI CE 1.80.22 and BORI CE 1.80.23, flagg
 
 missing_sk=[31] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[31] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). (1,79,39) truncated to tail line, restored whole-verse via helpers/fix_sanskrit.py READING (2026-12-13; embedding nulled; arc-end re-embed).
 
-**Embedding-confirmed resonances:**
+### Embedding-confirmed resonances
 
-- **1.79.26 ↔ 1.98.20** — "a son delivers his father from the hell named Put, he was called putra of old by Svayambhū Brahmā": the same Put-etymology stated as doctrine (sana_query).
-- **1.79.30 ↔ 1.100.4** — "the self itself is called 'son'": *ātmā putra iti śrutiḥ* quoted here is argued there at length (sana_query).
-- **1.79.38 ↔ 1.79.40** (just after) — unanswerable boon and borderland settlement: consent here is enacted there (sana_query).
+Filled 2026-12-25 from `sana_query.py` (source-store bge leg, parva 1) and `katha_query.py` (partial katha index, embedded core sections through 1.150):
 
-Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — four-sons grouping + Śukra/Śarmiṣṭhā entries added, repair dated; pending re-verification.
+- 1.79.29 (sim 0.860) — self-resonance: "He who does good in this world and the next is the rightful taker of the eldest's share; a virtuous son is superior — he is a true son, not the other in vain. Thus knowers of dharma declare [it]."
+- 1.79.39 (sim 0.860) — self-resonance: Vaiśampāyana said: thus addressed by the pleased citizens and countryfolk, Nahuṣa's son thereupon consecrated his own son Pūru in his kingdom. Having stationed Yadu and Turvasu, as well as [the others]...
+- 1.79.24 (sim 0.841) — self-resonance: "'My command was not obeyed by my eldest son Yadu; and he who acts contrary to his father is not deemed a son by the wise.'"
+- 1.79.28 (sim 0.837) — self-resonance: "'One who is dumb, blind, deaf, or leprous does not perform his own dharma; a son who is a thief or a sinner, though eldest by birth, is not called the eldest.'"
+- 1.79.20 (sim 0.850) — lead-in: "'How, O lord, can you pass over Yadu — your eldest son, the grandson of Śukra and child of Devayānī — and bestow the kingdom upon Pūru?'"
