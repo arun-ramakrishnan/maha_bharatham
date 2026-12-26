@@ -2,9 +2,12 @@
 """embed-alt: embed a parva into an alternate model column (A/B trials).
 
 Writes into a side column (e.g. `embedding_gemma`), leaving the primary
-bge-m3 `embedding` column untouched. Same streaming/discipline as
-embed_verses.py: fetch ORDER BY adhyaya, verse (the Sabhā rowid lesson),
-batches of 32, retries, flushed checkpoints. Column must be created first.
+bge-m3 `embedding` column untouched (unless --column embedding, the
+unified primary fill). Same streaming discipline as embed_verses.py:
+fetch ORDER BY parva, adhyaya, verse (the Sabhā rowid lesson), embed in
+batches, write each batch's rows to the store immediately (streaming
+checkpoints; a kill mid-run resumes via the IS NULL filter), retries.
+Column must be created first (created here if absent).
 
 Usage:
   embed_alt.py --parva 2 --port 8732 --column embedding_gemma
@@ -105,31 +108,56 @@ def main():
           f"{total - sum(1 for s in shas if s not in uniq)} texts cached, "
           f"{len(todo)} to embed ({n_batches} batches)", flush=True)
 
-    t_run = time.time()
-    print(f"  [{time.strftime('%H:%M:%S')}] embed start: {len(todo)} texts "
-          f"({n_batches} batches)", flush=True)
-    for i in range(0, len(todo), BATCH):
-        chunk = todo[i : i + BATCH]
-        t_b = time.time()
-        vecs = embed_batch([t for _s, t in chunk], url)
-        fresh = [(chunk[k][0], vecs[k]) for k in range(len(chunk))]
-        ec.store(cache, fresh, model,
-                 source=f"{'shloka' if tbl == 'shlokas' else 'chunks'}:"
-                        f"{args.column.removeprefix('embedding') or 'bge'}")
-        have.update(fresh)
-        print(f"  [{time.strftime('%H:%M:%S')}] batch {i // BATCH + 1}/{n_batches} "
-              f"done in {time.time() - t_b:.1f}s", flush=True)
-        if (i // BATCH + 1) % 10 == 0 or i + BATCH >= len(todo):
-            cache.execute("CHECKPOINT")
-            print(f"  checkpoint {min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
-    print(f"  [{time.strftime('%H:%M:%S')}] embed end in {time.time() - t_run:.1f}s",
-          flush=True)
+    # sha -> row indices, so each embed batch can write its rows straight to
+    # the store (streaming checkpoints, like embed_verses.py): a kill/lock-
+    # refusal mid-run leaves the DB partially filled and resumable via the
+    # `IS NULL` filter above, instead of all-or-nothing at the end.
+    sha_rows = {}
+    for idx, s in enumerate(shas):
+        sha_rows.setdefault(s, []).append(idx)
+    written = 0
 
-    if rows:
+    def write_rows(idxs):
+        nonlocal written
+        if not idxs:
+            return
         con.executemany(
             f"UPDATE {tbl} SET {args.column} = ? WHERE parva = ? AND adhyaya = ? AND verse = ?",
-            [(have[s], c[0], c[1], c[2]) for c, s in zip(rows, shas)],
+            [(have[shas[i]], rows[i][0], rows[i][1], rows[i][2]) for i in idxs],
         )
+        written += len(idxs)
+
+    t_run = time.time()
+    print(f"  [{time.strftime('%H:%M:%S')}] embed start: {len(todo)} texts "
+          f"({n_batches} batches), {total} rows", flush=True)
+    for i in range(0, len(rows), BATCH):
+        idxs = list(range(i, min(i + BATCH, len(rows))))
+        todo_chunk = [(shas[k], texts[k]) for k in idxs if shas[k] not in have]
+        # embed only the not-yet-cached unique texts of this row-window
+        seen = {}
+        for s, t in todo_chunk:
+            seen.setdefault(s, t)
+        if seen:
+            vecs = embed_batch(list(seen.values()), url)
+            fresh = [(s, v) for s, v in zip(seen.keys(), vecs)]
+            ec.store(cache, fresh, model,
+                     source=f"{'shloka' if tbl == 'shlokas' else 'chunks'}:"
+                            f"{args.column.removeprefix('embedding') or 'bge'}")
+            have.update(fresh)
+        write_rows(idxs)
+        done_txt = min(i + BATCH, len(rows))
+        print(f"  [{time.strftime('%H:%M:%S')}] rows {i + 1}-{done_txt}/{total} "
+              f"written ({written} total)", flush=True)
+        if (i // BATCH + 1) % 10 == 0 or i + BATCH >= len(rows):
+            cache.execute("CHECKPOINT")
+            con.execute("CHECKPOINT")
+            print(f"  checkpoint rows {done_txt}/{total}", flush=True)
+    print(f"  [{time.strftime('%H:%M:%S')}] embed end in {time.time() - t_run:.1f}s",
+          flush=True)
+    missing = [rows[i] for i, s in enumerate(shas) if s not in have]
+    if missing:
+        print(f"WARNING: {len(missing)} rows still have no vector "
+              f"(first: parva={missing[0][0]} {missing[0][1]}.{missing[0][2]})", flush=True)
     cache.close()
     con.execute("CHECKPOINT")
     done = con.execute(f"SELECT COUNT(*) FROM {tbl} WHERE {args.column} IS NOT NULL").fetchone()[0]

@@ -52,7 +52,7 @@ For the next agent session: follow this file top to bottom.
 - Full even-page OCR: `ocr_all_even.py` (batch, resumable 8-page chunks) →
   `ocr_sanskrit/even_*.txt`.
 
-### OCR DPI — use 300 (targeted 400 for stragglers), NOT 200/500+
+### OCR DPI — use 400 by default, NOT 200/500+
 
 - `helpers/pdf/indra_engine.py` defaults to `DPI = 200.0` — **raise it**.
 - **Finding (2026-12-06, conclusive):** Indra @200 DPI loses verse-end
@@ -61,9 +61,11 @@ For the next agent session: follow this file top to bottom.
   - 200 DPI: markers missing (e.g. page 86 jumps `२०९ → २५०`)
   - 300 DPI: markers recovered (`२१०` appears)
   - 400 DPI: same recovery; 500 DPI gets *worse* (loses markers again)
-- **Standard: 300 DPI for the full even-page pass.** If 300 leaves
-  unrecovered rows, do a targeted 400 DPI pass on only those pages (union the
-  results; the attach is idempotent and fills only NULLs). Never go to 500+.
+- **Standard: 400 DPI for the full even-page pass** (default in
+  `helpers/ocr_all_even.py`). 300 vs 400 showed no meaningful timing
+  difference on a Virata sample (~1.8 s/page either way), and 400 is no
+  worse than 300 on marker recovery, so use 400 outright rather than a
+  300-then-straggler pass. Never go to 500+.
 - Measured yield on Adi (401 missing rows): 300-DPI pass recovered ~175
   rows; targeted 400 recovered ~31 more; the residual ~195 rows are
   garbled-marker losses — accept as a documented gap (~98% coverage).
@@ -98,7 +100,7 @@ For the next agent session: follow this file top to bottom.
 - Builds a page→adhyāya seed map from the md (`ADHYĀYA N **p**` → even page
   `p-1`), parses `even_*.txt` slices, fills `sanskrit` where NULL.
 - **Known gap:** verses whose OCR marker was lost (the DPI issue above). If
-  rows remain missing after the 300-DPI pass, re-OCR those pages at 400 DPI
+  rows remain missing after the 400-DPI pass, re-OCR those pages targeted
   (see `rerun_ocr_missing.py` pattern) and re-run attach — it only fills NULLs.
 
 ## 4.5 Repair OCR marker-loss duplication in the `sanskrit` column
@@ -533,6 +535,50 @@ Post-repair census 2026-12-09: pipe 7,845→0, double-daṇḍa
 5,728→63, watchlist 548→13. After the residue review and recovery
 (same day): multi-marker 19,320→**0** in all three parvas, NULL cells
 107→104, baseline re-adopted (`doc/ingest_baseline.json`).
+
+### Attach-time diagnosis and slice-marker repair (Virata, 2026-12-27)
+
+A fresh attach can be badly wrong even when the OCR text is fine. Virata's
+first attach filled 3391/3482 rows yet left `multi_marker=2709
+dup_groups=808`, while the slices held 3478 marker occurrences for 3482
+verses. Diagnose in this order before any embed/baseline adoption:
+
+1. **Markers-per-line distribution** in `ocr_sanskrit/even_*.txt`. Newer
+   Indra output puts a whole page column (~5 verses) on one line; the old
+   parser assigned that entire line to *every* verse in it.
+   `attach_sanskrit.parse_slice` now splits segments at each `॥N॥` and
+   carries text trailing after a marker (next verse's start / speaker
+   line) into the following segment.
+2. **Seed vs in-slice chapter heading.** The md page→adhyāya seed map is
+   authoritative on seeded pages: an OCR heading that drops a tens digit
+   (Virata p.1132 reads `६तमः अध्यायः` for adh. 61) silently reassigns the
+   page's verses to adh. 6. `parse_slice` trusts an in-slice `…तमः
+   अध्यायः` heading only on unseeded pages.
+3. **Marker-digit alignment repair — `helpers/repair_slice_markers.py`**
+   (dry-run default; `--parva N [--apply]`). It aligns parsed segments to
+   the store's verse sequence per adhyāya and proposes fixes for the
+   `१→५` misread class (vv. 1/11/31 read 5/15/35, dropped digits,
+   `१२→५२`, …). Every edit is anchor-validated in the slice text;
+   permutation clusters (out-of-order but correctly numbered segments,
+   e.g. Virata 4.49.17–20) are skipped, never renumbered. `--apply`
+   backs up slices (`_pre_marker_repair_<date>_*` in the OCR dir),
+   rewrites only marker digit spans, nulls wrong-target cells, and logs
+   `_store_repairs_<date>_parva<N>_markers.json`. Then re-run attach
+   (fills only NULLs) and `ingest_check.py`. Virata: 82 repairs, NULL
+   91→4, multi-marker/dup → 0.
+4. **Corrupt marker glyphs** the parser cannot see (`॥I ७४ ॥`,
+   `॥ १9 ॥` — latin `I`/`9` inside the marker): the helper reports them
+   (report-only). Fix the marker in the slice by hand, null any neighbour
+   cell that absorbed the merged text (Virata 4.20.75, 4.22.12), and
+   re-run attach. Virata's last 4 NULLs were all this class.
+5. **Gate:** `ingest_check.py` gated metrics (`null/fragment/
+   multi_marker/dup_groups`) must be clean for the new parva before
+   embed; gloss mismatches stay report-only (Virata 56 single-glyph OCR
+   errors, same residue class as Vana's). Adopt the baseline only after
+   the deliberate repair — the diff should add only the new parva entry.
+   Back up the DB first (`db-backups/shlokas_backup.pre-<parva>-attach-
+   fix-<date>.db`); slice/DB repairs are recorded in the OCR dir logs
+   above (git-ignored like the slices themselves, §4.7).
 
 ## 4.7 Guard rails against silent ingest damage
 

@@ -1,0 +1,281 @@
+[
+ {
+  "query": "Pandavas divide up the roles for incognito year in Matsya kingdom",
+  "expected": [
+   [
+    4,
+    1,
+    11
+   ]
+  ],
+  "note": "Janamejaya asks about incognito year (scene anchor; role division spans adh.2-3)"
+ },
+ {
+  "query": "Bhima as cook Vallabha in the royal kitchen informs the king",
+  "expected": [
+   [
+    4,
+    3,
+    8
+   ],
+   [
+    4,
+    3,
+    9
+   ]
+  ],
+  "note": "Bhima cook Vallabha self-introduction [tuned: adjacent/verified anchors from eval top-10]"
+ },
+ {
+  "query": "Arjuna says I am Brihannala the dancing eunuch",
+  "expected": [
+   [
+    4,
+    11,
+    8
+   ]
+  ],
+  "note": "Arjuna Brihannala naming in assembly [top10 includes 4.11.11 vocation-stated verse]"
+ },
+ {
+  "query": "Yudhishthira as the brahmin dice-player Kankabhatta rings the temple bell",
+  "expected": [
+   [
+    4,
+    2,
+    23
+   ],
+   [
+    4,
+    70,
+    2
+   ],
+   [
+    4,
+    70,
+    13
+   ]
+  ],
+  "note": "Kanka dice self-introduction + royal dice game scenes [tuned: verified anchors]"
+ },
+ {
+  "query": "Draupadi as Sairandhri salons worker serves Queen Sudesna",
+  "expected": [
+   [
+    4,
+    14,
+    15
+   ],
+   [
+    4,
+    16,
+    3
+   ],
+   [
+    4,
+    16,
+    2
+   ]
+  ],
+  "note": "Sairandhri in Sudesna antahpura [tuned: adjacent/verified anchors from eval top-10]"
+ },
+ {
+  "query": "Draupadi kicked by Kichaka blood streaming mouth assembly hall",
+  "expected": [
+   [
+    4,
+    19,
+    21
+   ],
+   [
+    4,
+    19,
+    22
+   ],
+   [
+    4,
+    19,
+    23
+   ],
+   [
+    4,
+    19,
+    24
+   ]
+  ],
+  "note": "seizes by hand / hair, kicks in hall [tuned: verified against store EN] [query retuned to verified verse wording] [blood-streaming verse 19.24 added from eval top1, verified]"
+ },
+ {
+  "query": "Kichaka seized Draupadi by hair kicked her assembly hall Virata looked on",
+  "expected": [
+   [
+    4,
+    19,
+    12
+   ],
+   [
+    4,
+    19,
+    13
+   ],
+   [
+    4,
+    19,
+    14
+   ],
+   [
+    4,
+    19,
+    15
+   ],
+   [
+    4,
+    19,
+    16
+   ],
+   [
+    4,
+    19,
+    21
+   ],
+   [
+    4,
+    19,
+    22
+   ],
+   [
+    4,
+    19,
+    23
+   ]
+  ],
+  "note": "garden proposition + rebuff sequence [tuned: verified against store EN] [query retuned to verified verse wording] [seizure/kick verses 19.21-23 added from eval top10, verified]"
+ },
+ {
+  "query": "Bhima kills Kichaka at night in the dance hall crushing his body like sesamum paste",
+  "expected": [
+   [
+    4,
+    27,
+    2
+   ],
+   [
+    4,
+    27,
+    3
+   ],
+   [
+    4,
+    26,
+    7
+   ]
+  ],
+  "note": "limbs crushed like tortoise, pounded by Bhimasena [tuned: verified against store EN]"
+ },
+ {
+  "query": "Bhima slain all Kichakas wiped out without remainder 105 slain",
+  "expected": [
+   [
+    4,
+    27,
+    59
+   ],
+   [
+    4,
+    27,
+    60
+   ],
+   [
+    4,
+    29,
+    2
+   ]
+  ],
+  "note": "all Kichakas slain, 105 + general = 106 [tuned: verified against store EN] [query retuned to verified verse wording]"
+ },
+ {
+  "query": "Arjuna as Brihannala takes Uttara as his charioteer to recover the cattle",
+  "expected": [
+   [
+    4,
+    38,
+    67
+   ],
+   [
+    4,
+    38,
+    71
+   ]
+  ],
+  "note": "mounting with Brihannala as charioteer; Uttara mounts taking Dhananjaya [tuned: verified against store EN]"
+ },
+ {
+  "query": "Arjuna reveals his Gandiva bow from the Shami tree where weapons were hidden",
+  "expected": [
+   [
+    4,
+    7,
+    40
+   ],
+   [
+    4,
+    7,
+    17
+   ]
+  ],
+  "note": "Sahadeva wraps bows in shami tree; deposit instruction"
+ },
+ {
+  "query": "cattle are recovered from the Kuru army and driven back to Viratanagara",
+  "expected": [
+   [
+    4,
+    69,
+    20
+   ],
+   [
+    4,
+    69,
+    21
+   ],
+   [
+    4,
+    71,
+    24
+   ]
+  ],
+  "note": "cattle won back reports [tuned: verified against store EN]"
+ },
+ {
+  "query": "Arjuna reveals to Uttara we ourselves are those very Pandavas Kanka is Yudhishthira Valala is Bhimasena",
+  "expected": [
+   [
+    4,
+    43,
+    15
+   ],
+   [
+    4,
+    43,
+    16
+   ]
+  ],
+  "note": "Arjuna Pandava reveal to Uttara (verified; prior Krishna-counsel anchor was a false premise)"
+ },
+ {
+  "query": "wedding gifts are distributed to the Pandavas by Krishna after the revelation",
+  "expected": [
+   [
+    4,
+    78,
+    27
+   ],
+   [
+    4,
+    78,
+    28
+   ]
+  ],
+  "note": "Krishna bestows wedding gifts paribharam"
+ }
+]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Indra OCR over even-numbered PDF pages (the Sanskrit side), parva-aware.
 
-Usage: ocr_all_even.py [--parva N] [--dpi 300]
+Usage: ocr_all_even.py [--parva N] [--dpi 400]
 
 Even PDF pages carry Sanskrit, odd carry English. Outputs one .txt per
 8-page chunk into <parva_dir>/ocr_sanskrit/ (resumable: skips existing).
@@ -22,7 +22,7 @@ from parva_io import find_pdf, ocr_dir
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--parva", type=int, default=1)
-    ap.add_argument("--dpi", type=float, default=300)
+    ap.add_argument("--dpi", type=float, default=400)
     args = ap.parse_args()
 
     src = find_pdf(args.parva)

@@ -93,6 +93,7 @@ def parse_slice(text, page_map, diag=None):
     out = []
     page = None
     cur_adh = None
+    pending = ""
     for raw in text.splitlines():
         s = raw.strip()
         m = re.match(r"===== PDF page (\d+) =====", s)
@@ -108,20 +109,39 @@ def parse_slice(text, page_map, diag=None):
             continue
         m = CHAP.search(s)
         if m:
-            cur_adh = to_int(m.group(1))
+            # The md seed map is authoritative when this page has a seed:
+            # an OCR chapter heading can drop a tens digit (Virata p.1132
+            # reads ६तमः for adh. 61), which would otherwise override the
+            # correct seed for the whole first page. Only trust the in-slice
+            # heading on unseeded pages.
+            if page not in page_map:
+                cur_adh = to_int(m.group(1))
+                pending = ""
             continue
-        vs = VERSE_MARK.findall(s)
-        if vs:
+        matches = list(VERSE_MARK.finditer(s))
+        if matches:
             if diag is not None:
                 diag["marker_lines"] = diag.get("marker_lines", 0) + 1
             if not cur_adh:
                 if diag is not None:
                     diag["dropped_no_adhyaya"] = diag.get("dropped_no_adhyaya", 0) + 1
                 continue
-            for v in vs:
-                vi = to_int(v)
-                if vi is not None:
-                    out.append((page, cur_adh, vi, s))
+            # A marker line may carry several verses (whole-column OCR
+            # lines, Virata): split at each verse-end marker so each
+            # segment ends at its own marker. Text trailing after the
+            # last marker (next verse's start / speaker line) is carried
+            # into the following segment. Single-marker lines reduce to
+            # the previous whole-line behaviour (minus trailing text,
+            # which the carry-over preserves for the next verse).
+            joined = pending + s
+            start = 0
+            for hit in VERSE_MARK.finditer(joined):
+                seg = joined[start:hit.end()].strip().lstrip("|").strip()
+                start = hit.end()
+                vi = to_int(hit.group(1))
+                if vi is not None and seg:
+                    out.append((page, cur_adh, vi, seg))
+            pending = joined[start:]
     return out
 
 
