@@ -433,7 +433,7 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 64 Saṃbhavaparva — SYNOPSIS OF THE UPARICARA, VYĀSA & BHĪṢMA BIRTH-NARRATIVES (1–1)
 | Range | Status | File |
 |---|---|---|
-| 1.64.1 | N/A | synopsis only, no render target (Southern editorial synopsis; no SK verses) |
+| 1.64.1 | ✅ | sambhava_1_64_1-1.md |
 
 ## Adhyay 65 Saṃbhavaparva — EARTH’S BURDEN, BRAHMĀ’S DECREE & INDRA’S PLEA TO NĀRĀYAṆA (1–57)
 | Range | Status | File |

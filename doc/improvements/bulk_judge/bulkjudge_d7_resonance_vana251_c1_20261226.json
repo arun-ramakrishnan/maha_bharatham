@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T08:44:39Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Vana_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 50,
+  "verdicts": {
+   "PASS": 50
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_312_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "752c55f1b44e82cdd17b0bdd05c17f47d164523748fe9521d86a199ecda3ea06",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_312_21-21.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0936ab466e1bb5a69dc9ac54973b27a26b8b5c971c330ef1530ab47f0aff23a5",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_313_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "83f6d690b7ea01c70e35a4d0594e611152c6ba30567c93b18b597948577473c1",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_313_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "18f500c29ee59d43216b36cc2fac361473a3df32cb36f0875160c1b68970a0d3",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_313_41-51.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0d68ba3cbe4bfc05534ef00e34b929a5ad509ed6fc1ba0f37094bf802183a09a",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7a97a4845bd2a313d2728e487a6eb307b12ba08f040ed2282720e993bcf10c98",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_101-120.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d2f0eb9aa34f885791f13fb63f9de24045b936b5f42c8dce2a6aca10acfe147f",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_121-136.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6f6b1f33684c564aa4826a0fd6c74bc47d0eaa1b93ef0633b440348fb59c857a",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "6ba348a41a4515cf78215f51ca532255a3081aeae37dda314c51ea46c24434b4",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "46160dad87e30b7fc689815c7187989a096172747fa6c1ea5753af12d8a9c946",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "38b3c13cfd36ced3aa72a3c8e0bb8b3bf36663d6cc52130c2c9beb3d106337fa",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_314_81-100.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d8e107b42a5ab60a5116479700590733240b5dedeb242f14205b9f87e33c3797",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_315_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "508c4e47aabb5f30445ba72e2ce42e70574bf5ba2880ffe4e5a0233a1b076b14",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/araneyaparva_3_315_21-29.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cad2bbcf9df7feb71c820e7371357b274f111fb8488414b44cb3d0ed562bcd1a",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_263_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7d1fb33471742b00b25af22c329cb6b41eb89806ac3cba3cdcf3d0cc85c6c546",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_263_21-27.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "11d5f0889bea41d44697abcd94fa033da6dd7947d65a86ef06dcc8e9476796ca",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_264_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d888d4897a2f0fabcd9ed1ca48c415f005b1fb58bba69e9b1b1f3359c394ba26",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_264_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "dd0b9dbd79ad5051a03c5457691796916197c019c3e7157631390aceeb4c2cec",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_264_41-47.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d922016f757f9d1871a4a0f930ba274d4fc35aa5b7a59ad55ad98f16ebc0d243",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_265_1-17.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "75a6126ef1fab4b915ef73b9bdd1e7b22ff33927f326a4df79db4e006e8c1bee",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_266_1-14.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4512c9e15e14de510271bed27b68e469587de81dcdb0d6722a49496b6323c82f",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_267_1-9.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "5300e8c69c02edccc400cabb6e4cb9e763a102dfba00b2a9b32062afaee5f12d",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_268_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "38b406ebee0b4b94c243c236d2a63a668f171ddcda3f428eda93ede7712fd87c",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_268_21-28.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d8c3291c0449f5a2825037f385cf494e1a81df6a6dd2b1757dcc4c3ff54db54e",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_269_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "4ce33bf4391899d93b1ecd98aba0f647e8fa651c976cfb732552fa5d1643f5c6",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_269_21-29.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "2153625f6dd4ab26c308d4c756d8c7647cf8a197b7f7204f16d9e715470d6395",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_270_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "0e36571abc34df6faf47e865da73240c93a6b69881ee486f2978136ca1509136",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_270_21-33.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "236a73098e43fcfee54ecbc25d8bfb30c7ef9131298607eb540bd7054cd7822a",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_271_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "7674b8c3fd90caa6818908974f5c37c6990a49a670c4367152262852a48701c6",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_271_21-22.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "63a85bcb9567d205bc79b658594a40f3a419cae33b9bd468ca9da64fcd19f445",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_272_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "87d9b4025d496c53355443ba803c9df9b361bbf0638ee56d93731efc7a886568",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_272_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "79d7eac546262b7e7dcb07e7d6b896d426d3fe09f81d9ae1c9a08988017005fe",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_272_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "412547008704f76644396a9b36e9d9781882fa321c4ed2bc9c3fce0e5b0c4bdb",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_272_61-69.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3329a93f79195fca7b21e2067446185cc1b324bee257c299b6203da145aab87f",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_273_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "291dccd576194e381fd5b36e6d9b97ad5f754cddda1718c884c3083d5b0fa79a",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_273_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "bdee454c0b80c55843bfec9aa23342004f808d05214bd73b9271e9debce6ab6f",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_273_41-60.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "cb6c4b25d6ab39b09bbeec7040bde9b78b9fe6e8e273093a690e89522723bc7b",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_273_61-80.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "ea0f2d74a729d8865c83cc4804d754ffa7967412cfd22e2eee937249ac9529a2",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/draupadiharanaparva_3_273_81-83.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "3a4bda2d410de8323de64667cfee4f64796d48572e7cb533fdae35c67f8b0bc2",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_251_1-14.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "22efd31fb974d00feaae0301591da92e2af85f8341d35140eb4979ed781dfdd5",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_252_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "da8408d897ec0a64e4ac4391c9d41ded6c90906af3aefe134c129b67b56011df",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_252_21-31.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "dfd7b1b386e7c4dde665223158f27777055032191a1155146629584595babd47",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_253_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "37e3a498f9a48d60fd63f3a1e7bbb28c21cac2f424f721f88c04371076895562",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_253_21-40.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a1c7957dbce47f5c5ef0b66360c0002657cb0174412c9078447ac1f71e09faa4",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_253_41-53.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c62adfe21c816ce765592434a8e7678a332216bea327790fac88816c65d2a9e2",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_254_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d0539f0c20a1c86baffef0b698b7b8ba934aaa93f01d0f266de9f11cde516c7b",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_254_21-29.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "c8ad5f35d261775832bc15aced87c9c76fb6da68dc3d6ebbb17476492bdadd6d",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_255_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "29a4134691c66d7b3a9e0575c8a818fbc8cc88ac03b9ce8795c59b3ff005ded9",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_255_21-36.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "d2e1c71350b8a1f1f39e0878f1ae3720cc044bcf1f774f29765c6f202e4ea836",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  },
+  {
+   "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_256_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "762d832eecb8cdcc82e97201b5f84f4b67de88b522dbc5aca5974c4f2c921832",
+   "verdict_recorded_at": "2026-12-26T08:44:39Z",
+   "fail_history": [
+    "Vana 3.251-315 D7 resonance chunk1 (50 files, 223 bullets: 214 sana/9 katha) filling deferred placeholders of new renders; story_check PASS."
+   ]
+  }
+ ]
+}

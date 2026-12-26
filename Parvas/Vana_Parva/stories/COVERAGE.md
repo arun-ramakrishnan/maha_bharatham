@@ -1657,409 +1657,409 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 251 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.251.1–14 | ⏳ | |
+| 3.251.1–14 | ✅ | ghosayatratparva_3_251_1-14.md |
 
 ## Adhyay 252 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.252.1–20 | ⏳ | |
-| 3.252.21–31 | ⏳ | |
+| 3.252.1–20 | ✅ | ghosayatratparva_3_252_1-20.md |
+| 3.252.21–31 | ✅ | ghosayatratparva_3_252_21-31.md |
 
 ## Adhyay 253 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.253.1–20 | ⏳ | |
-| 3.253.21–40 | ⏳ | |
-| 3.253.41–53 | ⏳ | |
+| 3.253.1–20 | ✅ | ghosayatratparva_3_253_1-20.md |
+| 3.253.21–40 | ✅ | ghosayatratparva_3_253_21-40.md |
+| 3.253.41–53 | ✅ | ghosayatratparva_3_253_41-53.md |
 
 ## Adhyay 254 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.254.1–20 | ⏳ | |
-| 3.254.21–29 | ⏳ | |
+| 3.254.1–20 | ✅ | ghosayatratparva_3_254_1-20.md |
+| 3.254.21–29 | ✅ | ghosayatratparva_3_254_21-29.md |
 
 ## Adhyay 255 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.255.1–20 | ⏳ | |
-| 3.255.21–36 | ⏳ | |
+| 3.255.1–20 | ✅ | ghosayatratparva_3_255_1-20.md |
+| 3.255.21–36 | ✅ | ghosayatratparva_3_255_21-36.md |
 
 ## Adhyay 256 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.256.1–20 | ⏳ | |
-| 3.256.21–26 | ⏳ | |
+| 3.256.1–20 | ✅ | ghosayatratparva_3_256_1-20.md |
+| 3.256.21–26 | ✅ | ghosayatratparva_3_256_21-26.md |
 
 ## Adhyay 257 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.257.1–20 | ⏳ | |
-| 3.257.21–25 | ⏳ | |
+| 3.257.1–20 | ✅ | ghosayatratparva_3_257_1-20.md |
+| 3.257.21–25 | ✅ | ghosayatratparva_3_257_21-25.md |
 
 ## Adhyay 258 Ghoṣayātrāparva
 | Range | Status | File |
 |---|---|---|
-| 3.258.1–20 | ⏳ | |
-| 3.258.21–31 | ⏳ | |
+| 3.258.1–20 | ✅ | ghosayatratparva_3_258_1-20.md |
+| 3.258.21–31 | ✅ | ghosayatratparva_3_258_21-31.md |
 
 ## Adhyay 259 Mṛgasvapnodbhavaparva
 | Range | Status | File |
 |---|---|---|
-| 3.259.1–17 | ⏳ | |
+| 3.259.1–17 | ✅ | mrgasvapnodabhavaparva_3_259_1-17.md |
 
 ## Adhyay 260 Vrīhidrauṇikaparva
 | Range | Status | File |
 |---|---|---|
-| 3.260.1–20 | ⏳ | |
-| 3.260.21–38 | ⏳ | |
+| 3.260.1–20 | ✅ | vrihidraunikaparva_3_260_1-20.md |
+| 3.260.21–38 | ✅ | vrihidraunikaparva_3_260_21-38.md |
 
 ## Adhyay 261 Vrīhidrauṇikaparva
 | Range | Status | File |
 |---|---|---|
-| 3.261.1–20 | ⏳ | |
-| 3.261.21–38 | ⏳ | |
+| 3.261.1–20 | ✅ | vrihidraunikaparva_3_261_1-20.md |
+| 3.261.21–38 | ✅ | vrihidraunikaparva_3_261_21-38.md |
 
 ## Adhyay 262 Vrīhidrauṇikaparva
 | Range | Status | File |
 |---|---|---|
-| 3.262.1–20 | ⏳ | |
-| 3.262.21–40 | ⏳ | |
-| 3.262.41–53 | ⏳ | |
+| 3.262.1–20 | ✅ | vrihidraunikaparva_3_262_1-20.md |
+| 3.262.21–40 | ✅ | vrihidraunikaparva_3_262_21-40.md |
+| 3.262.41–53 | ✅ | vrihidraunikaparva_3_262_41-53.md |
 
 ## Adhyay 263 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.263.1–20 | ⏳ | |
-| 3.263.21–27 | ⏳ | |
+| 3.263.1–20 | ✅ | draupadiharanaparva_3_263_1-20.md |
+| 3.263.21–27 | ✅ | draupadiharanaparva_3_263_21-27.md |
 
 ## Adhyay 264 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.264.1–20 | ⏳ | |
-| 3.264.21–40 | ⏳ | |
-| 3.264.41–47 | ⏳ | |
+| 3.264.1–20 | ✅ | draupadiharanaparva_3_264_1-20.md |
+| 3.264.21–40 | ✅ | draupadiharanaparva_3_264_21-40.md |
+| 3.264.41–47 | ✅ | draupadiharanaparva_3_264_41-47.md |
 
 ## Adhyay 265 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.265.1–17 | ⏳ | |
+| 3.265.1–17 | ✅ | draupadiharanaparva_3_265_1-17.md |
 
 ## Adhyay 266 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.266.1–14 | ⏳ | |
+| 3.266.1–14 | ✅ | draupadiharanaparva_3_266_1-14.md |
 
 ## Adhyay 267 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.267.1–9 | ⏳ | |
+| 3.267.1–9 | ✅ | draupadiharanaparva_3_267_1-9.md |
 
 ## Adhyay 268 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.268.1–20 | ⏳ | |
-| 3.268.21–28 | ⏳ | |
+| 3.268.1–20 | ✅ | draupadiharanaparva_3_268_1-20.md |
+| 3.268.21–28 | ✅ | draupadiharanaparva_3_268_21-28.md |
 
 ## Adhyay 269 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.269.1–20 | ⏳ | |
-| 3.269.21–29 | ⏳ | |
+| 3.269.1–20 | ✅ | draupadiharanaparva_3_269_1-20.md |
+| 3.269.21–29 | ✅ | draupadiharanaparva_3_269_21-29.md |
 
 ## Adhyay 270 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.270.1–20 | ⏳ | |
-| 3.270.21–33 | ⏳ | |
+| 3.270.1–20 | ✅ | draupadiharanaparva_3_270_1-20.md |
+| 3.270.21–33 | ✅ | draupadiharanaparva_3_270_21-33.md |
 
 ## Adhyay 271 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.271.1–20 | ⏳ | |
-| 3.271.21–22 | ⏳ | |
+| 3.271.1–20 | ✅ | draupadiharanaparva_3_271_1-20.md |
+| 3.271.21–22 | ✅ | draupadiharanaparva_3_271_21-22.md |
 
 ## Adhyay 272 Draupadīharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.272.1–20 | ⏳ | |
-| 3.272.21–40 | ⏳ | |
-| 3.272.41–60 | ⏳ | |
-| 3.272.61–69 | ⏳ | |
+| 3.272.1–20 | ✅ | draupadiharanaparva_3_272_1-20.md |
+| 3.272.21–40 | ✅ | draupadiharanaparva_3_272_21-40.md |
+| 3.272.41–60 | ✅ | draupadiharanaparva_3_272_41-60.md |
+| 3.272.61–69 | ✅ | draupadiharanaparva_3_272_61-69.md |
 
 ## Adhyay 273 Jayadrathavimokṣaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.273.1–20 | ⏳ | |
-| 3.273.21–40 | ⏳ | |
-| 3.273.41–60 | ⏳ | |
-| 3.273.61–80 | ⏳ | |
-| 3.273.81–83 | ⏳ | |
+| 3.273.1–20 | ✅ | draupadiharanaparva_3_273_1-20.md |
+| 3.273.21–40 | ✅ | draupadiharanaparva_3_273_21-40.md |
+| 3.273.41–60 | ✅ | draupadiharanaparva_3_273_41-60.md |
+| 3.273.61–80 | ✅ | draupadiharanaparva_3_273_61-80.md |
+| 3.273.81–83 | ✅ | draupadiharanaparva_3_273_81-83.md |
 
 ## Adhyay 274 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.274.1–13 | ⏳ | |
+| 3.274.1–13 | ✅ | ramopakhyanaparva_3_274_1-13.md |
 
 ## Adhyay 275 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.275.1–17 | ⏳ | |
+| 3.275.1–17 | ✅ | ramopakhyanaparva_3_275_1-17.md |
 
 ## Adhyay 276 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.276.1–20 | ⏳ | |
-| 3.276.21–40 | ⏳ | |
+| 3.276.1–20 | ✅ | ramopakhyanaparva_3_276_1-20.md |
+| 3.276.21–40 | ✅ | ramopakhyanaparva_3_276_21-40.md |
 
 ## Adhyay 277 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.277.1–19 | ⏳ | |
+| 3.277.1–19 | ✅ | ramopakhyanaparva_3_277_1-19.md |
 
 ## Adhyay 278 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.278.1–20 | ⏳ | |
-| 3.278.21–40 | ⏳ | |
-| 3.278.41–60 | ⏳ | |
-| 3.278.61–63 | ⏳ | |
+| 3.278.1–20 | ✅ | ramopakhyanaparva_3_278_1-20.md |
+| 3.278.21–40 | ✅ | ramopakhyanaparva_3_278_21-40.md |
+| 3.278.41–60 | ✅ | ramopakhyanaparva_3_278_41-60.md |
+| 3.278.61–63 | ✅ | ramopakhyanaparva_3_278_61-63.md |
 
 ## Adhyay 279 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.279.1–20 | ⏳ | |
-| 3.279.21–40 | ⏳ | |
-| 3.279.41–45 | ⏳ | |
+| 3.279.1–20 | ✅ | ramopakhyanaparva_3_279_1-20.md |
+| 3.279.21–40 | ✅ | ramopakhyanaparva_3_279_21-40.md |
+| 3.279.41–45 | ✅ | ramopakhyanaparva_3_279_41-45.md |
 
 ## Adhyay 280 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.280.1–20 | ⏳ | |
-| 3.280.21–40 | ⏳ | |
-| 3.280.41–48 | ⏳ | |
+| 3.280.1–20 | ✅ | ramopakhyanaparva_3_280_1-20.md |
+| 3.280.21–40 | ✅ | ramopakhyanaparva_3_280_21-40.md |
+| 3.280.41–48 | ✅ | ramopakhyanaparva_3_280_41-48.md |
 
 ## Adhyay 281 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.281.1–20 | ⏳ | |
-| 3.281.21–40 | ⏳ | |
-| 3.281.41–60 | ⏳ | |
-| 3.281.61–75 | ⏳ | |
+| 3.281.1–20 | ✅ | ramopakhyanaparva_3_281_1-20.md |
+| 3.281.21–40 | ✅ | ramopakhyanaparva_3_281_21-40.md |
+| 3.281.41–60 | ✅ | ramopakhyanaparva_3_281_41-60.md |
+| 3.281.61–75 | ✅ | ramopakhyanaparva_3_281_61-75.md |
 
 ## Adhyay 282 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.282.1–20 | ⏳ | |
-| 3.282.21–30 | ⏳ | |
+| 3.282.1–20 | ✅ | ramopakhyanaparva_3_282_1-20.md |
+| 3.282.21–30 | ✅ | ramopakhyanaparva_3_282_21-30.md |
 
 ## Adhyay 283 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.283.1–20 | ⏳ | |
-| 3.283.21–40 | ⏳ | |
-| 3.283.41–60 | ⏳ | |
-| 3.283.61–71 | ⏳ | |
+| 3.283.1–20 | ✅ | ramopakhyanaparva_3_283_1-20.md |
+| 3.283.21–40 | ✅ | ramopakhyanaparva_3_283_21-40.md |
+| 3.283.41–60 | ✅ | ramopakhyanaparva_3_283_41-60.md |
+| 3.283.61–71 | ✅ | ramopakhyanaparva_3_283_61-71.md |
 
 ## Adhyay 284 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.284.1–20 | ⏳ | |
-| 3.284.21–40 | ⏳ | |
-| 3.284.41–54 | ⏳ | |
+| 3.284.1–20 | ✅ | ramopakhyanaparva_3_284_1-20.md |
+| 3.284.21–40 | ✅ | ramopakhyanaparva_3_284_21-40.md |
+| 3.284.41–54 | ✅ | ramopakhyanaparva_3_284_41-54.md |
 
 ## Adhyay 285 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.285.1–20 | ⏳ | |
-| 3.285.21–40 | ⏳ | |
-| 3.285.41–41 | ⏳ | |
+| 3.285.1–20 | ✅ | ramopakhyanaparva_3_285_1-20.md |
+| 3.285.21–40 | ✅ | ramopakhyanaparva_3_285_21-40.md |
+| 3.285.41–41 | ✅ | ramopakhyanaparva_3_285_41-41.md |
 
 ## Adhyay 286 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.286.1–15 | ⏳ | |
+| 3.286.1–15 | ✅ | ramopakhyanaparva_3_286_1-15.md |
 
 ## Adhyay 287 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.287.1–20 | ⏳ | |
-| 3.287.21–29 | ⏳ | |
+| 3.287.1–20 | ✅ | ramopakhyanaparva_3_287_1-20.md |
+| 3.287.21–29 | ✅ | ramopakhyanaparva_3_287_21-29.md |
 
 ## Adhyay 288 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.288.1–20 | ⏳ | |
-| 3.288.21–30 | ⏳ | |
+| 3.288.1–20 | ✅ | ramopakhyanaparva_3_288_1-20.md |
+| 3.288.21–30 | ✅ | ramopakhyanaparva_3_288_21-30.md |
 
 ## Adhyay 289 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.289.1–20 | ⏳ | |
-| 3.289.21–27 | ⏳ | |
+| 3.289.1–20 | ✅ | ramopakhyanaparva_3_289_1-20.md |
+| 3.289.21–27 | ✅ | ramopakhyanaparva_3_289_21-27.md |
 
 ## Adhyay 290 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.290.1–20 | ⏳ | |
-| 3.290.21–34 | ⏳ | |
+| 3.290.1–20 | ✅ | ramopakhyanaparva_3_290_1-20.md |
+| 3.290.21–34 | ✅ | ramopakhyanaparva_3_290_21-34.md |
 
 ## Adhyay 291 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.291.1–20 | ⏳ | |
-| 3.291.21–33 | ⏳ | |
+| 3.291.1–20 | ✅ | ramopakhyanaparva_3_291_1-20.md |
+| 3.291.21–33 | ✅ | ramopakhyanaparva_3_291_21-33.md |
 
 ## Adhyay 292 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.292.1–20 | ⏳ | |
-| 3.292.21–40 | ⏳ | |
-| 3.292.41–60 | ⏳ | |
-| 3.292.61–71 | ⏳ | |
+| 3.292.1–20 | ✅ | ramopakhyanaparva_3_292_1-20.md |
+| 3.292.21–40 | ✅ | ramopakhyanaparva_3_292_21-40.md |
+| 3.292.41–60 | ✅ | ramopakhyanaparva_3_292_41-60.md |
+| 3.292.61–71 | ✅ | ramopakhyanaparva_3_292_61-71.md |
 
 ## Adhyay 293 Rāmopākhyānaparva
 | Range | Status | File |
 |---|---|---|
-| 3.293.1–14 | ⏳ | |
+| 3.293.1–14 | ✅ | ramopakhyanaparva_3_293_1-14.md |
 
 ## Adhyay 294 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.294.1–20 | ⏳ | |
-| 3.294.21–40 | ⏳ | |
-| 3.294.41–42 | ⏳ | |
+| 3.294.1–20 | ✅ | ramopakhyanaparva_3_294_1-20.md |
+| 3.294.21–40 | ✅ | ramopakhyanaparva_3_294_21-40.md |
+| 3.294.41–42 | ✅ | ramopakhyanaparva_3_294_41-42.md |
 
 ## Adhyay 295 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.295.1–20 | ⏳ | |
-| 3.295.21–33 | ⏳ | |
+| 3.295.1–20 | ✅ | ramopakhyanaparva_3_295_1-20.md |
+| 3.295.21–33 | ✅ | ramopakhyanaparva_3_295_21-33.md |
 
 ## Adhyay 296 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.296.1–20 | ⏳ | |
-| 3.296.21–23 | ⏳ | |
+| 3.296.1–20 | ✅ | ramopakhyanaparva_3_296_1-20.md |
+| 3.296.21–23 | ✅ | ramopakhyanaparva_3_296_21-23.md |
 
 ## Adhyay 297 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.297.1–20 | ⏳ | |
-| 3.297.21–34 | ⏳ | |
+| 3.297.1–20 | ✅ | ramopakhyanaparva_3_297_1-20.md |
+| 3.297.21–34 | ✅ | ramopakhyanaparva_3_297_21-34.md |
 
 ## Adhyay 298 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.298.1–20 | ⏳ | |
-| 3.298.21–40 | ⏳ | |
-| 3.298.41–60 | ⏳ | |
-| 3.298.61–80 | ⏳ | |
-| 3.298.81–100 | ⏳ | |
-| 3.298.101–113 | ⏳ | |
+| 3.298.1–20 | ✅ | ramopakhyanaparva_3_298_1-20.md |
+| 3.298.21–40 | ✅ | ramopakhyanaparva_3_298_21-40.md |
+| 3.298.41–60 | ✅ | ramopakhyanaparva_3_298_41-60.md |
+| 3.298.61–80 | ✅ | ramopakhyanaparva_3_298_61-80.md |
+| 3.298.81–100 | ✅ | ramopakhyanaparva_3_298_81-100.md |
+| 3.298.101–113 | ✅ | ramopakhyanaparva_3_298_101-113.md |
 
 ## Adhyay 299 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.299.1–20 | ⏳ | |
-| 3.299.21–40 | ⏳ | |
-| 3.299.41–45 | ⏳ | |
+| 3.299.1–20 | ✅ | ramopakhyanaparva_3_299_1-20.md |
+| 3.299.21–40 | ✅ | ramopakhyanaparva_3_299_21-40.md |
+| 3.299.41–45 | ✅ | ramopakhyanaparva_3_299_41-45.md |
 
 ## Adhyay 300 Pativratāmāhātmyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.300.1–17 | ⏳ | |
+| 3.300.1–17 | ✅ | ramopakhyanaparva_3_300_1-17.md |
 
 ## Adhyay 301 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.301.1–20 | ⏳ | |
-| 3.301.21–39 | ⏳ | |
+| 3.301.1–20 | ✅ | kundalaharanaparva_3_301_1-20.md |
+| 3.301.21–39 | ✅ | kundalaharanaparva_3_301_21-39.md |
 
 ## Adhyay 302 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.302.1–18 | ⏳ | |
+| 3.302.1–18 | ✅ | kundalaharanaparva_3_302_1-18.md |
 
 ## Adhyay 303 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.303.1–20 | ⏳ | |
-| 3.303.21–25 | ⏳ | |
+| 3.303.1–20 | ✅ | kundalaharanaparva_3_303_1-20.md |
+| 3.303.21–25 | ✅ | kundalaharanaparva_3_303_21-25.md |
 
 ## Adhyay 304 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.304.1–20 | ⏳ | |
-| 3.304.21–29 | ⏳ | |
+| 3.304.1–20 | ✅ | kundalaharanaparva_3_304_1-20.md |
+| 3.304.21–29 | ✅ | kundalaharanaparva_3_304_21-29.md |
 
 ## Adhyay 305 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.305.1–20 | ⏳ | |
+| 3.305.1–20 | ✅ | kundalaharanaparva_3_305_1-20.md |
 
 ## Adhyay 306 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.306.1–20 | ⏳ | |
-| 3.306.21–23 | ⏳ | |
+| 3.306.1–20 | ✅ | kundalaharanaparva_3_306_1-20.md |
+| 3.306.21–23 | ✅ | kundalaharanaparva_3_306_21-23.md |
 
 ## Adhyay 307 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.307.1–20 | ⏳ | |
-| 3.307.21–28 | ⏳ | |
+| 3.307.1–20 | ✅ | kundalaharanaparva_3_307_1-20.md |
+| 3.307.21–28 | ✅ | kundalaharanaparva_3_307_21-28.md |
 
 ## Adhyay 308 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.308.1–20 | ⏳ | |
-| 3.308.21–28 | ⏳ | |
+| 3.308.1–20 | ✅ | kundalaharanaparva_3_308_1-20.md |
+| 3.308.21–28 | ✅ | kundalaharanaparva_3_308_21-28.md |
 
 ## Adhyay 309 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.309.1–20 | ⏳ | |
-| 3.309.21–29 | ⏳ | |
+| 3.309.1–20 | ✅ | kundalaharanaparva_3_309_1-20.md |
+| 3.309.21–29 | ✅ | kundalaharanaparva_3_309_21-29.md |
 
 ## Adhyay 310 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.310.1–20 | ⏳ | |
-| 3.310.21–27 | ⏳ | |
+| 3.310.1–20 | ✅ | kundalaharanaparva_3_310_1-20.md |
+| 3.310.21–27 | ✅ | kundalaharanaparva_3_310_21-27.md |
 
 ## Adhyay 311 Kuṇḍalāharaṇaparva
 | Range | Status | File |
 |---|---|---|
-| 3.311.1–20 | ⏳ | |
-| 3.311.21–40 | ⏳ | |
-| 3.311.41–44 | ⏳ | |
+| 3.311.1–20 | ✅ | kundalaharanaparva_3_311_1-20.md |
+| 3.311.21–40 | ✅ | kundalaharanaparva_3_311_21-40.md |
+| 3.311.41–44 | ✅ | kundalaharanaparva_3_311_41-44.md |
 
 ## Adhyay 312 Āraṇeyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.312.1–20 | ⏳ | |
-| 3.312.21–21 | ⏳ | |
+| 3.312.1–20 | ✅ | araneyaparva_3_312_1-20.md |
+| 3.312.21–21 | ✅ | araneyaparva_3_312_21-21.md |
 
 ## Adhyay 313 Āraṇeyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.313.1–20 | ⏳ | |
-| 3.313.21–40 | ⏳ | |
-| 3.313.41–51 | ⏳ | |
+| 3.313.1–20 | ✅ | araneyaparva_3_313_1-20.md |
+| 3.313.21–40 | ✅ | araneyaparva_3_313_21-40.md |
+| 3.313.41–51 | ✅ | araneyaparva_3_313_41-51.md |
 
 ## Adhyay 314 Āraṇeyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.314.1–20 | ⏳ | |
-| 3.314.21–40 | ⏳ | |
-| 3.314.41–60 | ⏳ | |
-| 3.314.61–80 | ⏳ | |
-| 3.314.81–100 | ⏳ | |
-| 3.314.101–120 | ⏳ | |
-| 3.314.121–136 | ⏳ | |
+| 3.314.1–20 | ✅ | araneyaparva_3_314_1-20.md |
+| 3.314.21–40 | ✅ | araneyaparva_3_314_21-40.md |
+| 3.314.41–60 | ✅ | araneyaparva_3_314_41-60.md |
+| 3.314.61–80 | ✅ | araneyaparva_3_314_61-80.md |
+| 3.314.81–100 | ✅ | araneyaparva_3_314_81-100.md |
+| 3.314.101–120 | ✅ | araneyaparva_3_314_101-120.md |
+| 3.314.121–136 | ✅ | araneyaparva_3_314_121-136.md |
 
 ## Adhyay 315 Āraṇeyaparva
 | Range | Status | File |
 |---|---|---|
-| 3.315.1–20 | ⏳ | |
-| 3.315.21–29 | ⏳ | |
+| 3.315.1–20 | ✅ | araneyaparva_3_315_1-20.md |
+| 3.315.21–29 | ✅ | araneyaparva_3_315_21-29.md |

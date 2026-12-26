@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:09:35Z",
+ "what": "Supplemental PASS entries for D7 resonance tranche (Adi_Parva)",
+ "authorized": "User-directed D7 periodic apply (2026-12-25)",
+ "tool": "host/resonances_vana/fill.py",
+ "hash_basis": "Current disk sha256 after D7 fill; prior PASS verdicts retained as history.",
+ "summary": {
+  "files": 1,
+  "verdicts": {
+   "PASS": 1
+  }
+ },
+ "files": [
+  {
+   "file": "Parvas/Adi_Parva/stories/sambhava_1_64_1-1.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "sha256_at_verdict": "a69bd01adaeae40e73c0e72b5cbe3722946ac6648c6013c8e0c49db77a644789",
+   "verdict_recorded_at": "2026-12-26T09:09:35Z",
+   "fail_history": [
+    "Adi 1.64 D7 resonance (1 file, 6 bullets: 5 sana/1 katha) — last deferred section corpus-wide filled; story_check PASS."
+   ]
+  }
+ ]
+}

@@ -17,7 +17,7 @@
   "null": 0,
   "fragment": 0,
   "multi_marker": 0,
-  "dup_groups": 0,
+  "dup_groups": 1,
   "english_prefix": 0
  },
  "_gloss_detector": "c9c862b0afda"
