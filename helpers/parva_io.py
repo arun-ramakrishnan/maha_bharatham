@@ -81,6 +81,18 @@ UPAPARVA_REGISTRY = {
         "nalopakhyanaparva",
         "tirthayatratparva",
     ),
+    "udyoga": (
+        "senodyogaparva",
+        "sanjayayanaparva",
+        "prajagaraparva",
+        "sanatsujataparva",
+        "yanasandhiparva",
+        "bhagavadyanaparva",
+        "sainyaniryapanaparva",
+        "ulukadutagamanaparva",
+        "rathatirathasankhyanaparva",
+        "ambopakhyanaparva",
+    ),
 }
 UPAPARVA_SLUGS = tuple(slug for slugs in UPAPARVA_REGISTRY.values() for slug in slugs)
 
@@ -125,7 +137,7 @@ def observed_upaparvas() -> dict[str, set[str]]:
 
 # parva number → (dir name, short db name) for the currently ingested parvas
 # (paths/DB loops use PARVA_MAP; schema/ontology checks use PARVA_REGISTRY).
-PARVA_MAP = {n: PARVA_REGISTRY[n] for n in (1, 2, 3, 4)}
+PARVA_MAP = {n: PARVA_REGISTRY[n] for n in (1, 2, 3, 4, 5)}
 
 
 def parva_info(parva: int) -> tuple[str, Path, Path]:

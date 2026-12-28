@@ -528,8 +528,47 @@ CLI.
   rewrites stale links, e.g. after a new render lands).
 - Check coverage: `story_nav.py --check` (exit 1 = some render missing
   the line).
-- COVERAGE.md section headers carry the upa-parva + description
-  (`## Adhyay N <Upaparva> — <description> (range)`); keep that shape.
+- **Rule 10 — canonical `COVERAGE.md` shape** (encoded 2026-12-29 from
+  `Parvas/Udyoga_Parva/stories/COVERAGE.md`; supersedes the older
+  `## Adhyay N <Upaparva> — <description> (range)` header note, which does
+  not match the current corpus). When creating a new parva's COVERAGE.md,
+  copy this exact scaffold — never invent a flat table:
+
+  ```markdown
+  # <Name> Parva story-render coverage (<P>.1.1 → <P>.<lastAdhyaya>.last)
+
+  Tracking file for the sequential story backfill (batches of ≤20 ślokas,
+  locked combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix first.
+
+  **Format:** each ✅ file must follow the combined template (prose Story Analysis
+  + The arc scene-by-scene / Character studies / Themes / What comes next /
+  Recension note / Embedding-confirmed resonances).
+
+  ## Overview
+
+  **<Name>parva — <N> ślokas total (<P>.1.1–<P>.<lastAdhyaya>.<lastVerse>).**
+
+  | Upaparva | Adhyāya | Chapters | Ślokas |
+  |----------|---------|----------|--------|
+  | <Upaparva display name> | <lo>–<hi> | <chapters> | <ślokas> |
+
+  ## Adhyay 1 <Upaparva display name>
+  | Range | Status | File |
+  |-------|--------|------|
+  | <P>.1.1–20 | ⏳ | <upaparva_slug>_<P>_1_1-20.md |
+  ```
+
+  Rules:
+  - Section header is exactly `## Adhyay N <Upaparva display name>` —
+    no `— <description> (range)` suffix.
+  - Every adhyāya gets its own section, in order, with the 3-column
+    `| Range | Status | File |` table; one blank line between sections.
+  - Rows are ≤20 ślokas, split on adhyāya boundaries (last row ends at
+    the chapter's final verse); status is ⏳ until mechanical gate PASS,
+    then ✅ (or ⚠️ when OCR/DB repair is needed).
+  - Filename stem: `<upaparva_slug>_<P>_<adhyaya>_<lo>-<hi>.md`, using
+    the registered `UPAPARVA_REGISTRY` slug and COVERAGE row order for
+    Chain links (`story_nav.py`).
 - After applying nav lines, re-index the katha leg
   (`helpers/katha_fresh.py --apply`) — the H1 block is a section and
   its text changed.

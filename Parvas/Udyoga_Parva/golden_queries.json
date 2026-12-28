@@ -1,0 +1,161 @@
+[
+ {
+  "query": "Krishna recalls how Yudhishthira was defeated by Shakuni in the dice game",
+  "expected": [
+   [
+    5,
+    1,
+    11
+   ]
+  ],
+  "note": "Krishna's opening counsel at the Pandava council [5.1.11]"
+ },
+ {
+  "query": "Yudhishthira sends Sanjaya as envoy to Dhritarashtra and the Kurus",
+  "expected": [
+   [
+    5,
+    24,
+    1
+   ],
+   [
+    5,
+    25,
+    2
+   ]
+  ],
+  "note": "Sanjaya's formal envoy address to the Pandavas [5.24.1, 5.25.2]"
+ },
+ {
+  "query": "Duryodhana said be true to your word, let a boon be granted to me: become the commander of all my armies",
+  "expected": [
+   [
+    5,
+    8,
+    18
+   ]
+  ],
+  "note": "Duryodhana's boon to Shalya [5.8.18]"
+ },
+ {
+  "query": "Krishna says he beheld Arjuna first at the Upaplavya assembly",
+  "expected": [
+   [
+    5,
+    7,
+    16
+   ]
+  ],
+  "note": "Krishna to Yudhishthira on who arrived first [5.7.16]"
+ },
+ {
+  "query": "Dhritarashtra asks Sanjaya what the Pandava king said after the armies assembled",
+  "expected": [
+   [
+    5,
+    50,
+    1
+   ]
+  ],
+  "note": "Dhritarashtra's question on Yudhishthira's words [5.50.1]"
+ },
+ {
+  "query": "Dhritarashtra envies those who shall behold Vasudeva close at hand",
+  "expected": [
+   [
+    5,
+    70,
+    1
+   ]
+  ],
+  "note": "Dhritarashtra on Krishna arriving as envoy [5.70.1]"
+ },
+ {
+  "query": "Sahadeva says the king's speech is eternal righteousness but action is needed",
+  "expected": [
+   [
+    5,
+    80,
+    1
+   ]
+  ],
+  "note": "Sahadeva's counsel in the peace debate [5.80.1]"
+ },
+ {
+  "query": "Kunti said whatever is wholesome and salutary for them, O mighty-armed Madhusudana, act even so",
+  "expected": [
+   [
+    5,
+    90,
+    101
+   ]
+  ],
+  "note": "Kunti's private appeal to Krishna [5.90.101]"
+ },
+ {
+  "query": "Kunti says to Kesava that Yudhishthira's greater dharma is slipping away",
+  "expected": [
+   [
+    5,
+    132,
+    5
+   ]
+  ],
+  "note": "Kunti's message via Krishna to Yudhishthira [5.132.5]"
+ },
+ {
+  "query": "Krishna takes Karna up into his chariot after their conversation",
+  "expected": [
+   [
+    5,
+    140,
+    1
+   ]
+  ],
+  "note": "Janamejaya's frame on Krishna and Karna [5.140.1]"
+ },
+ {
+  "query": "The Blessed Lord says the dull-witted prince refused the counsel of Bhishma, Drona, Vidura, Gandhari and Dhritarashtra",
+  "expected": [
+   [
+    5,
+    150,
+    1
+   ]
+  ],
+  "note": "Krishna's verdict on Duryodhana's refusal of peace [5.150.1]"
+ },
+ {
+  "query": "Bhishma enumerates the five sons of Draupadi and Uttara as great chariot-warriors",
+  "expected": [
+   [
+    5,
+    170,
+    1
+   ]
+  ],
+  "note": "Bhishma's muster of Pandava maharathas [5.170.1]"
+ },
+ {
+  "query": "Bhishma says he will not fight while Gangageya lives",
+  "expected": [
+   [
+    5,
+    168,
+    29
+   ]
+  ],
+  "note": "Karna's vow of non-participation while Bhishma commands [5.168.29]"
+ },
+ {
+  "query": "Yudhishthira son of Kunti and Dharma rouses the heroes headed by Dhrishtadyumna",
+  "expected": [
+   [
+    5,
+    196,
+    1
+   ]
+  ],
+  "note": "Parva-close mobilization [5.196.1]"
+ }
+]

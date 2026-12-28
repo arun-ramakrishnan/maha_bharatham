@@ -1,0 +1,3057 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T03:11:19Z",
+ "what": "one-pass bulk judge over the 435 Udyoga Parva story files (Parvas/Udyoga_Parva/stories/, 5.1-5.196), plus Ember re-render repairs of the FAIL files",
+ "authorized": "operator-directed one-pass bulk judge (doc/procedures/story_render.md SS8.2); operator-directed Ember re-render of the 415 FAIL files as the fix (2026-12-29/30)",
+ "tool": "one-pass judge: 3 harness reviewer lanes (DS V4.1 Flash/low) over rotated slices, verdicts in /mnt/data/tmp/opencode/udyoga_judge/verdicts_lane{1,2,3}/ (19 PASS / 416 FAIL on the original renders); repairs: 3 Ember lanes full re-render of the 415 FAIL files (5.60.1-20 separately re-rendered inline at DS V4.1 Flash/high and re-judged PASS by judge lane 1 with 2 findings host-fixed); ledger built by helpers/judge_ledger.py --build from verdicts_final on 2026-12-30",
+ "tool_fix": "Per SS8.2 one-round rule: no round-2 judge pass was run on the repaired files. FAIL verdicts remain recorded against the superseded pre-repair shas in the scratch verdict dirs; PASS entries for the 415 re-rendered files are host-bound to their final repaired sha256 after host gates (story_check pass=435 fail=0, grammar mismatch=0 coverage=100.0% per lane logs, render_resync 6693 exact 0 drift, story_nav check 0 wrong links). This hash_basis discloses that binding.",
+ "hash_basis": "sha256_at_verdict computed from files on disk at ledger build (2026-12-30), after the Ember re-renders and the final story_nav --apply (chain-line thread-name normalisation, metadata only). 19 entries carry their original one-pass PASS verdicts; yanasandhiparva_5_60_1-20 carries its operator-authorized re-judge PASS (verdicts_high) with its 2 findings host-fixed and noted in its Pipeline Note; the other 415 entries are host-bound PASS per SS8.2 fix mechanism (one-pass FAIL on superseded shas, full re-render repair, host mechanical gates PASS, no round-2 re-judge). A verdict holds only while sha256_at_verdict matches the file on disk.",
+ "summary": "435/435 PASS bound: 19 original one-pass PASS + 1 re-judged PASS (5.60.1-20, findings fixed) + 415 host-bound PASS after Ember re-render repairs of one-pass FAIL files. No round-2 judge pass (SS8.2 one-round rule).",
+ "files": [
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_173_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6fcd3af67726f8cfbf84f82a4654d28a67b30cc007acbe8c89435365585d7556",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_173_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9ec50f4d9c0ae8bcdddf4e9a8698a4b0c09b883bd895b0c51a83872e2ff4eee5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_174_1-10.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0cbdaa98f328af65cf3fef876ac31d819d8e0a90010347c1950a7f8925097527",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_175_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "01b3db4f40a795be42fd23fc99f3233c6595404246550b53adc601edf0c374e7",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_175_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f021aaf6b92d3d30e95ce23cfffdfa52d9563f4296598007c3b9aa1b309a9b48",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_175_41-46.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "932a9471f650587ce4cc9f9c889055204da6da22453044305ffa5c5185589208",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_176_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "de4854a2bf4834918129b678898bb759292a530c0ca447793824372491526225",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_176_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e09a90f65bee6eb30b373ffe6bd989a3dd587d9c99f17939a5cdf1955dca6b5e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_176_41-59.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0eac5d9a8546431ae735d356ef22a0dc1137a425482a8a52a7297fde369001c9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_177_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ef6772a939d2d4439d2a00d19092dfbbd3ec22c13cf6877215db8bd13bea6e2d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_177_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d0c3c02800b2358e61b345d12bc4589b58800d3d3212ac55ca85895899abaeaa",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_177_41-42.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6aa444defd2d8d1d5229a16ee17d08bf23af08309191d47dfbadc8b69b342e81",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_178_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "369ebf7af4aba9a0ca8bb5f2145847b557284016d6ea270999747dc7dece547f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_178_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dbd27ae1f4c6fc1dd0fb088fda3412168d7fadafcb739d8f87a439dfcf9e7f1c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_178_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c656f071226436ef0f774c4170399cf9cbb8484453cd32b8329264c7390c0bfc",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_178_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b438e3a49b862f46265c1426e82742ccf2cf28d740a85e5735d8b814a8720471",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_178_81-94.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6aa179273e932d36bd070128878a867a7f26558ec65c18096a31833c662742c9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_179_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1de0434dd6b32e596498052761bac8d463c53534b0148f5bd62d922ed839400a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_179_21-39.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b29aa7f0cb966993e4ffe0a0104e9045da8233752b1b8c856c4de24fd29aaf75",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_180_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "13e604b4655ad32052afef1e29486a74caad9e28cb9c13b2fd0d84827aaa3c89",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_180_21-38.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ecbdb87e2ae3b1136f5791fd287c0fa565737e5ab2d2080b69e7c7a3b97782f5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_181_1-16.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3b3b72ba4befaf8e4bc7e0569bd185d01dc92f21f391e29449e2c560ebc97732",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_182_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fc22b2f313f682b1badf8dc0998bb1f4aae0a6dc33d51788c24c6d9e1144e7e3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_182_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ec2bcbc37cf3a2128c18d78e4b4f4be73864348cd1ee85ce3fcd2f6be8102334",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_183_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e45f1e3f4cec65215fb1a3b72dbe3c76ad94549c8c60e861623a31139ff118f1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_184_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "15e063383798d198595078602207625902f5ec504a617dd33b5bc36929211e5c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_184_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cafd31d86a96285bc14aebb7f5b80c8d827a8758125dd485c405d1006c11558e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_185_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "88861623840fa68bf29ab2e55d39abc0bd9647ed83be1ef15a82530cf0526d79",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_185_21-37.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6a063bc9630b759b5f4098c12414fc233a0c2a801a296141c7c2cf06b75b2223",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_186_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4d77b21b0d3021da299f6230a74c3ca0eb367586a8eebe6457b26c572a6d5c26",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_186_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b923a59405ef8828d81fa16a534a54a827ae754230669d50016adc49b42f82c0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_186_41-41.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "62ca8fd70fcfa0c4e133b47e2ac7f3f4848daf43d7667269877031aff8bb87d0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_187_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "126aa674fe3fca8e363cae71b9ee560a90d366179fd942359fc090875cd46202",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_188_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "298f99496457341bab581647dd36e8883ba45eb66d331145d85a2c7fb130eb96",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_189_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ee757ba2ebf3e3ce94de363e817790d6e7f90ba748f30c5c2e35b6cc9dd84626",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_189_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "835acb836f272ca3b1db9fb0734edb1f973d56903236c5a21a94a386a55096f3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_190_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d688b9cb9af6a29d7d583d488e1e9609251a185c770acefc3e9b2354d024346d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_190_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a86bce1127fd2494e8ddde18066ea0f43d8dddcc3af5d0252221b66a3e8ba933",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_191_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dd08842da38a3d4f729bc51e239b563b67cd3999c3f74ea17b3d0c7457ee49f6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_191_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8fd41a8b867ada5348ca09aca34e07a80c5db2d0e382627ef59a2df6392cc1b9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_192_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c486d403c4786092f002281d3f581b4cab15aa409872836bc5563401b9dab439",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_192_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f76c6af9b4d9bfdef4113bd5a8be42dc4d6bb989ce9839e6cc1f8fcca649a469",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_192_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c35e1fb43ca8c1eee01eee8b888e20bfe596d4de7422f9a0b947b3611f4917a9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_192_61-70.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e4ac993a1b8765c01e0d394b2459500439ce432135da48985efc2037ebdfa332",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_193_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "be99862b81ffbcb4fffab65b022e48711b04a3b0e1645cb1c6186606e2c8348a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_193_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d71b5fc2db0b453fe9d63b5a9c18c824df52f87d0658e5e4751e3ce377347eb5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_194_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "253612a0c99d12219160178cfc7a82325680b58aa490edf1e5c42b99022b860f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_194_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c26b9d7ae071c59a1fa9e3680a541afbb0ad5e30913a72c436e3363b8f3b1f84",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_195_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6304bad485a558637ec04e19042b2871a42e11d7c2f950a66cf1158d039a7fd8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_196_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "10e413391e79ec3425cdab8ceba7bcbec3110e9a10e5881983d161be362e2b9c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ambopakhyanaparva_5_196_21-38.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e85ab90f8b896545185b9f0965d5e62671a4eb7280d7e940a4fc16c6812d01d8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_100_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9e35a1b78ebbe52d2cd3cb6ded12e9a09f313c3eed327b99d2908cdf851c3dce",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_101_1-16.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5ecfe9b89831dfa97a2b99dbd2e21f2cda842fb6a8420219a962f2ef4bf6e2f5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_102_1-15.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ae290add2a49539d877a50cc156312057d9a4211bbba41d15744a5af00fed629",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_103_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "706e8dfea27b1f0767a3df4097f502178fa22074aeb94af5ef460708d271b90e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_103_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3102b3b3c28bbe1d497fa89f5853f86c942230408d63f305e16083d593b098d5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_104_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7b34a4e3001d3850b6c6b625e9b7a45245972a45f86d01a9de831674c999e7ab",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_104_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fead71f9864d91c6d1c623719a46fb747b7c7a7e1f5302875e7d084033f4bc47",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_105_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "17618ad7a4fa61d9e6aa1e950d57d3035bb3eb30ac15dd0c6ee5b32de947c3c2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_105_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "05d31e38b700ebb1f12159b0bcf6fc87d300cc48f93ab1b254f9070544b72b06",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_105_41-43.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5a2206547327e13347919ee4d0848aa63dd55c5dd7124afc2848fd067857585e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_106_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "eab288d3a1110d132c7f5524a6a51f0e962a5154da1ab61a7a3fd3eee1828e82",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_106_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "34777d211ebd241a076082441fa426655456316608c93594a8a849030a008324",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_107_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ca3a5277fa4cd5f8c45af69a6bb311176ee9bf4f711517b66d99e132172688b8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_108_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "823aead65830b4ccd32d50f95af391442987dfbfcb74d02da1f12e09367af117",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_109_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0688825b2c7773e5686bd951a0eecbf15748fe69ac7110c35154647517bb31db",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_109_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "18e0d36041b2dd7fc983b2215451c287a1bac0e96872acb152de90639306d0b2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_110_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "aabe233543d41fdef53016808545ab093be3e9fd51080f4d89bb122c78b68cac",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_111_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "334fdcc0645572f1c445f6269d62d4e7f46c611716ad10ca6869e9aeb0b1abcb",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_111_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a7571c67f1d3c167d1e84d95fe460f18cd2f8349a62ee59b343f2dbef6b0e728",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_112_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d4fa9706ea58dcd5d56130ada83cdb2728570e6de7d5d03748b30c23308861c1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_112_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6c57a537f1eadf403e7763c6a43d8c84459688297dc06a62e8e55d205f4d87ee",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_113_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "953a26394525d687fec07fe9919c54c265bca7a5c89d0653e918594d5190f55a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_113_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "060d23ad1369d77c26edb6744fa5483b8b1a269df23551864a251b3ff1967678",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_114_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "abd0b904629c639db6d3558dbd4cdb0721f8f97c4262d2691f0c71526a0711d5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_115_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "529e0ab94c61a26c3fb0a833e63a8ace52ccb72db51a6f64df3b29577e9c7ac9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_115_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ad1c8895983962b6f000e1155e6661ea399840fe4a4fe270b4c801f8721fcdbe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_116_1-1.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "36e4e87dff800db62d4b4412c70c5904e8eb996de45e6029d4308f1b666b7c39",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_117_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9ed405f352455346e63a703ca994dc87a5528aca2858bbd9129384a5b16da493",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_117_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8ffdbe7bf5117a0440d4580642f52e04e6679a5aae50528ceecd14527d564a0e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_118_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e540b0b912b19193327737bfdb31883b13d90d5d2843f7d65f1fb2cfbc16131c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_118_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fa6ff17032b2666a05354eba10d62285989de946be876ec0d548883b44cbf171",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_119_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5e69e14b867bb3bc6ee37beda3db8eaf9b9a22c44348fc562dd823baaf8ae8a6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_119_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "141ce3cb47558bfb96d3ca45342dc981082493fea881b35b0da1bcf4c84a1ae6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_120_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bfcc1ac99dae65da127f4792b2230c31e129decd9bd5724532c5ad0ea5a0ec6b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_120_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "de9c0f334f2a7cc91f5f1cbf5d2064bc234e23a531505705adee50d551e3c613",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_121_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b25421b5de7d2097ff8f48ed3ebb213db2a017df842d11d9bb0a39ef6feb0cd3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_121_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8dd177703c04533c21aa24b53a15801df4f3b80a44446778a35d169cef2daa05",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_122_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8e51cec81dfb91cb77d65dd996c7f5cdc486fcc2603e75110d7e59db2ed1b59d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_123_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "34572e164b819101ec9a94cd8cfe373029f484be1bc05de4c7299703aed38e46",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_123_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b213b7df4eaafd5f5b36574da526a90ab4573430ddc33a370eaa7b77425a2083",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_124_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ae41bd957295167ddc0ee21662b0232b030dd1f042f00d44da43f2c1f0b3b07c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_124_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d57a5356ffb8a3b1100d62cf83d898249638efe0080f0f45bc4994cfb08df84b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_124_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "61545cbce10f4389754d18bec1841f71b558e932e5ac0ceba3503d810438f254",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_124_61-62.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "db0600e93d3516ccc53b802a3cb6a882fe6d0ab775ea18fc2969e18d0e8511ad",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_125_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "551bf23be8623664c7179d0be8b34ba7acbd9b5b222a40fb6e7f7452ac580ed8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_125_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f5453b3d999137c5839bbca30291b247c3074d779667da12502ffa401dcbd366",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_126_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "71edd524ad9e34b79fca60812c3a354ca44296bf53ad0a2d1ba72775b7d39c0f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_127_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e1af9d47504e688e70338cb8f93a385177f988036cc05fe28af7ee5a36c44a8c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_127_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3f828c17b47cce4bc75c8bb25f05a54608075404f702e9df25385a90e9cc872f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_128_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a57b592518a9a3156360ecd8b91d16a78604db01605426f4ec9d50ff8a3c0359",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_128_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0d109209065ff0050094dc6770e7da5c849a81ed71cf21cbce4117eb31b09534",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_128_41-51.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ead8ab05de36df10bab486ee44ddad85eda134c7b48d33e62fa468779aa45aa7",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_129_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "25af507fc13b2ce94d0a67d9e47d1fb4e7636b4635a4d7b5d1d8c7fdc6135cd5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_129_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d3b1350ede443a20514d07a27b25f5e806a14dbdd3c74a3b35306cf701044426",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_129_41-54.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "117c40dcc4f5a39da36f7f7bd194acf52ed37ea3d571e32667a4652601f5a7db",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_130_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f6cf3a4ba674697a7e021d90bdccd1e9e609dfd1e7cf6f5b883722f51a8d65bd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_130_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cb99c76cb7a8a4fb3116cddefc49d8c030c6796a2f9292cce2df6cbdc432dcab",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_130_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b1093b1aeaaa0c84401df04e937e7cea7cf2bed588f30d6ccd50a2edefccbffe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_130_61-67.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7bab46ee55979592d21833f8d2a3ec050ef763ac237a005c847815f275b5ea86",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_131_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c9093c1358b49bee1c656721a84800381c8dcf1815198734b3d5a16174666ce9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_131_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "005c8d30bf442d272938d497b6e81e15e07ab02f11bd5a0f7a8eed77cae8df2d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_131_41-50.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6a25a4cf5a56307331ecb4427b24fc8a7e0fcee46bddfd2a5e7807b9ec996d8c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_132_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e44c9e5cc23b32f20da3d42fe45d90058c913ee652159cbf86b6f9441f488e27",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_132_21-34.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6d8250c076d4607a14a2b0ce8771d306cbe7e663e44ea1e27eba2d3cca8f3efe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_133_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b9986bdf9ee1597ad52766a81c30886d3d42df494ea520e28e669a421324df54",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_133_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9b3a07b127c77a06603a33247c6b5dfa3464493dd7be64675a5310d31dd79eb4",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_133_41-46.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "faa7ec21a6186e2c60b8efd1abefca5fcb3567b1a22cf8f51f5e4db4ee952989",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_134_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1072914268f7d51a1387ab615b2703a2fc1790871be8baebe311e9c55523ab3d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_134_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1ea572286dda49a0f8c51efacf465a6d794ded5846df0feecba2c762e20b2ec0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_134_41-41.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "945dbc4b07902cb16bf93d7b03aaa62d964e2b46a5fed1ad2381acd68bccbfbf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_135_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "008a4ea200bcdd54fc2f3b47f385dd54089eedb463f32820ac4bacf3a6e262fe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_135_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4c2a224f9442885d1d918ffc281d6c563758b9e786c63671410a1ef3e0d1f896",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_136_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b00d8d664dc3f82b49d53a0071029e7c2b4d94810808a14bc8086800cce2e05b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_136_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ce6a397fc4dc8d375335656732ea8b551c8356dda98760073b2ad4b6878491ce",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_137_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "add1f37ced9af6e8be45dbc8245074ff1ad05e8e069f9297260ccacdb3a61c48",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_137_21-32.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e0c580e435dec664632742b531be45e20a67123d7e837cad25e44987dedbfedb",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_138_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "470d36464ee5fb50c2fcdc7a781b1b741ca22ad5898b9e0cc5026a49d1a332db",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_138_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5bec96eace22382d10d6560b6421ac6174992786c1ff90720eb35d4c2e48a22c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_139_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "55bd482cf0cfa58100898b4e844f36d7dd815a992588b3223a9641a6c0625c01",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_139_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ff812d7e02379173a087c2537b3ad3539d1af0edfd336bb212f35781060b3161",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_140_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dd72b6a6be8dc5d95234f4b24bdce2288c24e54f0e1f7351500e4645f1dd8047",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_140_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4167325d74520f5e26494c445d1ba1ab0c29aba37d79896da58bef02eff418d8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_141_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fc2098a4ec0de3a8bcb88a67453de7173903cba9173278a51f61dacacd10ec88",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_141_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e126ee51fa7269c8888dccc871f5edb89e3b8dae99872b5728bba1c810bb5fdf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_141_41-57.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0ef544dfeb000801cc3bb3ae91d72d6fd7f8085c1e363f72cf617e4ece15db35",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_142_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d8c61c106a89f66f872312b65a36507edfc1276150f8954b1e4f2d58be17fb15",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_143_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a0b6eff25e11634a940ab6a8e56b645183cae28f540e506502aa3b40ad038f96",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_143_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "51189c7132beed06a386f36cc555b63b6a46a157e478222df3dd870a962cc851",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_143_41-52.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a7299a341955eb6229aea95dcf2f54d805795fcbb0be0d285a709da166bd97eb",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_144_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2c4291ec6b64c8bbb5aa416f01a0a9b72a10e6139a786c0d5fef312ad8cd8abf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_144_21-31.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "048d938f2ab41bb057b43e08fb3222a64ee0c0e7f0292d1220f17fab2fbe8d14",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_145_1-12.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0409b19646c47b232e3f1960830bf68993f81ce96325eab14f9342ce906a11d5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_146_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d1c3c739dc3b2b372cbce3df77c5e141c6bd014fd782110f17a0f3108f1de73a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_146_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6cd4ce5c2eb40f2987373ab3dbad6db62bbd26b4333d117753677a2bcae6fed2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_147_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "91e6979da3c89d667df5c9a8e600d6e4b7a4e4207e7157f201fc59752b80e2bd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_147_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f5d560d28cc63fb9672e8990baf213f57ba8575ba53442c9ddde3c8548354ef0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_147_41-43.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "461aa1e0658f252fc3ef6e78f4d7ac06726f6d3c3e93057b12c9a213bf96682d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_148_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b37003e5d93269d3f9c627798b3e091efd6c091da41e5790e85bcf538b7b6b29",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_148_21-36.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b0d1e1b3d96b353022fa755bf0798149f25d1c3ce7fa2c3eaac22d6c5a8091af",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_149_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4518309612659d4f969f502b307c89e68e7ccd6cc59854856f4b7272a5e88f2b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_149_21-36.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f691046ae4c4c8cf2baff7a0440b1e876a9010dea603da6a84d88b8fde219a54",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_150_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "70ac0b6f7202b1c4fb2d5d7c6cd805f1574d03849447a1b36e15f5ef3fba2235",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_71_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "721ab80ae2365d544f117ce0e76dadee8ae6a139752ffd9c032c02783de36076",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_71_101-102.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0406fbf33ca00b4bbbad7f75e9697856dc3a4a7604dff20cab4d481febe6d1e8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_71_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9da109880d84491f7d713eb03858831e0b1a37facff92f9c08bd0f431d6acb38",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_71_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "32c77e890695a55305e8d50dc2c217587d63746999ab9f3f9629d25990a292ec",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_71_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3bcb27431e42f909c39e93021e8558515be9d2de756d0dbaa607bd9b313ee8c8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_71_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d5efe2bf5398c310d64ae7dab5b49257025f4cd2a0c78f52134a08ff3487c4ba",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_72_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0dfc5b14210cc1dca4f1f8b4d6f69257c05648a85957f686217b27561c671f65",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_72_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8cccb4918aa408f3c8b8e9ace8ab8ab8fa7d69f32b302c45cd8ce49fecbbac57",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_72_41-42.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "70569847f68afa3992e47a00dc5e65ec27e00792a3c879ef8af75617e5a053cc",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_73_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e4eaa3b5cb74a9970078b783f5aee14f3daa23a217716cd9d43eb21f5773ebd6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_73_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8045a851b1567e078d8cd0a14693daf102292f1f0cf439d7e9f4060fe66e9f5e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_74_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b2d2794901a3c538f2df2b688efe897493d89cf8950ce6c41a4e47f7e8db3eb9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_74_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "51db858de62c45a08fd5c35b5092206785a3860d3229b50cad9be2d19ab5305f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_75_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2c27315b8e487dbae4f0356d9f35bae1fe716818d3ba995cf91861a4abcbd188",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_76_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e06d90f3cef57f8b4fc6ca76eed637fd2e8efb021e96d38dcaae10570dfceb9b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_77_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ba7205012915509c8bbbbbb1e999925bffd42daf37b9dae60878af2d41664261",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_78_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1bd30f1f508760a864235029b50a531d26044152ad8d97ef07bbf7fc2e12c5a2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_78_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2a6ea2fa20d93ec937c05947792a6e0c990fb112b7a9436aff289bc5fabbc917",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_79_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7fb84a455becfc7b1a3a3e23e66143519f2e2a5451ac4c3fd181cc58fd0dd66c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_80_1-10.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0093c9c3c3d88fd28fcd1f6623d09ef408d595e2df9ba9ce14d020940cfef92d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_81_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "407192757094698c01417878515dee47749fa747b9659309421974310d1c3a23",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_81_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7be90ac0d6d53316c5fc7cc987a2dfbadbbdeb7023bb0883197e11ae281347be",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_81_41-49.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "01fabe8251b357020381b3bdd00a4a9d2025e0946a04c52c406648c230e53e06",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_82_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c81b0b37d99b7e4a043d87dc177585a854b6d5543c1673df88912611cc6924b1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_82_21-37.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "97dcbb9d898e4f5d31616e0c8570d1cade1475e123e04966166b30c4d8203f08",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_83_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "aedacbc0b27b37d180637eb043b6f1e7047020b6fef573371e9b384f0b2560b6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_83_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4880e21014dc0c23bb27fa788a09d16c682801823896e60c50951b3950f72ccb",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_83_41-44.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b42fa16678e82f1347327fef61f648aa9a24858ae00aac687c7d6c717e7ae247",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_84_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8d844da7c34819758dce58172022cf75200e369ca75668c18d42278355e766da",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_84_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f35e3570e4829bdc43ebd88d84c93e1bc3f43854e131233352b23c58d8dbf9ac",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_85_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1769e8e3de782da76ffdbf2654861f4b9d7b9cb0857a852850bfd7553210c67f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_86_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6c104c22695b7756f47595b0f120403369dc4ebcaea89125bccea16d362c708c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_86_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "aec13eec5ec4207a7c5309d0780a0791cc13a1cd1f7f0f652eb22632804217de",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_87_1-17.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "df7bb8706769ac28db99ebbfa855dd0f80a466086700d938474ce77c604e0e9f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_88_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d038a0734c71d83329140f2605b475efac2e3bf96cce1faaf1923c93c502da85",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_88_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2b048370a7b9330097c9e3cf94c237d0c5fe5f3b31fd18544965a23adfc1dfcf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_89_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b0804d4837225c0ba4d1d5fbd429e23ccaced36559df2f571d8b1bc5327ffb8f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_89_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0012c581cfa1359b31b4c79ed3109a0f7ae40bf15f21a061ad38d0521ff52773",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_90_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b13d2e0d713d7e635945491bdbbf5e57912a737c45b470c43c4a05d49660e53a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_90_101-106.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7903b992512e7feaa8895f776dd4b2b7e8fe12bb7720de9d62c1ca3a22605079",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_90_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2a09e12292d359e3e41596db2fa35f3460451499f2bcd92eb5dbb4c514a92b8e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_90_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bbf66ac695fca2575655add2f5750e3afe26ddc9b6a3f24e420b59ed0c94f48b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_90_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1fad94537ab144429e38fe80bc126583a43b0363edf3ce5a419990be91a9157d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_90_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ca4b060cf5e7f9ee3ac4df6f707c1ade23d4b109bb2e11258c4f6eef7a49bd9b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_91_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8d308e5ca8650043c0e53a04db56f819da131e754e64f8bd9b728e4661a7805b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_91_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0bdc8a38ab38407d5af4cfee1d78df7b26c9d7ca04f076a3acd75451cb76c3a3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_91_41-46.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8acfb79ea53c94d099f904270e23ef9b9834cd567bca4ce62e8e0faa1071c8aa",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_92_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "81b38b86238fbaef4711b7fdbe867fba30f7186853135e8d3229af3d292f2dad",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_92_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "39c76e894e53e930cfb80d3537702c46c5edcac0ec32f3b9ee5441ef1ac067fe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_93_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "77507688da3813670fb7ca1df066c00e9cea6e1a78649c3035637ca7c6a80307",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_93_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d42f2cc57c6811d0ce82e6c9b820f66c81294e4cb36aa796247d4d7938133923",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_94_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "89cf28d274a09d342277f92e847dfe42a19c64e9076cd649c031a88cc51eed17",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_94_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8cf2693a2c1c3a2d70e87a5399be6bcd88585b7ccbdc357a87e9fde18a015248",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_94_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bc9e5910cfc211ccb58ac61412e5afff5437a0fa60be3f5e8e6fbd326a1f7f49",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_94_61-66.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6606f7c7fbed38461a0253721ed121ca3ccd659a157b3c05928bbcecd9d264f3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_95_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "73a542b86e0234c9cdf143744baf646f7a82889d78d1534e514b6a63a42b8c02",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_95_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e5312ee97497a85be659cd05fda727fab502f2b43d4be622f310d6403c0e521f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_95_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7b150ee58304d2484b8b88bdd85d2275b826483687c08161cd68b4ff9f6e0b71",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_95_61-63.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4d724cb6b0c7530ba4d229ea41f945d8f736bfa296c441d83232788a526da907",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_96_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ec840cd96c4fcb094329c1f322103cc510287559da035f7a9df93c9bbb2adb7f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_96_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6146a06f2b2ca12e46d37407900f7a9baeaeeabd5f63bf37fd2de21dce3fa40d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_96_41-53.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "030abdde655b268dbb9019092b30d5250caca887819ec4ccff7301c9a0ba520d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_97_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8228dbf371ed293c983ec519b8c4f984a55a1a66a0f5f19007d9f83c9d5955f4",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_97_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e9f84b3d21970a7e574fae7caf34ebe27b4a5ef6b8f144463d432d9b43242033",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_98_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "68cc4af8e84fa0915572860aac47bc8a65e7171639f55b2ec893605036e72345",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_98_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "78fc0f232afcef9d96edb33580aceb6481669d948de33d7fb4e0d951911fdac6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/bhagavadyanaparva_5_99_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "30cc0c716a04ad4d674310a49803604c9a116c1dd7b1a5e668d9e46f15158309",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1674e268a512b21c3958afe077cc091af8be0eb3bb488b22dac33bfcb9a26e45",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_101-120.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "26ec6e546dda5323c712193290613e93de8136e4f7e7ed5a240eca3b26143eb1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_121-130.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c312a93ac94e8c97d35189d0992f087ff2053e9ee1b64647f64b3f82deeb4b28",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "35713b539242517fee68005671330803a40eae1df1027909e2dbedc3d4ac50c6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3cc8271d8dd50db7a3f4d7b3996bd441dda3bf67303de1953c760f700554c7f4",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "19fd47ca7cf79b4aa009cdc67f24254c803282df3e75813c175f82265b1d5e54",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_33_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2a5261ad4936d00cbe9a9611df9c3e74e4a1ebdace17a5e26a085eae36501f56",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_34_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8c1ffed0868d8c87fd5fbcf315c689c4fc9dad58c1c365bc6df4d7c051dcb99e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_34_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "db1123960dbe4928af9d13cf4599144100b25e84ef8cfb0526e99b20caaa9ecf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_34_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "22f552799957331962ed1753d314fde6350abb70fc6f98bb95abcf694d45db88",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_34_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "acc6baed34401901fda9f8e43ab0c313643c74d9ea9e298574ad746fd19885bc",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_34_81-87.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2e5f6925f9cfdc5ba29d4744d41ae97342e4a03f8bdb0f824c3db3c9a312e7d1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_35_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f84cc685efdf2ba2928adf110c218f95c235bc9aa6ff49235e4ae7b1c963f074",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_35_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2846b3f74eb46930bb4ed946b9f365280baa6940e0296f7b39c1cf218fb3dd5b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_35_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fad67780943560fd6d6079591188714e4d66a13fef1187eb4a01349090c95179",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_35_61-67.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e31ca99d6b29115510ca42a464277d31047dee3afd114088dd8353db07ab2576",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_36_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b6ba1fe0729ae141f19ef0bd55d9f56610692f622093e8dd931901f333936d86",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_36_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fc421106da079afeea5272843dac9f8bfc8d729de1bd058456bae39e70196b12",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_36_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f185cc9ac825cd7273410a7dda2cec23743f840ae083836626415b3c1a7efbef",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_36_61-73.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7dfcee552ff8bd2b9f48a1a7d72aa063d3b61dcaa3d46c81b611e9ecc9bdeefc",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_37_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9db9eca5a358d2e66c7d1fd274d31d547766764e454bee8c02fa0e502d3c7299",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_37_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d0fc3347e03e7bb420045eadb5bbb46bc534bcae32db01b5598bbca012068cbd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_37_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "80ad3054e568c87de2ec5057953a1d86bc2706086f0abae67054fab15c2e8bce",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_37_61-64.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e3c19715299d253cde6bac26b540512515dce2911f014df6032795d7f609c79c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_38_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "120b8770424c04cc2c964bc55cd930365e5b78a1c271c3ac9c7854bf253b1357",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_38_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "43bd55353d399944d3dc3e6e43e355203dce8f74b83faa346d6b05acde429e60",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_38_41-47.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4ccb00571f2c61eea80f26864582a322777ae42f55e66159b38642f073a1f0cf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_39_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fda69d107bab022f012b3667c175f8cac406fe12ec259ed4b99f3a5fcd192298",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_39_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "85b07d22d2b4d925c7160670079da66a8870d2e60080427ad0bbe5a9e704cd52",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_39_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c3861afae806b4735fe33d7e1c88d463970164b48770c9a29ca9a611f5a3716c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_39_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "121c881762ddfb93dc96608eef4e84d4d652877ceaf42cc33ea8c2cc6dd5a110",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_39_81-87.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ee5db52534303eb906a873015d4966dfb8830d67a71ded3c04db3292b9291581",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_40_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fcc94477123223d07084f9a769f958d8890710c04cdd0a247794087023f52f76",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/prajagaraparva_5_40_21-32.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ea91ad96686854d51fa8579e3e022fae0c480869cf851214d8712dc368848661",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_165_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a302384939913044175ee753e0573731c1fed444d47c4571e7db4b97c82f561b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_165_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4fb1dff3c379d049484740104afa972d72fd0252b5a0ba10b025c98f6d05be6e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_166_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3ab5442bbfbf7fb19589f3b7fba025f0b59f64d62bd97a98ee4c56f42a20ce70",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_166_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "790ee0daddd2cfc2a4baf3e1ee4b0ac36066ff8f3b81981dbb75b082aa91dd2a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_167_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "12d5671a194e23d37daf530284cf00c7310c9ce9ee7e983f6e35bce777e822e8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_167_21-38.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b9f1665dd44c795ba2bd7967e0ae35e11d294611c000b673d60d964c619720c8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_168_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3a2fe2a628ded53e39e4216da17ee18f9bd396ee635a7f550c198e9a2757a02b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_168_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "00d5cd3f5c41382f09ba2cad98ea2ad511ff24208df506aacf8ffbba1fe2bad9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_168_41-42.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bcfcd43803cfcfcea9cac951fdabd121bfc925b336a826956319d867c1f31e49",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_169_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "52082391e74f35b6ece177c93d43f251a9e5e9195cd84409c40fd6058b8a0759",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_169_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a9734b99becc041cd37df6c412b8c2de3f9574e6682b896b1879f48a00d54462",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_170_1-14.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bb76987c0763cda9eb5c4f302a807adc60a0d5a50214a9dcfa6f402e6d3fda97",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_171_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1bb9c13a3d2829467cffebe636bb3fe1999b4674442315295b3de15775f6f1f6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_171_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b3365a4bbf93384691ce2bc295fb54960e969134b0d5bef2d805c88112bf300e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_172_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fb76b3f0ceee56bdabd12a0539f10d65ca90375d4d50667aebf541629d557112",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/rathatirathasankhyanaparva_5_172_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f38e6ca4edab8325ca99b83b8992eac6041ea4067a009f5a1534b79d69454c69",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_151_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5307e81989a29e2b56a4bb851c656039b7efc176002bdc5e5ff9cb89995396a1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_151_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8f38fa98c010725dfc348dcb3a6cbafaae77bd4e7d128d040146cfba2b75b281",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_151_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1dc38417fce15377b08abdef72833b74bba61ff899c8639efb8b9a81d970a1fa",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_151_61-70.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "af5a6472dee3db267647591d9768c69772914d769d74f40c1fae1a62f41403a5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_152_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7762ae282d5eb2f783442ce37bb7f48f8ceec94a3a70ab1089478fc7563e5d5c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_153_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e54504dbe0193aa335b307ad87d8a6db3f21b084f4008e3d666c5b1425134a95",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_153_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ceaf31c9d12133843009fc361b044409a4cc616dd4e07a45b658c09f43e8d182",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_154_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4b659ac7fba5f94068d594fdace301e04d4450d477edf138c901adef2c57bdc9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_154_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4947ab20517f991d92f2e2028055e130cf6451e8a94d102d4ec514e0f9db063f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_155_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "97822f59bbd33a654c981c40254a08c30f5c4cd469c129b5e1234c358a0d5dcd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_155_21-35.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f35a98f904e0b842b9d3b567afaccb65b4b138e833709ce55fb4d90c7096920e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_156_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "21ef990cc5c9fbd13328ef7185afe92fe2c68d9c6b3e6545ea1378491751a065",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_156_21-36.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "934e834f3c103e2bce242e899393829b1543f0426944cc6c9d4fa508895b529e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_157_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "514b64281923e83c3eb51be00b1514adfa2fd208cd51ed8bc80264026cafb289",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_157_21-35.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "046829874f61970e475899166868d24790aee4eb7208237a4b4d3c1e371bbd1e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_158_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "636a6e524ce0b6c1fce77b06c563d7d528ff05bed0613d8078334d102f3b1ea5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_158_21-39.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e4998d9d834c92a36173b125c697f0c59a7cc5fa6f704b9c450002a0a66d194d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sainyaniryapanaparva_5_159_1-15.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d9a705e34e0daa1028c503f3173e426790b02eacc305814460337c172146e7fb",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_41_1-12.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "58e0bb1870beffb6d6f301ce00a845328c9c1dabd2fadc79775d1331887dacef",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_42_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0c6ade6a9c4da5fbd064f9ccd105ff17c5a1b266d675a20683d115e2e1703dbd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_42_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "569683db304bf124f712f834f59289da170ec17643abe9f3f42dc98408efacb8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_42_41-44.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c4669289bef1badb14ee9c3a38aa71ee0a88634a5eb30c63cd1429337bab874d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_43_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "11a88811c82d24f59475102fc4a354f50fae7683f9029fcb761dcc3f13710179",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_43_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b0eb526a939faf2279951842c7b13b59959ec1405fc6d2754ee2a37070a6126b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_43_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a8e6eb1ccde79d44a18084d0e23b84102f41f33edf7a944214dccf49da961aec",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_43_61-64.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "71845ede06e76a61c023fb26abcd28e31a74a71f51b6006cf352fd2b37035648",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_44_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b2ab8995d5b0135c436fcb888c6f1bbf3fc703d8a3af882bb5d50af0dc8a5a26",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_44_21-32.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f904b818a812c266d6ee8645cdcfb18fab23cd32ee61301dca5645c39da6e0f8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_45_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "61e2482562d612fc8d4fac0bdae3b05cef66f594c376d24a5330eadbdf7523a6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_45_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a87ebd971d9d1abdfc959b6ed208b54b9db0a0731b865717138a4a413f23a611",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_46_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d880cca0ef89967aa88bdf0b329971f98f282105435806c94ad2ec133a60faf3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanatsujataparva_5_46_21-31.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "19706501f2ca43fd29038ad9fb956141edf41a105e2290795267b94cce2e42be",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_20_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cbcc280ae06d9c2810d09c6df82ccb7374c461f8dfa4e5d92f3ecd48bcf7f899",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_20_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "af419b3f30e655ff62cc761cc4722bdb17b1523f158e97ee308631998864ff0f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_21_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "387090a957d8ab2733f5f7e9037064268bc898341774d87208dea435c5992f8d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_21_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5252cca47757b32972bc58adf60259d2e7912e2217d9fabac86d61164f405501",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_22_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "06ef6af6a3e506175f4b2e7aa4c34a152653f35f33edc296ed0f1a963494221a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_22_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "890cd21875043d6d1aa35174d87b65f8a56d470b70910d86bf4ee256026fdcde",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_23_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fb9e25ffcede11db12c42b1fc58645c5e06916508a2c6a12be07c6a859db357e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_23_21-28.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "84c0440ec656521e1604a5cf5cbcaa5d0325ea95008f93837ef30d42db71ea14",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_24_1-10.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a93b8554b6406483d4fed9bd81a5b4157470598614ade13f1f666cef40b2ae8b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_25_1-15.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7bc5f4411ffcb4b3c04262ba274df6ca01e16cafe7fd26f5d69537a5a3a41ad6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_26_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d69fdba54a339eafb75d1249b2035ec8043dca0738093f6a29b5607ecea7e760",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_26_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3fd9edbbafd4e8f35887ef8615c9a297d31c68f958b7b62d3390432ce4f7551b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_27_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "3fada4389b79b2e4ade3f30caf2f2bf386cb32ad4a8cdb922cc87f53601ae2fe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_27_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "42675e4acf902ca68a059dfd342305aeb2b60c75af59b235a7ee2947847174bd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_28_1-14.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ad1777175757579a2fdfdbe241cebad0c7e0d9c1477b35dae022cdd75d03c25d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_29_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "68a7b62299290e43266e6eee9b53b3df0d8bfb346fc11c1089012886c4c2717d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_29_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f4c030c10ae8135364833d9ccff60156bc831b69dca730b76f1843137425e990",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_29_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c452557f50e6d4c53417f15ec98f83772fea4bb5a38cff681bb9a962a1163e44",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_30_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8ada5e016ca1ce4da8a94021db821460ebd47ff940ba9341847cff430b37e3ea",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_30_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a04d8453baf0677c6842fd60708be0f2dcc13826b9875e3b37e397c813cf3b29",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_30_41-52.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "69a4aa36f2e5e75c1a4a31cef237a08008d1e2175c2070402c379b9d22e45926",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_31_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4eadddb1eb0a4724b5e8278cfc2789204eb388348852de69132e2e93a1658b8a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_31_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4c863a8d4ec735f53506d11a481deb6ff451907bf0cdab2a96472aa5a3e03785",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_32_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f75a9ef3aa57b1af700e411b562fcda3a38053a32130df7f1dae9ecbc984ddec",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/sanjayayanaparva_5_32_21-30.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5fd44c162a74633c7f9180ad88762b5b6ff7752ce270e7be883edd2a6d65f17b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_10_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "36a06a042aa13056ea80498b3c1d57e5ce6143e813846d4a5b93e38787137d94",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_10_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "5742b71d56a23c5b3ee7d054efde49eecc812bc2f14983e5a9f773845d125243",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_10_41-54.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "84b171537b8a43c912671648f41affccb209a981140bc3af90371e838d772fcb",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_11_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "282e6a20ca174024e0450ac70b5b085b031a2af730b64210f58cb69c75271863",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_11_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cbcd3b90a1d7fe5a5dd1a3dbbfac90454a38afbff8e3c3d1df0226e20470bf55",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_12_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2514caf4be71ae2f80b72892ce4a93b84f50456492d7d86fecefe807c88f4d2d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_12_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e67720dcbc6c3426249483fe18c6a3ffc6578633f20b50d982ce8e72b3c1e6f6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_13_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dccaf7cf4caccea610add689a9bfe2d465239657235551d98d8a7b37aa2e7c48",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_13_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b502f0b2c7a3ee6a10e86c179331ec20ed4f69e30e80fbcc9c944c63f85b9f8b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_14_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "03dd121316e4c19a9d484c5cfe76937317f94195e165e34312915bf396472ab9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_15_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4279a95786e36598eecdc833e4c3a9ef2056f9c38d566b1030bae1b075bb87da",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_15_21-38.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b0c4d23b0549ea0de043d5696294b5d72b17ec0bbedc3834f4b841aa9a9a845d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_16_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4d2b2dab716edd4c0e6c9889c777a18cff91cca65620185d80f854b36ece7e67",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_16_21-36.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4502c1af9aba892a043cd599f72d5a445df97a06e8d6ec93dd25d8fa3bdf2e8b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_17_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "64cb67b4a4971b3d35f790e614cb8c74bdccdcab8b64c3e929e51310e666caa1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_17_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0aee8df1a263e96441ac09000fa7f6cbf02364c3c63803be71c02c71cdfca60b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_18_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d1edd1e22926767b8f2f74a61618e8601451844a12d8a0ed7958a619011f8847",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_18_21-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "76440b36fd6dfad03c92f91a3c0f6c4bb9322dcff12b71310688962eed80e665",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_19_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "28bbee88f0c8519702d997bb90e73a68dbac3cf19740f8580684479449bf9dc9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_19_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e516ac3efb1d1cb36b29d9033409b945671816ad0a2108efe5df0f56d3539650",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_1_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1603a641f5f56c73512e7afff5dabefb0957de1595258a7a18872033e1043d07",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_1_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dbb977bf7df137d2db5ca7d243bef06f10f306ecce30236ec4afbad37fa36237",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_2_1-15.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d2ec4eace61b2d926e9667a8ab8ab740904aa2a71b98ebcaeec9f78e8e166ecc",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_3_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9bd485d965df251d993115b185ea5e532862a5e76bc4990fbdbdc17cd4e33fef",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_3_21-23.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "66aa38a7e1421b7bf1c33c969da9eda2f07d3bfae777981ffec394380bbddf6e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_4_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bf3c399f7201bd7daa96b320d3cf79fa7298f5bb885e03158d32fd93b87a6ed3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_4_21-26.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "cd8f9fdba92f32c5599d92e3ef3f6abebcce43031d7c102a8b765c01929a796f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_5_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "72d2c81dfe261133882cbf2928869aab6db29c93a0339bd05c53eccea70074c7",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_6_1-19.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7ff2fd4fd01fb8b8ed94f46a17e10e57cd11f020986aaa65a2c2cfa016718336",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_7_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "96f250b6253bb9bfd0dee1572f07b73ca809863e724657522719991fb1705f93",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_7_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d01e86314c489c5081d8625fac907b417f7c330903e165b2ce7f8ba8d7cb8ab0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_7_41-42.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dc843432d56596d7095d725262c99c986bcc49ed5a8b1323578c2087ffbd53a6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_8_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9cf40c7701cf75c26a33b29373704fe932cb51b469447ab5d4f9472da41d20fe",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_8_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6e05ba19a95f02fe58f8867d54a79f6e3246b6efad7d1cc23725c677b1b84aaa",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_8_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "68c160fdfd4539560da5a4dd761ba88c86560b0f53739a53b779fad83c5effe4",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_9_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e74862a6fc669c38d3c7ea91f04d70695832093f0d6e1a490af1f94226bc41a3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_9_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e8c3ce73275e363f0806f4061bf63c334bd933ae70fe5631e54b1ef9a2869442",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_9_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c6ced7dd690362b176c24e9df6a58f3fbd52c2e928adc60a4c559b7ae5e5f104",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/senodyogaparva_5_9_61-71.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "918665c88db0f1febc997a6fe788e11212f85294a54e315dd0e0ec7899e7dec6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "01775b76de441ddde55745d1c7ef01c9ae79291c401274a396be83eb85b9bcdf",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_101-120.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "66d4ed84dff03292ff113e508ce865d0043dcc00a293d3d0ccc610309e96eebd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_121-125.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "723387bae329850c436db8d4117471f064e4d8a03dc9c7f3152e3670f341ed6b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "633960e28162dc1901432be3770c82218136e73772f0cf0d21b20df1c8879e0a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "36b668e1fe7b2eadf54bbee46d062c6aa5c55cdba3f98c0c6bcf03fad1b8c90a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "55d342073eff7b4f0b08eaef520bbb6a141de395f94e06d11f39f03cef9346e3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_160_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "320cd4ab090db54e9542b68ef4e09b5e40b8d4e19c3018a55ca0a0ba37b8f2d5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_161_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "29a63b61e7615f835c3d7cfbd5ab613e7246b46efecde163e122da21baf539dd",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_161_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "62c0b83cd2bf706735300a0d0cbcab0928e17fe0575bde10a0070de546f919df",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_161_41-43.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fa370c85fb69fdeae4c7b5e866fc6f23fb21a2c1494bf24da4289e0e1655d220",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_162_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f7886c42ab617557d6935dc2ffba8dc71a181e513a32776511469d58ab7838d1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_162_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "61d3f239a6ebd0558a0fbb1c6247fe097188b8c661494190f677b506886c9002",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_162_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9efb796b8d7f2e6d1d72b6e5985a9f9422852743af77c939090131df70194c69",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_162_61-63.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4d74c1cbdf3488671a0df04d1a78351a6ae0ebc373a0f09b10d3d77d601fa715",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_163_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c69510ed0428ac84c6ade9476c0dcb50710fa2663ffe39880282eafece0900a7",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_163_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "26c0c29e6cb733d53cfd3e400d2d7b378f6aaea988b662b4670ee39666183823",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_163_41-57.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "75b06ba405f47e709e7b61b54e65b1b3eda326d55f059a194933acf6de99b573",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/ulukadutagamanaparva_5_164_1-12.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "06949f2e806995eb1cd8d353797eee48162bd959601bc54c7e744781c6cb641b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_47_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "151080ac1d7ca9901a94aa06c2265a3b8f79b9a0f7a27b77fa9b9ecd8608485c",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_47_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2e54ecbf76516f74fe91f27f3a30a2ded116a95bf6e894ba0c53dba0b28d411f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_47_41-42.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a78b90c98afd71c9d6ce15ec03d2526bde44def47dd306f56b7b8bf05c4bffd1",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_48_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c14141c3022ba2d6e730ac5bf7d374de863f0af881d8371401910cb49d1ae8d3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_48_101-109.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8b63fb1b338d5035279d361fe40374be7bef753a0e8be9ae9947c5d92fefb150",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_48_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0625703d47fed50da799af783d325a5bac863acf9b0e8bf9fc73e2be9f724851",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_48_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "7631ac40f331488daa66887f3f7a279b43846856c7f87c7524b74e8cdd61a70d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_48_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bf742becc82f7855603db69fc549957aec593f48948cba18f6b9a9eb32704b9b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_48_81-100.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fd903374ea774f81ccd117a81840059d8c643231ddb60188cd071281477f1f77",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_49_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8f99401aab39975e6dfae6b3fb381b300259b44f16cf8eb8e4e38cbe2ccd880a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_49_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f9f5ac4a49e0941d666f89ad0e022d369421be3a3f2515910cab57ce5eb6eb49",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_49_41-49.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "dc91f97ba597a8fd3b9fd538f802ddcfede95ed405b3a44dc82a1b8dfcbbded5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_50_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "43dcdc3f4f8826b29e4fe1fb789fc3a60e1be54557fac5c221626fc677ae92f4",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_50_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9d897703ede68b71230b11c087aba96691c431218935d72defa98d95d0e4d84f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_50_41-50.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "0a68765ada7fab77177b12abe96db18cc709d17d16aacd190e198293bb90c2b9",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_51_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bea93f6fe9d59c189bbbc9bd1b21015b06369ca7a5e701f8af1b689cac294169",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_51_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "ad6489be5d9adcb9683446cc486420de0656c42d552dc1a8f8f09b9d078439f6",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_51_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b505e5614e161f60018da36e1da07fa3a4a709d6744bab0173f2341237c3c8b2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_51_61-61.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8284324a7a1548a2431cefaa986bc42fd85ea3833dba06b49be43a9693f36014",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_52_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "222c3ca9130dc9cae69ec1d753ba431322eaa9815c584ec8617cd236a8cb2f85",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_53_1-16.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8846e49cccd03156512c4ba7b81e4c9e25f6dc788fb20aba44fd7c2416a70a5f",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_54_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "711e02453044fdedeabaf2f96c67cff5eb521567eae7610baab718d3d2ff3860",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_54_21-22.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e274b8ab488549024aee59d60f893713bf47d3520e4d49069b66b89cb73c7522",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_55_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2487a154571d44e622f011097702484958570f3b713bb1d9836a4e9d1bcc99d2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_55_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f5e7c176c1d9395bcc61e2c9839038ffdf891be11c6518052100292531f35246",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_55_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "122ed8a71cc74e983bfcb9494b91ab2fda085e2fc32294400a4f18b3d7eba975",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_55_61-70.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "869eb5bf978dcb7a9ae43789ae2c9bd31ceed11f5724d831b8a53ba41dcad472",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_56_1-17.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c9462693c38cd89c0196d8082863168adb6409c867c7a4aa930730dfdeb873ff",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_57_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4351498c676901860fe737b32186f9366ba9d5e4c2169394e9fe6bc17d782342",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_57_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1dea3fdab23026d26634d0c498f4129b091002bb5baf700f8fae56f1219ae3b5",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_57_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "1fa4354c9a36a2c310956a964a635edb1d4c10d24dcd0c038dbda783b11a45d2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_57_61-62.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "2895375b45ccc087347e2ae5ec1b5b9043cb4bb2fb81d78123e27ec92ccb182e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_58_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4ae73350f227baea83ff611c762c6af75007bb090b183eb70621b702d9364237",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_58_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c110ea27a51bbad3093dd8eeed0d541a8e59efebeae888af526538cdc41389db",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_59_1-14.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a4f463767f96a02a8de9b3a19cbf27e19659d7eed2abfa55b3dc9e06ea8e4d6b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_60_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4fcb4f4b23d2f792dd434ccaf8218271c69cee196a6656ab501b458dfed72f6e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_60_21-24.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "636b275af32ac9e865911457a37ce09e1181356ad7cb7196e18083de0a2a38b7",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_61_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c543980a762de2b96a8eadc979deaaf354c729a697d0a5949cc24b2c436183d8",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_61_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "a11f978bfc670c431cc5bf7e712e7f97468c74ab84c4f6460b5a4ae3460faec3",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_62_1-18.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "02f7c57840eb5c51da705aca587ea68e87d18470c9fa655f5506f33402636568",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_63_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "76f1f37ff4a013ebaf239e2e987733d0db6c617f21c260656ee11d6f241e9968",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_63_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b3e76156490f869299aaa26b2bdfaf255a9fa01555e38fe18b0d2b4808fa37d0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_64_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "c798d5e8259d9047307bdc108030b281a0cf7d2c1f8b8fd71dca06054f95feb2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_64_21-27.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6e72d4c11e89d1e03ce2e9b479cdbdd5e0c7ecb60c095413565cd6c6d2cd0c0e",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_65_1-16.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "35c54d11debe066603ce6554619ab7cd88d88b1da82a059e080325079115730a",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_66_1-11.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "07768a4cd87f0babeb0ab75a33c5327a1e6f9f01639d38c4b3d6dc590826f9c0",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_67_1-15.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bd6f204dbc68723903e77c9e26f8cd62c647c8e219c77ae571f0e9a252e23b3b",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_68_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "899f9a8fc80d0cf032d6315ee8447803c1e1509f0aa69ac41498924bd79fe02d",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_68_21-21.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f2be9ea97e934e67481b12cba88d7cc7d1ae5cfd7bd6272f7494f4c3cd902be2",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_69_1-15.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "92030d335f772b725a64b3203031d41eaf3f3886d7ca4cdd494c5061a0875677",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  },
+  {
+   "file": "Parvas/Udyoga_Parva/stories/yanasandhiparva_5_70_1-7.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "9661daebec910ec6d2563f8314f80712a3899c5218223e07c2667d98f5932289",
+   "verdict_recorded_at": "2026-12-30T03:10:51Z"
+  }
+ ]
+}
