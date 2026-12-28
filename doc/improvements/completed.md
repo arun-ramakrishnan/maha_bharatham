@@ -321,3 +321,21 @@ Proposal `ingest_english_fidelity_2026_12_20.md` (archived at
   `test_story_citation.py`.
 - **OKF**: upaparva concept notes name their owning parva;
   `UPAPARVA_REGISTRY` is checked against story frontmatter.
+
+## 10. Two-server bge embedding investigation closed (2026-12-30)
+
+Proposal `katha_sana_embed_twoserver_investigation_20261225.md`
+(archived at `doc/improvements/archive/tooling/`).
+
+- Two-server round-robin (:8734 `-t3` + :8736 `-t2`, identical
+  vectors cosine 1.0) showed no per-file gain in the resonance bulk
+  (~9–11 s/file either way; embed calls are mostly single-text and
+  query-sequential) and oversubscribed the 4-core host — not adopted
+  as the balancing mechanism.
+- The embed pipeline was instead optimized demand-side: no alias
+  variants, 1200-char queries, per-text parallel POSTs (multi-input
+  batches are 4.5x slower in llama.cpp), shared sana/katha embed
+  cache. `helpers/resonance_pass.py` now runs single-server
+  (`EMBED_URLS = [SQ.HTTP_URL]`, line 79).
+- katha_fresh bulk-queue balancing remains possible end-of-arc work;
+  no production two-server configuration is kept.

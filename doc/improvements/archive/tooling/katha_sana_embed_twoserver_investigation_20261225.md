@@ -1,6 +1,6 @@
 # Proposal: investigate two-server bge embedding for katha/sana legs
 
-Date: 2026-12-25 · Status: **deferred** — tackle after the Vana resonance bulk work completes. No production changes to `helpers/embed_server.py` until this investigation closes.
+Date: 2026-12-25 · Status: **archived/closed 2026-12-30** — two-server round-robin showed no per-file gain and oversubscribed the 4 cores; the embed pipeline was optimized demand-side instead (no-aliases, 1200-char queries, per-text parallel POSTs, shared cache) and `helpers/resonance_pass.py` now runs single-server (`EMBED_URLS = [SQ.HTTP_URL]`). Outcome recorded in `doc/improvements/archive/README.md` and `doc/improvements/completed.md` §10.
 
 ## Problem
 

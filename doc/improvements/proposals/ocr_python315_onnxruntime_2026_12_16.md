@@ -5,7 +5,7 @@ filed: "2026-12-16"
 area: "helpers/pdf/indra_engine.py, helpers/ocr_all_even.py, .venv"
 slices:
   - id: S1
-    title: "Install indra-ocr into the main 3.15 venv, smoke-test, retire venv-ocr314"
+    title: "Install indra-ocr into the main 3.15 venv and smoke-test"
     status: "blocked upstream"
 ---
 
@@ -25,14 +25,13 @@ releases, and wheelgap). So OCR cannot live in the main venv; the `onnx`
 model-format package itself installs fine (cp312-abi3 wheels) —
 onnxruntime is the sole blocker.
 
-## Current state (interim, 2026-12-16)
+## Current state (interim, 2026-12-30)
 
-OCR runs from a throwaway side venv:
-`/mnt/data/tmp/opencode/venv-ocr314` (created with
-`uv venv --python 3.14` + `uv pip install indra-ocr pymupdf`). Proven on
-the Sabha arc: 13 chunk re-OCRs at 400 DPI finished in under a minute.
-The venv is disposable — if `/mnt/data/tmp` is wiped, recreate it with
-the same two commands.
+OCR runs from the findata-graph Python 3.14 venv
+`/home/arun/Research/findata-graph/.venv` (Python 3.14.11, onnxruntime
+1.32.0) — the only correct OCR venv. Proven on the Sabha arc (13 chunk
+re-OCRs at 400 DPI finished in under a minute) and the Udyoga OCR
+(2026-12-30).
 
 Note: pymupdf is NOT the OCR engine — it rasterizes/splits PDF pages
 (and extracts the text layer elsewhere); indra-ocr on onnxruntime does
@@ -58,7 +57,8 @@ image lands. Check with:
 
 1. `uv pip install indra-ocr` into the main `.venv`.
 2. Smoke: re-OCR one Sabha chunk through
-   `helpers/ocr_all_even.py` and diff against the venv-ocr314 output.
-3. Delete `/mnt/data/tmp/opencode/venv-ocr314`.
-4. Update the OCR note in `doc/improvements/pending.md` (Sabha bullet)
-   and move this proposal to `doc/improvements/archive/tooling/`.
+   `helpers/ocr_all_even.py` and diff against the findata-graph `.venv`
+   output.
+3. Update the OCR note in `doc/improvements/pending.md` (no separate OCR
+   venv needed once the main `.venv` has onnxruntime) and move this
+   proposal to `doc/improvements/archive/tooling/`.

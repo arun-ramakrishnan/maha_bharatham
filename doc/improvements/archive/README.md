@@ -17,3 +17,10 @@ name, date executed, and a one-line outcome.
   OKF story header on all 665 files, `static_checks.py`, md-lint wrapper,
   `make story-qa`/`validate`; katha `sections` rows carry
   `upaparva`/`adhyaya`.
+- `tooling/katha_sana_embed_twoserver_investigation_20261225.md` —
+  closed 2026-12-30; two-server bge round-robin (:8734+:8736) gave no
+  per-file gain (~9–11 s/file) and oversubscribed 4 cores — not adopted.
+  Embed pipeline optimized demand-side instead (no-aliases, 1200-char
+  queries, per-text parallel POSTs, shared cache);
+  `helpers/resonance_pass.py` runs single-server. katha_fresh bulk
+  balancing deferred to end-of-arc work.
