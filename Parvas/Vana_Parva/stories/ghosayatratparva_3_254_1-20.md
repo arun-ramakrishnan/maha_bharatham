@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.254.1–20: "Bhīṣma Rebukes Duryodhana"
 
-> **Chain:** [« 3.253.41–53](ghosayatratparva_3_253_41-53.md) · **3.254.1–20** · [3.254.21–29 »](ghosayatratparva_3_254_21-29.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.253.41–53](ghosayatratparva_3_253_41-53.md) · **3.254.1–20** · [3.254.21–29 »](ghosayatratparva_3_254_21-29.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 254, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.240.21–29: The Reluctant Leave and the Royal Procession to Dvaitavana
 
-> **Chain:** [« 3.240.1–20](ghosayatratparva_3_240_1-20.md) · **3.240.21–29** · [3.241.1–20 »](ghosayatratparva_3_241_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.240.1–20](ghosayatratparva_3_240_1-20.md) · **3.240.21–29** · [3.241.1–20 »](ghosayatratparva_3_241_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 240, verses 21–29 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

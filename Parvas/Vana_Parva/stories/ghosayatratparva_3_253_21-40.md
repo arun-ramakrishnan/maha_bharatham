@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.253.21–40: "Karṇa Will Vanquish Pārtha"
 
-> **Chain:** [« 3.253.1–20](ghosayatratparva_3_253_1-20.md) · **3.253.21–40** · [3.253.41–53 »](ghosayatratparva_3_253_41-53.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.253.1–20](ghosayatratparva_3_253_1-20.md) · **3.253.21–40** · [3.253.41–53 »](ghosayatratparva_3_253_41-53.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 253, verses 21–40 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

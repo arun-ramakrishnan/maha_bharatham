@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.246.21–31: The Broken Mace; Sound-Guided Archery; "Know Me as Friend"
 
-> **Chain:** [« 3.246.1–20](ghosayatratparva_3_246_1-20.md) · **3.246.21–31** · [3.247.1–20 »](ghosayatratparva_3_247_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.246.1–20](ghosayatratparva_3_246_1-20.md) · **3.246.21–31** · [3.247.1–20 »](ghosayatratparva_3_247_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 246, verses 21–31 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

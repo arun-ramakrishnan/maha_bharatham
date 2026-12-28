@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.257.1–20: "The Plough Ready, the Vaiṣṇava Begun"
 
-> **Chain:** [« 3.256.21–26](ghosayatratparva_3_256_21-26.md) · **3.257.1–20** · [3.257.21–25 »](ghosayatratparva_3_257_21-25.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.256.21–26](ghosayatratparva_3_256_21-26.md) · **3.257.1–20** · [3.257.21–25 »](ghosayatratparva_3_257_21-25.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 257, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including headers, speaker labels, and OCR peculiarities).

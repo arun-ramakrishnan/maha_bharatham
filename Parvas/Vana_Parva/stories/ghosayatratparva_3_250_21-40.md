@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.250.21–40: "Be Gracious!"; Karṇa's Rebuke
 
-> **Chain:** [« 3.250.1–20](ghosayatratparva_3_250_1-20.md) · **3.250.21–40** · [3.250.41–42 »](ghosayatratparva_3_250_41-42.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.250.1–20](ghosayatratparva_3_250_1-20.md) · **3.250.21–40** · [3.250.41–42 »](ghosayatratparva_3_250_41-42.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 250, verses 21–40 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

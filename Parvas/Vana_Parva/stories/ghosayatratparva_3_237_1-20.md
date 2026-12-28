@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.237.1–20 (Janamejaya Asks; a Brāhmaṇa Reports; Dhṛtarāṣṭra Laments)
 
-> **Chain:** [« 3.236.1–18](draupadisatyabhamasamvadaparva_3_236_1-18.md) · **3.237.1–20** · [3.237.21–31 »](ghosayatratparva_3_237_21-31.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.236.1–18](draupadisatyabhamasamvadaparva_3_236_1-18.md) · **3.237.1–20** · [3.237.21–31 »](ghosayatratparva_3_237_21-31.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 237 (Ghoṣa-yātrā), verses 1–20.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.

@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.299.1–20: Sight Regained; the Night Search; Solace of Sages
 
-> **Chain:** [« 3.298.101–113](ramopakhyanaparva_3_298_101-113.md) · **3.299.1–20** · [3.299.21–40 »](ramopakhyanaparva_3_299_21-40.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.298.101–113](ramopakhyanaparva_3_298_101-113.md) · **3.299.1–20** · [3.299.21–40 »](ramopakhyanaparva_3_299_21-40.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 299, verses 1–20 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

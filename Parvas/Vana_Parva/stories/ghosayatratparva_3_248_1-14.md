@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.248.1–14: Janamejaya Asks; the Shamed Return
 
-> **Chain:** [« 3.247.21–31](ghosayatratparva_3_247_21-31.md) · **3.248.1–14** · [3.249.1–17 »](ghosayatratparva_3_249_1-17.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.247.21–31](ghosayatratparva_3_247_21-31.md) · **3.248.1–14** · [3.249.1–17 »](ghosayatratparva_3_249_1-17.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 248, verses 1–14 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

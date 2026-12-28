@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.297.21–34: "I Walk With You"; the Flowering Woods
 
-> **Chain:** [« 3.297.1–20](ramopakhyanaparva_3_297_1-20.md) · **3.297.21–34** · [3.298.1–20 »](ramopakhyanaparva_3_298_1-20.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.297.1–20](ramopakhyanaparva_3_297_1-20.md) · **3.297.21–34** · [3.298.1–20 »](ramopakhyanaparva_3_298_1-20.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 297, verses 21–34 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

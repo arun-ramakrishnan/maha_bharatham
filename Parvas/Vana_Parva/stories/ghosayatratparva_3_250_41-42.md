@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.250.41–42: "Arise, Console Your Brothers!"
 
-> **Chain:** [« 3.250.21–40](ghosayatratparva_3_250_21-40.md) · **3.250.41–42** · thread: Ghosayatratparva
+> **Chain:** [« 3.250.21–40](ghosayatratparva_3_250_21-40.md) · **3.250.41–42** · [3.251.1–14 »](ghosayatratparva_3_251_1-14.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 250, verses 41–42 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

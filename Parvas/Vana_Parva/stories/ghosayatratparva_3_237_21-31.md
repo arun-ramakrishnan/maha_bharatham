@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.237.21–31 (Honey Not Precipice; Karma-Fruit; Arjuna Returned from Heaven)
 
-> **Chain:** [« 3.237.1–20](ghosayatratparva_3_237_1-20.md) · **3.237.21–31** · [3.238.1–20 »](ghosayatratparva_3_238_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.237.1–20](ghosayatratparva_3_237_1-20.md) · **3.237.21–31** · [3.238.1–20 »](ghosayatratparva_3_238_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 237 (Ghoṣa-yātrā), verses 21–31.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.

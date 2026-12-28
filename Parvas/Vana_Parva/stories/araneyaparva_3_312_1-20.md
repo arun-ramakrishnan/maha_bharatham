@@ -22,7 +22,7 @@ citations:
 
 # Āraṇeyaparva — 3.312.1–20: The Deer That Stole the Fire
 
-> **Chain:** [« 3.311.41–44 (Kuṇḍalāharaṇaparva)](kundalaharanaparva_3_311_41-44.md) · **3.312.1–20** · [3.312.21 »](araneyaparva_3_312_21-21.md) · thread: Āraṇeyaparva
+> **Chain:** [« 3.311.41–44](kundalaharanaparva_3_311_41-44.md) · **3.312.1–20** · [3.312.21–21 »](araneyaparva_3_312_21-21.md) · thread: Āraṇeyaparva
 
 > **Source:** Mahābhārata, Vana Parva, Āraṇeya-parva adhyāya 312, verses 1–20 (Kumbhakonam vulgate; store header names the upaparva Āraṇeyaparva, adhyāya title Mṛgarūpi-dharma-araṇi-haraṇa).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

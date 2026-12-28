@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.296.1–20: The Embassy; "Accept Her as Your Daughter-in-Law"
 
-> **Chain:** [« 3.295.21–33](ramopakhyanaparva_3_295_21-33.md) · **3.296.1–20** · [3.296.21–23 »](ramopakhyanaparva_3_296_21-23.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.295.21–33](ramopakhyanaparva_3_295_21-33.md) · **3.296.1–20** · [3.296.21–23 »](ramopakhyanaparva_3_296_21-23.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 296, verses 1–20 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

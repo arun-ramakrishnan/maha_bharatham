@@ -22,7 +22,7 @@ citations:
 
 # Āraṇeyaparva — 3.312.21: "Why Have We Fallen into Such a Plight?"
 
-> **Chain:** [« 3.312.1–20](araneyaparva_3_312_1-20.md) · **3.312.21** · [3.313.1–20 »](araneyaparva_3_313_1-20.md) · thread: Āraṇeyaparva
+> **Chain:** [« 3.312.1–20](araneyaparva_3_312_1-20.md) · **3.312.21–21** · [3.313.1–20 »](araneyaparva_3_313_1-20.md) · thread: Āraṇeyaparva
 
 > **Source:** Mahābhārata, Vana Parva, Āraṇeya-parva adhyāya 312, verse 21 (Kumbhakonam vulgate; store adhyāya header names the upaparva Āraṇeyaparva, adhyāya title Mṛgarūpi-dharma-araṇi-haraṇa).
 > **Sanskrit:** verse cell from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including OCR peculiarities).

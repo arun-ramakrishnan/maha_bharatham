@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.244.1–20: "We Are a Hundred and Five" — Yudhiṣṭhira Orders the Rescue
 
-> **Chain:** [« 3.243.21–24](ghosayatratparva_3_243_21-24.md) · **3.244.1–20** · [3.244.21–38 »](ghosayatratparva_3_244_21-38.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.243.21–24](ghosayatratparva_3_243_21-24.md) · **3.244.1–20** · [3.244.21–38 »](ghosayatratparva_3_244_21-38.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 244, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

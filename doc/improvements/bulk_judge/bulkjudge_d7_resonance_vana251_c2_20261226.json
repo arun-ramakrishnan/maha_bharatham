@@ -16,7 +16,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_256_21-26.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "5fcf1286151c97e9cc4700833b7af56381b0c1a4990f03531436786c4f6f0314",
+   "sha256_at_verdict": "a0cf2602f480e446b7fe3bf84e1e0e8a53cc9bdd874ed914d115b92169a268e6",
    "verdict_recorded_at": "2026-12-26T08:55:58Z",
    "fail_history": [
     "Vana 3.251-315 D7 resonance chunk2 (50 files, 243 bullets: 231 sana/12 katha); story_check PASS."
@@ -26,7 +26,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_257_1-20.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "bb98764d6b3938e5af818a527b231c9d87e24717aaa502c95c949e7af834734d",
+   "sha256_at_verdict": "b4321c71f7c39c9e71d44c9c859143517211f7f6bd7729655908445be099eeb3",
    "verdict_recorded_at": "2026-12-26T08:55:58Z",
    "fail_history": [
     "Vana 3.251-315 D7 resonance chunk2 (50 files, 243 bullets: 231 sana/12 katha); story_check PASS."
@@ -36,7 +36,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_257_21-25.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "8090fe45d53648f85e45f566d70e6a25249120986c04aa5d89b2b150879291a6",
+   "sha256_at_verdict": "059dfb4fedee13fa49d08cbbcccd74c0687305c8e3c4ae30908cd595c359260d",
    "verdict_recorded_at": "2026-12-26T08:55:58Z",
    "fail_history": [
     "Vana 3.251-315 D7 resonance chunk2 (50 files, 243 bullets: 231 sana/12 katha); story_check PASS."
@@ -266,7 +266,7 @@
    "file": "Parvas/Vana_Parva/stories/kundalaharanaparva_3_311_41-44.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "18c096f528ace30ab86c08b36a4a76d5b5b398c213c3a0659946689ccc7759d9",
+   "sha256_at_verdict": "3e220a292f2c8914e7c6c779c923d240b1b144cbc08a45bbf4b70e3dfe869f47",
    "verdict_recorded_at": "2026-12-26T08:55:58Z",
    "fail_history": [
     "Vana 3.251-315 D7 resonance chunk2 (50 files, 243 bullets: 231 sana/12 katha); story_check PASS."
@@ -296,7 +296,7 @@
    "file": "Parvas/Vana_Parva/stories/ramopakhyanaparva_3_275_1-17.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "47f93b7fa9e11acdc8a011341aa0367310583e9f4d8851f8c739b8718946dcae",
+   "sha256_at_verdict": "8c329c4772ebd94c4fa0cb5a1b2e091e67a12b6710dbe49619e8c2717ec709b8",
    "verdict_recorded_at": "2026-12-26T08:55:58Z",
    "fail_history": [
     "Vana 3.251-315 D7 resonance chunk2 (50 files, 243 bullets: 231 sana/12 katha); story_check PASS."

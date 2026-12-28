@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.241.1–20: The Cattle Census, the Royal Revels, and the Lake at Hand
 
-> **Chain:** [« 3.240.21–29](ghosayatratparva_3_240_21-29.md) · **3.241.1–20** · [3.241.21–31 »](ghosayatratparva_3_241_21-31.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.240.21–29](ghosayatratparva_3_240_21-29.md) · **3.241.1–20** · [3.241.21–31 »](ghosayatratparva_3_241_21-31.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 241, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

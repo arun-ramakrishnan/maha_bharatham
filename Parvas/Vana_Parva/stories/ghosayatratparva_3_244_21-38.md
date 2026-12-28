@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.244.21–38: The Captive's Cry; Yudhiṣṭhira's Graduated Command; Arjuna's Vow
 
-> **Chain:** [« 3.244.1–20](ghosayatratparva_3_244_1-20.md) · **3.244.21–38** · [3.245.1–20 »](ghosayatratparva_3_245_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.244.1–20](ghosayatratparva_3_244_1-20.md) · **3.244.21–38** · [3.245.1–20 »](ghosayatratparva_3_245_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 244, verses 21–38 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

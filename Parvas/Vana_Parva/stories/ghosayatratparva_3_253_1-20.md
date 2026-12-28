@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.253.1–20: The Dānavas' Consolation — a Divine Body, a Doomed War
 
-> **Chain:** [« 3.252.21–31](ghosayatratparva_3_252_21-31.md) · **3.253.1–20** · [3.253.21–40 »](ghosayatratparva_3_253_21-40.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.252.21–31](ghosayatratparva_3_252_21-31.md) · **3.253.1–20** · [3.253.21–40 »](ghosayatratparva_3_253_21-40.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 253, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

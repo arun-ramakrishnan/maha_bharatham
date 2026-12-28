@@ -22,7 +22,7 @@ citations:
 
 # Draupadīharaṇaparva — 3.263.1–20: Durvāsas Is Won — and Aimed at the Forest
 
-> **Chain:** [« 3.262.41–53](draupadiharanaparva_3_262_41-53.md) · **3.263.1–20** · [3.263.21–27 »](draupadiharanaparva_3_263_21-27.md) · thread: Draupadīharaṇaparva
+> **Chain:** [« 3.262.41–53](vrihidraunikaparva_3_262_41-53.md) · **3.263.1–20** · [3.263.21–27 »](draupadiharanaparva_3_263_21-27.md) · thread: Draupadīharaṇaparva
 
 > **Source:** Mahābhārata, Vana Parva, Draupadīharaṇaparva adhyāya 263, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

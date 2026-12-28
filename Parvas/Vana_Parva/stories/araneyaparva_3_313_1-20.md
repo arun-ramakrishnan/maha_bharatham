@@ -22,7 +22,7 @@ citations:
 
 # Āraṇeyaparva — 3.313.1–20: Dharma Apportions; the Lake Speaks
 
-> **Chain:** [« 3.312.21](araneyaparva_3_312_21-21.md) · **3.313.1–20** · [3.313.21–40 »](araneyaparva_3_313_21-40.md) · thread: Āraṇeyaparva
+> **Chain:** [« 3.312.21–21](araneyaparva_3_312_21-21.md) · **3.313.1–20** · [3.313.21–40 »](araneyaparva_3_313_21-40.md) · thread: Āraṇeyaparva
 
 > **Source:** Mahābhārata, Vana Parva, Āraṇeya-parva adhyāya 313, verses 1–20 (Kumbhakonam vulgate; store header names the upaparva Āraṇeyaparva, adhyāya title Māyāsarovara-catuṣpāṇḍava-patana).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

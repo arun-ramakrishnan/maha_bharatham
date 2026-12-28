@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.298.101–113: "By Truth I Touch My Own Self"; the Night Path Home
 
-> **Chain:** [« 3.298.81–100](ramopakhyanaparva_3_298_81-100.md) · **3.298.101–113** · [3.299.1–20 »](ramopakhyanaparva_3_299_1-20.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.298.81–100](ramopakhyanaparva_3_298_81-100.md) · **3.298.101–113** · [3.299.1–20 »](ramopakhyanaparva_3_299_1-20.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 298, verses 101–113 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

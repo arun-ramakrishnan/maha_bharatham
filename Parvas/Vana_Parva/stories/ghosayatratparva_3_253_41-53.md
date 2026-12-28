@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.253.41–53: "I Shall Slay Arjuna in Battle!"
 
-> **Chain:** [« 3.253.21–40](ghosayatratparva_3_253_21-40.md) · **3.253.41–53** · [3.254.1–20 »](ghosayatratparva_3_254_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.253.21–40](ghosayatratparva_3_253_21-40.md) · **3.253.41–53** · [3.254.1–20 »](ghosayatratparva_3_254_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 253, verses 41–53 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

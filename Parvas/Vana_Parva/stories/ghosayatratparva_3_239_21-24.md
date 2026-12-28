@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.239.21–24 (Śakuni Laughs Endorsement; Palms Slapped; Plan Sealed)
 
-> **Chain:** [« 3.239.1–20](ghosayatratparva_3_239_1-20.md) · **3.239.21–24** · [3.240.1–20 »](ghosayatratparva_3_240_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.239.1–20](ghosayatratparva_3_239_1-20.md) · **3.239.21–24** · [3.240.1–20 »](ghosayatratparva_3_240_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 239 (Ghoṣayātrā-upāya), verses 21–24.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.

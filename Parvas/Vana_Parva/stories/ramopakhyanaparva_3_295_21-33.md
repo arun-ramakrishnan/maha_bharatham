@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.295.21–33: The Single Flaw; "Once Only"
 
-> **Chain:** [« 3.295.1–20](ramopakhyanaparva_3_295_1-20.md) · **3.295.21–33** · [3.296.1–20 »](ramopakhyanaparva_3_296_1-20.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.295.1–20](ramopakhyanaparva_3_295_1-20.md) · **3.295.21–33** · [3.296.1–20 »](ramopakhyanaparva_3_296_1-20.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 295, verses 21–33 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

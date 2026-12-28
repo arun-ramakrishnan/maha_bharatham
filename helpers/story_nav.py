@@ -36,6 +36,13 @@ THREADS = {
     "pauloma": "Paulomaparva",
     "astika": "Āstīkaparva",
     "sambhava": "Saṃbhavaparva",
+    "araneyaparva": "Āraṇeyaparva",
+    "draupadiharanaparva": "Draupadīharaṇaparva",
+    "ghosayatratparva": "Ghoṣayātrāparva",
+    "kundalaharanaparva": "Kuṇḍalāharaṇaparva",
+    "mrgasvapnodabhavaparva": "Mṛgasvapnodbhavaparva",
+    "ramopakhyanaparva": "Rāmopākhyānaparva",
+    "vrihidraunikaparva": "Vrīhidrauṇikaparva",
 }
 
 ROW_RE = re.compile(r"^\|\s*([0-9.]+[-–][0-9.]+)\s*\|\s*[✅⏳⚠️]\s*\|\s*(\S+\.md)\s*\|$")

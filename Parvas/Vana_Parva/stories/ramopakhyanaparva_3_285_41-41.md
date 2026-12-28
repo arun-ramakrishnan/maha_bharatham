@@ -22,7 +22,7 @@ citations:
 
 # Rāmopākhyānaparva — 3.285.41: "Victory-Crowned Withdrawal"
 
-> **Chain:** [« 3.285.21–40](ramopakhyanaparva_3_285_21-40.md) · **3.285.41** · [3.286.1–15 »](ramopakhyanaparva_3_286_1-15.md) · thread: Rāmopākhyānaparva
+> **Chain:** [« 3.285.21–40](ramopakhyanaparva_3_285_21-40.md) · **3.285.41–41** · [3.286.1–15 »](ramopakhyanaparva_3_286_1-15.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Rāmopākhyānaparva adhyāya 285, verse 41 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

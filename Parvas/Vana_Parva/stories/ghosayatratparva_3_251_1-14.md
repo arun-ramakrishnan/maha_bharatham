@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.251.1–14: Karṇa Rebukes Duryodhana's Despondency
 
-> **Chain:** [« 3.250.41–42](ghosayatratparva_3_250_41-42.md) · **3.251.1–14** · [3.252.1–20 »](ghosayatratparva_3_252_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.250.41–42](ghosayatratparva_3_250_41-42.md) · **3.251.1–14** · [3.252.1–20 »](ghosayatratparva_3_252_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 251, verses 1–14 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

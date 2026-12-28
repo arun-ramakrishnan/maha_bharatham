@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.256.1–20: "A Rival-less Earth, a Longed-for Rājasūya"
 
-> **Chain:** [« 3.255.21–36](ghosayatratparva_3_255_21-36.md) · **3.256.1–20** · [3.256.21–26 »](ghosayatratparva_3_256_21-26.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.255.21–36](ghosayatratparva_3_255_21-36.md) · **3.256.1–20** · [3.256.21–26 »](ghosayatratparva_3_256_21-26.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 256, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including headers, speaker labels, recension tags, and OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.242.1–20: "Chastise Them!" — Karṇa Stands, the Army Breaks
 
-> **Chain:** [« 3.241.21–31](ghosayatratparva_3_241_21-31.md) · **3.242.1–20** · [3.242.21–36 »](ghosayatratparva_3_242_21-36.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.241.21–31](ghosayatratparva_3_241_21-31.md) · **3.242.1–20** · [3.242.21–36 »](ghosayatratparva_3_242_21-36.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 242, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

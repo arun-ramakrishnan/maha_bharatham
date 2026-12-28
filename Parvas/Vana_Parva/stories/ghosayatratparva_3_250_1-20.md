@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.250.1–20: The Fast unto Death Resolved
 
-> **Chain:** [« 3.249.1–17](ghosayatratparva_3_249_1-17.md) · **3.250.1–20** · [3.250.21–40 »](ghosayatratparva_3_250_21-40.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.249.1–17](ghosayatratparva_3_249_1-17.md) · **3.250.1–20** · [3.250.21–40 »](ghosayatratparva_3_250_21-40.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 250, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

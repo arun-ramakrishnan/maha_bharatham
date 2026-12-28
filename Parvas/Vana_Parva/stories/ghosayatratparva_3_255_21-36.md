@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.255.21–36: "The Earth Conquered, the King Won"
 
-> **Chain:** [« 3.255.1–20](ghosayatratparva_3_255_1-20.md) · **3.255.21–36** · [3.256.1–20 »](ghosayatratparva_3_256_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.255.1–20](ghosayatratparva_3_255_1-20.md) · **3.255.21–36** · [3.256.1–20 »](ghosayatratparva_3_256_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 255, verses 21–36 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

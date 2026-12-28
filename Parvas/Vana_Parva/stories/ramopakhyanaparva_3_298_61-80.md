@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.298.61–80: The Mālava Promise; Revival and Nightfall
 
-> **Chain:** [« 3.298.41–60](ramopakhyanaparva_3_298_41-60.md) · **3.298.61–80** · [3.298.81–100 »](ramopakhyanaparva_3_298_81-100.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.298.41–60](ramopakhyanaparva_3_298_41-60.md) · **3.298.61–80** · [3.298.81–100 »](ramopakhyanaparva_3_298_81-100.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 298, verses 61–80 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

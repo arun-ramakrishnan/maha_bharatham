@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.240.1–20 (Audience: Census and Hunting Plea; Refusal with Warnings)
 
-> **Chain:** [« 3.239.21–24](ghosayatratparva_3_239_21-24.md) · **3.240.1–20** · [3.240.21–29 »](ghosayatratparva_3_240_21-29.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.239.21–24](ghosayatratparva_3_239_21-24.md) · **3.240.1–20** · [3.240.21–29 »](ghosayatratparva_3_240_21-29.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 240 (Ghoṣayātrā-anujñā), verses 1–20.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.

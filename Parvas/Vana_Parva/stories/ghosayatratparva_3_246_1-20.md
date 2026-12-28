@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.246.1–20: Birds in the Arrow-Net; Arjuna's Celestial Missiles
 
-> **Chain:** [« 3.245.21–21](ghosayatratparva_3_245_21-21.md) · **3.246.1–20** · [3.246.21–31 »](ghosayatratparva_3_246_21-31.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.245.21–21](ghosayatratparva_3_245_21-21.md) · **3.246.1–20** · [3.246.21–31 »](ghosayatratparva_3_246_21-31.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 246, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

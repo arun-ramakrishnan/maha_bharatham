@@ -22,7 +22,7 @@ citations:
 
 # Āraṇeyaparva — 3.315.21–29: "You Are Dharma Yourself" — phalaśruti closes the Vana Parva
 
-> **Chain:** [« 3.315.1–20](araneyaparva_3_315_1-20.md) · **3.315.21–29** · END — Vana Parva ends · thread: Āraṇeyaparva
+> **Chain:** [« 3.315.1–20](araneyaparva_3_315_1-20.md) · **3.315.21–29** · thread: Āraṇeyaparva
 
 > **Source:** Mahābhārata, Vana Parva, Āraṇeyaparva adhyāya 315, verses 21–29 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.242.21–36: Māyā Darkness — Karṇa Dismounted, a Flight to Vikarṇa's Chariot
 
-> **Chain:** [« 3.242.1–20](ghosayatratparva_3_242_1-20.md) · **3.242.21–36** · [3.243.1–20 »](ghosayatratparva_3_243_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.242.1–20](ghosayatratparva_3_242_1-20.md) · **3.242.21–36** · [3.243.1–20 »](ghosayatratparva_3_243_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 242, verses 21–36 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

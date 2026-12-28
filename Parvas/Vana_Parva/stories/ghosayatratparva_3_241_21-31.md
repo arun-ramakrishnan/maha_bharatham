@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.241.21–31: The Gandharvas Bar the Woodland Gate
 
-> **Chain:** [« 3.241.1–20](ghosayatratparva_3_241_1-20.md) · **3.241.21–31** · [3.242.1–20 »](ghosayatratparva_3_242_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.241.1–20](ghosayatratparva_3_241_1-20.md) · **3.241.21–31** · [3.242.1–20 »](ghosayatratparva_3_242_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 241, verses 21–31 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

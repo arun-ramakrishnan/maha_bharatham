@@ -22,7 +22,7 @@ citations:
 
 # Draupadīharaṇaparva — 3.273.81–83: The Vanishing at Gaṅgādvāra
 
-> **Chain:** [« 3.273.61–80](draupadiharanaparva_3_273_61-80.md) · **3.273.81–83** · [3.274.1–13 »](draupadiharanaparva_3_274_1-13.md) · thread: Draupadīharaṇaparva
+> **Chain:** [« 3.273.61–80](draupadiharanaparva_3_273_61-80.md) · **3.273.81–83** · [3.274.1–13 »](ramopakhyanaparva_3_274_1-13.md) · thread: Draupadīharaṇaparva
 
 > **Source:** Mahābhārata, Vana Parva, Draupadīharaṇaparva adhyāya 273, verses 81–83 (Kumbhakonam vulgate; store adhyāya header names the upaparva Jayadrathavimokṣaṇaparva).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

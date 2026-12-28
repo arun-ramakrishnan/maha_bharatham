@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.297.1–20: The Three-Night Fast; "Resolve Itself Is the Cause"
 
-> **Chain:** [« 3.296.21–23](ramopakhyanaparva_3_296_21-23.md) · **3.297.1–20** · [3.297.21–34 »](ramopakhyanaparva_3_297_21-34.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.296.21–23](ramopakhyanaparva_3_296_21-23.md) · **3.297.1–20** · [3.297.21–34 »](ramopakhyanaparva_3_297_21-34.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 297, verses 1–20 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.256.21–26: "So Be It": the Vaiṣṇava Assented, the Plough Ordered
 
-> **Chain:** [« 3.256.1–20](ghosayatratparva_3_256_1-20.md) · **3.256.21–26** · [3.257.1–20 »](ghosayatratparva_3_257_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.256.1–20](ghosayatratparva_3_256_1-20.md) · **3.256.21–26** · [3.257.1–20 »](ghosayatratparva_3_257_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 256, verses 21–26 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

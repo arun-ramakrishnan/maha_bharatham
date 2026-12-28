@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.298.81–100: The Pain Vanishes; "What Plight the Two of Them?"
 
-> **Chain:** [« 3.298.61–80](ramopakhyanaparva_3_298_61-80.md) · **3.298.81–100** · [3.298.101–113 »](ramopakhyanaparva_3_298_101-113.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.298.61–80](ramopakhyanaparva_3_298_61-80.md) · **3.298.81–100** · [3.298.101–113 »](ramopakhyanaparva_3_298_101-113.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 298, verses 81–100 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

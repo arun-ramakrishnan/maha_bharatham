@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.298.41–60: The Fourth Boon; "Let This Satyavān Live"
 
-> **Chain:** [« 3.298.21–40](ramopakhyanaparva_3_298_21-40.md) · **3.298.41–60** · [3.298.61–80 »](ramopakhyanaparva_3_298_61-80.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.298.21–40](ramopakhyanaparva_3_298_21-40.md) · **3.298.41–60** · [3.298.61–80 »](ramopakhyanaparva_3_298_61-80.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 298, verses 41–60 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

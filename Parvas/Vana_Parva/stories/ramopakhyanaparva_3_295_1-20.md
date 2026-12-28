@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.295.1–20: The Return; "I Have Chosen Satyavān"
 
-> **Chain:** [« 3.294.41–42](ramopakhyanaparva_3_294_41-42.md) · **3.295.1–20** · [3.295.21–33 »](ramopakhyanaparva_3_295_21-33.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.294.41–42](ramopakhyanaparva_3_294_41-42.md) · **3.295.1–20** · [3.295.21–33 »](ramopakhyanaparva_3_295_21-33.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 295, verses 1–20 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

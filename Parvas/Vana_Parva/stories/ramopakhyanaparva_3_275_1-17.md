@@ -22,7 +22,7 @@ citations:
 
 # Rāmopākhyānaparva — 3.275.1–17: "Matchless Sorrow Was Endured by Rāma"
 
-> **Chain:** [« 3.274.1–13](ramopakhyanaparva_3_274_1-13.md) · **3.275.1–17** · [3.276.1–20 »](ramopakhyanaparva_3_276_1-20.md) · thread: Rāmopākhyāṇaparva
+> **Chain:** [« 3.274.1–13](ramopakhyanaparva_3_274_1-13.md) · **3.275.1–17** · [3.276.1–20 »](ramopakhyanaparva_3_276_1-20.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Rāmopākhyānaparva adhyāya 275, verses 1–17 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

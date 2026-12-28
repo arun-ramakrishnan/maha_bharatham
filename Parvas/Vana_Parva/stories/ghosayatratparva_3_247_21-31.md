@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.247.21–31: Dismissal, Report, and Farewell
 
-> **Chain:** [« 3.247.1–20](ghosayatratparva_3_247_1-20.md) · **3.247.21–31** · [3.248.1–14 »](ghosayatratparva_3_248_1-14.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.247.1–20](ghosayatratparva_3_247_1-20.md) · **3.247.21–31** · [3.248.1–14 »](ghosayatratparva_3_248_1-14.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 247, verses 21–31 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

@@ -316,7 +316,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_238_1-20.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "db51c74052586954579b502d8dc47f72d0a5698d82320ebf51f1c175cf9cc6a2",
+   "sha256_at_verdict": "8ad39f6e68493a78313894bc8ac269f5bf18b029d216b9dd1b2fc80c536d7a36",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -326,7 +326,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_239_21-24.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "f0ea8f4b96bf38b7a4124627427947e7182d5d6faf95ebdb9c7407ba9271e791",
+   "sha256_at_verdict": "7986e4cab40681985da6024ba9617a6c8da4df3056c30d9304bf3eadf4463bbd",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -336,7 +336,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_241_1-20.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "59a31d7dab87c959d8f663d472fb179c522b760a642f204ff6af229655b82dc3",
+   "sha256_at_verdict": "71e07ffe7a87ec755ddc65a306f7387c885d4f037c14458aa56256a641b89179",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -346,7 +346,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_242_21-36.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "b553876bb593bf4ba3627e5ac24d047dd91011b7ad3f1cc16abea73a32d281df",
+   "sha256_at_verdict": "63f77e99159baa1872b77bc529cf2eb74c06566af286e9dc42004b9ca55a9d56",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -356,7 +356,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_244_1-20.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "a24907f965cbbfb2994478587352f33d2c254042f35389a7bd78b73d6d9b9136",
+   "sha256_at_verdict": "09ed69203270c2c18155b6c81f01af8933f3d19e9d5290352f5499506ef23b13",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -366,7 +366,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_245_21-21.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "b5bbf82d9192bc42de6b933b32dc1dc17082c935f5037ee430d3640f6e37d5ad",
+   "sha256_at_verdict": "b9ffa3e6ff6de5bf95bcd3f479aa2af25086c236dd7776ac7a9b0ec0e2810054",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -376,7 +376,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_247_1-20.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "9ea23d3d7f4beac87e265f63f79138f18072de2cf433c46cd1210f94cae7b1e4",
+   "sha256_at_verdict": "babbe93a918d27040126fdf20c255b9ea5cfdf677945d81639cbe00254d9aa54",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -386,7 +386,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_249_1-17.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "878cfba9a2e9ac2c648d69d77101fe4f314a1317a483127f3cc239bcdfbc53a4",
+   "sha256_at_verdict": "f605ae134050baf24e16b3ed0e4a85044b23bf2613d07491d6089672ae94b653",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."
@@ -396,7 +396,7 @@
    "file": "Parvas/Vana_Parva/stories/ghosayatratparva_3_250_41-42.md",
    "verdict": "PASS",
    "rounds": 2,
-   "sha256_at_verdict": "80fb2f40c26eee83e70dfeefa4df1eee691b94ac073f23b39cfadf8223b3afd2",
+   "sha256_at_verdict": "0039cadc7119ffe59823cbb4962e2c3a3bf29f881025cc589a71ce7f99406892",
    "verdict_recorded_at": "2026-12-25T13:50:00Z",
    "fail_history": [
     "D7 resonance batch A chunk1 (41 files, 264 bullets): Embedding-confirmed resonances filled from verified sana/katha retrieval (no-aliases config); story_check PASS. Prior PASS verdicts retained."

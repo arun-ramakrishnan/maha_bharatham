@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.243.1–20: Duryodhana Taken Alive; Bhīma's Bitter Joy
 
-> **Chain:** [« 3.242.21–36](ghosayatratparva_3_242_21-36.md) · **3.243.1–20** · [3.243.21–24 »](ghosayatratparva_3_243_21-24.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.242.21–36](ghosayatratparva_3_242_21-36.md) · **3.243.1–20** · [3.243.21–24 »](ghosayatratparva_3_243_21-24.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 243, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.245.21: The Battle Joins [Ghoṣayātrāparva]
 
-> **Chain:** [« 3.245.1–20](ghosayatratparva_3_245_1-20.md) · **3.245.21–21** · [3.246.1–20 »](ghosayatratparva_3_246_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.245.1–20](ghosayatratparva_3_245_1-20.md) · **3.245.21–21** · [3.246.1–20 »](ghosayatratparva_3_246_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 245, verse 21 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.243.21–24: "No Time for Bitter Words" — Yudhiṣṭhira Checks Bhīma
 
-> **Chain:** [« 3.243.1–20](ghosayatratparva_3_243_1-20.md) · **3.243.21–24** · [3.244.1–20 »](ghosayatratparva_3_244_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.243.1–20](ghosayatratparva_3_243_1-20.md) · **3.243.21–24** · [3.244.1–20 »](ghosayatratparva_3_244_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 243, verses 21–24 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

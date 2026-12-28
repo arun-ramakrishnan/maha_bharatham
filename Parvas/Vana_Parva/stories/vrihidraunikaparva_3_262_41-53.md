@@ -22,7 +22,7 @@ citations:
 
 # Vrīhidrauṇikaparva — 3.262.41–53: "I Do Not Desire Heaven": Mudgala's Refusal, Vyāsa's Consolation
 
-> **Chain:** [« 3.262.21–40](vrihidraunikaparva_3_262_21-40.md) · **3.262.41–53** · [3.263.1–20 »](vrihidraunikaparva_3_263_1-20.md) · thread: Vrīhidrauṇikaparva
+> **Chain:** [« 3.262.21–40](vrihidraunikaparva_3_262_21-40.md) · **3.262.41–53** · [3.263.1–20 »](draupadiharanaparva_3_263_1-20.md) · thread: Vrīhidrauṇikaparva
 
 > **Source:** Mahābhārata, Vana Parva, Vrīhidrauṇikaparva adhyāya 262, verses 41–53 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including recension tags, speaker labels, and OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.245.1–20: The March-Out; Arjuna's Conciliation Refused; Arrows Fly
 
-> **Chain:** [« 3.244.21–38](ghosayatratparva_3_244_21-38.md) · **3.245.1–20** · [3.245.21–21 »](ghosayatratparva_3_245_21-21.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.244.21–38](ghosayatratparva_3_244_21-38.md) · **3.245.1–20** · [3.245.21–21 »](ghosayatratparva_3_245_21-21.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 245, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

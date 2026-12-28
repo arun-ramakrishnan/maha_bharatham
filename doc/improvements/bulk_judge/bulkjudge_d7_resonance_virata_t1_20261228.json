@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T08:55:03Z",
+ "what": "Virata D7 resonance tranche1 (lane1 53 files)",
+ "tool": "fill_virata.py from lane1 spec JSONs; sana+katha digests via helpers/resonance_pass.py --parva 4 --no-aliases",
+ "hash_basis": "sha256_at_verdict bound post-fill; supersedes bulkjudge_virata_20261228 judge entries for these files",
+ "files": [
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_10_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "28d30b7d98d0e05b3779899916cc569cb60dcc4e45335789b66a173dd9c4613e",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_10_21-24.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "6fac1ac617933b912689e13045f1022fca47256b6f11fe319f59974e7c2d26c5",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_11_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "deb7656ff41854b0a516f29abc32dfbc1e902a908f6c9a96af80c978e7283678",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_11_21-24.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "ae4dae262269147800fd769927299c43fe4c9976b6a2637bcee30d000e4639c6",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_12_1-16.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "70474c8204f85dc5557e51b4f071d11be03d854174fe414636bcafa27be3c3a0",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_13_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "4ca1c62f5f8373f6a1cce8c2c126fdeceb96cd0405ca4ecba0a66961a7ae565a",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_13_21-27.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "71284e4d6dd15efb365bf4f55795fe0ed7d5920bc62059ac0e19d19ff75ff59c",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_14_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "c601aa79a35324db33c7e44bb32f31dd837d15395828ea536c0d709d7382afc0",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_14_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "d6c60f48b387b9a59c05aeeb39e1bada4fab8e007a2c975834282c4d442da86c",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_14_41-60.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "3c994abfee0f30504402928f93eba126d502ddb379839422855bbc6a95684c12",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_14_61-80.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "e7ccdcfba820bed1de133ff6790d442a1d077c8ee3140947ab0935295c96fedf",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_14_81-84.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "79472045d507e0f46cf10a8de0489c723bebb48e7b683fbafe8dff48b08a6745",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_15_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "22332c7bd5b92c9cbe3573f3b5b7657c10d3cecdd65234b3f1f1f98e7a5acd37",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_15_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "9159871d63add6fc08e3c3618dcc1baafb0c86669617b1c89c00b301785a0b9f",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_15_41-60.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "7acf62e2c0a132a4a5da308e209d144d69910c77c64a36b4356e0166dafbdc99",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_15_61-63.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "157dd747d8ce78ef684444ec210f9ada7d2c838679c39a7070af5b900bd9d68b",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_16_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "cc879ff12b1446f359c6ef460d41c820ca43213380d37261fa81d68db863e061",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_16_21-33.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "fa511dd7dec8b702f8926ae497e9cf0aa57e5a4cf4bf5a2063ab0b496bf081de",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_17_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "b382e4e05ea2002c0120447817bb7cfd490c1fa1e668cd9040644bb4da90700c",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_17_21-21.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "1d1b81b154010da9ac7f1c245752268eefc13dc711704818377db6288d98a9ac",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_18_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "ab541c8167472264560789b0d80ec42464d845893479d527ff045d7041a98521",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_18_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "81422cb8aaabf3eba572072579e2017041e60e7d472f99070cce995b09679329",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_18_41-56.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "d9b9c5e5ba1c26b22c8bd5da05206ba423949acc65b7abdc020c4af69ea9255e",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_19_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "aa2280db5e7ca0b5533696c856b964d533c17121bb334971b97f85531a2ea93f",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_19_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "47c5e307fe0ad56e4e9040c074f010fb1b2f4f843ab261bf6865b60a7117e0f3",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_19_41-60.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "f80eb4b3b8d3afeaa93333f3c6d1697c2631db4e2765c8c26d3bc2cccad61a99",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_19_61-64.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "978def5297e4a9ec329db4cc934a154e7adff90b0fbbbb373bb3d2bbb02ddaf4",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_1_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "187d749188799e0bfb4c9aed8225a94d2e34c91766d61adb97905fe3e56778eb",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_1_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "97fd210dabf66db303b1021f0ec61eb944ac917d813f9a39379252fab4b0af7e",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_1_41-51.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "21f6a9399682122b5c80307d8aef4d97977640754f668eda2e6da221de5765bd",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_20_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "09fc99eb67f82af3be35014876c72c1fb95722c7181705e155f3a76bc4799047",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_20_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "59b517eba0f1c7bdb21aca57a33836a73908f4c886d3c343d7b5952f91432573",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_20_41-60.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "5df82ad767f6230d0fcb72ec797a6df3a1dc65b98cdf55161be5f8d51f35ada0",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_20_61-78.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "255a0bc3e2813526c86edb084e03114cd71bf24a56362f836e4887312a7c413f",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_21_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "578a1a0516d01ecda8d7ae1d7918b8b7de0c16d7186f13b1d6dc94dc2d66db97",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_21_21-38.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "9260532dcb523e9905448792039b6b8df6b3964d5541273b3090e9f19aede36a",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "e62809ad0d1452d55bd9ab00f991751155e75adb200bc329fe4da17a18308860",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_101-120.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "30e4fc926575f8919cb8b69468c4b5eefa0efbf2ad7e1b5cd2d9f33b1396b2b2",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_121-125.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "eb03b339e9f17f24ecf940c026146f2ed46e03f4cf98515703151e632dc2e2f3",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "bb4b983e958ca159a4711c36879ccf2ff5c33eb9d0dcd19c0efb2abd4d1122f8",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_41-60.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "5a0a10a3306b3347d7f09077e7b60ce9d25e0fc55669f7b53e442acbf579ffac",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_61-80.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "a26934edaf9e9f3ea93e4695608c0a02d889d43562f58dfae4a488ae092bdff3",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_22_81-100.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "fbd6c0bca637a15d3b39acfd060f568b02e3088294ab095f5e321e6d77cd2561",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_23_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "36da0a049cf744845695b93d743e10caa37bfaca7e6c9e7904040e17e38fffce",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_23_21-33.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "4e4a4b99ce42d34e4aabd9afdfb00bc8684780a7b2caac063d4ec83d679f8388",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_24_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "88624560447ad3167c55fb434ba19bf2bfe716d70fc4b4b82ee5c261194bae0e",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_24_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "4b90e715757f7aba65c4fb272ac4647ae7e7f4a9e07fcf85fca4b90b3f2444ee",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_24_41-55.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "02c3ff6593164e5a574e3866e62d1e48940f650e42ce57c9ab3e41de7f75c9b1",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_2_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "15f1a894559131026381f78d77d335bbab77321b9cddf8ac891cdebcfc98e843",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_2_21-31.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "d0d0febb3228fa7a9ebe255bf1dc28b0bcc771de1987ab3ee88e31501a9ace16",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_3_1-20.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "f9b2ea805bafbe43323a4f182b8627806e4b5eb2883468e7018dd7332aaa918b",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_3_21-40.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "8fbdb71c2b0e413305c8e51b69a025f5039601930e3f400632adb59622315a34",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "7 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  },
+  {
+   "file": "Parvas/Virata_Parva/stories/virata_4_3_41-52.md",
+   "verdict": "PASS",
+   "sha256_at_verdict": "b0898e1cb98c44a688cb29ede7a31b32a29e48cd4db6c3c8e064304faed2645f",
+   "verdict_recorded_at": "2026-12-28T08:55:03Z",
+   "findings": [
+    "8 resonance bullets filled 2026-12-28 (lane1 specs)"
+   ]
+  }
+ ]
+}

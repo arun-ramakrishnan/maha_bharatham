@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.254.21–29: "Blessed Am I!"
 
-> **Chain:** [« 3.254.1–20](ghosayatratparva_3_254_1-20.md) · **3.254.21–29** · [3.255.1–20 »](ghosayatratparva_3_255_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.254.1–20](ghosayatratparva_3_254_1-20.md) · **3.254.21–29** · [3.255.1–20 »](ghosayatratparva_3_255_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 254, verses 21–29 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

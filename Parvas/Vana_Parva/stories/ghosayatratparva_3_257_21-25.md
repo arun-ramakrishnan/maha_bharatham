@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.257.21–25: "Every Person Happy": the Feast, the Bath, the Farewell
 
-> **Chain:** [« 3.257.1–20](ghosayatratparva_3_257_1-20.md) · **3.257.21–25** · [3.258.1–20 »](ghosayatratparva_3_258_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.257.1–20](ghosayatratparva_3_257_1-20.md) · **3.257.21–25** · [3.258.1–20 »](ghosayatratparva_3_258_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 257, verses 21–25 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

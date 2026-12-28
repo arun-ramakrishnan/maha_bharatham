@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.294.21–40: A Lotus-Eyed Daughter; "Seek a Husband Yourself"
 
-> **Chain:** [« 3.294.1–20](ramopakhyanaparva_3_294_1-20.md) · **3.294.21–40** · [3.294.41–42 »](ramopakhyanaparva_3_294_41-42.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.294.1–20](ramopakhyanaparva_3_294_1-20.md) · **3.294.21–40** · [3.294.41–42 »](ramopakhyanaparva_3_294_41-42.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 294, verses 21–40 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

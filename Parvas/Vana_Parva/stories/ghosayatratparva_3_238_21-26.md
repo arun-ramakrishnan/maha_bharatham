@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.238.21–26 (Bark-Clad Dhanañjaya, Sickened Kṛṣṇā; Silence and Colophon)
 
-> **Chain:** [« 3.238.1–20](ghosayatratparva_3_238_1-20.md) · **3.238.21–26** · [3.239.1–20 »](ghosayatratparva_3_239_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.238.1–20](ghosayatratparva_3_238_1-20.md) · **3.238.21–26** · [3.239.1–20 »](ghosayatratparva_3_239_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 238 (Duryodhana-stuti), verses 21–26.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.

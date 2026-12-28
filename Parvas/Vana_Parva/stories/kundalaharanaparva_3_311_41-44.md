@@ -22,7 +22,7 @@ citations:
 
 # Kuṇḍalāharaṇaparva — 3.311.41–44: Pride Shattered; the Twelfth Year Ends
 
-> **Chain:** [« 3.311.21–40](kundalaharanaparva_3_311_21-40.md) · **3.311.41–44** · [3.312.1–20 (Āraṇeyaparva) »](araneyaparva_3_312_1-20.md) · thread: Kuṇḍalāharaṇaparva → Āraṇeyaparva
+> **Chain:** [« 3.311.21–40](kundalaharanaparva_3_311_21-40.md) · **3.311.41–44** · [3.312.1–20 »](araneyaparva_3_312_1-20.md) · thread: Kuṇḍalāharaṇaparva
 
 > **Source:** Mahābhārata, Vana Parva, Kuṇḍalāharaṇa-parva adhyāya 311, verses 41–44 (Kumbhakonam vulgate; store adhyāya header names the upaparva Kuṇḍalāharaṇa-parva).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

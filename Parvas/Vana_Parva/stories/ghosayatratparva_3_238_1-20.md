@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.238.1–20 (Śakuni and Karṇa Flatter Duryodhana; Earth His, Pāṇḍavas Forest-Dwellers)
 
-> **Chain:** [« 3.237.21–31](ghosayatratparva_3_237_21-31.md) · **3.238.1–20** · [3.238.21–26 »](ghosayatratparva_3_238_21-26.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.237.21–31](ghosayatratparva_3_237_21-31.md) · **3.238.1–20** · [3.238.21–26 »](ghosayatratparva_3_238_21-26.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 238 (Duryodhana-stuti), verses 1–20.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word, Recension note and Pipeline Note.

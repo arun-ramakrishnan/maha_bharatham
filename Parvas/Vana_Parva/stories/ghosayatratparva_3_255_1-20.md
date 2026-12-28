@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.255.1–20: "Karṇa's Digvijaya Across the Four Quarters"
 
-> **Chain:** [« 3.254.21–29](ghosayatratparva_3_254_21-29.md) · **3.255.1–20** · [3.255.21–36 »](ghosayatratparva_3_255_21-36.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.254.21–29](ghosayatratparva_3_254_21-29.md) · **3.255.1–20** · [3.255.21–36 »](ghosayatratparva_3_255_21-36.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 255, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

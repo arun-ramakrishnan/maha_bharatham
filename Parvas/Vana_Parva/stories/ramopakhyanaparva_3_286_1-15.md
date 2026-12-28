@@ -22,7 +22,7 @@ citations:
 
 # Rāmopākhyānaparva — 3.286.1–15: "The Uśanas Array Meets Bṛhaspati's"
 
-> **Chain:** [« 3.285.41](ramopakhyanaparva_3_285_41-41.md) · **3.286.1–15** · [3.287.1–20 »](ramopakhyanaparva_3_287_1-20.md) · thread: Rāmopākhyānaparva
+> **Chain:** [« 3.285.41–41](ramopakhyanaparva_3_285_41-41.md) · **3.286.1–15** · [3.287.1–20 »](ramopakhyanaparva_3_287_1-20.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Rāmopākhyānaparva adhyāya 286, verses 1–15 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

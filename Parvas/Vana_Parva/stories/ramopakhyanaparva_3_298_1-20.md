@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.298.1–20: The Head-Pain; Yama Appears
 
-> **Chain:** [« 3.297.21–34](ramopakhyanaparva_3_297_21-34.md) · **3.298.1–20** · [3.298.21–40 »](ramopakhyanaparva_3_298_21-40.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.297.21–34](ramopakhyanaparva_3_297_21-34.md) · **3.298.1–20** · [3.298.21–40 »](ramopakhyanaparva_3_298_21-40.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 298, verses 1–20 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

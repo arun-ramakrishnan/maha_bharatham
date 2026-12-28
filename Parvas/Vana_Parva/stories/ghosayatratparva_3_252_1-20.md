@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.252.1–20: Śakuni Consoles; the Fast Is Seated
 
-> **Chain:** [« 3.251.1–14](ghosayatratparva_3_251_1-14.md) · **3.252.1–20** · [3.252.21–31 »](ghosayatratparva_3_252_21-31.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.251.1–14](ghosayatratparva_3_251_1-14.md) · **3.252.1–20** · [3.252.21–31 »](ghosayatratparva_3_252_21-31.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 252, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.247.1–20: Indra's Design Revealed; the Release
 
-> **Chain:** [« 3.246.21–31](ghosayatratparva_3_246_21-31.md) · **3.247.1–20** · [3.247.21–31 »](ghosayatratparva_3_247_21-31.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.246.21–31](ghosayatratparva_3_246_21-31.md) · **3.247.1–20** · [3.247.21–31 »](ghosayatratparva_3_247_21-31.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 247, verses 1–20 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

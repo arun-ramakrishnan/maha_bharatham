@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.298.21–40: "Turn Back" — Three Boons
 
-> **Chain:** [« 3.298.1–20](ramopakhyanaparva_3_298_1-20.md) · **3.298.21–40** · [3.298.41–60 »](ramopakhyanaparva_3_298_41-60.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.298.1–20](ramopakhyanaparva_3_298_1-20.md) · **3.298.21–40** · [3.298.41–60 »](ramopakhyanaparva_3_298_41-60.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 298, verses 21–40 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.252.21–31: The Dānavas Summon the Fasting King
 
-> **Chain:** [« 3.252.1–20](ghosayatratparva_3_252_1-20.md) · **3.252.21–31** · [3.253.1–20 »](ghosayatratparva_3_253_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.252.1–20](ghosayatratparva_3_252_1-20.md) · **3.252.21–31** · [3.253.1–20 »](ghosayatratparva_3_253_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 252, verses 21–31 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

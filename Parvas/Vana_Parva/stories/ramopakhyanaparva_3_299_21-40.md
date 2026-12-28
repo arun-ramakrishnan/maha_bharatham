@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.299.21–40: "Within an Hour She Entered"; the True Cause Declared
 
-> **Chain:** [« 3.299.1–20](ramopakhyanaparva_3_299_1-20.md) · **3.299.21–40** · [3.299.41–45 »](ramopakhyanaparva_3_299_41-45.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.299.1–20](ramopakhyanaparva_3_299_1-20.md) · **3.299.21–40** · [3.299.41–45 »](ramopakhyanaparva_3_299_41-45.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 299, verses 21–40 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

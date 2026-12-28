@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.294.41–42: The Search Begins; Gifts at Every Ford
 
-> **Chain:** [« 3.294.21–40](ramopakhyanaparva_3_294_21-40.md) · **3.294.41–42** · [3.295.1–20 »](ramopakhyanaparva_3_295_1-20.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.294.21–40](ramopakhyanaparva_3_294_21-40.md) · **3.294.41–42** · [3.295.1–20 »](ramopakhyanaparva_3_295_1-20.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 294, verses 41–42 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).

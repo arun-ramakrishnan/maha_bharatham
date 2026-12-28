@@ -23,7 +23,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.239.1–20 (Delighted Then Dejected; No Stratagem; Karṇa's Cattle-Tour Pretext)
 
-> **Chain:** [« 3.238.21–26](ghosayatratparva_3_238_21-26.md) · **3.239.1–20** · [3.239.21–24 »](ghosayatratparva_3_239_21-24.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.238.21–26](ghosayatratparva_3_238_21-26.md) · **3.239.1–20** · [3.239.21–24 »](ghosayatratparva_3_239_21-24.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Vana Parva, Kumbhakonam (Southern) recension, Adhyāya 239 (Ghoṣayātrā-upāya), verses 1–20.
 > **Sanskrit:** store cells verbatim; OCR garbles preserved and glossed in the Word-by-word and Recension note.

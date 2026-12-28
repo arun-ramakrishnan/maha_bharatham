@@ -22,7 +22,7 @@ citations:
 
 # Ghoṣayātrāparva — 3.249.1–17: Duryodhana's Account
 
-> **Chain:** [« 3.248.1–14](ghosayatratparva_3_248_1-14.md) · **3.249.1–17** · [3.250.1–20 »](ghosayatratparva_3_250_1-20.md) · thread: Ghosayatratparva
+> **Chain:** [« 3.248.1–14](ghosayatratparva_3_248_1-14.md) · **3.249.1–17** · [3.250.1–20 »](ghosayatratparva_3_250_1-20.md) · thread: Ghoṣayātrāparva
 
 > **Source:** Mahābhārata, Vana Parva, Ghoṣayātrāparva adhyāya 249, verses 1–17 (Kumbhakonam vulgate).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim, including OCR peculiarities).

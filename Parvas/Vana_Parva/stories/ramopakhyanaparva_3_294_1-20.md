@@ -22,7 +22,7 @@ citations:
 
 # Sāvitrīkhyāna — 3.294.1–20: "Grieve for Draupadī"; the Eighteen-Year Vow
 
-> **Chain:** [« 3.293.1–14](ramopakhyanaparva_3_293_1-14.md) · **3.294.1–20** · [3.294.21–40 »](ramopakhyanaparva_3_294_21-40.md) · thread: Sāvitrīkhyāna (Pativratāmāhātmya)
+> **Chain:** [« 3.293.1–14](ramopakhyanaparva_3_293_1-14.md) · **3.294.1–20** · [3.294.21–40 »](ramopakhyanaparva_3_294_21-40.md) · thread: Rāmopākhyānaparva
 
 > **Source:** Mahābhārata, Vana Parva, Pativratāmāhātmya-parva adhyāya 294, verses 1–20 (Kumbhakonam vulgate; store adhyāya header names the upaparva Pativratāmāhātmya).
 > **Sanskrit:** verse cells from `Parvas/database/shlokas.duckdb` (verbatim byte-for-byte as printed by `render_extract.py`, including headers, speaker labels, recension tags, and OCR peculiarities).
