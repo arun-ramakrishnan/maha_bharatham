@@ -165,7 +165,8 @@ def _report_empty(db, conds, params):
     print(f"the scope itself matches nothing: {_scope_label(conds, params)}")
     if _has_meta_cols(db):
         ups = [r[0] for r in db.execute(
-            "SELECT DISTINCT upaparva FROM sections ORDER BY 1").fetchall()]
+            "SELECT DISTINCT upaparva FROM sections ORDER BY 1").fetchall()
+               if r[0]]
         print(f"indexed upaparvas ({len(ups)}): " + ", ".join(ups))
 
 

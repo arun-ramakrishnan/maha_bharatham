@@ -33,7 +33,7 @@ import requests  # noqa: E402
 import sana_query as SQ  # noqa: E402
 import katha_query as KQ  # noqa: E402
 
-PARVA_NAME = {1: 'Adi_Parva', 2: 'Sabha_Parva', 3: 'Vana_Parva', 4: 'Virata_Parva'}
+PARVA_NAME = {1: 'Adi_Parva', 2: 'Sabha_Parva', 3: 'Vana_Parva', 4: 'Virata_Parva', 5: 'Udyoga_Parva'}
 TOPK = 14
 SNIP = 210
 QCHAR = 1200
@@ -204,7 +204,7 @@ def one(f, parva, outdir):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--parva', type=int, default=3, choices=(1, 2, 3, 4))
+    ap.add_argument('--parva', type=int, default=3, choices=(1, 2, 3, 4, 5))
     ap.add_argument('--stems-file', required=True)
     ap.add_argument('--out-dir', default='/mnt/data/tmp/opencode/resonances_vana')
     ap.add_argument('--qchar', type=int, default=1200)
