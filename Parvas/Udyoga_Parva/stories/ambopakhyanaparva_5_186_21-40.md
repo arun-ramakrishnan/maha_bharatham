@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 186 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.186.36 (sim 0.865) — self-resonance: The river curses Ambā to become a crooked river swollen only with rain-waters (kuṭilā vārṣikodakā), hard to ford, obscure, flowing only in monsoon and dry eight months.
+- 5.186.31 (sim 0.854) — self-resonance: Joining her palms in reverence, the blameless maiden tells the goddess plainly that Rāma was defeated in battle by Bhīṣma.
+- 5.186.21 (sim 0.841) — self-resonance: Taking her station within the waters of the Yamunā, the fiery woman completes another full year without food in water-immersion (udavāsam).
+- 5.187.10 (sim 0.838) — forward: In the next block Ambā tells the Lord of Umā that her female nature makes her heart gentle and unsuited to warfare, yet Bhīṣma's defeat has been promised by him.
+- 5.175.12 (sim 0.836) — cross-echo: Ambā had told Śālva she was not led away rejoicing but carried off weeping by force after Bhīṣma routed the earth's kings—the wrong driving this penance.
+- 5.186.29 (sim 0.832) — self-resonance: At all these sacred fords the princess of Kāśi immerses her limbs, observing an exceedingly arduous vow (vratam āsthāya duṣkaram).
+- 5.186.34 (sim 0.831) — self-resonance: The Ocean-going River (sāgaragā) tells the proud woman she treads a crooked path (jihmaṃ carasi bhāmini) and that her desire can never be attained.
+- 5.186.41 (sim 0.816) — consequence: Through that austerity the maiden is transformed with half her body (dehārdhena), becoming a river in the Vatsa country while remaining a maiden still.
 
 ### Pipeline Note
 

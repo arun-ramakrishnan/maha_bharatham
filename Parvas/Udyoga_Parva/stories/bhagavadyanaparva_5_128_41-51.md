@@ -176,7 +176,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 128 vv.41–51; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.128.51 (sim 0.874) — self-resonance: The speaker urges the king: bind Duryodhana and then make peace with the Pāṇḍavas, letting not the Kṣatriyas perish on his account.
+- 5.128.46 (sim 0.870) — self-resonance: Thinking ‘in a single instant this entire existing universe will cease to be,’ Supreme Lord Prajāpati tells Dharma to bind the Daityas and Dānavas and deliver them to Varuṇa.
+- 5.95.3 (sim 0.861) — cross-echo: Kṛṣṇa had said he came to entreat Duryodhana so that peace might prevail without the slaughter of heroes (apraṇaśena vīrāṇām).
+- 5.87.16 (sim 0.861) — cross-echo: Gāndhārī had counseled that Dāśārha (Kṛṣṇa) desires peace for Duryodhana and the Pāṇḍavas alike, so Dhṛtarāṣṭra should heed his word.
+- 5.128.47 (sim 0.848) — self-resonance: Commanded thus by the Supreme Lord, Dharma binds all those Daityas and Dānavas and hands them over to Varuṇa—the cosmic precedent for binding Duryodhana.
+- 5.128.44 (sim 0.847) — self-resonance: Prajāpati's ancient verdict: the Asuras, Daityas with Dānavas, shall be vanquished, while the Ādityas, Vasus, Rudras and heaven-dwellers (divaukasaḥ) shall prevail (bhaviṣyanti).
+- 5.128.49 (sim 0.847) — self-resonance: The analogy is applied directly: in the very same manner bind Duryodhana, Karṇa, Śakuni son of Subala and Duḥśāsana, and deliver them over to the sons of Pāṇḍu.
+- 5.128.48 (sim 0.845) — self-resonance: Bound with the nooses of Dharma (dharmapāśaiḥ) as well as his own snares, the Daityas remain under Varuṇa's diligent guard in the ocean forever.
 
 ### Pipeline Note
 

@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 83 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.83.11 (sim 0.866) — self-resonance: Yudhiṣṭhira instructs Kṛṣṇa to salute Bhīṣma, Droṇa and Kṛpa, great King Bāhlika, Droṇa's son Aśvatthāman, Somadatta, and all the Bharatas individually.
+- 5.83.6 (sim 0.861) — self-resonance: Yudhiṣṭhira laments that ever since her marriage, Kuntī has beheld the sorrows of her husband's house and suffered undeserved indignities (nikārān atadarhā), tasting nothing but grief.
+- 5.83.2 (sim 0.810) — self-resonance: He describes their mother Kuntī as ever dedicated to worshiping gods and guests and serving elders, tender-hearted and fiercely loving toward her sons.
+- 5.83.7 (sim 0.806) — self-resonance: Yudhiṣṭhira wonders whether that day will ever dawn—a reversal of sorrow (duḥkhaviparyayaḥ)—when he may bring happiness to his afflicted mother.
+- 5.83.4 (sim 0.790) — self-resonance: Yudhiṣṭhira asks Kṛṣṇa to inquire after Kuntī's health and well-being, she who, utterly undeserving of grief (aduḥkhārhā), has ceaselessly endured sorrows on their account.
+- 5.83.1 (sim 0.788) — self-resonance: He recalls that from their earliest childhood she reared and nourished them—though fragile and gentle (abalā)—devoted to fasts and austerities and auspicious rites for their welfare.
+- 5.48.90 (sim 0.856) — cross-echo: Arjuna earlier declared that having bowed in reverence to Bhīṣma, Droṇa with Aśvatthāman, and Kṛpa, he would fight seeking to reclaim the Pāṇḍavas' kingdom.
+- 5.23.5 (sim 0.851) — cross-echo: Yudhiṣṭhira's earlier message to Sañjaya, asking whether Kṛṣṇā Draupadī and all their dear ones were well, mirrors the familial greetings entrusted to Kṛṣṇa here.
 
 ### Pipeline Note
 

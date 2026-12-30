@@ -77,7 +77,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 97 vv.21–21; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.97.21 (sim 0.892) — self-resonance: Taking leave of Sudharmā with these words, performing an auspicious circumambulation, and kissing his daughter upon the head (kanyāṃ śirasy upāghrāya), Mātali enters the netherworld beneath the earth.
+- 5.97.19 (sim 0.864) — lead-in: A preceding verse says that taking counsel at night with his wife Sudharmā, Mātali formed the resolve to journey to the realm of the Nāgas (nāgalokāya).
+- 5.104.7 (sim 0.855) — payoff: Later Nārada tells Mātali, who has diligently traversed the triple world, that his grandson Sumukha is pleasing as a husband for his daughter.
+- 5.123.1 (sim 0.841) — cross-echo: Elsewhere Nārada narrates how Yayāti, lifted to heaven by righteous kings with lavish sacrificial gifts (bhūridakṣiṇaiḥ), took leave of his daughter's sons and ascended.
+- 5.82.37 (sim 0.837) — cross-echo: Earlier Kuntī's son, embracing closely (saṃpariṣvajya) him endowed with every noble virtue and bearing the Śrīvatsa mark, began to deliver his parting message.
+- 5.97.11 (sim 0.831) — lead-in: The narration cites this ancient account (itihāsaṃ purātanam) of Mātali searching for a bridegroom when he desired to bestow his daughter in marriage.
+- 5.98.1 (sim 0.829) — forward: In the next block, journeying along the way, Mātali happens to meet (samāgacchad yadṛcchayā) the great sage Nārada, who was going to visit Varuṇa.
+- 5.97.14 (sim 0.811) — lead-in: Perceiving that the season for giving his daughter in marriage (pradānasamayam) had arrived, Mātali deliberated deeply with his wife, wholly absorbed in thought.
 
 ### Pipeline Note
 

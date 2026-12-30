@@ -141,7 +141,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 111 vv.21–28; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.111.21 (sim 0.872) — self-resonance: Here were born the ten celestial nymphs (apsarasaḥ) named Vidyutprabhās, and here Viṣṇu's sacred footprint Viṣupada was formed during his three-world stride.
+- 5.111.23 (sim 0.863) — self-resonance: At sacred Uśīrabīja lies the golden Jāmbūnada lake, and here too the pure Himalayan gold mine (kanakākaraḥ) manifested itself before sage Jīmūta.
+- 5.111.25 (sim 0.845) — self-resonance: The great sage chose as boon that the wealth bear his name—hence Jaimūta wealth—and the guardians of the quarters (diśāmpālāḥ) cry out there daily.
+- 5.111.22 (sim 0.842) — self-resonance: Viṣṇu rested in the northern quarter during his three-world stride (trilokavikrame), and here King Marutta worshipped with a grand sacrifice.
+- 5.110.1 (sim 0.832) — lead-in: The preceding adhyāya surveys the western quarter beloved of Varuṇa, lord of waters and guardian of rays—the direction surveyed just before this northern tour.
+- 5.112.1 (sim 0.822) — forward: After the directional survey Gālava asks Garuḍa to carry him eastward, where abide the two eyes of Dharma, setting the next leg of the quest.
+- 5.111.28 (sim 0.819) — self-resonance: Suparṇa asks in due sequence which quarter Gālava desires to visit and invites him to mount, promising to show all the quarters and the entire earth.
+- 5.111.24 (sim 0.810) — self-resonance: Having made over the entire immense Himalayan wealth as the personal property (svantam) of the Brāhmaṇas, Jīmūta attains his naming boon—the gold ethically transferred.
 
 ### Pipeline Note
 

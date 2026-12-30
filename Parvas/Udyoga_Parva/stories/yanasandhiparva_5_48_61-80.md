@@ -235,7 +235,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 48 vv.61–80. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.66 (sim 0.889) — self-resonance: Arjuna says Dhṛtarāṣṭra's dull-witted son, with brothers, armies and followers, will be stripped of sovereignty, enslaved to wrath, and struck down at pride's end (darpasyānte).
+- 5.48.71 (sim 0.884) — self-resonance: Arjuna compares Duryodhana's hope of vanquishing radiant Kṛṣṇa Vāsudeva to trying to swim the boundless ocean with bare arms.
+- 5.48.60 (sim 0.864) — lead-in: Arjuna threatens to loose an unbroken stream of arrows from gaping jaws like Death, driving away throngs of foot-soldiers and chariots.
+- 5.166.10 (sim 0.863) — cross-echo: A cross-echo likens the Pāṇḍava army churned by great sea-monsters (makarāḥ) to the Gaṅgā stirred into towering billows.
+- 5.48.76 (sim 0.859) — self-resonance: Arjuna recalls Kṛṣṇa slew the Pāṇḍya at Kavāṭa, crushed the Kaliṅgas and Dantavakra, and burned Vārāṇasī, leaving it lordless (vināthā).
+- 5.48.108 (sim 0.854) — cross-echo: A cross-echo says those destined for victory (vaijayyāḥ) face even the gods led by Indra, yet Dhṛtarāṣṭra's son insists on war through delusion.
+- 5.48.64 (sim 0.850) — self-resonance: Arjuna says that when Duryodhana beholds Gāṇḍīva, Vāsudeva, Pāñcajanya, the white steeds, his inexhaustible quivers and Devadatta, he will rue the war.
+- 5.48.62 (sim 0.849) — self-resonance: Arjuna says Duryodhana will see his routed army fleeing blind in all directions (kāndigbhūtam), with horses, champions, kings and elephants slain.
 
 ### Pipeline Note
 

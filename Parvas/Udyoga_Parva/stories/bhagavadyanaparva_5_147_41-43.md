@@ -91,7 +91,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 147 vv.41–43; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.25.15 (sim 0.872) — cross-echo: An earlier argument on peace says a true man would give even his very life (prāṇān) if asked—how much more anything else—and speaks solely to accomplish reconciliation (sādhanārtham).
+- 5.48.109 (sim 0.870) — cross-echo: A prior declaration urges that whatever aged Bhīṣma, Kṛpa, Droṇa with his son and wise Vidura advise should be done, so all Kurus may enjoy long life (āyuṣmantaḥ kuravaḥ santu sarve).
+- 5.21.21 (sim 0.869) — cross-echo: A cross-parva verse affirms Bhīṣma's words are for our welfare, for the welfare of the Pāṇḍavas and indeed for the welfare of the entire world.
+- 5.147.29 (sim 0.864) — lead-in: Bhīṣma recalls that even as the people cried out, his mind did not waver in the least as he guarded his vow and remembered his noble pledge.
+- 5.65.11 (sim 0.862) — cross-echo: A cross-parva counsel urges abiding by the good friends who speak for one's welfare and bearing with (titikṣasva) aged grandsire Bhīṣma, son of Śantanu.
+- 5.147.41 (sim 0.857) — self-resonance: Bhīṣma asks who would dare govern the kingdom unjustly while he lives, and tells Duryodhana not to despise his word: he ever desires peace (śamam) for them all.
+- 5.88.19 (sim 0.857) — cross-echo: Bhīṣma laments that Dhṛtarāṣṭra's utterly dull-witted son is doomed and perverse (parītaḥ); though implored by well-wishers, he chooses ruin and never his true good.
+- 5.147.16 (sim 0.857) — lead-in: Bhīṣma had prefaced his counsel: listen, O Duryodhana, to what I speak for the sake of our lineage (kulārthe), then do what is best for your own house.
 
 ### Pipeline Note
 

@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 19 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.19.1 (sim 0.868) — self-resonance: Vaiśampāyana says heroic Yuyudhāna (Sātyaki), mahāratha of the Sātvatas, marched to Yudhiṣṭhira with a mighty fourfold army (caturaṅgeṇa balena).
+- 5.56.1 (sim 0.857) — cross-echo: Duryodhana says he has obtained seven akṣauhiṇīs and allied kings, and asks what Yudhiṣṭhira, eager for battle (yuddhaprepsuḥ), desires.
+- 5.164.1 (sim 0.855) — cross-echo: A cross-echo says that after Ulūka's words Sañjaya saw Yudhiṣṭhira march out with his army, Dhṛṣṭadyumna at its head.
+- 5.19.11 (sim 0.850) — self-resonance: Vaiśampāyana says the five Kekaya brothers, tigers among men, arrived with an akṣauhiṇī, gladdening the sons of Kuntī.
+- 5.19.16 (sim 0.850) — self-resonance: King Bhagadatta contributed an akṣauhiṇī of troops surrounded by Cīnas and Kirātas, seeming as if cast in gold.
+- 5.19.9 (sim 0.836) — self-resonance: Vaiśampāyana says the king of the Pāṇḍyas, surrounded by diverse warriors dwelling along the sea-coasts (sāgarānūpavāsibhiḥ), approached Yudhiṣṭhira.
+- 5.19.6 (sim 0.829) — self-resonance: One full akṣauhiṇī entered Yudhiṣṭhira's vast host and vanished there like a small river merging into the ocean.
+- 5.19.8 (sim 0.829) — self-resonance: Vaiśampāyana says mighty Jayatsena, son of Jarāsandha (jārāsandhiḥ) of Magadha, came to the Righteous King with a full akṣauhiṇī.
 
 ### Pipeline Note
 

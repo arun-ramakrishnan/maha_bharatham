@@ -243,7 +243,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 29 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.29.1 (sim 0.865) — self-resonance: Vāsudeva declares his even-handed aim to Sañjaya: I desire the safety, prosperity and welfare of the Pāṇḍavas, and likewise, O Sūta, I pray for the flourishing of King Dhṛtarāṣṭra with his many sons.
+- 5.29.16 (sim 0.865) — self-resonance: Kṛṣṇa's cosmic survey names the blessed orders: King Yama, Kubera son of Viśravas, Gandharvas, Yakṣas and Apsaras—and the sages devoted to Vedic knowledge, celibate austerity and ritual action—shine yonder.
+- 5.22.38 (sim 0.863) — cross-echo: Dhṛtarāṣṭra's earlier charge to Sañjaya used the same formula: inquire after his well-being in my name, saying 'Dhṛtarāṣṭra desires peace with the Pāṇḍavas'—for Kuntī's son would never fail to carry out any word of Vāsudeva.
+- 5.29.3 (sim 0.860) — self-resonance: Kṛṣṇa voices the impasse: truly a peace most hard to achieve has been displayed by the Pāṇḍava, O Sañjaya; yet when Dhṛtarāṣṭra and his sons are so greedy for that realm, why would strife not break out among them?
+- 5.78.1 (sim 0.856) — cross-echo: Kṛṣṇa's own pledge in the embassy matches his even-handedness here: I shall strive to secure freedom from harm, nirāmayam, for both the Pāṇḍavas and the Kurus—for all of this, O Bībhatsu, rests on me.
+- 5.29.6 (sim 0.855) — self-resonance: Kṛṣṇa's discourse turns to the paths of perfection: some declare perfection in the hereafter through action, others through knowledge after abandoning action; yet without eating food, a man cannot live.
+- 5.29.26 (sim 0.847) — forward: The next verse turns to social duty: the righteous soul who has mastered sacred dharma goes at will to Brahmā's realm, while a Vaiśya should diligently gather and guard wealth through agriculture, cattle-rearing and trade.
+- 5.29.17 (sim 0.841) — self-resonance: Kṛṣṇa challenges the messenger's partisanship by universal dharma: knowing this dharma of foremost Brahmins, Kṣatriyas and Vaiśyas, why do you, a man of knowledge among the learned, strive to check them on behalf of the Kauravas, O Sañjaya?
 
 ### Pipeline Note
 

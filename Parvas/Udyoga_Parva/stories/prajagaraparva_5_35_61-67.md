@@ -131,7 +131,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 35 vv.61–67. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.35.66 (sim 0.875) — self-resonance: Vidura asks Dhṛtarāṣṭra how, having placed his sovereignty in Duryodhana, Śakuni, the foolish Duḥśāsana and Karṇa, he can hope for prosperity.
+- 5.35.61 (sim 0.853) — self-resonance: The preceptor is the chastiser of the self-controlled, the king is the chastiser of the wicked, and Yama son of Vivasvat punishes those who sin in secret.
+- 5.35.63 (sim 0.850) — self-resonance: A kṣatriya devoted to honoring the twice-born, generous in giving, and straightforward toward his kinsmen wins heaven and long protects the earth.
+- 5.79.17 (sim 0.870) — forward: Later in the embassy, Sañjaya says the envoys will earnestly persuade Dhṛtarāṣṭra and wicked-acting Suyodhana together with his counsellors—the very circle Vidura here condemns.
+- 5.149.35 (sim 0.863) — cross-echo: Kṛṣṇa's assembly rebuke echoes Vidura's indictment: no true son of a king, ignoble in conduct and greedy toward his own kinsmen, may hope to usurp another's hereditary kingdom.
+- 5.148.28 (sim 0.863) — cross-echo: Gāndhārī, dreading the lineage's extinction, later speaks words steeped in dharma and true policy to her wicked-minded, cruel son—the same misplaced counsel Vidura diagnoses.
+- 5.129.13 (sim 0.861) — consequence: Dhṛtarāṣṭra's placing sovereignty in the deluded, childish, greedy Duryodhana surrounded by evil companions is later said to bear its bitter fruit.
+- 5.92.3 (sim 0.862) — cross-echo: Duryodhana is later described as violating the treatises of righteousness, deluded and wicked-souled, gripped by stubborn obstinacy and impossible to lead toward welfare.
 
 ### Pipeline Note
 

@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 168 vv.1–20. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.168.6 (sim 0.876) — self-resonance: Bhīṣma's indictment of Karṇa gathers his disqualifications: he gave away his divine earrings, kuṇḍalābhyām, and was cursed by Paraśurāma and by a Brahmin, brāhmaṇasya.
+- 5.193.8 (sim 0.863) — cross-echo: Duryodhana later presses Bhīṣma to the same comparative inquiry: the eldest of the Kuru house should declare the comparative strength and weakness, balābalam, of both armies.
+- 5.156.32 (sim 0.861) — cross-echo: The appointment echoes earlier in the parva: Bhīṣma made commander-in-chief while foremost Brahmins bestowed benedictions, cows and gold—the hierarchy of authority now grading Karṇa.
+- 5.127.3 (sim 0.860) — cross-echo: Duryodhana's later accusation against Kṛṣṇa uses the same ledger: charging him with partiality toward the Pāṇḍavas, he demands he berate my strength, balābalam—the hardship of counting heroes.
+- 5.151.8 (sim 0.858) — cross-echo: Sanjaya's earlier question is the measure of Bhīṣma's stature: who could withstand Bhīṣma in battle, blazing like fire with flames for arrows, śarārciḥpāvakopamam?
+- 5.169.1 (sim 0.857) — cross-echo: Bhīṣma's next section takes up the tally he has just begun: here are your rathas, atirathas and half-rathas; now hear the Pāṇḍavas' side named in order.
+- 5.168.9 (sim 0.842) — self-resonance: The verdict hardens: Karṇa, arrogant after battle after battle yet seen turning his face away, vimukhaḥ, and heedless, pramādī, is judged a half-ratha, ardharatha.
+- 5.168.10 (sim 0.840) — self-resonance: Karṇa's reaction is physical fury: hearing this, Radheya rolls his eyes in wide anger and addresses Bhīṣma with goading words sharp as an iron prod, vāgbhiḥ pratodavat.
 
 ### Pipeline Note
 

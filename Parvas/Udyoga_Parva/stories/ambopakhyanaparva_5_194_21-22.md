@@ -82,7 +82,14 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 194 vv.21–22; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.194.21 (sim 0.912) — self-resonance: Valiant Abhimanyu, the five sons of Draupadī, and the king himself are declared capable of annihilating even the three worlds, trailokyotsādane 'pi ca.
+- 5.57.35 (sim 0.879) — cross-echo: Dhṛtarāṣṭra's lament echoes this catalogue's weight: his wicked son desires to fight those heroes endowed with every virtue and possessed of superhuman might.
+- 5.81.23 (sim 0.873) — cross-echo: Draupadī's account of her sons matches the catalogue: through those five heroes five sons were born to her, mighty chariot-warriors, just as Abhimanyu is Kṛṣṇa's.
+- 5.3.19 (sim 0.871) — cross-echo: The opening catalogue of Pāṇḍava allies likewise names heroes equal to the Pāṇḍavas in stature and valor, and Subhadrā's son Abhimanyu, intolerable even to the immortals.
+- 5.196.14 (sim 0.853) — forward: Later narration of the marching army repeats this roster: the five mighty-bowed sons of Draupadī, Abhimanyu, Nakula and Sahadeva, and all the Prabhadrakas.
+- 5.194.22 (sim 0.844) — self-resonance: The king is told that whomever he should gaze upon in wrath, krodhād yaṃ puruṣaṃ paśyeḥ, O Śakra-equal hero, would swiftly cease to be.
 
 ### Pipeline Note
 

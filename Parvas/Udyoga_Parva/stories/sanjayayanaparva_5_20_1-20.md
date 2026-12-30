@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 20 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.20.6 (sim 0.861) — self-resonance: The envoy's legal case turns on the forest exile: it is well known how long ago the Pāṇḍavas were driven into the forest and did not receive their ancestral property, paitṛkaṃ dravyam, seized by Dhṛtarāṣṭra.
+- 5.148.33 (sim 0.860) — cross-echo: Ambā's earlier declaration of lawful ownership matches the priest's claim: this unassailable kingdom truly belongs to Pāṇḍu, rājyaṃ tu pāṇḍoḥ, and today his sons alone are its rightful masters, none other.
+- 5.22.1 (sim 0.859) — cross-echo: Dhṛtarāṣṭra's next command sets the reply in motion: hearing the Pāṇḍavas reached Upaplavya, he sends Sañjaya to ascertain their state and honor Ajātaśatru—the answer to this priestly embassy.
+- 5.20.1 (sim 0.856) — self-resonance: The scene is staged with due ceremony: reaching the Kuru court, the family priest, purohita, of Drupada is duly honored, satkṛtaḥ, by Dhṛtarāṣṭra, Bhīṣma and Vidura.
+- 5.20.4 (sim 0.854) — self-resonance: The argument's first premise: Dhṛtarāṣṭra and Pāṇḍu are renowned as sons of one father; beyond all doubt their ancestral wealth, draviṇaṃ paitṛkam, belongs equally to both.
+- 5.20.16 (sim 0.851) — self-resonance: Force backs the plea: seven full akṣauhiṇī armies have already assembled for the son of Dharma, eager to fight the Kurus and awaiting only his command, ājñāṃ pratikṣamāṇāḥ.
+- 5.29.1 (sim 0.849) — cross-echo: Kṛṣṇa had earlier defined his own even-handedness in the same terms: he desires the Pāṇḍavas' safety, prosperity and welfare, and likewise prays for King Dhṛtarāṣṭra's flourishing with his many sons.
+- 5.20.5 (sim 0.844) — self-resonance: The pleader's question seals the first count: the sons of Dhṛtarāṣṭra have obtained their ancestral wealth, paitṛkaṃ vasu; how is it, then, that the sons of Pāṇḍu have not obtained theirs?
 
 ### Pipeline Note
 

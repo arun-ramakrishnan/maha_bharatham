@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.31 (sim 0.873) — self-resonance: The predator prospers on its prey: thereafter that sinful, wicked-souled creature, devouring the mice, grew plump, pīvaraḥ, glossy-coated, suvarṇaḥ, and firm of build, dṛḍhabandhaḥ.
+- 5.160.34 (sim 0.871) — self-resonance: The prey's parliament convenes: a most sagacious mouse named Ḍiṇḍika speaks these words, O King, before the great assembly of mice, exposing the arrangement that is devouring them.
+- 5.160.36 (sim 0.847) — self-resonance: His counsel carries the assembly: 'Well said, well said!' they all applaud him then, and duly carry out the meaningful counsel, arthavat, of Ḍiṇḍika—collective action matching the collective deception.
+- 5.160.41 (sim 0.845) — forward: The fable's resolution turns the mice's ruse back on the cat: hearing these words, all the mice fled in every direction, and that wicked-souled cat too went back the very way he had come.
+- 5.160.30 (sim 0.841) — self-resonance: The fatal compact is struck: promising him 'So be it,' O bull of the Bharatas, the mice entrusted all their aged and young unto the cat—desperation handing its future to the predator.
+- 5.160.26 (sim 0.834) — self-resonance: The cat answers their supplication: addressed thus by all those mice, O lord of the people, the destroyer of mice, mūṣikāntakṛt, replies to all the mice with hypocritical assurance.
+- 5.160.42 (sim 0.831) — forward: The fable's application is drawn: 'Just so do you too, O wicked-souled one, having adopted the Vow of the Cat, baiḍālaṃvratam, move continually among your kinsmen like a cat among mice!'
+- 5.160.33 (sim 0.820) — self-resonance: The mice's dawning realization: all the mice meet together and say to one another, 'Our uncle grows fatter every day, while we are wasting away alarmingly!'
 
 ### Pipeline Note
 

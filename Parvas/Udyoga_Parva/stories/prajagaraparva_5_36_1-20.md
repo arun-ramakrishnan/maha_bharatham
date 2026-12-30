@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 36 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.36.16 (sim 0.880) — self-resonance: The Swan's highest teaching: one who desires the well-being, bhāvam, of all creatures and never their ruin, who is truthful, gentle and self-controlled, satyavādī mṛdur dāntaḥ, is the highest man.
+- 5.36.3 (sim 0.870) — self-resonance: The Sadhyas are baffled by the Swan-sage: unable to infer who he is, they ask what steadfastness, what sacred learning and wisdom he relies upon.
+- 5.36.11 (sim 0.867) — self-resonance: The sage's ethic of non-aggression: neither abusing others excessively nor provoking them, struck he does not strike back or cause striking, nor does he wish to slay the wicked or the wrongdoer.
+- 5.53.10 (sim 0.867) — cross-echo: Kṛṣṇa's later counsel to the Pāṇḍavas uses the same vocabulary: firmness, dhṛti, secrecy of counsel, non-cruelty, modesty and truthfulness—the warrior's version of the Swan's gentleness.
+- 5.36.4 (sim 0.866) — self-resonance: The Swan answers that this duty was heard from his preceptors: fortitude, dhṛtiḥ, tranquility, śamaḥ, and constant adherence to truth and righteousness, satyadharmānuvṛttiḥ.
+- 5.37.10 (sim 0.864) — cross-echo: Vidura's earlier teaching names the opposing vices: excessive pride, atimāna, and harsh excess in speech, ativāda—the habits the Swan's gentleness excludes.
+- 5.38.36 (sim 0.861) — cross-echo: Vidura's ideal matches the Swan's: freedom from deceit, generosity, steadfast compacts and well-applied speech win all creatures—the same social fruit of gentle truth.
+- 5.36.12 (sim 0.853) — self-resonance: The graded praise of speech: silence is better than speech, truth is the second, and truth that is pleasing to all creatures, priyaṃ ca satyam, is the third and best.
 
 ### Pipeline Note
 

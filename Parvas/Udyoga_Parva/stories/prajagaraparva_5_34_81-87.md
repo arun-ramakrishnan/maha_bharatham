@@ -130,7 +130,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 34 vv.81–87. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.34.86 (sim 0.876) — self-resonance: Vidura says Yudhiṣṭhira far surpasses all Dhṛtarāṣṭra's sons, is favored by fortune for the royal inheritance, endowed with fiery luster and wisdom, and knows dharma and artha.
+- 5.34.81 (sim 0.858) — self-resonance: Vidura says arrows of speech fly forth from the mouth, striking a man so he grieves night and day; they fall on another's vital spots, so a wise man should never loose them.
+- 5.34.80 (sim 0.852) — lead-in: A preceding verse says barbed arrows, tube-darts and iron shafts can be drawn out of the body, but the dart of speech lodges deep in the heart and cannot be extracted.
+- 5.132.5 (sim 0.852) — cross-echo: Kuntī tells Kṛṣṇa to say to Yudhiṣṭhira that his greater dharma (bhūyān dharmaḥ) is slipping away, and urges him not to make his life vain and fruitless.
+- 5.148.36 (sim 0.845) — cross-echo: Elsewhere a verse urges that Yudhiṣṭhira, son of Dharma, govern the Kuru kingdom come to him by lawful right (nyāyāgatam), authorized by Dhṛtarāṣṭra and placed foremost by Bhīṣma.
+- 5.33.27 (sim 0.844) — cross-echo: Vidura earlier says the wise man's active intellect follows dharma and artha, and he chooses true welfare (artha) over mere pleasure (kāma).
+- 5.34.85 (sim 0.837) — self-resonance: Vidura tells Dhṛtarāṣṭra that Yudhiṣṭhira, endowed with every royal mark and fit to be sovereign of the three worlds, should be his obedient disciple and ruler of the earth.
+- 5.34.78 (sim 0.836) — lead-in: A preceding verse says speech well spoken brings manifold blessings, while that very same speech ill spoken, O king, leads straight to disaster.
 
 ### Pipeline Note
 

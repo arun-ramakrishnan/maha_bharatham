@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 13 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.13.1 (sim 0.853) — self-resonance: Śalya narrates that Nahuṣa addressed the goddess (Indrāṇī): 'I am Indra of all the three worlds, sweet-smiling one.'
+- 5.13.13 (sim 0.846) — self-resonance: The gods address Viṣṇu as foremost among the celestial hosts and ask him to ordain Nahuṣa's release and their relief.
+- 5.13.12 (sim 0.838) — self-resonance: The gods remind Viṣṇu that he assumed Viṣṇutva for the protection of all beings, and that since Vṛtra was slain through his power, Vāsava is enveloped in the sin of Brahmin-slaying.
+- 5.13.4 (sim 0.834) — self-resonance: The goddess tells the dreadful Nahuṣa she desires a brief respite and time, O lord of gods.
+- 5.13.11 (sim 0.827) — self-resonance: The gods plead that Śakra, overwhelmed by the sin of Brahmin-slaying, has taken refuge in the Lord of gods, the primeval sovereign.
+- 5.13.2 (sim 0.824) — self-resonance: Nahuṣa urges the fair-hipped goddess of lovely complexion to accept him as her husband, for she is devoted to her husband.
+- 5.13.9 (sim 0.807) — self-resonance: Hearing the report, the gods led by Agni deliberated single-mindedly on behalf of Śakra.
+- 5.12.27 (sim 0.855) — lead-in: Just before, the gods were delighted with the well-spoken counsel of the Brahmin—good advice for all heaven-dwellers.
 
 ### Pipeline Note
 

@@ -203,7 +203,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 176 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.176.15 (sim 0.863) — self-resonance: As the Brāhmaṇas deliberate, the ascetic royal sage Hotravāhana arrives in the forest, sees the noble lady in her plight and hears her tale.
+- 5.176.16 (sim 0.857) — self-resonance: All the ascetics honor the arriving king Hotravāhana with welcoming rites, offering him a seat and water in proper forest hospitality.
+- 5.176.2 (sim 0.856) — self-resonance: The ascetics split in counsel: some urge escorting Ambā back to her father's house, while others set their minds on reproaching Bhīṣma.
+- 5.176.7 (sim 0.850) — self-resonance: They tell her no refuge fits better than her father: a woman's refuge is her husband in prosperity or her father in adversity.
+- 5.175.6 (sim 0.849) — lead-in: This counsel answers the preceding scene, where Śālva refused Ambā as wife because she had belonged to another before (anyapūrvayā).
+- 5.187.2 (sim 0.847) — forward: Ambā later tells the ascetics she has been cast aside by Bhīṣma and stripped of the dharma of a wife (bhraṃśitā patidharmataḥ), the very loss driving this deliberation.
+- 5.176.9 (sim 0.839) — self-resonance: The ascetics warn that many perils (doṣāḥ) await a delicate lady in a hermitage, perils that would not befall her in her father's house.
+- 5.178.9 (sim 0.820) — cross-echo: Later Rāma argues Bhīṣma ought not forsake a maiden who has sought his refuge (śaraṇāgatām), echoing the refuge doctrine urged here.
 
 ### Pipeline Note
 

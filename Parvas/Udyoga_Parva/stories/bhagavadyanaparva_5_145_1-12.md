@@ -170,7 +170,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 145 vv.1–12; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.145.11 (sim 0.864) — self-resonance: Kuntī tells Karṇa that surrounded by his five brothers, he will shine like Brahmā encircled by the gods upon the sacrificial altar (vedyām iva) in a great sacrifice.
+- 5.145.6 (sim 0.860) — self-resonance: Kuntī says that Karṇa, unaware of his own brothers, should out of delusion (mohāt) serve Dhṛtarāṣṭra's sons is wholly unseemly and especially unbecoming in him.
+- 5.145.1 (sim 0.850) — self-resonance: Karṇa introduces himself to the unknown queen as Karṇa, Rādheya, son of Adhiratha, bows in salutation, and asks what service he may render her.
+- 5.145.2 (sim 0.825) — self-resonance: Kuntī contradicts him outright: 'You are Kaunteya, not Rādheya; Adhiratha is not your father, nor were you born in a charioteer lineage—know this word of mine as truth.'
+- 5.145.8 (sim 0.813) — self-resonance: Kuntī urges Karṇa to wrest back from Dhṛtarāṣṭra's sons the sovereignty Arjuna formerly won and wicked men stole out of greed, and to enjoy Yudhiṣṭhira's royal splendor.
+- 5.142.2 (sim 0.848) — cross-echo: Earlier Kṛṣṇa had asked Karṇa whether the offer of winning sovereignty (rājyalambhopapādanam) truly does not move him, though offered by Kṛṣṇa himself.
+- 5.81.23 (sim 0.854) — cross-echo: Earlier Kuntī had told Kṛṣṇa that through those five heroes five sons were born to her, mighty chariot-warriors who by dharma are his as Abhimanyu is.
+- 5.29.1 (sim 0.858) — cross-echo: Kṛṣṇa's earlier mission statement—desiring the Pāṇḍavas' welfare and equally the flourishing of Dhṛtarāṣṭra with his many sons—underlies Kuntī's proposed brotherly union here.
 
 ### Pipeline Note
 

@@ -173,7 +173,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 40 vv.21–32. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.40.21 (sim 0.893) — self-resonance: Vidura calls the Self a river with sacred fords (ātmā nadī puṇyatīrthā), rising from truth, banked by fortitude, and rolling with waves of compassion.
+- 5.40.31 (sim 0.838) — self-resonance: Dhṛtarāṣṭra admits that though his resolve ever stands firm toward the Pāṇḍavas, the moment he comes near Duryodhana it twists right back again.
+- 5.40.26 (sim 0.831) — self-resonance: Having studied the Vedas, strewn the sacred fires, offered sacrifices, protected his subjects, and purified his inner self by weapons, a kṣatriya slain in battle ascends to heaven.
+- 5.40.22 (sim 0.823) — self-resonance: Making a boat out of fortitude, one crosses the perilous floods of rebirth—the river teeming with crocodiles of lust and wrath and swollen with the waters of the five senses.
+- 5.40.24 (sim 0.821) — self-resonance: With fortitude one guards the organs of lust and appetite; with the eye, hands and feet; with the mind, eye and ear; and with disciplined action, the mind and speech.
+- 5.40.23 (sim 0.799) — self-resonance: One who honors and propitiates a kinsman senior in wisdom, dharma, sacred learning and years, and consults him on what should and should not be done, never falls into delusion.
+- 5.40.1 (sim 0.829) — lead-in: Vidura opens the section: he who, honored by the righteous, fulfills their purpose without hesitation and without holding back his capacity never falls into distress.
+- 5.160.123 (sim 0.843) — cross-echo: Later Bhīṣma's battle-ocean allegory echoes Vidura's river image: Duḥśāsana as surging flood, Śala and Śalya as fish, Jayadratha as reef-mountain, Purumitra as fathomless depth.
 
 ### Pipeline Note
 

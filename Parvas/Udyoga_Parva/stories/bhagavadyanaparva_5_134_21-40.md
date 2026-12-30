@@ -218,7 +218,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 134 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.134.21 (sim 0.910) — self-resonance: The prayer opens: be our shore where there is no shore, apāre bhava naḥ pāram; be our raft where there is no vessel, aplave bhava naḥ plavaḥ; bring us, already dead, back.
+- 5.122.7 (sim 0.869) — cross-echo: Yayāti's blessing echoes the martial renown praised here: the renown born of Kṣatriya lineage, kṣatravaṃśodbhavam yaśaḥ, and the fruit of the title hero.
+- 5.134.36 (sim 0.869) — self-resonance: Never live as another's follower, parasyānucaraḥ, dear son, says the counsel; for it knows the true Kṣatriya heart, kṣatrahṛdayam, that stands utterly eternal.
+- 5.48.71 (sim 0.868) — cross-echo: The same impossibility trope appears in Sañjaya's warning: hoping to vanquish Kṛṣṇa Vāsudeva in war is like trying to swim the boundless ocean with bare arms.
+- 5.146.14 (sim 0.862) — cross-echo: Kṛṣṇa's pledge answers this plea's imagery: with me as raft, mayā plavena, they yearn to cross the impassable ocean of battle, seeking a shore across a shoreless sea.
+- 5.72.4 (sim 0.856) — cross-echo: The Kṣatriya doctrine behind the exhortation: victory or death in battle is the eternal svadharma of a Kṣatriya, ordained by the Creator; abjectness is never commended.
+- 5.134.23 (sim 0.850) — self-resonance: Weary of soul, nirviṇṇātmā, and shattered in resolve, hatamanāḥ, cast off this sinful livelihood; by slaying even a single foe a hero attains wide renown, viśrutim.
+- 5.134.38 (sim 0.844) — self-resonance: Whoever is truly well-born, ājātaḥ, as a Kṣatriya knowing Kṣatriya dharma must never bow before anyone here, neither out of fear nor concern for livelihood, vṛttisamīkṣaṇa.
 
 ### Pipeline Note
 

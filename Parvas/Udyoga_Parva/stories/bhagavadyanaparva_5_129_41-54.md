@@ -182,7 +182,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 129 vv.41–54; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.129.51 (sim 0.888) — self-resonance: Gāndhārī warns Duryodhana that his deluded hope Bhīṣma, Droṇa, Kṛpa and the rest will fight for him with all their might (sarvaśaktyā) will never come to pass.
+- 5.48.109 (sim 0.885) — cross-echo: Sañjaya had similarly urged that whatever aged Bhīṣma, Kṛpa, Droṇa, Aśvatthāman and Vidura advise should be done, wishing long life to all the Kurus.
+- 5.130.4 (sim 0.883) — forward: In the next block Dhṛtarāṣṭra warns that Karṇa, Duryodhana and himself—three of them—along with Bhīṣma, Droṇa and his father will be delivered up to the Pāṇḍavas' sons.
+- 5.129.37 (sim 0.882) — lead-in: Gāndhārī had just reminded Duryodhana that Bhīṣma and Droṇa have declared Kṛṣṇa and the Pāṇḍavas invincible (ajeyau kṛṣṇapāṇḍavau), an absolute truth.
+- 5.129.20 (sim 0.874) — lead-in: She urges him to carry out whatever counsel his father, Bhīṣma, Droṇa, Kṛpa and Vidura give, as his well-wishers.
+- 5.129.46 (sim 0.847) — self-resonance: Gāndhārī tells Duryodhana to restrain the wrath of his well-wishers and rule his kingdom fittingly after restoring the sons of Pāṇḍu their rightful share.
+- 5.129.43 (sim 0.844) — self-resonance: She advises giving the Pāṇḍavas what is rightfully due; if he wishes to enjoy dominion with his counsellors, let half the kingdom (ardham) be granted to them.
+- 5.129.41 (sim 0.838) — self-resonance: She recalls that Bhīṣma, his father and Bāhlika of old granted a share (aṃśaḥ) to the Pāṇḍavas out of fear of family dissension (bhedād bhītaiḥ).
 
 ### Pipeline Note
 

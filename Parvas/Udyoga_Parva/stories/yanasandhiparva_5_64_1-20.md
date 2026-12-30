@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 64 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.64.1 (sim 0.870) — self-resonance: Vidura begins his fable: 'To trap birds here in this world, O dear one, a certain fowler once spread a net upon the ground—so have we heard from the ancients, pūrveṣām iti śuśruma.'
+- 5.64.16 (sim 0.856) — self-resonance: Vidura's autobiographical proof follows: accompanied by Kirāta hillmen and godlike Brāhmaṇas skilled in arcane lore, magical herbs and alchemy, vidyājambhakavārtikaiḥ, he once journeyed to the northern mountain.
+- 5.64.2 (sim 0.853) — self-resonance: Cooperation takes flight: two companion birds, sahacāriṇau, were caught in that net at the very same instant; lifting up the net between them, both sky-farers soared aloft together.
+- 5.90.5 (sim 0.851) — cross-echo: Prithā's earlier account of the Pāṇḍavas gives the fable's human analogue: from childhood they delighted in serving elders, ever devoted friends of one another, of one mind—yet through deceit, nikṛtyā, they were cast down from their kingdom.
+- 5.64.8 (sim 0.849) — self-resonance: The fable's turn: presently those two foolish birds, yoked together by death, mṛtyusandhitau, fell into a quarrel; fighting one another, they plunged down upon the earth.
+- 5.64.5 (sim 0.826) — self-resonance: The sage's witness: seeing a ground-dweller chasing swiftly after two creatures gliding through the sky, O descendant of Kuru, that sage questioned him with this verse.
+- 5.64.4 (sim 0.825) — self-resonance: The observer is introduced: a certain sage dwelling in a hermitage, who had just completed his daily rites, kṛtāhnikaḥ, beheld that hunter running thus in pursuit of the birds.
+- 5.64.10 (sim 0.821) — self-resonance: Vidura draws the moral: 'Even so, kinsmen, jñātayaḥ, who fall into mutual strife over wealth pass under the power of Death, just like those two birds through their quarrel!'
 
 ### Pipeline Note
 

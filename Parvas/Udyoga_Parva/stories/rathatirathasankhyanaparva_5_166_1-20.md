@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 166 vv.1–20. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.166.6 (sim 0.886) — self-resonance: Bhīṣma names Vinda and Anuvinda of Avantī as foremost chariot-warriors, accomplished in battle and steadfast in vigor and prowess.
+- 5.166.11 (sim 0.880) — self-resonance: The five Trigarta brothers, with Satyaratha foremost, are listed as chariot-warriors who fight remembering their former wrong.
+- 5.166.16 (sim 0.862) — self-resonance: Lakṣmaṇa and Duḥśāsana's son are declared two foremost chariot-warriors wholly devoted to the dharma of the kṣatriya.
+- 5.166.1 (sim 0.861) — self-resonance: Sudakṣiṇa of Kāmboja is counted a single chariot-warrior eager to accomplish his aim in the Kuru host.
+- 5.166.17 (sim 0.853) — self-resonance: Daṇḍadhāra is reckoned a single chariot-warrior who protects his own army in battle.
+- 5.166.18 (sim 0.841) — self-resonance: Bṛhadbala of Kosala is named a foremost chariot-warrior of great speed and prowess.
+- 5.166.2 (sim 0.828) — self-resonance: Bhīṣma describes a peerless lion among chariot-warriors who fights like Indra himself.
+- 5.168.9 (sim 0.845) — forward: Later Karṇa, arrogant and censorious, turns back from battle and is judged an ardharatha by the assembled kings—a demotion that answers Bhīṣma's tally here.
 
 ### Pipeline Note
 

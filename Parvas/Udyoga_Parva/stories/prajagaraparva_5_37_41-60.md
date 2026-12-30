@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 37 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.37.41 (sim 0.904) — self-resonance: Vidura opens with the self-sufficient man: possessing growth, vṛddhiḥ, commanding might, fiery energy, steadiness of soul, vigorous exertion and resolute enterprise, whence could he ever fear loss of livelihood?
+- 5.37.51 (sim 0.889) — self-resonance: The true vessel of royal fortune, śriyo bhājanam, is he who completely restrains the rising surge of wrath and elation, vegam utthitaṃ krodhaharṣayoḥ, and does not lose his wits in calamity.
+- 5.37.36 (sim 0.882) — lead-in: Just before, Vidura had pictured the king's opposite: a miser, a railer, unlearned boor, forest-dweller, rogue, one who honors the unworthy and is heartless—no company for a ruler.
+- 5.37.46 (sim 0.880) — self-resonance: The forest parable turns reciprocal: there would be no forest without the tigers, nor tigers without the forest; the forest is protected by the tigers, and the woodland protects the tigers.
+- 5.37.45 (sim 0.875) — self-resonance: Vidura applies the image directly: the Dhārtarāṣṭras are the forest, the sons of Pāṇḍu the tigers, vyāghrāḥ; do not cut down the forest together with its tigers.
+- 5.37.42 (sim 0.865) — self-resonance: He sets out war's calamities against the Pāṇḍavas—a conflict at which even the gods headed by Śakra would tremble: enmity with one's own sons, perpetual anxiety, ruin of renown, and foes' exultation.
+- 5.37.64 (sim 0.840) — forward: Later in the same counsel the parable returns inverted: Dhṛtarāṣṭra's son is the forest and the Pāṇḍavas the lions within it; bereft of lions the forest perishes, and without the forest the lions too.
+- 5.37.63 (sim 0.838) — forward: The companion image follows: Dhṛtarāṣṭra and his sons are of creeper nature, latādharmā, while the Pāṇḍavas are mighty śāla trees; never does a creeper thrive unsupported by a great tree.
 
 ### Pipeline Note
 

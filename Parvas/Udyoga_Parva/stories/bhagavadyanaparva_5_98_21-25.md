@@ -100,7 +100,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 98 vv.21–25; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.98.10 (sim 0.865) — lead-in: Nārada had come to show Mātali the abode of Varuṇa and his sons and grandsons, Lord of the Waters, endless and wealthy, sarvatobhadram ṛddhimat—setting up this celestial sightseeing.
+- 5.98.22 (sim 0.853) — self-resonance: Mātali marvels at a mighty weapon, śastram, resplendent beyond the discus and upheld by the sons of the Lord of Waters—power hidden among the sovereigns' wonders.
+- 5.98.24 (sim 0.852) — self-resonance: A parasol made of moon-pure water, somanirmalam, falls and is veiled in darkness, tamasā mūrchitam, so that no mortal can look upon it—the wonder eludes ordinary sight.
+- 5.180.12 (sim 0.852) — cross-echo: In the Bhārgava battle Rāma loosed the fiery āgneya astra only to have it quenched by Varuṇa's own weapon, vāruṇena—confirming the Lord of Waters' unmatched missile.
+- 5.98.21 (sim 0.847) — self-resonance: The bow is remembered as Chastisement that chastises the unchastisable, created first and fierce, caṇḍaḥ, by Veda-uttering Brahmā for protecting the worlds—the rod behind royal power.
+- 5.98.6 (sim 0.844) — lead-in: Mātali and the divine seer Nārada had beheld Varuṇa, guardian of the world and Lord of Waters, apāṃ patim, in the course of the heavenly visit.
+- 5.98.23 (sim 0.843) — self-resonance: Resting in his parasol-house, chatragṛhe, the Lord of Waters causes cool showers of water to fall like a raincloud, parjanyo'bhivarṣati—a wonder of watery sovereignty.
+- 5.98.25 (sim 0.831) — self-resonance: Mātali notes many wondrous sights still remain, though he must not delay or hinder his mission, tava kāryoparodhaḥ, and urges proceeding without tarrying.
 
 ### Pipeline Note
 

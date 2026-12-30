@@ -124,7 +124,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 91 vv.41–46; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.91.43 (sim 0.876) — self-resonance: After the foremost twice-born had dined and taken their places on noble seats, Vidura—pure and self-composed—brought food before Kṛṣṇa personally.
+- 5.91.41 (sim 0.874) — self-resonance: Kṣattṛ brought forth abundant, pure (śucīni) and wholesome foods and drinks for the great-souled Keśava.
+- 5.91.45 (sim 0.868) — self-resonance: Together with his companions—like Indra surrounded by the Maruts—Kṛṣṇa partook of Vidura's pure and wholesome fare (vidurānnāni bubhuje).
+- 5.91.42 (sim 0.856) — self-resonance: First satisfying the Brahmins with those dishes, Madhusūdana Kṛṣṇa bestowed supreme wealth upon the knowers of the Vedas.
+- 5.91.44 (sim 0.845) — self-resonance: Filled with supreme faith (śraddhayā parayā yuktaḥ), Vidura asks Govinda to be pleased with his modest, simple offerings (saṃvṛtaiḥ), declaring this his highest wealth.
+- 5.91.34 (sim 0.831) — lead-in: Kṛṣṇa had already ruled that Duryodhana's food was tainted by wicked intent (duṣṭābhisaṃhitam) and unfit, while the food of Kṣattṛ alone was fit for him to eat.
+- 5.91.14 (sim 0.830) — lead-in: Earlier Duryodhana had spoken to Kṛṣṇa smoothly at first yet with guile at its core (mṛdupūrvaṃ śaṭhodarkam), glancing toward Karṇa as he spoke.
+- 5.94.4 (sim 0.865) — cross-echo: Later, bards and panegyrists (sūtamāgadhāḥ) of melodious voices awaken Keśava with blasts of conches and the booming of kettle-drums, continuing the bardic praise begun here.
 
 ### Pipeline Note
 

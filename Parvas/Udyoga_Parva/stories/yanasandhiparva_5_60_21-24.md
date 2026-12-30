@@ -109,7 +109,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 60 vv.21–24. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.62.11 (sim 0.867) — cross-echo: Kuntī's later warning to Karṇa frames the protector behind the fear: 'The slayer of Bāṇa and Bhauma, Vāsudeva, destroyer of foes equal to and far greater than you in dense battle, protects the diademed Arjuna!'
+- 5.20.20 (sim 0.867) — cross-echo: The envoy's argument draws the same conclusion from intelligence: knowing the vastness of those armies, the prowess of the diademed Arjuna and the supreme wisdom of Kṛṣṇa, what mortal would dare to fight?
+- 5.52.19 (sim 0.865) — cross-echo: Sanjaya's fear has a name: when the diademed Arjuna, standing like a relentless destroyer, ātatāyī, in battle pours forth volleys of razor-sharp shafts, he becomes irresistible as all-devouring Death, antakaḥ sarvaharaḥ.
+- 5.126.2 (sim 0.863) — cross-echo: Vidura's urgency measures the moment before the storm: while the two Kṛṣṇas are yet unarmored, asannaddhau, while the Gāṇḍīva bow still stands silent, tiṣṭhati, and while Dhaumya has not yet poured the hostile army out as an oblation—make peace!
+- 5.60.21 (sim 0.863) — self-resonance: Dhṛtarāṣṭra's fear becomes present-tense vision: 'That mighty bowman Arjuna, rivalling Mahendra and Upendra in prowess, I already behold as it were cutting down our host in the crush of this great battle!'
+- 5.50.26 (sim 0.861) — cross-echo: Sanjaya's earlier description supplies Arjuna's resume: 'He who of old, seconded by Kṛṣṇa, displayed his prowess to gratify Agni Jātavedas and vanquished Indra Purandara fighting in person—'
+- 5.60.23 (sim 0.856) — self-resonance: The king states the horizon: 'This colossal onset of destruction, kṣayodayaḥ, now looms directly before the Kurus; and for this strife there is no other termination whatsoever save peace, śamād anyo na vidyate!'
+- 5.60.24 (sim 0.843) — self-resonance: Dhṛtarāṣṭra's verdict is explicit: 'Peace, śamaḥ, with the Pārthas ever pleases me, my son, and never war; for I always hold the Pāṇḍavas to be mightier, śaktimattarān, than the Kurus!'
 
 ### Pipeline Note
 

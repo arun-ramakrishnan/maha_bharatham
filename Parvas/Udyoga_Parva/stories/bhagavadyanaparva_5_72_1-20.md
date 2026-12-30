@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 72 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.78.1 (sim 0.877) — cross-echo: Kṛṣṇa earlier promised Arjuna he would strive to secure freedom from harm (nirāmayam) for both the Pāṇḍavas and the Kurus, since all rests on him.
+- 5.29.3 (sim 0.876) — cross-echo: Kṛṣṇa had observed that the Pāṇḍava displayed a peace most hard to achieve, yet while Dhṛtarāṣṭra and his sons are so greedy for the realm, strife may well break out.
+- 5.129.7 (sim 0.876) — cross-echo: Dhṛtarāṣṭra tells Gāndhārī their wicked-souled son defies all authority (śāsanātigaḥ) and out of greed for sovereignty (aiśvaryalobhāt) is about to forfeit both sovereignty and life.
+- 5.72.6 (sim 0.873) — self-resonance: Kṛṣṇa describes the sons of Dhṛtarāṣṭra as exceedingly greedy (atigṛddhāḥ), bound by deep attachments, long-dwelt together, with allies secured and armies marshaled.
+- 5.72.1 (sim 0.864) — self-resonance: Kṛṣṇa says he has heard Sañjaya's words and Yudhiṣṭhira's too, and knows completely both the enemy's inner intent and his.
+- 5.72.4 (sim 0.838) — self-resonance: Kṛṣṇa declares victory or death in battle the eternal svadharma of a Kṣatriya, ordained by the Creator (dhātrādiṣṭaḥ); abjectness (kārpaṇyam) is never commended.
+- 5.72.5 (sim 0.825) — self-resonance: He says a king's livelihood cannot be sustained by wretchedness: display your valor (vikramasva), O mighty-armed one, and slay your foes.
+- 5.72.34 (sim 0.825) — forward: Kṛṣṇa reassures Yudhiṣṭhira that asking for peace incurs no adharma; rather, the kings will condemn the Kurus and Dhṛtarāṣṭra.
 
 ### Pipeline Note
 

@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 97 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.97.6 (sim 0.870) — self-resonance: Kaṇva grounds his counsel in mortality: all other creatures—humans, beasts, birds, whatever roams the living world—are ephemeral, muhūrtamaraṇāḥ, dying in an instant.
+- 5.97.2 (sim 0.865) — self-resonance: Kaṇva names the imperishable, undecaying one, akṣayaś cāvyayaś caiva, Brahmā the Grandfather of the worlds, together with the sages Nara and Nārāyaṇa—the eternal measuring rod for mortal action.
+- 5.25.8 (sim 0.856) — cross-echo: Sanjaya's earlier message had voiced the same ethic: blessed are those who pursue the benefit of kinsmen, true sons, friends and relatives, and would cast away a reproachful life, upakruṣṭaṃ jīvitam.
+- 5.97.1 (sim 0.852) — self-resonance: Vaiśampāyana introduces the response: hearing Jāmadagnya's words, blessed Kaṇva speaks his counsel to Duryodhana in the midst of the Kuru assembly.
+- 5.97.16 (sim 0.846) — self-resonance: Kaṇva calls to mind the daughter's triple home: her mother's house, her father's house, and the house into which she is given; all three lineages are thrown into anxious suspense, kulatrayaṃ saṃśayitam.
+- 5.36.21 (sim 0.846) — cross-echo: Vidura had reminded Dhṛtarāṣṭra of the same lineage concern: the gods are longsighted and gave their daughters in marriage to great families, mahākulebhyaḥ.
+- 5.48.109 (sim 0.844) — cross-echo: Vidura had earlier urged that whatever aged Bhīṣma, Kṛpa, Droṇa and Vidura advise be done, so that the Kurus might remain long-lived, āyuṣmantaḥ kuravaḥ.
+- 5.97.8 (sim 0.824) — self-resonance: Kaṇva draws the practical conclusion: therefore make peace right here, for Yudhiṣṭhira, son of Dharma, protects the earth together with both the Pāṇḍavas and the Kurus.
 
 ### Pipeline Note
 

@@ -163,7 +163,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 170 vv.1–14; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.170.6 (sim 0.872) — self-resonance: Uttamaujas and Yudhāmanyu command thousands of charioteers, elephants and horses, fighting ready to abandon their bodies to please Kuntī's son.
+- 5.170.1 (sim 0.866) — self-resonance: The five Draupadeyas are all mahārathas, with Uttara (of Virāṭa's line) a great chariot-warrior.
+- 5.170.2 (sim 0.864) — self-resonance: Abhimanyu is a commander of chariot-host commanders (rathayūthapayūthapa), equal to Pārtha and Vāsudeva.
+- 5.170.8 (sim 0.835) — self-resonance: Virāṭa and Drupada, aged monarchs, are mahārathas and foremost bulls among chariot-warriors.
+- 5.81.23 (sim 0.883) — cross-echo: Earlier Kuntī had asserted that her five sons are mahārathas by dharma, and that Abhimanyu is likewise counted among them.
+- 5.196.19 (sim 0.881) — cross-echo: Later the Pāṇḍava army is counted as twenty thousand horses, five thousand elephants and ranks of chariots—the strength behind this roll-call.
+- 5.55.52 (sim 0.879) — cross-echo: Elsewhere the Pāṇḍava heroes are called godlike mahārathas who could terrify even Indra.
+- 5.166.17 (sim 0.875) — cross-echo: On the Kuru side, Bhīṣma parallels this count by naming Daṇḍadhāra a single chariot-warrior who protects his army.
 
 ### Pipeline Note
 

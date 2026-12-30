@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 73 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.73.11 (sim 0.883) — self-resonance: Bhīma warns of eighteen kings famed in ancient lore who utterly uprooted their own agnates (jñātīn), friends (suhṛdaḥ) and kinsmen (sabāndhavān).
+- 5.79.2 (sim 0.870) — forward: Later Bhīmasena, having discerned the king's mind, proclaims both full reconciliation (saṃśamaḥ) and the might of his own arms (bāhuvīryam).
+- 5.129.15 (sim 0.865) — cross-echo: A cross-parva counsel asks who would bring down the rod of violence (daṇḍam) when calamities among one's own people can be overcome by conciliation (sāmnā) or even diplomatic division (bhedena).
+- 5.25.15 (sim 0.859) — cross-echo: An earlier speech insists the speaker desires only to accomplish reconciliation (sādhanārtham), for one asked even for his very life (prāṇān) would give anything less.
+- 5.150.1 (sim 0.856) — cross-echo: Kṛṣṇa later notes that though addressed by Bhīṣma, Droṇa, Vidura, Gāndhārī and Dhṛtarāṣṭra, that dull-witted prince refused to awaken to reason (na vai mando 'nvabudhyata).
+- 5.126.15 (sim 0.855) — cross-echo: A cross-parva plea asks that sāl-shouldered Vṛkodara clasp Duryodhana's chest in embrace (svajānaḥ) and greet him with gentle, conciliatory words (sāmnā) for peace.
+- 5.73.1 (sim 0.826) — self-resonance: Bhīma asks Kṛṣṇa to speak in whatever manner may bring peace to the Kurus, but not to frighten them with threats of war.
+- 5.73.10 (sim 0.809) — self-resonance: Bhīma warns that by Duryodhana's wrath the Bharatas will be consumed, even as dry forests at winter's close are consumed by raging fires.
 
 ### Pipeline Note
 

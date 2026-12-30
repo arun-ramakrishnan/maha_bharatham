@@ -84,7 +84,14 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 109 vv.21–22; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.109.21 (sim 0.871) — self-resonance: Suparṇa describes a darkness even the Sun or Fire cannot pierce (kṛṣṇavartmanā), then asks whether this too is Gālava's quest path or whether to hear of the West next.
+- 5.111.2 (sim 0.845) — forward: In the next adhyāya the path to the supreme northern repository of gold (uttarasya hiraṇyasya parivāpasya) is declared to lie midway between the western and eastern quarters.
+- 5.112.5 (sim 0.836) — forward: Later Gālava tells Garuḍa that as he surges forward his form shines like a thousand-rayed Sun Vivasvat in the forenoon—the journey now airborne.
+- 5.108.2 (sim 0.831) — lead-in: The preceding adhyāya opens with the same directional hesitation: ‘Shall I fly to the East, South, West or North, O foremost of twice-born? Whither shall I go, O Gālava?’
+- 5.109.1 (sim 0.829) — lead-in: Earlier in this adhyāya Suparṇa explains that the southern quarter was anciently given by Vivasvat as sacrificial fee (dakṣiṇā) to his preceptor by Vedic ordinance.
+- 5.109.22 (sim 0.817) — self-resonance: The block closes with the adhyāya colophon marking the end of the 109th chapter of the Bhagavadyānaparva in Udyoga Parva, completing the southern survey.
 
 ### Pipeline Note
 

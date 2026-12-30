@@ -133,7 +133,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 153 vv.21–28; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.162.16 (sim 0.850) — cross-echo: When Ulūka's message is heard, all spring from their seats with eyes crimson with anger, their arms smeared with red sandalwood and bracelets (aṅgadaiḥ).
+- 5.19.3 (sim 0.845) — cross-echo: A cross-echo lists battle-axes (paraśvadhaiḥ), javelins, spears, iron lances, mallets, clubs, staves, nooses and curved swords (karavālaiḥ).
+- 5.152.15 (sim 0.844) — cross-echo: A cross-echo lists war engines (mahāyantrāṇi), iron shafts (nārācāḥ), javelins, battle-axes, bows and armor arrayed for battle.
+- 5.166.10 (sim 0.840) — cross-echo: Bhīṣma says the Kaurava heroes, like great sea-monsters (makarāḥ), will churn the Pārtha army as though churning the Gaṅgā with towering billows.
+- 5.153.20 (sim 0.831) — self-resonance: Warriors rise impatiently (amarṣitāḥ) from their costly seats, stroking their arms that resemble iron bludgeons (parighasaṅkāśān).
+- 5.153.26 (sim 0.807) — self-resonance: Dhṛtarāṣṭra's city seems an ocean: surging crowds its whirlpools, chariots, elephants and steeds its fish, conch and war-drum roar its sound, hoarded gems its treasure.
+- 5.153.21 (sim 0.793) — self-resonance: The warriors' arms blaze with golden armlets and sandal and aloes, as they adjust their turbans (uṣṇīṣāṇi), ornaments and upper and lower garments.
+- 5.153.25 (sim 0.780) — self-resonance: The city of Dhṛtarāṣṭra's son, Hāstinapura, swells with commotion like a grand festival (utsava ivodagram).
 
 ### Pipeline Note
 

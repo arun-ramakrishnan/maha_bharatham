@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 163 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.57.12 (sim 0.869) — cross-echo: Sanjaya's earlier dispatch had fixed Bhīṣma's allotted fate: Bhīṣma, son of Śāntanu, O King, has been allotted as the share, bhāgaḥ kḷptaḥ, of Śikhaṇḍin, backed by Virāṭa and his hard-striking Matsyas.
+- 5.163.36 (sim 0.864) — self-resonance: Bhīmasena's vow reaches its final image: 'Having slain you, O Suyodhana, together with all your brothers, I shall plant my foot upon your head, ākramiṣye padā mūrdhni, before the watching eyes of the Righteous King!'
+- 5.163.8 (sim 0.856) — lead-in: Just before, Arjuna's challenge had named the first target: that very Bhīṣma on whose prowess you rely while boasting—him I shall slay first of all, before the watching eyes, miṣatām, of all the bowmen!
+- 5.163.21 (sim 0.817) — self-resonance: The sequence of loss is declared: 'Once Bhīṣma is laid to rest, śānte, Droṇa too and the sūta's son Karṇa brought down, you shall be stripped of all hope for life, sovereignty and sons!'
+- 5.163.52 (sim 0.814) — forward: The canto's closing frame confirms the embassy's completion: Ulūka faithfully reported in full the entire message of Arjuna, and the heroic declarations of Vāsudeva, Bhīma and the Righteous King.
+- 5.163.31 (sim 0.813) — self-resonance: Bhīmasena takes his turn with the messenger: 'O Ulūka, deliver my words unto that evil-minded, wicked wretch'—the vow now passing through the enemy's own envoy.
+- 5.163.22 (sim 0.811) — self-resonance: The conscience of the taunt: hearing of the slaughter of your brothers and sons, O Suyodhana, and struck down by Bhīmasena, you shall remember all your wicked deeds!
+- 5.163.48 (sim 0.806) — forward: The next movement shifts the register to mercy: then the Righteous King speaks a noble word prompted by compassion, kāruṇyārtham: 'Never in any way, O king, could I desire the slaughter of kinsmen.'
 
 ### Pipeline Note
 

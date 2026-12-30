@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 171 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.57.12 (sim 0.888) — cross-echo: Sanjaya's earlier dispatch already allotted Bhīṣma as the share, bhāgaḥ kḷptaḥ, of Śikhaṇḍin, backed by Virāṭa and his hard-striking Matsyas—the pairing Bhīṣma now admits first.
+- 5.171.1 (sim 0.887) — self-resonance: Bhīṣma's own tally opens with Śikhaṇḍin, son of the Pañcāla king and conqueror of hostile citadels: judged a foremost ratha, rathamukhyaḥ, on the Pārthas' side.
+- 5.48.40 (sim 0.866) — cross-echo: Sanjaya's vision foretold the target: when Śikhaṇḍin, shielded by his chariot-fender, varūthī, drives against Bhīṣma crushing chariot-throngs, then Dhṛtarāṣṭra's son will rue the war.
+- 5.169.4 (sim 0.859) — cross-echo: The immediately preceding tally's benchmark recurs: Bhīmasena is an eightfold ratha, ratho'ṣṭaguṇasaṃmitaḥ, with no equal in combat by mace or arrows.
+- 5.129.37 (sim 0.857) — cross-echo: As Bhīṣma and Drona themselves have declared, the reckoning cuts both ways: Kṛṣṇa and the Pāṇḍavas are invincible, ajeyau kṛṣṇapāṇḍavau.
+- 5.165.30 (sim 0.856) — cross-echo: The grading scale in use elsewhere in this census: Jayadratha, king of Sindhu, is judged a twofold ratha, dviguṇo rathaḥ, valiant and foremost among chariot-warriors.
+- 5.165.17 (sim 0.854) — cross-echo: The census had opened by establishing its categories: hear the tally of chariot-warriors in your own army, O son of Gāndhārī—who are rathas and who atirathas, atirathāḥ.
+- 5.171.8 (sim 0.852) — self-resonance: The list passes to the Cedi kinsman: heroic Dhṛṣṭaketu, son of Śiśupāla, kinsman, sambandhī, of the Pāṇḍavas, is a great archer and a mahāratha.
 
 ### Pipeline Note
 

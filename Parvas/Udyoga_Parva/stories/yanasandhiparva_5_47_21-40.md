@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 47 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.47.36 (sim 0.862) — self-resonance: Kṛṣṇa tells Sañjaya that upon reaching the assembly of kṣatriyas (kṣatriyasaṃsadam) he should proclaim these words in the hearing of Bhīṣma and Droṇa.
+- 5.47.23 (sim 0.860) — self-resonance: Sañjaya recalls making Satyabhāmā's lap his pillow for Janārdana: Keśava's feet rested in Arjuna's lap, and Arjuna's feet in Kṛṣṇā's.
+- 5.47.26 (sim 0.860) — self-resonance: Sañjaya says surely no stain of sin remains in his past deeds (na nūnaṃ kalmaṣaṃ kiñcin mama karmasu vidyate), since those two conversed with him privately.
+- 5.7.9 (sim 0.850) — cross-echo: An earlier cross-echo has diademed Arjuna enter after Kṛṣṇa and stand humbly bowed with joined palms at the foot of Kṛṣṇa's couch.
+- 5.47.21 (sim 0.849) — self-resonance: Sañjaya describes Kṛṣṇa and Arjuna exhilarated with sweet honey-wine (madhvāsavakṣībau), anointed with sandal paste, garlanded, robed and ornamented.
+- 5.47.31 (sim 0.847) — self-resonance: With a hand practiced in wielding the bow (dhanurdharocitenātha pāṇinā), Pārtha drew toward himself one auspicious foot of Keśava.
+- 5.78.1 (sim 0.846) — cross-echo: Kṛṣṇa tells Arjuna he will strive to secure freedom from harm (nirāmayam) for both Pāṇḍavas and Kurus, since all rests on him.
+- 5.47.34 (sim 0.835) — self-resonance: Consulting the mind of him who is his outward-moving life-breath (bahiścarasya prāṇasya), wise Keśava composed his speech.
 
 ### Pipeline Note
 

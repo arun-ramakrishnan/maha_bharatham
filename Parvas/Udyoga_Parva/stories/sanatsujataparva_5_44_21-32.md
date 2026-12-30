@@ -174,7 +174,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 44 vv.21–32. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.44.25 (sim 0.883) — self-resonance: Dhṛtarāṣṭra asks what wise men behold as the real Brahman among white, red, black, collyrium, smoky and tawny forms, and what is the true form of the immortal imperishable.
+- 5.43.7 (sim 0.853) — cross-echo: Sanatsujāta earlier says the universe shines by particular forms of His own names and shapes, and the Vedas proclaim His utter distinctiveness.
+- 5.44.31 (sim 0.852) — self-resonance: Sanatsujāta says the mighty, uplifted Glory is free from all affliction; all else is mere modification of speech, and the universe is established in Him.
+- 5.44.24 (sim 0.850) — self-resonance: Sanatsujāta says finite worlds are won through spotless ritual action, while the knower attains all through Brahman alone; no other path leads to liberation.
+- 5.44.23 (sim 0.850) — self-resonance: Sanatsujāta says one who takes refuge in this and purifies his entire body by glowing austerity attains childlike purity (bālya) and conquers death at the final hour.
+- 5.42.20 (sim 0.846) — cross-echo: Sanatsujāta earlier calls it a grave flaw to posit real difference, since souls are eternal through beginningless association and no portion of His greatness diminishes.
+- 5.44.21 (sim 0.845) — self-resonance: Sanatsujāta says by this very discipline the beauty of Gandharvas and Apsarases was born, and by this brahmacarya the sun rises to create day.
+- 5.44.30 (sim 0.843) — self-resonance: Sanatsujāta declares That the firm Support, Immortality, worlds, Brahman and supreme Glory, from which all beings are born and into which they pass at dissolution.
 
 ### Pipeline Note
 

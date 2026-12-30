@@ -216,7 +216,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 136 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.136.16 (sim 0.886) — self-resonance: The prince is spurred like a thoroughbred steed (sadaśva iva) by the arrows of his mother's words (vākyasāyakaiḥ), then carries out every instruction.
+- 5.124.19 (sim 0.868) — cross-echo: Earlier counsel holds that in peace (śame) lies happiness (śarma) for the whole world, praising modesty, noble birth, learning and freedom from cruelty (ānṛśaṃsyavān).
+- 5.135.25 (sim 0.860) — lead-in: Vidulā tells her son never to despise himself for past reverses (pūrvābhiḥ asamṛddhibhiḥ), since fortunes come and pass.
+- 5.87.5 (sim 0.860) — cross-echo: Counsel in the peace embassy urges embracing straightforwardness (ārjavam) and not bringing many to ruin out of childish folly (mā bālyād bahu nīnaśaḥ).
+- 5.136.2 (sim 0.858) — self-resonance: The mother says that beholding a frightened king, everything shatters in panic: kingdom, army and counselors divide their minds (pṛthakkurvanti te matīḥ).
+- 5.146.2 (sim 0.855) — payoff: Sūrya later tells Yudhiṣṭhira these are true words of Pṛthā: fulfill your mother's counsel, for the supreme good (śreyaḥ) is yours.
+- 5.136.1 (sim 0.851) — self-resonance: The mother insists a king must never give way to fear (daraḥ) in any calamity, nor behave terrified even if shaken (dīrṇaḥ) within.
+- 5.136.6 (sim 0.851) — self-resonance: She warns him not to frighten away (mā dīdaraḥ) his own friends, lest they abandon him in panic.
 
 ### Pipeline Note
 

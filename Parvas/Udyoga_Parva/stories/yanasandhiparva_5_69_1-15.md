@@ -180,7 +180,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 69 vv.1–15; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.69.6 (sim 0.906) — self-resonance: The speaker says his supreme abode (paraṃ dhāma) is the white lotus (puṇḍarīkam), eternal and imperishable, hence he is called Puṇḍarīkākṣa, terror to demonic foes.
+- 5.69.11 (sim 0.865) — self-resonance: Because he fills all (pūraṇāt) and all abide in him (sadanāt), he is called Puruṣottama, the origin and dissolution (prabhavāpyayāt) of the unmanifest.
+- 5.22.33 (sim 0.862) — cross-echo: A cross-echo says Dhanañjaya equals Śakra and the Vṛṣṇi hero is eternal Viṣṇu, while Ajātaśatru delights in dharma and cherishes modesty (hrīniṣevaḥ).
+- 5.44.25 (sim 0.859) — cross-echo: A cross-echo describes the Supreme as shining white, red, black, collyrium-dark and tawny, which the wise behold as the real Brahman, immortal and imperishable.
+- 5.69.1 (sim 0.856) — self-resonance: Dhṛtarāṣṭra asks Sañjaya to tell him more about the Lotus-Eyed Puṇḍarīkākṣa, since one who knows the meaning of his names and deeds (nāmakarmārthavit) may attain the Supreme.
+- 5.105.9 (sim 0.850) — cross-echo: Indra tells Vainateya that mighty Viṣṇu (viṣṇunā prabhaviṣṇunā), not he, granted safety to Sumukha.
+- 5.66.10 (sim 0.848) — cross-echo: Vyāsa tells Sañjaya to declare everything fully as asked, the exact truth (yāthātathyam) concerning Vāsudeva.
+- 5.70.1 (sim 0.844) — cross-echo: Dhṛtarāṣṭra envies those with eyes (cakṣuṣmatāṃ spṛhayāmi) who shall behold Vāsudeva close at hand in his transcendent shining form (vapuṣā pareṇa).
 
 ### Pipeline Note
 

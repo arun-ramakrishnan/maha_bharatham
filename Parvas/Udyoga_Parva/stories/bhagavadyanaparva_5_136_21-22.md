@@ -81,7 +81,14 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 136 vv.21–22; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.136.21 (sim 0.951) — self-resonance: The hero born of the Jaya discourse is ablaze with fiery radiance, endowed with might, illustrious, a great chariot-warrior, steadfast in resolve, unassailable, and a conqueror never vanquished.
+- 5.136.22 (sim 0.858) — self-resonance: Completing the portrait, the hero is a chastiser of the wicked and a guardian of those who walk in dharma—such a hero of unfailing prowess does a Kṣatriya woman bring forth.
+- 5.160.83 (sim 0.832) — cross-echo: On the battlefield, Śalya declares that everything for which a Kṣatriya woman bears a son has now arrived: strength, vigor, valor and supreme swiftness of hand with weapons.
+- 5.136.18 (sim 0.842) — lead-in: The preceding verse names this ancient discourse 'Jaya' (Victory), to be heard by every prince bent on conquest, who swiftly conquers the earth upon hearing it.
+- 5.136.19 (sim 0.840) — lead-in: The discourse is also a conferrer of sons and begetter of heroes (vīrājananam): a pregnant woman who listens repeatedly assuredly brings forth a hero.
+- 5.136.20 (sim 0.814) — lead-in: The promised child is a hero in learning, austerity and liberality, a steadfast ascetic shining with Brāhmic splendor and esteemed by the righteous.
 
 ### Pipeline Note
 

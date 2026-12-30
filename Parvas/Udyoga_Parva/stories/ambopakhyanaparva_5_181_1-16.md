@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 181 vv.1–16; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.181.16 (sim 0.874) — self-resonance: Rāma is scorched by Bhīṣma's net of arrows and Bhīṣma grievously pierced in turn; late afternoon finds the sun journeying toward the western mountain (astaṃ mahīdhram).
+- 5.180.1 (sim 0.866) — lead-in: The previous block closes with Bhīṣma's charioteer drawing arrow-barbs from himself, the horses and Bhīṣma—the wounding that opens the next day's renewed clash.
+- 5.177.3 (sim 0.857) — cross-echo: Akṛtavraṇa had promised Ambā that if she wished to behold Bhīṣma vanquished in battle by Rāma, the scion of Bhṛgu would accomplish it—this duel fulfills that pledge.
+- 5.185.30 (sim 0.854) — payoff: Later the ancestors cry to Rāma to desist, declaring that Bhīṣma cannot be slain by him (avadhyo vai tvayā bhīṣmaḥ), nor he by Bhīṣma.
+- 5.186.31 (sim 0.847) — payoff: Later Ambā tells the goddess plainly that Rāma was defeated in battle by Bhīṣma, announcing the outcome of this prolonged celestial-weapons duel.
+- 5.181.5 (sim 0.842) — self-resonance: Checked by Bhīṣma's weapons, the high-souled son of Jamadagni hurls a dreadful spear blazing at its tip like a flaming meteor loosed by Time (kālotsṛṣṭām ivolkām).
+- 5.181.2 (sim 0.841) — self-resonance: Bhīṣma describes the heroic, righteous master of celestial weapons (divyāstravit) discharging manifold divine missiles (divyāny astrāṇy anekaśaḥ) day after day.
+- 5.181.7 (sim 0.839) — self-resonance: When his spear is cut down, Rāma ablaze with wrath hurls twelve other dreadful spears (śaktīr ghorāḥ prāhiṇod dvādaśānyāḥ), their brilliance and speed beyond description.
 
 ### Pipeline Note
 

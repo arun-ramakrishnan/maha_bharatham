@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 163 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.163.11 (sim 0.848) — self-resonance: Uluka is told that even without Droṇa the Pāṇḍavas could destroy the world, and that the enemies' fancy that the kingdom is secured and the Pāṇḍavas ruined is baseless.
+- 5.163.9 (sim 0.842) — self-resonance: Arjuna sends Uluka to assemble the Bhāratas and tell Suyodhana: 'Arjuna says So be it—when night passes the great clash begins.'
+- 5.163.1 (sim 0.834) — self-resonance: Hearing Duryodhana's speech, Arjuna glares at the gambler's son with copper-red eyes.
+- 5.163.14 (sim 0.822) — self-resonance: Arjuna vows that at dawn tomorrow Suyodhana will learn the worth of his boastful speech when he beholds the Grandsire blanketed beneath a net of arrows.
+- 5.163.54 (sim 0.864) — forward: After hearing the report, Duryodhana addresses Duḥśāsana, Karṇa and Śakuni—the circle to whom the messenger's words are carried.
+- 5.163.46 (sim 0.859) — forward: Bhīma sends word to Suyodhana that he shall slay Droṇa together with his hosts and kinsmen.
+- 5.130.44 (sim 0.858) — cross-echo: Earlier Dhṛtarāṣṭra had told Sañjaya to bring back the wicked Suyodhana, greedy for the kingdom—the same target of the Pāṇḍavas' warnings.
+- 5.139.4 (sim 0.852) — cross-echo: Earlier Droṇa declared he esteemed the ape-bannered Dhanañjaya greater than his own son Aśvatthāman—a prelude to Arjuna's vow against Droṇa.
 
 ### Pipeline Note
 

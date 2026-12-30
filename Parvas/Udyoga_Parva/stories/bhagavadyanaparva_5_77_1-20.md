@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 77 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.77.1 (sim 0.876) — self-resonance: Arjuna tells Kṛṣṇa that Yudhiṣṭhira has already spoken all that needed saying, yet after hearing Kṛṣṇa's speech matters appear clear to him.
+- 5.77.16 (sim 0.857) — self-resonance: Arjuna says it is no marvel that Kṛṣṇa wishes to act for his friends' sake; the question is how their action may become supremely effective (mukhyā syāt), whether through gentle means (mṛdunā) or otherwise.
+- 5.71.101 (sim 0.854) — cross-echo: Earlier Yudhiṣṭhira told Kṛṣṇa: you know us, our adversaries, every issue, and how to speak; whatever is beneficial to us, speak that to Suyodhana.
+- 5.82.1 (sim 0.848) — cross-echo: In a later speech Arjuna calls Kṛṣṇa the peerless friend (suhṛd anuttamaḥ) of all the Kurus and beloved kinsman (sambandhī dayitaḥ) to both sides alike.
+- 5.77.11 (sim 0.846) — self-resonance: Arjuna tells Kṛṣṇa that whether peace with them or whatever else he wishes to accomplish, his will is their highest law (sa no guruḥ).
+- 5.90.101 (sim 0.844) — cross-echo: Kuntī gives the same trust: whatever is wholesome and salutary (pathyam) for them, in whatever way you judge best, O Kṛṣṇa, act even so.
+- 5.80.1 (sim 0.841) — forward: In the following block Sahadeva affirms the king's words as eternal righteousness but urges Kṛṣṇa to act so that war alone (yuddham eva) shall ensue.
+- 5.77.6 (sim 0.827) — self-resonance: Arjuna notes an enterprise properly conducted (sampādyamānaṃ samyak) can prove fruitful, urging Kṛṣṇa to act so peace and well-being (śarma) may come with their adversaries.
 
 ### Pipeline Note
 

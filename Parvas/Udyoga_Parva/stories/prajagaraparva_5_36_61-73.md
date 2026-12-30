@@ -180,7 +180,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 36 vv.61–73. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.82.2 (sim 0.871) — cross-echo: Arjuna's commission to Kṛṣṇa echoes the Swan's political prayer: Keshava is fully able to secure freedom from harm, anāmayam, and lasting peace, praśamam, for the sons of Dhṛtarāṣṭra with the Pāṇḍavas.
+- 5.37.45 (sim 0.859) — cross-echo: Vidura's other parable warns the same way: the Dhārtarāṣṭras are the forest, O King, and the sons of Pāṇḍu are deemed the tigers, vyāghrāḥ; do not cut down the forest together with its tigers.
+- 5.36.73 (sim 0.857) — self-resonance: The Swan's closing appeal: make peace, Kaurava sons, with the sons of Pāṇḍu; let not enemies watch for a breach, mā te'ntaraṃ ripavaḥ prārthayantu; stand by truth and restrain Duryodhana.
+- 5.95.54 (sim 0.855) — cross-echo: Kṛṣṇa's assembly speech carries the same demand for peace: be pacified, do not yield to wrath, and restore to the Pāṇḍavas their rightful ancestral share.
+- 5.36.61 (sim 0.845) — self-resonance: The parable of the solitary tree: a mighty tree growing all alone, ekajo vṛkṣaḥ, though strong and deeply rooted, is snapped at the trunk in an instant by the wind.
+- 5.36.67 (sim 0.838) — self-resonance: Vidura's harsh-truth metaphor: the draught of bitter, pungent, scorching words causes not bodily malady but headache and sin; the righteous can drink it, satāṃ peyam, the wicked cannot swallow.
+- 5.36.63 (sim 0.837) — self-resonance: The solitary man, though endowed with every virtue, is deemed vulnerable by enemies—just as a lone tree stands exposed, ekavṛkṣaḥ, without companion trees.
+- 5.36.62 (sim 0.836) — self-resonance: Against the solitary tree stand trees growing close together in groves, sahitā vṛkṣāḥ saṅghaśaḥ: mutually supporting, they withstand the gales unscathed—the parable's argument for Kuru unity.
 
 ### Pipeline Note
 

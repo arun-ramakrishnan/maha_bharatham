@@ -173,7 +173,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 96 vv.41–53; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.96.46 (sim 0.883) — self-resonance: Paraśurāma declares the eight missiles to be desire and anger, greed and delusion, intoxication and pride, together with envy and egoism.
+- 5.96.51 (sim 0.860) — self-resonance: If Duryodhana recognizes this truth and harbors no distrust toward Paraśurāma (na ca māṃ abhiśaṅkase), he should adopt a noble resolve (āryāṃ matiṃ samāsthāya) and make peace with the Pāṇḍavas.
+- 5.96.42 (sim 0.822) — self-resonance: Paraśurāma warns that so long as no celestial missile is yet fitted to the foremost bow Gāṇḍīva, Duryodhana should cast aside pride and go make peace with Dhanañjaya.
+- 5.96.44 (sim 0.818) — self-resonance: Pierced by these eight missiles, all mortals go to death, driven mad, writhing wildly, stripped of consciousness and bereft of reason.
+- 5.96.41 (sim 0.814) — self-resonance: Paraśurāma recalls that mighty indeed was Nara's deed of old, and surpassing him by countless virtues was Nārāyaṇa (tato guṇaiḥ subahubhiḥ śreṣṭho nārāyaṇo 'bhavat).
+- 5.96.37 (sim 0.853) — lead-in: Just before, he had told the king never to insult anyone—lesser or superior—possessed by pride, for wisdom, freedom from greed, absence of egoism and self-mastery conduce to well-being.
+- 5.49.5 (sim 0.846) — cross-echo: Earlier the two ancient gods Nara and Nārāyaṇa were described as passing beyond the other sages as though drawing away their minds and radiance by potency.
+- 5.125.12 (sim 0.844) — cross-echo: Dhṛtarāṣṭra had been urged to carry out what Kṛṣṇa and Bhīṣma declared, and not through delusion of intellect to despise Mādhava—the distrust Paraśurāma's condition warns against.
 
 ### Pipeline Note
 

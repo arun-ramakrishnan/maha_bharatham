@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 58 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.58.1 (sim 0.872) — self-resonance: Dhṛtarāṣṭra says the Pāṇḍava is endowed with Kṣatriya fiery splendour and has been a celibate vow-keeper from boyhood, yet fools march into battle with him.
+- 5.58.11 (sim 0.844) — self-resonance: Duryodhana says he laid the burden of the challenge to war on none of his partisans—not Satyavrata, Purumitra or Bhūriśravas.
+- 5.58.2 (sim 0.840) — self-resonance: Dhṛtarāṣṭra urges Duryodhana to desist from war, for wise men never commend war under every circumstance (sarvāvastham).
+- 5.165.22 (sim 0.878) — forward: Later it is said the high-spirited sons of Dhṛtarāṣṭra, bearing wrongs done to them by the Pāṇḍavas, will cut down the battle-maddened Pañcālas on the field.
+- 5.59.7 (sim 0.876) — forward: Next segment: whatever other kings assembled to fight for the Kauravas' pleasure—men eager to die, brought together by Dhṛtarāṣṭra's son for the blazing Pāṇḍava fire.
+- 5.81.11 (sim 0.872) — cross-echo: Elsewhere it is asserted that the Pāṇḍavas with the Sṛñjayas can stand fast against and withstand the terrible, enraged host of Dhṛtarāṣṭra's sons.
+- 5.50.1 (sim 0.870) — cross-echo: Earlier Dhṛtarāṣṭra asked what the Pāṇḍava king said upon hearing of the vast armies assembled out of affection for the Kurus.
+- 5.95.30 (sim 0.869) — cross-echo: Earlier Sañjaya told Dhṛtarāṣṭra that both the Pāṇḍavas and his own sons are valiant, mastered in weapons and eager for battle, and begged him to rescue them from dreadful peril.
 
 ### Pipeline Note
 

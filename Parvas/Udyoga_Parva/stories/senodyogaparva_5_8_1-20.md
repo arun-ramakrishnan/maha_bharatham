@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 8 vv.1–20; OCR peculiarities preserve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.8.16 (sim 0.855) — self-resonance: When Śalya was elated and eager to bestow even his very life, Duryodhana, who had remained in hiding there, showed himself to his maternal uncle.
+- 5.8.6 (sim 0.837) — self-resonance: Seeming to distress all creatures and make the very earth tremble, halting his army by gentle stages to rest, Śalya advanced toward the Pāṇḍava camp.
+- 5.8.1 (sim 0.805) — self-resonance: Hearing the summons of the envoys, Śalya, surrounded by a mighty army and accompanied by his heroic chariot-warrior sons, marched toward the Pāṇḍavas.
+- 5.8.45 (sim 0.836) — self-resonance: Śalya relates to Yudhiṣṭhira his encounter with Duryodhana, all the hospitable service rendered, and the boon he granted.
+- 5.8.51 (sim 0.836) — self-resonance: Śalya tells Yudhiṣṭhira he will explain how to sap the spirit of the Sūta's son (Karṇa) in combat.
+- 5.8.33 (sim 0.829) — self-resonance: Śalya tells the king that of this immense sorrow wrought by the sons of Dhṛtarāṣṭra he shall reap the fruit once his foes are slain.
+- 5.5.19 (sim 0.851) — cross-echo: Earlier the Pāñcāla king's marching host seemed to make Goddess Earth tremble with all her mountains and forests—the same earth-shaking imagery.
+- 5.195.1 (sim 0.849) — cross-echo: At dawn on the day of battle, urged on by Duryodhana, the kings marched forth against the Pāṇḍavas, recalling Śalya's earlier march.
 
 ### Pipeline Note
 

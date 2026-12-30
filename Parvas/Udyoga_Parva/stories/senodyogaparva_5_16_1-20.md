@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 16 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.16.11 (sim 0.907) — self-resonance: The Agni hymn says Agni entered all waters, oceans and shallow pools, and came upon the lake where Śatakratu lay hidden.
+- 5.16.6 (sim 0.861) — self-resonance: The hymn says Agni, having created the three worlds, blazes forth anew when the time arrives to cook them into dissolution; his birthplace (prasūtiḥ) is the entire universe.
+- 5.16.2 (sim 0.840) — self-resonance: Agni is called the mouth of all gods, bearer of oblations (havyavāṭ), moving secretly within all beings as a silent witness (gūḍhaś carasi sākṣivat).
+- 5.14.15 (sim 0.838) — cross-echo: A cross-echo says Nahuṣa attained Indra-hood, filled the three worlds with prowess and, possessed by arrogance, spoke to her.
+- 5.16.5 (sim 0.825) — self-resonance: The hymn praises Agni, bearer of oblations, as the supreme oblation (paramaṃ haviḥ) worshiped by men through sacrifices and great rites.
+- 5.16.4 (sim 0.824) — self-resonance: The hymn says bowing to Agni, Brāhmaṇas attain the eternal path (svakarmavijitāṃ gatim), with their wives and sons.
+- 5.38.13 (sim 0.818) — cross-echo: A cross-echo says from water arose fire, then brahma and kṣatra, stone and iron, and all-penetrating fierceness subsides back into its own source.
+- 5.16.35 (sim 0.807) — forward: After the block, Indra and Agni are said to share a single joint portion at the great sacrifice.
 
 ### Pipeline Note
 

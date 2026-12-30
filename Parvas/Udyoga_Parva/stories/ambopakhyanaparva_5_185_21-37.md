@@ -211,7 +211,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 185 vv.21–37; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.186.6 (sim 0.864) — forward: Later, a venerable speaker confirms that this noble-minded Bhīṣma is invincible in battle even to the gods — echoing the ancestors' declaration here.
+- 5.185.24 (sim 0.863) — self-resonance: The sages tell Bhīṣma to desist and honor the foremost of the twice-born; out of regard for Kṣatriya dharma (kṣatradharmavyapekṣayā) he replies.
+- 5.185.1 (sim 0.856) — lead-in: Just before, a mighty clamor 'Halahalā!' arose in heaven: 'Do not loose the Prasvāpa weapon, O Bhīṣma, scion of the Kurus!'
+- 5.185.21 (sim 0.855) — self-resonance: Addressed by his ancestors, Rāma replies that he has taken a solemn vow never to retreat in battle and has never turned back on any battlefield.
+- 5.185.15 (sim 0.855) — lead-in: Gods and entreaties have held Bhīṣma back from this combat: 'Turn back from this combat!' — the pressure he resists here.
+- 5.185.30 (sim 0.832) — self-resonance: The gathered sages cry: 'Rāma, Rāma! Desist from this battle! Bhīṣma cannot be slain by you (avadhyo vai tvayā bhīṣmaḥ), nor you by Bhīṣma!'
+- 5.185.27 (sim 0.831) — self-resonance: All those sages headed by Nārada, together with Bhīṣma's mother Bhāgīrathī (Gaṅgā), step directly into the midst of the battlefield to stop the fight.
+- 5.185.36 (sim 0.829) — self-resonance: Rāma tells the wounded Bhīṣma: 'There is no Kṣatriya walking this earth equal to you! Go in peace — I have been deeply gratified by you (toṣito 'haṃ bhṛśaṃ tvayā)!'
 
 ### Pipeline Note
 

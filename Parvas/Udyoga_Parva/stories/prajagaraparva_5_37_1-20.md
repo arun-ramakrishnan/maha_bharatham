@@ -230,7 +230,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 37 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.37.1 (sim 0.860) — self-resonance: Vidura recalls Svāyambhuva Manu declaring seventeen kinds of men who strive like fools striking the sky with their fists.
+- 5.37.11 (sim 0.858) — self-resonance: Vidura says these six are sharp swords that sever lifespans and slay mortals, not Death.
+- 5.72.24 (sim 0.854) — cross-echo: A cross-parva verse declares that for one of noble lineage, death (vadhaḥ) is superior to disgrace (nindā), and one should never lead a wretched life of infamy.
+- 5.37.57 (sim 0.847) — forward: Later Vidura warns never to place blind trust (viśvāsam) in women, kings, serpents, Vedic recitation, masters, enemies, worldly enjoyments or lifespan.
+- 5.37.10 (sim 0.838) — self-resonance: Vidura lists excessive pride (atimānaḥ), harsh excess of speech (ativādaḥ), grave transgression, wrath, self-indulgent greed and betraying friends as destructive.
+- 5.37.2 (sim 0.820) — self-resonance: Vidura compares futile men to those seeking to bend Indra's unbendable bow or seize the intangible rays of the sun (marīcīn).
+- 5.37.7 (sim 0.789) — self-resonance: Vidura says in whatever manner a man behaves toward another, so should one behave toward him—such is dharma; the deceitful should be met with stratagem.
 
 ### Pipeline Note
 

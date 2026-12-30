@@ -195,7 +195,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 59 vv.1–14. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.25.1 (sim 0.863) — cross-echo: Yudhiṣṭhira earlier tells Sañjaya that the Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa are assembled to hear Dhṛtarāṣṭra's message.
+- 5.59.4 (sim 0.861) — self-resonance: Sañjaya names Droṇa's son Aśvatthāman, Bhūriśravas, Śakuni, Duḥśāsana, Śala, Purumitra and Viviṃśati among those arrayed.
+- 5.57.1 (sim 0.860) — cross-echo: Dhṛtarāṣṭra asks Sañjaya whom he saw assembled out of affection (prītyarthena), battling his son's army for the Pāṇḍavas.
+- 5.151.29 (sim 0.858) — cross-echo: Bhīma says Śikhaṇḍin was born specifically for Bhīṣma's slaughter.
+- 5.48.65 (sim 0.855) — cross-echo: A cross-echo describes Arjuna uprooting bands of robbers (dasyusaṅghān) and ushering in another age at the close of the yuga.
+- 5.59.1 (sim 0.833) — self-resonance: Dhṛtarāṣṭra asks Sañjaya for the remainder of what Arjuna spoke immediately after Vāsudeva, saying his curiosity (kautūhalam) is great.
+- 5.59.2 (sim 0.831) — self-resonance: Sañjaya replies that after hearing Vāsudeva's words, Dhanañjaya spoke at the opportune moment (kāle) within Vāsudeva's hearing.
+- 5.59.7 (sim 0.821) — self-resonance: Sañjaya says the other kings gathered to fight for Kaurava pleasure were eager to die (mumūrṣavaḥ), assembled by Dhṛtarāṣṭra's son for the Pāṇḍava fire.
 
 ### Pipeline Note
 

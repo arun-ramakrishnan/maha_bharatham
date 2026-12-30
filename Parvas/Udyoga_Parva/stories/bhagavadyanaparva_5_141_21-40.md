@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 141 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.141.26 (sim 0.877) — self-resonance: Karṇa's roster includes the Cedi king, Cekitāna, unconquered Śikhaṇḍin, the scarlet-hued Kekaya brothers, indragopakavarṇāḥ, and rainbow-radiant Kuntibhoja.
+- 5.141.31 (sim 0.869) — self-resonance: Karṇa patterns the coming battle as sacrifice: the Gāṇḍīva bow is the ladle, sruk; heroes' valor is the clarified butter, ājyam, and celestial weapons are loosed by Savyasācin.
+- 5.141.21 (sim 0.853) — self-resonance: Karṇa tells Kṛṣṇa that if righteous, self-controlled Yudhiṣṭhira learns he is Kuntī's firstborn son, he will never accept the kingdom.
+- 5.142.8 (sim 0.851) — cross-echo: The next verse-set describes Yudhiṣṭhira in battle fortified with sacred recitations and fire-oblations, guarding his mighty army — the sacrificer Karṇa has just named.
+- 5.141.36 (sim 0.848) — self-resonance: Nakula and Sahadeva, the twin sons of Mādrī, shall perform the śāmitra rite, and these two great heroes shall serve as the Maitrāvaruṇa and Āgnīdhra priests.
+- 5.58.13 (sim 0.843) — cross-echo: Bhīma's earlier boast uses the same sacrificial idiom: his chariot is the altar, his sword the ladle, his mace the great ladle sruk, his four steeds the fourfold rite.
+- 5.140.20 (sim 0.836) — lead-in: Just before, Kṛṣṇa had proposed that Yudhiṣṭhira mount Karṇa's chariot and Bhīmasena hold the white parasol — the offer Karṇa now refuses.
+- 5.141.24 (sim 0.826) — self-resonance: Karṇa resigns the crown to the side whose mighty chariot-warrior is Bhīma together with Nakula, Sahadeva and the sons of Draupadī.
 
 ### Pipeline Note
 

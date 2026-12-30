@@ -159,7 +159,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 48 vv.101–109. Allow-gap flags from t
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.104 (sim 0.899) — self-resonance: Arjuna says packs of jackals howl by night, rākṣasas swoop from the sky, and beasts, jackals, peacocks, crows, vultures, herons and hyenas gather as omens.
+- 5.48.101 (sim 0.878) — self-resonance: Arjuna tells Sañjaya his ancient inner vision (dṛṣṭi purāṇī) never falters: he sees with his own mind that, should they fight, Dhṛtarāṣṭra's sons will be no more.
+- 5.48.107 (sim 0.875) — self-resonance: Arjuna says poised for slaughter (vadhe dhṛtaḥ) he will loose swift shafts leaving scarcely any living being, and so attain supreme peace.
+- 5.81.47 (sim 0.864) — cross-echo: A cross-echo says that if Dhṛtarāṣṭra's sons do not heed the message, they will lie slain as food for dogs and jackals (śvasṛgālādanīkṛtāḥ).
+- 5.52.19 (sim 0.863) — cross-echo: A cross-echo describes diademed Arjuna standing as an armed aggressor (ātatāyī), pouring razor-sharp shafts as irresistible as all-harrying Death.
+- 5.138.21 (sim 0.862) — cross-echo: A cross-echo reports adverse heavenly bodies, unnatural behavior in beasts and birds, and manifold portents (utpātāḥ) foretelling the destruction of the Kṣatriyas.
+- 5.182.24 (sim 0.849) — cross-echo: A cross-echo tells how a jackal howled dreadfully in a blazing quarter while war-drums (anāhatā dundubhayaḥ), struck by no hand, sounded repeatedly.
+- 5.48.105 (sim 0.821) — self-resonance: Arjuna says golden-winged birds (suvarṇapatrāḥ) swoop behind his white-steed chariot, and that he alone, raining arrows, could send all kings to Death's realm.
 
 ### Pipeline Note
 

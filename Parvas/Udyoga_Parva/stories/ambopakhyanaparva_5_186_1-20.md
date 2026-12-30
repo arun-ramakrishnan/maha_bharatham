@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 186 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.185.8 (sim 0.880) — lead-in: When Rāma sees his supreme weapon turned back, he cries out in thrill: 'Dull-witted as I am, I have been vanquished by Bhīṣma!'
+- 5.186.1 (sim 0.873) — self-resonance: Rāma tells the spirited lady it is plain before all worlds that he fought to his utmost capacity and put forth his highest prowess.
+- 5.186.16 (sim 0.870) — self-resonance: Rāma declares no Kṣatriya could ever vanquish him by martial prowess, save only a knower of Brahman sharpened by austere vows.
+- 5.151.8 (sim 0.864) — cross-echo: Sañjaya's earlier question — who could withstand Bhīṣma, blazing like a fire whose flames are arrows — now receives Rāma's own answer.
+- 5.180.28 (sim 0.863) — cross-echo: Rāma's earlier battlefield threat, 'Stand fast, Bhīṣma! You are a dead man!', is reversed into his confession of being outmatched.
+- 5.186.2 (sim 0.858) — self-resonance: Even while manifesting his supreme weapons, Rāma confesses he is unable to outmatch Bhīṣma, foremost of all bearers of arms.
+- 5.186.11 (sim 0.856) — self-resonance: The foremost of the Bhṛgus takes courteous leave of Bhīṣma and returns with those sages to Mount Mahendra just as he had come.
+- 5.186.4 (sim 0.851) — self-resonance: Rāma advises Ambā to take refuge with Bhīṣma himself, bhīṣmam eva prapadyasva, since she has no other recourse after his defeat.
 
 ### Pipeline Note
 

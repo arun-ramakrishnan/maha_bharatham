@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 123 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.123.11 (sim 0.880) — self-resonance: Yayāti tells Brahmā that this doubt, saṃśaya, torments him, and that Brahmā alone is fit to sever it; none other may rightly be asked.
+- 5.123.1 (sim 0.873) — self-resonance: Lifted to heaven by righteous kings' lavish sacrificial gifts, bhūridakṣiṇaiḥ, Yayāti takes leave of his daughter's sons and ascends.
+- 5.123.4 (sim 0.844) — self-resonance: As he rises he is serenaded with song and dance, upagītopanṛttaś ca, by Gandharvas and Apsarases with kettledrum resounding.
+- 5.123.6 (sim 0.838) — self-resonance: Serene and calm-minded, nirvṛtaṃ śāntamanasam, Yayāti is addressed by Brahmā, who explains four-footed dharma and renown.
+- 5.123.19 (sim 0.831) — self-resonance: The closing moral tags the two: Yayāti was ruined by arrogance, abhimānena, Gālava by excessive obstinacy, nirbadhnatā atimātram.
+- 5.123.25 (sim 0.830) — payoff: Hearing this sacred history, Yayāti's narrative, mortals in this world attain heaven — the tale closes with its own reward.
+- 5.123.7 (sim 0.826) — self-resonance: Brahmā explains that four-footed dharma, catuṣpādo dharmaḥ, is cultivated by worldly action and wins imperishable renown.
+- 5.123.13 (sim 0.821) — self-resonance: Yayāti wonders how, in so brief a time, all his merit could waste away and he be cast down from his station.
 
 ### Pipeline Note
 

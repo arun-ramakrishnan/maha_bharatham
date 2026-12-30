@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 90 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.90.6 (sim 0.860) — self-resonance: Pṛthā catalogs her sons' virtue and loss: self-mastered in anger and elation, truth-speakers, they abandoned cherished possessions and happiness, priyasukhe, leaving her weeping for the forest.
+- 5.144.1 (sim 0.854) — cross-echo: Later, after Kṛṣṇa departs the Kurus with conciliation unfulfilled, asiddhānunaye, Kṣattṛ Vidura softly approaches Pṛthā—the same confidant pattern now begun in her afternoon audience.
+- 5.90.16 (sim 0.853) — self-resonance: Pṛthā's forensic catalogue turns acoustic: how could the Pāṇḍavas, awakened by sweet women's songs and by bards, panegyrists and heralds, bandimāgadhasūtaiś ca, ever sleep in the forest?
+- 5.90.94 (sim 0.848) — forward: The same canto answers her complaint: the Pārthas, having conquered sleep, anger, hunger, cold and heat, ever delight in heroic joy, vīrasukhe ratāḥ, even in hardship.
+- 5.90.2 (sim 0.845) — self-resonance: Beholding Kṛṣṇa arriving radiant as the clear sun, prasannādityavarcasam, Pṛthā clasps him around the neck and weeps aloud, remembering her sons.
+- 5.90.3 (sim 0.844) — self-resonance: Seeing Vārṣṇeya Govinda, companion of those noble-spirited sons, after so long a time, cirasya, Pṛthā gives vent to her tears before words can come.
+- 5.90.4 (sim 0.837) — self-resonance: Once Kṛṣṇa has received hospitality and taken his seat, she addresses him with a parched face and voice choked with tears, bāṣpagadgadapūrṇena—the embassy's question first posed by a mother.
+- 5.90.90 (sim 0.826) — forward: The canto closes with Śauri, friend of the Pārthas, gently consoling his weeping paternal aunt Pṛthā, overwhelmed by anguish for her sons—the answer to her opening tears.
 
 ### Pipeline Note
 

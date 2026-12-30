@@ -155,7 +155,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 61 vv.21–29. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.61.24 (sim 0.871) — self-resonance: Dhṛtarāṣṭra says he has never before been a boaster (ślāghana), for the conduct of the ignoble is to praise oneself.
+- 5.61.27 (sim 0.869) — self-resonance: He claims supreme intellect, fiery splendour, valor, learning and yoga as his own, surpassing all others.
+- 5.61.29 (sim 0.849) — self-resonance: Dhṛtarāṣṭra, understanding the coming affairs and what measures are timely, questions Sañjaya once again.
+- 5.61.21 (sim 0.834) — self-resonance: He declares that whatever he intently resolves, whether good or ill, never fails toward friends or foes.
+- 5.75.6 (sim 0.857) — cross-echo: Elsewhere self-praise is called ignoble conduct (anāryakarma), echoing Dhṛtarāṣṭra's own admission about boasting.
+- 5.39.55 (sim 0.856) — cross-echo: Earlier Vidura listed knowing the remedy for future perils, standing firm in the present, and tracing the past as marks of wisdom.
+- 5.39.70 (sim 0.856) — cross-echo: Earlier Vidura called exertion, self-restraint, skill, vigilance, fortitude, mindfulness and deliberation the root of prosperity—the very qualities Dhṛtarāṣṭra claims.
+- 5.113.15 (sim 0.870) — cross-echo: Elsewhere it is said that one freed of inauspicious marks, blameless, attains supreme accomplishment (siddhi) by righteous conduct.
 
 ### Pipeline Note
 

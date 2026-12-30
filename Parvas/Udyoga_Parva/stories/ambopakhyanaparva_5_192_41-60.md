@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 192 vv.41–60; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.192.46 (sim 0.861) — self-resonance: The Lord of Yakṣas rebukes Sthūṇa for holding the Yakṣas in contempt, giving his male sign to Śikhaṇḍin and taking on the female sign himself.
+- 5.192.41 (sim 0.860) — self-resonance: Having taken on the female sign (lakṣaṇaṃ strīṇām), Sthūṇa stays inside the house, filled with shame in woman's form, and so does not come before Kubera.
+- 5.192.44 (sim 0.859) — self-resonance: Summoned by the Lord of Yakṣas, Sthūṇa comes wearing woman's form (strīsarūpaḥ) and stands overwhelmed with shame before him.
+- 5.172.20 (sim 0.846) — cross-echo: Bhīṣma had earlier cited this very history to Duryodhana: Śikhaṇḍin was formerly a woman (strīpūrvakaḥ), born a maiden and become a man, therefore he will not fight him.
+- 5.188.5 (sim 0.843) — cross-echo: The God of gods had told Drupada he would have one first a woman and afterward a man (strīpumāṃs te bhaviṣyati), the boon now realised through the sign-exchange.
+- 5.187.6 (sim 0.837) — cross-echo: Ambā, utterly disgusted with womanhood (strībhāve parinirviṇṇā) and resolved upon attaining manhood (puṃstvārthe kṛtaniścayā), had similarly sought a sex-change to requite Bhīṣma.
+- 5.192.69 (sim 0.821) — payoff: Bhīṣma concludes he will never slay Śikhaṇḍin in battle because slaying a woman would bring censure—the hidden truth secured by this Yakṣa curse.
+- 5.192.47 (sim 0.820) — self-resonance: Because Sthūṇa did what was never done before (apravṛttam), Kubera decrees he shall remain a woman from that day onward while Śikhaṇḍin remains a man.
 
 ### Pipeline Note
 

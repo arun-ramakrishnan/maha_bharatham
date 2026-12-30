@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 179 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.179.3 (sim 0.878) — self-resonance: Rāma answers Bhīṣma's fair-fight scruple with a cosmic chariot: the earth, medinī, is his car, the Vedas his noble steeds.
+- 5.179.11 (sim 0.868) — self-resonance: Bhīṣma advances all alone, ekam ekaḥ, against the invincible Rāma, destroyer of Kṣatriyas, blazing like the rising sun.
+- 5.179.1 (sim 0.866) — self-resonance: Smiling slightly on the field, Bhīṣma tells Rāma he has no heart to fight from his chariot while Rāma stands on the ground.
+- 5.186.31 (sim 0.863) — payoff: Later Ambā reports the duel's outcome to Gaṅgā: Rāma was defeated in battle by Bhīṣma, framing this encounter's eventual result.
+- 5.181.1 (sim 0.862) — forward: The next day, Bhīṣma recounts, an exceedingly terrible and tumultuous battle broke out again when he clashed with Rāma.
+- 5.179.15 (sim 0.850) — self-resonance: Rāma approves Bhīṣma's dismounted homage as the sacred dharma of those who do battle with their betters, though he withholds the blessing of victory.
+- 5.179.6 (sim 0.841) — self-resonance: Bhīṣma beholds Jāmadagnya standing in a matchless, glorious chariot furnished with choice weapons, wondrous beyond compare, adbhutopamadarśane.
+- 5.179.18 (sim 0.834) — self-resonance: Having bowed to Rāma, Bhīṣma swiftly remounts his chariot and once again blows his gold-adorned conch upon the field of battle.
 
 ### Pipeline Note
 

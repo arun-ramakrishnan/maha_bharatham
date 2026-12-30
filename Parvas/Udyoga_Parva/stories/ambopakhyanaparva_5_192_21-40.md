@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 192 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.192.31 (sim 0.894) — self-resonance: Delighted, the Daśārṇa lord bestows abundant wealth on Śikhaṇḍin — elephants, horses, cattle and hundreds of maidservants — then departs homeward after sharply rebuking his daughter.
+- 5.189.9 (sim 0.878) — cross-echo: The marriage at the root of this crisis: Drupada, reviewing kings by lineage, had chosen the Daśārṇa king's daughter as wife for Śikhaṇḍin.
+- 5.192.60 (sim 0.855) — payoff: Once the matter is settled, Drupada entrusts Śikhaṇḍin — that son who had formerly been a woman, putraṃ strīpūrviṇam — to Droṇa as a pupil.
+- 5.192.12 (sim 0.853) — lead-in: Drupada and his queen recalled Maheśvara's words and sent a message to the Daśārṇa lord, opening the exchange that leads to this envoy's reply.
+- 5.192.63 (sim 0.848) — payoff: The narrator closes the birth story: Drupada's child — formerly a woman, now a man, strī pumān — became Śikhaṇḍin, foremost of chariot-warriors.
+- 5.191.2 (sim 0.846) — cross-echo: Śikhaṇḍin's mother had earlier explained the root: sonless and fearing co-wives, she announced the newborn daughter Śikhaṇḍinī as a male child.
+- 5.192.24 (sim 0.843) — self-resonance: Bowed humbly in deference, Drupada tells the Daśārṇa envoy that an envoy shall deliver a surpassing reply, uttaraṃ prativacaḥ, to the king.
+- 5.192.28 (sim 0.831) — self-resonance: Filled with doubt, the Daśārṇa king dispatches noble young women of exceeding beauty to ascertain whether Śikhaṇḍin was a woman or a man.
 
 ### Pipeline Note
 

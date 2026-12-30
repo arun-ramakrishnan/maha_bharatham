@@ -106,7 +106,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 18 vv.21–25. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.18.21 (sim 0.951) — self-resonance: The frame closes with measured honor: thus comforted by Śalya, O bull of the Bharatas, the king, foremost among upholders of righteousness, honored Śalya according to due rite.
+- 5.18.25 (sim 0.882) — self-resonance: The double agency begins: taking leave of the sons of Kuntī, illustrious Śalya, lord of the Madras, departs with his entire army toward Duryodhana, O subduer of foes.
+- 5.19.1 (sim 0.873) — forward: The next canto's muster echoes the departure: heroic Yuyudhāna, Sātyaki the mahāratha of the Sātvatas, marches to Yudhiṣṭhira with a mighty fourfold army, caturaṅgeṇa balena.
+- 5.25.1 (sim 0.872) — cross-echo: The assembly frame recurs at Upaplavya: Yudhiṣṭhira declares the Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa assembled, and asks Sañjaya to speak Dhṛtarāṣṭra's message.
+- 5.23.2 (sim 0.867) — cross-echo: The envoy's reception matches the uncle's: having reached Yudhiṣṭhira son of Kuntī and first paid respectful salutation, abhivādya, the charioteer's son addressed him.
+- 5.18.22 (sim 0.862) — self-resonance: Yudhiṣṭhira turns comfort into instruction: having heard Śalya's words, the mighty-armed son of Kuntī speaks this reply to the King of Madra.
+- 5.18.23 (sim 0.847) — self-resonance: The secret stratagem is assigned: 'Without doubt you shall serve as Karṇa's charioteer, sārathyam; then you must bring about the shattering of Karṇa's spirit, tejovadhaḥ, by extolling Arjuna, arjunasaṃstavaiḥ!'
+- 5.18.9 (sim 0.829) — lead-in: Just before, the restored Indra's reign had been pictured: honoring all the thirty-three gods and the seers rich in austerity, the joyous Indra ruled over his subjects in accordance with dharma.
 
 ### Pipeline Note
 

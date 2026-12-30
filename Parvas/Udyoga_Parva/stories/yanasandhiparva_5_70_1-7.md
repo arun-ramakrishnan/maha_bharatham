@@ -126,7 +126,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 70 vv.1–7; no extract gaps (`missing_
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.70.6 (sim 0.894) — self-resonance: The Primeval Person is thousand-headed, without beginning, middle or end, boundless in glory, upholder and luminous seed (śukrasya dhātāram), unborn, eternal and supreme.
+- 5.70.4 (sim 0.852) — self-resonance: The assembled Kurus shall behold the Great-Souled slayer of foes, supremely choice and foremost of the Vṛṣṇis, speaking words of compassion (anṛśaṃsarūpām), confusing the sons.
+- 5.70.1 (sim 0.845) — self-resonance: Dhṛtarāṣṭra envies those with eyes who shall behold Vāsudeva closely, shining with a transcendent form that illuminates the quarters.
+- 5.70.5 (sim 0.844) — self-resonance: He is the ancient seer (ṛṣiṃ sanātanatamam), omniscient, an ocean of speech and vessel of ascetics—Ariṣṭanemi, fair-winged Garuḍa, Hari of creatures, abode of the universe.
+- 5.70.7 (sim 0.831) — self-resonance: He is architect of the three worlds, progenitor of gods, Asuras, Nāgas and Rākṣasas, foremost of monarchs and the wise, and younger brother of Indra.
+- 5.69.1 (sim 0.881) — lead-in: Just before, Dhṛtarāṣṭra asks Sañjaya to tell more of the lotus-eyed Puṇḍarīkākṣa, so that he may attain the Supreme.
+- 5.131.20 (sim 0.871) — forward: Later Kṛṣṇa grants Dhṛtarāṣṭra two celestial eyes so that he may behold his supreme form—answering this longing to see Vāsudeva.
+- 5.43.7 (sim 0.867) — cross-echo: Sanatsujāta earlier said the universe shines forth by the names and forms of Him—the same cosmic person praised here.
 
 ### Pipeline Note
 

@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 54 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.54.16 (sim 0.876) — self-resonance: Sañjaya's verdict is absolute: 'Stricken with fear of Bhīma and Arjuna, O lord, neither your sons, O great king, nor the kings who follow them will ever attain victory!'
+- 5.54.11 (sim 0.861) — self-resonance: The hyperbole measures the archer: before Arjuna raining down dense volleys of razor-sharp arrows, even the very oceans would dry up—how much more, then, mortal creatures born of flesh, māṃsayonayaḥ?
+- 5.54.3 (sim 0.859) — self-resonance: The temporal reckoning is turned against the king: 'This present moment, eṣa kālaḥ, will not endure for you, O great king, who have incessantly committed offense; for by you yourself were the Pārthas wronged from the very beginning.'
+- 5.54.6 (sim 0.855) — self-resonance: Sañjaya recalls the missed warning: 'Of old you looked on indifferently while the Pārthas were assailed with harsh abuses, thinking "My sons are winning the entire kingdom!"—and so you failed to see the precipice ahead!'
+- 5.54.9 (sim 0.854) — self-resonance: The debt of rescue is recalled: 'When your sons were seized by the king of the Gandharvas and sinking in a boatless sea of peril, aplave ambhasi, it was Pārtha who rescued them and brought them back to you, O best of kings!'
+- 5.54.1 (sim 0.834) — self-resonance: Sañjaya concedes the premise: 'It is indeed just as you say, O great king, O Bhārata! In war, the utter destruction of the warrior order, kṣatrasya, by Gāṇḍīva is clearly visible.'
+- 5.54.2 (sim 0.827) — self-resonance: The rebuke turns on knowledge that failed: 'Yet this one thing I cannot comprehend in a resolute man like you, O king: how you—knowing full well the true nature, tattvajñaḥ, of Savyasācin—ever fell under the sway of your son!'
+- 5.54.7 (sim 0.824) — self-resonance: The disproportion of the seizure is set out: 'Your ancestral realm, O great king, was merely the Kuru land together with Jāṅgala, kuravas te sajāṅgalāḥ; yet you took possession of the entire earth conquered by those heroes!'
 
 ### Pipeline Note
 

@@ -98,7 +98,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 161 vv.41–43; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.161.41 (sim 0.901) — self-resonance: Ulūka's ocean metaphor completes its roster: Duḥśāsana is its surging flood, Śala and Śalya its fish, Suṣeṇa and Citrāyudha its serpents and alligators, Jayadratha its reef-mountain, Purumitra its fathomless depth, Durmarṣaṇa its waters, Śakuni its cataract.
+- 5.54.11 (sim 0.881) — cross-echo: Sanjaya's earlier hyperbole matches the ocean image: before Arjuna raining down dense volleys of razor-sharp arrows, even the very oceans would dry up—how much more, then, mortal creatures born of flesh, māṃsayonayaḥ?
+- 5.124.50 (sim 0.857) — cross-echo: Bhīṣma's later warning answers the taunt's implicit boast: all of these together are incapable of fighting Dhanañjaya, for Arjuna is invincible in war even by all gods, Asuras, humans and Gandharvas—do not set your heart on war.
+- 5.162.1 (sim 0.855) — forward: The next canto shows the taunt's effect: Ulūka once more spoke unto Arjuna the very words he had been instructed to deliver, goading him like an enraged venomous serpent, āśīviṣam, with a dart of speech, vākyaśalākayā.
+- 5.48.9 (sim 0.853) — cross-echo: The Pāṇḍavas' resolve had already named the same targets: against Śaineya Sātyaki taking up arms, against Dhṛṣṭadyumna and Śikhaṇḍin, and against Indra-like Yudhiṣṭhira—whom a mere hostile thought could strip of earth and heaven.
+- 5.161.40 (sim 0.850) — lead-in: The verse just before opens the ocean catalogue: Bhīṣma as its boundless current, Droṇa as its unapproachable crocodile, Karṇa and Śalya as whirling shoals of fish, and the Kāmboja king as its submarine fire.
+- 5.52.19 (sim 0.850) — cross-echo: Sanjaya's praise amplifies what Ulūka mockingly imagines: when the diadem-decked Arjuna, standing like a relentless destroyer, ātatāyī, pours forth volleys of razor-sharp shafts, he becomes irresistible as all-devouring Death.
+- 5.161.4 (sim 0.837) — lead-in: The scene is set before Ulūka's ocean speech: then, in the midst of the radiant noble-souled Pāṇḍavas, the Sṛñjayas, the Matsyas and renowned Kṛṣṇa, Sañjaya narrates.
 
 ### Pipeline Note
 

@@ -238,7 +238,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 131 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.131.4 (sim 0.863) — self-resonance: Keśava laughs aloud and gods, sākṣāt, lightning-flash forms, burst forth from his body as Duryodhana's attempt to seize him recoils.
+- 5.131.16 (sim 0.857) — self-resonance: The cosmic body's anatomy is declared: all mountains are his bones, trees his body-hairs, night and day his blinking, Sarasvatī his tongue.
+- 5.144.1 (sim 0.844) — payoff: Kṛṣṇa later departs to the Pāṇḍavas after the unsuccessful conciliation, asiddhānunaye, when Vidura approaches Kuntī — the assembly's outcome.
+- 5.131.1 (sim 0.842) — self-resonance: After Vidura has spoken, Keśava, destroyer of enemy hosts, addresses Duryodhana in the assembly.
+- 5.131.10 (sim 0.830) — self-resonance: The Lord's arrayed weapons blazon forth: conch, discus, mace, spear, Śārṅga bow, plow, and Nandaka sword raised in the assembly.
+- 5.131.6 (sim 0.818) — self-resonance: Guardians of the worlds stand arrayed upon his arms, Agni blazes from his mouth, and Ādityas, Sādhyas, Vasus and Aśvins appear.
+- 5.131.21 (sim 0.818) — payoff: Gods, Gandharvas, Kinnaras, great serpents and seers with the world-guardians bow their heads and praise Kṛṣṇa's universal form.
+- 5.131.24 (sim 0.814) — payoff: The assembled sages ask why the Lord reveals this divine cosmic form for the sake of petty earthly kings.
 
 ### Pipeline Note
 

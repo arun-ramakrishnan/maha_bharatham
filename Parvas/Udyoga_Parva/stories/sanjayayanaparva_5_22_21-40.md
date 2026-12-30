@@ -238,7 +238,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 22 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.22.26 (sim 0.889) — self-resonance: The king of the Pāṇḍya country, like Indra in battle (samitīndrakalpaḥ), had arrived with a great force for the Pāṇḍavas.
+- 5.22.31 (sim 0.866) — self-resonance: No enemy could ever withstand those whose vanguard was the lion of the Vṛṣṇis; hearts quake hearing that the two Kṛṣṇas are united on a single chariot.
+- 5.22.36 (sim 0.863) — self-resonance: Dhṛtarāṣṭra, perceiving his wrath to be well-founded (sthāne), is terrified and urges swift dispatch to the Pāñcāla encampment.
+- 5.22.39 (sim 0.845) — self-resonance: Sañjaya is told that Kṛṣṇa is dear to the Pāṇḍavas as their own selves, wise and devoted to their affairs; he is to greet the Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa.
+- 5.22.23 (sim 0.842) — self-resonance: Heroic kings assembled, devoted to the Pāṇḍavas' cause, full of loyalty and affection, and taking refuge in the Righteous King.
+- 5.22.21 (sim 0.825) — self-resonance: All the heroic kings of the earth had assembled for the Pāṇḍavas.
+- 5.22.24 (sim 0.821) — self-resonance: Sātyaki had mastered the science of weapons from Droṇa, Arjuna, Vāsudeva, Kṛpa and Bhīṣma, and was equal to Pradyumna.
+- 5.52.12 (sim 0.851) — cross-echo: The image of the two Kṛṣṇas—Arjuna and Kṛṣṇa—united on a single chariot recurs as the decisive terror in the enemies' calculations.
 
 ### Pipeline Note
 

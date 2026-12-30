@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 139 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.139.1 (sim 0.867) — self-resonance: Duryodhana, thus addressed, sits wordless—mind disturbed, casting sidelong glances, face bent low and brows drawn together—while the elders exchange glances.
+- 5.81.31 (sim 0.864) — cross-echo: A cross-parva verse cries fie upon Pārtha's bowmanship (dhik pārthasya dhanuṣmattām) and Bhīmasena's strength while Duryodhana still lives for a single moment.
+- 5.173.1 (sim 0.859) — cross-echo: Duryodhana later asks why Bhīṣma would not slay Śikhaṇḍin even beholding him in battle with arrows drawn as an armed assailant (ātatāyinam).
+- 5.139.6 (sim 0.858) — self-resonance: Droṇa declares that through his grace Bībhatsu excels all other bowmen, having no equal as an archer anywhere in the world.
+- 5.137.6 (sim 0.856) — cross-echo: Kuntī tells Kṛṣṇa he well knows how steadfast in truth, mighty and unassailable Bībhatsu is, the ambidextrous archer (savyasācī).
+- 5.62.14 (sim 0.852) — cross-echo: Vaiśampāyana narrates that the mighty bowman left the assembly, whereupon Bhīṣma laughed aloud among the Kurus and spoke directly to Duryodhana.
+- 5.79.11 (sim 0.848) — cross-echo: A verse advises words prefaced by conciliation yet followed by dread (sāntvapūrvaṃ bhayottaram), lest foolish Suyodhana bristle in stubborn agitation.
+- 5.139.3 (sim 0.812) — self-resonance: Bhīṣma laments having to fight Pārtha, who is devoted to elders (śuśrūṣum), free from envy, reverent to Brahmins and truthful.
 
 ### Pipeline Note
 

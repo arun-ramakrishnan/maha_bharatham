@@ -87,7 +87,14 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 47 vv.41–42. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.47.41 (sim 0.931) — self-resonance: Hearing Kṛṣṇa's words, Sanjaya says great dread entered his heart as he beheld the ever-growing greed of Dhṛtarāṣṭra's son.
+- 5.47.42 (sim 0.834) — self-resonance: Sanjaya says that fool does not recognize the two heroes equal to Soma and Indra, relying instead on Bhīṣma, Droṇa and Karṇa's empty boasts.
+- 5.47.39 (sim 0.838) — lead-in: Just before, Sanjaya compares his grief to a debt swelling with mounting interest—how Kṛṣṇā cried out 'O Govinda!' while he dwelt far away.
+- 5.26.15 (sim 0.860) — cross-echo: Earlier Sañjaya called Dhṛtarāṣṭra unruly, luckless, nursing grudges, a betrayer of friends, who with eyes open cast away good counsel to please his son.
+- 5.23.3 (sim 0.858) — cross-echo: On his earlier return, Sañjaya joyfully told Ajātaśatru that by good fortune he beheld him free from illness, rich in allies and equal to great Indra.
+- 5.26.18 (sim 0.855) — cross-echo: Earlier Sañjaya named the counselors of that wealth-greedy son—Duḥśāsana, Śakuni and the charioteer's son—and pointed to his delusion.
 
 ### Pipeline Note
 

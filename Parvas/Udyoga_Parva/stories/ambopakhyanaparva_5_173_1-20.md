@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 173 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.173.1 (sim 0.861) — self-resonance: Duryodhana presses why Bhīṣma will not slay Śikhaṇḍin even as a drawn-arrow armed assailant (ātatāyinam), framing the courtroom challenge that opens the Ambopākhyāna.
+- 5.175.20 (sim 0.845) — consequence: Later in the tale Śālva casts off the daughter of the King of Kāśī like a serpent its worn-out slough—the rejection that the abduction here sets in motion.
+- 5.173.6 (sim 0.844) — self-resonance: Abiding by Satyavatī's counsel, Bhīṣma consecrates the younger Vicitravīrya according to sacred rites, establishing the guardianship that drives his quest for brides.
+- 5.174.2 (sim 0.843) — forward: In the next block Bhīṣma declares he has vanquished earth's monarchs and carried off the Kāśī daughters, valor-bride-priced (vīryaśulkāḥ), for Vicitravīrya's sake.
+- 5.173.3 (sim 0.837) — self-resonance: Bhīṣma accepts the challenge before all the earth's lords, promising the story of why he will not slay Śikhaṇḍin despite beholding him in combat.
+- 5.48.39 (sim 0.831) — forward: Sañjaya's earlier prophecy that once Bhīṣma is slain by Śikhaṇḍin the enemies will not endure already points to the exemption Duryodhana now questions.
+- 5.173.2 (sim 0.826) — self-resonance: Duryodhana cites Bhīṣma's own earlier declaration that he would slay the Pāñcālas with the Somakas, demanding the reason for his present refusal.
+- 5.192.68 (sim 0.817) — payoff: Much later Bhīṣma answers the opening question directly: knowing Śikhaṇḍin's true birth, he will not slay him even charging as an armed assailant (ātatāyinam).
 
 ### Pipeline Note
 

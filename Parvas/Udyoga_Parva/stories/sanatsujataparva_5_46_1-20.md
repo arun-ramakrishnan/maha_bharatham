@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 46 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.46.13 (sim 0.876) — self-resonance: Sanatsujāta says prāṇa swallows apāna, the moon prāṇa, the sun the moon, and the Supreme the sun; yogins behold the eternal Lord.
+- 5.46.1 (sim 0.865) — self-resonance: Sanatsujāta describes the pure primordial Splendour (śukraṃ jyotiḥ), blazing with great glory, worshiped by gods and the source from which the sun shines.
+- 5.46.18 (sim 0.859) — self-resonance: Sanatsujāta says the Puruṣa swallows the Fire, and the aim of one who knows That never perishes.
+- 5.46.12 (sim 0.859) — self-resonance: Sanatsujāta says all springs from That and no words can describe That.
+- 5.46.11 (sim 0.858) — self-resonance: Sanatsujāta says wind, fire, Soma and prāṇa arise from That.
+- 5.46.2 (sim 0.849) — self-resonance: Sanatsujāta says Brahmā arose from that pure Splendour, unheated, shining, and heating what heats.
+- 5.44.32 (sim 0.841) — cross-echo: A cross-echo says That Reality illumines all, the knower of the Self beholds all by the yoga of knowledge, and the universe is established in Him.
+- 5.43.7 (sim 0.839) — cross-echo: Sanatsujāta earlier says the universe shines by the particular forms of His names and shapes, and the Vedas declare His distinctiveness.
 
 ### Pipeline Note
 

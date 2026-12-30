@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 143 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.143.21 (sim 0.893) — self-resonance: Karṇa reads the sign: wells and water-reservoirs (udapānāḥ) bellow like bulls in the camps of Dhṛtarāṣṭra's son—a sign of defeat.
+- 5.143.15 (sim 0.868) — lead-in: The preceding verse establishes the refrain: throughout the armies of Dhṛtarāṣṭra's son, wise men pronounce such sights a sure sign of defeat (parābhavasya talliṅgam).
+- 5.52.11 (sim 0.858) — cross-echo: A cross-parva verse declares that he whose battle charioteer is Hṛṣīkeśa, matched in character and conduct (śīlavṛttasamaḥ), has certain victory as Indra does.
+- 5.143.26 (sim 0.844) — self-resonance: Terrifying black-necked, red-footed birds fly straight toward the twilight sky—another sign of defeat for Dhṛtarāṣṭra's son.
+- 5.143.31 (sim 0.843) — self-resonance: Karṇa recalls a dream in which he together with his brothers all appeared wearing white turbans (śvetoṣṇīṣāḥ) and white garments (śuklavāsasaḥ).
+- 5.143.17 (sim 0.842) — lead-in: All wild beasts pass Dhṛtarāṣṭra's son on the inauspicious left (apasavyāḥ), and disembodied voices are heard—a sign of defeat.
+- 5.143.41 (sim 0.841) — forward: The next block follows: in the armies of Dhṛtarāṣṭra's son, only three are beheld wearing white turbans (śvetoṣṇīṣāḥ).
+- 5.143.22 (sim 0.798) — self-resonance: The sky-god pours down a rain of flesh and blood (māṃsaśoṇitavarṣam), and a phantom city of the Gandharvas (gandharvanagaram) appears beside the sun.
 
 ### Pipeline Note
 

@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 112 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.115.15 (sim 0.871) — forward: Later, hearing his words, the strict-vowed Brāhmaṇa Gālava together with the bird Garuḍa accepts the maiden, saying 'We shall see each other again,' and departs with her.
+- 5.112.11 (sim 0.867) — self-resonance: Gālava begs Garuḍa to go gently, mindful of Brāhmaṇa-slaughter (brahmavadhyā): neither Sun, quarters, nor sky is visible, O bird!
+- 5.106.27 (sim 0.864) — cross-echo: Earlier Viśvāmitra's demand echoes exactly: 'Give me eight hundred steeds radiant as the moon, each dark-eared on one side (ekataḥ śyāmakarṇānām) — go, Gālava, and delay not!'
+- 5.112.1 (sim 0.863) — self-resonance: Gālava chooses the east: 'O Suparṇa, son of Vinatā, Tārkṣya — carry me eastward, where abide the two eyes of Dharma!'
+- 5.112.16 (sim 0.857) — self-resonance: Gālava confesses what weighs on him: 'I have promised (saṃśrutāni) to my preceptor eight hundred steeds, radiant as the moon and black on a single ear.'
+- 5.112.6 (sim 0.854) — self-resonance: Driven onward by the gale of Garuḍa's wings, the trees appear to follow behind them, marching forward together in a single stream.
+- 5.114.12 (sim 0.847) — forward: Later, granted leave to depart by his preceptor, Gālava asks in gratitude: 'Blessed Lord, what preceptor's fee (gurudakṣiṇām) may I offer you?'
+- 5.112.19 (sim 0.820) — self-resonance: To Gālava, who speaks thus copiously and piteously, the son of Vinatā replies with a laugh even as he flies onward — rebuking his wish to cast off life.
 
 ### Pipeline Note
 

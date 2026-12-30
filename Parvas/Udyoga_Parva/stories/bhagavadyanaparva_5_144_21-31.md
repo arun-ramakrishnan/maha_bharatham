@@ -160,7 +160,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 144 vv.21–31; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.144.31 (sim 0.897) — self-resonance: At the encounter Karṇa, proud of spirit and foremost among upholders of dharma, bows low in astonishment (utsmayan praṇataḥ) and addresses Kuntī.
+- 5.144.21 (sim 0.881) — self-resonance: Kuntī recalls weighing again and again the strength or weakness of mantras and the power of the brahmin's word, moved by womanly nature and girlish youth (strībhāvād bālabhāvāc ca).
+- 5.144.26 (sim 0.865) — self-resonance: Having formed this noble and firm resolution (kāryaniścayam uttamam), Kuntī, determined upon her necessary purpose, went forth toward the Bhāgīrathī (Gaṅgā).
+- 5.187.6 (sim 0.861) — cross-echo: Ambā, utterly disgusted with womanhood (strībhāve parinirviṇṇā) and resolved on manhood (puṃstvārthe kṛtaniścayā), vows to requite Bhīṣma and refuses dissuasion.
+- 5.146.4 (sim 0.849) — forward: Karṇa's coming reply: he cannot accept her word as duty, for carrying out her bidding (niyogakaraṇam) would be for him the gateway to the ruin of dharma (dharmadvāra).
+- 5.136.22 (sim 0.846) — cross-echo: Vidulā's praise of the right son: a chastiser of the wicked and guardian of dharma-walkers, a hero of unfailing prowess (satyaparākramam), such a Kṣatriya woman brings forth.
+- 5.144.4 (sim 0.837) — lead-in: Just prior: though encamped at Upaplavya with all that strength, Yudhiṣṭhira still longs only for righteousness (dharmam eva) out of affection for his kinsmen (jñātisauhārdāt).
+- 5.144.24 (sim 0.820) — self-resonance: Kuntī remembers testing the mantra out of sheer curiosity and childishness (ācaram), and though still a maiden (kanyā satī) thus attaining the radiant Sun-god (devam arkam).
 
 ### Pipeline Note
 

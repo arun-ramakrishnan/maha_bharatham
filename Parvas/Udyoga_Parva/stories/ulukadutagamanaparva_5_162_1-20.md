@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 162 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.163.24 (sim 0.875) — forward: In the next block Yudhiṣṭhira addresses Ulūka, bidding him go and speak his words to Suyodhana.
+- 5.163.1 (sim 0.867) — forward: In the next block Sañjaya says that on hearing the speech Arjuna glared at Kaitavya with copper-red eyes.
+- 5.162.51 (sim 0.864) — forward: Arjuna's later reply bids Ulūka tell Suyodhana that he is ungrateful, malicious, and stains his lineage.
+- 5.48.7 (sim 0.859) — cross-echo: A cross-echo shows Arjuna already battle-ready with red lotus eyes, declaring that if Dhṛtarāṣṭra's son does not relinquish the kingdom he will fight.
+- 5.162.1 (sim 0.856) — self-resonance: Sañjaya says Ulūka once more spoke Duryodhana's instructed words to Arjuna, goading him like an enraged serpent with a dart of speech.
+- 5.162.11 (sim 0.855) — self-resonance: Hearing that wicked, terrible speech, Arjuna is deeply shaken (vicukṣubhe) and wipes his brow.
+- 5.162.6 (sim 0.853) — self-resonance: Yudhiṣṭhira bids Ulūka depart swiftly and tell Suyodhana that his speech has been heard and its meaning grasped: whatever he wishes shall be.
+- 5.162.16 (sim 0.848) — self-resonance: All the Pāṇḍavas spring from their seats with eyes crimson with anger, their fine arms reddened with sandal paste and bracelets.
 
 ### Pipeline Note
 

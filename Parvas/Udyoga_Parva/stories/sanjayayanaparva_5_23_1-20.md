@@ -236,7 +236,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 23 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.23.3 (sim 0.875) — self-resonance: Sañjaya's greeting is fulsome: Gāvalgaṇa's son, joyfully, pratītaḥ, tells Ajātaśatru that by good fortune he beholds him free from illness, rich in allies, and the equal, pratimaḥ, of Great Indra.
+- 5.23.16 (sim 0.865) — self-resonance: Yudhiṣṭhira's counter-census turns ethical: does King Dhṛtarāṣṭra with his sons never overlook offenses against Brahmins, brāhmaṇātikramān, and never neglect that conduct which is the very highway to heaven?
+- 5.23.2 (sim 0.859) — self-resonance: The embassy's formal opening: having reached King Yudhiṣṭhira son of Kuntī and first paid respectful salutation, abhivādya, the charioteer's son addresses him with his message.
+- 5.23.6 (sim 0.851) — self-resonance: Yudhiṣṭhira replies in kind: welcome, Sañjaya son of Gāvalgaṇa, gladdened of heart I greet you; I report my own good health and, with my younger brothers, I am well.
+- 5.32.9 (sim 0.851) — cross-echo: The mirror embassy later returns the same question: greeting Sañjaya and welcoming Ajātaśatru in joy, Dhṛtarāṣṭra asks whether that king of the Kauravas is well with sons, counselors and younger brothers.
+- 5.23.1 (sim 0.844) — self-resonance: The journey itself is a link in the chain: having heard King Dhṛtarāṣṭra's words, Sañjaya set out for Upaplavya to see the Pāṇḍavas of boundless energy, amitatejasaḥ.
+- 5.23.4 (sim 0.833) — self-resonance: The message first deliverances health: the wise and aged King Dhṛtarāṣṭra, son of Ambikā, inquires after your well-being, anāmayam—are Bhīma, Dhanañjaya and the two sons of Mādrī well?
+- 5.57.43 (sim 0.832) — cross-echo: Dhṛtarāṣṭra's private estimate undercuts the courtesy: 'Like one deranged, unmatta iva, does this son of mine rave on! He is never capable of conquering the Righteous King Yudhiṣṭhira in battle!'
 
 ### Pipeline Note
 

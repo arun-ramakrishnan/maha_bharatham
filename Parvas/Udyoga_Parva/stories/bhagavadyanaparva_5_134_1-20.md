@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 134 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.134.11 (sim 0.890) — self-resonance: Vidulā tells Sañjaya that whether prosperity or ruin awaits her forebears and herself, knowing this he should fix his mind on war and never draw back.
+- 5.134.1 (sim 0.878) — self-resonance: Vidulā warns that if in this plight Sañjaya chooses to abandon his manhood (pauruṣam), he will swiftly walk the path trodden by the degraded.
+- 5.134.16 (sim 0.865) — self-resonance: Vidulā says that when Sañjaya beholds both her and his own wife wasted away in bitter weakness, life will then hold no worth for him.
+- 5.26.1 (sim 0.871) — cross-echo: Yudhiṣṭhira's earlier declaration that non-war is far better than war stands in pointed contrast to Vidulā's fierce command that her defeated son fix his mind upon war.
+- 5.134.6 (sim 0.855) — self-resonance: Vidulā advises forming a tight league with the disaffected and ranging the mountain fortresses, watching for the Sindhu king's hour of calamity, for he is neither ageless nor immortal.
+- 5.159.4 (sim 0.862) — cross-echo: Against Vidulā's demand for heroic exertion, Yudhiṣṭhira later laments that destiny alone is supreme and human effort (pauruṣa) futile, since war promises only annihilation.
+- 5.134.4 (sim 0.847) — self-resonance: Vidulā observes that folk in the Sindhu king's domain are displeased with him and sit idle from weakness, watching like fools for a flood of calamity to engulf him.
+- 5.134.32 (sim 0.848) — forward: Later in her speech Vidulā anticipates Sañjaya's victory: he shall rejoice again with the maidens of Sauvīra, and never sink dejected under the sway of Sindhu's maidens.
 
 ### Pipeline Note
 

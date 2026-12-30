@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 36 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.36.51 (sim 0.899) — self-resonance: By discerning wisdom one drives away fear, by austerity attains what is great, by devoted service to a preceptor attains knowledge, and by disciplined detachment attains peace.
+- 5.36.56 (sim 0.873) — self-resonance: Wholesome counsel has no savor for the divided, nor do acquisition and preservation accrue to them; for the divided there is no destination other than destruction.
+- 5.36.46 (sim 0.863) — self-resonance: Pleasure and pain, thriving and decline, gain and loss, death and life—in due turn all touch every mortal, so the steadfast man should neither exult nor grieve.
+- 5.36.44 (sim 0.860) — self-resonance: What is unattainable cannot be won by grief: the body is consumed by anguish while enemies rejoice—therefore never yield the mind to grief.
+- 5.36.43 (sim 0.848) — self-resonance: Through brooding sorrow beauty perishes, through brooding sorrow strength and wisdom perish, and through brooding sorrow a man falls prey to disease.
+- 5.36.47 (sim 0.838) — self-resonance: The six senses are restless: toward whichever object one surges, through that breach a man's wisdom leaks away like water from a perforated jar.
+- 5.36.41 (sim 0.831) — self-resonance: Those ingrates who, having been honored and fulfilled, do not stand by their friends—not even flesh-eating beasts will feed upon them after death.
+- 5.36.45 (sim 0.828) — self-resonance: Again and again a man dies and is born, wanes and waxes, begs and is begged of, grieves and is grieved for—the round of mortal existence Vidura sets before Dhṛtarāṣṭra.
 
 ### Pipeline Note
 

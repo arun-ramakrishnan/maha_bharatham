@@ -242,7 +242,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 127 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.127.1 (sim 0.880) — self-resonance: Having heard those unwelcome words in the assembly of the Kurus, Duryodhana speaks in reply to the mighty-armed, illustrious Vāsudeva.
+- 5.22.38 (sim 0.868) — cross-echo: Earlier Dhṛtarāṣṭra had told Sañjaya to say he desires peace with the Pāṇḍavas, and that Yudhiṣṭhira would never fail Vāsudeva's word — contrasting Duryodhana's reply.
+- 5.48.2 (sim 0.866) — cross-echo: Sañjaya had earlier urged that Duryodhana listen to Arjuna's words spoken with Yudhiṣṭhira's approval in Keśava's hearing — counsel again refused here.
+- 5.127.11 (sim 0.858) — self-resonance: Duryodhana demands to know what offense, kasmin vā punar āgasi, justifies the Pāṇḍavas with the Sṛñjayas seeking to slaughter the sons of Dhṛtarāṣṭra.
+- 5.130.3 (sim 0.856) — forward: Duḥśāsana next warns Duryodhana and Karṇa that if they will not make peace with the Pāṇḍavas willingly, the Pāṇḍavas will surely bind and hand them over.
+- 5.125.9 (sim 0.856) — lead-in: Just before, Droṇa had spoken to Duryodhana, who had fallen under wrath's sway and was sighing heavily again and again, niḥśvasantaṃ punaḥ punaḥ.
+- 5.127.4 (sim 0.848) — self-resonance: Duryodhana complains that Vidura, the King, Droṇa and Bhīṣma all censure him alone, and never a single Pāṇḍava.
+- 5.127.2 (sim 0.842) — self-resonance: He tells Keśava he should speak only after careful reflection, prasamīkṣya, yet singles out Duryodhana alone with harsh reproach, vibhāṣya parigarhase.
 
 ### Pipeline Note
 

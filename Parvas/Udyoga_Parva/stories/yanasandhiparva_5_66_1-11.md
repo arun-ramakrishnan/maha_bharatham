@@ -167,7 +167,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 66 vv.1–11. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.66.5 (sim 0.864) — self-resonance: Dhṛtarāṣṭra's private query continues: 'You know the true core, sāravit, of both armies, seeing all things; skilled in dharma and artha, you understand decisive truth—questioned by me, O Sañjaya, tell me all which warriors among the combined forces are the foremost!'
+- 5.48.1 (sim 0.860) — cross-echo: Sañjaya's earlier royal commission repeats the pattern of a king questioning his charioteer: 'I ask you, O Sañjaya, here in the midst of the kings: what words did the undaunted, high-souled Dhanañjaya speak, that leader of battles yudhāṃ praṇetā?'
+- 5.48.96 (sim 0.858) — cross-echo: Sañjaya's earlier verdict previews his answer: as clear as direct perception, pratyakṣam, fighting the sons of Dhṛtarāṣṭra are no more; only apart from war can the Kurus survive, with no remnant left in battle.
+- 5.57.26 (sim 0.855) — cross-echo: Dhṛtarāṣṭra's private fear already spoke through the same refrain: 'All my foolish sons, those wicked gamblers, durdyūtadevinaḥ, are already as good as dead, na santi, since their battle in the vanguard is with mighty Bhīma!'
+- 5.90.61 (sim 0.853) — cross-echo: Vidura's truth-pledge underscores the secrecy of this private hearing: 'Never once did I make any distinction between the sons of Dhṛtarāṣṭra and the Pāṇḍavas! By that truth, O Kṛṣṇa, may I behold you—together with the Pāṇḍavas—even before your eyes...'
+- 5.66.4 (sim 0.849) — self-resonance: The question is framed as a balance sheet: tell us all that is strong and weak, sāraphalgu, in our own army, knowing the Pāṇḍavas thoroughly—what is superior among us and what inferior among them?
+- 5.66.10 (sim 0.848) — self-resonance: Vyāsa authorizes full disclosure: 'To Dhṛtarāṣṭra as he questions you, O Sañjaya, declare everything to the full extent that he asks, anuyuṅkte! Tell him all that you know in exact truth, yāthātathyam, concerning Vāsudeva.'
+- 5.66.6 (sim 0.839) — self-resonance: Sañjaya demands witnesses for candor: 'I would never tell you anything in private, rahite, O King, for resentment and fault-finding, asūyā, would surely enter your heart! Summon your father of great vows Vyāsa and Queen Gāndhārī.'
 
 ### Pipeline Note
 

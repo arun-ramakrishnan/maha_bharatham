@@ -225,7 +225,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 138 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.138.14 (sim 0.868) — self-resonance: In the elders' scripted peace, as Duryodhana bows in homage, Yudhiṣṭhira, Kuntī's eldest son, is to receive him warmly with both hands out of brotherly love.
+- 5.138.16 (sim 0.863) — self-resonance: Then Pārtha—conch-necked, thick-haired Guḍākeśa, lotus-eyed Dhanañjaya, son of Kuntī—is to bow in salutation to Duryodhana.
+- 5.138.1 (sim 0.844) — self-resonance: Vaiśampāyana frames the speech: having heard Kuntī's words, the mighty chariot-warriors Bhīṣma and Droṇa address Duryodhana, who defied all counsel (śāsanātigam).
+- 5.66.1 (sim 0.875) — cross-echo: Earlier, when Duryodhana similarly refused to welcome Kṛṣṇa's words, all in the assembly grew silent and the bulls among men rose to depart.
+- 5.127.1 (sim 0.874) — cross-echo: After hearing unwelcome words in the Kuru assembly, Duryodhana again answered Kṛṣṇa in anger, matching his present posture as one who defies all counsel.
+- 5.78.1 (sim 0.867) — cross-echo: Earlier Kṛṣṇa had promised Arjuna to strive for freedom from harm (nirāmayam) for both the Pāṇḍavas and the Kurus, the goal of the elders' planned reconciliation.
+- 5.57.60 (sim 0.864) — cross-echo: Earlier the sūta's message likewise urged that Yudhiṣṭhira be approached in friendliness, that the kingdom be restored, and the Righteous King entreated—the same peace the elders now script.
 
 ### Pipeline Note
 

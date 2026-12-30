@@ -104,7 +104,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 127 vv.21–25; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.127.23 (sim 0.892) — self-resonance: Duryodhana asks Kṛṣṇa whether, while King Dhṛtarāṣṭra still lives (dhriyate), they or the Pāṇḍavas should lay down weapons (nyastaśastrāḥ) and live as mere dependents (upajīvāma).
+- 5.90.61 (sim 0.887) — cross-echo: Gāndhārī had sworn she never made any distinction (na me viśeṣo jātv āsīt) between the sons of Dhṛtarāṣṭra and the Pāṇḍavas—the fairness Duryodhana's refusal inverts.
+- 5.127.22 (sim 0.882) — self-resonance: Of the share of the kingdom (rājyāṃśaḥ) formerly granted by his father, Duryodhana swears never again shall the Pāṇḍavas obtain it while he lives (mayi jīvati).
+- 5.127.25 (sim 0.875) — self-resonance: Duryodhana vows that not even as much earth as one can pierce with the tip of a sharp needle (tīkṣṇayā sūcyā viddhyed agreṇa) shall be surrendered while he lives.
+- 5.82.2 (sim 0.870) — cross-echo: Earlier appeal to Keśava: he is fully able to secure freedom from harm (anāmayam) and lasting peace (praśamam) for both Dhṛtarāṣṭra's sons and the Pāṇḍavas.
+- 5.88.12 (sim 0.863) — cross-echo: Duryodhana had told Bhīṣma he cannot bear to share this undivided royal fortune (śriyaṃ niṣkevalām) with the Pāṇḍavas so long as he lives—the same refusal repeated here.
+- 5.127.21 (sim 0.854) — self-resonance: Duryodhana declares that paying heed to no one else, a warrior should conduct himself thus as long as he lives—this is the Kṣatriya code, ever his conviction.
+- 5.58.18 (sim 0.853) — cross-echo: Earlier the same needle-tip measure appears: not even as much earth as one could pierce with a sharp needle's tip (sūcyās tīkṣṇāyā vidhyed agreṇa) shall ever be surrendered.
 
 ### Pipeline Note
 

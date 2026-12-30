@@ -124,7 +124,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 1 vv.21–26; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.1.24 (sim 0.874) — self-resonance: Kṛṣṇa's decisive objection: Duryodhana's own mind is not yet accurately known—what he intends to do—and while the other side's intention remains unknown, how can counsel, mantrasya, reach its conclusion?
+- 5.1.14 (sim 0.856) — lead-in: Just before, Kṛṣṇa had set the counsel's aim: deliberate now upon what is beneficial both for King Yudhiṣṭhira and for Duryodhana—what is righteous, dharmyam, fitting, yuktam, and conducive to fame.
+- 5.1.17 (sim 0.855) — lead-in: The opening argument had stressed restraint: the Pārthas were never vanquished in battle by Dhṛtarāṣṭra's sons through their own martial prowess, svatejasā; and even so the king with his friends still desires only their welfare.
+- 5.1.21 (sim 0.851) — self-resonance: The legal core of Kṛṣṇa's speech: ever devoted to truth, these princes have duly honored the compact, tam pālayitvā samayam; if the sons of Dhṛtarāṣṭra treat them otherwise, they will unite and slay them.
+- 5.1.16 (sim 0.850) — lead-in: Kṛṣṇa grounds the compact in history: all kings know how their ancestral kingdom, pitryaṃ rājyam, was wrested away by the sons of Dhṛtarāṣṭra through treacherous dealings, mithyopacāreṇa, and what unbearable hardships the prince endured.
+- 5.22.7 (sim 0.850) — cross-echo: Dhṛtarāṣṭra's later confession confirms Kṛṣṇa's diagnosis: my son Duryodhana, whose mind is clouded by passion, rāgabuddhiḥ, has fallen into Death's grip—for these two provoke the fiery wrath of those great-souled princes.
+- 5.1.26 (sim 0.833) — self-resonance: The speech's measured style draws its verdict: having heard these words of Janārdana imbued with righteousness and practical wisdom, dharmārthayuktam, gentle and impartial, samam, his elder brother Balarāma deeply honored him.
+- 5.1.23 (sim 0.831) — self-resonance: The arithmetic objection is dismissed: do not suppose the princes incapable of conquering them merely because of their smaller numbers, alpatayā; uniting all together with their allies, they will surely strive for the Kauravas' destruction.
 
 ### Pipeline Note
 

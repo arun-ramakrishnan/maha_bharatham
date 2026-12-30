@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 192 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.192.40 (sim 0.883) — forward: Later the Yakṣas state that Drupada's daughter Śikhaṇḍinī was born, and that Sthūṇa for some reason bestowed his male sign (puruṣalakṣaṇam) upon her.
+- 5.192.1 (sim 0.877) — self-resonance: Having heard Śikhaṇḍinī's words, that Yakṣa — overpowered by destiny (daivenopanipīḍita) — reflects in his mind (cintya) and speaks.
+- 5.192.11 (sim 0.873) — self-resonance: Śikhaṇḍin recounts to Drupada everything as it transpired, and in private to his mother too, telling of the Yakṣa's grace; Drupada is filled with supreme joy.
+- 5.172.20 (sim 0.861) — cross-echo: Earlier Bhīṣma has said Śikhaṇḍin was formerly a woman — born a maiden, become a man — and therefore he will not fight him; the very fact just obtained.
+- 5.151.29 (sim 0.858) — forward: Earlier Bhīma declares that Śikhaṇḍin, son of Drupada, was born specifically for Bhīṣma's slaughter — the purpose this gender swap serves.
+- 5.192.8 (sim 0.853) — self-resonance: Having spoken thus, the two seal a solemn compact (samayam), pledging not to wrong one another (anyonyasyānabhidrohe), and effect the exchange of forms.
+- 5.192.6 (sim 0.850) — self-resonance: Śikhaṇḍinī promises to restore Sthūṇa's male form (pulliṅgam) and asks the night-ranger (niśācara) to bear her womanhood for a short interval.
+- 5.192.2 (sim 0.847) — self-resonance: The Yakṣa acknowledges fate working for his own sorrow and agrees to fulfil her wish, yet states his condition (samayam) — a timed loan of manhood.
 
 ### Pipeline Note
 

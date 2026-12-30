@@ -77,7 +77,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 45 vv.21–21. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.45.21 (sim 0.912) — self-resonance: Sanatsujāta's closing declaration: 'Abiding right here, O Kṣatriya, one beholds and enters Brahman in due order through the Vedas, kramayogena—this I declare to you out of discerning wisdom.'
+- 5.43.64 (sim 0.903) — cross-echo: The immediately preceding verse stated the same present-tense seeing: even standing firmly in righteousness and the other virtues, one beholds Brahman in due order through the Vedas—declared out of discerning wisdom.
+- 5.6.2 (sim 0.851) — cross-echo: Vidura's earlier teaching on superiority echoes the Vedic sequence: among the twice-born the Veda-knowing are superior, among the learned those of settled conviction, and among those the doers of austerity.
+- 5.43.51 (sim 0.850) — cross-echo: The preceding canto had warned against stopping at hymn-knowledge: though the hymns were chanted of old by Atharvan and the sages, even those who studied the Vedas do not know the reality of Him.
+- 5.30.7 (sim 0.849) — cross-echo: Yudhiṣṭhira's earlier message to Sañjaya commends the same custodians: wait upon worthy Brahmins—pure in spiritual vigor, disciplined in Vedic conduct, of noble families, accomplished in every dharma.
+- 5.140.6 (sim 0.847) — cross-echo: Kṛṣṇa's commendation of Karṇa uses the same Vedic frame: you have waited upon Brahmins who mastered the Vedas and, with self-discipline and without malice, inquired of them the ultimate truth, tattvārtham.
+- 5.43.55 (sim 0.846) — cross-echo: The preceding verse's paradox sharpens this Vedic seeing: he who knows the Vedas knows the Object of Knowledge too, yet neither knowers of the Veda nor the Vedas themselves grasp Him.
+- 5.178.21 (sim 0.845) — cross-echo: The Bhārgava narrative ends with a Vedic cortege: Rāma, accompanied by those Vedic sages and the maiden, arrives at Kurukṣetra—the same Kurukṣetra where this teaching is being heard.
 
 ### Pipeline Note
 

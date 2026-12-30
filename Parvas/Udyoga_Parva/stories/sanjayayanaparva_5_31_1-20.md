@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 31 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.31.1 (sim 0.864) — self-resonance: Yudhiṣṭhira's message opens under dispensation: whether righteous or wicked, young or aged, weak or mighty, O Sañjaya, the Ordainer brings all alike under His sway.
+- 5.31.11 (sim 0.863) — self-resonance: The message turns to Vidura: 'Speak for peace and non-war, ayuddha, O gentle one, as a well-wisher of Yudhiṣṭhira—for what greater happiness could there be in the world?'
+- 5.48.1 (sim 0.862) — cross-echo: Dhṛtarāṣṭra's parallel inquiry frames the same anxiety: ask Sañjaya in the midst of the kings what words the undaunted, high-souled Dhanañjaya his son spoke—that leader of battles, yudhāṃ praṇetā.
+- 5.164.1 (sim 0.862) — forward: Later, hearing Ulūka's taunting words, Kuntī's son Yudhiṣṭhira marches out his army with Dhṛṣṭadyumna at its head—the war-policy framed here by Yudhiṣṭhira's own message.
+- 5.26.1 (sim 0.860) — cross-echo: Yudhiṣṭhira's earlier protest matches this appeal: 'What word of mine desirous of war, yuddhaiṣiṇīm, do you hear, O Sañjaya, that you fear war from us? Non-war is far better than war.'
+- 5.33.17 (sim 0.858) — cross-echo: Vidura's testimony before Dhṛtarāṣṭra gives the same estimate of the sender: Yudhiṣṭhira, endowed with all auspicious marks, is fit to rule the three worlds—yet he who should be cherished has been banished.
+- 5.32.7 (sim 0.856) — cross-echo: Sañjaya's return message echoes the ritual frame of this commission: having gone to the Pāṇḍavas, high-minded Yudhiṣṭhira salutes Dhṛtarāṣṭra and inquires after his welfare.
+- 5.25.1 (sim 0.856) — cross-echo: The hearing at Upaplavya is reconvened in Yudhiṣṭhira's reply: the Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa are assembled to hear whatever message Dhṛtarāṣṭra sent.
 
 ### Pipeline Note
 

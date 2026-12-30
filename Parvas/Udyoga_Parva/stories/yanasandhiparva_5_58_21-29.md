@@ -154,7 +154,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 58 vv.21–29. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.151.5 (sim 0.871) — cross-echo: Sañjaya's earlier roster matches the battle-front leaders: Sātyaki, Cekitāna and mighty Bhīmasena are all army leaders, senāpraṇetāraḥ, heroes ready to lay down their very lives, tanutyajaḥ.
+- 5.58.27 (sim 0.871) — self-resonance: The warning turns bitter irony: 'A terrible calamity is coming upon you if you do not make peace, na cec chāmyatha, with the Pāṇḍavas: struck down by Bhīmasena's mace, you shall enter "peace", śamam, indeed!'
+- 5.48.18 (sim 0.859) — cross-echo: Sanjaya's earlier prophecy uses the same elephant image: 'When he beholds elephants resembling mountain peaks felled by Bhīmasena, their temples shattered, spewing blood like overturned pitchers, kumbhair ivāsṛg vamataḥ—then Dhṛtarāṣṭra's son will rue the war!'
+- 5.23.26 (sim 0.859) — cross-echo: The memory of past humiliation frames the threat: that humiliation at Dvaitavana during the ill-advised cattle-inspection, ghoṣayātrā, when Bhīmasena and Jaya rescued those fools who had fallen—that still feeds the reckoning.
+- 5.130.25 (sim 0.858) — cross-echo: Vidura's larger estimate of Kṛṣṇa's power echoes Sañjaya's warning: if Janārdana merely wished it, he could dispatch every one of them fighting straight to Yama's abode, even as an enraged lion dispatches elephants, siṃho nāgān iva kruddhaḥ.
+- 5.58.21 (sim 0.841) — self-resonance: The rout is already seen in the present: 'Already the Bhārata army, bhāratī senā, appears to me driven backward, pratīpam, by long-armed Yuyudhāna, scattered, seized and roughly handled like a terrified woman, sīmantinī!'
+- 5.58.24 (sim 0.830) — self-resonance: The future vision turns to war-elephants: 'When you behold them struck down by Bhīma—their tusks shattered, huge as mountains, their frontal globes split open and streaming with blood—'
+- 5.58.25 (sim 0.829) — self-resonance: The memory is planted for the sight: 'Beholding them upon the battlefield like crumbling mountain peaks, terrified of Bhīma's touch, you shall remember these words of mine!'
 
 ### Pipeline Note
 

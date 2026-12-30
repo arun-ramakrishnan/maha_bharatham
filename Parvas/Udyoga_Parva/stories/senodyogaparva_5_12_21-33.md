@@ -175,7 +175,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 12 vv.21–33. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.12.26 (sim 0.879) — self-resonance: A verse says Time brings many obstacles, O gods—Time itself carries time away—and Nahuṣa, swollen with pride, grew mighty through his boon.
+- 5.13.21 (sim 0.871) — cross-echo: A cross-echo describes beholding Nahuṣa, unshakeable destroyer of foes, whose fiery energy made all beings irresistible by reason of his boon.
+- 5.12.31 (sim 0.862) — self-resonance: A verse says the wicked Nahuṣa, swiftly consumed by lust for the goddess, will meet ruin, so Śakra will regain sovereignty.
+- 5.16.27 (sim 0.860) — cross-echo: A cross-echo has the gods ask Nahuṣa to become king and protector of the universe; he declares himself not strong enough and asks to be nourished with tapas.
+- 5.12.13 (sim 0.849) — lead-in: Earlier Śalya's narration says Nahuṣa became superior even to Indra, and the gods let the goddess choose him.
+- 5.12.25 (sim 0.828) — self-resonance: Bṛhaspati advises that the goddess ask Nahuṣa for a brief interval (kālāntaram) beneficial to her and to us.
+- 5.12.24 (sim 0.820) — self-resonance: Śalya's narration says the gods and Gandharvas asked preceptor Bṛhaspati what wise policy (sunītam) should be adopted.
+- 5.12.22 (sim 0.803) — self-resonance: A speaker vows that knowing this he will never surrender Śacī Indrāṇī, the beloved queen of Śakra.
 
 ### Pipeline Note
 

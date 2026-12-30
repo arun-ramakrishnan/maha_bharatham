@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 163 vv.41–57; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.163.41 (sim 0.866) — self-resonance: Aged Virāṭa and Drupada tell Ulūka their resolve is ever to seek the service of a righteous man (dāsabhāvaṃ niyaccheva sādhoḥ), whether they be slaves or free.
+- 5.161.5 (sim 0.857) — lead-in: Earlier in the same embassy Ulūka delivered his speech in the presence of Drupada, his sons, Virāṭa, and all assembled lords.
+- 5.163.48 (sim 0.855) — self-resonance: Yudhiṣṭhira speaks a noble word prompted by compassion (kāruṇyārtham): he could never desire the slaughter of kinsmen.
+- 5.163.45 (sim 0.852) — self-resonance: A Pāṇḍava warrior's message vows to slay Bhīṣma before the watching eyes of all bowmen, after which Dhṛṣṭadyumna addresses Ulūka.
+- 5.160.5 (sim 0.852) — cross-echo: Duryodhana deliberated with Subala's son and summoned Ulūka privately (upahvare) to send this very embassy.
+- 5.163.24 (sim 0.846) — lead-in: Yudhiṣṭhira had opened his reply by bidding Ulūka go and speak his words to Suyodhana.
+- 5.163.46 (sim 0.841) — self-resonance: Another warrior's message to Suyodhana vows to slay Droṇa together with his hosts and kinsmen.
+- 5.163.56 (sim 0.841) — self-resonance: Messengers dispatched by Karṇa speed forth in chariots, on swift she-camels (uṣṭravāmībhiḥ), and on thoroughbred steeds.
 
 ### Pipeline Note
 

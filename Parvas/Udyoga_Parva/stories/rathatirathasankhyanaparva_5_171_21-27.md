@@ -118,7 +118,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 171 vv.21–27; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.171.21 (sim 0.905) — self-resonance: Bhīṣma says Senābindu will surely fight with great prowess against the Kaurava troops, just as Bhīṣma, Droṇa and Kṛpa are esteemed.
+- 5.22.23 (sim 0.877) — cross-echo: A cross-echo describes the great-souled Pāṇḍya king, like Indra in battle (samitīndrakalpaḥ), who came to the Pāṇḍavas' cause accompanied by multitudes of heroic fighters.
+- 5.171.22 (sim 0.872) — self-resonance: Bhīṣma says that battle-famed foremost chariot-warrior must be esteemed even as he, Droṇa and Kṛpa are, and describes the Kāśī king as supremely swift with weapons.
+- 5.171.26 (sim 0.870) — self-resonance: Bhīṣma judges the Pāṇḍya king of mighty vigor (pāṇḍyarājo mahāvīryaḥ), mainstay of the Pāṇḍavas, stalwart-bowed great archer, to be a mahāratha of the Pāṇḍavas.
+- 5.171.18 (sim 0.868) — lead-in: Bhīṣma says Cekitāna and Satyadhṛti are two mahārathas of the Pāṇḍavas, the former an ornament of the battlefield (saṅgrāmaśobhī) devoted to the diadem-decked Arjuna.
+- 5.171.23 (sim 0.867) — self-resonance: Bhīṣma judges the Kāśī king a single-fold ratha, conqueror of enemy citadels, while the next hero is reckoned an eightfold ratha (aṣṭaguṇo rathaḥ).
+- 5.171.8 (sim 0.860) — lead-in: Bhīṣma says Dhṛṣṭaketu, heroic son of Śiśupāla and king of the Cedis, a kinsman (sambandhī) of the Pāṇḍavas and great archer, is a mahāratha.
+- 5.151.10 (sim 0.857) — cross-echo: A cross-echo says Virāṭa, king of the Matsyas, mighty and accomplished in weapons, will withstand Bhīṣma and those other great chariot-warriors in battle.
 
 ### Pipeline Note
 

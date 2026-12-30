@@ -79,7 +79,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 68 vv.21–21; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.68.21 (sim 0.883) — self-resonance: Sañjaya's closing summary: Keśava is unattainable by men whose senses remain unconquered; through mastery of sacred scripture, āgamādhigamāt, and through yoga, the sovereign Lord, vaśī, graciously reveals himself within reality itself.
+- 5.68.17 (sim 0.866) — lead-in: Just before, the negative condition was stated: one whose self is undisciplined, akṛtātmā, can never know the ever-perfected Janārdana, and there is no active means, kriyopāyaḥ, of attaining the Self apart from knowledge.
+- 5.68.2 (sim 0.859) — lead-in: Sañjaya had opened his instruction with the same diagnosis: 'Listen, O King—you do not possess spiritual knowledge, vidyā, whereas my knowledge never wanes; bereft of knowledge and shattered by darkness, tamodhvastaḥ, a man cannot recognize Keśava.'
+- 5.68.19 (sim 0.849) — lead-in: The practical imperative accompanying the teaching: 'Strive vigilantly and without sloth, atandritaḥ, in the restraint of the senses, O King! Let not your intellect slip away, mā cyuvatu, and rein it in from every quarter, niyacchaināṃ yatas tataḥ!'
+- 5.22.10 (sim 0.848) — cross-echo: Sañjaya's earlier estimate of the two lords behind the war echoes the verse's claim of Keśava's supremacy: ambidextrous Arjuna, wielder of Gāṇḍīva, could all alone rout the entire earth, and likewise Jiṣṇu, unassailable, is great-souled Keśava.
+- 5.79.15 (sim 0.844) — cross-echo: The Pāṇḍavas' earlier confidence in Kṛṣṇa's mission matches Sañjaya's praise of his power: 'By your very going, O mighty-armed one, you will undoubtedly accomplish the entire cherished aim, iṣṭam artham, of the Righteous King.'
+- 5.88.3 (sim 0.844) — cross-echo: The court's debate over inviting Kṛṣṇa shows the same reverent awe: both place and time are unsuited for it, not because Keśava is unworthy of it—for Adhokṣaja will think, 'He worships me out of fear!'
+- 5.132.6 (sim 0.844) — cross-echo: Vidura's rebuke to Dhṛtarāṣṭra matches the verse's demand for disciplined understanding: 'Like a dull-witted, undiscerning Vedic reciter, śrotriyasyeva mandakasyāvipaścitaḥ, your intellect—blunted by rote recitation, anuvākahatā—looks solely upon a single, narrow dharma.'
 
 ### Pipeline Note
 

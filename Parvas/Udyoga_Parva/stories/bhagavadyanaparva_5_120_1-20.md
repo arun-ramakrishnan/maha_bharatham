@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 120 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.186.19 (sim 0.873) — cross-echo: Ambā similarly entered a cluster of hermitages along the Yamunā and practiced superhuman austerity (tapas tepe'timānuṣam), making Mādhavī's forest penance a recurring pattern.
+- 5.120.5 (sim 0.869) — self-resonance: As suitors are pointed out to her one by one, Mādhavī passes beyond them all (varān utkramya sarvāṃs tān) and chooses the forest itself as bridegroom (varaṃ vṛtavatī vanam).
+- 5.120.16 (sim 0.859) — self-resonance: His discernment deluded (mūḍhavijñānaḥ) and mind seized by arrogant pride (vismayāviṣṭacetanaḥ), Yayāti looks with contempt upon all men, gods and hosts of ṛṣis.
+- 5.122.1 (sim 0.851) — forward: Later, the instant he is recognized by those righteous men, King Yayāti rises upward without touching the earth, restored to his celestial form (divyasaṃsthā?).
+- 5.120.1 (sim 0.850) — self-resonance: Wishing once more to hold a svayaṃvara for Mādhavī, King Yayāti repairs to a hermitage at the confluence of the Gaṅgā and Yamunā.
+- 5.123.19 (sim 0.848) — forward: Later the moral is drawn: Yayāti of old incurred ruin through arrogance (abhimānena), and Gālava through excessive obstinacy (nirbadhnatā'timātram).
+- 5.120.2 (sim 0.846) — self-resonance: Having seated Mādhavī, wedding garland in hand, upon a chariot, her brothers Pūru and Yadu drive about the hermitage seeking suitors for their sister.
+- 5.120.6 (sim 0.834) — self-resonance: Descending from the chariot and bowing respectfully to her kinsmen, the daughter of Yayāti enters the sacred forest and practices austere penance (tapas tepe).
 
 ### Pipeline Note
 

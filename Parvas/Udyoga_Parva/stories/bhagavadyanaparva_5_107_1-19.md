@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 107 vv.1–19; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.107.16 (sim 0.867) — self-resonance: When Gālava has spoken thus, his friend Garuḍa, son of Vinatā, manifests himself and addresses him joyfully, desiring his welfare (priyakāmyayā).
+- 5.112.4 (sim 0.867) — forward: Later the son of Vinatā tells the Brāhmaṇa ‘Mount upon me!’ and Gālava mounts upon Garuḍa's back, beginning the quest for the guru's fee.
+- 5.107.6 (sim 0.865) — self-resonance: Gālava laments that for one destitute of wealth, unfulfilled in aim, forsaken by rewards and burdened with debt, no happiness can come through inaction (anīhayā).
+- 5.112.19 (sim 0.858) — forward: Later, as Gālava speaks copiously and piteously, the son of Vinatā replies with a laugh even as he flies onward—Garuḍa's reassuring manner continuing.
+- 5.107.1 (sim 0.851) — self-resonance: Addressed by the wise Viśvāmitra, Gālava neither sits, nor lies down to sleep, nor takes any food—his grief-stricken paralysis at the guru's demand.
+- 5.36.42 (sim 0.848) — cross-echo: Vidura had advised that one should make requests of one's friends (arthayed eva mitrāṇi), for without asking one never learns their worth or hollowness—exactly what Gālava now does with Garuḍa.
+- 5.119.3 (sim 0.845) — forward: Later Suparṇa tells Gālava to make no further effort, because that remaining quarter of the required steeds can never be obtained by him.
+- 5.107.11 (sim 0.836) — self-resonance: Gālava reflects that a wicked man without wealth does not truly live and, destroying the good done to him (nāśayan kṛtam), surely meets his ruin.
 
 ### Pipeline Note
 

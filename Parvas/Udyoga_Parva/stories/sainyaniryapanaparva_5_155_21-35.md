@@ -182,7 +182,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 155 vv.21–35; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.155.31 (sim 0.873) — self-resonance: Summoning in due ritual order the foremost kings as leaders of eleven akṣauhiṇīs, Duryodhana consecrated them.
+- 5.155.23 (sim 0.849) — self-resonance: Alternatively: a chariot with fifty elephants, an elephant with a hundred horses, a horse with seven foot-soldiers skilled in closing broken ranks.
+- 5.155.22 (sim 0.843) — self-resonance: Another count: a chariot with ten elephants, an elephant with ten horses, a horse with ten foot-guards (pādarakṣāḥ).
+- 5.155.24 (sim 0.834) — self-resonance: Five hundred elephants and as many chariots make a senā; ten senās a pṛtanā; ten pṛtanās a vāhinī.
+- 5.155.28 (sim 0.826) — self-resonance: Fifty-five foot-soldiers form a patti or senāmukha, and three such units make a gulma.
+- 5.155.27 (sim 0.826) — self-resonance: The Pāṇḍava host is reckoned at seven akṣauhiṇīs and the Kaurava host at eleven.
+- 5.155.21 (sim 0.809) — self-resonance: Foot-soldiers of varied appearance and markings, armed with various weapons and adorned with gold garlands, are arrayed for the host.
+- 5.155.26 (sim 0.808) — self-resonance: The Kaurava king shrewdly arrayed his eleven divisions over against the seven of the Pāṇḍavas.
 
 ### Pipeline Note
 

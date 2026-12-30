@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 140 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.140.6 (sim 0.887) — self-resonance: Vāsudeva tells Rādheya he has waited upon Brahmins who mastered the Vedas and, with self-discipline and without malice, inquired of them the ultimate truth, tattvārtham.
+- 5.140.16 (sim 0.870) — self-resonance: Kṛṣṇa scripts the coronation: let Dhaumya pour oblations into the sacred fire, and let twice-born masters of all four Vedas consecrate Karṇa today.
+- 5.140.1 (sim 0.856) — self-resonance: Janamejaya frames the scene: surrounded by princes and attendants, Madhusūdana departed after taking Karṇa up into his chariot.
+- 5.78.1 (sim 0.855) — cross-echo: Kṛṣṇa's earlier pledge to secure freedom from harm, nirāmayam, for both the Pāṇḍavas and the Kurus underlies this peace-seeking chariot-seat offer to Karṇa.
+- 5.6.2 (sim 0.850) — cross-echo: The epic's hierarchy of knowledge echoes Kṛṣṇa's opening: among the twice-born the Veda-learned are superior, and among the learned those of settled conviction.
+- 5.145.2 (sim 0.845) — forward: Kuntī later confirms the claim to Karṇa himself: 'You are Kaunteya, not Rādheya; Adhiratha is not your father, nor were you born in the sūta lineage.'
+- 5.140.11 (sim 0.845) — self-resonance: Kṛṣṇa promises that coming with him from here, the Pāṇḍavas will recognize Karṇa as the son of Kuntī born before Yudhiṣṭhira, pūrvajātaṃ yudhiṣṭhirāt.
+- 5.140.7 (sim 0.845) — self-resonance: Kṛṣṇa reminds Karṇa that he knows the eternal pronouncements of the Vedas and is thoroughly versed in the subtle treatises of dharma, dharmaśāstreṣu sūkṣmeṣu.
 
 ### Pipeline Note
 

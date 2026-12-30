@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 34 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.34.1 (sim 0.880) — self-resonance: Dhṛtarāṣṭra opens his confession: tell me, O descendant of Kuru, of the course I must pursue now, awake and burning, though skilled in dharma and artha with a pure heart.
+- 5.34.11 (sim 0.872) — self-resonance: The king states his creed: he who constantly inspects his measures, devoted to knowledge of dharma and artha, and directed toward dharma, attains sovereignty.
+- 5.34.2 (sim 0.862) — self-resonance: Therefore Dhṛtarāṣṭra begs Vidura to instruct Ajātaśatru directly, declaring to him the wholesome supreme good, hitam anuttamam, for the Kurus.
+- 5.33.13 (sim 0.850) — cross-echo: Just before, Dhṛtarāṣṭra had told Vidura to disclose faithfully to Ajātaśatru the entire purpose and mind of his father—the commission now renewed with urgency.
+- 5.63.10 (sim 0.845) — cross-echo: Later the dejected king again addresses Vidura before the assembled monarchs, the same confessional frame recurring as Dhṛtarāṣṭra's anxiety deepens toward war.
+- 5.34.5 (sim 0.841) — self-resonance: He asks for words beneficial to the Kurus and grounded in dharma, so that all may listen—speech meant to hold the house together rather than divide it.
+- 5.34.3 (sim 0.836) — self-resonance: Apprehending disaster and beholding a past transgression, Dhṛtarāṣṭra's troubled mind turns to the seer kavi: tell me Ajātaśatru's mind and purpose, viditārthaḥ.
+- 5.34.4 (sim 0.831) — self-resonance: The wise man's duty is fixed: one wishing no other's downfall never leaves unspoken what is auspicious or grim, hateful or pleasing, śreyas or garhita.
 
 ### Pipeline Note
 

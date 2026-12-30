@@ -220,7 +220,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 167 vv.21–38. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.167.35 (sim 0.890) — self-resonance: Bhagadatta of Prāgjyotiṣa is praised as supreme on the elephant goad and skilled in chariot combat.
+- 5.167.21 (sim 0.843) — self-resonance: Satyaśravas is counted a single chariot-warrior who ranges the foe like Death itself.
+- 5.167.31 (sim 0.842) — self-resonance: Satyavān sees the tide of battle, shows no dismay, and smiling springs forward.
+- 5.167.26 (sim 0.841) — self-resonance: Jalasandha, a chariot-warrior, is said to cast his very life along with his troops into battle.
+- 5.167.30 (sim 0.840) — self-resonance: Satyavān is a mahāratha, a doer of wondrous deeds and a breaker of enemy chariots (pararathārujaḥ).
+- 5.167.24 (sim 0.827) — self-resonance: Jalasandha is called a choice chariot-warrior ready to lay down his life.
+- 5.167.28 (sim 0.825) — self-resonance: Bāhlīka is an atiratha who never turns back and is equal to Yama.
+- 5.167.34 (sim 0.824) — self-resonance: Alambusa the Rākṣasa is a mahāratha skilled in illusion (māyāvī) and steadfast in enmity.
 
 ### Pipeline Note
 

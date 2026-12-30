@@ -98,7 +98,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 168 vv.41–42. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.168.41 (sim 0.884) — self-resonance: Dhṛtarāṣṭra asks to hear the full tally of the enemy's foremost chariot-warriors, atirathas and commanders of chariot hosts.
+- 5.168.42 (sim 0.878) — self-resonance: He wishes to hear the relative strength (balābalam) of the foes, for when night passes and dawn breaks the war begins.
+- 5.165.15 (sim 0.862) — lead-in: Earlier Dhṛtarāṣṭra voiced the same request: he desired the exact count of rathas and atirathas in both the enemy and his own forces.
+- 5.164.5 (sim 0.855) — cross-echo: Earlier Bhīṣma assigned opponents according to strength and effort (yathābalam yathotsāham): Arjuna against Karṇa, Bhīmasena against Duryodhana.
+- 5.75.11 (sim 0.854) — cross-echo: Sañjaya had warned that the Kṣatriyas, as aggressors against the Pāṇḍavas, cannot all be rescued by one man seizing them.
+- 5.167.19 (sim 0.853) — lead-in: Just before this question, Bhīṣma had named the Paurava as a mahāratha and a great chariot-warrior (rathodāra).
+- 5.171.23 (sim 0.849) — forward: After the tally, the classification is glossed: one is a single-fold ratha, while another is next in class the eightfold ratha.
 
 ### Pipeline Note
 

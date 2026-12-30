@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 15 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.15.11 (sim 0.855) — self-resonance: Indrāṇī asks Nahuṣa for a word steeped in affection and then says she will submit to his will; Indra possesses steeds, mounts, elephants and chariots.
+- 5.15.5 (sim 0.838) — self-resonance: Thus instructed by the King of the Gods, the lotus-eyed consort answered 'So be it' and set out to meet Nahuṣa.
+- 5.15.9 (sim 0.829) — self-resonance: Indrāṇī tells Nahuṣa she awaits the term he appointed, after which he alone shall be her husband, Sovereign of the Gods.
+- 5.15.6 (sim 0.827) — self-resonance: Seeing her, Nahuṣa speaks with a smile: 'Welcome, O lady of noble hips! What may I do for you, O fair-smiling one?'
+- 5.15.1 (sim 0.823) — self-resonance: Śalya narrates that Śacī was told by her lord: this is not the time for open prowess (vikrama), for Nahuṣa is far too powerful.
+- 5.15.17 (sim 0.823) — self-resonance: Nahuṣa says the unprecedented conveyance she has named pleases him exceedingly and declares he is entirely at her command.
+- 5.15.4 (sim 0.814) — self-resonance: Indrāṇī proposes Nahuṣa come to her in a celestial vehicle drawn by the seers (ṛṣiyānena divyena), and she will gladly place herself under his sway.
+- 5.15.3 (sim 0.804) — self-resonance: The stratagem must be kept strictly secret, and Indrāṇī is sent privately to Nahuṣa to speak the words she has been given.
 
 ### Pipeline Note
 

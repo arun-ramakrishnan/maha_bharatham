@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 124 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.124.31 (sim 0.887) — self-resonance: The speaker stresses the Pāṇḍavas were continually wronged, nityaṃ vinikṛtāḥ, yet, being dharmātmānaḥ, they were never enraged.
+- 5.78.1 (sim 0.877) — cross-echo: Kṛṣṇa's earlier promise echoes this counsel: he shall strive to secure freedom from harm, nirāmayam, for both the Pāṇḍavas and the Kurus.
+- 5.124.45 (sim 0.861) — payoff: The warning's consequence is spelled out: casting the Pāṇḍavas behind and placing hope in protection from Duḥśāsana, Karṇa and Śakuni.
+- 5.124.22 (sim 0.838) — self-resonance: A mortal who hears a friend's teaching, śāstram, but does not act on it is scorched at fruition, vipākānte, like one who ate the poisonous kiṃpāka fruit.
+- 5.124.62 (sim 0.836) — payoff: The speech closes with its promised fruit: making peace and fulfilling friends' counsel, you shall long attain blessings, ciraṃ bhadrāṇy avāpsyasi.
+- 5.124.21 (sim 0.835) — self-resonance: Union with the Pāṇḍavas pleases the father and the ministers, the speaker says, and should please Duryodhana too for his own welfare.
+- 5.124.19 (sim 0.831) — lead-in: Just before, the counsel had begun from the premise that in peace, śame, lies the welfare, śarma, of the entire world.
+- 5.124.24 (sim 0.824) — self-resonance: One who hears the highest good, niḥśreyasam, and swiftly embraces it, setting aside preconception, prospered; the contrary stance is treated as folly.
 
 ### Pipeline Note
 

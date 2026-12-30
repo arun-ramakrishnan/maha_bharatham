@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 90 vv.81–100; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.90.91 (sim 0.864) — self-resonance: Consoling Kuntī, Kṛṣṇa asks what woman in all the worlds is equal to her—daughter of King Śūra, wedded into the lineage of Ajamīḍha.
+- 5.90.81 (sim 0.840) — self-resonance: Kuntī argues that Bhīma and Arjuna could dispatch even the gods to their final doom, so dragging Kṛṣṇā into the assembly hall was an insult directly to those two.
+- 5.90.100 (sim 0.835) — self-resonance: Thus consoled by Kṛṣṇa, Kuntī—though shattered by anguish for her sons—checked the darkness born of delusion (abuddhijaṃ tamaḥ) and replied to Janārdana.
+- 5.90.86 (sim 0.822) — self-resonance: Kuntī insists the greatest sorrow was that the stately, dark-complexioned lady (bṛhatī śyāmā), clad in a single garment, was dragged into the hall and forced to hear harsh taunts.
+- 5.90.51 (sim 0.849) — lead-in: Earlier in her plaint Kuntī recalled Kṛṣṇā dragged in by that ignoble wretch, clad in a single garment (ekavastrām) in the assembly hall, with all the Kurus simply staring at her.
+- 5.90.49 (sim 0.845) — lead-in: Kṛṣṇa had told Kuntī that neither Bībhatsu, Yudhiṣṭhira, Bhīmasena nor the twins were dearer to him than Kṛṣṇā, whom he saw dragged into the assembly hall.
+- 5.137.21 (sim 0.858) — cross-echo: Later Kuntī's messenger repeats that Bhīma and Arjuna are well known—like Yama and Antaka enraged, they could dispatch even the gods to their final doom (parāṃ gatim).
+- 5.137.18 (sim 0.853) — cross-echo: The same message repeats that the tall, dark-complexioned lady (bṛhatī śyāmā) stood weeping in the assembly hall and was made to hear harsh words—the far greater, overwhelming sorrow.
 
 ### Pipeline Note
 

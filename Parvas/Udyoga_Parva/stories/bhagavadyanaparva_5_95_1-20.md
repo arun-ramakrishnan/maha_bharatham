@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 95 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.95.1 (sim 0.861) — self-resonance: When all those monarchs were seated and fallen silent, Kṛṣṇa—radiant of smile (sudamṣṭraḥ) and deep-voiced as a kettle-drum (dundubhisvanaḥ)—began to speak.
+- 5.95.6 (sim 0.831) — self-resonance: Kṛṣṇa praises the Kuru house as pre-eminent in compassion, tender sympathy, mercy and non-cruelty (kṛpānukampā kāruṇyam ānṛśaṃsyaṃ ca), together with uprightness, forbearance and truth.
+- 5.95.8 (sim 0.826) — self-resonance: Kṛṣṇa reminds Dhṛtarāṣṭra that he is the foremost upholder and restrainer (dhārayitā śreṣṭhaḥ) of the Kurus whenever they act wrongfully, in public dealings or covert affairs.
+- 5.95.3 (sim 0.822) — self-resonance: Kṛṣṇa states his sole purpose: that there may be peace between the Kurus and the Pāṇḍavas without the slaughter of heroes (apraṇaśena vīrāṇām), for this alone he has come to entreat.
+- 5.95.63 (sim 0.826) — forward: Later, all those earthly kings applauded Kṛṣṇa's speech within their hearts (hṛdayaiḥ samapūjayan), yet not a single man there dared step forward to utter a word in reply.
+- 5.95.54 (sim 0.820) — forward: Later Kṛṣṇa urges Duryodhana to be pacified and not yield to the sway of wrath, but restore to the Pāṇḍavas their rightful ancestral share and enjoy his royal fortune.
+- 5.125.2 (sim 0.855) — cross-echo: Earlier Dhṛtarāṣṭra had told Duryodhana that Kṛṣṇa, desiring peace among friends, had spoken words he should embrace, not falling under the sway of anger.
+- 5.163.48 (sim 0.851) — cross-echo: Yudhiṣṭhira's own word to Ulūka was prompted by compassion (kāruṇyārtham): 'Never in any way, O king, could I desire the slaughter of kinsmen.'
 
 ### Pipeline Note
 

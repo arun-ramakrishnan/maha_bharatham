@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 94 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.94.36 (sim 0.873) — self-resonance: Five hundred elephants (gajāḥ pañcaśatāḥ) and chariots by the thousands followed behind that unconquered hero Dāśārha as he rode forth.
+- 5.94.21 (sim 0.866) — self-resonance: Embellished with lotus-ponds fashioned of pure gold (kārtasvaramayībhiś ca padminībhiḥ) and with golden trees, Kṛṣṇa's foremost chariot shone splendidly.
+- 5.94.26 (sim 0.865) — self-resonance: Having circumambulated the sacred fire and the Brahmins (agniṃ pradakṣiṇaṃ kṛtvā brāhmaṇāṃś ca) and fastened the Kaustubha jewel on his breast, Kṛṣṇa blazed with supreme radiance.
+- 5.94.31 (sim 0.862) — self-resonance: Their splendid, rumbling chariots (ghoṣiṇaś citrarathāḥ), yoked with the finest steeds adorned in golden trappings, shone brilliantly as they rolled onward.
+- 5.94.30 (sim 0.841) — self-resonance: Sātyaki, Kṛtavarmā and other chariot-warriors of the Vṛṣṇis followed behind Kṛṣṇa with elephants, horses and chariots.
+- 5.94.25 (sim 0.840) — self-resonance: Perceiving the divine chariot standing ready—rumbling like a massive raincloud (mahābhraghananirghoṣam) and adorned with every manner of gem—the high-souled Lord made ready to mount.
+- 5.94.27 (sim 0.833) — self-resonance: Surrounded by the Kurus and guarded by the Vṛṣṇis, Kṛṣṇa—Śauri, the delight of all the Yādavas—mounted his chariot.
+- 5.94.42 (sim 0.829) — forward: Later, hearing the thunderous rumble of his chariot—like the roar of a raincloud (parjanyaninadopamam)—the monarchs thrilled with delight as Kṛṣṇa drew near.
 
 ### Pipeline Note
 

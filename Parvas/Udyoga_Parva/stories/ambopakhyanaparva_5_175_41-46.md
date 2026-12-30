@@ -113,7 +113,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 175 vv.41–46; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.175.42 (sim 0.898) — self-resonance: Ambā asks the ascetics for this grace: she desires the life of renunciation, prāvrājyam, and vows to perform austere penance, tapas duścaram.
+- 5.175.41 (sim 0.878) — self-resonance: The ascetics ask what can be done in such a pass by hermitage-dwelling, austerity-joined, great-souled men devoted to tapas.
+- 5.176.55 (sim 0.864) — payoff: Hotravāhana later retells that Śālva rejected her, suspicious of her virtue, whereupon she came to this penance grove devoted to ascetic life.
+- 5.177.18 (sim 0.862) — cross-echo: At Rāma's arrival the ascetics and the royal sage stand up with palms joined, and with them stands that ascetic maiden — the renunciant Ambā in the grove.
+- 5.175.45 (sim 0.860) — self-resonance: Ambā asks to be instructed here in the ascetic path, tāpasyam, by godlike sinless ones, and begs their compassion to rest upon her.
+- 5.176.15 (sim 0.856) — payoff: The ascetic royal sage Hotravāhana arrives in that forest, sees the noble lady in her plight and hears her tale, his mind greatly stirred.
+- 5.175.5 (sim 0.852) — cross-echo: Earlier Ambā had begged the Lord of Śālva to accept her, saying he alone was contemplated in her heart and had secretly wooed her.
+- 5.175.46 (sim 0.844) — self-resonance: Hotravāhana comforts her with illustrations, scriptural testimony and reasoned arguments, speaks soothing words, and with the Brāhmaṇas pledges himself to her cause.
 
 ### Pipeline Note
 

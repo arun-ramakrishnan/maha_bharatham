@@ -207,7 +207,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 16 vv.21–36. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.16.23 (sim 0.862) — self-resonance: Indra asks Bṛhaspati how Nahuṣa obtained the hard-won sovereignty of the gods, with what austerity he is endowed, and of what prowess he is.
+- 5.16.22 (sim 0.859) — self-resonance: Bṛhaspati says the mortal king Nahuṣa, fortified by the splendor of the hosts of gods and seers (devarṣigaṇatejasā), attained divine sovereignty and sorely oppresses them.
+- 5.16.31 (sim 0.859) — self-resonance: The World-Guardians rejoice: by good fortune Tvaṣṭṛ's son Vṛtra has been slain, and by good fortune they behold Mahendra safe and unscathed.
+- 5.16.28 (sim 0.856) — self-resonance: Magnified by the gods he had addressed, King Nahuṣa became terrible in prowess, and having gained sovereignty over the three worlds he travels as a tyrant.
+- 5.16.34 (sim 0.852) — self-resonance: The World-Guardians demand a share if Indra overcomes Nahuṣa; Indra assigns Varuṇa the waters and offers Yama and Kubera consecration.
+- 5.16.26 (sim 0.844) — self-resonance: Bṛhaspati recounts that the fearful gods longed for a new Śakra to fill the Indra-throne, so the gods, ancestors, seers and sacred Fires assembled.
+- 5.16.25 (sim 0.843) — self-resonance: Thereupon the gods with the Gandharvas, the hosts of seers and the sacred Fires consecrated the mortal king Nahuṣa in the sovereignty of the gods.
+- 5.16.33 (sim 0.840) — self-resonance: Indra tells the World-Guardians that Nahuṣa has grown dreadful in aspect and asks for assistance; they reply that Nahuṣa is terrible to behold and venomous of gaze.
 
 ### Pipeline Note
 

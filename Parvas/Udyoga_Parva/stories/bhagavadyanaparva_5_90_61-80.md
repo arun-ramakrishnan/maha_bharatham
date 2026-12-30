@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 90 vv.61–80; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.90.61 (sim 0.862) — self-resonance: Kuntī swears she never made distinction (na me viśeṣo jātv āsīt) between Dhṛtarāṣṭra's sons and the Pāṇḍavas, and by that truth asks to behold Kṛṣṇa with the Pāṇḍavas.
+- 5.48.91 (sim 0.860) — cross-echo: A verse declares the death of any righteous warrior fighting the Pāṇḍavas righteously won, recalling princes defeated by cruel men in a fraudulent wager (mithyā glahe).
+- 5.142.3 (sim 0.858) — cross-echo: Elsewhere certainty is declared that victory belongs to the Pāṇḍavas, since the banner of triumph (jayadhvajaḥ) already rises on the ape-bannered Pāṇḍava chariot.
+- 5.36.71 (sim 0.853) — cross-echo: A verse urges Dhṛtarāṣṭra's sons to protect the Pāṇḍavas and the Pāṇḍavas to protect his sons, since they share enemies, friends and purpose (ekārimitrāḥ).
+- 5.90.71 (sim 0.852) — self-resonance: Kuntī laments to Govinda that men perform funeral rites (śrāddham) for those lost while still alive (jīvanāśaṃpranaṣṭānām)—her living sons.
+- 5.90.100 (sim 0.836) — forward: Thus consoled by Kṛṣṇa, Kuntī, though shattered by anguish for her sons, checks the darkness born of delusion (abuddhijaṃ tamaḥ) and replies to Janārdana.
+- 5.90.66 (sim 0.835) — self-resonance: Kuntī recalls the prophecy that after slaying the Kurus in mighty battle and regaining the kingdom, Dhanañjaya with his brothers shall perform three great horse-sacrifices (trīn medhān).
+- 5.90.64 (sim 0.831) — self-resonance: Kuntī says her father gave her to Kuntibhoja, and lamenting she is wronged (nikṛtā) by her own father and fathers-in-law, asks what remains for her in boundless sorrow.
 
 ### Pipeline Note
 

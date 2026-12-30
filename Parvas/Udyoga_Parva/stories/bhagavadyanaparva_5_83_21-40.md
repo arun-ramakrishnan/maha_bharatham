@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 83 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.83.36 (sim 0.869) — self-resonance: The assembled seers, witnesses of the ancient host of gods and asuras, devāsurasya draṣṭāraḥ purāṇasya, tell why they came: to behold the whole Kṣatriya chivalry gathered from every quarter.
+- 5.82.2 (sim 0.853) — lead-in: Just before his journey, Arjuna had told Keśava he is fully able to secure freedom from harm, anāmayam, and lasting peace, praśamam, for both sides.
+- 5.94.26 (sim 0.845) — cross-echo: In the Kurus' hall Kṛṣṇa circumambulates the sacred fire and Brahmins, agniṃ pradakṣiṇaṃ kṛtvā brāhmaṇāṃś ca, blazing with supreme radiance—echoing the roadside seers' splendor honored on the road.
+- 5.83.21 (sim 0.845) — self-resonance: Bhīma declares his firm resolve, viniścayam, to Keśava, embraces Janārdana, takes leave and turns back, closing the Pāṇḍava council before Kṛṣṇa's journey.
+- 5.84.25 (sim 0.839) — forward: Next the townspeople worship Dāśārha, worshiped throughout all the worlds, sarvalokeṣu pūjitam, and offer him fine well-appointed dwellings, veśmāni guṇavanti.
+- 5.89.24 (sim 0.839) — forward: Later Vidura comes forth to greet Janārdana with every auspicious rite, worshiping Dāśārha who has arrived bringing every blessing, sarvakāmair upasthitam.
+- 5.83.31 (sim 0.835) — self-resonance: The roadside assembly is named in full: Baka Dālbhya, Sthūlaśiras, Kṛṣṇa Dvaipāyana Vyāsa, Āpoda Dhaumya and Dhaumya, with Āṇimāṇḍavya and Kauśika.
+- 5.83.26 (sim 0.833) — self-resonance: Kṛṣṇa's first question audits the world's health: is all well throughout the worlds, kaccil lokeṣu kuśalam, is dharma practiced, and do the three orders follow Brahmin guidance?
 
 ### Pipeline Note
 

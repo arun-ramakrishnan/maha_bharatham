@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 57 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.57.6 (sim 0.890) — self-resonance: Sañjaya places Virāṭa with his two sons Śaṅkha and Uttara, headed by Sūryadatta and led by Madirākṣa, among the assembled heroes.
+- 5.47.18 (sim 0.883) — cross-echo: Earlier Dhṛtarāṣṭra asked what words Janārdana, leader of warriors (yudhāṃ praṇetā), spoke, echoing his present questioning of Sañjaya.
+- 5.164.5 (sim 0.875) — cross-echo: A cross-echo tells how each warrior was matched according to his strength and spirit (yathābalaṃ yathotsāham), with Arjuna against Karṇa and Bhīma against Duryodhana.
+- 5.57.16 (sim 0.869) — self-resonance: Sañjaya reports that whatever other warriors on earth deemed themselves unconquerable heroes (aśakyāḥ śūramāninaḥ), Pṛthā's son Arjuna claimed as his own share.
+- 5.57.4 (sim 0.848) — self-resonance: Sañjaya says King Drupada came escorted by an akṣauhiṇī, surrounded by ten valiant sons headed by Satyajit and led by Dhṛṣṭadyumna.
+- 5.57.1 (sim 0.848) — self-resonance: Dhṛtarāṣṭra opens by asking Sañjaya whom he beheld assembled out of affection (prītyarthena), battling his son's army for the Pāṇḍavas.
+- 5.57.11 (sim 0.829) — self-resonance: Sañjaya says Dhṛṣṭadyumna, who knows the human, divine, Gāndharva and Āsura battle arrays (vyūham), stands at the forefront of their army.
+- 5.57.8 (sim 0.829) — self-resonance: Sañjaya says Jarāsandha's son Sahadeva of Magadha and Dhṛṣṭaketu of the Cedis arrived separately, each with a separate akṣauhiṇī.
 
 ### Pipeline Note
 

@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.41–60. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.46 (sim 0.881) — self-resonance: Duryodhana's message urges Arjuna to conquer for his devoted mother's welfare, wipe her tears (pramārja), and win supreme honor.
+- 5.160.51 (sim 0.864) — self-resonance: Duryodhana asks what higher gain a Kṣatriya esteems than war fought according to Kṣatriya usage.
+- 5.135.2 (sim 0.856) — cross-echo: A lament cries that Kṣatriya custom (kṣatrasamācāra) thrusts one into war like a cruel stepmother, destroying family joy.
+- 5.93.21 (sim 0.852) — cross-echo: A cross-echo asks whether Dhṛtarāṣṭra's sons would heed eloquent, dharma-based, harmless words (vācaṃ kāvyām ahiṃsrām) spoken for peace.
+- 5.124.19 (sim 0.845) — cross-echo: Yudhiṣṭhira's message holds that in peace lies welfare (śarma) for the world, with modesty, birth, learning and kindness as one's ornaments.
+- 5.160.49 (sim 0.843) — self-resonance: Duryodhana recalls Arjuna's promise to Kṛṣṇa that he stood ready alike for peace and for war.
+- 5.160.56 (sim 0.843) — self-resonance: Duryodhana says the Pāṇḍavas too could ascend heaven by magic or enter Rasātala or Indra's city, but not win the kingdom by trickery.
+- 5.160.42 (sim 0.836) — self-resonance: Duryodhana accuses the Pāṇḍavas of a wicked cat-vow (baiḍālavratam), moving among kinsmen like a cat among mice.
 
 ### Pipeline Note
 

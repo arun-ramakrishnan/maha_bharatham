@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 34 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.34.36 (sim 0.867) — self-resonance: Vidura says a cow that is hard to milk suffers much distress, whereas an easily yielding cow, O king, men do not even goad.
+- 5.34.87 (sim 0.855) — forward: Later Vidura says that out of compassion, non-cruelty and reverence for Dhṛtarāṣṭra, that foremost upholder of dharma endures manifold afflictions.
+- 5.34.60 (sim 0.852) — forward: Later Vidura says a man's body is a chariot, the self its charioteer and the senses its horses; the steadfast man with well-trained noble steeds journeys happily.
+- 5.34.78 (sim 0.847) — forward: Later Vidura says speech well spoken brings manifold blessings, while that very same speech ill spoken, O king, leads straight to disaster.
+- 5.39.4 (sim 0.846) — cross-echo: Elsewhere Vidura observes that one who is hated is never deemed virtuous, intelligent or wise, while in a beloved person every deed appears fair.
+- 5.34.28 (sim 0.831) — self-resonance: Vidura says that even after winning an ancestral kingdom by his own deeds, a king who abides in ill policy (anaya) scatters it to ruin as wind scatters a cloud.
+- 5.34.21 (sim 0.824) — self-resonance: Vidura says a lord who delights in ruinous folly and turns his back on true welfare is not desired as master by men, as an impotent husband is not desired by women.
+- 5.34.22 (sim 0.820) — self-resonance: Vidura says he whose favor bears no fruit and whose anger is equally empty is not desired as master by men, as women desire not an impotent husband.
 
 ### Pipeline Note
 

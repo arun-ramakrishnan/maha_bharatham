@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 156 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.138.1 (sim 0.875) — cross-echo: The appeals to Bhīṣma follow a fixed script: after Kuntī's speech, Bhīṣma and Droṇa again address Duryodhana, the king who defied all counsel, śāsanātigam.
+- 5.173.3 (sim 0.874) — cross-echo: Bhīṣma's later declaration touches his supreme command: 'Hear, O Duryodhana with these lords of the earth, why I will not slay Śikhaṇḍin even beholding him in combat.'
+- 5.168.30 (sim 0.868) — cross-echo: The burden of command is named soon after: this immense ocean-like burden, bhāro me sumahān sāgaropamaḥ, of Dhṛtarāṣṭra's son's war, pondered through a host of years, now rests on Bhīṣma's shoulders.
+- 5.156.33 (sim 0.846) — forward: The section's aftermath shows the appointment in motion: waxing mighty with blessings of victory, Duryodhana marches forth surrounded by troops with Bhīṣma, son of Gaṅgā, placed at their head.
+- 5.156.1 (sim 0.845) — self-resonance: Duryodhana opens with ceremony: joining his palms in reverence, prāñjaliḥ, together with all the kings, he addresses Bhīṣma son of Śāntanu with these words.
+- 5.156.26 (sim 0.841) — forward: The request is granted: Dhṛtarāṣṭra's son duly consecrates Bhīṣma commander-in-chief with lavish sacrificial gifts, vidhivad bhūridakṣiṇam, and Bhīṣma shines resplendent.
+- 5.156.4 (sim 0.838) — self-resonance: Duryodhana's precedent from ancient lore: all the Brahmins once raised banners of kuśa grass, samucchritakuśadhvajāḥ, and marched against the Haihayas of boundless might.
+- 5.156.9 (sim 0.834) — self-resonance: The precedent's lesson: those Brahmins appointed a single twice-born warrior, heroic and skilled in statecraft, naye sukuśalam, as commander-in-chief, and thereupon conquered the Kṣatriyas.
 
 ### Pipeline Note
 

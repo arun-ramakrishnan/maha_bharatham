@@ -83,7 +83,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 71 vv.101–102; no extract gaps (`miss
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.71.101 (sim 0.865) — self-resonance: Yudhiṣṭhira tells Kṛṣṇa: you know us, you know our adversaries, you know every issue and you know how to speak—so speak to Suyodhana whatever is beneficial to us.
+- 5.71.102 (sim 0.850) — self-resonance: Yudhiṣṭhira's final charge: whatever words are consonant with dharma (dharmeṇa saṃyuktam), O Keśava, speak those—whether gentle conciliation (sāntvam) or its opposite.
+- 5.71.90 (sim 0.840) — lead-in: Earlier Yudhiṣṭhira had confessed it was not his wish that Kṛṣṇa go to the Kurus, since Suyodhana will not heed his words, however well spoken (sūktam api).
+- 5.71.98 (sim 0.837) — lead-in: Yudhiṣṭhira had bidden Kṛṣṇa—whatever pleases him—go with blessings to the Kauravas, wishing to behold him returning safely with his mission fulfilled (kṛtārtham svastimantam).
+- 5.71.86 (sim 0.833) — lead-in: Yudhiṣṭhira had praised Kṛṣṇa as beloved to them, desiring their welfare and knowing the outcome of every course of action—what friend like him, knower of every certitude?
+- 5.2.4 (sim 0.858) — cross-echo: Earlier Dhṛtarāṣṭra had expressed pleasure at the idea of an envoy to ascertain Duryodhana's mind, convey Yudhiṣṭhira's words, and work for peace (śamārtham) between Kurus and Pāṇḍavas.
+- 5.82.2 (sim 0.845) — cross-echo: The same confidence in Kṛṣṇa's capacity is voiced when he is told he can secure freedom from harm (anāmayam) and lasting peace (praśamam) for Dhṛtarāṣṭra's sons together with the Pāṇḍavas.
+- 5.1.14 (sim 0.850) — cross-echo: The assembly had earlier charged Kṛṣṇa to deliberate on what is beneficial for both Yudhiṣṭhira and Duryodhana—what is righteous (dharmyam), fitting and conducive to fame.
 
 ### Pipeline Note
 

@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 44 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.44.1 (sim 0.882) — self-resonance: Dhṛtarāṣṭra asks for the highest word: 'O Sanatsujāta, that supreme all-embracing Brahmic word which you utter—hard exceedingly to attain amid worldly desires—expound it to me, O eternal youth!'
+- 5.44.3 (sim 0.873) — self-resonance: Dhṛtarāṣṭra poses the paradox of the path: if this eternal knowledge of the Infinite is not produced by action and already abides at action's time, how can one win Brāhmaṇahood and immortality through brahmacarya?
+- 5.44.2 (sim 0.873) — self-resonance: Sanatsujāta bars haste: 'This Brahman is not to be attained by one in haste, though you ask with excessive eagerness; when the mind is dissolved into the intellect, that contemplative wisdom is truly won through brahmacarya.'
+- 5.44.11 (sim 0.853) — self-resonance: The first quarter of celibate discipline is defined: he who remains pure and acquires knowledge strictly by the prescribed discipline of student life—this is declared the first quarter of the vow of brahmacarya.
+- 5.44.5 (sim 0.847) — self-resonance: Dhṛtarāṣṭra seeks the practice itself: 'That brahmacarya by which this knowledge can be known directly and truly—what is its nature? Tell me this, O Brāhmaṇa!'
+- 5.44.4 (sim 0.835) — self-resonance: Sanatsujāta agrees to expound: the ancient knowledge of the Unmanifest, accomplished through their intellect and brahmacarya, attaining which men cast off this mortal world—knowledge that ever abides among elders and gurus.
+- 5.44.10 (sim 0.834) — self-resonance: The disciple's regimen: ever salute the guru reverently, pursue Vedic study with purity and vigilance, apramāda, harbour no pride and never entertain wrath—this is the first quarter of brahmacarya.
+- 5.44.17 (sim 0.828) — self-resonance: The fruit of the vow: whose very form is the twelve virtues beginning with righteousness, together with its other limbs and spiritual strength, men declare that brahmacarya bears fruit in union with the preceptor, ācāryasaṃyoge.
 
 ### Pipeline Note
 

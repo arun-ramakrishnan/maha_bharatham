@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 158 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.193.21 (sim 0.857) — cross-echo: A cross-echo describes Pārtha advancing into battle bearing arrows, conch and bow (bāṇaśaṅkhadhanurdharam), accompanied by Vāsudeva.
+- 5.49.17 (sim 0.855) — cross-echo: A cross-echo says Arjuna, having conquered the gods with Indra's help, gratified Agni at Khāṇḍava Forest.
+- 5.158.6 (sim 0.848) — self-resonance: The narration says Kṛṣṇa wielded the Śārṅga bow that strikes terror into hostile armies, while the son of Indra received Gāṇḍīva from Agni at Khāṇḍava.
+- 5.158.16 (sim 0.847) — self-resonance: A verse describes the city famed across the earth as Bhojakaṭa, surrounded by a mighty army.
+- 5.158.5 (sim 0.841) — self-resonance: The narration says only three celestial bows belong to sky-dwellers: Gāṇḍīva of Varuṇa, Vijaya of Mahendra and the divine Śārṅga of Viṣṇu.
+- 5.158.7 (sim 0.839) — self-resonance: Rukmin received the bow Vijaya from Druma, while Kṛṣṇa, having severed the Maurava nooses (mauravān pāśān) and slain Mura, stood ready.
+- 5.158.9 (sim 0.838) — self-resonance: Hṛṣīkeśa obtained the supreme Śārṅga bow, while Rukmin, having obtained Vijaya, twanged it like a thundercloud.
+- 5.158.4 (sim 0.831) — self-resonance: The narration describes Indra's bow (māhendraṃ dhanuḥ) as equal in splendor to Gāṇḍīva and comparable to Śārṅga, marked with auspicious celestial signs.
 
 ### Pipeline Note
 

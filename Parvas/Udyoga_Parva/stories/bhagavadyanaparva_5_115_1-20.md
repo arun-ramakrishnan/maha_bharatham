@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 115 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.115.16 (sim 0.885) — self-resonance: Garuḍa announces that here is found the doorway (dvāram) to obtaining those steeds, then takes leave of Gālava and returns to his own abode.
+- 5.115.11 (sim 0.868) — self-resonance: King Yayāti presents his daughter Mādhavī to Tārkṣya and Gālava, calling her the establisher of four royal lineages (caturṇāṃ vaṃśānāṃ sthāpayitrī) and bestower of every dharma.
+- 5.119.16 (sim 0.852) — forward: Later a king complains he was not given Mādhavī at the outset, for then all four sons—exalters of the lineage (kulabhāvanāḥ)—would have been his alone.
+- 5.119.23 (sim 0.851) — forward: Later a king tells Mādhavī that by her sons her father has been delivered (tāritas te pitā sutaiḥ), as well as those four kings and himself.
+- 5.115.20 (sim 0.849) — self-resonance: Approaching King Haryaśva, Gālava introduces Mādhavī as a maiden who will exalt a lineage through her offspring (prasavaiḥ kulavardhinī).
+- 5.118.1 (sim 0.848) — forward: The mechanism of her four lineages is revealed later: Mādhavī, true to her pledge (satyasaṅgarā), renounces royal splendor, becomes a virgin maiden again, and follows Gālava.
+- 5.114.7 (sim 0.847) — lead-in: Garuḍa had told Gālava that the royal sage Yayāti, son of Nahuṣa and steadfast in truthful valor (satyavikramaḥ), would surely give when petitioned.
+- 5.115.3 (sim 0.844) — self-resonance: Yayāti says that beholding his dear friend Tārkṣya, Gālava, this demonstration of austere penance (nidarśanaṃ ca tapasaḥ) and praiseworthy quest for alms (bhikṣāṃ ślāghyām) fulfills his birth.
 
 ### Pipeline Note
 

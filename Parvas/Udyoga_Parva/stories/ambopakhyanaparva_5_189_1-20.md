@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 189 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.189.11 (sim 0.863) — self-resonance: The chosen father-in-law Hiraṇyavarman, king of the Daśārṇas, is mighty, unassailable, lord of a great host (mahāsenaḥ) and magnanimous — making discovery costly.
+- 5.189.1 (sim 0.860) — self-resonance: Drupada takes the utmost pains in every aspect of his daughter's upbringing — in writing, the various arts and crafts (lekhyādiṣu tathā śilpeṣu).
+- 5.189.16 (sim 0.857) — self-resonance: The maidservants report the deception (vipralambham) exactly as it happened to the lord of Daśārṇa, and that monarch blazes with anger.
+- 5.189.9 (sim 0.856) — self-resonance: Drupada, that lion among monarchs, carefully reviews all kings according to their lineage (kulataḥ sanniśāmya) and chooses the Daśārṇa king's daughter for Śikhaṇḍin.
+- 5.48.39 (sim 0.855) — cross-echo: Earlier in Udyoga it is foretold that once Bhīṣma is slain in battle by Śikhaṇḍin, the enemies shall never endure — the future weight carried by this marriage.
+- 5.189.3 (sim 0.850) — self-resonance: The queen urges a marriage (bhāryārtham) for the maiden just as for a son (putravat); beholding her now at youth, Drupada falls into deep anxiety with his queen.
+- 5.189.10 (sim 0.850) — self-resonance: The celebrated monarch Hiraṇyavarman, lord of the Daśārṇas, duly bestows his daughter upon Śikhaṇḍin — the ruined svayaṃvara pattern repeating as a due marriage.
+- 5.189.4 (sim 0.847) — self-resonance: Drupada calls his daughter an increaser of sorrow (śokavardhinī) now attained to youth, and says he concealed her true nature trusting solely in Śūlapāṇin's words.
 
 ### Pipeline Note
 

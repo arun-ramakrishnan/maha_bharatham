@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 137 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.137.6 (sim 0.878) — self-resonance: Kuntī reminds Kṛṣṇa that he knows Acyuta's brother Arjuna as steadfast in truth, mighty, unassailable, and savyasācī — the archer of both hands.
+- 5.78.1 (sim 0.861) — cross-echo: Kṛṣṇa's earlier pledge matches Kuntī's trust: he shall strive to secure freedom from harm, nirāmayam, for both the Pāṇḍavas and the Kurus.
+- 5.137.1 (sim 0.861) — self-resonance: Kuntī recalls Arjuna's birth: she sat surrounded by women in the lying-in chamber, sūtake, at the hermitage when he was born.
+- 5.95.3 (sim 0.844) — cross-echo: Kṛṣṇa had earlier declared he came for peace, apraṇaśena vīrāṇām, so that the heroes might not perish — the mission Kuntī now relies on.
+- 5.139.3 (sim 0.844) — cross-echo: Bhīṣma's lament looking ahead to battle echoes Kuntī's portrait of Pārtha: to fight him — devoted to elders, śuśrūṣum, free of envy, truthful — what sorrow greater?
+- 5.137.16 (sim 0.843) — self-resonance: Kuntī names the true grief: Pāñcālī spoken cruel words before their eyes, who fostered all dharma, sarvadharmopacāyinām — who could bear or forgive that?
+- 5.137.12 (sim 0.827) — self-resonance: Until then that mighty-armed hero finds no rest even in the nights; Kṛṣṇa must also speak to Kṛṣṇā Draupadī, daughter-in-law of noble Pāṇḍu.
+- 5.137.2 (sim 0.825) — self-resonance: At Arjuna's birth an enchanting celestial voice from the sky proclaimed to Kuntī that her son was equal to the Thousand-Eyed Indra.
 
 ### Pipeline Note
 

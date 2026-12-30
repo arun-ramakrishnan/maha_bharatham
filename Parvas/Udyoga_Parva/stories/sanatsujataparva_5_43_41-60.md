@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 43 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.43.44 (sim 0.854) — self-resonance: Sanatsujāta says it is through ignorance of the One Veda that many Vedas were made; of the One Truth barely one man stands established in Truth.
+- 5.42.17 (sim 0.851) — cross-echo: Earlier Dhṛtarāṣṭra asks whether auspicious eternal worlds won by sacrifice are not proclaimed by the Vedas, and why a wise man should not pursue them.
+- 5.43.52 (sim 0.840) — self-resonance: Sanatsujāta says Vedic hymns operate with sovereign independence, yet hymn-reciters who merely study without knowing Him attained neither the Veda nor its Object.
+- 5.44.28 (sim 0.837) — forward: In the next chapter Sanatsujāta says That is not beheld in the Ṛg, Yajus, Atharvan or Sāman hymns.
+- 5.43.41 (sim 0.835) — self-resonance: Sanatsujāta says he will declare in brief what was asked: that which destroys all sin, is sacred, and removes birth, death and old age.
+- 5.43.45 (sim 0.833) — self-resonance: Sanatsujāta says without knowing the Veda a man imagines 'I am wise,' while his charity, Vedic study and sacrifice proceed from greed.
+- 5.43.53 (sim 0.833) — self-resonance: Sanatsujāta says no one truly knows the Vedas even if someone awakens; he who knows only the Vedas does not know the Object (vedya).
+- 5.43.43 (sim 0.832) — self-resonance: Sanatsujāta asks which man versed in two Vedas, one Veda or no Ṛg verses should be known as a true twice-born Brāhmaṇa.
 
 ### Pipeline Note
 

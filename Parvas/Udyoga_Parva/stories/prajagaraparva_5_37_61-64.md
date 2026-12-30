@@ -100,7 +100,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 37 vv.61–64. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.37.64 (sim 0.892) — self-resonance: Vidura tells Dhṛtarāṣṭra that his son, the son of Ambikā, is the forest and the Pāṇḍavas are lions within it; bereft of lions the forest perishes, without the forest the lions perish.
+- 5.37.63 (sim 0.867) — self-resonance: Vidura says Dhṛtarāṣṭra and his sons are by nature a creeper, while the Pāṇḍavas are mighty śāla trees; a creeper never thrives unsupported by a great tree.
+- 5.37.61 (sim 0.862) — self-resonance: Vidura says fire churned forth from wood blazes up and in an instant burns the timber and the entire forest by its fiery might.
+- 5.37.62 (sim 0.861) — self-resonance: Vidura says those born in noble lineage, radiant like fire (pāvakopamatejasaḥ), patient and unassuming (kṣamāvanto nirākārāḥ), rest quietly.
+- 5.20.6 (sim 0.859) — cross-echo: An earlier verse says the sons of Pāṇḍu were driven to the forest and did not receive their ancestral property seized by Dhṛtarāṣṭra.
+- 5.90.8 (sim 0.848) — cross-echo: Kuntī recalls the Pāṇḍavas dwelling in a mighty forest teeming with lions, tigers and elephants (siṃhavyāghramahāgajam).
+- 5.59.7 (sim 0.839) — cross-echo: A cross-echo says kings eager to die were gathered by Duryodhana for the blazing fire that is the Pāṇḍavas.
+- 5.37.59 (sim 0.828) — lead-in: A preceding verse says a serpent, fire, lion or kinsman of great fiery energy (atitejasaḥ) should never be despised.
 
 ### Pipeline Note
 

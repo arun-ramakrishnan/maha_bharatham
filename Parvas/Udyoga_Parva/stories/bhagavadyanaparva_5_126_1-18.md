@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 126 vv.1–18; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.126.6 (sim 0.882) — self-resonance: Before Bhīma shatters the heads of elephant-warriors (gajayodhin) with his hero-slaying mace — like forest fruits ripened by Time (kālena paripakvāni) — let this enmity be pacified!
+- 5.126.1 (sim 0.865) — self-resonance: Having heard Dhṛtarāṣṭra's words, Bhīṣma and Droṇa — united in common anguish (samavyathau) — address Duryodhana, who is transgressing every command.
+- 5.125.22 (sim 0.861) — lead-in: Just before, King Dhṛtarāṣṭra himself addressed Duryodhana, who sat together with his brothers and was surrounded by allied kings.
+- 5.126.5 (sim 0.861) — self-resonance: While mace-bearing Bhīmasena does not yet range along the battle-lanes assailing your army (pṛtanām abhidharṣayan) — make peace with the Pāṇḍavas (tāvat saṃśāmya pāṇḍavaiḥ)!
+- 5.126.16 (sim 0.858) — self-resonance: Greeted in reverence by those three — Arjuna and the twins Nakula and Sahadeva — kiss them tenderly on the crown of their heads (mūrdhni tān samupāghrāya) and address them with affection.
+- 5.126.4 (sim 0.851) — self-resonance: While Bhīmasena is not yet seen stationed within his own battle-ranks — even while it is yet time, let this deadly enmity be pacified!
+- 5.126.12 (sim 0.847) — self-resonance: As you bow your head in reverence (abhivādayamānaṃ tvāṃ śirasā), let Dharma's king Yudhiṣṭhira, that royal elephant, clasp you tenderly with both hands.
+- 5.126.15 (sim 0.843) — self-resonance: Let mighty-armed Vṛkodara (Bhīma), clasping your chest in embrace as his own kin (svajānaḥ), greet you with gentle conciliatory words (sāmnā) for peace.
 
 ### Pipeline Note
 

@@ -84,7 +84,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 124 vv.61–62; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.124.61 (sim 0.923) — self-resonance: Kṛṣṇa urges Duryodhana not to spurn Fortune (śriyam) as she approaches eagerly: granting half the kingdom (ardhaṃ pradāya) to the Pārthas, attain mighty splendor.
+- 5.124.62 (sim 0.902) — self-resonance: Making peace with the Pāṇḍavas and fulfilling the counsel of friends, rejoicing in fellowship with allies, you shall long attain all blessings (ciraṃ bhadrāṇy avāpsyasi).
+- 5.130.41 (sim 0.882) — forward: Later Dhṛtarāṣṭra says immense welfare would accrue effortlessly, and if he himself bound the Pārthas and delivered them it would be a meritorious act (sukṛtam).
+- 5.124.44 (sim 0.876) — lead-in: Just before, Kṛṣṇa promises that delighting in harmony, Duryodhana shall obtain every desire, enjoying the earth won and fashioned by the Pāṇḍavas.
+- 5.60.24 (sim 0.873) — cross-echo: Earlier Dhṛtarāṣṭra declares peace (śamaḥ) with the Pārthas ever pleases him, never war, for he holds the Pāṇḍavas mightier than the Kurus.
+- 5.96.51 (sim 0.872) — cross-echo: Earlier counsel urges: if you recognize this truth and harbor no distrust, adopt a noble resolve (āryāṃ matiṃ samāsthāya) and make peace with the Pāṇḍavas.
+- 5.129.43 (sim 0.870) — forward: Next, Kṛṣṇa tells Dhṛtarāṣṭra to give the Pāṇḍavas their due: 'If you wish to enjoy dominion, let half the kingdom (ardham) be granted to them.'
+- 5.124.43 (sim 0.864) — lead-in: Kṛṣṇa warns that every far-reaching standard of truth (ātataṃ sarvaṃ pramāṇam) is severed: better fellowship with the Pāṇḍavas than with wicked companions (durjanāt).
 
 ### Pipeline Note
 

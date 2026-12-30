@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 48 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.11 (sim 0.869) — self-resonance: Arjuna's curse turns the forest's bed of sorrow back on his enemy: 'That bed of suffering, duḥkhaśayyām, which the righteous exiled Pāṇḍava endured in the forest—may Dhṛtarāṣṭra's son, bereft of life, parāsuḥ, obtain an even more grievous final bed!'
+- 5.48.1 (sim 0.855) — self-resonance: Dhṛtarāṣṭra's question supplies the frame: 'I ask you, O Sañjaya, here in the midst of the kings, what words did the undaunted, high-souled Dhanañjaya speak, my son—that leader of battles, yudhāṃ praṇetā, who cuts off the lives of the wicked?'
+- 5.48.16 (sim 0.844) — self-resonance: The refrain turns on Bhīmasena: 'When he beholds Bhīmasena mounted on his chariot, mace in hand, spewing the venom of wrath—that unforgiving Pāṇḍava of dreadful velocity—then Dhṛtarāṣṭra's son will rue the war!'
+- 5.48.7 (sim 0.832) — self-resonance: Arjuna's ultimatum is stated: thus spoke Arjuna, ready for battle, wielder of Gāṇḍīva, with eyes like red lotuses: 'If Dhṛtarāṣṭra's son does not relinquish King Yudhiṣṭhira's kingdom, scion of Ajamīḍha...'
+- 5.48.14 (sim 0.832) — self-resonance: The eldest brother's restraint is counted as stored force: 'When the eldest Pāṇḍava, self-disciplined, saṃśitātmā, unleashes upon the Kurus that terrible wrath restrained for many years, his mind roused in fury, udvṛttacetāḥ, then Dhṛtarāṣṭra's son will rue the war!'
+- 5.48.8 (sim 0.831) — self-resonance: Arjuna rereads the past as karma: 'Surely some ancient sinful deed, karma kṛtaṃ purastāt, still unexpiated, anirviṣṭam, was committed by Dhṛtarāṣṭra's sons—whose war is now against Bhīmasena and Arjuna, against the twin sons of Mādrī.'
+- 5.48.3 (sim 0.829) — self-resonance: The setting of the speech is precise: undismayed, avitrastaḥ, knowing well the prowess of his own arms, the steadfast Kirīṭin, eager for combat, spoke to Sañjaya in Vāsudeva's presence, upahvare vāsudevasya: 'Proclaim this to Dhṛtarāṣṭra's son...'
+- 5.48.9 (sim 0.826) — self-resonance: The roster of the host is invoked: 'against Śaineya Sātyaki assuredly taking up arms, against Dhṛṣṭadyumna and Śikhaṇḍin, and against Indra-like Yudhiṣṭhira—who by a mere hostile thought, apadhyānāt, could reduce earth and heaven.'
 
 ### Pipeline Note
 

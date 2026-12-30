@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 55 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.55.26 (sim 0.873) — self-resonance: The king's confidence rests on devotion: 'For my sake, O Scorcher of Foes, all those kings would enter even into fire or into the ocean—know this for certain, O Foremost of the Kurus!'
+- 5.55.36 (sim 0.864) — self-resonance: The boast is aimed straight at Bhīma: 'A single blow that I deliver in wrath to Bhīma, O King, will itself dispatch him swiftly to the dreadful abode of Vaivasvata, Yama!'
+- 5.55.41 (sim 0.861) — forward: The next verse completes the reassurance: 'Therefore let your terror stemming from Vṛkodara in the great battle depart, O King; for I myself shall remove him—do not be despondent!'
+- 5.55.46 (sim 0.860) — forward: The same confidence turns on Arjuna: covered helplessly with hundreds of arrow-volleys by Bhīṣma, Droṇa, Droṇa's son and Kṛpa, Pārtha shall surely go to Yama's abode.
+- 5.55.31 (sim 0.856) — self-resonance: Duryodhana directly contradicts his father's fear: 'And as for your thinking Kuntī's son Vṛkodara to be so formidable—that is false, O Bhārata; you do not truly know the full extent of my might!'
+- 5.55.58 (sim 0.848) — forward: The quantitative boast follows: 'In a single day this Bhīṣma slays a hundred thousand, prayutam, O Bhārata; and equal to him are those mighty bowmen Droṇa, Droṇa's son and Kṛpa as well!'
+- 5.55.1 (sim 0.835) — lead-in: The response's tone is fixed at the outset: 'You ought not to fear, O Great King, nor are we objects of pity for you; mighty as we are, O Lord, we are fully capable of vanquishing our enemies in battle.'
+- 5.55.21 (sim 0.833) — self-resonance: Duryodhana's historical argument recalls Bhīṣma's refuge: 'Enraged, that foremost of the Kurus slew very many among them, whereupon out of terror they took refuge with this Devavrata, Bhīṣma.'
 
 ### Pipeline Note
 

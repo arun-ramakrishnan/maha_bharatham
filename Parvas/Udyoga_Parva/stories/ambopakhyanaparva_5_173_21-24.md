@@ -91,7 +91,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 173 vv.21–24; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.173.22 (sim 0.880) — self-resonance: Seeing his lightness of hand (lāghavam), the broken monarchs turn back, bow down and sing Bhīṣma's praises — defeat converted into public certification.
+- 5.173.23 (sim 0.876) — self-resonance: Bhīṣma takes the three maidens, releases the conquered monarchs, and returns to Hāstinapura — the release distinguishing abduction from massacre.
+- 5.173.21 (sim 0.868) — self-resonance: A single arrow apiece fells the kings' steeds, elephants and charioteers on the field — one shaft budgeted per pair of targets.
+- 5.173.24 (sim 0.856) — self-resonance: Bhīṣma presents the maidens won for his brother's sake together with the account of that deed to Satyavatī, closing the errand circuit.
+- 5.173.19 (sim 0.851) — lead-in: Just before, he held the kings back on every quarter with a torrent of arrows, vanquishing them as the king of the gods does the Dānavas.
+- 5.173.14 (sim 0.837) — lead-in: Recognizing the maidens as prizes whose bride-price is valor (vīryaśulkāḥ), he lifted them onto his chariot and declared Bhīṣma carries them off.
+- 5.54.8 (sim 0.877) — cross-echo: The earth won by the Pārthas' arms was offered to Dhṛtarāṣṭra, who imagined it all his own doing — a sharp echo of self-credited prowess.
 
 ### Pipeline Note
 

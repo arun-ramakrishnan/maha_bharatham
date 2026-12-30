@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 81 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.81.16 (sim 0.875) — self-resonance: Draupadī's speech reaches its sharp principle: a greedy Kṣatriya—or even a non-Kṣatriya who takes to greed—must be slain by a Kṣatriya fulfilling his own sacred duty, svadharmam anutiṣṭhatā.
+- 5.128.1 (sim 0.869) — cross-echo: In the sabhā, Dāśārha laughs aloud with eyes clouded by indignation, krodhaparyākulekṣaṇaḥ, and addresses Duryodhana before the assembled Kurus—the wrath Draupadī's testimony is stoking.
+- 5.71.93 (sim 0.861) — cross-echo: Kṛṣṇa had already told Yudhiṣṭhira he knows Dhṛtarāṣṭra's son's wickedness yet will stand blameless, avācyāḥ, before all the world's kings.
+- 5.90.61 (sim 0.861) — cross-echo: Against Draupadī's charge of treachery stands the pledge that no distinction was ever made, na me viśeṣo jātu, between Dhṛtarāṣṭra's sons and the Pāṇḍavas.
+- 5.82.2 (sim 0.860) — forward: Immediately after Draupadī's speech, Arjuna tells Keśava he is fully able to secure freedom from harm, anāmayam, and lasting peace, praśamam, for both sides.
+- 5.87.16 (sim 0.858) — cross-echo: Sañjaya later reminds Dhṛtarāṣṭra that Dāśārha desires peace for him, for Duryodhana, and for the Pāṇḍavas alike, so his word should be heeded.
+- 5.137.12 (sim 0.856) — forward: Sañjaya's earlier message already asked Kṛṣṇa to speak to Kṛṣṇā, daughter-in-law of Pāṇḍu, who knows all—pointing ahead to Draupadī's full appeal.
+- 5.81.1 (sim 0.826) — self-resonance: Vaiśampāyana frames the speech: hearing the king's words imbued with righteousness, statecraft and benevolence, sorrow-wasted Kṛṣṇā, śokakarśitā, addresses Dāśārha.
 
 ### Pipeline Note
 

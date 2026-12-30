@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 55 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.55.16 (sim 0.895) — self-resonance: Sañjaya warns that the mighty chariot-warriors, the Pāṇḍavas, will avenge (pratikariṣyanti) their enmity against Dhṛtarāṣṭra and his ministers by uprooting their entire line.
+- 5.55.60 (sim 0.855) — self-resonance: The kings resolute for Savyasācin's slaughter deem those warriors fully sufficient for the task, asking why Dhṛtarāṣṭra distresses himself for no reason over the Pāṇḍavas.
+- 5.55.6 (sim 0.854) — self-resonance: Those rulers of men declared that restoration of the kingdom must be accomplished, eager as they were for the utter uprooting (samucchedam) of Dhṛtarāṣṭra, his kinsmen and followers.
+- 5.55.2 (sim 0.837) — self-resonance: Long ago, when Madhusūdana came with a vast military host capable of crushing hostile realms to visit the Pārthas banished to the forest.
+- 5.55.1 (sim 0.823) — self-resonance: Duryodhana tells Dhṛtarāṣṭra he ought not to fear nor pity them, since being mighty they are fully capable of vanquishing their enemies in battle.
+- 5.53.5 (sim 0.872) — cross-echo: In the preceding speech Dhṛṣṭadyumna, a fierce-deeded mahāratha and master of supreme divine weapons, is said to be ready to wreak havoc among Dhṛtarāṣṭra's armies.
+- 5.165.31 (sim 0.871) — forward: Later Bhīṣma warns that deeply humiliated by the Pāṇḍavas during Draupadī's abduction, a certain hero will fight remembering that bitter indignity.
+- 5.25.4 (sim 0.868) — cross-echo: Earlier Dhṛtarāṣṭra, welcoming peace, hastened to have his chariot yoked so he might propose a settlement pleasing to the Pāṇḍavas with his brothers, sons and kinsmen.
 
 ### Pipeline Note
 

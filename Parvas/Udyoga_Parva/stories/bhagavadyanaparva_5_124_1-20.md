@@ -232,7 +232,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 124 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.124.16 (sim 0.865) — self-resonance: Kṛṣṇa urges Duryodhana to make peace with the Pāṇḍavas — wise, heroic, mighty in resolve, self-possessed and deeply learned — benefiting Dhṛtarāṣṭra too.
+- 5.130.3 (sim 0.861) — forward: Later Duḥśāsana warns Duryodhana and Karṇa: if you will not make peace of your own accord, the Pāṇḍavas will bind you and hand you to Yudhiṣṭhira.
+- 5.79.17 (sim 0.860) — cross-echo: Earlier it was foretold they will earnestly persuade (anuneṣyanti) Dhṛtarāṣṭra and Suyodhana too — the very mission Kṛṣṇa is urged to attempt here.
+- 5.124.6 (sim 0.852) — self-resonance: Dhṛtarāṣṭra asks Kṛṣṇa to instruct (anuśādhi) that wicked-minded, cruel, evil-hearted, senseless, depraved king Duryodhana himself.
+- 5.131.47 (sim 0.852) — forward: Kṛṣṇa later reports that Dhṛtarāṣṭra declares himself powerless (vadaty anīśam ātmānam): 'I take leave of you all; I shall go back to Yudhiṣṭhira!'
+- 5.124.11 (sim 0.843) — self-resonance: Kṛṣṇa tells Duryodhana only men of base lineage, wicked-souled, ruthless and utterly shameless (dauṣkuleyā durātmāno nṛśaṃsā nirapatrapāḥ) would intend what he intends.
+- 5.124.9 (sim 0.843) — self-resonance: Kṛṣṇa bids Duryodhana attend closely to his words, spoken especially for the welfare (śarmārtham) of him and all his dependents (sānubandhasya).
+- 5.124.2 (sim 0.838) — self-resonance: Dhṛtarāṣṭra tells Kṛṣṇa he has spoken what leads to heaven and benefits the world (svargyaṃ lokyaṃ ca), what is righteous and just (dharmyaṃ nyāyyaṃ ca).
 
 ### Pipeline Note
 

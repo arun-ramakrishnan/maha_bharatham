@@ -147,7 +147,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 26 vv.21–29. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.26.26 (sim 0.897) — self-resonance: Sañjaya warns that not even Indra could wrest away sovereignty while Bhīmasena, Dhanañjaya, Nakula and Sahadeva are alive.
+- 5.26.24 (sim 0.880) — self-resonance: Dhṛtarāṣṭra's son imagines he can carry off the Pāṇḍavas' possessions (mamatvam) until he meets the diademed, tall-bowed warrior in battle.
+- 5.26.21 (sim 0.868) — self-resonance: Karṇa wonders why he did not in past great battles find an island of refuge, thinking he had overcome armed Arjuna.
+- 5.26.22 (sim 0.849) — self-resonance: Karṇa admits that Suyodhana, Droṇa, Bhīṣma and all the Kurus know no other bowman equals Arjuna.
+- 5.26.23 (sim 0.841) — self-resonance: All kings know that sovereignty rested in Duryodhana only while Phalguna was absent (avidyamāne).
+- 5.26.27 (sim 0.840) — self-resonance: Sañjaya hopes the aged king and his son may embrace this realization (etāṃ buddhim), so the sons will not perish consumed by the Pāṇḍavas' wrath.
+- 5.8.49 (sim 0.874) — cross-echo: Earlier the narrator warned that when single combat between Karṇa and Arjuna arrives, Dhṛtarāṣṭra will have to act as Karṇa's charioteer.
+- 5.95.3 (sim 0.869) — cross-echo: Kṛṣṇa earlier declared he came to entreat peace between Kurus and Pāṇḍavas without the slaughter of heroes—the fear expressed here.
 
 ### Pipeline Note
 

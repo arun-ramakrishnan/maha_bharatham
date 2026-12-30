@@ -148,7 +148,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 131 vv.41–50; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.131.47 (sim 0.845) — self-resonance: Kṛṣṇa recalls that the dull-witted prince (mandaḥ) rose in wrath like an uncultured boor, then declares that Dhṛtarāṣṭra calls himself powerless, so he takes leave and will return to Yudhiṣṭhira.
+- 5.131.41 (sim 0.832) — self-resonance: Dhṛtarāṣṭra pleads before Janārdana how little power he wields over his sons, as Kṛṣṇa has seen with his own eyes, with nothing hidden from him.
+- 5.131.46 (sim 0.831) — self-resonance: Kṛṣṇa tells Dhṛtarāṣṭra, Droṇa, Bhīṣma and Vidura that all that happened in the assembly—the prince rising in wrath like a boor—transpired directly before their eyes.
+- 5.131.44 (sim 0.832) — self-resonance: Dhṛtarāṣṭra insists all Kurus know he has striven for peace with every effort in his power, and that Kṛṣṇa himself heard his salutary admonition to Suyodhana.
+- 5.131.2 (sim 0.851) — lead-in: Earlier Kṛṣṇa warned Suyodhana that out of sheer delusion he imagines Kṛṣṇa alone, and so foolishly seeks to lay hands upon him; here he departs for Yudhiṣṭhira.
+- 5.128.35 (sim 0.871) — cross-echo: Echoes Kṛṣṇa's earlier charge that it is a grave transgression by all the Kuru elders that they do not forcibly restrain a dull-witted prince intoxicated with power.
+- 5.124.4 (sim 0.857) — cross-echo: Earlier Dhṛtarāṣṭra had implored Kṛṣṇa himself to pacify his dull-witted, scripture-transgressing son Duryodhana, anticipating his later plea of powerlessness.
+- 5.39.87 (sim 0.859) — cross-echo: Vidura's earlier demand that Dhṛtarāṣṭra act with equal fairness toward his sons underlines the king's present profession that his good counsel to Suyodhana was futile.
 
 ### Pipeline Note
 

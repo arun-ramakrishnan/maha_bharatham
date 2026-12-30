@@ -90,7 +90,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 88 vv.21–23; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.88.21 (sim 0.934) — self-resonance: Bhīṣma's warning reaches its terminal point: once this utterly wicked-minded son assails Kṛṣṇa of unwearied deeds, he together with his ministers will cease to exist in a single instant.
+- 5.88.23 (sim 0.855) — self-resonance: Having spoken, aged Bhīṣma, foremost of the Bharatas, filled with intense indignation, paramamanyumān, rises and departs from that place, steadfast in true valor—counsel ending as exit.
+- 5.21.8 (sim 0.853) — cross-echo: Earlier, when Bhīṣma spoke such unwelcome truth, Karṇa filled with wrath insolently interrupted him, dhṛṣṭam ākṣipya, glancing toward Duryodhana—the hall's pattern of overruling counsel.
+- 5.187.3 (sim 0.845) — cross-echo: Ambā's own vow supplies the grim precedent: her consecration, dīkṣā, is solely for Bhīṣma's slaughter, and only after slaying him would she attain peace.
+- 5.88.19 (sim 0.844) — lead-in: Just before, Bhīṣma calls Duryodhana doomed and perverse, parītaḥ: though implored by well-wishers, he chooses ruin and never his true good.
+- 5.156.26 (sim 0.844) — cross-echo: The same hall later consecrates Bhīṣma as commander-in-chief with lavish sacrificial gifts; the grandsire whose judgment now goes unheeded becomes the war's appointed leader.
+- 5.176.52 (sim 0.843) — cross-echo: Hotravāhana's retelling recalls Bhīṣma's one act of listening: consulting his ministers and abiding by Satyavatī's counsel he released Ambā—the opposite of this refusal.
+- 5.49.33 (sim 0.842) — cross-echo: After Karṇa's interruption Bhīṣma had turned again to Dhṛtarāṣṭra and addressed him—the same appeal to the father now collapsed into Bhīṣma's indignant departure.
 
 ### Pipeline Note
 

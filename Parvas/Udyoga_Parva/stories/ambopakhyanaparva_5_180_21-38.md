@@ -217,7 +217,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 180 vv.21–38; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.180.36 (sim 0.884) — self-resonance: Enraged Rāma swiftly showers on Bhīṣma tens of thousands, ten-billions and hundred-billions of arrows, ayutāni, kharvāṇi and nikharvāṇi.
+- 5.180.30 (sim 0.878) — self-resonance: Rāma next slays Bhīṣma's horses with the Swift Weapon, śīghrāstra, then boldly showers him with feathered, flesh-piercing arrows.
+- 5.180.20 (sim 0.871) — lead-in: Immediately before, Bhīṣma reached the fiercely burning Rāma again and shrouded his equally enraged foe in torrents of arrows.
+- 5.180.21 (sim 0.851) — self-resonance: Even as Bhīṣma's straight-flying arrows speed toward him, Rāma swiftly severs every single one in battle with three arrows of his own.
+- 5.186.1 (sim 0.847) — payoff: Rāma later tells Ambā it is plain before all the worlds that he fought to the utmost of his capacity and put forth his highest prowess.
+- 5.180.23 (sim 0.847) — self-resonance: Bhīṣma once more looses at Rāma, with intent to slay him, jighāṃsayā, a blazing brilliant arrow equal to Death itself, kālasaṃmita.
+- 5.180.28 (sim 0.832) — self-resonance: Struggling to his feet after fainting, Rāma fits an arrow and shouts in an agitated voice: 'Stand fast, Bhīṣma! You are a dead man!'
+- 5.180.24 (sim 0.821) — self-resonance: Deeply smitten by that shaft and overwhelmed by its impact, bāṇavegavaśaṃgataḥ, Rāma faints upon the battlefield and crashes to the ground.
 
 ### Pipeline Note
 

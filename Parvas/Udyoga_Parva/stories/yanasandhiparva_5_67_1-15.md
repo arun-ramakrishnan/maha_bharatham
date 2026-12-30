@@ -188,7 +188,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 67 vv.1–15. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.29.1 (sim 0.865) — cross-echo: A cross-echo says Vāsudeva desires the safety, prosperity and welfare of the Pāṇḍavas and the flourishing of Dhṛtarāṣṭra together with his sons.
+- 5.49.19 (sim 0.862) — cross-echo: A cross-echo declares that the two mahārathas Vāsudeva and Arjuna are the ancient gods Nara and Nārāyaṇa, as the śruti says (pūrvadevāv iti śrutiḥ).
+- 5.125.16 (sim 0.857) — cross-echo: The speaker says Arjuna is greater than Jāmadagnya declared, and Kṛṣṇa son of Devakī is unbearable even to the gods (devair api suduḥsahaḥ).
+- 5.67.11 (sim 0.857) — self-resonance: The speaker says the enemy, making the Pāṇḍavas his pretext as if bewildering the world, wills to consume Dhṛtarāṣṭra's deluded sons absorbed in unrighteousness (adharmaniratān).
+- 5.67.1 (sim 0.855) — self-resonance: The speaker says Arjuna and Vāsudeva, two supreme bowmen sought by all (paramārthitau), were born apart from worldly desire (kāmād anyatra sambhūtau) and equal the Essence of All.
+- 5.67.5 (sim 0.834) — self-resonance: Earth, mid-space and heaven alike are that Supreme Person (Puruṣottama), the sovereign Lord (vaśī), who brings them under sway by mere thought.
+- 5.67.7 (sim 0.832) — self-resonance: The speaker says the entire universe is on one side and Janārdana on the other; in essential strength (sārataḥ) Janārdana surpasses the whole universe.
+- 5.67.10 (sim 0.823) — self-resonance: Earth, mid-space (antarikṣam) and heaven belong to Janārdana as Supreme Person and Indwelling Self (bhūtātmā), who moves and animates them as in sport (viceṣṭayati).
 
 ### Pipeline Note
 

@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 147 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.147.11 (sim 0.872) — self-resonance: Yudhiṣṭhira notes Kṛṣṇa delivered the entire message before the two foremost Kurus and conveyed the assembled kings' words to Dhṛtarāṣṭra's son, yet none moved him.
+- 5.147.16 (sim 0.852) — self-resonance: Bhīṣma opens his speech to Duryodhana: listen for the sake of our lineage (kulārthe), and having heard, tiger among kings, do what is best for your own house.
+- 5.147.5 (sim 0.835) — self-resonance: Yudhiṣṭhira asks Kṛṣṇa what he said to Dhṛtarāṣṭra's son in the assembly hall when he went to Nāgapura, and requests him to tell them.
+- 5.147.1 (sim 0.833) — self-resonance: Having returned from Hāstinapura to Upaplavya, Keśava, subduer of foes, related before the Pāṇḍavas everything just as it had occurred.
+- 5.147.6 (sim 0.819) — self-resonance: Kṛṣṇa says that in the assembly he spoke words to Duryodhana that were true, wholesome and beneficial (tathyaṃ pathyaṃ hitam), yet the wicked-minded one would not accept them.
+- 5.127.1 (sim 0.869) — cross-echo: Earlier Vaiśampāyana recorded that having heard Kṛṣṇa's unwelcome words in the Kuru assembly, Duryodhana answered him in anger, matching the refusal reported here.
+- 5.125.10 (sim 0.859) — cross-echo: Earlier Dhṛtarāṣṭra had reminded Duryodhana that words joined with dharma and policy were spoken to him by Keśava and by Bhīṣma, and urged him to embrace them.
+- 5.126.1 (sim 0.864) — cross-echo: Earlier Bhīṣma and Droṇa, united in common anguish (samavyathau), had addressed Duryodhana who was transgressing every command, foreshadowing the assembled elders' testimony being replayed.
 
 ### Pipeline Note
 

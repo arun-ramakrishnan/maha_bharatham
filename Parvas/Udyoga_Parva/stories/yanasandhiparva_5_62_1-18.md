@@ -217,7 +217,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 62 vv.1–18. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.8 (sim 0.872) — cross-echo: Sanjaya's earlier speech frames the war as karmic debt: 'Surely some ancient sinful deed, karma kṛtaṃ purastāt, still unexpiated, was committed by Dhṛtarāṣṭra's sons—whose war is now against Bhīmasena and Arjuna, against the twin sons of Mādrī!'
+- 5.1.6 (sim 0.871) — cross-echo: The alliance roster behind Karna's boast includes the same target warriors: all the sons of King Drupada, with Bhīma, Arjuna, the twin sons of Mādrī, Pradyumna and Sāmba, and Abhimanyu along with the sons of Virāṭa.
+- 5.151.29 (sim 0.864) — cross-echo: The assembly's earlier intelligence fixes the doom Karna ignores: Bhīma declares Śikhaṇḍin, son of Drupada, born specifically for Bhīṣma's slaughter—so declare the assembled Siddhas and Ṛṣis, O king of kings.
+- 5.62.1 (sim 0.863) — self-resonance: The scene opens with selective attention: paying no heed to Dhṛtarāṣṭra as he eagerly questioned about Pārtha, Karṇa spoke to Duryodhana, gladdening him in the midst of the Kuru assembly.
+- 5.62.11 (sim 0.858) — self-resonance: Bhīṣma's warning inside the exchange names Arjuna's protector: the slayer of Bāṇa and Bhauma, Vāsudeva—destroyer of foes equal to and greater than you in dense battle—guards the diademed Arjuna.
+- 5.62.15 (sim 0.846) — self-resonance: Bhīṣma turns Karṇa's boast into prophecy: 'Truly a man of his vow, satyapratijñaḥ, is this Sūta's son! How else could he bear such a burden? Behold now the wholesale slaughter at Bhīmasena's hands as he shatters the battalions!'
+- 5.62.2 (sim 0.835) — self-resonance: Karṇa recounts the weapon's origin: that Brahmā-weapon he obtained long ago from Rāma under a false claim, mithyā pratijñāya—and discovering the truth, the sage called him thief and declared it would not flash to mind at death's hour.
+- 5.62.7 (sim 0.829) — self-resonance: Bhīṣma's rebuke punctures the boast: 'Why do you brag so, O fool whose intellect is gripped by Time, kālaparītabuddhe? Do you not know, O Karṇa, that when the foremost champion is slain...?'
 
 ### Pipeline Note
 

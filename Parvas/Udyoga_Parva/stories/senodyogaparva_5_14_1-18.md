@@ -213,7 +213,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 14 vv.1–18. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.16.13 (sim 0.831) — cross-echo: A cross-echo says Bṛhaspati, returning, reported to the gods that the lord abides within a lotus-fiber (padmatantvāśritam), in an atomic body (aṇumātreṇa vapuṣā).
+- 5.11.20 (sim 0.830) — cross-echo: Nahuṣa summons Śacī, saying she should come swiftly that very day to his palace.
+- 5.14.1 (sim 0.821) — self-resonance: Śalya's narration says Upaśruti appeared embodied before the chaste goddess.
+- 5.14.15 (sim 0.820) — self-resonance: A verse says Nahuṣa attained Indra-hood, filled the three worlds with his prowess and, possessed by arrogance, spoke.
+- 5.14.3 (sim 0.816) — self-resonance: Upaśruti tells Indrāṇī that she has come solely through truthfulness (satyena).
+- 5.14.5 (sim 0.807) — self-resonance: Upaśruti urges the goddess to follow her swiftly, promising blessing and the sight of the foremost gods.
+- 5.14.12 (sim 0.793) — self-resonance: Seeing the lord abiding in an exceedingly minute form, Indrāṇī and Upaśruti assumed minute forms to match.
+- 5.14.11 (sim 0.786) — self-resonance: Piercing a lotus stalk and entering with Upaśruti, Indrāṇī beheld Śatakratu nestled inside a single lotus-fiber (bisatantu).
 
 ### Pipeline Note
 

@@ -91,7 +91,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 93 vv.21–23; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.47.33 (sim 0.889) — cross-echo: Sañjaya's earlier vision of the embassy matches this closing self-description: a foremost speaker's measured, eloquent words, gentle at first yet exceedingly terrible, inflaming Dhṛtarāṣṭra's sons.
+- 5.93.21 (sim 0.876) — self-resonance: Kṛṣṇa's closing wish is that Dhṛtarāṣṭra's sons might heed his eloquent words, vācaṃ kāvyām—dharma-delighting, meaning-fraught and free from violence, ahiṃsrām—for peace's sake.
+- 5.93.13 (sim 0.873) — lead-in: Just before, Kṛṣṇa had urged that Dhṛtarāṣṭra's son with his ministers accept this potent, auspicious, salutary counsel, dharmārthasahitaṃ hitam—the words just offered to Vidura.
+- 5.137.12 (sim 0.871) — cross-echo: Sañjaya had asked Kṛṣṇa to speak also to Draupadī, daughter-in-law of Pāṇḍu, who knows all—linking the peace mission to the injured queen's separate claim.
+- 5.95.13 (sim 0.869) — cross-echo: In the assembly Kṛṣṇa states the same theory of peace as here: 'Peace rests solely with you, O King, and with me as well; restrain your sons and I shall restrain the others.'
+- 5.87.16 (sim 0.861) — cross-echo: Vidura's prior instruction to Dhṛtarāṣṭra underscores the wish: Dāśārha desires peace for him, Duryodhana and the Pāṇḍavas alike, so heed his word.
+- 5.93.5 (sim 0.856) — lead-in: Earlier in the night dialogue Kṛṣṇa had explained his coming: knowing full well Duryodhana's wickedness and the kings' hostility, he came today to the Kurus.
+- 5.93.23 (sim 0.856) — self-resonance: Having spoken these words, the bull among the Vṛṣṇis and delight of the Yadus lays aside his mission's weight and lies down to rest on a soft, comfortable couch.
 
 ### Pipeline Note
 

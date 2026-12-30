@@ -145,7 +145,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 121 vv.21–30; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.121.26 (sim 0.894) — self-resonance: Mādhavī concludes her argument: therefore men desire daughter's sons (dauhitrān), just as you did, O lord of the earth!
+- 5.121.23 (sim 0.858) — self-resonance: Touching those sons gently on their heads, the ascetic woman tells Yayāti these are his daughter's sons (dauhitrāḥ)—her sons, no strangers (na te parāḥ).
+- 5.115.14 (sim 0.854) — payoff: Yayāti had asked Gālava to accept Mādhavī so that he might become possessed of daughter's sons (dauhitravān)—this alone his cherished boon, now fulfilled.
+- 5.121.24 (sim 0.852) — self-resonance: Mādhavī declares these very sons shall deliver Yayāti (ime tvāṃ tārayiṣyanti) by ancient ordinance, revealing herself as his deer-following daughter.
+- 5.123.1 (sim 0.850) — forward: Later, lifted to heaven by those righteous kings who gave lavish sacrificial gifts (bhūri-dakṣiṇaiḥ), Yayāti takes leave of his daughter's sons and ascends once more.
+- 5.121.29 (sim 0.847) — self-resonance: The kings tell Yayāti they are endowed with the virtues of kingly righteousness (rājadharmaguṇopetāḥ) and truth, and are his daughter's sons—bidding him ascend to heaven.
+- 5.122.15 (sim 0.847) — forward: Even as his daughter's sons speak thus word by word, King Yayāti leaves the earth behind and ascends into heaven, the deliverance accomplished.
+- 5.121.28 (sim 0.843) — self-resonance: Having saluted and done homage to their maternal grandfather (mātāmaham), the kings address him after delivering him from his fall from heaven.
 
 ### Pipeline Note
 

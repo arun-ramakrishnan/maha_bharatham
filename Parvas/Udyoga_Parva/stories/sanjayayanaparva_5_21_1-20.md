@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 21 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.21.1 (sim 0.863) — self-resonance: Bhīṣma, ripened in wisdom (prajñāvṛddha) and honored by the assembly, speaks words befitting the occasion and honoring the speaker.
+- 5.21.6 (sim 0.847) — self-resonance: Bhīṣma describes Arjuna as diadem-decked and mighty, trained in weapons (kṛtāstra) and a mahāratha whom no enemy can withstand.
+- 5.21.8 (sim 0.847) — self-resonance: Karṇa wrathfully interrupts, impudently breaking in (dhṛṣṭam ākṣipya) and glancing toward Duryodhana.
+- 5.21.16 (sim 0.838) — self-resonance: Bhīṣma retorts that Karṇa's words are worthless: Pārtha alone conquered six great chariot-warriors in battle.
+- 5.21.3 (sim 0.837) — self-resonance: Bhīṣma counts it good fortune that the brothers desire peace (sandhikāmāḥ), for the Pāṇḍavas are not bent on war.
+- 5.21.20 (sim 0.837) — self-resonance: Dhṛtarāṣṭra defers to Bhīṣma's judgment, pacifies him, and rebukes Radheya (Karṇa) for his outburst.
+- 5.21.21 (sim 0.844) — forward: Immediately after, Bhīṣma says his words are spoken for the welfare of all—himself, the Pāṇḍavas, and the whole world.
+- 5.62.7 (sim 0.871) — cross-echo: Later Bhīṣma again rebukes Karṇa in council, echoing this sharp clash over Karṇa's boastful interruption.
 
 ### Pipeline Note
 

@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 118 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.121.20 (sim 0.868) — cross-echo: Later kings behold Mādhavī wandering in a deer-vow, mṛgacaryākramāgatām, and bow to her in homage — the ascetic role that frames her sons.
+- 5.118.1 (sim 0.855) — self-resonance: Mādhavī, true to her pledge, satyasaṅgarā, having renounced royal splendor, became a virgin again and followed Gālava.
+- 5.119.10 (sim 0.843) — payoff: Gālava later brings six hundred horses together with more to Viśvāmitra, freed from bewilderment, gatasaṃmohaḥ, his duty fulfilled — the bargain's completion.
+- 5.118.21 (sim 0.842) — payoff: Receiving the maiden back again, Gālava sets forth and beholds Garuḍa, son of Vinatā — closing the Uśīnara episode.
+- 5.118.4 (sim 0.837) — self-resonance: Gālava promises the king two sons radiant as moon and sun, whose attainment will bring fulfillment both after death and here, pretya ceha ca.
+- 5.118.3 (sim 0.836) — self-resonance: He offers Mādhavī, saying she shall bear two sons who will be lords of the earth, mighty chariot-warriors and famous.
+- 5.118.7 (sim 0.836) — self-resonance: The childless king is urged to beget two sons, who as a raft of sons, putraplavena, will ferry across his ancestors and himself.
+- 5.118.11 (sim 0.835) — self-resonance: Uśīnara replies he possesses only two hundred such moon-lustred, single-dark-eared steeds, though thousands of other horses graze his realm.
 
 ### Pipeline Note
 

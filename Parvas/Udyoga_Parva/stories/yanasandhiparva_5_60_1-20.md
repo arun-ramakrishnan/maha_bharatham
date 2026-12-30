@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 60 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.60.1 (sim 0.905) — self-resonance: Having heard Sañjaya's words, that wisdom-eyed lord of men began to weigh his speech according to its strengths and flaws (guṇadoṣataḥ).
+- 5.60.11 (sim 0.882) — self-resonance: Dhṛtarāṣṭra fears that the gods, dreading the thunderbolt-like might of Bhīṣma, Droṇa, Kṛpa and the rest and wishing to protect their sons, will be roused to battle-fury.
+- 5.60.5 (sim 0.841) — self-resonance: Measuring the Pāṇḍavas as endowed with both divine and human power and fiery splendour, and the Kurus with far lesser might, he then spoke to Duryodhana.
+- 5.60.4 (sim 0.826) — self-resonance: Once again that intelligent ruler of men began to calculate the respective might (śaktim) of the Kurus and the Pāṇḍavas.
+- 5.60.9 (sim 0.816) — self-resonance: Remembering what Arjuna did for him at the Khāṇḍava forest, Agni will surely act as his ally (sācivyakartā) in this terrifying clash of Kurus and Pāṇḍavas.
+- 5.60.12 (sim 0.816) — self-resonance: Accompanied by the gods, those mighty tigers among men, the Pārthas, masters of celestial weapons, cannot even be looked upon in battle by any mere mortal.
+- 5.62.18 (sim 0.875) — forward: Later, after Bhīṣma spoke and Karṇa laid down his weapons and departed, the short-sighted Duryodhana addressed Śāntanu's son.
+- 5.165.6 (sim 0.874) — forward: Later, having assumed the supreme command, Bhīṣma son of Śantanu spoke words to Duryodhana as though filling him with delight.
 
 ### Pipeline Note
 

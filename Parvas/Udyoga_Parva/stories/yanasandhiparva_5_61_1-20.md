@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 61 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.156.1 (sim 0.872) — cross-echo: Duryodhana, joining his palms in reverence (prāñjaliḥ) before all the kings, addresses Bhīṣma.
+- 5.66.1 (sim 0.865) — cross-echo: When Duryodhana refused the welcome words, all were silent and then rose to depart.
+- 5.61.6 (sim 0.862) — self-resonance: The speaker argues that if Agni, Vāyu, Dharma, Indra or the Aśvins acted from attachment (kāmayogāt), the Pārthas would never suffer sorrow.
+- 5.130.5 (sim 0.860) — cross-echo: On hearing Duḥśāsana, Duryodhana draws a deep breath and laughs grimly (niśvasya prahasann iva).
+- 5.125.9 (sim 0.858) — cross-echo: Droṇa speaks to Duryodhana, who is swayed by wrath and sighs heavily again and again (niḥśvasantam punaḥpunaḥ).
+- 5.29.58 (sim 0.854) — cross-echo: Dhṛtarāṣṭra's sons are creepers and the Pāṇḍavas great śāla trees; a creeper never thrives without clinging to that great tree.
+- 5.61.18 (sim 0.848) — self-resonance: The speaker says that Aśvins, Vāyu, Agni, Indra with the Maruts and Dharma would not dare protect those hated by him (mayā dviṣṭān).
+- 5.61.8 (sim 0.828) — self-resonance: The speaker reasons that if hatred or greed moved the gods through desire, their action could never prevail because of divine authority (daivaprāmāṇyāt).
 
 ### Pipeline Note
 

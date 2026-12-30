@@ -82,7 +82,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 193 vv.21–22; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.193.21 (sim 0.921) — self-resonance: Bhīṣma tells Rādheya (Karṇa) he may think highly of himself only so long as he has not yet encountered Pārtha in battle, bearing arrows, conch and bow (bāṇaśaṅkhadhanurdharam) with Vāsudeva in his chariot.
+- 5.169.19 (sim 0.876) — cross-echo: Earlier the comparison was made that Vāsudeva himself is Pārtha's charioteer (saṃyantā) and Dhanañjaya the fighter—the very pairing Bhīṣma now warns Karṇa against.
+- 5.62.11 (sim 0.868) — cross-echo: Karṇa was told that Vāsudeva, destroyer of Bāṇa and Bhauma and far greater than him in fierce battle, protects the diademed Arjuna—reinforcing Bhīṣma's warning.
+- 5.168.38 (sim 0.867) — cross-echo: Bhīṣma earlier taunted Karṇa to fight Pārtha, with whom he forever vies, and promised to watch whether he emerged unscathed—this passage repeats that challenge.
+- 5.142.6 (sim 0.861) — cross-echo: The Pāṇḍava side is described as the white-steeded hero with Kṛṣṇa as charioteer (śvetāśvaṃ kṛṣṇasārathim), discharging the Aindra, Fire and Wind weapons.
+- 5.21.16 (sim 0.860) — cross-echo: Bhīṣma asked Karṇa what his words were worth, reminding him of the time Pārtha alone conquered six great chariot-warriors—the memory behind this taunt.
+- 5.48.68 (sim 0.859) — cross-echo: Sañjaya described Kṛṣṇa Vāsudeva guarding Arjuna from behind in a chariot yoked with Sugrīva—the protected battle-pairing invoked here.
+- 5.47.40 (sim 0.858) — cross-echo: Kṛṣṇa told Arjuna that with Gāṇḍīva and himself as companion (maddvitīyena), the reckoning of hostility would be settled—the assurance behind Bhīṣma's warning.
 
 ### Pipeline Note
 

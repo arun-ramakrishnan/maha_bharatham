@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 157 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.157.16 (sim 0.885) — self-resonance: Seeing the imminent devastating war close at hand, Halāyudha (Balarāma) entered the Pāṇḍava king's pavilion.
+- 5.157.6 (sim 0.883) — self-resonance: Skilled in the dharma of exigency and worldly policy (āpaddharmārthakuśala), Yudhiṣṭhira assembled all his brothers together with the eternal Vāsudeva.
+- 5.157.11 (sim 0.866) — self-resonance: Yudhiṣṭhira summons Drupada, Virāṭa, Sātyaki, Dhṛṣṭadyumna, Dhṛṣṭaketu, Śikhaṇḍin and Sahadeva of Magadha.
+- 5.157.1 (sim 0.855) — self-resonance: Hearing that Bhīṣma had been consecrated for the dreadful war-sacrifice, Janamejaya asks what Yudhiṣṭhira, Bhīma, Arjuna and Kṛṣṇa said.
+- 5.193.2 (sim 0.875) — cross-echo: Later Duryodhana asks Bhīṣma about the Pāṇḍava army, mirroring this earlier scrutiny of commanders and divisions.
+- 5.164.7 (sim 0.861) — cross-echo: In the later battle assignment, Jayadratha is paired with Sātyaki and Bhīṣma with Śikhaṇḍin—two leaders just consecrated here.
+- 5.151.10 (sim 0.858) — cross-echo: Earlier selection discussed which warrior could withstand Bhīṣma; here Virāṭa is listed among the seven consecrated commanders.
+- 5.177.3 (sim 0.858) — cross-echo: Elsewhere it is said that Rāma (Paraśurāma) could vanquish Bhīṣma—underscoring the terror that drives this elaborate mobilization.
 
 ### Pipeline Note
 

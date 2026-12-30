@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 76 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.76.1 (sim 0.898) — self-resonance: Kṛṣṇa explains he spoke wishing to sound out Bhīma's mind, bhāvaṃ jijñāsamānaḥ, out of affection, praṇayāt — not to insult, display learning, or provoke anger or boasting.
+- 5.76.11 (sim 0.887) — self-resonance: Kṛṣṇa states the world has no means of livelihood apart from action, anyatra karmaṇaḥ; one should exert oneself, for fruition arises from the conjunction of both.
+- 5.78.1 (sim 0.875) — cross-echo: The same Kṛṣṇa who defines his affection here had pledged to secure freedom from harm, nirāmayam, for both the Pāṇḍavas and the Kurus.
+- 5.36.7 (sim 0.875) — cross-echo: Vidura's earlier teaching explains Kṛṣṇa's care with speech: harsh words, rūkṣā vācaḥ, sear the vital spots and life-breaths of men, so the righteous should avoid them.
+- 5.96.37 (sim 0.865) — cross-echo: The epic's maxim matches Kṛṣṇa's denial of insult: never, possessed by pride, insult anyone, lesser or superior, for this conduces to well-being.
+- 5.36.51 (sim 0.864) — cross-echo: Vidura's counsel echoes Kṛṣṇa's theme of effort: by discerning wisdom, buddhyā, one drives away fear; by austerity one attains what is great; by service to a preceptor, knowledge.
+- 5.36.16 (sim 0.863) — cross-echo: The ideal of gentleness behind Kṛṣṇa's correction: one who desires the well-being, bhāvam, of all creatures and is truthful, gentle and self-controlled, satyavādī mṛdur dāntaḥ, is highest.
+- 5.76.6 (sim 0.811) — self-resonance: Kṛṣṇa concedes that the same course of dharma can cause a man's attainment or his ruin, so human action, karma pauruṣam, is ever uncertain in outcome.
 
 ### Pipeline Note
 

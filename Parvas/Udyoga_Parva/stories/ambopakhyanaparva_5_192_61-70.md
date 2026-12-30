@@ -144,7 +144,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 192 vv.61–70; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.192.66 (sim 0.865) — self-resonance: Bhīṣma's eternal vow (vratam), renowned across the whole earth: against a woman, one formerly a woman (strīpūrvaka), one bearing a woman's name, or wearing a woman's form, he never looses an arrow.
+- 5.172.19 (sim 0.855) — cross-echo: Earlier Bhīṣma states his Devavrata vow before all kings: he would never slay a woman, nor ever one who was formerly a woman (na strīpūrvaṃ kadācana).
+- 5.192.60 (sim 0.845) — lead-in: Just before, Drupada entrusted Śikhaṇḍin — that son who had formerly been a woman (putraṃ strīpūrviṇam) — to Droṇa as a pupil.
+- 5.160.78 (sim 0.836) — cross-echo: Ulūka was earlier told to say to Śikhaṇḍin: 'Deeming you a woman, the mighty-armed Kaurava...' — the insult that guards against this very scruple.
+- 5.192.61 (sim 0.835) — self-resonance: Prince Śikhaṇḍin mastered the fourfold Science of Archery (catuṣpādaṃ dhanurvedam) together with all of you, as did Dhṛṣṭadyumna Pārṣata.
+- 5.192.63 (sim 0.826) — self-resonance: Thus Drupada's child — formerly a woman, now a man (strī pumān) — came into being: Śikhaṇḍin, foremost of chariot-warriors, whose spies' report Bhīṣma has verified.
+- 5.192.68 (sim 0.824) — self-resonance: Bhīṣma says he knows the true story of Śikhaṇḍin's birth and therefore will not slay him in battle even though he charges as an armed assailant (ātatāyinam).
+- 5.192.64 (sim 0.819) — self-resonance: That eldest daughter of the Kāśī king, renowned as Ambā, was born in Drupada's lineage as Śikhaṇḍin — the rebirth closing the identity chain.
 
 ### Pipeline Note
 

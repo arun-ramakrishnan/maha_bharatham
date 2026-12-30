@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 91 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.91.21 (sim 0.878) — self-resonance: Duryodhana tells Madhusūdana that whether his mission succeeds or fails, they strive to honor him, Dāśārha, yet are not even able to do so.
+- 5.40.1 (sim 0.874) — cross-echo: Vidura says he who is honored by the righteous fulfills their purpose without hesitation (asajjamānaḥ), not holding back his capacity.
+- 5.73.21 (sim 0.869) — cross-echo: A verse asks Vāsudeva to arrange matters even with detached forbearance (udāsīnavṛttiḥ), so that ruin (anayaḥ) may never touch the Kurus.
+- 5.91.36 (sim 0.868) — self-resonance: Issuing forth, the mighty-armed, high-minded Vāsudeva proceeds to the house of great-souled Vidura to take his rest (niveśāya).
+- 5.91.31 (sim 0.858) — self-resonance: Kṛṣṇa says whoever, enslaved to lust and anger, seeks out of delusion to contend against (virurutsati) and hate a virtuous man is called the vilest of men (puruṣādhamam).
+- 5.91.27 (sim 0.853) — self-resonance: Kṛṣṇa declares one must never eat a hater's food nor feed one who hates (dviṣadannaṃ na bhoktavyam), for Duryodhana hates the Pāṇḍavas who are his life-breaths (mama prāṇā hi pāṇḍavāḥ).
+- 5.91.25 (sim 0.841) — self-resonance: Kṛṣṇa says neither desire (kāmāt), wrath, hatred, wealth, sophistry nor greed would ever make him abandon dharma.
+- 5.91.26 (sim 0.829) — self-resonance: Kṛṣṇa notes one eats another's food from mutual affection (samprītibhojyāny annāni) or dire distress (āpadbhojyāni), yet Duryodhana bears no love nor causes distress.
 
 ### Pipeline Note
 

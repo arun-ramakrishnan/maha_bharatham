@@ -236,7 +236,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.101–120. Allow-gap flags from t
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.37.31 (sim 0.878) — cross-echo: The same ethical catalogue recurs earlier in the parva: eight virtues illumine a man, puruṣaṃ dīpayanti—wisdom, noble lineage, learning, self-restraint, valor, speech, liberality and gratitude.
+- 5.33.111 (sim 0.871) — self-resonance: The catalogued king casts off lust and wrath, bestows wealth on the worthy, discerns distinctions, acts promptly, and makes the whole world take him as its standard of authority.
+- 5.33.116 (sim 0.856) — self-resonance: His restraint is social: he does not embark on the triad of life's aims amid anger or agitation, speaks truth only when summoned, takes no pleasure in quarrelling, and seeks a friend's interest.
+- 5.33.106 (sim 0.845) — self-resonance: Eight qualities make a man shine resplendent: wisdom, noble lineage, self-restraint, sacred learning, valor, spareness, speech in keeping with his means, and gratitude.
+- 5.33.119 (sim 0.845) — self-resonance: He never rekindles a feud once it has subsided, never climbs the slope of arrogance, attains tranquility, and never commits an unworthy deed even in dire straits.
+- 5.33.113 (sim 0.836) — self-resonance: He despises no one as weak, watches his foe vigilantly, does not court war, yet displays prowess in proper time—mighty-bodied, steadfast and wise, balī darpaṃ ca varjayet.
+- 5.33.118 (sim 0.830) — self-resonance: He never puts on an ostentatious guise, never boasts his prowess over others, and when roused utters no biting words: dear to all, priyo bhavati sarvasyā, and self-controlled.
+- 5.33.103 (sim 0.826) — self-resonance: The series closes on the fruit of such conduct: eight are the cream of virtues, pure and delightful in the present life and mounting to higher worlds by the path of the good.
 
 ### Pipeline Note
 

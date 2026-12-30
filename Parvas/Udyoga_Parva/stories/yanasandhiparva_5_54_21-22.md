@@ -84,7 +84,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 54 vv.21–22. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.37.20 (sim 0.857) — cross-echo: A cross-echo recalls that even at the dice game the speaker said this was not fitting, yet it did not act on the king like wholesome medicine on a sick patient (auṣadhaṃ pathyam ivāturasya).
+- 5.66.6 (sim 0.854) — cross-echo: Sañjaya says he would never tell Dhṛtarāṣṭra anything in private (rahite), for resentment and fault-finding (asūyā) would surely enter his heart.
+- 5.26.16 (sim 0.848) — cross-echo: A cross-echo recalls that during the dice game the thought struck that ruin had come upon the Kurus, when Vidura's wise words (kāvyāṃ vācam) won no praise from Dhṛtarāṣṭra.
+- 5.54.21 (sim 0.847) — self-resonance: Sañjaya says he speaks openly and directly before Dhṛtarāṣṭra's face, just as he and wise Vidura spoke plainly at the time of the dice match.
+- 5.29.40 (sim 0.846) — cross-echo: A cross-echo says the assembled kings, out of sheer cravenness, could not answer, while Vidura alone answered the dim-witted prince with righteous, salutary truth.
+- 5.159.8 (sim 0.844) — cross-echo: Sañjaya tells Dhṛtarāṣṭra that his inquiry is fitting, yet he ought not to lay all the blame upon Duryodhana alone.
+- 5.26.15 (sim 0.843) — cross-echo: A cross-echo says Dhṛtarāṣṭra, seeking to please that unruly, grudge-nursing son, with eyes wide open cast away Vidura's counsel.
+- 5.54.5 (sim 0.840) — self-resonance: Sañjaya recalls Dhṛtarāṣṭra hearing “This is won! This is gained!” as the Pāṇḍavas were defeated at dice, and smiling and gloating like a child (kumāravat).
 
 ### Pipeline Note
 

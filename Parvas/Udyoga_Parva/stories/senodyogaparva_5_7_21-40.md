@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 7 vv.21–40; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.47.18 (sim 0.861) — cross-echo: Dhṛtarāṣṭra's later inquiry asks for the same envoy's words: what did the undaunted, high-souled Janārdana speak, that leader of battles, yudhāṃ praṇetā, who cuts off the lives of foes?
+- 5.88.1 (sim 0.859) — cross-echo: Duryodhana later concedes the choice's consequence: 'Whatever Vidura has spoken concerning the imperishable Kṛṣṇa is wholly true—Janārdana is deeply devoted to the Pārthas and cannot be won away, asaṃhāryaḥ.'
+- 5.193.21 (sim 0.858) — cross-echo: The warning to Duryodhana names the pair chosen here: so long as you have not encountered Pārtha in battle—bearing arrows, conch and bow, accompanied by Vāsudeva and advancing in his chariot into the fray.
+- 5.71.87 (sim 0.850) — cross-echo: Kṛṣṇa's later mission statement mirrors his even-handedness in the choice: 'For the good of both of you alike, ubhayor eva vām arthe, I shall go to the assembly of the Kurus.'
+- 5.7.9 (sim 0.840) — lead-in: Just before Arjuna's choice, the seating choreography is given: immediately after Kṛṣṇa entered the high-souled Arjuna, wearer of the diadem, stood humbly bowed with joined palms at the foot of Kṛṣṇa's couch.
+- 5.7.23 (sim 0.806) — self-resonance: The decisive pick: addressed thus by Kṛṣṇa, Kuntī's son Dhanañjaya chose Keśava—non-combatant in battle, ayudhyamānaṃ saṅgrāme—over the Nārāyaṇa troops.
+- 5.7.26 (sim 0.805) — self-resonance: Duryodhana's miscalculation: deeming Kṛṣṇa stripped of his fighting force, kṛṣṇaṃ cāpahṛtaṃ jñātvā, he attains supreme delight and takes that entire army.
+- 5.7.24 (sim 0.801) — self-resonance: The narrator's hymn to the chosen one: that slayer of foes, Nārāyaṇa, the Unborn born among mortals solely by his own sovereign will, kāmāj jātam ajaṃ nṛṣu, is supreme before all Kṣatriyas, gods and Dānavas.
 
 ### Pipeline Note
 

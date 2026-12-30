@@ -94,7 +94,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 21 vv.21–23. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.21.21 (sim 0.905) — self-resonance: Dhṛtarāṣṭra adopts Bhīṣma's counsel as his official verdict: these words spoken by Bhīṣma son of Śāntanu are for our welfare, for the Pāṇḍavas' welfare, and indeed for the welfare of the entire world.
+- 5.21.23 (sim 0.889) — self-resonance: The narrative baton passes: having duly honored Drupada's priest, the Kuru king sends him back to the Pāṇḍavas, then summons Sañjaya in the midst of the assembly hall and addresses him.
+- 5.165.6 (sim 0.877) — cross-echo: Bhīṣma's authoritative speech recurs later: having assumed the supreme command, saināpatyam, Bhīṣma spoke words to Duryodhana that seemed to fill him with delight, harṣayan iva.
+- 5.147.11 (sim 0.867) — cross-echo: Sanjaya's earlier note on completed embassy work echoes the deferral mechanism: you delivered the entire message before Bhīṣma and Dhṛtarāṣṭra, and the kings' words to Duryodhana.
+- 5.21.22 (sim 0.866) — self-resonance: Dhṛtarāṣṭra deflects decision twice over: after due deliberation, cintayitvā, he will dispatch Sañjaya to Pṛthā's sons, so let the priest return today without delay—carrying courtesy, not answer.
+- 5.49.33 (sim 0.866) — cross-echo: The assembly's habit of turning back to Dhṛtarāṣṭra after hard words was set earlier: hearing Karṇa's speech, Bhīṣma turned once more to the great king Dhṛtarāṣṭra and addressed him.
+- 5.156.1 (sim 0.866) — cross-echo: The mirrored submission scene shows Duryodhana's posture before Bhīṣma: joining his palms in reverence, prāñjaliḥ, together with all the kings, he addressed the son of Śāntanu.
+- 5.65.11 (sim 0.859) — cross-echo: Kuntī's earlier appeal repeats the welfare vocabulary that Dhṛtarāṣṭra now applies to Bhīṣma's speech: abide by the counsel of good friends who speak for your welfare and bear with aged grandsire Bhīṣma.
 
 ### Pipeline Note
 

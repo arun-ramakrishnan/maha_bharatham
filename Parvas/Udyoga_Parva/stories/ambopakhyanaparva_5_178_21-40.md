@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 178 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.178.8 (sim 0.876) — lead-in: While Rāma and Ambā were conversing, Akṛtavraṇa spoke to Jāmadagnya — the exchange immediately preceding Rāma's march to Kurukṣetra.
+- 5.178.64 (sim 0.871) — forward: Later at Kurukṣetra, Rāma laughs and tells Bhīṣma it is good fortune that he desires battle with him — the clash this confrontation will become.
+- 5.178.42 (sim 0.869) — forward: Bhīṣma's later reply to Rāma: 'Never again can this come to pass, O Brāhmaṇa sage — why do you weary yourself in vain?'
+- 5.178.36 (sim 0.863) — self-resonance: Again and again Bhīṣma seeks to placate the tiger among the Bhṛgus with gentle, pleasing words (gīrbhir iṣṭābhiḥ), yet Rāma remains unappeased.
+- 5.178.27 (sim 0.837) — self-resonance: Rāma asks Bhīṣma with what thought he carried off the Kāśī princess without desire (akāmena), only to dismiss her afterward.
+- 5.178.21 (sim 0.826) — self-resonance: Rāma, accompanied by those Vedic sages and the maiden, arrives at Kurukṣetra — the ascetic host encamping on the sacred Sarasvatī's banks.
+- 5.178.39 (sim 0.824) — self-resonance: Eyes blood-red with fury (krodhasaṃraktalocana), Rāma answers: 'You know me to be your guru, O Bhīṣma, and yet you will not accept...'
+- 5.178.31 (sim 0.810) — self-resonance: Beholding Rāma displeased (vimanasam), Bhīṣma replies: 'By no means, O Brāhmaṇa, can I give this maiden again to my brother!'
 
 ### Pipeline Note
 

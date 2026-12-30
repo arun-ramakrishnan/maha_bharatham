@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 40 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.40.4 (sim 0.869) — self-resonance: Vidura says envy (asūyā) is death in a single step, harsh excess of speech (ativādaḥ) slaughters Fortune, while inattention, impatience and self-boasting also destroy.
+- 5.43.9 (sim 0.863) — cross-echo: A cross-parva verse says through knowledge a wise man attains the Self; otherwise, yearning for the fruits of the senses, he takes up what he has done and enjoys it yonder, then returns.
+- 5.40.28 (sim 0.858) — forward: Later Vidura says one should righteously honor brāhmaṇas, kṣatriyas and vaiśyas in due order; when pleased, even a śūdra is freed from distress and all his sins.
+- 5.40.5 (sim 0.855) — self-resonance: Vidura lists sloth (ālasyam), intoxication and delusion (madamohau), restlessness, idle gossip (goṣṭhiḥ), arrogance (stabdhatā), conceit (abhimānitvam) and stinginess (atyāgaḥ).
+- 5.40.16 (sim 0.854) — self-resonance: Vidura says another enjoys the wealth of the departed while birds and fire consume the body's elements; wrapped only in merit and sin, one journeys alone hereafter.
+- 5.40.6 (sim 0.851) — self-resonance: Vidura asks how learning (vidyā) can come to a seeker of ease (sukhārthinaḥ) or ease to a seeker of learning; one must renounce either ease or learning.
+- 5.40.11 (sim 0.846) — self-resonance: Vidura recalls Manu declaring those things auspicious (dhanyāni) that are kept in the home for worshiping gods, brāhmaṇas and guests.
+- 5.40.1 (sim 0.844) — self-resonance: Vidura says he who is honored by the righteous (abhyarcitaḥ sadbhiḥ) fulfills his purpose without hesitation (asajjamānaḥ), not holding back his capacity.
 
 ### Pipeline Note
 

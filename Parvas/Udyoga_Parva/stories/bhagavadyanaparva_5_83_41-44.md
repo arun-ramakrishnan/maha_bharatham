@@ -95,7 +95,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 83 vv.41–44; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.83.43 (sim 0.879) — self-resonance: In the next block, as Devakī's mighty-armed son journeys onward, ten great chariot-warriors, crushers of enemy heroes (paravīrarujaḥ), follow him with weapons in hand.
+- 5.94.9 (sim 0.864) — cross-echo: Later, citizens eagerly await Govinda as immortals await Indra, greeting him with the highest gentle hymn (sāmnā paramavalgunā).
+- 5.147.13 (sim 0.863) — cross-echo: A later verse urges Kṛṣṇa to act at the right time, noting their longing to hear the Kurus' words before the opportune moment (kālaḥ) slips.
+- 5.83.39 (sim 0.852) — lead-in: A preceding verse says the seers are eager to hear the sweet, noble words Kṛṣṇa will utter in the assembly and the replies of the Kurus.
+- 5.88.11 (sim 0.852) — cross-echo: Earlier Sañjaya foresees that Janārdana will speak words conforming to dharma and wealth (dharmyam arthyam), pleasing to the Kurus.
+- 5.83.41 (sim 0.846) — self-resonance: The seers take leave of Kṛṣṇa, declaring that his divine words and Dhṛtarāṣṭra's are true and salutary (satyāni ca hitāni ca), and they shall behold him again.
+- 5.83.42 (sim 0.846) — self-resonance: They tell him to proceed without hindrance (yāhy avighnena) and say they will behold him arrived in assembly, seated on a celestial throne.
+- 5.83.38 (sim 0.845) — lead-in: A preceding verse describes the sages eager to hear dharmārthasahitā vācaḥ, words joined with dharma and wealth, spoken among the Kurus.
 
 ### Pipeline Note
 

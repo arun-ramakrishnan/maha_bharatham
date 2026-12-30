@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 188 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.188.11 (sim 0.876) — self-resonance: The lotus-eyed queen bears the embryo, and King Drupada waits upon his beloved wife with mighty-armed devotion, longing for a son.
+- 5.188.2 (sim 0.872) — self-resonance: Bhīṣma begins the answer to Duryodhana's question with the childlessness (aputrā) of King Drupada's beloved chief queen, which motivates Drupada's propitiation of Śaṅkara.
+- 5.189.9 (sim 0.871) — forward: Later Drupada reviews kings by lineage (kulataḥ) and chooses the daughter of the king of Daśārṇa as wife for Śikhaṇḍin—the first consequence of the child being raised as a son.
+- 5.192.60 (sim 0.867) — forward: Later Drupada entrusts Śikhaṇḍin—that son who had formerly been a woman (putraṃ strīpūrviṇam)—to Droṇa as a pupil, continuing the concealment begun at birth.
+- 5.188.16 (sim 0.865) — self-resonance: All the rites proper to a son are performed for the child just as for a boy (putravat putrakāryāṇi), and Drupada's chief queen guards the secret counsel.
+- 5.172.20 (sim 0.865) — cross-echo: Bhīṣma had earlier told Duryodhana that Śikhaṇḍin was formerly a woman (strīpūrvakaḥ), born a maiden and become a man (kanyā bhūtvā pumāñ jātaḥ), which is why he will not fight him.
+- 5.188.9 (sim 0.864) — self-resonance: Observing due self-restraint during her fertile season (ṛtukāle), the high-minded queen unites with Drupada (drupadaṃ praviveśa ha).
+- 5.188.5 (sim 0.858) — self-resonance: Drupada prays for a son to requite Bhīṣma (bhīṣmaṃ praticikīrṣayā); the God of gods answers that he shall have one first a woman and afterward a man (strīpumāṃs te bhaviṣyati).
 
 ### Pipeline Note
 

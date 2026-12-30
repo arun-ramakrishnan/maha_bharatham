@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 89 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.150.1 (sim 0.846) — forward: Later the dull-witted prince (na mando 'nvabudhyata), addressed by Bhīṣma, Droṇa, Vidura, Gāndhārī and Dhṛtarāṣṭra, fails to understand.
+- 5.71.93 (sim 0.840) — cross-echo: Earlier Kṛṣṇa tells the assembly he knows the wickedness of Dhṛtarāṣṭra's son yet stands beyond reproach before the kings.
+- 5.94.32 (sim 0.832) — forward: In the next block Kṛṣṇa enters the royal highway, saṃmṛṣṭasaṃsiktarajaḥ, trodden by royal sages of old.
+- 5.89.11 (sim 0.828) — self-resonance: Vāsudeva's swift-footed steeds lose their speed (pranaṣṭagatayo 'bhūvan) on the royal highway packed with people.
+- 5.89.1 (sim 0.810) — self-resonance: Rising at dawn, Kṛṣṇa performs all his daily morning rites (sarvam āhnikam), takes leave of the Brahmins and sets out toward the city.
+- 5.89.4 (sim 0.783) — self-resonance: All the sons of Dhṛtarāṣṭra except Duryodhana, finely adorned and accompanied by Bhīṣma, Droṇa and Kṛpa, welcome Kṛṣṇa.
+- 5.89.7 (sim 0.779) — self-resonance: The city is richly adorned in Kṛṣṇa's honor, and the royal highway is decked with abundant jewels.
+- 5.89.5 (sim 0.776) — self-resonance: Multitudes of citizens, eager to behold Hṛṣīkeśa (hṛṣīkeśaṃ didṛkṣavaḥ), come forth, some in vehicles and some on foot.
 
 ### Pipeline Note
 

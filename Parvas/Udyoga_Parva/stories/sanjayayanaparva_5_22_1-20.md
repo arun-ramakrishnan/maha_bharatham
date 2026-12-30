@@ -235,7 +235,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 22 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.22.1 (sim 0.888) — self-resonance: Dhṛtarāṣṭra tells Sañjaya that the sons of Pāṇḍu have arrived at Upaplavya, and sends him to ascertain their state, honor Ajātaśatru and return safely.
+- 5.22.16 (sim 0.874) — self-resonance: A verse describes the brilliant, mighty, swift-handed twins, sons of Mādrī trained by Phālguna, who swoop like hawks and leave no foes alive.
+- 5.50.42 (sim 0.872) — cross-echo: A cross-echo says that relying on the sons of Draupadī, unconquerable and deadly as venomous serpents, the Pāṇḍavas are confident.
+- 5.8.1 (sim 0.862) — cross-echo: A cross-echo says Śalya, hearing the envoys' summons, marched toward the Pāṇḍavas.
+- 5.48.9 (sim 0.861) — cross-echo: A cross-echo names Śaineya, Dhṛṣṭadyumna, Śikhaṇḍin and Indra-like Yudhiṣṭhira, adding that by a mere hostile thought (apadhyānāt) they could reduce earth and heaven.
+- 5.48.33 (sim 0.860) — cross-echo: A cross-echo says Abhimanyu, a boy of boyish might (bālam abālavīryam) like Indra and swooping like Death, will make Duryodhana rue the war.
+- 5.22.33 (sim 0.858) — forward: A verse says Dhanañjaya equals Śakra, the Vṛṣṇi hero is eternal Viṣṇu, and Ajātaśatru delights in dharma and cherishes modesty.
+- 5.22.11 (sim 0.853) — self-resonance: A verse asks what mortal could stand before Arjuna, adorable (vareṇya), who showers torrents of arrows like roaring thunderclouds?
 
 ### Pipeline Note
 

@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 95 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.95.21 (sim 0.880) — self-resonance: The roster closes into deterrence: with mighty Sātyaki and great chariot-warrior Yuyutsu all stand united—what perverse-minded fool, viparītātmā, would dare wage war against them?
+- 5.95.31 (sim 0.864) — self-resonance: Kṛṣṇa's prayer reaches its emotional core: may we never behold all the Kurus and the Pāṇḍavas laid waste on both sides in combat, heroic chariot-warriors cut down by chariot-warriors.
+- 5.95.3 (sim 0.857) — lead-in: The Lord had opened by naming his purpose: that there may be peace between the Kurus and the Pāṇḍavas without the slaughter of heroes, apraṇaśena vīrāṇām—for this alone he came to entreat Dhṛtarāṣṭra.
+- 5.95.54 (sim 0.853) — forward: The speech's practical climax follows: be pacified, do not yield to wrath; restore to the Pāṇḍavas their rightful ancestral share, pitryaṃ tebhyaḥ pradāyāṃśam, and enjoy your royal fortune.
+- 5.95.22 (sim 0.850) — self-resonance: Kṛṣṇa offers the reward of reconciliation: united with both Kurus and Pāṇḍavas, Dhṛtarāṣṭra shall once more attain universal sovereignty over the world, lokasyeśvaratām, and invincibility before all enemies.
+- 5.95.23 (sim 0.848) — self-resonance: Diplomatic consequence follows: with Dhṛtarāṣṭra thus united, kings who are his equals—and even those superior to him—will hasten to conclude treaties, sandhāsyante.
+- 5.95.26 (sim 0.846) — self-resonance: Kṛṣṇa reduces the argument to self-interest: united with all these, both the Pāṇḍavas and Dhṛtarāṣṭra's own sons, he shall conquer all other foes—herein lies his entire true good, eṣa svārthas tavākhilaḥ.
+- 5.95.29 (sim 0.839) — self-resonance: The cost of refusal is posed as a question: whether the Pāṇḍavas are slain in battle or his own mighty sons, what happiness could the king possibly gain from that?
 
 ### Pipeline Note
 

@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 165 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.49.1 (sim 0.873) — cross-echo: Earlier, when all those kings were assembled, Bhīṣma son of Śantanu spoke these words to Duryodhana—the first great address whose substance Sañjaya now recounts.
+- 5.51.15 (sim 0.868) — cross-echo: Dhṛtarāṣṭra's recurring dread frames the same war-council: he calls it a surpassing stroke of fortune, atilābhaḥ, that none of his sons were slain then by the unforgiving Bhīmasena.
+- 5.159.2 (sim 0.862) — cross-echo: At the turning of the narrative's frame, when both armies stood arrayed and vigilant, Dhṛtarāṣṭra spoke to Sañjaya—the same questioner now asking what his foolish sons did after Arjuna's vow.
+- 5.147.15 (sim 0.862) — cross-echo: The tone of these councils was fixed earlier: when the message was heard aloud, Dhṛtarāṣṭra's son burst out laughing, jahāsa, and Bhīṣma, deeply incensed, susaṅkruddhaḥ, replied.
+- 5.194.3 (sim 0.857) — cross-echo: Duryodhana's later question to Gaṅgā's son asks the same practical command: 'In how much time, O lord, could you slay the army of the Pāṇḍavas?'—the follow-up to assuming supreme command.
+- 5.26.27 (sim 0.856) — cross-echo: Sañjaya's earlier counsel names what the command now forecloses: if the aged king and his son embraced that realization, etāṃ buddhim, Dhṛtarāṣṭra's sons would not perish consumed by the Pāṇḍavas' wrath.
+- 5.165.1 (sim 0.853) — self-resonance: The canto opens with Dhṛtarāṣṭra's anxious question: once Phālguna had vowed to slay Bhīṣma in combat, saṃyuge, what did his foolish sons—Duryodhana and the rest—do?
+- 5.165.6 (sim 0.840) — self-resonance: Sañjaya answers that having assumed the supreme command, saināpatyam, Bhīṣma son of Śantanu spoke to Duryodhana words that seemed to fill him with delight, harṣayan iva.
 
 ### Pipeline Note
 

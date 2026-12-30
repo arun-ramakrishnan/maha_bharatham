@@ -219,7 +219,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 179 vv.21–39; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.179.21 (sim 0.880) — self-resonance: Bhīṣma describes his four steeds and charioteer checked and hemmed in by Rāma while he himself stood his ground clad in armor.
+- 5.179.31 (sim 0.873) — self-resonance: Like an aśoka tree decked with crimson clusters at winter's end, Rāma shone then like a kiṃśuka in full bloom—bloodied yet resplendent on the field.
+- 5.179.25 (sim 0.868) — self-resonance: Bhīṣma declares he strikes solely at the Kṣatriya code (kṣatradharmasya) Rāma has taken up, since a Brāhmaṇa becomes a Kṣatriya the moment he lifts weapons in war.
+- 5.179.14 (sim 0.863) — lead-in: Just before the battle Bhīṣma asks Rāma, his equal or superior and righteous preceptor (guruṇā dharmaśīlena), to bestow the blessing of victory.
+- 5.179.34 (sim 0.861) — self-resonance: Steadying himself again (samavaṣṭabhya ātmānam) in the fray, Bhīṣma grows wrathful and shrouds Rāma in a storm of hundreds of arrows.
+- 5.186.1 (sim 0.858) — forward: Later Rāma tells Ambā it is plain before all the worlds that he fought to the utmost of his capacity and put forth his highest prowess.
+- 5.182.5 (sim 0.854) — forward: Later Bhīṣma recalls that within a single moment his charioteer gave up his life under Rāma's shafts, and fear entered him.
+- 5.179.36 (sim 0.840) — self-resonance: Overcome with compassion (kṛpayāviṣṭaḥ) and reproaching himself, Bhīṣma cries out ‘Fie, fie upon war! Fie upon this Kṣatriya code (kṣatradharmam)!’
 
 ### Pipeline Note
 

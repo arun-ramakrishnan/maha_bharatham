@@ -186,7 +186,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 2 vv.1–15; v.3 line-break `आवि�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.57.26 (sim 0.881) — cross-echo: Dhṛtarāṣṭra laments that all his foolish sons, wicked gamblers (durdyūtadevinaḥ), are already dead, since mighty Bhīma stands at the battle's vanguard.
+- 5.36.69 (sim 0.874) — cross-echo: A cross-echo says Dhṛtarāṣṭra was formerly warned by him but did not heed, beholding Draupadī staked and won at dice; wise men shun a gambler's hall (akṣavatyām).
+- 5.1.11 (sim 0.873) — cross-echo: A cross-echo says Yudhiṣṭhira was defeated by Śakuni at dice (akṣavatyām) through deceit (nikṛtyā), and his kingdom stolen.
+- 5.2.9 (sim 0.871) — self-resonance: Balarāma recounts how Yudhiṣṭhira, repeatedly restrained by all his friends, persisted in staking against the master dice-player, son of the Gandhāra king.
+- 5.2.11 (sim 0.863) — self-resonance: Balarāma says Yudhiṣṭhira passed over all others, challenged only Subala's son, and was defeated at dice, staking and counter-staking continually.
+- 5.2.1 (sim 0.851) — self-resonance: Balarāma says Yudhiṣṭhira has heard Kṛṣṇa's words, which are full of dharma and artha and beneficial.
+- 5.2.5 (sim 0.846) — self-resonance: Balarāma instructs the envoy to greet Bhīṣma, the son of Vicitravīrya, Droṇa with Aśvatthāman, Vidura, Kṛpa and Śakuni.
+- 5.2.13 (sim 0.841) — self-resonance: Balarāma says only thus can Dhṛtarāṣṭra's son be induced to act for his own true good, desiring non-war (ayuddham ākāṅkṣata) and reassured by conciliation (sāman).
 
 ### Pipeline Note
 

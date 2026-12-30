@@ -202,7 +202,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 175 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.175.36 (sim 0.874) — self-resonance: 'Yet what king on earth would dare to conquer Bhīṣma in battle?' Having resolved requital, Ambā goes beyond the city to an ascetics' hermitage and stays the night.
+- 5.186.31 (sim 0.858) — forward: A later voice in the Ambā arc states that Rāma was defeated in battle by Bhīṣma — the very fear of Bhīṣma's invincibility voiced here.
+- 5.175.21 (sim 0.854) — self-resonance: Though implored with manifold words, Śālva put no trust in the maiden — disbelief precedes his dismissal of her.
+- 5.175.31 (sim 0.852) — self-resonance: 'I did not leap down for Śālva's sake during that terrible battle — this is the bitter fruit of that failure.' Self-made fault counterfactual.
+- 5.175.25 (sim 0.846) — self-resonance: 'Go! Go! I fear Bhīṣma, O fair-hipped lady, and you are Bhīṣma's prize (bhīṣmaparigrahaḥ)!' Fear confessed as proprietary deterrent.
+- 5.175.22 (sim 0.844) — self-resonance: Seized with grief and indignation (manyunāviṣṭā), the eldest Kāśī princess speaks with tear-filled eyes and a voice choked with weeping.
+- 5.175.26 (sim 0.841) — self-resonance: Called short-sighted (adīrghadarśin) by the narrator, Śālva abandons her; she walks out of the city in misery, weeping like a bereaved osprey.
+- 5.175.34 (sim 0.823) — self-resonance: 'In every way a mortal reaps his own destined portions; yet the fountainhead (mukham) of this ruin of mine is Bhīṣma, son of Śantanu!'
 
 ### Pipeline Note
 

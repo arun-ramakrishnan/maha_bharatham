@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 169 vv.1–20. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.169.16 (sim 0.876) — self-resonance: Bhīṣma remembers Arjuna's terror: remembering all that, they range in battle like Rudra; red-eyed, lohitākṣaḥ, curly-haired, guḍākeśa, he has Nārāyaṇa himself as ally.
+- 5.79.2 (sim 0.874) — cross-echo: Bhīmasena had earlier proclaimed both full reconciliation and the might of his own arms, bāhuvīryam—the confidence whose field-presence Bhīṣma now has to price in rathas.
+- 5.83.14 (sim 0.873) — cross-echo: Sanjaya had reported Arjuna addressing Kṛṣṇa as his unconquered friend, ajayyena sakhā—the same supreme archer whose allies Bhīṣma now enumerates.
+- 5.165.3 (sim 0.867) — cross-echo: When questioned earlier in the council, Bhīṣma is styled unconquered archer of immeasurable wisdom; hearing Pārtha's words he spoke the great tale now continued in this tally.
+- 5.24.5 (sim 0.866) — cross-echo: Dhṛtarāṣṭra's earliest recollection had the same refrain: the Pāṇḍavas remember Kṛṣṇa's clash of arms and victory—Jiṣṇu's prowess as an army standard.
+- 5.25.11 (sim 0.863) — cross-echo: Sanjaya's opening question supplied the mirror image: who could dare conquer the Kurus protected by Droṇa, Bhīṣma, Aśvatthāman, Śalya, Kṛpa and Karṇa?
+- 5.169.1 (sim 0.841) — self-resonance: Bhīṣma frames the census: 'Thus are your rathas, atirathas and half-rathas proclaimed, O King; now hear the Pāṇḍavas' side, with their rathas declared in order.'
+- 5.169.4 (sim 0.838) — self-resonance: Bhīmasena is reckoned an eightfold ratha, ratho'ṣṭaguṇasaṃmitaḥ; there is none equal to him in combat, whether with the mace or with arrows.
 
 ### Pipeline Note
 

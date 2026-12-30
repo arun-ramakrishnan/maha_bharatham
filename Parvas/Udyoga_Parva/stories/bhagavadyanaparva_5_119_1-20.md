@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 119 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.112.19 (sim 0.874) — cross-echo: Earlier when Gālava despaired in flight, the son of Vinatā replied with a laugh — now his cheerful confidence pays off as the fee is nearly complete.
+- 5.119.18 (sim 0.871) — self-resonance: Then the brilliantly effulgent Viśvāmitra, delighting with Mādhavī, begets a son — Aṣṭaka, the child of Mādhavī.
+- 5.118.21 (sim 0.871) — lead-in: Just before, approaching the king and receiving the maiden back again, Gālava sets forth with her and beholds Garuḍa, son of Vinatā.
+- 5.119.2 (sim 0.863) — self-resonance: Hearing Garuḍa's words, Gālava tells him that one fourth part (caturbhāga-avaśiṣṭam) of his undertaking still remains.
+- 5.119.1 (sim 0.861) — self-resonance: Garuḍa, smiling cheerfully, tells Gālava: 'By good fortune I behold you here with your purpose accomplished (kṛtārtham)!'
+- 5.119.4 (sim 0.860) — self-resonance: Garuḍa cites precedent: long ago in Kānyakubja, when sage Ṛcīka asked Gādhi for Satyavatī in marriage, Gādhi named his price.
+- 5.119.6 (sim 0.852) — self-resonance: Saying 'So be it,' Ṛcīka goes to Varuṇa's abode, obtains the steeds at Aśvatīrtha, and presents them to King Gādhi.
+- 5.119.3 (sim 0.835) — self-resonance: Suparṇa tells Gālava to make no further effort, for the remaining quarter can never be obtained by him — proof that all 800 cannot exist.
 
 ### Pipeline Note
 

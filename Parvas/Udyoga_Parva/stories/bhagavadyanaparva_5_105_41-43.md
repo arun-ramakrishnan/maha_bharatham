@@ -87,7 +87,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 105 vv.41–43; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.105.41 (sim 0.936) — self-resonance: Treating sage Kaṇva's words with utter contempt (kadarthīkṛtya), the evil-minded prince slaps his thigh, massive as an elephant's trunk (ūruṃ gajakarākāram), and speaks.
+- 5.105.42 (sim 0.865) — self-resonance: Duryodhana claims he acts just as the Lord fashioned him and as destiny and his course dictate, dismissing the sage's speech as idle babbling (pralāpaḥ).
+- 5.96.37 (sim 0.864) — cross-echo: Earlier counsel warned never, possessed by pride, to insult anyone whether lesser or superior, for restraint and self-mastery conduce to well-being.
+- 5.160.86 (sim 0.861) — cross-echo: Elsewhere Duryodhana is challenged to prove grand speech by deeds, since the wise recognize a despicable weakling by inaction coupled with empty boasting (akarmaṇā katthitena).
+- 5.131.46 (sim 0.853) — cross-echo: Sañjaya's report of the Kuru assembly describes the same dull-witted prince (mandaḥ) rising in wrath like an uncultured boor.
+- 5.96.38 (sim 0.846) — cross-echo: The same counsel urges restraint, gentleness and forbearance, warning never again to provoke anyone without knowing relative strength and weakness.
+- 5.105.43 (sim 0.842) — self-resonance: Enraged Kaṇva answers the foolish Duryodhana: because you slap your thigh, in that very thigh shall your death come upon you.
 
 ### Pipeline Note
 

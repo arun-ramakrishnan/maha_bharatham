@@ -205,7 +205,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 172 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.172.6 (sim 0.892) — self-resonance: Ghaṭotkaca, son of Bhīmasena and the Rākṣasī Haiḍimbī, is a lord of many illusions and a commander of chariot-host commanders.
+- 5.172.1 (sim 0.870) — self-resonance: Rocamāna is counted a mahāratha, a great chariot-warrior, who fights like an immortal in battle.
+- 5.172.2 (sim 0.842) — self-resonance: Purujit of Kuntibhoja is an atiratha and the maternal uncle of Bhīmasena.
+- 5.172.3 (sim 0.827) — self-resonance: Purujit is a bull among chariot-warriors, accomplished, dexterous and versatile in battle.
+- 5.172.21 (sim 0.853) — forward: Just after this roll-call, Bhīṣma vows to slay all the other kings but never the sons of Kuntī.
+- 5.48.39 (sim 0.867) — cross-echo: Sañjaya earlier warned that once Bhīṣma is slain by Śikhaṇḍin, the foes will not endure the Pāṇḍavas in battle.
+- 5.168.29 (sim 0.860) — cross-echo: Karṇa earlier vowed not to fight while Gāṅgeya Bhīṣma lives, and only to face the mahārathas once Bhīṣma is slain.
+- 5.169.4 (sim 0.857) — cross-echo: Bhīmasena is earlier called an eightfold ratha whom no one equals in mace or arrows.
 
 ### Pipeline Note
 

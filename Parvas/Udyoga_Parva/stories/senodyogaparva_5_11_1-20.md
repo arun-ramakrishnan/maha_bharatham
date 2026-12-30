@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 11 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.11.16 (sim 0.888) — self-resonance: Śalya's narration says Viśvāvasu, Nārada, the Gandharvas and Apsarases, with the six embodied seasons, waited upon Nahuṣa as lord of the gods.
+- 5.10.6 (sim 0.853) — cross-echo: A cross-echo says the gods with hosts of seers went for refuge to mighty Viṣṇu, protector of all who seek shelter.
+- 5.124.2 (sim 0.848) — cross-echo: A cross-echo has the Kuru king address Kṛṣṇa as one whose conduct leads to heaven and benefits the world, righteous and just.
+- 5.15.1 (sim 0.848) — cross-echo: In the Indrāṇī episode Śacī tells her lord that it is not time for open prowess (vikrama), since Nahuṣa is far too powerful.
+- 5.11.11 (sim 0.845) — self-resonance: Śalya says Nahuṣa, placing dharma first, became sovereign of all worlds, and having obtained a rare boon attained kingship in heaven.
+- 5.11.3 (sim 0.834) — self-resonance: Desiring his own true welfare, Nahuṣa replied to the gods, seers and Pitṛs who had come before him.
+- 5.11.1 (sim 0.825) — self-resonance: Śalya's narration says the seers and gods declared that illustrious Nahuṣa should be consecrated to the sovereignty of the gods.
+- 5.11.14 (sim 0.811) — self-resonance: Surrounded by Apsarases and celestial maidens, Nahuṣa as king of the gods sported in manifold delights.
 
 ### Pipeline Note
 

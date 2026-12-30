@@ -133,7 +133,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 39 vv.81–87. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.39.81 (sim 0.920) — self-resonance: The closing maxims begin with women's stains: idle curiosity, kautūhalam, stains a virtuous woman, and dwelling far abroad, vipravāsaḥ, is the stain of women.
+- 5.39.85 (sim 0.855) — self-resonance: Vidura turns the argument against greed: men who own thousands live, and men who own only hundreds live as well; cast away greed, O Dhṛtarāṣṭra—there is no condition in which one cannot live.
+- 5.39.86 (sim 0.852) — self-resonance: The summit of the renunciation argument: all the rice, barley, gold, cattle and women on the earth are not enough for a single man, nālam ekasya tat sarvam; perceiving this, the wise are never deluded.
+- 5.39.80 (sim 0.851) — lead-in: Just before, the discourse names each institution's stain: lack of recitation stains the Vedas, neglect of vows a brāhmaṇa, the Bāhlīkas the earth, and falsehood, anṛtam, stains speech.
+- 5.39.87 (sim 0.848) — self-resonance: Vidura's final appeal is for even-handedness: act with equal fairness toward your sons, putreṣu samam ācara, if indeed your love is equal toward your own sons and the sons of Pāṇḍu.
+- 5.39.49 (sim 0.844) — lead-in: Earlier Vidura warned against corrupt company: the man of evil intellect and uncultivated wisdom is like a deep well concealed beneath grass, channaṃ kūpaṃ tṛṇair iva, from whom friendship surely perishes.
+- 5.39.10 (sim 0.842) — lead-in: The discourse's high standard for the good man: richly endowed with virtues and adorned with discipline, vinayānvitaḥ, he never tolerates even the slightest oppression, upamardam, of living beings.
+- 5.39.16 (sim 0.842) — lead-in: Earlier counsel had advised discernment about company: shunning from afar every association with the deluded man who finds no peace at the slightest offense, judging with keen intellect, niśāmya nipuṇaṃ buddhyā.
 
 ### Pipeline Note
 

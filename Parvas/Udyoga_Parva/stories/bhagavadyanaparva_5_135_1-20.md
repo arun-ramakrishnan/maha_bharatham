@@ -219,7 +219,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 135 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.135.5 (sim 0.860) — self-resonance: The mother answers that all stations of life (sarvāvasthāḥ) exist for the sake of dharma and artha, and keeping her gaze fixed on those two she has spurred her son on.
+- 5.135.1 (sim 0.859) — self-resonance: The son tells his merciless mother that her heart must have been forged by hammering black iron together, so fiercely is she bent on heroism and implacable.
+- 5.135.19 (sim 0.858) — self-resonance: The son protests that such harsh counsel should never be spoken by a mother, least of all to her own son: she should regard compassion alone and remain silent like one dull and mute.
+- 5.135.2 (sim 0.839) — self-resonance: The son laments the Kṣatriya code (kṣatrasamācāraḥ) by which his mother, as though he were a stranger, thrusts him into war just as a stepmother might do.
+- 5.135.25 (sim 0.850) — forward: The mother continues in the next segment, bidding her son never despise himself for past reverses, since fortunes that did not exist come into being while others pass away.
+- 5.133.40 (sim 0.854) — cross-echo: In the same Vidulā dialogue, the mother asks what fruit life holds for one continually crushed by foes, wishing enemies to inherit the worlds of the spiritless.
+- 5.146.2 (sim 0.854) — cross-echo: Later Sūrya likewise tells Karṇa that Pṛthā's words are true and urges him to fulfill his mother's counsel, for supreme good will be his.
+- 5.130.1 (sim 0.855) — cross-echo: Whereas here a son resents his mother's martial counsel, earlier Duryodhana spurned the deeply meaningful words spoken by his mother Gāndhārī and strode off in wrath.
 
 ### Pipeline Note
 

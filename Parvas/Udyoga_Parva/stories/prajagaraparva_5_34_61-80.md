@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 34 vv.61–80. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.34.76 (sim 0.907) — self-resonance: Vidura names power's grounds: strength is restraint of the senses? In a king's dealings—violence, justice, devotion, service—forbearance and virtue distinguish the truly strong from the wicked rod.
+- 5.34.71 (sim 0.873) — self-resonance: Association is medicine: cast off evildoers whose punishment strikes the innocent, for alliance with them burns like a green wood fire consuming the dry, ārdram evendhanaṃ vane.
+- 5.34.63 (sim 0.869) — self-resonance: Vidura warns that one who abandons dharma and artha to follow his senses is swiftly stripped of fortune, life, wealth and wife, viṣayākṛṣṭacetasaḥ—the cost of indulged conduct.
+- 5.129.34 (sim 0.858) — cross-echo: Dhṛtarāṣṭra later tells Gāndhārī that a king striving for dharma and artha and defeating enemies is devoted to restraining his senses—the standard by which Duryodhana fails.
+- 5.34.64 (sim 0.848) — self-resonance: The maxim reverses lord and servant: the man who is lord of wealth but not lord of his senses loses his sovereignty, for sense-mastery is the true kingdom.
+- 5.34.68 (sim 0.839) — self-resonance: By fair means one acquires sinews, mūlaṃ; success follows, dharma and artha flourish, and constant happiness dwells in the man of good conduct.
+- 5.34.61 (sim 0.838) — self-resonance: The chariot image makes the point: senses unrestrained destroy their master like untamed steeds, durbaddhā iva saindhavāḥ, under an unskilled charioteer.
+- 5.34.73 (sim 0.838) — self-resonance: Vidura lists the virtues that never fail: freedom from envy, straightforwardness, purity, contentment, kindly speech, restraint, truth, composure—and never thinking evil.
 
 ### Pipeline Note
 

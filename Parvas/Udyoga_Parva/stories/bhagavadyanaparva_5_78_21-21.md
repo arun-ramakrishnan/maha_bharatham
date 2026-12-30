@@ -79,7 +79,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 78 vv.21–21; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.78.21 (sim 0.874) — self-resonance: Kṛṣṇa declares that in every way he must carry out the Righteous King's command, dharmarājasya śāsanam, and examine once more the wicked conduct of that evil-souled prince.
+- 5.79.15 (sim 0.858) — forward: In the next section the Pāṇḍavas tell Kṛṣṇa that by his very going, gamana, he will undoubtedly accomplish the entire cherished aim, iṣṭam artham, of the Righteous King.
+- 5.81.1 (sim 0.852) — forward: Next Draupadī, wasted by sorrow, śokakarśitā, hears the king's words imbued with righteousness, statecraft and benevolence and addresses Kṛṣṇa.
+- 5.71.93 (sim 0.850) — cross-echo: Kṛṣṇa had already accepted the errand's risk: he knows Duryodhana's wickedness, yet they shall stand blameless, avācyāḥ, before all kings.
+- 5.82.4 (sim 0.849) — forward: The embassy's outcome is foretold: if the foolish prince rejects the salutary, auspicious counsel imbued with dharma and artha, he shall surely fall.
+- 5.80.1 (sim 0.846) — forward: Sahadeva, agreeing the king's words are eternal dharma, dares to ask that Kṛṣṇa act so that war alone, yuddham eva, shall ensue.
+- 5.78.15 (sim 0.839) — lead-in: Just before, Kṛṣṇa notes Arjuna knows Duryodhana's deepest intention, paraṃ matam, and knows Kṛṣṇa himself ever eager to do what is dear to the Righteous King.
+- 5.78.1 (sim 0.837) — lead-in: At the start of the section Kṛṣṇa had pledged to strive for freedom from harm, nirāmayam, for both the Pāṇḍavas and the Kurus.
 
 ### Pipeline Note
 

@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 155 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.164.11 (sim 0.841) — cross-echo: A cross-echo says Dhṛṣṭadyumna, lord of the army (senāpatipatiḥ), marshals his array according to rule (vidhivad vyūhya).
+- 5.86.7 (sim 0.836) — cross-echo: A cross-echo describes eight rutting elephants (nityaprabhinnān) with tusks the length of plow-shafts (īṣādantān) and eight followers each.
+- 5.155.1 (sim 0.813) — self-resonance: When the night had passed (vyuṣṭāyāṃ rajanyām), Duryodhana apportioned his forces into eleven armies—ten and one (daśa caikaṃ ca).
+- 5.155.3 (sim 0.813) — self-resonance: A verse describes the army's equipment: spare under-beams (sānukarṣāḥ), chariot-quivers (satūṇīrāḥ), fenders (savarūthāḥ), javelins (satomarāḥ), and infantry, cavalry and elephant quivers.
+- 5.155.2 (sim 0.795) — self-resonance: Duryodhana assigns an elite vanguard (sāram), a middle (madhyam) and a light auxiliary rear (phalgu) of foot-soldiers, elephants, chariots and steeds.
+- 5.155.17 (sim 0.790) — self-resonance: Each elephant is manned by two goad-holders (aṅkuśadharau), two archers, two swordsmen and one bearer of spear or trident.
+- 5.155.18 (sim 0.790) — self-resonance: The entire army swarms with rutting elephants fully equipped with weapons and ready for battle.
+- 5.155.23 (sim 0.787) — forward: In an alternative deployment later, each chariot is accompanied by fifty elephants, each elephant by a hundred horses, and each horse by seven foot-soldiers (bhinnasandhānakāriṇaḥ).
 
 ### Pipeline Note
 

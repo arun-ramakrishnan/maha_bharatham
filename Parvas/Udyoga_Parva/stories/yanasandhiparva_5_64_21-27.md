@@ -145,7 +145,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 64 vv.21–27. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.64.27 (sim 0.894) — self-resonance: The speaker urges Dhṛtarāṣṭra to take Yudhiṣṭhira on his lap (aṅke kuruṣva), saying that in war between two sides victory is never exclusive to one.
+- 5.64.21 (sim 0.885) — self-resonance: The Kirātas, yearning to seize it, perished in the treacherous, serpent-infested mountain chasm (girigahvare).
+- 5.72.5 (sim 0.873) — cross-echo: A cross-echo insists a king's livelihood cannot be sustained by wretchedness, urging him to display valor (vikramasva) and slay his foes.
+- 5.57.60 (sim 0.870) — cross-echo: Yudhiṣṭhira approaches in friendliness (sādhunaivābhyupeyaḥ), asking that Arjuna not be allowed to slay them and that the kingdom be restored.
+- 5.126.3 (sim 0.864) — cross-echo: Modest, mighty-bowed Yudhiṣṭhira (hrīniṣevo maheṣvāsaḥ) has not yet cast his furious gaze; meanwhile they should pacify the deadly enmity.
+- 5.77.2 (sim 0.863) — cross-echo: The speaker says peace is not easily won because of Dhṛtarāṣṭra's greed or his wretched plight (dainyāt).
+- 5.54.7 (sim 0.861) — cross-echo: The ancestral realm was merely Kuru land with Jāṅgala (kuravas te sajāṅgalāḥ), yet the heroes conquered and took the entire earth.
+- 5.64.24 (sim 0.859) — self-resonance: The speaker recalls one who conquered the whole earth single-handed from his chariot, before whom Bhīṣma, Droṇa and the other mighty warriors (sādhuyāyinaḥ) were struck with terror.
 
 ### Pipeline Note
 

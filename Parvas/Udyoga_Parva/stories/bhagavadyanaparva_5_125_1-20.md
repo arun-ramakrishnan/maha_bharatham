@@ -237,7 +237,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 125 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.125.16 (sim 0.882) — self-resonance: Bhīṣma warns that this Arjuna is even greater than what Jāmadagnya declared, and Kṛṣṇa son of Devakī is unbearable even to the gods, devair api suduḥsahaḥ.
+- 5.62.18 (sim 0.859) — cross-echo: At an earlier assembly, after Bhīṣma spoke and Karṇa laid down his weapons, Duryodhana addressed Bhīṣma — the recurring pattern of elders' counsel and Duryodhana's reply.
+- 5.125.10 (sim 0.852) — self-resonance: Bhīṣma reminds Duryodhana that Keśava and Bhīṣma himself have spoken words joined with righteousness and policy, dharmārthayuktam; he should embrace them.
+- 5.49.1 (sim 0.847) — cross-echo: When all those kings were assembled, Bhīṣma son of Śantanu had likewise spoken to Duryodhana — an earlier round of the same intervention.
+- 5.66.1 (sim 0.847) — cross-echo: Earlier still, when Duryodhana refused to welcome such words, all grew silent and those bulls among men rose to depart.
+- 5.125.4 (sim 0.842) — self-resonance: What mighty-armed Keśava said is righteous and beneficial, dharmyam arthyam; Bhīṣma urges Duryodhana to adopt that goal and not destroy his subjects.
+- 5.125.1 (sim 0.842) — self-resonance: After hearing Keśava's speech, Bhīṣma son of Śantanu speaks to the wrathful Duryodhana, O bull of the Bharatas.
+- 5.125.6 (sim 0.840) — self-resonance: Bhīṣma warns that with this arrogant notion of 'I', aham ity anayā buddhyā, Duryodhana will rob himself and his ministers, sons, brothers and kinsmen of life.
 
 ### Pipeline Note
 

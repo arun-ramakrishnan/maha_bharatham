@@ -91,7 +91,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 73 vv.21–23; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.73.21 (sim 0.934) — self-resonance: Bhīma tells Vāsudeva to arrange it even if the Pāṇḍavas' posture toward the Kurus must be one of detached forbearance (udāsīnavṛttiḥ), so that ruin (anayaḥ) may never touch the Kurus.
+- 5.73.23 (sim 0.867) — self-resonance: Bhīma attests unity behind the plea: he speaks thus, King Yudhiṣṭhira commends peace, and Arjuna does not desire war, for boundless compassion dwells in Arjuna.
+- 5.73.22 (sim 0.852) — self-resonance: Bhīma asks that aged Grandsire Bhīṣma and all assembly elders be told: let brotherly harmony prevail among the brothers, and let Dhṛtarāṣṭra's son be appeased.
+- 5.73.1 (sim 0.877) — lead-in: Opening his counsel, Bhīma had told Kṛṣṇa to speak in whatever manner might bring peace to the Kurus, and not to frighten them with threats of war.
+- 5.73.20 (sim 0.838) — lead-in: Just before, Bhīma had offered to walk humbly beneath Duryodhana (adhaścarāḥ) and follow him in submission, if only the Bharatas might not perish on their account.
+- 5.71.99 (sim 0.858) — cross-echo: Yudhiṣṭhira had similarly asked Kṛṣṇa, having gone to the Kurus, to pacify the Bharatas so that all might dwell together joyful in heart and harmonious in mind.
+- 5.97.8 (sim 0.863) — cross-echo: Earlier the same reconciliation was urged: make peace with Yudhiṣṭhira, son of Dharma, so that both the Pāṇḍavas and the Kurus together may protect the earth.
+- 5.5.9 (sim 0.857) — cross-echo: The hope echoes earlier counsel that if peace is made in accordance with justice (nyāyena), then through fraternal harmony there will be no great destruction of the Kurus.
 
 ### Pipeline Note
 

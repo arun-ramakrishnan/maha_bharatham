@@ -214,7 +214,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 141 vv.41–57; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.141.31 (sim 0.882) — lead-in: Karṇa begins the metaphor: the Gāṇḍīva bow is the sacrificial ladle (sruk), heroes' valor the clarified butter (ājyam), and weapons loosed by Savyasācin the rite.
+- 5.141.51 (sim 0.868) — self-resonance: Karṇa foresees his final purificatory bath (avabhṛthaḥ): weeping alongside Gāndhārī on a field teeming with dogs, vultures and ospreys.
+- 5.141.56 (sim 0.855) — self-resonance: Brahmins shall recite this great war of the Bharatas (mahābhāratam āhavam) in assemblies—the true treasure of glory (yaśodhanam) for all Kṣatriyas.
+- 5.58.13 (sim 0.854) — cross-echo: Earlier Duryodhana calls his chariot the sacrificial altar (vedī), sword the small ladle (sruvaḥ), mace the great ladle (sruk), and armour the black-antelope skin (ajinam).
+- 5.141.38 (sim 0.853) — lead-in: In the same catalogue, barbed karṇī, tubular nālīka, iron nārāca and calf-toothed vatsadanta arrows serve as ritual assistants (upabṛṃhaṇāḥ), javelins as Soma vessels.
+- 5.58.12 (sim 0.848) — cross-echo: Duryodhana had said that he and Karṇa, spreading out the sacrifice of battle (raṇayajñaṃ vitatya) with Yudhiṣṭhira as victim (paśu), had taken their consecration vows (dīkṣā).
+- 5.141.39 (sim 0.844) — lead-in: Swords become baking potsherds (kapālāni), severed heads the sacrificial cakes (puroḍāśāḥ), and blood the oblation (haviḥ) in that sacrifice.
+- 5.141.49 (sim 0.835) — self-resonance: Karṇa says that when mighty Bhīmasena slays Duryodhana, then the sacrifice of Dhṛtarāṣṭra's son will reach its completion (samāpsyate yajñaḥ).
 
 ### Pipeline Note
 

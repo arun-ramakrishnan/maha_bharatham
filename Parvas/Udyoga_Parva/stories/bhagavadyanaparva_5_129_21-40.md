@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 129 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.129.21 (sim 0.874) — self-resonance: Gāndhārī tells Duryodhana that by making peace true homage, apacitiḥ, would be paid to Bhīṣma, his father, herself, Droṇa and all his foremost well-wishers.
+- 5.129.41 (sim 0.871) — payoff: Later recounted: of old Bhīṣma, Dhṛtarāṣṭra and Bāhlika granted a share, aṃśaḥ, to the sons of Pāṇḍu out of fear of family dissension, bhedād bhītaiḥ.
+- 5.39.16 (sim 0.871) — cross-echo: Vidura's earlier warning echoes Gāndhārī's counsel: out of delusion one finds no peace even at the slightest offense, so a wise man shuns bad company.
+- 5.60.24 (sim 0.863) — cross-echo: Dhṛtarāṣṭra's earlier admission also favors peace: peace with the Pārthas ever pleases him, never war, for the Pāṇḍavas are mightier than the Kurus.
+- 5.129.23 (sim 0.861) — self-resonance: One whose senses are unsubdued, avaśyendriyaḥ, can never enjoy a kingdom for long; only a self-conquered wise man, vijitātmā, can truly govern it.
+- 5.129.36 (sim 0.860) — self-resonance: United in harmony with the wise, valiant Pāṇḍavas, Duryodhana shall happily enjoy the whole earth together with them, Gāndhārī says.
+- 5.129.31 (sim 0.858) — self-resonance: Like two huge fish enclosed in a fine-meshed net, kṣudrākṣeṇeva jālena, desire and wrath dwelling in the body tear away and destroy wisdom.
+- 5.129.45 (sim 0.856) — payoff: She warns that strife, vigrahaḥ, with those illustrious, self-controlled Pāṇḍavas will hurl her son down from immense happiness.
 
 ### Pipeline Note
 

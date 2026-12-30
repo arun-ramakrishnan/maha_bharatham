@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 96 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.96.31 (sim 0.868) — self-resonance: Paraśurāma recounts how the sage, making sport of the fierce, body-piercing arrows shot by the king (kadarthīkṛtya), countered them effortlessly with his grass-reeds.
+- 5.96.36 (sim 0.851) — self-resonance: It declares that no man mindful of Kṣatriya dharma should ever behave thus even in thought, O conqueror of hostile cities.
+- 5.96.26 (sim 0.846) — self-resonance: Craving battle, Dambhodbhava kept challenging the two ascetics; thereupon Nara took up a mere handful of grass-reeds (iṣīkāṇāṃ muṣṭim ādāya).
+- 5.23.23 (sim 0.843) — cross-echo: An earlier inquiry asks whether the Kurus still remember Bhīmasena with mace in hand making enemies tremble like a rutting elephant trampling reed-beds (naḍvaleṣu).
+- 5.96.21 (sim 0.842) — self-resonance: Dambhodbhava boasts that by the might of his two arms the earth has been conquered and all foes slain, and he has come longing to battle the two ascetics.
+- 5.96.29 (sim 0.840) — self-resonance: Dambhodbhava tells the ascetic that if he deems this weapon fitting against them, he will fight even with it, for he came seeking battle.
+- 5.96.28 (sim 0.822) — self-resonance: Nara declares that from this moment onward he shall cure Dambhodbhava of his craving for war (yuddhaśraddhām), who in pride challenges men headed by Brahmins.
+- 5.96.30 (sim 0.819) — self-resonance: Paraśurāma says that speaking thus, Dambhodbhava with his soldiers, eager to slay the sage (jighāṃsuḥ), showered him on all sides with a storm of arrows.
 
 ### Pipeline Note
 

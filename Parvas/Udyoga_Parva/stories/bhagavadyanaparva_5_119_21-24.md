@@ -97,7 +97,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 119 vv.21–24; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.119.24 (sim 0.912) — self-resonance: Taking leave of Suparṇa, Gālava restores the maiden to her father and departs to the forest — the quest's quiet ending.
+- 5.112.1 (sim 0.876) — cross-echo: The journey's start is recalled at its close: Gālava had asked Garutmat to carry him eastward where the two eyes of Dharma abide.
+- 5.119.21 (sim 0.866) — self-resonance: His preceptor's fee, dakṣiṇām, discharged with Suparṇa's aid, Gālava speaks to the maiden with a heart most gratified.
+- 5.106.21 (sim 0.862) — cross-echo: The opening question is answered: Gālava had asked what preceptor's fee, dakṣiṇāḥ, he should present upon completing his gurukarma.
+- 5.119.1 (sim 0.852) — lead-in: Just before, Garuḍa, smiling cheerfully, tells Gālava that by good fortune he beholds him here with his purpose accomplished, kṛtārtham.
+- 5.119.22 (sim 0.852) — self-resonance: Gālava tells Mādhavī that from her were born a dānapatiḥ, a śūraḥ, a satyadharmarataḥ, and a yajvā — four distinct son-types.
+- 5.119.16 (sim 0.836) — lead-in: Earlier Gālava had protested that she should have been given to him at the outset, since the four sons would have been his line's upholders alone.
+- 5.119.23 (sim 0.835) — self-resonance: He tells her that through her sons her father has been delivered, tāritas te pitā sutaiḥ, by four kings and by himself.
 
 ### Pipeline Note
 

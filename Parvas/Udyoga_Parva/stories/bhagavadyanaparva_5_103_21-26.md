@@ -120,7 +120,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 103 vv.21–26; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.103.22 (sim 0.887) — self-resonance: Seeing Mātali gladdened at heart by the sight of Sumukha, Nārada relates his greatness, birth and deeds — genealogy backing the suitor.
+- 5.103.23 (sim 0.878) — self-resonance: Nārada declares Sumukha born in Airāvata's lineage, beloved grandson of Āryaka and daughter's son (dauhitra) of Vāmana.
+- 5.103.25 (sim 0.872) — self-resonance: Then, gladdened at heart, Mātali tells Nārada: 'Dear sage, this foremost of serpents pleases me as a son-in-law.'
+- 5.103.26 (sim 0.866) — self-resonance: Mātali urges every effort be made in this matter, for he is truly delighted with Sumukha and will bestow his beloved daughter upon this Nāga.
+- 5.97.20 (sim 0.861) — lead-in: Earlier Mātali was told that among gods and men he beholds no bridegroom equal in beauty to Guṇakeśī, and surely there will be one among the Nāgas.
+- 5.104.7 (sim 0.855) — forward: Later Nārada reports that to Mātali, who diligently traversed the triple world, Sumukha is pleasing as a husband for his daughter.
+- 5.103.18 (sim 0.854) — lead-in: Just before, Mātali fixes his gaze intently and steadily upon one among the serpents (ekaṃ... sannirīkṣya) and questions Nārada, becoming filled with delight.
+- 5.103.21 (sim 0.852) — self-resonance: Mātali explains his choice: by attentiveness (praṇidhāna), steadiness (dhairya), beauty and youth, Sumukha has entered his heart as ideal husband for Guṇakeśī.
 
 ### Pipeline Note
 

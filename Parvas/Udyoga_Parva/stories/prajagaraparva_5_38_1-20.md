@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 38 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.38.11 (sim 0.868) — self-resonance: Women are to be honored as the lamps and fortunes of the home, and a man should protect and cherish them above all his possessions.
+- 5.38.3 (sim 0.837) — self-resonance: In the house where a mantra-knower accepts no water, no madhuparka and no cow—because of greed, fear or stinginess—life is lived in vain.
+- 5.38.2 (sim 0.829) — self-resonance: A worthy guest should receive a seat, water to wash his feet, comfort and inquiries after welfare, and such food as the host can afford according to his means.
+- 5.38.4 (sim 0.820) — self-resonance: Even water should not be given to unworthy guests: the physician, arrow-maker, avakīrṇī, thief, cruel man, drunkard, bhrūṇahā, senājīvī and seller of the Vedas.
+- 5.38.1 (sim 0.809) — self-resonance: When an elder approaches, a young man's vital breaths (prāṇas) rise up; by rising to greet him and saluting him, he wins them back.
+- 5.38.6 (sim 0.801) — self-resonance: Free from wrath, treating a clod, a stone and gold alike, having cast off grief and beyond alliance and hostility, the true mendicant is unmoved by blame or praise.
+- 5.38.5 (sim 0.791) — self-resonance: Vidura lists goods a wise man should not sell: salt, cooked food, curds, milk, honey, oil, ghee, sesame, meat, fruits and roots, herbs, dyed cloth, perfumes and raw sugar.
+- 5.38.36 (sim 0.844) — forward: Later Vidura declares that truthfulness and non-betrayal, generosity, keeping compacts and well-applied speech win over all creatures—the positive counterpart to his guest and speech rules.
 
 ### Pipeline Note
 

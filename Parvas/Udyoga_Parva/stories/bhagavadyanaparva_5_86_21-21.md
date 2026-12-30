@@ -79,7 +79,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 86 vv.21–21; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.86.21 (sim 0.853) — self-resonance: Dhṛtarāṣṭra's inventory ends open-endedly: every palace treasure, mine and Duryodhana's alike, whatever Vārṣṇeya deems worthy must without doubt be given to him.
+- 5.148.31 (sim 0.843) — cross-echo: Ambā's rebuke earlier recalls the same royal frame: wise Dhṛtarāṣṭra sits on the throne with far-sighted Vidura beside him, yet Duryodhana bypasses both to covet sovereignty.
+- 5.141.22 (sim 0.842) — cross-echo: Yudhiṣṭhira, questioned by Kṛṣṇa, declared that even if he obtained the vast prosperous realm he would immediately hand it over to Duryodhana.
+- 5.88.12 (sim 0.840) — payoff: Dhṛtarāṣṭra's clause pooling his and Duryodhana's treasures meets its answer: Duryodhana says he cannot bear to share the undivided royal fortune, śriyaṃ niṣkevalām, while he lives.
+- 5.91.38 (sim 0.839) — forward: In the assembly the Kurus echo the offer on a smaller scale, addressing Mādhava: 'O Vārṣṇeya, we offer you our own mansions together with all their treasures!'
+- 5.24.2 (sim 0.839) — cross-echo: Sañjaya had told Yudhiṣṭhira that Dhṛtarāṣṭra's son would give even to an enemy—so the open-handedness voiced here had already been reported to the Pāṇḍavas.
+- 5.85.17 (sim 0.835) — lead-in: King Duryodhana had just reported to Dhṛtarāṣṭra all the arrangements he made, surpassing human splendor and worthy of the gods, devārham atimānuṣam.
+- 5.87.14 (sim 0.832) — forward: Vidura next advises Dhṛtarāṣṭra to offer Janārdana the hospitality truly dear to him, for Janārdana deserves honor—testing the king's declared surrender.
 
 ### Pipeline Note
 

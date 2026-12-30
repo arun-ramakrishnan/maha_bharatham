@@ -209,7 +209,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 1 vv.1–20; v.2 marked "[Kumbhakonam V
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.1.11 (sim 0.905) — self-resonance: Kṛṣṇa opens with the shared facts: Yudhiṣṭhira defeated by Śakuni in the dice game through deceit (nikṛtyā), his kingdom stolen, and the forest-exile compact (samayaḥ) imposed.
+- 5.148.36 (sim 0.853) — cross-echo: Later the proposal is voiced that Yudhiṣṭhira govern the Kuru kingdom by lawful right (nyāyāgatam), authorized by Dhṛtarāṣṭra and backed by Bhīṣma—the dharmya settlement Kṛṣṇa's council seeks.
+- 5.36.69 (sim 0.852) — cross-echo: A later rebuke recalls crying 'Restrain Duryodhana in the dice-hall (akṣavatyām)!' as Draupadī was staked, sharpening the deceit Kṛṣṇa cites before the kings.
+- 5.21.10 (sim 0.849) — cross-echo: The defeat is retold with Śakuni winning at dice on Duryodhana's behalf and Yudhiṣṭhira going to the forest under a stipulated compact (samayena), matching Kṛṣṇa's opening summary.
+- 5.149.34 (sim 0.845) — cross-echo: The full catalogue of royal virtues—kṣamā, titikṣā, dama, ārjavam, satyavratatvam, śruta, apramāda and more—is declared wholly present in Yudhiṣṭhira, spelling out the dharmajñatā Kṛṣṇa asks the kings to weigh.
+- 5.64.27 (sim 0.844) — cross-echo: Dhṛtarāṣṭra is urged to take Yudhiṣṭhira into his lap (aṅke kuruṣva), since in war victory never belongs exclusively to one side—the mutual welfare Kṛṣṇa asks the assembly to deliberate.
+- 5.1.14 (sim 0.839) — self-resonance: Kṛṣṇa frames the council's charge: deliberate what benefits both Yudhiṣṭhira and Duryodhana, what is dharmyam, yuktam and fame-bringing for Kurus and Pāṇḍavas alike.
 
 ### Pipeline Note
 

@@ -124,7 +124,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 138 vv.21–27; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.136.2 (sim 0.865) — cross-echo: The preceding counsel made the same political point: beholding a frightened king, everything shatters in panic, and kingdom, army and counselors divide their minds and loyalties.
+- 5.138.21 (sim 0.860) — self-resonance: Heavenly bodies stand adverse, wild beasts and birds behave dreadfully, and manifold portents, utpātāḥ, foreshadowing the destruction of Kṣatriyas are seen.
+- 5.138.23 (sim 0.860) — self-resonance: Duryodhana's mounts and draught-animals are dispirited and seem to weep, and vultures hover on every side about his armies.
+- 5.133.8 (sim 0.859) — cross-echo: Vidulā's earlier rebuke echoes the counsel's urgency: 'Rise up, O coward! Lie not prostrate thus in defeat, gladdening your adversaries and bringing sorrow to your kin.'
+- 5.95.11 (sim 0.853) — cross-echo: Kṛṣṇa's earlier warning uses the same diagnosis: this dreadful calamity has sprung up among the Kurus themselves, and if left unchecked, upekṣyamāṇā, it will destroy the entire earth.
+- 5.54.1 (sim 0.850) — cross-echo: Sañjaya agrees that in war the utter destruction of the warrior order, kṣatrasya, by Gāṇḍīva is clearly visible — the omens' plain meaning.
+- 5.138.20 (sim 0.846) — lead-in: Just before, the elders cry enough of war, O king of kings, and call on Duryodhana to heed the restraint, vāraṇam, of his friends.
+- 5.138.26 (sim 0.834) — self-resonance: The ultimatum closes: if Duryodhana will not carry out his friends' counsel, he shall repent when he beholds his army torn apart by Pārtha's arrows.
 
 ### Pipeline Note
 

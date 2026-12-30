@@ -120,7 +120,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 90 vv.101–106; no extract gaps (`miss
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.137.25 (sim 0.869) — cross-echo: Later Kṛṣṇa bows and circumambulates her, then strides forth with lion gait (siṃhakhelagatiḥ).
+- 5.91.39 (sim 0.866) — forward: In the next block Kṛṣṇa replies to the Kauravas to return home, saying every due homage (apacitiḥ) has already been rendered to him.
+- 5.90.106 (sim 0.864) — self-resonance: Taking leave and circumambulating Kuntī (kṛtvā cābhipradakṣiṇam), Govinda sets out for Duryodhana's palace.
+- 5.83.13 (sim 0.862) — cross-echo: Earlier Yudhiṣṭhira circumambulates Kṛṣṇa (pradakṣiṇam), takes leave and turns back.
+- 5.90.61 (sim 0.849) — lead-in: Kuntī tells Kṛṣṇa she never made distinction (na me viśeṣo jātv āsīt) between Dhṛtarāṣṭra's sons and the Pāṇḍavas, and by that truth asks to behold him with them.
+- 5.90.105 (sim 0.845) — self-resonance: Kuntī tells Kṛṣṇa he is the supreme refuge (gatiḥ) of the Kurus, Pāṇḍavas and all worlds, such is his majesty, wisdom and valor.
+- 5.90.101 (sim 0.841) — self-resonance: Kuntī tells Kṛṣṇa to act for the Pāṇḍavas' welfare however he judges best what is wholesome (pathyam).
+- 5.90.103 (sim 0.838) — self-resonance: Kuntī praises Kṛṣṇa's fairness in settlement (vyavasthāyām), his wisdom and prowess, saying he alone is dharma in their lineage and truth.
 
 ### Pipeline Note
 

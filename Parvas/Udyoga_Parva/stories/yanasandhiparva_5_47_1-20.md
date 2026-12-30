@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 47 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.47.16 (sim 0.869) — self-resonance: The envoy's reverence follows rank precisely: they bow in reverence to the elders, greet their peers as comrades, vayasyān vayasyavat, and in turn duly honor and address the younger princes according to their age.
+- 5.47.2 (sim 0.857) — self-resonance: The dawn session begins with collective eagerness: when that night had dawned into morning, all those kings joyfully entered the assembly hall, sabhām, eager to behold the charioteer-envoy, sūtasya upadidṛkṣayā.
+- 5.150.1 (sim 0.853) — cross-echo: How the Kurus will receive this report is foreshadowed: though addressed thus by Bhīṣma, Droṇa, Vidura, Gāndhārī and Dhṛtarāṣṭra, that dull-witted prince refused to awaken to reason, na vai mando'nvabudhyata.
+- 5.94.51 (sim 0.853) — cross-echo: Kṛṣṇa's own arrival in the Kuru hall observed the same etiquette: smiling graciously, righteous Mādhava greeted the King, Bhīṣma and Droṇa, as well as the other monarchs according to their age, yathāvayaḥ.
+- 5.47.11 (sim 0.845) — self-resonance: The seating is staged with splendor: having entered the hall, all those mighty bowmen of great radiance, glowing like the sun, mahaujasaḥ, took their places upon diverse ornate seats.
+- 5.47.19 (sim 0.839) — self-resonance: Sañjaya's formal entry is described: covered in garments down to his ankles, āgulphebhyo'bhisaṃvītaḥ, purified and with palms joined in reverence, kṛtāñjaliḥ, he enters the inner chamber, śuddhāntam.
+- 5.47.1 (sim 0.837) — self-resonance: The night teaching yields to the dawn of the report: conversing thus with Sanatsujāta and the wise Vidura, the king saw that night pass away, sā vyatīyāya śarvarī.
+- 5.47.9 (sim 0.821) — self-resonance: The Kuru muster enters with its fault line: placing at their head the impatient Kuru prince Duryodhana, amaṛṣaṇam, they enter that assembly hall, O King, as the gods enter the hall of Śakra.
 
 ### Pipeline Note
 

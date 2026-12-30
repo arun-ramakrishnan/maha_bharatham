@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 42 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.42.31 (sim 0.883) — self-resonance: A mark of the true Brāhmaṇa: whoever does not fret over one who speaks of himself and never misappropriates a Brāhmaṇa's property—his food is approved by the good, and yogins know grass, bark and simple cloth alike.
+- 5.42.23 (sim 0.870) — self-resonance: Sanatsujāta explains the two destinies: both abide in that state; through knowledge the wise man attains ever-accomplished Reality, whereas otherwise the embodied soul attains merit and likewise incurs sin.
+- 5.42.17 (sim 0.868) — lead-in: Just before, Dhṛtarāṣṭra asks the paradox his confession cannot solve: those eternal worlds the Vedas promise to twice-born sacrificers—why does a wise man not seek them by sacrifice, if he knows this?
+- 5.42.21 (sim 0.862) — self-resonance: Sanatsujāta's cosmology: the eternal Blessed Lord Himself fashions this universe through the conjunction of modifications, vikārayoga; even so the wise deem His power, śakti, and even so the Vedas stand as authority.
+- 5.42.25 (sim 0.861) — self-resonance: Dhṛtarāṣṭra presses for the gradations: those eternal worlds declared to belong to twice-born doers of merit by their own dharma—tell me their stages and those beyond them, for I wish to hear no more of other things.
+- 5.42.36 (sim 0.857) — self-resonance: The portrait of the knower of Brahman: unwearied, free from grasping, esteemed by the good, free from causing trouble, disciplined yet never parading as disciplined—such is the Brāhmaṇa, the seer.
+- 5.42.22 (sim 0.854) — self-resonance: Dhṛtarāṣṭra's ethical question: since some here do not perform righteous rites while others indeed perform them, is dharma struck down by sin, or does dharma strike down sin?
+- 5.42.24 (sim 0.851) — self-resonance: The answer resolves the ledger: one bound ever anew by action's twofold fruit, yet here the wise man dispels sin by righteousness—for know that therein righteousness is the stronger, dharma is stronger.
 
 ### Pipeline Note
 

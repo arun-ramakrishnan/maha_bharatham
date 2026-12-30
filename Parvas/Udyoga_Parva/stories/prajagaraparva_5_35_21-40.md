@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 35 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.35.23 (sim 0.854) — self-resonance: Sudhanvan's dilemma frames the story: if a man refuses to speak truth or falsehood when questioned as a witness, what fate—and what judgment—belongs to the unjust judge, durvivaktā?
+- 5.35.36 (sim 0.848) — self-resonance: Vidura catalogs the corrupting paths: drinking-bouts, drunken brawls, feuds, guild rifts, husband-wife estrangement, kinsmen's treason and king's quarrels.
+- 5.35.24 (sim 0.846) — self-resonance: The wages of false witness: superseded wife, gambler stripped at dice, limb crushed under a load—the same night of torment awaits the false judge.
+- 5.39.5 (sim 0.834) — cross-echo: At Duryodhana's birth Vidura had urged Dhṛtarāṣṭra to cast away this single son, for by abandoning one the hundred may prosper—the very honesty now threatened by family loyalty.
+- 5.26.13 (sim 0.832) — cross-echo: Vidura had always sought the welfare of the Kurus, yet Dhṛtarāṣṭra, doting on his son with blind affection, paid no heed—the failure that makes this false-witness lesson urgent.
+- 5.35.32 (sim 0.827) — self-resonance: Vidura applies the lesson: never utter falsehood for the sake of land, wealth, sons or ministers; for a crooked course is not the road to prosperity here or hereafter.
+- 5.35.30 (sim 0.817) — self-resonance: Sudhanvan's choice is the model: because he chose dharma and did not speak falsehood out of affection or desire, the demon king Prahlāda gave his son back.
+- 5.35.26 (sim 0.814) — self-resonance: The scales of falsehood are weighed: a small lie slays cattle, five kine slay ten horses, a hundred horses slay a thousand men—the liar's debt compounds.
 
 ### Pipeline Note
 

@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 154 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.154.16 (sim 0.865) — self-resonance: Hearing Vāsudeva's words, all the kings fell silent and looked intently upon the king's face.
+- 5.154.11 (sim 0.859) — self-resonance: Neither Bhīṣma nor Droṇa uttered fitting counsel; all followed Duryodhana except Vidura alone.
+- 5.154.1 (sim 0.856) — self-resonance: Yudhiṣṭhira questions Kṛṣṇa again as to how that fool Duryodhana came to speak as he did.
+- 5.154.6 (sim 0.845) — self-resonance: Kṛṣṇa answers in a voice like a thunder-cloud or war-drum, speaking words conjoined with dharma and worldly good (dharmya and arthya).
+- 5.154.4 (sim 0.835) — self-resonance: Kṛṣṇa reminds Yudhiṣṭhira that he heard the wisdom of Vidura, Bhīṣma and Kuntī in its entirety.
+- 5.153.8 (sim 0.864) — lead-in: Just before, as soon as Kṛṣṇa departed, Duryodhana had addressed Karṇa, Duḥśāsana and Śakuni—the circle Yudhiṣṭhira now asks about.
+- 5.29.40 (sim 0.852) — cross-echo: Earlier, when the kings sat silent, Vidura alone answered—the same lone dissent that Kṛṣṇa singles out here.
+- 5.49.48 (sim 0.860) — cross-echo: Earlier Sañjaya had described Dhṛtarāṣṭra disregarding the meaningful words of Droṇa and Bhīṣma, matching the failure of fitting counsel here.
 
 ### Pipeline Note
 

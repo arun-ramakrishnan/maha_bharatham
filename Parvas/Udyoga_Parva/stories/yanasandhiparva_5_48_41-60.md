@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 48 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.56 (sim 0.892) — self-resonance: The refrain sharpens into battlefield detail: 'When that fool beholds hostile shafts turned back by my arrows, pierced sideways and severed mid-flight by my broad darts, tiryagvidhya cchidyamānān pṛṣatkaiḥ—then Dhṛtarāṣṭra's son will rue the war!'
+- 5.48.59 (sim 0.881) — self-resonance: The slaughter precedes contact: 'When he beholds Dhṛtarāṣṭra's warriors perishing before they even reach missile range, asamprāptān astrapathaṃ parasya, paralyzed and doing no deed of war on any side—then Dhṛtarāṣṭra's son will rue the war!'
+- 5.48.58 (sim 0.877) — self-resonance: The arena is strewn: 'When he beholds noble fighters, suyodhanān, tumbling from chariots, great elephants and steeds, struck down by shafts and strewn across the battle-arena, raṅge—then Dhṛtarāṣṭra's son will rue the war!'
+- 5.48.53 (sim 0.872) — self-resonance: The consequence is isolated in grief: 'Then Dhṛtarāṣṭra's deluded, wicked-minded son, ill-served by his allies, duḥsahāyaḥ, shall grieve in battle upon seeing his army routed like a herd of cattle in the blinding gloom of arrow-showers!'
+- 5.48.55 (sim 0.869) — self-resonance: Gāṇḍīva's arrows are devourers: 'When he beholds flocks of keen-tipped shafts loosed from Gāṇḍīva's bowstring devouring, ādadānān, horses, elephants and armored warriors—then Dhṛtarāṣṭra's son will rue the war!'
+- 5.48.51 (sim 0.863) — self-resonance: The chariot itself becomes a sign: 'When that undisciplined fool beholds my own chariot—gleaming with gold and gems, yoked with white steeds, bearing the fierce ape-banner, vānaraketum ugram, and mounted by Keśava—then shall that dullard grieve!'
+- 5.48.60 (sim 0.862) — self-resonance: Arjuna's own image is Death on the field: 'With gaping jaws like Death himself, loosing an unbroken stream of shafts, ātateṣuḥ, when I drive away throngs of foot-soldiers and chariots on all sides with blazing arrow-showers—'
+- 5.48.57 (sim 0.858) — self-resonance: The arrows are harvesters: 'When broad-bladed vipāṭha arrows loosed by my arm heap up the heads of young warriors like birds plucking fruit from treetops—then Dhṛtarāṣṭra's son will rue the war!'
 
 ### Pipeline Note
 

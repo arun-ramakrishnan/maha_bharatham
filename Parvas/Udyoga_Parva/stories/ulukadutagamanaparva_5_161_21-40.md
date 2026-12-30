@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 161 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.161.26 (sim 0.878) — self-resonance: Uluka tells Yudhiṣṭhira he knows Vāsudeva is his ally and the Gāṇḍīva is a palm-tree in length and no warrior is like him—yet he would still seize the kingdom.
+- 5.161.21 (sim 0.852) — self-resonance: Uluka lists the hostile hosts: easterners, westerners, southerners, northerners, Kāmbojas, Śakas, Khasas, Śālvas, Matsyas, Kuru lands, Mlecchas, Pulindas, Drāviḍas, Āndhras and Kāñcīyas.
+- 5.161.36 (sim 0.845) — self-resonance: He boasts that neither sorcery (māyā), jugglery (indrajāla) nor terrifying conjurations (kuhaka) can evoke anything but answering roars of wrath.
+- 5.161.23 (sim 0.836) — self-resonance: After speaking to Yudhiṣṭhira, the envoy Uluka turns to Jiṣṇu (Arjuna) with his message.
+- 5.161.39 (sim 0.823) — self-resonance: Śāradvata and Kṛpa are huge fish, Viviṃśati a sea-serpent, Bṛhadbala a swelling tide and Somadatta's son a leviathan.
+- 5.53.2 (sim 0.871) — cross-echo: Earlier Sañjaya described the mighty adversaries—Pāñcālas, Kekayas, Matsyas, Magadhas and Vatsas—the same roll of enemies Uluka now vaunts.
+- 5.141.31 (sim 0.866) — cross-echo: Elsewhere Kṛṣṇa says the Gāṇḍīva is the sacrificial ladle, the hero's valor the ghee, and the Aindra, Pāśupata, Brahma and Sthūṇākarṇa weapons the offerings.
+- 5.193.21 (sim 0.858) — cross-echo: Later Uluka warns Duryodhana of what follows before encountering Arjuna bearing his arrows, conch and bow with Vāsudeva beside him.
 
 ### Pipeline Note
 

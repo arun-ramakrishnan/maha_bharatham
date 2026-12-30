@@ -143,7 +143,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 182 vv.21–30; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.182.26 (sim 0.898) — self-resonance: Springing up suddenly, Rāma rushes back toward Bhīṣma for battle once more, agitated, vihvalaḥ, and blinded by wrath.
+- 5.182.21 (sim 0.864) — self-resonance: When Rāma, the bountiful giver of thousands of gold pieces, bhūrisahasrade, fell, clouds shrouded the sky and poured forth abundant blood.
+- 5.182.22 (sim 0.859) — self-resonance: Meteors fell by the hundreds with thunderclaps and flashes of lightning, sanirghātāḥ sakampanāḥ, and Svarbhānu swallowed the blazing sun.
+- 5.180.25 (sim 0.849) — cross-echo: Earlier, the instant Rāma fell, the whole world had erupted in cries of Alas! Alas!, as though the Sun himself had fallen from the sky.
+- 5.143.11 (sim 0.849) — cross-echo: Sañjaya's omens at the war council echo these portents: the Moon's mark turns awry, Rāhu nears the Sun, and meteors fall with thunderclaps and tremors.
+- 5.182.20 (sim 0.842) — lead-in: Sorely struck by Bhīṣma's arrow, Rāma drops his bow, sinks to his knees upon the earth, and falls under the sway of a swoon.
+- 5.182.27 (sim 0.823) — self-resonance: Taking up his bow like a towering palmyra trunk, kārmukaṃ tālasannibham, the mighty-armed hero aims at Bhīṣma even as the sages hold him back.
+- 5.182.28 (sim 0.819) — self-resonance: The great sages, moved by compassion, kṛpāyuktāḥ, hold Rāma back, and though possessed by anger he withdraws his Time-fire-like shaft.
 
 ### Pipeline Note
 

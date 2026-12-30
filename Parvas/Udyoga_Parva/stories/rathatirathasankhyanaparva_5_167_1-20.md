@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 167 vv.1–20. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.129.41 (sim 0.876) — cross-echo: Earlier Bhīṣma and Bāhlīka granted a share (aṃśa) to the sons of Pāṇḍu, fearing dissension within the family (bhedād bhītaiḥ).
+- 5.95.54 (sim 0.865) — cross-echo: A cross-echo urges Bhīṣma to restore the rightful ancestral share (pitryam aṃśaṃ yathocitam) to the Pāṇḍavas and enjoy royal fortune.
+- 5.167.11 (sim 0.862) — self-resonance: Bhīṣma says one warrior, wrathful like the fire at the world's end (yugāntāgni) and lion-necked of great splendor, will close the final remnant (pṛṣṭham) of the war.
+- 5.185.21 (sim 0.862) — cross-echo: During the Bhīṣma-Rāma duel, Rāma is described as vowing never to retreat in battle.
+- 5.129.51 (sim 0.861) — cross-echo: A cross-echo says a fool imagines Bhīṣma, Droṇa and Kṛpa fight with all their might, though this never happens.
+- 5.167.1 (sim 0.860) — self-resonance: Bhīṣma tells Dhṛtarāṣṭra that his maternal uncle Śakuni is a single ratha, and having forged enmity with the Pāṇḍavas he will certainly fight.
+- 5.167.21 (sim 0.832) — forward: In the next block Bhīṣma says Prince Satyaśravas of great might (bṛhadbalaḥ) is a single ratha who will range through enemy forces like Death.
+- 5.167.28 (sim 0.830) — forward: In the next block Bhīṣma says Bāhlīka is an atiratha who never turns back in battle (samare cānivartanaḥ), equal to Yama Vaivasvata.
 
 ### Pipeline Note
 

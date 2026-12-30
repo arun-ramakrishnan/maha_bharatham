@@ -79,7 +79,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 139 vv.21–22; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.139.22 (sim 0.875) — self-resonance: The elders' refrain: enough of war with those heroes, make peace for the flourishing of the Kurus, and do not go with sons, ministers and friends to Yama's abode.
+- 5.139.21 (sim 0.844) — self-resonance: The speaker insists he must repeat what a friend wishing prosperity says when his friends are sinking in an ocean of calamity (vyasanārṇave).
+- 5.36.71 (sim 0.841) — cross-echo: Vidura's earlier plea likewise urged the two families to protect one another, sharing the same enemies, same friends and united purpose.
+- 5.60.24 (sim 0.841) — cross-echo: Dhṛtarāṣṭra had earlier confessed that peace with the Pārthas always pleases him, never war, since he holds the Pāṇḍavas mightier than the Kurus.
+- 5.138.20 (sim 0.832) — cross-echo: Immediately preceding this refrain, Bhīṣma and Droṇa had said: enough of war, heed your friends' restraint, for the utter ruin of the Kṣatriyas in war is plainly certain.
+- 5.73.1 (sim 0.830) — cross-echo: Earlier Bhīma had told Kṛṣṇa to speak however might bring peace to the Kurus, and not to frighten them with threats of war.
+- 5.39.23 (sim 0.829) — cross-echo: Vidura's earlier advice struck the same note: a friend must speak what benefits, and one desiring prosperity must never wage war against kinsmen.
+- 5.139.20 (sim 0.815) — lead-in: The plea is grounded in the elders' question: how could Duryodhana ever vanquish that heroic Pāṇḍava of fierce austerity whose allies are steadfast, self-controlled Brahmins?
 
 ### Pipeline Note
 

@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.33.16 (sim 0.870) — self-resonance: Dhṛtarāṣṭra tells Vidura he desires words consonant with dharma and leading to the highest good (naiḥśreyasa), for in this lineage of royal sages Vidura alone is esteemed by the wise.
+- 5.33.1 (sim 0.857) — self-resonance: The deeply discerning monarch Dhṛtarāṣṭra tells his chamberlain: 'I wish to see Vidura; bring him hither without delay.'
+- 5.33.7 (sim 0.843) — self-resonance: Vidura then entered Dhṛtarāṣṭra's palace and, with palms joined in reverence, addressed the king who sat lost in anxious thought.
+- 5.33.4 (sim 0.842) — self-resonance: The doorkeeper tells the king that Vidura has arrived at his command and wishes to behold his feet, asking what he should be told to do.
+- 5.33.11 (sim 0.841) — self-resonance: Dhṛtarāṣṭra asks Vidura what good he foresees for one who lies awake and burning, since Vidura is skilled in both dharma and worldly policy (artha).
+- 5.33.2 (sim 0.828) — self-resonance: Dispatched by Dhṛtarāṣṭra, the messenger tells the royal steward (kṣattṛ) that the great lord desires to behold him.
+- 5.33.9 (sim 0.819) — self-resonance: Dhṛtarāṣṭra explains his sleepless vigil: Sañjaya has returned and departed after reproaching him, and tomorrow will deliver Ajātaśatru's message in the assembly.
+- 5.33.17 (sim 0.813) — self-resonance: Vidura replies that Yudhiṣṭhira is fit to be sovereign of the three worlds, yet Dhṛtarāṣṭra has banished him who ought to be cherished as his servant.
 
 ### Pipeline Note
 

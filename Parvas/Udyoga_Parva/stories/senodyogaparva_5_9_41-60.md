@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 9 vv.41–60; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.9.39 (sim 0.879) — lead-in: The divine carpenter asks Indra whether he feels no shame or dread at committing the sin of brahmahatyā, prompting Indra's reply.
+- 5.9.56 (sim 0.864) — self-resonance: Tvaṣṭṛ hears that Śakra has slain his son, and his eyes redden with fury as he resolves on vengeance.
+- 5.48.63 (sim 0.861) — cross-echo: A cross-echo likens the battlefield strewn with skulls and wailing to the rite of Prajāpati (prajāpateḥ karma) duly consummated.
+- 5.10.48 (sim 0.847) — forward: In the next block Indra slayer of Bala and Vṛtra is denounced once more as a Brahmin-slayer by Mahādeva's bhūtas and overcome with shame.
+- 5.9.41 (sim 0.843) — self-resonance: Indra, agitated and dreading the carpenter, instructs him to sever Triśiras's heads swiftly and promises him a boon.
+- 5.9.43 (sim 0.814) — self-resonance: The carpenter severs Triśiras's three heads with his axe, and the deed is accomplished as Indra ordered.
+- 5.9.44 (sim 0.798) — self-resonance: From the severed heads birds fly out—kapiñjalas, tittiras and kalaviṅkas—each species from its own mouth.
+- 5.9.51 (sim 0.797) — self-resonance: After a full year, Mahādeva's bhūtas cry that their sovereign Maghavan is a Brahmin-slayer, forcing Indra into expiation.
 
 ### Pipeline Note
 

@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 35 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.35.11 (sim 0.859) — self-resonance: Virocana tells Sudhanvan to bring out a wooden board, a bundle of grass or a rush-mat, declaring him unworthy to share an equal seat with him.
+- 5.35.7 (sim 0.857) — self-resonance: Virocana boasts to Keśinī that they, the descendants of Prajāpati, are best and foremost, that all these worlds are theirs—what are the gods, and what the twice-born?
+- 5.35.5 (sim 0.857) — self-resonance: Vidura cites the ancient history (itihāsa) of the dialogue between Virocana and Sudhanvan on account of the maiden Keśinī.
+- 5.35.2 (sim 0.855) — self-resonance: Vidura says bathing in all sacred fords (tīrthas) and straightforwardness (ārjava) toward all beings might be deemed equal—or rather, straightforwardness surpasses them all.
+- 5.35.16 (sim 0.853) — self-resonance: Sudhanvan proposes they stake their lives and go to Virocana's own father Prahlāda, who would never utter a falsehood—not even for his own son's sake.
+- 5.35.19 (sim 0.853) — self-resonance: Virocana insists he has no friendship with Sudhanvan—they have staked their lives on a wager—and asks Prahlāda not to answer their question falsely.
+- 5.35.10 (sim 0.849) — self-resonance: Sudhanvan says he does touch Virocana's golden seat with his hand, yet will not sit upon it on equal terms with him.
+- 5.35.6 (sim 0.841) — self-resonance: Keśinī asks Virocana whether brāhmaṇas are superior or the sons of Diti, and for what reason Sudhanvan refuses to mount his couch.
 
 ### Pipeline Note
 

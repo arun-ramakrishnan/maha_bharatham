@@ -232,7 +232,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 130 vv.41–60; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.130.46 (sim 0.895) — self-resonance: Steward Vidura brings the reluctant Duryodhana (akāmam) back into the assembly hall, accompanied by his brothers and surrounded by the kings.
+- 5.130.51 (sim 0.876) — self-resonance: Someone whom not even all the gods with Indra can overpower by force (balātkartum) is foolishly reached for, like a little child reaching out to grab the moon (bālaś candramasaṃ).
+- 5.130.23 (sim 0.865) — lead-in: Earlier in the hall the Kauravas plot to overpower and forcibly arrest (prasahya nigrahītum) the lotus-eyed Lord, younger brother of Indra (vāsavānujam).
+- 5.130.11 (sim 0.864) — lead-in: It is warned that this mighty-armed hero is the refuge and armor (śarma varma ca) of them all; once the Sātvata bull is seized, the Pāṇḍavas and Somakas will lose all will.
+- 5.138.4 (sim 0.862) — cross-echo: Gāndhārī later recalls how the Pārthas were persecuted while bound by the fetters of dharma (dharmapāśasitāḥ), and Draupadī wronged in the assembly hall.
+- 5.124.61 (sim 0.851) — cross-echo: Earlier counsel urged Duryodhana not to spurn Fortune as she approaches, but granting half the kingdom (ardhaṃ pradāya) to the Pārthas to attain mighty splendor.
+- 5.129.16 (sim 0.850) — cross-echo: Shortly before, Vidura (kṣattā) had brought the intolerant Duryodhana back into the assembly hall at Dhṛtarāṣṭra's command and his mother's word.
+- 5.130.44 (sim 0.839) — self-resonance: Hearing Kṛṣṇa's words, Dhṛtarāṣṭra orders Vidura to bring at once that wicked Suyodhana, greedy for the kingdom (rājyalubdham).
 
 ### Pipeline Note
 

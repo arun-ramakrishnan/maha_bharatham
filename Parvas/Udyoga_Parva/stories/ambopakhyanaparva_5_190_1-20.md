@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 190 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.190.11 (sim 0.899) — self-resonance: Naturally timid (prakṛtyā vai bhītaḥ) and conscious of his guilt (kilbiṣī), King Drupada, lord of the earth, is seized by intense dread.
+- 5.190.1 (sim 0.853) — self-resonance: Addressed by the envoy, speech completely fails Drupada, just like a thief caught red-handed (corasyeva gṛhītasya).
+- 5.189.18 (sim 0.846) — lead-in: A few days earlier, having heard of the deception, King Hiraṇyavarman had fallen into deep anguish born of wrath (roṣād ārtim), prompting this confrontation.
+- 5.192.23 (sim 0.845) — forward: Later, when the lord of Daśārṇa's royal priest speaks amid his ministers, Drupada remains humbly bowed in deference (praṇayānataḥ), the timid posture deepening here.
+- 5.190.6 (sim 0.837) — self-resonance: King Hiraṇyavarman takes counsel with his ministers (mantribhiḥ) concerning the king of the Pañcālas after learning the truth about his child.
+- 5.191.5 (sim 0.837) — forward: Later Drupada lays the entire truth before his counselors and takes counsel with them on whatever is fitting for protecting Śikhaṇḍin.
+- 5.190.3 (sim 0.828) — self-resonance: Hiraṇyavarman, ascertaining the truth once again (jñātvā tattvam)—that the Pañcāla king's child was indeed a maiden—sets out in haste.
+- 5.192.20 (sim 0.828) — forward: Later the Daśārṇa ruler's message accuses Drupada of utterly deceiving him by means of his daughter—the charge behind his present dread.
 
 ### Pipeline Note
 

@@ -82,7 +82,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 112 vv.21–22; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.112.22 (sim 0.908) — self-resonance: Suparṇa points to Mount Ṛṣabha beside the ocean, where the two shall rest and eat before turning back, nivartiṣyāva.
+- 5.112.21 (sim 0.884) — self-resonance: Suparṇa reproaches himself for not telling Gālava at the outset the grand expedient, upāyo mahān, by which his goal may be achieved.
+- 5.98.25 (sim 0.851) — cross-echo: Nārada's similar travel counsel echoes the framing: many wonders remain, but delay hinders your mission, kāryoparodhaḥ — proceed.
+- 5.114.12 (sim 0.845) — forward: Later, granted leave, Gālava asks Viśvāmitra what gurudakṣiṇā he may offer — the goal whose expedient Suparṇa here recalls.
+- 5.112.15 (sim 0.845) — lead-in: Just before, Gālava warns there is no further purpose in going onward and urges turning back, since he cannot endure Suparṇa's speed.
+- 5.112.1 (sim 0.840) — lead-in: Gālava had asked Garutmat to carry him eastward, where the two eyes of Dharma abide — the journey now about to reverse.
+- 5.123.19 (sim 0.837) — forward: The later moral tags the pair: Yayāti was ruined by arrogance, abhimānena, Gālava by excessive obstinacy, nirbadhnatā atimātram.
+- 5.107.19 (sim 0.837) — cross-echo: Suparṇa's earlier offer echoes his role as travel guide: come, depart, I shall convey you at ease to any region you choose.
 
 ### Pipeline Note
 

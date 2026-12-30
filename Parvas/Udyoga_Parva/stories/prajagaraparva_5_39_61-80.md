@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 39 vv.61–80. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.39.71 (sim 0.881) — self-resonance: Austerity is the strength of ascetics, Vedic knowledge the strength of knowers of Brahman, violence the strength of the wicked, and forbearance (kṣamā) the strength of the virtuous.
+- 5.39.76 (sim 0.874) — self-resonance: But respectful salutation and habitual service to elders increase fame, longevity, glory and strength.
+- 5.39.67 (sim 0.857) — self-resonance: The fruit of the Vedas is fire-offering, the fruit of learning is upright conduct, the fruit of a wife is delight and offspring, and the fruit of wealth is charity and enjoyment.
+- 5.39.66 (sim 0.846) — self-resonance: Fortune does not dwell exclusively in the excessively virtuous nor in the utterly devoid of virtue; like a frenzied blind cow, she settles wherever she will.
+- 5.39.65 (sim 0.835) — self-resonance: The over-noble, the lavish giver, the daring hero, the overly austere ascetic and the conceited wise man—Fortune out of fear approaches none of them.
+- 5.39.61 (sim 0.834) — self-resonance: One may enjoy such pleasure as does not impair dharma and worldly good, but one should never make a foolish vow.
+- 5.39.62 (sim 0.833) — self-resonance: Fortune never abides with one crushed by grief, the heedless, the skeptic, the slothful, the unrestrained, or one bereft of energy.
+- 5.39.68 (sim 0.830) — self-resonance: Rites performed for the hereafter with wealth unrighteously acquired yield no fruit after death.
 
 ### Pipeline Note
 

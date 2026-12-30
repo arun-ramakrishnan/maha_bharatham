@@ -139,7 +139,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 140 vv.21–29; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.140.26 (sim 0.889) — self-resonance: Kṛṣṇa assigns the Draviḍas, Kuntalas, Āndhras, Tālacaras, Cūcupas and Veṇupas to march together in Karṇa's vanguard.
+- 5.157.11 (sim 0.864) — cross-echo: Later Vaiśampāyana narrates summoning Drupada, Virāṭa, Sātyaki, Dhṛṣṭadyumna, Dhṛṣṭaketu, Śikhaṇḍin of Pañcāla and Sahadeva of Magadha.
+- 5.82.2 (sim 0.855) — cross-echo: An earlier plea asks Keśava to secure freedom from harm (anāmayam) and lasting peace (praśamam) for both Dhṛtarāṣṭra's sons and the Pāṇḍavas.
+- 5.140.21 (sim 0.844) — self-resonance: Kṛṣṇa describes the consecration chariot resounding with a hundred bells and draped in tiger-skin (vaiyāghraparivāraṇam), with white steeds yoked.
+- 5.140.20 (sim 0.836) — lead-in: Yudhiṣṭhira, son of Kuntī, is to mount the chariot directly behind Karṇa (upānvārohatu ratham) while mighty Bhīmasena holds his great white royal parasol.
+- 5.140.23 (sim 0.835) — self-resonance: Nakula, Sahadeva, the five sons of Draupadī, the Pañcālas and the great chariot-warrior Śikhaṇḍin are to attend upon Karṇa.
+- 5.140.9 (sim 0.831) — lead-in: Kṛṣṇa had told Karṇa that by birth, dharma and the settled decree of the Dharmaśāstras (niścayād dharmaśāstrāṇām) he is Pāṇḍu's son: come and be king.
 
 ### Pipeline Note
 

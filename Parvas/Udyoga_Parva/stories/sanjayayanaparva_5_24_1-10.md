@@ -151,7 +151,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 24 vv.1–10. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.24.6 (sim 0.890) — self-resonance: Sañjaya recalls the two sons of Mādrī swooping through the midst of battle (ājimadhye), two mighty chariot-warriors hard to shake, raining ceaseless arrows.
+- 5.24.2 (sim 0.887) — self-resonance: At Dhṛtarāṣṭra's court sit aged righteous men and wicked ones alike; Duryodhana gives even to an enemy—so how could he abolish brāhmaṇas' lawful grants (dāyān)?
+- 5.24.1 (sim 0.871) — self-resonance: Sañjaya tells Dhṛtarāṣṭra that the high-minded Kuru chiefs, whom he asks about, are all in good health.
+- 5.24.3 (sim 0.838) — self-resonance: Duryodhana behaves unrighteously toward Dhṛtarāṣṭra, treating the innocent (adrugdheṣu) as offenders, hating the righteous, and becoming a betrayer of friends (mitradhruk).
+- 5.53.2 (sim 0.876) — cross-echo: Elsewhere Sañjaya's account returns to the same contrast between the righteous elders at court and Duryodhana's unrighteous conduct toward the innocent.
+- 5.50.15 (sim 0.872) — cross-echo: The battle narrative later recalls the Pāṇḍava hosts and their chariot-warriors in the same terms used in this opening inventory.
+- 5.22.9 (sim 0.858) — cross-echo: The earlier roll-call of heroic kings assembled for the Pāṇḍavas parallels Sañjaya's reminder here of their martial strength.
+- 5.90.61 (sim 0.857) — cross-echo: Gāndhārī's later oath that she never distinguished between the sons of Dhṛtarāṣṭra and the Pāṇḍavas echoes the court's divided loyalty described here.
 
 ### Pipeline Note
 

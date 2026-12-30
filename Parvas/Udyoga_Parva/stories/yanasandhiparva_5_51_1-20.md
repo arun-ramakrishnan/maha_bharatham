@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 51 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.51.16 (sim 0.888) — self-resonance: Dhṛtarāṣṭra measures Bhīma by the slain hosts: 'By whom the fearsome Yakṣas and Rākṣasas of dreadful strength were slain of old—how shall any mortal man endure his onslaught in battle?'
+- 5.51.11 (sim 0.873) — self-resonance: The nightmare is domestic and old: 'My heart trembles whenever I recall how my sons, Duryodhana and the rest, fighting with him even in childhood, were crushed by him as by a mighty elephant.'
+- 5.105.36 (sim 0.870) — cross-echo: Sañjaya's own account confirms the father's terror: Bhīma, foremost of strikers, the mighty son of Vāyu, and Dhanañjaya the son of Indra—whom would those two not slay in battle?
+- 5.51.14 (sim 0.868) — self-resonance: Bhīma's measure is divine: equal to Droṇa and Arjuna in divine weaponry, equal to the rushing wind in speed, equal to Maheśvara in wrath—who could ever slay Bhīma in battle?
+- 5.51.15 (sim 0.866) — self-resonance: Dhṛtarāṣṭra marvels at his own survival: 'Tell me, O Sañjaya, of that heroic, unforgiving Bhīmasena! Indeed, I count it a surpassing stroke of fortune, atilābham, that all my sons were not slain right then and there.'
+- 5.51.12 (sim 0.862) — self-resonance: Bhīma is assigned sole causality: 'Constantly afflicted by his prowess were my sons; he alone—Bhīma of terrible valor—was the very cause of the rift, hetur bhedasya.'
+- 5.51.13 (sim 0.858) — self-resonance: The phantasm haunts the king's sight: 'Devouring whole divisions of infantry, elephants and horses, I seem to see Bhīma right before my eyes, convulsed with fury in battle, krodhamūrchitam āhave.'
+- 5.51.7 (sim 0.835) — self-resonance: The earlier verse sets the mace in the image: wielding his mace among those seized by stubborn obsession, urugrāhagṛhītānām, Vṛkodara, bull of the Kurus, will move in battle like Death himself bearing his rod, daṇḍapāṇir ivāntakaḥ.
 
 ### Pipeline Note
 

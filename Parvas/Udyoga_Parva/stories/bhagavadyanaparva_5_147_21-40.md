@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 147 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.147.34 (sim 0.870) — self-resonance: Bhīṣma tells how, joining his palms, he sought to soothe and propitiate his mother Satyavatī, the fisherman's daughter, at the crisis of the succession.
+- 5.148.4 (sim 0.867) — payoff: The narrative continues: that enlarger of the Kuru line entrusted the kingdom as a sacred charge to wise elder brother Dhṛtarāṣṭra and younger Kṣattṛ Vidura.
+- 5.147.17 (sim 0.863) — self-resonance: Bhīṣma recalls his father, world-renowned Śantanu, and himself as his sole son, foremost and blessed among sons.
+- 5.147.42 (sim 0.856) — payoff: Satyavatī reassures him: there is no partiality in me between you and them; your counsel is also the judgment of your father, Gāndhārī and Vidura.
+- 5.147.26 (sim 0.851) — self-resonance: Bhīṣma recalls the subjects, wasting away in a kingless realm, rushing to him: 'Become our king for our welfare, bhavāya naḥ, and dispel our calamities, ītīḥ praṇuda!'
+- 5.147.29 (sim 0.846) — self-resonance: Even as the people cried out, Bhīṣma's mind did not waver: guarding his vow and remembering his noble pledge, with the citizens and his gracious mother.
+- 5.147.21 (sim 0.830) — self-resonance: Bhīṣma recounts that of Satyavatī was born his mighty-armed, illustrious younger brother Vicitravīrya, for whom the Kāśī brides were won.
+- 5.147.22 (sim 0.820) — self-resonance: After his father ascended to heaven, Bhīṣma installed Vicitravīrya as king and became his servant and subordinate, bhṛtyo bhūtvā hy adhaścaraḥ.
 
 ### Pipeline Note
 

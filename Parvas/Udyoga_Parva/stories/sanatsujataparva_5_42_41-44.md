@@ -97,7 +97,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 42 vv.41–44. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.42.44 (sim 0.899) — self-resonance: Sanatsujāta says the gateways of good are many and hard to guard—truth, uprightness, modesty, self-restraint, purity and sacred knowledge—six barring the way to pride and delusion.
+- 5.42.43 (sim 0.885) — self-resonance: Sanatsujāta says worldly fortune (śrī) abides with the pursuit of prestige, which is itself a highwayman obstructing the path, while Brahmic splendor is exceedingly hard to win without virtue.
+- 5.42.42 (sim 0.885) — self-resonance: Sanatsujāta says pride (māna) and silent sagehood (mauna) never dwell together: this world belongs to prestige, the yonder realm to silence, so the wise know.
+- 5.40.12 (sim 0.863) — cross-echo: A cross-echo declares the supreme sacred truth above all (sarvaparam puṇyam padam): never abandon it out of desire (kāmāt), fear (bhayāt) or other compulsion.
+- 5.36.70 (sim 0.860) — cross-echo: A cross-echo says no true strength conflicts with gentleness (mṛdunā virudhyate), subtle dharma should be practiced with energy, and royal fortune rests with such conduct.
+- 5.39.37 (sim 0.856) — cross-echo: A cross-echo urges the wise king to recognize the six doors of breach of counsel (mantrabhedasya ṣaṭ dvārāṇi) and guard them for unbroken fortune.
+- 5.38.33 (sim 0.855) — cross-echo: A cross-echo says intellect alone does not secure wealth nor dullness poverty; the wise man discerns the turning course of worldly things.
+- 5.42.41 (sim 0.851) — self-resonance: Sanatsujāta says fools skilled in unrighteousness and worldly guile never honor the worthy of honor; therefore an honored sage should reflect on this.
 
 ### Pipeline Note
 

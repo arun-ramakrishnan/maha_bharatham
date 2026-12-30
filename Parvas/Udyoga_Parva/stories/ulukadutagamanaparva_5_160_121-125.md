@@ -117,7 +117,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.121–125; store cells quoted ve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.123 (sim 0.908) — self-resonance: In the battle-ocean allegory Duḥśāsana is the surging flood, Śala and Śalya the fish, Suṣeṇa and Citrāyudha serpents and alligators, Jayadratha a reef-mountain and Śakuni the cataract.
+- 5.160.121 (sim 0.872) — self-resonance: Śāradvata is a huge fish, Viviṃśati a sea-serpent, Bṛhadbala a swelling tide and Somadatta's son a leviathan.
+- 5.160.122 (sim 0.866) — self-resonance: Bhīṣma is the boundless current, Droṇa an unapproachable crocodile, Karṇa and Śalya whirling shoals, and the Kāmboja a submarine fire.
+- 5.54.11 (sim 0.875) — cross-echo: Earlier Sañjaya warns that Arjuna's dense volleys would dry up the oceans—how much more could they consume mortal creatures?
+- 5.164.3 (sim 0.859) — cross-echo: The Pāṇḍava army is described as impregnable, vast and tranquil like the ocean—the same watery image turned to the foe.
+- 5.57.50 (sim 0.855) — cross-echo: Earlier it is said that Bhīṣma and the other Kuru leaders hold the enemy in check like a shoreline restraining the ocean.
+- 5.166.10 (sim 0.846) — cross-echo: In the later roll-call, makaras churn the Pāṇḍava host like the billows of the Gāṅgā—the ocean image again.
+- 5.48.71 (sim 0.842) — cross-echo: Earlier Sañjaya scoffs that hoping to vanquish Kṛṣṇa is like trying to swim across the boundless ocean with bare arms.
 
 ### Pipeline Note
 

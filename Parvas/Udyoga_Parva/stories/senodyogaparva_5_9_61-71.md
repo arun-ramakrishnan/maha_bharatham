@@ -163,7 +163,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 9 vv.61–71; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.9.64 (sim 0.853) — self-resonance: When Śakra was swallowed by Vṛtra, the gods created the goddess Yawning (jṛmbhikā) to destroy Vṛtra.
+- 5.9.63 (sim 0.840) — self-resonance: Vṛtra seizes Śatakratu, opens his jaws and flings Śakra into his mouth.
+- 5.9.71 (sim 0.822) — self-resonance: Seated on the summit of Mount Mandara, longing for Vṛtra's slaying, Indra turns his mind to Viṣṇu.
+- 5.9.65 (sim 0.809) — self-resonance: As Vṛtra yawned, Śakra contracted his limbs and slipped out through his mouth.
+- 5.9.68 (sim 0.808) — self-resonance: Vṛtra grows stronger, pierced by the fiery energy of Tvaṣṭṛ, and Śakra turns back in retreat.
+- 5.9.62 (sim 0.805) — self-resonance: A tremendous, dreadful and unremitting battle rages between the mighty Vṛtra and Vāsava in heaven.
+- 5.9.66 (sim 0.788) — self-resonance: Yawning has abode in all living beings ever since, and the gods rejoice when Śakra emerges.
+- 5.9.61 (sim 0.786) — self-resonance: Vṛtra rises like the sun at the end of an age, asks what he should do, and is told to slay Śakra and march against heaven.
 
 ### Pipeline Note
 

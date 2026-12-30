@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 82 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.25.1 (sim 0.863) — lead-in: Earlier Yudhiṣṭhira summoned the assembled Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa to hear Sañjaya's message—the same company now sending Kṛṣṇa.
+- 5.82.6 (sim 0.858) — self-resonance: The embassy opens at a sacred dawn: darkness vanished, the sun risen spotless in a clear sky, auspicious Maitra muhūrta arrived, and its rays grown gentle.
+- 5.94.45 (sim 0.857) — cross-echo: In the assembly Kṛṣṇa, holding Vidura and Sātyaki by the hand, eclipsed all the Kurus with his radiance as the sun eclipses the stars, jyotīṃṣy ādityavat.
+- 5.82.11 (sim 0.851) — self-resonance: Recalling the Pāṇḍava's word, pratijñāya, Janārdana addresses Sātyaki, grandson of Śini, where he sits before departing like the risen sun.
+- 5.29.1 (sim 0.847) — cross-echo: Kṛṣṇa had earlier told Sañjaya he desires the Pāṇḍavas' safety, prosperity and welfare, and likewise prays for King Dhṛtarāṣṭra's flourishing with his many sons.
+- 5.82.9 (sim 0.846) — self-resonance: Having performed his morning rites, paurvāhṇikaṃ kṛtyam, bathed, pure and duly adorned, Janārdana worships both Vivasvat the Sun and Pāvaka the Sacred Fire.
+- 5.77.7 (sim 0.846) — cross-echo: Kuntī had earlier told Kṛṣṇa he is the foremost friend, prathamaḥ suhṛt, of Pāṇḍavas and Kurus alike, as Prajāpati is to gods and Asuras.
+- 5.82.1 (sim 0.814) — self-resonance: Arjuna styles Kṛṣṇa the peerless friend, suhṛd anuttamaḥ, of all the Kurus and a beloved kinsman, sambandhī dayitaḥ, to both sides alike.
 
 ### Pipeline Note
 

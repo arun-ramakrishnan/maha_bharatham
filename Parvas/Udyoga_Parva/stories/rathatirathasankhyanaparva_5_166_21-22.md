@@ -100,7 +100,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 166 vv.21–22. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.166.21 (sim 0.901) — self-resonance: Kṛpa's origin is recalled: born as son of the sage Śaradvat Gautama from a clump of reeds, śarastambāt, he was invincible like Kārttikeya, ajayyaḥ kārttikeyavat.
+- 5.177.33 (sim 0.874) — cross-echo: Ambā's earlier threat uses the same logic of unstoppable force: if Bhīṣma does not obey her words, she will consume him in battle with his ministers, sāmātyam, by fiery might when she is armed.
+- 5.166.19 (sim 0.866) — lead-in: Just before, Bṛhadbala is introduced: fierce-weaponed, ugrāyudhaḥ, a great archer devoted to the welfare of Dhṛtarāṣṭra's sons, filling his kinsmen with joy.
+- 5.26.24 (sim 0.864) — cross-echo: The boast behind the Kuru array was diagnosed by Vidura: Duryodhana imagines he can carry off the Pāṇḍavas' rightful possession out of his own possessive feeling, mamatvam—confidence now resting on commanders like Kṛpa.
+- 5.166.22 (sim 0.860) — self-resonance: The comparison turns elemental: like a raging fire, agnivat, he ranges the battlefield and scorches the vast enemy hosts armed with diverse weapons and bows.
+- 5.193.2 (sim 0.857) — cross-echo: Duryodhana's later report to Bhīṣma paints the rival array in the same terms: the Pāṇḍavas' army risen and teeming with men, elephants, horses and great chariot-warriors.
+- 5.165.29 (sim 0.856) — cross-echo: The same heroic title recurs for Somadatta's son, commander of leaders of chariot-hosts and devastator of enemy forces—Kṛpa's rank mirrored in his own host.
+- 5.166.20 (sim 0.851) — lead-in: Immediately before, Kṛpa is named commander of leaders of chariot-hosts, rathayūthapayūthapaḥ, who casts aside his own dear life to consume the foes.
 
 ### Pipeline Note
 

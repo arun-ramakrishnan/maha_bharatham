@@ -218,7 +218,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 6 vv.1–19; OCR peculiarities preserve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.6.6 (sim 0.865) — self-resonance: Drupada says Śakuni knowingly and deliberately (buddhipūrvam) challenged the son of Kuntī, himself a master of dice while Yudhiṣṭhira was unskilled, pure and steadfast in the Kṣatriya code.
+- 5.63.15 (sim 0.861) — cross-echo: A cross-echo says all creatures live in perpetual dread of the unrestrained (adāntebhyaḥ) as of flesh-eating beasts, and the Self-Existent created the rod to curb them.
+- 5.6.11 (sim 0.857) — self-resonance: Drupada says that in the interval the Pārthas, undisturbed and single-minded (ekāgrabuddhayaḥ), will carry forward their military organization (senākarma) and war preparations.
+- 5.26.3 (sim 0.853) — cross-echo: A cross-echo asks why any man resorts to war, what creature cursed by fate (devaśaptaḥ) chooses war, and says the Pārthas act unsevered from dharma.
+- 5.6.1 (sim 0.848) — self-resonance: Drupada declares that among created things living creatures are highest, among them those who live by intelligence (buddhijīvinaḥ), and among the intelligent, human beings.
+- 5.25.8 (sim 0.846) — cross-echo: A cross-echo declares blessed are those who benefit their kinsmen, and better to cast aside a reproachable life (upakruṣṭaṃ jīvitam).
+- 5.6.2 (sim 0.829) — self-resonance: Drupada says among the twice-born the Veda-learned (vaidyāḥ) are superior, and among the learned, those of settled philosophical conviction (kṛtabuddhayaḥ).
+- 5.6.3 (sim 0.815) — self-resonance: Drupada tells his reverend guest that in his judgment he is foremost among those of settled intellect (kṛtabuddhīnām), preeminent by lineage, age, scriptural learning and discerning wisdom (prajñā).
 
 ### Pipeline Note
 

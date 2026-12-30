@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 34 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.34.56 (sim 0.877) — self-resonance: For him who is vanquished by the inborn fivefold group that wears away the self, calamities wax ever fuller, like the moon in the bright fortnight.
+- 5.34.51 (sim 0.869) — self-resonance: Vidura observes that the poor always eat far richer fare, for hunger creates deliciousness—and that is hard to come by among the rich.
+- 5.34.52 (sim 0.851) — self-resonance: For the most part the wealthy lack the very power to enjoy their food, whereas for the poor even sticks of wood digest easily.
+- 5.34.45 (sim 0.839) — self-resonance: The intoxication of learning, of wealth, and of noble birth are intoxications to the arrogant, yet these very same things are restraints (dama) to the good.
+- 5.34.42 (sim 0.835) — self-resonance: Noble birth without good conduct is no credential at all; even among those born in the lowest stations, character alone confers preeminence.
+- 5.34.59 (sim 0.842) — self-resonance: A steadfast king whose senses are controlled, whose ministers are mastered, who wields the rod of punishment over the unruly, and who acts after due scrutiny—him royal Fortune (Śrī) attends without end.
+- 5.34.54 (sim 0.801) — self-resonance: Of all intoxications, the intoxication of sovereignty is the vilest: for one drunk with power never wakes up until he has fallen.
+- 5.35.42 (sim 0.847) — cross-echo: Later Vidura's testing-list matches his tax on character: gold is tested by burning grass, a noble ox under the yoke, a good man in dealings, a steadfast man in financial distress.
 
 ### Pipeline Note
 

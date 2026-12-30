@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 63 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.63.11 (sim 0.890) — self-resonance: Dhṛtarāṣṭra laments that his son Duryodhana with Karṇa is deluded by the noose of Death (mṛtyupāśena), having come under the sway of Time.
+- 5.39.9 (sim 0.869) — cross-echo: Dhṛtarāṣṭra admits that words of future benefit (āyatīyuktam) win the wise's approval, yet he cannot bring himself to abandon his son.
+- 5.57.43 (sim 0.863) — cross-echo: Dhṛtarāṣṭra says his son raves like one deranged (unmatta iva) and will never be able to conquer Yudhiṣṭhira.
+- 5.39.5 (sim 0.860) — cross-echo: Dhṛtarāṣṭra recalls that at Duryodhana's birth it was said: cast away this one son, and abandoning him the hundred may prosper.
+- 5.63.16 (sim 0.857) — self-resonance: The speaker declares that across the four stages of life (āśrameṣu caturṣu), self-restraint is the highest vow and its marks (liṅgam) are the signs of virtues.
+- 5.63.1 (sim 0.855) — self-resonance: Duryodhana asks how, among those of equal noble birth (tulyajanmanām), victory can be deemed exclusively (ekāntataḥ) his over Pṛthā's sons.
+- 5.63.6 (sim 0.841) — self-resonance: The speaker vows that the three of them will slay the five Pāṇḍavas in battle and then perform great sacrifices rich in dakṣiṇās (bhūridakṣiṇaiḥ).
+- 5.63.10 (sim 0.839) — self-resonance: Dhṛtarāṣṭra, deeply dejected (sudurmanāḥ), addresses Vidura, foremost of the wise, in the presence of the assembled monarchs.
 
 ### Pipeline Note
 

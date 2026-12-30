@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.6 (sim 0.886) — self-resonance: Duryodhana commissions the messenger: 'Go, Ulūka son of the gambler, kaitavya, unto the Pāṇḍavas together with the Somakas; having gone thither, speak my words within the hearing of Vāsudeva.'
+- 5.160.16 (sim 0.871) — self-resonance: The fable begins: a wicked-souled cat, mārjāraḥ, abstaining from every action, once stood with uplifted arms, ūrdhvabāhuḥ, upon the banks of the Gaṅgā, O King—hypocrisy in ascetic posture.
+- 5.193.2 (sim 0.866) — cross-echo: Duryodhana's later report to Bhīṣma surveys the same rival host: this arrayed army, sainyam udyatam, of the Pāṇḍavas teeming with vast numbers of men, elephants and horses, crowded with mighty chariot-warriors.
+- 5.161.1 (sim 0.862) — forward: The very next canto executes the orders: having reached the military encampment of the Pāṇḍava, the son of the gambler met the sons of Pāṇḍu and spoke unto Yudhiṣṭhira.
+- 5.163.24 (sim 0.862) — forward: Yudhiṣṭhira's answer reverses the errand: he addresses Ulūka, 'O Ulūka, go and speak my words, dear sir, unto Suyodhana'—the envoy becoming return messenger.
+- 5.162.51 (sim 0.861) — forward: Bhīmasena's message repeats the same dispatch later: 'Go, Ulūka son of the gambler, and tell Suyodhana, dear sir—that ungrateful man of malice, evil-minded stain upon his lineage.'
+- 5.160.1 (sim 0.851) — self-resonance: The encampments mirror each other on the field: when the noble-souled Pāṇḍavas had encamped along the Hiraṇvatī, the Kauravas likewise established their encampment in due order.
+- 5.160.59 (sim 0.842) — forward: The message's content reaches Yudhiṣṭhira's ears later: 'Having slain the sons of Dhṛtarāṣṭra in battle, I shall bestow the supreme kingdom upon the Pārthas'—so Sañjaya reported all Arjuna spoke.
 
 ### Pipeline Note
 

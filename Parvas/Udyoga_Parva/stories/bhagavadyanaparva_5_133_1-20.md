@@ -236,7 +236,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 133 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.133.1 (sim 0.875) — self-resonance: Kuntī introduces an ancient historical discourse (itihāsaṃ purātanam), the dialogue between Vidulā and her son, to urge Kṛṣṇa to speak still nobler and greater words.
+- 5.133.11 (sim 0.869) — self-resonance: Vidulā urges her prostrate son to hover like a hawk, spying out the foe's weak point, unafraid in the open sky.
+- 5.133.4 (sim 0.863) — self-resonance: The consecrated queen Vidulā fiercely upbraids her natural-born son, vanquished by the king of Sindhu and lying prostrate with a broken heart.
+- 5.133.16 (sim 0.863) — self-resonance: Vidulā says that performing a deed worthy of a man and plunging into battle to his utmost, a hero is freed from debt to dharma and never reproaches himself.
+- 5.133.35 (sim 0.855) — forward: Later in the same speech Vidulā tells her son to forge a heart of iron and win back his own, for he is called a man (puruṣa) who overcomes and withstands the foe.
+- 5.133.5 (sim 0.841) — self-resonance: Vidulā calls him a joyless son born only to swell his enemies' delight, and asks whence he has stumbled here, denying that he was begotten by her or his father.
+- 5.133.2 (sim 0.831) — self-resonance: Kuntī praises the dialogue's Vidulā as renowned, fiercely proud (manyumatī), high-born, fiery in wrath, devoted to Kṣatriya dharma, self-controlled, far-sighted and learned in counsel.
+- 5.160.92 (sim 0.860) — cross-echo: Karṇa's battlefield challenge to Arjuna—'Fight, and be a man!'—echoes Vidulā's insistence that manhood lies in blazing righteous wrath and deeds, not prostrate lamentation.
 
 ### Pipeline Note
 

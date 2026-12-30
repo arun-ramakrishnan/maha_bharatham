@@ -175,7 +175,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 165 vv.21–33; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.165.26 (sim 0.885) — self-resonance: Bhīṣma declares that Kṛtavarman will destroy the enemy host as Great Indra slays the Dānavas, and judges Śalya, great-bowed king of Madra, an atiratha.
+- 5.48.42 (sim 0.870) — cross-echo: A prophecy says that when the immeasurable commander-in-chief crushes the Dhārtarāṣṭras with arrows and charges Droṇa, Dhṛtarāṣṭra's son will rue war.
+- 5.166.20 (sim 0.862) — cross-echo: In the continuing list Bhīṣma says Kṛpa, son of Śaradvat and commander of chariot hosts (rathayūthapayūthapaḥ), casting aside his dear life will consume the foe.
+- 5.167.33 (sim 0.862) — cross-echo: Bhīṣma says Alambusa, lord of the Rākṣasas and a mahāratha, remembering an ancient vendetta (pūrva-vairam anusmaran), will slay the enemy.
+- 5.167.3 (sim 0.858) — forward: Bhīṣma judges Droṇa's son Aśvatthāman a great archer surpassing all bowmen, versatile in combat (citrayodhī), steadfast in celestial arms and a mahāratha.
+- 5.165.31 (sim 0.855) — self-resonance: Bhīṣma recalls one warrior deeply humiliated by the Pāṇḍavas during the abduction of Draupadī (draupadīharaṇe), who will fight as a slayer of enemy heroes remembering that bitter indignity.
+- 5.165.21 (sim 0.850) — self-resonance: Bhīṣma describes Dhṛtarāṣṭra's sons as skilled drivers, fierce strikers, masters of arms and capable of bearing the brunt (bhārasādhanāḥ), disciples of Droṇa and Kṛpa.
+- 5.165.22 (sim 0.834) — self-resonance: Bhīṣma says the high-spirited sons of Dhṛtarāṣṭra, bearing wrongs done by the Pāṇḍavas, will cut down the battle-maddened Pañcālas.
 
 ### Pipeline Note
 

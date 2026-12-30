@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 43 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.43.21 (sim 0.884) — self-resonance: Sanatsujāta enumerates the twelve vows of a Brāhmaṇa: righteousness, truth, self-restraint, austerity, freedom from envy, modesty, forbearance, freedom from malice, sacrifice, generosity, fortitude and sacred learning.
+- 5.45.5 (sim 0.882) — cross-echo: Later in the same teaching the identical twelvefold formula returns: righteousness, truth, austerity, self-restraint, freedom from envy, modesty, forbearance, freedom from malice, generosity, sacred learning, fortitude and forgiveness are the twelve great vows.
+- 5.43.24 (sim 0.854) — self-resonance: Self-restraint, dama, is opposed by eighteen faults: aversion to what is to be done and not done, falsehood, malice, lust, greed for wealth, craving, wrath, grief, longing, jealousy, contempt and the rest.
+- 5.43.27 (sim 0.852) — self-resonance: Intoxication, mada, also has eighteen faults, and renunciation, tyāga, is sixfold; the opposites of those virtues are declared the faults of intoxication, all of which the seer must shun.
+- 5.43.23 (sim 0.846) — self-resonance: The threefold foundation is named: self-restraint, renunciation and vigilance—in these immortality is established, and wise Brāhmaṇas declare them to have Truth at their forefront, śreṣṭhaṃ satyam.
+- 5.43.34 (sim 0.846) — self-resonance: Generosity is ritualized: to a worthy suppliant who asks, one should give—that is auspicious; through these six one becomes vigilant, apramādī, and that vigilance too is held eightfold, aṣṭadhā.
+- 5.43.36 (sim 0.842) — self-resonance: The faults of intoxication are summed and dismissed: one should shun all those faults, and likewise cultivate renunciation and vigilance—that vigilance being eightfold, aṣṭadhā smṛtā.
+- 5.43.26 (sim 0.837) — self-resonance: The definition of self-control is negative: forgetfulness of duty, abusive speech and self-conceit are among the eighteen faults; he who is freed from them is called self-controlled, dānta, by the good.
 
 ### Pipeline Note
 

@@ -208,7 +208,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 53 vv.1–16. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.53.14 (sim 0.872) — self-resonance: Dhṛtarāṣṭra declares that abstaining from war with the Pāṇḍavas is the wise course; in war the destruction of their entire lineage will assuredly come to pass.
+- 5.53.1 (sim 0.832) — self-resonance: Dhṛtarāṣṭra observes that just as all the Pāṇḍavas are valorous and eager for conquest, so are their vanguard warriors, men who have cast aside concern for their own lives.
+- 5.58.1 (sim 0.876) — forward: In the next segment Dhṛtarāṣṭra says Arjuna is endowed with Kṣatriya splendour and from boyhood a celibate vow-keeper, yet fools will march into battle with him.
+- 5.193.2 (sim 0.872) — forward: Later Duryodhana asks Bhīṣma about the arrayed Pāṇḍava army teeming with men, elephants, horses and mighty chariot-warriors.
+- 5.57.1 (sim 0.871) — forward: Later Dhṛtarāṣṭra asks Sañjaya whom he beheld assembled out of affection to battle his son's army for the Pāṇḍavas' sake.
+- 5.78.1 (sim 0.870) — cross-echo: Earlier Kṛṣṇa said he would strive to secure freedom from harm for both Pāṇḍavas and Kurus, for everything rests on peace.
+- 5.95.30 (sim 0.869) — cross-echo: Earlier Sañjaya told Dhṛtarāṣṭra that both the Pāṇḍavas and his own sons are valiant and eager for battle, and begged him to rescue them from dreadful peril.
+- 5.93.21 (sim 0.869) — cross-echo: Earlier Sañjaya wished the sons of Dhṛtarāṣṭra might heed his eloquent words—delighting in dharma, full of meaning and free from violence—for the sake of peace.
 
 ### Pipeline Note
 

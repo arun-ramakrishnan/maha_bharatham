@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 148 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.148.16 (sim 0.873) — self-resonance: Droṇa declares that even as Aśvatthāman is to him, so too is the rider of white steeds (Arjuna): what need of idle talk? Where dharma is, there is victory (yato dharmas tato jayaḥ).
+- 5.148.11 (sim 0.862) — self-resonance: Droṇa recalls that the mighty King Dhṛtarāṣṭra sat upon the throne, constantly waited upon by the great-souled Vidura, after Pāṇḍu committed the kingdom to him.
+- 5.148.6 (sim 0.857) — self-resonance: Vidura, that tiger among men, stood below in humble deference (nīcaiḥ sthitvā), waiting upon Dhṛtarāṣṭra like a dutiful servant and waving the yak-tail whisk.
+- 5.148.4 (sim 0.835) — self-resonance: Droṇa recalls that Pāṇḍu entrusted the kingdom as a sacred charge to his elder brother wise Dhṛtarāṣṭra and likewise to his younger brother Kṣattṛ (Vidura).
+- 5.148.5 (sim 0.845) — self-resonance: Having thus placed the unshaken Dhṛtarāṣṭra upon the royal throne, King Pāṇḍu departed to the forest accompanied by his two wives.
+- 5.148.17 (sim 0.825) — self-resonance: After Droṇa speaks, truthful Vidura, knower of dharma, turns around, gazes upon the face of his father Bhīṣma, and begins his own appeal to him.
+- 5.150.1 (sim 0.865) — cross-echo: Later Kṛṣṇa summarizes the assembly: though addressed by Bhīṣma, Droṇa, Vidura, Gāndhārī and Dhṛtarāṣṭra, the dull-witted prince refused to awaken to reason (na vai mando 'nvabudhyata).
+- 5.148.2 (sim 0.818) — self-resonance: Droṇa grounds his appeal in lineage precedent: just as Śantanu stood firm for the welfare of the lineage, and Devavrata Bhīṣma for the sake of the house.
 
 ### Pipeline Note
 

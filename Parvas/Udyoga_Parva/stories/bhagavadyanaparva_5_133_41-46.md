@@ -126,7 +126,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 133 vv.41–46; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.133.41 (sim 0.895) — self-resonance: Vidulā forbids adopting the way of spiritless wretches, forsaken by their retainers and subsisting upon another's food (parapiṇḍopajīvinām).
+- 5.133.42 (sim 0.844) — self-resonance: She urges that Brahmins and friends live in dependence upon him, as all creatures live upon the rain cloud (parjanyam) and gods upon Indra of a hundred sacrifices (śatakratum).
+- 5.132.33 (sim 0.842) — cross-echo: Just before, the speaker lamented the deeper anguish of being bereft of kinsmen's support (dīnabāndhavā) and forced to look to another's food (parapiṇḍam udīkṣe).
+- 5.90.73 (sim 0.838) — cross-echo: Elsewhere a speaker warns that abundant dharma is wasting away and shames the woman who lives dependent upon others (parāśrayā)—the same condemnation of dependency.
+- 5.38.3 (sim 0.836) — cross-echo: Vidura had said that in whose house a knower of sacred mantras accepts no water, honey-mixture (madhuparkam) or cow, his life the noble declare vain.
+- 5.133.43 (sim 0.825) — self-resonance: That man upon whom all living beings depend, coming to him as to a tree heavy with ripe fruit (pakvaṃ drumam ivāsādya), alone has a life of meaning and worth (tasya jīvitam arthavat).
+- 5.133.44 (sim 0.825) — self-resonance: Blessed is the life of that hero through whose valiant deeds his kinsmen flourish in happiness, even as the thirty gods flourish through Śakra.
+- 5.133.40 (sim 0.824) — lead-in: The mother had asked what fruit life holds for one continually crushed by foes, wishing enemies to inherit the worlds of the spiritless (nirmanyukānām) and friends the higher worlds.
 
 ### Pipeline Note
 

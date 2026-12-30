@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 52 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.52.11 (sim 0.891) — self-resonance: Sañjaya says victory is as certain as Indra's for the warrior whose charioteer (yantā) is Hṛṣīkeśa, matched to him in character and conduct (śīlavṛttasamaḥ).
+- 5.58.1 (sim 0.870) — cross-echo: Dhṛtarāṣṭra says that Pāṇḍava is endowed with kṣatratejāḥ and has been a brahmacārī from boyhood, yet fools march into battle with him.
+- 5.54.1 (sim 0.859) — cross-echo: Sañjaya tells Dhṛtarāṣṭra that utter destruction of the Kṣatriya host by Gāṇḍīva is clearly visible before his eyes.
+- 5.52.4 (sim 0.858) — self-resonance: Sañjaya says even if Droṇa and Karṇa, two heroic bulls and masters of divine weapons, go forth against Arjuna, victory remains doubtful.
+- 5.52.8 (sim 0.851) — self-resonance: Sañjaya says peace can come only by slaying those two or Phālguna, yet no slayer or conqueror of Arjuna can be found.
+- 5.52.6 (sim 0.850) — self-resonance: Sañjaya describes Pārtha as mighty, firm-bowed and master of fatigue (jitaklamaḥ), whose battle is exceedingly fierce and who suffers no defeat.
+- 5.52.1 (sim 0.839) — self-resonance: Sañjaya declares that even sovereignty over the three worlds belongs to the man whose champion is Dhanañjaya, from whose lips no untruth was ever heard.
+- 5.52.19 (sim 0.831) — self-resonance: Sañjaya describes diademed Arjuna as an armed aggressor (ātatāyī) pouring razor-sharp shafts, irresistible as all-devouring Death (antakaḥ sarvaharaḥ).
 
 ### Pipeline Note
 

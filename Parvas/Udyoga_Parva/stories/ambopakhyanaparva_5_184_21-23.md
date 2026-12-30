@@ -90,7 +90,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 184 vv.21–23; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.184.21 (sim 0.891) — self-resonance: The sky bursts into flames, O King, and all ten directions smoke, dhūmāyante diśo daśa; sky-faring beings can no longer keep their footing.
+- 5.180.10 (sim 0.867) — cross-echo: During the earlier exchange of celestial weapons, a tremendous roar burst forth on every side as each warrior strove for yet more wondrous feats.
+- 5.128.46 (sim 0.860) — cross-echo: Prajāpati's ancient threat echoes the scale of this crisis: in a single instant this entire existing universe will cease to be.
+- 5.184.22 (sim 0.856) — self-resonance: While the whole world with gods, Asuras and Rākṣasas cries Alas! Alas!, thinking 'Now is the moment!', idam antaram, Bhīṣma resolves to loose the weapon.
+- 5.185.1 (sim 0.856) — payoff: At once a mighty clamor of Halahalā arises in heaven: 'Do not loose the Prasvāpa weapon, O Bhīṣma, scion of the Kurus!'
+- 5.184.23 (sim 0.854) — self-resonance: Bhīṣma resolves to loose the Prasvāpa weapon in haste per the Veda-knowing sages; the instant he thinks of it, it shines clearly in his mind, manasi pratyabhāt.
+- 5.185.3 (sim 0.849) — payoff: The gods stationed in heaven forbid the discharge: 'Behold these hosts of gods, O Kauravya — do not discharge the Prasvāpa weapon!'
+- 5.156.20 (sim 0.847) — cross-echo: Bhīṣma's boast of weapon power matches the moment's stakes: he and another could in a single instant render the world devoid of human beings.
 
 ### Pipeline Note
 

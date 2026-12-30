@@ -216,7 +216,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 196 vv.21–38; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.168.30 (sim 0.847) — cross-echo: Bhīṣma's phrase for the war's weight — an immense, ocean-like burden, bhāro me sumahān sāgaropamaḥ, upon his shoulders — mirrors this ocean-of-an-army image.
+- 5.196.21 (sim 0.839) — self-resonance: In that ocean of an army, balārṇave, where Yudhiṣṭhira himself marched, the greater part of those lords of the earth stood arrayed.
+- 5.164.3 (sim 0.839) — cross-echo: The Pāṇḍava host is elsewhere called guarded by great chariot-warriors, impregnable, vast and tranquil as the ocean, sāgarastimitopamām.
+- 5.193.2 (sim 0.837) — cross-echo: Duryodhana's earlier estimate sees the same host: the arrayed army, sainyam udyatam, of the Pāṇḍavas teeming with men, elephants, horses and mighty chariot-warriors.
+- 5.196.31 (sim 0.836) — self-resonance: Sixty thousand elephants — and ten thousand more besides — belonged to the battle-host of the high-souled Yudhiṣṭhira, O Bharata.
+- 5.196.26 (sim 0.823) — self-resonance: Baggage-carts, mercantile bazaars and courtesans' quarters, śakaṭāpaṇaveśāś ca, combat-vehicles and draught-carriages, thousands of elephants and tens of thousands of horses crowd the march.
+- 5.196.22 (sim 0.820) — self-resonance: There were thousands of elephants, tens of thousands of horses, thousands of chariots and thousands of foot-soldiers, O Bharata.
+- 5.196.33 (sim 0.811) — self-resonance: Such was that terrible, mighty army of the wise son of Kuntī, relying upon which he marched to do battle against Suyodhana.
 
 ### Pipeline Note
 

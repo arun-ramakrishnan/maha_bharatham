@@ -145,7 +145,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 55 vv.61–70. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.55.66 (sim 0.893) — self-resonance: Duryodhana boasts that he has assembled eleven akṣauhiṇīs while the foes have only seven: how then could defeat possibly befall him?
+- 5.55.61 (sim 0.849) — self-resonance: Duryodhana asks who among the foes would even fight once Bhīmasena is slain, telling Dhṛtarāṣṭra to name anyone he knows.
+- 5.55.67 (sim 0.849) — self-resonance: He cites Bṛhaspati's rule that an army weaker by a third ought to be attacked, claiming his host exceeds the foe's by threefold.
+- 5.55.63 (sim 0.832) — self-resonance: Among their distinguished champions he names Bhīṣma, Droṇa, Kṛpa, Aśvatthāman, Karṇa son of Vikartana, Somadatta and Bāhlika.
+- 5.55.70 (sim 0.827) — self-resonance: Having spoken thus, that conqueror of hostile cities, eager to learn what measures were timely, questioned Sañjaya after understanding the situation.
+- 5.55.62 (sim 0.825) — self-resonance: He counts the five brothers together with Dhṛṣṭadyumna and Sātyaki as the seven warriors who form the essential core strength (sāraṃbalam) of the foes.
+- 5.55.7 (sim 0.836) — lead-in: Just before, Duryodhana recalls telling Bhīṣma, Droṇa and Kṛpa he was terrified by fear of the destruction of his kinsmen.
+- 5.55.58 (sim 0.834) — lead-in: Earlier in the same speech he boasts that Bhīṣma slays a hundred thousand in a single day, and Droṇa, Aśvatthāman and Kṛpa are his equals.
 
 ### Pipeline Note
 

@@ -104,7 +104,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 123 vv.21–25; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.123.21 (sim 0.880) — self-resonance: The moral turns to Duryodhana: renounce pride and anger (mānaṃ krodhaṃ ca varjaya), make peace with the Pāṇḍavas, and cast away violent rage (saṃrambham).
+- 5.39.87 (sim 0.878) — cross-echo: Earlier counsel to Dhṛtarāṣṭra urged him to act with equal fairness toward his sons (putreṣu samam ācara), loving his own sons and the Pāṇḍavas alike.
+- 5.95.54 (sim 0.871) — cross-echo: Kṛṣṇa had likewise urged Duryodhana to be pacified and not yield to wrath, restoring the Pāṇḍavas' rightful ancestral share (pitryaṃ tebhyaḥ pradāya aṃśam).
+- 5.123.24 (sim 0.870) — self-resonance: Deeply reflecting on this unsurpassed, salutary great narrative (mahākhyānam)—cherished by the learned who have shed wrath and passion—transforms the hearer.
+- 5.124.19 (sim 0.869) — forward: In the next block the counsel continues: in peace lies happiness (śame śarma bhavet) for the whole world, and Duryodhana is called to stand firm in dharma.
+- 5.105.35 (sim 0.861) — cross-echo: Kaṇva had warned the son of Gāndhārī that he would live only so long as he did not confront the heroic sons of Pāṇḍu in battle.
+- 5.96.37 (sim 0.860) — cross-echo: Vidura had warned never, possessed by pride, to insult anyone lesser or superior, since humility and self-mastery conduce to well-being.
+- 5.123.23 (sim 0.857) — self-resonance: Whatever a man gives, does, practices as austerity or offers as oblation suffers neither destruction nor diminution (na tasya nāśo'sti na cāpakarṣaḥ); the doer alone reaps it.
 
 ### Pipeline Note
 

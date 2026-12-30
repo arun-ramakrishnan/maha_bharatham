@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 88 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.88.16 (sim 0.872) — self-resonance: Hearing those dreadful words contrived against Kṛṣṇa, Dhṛtarāṣṭra together with his ministers became deeply distressed and downcast.
+- 5.88.11 (sim 0.863) — self-resonance: Bhīṣma urges Dhṛtarāṣṭra to speak pleasing words to Kṛṣṇa with his kinsmen, since that righteous-souled Janārdana will surely speak what is virtuous and beneficial (dharmyam arthyam).
+- 5.88.1 (sim 0.860) — self-resonance: Duryodhana concedes that whatever Vidura spoke about the imperishable Kṛṣṇa is wholly true: Janārdana is deeply devoted to the Pārthas and cannot be won away (asaṃhāryaḥ).
+- 5.88.17 (sim 0.853) — self-resonance: Dhṛtarāṣṭra rebukes his son: do not speak thus, O protector of the subjects! This is not the eternal dharma (naiṣa dharmaḥ sanātanaḥ).
+- 5.88.5 (sim 0.832) — self-resonance: Duryodhana admits he fully knows that wide-eyed Kṛṣṇa is indeed the most worshipful being across all three worlds.
+- 5.125.23 (sim 0.857) — cross-echo: Earlier Vidura had urged Duryodhana to attend closely to Kṛṣṇa's words and accept that utterly auspicious peace (śivam atyantam), imperishable and bringing security and well-being.
+- 5.127.1 (sim 0.865) — cross-echo: Earlier, having heard Kṛṣṇa's unwelcome words in the Kuru assembly, Duryodhana had answered the mighty-armed Vāsudeva in anger—the stance that ripens here into a plot to seize him.
+- 5.92.10 (sim 0.858) — cross-echo: Kṛṣṇa's later report that Duryodhana's fixed belief in Karṇa alone makes him never come to terms of peace matches his refusal here to honor or give.
 
 ### Pipeline Note
 

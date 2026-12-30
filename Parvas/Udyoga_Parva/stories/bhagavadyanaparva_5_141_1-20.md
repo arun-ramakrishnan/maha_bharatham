@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 141 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.141.1 (sim 0.887) — self-resonance: Karṇa replies that Kṛṣṇa speaks out of affection for him, intimacy (praṇayāt), friendship and concern for his highest welfare (śreyaskāmatayā).
+- 5.141.6 (sim 0.869) — self-resonance: Karṇa recalls that out of love for him milk immediately flowed into Rādhā's breasts, and that she cleaned up his urine and excrement.
+- 5.141.16 (sim 0.867) — self-resonance: Karṇa says Duryodhana chose him above all as foremost adversary for single-chariot combat (dvairathe) against Savyasācin.
+- 5.141.15 (sim 0.849) — self-resonance: Relying on Karṇa as a friend, Duryodhana undertook his mobilization of arms (śastrasamudyamaḥ) and this war with the Pāṇḍavas.
+- 5.141.11 (sim 0.848) — self-resonance: Karṇa says wives bore him sons and grandsons, and toward them his heart has become bound by the ties of love (kāmabandhanam).
+- 5.141.57 (sim 0.848) — forward: Later in the same speech Karṇa asks Keśava to bring Arjuna before him for battle while faithfully concealing their secret counsel.
+- 5.90.61 (sim 0.878) — cross-echo: Kuntī had earlier sworn she never made distinction between the sons of Dhṛtarāṣṭra and the Pāṇḍavas, a claim her son here answers by choosing his foster bonds.
+- 5.62.1 (sim 0.851) — cross-echo: Earlier Karṇa ignored Dhṛtarāṣṭra's eager questions about Arjuna and instead addressed Duryodhana, gladdening him before the Kurus—a patronage echoed in his present loyalty.
 
 ### Pipeline Note
 

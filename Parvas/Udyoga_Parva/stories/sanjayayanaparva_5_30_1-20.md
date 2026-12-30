@@ -240,7 +240,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 30 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.30.16 (sim 0.894) — self-resonance: Yudhiṣṭhira's message ends with protocol: bowing before that aged king Dhṛtarāṣṭra—whose eye is wisdom, leader of the Kurus, deeply learned, devoted to elders and a sage—report to him that I am in good health.
+- 5.32.9 (sim 0.867) — cross-echo: On Sañjaya's return Dhṛtarāṣṭra mirrors the health-inquiry: greeting you and welcoming Ajātaśatru Pārtha in joy, I ask—is that king of the Kauravas well, together with his sons, counsellors and younger brothers?
+- 5.30.1 (sim 0.860) — self-resonance: Sañjaya takes his leave with a clean conscience: O god among kings of men, I depart, may all blessings attend you; I trust no crooked word was uttered by me through emotional fervor, sāmaṛṣṭāt.
+- 5.32.1 (sim 0.857) — cross-echo: The return is narrated in matching formula: given leave by the Pāṇḍava, Sañjaya departed, having carried out in full the mandate of high-souled Dhṛtarāṣṭra, kṛtsnaṃ saṃpāditam.
+- 5.30.3 (sim 0.855) — self-resonance: Yudhiṣṭhira's farewell praises the messenger: you have my leave, go in safety; never have we known anything unpleasant from you, O wise one—both they and all of us know you to be pure-souled and impartial in the assembly.
+- 5.30.6 (sim 0.844) — self-resonance: The bond is personal: you alone are our dearest envoy—or Vidura as a second who might come here; you have been seen often by us of old, and you are a friend to Dhanañjaya equal to his very self.
+- 5.30.9 (sim 0.844) — self-resonance: The greetings extend to the court's ritual staff: the royal chaplain of King Dhṛtarāṣṭra, as well as his preceptors and officiating priests—greet them all together in due order with wishes for their welfare, O Sūta.
+- 5.30.51 (sim 0.839) — forward: Later in the message Yudhiṣṭhira instructs Sañjaya to tell Suyodhana directly: that craving which torments your heart within your body—'May I rule the Kurus without a rival!'—find no room here.
 
 ### Pipeline Note
 

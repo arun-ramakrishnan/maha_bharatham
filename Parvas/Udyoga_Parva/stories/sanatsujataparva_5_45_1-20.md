@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 45 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.45.2 (sim 0.870) — self-resonance: Twelve great faults destroy a man's life, each lying in wait; possessed by them, a bewildered man embarks on sinful deeds.
+- 5.45.5 (sim 0.853) — self-resonance: The twelve great vows of a brāhmaṇa include righteousness, truth, austerity, self-restraint, non-envy, modesty, forbearance, non-malice, generosity, sacred learning, fortitude and forgiveness.
+- 5.45.6 (sim 0.852) — self-resonance: One who never swerves from these twelve could rule the whole earth; devoted to three, two or one, he knows he holds nothing as merely his own.
+- 5.45.11 (sim 0.850) — self-resonance: Jealousy, arrogant exultation, abusive excess, loss of discernment and habitual malice—the wise man never indulges in arrogance.
+- 5.45.3 (sim 0.838) — self-resonance: The covetous, fierce, harsh-speeched, garrulous man nursing anger and boastful—these six cruel traits bring no honor even if wealth is gained.
+- 5.45.4 (sim 0.818) — self-resonance: Perverse sensual fixation, arrogance, boasting after giving, miserliness, weak spirit, self-praise and hostility to women—seven sinful, cruel traits.
+- 5.45.1 (sim 0.809) — self-resonance: Sanatsujāta begins by listing twelve faults: grief, wrath, greed, lust, pride, lethargy, jealousy, delusion, insatiable craving, blind fondness, malice and censorious contempt.
+- 5.42.23 (sim 0.869) — cross-echo: Earlier Sanatsujāta taught that the wise man attains the ever-accomplished Reality through knowledge, not through merit or sin.
 
 ### Pipeline Note
 

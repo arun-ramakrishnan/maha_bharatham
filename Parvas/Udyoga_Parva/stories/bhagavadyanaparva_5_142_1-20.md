@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 142 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.142.1 (sim 0.874) — self-resonance: Having heard Karṇa's words, Keśava, slayer of hostile heroes, laughed softly (prahasan) and spoke with a smile.
+- 5.142.16 (sim 0.864) — self-resonance: Kṛṣṇa commissions Karṇa as messenger to Droṇa, Bhīṣma and Kṛpa: the mild, pleasant month is at hand, with fodder and fuel easy to obtain.
+- 5.142.12 (sim 0.850) — self-resonance: Karṇa is told that when he beholds Droṇa, Bhīṣma son of Śantanu, Kṛpa, King Suyodhana and Jayadratha of Sindhu rushing to battle, they will be held at bay by Savyasācin.
+- 5.142.3 (sim 0.847) — self-resonance: Kṛṣṇa declares the Pāṇḍavas' victory certain beyond doubt: the banner of triumph (jayadhvajaḥ) already rises aloft on Pāṇḍava's chariot—the fierce King of Apes.
+- 5.142.6 (sim 0.840) — self-resonance: Karṇa shall behold in battle the white-steeded hero with Kṛṣṇa as his charioteer (śvetāśvaṃ kṛṣṇasārathim), discharging the Aindra, Fire and Wind weapons.
+- 5.62.18 (sim 0.870) — cross-echo: Earlier Karṇa had laid down his weapons and departed after Bhīṣma's speech, leaving Duryodhana to respond; now he is likewise sent off as Kṛṣṇa's messenger.
+- 5.62.9 (sim 0.851) — cross-echo: Earlier Kṛṣṇa had warned Karṇa that even Indra's unfailing dart would be shattered to ashes by Keśava's discus, foreshadowing the divine weapons pledged here.
+- 5.7.23 (sim 0.847) — cross-echo: Arjuna's earlier choice of Keśava as non-combatant charioteer underlies Kṛṣṇa's present image of the white-steeded hero with Kṛṣṇa as sārathi.
 
 ### Pipeline Note
 

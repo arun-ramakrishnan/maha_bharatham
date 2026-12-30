@@ -232,7 +232,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 130 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.130.11 (sim 0.893) — self-resonance: The conspirators reason that Kṛṣṇa is the Pāṇḍavas' refuge and armor, and once the bull of the Sātvatas is seized they will lose all will to strive.
+- 5.62.1 (sim 0.877) — cross-echo: Earlier at the Kuru assembly Karṇa likewise set aside Dhṛtarāṣṭra's concerned questions about Arjuna and turned to exhilarate Duryodhana instead.
+- 5.130.3 (sim 0.867) — self-resonance: Duḥśāsana tells Duryodhana and Karṇa that unless they make their own peace with the Pāṇḍavas, they will be bound and handed over to Yudhiṣṭhira.
+- 5.130.1 (sim 0.860) — self-resonance: Spurning his mother Gāndhārī's meaningful words, Duryodhana strides out in wrathful agitation to the company of undisciplined men.
+- 5.130.16 (sim 0.856) — self-resonance: Re-entering the assembly hall like a lion entering a mountain cavern, Sātyaki discloses the plotters' conspiracy to the high-souled Keśava.
+- 5.130.7 (sim 0.853) — self-resonance: Duryodhana, Karṇa, Śakuni and Duḥśāsana as fourth resolve on a wicked design: to seize swift-acting Janārdana by force before he acts.
+- 5.130.5 (sim 0.851) — self-resonance: Hearing Duḥśāsana's words, Dhṛtarāṣṭra's son Duryodhana draws a deep breath and laughs grimly as though delighted.
+- 5.130.2 (sim 0.841) — self-resonance: Having walked out of the assembly hall, the Kaurava prince takes secret counsel with Śakuni, son of Subala, the master of the dice.
 
 ### Pipeline Note
 

@@ -151,7 +151,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 50 vv.41–50. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.50.46 (sim 0.920) — self-resonance: Sañjaya tells Dhṛtarāṣṭra that Kṛṣṇa is the supreme refuge (saṃśraya) of the Pāṇḍavas as Indra is of the gods, and relying on Vāsudeva they have arrayed themselves against him.
+- 5.50.41 (sim 0.896) — self-resonance: The royal mahāratha lord of Kāśī in Vārāṇasī has become their warrior, and relying on him the Pāṇḍavas have arrayed themselves against Dhṛtarāṣṭra.
+- 5.50.31 (sim 0.877) — lead-in: Just before, Sañjaya names Sahadeva, who conquered Kāśī, Aṅga, Magadha and Kaliṅga in war, as one upon whom the Pāṇḍavas rely.
+- 5.50.40 (sim 0.877) — lead-in: The list also names King Virāṭa, who became the refuge of the high-souled Pāṇḍavas in their time of need, as one with whom Dhṛtarāṣṭra's encounter in battle will take place.
+- 5.50.45 (sim 0.842) — self-resonance: The Pāṇḍavas rely on the king of the Cedis, who joined them surrounded by a full akṣauhiṇī army.
+- 5.50.42 (sim 0.841) — self-resonance: The Pāṇḍavas also rely on the high-souled sons of Draupadī—young warriors unconquerable in combat and deadly to touch as venomous serpents.
+- 5.50.48 (sim 0.829) — self-resonance: Both Sahadeva son of Jarāsandha and Jayatsena, heroic rival-charioteers in battle, stand arrayed for the Pāṇḍavas' cause.
+- 5.50.44 (sim 0.824) — self-resonance: Dhṛṣṭaketu, son of Śiśupāla, is a renowned mahāratha of unmatched valor, irresistible when angered in battle.
 
 ### Pipeline Note
 

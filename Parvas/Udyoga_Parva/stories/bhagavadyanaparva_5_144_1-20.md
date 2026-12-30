@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 144 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.144.6 (sim 0.874) — self-resonance: Vidura identifies the wicked counsel behind the ruin: Jayadratha, Karṇa, Duḥśāsana and Subala's son Śakuni, and mutual dissension, mitho bhedaḥ, among them.
+- 5.6.5 (sim 0.863) — cross-echo: Dhṛtarāṣṭra's earlier self-description matches: knowing full well the Pāṇḍavas were defrauded, he still followed only his son — the infatuation Vidura now names.
+- 5.2.1 (sim 0.860) — cross-echo: Balarāma's earlier praise of Kṛṣṇa's words as righteous and purposeful, dharmavat arthavat, frames the mission whose failed return Vidura now reports.
+- 5.144.1 (sim 0.833) — self-resonance: Kṛṣṇa, having failed to conciliate, asiddhānunaye, departs from the Kurus to the Pāṇḍavas, and Vidura approaches Kuntī softly in sorrow.
+- 5.144.8 (sim 0.827) — self-resonance: Vidura asks when dharma would not burn among the Kurus, twisted by force; now Keśava has departed without peace, asāmnā, and the Pāṇḍavas rise for war.
+- 5.144.3 (sim 0.820) — self-resonance: Yudhiṣṭhira is well attended by Cedis, Pañcālas, Kekayas, Bhīma, Arjuna, Kṛṣṇa, Yuyudhāna and the twins, encamped at Upaplavya with powerful strength.
+- 5.144.5 (sim 0.816) — self-resonance: Aged Dhṛtarāṣṭra does not calm himself but, intoxicated by infatuation for his son, putramadenaiva, treads the path of wrong, vidharme pathi.
+- 5.144.4 (sim 0.815) — self-resonance: Though encamped at Upaplavya with powerful strength, Yudhiṣṭhira longs only for dharma, out of kinship and friendship, jñātisauhārdāt, like one weak.
 
 ### Pipeline Note
 

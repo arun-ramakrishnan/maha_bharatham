@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 121 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.121.11 (sim 0.883) — self-resonance: Rising smoke from a Vājapeya sacrifice reaches the gateway of heaven, svargadvāram upasthitam, as Yayāti looks for a place to fall.
+- 5.121.5 (sim 0.868) — self-resonance: Monarchs, Siddhas and Apsarases behold Yayāti fallen from heaven, nirālambam, unsupported and hanging in the sky.
+- 5.121.12 (sim 0.861) — self-resonance: Inhaling the smoke, Yayāti descends clinging to the pillar of smoke as though it were the Gaṅgā descending from heaven.
+- 5.121.16 (sim 0.858) — self-resonance: The kings ask whether he is a Yakṣa, god, Gandharva or Rākṣasa, since his form is not that of an ordinary mortal, and what purpose he seeks.
+- 5.121.17 (sim 0.854) — self-resonance: Yayāti answers he is a royal sage fallen from heaven, kṣīṇapuṇyaḥ, his merit exhausted, and prays he may fall among the righteous, satsu.
+- 5.121.6 (sim 0.849) — self-resonance: A celestial officer, come by the command of the Lord of the gods, announces Yayāti's fall for exhausted merit, kṣīṇapuṇyanipātakaḥ.
+- 5.121.30 (sim 0.846) — payoff: Gālava then arrives unexpectedly, akasmād upagataḥ, and grants Yayāti an eighth part of his austerity so he may ascend to heaven.
+- 5.121.7 (sim 0.841) — self-resonance: The messenger explains Yayāti was intoxicated with pride, atīva madamattaḥ, despised everyone, and by arrogance, mānena, lost his heaven.
 
 ### Pipeline Note
 

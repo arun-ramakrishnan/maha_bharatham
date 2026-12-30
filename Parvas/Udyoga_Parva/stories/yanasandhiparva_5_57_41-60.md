@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 57 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.169.3 (sim 0.881) — cross-echo: Bhīṣma's own census had fixed Yudhiṣṭhira's martial rank: King Yudhiṣṭhira himself, Kuntī's delight, is a noble ratha, rathodāraḥ; beyond doubt he will range through battle like a blazing fire, O dear one.
+- 5.57.60 (sim 0.880) — self-resonance: The counsel turns to Yudhiṣṭhira's accessibility: 'He ought to be approached in friendliness, sādhunā—let not god-protected Arjuna slay you! Quickly restore, daddhvam, the kingdom of the Righteous King, and entreat that Pāṇḍava!'
+- 5.22.23 (sim 0.876) — cross-echo: Sanjaya's earlier roll-call had matched the ally's measure: the great-souled Pāṇḍya king, like Indra in battle, samitīndrakalpaḥ, accompanied by multitudes of heroic fighters, a world-renowned champion, arrived for the Pāṇḍavas.
+- 5.50.4 (sim 0.869) — cross-echo: The command structure Sañjaya had described makes Yudhiṣṭhira the hinge of peace: 'All the Pañcālas together with the Pāṇḍavas gaze upon the face of King Yudhiṣṭhira, O blessed sire—and he alone commands them all, sa sarvān anuśāsti ca.'
+- 5.5.2 (sim 0.868) — cross-echo: Vāsudeva's endorsement of the alliance's purpose echoes this appeal: 'Most fitting, upapannam, are these words from you, O foremost pillar of the Somakas, calculated to achieve the purpose of King Yudhiṣṭhira of immeasurable energy!'
+- 5.95.29 (sim 0.866) — cross-echo: Kṛṣṇa's earlier question to Dhṛtarāṣṭra states the stakes behind Sañjaya's plea: 'Whether it be the Pāṇḍavas who are slain in battle or your own mighty sons—tell me, O bull of the Bhāratas, what happiness could you possibly gain from that?'
+- 5.57.41 (sim 0.858) — self-resonance: Duryodhana's confident boast opens the section: 'All the kings who wish to do what pleases me, O Bhārata, will hem them in as hunters snare young fawns with a net, aiṇeyān iva tantunā!'
+- 5.57.30 (sim 0.858) — lead-in: Just before, the Pāṇḍava host's protection is named: their leader is Yudhiṣṭhira, their protector Madhusūdana, and their twin heroic champions are the Pāṇḍavas Savyasācin and Vṛkodara.
 
 ### Pipeline Note
 

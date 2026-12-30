@@ -83,7 +83,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 57 vv.61–62. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.57.61 (sim 0.879) — self-resonance: Sañjaya says there is no other warrior on earth like Savyasācin Arjuna, the Pāṇḍava of unfailing prowess (satyavikramaḥ).
+- 5.57.62 (sim 0.875) — self-resonance: Sañjaya says the celestial chariot of the Gāṇḍīva-wielder is fitted out by the gods and unconquerable by any mortal, so Dhṛtarāṣṭra's sons should not set their minds on war.
+- 5.157.13 (sim 0.864) — cross-echo: A cross-echo says Dhṛṣṭadyumna was appointed commander-in-chief (sarvasenāpati), sprung from the blazing sacrificial fire for Droṇa's destruction.
+- 5.20.14 (sim 0.862) — cross-echo: A cross-echo states that the heroic Pāṇḍavas do not wage war against the Kurus and desire only their own due without destruction of the world.
+- 5.49.39 (sim 0.859) — cross-echo: A cross-echo says the Pāṇḍavas, masters of celestial weapons, would sooner surrender sovereignty of the immortals than their victory.
+- 5.53.1 (sim 0.859) — cross-echo: Dhṛtarāṣṭra describes the Pāṇḍava vanguard (abhisarāḥ) as men who have cast aside their own lives.
+- 5.55.45 (sim 0.856) — cross-echo: A cross-echo asks why the entire earthly army is incapable of defeating one son of Pṛthā, finding no reason for it.
+- 5.90.32 (sim 0.854) — cross-echo: Gāndhārī says the Pāṇḍavas rely upon mighty arms and an unfailing chariot-warrior, echoing Sañjaya's assessment of Arjuna.
 
 ### Pipeline Note
 

@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 93 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.93.6 (sim 0.896) — self-resonance: Kṛṣṇa declares that whoever rescues this entire overturned earth (paryastāṃ pṛthivīṃ sarvām), with its steeds, chariots and elephants, from the noose of Death (mṛtyupāśāt), attains the highest dharma.
+- 5.93.1 (sim 0.872) — self-resonance: Having heard Vidura's respectful and measured words, the Supreme Person (Puruṣottamaḥ), slayer of Madhu, spoke this gentle reply.
+- 5.93.11 (sim 0.858) — self-resonance: Kṛṣṇa says that one who does not aid a friend suffering in calamity (vyasane kliśyamānam), after first trying to persuade him according to his strength, is regarded by the wise as cruel.
+- 5.93.20 (sim 0.853) — self-resonance: Kṛṣṇa stipulates that without impairing the Pāṇḍavas' rightful cause (ahāpayan pāṇḍavārthaṃ yathāvat), if he can establish peace for the Kurus, his deed will be full of merit.
+- 5.93.16 (sim 0.848) — self-resonance: Kṛṣṇa reasons that when kinsmen fall into mutual discord (jñātīnāṃ hi mitho bhede), a friend who does not step forward with every effort to mediate impartially (mādhyasthyam) is not considered a friend.
+- 5.93.4 (sim 0.838) — self-resonance: Kṛṣṇa affirms that what Vidura said is true, timely and fitting, then asks him to listen attentively to Kṛṣṇa's reason for coming here (āgamane hetum).
+- 5.93.21 (sim 0.861) — forward: Later in the same speech, Kṛṣṇa wishes that Dhṛtarāṣṭra's sons might heed his eloquent words—delighting in dharma, full of meaning and free from violence (ahiṃsrām)—for the sake of peace.
+- 5.29.48 (sim 0.857) — cross-echo: Earlier Kṛṣṇa had stated the same formula: without impairing the Pāṇḍavas' rightful cause, bringing peace to the Kurus is a meritorious act releasing them from the noose of death.
 
 ### Pipeline Note
 

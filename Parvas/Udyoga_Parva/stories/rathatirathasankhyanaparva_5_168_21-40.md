@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 168 vv.21–40. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.168.21 (sim 0.881) — self-resonance: A speaker laments that schism (dvaidham) has arisen among the warriors on the eve of battle, so their martial splendor is crushed before their very eyes.
+- 5.168.31 (sim 0.868) — self-resonance: A speaker warns that a scorching, hair-raising hour has arrived: they must not cause internal schism (mitho bhedaḥ), or their Sūta's son will not remain alive.
+- 5.124.19 (sim 0.866) — cross-echo: Kṛṣṇa's cross-echo says that in peace lies happiness (śame śarma bhavet) for the entire world, and praises modesty, noble birth, learning and freedom from cruelty (ānṛśaṃsyavān).
+- 5.151.8 (sim 0.865) — cross-echo: A cross-echo describes Bhīṣma blazing in battle like fire whose flames are arrows (śarārciḥpāvakopamam), asking who could withstand him.
+- 5.168.32 (sim 0.862) — self-resonance: A speaker says otherwise, though aged, he would cut off the Sūta's son's childish craving for war and for life (jīvitaṃ ca).
+- 5.168.30 (sim 0.853) — self-resonance: A speaker says the immense ocean-like burden (bhāro sumahān sāgaropamaḥ) of Dhṛtarāṣṭra's son's war, pondered through many years, is now raised on his shoulders.
+- 5.168.24 (sim 0.850) — self-resonance: A speaker asks what battle or wise counsel has to do with one past his prime (gatavayāḥ), dull of mind and driven by Time (kālacoditaḥ).
+- 5.168.26 (sim 0.849) — self-resonance: A speaker says heeding elders is the teaching of scripture (śāstranidarśanam), but the excessively aged (ativṛddhānām) are reckoned again as children (punar bālāḥ).
 
 ### Pipeline Note
 

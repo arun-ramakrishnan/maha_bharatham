@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 37 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.37.31 (sim 0.891) — self-resonance: Eight virtues illumine a man: wisdom, noble lineage, sacred learning, self-restraint, valor, restraint of speech, giving according to means, and gratitude.
+- 5.37.27 (sim 0.853) — self-resonance: An envoy should possess eight virtues: be neither stiff nor impotent, free from prolonged scheming, compassionate, smooth-spoken, incorruptible, healthy, and of noble speech.
+- 5.37.36 (sim 0.852) — self-resonance: Vidura lists nine from whom one should never beg: the miser, railer, unlearned boor, forest-dweller, rogue, honorer of the unworthy, heartless, feud-contractor and ingrate.
+- 5.37.37 (sim 0.846) — self-resonance: One should never serve six lowest men: one stained by heinous deeds, grossly negligent, habitual liar, fickle in loyalty, stripped of affection, or a conceited pedant.
+- 5.37.23 (sim 0.845) — self-resonance: A king must never withhold his retainers' livelihood in order to gain kingdom or wealth, for ministers cheated of their due abandon their master.
+- 5.37.25 (sim 0.838) — self-resonance: A king should cherish a servant who discerns his intent, speaks what is beneficial, and knows the measure of himself—such a servant is a true asset.
+- 5.37.24 (sim 0.835) — self-resonance: Vidura urges first reckoning income, expenditure and stipends, and only then gathering allies—prudence before expansion.
+- 5.37.32 (sim 0.815) — self-resonance: A king who honors and supports a worthy man gathers all the virtues, even as streams gather into the ocean.
 
 ### Pipeline Note
 

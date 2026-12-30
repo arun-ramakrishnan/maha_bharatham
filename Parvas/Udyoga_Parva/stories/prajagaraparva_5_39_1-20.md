@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 39 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.39.1 (sim 0.871) — self-resonance: Vidura tells Dhṛtarāṣṭra that no man has mastery over existence and non-existence: he is a wooden doll strung on strings and moved by destiny (daivam).
+- 5.39.16 (sim 0.871) — self-resonance: Even at the slightest offense a base man finds no peace; discerning with keen intellect, a wise man should shun association with the cruel and undisciplined from afar.
+- 5.39.6 (sim 0.848) — self-resonance: Gain that brings ruin in its train is not to be prized, while loss that is followed by growth and is full of dharma is to be prized.
+- 5.39.5 (sim 0.842) — self-resonance: Vidura recalls that at Duryodhana's birth it was said: cast away this one son, and a hundred sons will live; failing that, the hundred will perish.
+- 5.39.9 (sim 0.842) — self-resonance: Dhṛtarāṣṭra approves all Vidura says as suited to the future, yet confesses he cannot bring his heart to abandon his son—adding, 'Where dharma is, there is victory.'
+- 5.39.3 (sim 0.839) — self-resonance: A man becomes dear through gifts, sweet speech and charms or roots, but one who is truly dear by his very nature is dearer still.
+- 5.39.2 (sim 0.837) — self-resonance: Even Bṛhaspati, if he speaks out of season, reaps contempt—so timing governs whether counsel is heeded.
+- 5.39.17 (sim 0.830) — self-resonance: A man who compassionately upholds a kinsman who is poor, distressed or afflicted grows in sons and cattle and attains endless welfare (śreyas).
 
 ### Pipeline Note
 

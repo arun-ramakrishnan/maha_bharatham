@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 43 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.43.2 (sim 0.879) — self-resonance: The Vedas together with the mind do not enter Him—hence He is called silence (mauna)—yet the Reality in which the Vedic Word arose shines as that very Word.
+- 5.43.16 (sim 0.872) — self-resonance: Sanatsujāta says twelve faults beginning with wrath, thirteen cruelties, and twelve virtues beginning with righteousness are known in ancient scripture.
+- 5.43.12 (sim 0.856) — self-resonance: Dhṛtarāṣṭra asks how austerity becomes prosperous and flourishing yet remains unalloyed (kevala).
+- 5.43.1 (sim 0.855) — self-resonance: Dhṛtarāṣṭra asks for what end this silence (mauna) exists, which of the two is true silence, and how a wise man attains silence through it.
+- 5.43.15 (sim 0.853) — self-resonance: He asks to hear the blemish (kalmaṣa) of austerity after hearing of stainless austerity.
+- 5.43.17 (sim 0.848) — self-resonance: Twelve human faults are listed—wrath, lust, greed, delusion, insatiable craving, mercilessness, fault-finding envy, pride, grief, longing, jealousy and contempt—to be shunned.
+- 5.43.5 (sim 0.836) — self-resonance: Vedic hymns do not ferry a deceitful, guileful man from sin; like fledged birds abandoning the nest, the hymns forsake him at death.
+- 5.43.21 (sim 0.850) — forward: The next segment enumerates the twelve vows of a brāhmaṇa—righteousness, truth, self-restraint, austerity, non-envy, modesty, forbearance, non-malice, sacrifice, generosity, fortitude and sacred learning.
 
 ### Pipeline Note
 

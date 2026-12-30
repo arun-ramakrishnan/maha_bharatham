@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.61–80; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.61 (sim 0.885) — self-resonance: Bhīma declares that he who measures the foe, standing in pure manhood, truly brings grief to his enemies and lives.
+- 5.160.66 (sim 0.853) — self-resonance: Bhīma vows in the assembly hall that he will drink Duḥśāsana's blood if he is able.
+- 5.160.76 (sim 0.846) — self-resonance: Bhīma tells Dhṛṣṭadyumna to rise and speak, for the appointed hour has now arrived.
+- 5.160.72 (sim 0.839) — self-resonance: Bhīma tells Sahadeva to speak amid the kings: fight strenuously and remember the afflictions endured.
+- 5.160.80 (sim 0.827) — self-resonance: The king laughs and asks Dhanañjaya to speak once more within the hearing of Vāsudeva.
+- 5.160.78 (sim 0.822) — self-resonance: Bhīma tells Śikhaṇḍin to speak, deeming that the Kaurava once took him for a woman.
+- 5.163.48 (sim 0.860) — forward: Later Yudhiṣṭhira tells Uluka he is compassionate and never desires the slaughter of kinsmen—a counterpoint to Bhīma's vows.
+- 5.162.27 (sim 0.855) — cross-echo: In the same messenger scene Bhīma declares that even if Yama, Kubera or Rudra were the Pāṇḍavas' ally, he will fulfill his vow and drink Duḥśāsana's blood.
 
 ### Pipeline Note
 

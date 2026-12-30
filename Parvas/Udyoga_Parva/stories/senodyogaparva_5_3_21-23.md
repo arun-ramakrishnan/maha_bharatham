@@ -89,7 +89,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 3 vv.21–23; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.59 (sim 0.867) — cross-echo: Arjuna's later vow matches Sātyaki's assurance: 'Having slain the sons of Dhṛtarāṣṭra in battle, I shall bestow the supreme kingdom upon the Pārthas'—Sañjaya reported all you spoke to me.
+- 5.194.9 (sim 0.866) — cross-echo: Bhīṣma's report to Duryodhana and Śalya uses the same estimate of the enemy: all those warriors are high-souled masters of weapons and versatile fighters, kṛtāstrāś citrayodhinaḥ; beyond doubt they could slay a host.
+- 5.54.1 (sim 0.866) — cross-echo: Sañjaya's earlier verdict on the war's outcome matches the ultimatum: 'It is indeed just as you say, O great king—in war the utter destruction of the warrior order, kṣatrasya, by Gāṇḍīva is clearly visible.'
+- 5.3.23 (sim 0.862) — self-resonance: Sātyaki's political realism closes the speech: Duryodhana has no intention of yielding the kingdom without war, so either Yudhiṣṭhira receives his kingdom this very day, or all of them, struck down in battle, shall sleep upon the earth.
+- 5.160.72 (sim 0.861) — cross-echo: Kṛṣṇa's later message to Arjuna relays Sahadeva's charge: 'Speak my words unto Sahadeva in the midst of the kings—fight strenuously in battle now, O Pāṇḍava, and remember your afflictions!'
+- 5.29.35 (sim 0.859) — cross-echo: The moral argument for the ultimatum was stated by Sañjaya: fighting for this rightful stake, even death is praiseworthy for the Pāṇḍavas; one's paternal inheritance is far better than another's kingdom.
+- 5.20.14 (sim 0.856) — cross-echo: Drupada's envoy had drawn the same distinction: these heroic Pāṇḍavas do not wage war against the Kurus; they desire what is rightly their own, svakam, without the destruction of the world, avināśena lokasya.
+- 5.3.21 (sim 0.854) — self-resonance: The roster's climax: Karṇa too shall be slain in battle, and the allies shall consecrate the Pāṇḍava as king; there is no unrighteousness whatsoever in slaying felonious aggressors, śatrūn hatvātātāyinaḥ.
 
 ### Pipeline Note
 

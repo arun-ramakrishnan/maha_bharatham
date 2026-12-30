@@ -127,7 +127,14 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 11 vv.21–27. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.11.26 (sim 0.866) — self-resonance: Bṛhaspati tells Nahuṣa there is no fear: he declares in truth that before long Nahuṣa will again be reunited with Śakra.
+- 5.11.27 (sim 0.840) — self-resonance: Hearing that Indrāṇī had taken refuge with Bṛhaspati, son of Aṅgiras, King Nahuṣa flew into a rage.
+- 5.11.24 (sim 0.818) — self-resonance: Bṛhaspati addresses the terrified Indrāṇī, promising that his word shall come true.
+- 5.11.21 (sim 0.811) — self-resonance: Indrāṇī begs Bṛhaspati to protect her from Nahuṣa, recalling that he had once declared her auspicious and beloved of Indra.
+- 5.12.15 (sim 0.862) — forward: In the next segment Indrāṇī is urged not to desire Nahuṣa as a husband, but to find refuge in the one who can deliver her from terrible peril.
+- 5.13.11 (sim 0.851) — forward: The gods later plead that Śakra, overwhelmed by the sin of Brahmin-slaying, has you as refuge—the protection Indrāṇī invokes here.
 
 ### Pipeline Note
 

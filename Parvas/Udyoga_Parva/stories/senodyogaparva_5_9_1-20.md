@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 9 vv.1–20; OCR peculiarities preserve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.9.3 (sim 0.869) — self-resonance: Tvaṣṭṛ Prajāpati created a three-headed son out of hostility toward Indra, the performer of a hundred sacrifices.
+- 5.9.6 (sim 0.852) — self-resonance: The sage is described as ascetic, gentle and self-controlled, yet grown fierce through dharma and immense austerity.
+- 5.9.7 (sim 0.844) — self-resonance: Śakra sees his austerity, power and truthfulness and becomes despondent, fearing lest he become Indra in his place.
+- 5.9.4 (sim 0.810) — self-resonance: The three-headed son Viśvarūpa aspired to the station of Indra, with three mouths dedicated to the sun, moon and fire.
+- 5.9.1 (sim 0.797) — self-resonance: Yudhiṣṭhira asks how Indra, together with his divine consort, came to suffer such hardship.
+- 5.9.9 (sim 0.793) — self-resonance: Indra commands the Apsarases to tempt Tvaṣṭṛ's son and turn him from his austerity.
+- 5.12.7 (sim 0.842) — cross-echo: In the next segment Nahuṣa recalls many cruel deeds and transgressions committed by Indra in former times, asking why he was not restrained.
+- 5.18.10 (sim 0.849) — forward: Later Sañjaya recounts Śakra's hardship with his consort and his life in concealment (ajñātavāsa) while awaiting the destruction of his foes.
 
 ### Pipeline Note
 

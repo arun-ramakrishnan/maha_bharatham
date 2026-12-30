@@ -78,7 +78,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 186 vv.41–41; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.186.41 (sim 0.905) — self-resonance: Through that austerity the maiden is transformed with half her body (dehārdhena) — becoming a river in the Vatsa country while remaining a maiden still.
+- 5.186.36 (sim 0.848) — lead-in: Gaṅgā's earlier conditional sentence: she shall become a crooked river swollen only with rain-waters (kuṭilā vārṣikodakā), obscure and dry for eight months.
+- 5.109.14 (sim 0.845) — cross-echo: In Gālava's tīrtha tour, the river Vaitaraṇī flows, thronged with those consigned to Vaitaraṇī — a cross-echo of rivers as moral geography.
+- 5.186.40 (sim 0.840) — lead-in: She became the river famed in Vatsabhūmi as Ambā — flowing only in the rains, teeming with crocodiles, hard to ford, crooked in course.
+- 5.186.39 (sim 0.823) — lead-in: Roaming hither and thither in Vatsabhūmi out of longing for sacred fords (tīrthalobhāt), the Kāśī king's daughter wandered on.
+- 5.186.15 (sim 0.823) — lead-in: From the moment that maiden departed for the forest vowed to austerity (tapase dhṛtā), Bhīṣma became deeply troubled and seemingly bereft of his senses.
+- 5.186.34 (sim 0.819) — lead-in: Gaṅgā tells her: 'You tread a crooked path, O proud woman (jihmaṃ carasi bhāmini)! That desire can never be attained by you, O fragile lady.'
+- 5.186.19 (sim 0.816) — lead-in: The maiden entered a cluster of hermitages along the Yamunā's banks and practiced superhuman austerity (tapas tepe 'timānuṣam).
 
 ### Pipeline Note
 

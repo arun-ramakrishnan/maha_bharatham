@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 146 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.146.3 (sim 0.858) — self-resonance: Even addressed by his mother and by his father Bhānu, the Sun himself, Karṇa's mind, satyadhṛteḥ, did not waver from resolve.
+- 5.146.6 (sim 0.851) — self-resonance: Karṇa says that though born a Kṣatriya he never received Kṣatriya rites, kṣatrasatkriyām, all on Kuntī's account — what worse injury could an enemy inflict?
+- 5.146.1 (sim 0.849) — self-resonance: Karṇa hears an affectionate, irresistible voice, duratyayāṃ praṇayinīm, from the Sun itself spoken like a father, bhāskareritām.
+- 5.146.2 (sim 0.841) — self-resonance: Sūrya confirms that Pṛthā's words are true and tells Karṇa to fulfill his mother's counsel, which will bring his supreme good, śreyaḥ.
+- 5.146.11 (sim 0.839) — self-resonance: Karṇa recalls he was shared with every desire and honored by the sons of Dhṛtarāṣṭra, and asks how he could render their kindness fruitless, tad aphalam.
+- 5.146.24 (sim 0.830) — payoff: Kuntī, trembling with grief, duḥkhāt pravepatī, embraces her son Karṇa, who remains unshaken, dhairyād akampanam, as the interview closes.
+- 5.146.4 (sim 0.822) — self-resonance: Karṇa tells her he cannot accept this word as duty, since carrying out her bidding, niyogakaraṇam, would be the gateway to the ruin of dharma.
+- 5.146.8 (sim 0.805) — self-resonance: He reproaches her: never before did you act like a mother, mātṛvac ceṣṭitam; today you awaken only as one seeking her own self-interest, kevalātmahitaiṣiṇī.
 
 ### Pipeline Note
 

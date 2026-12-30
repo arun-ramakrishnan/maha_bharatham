@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 180 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.180.11 (sim 0.880) — self-resonance: Bhīṣma launches the Wind weapon (astraṃ vāyavyam) at Jāmadagnya, and Rāma strikes it down in counterattack with the Guhyaka weapon (guhyakāstreṇa).
+- 5.180.21 (sim 0.862) — forward: Continuing the duel, as Bhīṣma's straight-flying arrows (bāṇān ajihmagān) speed toward him, Rāma severs every single one with three arrows of his own.
+- 5.180.28 (sim 0.856) — forward: Later in the fight, struggling to his feet, Rāma fits an arrow and shouts in an agitated voice: 'Stand fast, Bhīṣma! You are a dead man!'
+- 5.186.31 (sim 0.850) — forward: Later, the blameless maiden tells Gaṅgā that Rāma was defeated in battle by Bhīṣma — the outcome toward which this duel moves.
+- 5.180.15 (sim 0.840) — self-resonance: Pierced in the chest, Bhīṣma sinks to the floor of his chariot; seeing him overcome by a dark swoon (kaśmalāviṣṭam), his charioteer swiftly bears him out of the fray.
+- 5.180.1 (sim 0.838) — self-resonance: At the start of the resumed battle, Bhīṣma's charioteer, esteemed for his skill (kuśalasaṃmataḥ), draws all the arrow-barbs (śalyān) from himself, the horses and Bhīṣma.
+- 5.180.3 (sim 0.837) — self-resonance: Beholding Bhīṣma advancing swiftly in full armor on his chariot, the mighty radiant Rāma makes his own chariot thoroughly ready for battle.
+- 5.180.12 (sim 0.823) — self-resonance: Sanctifying it with mantras (anumantrya), Bhīṣma looses the Fire weapon (astram āgneyam); Rāma quenches and checks it with Varuṇa's Water weapon (vāruṇena).
 
 ### Pipeline Note
 

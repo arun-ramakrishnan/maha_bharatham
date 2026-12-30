@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 8 vv.21–40; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.8.21 (sim 0.873) — self-resonance: Śalya's double errand is voiced: 'Return to your own city, O Duryodhana, bull among men; I shall go to see Yudhiṣṭhira, the subduer of foes.'
+- 5.18.25 (sim 0.864) — cross-echo: The departure's fulfillment is narrated later: taking leave of Kuntī's sons, illustrious Śalya, lord of the Madras, departs with his entire army toward Duryodhana—the promise kept in both directions.
+- 5.8.24 (sim 0.858) — self-resonance: Śalya swears fidelity to his word: 'I shall come swiftly—blessing upon you! Return to your city, O King; even after seeing the Pāṇḍavas I could never bring myself to falsify my word.'
+- 5.8.26 (sim 0.852) — self-resonance: The narrative executes the split: having taken leave of Śalya, Duryodhana returns to his city, while Śalya proceeds to the sons of Kuntī—to relate that deed of his.
+- 5.8.31 (sim 0.850) — self-resonance: Yudhiṣṭhira's welcome is formal and open: with palms joined in reverence and an undaunted heart, the righteous king addresses Śalya, 'Welcome indeed to you, O King! Be pleased to take this seat.'
+- 5.49.32 (sim 0.845) — cross-echo: Bhīṣma's earlier realism anticipates the divided loyalty: 'How can noble men ever make peace again with those already hostile? I must do whatever pleases King Dhṛtarāṣṭra, and Duryodhana as well.'
+- 5.8.33 (sim 0.841) — self-resonance: Śalya consoles and foretells: 'Of this immense sorrow wrought by Dhṛtarāṣṭra's sons, O King, you shall reap the fruit once you have slain your foes, O scorcher of enemies.'
+- 5.128.51 (sim 0.838) — cross-echo: Vidura's later plea states the alternative to the coming war: 'O king, bind Duryodhana and then make peace with the Pāṇḍavas! Let not the Kṣatriyas perish on your account, O bull among Kṣatriyas!'
 
 ### Pipeline Note
 

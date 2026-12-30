@@ -181,7 +181,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 178 vv.81–94; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.178.91 (sim 0.906) — self-resonance: Bhīṣma's mother, the mighty river Gaṅgā, approaches Rāma and beholds that sage, seeking to appease the Bhārgava on her son's behalf.
+- 5.178.86 (sim 0.881) — self-resonance: Gaṅgā promises to go herself to Jāmadagnya and entreat him again and again: 'Do not fight with Bhīṣma, your own disciple!'
+- 5.178.81 (sim 0.874) — self-resonance: Taking his stand within full sight of Rāma of exceeding austerities, Bhīṣma lifts his finest conch and blows a mighty blast.
+- 5.178.87 (sim 0.872) — self-resonance: Gaṅgā gently reproves her son: do not persist in the obstinate resolve (nirbandha) to fight a Brāhmaṇa and clash with Jāmadagnya.
+- 5.186.1 (sim 0.859) — forward: Later Rāma tells the spirited lady that it is plain before all the worlds he fought to the utmost of his capacity and put forth his highest prowess.
+- 5.178.82 (sim 0.856) — self-resonance: Brāhmaṇas, forest-dwelling ascetics, and the gods together with Indra's hosts (devāḥ sendragaṇāḥ) look on at this celestial combat.
+- 5.178.88 (sim 0.852) — self-resonance: Gaṅgā warns that Rāma is the destroyer of Kṣatriyas (kṣatriyahaṇa), equal in prowess to Hara himself — does Bhīṣma still desire to fight him?
+- 5.187.19 (sim 0.854) — forward: Later, crying out 'For the death of Bhīṣma!', the eldest daughter of the Kāśī king enters the blazing fire on an island in the river — the vow's fiery outcome.
 
 ### Pipeline Note
 

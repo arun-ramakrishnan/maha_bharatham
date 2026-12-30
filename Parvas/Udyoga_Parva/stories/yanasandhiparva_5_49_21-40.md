@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 49 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.59 (sim 0.885) — cross-echo: Sañjaya recalls the message that having slain Dhṛtarāṣṭra's sons they should bestow the kingdom on the Pārthas, asking what cause of feud remains with Arjuna.
+- 5.24.2 (sim 0.878) — cross-echo: A cross-echo notes that Dhṛtarāṣṭra's court holds both aged righteous men and wicked men, and asks how a faction favoring even enemies can be dissolved.
+- 5.49.36 (sim 0.877) — self-resonance: Bhīṣma says that relying on Karṇa, dim-witted Suyodhana despised the Pāṇḍavas, heroic subduers of foes and sons of gods.
+- 5.49.21 (sim 0.874) — self-resonance: Bhīṣma says that through their deeds these two heroes attain imperishable worlds and are born again and again in age after age whenever war arrives.
+- 5.48.1 (sim 0.873) — cross-echo: Dhṛtarāṣṭra asks what words undaunted Dhanañjaya, leader of warriors, spoke after hearing Sañjaya once more.
+- 5.57.26 (sim 0.871) — cross-echo: Dhṛtarāṣṭra laments that his foolish sons, wicked gamblers (durdyūtadevinaḥ), are already dead, since Bhīma stands at the battle's vanguard.
+- 5.49.33 (sim 0.847) — self-resonance: Vaiśampāyana says that hearing Karṇa's words, Bhīṣma son of Śantanu turned once more to King Dhṛtarāṣṭra and addressed him.
+- 5.49.29 (sim 0.836) — self-resonance: Karṇa retorts that Bhīṣma, long-lived one, ought not speak to him thus, for he stands steadfastly in kṣatradharma and never swerves from his duty.
 
 ### Pipeline Note
 

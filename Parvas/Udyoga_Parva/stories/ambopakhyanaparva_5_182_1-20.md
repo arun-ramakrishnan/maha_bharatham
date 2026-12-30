@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 182 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.180.1 (sim 0.889) — lead-in: Previously Bhīṣma's skill-esteemed charioteer (kuśalasaṃmataḥ) drew arrow-barbs from himself, horses and lord; here the same dear charioteer is slain.
+- 5.182.16 (sim 0.866) — self-resonance: Gaṅgā holds the horses in check; clasping her feet and honoring the ancestors (tathā pitṝṇām), Bhīṣma remounts his chariot on the battlefield.
+- 5.174.1 (sim 0.863) — cross-echo: Earlier Bhīṣma approached his mother and clasped her feet in reverence (upasaṅgṛhya) — echoing the reaching-for-mother pattern that opens and closes his duel.
+- 5.182.5 (sim 0.862) — self-resonance: Within a single moment, sorely pierced by Rāma's shafts, Bhīṣma's charioteer gives up his life, and fear enters Bhīṣma (māṃ ca bhīr āviśat tadā).
+- 5.182.2 (sim 0.837) — self-resonance: Standing in his chariot at the edge of the clouds (abhrānte rathe tiṣṭhan), Rāma pours nets of arrows upon Bhīṣma like a rain-cloud upon a mountain.
+- 5.182.6 (sim 0.837) — self-resonance: With his charioteer slain and his mind distracted (pramattamanasaḥ), Bhīṣma shoots on while Rāma lets fly a shaft equal to Death itself (mṛtyusaṃmita).
+- 5.182.8 (sim 0.830) — self-resonance: Falling on the center of his chest (bhujāntare), that blood-drinking shaft (rudhirāśana) bears Bhīṣma down with itself to the earth's surface.
+- 5.182.4 (sim 0.819) — self-resonance: Overwhelmed by a deep faint (kaśmalaṃ prāviśan mahat) from the arrow impact, Bhīṣma's charioteer tumbles to the earth and loses consciousness.
 
 ### Pipeline Note
 

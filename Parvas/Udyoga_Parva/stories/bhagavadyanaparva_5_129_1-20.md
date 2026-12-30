@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 129 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.129.16 (sim 0.908) — self-resonance: At Dhṛtarāṣṭra's command and at his mother's word, the Steward Vidura (kṣattā) brings the intolerant Duryodhana back into the assembly hall.
+- 5.29.39 (sim 0.870) — cross-echo: Earlier Vidura alone stood between Draupadī and the assembly: dragged in by Duḥśāsana before her fathers-in-law, she found no protector other than Vidura.
+- 5.129.11 (sim 0.855) — self-resonance: Gāndhārī tells Dhṛtarāṣṭra he is himself most deeply censurable (bhṛśaṃgarhyaḥ): knowing full well his son's wickedness (pāpatām), he still follows his counsel.
+- 5.129.7 (sim 0.847) — self-resonance: Dhṛtarāṣṭra tells Gāndhārī their wicked-souled son defies all authority (śāsanātiga); from greed for sovereignty (aiśvaryalobha) he is about to forfeit both kingdom and life.
+- 5.129.1 (sim 0.846) — self-resonance: Having heard Kṛṣṇa's words, King Dhṛtarāṣṭra hastily addresses Vidura, knower of every duty (sarvadharmajña), and asks him to fetch Gāndhārī.
+- 5.129.5 (sim 0.845) — self-resonance: Dhṛtarāṣṭra hopes Gāndhārī's peace-aimed words may yet avert their immense calamity and secure enduring welfare (yogakṣemavad avyayam).
+- 5.129.18 (sim 0.827) — self-resonance: Beholding her son re-enter walking the crooked path (utpatham āsthitam), Gāndhārī sternly reproves him and speaks words aimed at peace (śamārtham).
+- 5.129.2 (sim 0.824) — self-resonance: Dhṛtarāṣṭra tells Vidura to bring hither the farsighted Gāndhārī (dīrghadarśinī), so that together they may strive to conciliate his evil-minded son.
 
 ### Pipeline Note
 

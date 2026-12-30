@@ -220,7 +220,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 183 vv.1–19; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.183.16 (sim 0.886) — self-resonance: The dream visitors tell Bhīṣma that after conquering Rāma he shall himself rouse him back on the field with the beloved awakening weapon (saṃbodhanena).
+- 5.180.1 (sim 0.857) — lead-in: In the preceding battle Bhīṣma's charioteer drew arrow-barbs from himself, the horses and Bhīṣma—the wounds that frame this night of reflection.
+- 5.185.1 (sim 0.855) — payoff: Later a mighty clamor of ‘Halahalā!’ arises in heaven urging Bhīṣma not to loose the Prasvāpa weapon—fulfilling the dream gift of the Sleep-Inducer.
+- 5.183.2 (sim 0.843) — self-resonance: After homage to night-roving creatures and warrior lineages (rājanyānām), Bhīṣma retires to a solitary bed (rahite) and silently reflects within his heart.
+- 5.183.1 (sim 0.831) — self-resonance: At night Bhīṣma bows his head low in universal homage to the Brahmins, the ancestors (pitṝṇām) and the gods before reviewing his perilous battle with Rāma.
+- 5.183.17 (sim 0.815) — self-resonance: The visitors instruct Bhīṣma to act at daybreak from his chariot, deeming a foe put to sleep altogether equal to one slain (prasuptaṃ vā mṛtaṃ vā tulyaṃ manyāmahe vayam).
+- 5.183.6 (sim 0.811) — self-resonance: Wounded with arrows during the night, Bhīṣma falls asleep upon his right side (dakṣiṇena pārśvena) just as the hour of dawn draws near.
+- 5.183.12 (sim 0.799) — self-resonance: The weapon, fashioned by Viśvakarman and pertaining to Prajāpati, is named Prasvāpa (Sleep-Inducer); neither Rāma nor any mortal knows it.
 
 ### Pipeline Note
 

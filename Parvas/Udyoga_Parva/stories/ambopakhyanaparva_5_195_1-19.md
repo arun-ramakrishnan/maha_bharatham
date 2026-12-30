@@ -216,7 +216,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 195 vv.1–19; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.195.11 (sim 0.888) — self-resonance: Assembling in due order, the mighty sons of Dhṛtarāṣṭra take up their armored positions on the western half of Kurukṣetra (kurukṣetrasya paścārdhe vyavātiṣṭhanta daṃśitāḥ).
+- 5.195.6 (sim 0.879) — self-resonance: The second division includes Aśvatthāman, Śāntanava (Bhīṣma), Jayadratha of Sindhu, and kings of the south, west and mountain realms (dākṣiṇātyāḥ pratīcyāś ca pārvatīyāś ca).
+- 5.195.1 (sim 0.875) — self-resonance: At the clear break of dawn (prabhāte vimale), urged on by Duryodhana, the kings march forth against the Pāṇḍavas to open the battle muster.
+- 5.92.24 (sim 0.863) — cross-echo: Earlier Kṛṣṇa described the earth as overturned and ripened by Time (kālapakvā), with all earth's warriors converged eager to battle the Pāṇḍavas for Duryodhana's sake.
+- 5.160.1 (sim 0.857) — cross-echo: When the Pāṇḍavas had encamped along the Hiraṇvatī, the Kauravas likewise established their encampment in due order—the earlier stage of this final marshaling.
+- 5.156.33 (sim 0.855) — cross-echo: Duryodhana had earlier marched forth with blessings of victory, placing Bhīṣma son of Gaṅgā at the head alongside his brothers—the command reflected in today's divisions.
+- 5.193.2 (sim 0.854) — lead-in: In the preceding exchange Duryodhana pointed out the Pāṇḍavas' arrayed army (sainyam udyatam) teeming with men, elephants, horses and mighty chariot-warriors.
+- 5.195.2 (sim 0.835) — self-resonance: Having bathed (āplāvya) and purified, wearing garlands and white garments (sragviṇaḥ śuklavāsasaḥ) with arms and raised banners, the kings have Brahmins utter auspicious blessings.
 
 ### Pipeline Note
 

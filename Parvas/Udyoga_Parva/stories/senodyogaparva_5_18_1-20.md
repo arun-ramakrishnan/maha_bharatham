@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 18 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.18.16 (sim 0.880) — self-resonance: This subsidiary tale of Śakra's Victory (śakravijayam), equal in sanctity to the Veda, ought to be heard by a king desiring triumph when armies stand arrayed.
+- 5.18.1 (sim 0.846) — self-resonance: Śalya narrates that Śakra, extolled by hosts of Gandharvas and Apsarases, ascended Airāvata, the king of elephants adorned with every auspicious mark.
+- 5.18.19 (sim 0.846) — self-resonance: Whoever, self-controlled, recites this narrative of Indra's Victory, cleansed of all sin and winning heaven, rejoices in this world and the next.
+- 5.18.3 (sim 0.842) — self-resonance: Surrounded by all the gods, Gandharvas and Apsarases, the mighty lord Śakra, slayer of Vṛtra, marched back to the three worlds.
+- 5.18.4 (sim 0.829) — self-resonance: Reunited with Mahendrāṇī (Śacī) and filled with supreme joy, the King of the Gods once more protected the heavenly realm.
+- 5.18.5 (sim 0.838) — self-resonance: The blessed sage Aṅgiras appeared before him and worshipped the Lord of the Gods with mantras of the Atharvaveda.
+- 5.18.9 (sim 0.826) — self-resonance: Honoring all the thirty-three gods and the seers rich in austerity, the joyous Indra ruled over his subjects in accordance with righteousness (dharmeṇa).
+- 5.18.8 (sim 0.831) — self-resonance: Having thus honored Atharvāṅgirasa, the blessed King of the Gods, Śatakratu, gave him leave to depart.
 
 ### Pipeline Note
 

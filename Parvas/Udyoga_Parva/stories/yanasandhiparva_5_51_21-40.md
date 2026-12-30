@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 51 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.51.21 (sim 0.889) — self-resonance: Dhṛtarāṣṭra recalls hearing long ago in childhood from Vyāsa's own lips the fearsome form and prowess of Bhīmasena.
+- 5.51.26 (sim 0.879) — self-resonance: Dhṛtarāṣṭra calls his foolish sons would-be wise (paṇḍitamāninaḥ) who gaze only on honey (madhudarśinaḥ) and heed no dreadful precipice (prapātam).
+- 5.26.27 (sim 0.875) — cross-echo: A cross-echo says that had the aged king and his son embraced this understanding (etāṃ buddhi), his sons would not perish consumed by the Pāṇḍavas' wrath.
+- 5.57.1 (sim 0.874) — cross-echo: Dhṛtarāṣṭra asks Sañjaya to tell whom he saw assembled out of affection (prītyarthena) and how the Pāṇḍavas came there.
+- 5.51.36 (sim 0.871) — self-resonance: Dhṛtarāṣṭra fears his sons, retainers and allied kings will go to slaughter, crushed by terror of Bhīmasena.
+- 5.57.35 (sim 0.871) — cross-echo: Dhṛtarāṣṭra laments that his wicked son (duṣputraḥ) desires to fight heroes whose valor is superhuman (amanuṣyapratāpinaḥ).
+- 5.51.17 (sim 0.862) — self-resonance: Dhṛtarāṣṭra admits Bhīmasena was never once under his control in childhood, much less now after grievous torment by wicked sons.
+- 5.51.25 (sim 0.843) — self-resonance: Dhṛtarāṣṭra likens Bhīmasena to a shoreless, boatless, unfathomable ocean surging with arrow-piercing fury, an impassable fortress foolish sons seek to cross.
 
 ### Pipeline Note
 

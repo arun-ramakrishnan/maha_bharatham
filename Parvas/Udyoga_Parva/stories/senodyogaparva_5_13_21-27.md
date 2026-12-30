@@ -129,7 +129,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 13 vv.21–27. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.13.26 (sim 0.869) — self-resonance: The ritual pivot: self-purified, she worshipped the Goddess Night there, and through the truth of her wifely devotion, satyena, she summoned forth the oracle-goddess Upaśruti.
+- 5.97.19 (sim 0.850) — cross-echo: Another night of counsel in the parva: taking counsel at night with his wife Sudharmā, Mātali formed the resolve to journey to the realm of the Nāgas—supportive partnership recurring.
+- 5.15.1 (sim 0.845) — cross-echo: The next section shows the god's strategy: addressed by Śacī, the blessed lord replies, 'This is not the time for open prowess, vikrama; Nahuṣa is far too powerful.'
+- 5.13.4 (sim 0.838) — lead-in: The goddess had already bought time from Nahuṣa: 'I desire to obtain from you a brief respite of time, kālāntaram, O lord of the gods!'—and departed to Bṛhaspati's dwelling.
+- 5.13.25 (sim 0.833) — self-resonance: Śacī's invocation of the Goddess Night becomes her prayer: entering the northern course of the sun, uttarāyaṇa, 'may my heart's desire be fulfilled'—her vow of single devotion.
+- 5.13.2 (sim 0.833) — lead-in: Nahuṣa's demand frames the ordeal: 'Accept me as your husband, O fair-hipped one of lovely complexion!' Addressed thus by Nahuṣa, the Goddess devoted to her husband answered.
+- 5.13.21 (sim 0.832) — self-resonance: The narrative explains Indra's withdrawal: beholding Nahuṣa unshakeable in station, destroyer of beings' fiery energy and irresistible by his boon, the slayer of Bala and lord of Śacī vanishes once again.
+- 5.13.23 (sim 0.826) — self-resonance: Śacī's lament when Indra vanishes anew: overcome with grief and weeping bitterly, the Goddess cries out, 'Alas, O Śakra!'—the human voice of the celestial crisis.
 
 ### Pipeline Note
 

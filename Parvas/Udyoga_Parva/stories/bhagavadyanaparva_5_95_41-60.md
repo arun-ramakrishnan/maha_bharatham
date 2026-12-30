@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 95 vv.41–60; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.95.41 (sim 0.892) — self-resonance: The Pāṇḍavas declare they have faithfully lived out these twelve years in the forest (dvādaśemāni varṣāṇi vane nirvyuṣitāni naḥ), and the thirteenth year unrecognized amid inhabited lands.
+- 5.90.61 (sim 0.856) — cross-echo: Kuntī earlier swore she never made distinction (na me viśeṣo jātv āsīt) between Dhṛtarāṣṭra's sons and the Pāṇḍavas, and by that truth asked to behold Kṛṣṇa with them.
+- 5.37.45 (sim 0.850) — cross-echo: A verse warns that the Dhārtarāṣṭras are the forest and the Pāṇḍavas its tigers (vyāghrāḥ): do not cut down the forest together with its tigers.
+- 5.160.89 (sim 0.850) — cross-echo: A later verse recalls that the Pāṇḍavas were banished from their home (dhiṣṇyāt) for twelve full years and served Virāṭa as menials for a year.
+- 5.95.51 (sim 0.844) — self-resonance: The Pāṇḍavas say that those who, beholding dharma, sit quietly in contemplation (tūṣṇīṃ dhyāyanta āsate) speak what is true, righteous and just (satyaṃ dharmyaṃ ca nyāyyaṃ ca).
+- 5.95.42 (sim 0.843) — self-resonance: They say that firmly convinced their father would stand by the compact (sthātā naḥ samaye tasmin pitā), they did not break their pledge, and Brahmins are witnesses.
+- 5.59.13 (sim 0.840) — cross-echo: Bhīma warns that if Yudhiṣṭhira's cherished half-share (ardham) is not restored, he will lead the Kauravas with horses, foot-soldiers and elephants to the abode of Yama.
+- 5.95.47 (sim 0.839) — self-resonance: The Pāṇḍavas ask Dhṛtarāṣṭra to establish them upon righteous paths and stand himself upon the fair path of dharma before the assembly (pariṣadam).
 
 ### Pipeline Note
 

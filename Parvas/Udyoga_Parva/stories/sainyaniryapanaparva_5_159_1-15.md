@@ -184,7 +184,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 159 vv.1–15; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.159.11 (sim 0.894) — self-resonance: Dhṛtarāṣṭra names the debt of restraint: out of deference to you, tvatpratīkṣayā, the Pāṇḍavas with their counselors endured all those humiliations, nikārāḥ, after being defrauded at dice.
+- 5.36.69 (sim 0.880) — cross-echo: Vidura's earlier rebuke supplies the missed warning: when Draupadī was staked at dice he cried, 'Restrain Duryodhana in the dice-hall, akṣavatyām!'—and the king did not heed.
+- 5.2.9 (sim 0.876) — cross-echo: The dice-game narrative fixes the moral cause: though repeatedly restrained by all his friends, this foremost Kuru—unskilled in the game, atajñaḥ—persisted in staking against Śakuni.
+- 5.127.7 (sim 0.873) — cross-echo: Duryodhana's defense before Kṛṣṇa shifts the blame: 'In a game of dice eagerly accepted of their own pleasure, priyābhyupagate dyūte, the Pāṇḍavas were defeated of their kingdom by Śakuni—what wrongdoing of mine is in that?'
+- 5.1.11 (sim 0.868) — cross-echo: Kṛṣṇa's opening recital of the injury matches Dhṛtarāṣṭra's sudden remorse: Yudhiṣṭhira defeated at dice through deceit, nikṛtyā, and his kingdom stolen—how, then, does this enmity suit you?
+- 5.159.6 (sim 0.856) — self-resonance: Dhṛtarāṣṭra's confession of weakness: 'My intellect clearly sees the faults, O Sūta, yet the moment I come into Duryodhana's presence it turns right around again, punaḥ sa parivartate!'
+- 5.159.2 (sim 0.854) — self-resonance: Vaiśampāyana sets the frame: when the armies stood thus arrayed and vigilant, O bull of the Bharatas, King Dhṛtarāṣṭra spoke these words to Sañjaya.
+- 5.159.1 (sim 0.846) — self-resonance: Janamejaya's question opens the canto: with the armies arrayed on Kurukṣetra, what did the Kurus do, impelled onward by Time, kālapreritāḥ?
 
 ### Pipeline Note
 

@@ -124,7 +124,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 63 vv.21–27. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.63.23 (sim 0.874) — self-resonance: Devoted to the welfare of all beings (sarvabhūtahita) and friendly toward all, from him no one shrinks in dread; profound as the ocean and contented in wisdom, he enters supreme peace.
+- 5.63.21 (sim 0.871) — self-resonance: Of noble conduct, endowed with virtuous disposition, serene of mind, a knower of the Self and wise (budha)—attaining honor here, he has a blessed course after death.
+- 5.63.25 (sim 0.859) — self-resonance: Standing on actionlessness (naiṣkarmya), content with knowledge, senses conquered, awaiting the appointed time (kālākāṅkṣī), he wanders fit for Brahman.
+- 5.63.22 (sim 0.854) — self-resonance: No fear arises from any creature toward him, nor does he fear any creature; such a man, with matured wisdom (pariṇataprajña), is foremost among men.
+- 5.63.24 (sim 0.848) — self-resonance: Abiding in the fruits of past deeds and righteous practice, self-restrained and devoted to peace (śamaparāyaṇāḥ), such men rejoice in peace.
+- 5.39.16 (sim 0.868) — cross-echo: Earlier Vidura warned that at the slightest offense a base man finds no peace, and that the wise should shun association with the cruel and undisciplined from afar.
+- 5.43.9 (sim 0.867) — cross-echo: Sanatsujāta earlier spoke of the stainless path of Brahman and the wise man who, knowing it, is not bewildered.
+- 5.44.7 (sim 0.866) — cross-echo: Earlier the path of Brahman was described as one where, established in purity, the wise draw the Self out of the body like a pith from a muñja stalk.
 
 ### Pipeline Note
 

@@ -166,7 +166,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 46 vv.21–31. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.46.29 (sim 0.861) — self-resonance: Sanatsujāta tells Dhṛtarāṣṭra that the one who sees the Self in all beings and all beings in the Self never grieves.
+- 5.46.23 (sim 0.864) — self-resonance: The refrain of the closing verses: yogins behold Him, the eternal, blessed Lord, dwelling within the heart.
+- 5.46.31 (sim 0.853) — self-resonance: The Self is subtler than the subtle and is reached by the pure in heart; it is the True Self (satyam ātmānam) dwelling as the heart's lotus.
+- 5.46.26 (sim 0.846) — self-resonance: The Vedas are measured against a person, but for the knower of the Self they are no more than a flooded reservoir compared to a small pond.
+- 5.46.27 (sim 0.843) — self-resonance: The Puruṣa, thumb-measured and hidden in the heart, is the true Self—mother, father, son and grandsire all abide in Him.
+- 5.42.18 (sim 0.861) — cross-echo: Earlier Sanatsujāta said the unwise resort to the Vedic path's range of ends, whereas the craving-free knower attains the Supreme Self.
+- 5.42.20 (sim 0.861) — cross-echo: Earlier he taught that souls are eternal through beginningless association and beings arise through beginningless conjunction with Puruṣa.
+- 5.43.2 (sim 0.855) — cross-echo: Earlier the Reality in which the Vedic Word arose was said to shine as that very Word—the same knowledge surpassing Vedic measure.
 
 ### Pipeline Note
 

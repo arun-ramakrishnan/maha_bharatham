@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 48 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.26 (sim 0.876) — self-resonance: Reckless of their own lives, dispatched to battle by the Righteous King, charging in gleaming white chariots—beholding them, Dhṛtarāṣṭra's son will afterward grieve.
+- 5.48.35 (sim 0.874) — self-resonance: When the two aged mahārathas Virāṭa and Drupada advance with separate divisions and lock eyes upon Dhṛtarāṣṭra's sons and their armies, then he will rue the war.
+- 5.48.29 (sim 0.871) — self-resonance: Beholding a skilled chariot-warrior wheeling in varied battle-orbits and sweeping across every quarter when great terror erupts, Dhṛtarāṣṭra's son will rue the war.
+- 5.48.38 (sim 0.862) — self-resonance: When Dhṛtarāṣṭra's son beholds the eldest son of Virāṭa, noblest of the Matsyas, armored as a chariot-warrior in the Pāṇḍava vanguard, then he will rue the war.
+- 5.48.53 (sim 0.869) — self-resonance: That deluded, wicked-minded son, ill-served by his allies, shall grieve upon seeing his army routed like cattle in the blinding gloom of arrow-showers.
+- 5.48.59 (sim 0.868) — self-resonance: When he beholds Dhṛtarāṣṭra's warriors perishing before they even reach missile range, paralyzed and doing no deed of war on any side, then he will rue the war.
+- 5.48.46 (sim 0.864) — self-resonance: When the chief of the Śinis, prompted by Sañjaya, overwhelms enemy champions and rains arrows on foes like a storm-cloud, Dhṛtarāṣṭra's son will rue the war.
+- 5.48.64 (sim 0.863) — self-resonance: When he beholds Gāṇḍīva, Vāsudeva, the conch Pāñcajanya, white steeds, two inexhaustible quivers, Devadatta and Arjuna upon his chariot, then he will rue the war.
 
 ### Pipeline Note
 

@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 90 vv.41–60; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.36.69 (sim 0.871) — cross-echo: Vidura's earlier warning to Dhṛtarāṣṭra returns: as he watched Draupadī staked at dice he cried out, 'Restrain Duryodhana in the dice-hall, akṣavatyām!'—and was not heeded.
+- 5.90.56 (sim 0.850) — self-resonance: Pṛthā ties the family's ruin to the old royal vices: that dice-play, akṣadyūtam, and deer-hunting once practiced by wicked kings—did they ever bring happiness to her dear ones?
+- 5.90.51 (sim 0.844) — self-resonance: Her indictment turns visual: dragged into the assembly hall by that ignoble wretch enslaved to wrath and greed, clad in a single garment, ekavastrām, Draupadī was simply stared at by all the Kurus.
+- 5.3.6 (sim 0.842) — cross-echo: The opening canto's narrative corroborates her charge: summoned by experts at dice, akṣakovidāḥ, they vanquished one who knew nothing of gambling and played without cunning, anakṣajñaṃ yathāśraddham.
+- 5.169.15 (sim 0.835) — cross-echo: Arjuna later reminds Dhṛtarāṣṭra of the very scene Pṛthā now rehearses: the outrage against Draupadī and the harsh words spoken at the dice game, witnessed at the Rājasūya.
+- 5.90.50 (sim 0.831) — self-resonance: Pṛthā names the deepest wound: seeing Draupadī, in her menstrual seclusion, strīdharmiṇīm, brought into the hall before her fathers-in-law was an anguish she had never known before.
+- 5.90.38 (sim 0.828) — lead-in: Just before this outcry, Pṛthā had been asking after Mādrī's son Sahadeva, the hero who honors his elders, jyeṣṭhopacāyinam, and is ever eager to serve her.
+- 5.90.46 (sim 0.819) — self-resonance: The king's wife's state sharpens the injustice: though wedded to five heroic husbands—fiery as blazing flames, mighty strikers, great bowmen—Draupadī has become a sharer in bitter sorrow.
 
 ### Pipeline Note
 

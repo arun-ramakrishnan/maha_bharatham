@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 96 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.96.11 (sim 0.861) — self-resonance: The gathered ascetics and twice-born sages, vedapratyayadarśinaḥ, burn with righteous indignation at the king's boasting before the assembly and rebuke him to his face.
+- 5.96.6 (sim 0.858) — self-resonance: The narrative sketches the king's routine: rising at daybreak and resting at night's close, the valiant chariot-warrior is wont to question Brahmins, Kṣatriyas and Vaiśyas impartially.
+- 5.96.16 (sim 0.853) — self-resonance: His impatient indignation mobilizes a great six-limbed army, mahatīṃ senāṃ ṣaḍaṅginīm, and he marches out against the two sages—boast converting instantly into armed response.
+- 5.83.24 (sim 0.850) — cross-echo: Earlier on the road Kṛṣṇa beheld great seers blazing with Brahmanic splendor, brāhmyā śriyā dīpyamānān—the same luminous ascetic presence that now confronts Dambhodbhava's pride.
+- 5.96.1 (sim 0.846) — self-resonance: When Keśava's speech is uttered, the councillors sit motionless with hair standing on end in awe, stimitā hṛṣṭaromāṇaḥ, the assembly hushed by what they hear.
+- 5.96.9 (sim 0.839) — self-resonance: Learned, noble-hearted and fearless Brahmins, vaidyā akṛpaṇā brāhmaṇāḥ, rebuke the boasting king, their scriptural authority matching their courage.
+- 5.96.3 (sim 0.827) — self-resonance: Jāmadagnya Paraśurāma speaks his discourse in the Kuru assembly while the monarchs sit hushed, recalling the ancient confrontation with Dambhodbhava that frames the tale.
+- 5.96.5 (sim 0.819) — self-resonance: The example is named: of old the universal sovereign, sārvabhaumaḥ, King Dambhodbhava enjoyed the entire earth without a thorn—the boast now set against sage rebuke.
 
 ### Pipeline Note
 

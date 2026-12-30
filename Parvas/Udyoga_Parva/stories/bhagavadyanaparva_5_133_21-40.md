@@ -234,7 +234,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 133 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.133.36 (sim 0.892) — self-resonance: Vidulā says one who lives in this world like a woman bears the name 'man' in vain, vyarthanāmānam, even when a hero of mighty mettle.
+- 5.133.31 (sim 0.878) — self-resonance: May no noble wife, sīmantinī, ever give birth to such a son, she cries: do not smolder, blaze fiercely, mā dhūmāya jvalātyantam, charge forth and slay your foes.
+- 5.133.45 (sim 0.858) — payoff: The counsel's promise follows: the man who lives relying upon the might of his own arms, svabāhubalam āśritya, wins renown here and an auspicious destiny beyond.
+- 5.133.30 (sim 0.852) — self-resonance: She complains she has borne Strife and Ruin itself, kalim, merely under the name of a son, putrapravādena — devoid of indignation, enterprise and vigor, a joy to his foes.
+- 5.133.32 (sim 0.850) — self-resonance: Blaze upon your adversaries' heads even for an instant! This alone makes a man, etāvān eva puruṣaḥ: that he burns with righteous wrath, amarṣī, and brooks no wrong.
+- 5.133.35 (sim 0.847) — self-resonance: Forging a heart of iron, āyasaṃ hṛdayaṃ kṛtvā, seek back what is your own, she urges; because he overcomes and withstands the foe he is called a puruṣa.
+- 5.133.21 (sim 0.833) — self-resonance: Raising the yoke, pull it forward, remembering the mettle of thoroughbred steeds, ājāneyakṛtam; summon courage and manly pride, sattvaṃ mānaṃ kuru, and recognize your heroic power.
 
 ### Pipeline Note
 

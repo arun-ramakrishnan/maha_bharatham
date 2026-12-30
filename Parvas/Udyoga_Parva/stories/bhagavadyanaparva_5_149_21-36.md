@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 149 vv.21–36; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.149.31 (sim 0.877) — self-resonance: Bhīṣma presses Duryodhana: when I myself had no share in the kingdom (mayy abhāgini rājyāya), how can you covet sovereignty, being neither a king's son nor rightful owner?
+- 5.149.36 (sim 0.865) — self-resonance: Bhīṣma closes by urging Duryodhana to cast off delusion and grant the Pāṇḍavas half the kingdom with chariots and royal retinue, so that a remnant of life remains to him and his younger brothers.
+- 5.149.35 (sim 0.860) — self-resonance: Bhīṣma tells Duryodhana he is no son of a king, being ignoble in conduct (anāryavṛttaḥ), greedy and wicked toward his own kinsmen, and cannot hope to usurp others' hereditary kingdom.
+- 5.149.21 (sim 0.853) — self-resonance: Bhīṣma's precedent begins: in time aged King Pratīpa caused all requisites for royal consecration (abhiṣekārtham) to be prepared in accordance with scripture.
+- 5.149.13 (sim 0.850) — lead-in: The precedent's lesson precedes: even an eldest son, if haughty and overbearing (utsiktaḥ), does not obtain the kingdom, whereas younger sons attain sovereignty through devoted service to elders.
+- 5.147.40 (sim 0.859) — cross-echo: Earlier Bhīṣma had argued that Pāṇḍu was the king and his sons the rightful heirs to their father's patrimony, urging Duryodhana not to stir up strife but to grant them half the kingdom.
+- 5.148.33 (sim 0.861) — cross-echo: Droṇa had just declared that the unassailable kingdom truly belongs to Pāṇḍu, and that today his sons alone are its rightful masters and none other.
+- 5.88.12 (sim 0.860) — cross-echo: Duryodhana had earlier told the king and Grandsire that he cannot bear to share the undivided royal fortune (śriyaṃ niṣkevalām) with the Pāṇḍavas so long as he lives.
 
 ### Pipeline Note
 

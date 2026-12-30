@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 51 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.51.46 (sim 0.892) — self-resonance: Knowing well the code of noble men (āryavratam) and resolved to meet their end in battle, those bulls among men will take their stand at the vanguard of Dhṛtarāṣṭra's armies.
+- 5.51.51 (sim 0.878) — self-resonance: For one who takes up weapons striving to fulfill the warrior's code (kṣatradharmam), the wise declare death on the battlefield to be the highest and noblest end of a Kṣatriya.
+- 5.51.41 (sim 0.873) — self-resonance: Like a venomous serpent discharging poison stored up over a long span of time, Bhīma will unleash his fiery fury upon Dhṛtarāṣṭra's sons in battle.
+- 5.51.42 (sim 0.860) — self-resonance: Just as great Indra smites the Dānavas with his thunderbolt, so will Bhīmasena, mace in hand, slay Dhṛtarāṣṭra's sons.
+- 5.51.45 (sim 0.853) — self-resonance: Bhīṣma, the Brāhmaṇa Droṇa and Kṛpa son of Śaradvat all know, as Dhṛtarāṣṭra does, the true prowess of that resolute hero Bhīma.
+- 5.51.56 (sim 0.850) — self-resonance: In this great crisis Dhṛtarāṣṭra asks what fitting remedy remains; pondering deeply, he sees nothing ahead but the destruction of the Kurus.
+- 5.63.15 (sim 0.878) — cross-echo: Elsewhere it is said all creatures live in perpetual dread of the unrestrained as of flesh-eating beasts, and that the Self-Existent created the rod of punishment to curb them.
+- 5.48.19 (sim 0.869) — cross-echo: Earlier Sañjaya foretold that dread-formed Bhīma, mace in hand, charging the sons of Dhṛtarāṣṭra like a great lion into a herd of kine, will slay them.
 
 ### Pipeline Note
 

@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 110 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.110.1 (sim 0.874) — self-resonance: Suparṇa says the western quarter is beloved of King Varuṇa, lord of waters and guardian of rays (gopati), ever the resting-place (pratiṣṭhā) and source (ādi) of the Lord of Waters and the Sun.
+- 5.110.11 (sim 0.864) — self-resonance: Here in the midst of the ocean is seen the headless trunk (kabandha) of Svarbhānu (Rāhu), radiant as the Sun, who seeks to devour both Moon and Sun.
+- 5.98.4 (sim 0.844) — cross-echo: Earlier in the tour, a sage tells his companion they should go together, for he too descended from heaven longing to behold the Lord of Waters (salileśa).
+- 5.110.17 (sim 0.834) — self-resonance: Here is the perpetual source of the rivers that fill the ocean (sāgarodaya); here all the waters of the three worlds abide in Varuṇa's palace (varuṇālaye).
+- 5.110.16 (sim 0.829) — self-resonance: After roving twenty-eight nights in conjunction with the luminary (bhānunā), they emerge again from the Sun through a Moon-like conjunction (somasaṃyogayogata).
+- 5.110.2 (sim 0.826) — self-resonance: Here at the close of day (paścād ahaḥ) the Sun releases his rays (gāḥ); therefore this direction is renowned as Paścimā, 'the Last/West'.
+- 5.110.8 (sim 0.824) — self-resonance: Here Śakra severed the embryo of the sleeping goddess Diti — wherefrom the troop of Maruts (marudgaṇa) was born.
+- 5.110.3 (sim 0.818) — self-resonance: Here the blessed Lord Kaśyapa consecrated Varuṇa to sovereignty over aquatic creatures (yādas) and to the protection of the waters.
 
 ### Pipeline Note
 

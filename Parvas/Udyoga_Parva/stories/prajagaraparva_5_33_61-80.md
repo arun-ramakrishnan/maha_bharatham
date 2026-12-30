@@ -238,7 +238,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.61–80. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.33.76 (sim 0.882) — self-resonance: Vidura tells the king that a mighty king must shun four types of men: the dull-witted, the procrastinating, the indolent and flatterers.
+- 5.33.122 (sim 0.870) — forward: Later Vidura says the wise man who shuns hypocrisy, delusion, envy, wicked deeds, hostility to the king, slander, guild feuds and quarrels with the wicked is preeminent.
+- 5.33.111 (sim 0.865) — forward: Later Vidura says the king who casts off lust and wrath, gives wealth to the worthy, discerns fine distinctions, is rich in learning and acts promptly becomes the world's standard of authority.
+- 5.35.45 (sim 0.855) — cross-echo: A parallel passage says eight qualities make a man shine: wisdom, noble lineage, self-restraint, sacred learning, valor, spareness of speech, giving according to means and gratitude.
+- 5.33.66 (sim 0.853) — self-resonance: Vidura says two transgressions regarding lawfully earned wealth must be recognized: bestowing it upon an unworthy recipient and withholding it from a worthy one.
+- 5.33.61 (sim 0.840) — self-resonance: Vidura says a man shines in this world by performing two deeds: speaking no harsh word and never honoring the wicked.
+- 5.33.67 (sim 0.832) — self-resonance: Vidura says two men should be cast into the waters with heavy stones bound to their necks: the wealthy man who gives nothing and the poor man who practices no austerity.
+- 5.33.68 (sim 0.830) — self-resonance: Vidura says two pierce straight through the orb of the sun: the wandering ascetic yoked in yoga and the warrior slain facing his foe in battle.
 
 ### Pipeline Note
 

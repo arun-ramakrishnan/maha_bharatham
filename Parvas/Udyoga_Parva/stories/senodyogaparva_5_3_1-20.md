@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 3 vv.1–20; the store text preserves O
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.3.16 (sim 0.873) — self-resonance: Sātyaki asks who in battle could withstand the wielder of the Gāṇḍīva, or of the discus, or himself when enraged, or the unassailable Bhīma?
+- 5.3.11 (sim 0.852) — self-resonance: He asks how those can be deemed righteous or free of greed who, even after the Pāṇḍavas completed exile, falsely claim 'They were discovered (viditāḥ).'
+- 5.3.6 (sim 0.814) — self-resonance: Those experts at dice, having summoned the high-souled prince, vanquished one who knew nothing of gambling and played without cunning.
+- 5.128.6 (sim 0.864) — cross-echo: The game of dice destroys the intellect of even the good and breeds dissensions and calamities among the wicked.
+- 5.37.19 (sim 0.861) — cross-echo: In ancient ages dice was seen to be a breeder of enmity among men; therefore a wise man should never indulge in gambling.
+- 5.37.20 (sim 0.859) — cross-echo: Vidura recalls saying at the time of the dice game, 'This is not fitting!'—yet like wholesome medicine to a sick patient it was not savored.
+- 5.159.11 (sim 0.856) — cross-echo: Sañjaya later says that out of deference to Dhṛtarāṣṭra the Pāṇḍavas with their counselors endured all humiliations after being defrauded by dice.
+- 5.23.4 (sim 0.867) — cross-echo: The wise aged Dhṛtarāṣṭra inquires after the well-being of Bhīma, Dhanañjaya and the two sons of Mādrī—the brothers Sātyaki here champions.
 
 ### Pipeline Note
 

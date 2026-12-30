@@ -232,7 +232,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 27 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.27.1 (sim 0.888) — self-resonance: Sañjaya opens his counter-appeal: your conduct, O Pāṇḍava, ever steadfast in dharma, is famed throughout the world and seen by all; beholding life as impermanent and fleeting, do not commit sin.
+- 5.27.16 (sim 0.866) — self-resonance: The rebuke turns sharp: if after so long you mean to commit such a sinful deed out of hatred, then that painful dwelling for long years in the forest was itself dharma—your past austerity mocked by present wrath.
+- 5.27.3 (sim 0.848) — self-resonance: The memento mori is pressed again: brief is the span of life allotted mortals—ever draining away, fraught with sorrow and unstable; such a deed does not befit your renown, so do not commit sin.
+- 5.27.11 (sim 0.837) — self-resonance: Sañjaya recalls the deeds that actually made Yudhiṣṭhira famous: wealth lawfully acquired and bestowed on Brahmins, purified by faith, rich in fragrance and savor, at monthly anvāhārya rites with choicest sacrificial fees—by such action you are famed.
+- 5.27.5 (sim 0.832) — self-resonance: The moral economics of desire: thirst for wealth is a fetter in this world, O Pārtha, and for those who crave it dharma itself is obstructed; he who chooses dharma is truly enlightened, whereas one greedy for desire falls away.
+- 5.27.6 (sim 0.831) — self-resonance: The sun-and-abyss contrast: making dharma foremost among all undertakings, a man shines like the resplendent sun of mighty luster; bereft of dharma, even after winning this whole earth, the wicked-minded man sinks.
+- 5.27.21 (sim 0.829) — forward: The next verse complicates the appeal: an unwise man or one ignorant of dharma may attain prosperity by fighting, while even a wise man understanding dharma may fall from prosperity through unyielding vehemence, atyārjavena.
+- 5.27.4 (sim 0.821) — self-resonance: Desire's mechanism is diagnosed: these desires cling fast to a man, forming the very root of obstacles to dharma; the wise man who strikes them down beforehand wins blameless praise in the world.
 
 ### Pipeline Note
 

@@ -184,7 +184,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 132 vv.21–34; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.132.31 (sim 0.879) — self-resonance: Kuntī tells Yudhiṣṭhira that begging alms is forbidden to him and tilling soil does not befit him: he is a Kṣatriya, savior from injury (kṣatāt trātā), living by his arms' prowess.
+- 5.118.7 (sim 0.879) — cross-echo: Earlier a royal sage was told to beget two sons, for with the raft of sons (putraplavena) one ferries across both one's ancestors (pitṝn) and oneself—the ancestor debt Kuntī now presses.
+- 5.149.34 (sim 0.873) — cross-echo: Sanatsujāta's catalogue of virtues—forbearance (kṣamā), endurance (titikṣā), self-restraint (damaḥ), uprightness (ārjavam), fidelity to truth—parallels the royal qualities Kuntī says ancestors and gods seek in sons.
+- 5.132.5 (sim 0.863) — lead-in: Kuntī had told Kṛṣṇa to tell Yudhiṣṭhira that his greater dharma (bhūyān dharmaḥ) is slipping away, and his life must not be made vain and fruitless.
+- 5.124.58 (sim 0.860) — cross-echo: Earlier counsel to Duryodhana urged him to look upon his sons, brothers, kinsmen and relatives, letting not those foremost Bharatas perish on his account (tvatkṛte na vinaśyeyuḥ).
+- 5.132.26 (sim 0.852) — self-resonance: Kuntī says ancestors and gods ever seek these qualities in sons: liberality, Vedic study, sacrifice and vigilant protection of subjects (prajānāṃ paripālanam).
+- 5.132.34 (sim 0.851) — self-resonance: She commands him to fight according to the law of kings (rājadharmena), not to cause his forefathers to sink (mā nimañjīḥ pitāmahān) or waste his merit and depart with his brothers.
+- 5.132.21 (sim 0.847) — self-resonance: Kuntī urges Yudhiṣṭhira to look upon the duties of kings (rājadharmān) befitting his father and grandfathers, since the path he now wishes to stand on is not royal-sage conduct (rājarṣivṛttam).
 
 ### Pipeline Note
 

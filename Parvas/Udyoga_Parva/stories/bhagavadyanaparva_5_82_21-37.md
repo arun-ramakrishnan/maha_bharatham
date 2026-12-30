@@ -209,7 +209,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 82 vv.21–37; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.82.21 (sim 0.853) — self-resonance: Śauri ascends a chariot lofty as a peak of Mount Meru, deep-voiced as thunderclouds and kettledrums (meghadundubhinisvanam), as though mounting a celestial car that moves at will.
+- 5.82.31 (sim 0.848) — self-resonance: As Kṛṣṇa sets forth, Yudhiṣṭhira, son of Kuntī, follows after him together with both Bhīmasena and Arjuna and the two Pāṇḍava sons of Mādrī.
+- 5.170.4 (sim 0.844) — cross-echo: A cross-parva verse calls heroic Sātyaki of the Mādhava clan a commander of chariot-host leaders, indomitable in spirit (amarṣī) and conqueror of fear among the foremost Vṛṣṇis.
+- 5.131.4 (sim 0.841) — cross-echo: Elsewhere Keśava, slayer of enemy heroes, laughs aloud (jahāsa uccaiḥ) as Śauri smiles, and all the gods in visible majesty radiate like flashes of lightning.
+- 5.83.43 (sim 0.836) — forward: In the next block, as Devakī's mighty-armed son journeys onward, ten great chariot-warriors, crushers of enemy heroes (paravīrarujaḥ), follow him with weapons in hand.
+- 5.82.2 (sim 0.836) — lead-in: A preceding plea declares Keśava fully able to secure freedom from harm (anāmayam) and lasting peace (praśamam) for Dhṛtarāṣṭra's sons together with the Pāṇḍavas.
+- 5.82.22 (sim 0.831) — self-resonance: Then, having taken Sātyaki up beside him, the Supreme among Men sets forth, making both earth and sky resound (nādayan) with the rumble of his chariot.
+- 5.82.25 (sim 0.816) — self-resonance: On every side cranes (sārasāḥ), peacocks (śatapatrāḥ) and wild swans (haṃsāḥ) escort Madhusūdana with cries proclaiming auspicious triumph (maṅgalyārthapradaiḥ śabdaiḥ).
 
 ### Pipeline Note
 

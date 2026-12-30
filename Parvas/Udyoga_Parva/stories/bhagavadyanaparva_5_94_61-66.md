@@ -121,7 +121,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 94 vv.61–66; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.94.66 (sim 0.895) — self-resonance: The entire hall grows utterly hushed, every mind fixed on Govinda (govindagatamānasam), and not a single man anywhere utters a word.
+- 5.94.63 (sim 0.885) — self-resonance: Wise Vidura sits on a jeweled seat covered with prized white deerskin (śuklaspardhyājinottare), touching the very seat of Śauri (saṃspṛśann āsanaṃ śaureḥ).
+- 5.94.64 (sim 0.862) — self-resonance: Beholding Dāśārha after so long, all the kings cannot have their fill of gazing upon Janārdana, as though drinking immortal nectar (amṛtasyeva nātṛpyan).
+- 5.94.61 (sim 0.857) — self-resonance: Not far from Kṛṣṇa, Karṇa and Duryodhana, proud and unforgiving (amarṣaṇau), sit down together upon a single seat (ekāsane).
+- 5.89.19 (sim 0.855) — cross-echo: Earlier, at Dhṛtarāṣṭra's bidding, the Imperishable One sat upon a grand burnished golden seat (mṛṣṭam).
+- 5.95.1 (sim 0.853) — forward: In the next block, when the monarchs sit silent, Kṛṣṇa, radiant with a smile (sudaṃṣṭraḥ) and deep-voiced like a kettle-drum, begins to speak.
+- 5.94.60 (sim 0.852) — lead-in: Duḥśāsana offers an excellent seat to Sātyaki, and Viviṃśati offers a golden seat to Kṛtavarmā.
+- 5.94.62 (sim 0.851) — self-resonance: Śakuni, king of Gandhāra, guarded by the Gāndhāras, takes his seat together with his son.
 
 ### Pipeline Note
 

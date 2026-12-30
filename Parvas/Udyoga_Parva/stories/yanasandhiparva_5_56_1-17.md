@@ -212,7 +212,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 56 vv.1–17. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.56.3 (sim 0.855) — self-resonance: The celestial pageant begins: Kuntī's son Bībhatsu, wishing to test his weapon-invoking spell, mantraṃ jijñāsamānaḥ, yokes his celestial chariot, illuminating all the quarters of the sky.
+- 5.56.12 (sim 0.844) — self-resonance: The banner's substance is likened to fire-smoke: just as fire-smoke, agnidhūmaḥ, rises to heaven pervading space and bearing brilliant many-hued forms, even so was the banner crafted by Bhaumana—it burdens not the chariot, bhāraḥ.
+- 5.56.11 (sim 0.838) — self-resonance: A second simile for the banner: just as Indra's rainbow, śakradhanuḥ, shines forth in the sky—not of a single hue, nor do I know its substance truly—even so was that banner crafted by Bhaumana, its form appearing in manifold hues.
+- 5.56.10 (sim 0.834) — self-resonance: The banner's scale and sorcery are measured: it filled all the directions across a full yojana, both horizontally and upward, yet even when hemmed in by trees it would never catch or snag—such is the magic, māyā, wrought by Bhaumana.
+- 5.56.14 (sim 0.829) — self-resonance: The yoked horses are catalogued: huge ivory-white horses, dantavarṇā bṛhantaḥ, match the banner in prowess and shine yoked to King Yudhiṣṭhira's chariot, while Bhīmasena's steeds are radiant like the Great Bear.
+- 5.56.15 (sim 0.827) — self-resonance: Bhīma's team is distinguished by color and gift: dappled black-and-white horses, kalmāṣāṅgās tittiricitrapṛṣṭhāḥ, with backs variegated like partridges, were gifted out of affection by his brother Phālgunas—superior even to his heroic brother's own.
+- 5.56.2 (sim 0.826) — self-resonance: Sañjaya's opening report answers Duryodhana's inquiry: 'Exceedingly joyful, O King, is Yudhiṣṭhira, eager for battle; and Bhīmasena and Arjuna, as well as the twins, feel no fear whatsoever.'
+- 5.56.7 (sim 0.823) — self-resonance: The craftsmen behind the wonder are named: Bhaumana Viśvakarman together with Śakra, Tvaṣṭṛ and Dhātṛ fashioned a wondrously varied array of forms, bahucitraṃ rūpāṇi, for the banner's design.
 
 ### Pipeline Note
 

@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 106 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.106.11 (sim 0.886) — self-resonance: After the guest has already eaten food offered by other ascetics, Viśvāmitra arrives carrying the piping-hot dish of rice — hospitality arriving too late.
+- 5.106.10 (sim 0.876) — self-resonance: Flurried with eagerness (sambhrānta), Viśvāmitra cooks a sweet milk-rice oblation dish (caruṃ paramānnasya), but the guest does not wait for him.
+- 5.106.16 (sim 0.871) — self-resonance: Beholding the food still held aloft upon the head of wise great sage Viśvāmitra, who stood subsisting on wind alone — the hundred-year test.
+- 5.106.4 (sim 0.865) — self-resonance: Vaiśampāyana names the counsel delivered: Vyāsa spoke words of counsel, Bhīṣma spoke what was salutary, Nārada spoke in manifold ways — listen to that.
+- 5.106.5 (sim 0.860) — self-resonance: Nārada's principle: rare indeed is one who listens to a true friend (suhṛcchrotā), and rare too is a well-wishing friend (hitaḥ suhṛt).
+- 5.106.17 (sim 0.851) — self-resonance: Dharma accepts the rice still hot and fresh (tathaivoṣṇaṃ tathā navam), eats, says 'I am pleased with you, O Brāhmaṇa-sage (viprarṣe)', and departs.
+- 5.106.1 (sim 0.850) — self-resonance: Janamejaya asks why no kinsman restrained the one stubbornly fixed on calamity (anarthe jātanirbandham), deluded by greed for another's wealth (parārthe lobhamohitam).
+- 5.106.6 (sim 0.838) — self-resonance: 'One ought to listen to true friends; nor should one indulge in obstinate insistence (nirbandhaḥ), for obstinacy is exceedingly terrible!' — Nārada's thesis before the Gālava exemplum.
 
 ### Pipeline Note
 

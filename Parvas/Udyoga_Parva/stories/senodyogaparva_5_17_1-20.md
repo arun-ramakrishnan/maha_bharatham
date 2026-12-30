@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 17 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.17.6 (sim 0.868) — self-resonance: Court protocol opens the tale: overjoyed, the Lord of the Gods questions that foremost of sages, that bull among Brahmins, once Agastya has been duly honored and seated on a seat.
+- 5.17.11 (sim 0.860) — self-resonance: The fatal test: the seers ask whether the mantras are authoritative, pramāṇam, in his judgment—but his mind stupefied by darkness, tamasā mūḍhacetanaḥ, Nahuṣa answers, 'No!'
+- 5.17.8 (sim 0.858) — self-resonance: Agastya announces his story: 'Hear, O Śakra, these welcome words—how that evil-souled, unrighteous king Nahuṣa, swollen with the pride of his might, fell from heaven!'
+- 5.17.3 (sim 0.844) — self-resonance: Agastya's greeting reads the ledger of Indra's fortune: by the destruction of Viśvarūpa and the slaying of Vṛtra, and by good fortune today Nahuṣa has fallen from the sovereignty of the gods, O Destroyer of Citadels.
+- 5.17.1 (sim 0.838) — self-resonance: The narrative sets deliberation against arrival: even as the wise King of the Gods deliberates with the World-Guardians and deities on a stratagem for slaying Nahuṣa, Agastya appears before them.
+- 5.17.24 (sim 0.838) — forward: The aftermath confirms the tale: drawing near, the gods all exclaim, 'By good fortune do you prosper, O slayer of foes! By good fortune has the sinful Nahuṣa been struck down by the wise Agastya!'
+- 5.17.7 (sim 0.827) — self-resonance: Indra states his desire to hear the full account: 'I wish to hear narrated by you, O blessed and foremost of the twice-born, how the wicked-hearted Nahuṣa fell from heaven!'
+- 5.17.10 (sim 0.796) — self-resonance: The interrogation is precise: he asks Nahuṣa a question of doubt—'These mantras proclaimed by Brahmā for the consecratory sprinkling of cattle, prokṣaṇe gavām—are they authoritative in your judgment or not?'
 
 ### Pipeline Note
 

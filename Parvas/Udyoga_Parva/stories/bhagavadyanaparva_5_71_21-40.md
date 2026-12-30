@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 71 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.71.26 (sim 0.886) — self-resonance: Yudhiṣṭhira's dirge on greed: a noble-born elder who covets others' wealth has greed, lobhaḥ, slay his wisdom, and slain wisdom destroys his modesty, hriyam.
+- 5.71.36 (sim 0.876) — self-resonance: Death is natural and appointed, dharmyaṃ maraṇam, the eternal common highway that no one can overpass.
+- 5.71.27 (sim 0.872) — self-resonance: The chain continues: slain modesty impairs dharma, slain dharma destroys prosperity, slain prosperity kills the man — poverty, adhanam, is death.
+- 5.71.35 (sim 0.871) — self-resonance: Yudhiṣṭhira says nothing is more grievous than death than the loss of royal fortune, śriyo vināśaḥ, since wealth is the ground of dharma and desire.
+- 5.106.1 (sim 0.870) — cross-echo: The narrator's framing of Duryodhana matches: stubbornly fixed on calamity, anarthe, and deluded by greed for others' wealth, parārthe lobhamohitam.
+- 5.134.13 (sim 0.867) — cross-echo: The earlier counsel gives poverty its definition: dāridryam is death by another name, paryāyamaraṇam, a repeated echo of Yudhiṣṭhira's dirge.
+- 5.71.73 (sim 0.864) — payoff: The argument's conclusion follows later: the fault is unceasing, nirantaraḥ, and mental anguish, ādhiḥ, finds its quietus only in renunciation, tyāga.
+- 5.71.47 (sim 0.852) — payoff: Yudhiṣṭhira later urges that a modest man, hrīmān, sustains the gods, the ancestors and himself, and attains immortality — the positive side of hri.
 
 ### Pipeline Note
 

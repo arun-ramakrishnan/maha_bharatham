@@ -191,7 +191,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 28 vv.1–14. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.28.1 (sim 0.890) — self-resonance: Yudhiṣṭhira tells Sañjaya his words are true and dharma foremost, yet censure should follow only after discerning the workings of dharma and adharma.
+- 5.28.3 (sim 0.879) — self-resonance: In distress, dharma and adharma take modes according to outward marks; the standard revealed by one's primary mark is the dharma of exigency (āpaddharma).
+- 5.28.11 (sim 0.864) — self-resonance: Śaineya, the Cedis, Andhakas, Vṛṣṇis, Bhojas, Kukuras and Sṛñjayas wait on Vāsudeva's wisdom, curbing enemies and gladdening friends.
+- 5.28.6 (sim 0.854) — self-resonance: A wise man seeking to sever attachment prescribes living among the virtuous; non-brāhmaṇas not devoted to Vedic study should hold steadfastly to their own full dharma.
+- 5.28.4 (sim 0.843) — self-resonance: If normal estate is destroyed, the destitute must strive for duty by any means; standing in his estate while acting distressed is blameworthy in both ways.
+- 5.28.5 (sim 0.830) — self-resonance: The Creator prescribed expiation for brāhmaṇas desiring non-destruction of status in distress: approve proper works, censure improper ones.
+- 5.28.2 (sim 0.826) — self-resonance: Where adharma assumes the guises of dharma, a whole semblance of dharma is adharma, while dharma's true form is dharma—the learned perceive this with intellect.
+- 5.24.1 (sim 0.864) — lead-in: Sañjaya's previous reply began this exchange by telling the Pāṇḍava that the high-minded Kuru chiefs were all in good health.
 
 ### Pipeline Note
 

@@ -206,7 +206,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 101 vv.1–16; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.101.1 (sim 0.877) — self-resonance: Nārada introduces the realm of the Suparṇas, serpent-devouring birds (pakṣiṇāṃ pannagāśinām), who know no fatigue in valor, flight, or bearing heavy burdens.
+- 5.101.6 (sim 0.876) — self-resonance: By their actions these are Kṣatriyas — pitiless devourers of serpents (nirghṛṇā bhogibhojinaḥ); because they bring destruction on their own kinsmen, they do not attain Brāhmaṇahood.
+- 5.101.3 (sim 0.875) — self-resonance: Suruc the king of birds and Subala are named among Garuḍa's six sons, whose lineages multiplied in swift flight and offspring (prasṛtyā).
+- 5.105.2 (sim 0.865) — forward: Later in the Same arc, the bird Suparṇa blocks the three worlds with the tempestuous wind of his wings (pakṣavātena mahatā) and swoops upon Vāsava.
+- 5.103.25 (sim 0.861) — forward: After Mātali's tour, gladdened at heart he tells Nārada: 'Dear sage, this foremost of serpents pleases me as a son-in-law' — the search's goal found.
+- 5.102.15 (sim 0.855) — forward: Next on the itinerary, a voice declares no dwelling in the Nāga world, heaven, or Triviṣṭapa so blissful as the floor of Rasātala.
+- 5.101.4 (sim 0.844) — self-resonance: Hundreds and thousands of birds of royal avian lineage (pakṣirājābhijātyānām), born in Kaśyapa's race, ever augment their prosperity.
+- 5.101.2 (sim 0.836) — self-resonance: The race was spread wide by six sons of Vainateya (Garuḍa) — Sumukha, Sunāman, Sunetra, Suvarcas and their brothers.
 
 ### Pipeline Note
 

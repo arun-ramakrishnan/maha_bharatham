@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 104 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.105.9 (sim 0.857) — forward: Indra later tells Vainateya that he did not grant Sumukha safety — it was mighty Viṣṇu, viṣṇunā prabhaviṣṇunā — answering Garuḍa's threat.
+- 5.104.22 (sim 0.853) — payoff: Permitted by Āryaka to depart with the words 'Go forth!', all those mighty ones take Sumukha and behold Śakra, radiant king of the gods, seated in state.
+- 5.103.23 (sim 0.852) — cross-echo: Nārada's earlier introduction frames the match: Sumukha is a Nāga prince born in Airāvata's lineage, beloved grandson of Āryaka and daughter's son of Vāmana.
+- 5.104.16 (sim 0.851) — self-resonance: The threat hanging over the marriage: as Vainateya departed he declared, 'In one month's time I shall devour Sumukha as well!'
+- 5.104.2 (sim 0.849) — self-resonance: Nārada praises Mātali as Śakra's beloved friend and charioteer — pure, endowed with character and virtue, radiant, heroic and mighty.
+- 5.104.18 (sim 0.849) — self-resonance: Mātali replies that he has already formed a plan: Āryaka's grandson Sumukha has been chosen by him as his son-in-law.
+- 5.104.12 (sim 0.844) — self-resonance: Nārada cites Sumukha's virtues of conduct, purity and self-restraint, noting Mātali has come in person ready to give his daughter and deserves honor.
+- 5.104.6 (sim 0.821) — self-resonance: Mātali's fair-hipped daughter is unmatched in beauty on earth, endowed with truth, good conduct and virtue, satyaśīlaguṇopetā, renowned as Guṇakeśī.
 
 ### Pipeline Note
 

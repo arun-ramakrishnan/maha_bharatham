@@ -137,7 +137,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 23 vv.21–28. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.157.33 (sim 0.851) — cross-echo: A cross-echo says Bhīma and Duryodhana are the speaker's heroic disciples, equally skilled with the mace and equal in affection (tulyasneha).
+- 5.54.15 (sim 0.851) — cross-echo: A cross-echo says the army is sinking, slaughtered by wrathful Bhīma (bhīmahataprāyām), and the Kauravas are going to destruction.
+- 5.167.4 (sim 0.851) — cross-echo: A cross-echo says the arrows of the Gāṇḍīva-wielder fly joined end-to-end (saṃsaktāḥ), forming unbroken lines.
+- 5.22.34 (sim 0.849) — cross-echo: A verse says a self-mastered king, though wronged (nikṛtaḥ) by Duryodhana, should not incinerate his own sons.
+- 5.23.23 (sim 0.828) — self-resonance: The question asks whether Bhīmasena still wields his mace like a rutting elephant trampling a bed of reeds (naḍvaleṣu).
+- 5.23.24 (sim 0.828) — self-resonance: The question recalls Sahadeva, son of Mādrī, vanquishing the Kaliṅgas at Dantakūra by shooting arrows to left and right.
+- 5.23.22 (sim 0.827) — self-resonance: The question recalls that no equal or superior to Arjuna existed, who with a single hand could shoot sixty-one whetted arrows (hastavāpaḥ).
+- 5.23.26 (sim 0.820) — self-resonance: The question recalls the humiliation (parābhavaḥ) at Dvaitavana during the ill-advised cattle expedition (ghoṣayātrā), when Bhīmasena and Arjuna rescued the fools.
 
 ### Pipeline Note
 

@@ -78,7 +78,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 172 vv.21–21; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.172.21 (sim 0.944) — self-resonance: The vow closes with an exception carved out of omnicide: all other kings encountered in battle he shall surely slay, O bull of the Bharatas—but NEVER the sons of Kuntī, na tu kuntīsutān nṛpa.
+- 5.156.25 (sim 0.873) — cross-echo: Karṇa's own condition explains the exception: never in any manner will he fight while Gaṅgā's son Bhīṣma lives; only once Bhīṣma is slain will he face the wielder of Gāṇḍīva.
+- 5.95.29 (sim 0.862) — cross-echo: Kṛṣṇa's question to Dhṛtarāṣṭra supplies the stakes of such vows: whether the Pāṇḍavas are slain or his own mighty sons, what happiness could he possibly gain from that?
+- 5.161.13 (sim 0.859) — cross-echo: The taunt flung at Arjuna matches the vow's boasting: 'Thus you keep boasting, O son of Kuntī—cease boasting and be a man! Without conquering invincible Karṇa, Śalya foremost of the mighty...'
+- 5.160.67 (sim 0.857) — cross-echo: The prior boast is recalled to Arjuna: 'What you declared—I shall swiftly slay the sons of Dhṛtarāṣṭra in battle—the time for that has now come!'
+- 5.51.36 (sim 0.851) — cross-echo: Dhṛtarāṣṭra's fear frames the cost of these vows: surely they shall go to slaughter, crushed by terror of Bhīmasena—his sons, retainers and allied kings alike.
+- 5.156.24 (sim 0.847) — cross-echo: The rivalry behind the exception surfaces just before: 'Either let Karṇa fight first, or let me fight first, O lord of the earth; for the Sūta's son constantly vies with me in battle!'
+- 5.172.13 (sim 0.834) — lead-in: Just before the exception, the vow embraces the whole Pāṇḍava host: whichever noble rathas belong to Pāṇḍu's son's army, all with their followers he shall confront at battle's very forefront, raṇamūrdhani.
 
 ### Pipeline Note
 

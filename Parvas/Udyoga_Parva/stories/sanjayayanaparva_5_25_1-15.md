@@ -194,7 +194,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 25 vv.1–15. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.25.1 (sim 0.882) — self-resonance: Yudhiṣṭhira convenes the hearing: here are assembled the Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa; whatever message Dhṛtarāṣṭra instructed you to deliver, O Sañjaya, speak it now.
+- 5.54.1 (sim 0.870) — cross-echo: Sañjaya's earlier assessment of the war's stakes matches the urgency: in war the utter destruction of the warrior order, kṣatrasya, by Gāṇḍīva is clearly visible.
+- 5.31.1 (sim 0.868) — cross-echo: Yudhiṣṭhira's later resignation frames Sañjaya's mission as submitting to fate: whether righteous or wicked, young or aged, weak or mighty, the Ordainer brings all alike under His sway.
+- 5.66.6 (sim 0.867) — cross-echo: Sañjaya explains the transparency of his embassy: I would never tell you anything in private, rahite, for resentment and fault-finding would surely enter your heart—summon Vyāsa and Gāndhārī first.
+- 5.26.27 (sim 0.865) — cross-echo: The messenger's hope is voiced immediately after: if the aged king together with his son would embrace this realization, etāṃ buddhim, then Dhṛtarāṣṭra's sons would not perish consumed by the Pāṇḍavas' wrath.
+- 5.25.11 (sim 0.862) — self-resonance: The address balances threat of force: who on the other hand could dare conquer the Kurus in battle—protected by Droṇa and Bhīṣma, by Aśvatthāman, Śalya, Kṛpa, and guarded by Karṇa son of Rādhā?
+- 5.25.6 (sim 0.859) — self-resonance: Sañjaya appeals to the Pāṇḍavas' character: a base deed, karma hīnam, does not befit you, for such is your noble character, sattvam; any sin would stand out glaringly like a drop of dark dye on white cloth.
+- 5.25.4 (sim 0.845) — self-resonance: The message presents itself as peace itself: welcoming peace, śamam, King Dhṛtarāṣṭra hastened to have my chariot yoked; may this proposal of the king with his brothers, sons and kinsmen please the Pāṇḍavas and let there be peace.
 
 ### Pipeline Note
 

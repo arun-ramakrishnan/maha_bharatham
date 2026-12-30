@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.33.21 (sim 0.890) — self-resonance: He whom self-knowledge, enterprise, forbearance and constancy in dharma do not draw away from his true goal—he indeed is called a wise man (paṇḍita).
+- 5.33.27 (sim 0.887) — self-resonance: He whose active intellect follows dharma and artha, and who chooses true welfare (artha) over mere pleasure (kāma)—he indeed is called a wise man.
+- 5.33.25 (sim 0.870) — self-resonance: He whose undertakings, counsel and deliberations others cannot fathom, knowing them only once accomplished—he indeed is called a wise man.
+- 5.33.29 (sim 0.867) — self-resonance: He understands swiftly yet listens long, acts from purpose rather than caprice, and unasked does not spend words on another's business—the foremost hallmark of a wise man.
+- 5.33.36 (sim 0.866) — self-resonance: He whose sacred learning follows his native discernment and whose discernment in turn follows sacred learning, never breaching the bounds of noble conduct, obtains the title of paṇḍita.
+- 5.33.31 (sim 0.861) — self-resonance: He who sets out after firm deliberation, does not stop midway, lets no moment pass barren, and keeps his self under mastery—he indeed is called a wise man.
+- 5.33.24 (sim 0.860) — self-resonance: He whom anger, elation, arrogance, false shame, rigidity and self-importance do not deflect from his proper purpose—he indeed is called a wise man.
+- 5.35.56 (sim 0.861) — cross-echo: Later Vidura adds that he who draws wisdom from the wise is truly a paṇḍita, for the wise man, attaining dharma and artha, can flourish in happiness.
 
 ### Pipeline Note
 

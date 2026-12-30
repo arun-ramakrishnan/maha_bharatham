@@ -220,7 +220,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 74 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.74.11 (sim 0.880) — self-resonance: Kṛṣṇa describes Bhīma's visible fury: knitting his brows again and again and biting his lips, you are constantly seen thus, O Bhīma — all wrought by wrath, manyukāritam.
+- 5.74.6 (sim 0.876) — self-resonance: Kṛṣṇa pictures Bhīma sighing heavily like fire, scorched by his own wrath with an unquiet mind, resembling a smoky fire.
+- 5.73.1 (sim 0.859) — lead-in: Just before, Bhīma had told Kṛṣṇa to speak in whatever manner may bring peace to the Kurus, without frightening them with threats of war — the gentleness Kṛṣṇa is answering.
+- 5.142.1 (sim 0.855) — cross-echo: Kṛṣṇa's characteristic soft laugh recurs: after hearing Karṇa's words, Keśava laughed softly, prahasan, and spoke with a smile.
+- 5.74.1 (sim 0.836) — self-resonance: Hearing these unprecedented words of Bhīma imbued with gentleness, mighty-armed Keśava responds as though smiling, prahasann iva.
+- 5.74.3 (sim 0.824) — self-resonance: Śauri kindles Vṛkodara with his words as the wind kindles fire and speaks to Bhīma seated overwhelmed with compassion, kṛpayābhipariplutam.
+- 5.74.4 (sim 0.814) — self-resonance: Kṛṣṇa recalls Bhīma's usual temper: at all other times you praise war alone, eager to crush, mimardiṣuḥ, the cruel sons of Dhṛtarāṣṭra who delight in slaughter.
+- 5.74.21 (sim 0.804) — payoff: Kṛṣṇa calls it a great marvel, like a mountain crawling, parvatasyeva sarpaṇam, that Bhīma should utter words so utterly unworthy of Bhīmasena.
 
 ### Pipeline Note
 

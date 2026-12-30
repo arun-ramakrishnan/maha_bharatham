@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 196 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.196.16 (sim 0.880) — self-resonance: The son of Pāṇḍu assigns that irresistible first division to Bhīmasena, while in the center (madhyame) he stations Virāṭa and Jayatsena.
+- 5.196.6 (sim 0.871) — self-resonance: King Yudhiṣṭhira commands those divisions to march forth, apportioning provisions for all those high-souled monarchs together with their armies.
+- 5.164.7 (sim 0.863) — cross-echo: Earlier, against Jayadratha he assigned Yuyudhāna, and at the forefront against Bhīṣma he stationed Śikhaṇḍin — the tactical logic continued here.
+- 5.196.9 (sim 0.858) — self-resonance: Yudhiṣṭhira dispatches the second army-corps (balaskandham), led by Bhīma, Yuyudhāna (Sātyaki), and Pāṇḍava Dhanañjaya (Arjuna).
+- 5.196.1 (sim 0.853) — self-resonance: In the very same manner, King Yudhiṣṭhira, son of Kuntī and Dharma, rouses to action the heroes headed by Dhṛṣṭadyumna — mirroring the enemy's ritual march.
+- 5.196.11 (sim 0.842) — self-resonance: Thereafter the king himself marches in the rear, accompanied by Virāṭa, Drupada, and other lords of the earth.
+- 5.196.21 (sim 0.842) — forward: In that ocean of an army (balārṇave) where Yudhiṣṭhira himself marches, the greater part of those lords of the earth stands arrayed.
+- 5.196.8 (sim 0.832) — self-resonance: The son of Pāṇḍu sends forward Abhimanyu, Bṛhanta, all the sons of Draupadī, and those heroes headed by Dhṛṣṭadyumna.
 
 ### Pipeline Note
 

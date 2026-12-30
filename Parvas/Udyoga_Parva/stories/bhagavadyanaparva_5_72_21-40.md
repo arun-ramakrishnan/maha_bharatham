@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 72 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.72.26 (sim 0.906) — self-resonance: Kṛṣṇa says slaying one of such character is easy (īṣatkaro vadhaḥ), like a tree whose roots are severed, propped up only by a circular earthen rim (praskundena pratistabdhaḥ).
+- 5.72.36 (sim 0.863) — self-resonance: Kṛṣṇa pledges that having gone to all the Kurus without sacrificing the cause, he shall strive to bring about peace and observe their demeanor (ceṣṭitam).
+- 5.72.24 (sim 0.810) — self-resonance: Kṛṣṇa declares that between disgrace (nindā) and death (vadhaḥ) for a man of noble lineage, death is far superior, never a wretched life of infamy.
+- 5.36.61 (sim 0.849) — cross-echo: Vidura's earlier tree-image—even a mighty tree growing alone, though strong and deeply rooted, can be snapped by the wind—echoes Kṛṣṇa's root-severed tree propped on an earthen rim.
+- 5.36.62 (sim 0.849) — cross-echo: Vidura had added that trees standing together in close groves, firmly rooted, withstand the fiercest gales through mutual support—the fragility Kṛṣṇa now assigns to Duryodhana's isolated standing.
+- 5.124.40 (sim 0.853) — cross-echo: Kṛṣṇa had earlier warned that one who acts falsely toward the upright hacks at his own self like one hewing down a forest with an axe (vanaṃ paraśunā yathā).
+- 5.93.21 (sim 0.859) — cross-echo: Earlier Kṛṣṇa had wished that Dhṛtarāṣṭra's sons might heed his eloquent words—delighting in dharma, fraught with meaning and free from violence—for the sake of peace.
+- 5.25.15 (sim 0.846) — cross-echo: Kṛṣṇa had stressed that he speaks solely to accomplish reconciliation (sādhanārtham), and that even one asked for his very life would give it—so much more anything else.
 
 ### Pipeline Note
 

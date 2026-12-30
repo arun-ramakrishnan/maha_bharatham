@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 108 vv.1–18; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.108.11 (sim 0.884) — self-resonance: Here the Yajus formulas were bestowed by the Sun upon Yājñavalkya, and here Soma, having attained his boon, is drunk by the gods in sacrifices.
+- 5.108.1 (sim 0.876) — self-resonance: Suparṇa says he has been commanded by the Lord, source of all knowledge (jñānayonin), and invites Gālava to choose freely which quarter to behold first.
+- 5.108.3 (sim 0.859) — self-resonance: First is the East, where Savitā the Sun rises as illuminator of all worlds and where at twilight the Sādhya deities continue their contemplative austerity (tapaḥ).
+- 5.109.1 (sim 0.859) — forward: The very next chapter turns to the southern quarter, which Vivasvat gave as sacrificial fee (dakṣiṇā) to his preceptor according to Vedic ordinance.
+- 5.112.1 (sim 0.850) — forward: Later Gālava asks Garuḍa to carry him eastward, where abide the two eyes of Dharma — fulfilling the eastward description offered here.
+- 5.108.8 (sim 0.845) — self-resonance: For this reason this quarter is called Pūrvā ('the First/East'), because in primordial times it was first occupied by the gods.
+- 5.108.7 (sim 0.842) — self-resonance: Here is the root of the celestials' sovereignty and splendor (śrī); here Śakra was consecrated to kingship of the gods and the deities amassed austerity.
+- 5.108.4 (sim 0.828) — self-resonance: Wherein Intelligence (mati) first came into being, pervading the universe; where abide the two eyes of Dharma (Sacrifice) and Dharma itself stands firm.
 
 ### Pipeline Note
 

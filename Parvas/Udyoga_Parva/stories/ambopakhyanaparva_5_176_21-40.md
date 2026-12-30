@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 176 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.176.31 (sim 0.875) — self-resonance: Hotravāhana locates Rāma on Mount Mahendra, foremost of mountains, attended by Vedic seers, Gandharvas and Apsarases — the ascetic's celestial court.
+- 5.176.26 (sim 0.874) — self-resonance: 'He will slay Bhīṣma in battle if he does not heed his word': Ambā is sent to the foremost Bhṛgu whose splendor rivals the fire at the end of time.
+- 5.151.8 (sim 0.868) — cross-echo: Earlier in Udyoga, Bhīṣma is asked who could withstand him in battle — blazing like a fire whose flames are arrows (śarārciḥpāvakopama).
+- 5.176.39 (sim 0.863) — self-resonance: At the close of their discourse, the royal sage Hotravāhana questions Akṛtavraṇa, foremost of great seers, concerning Rāma — the chapter ending on a suspended query.
+- 5.176.15 (sim 0.863) — lead-in: The ascetic royal sage Hotravāhana had arrived in the forest, and hearing the noble lady's plight his mind grew grieved — the encounter preceding this counsel.
+- 5.176.36 (sim 0.848) — self-resonance: When Akṛtavraṇa suddenly appears, all those sages rise by the thousands, with the aged Sṛñjaya king Hotravāhana among them.
+- 5.176.23 (sim 0.831) — self-resonance: Trembling and deeply afflicted, Hotravāhana tells the distressed maiden: 'Go not to your father's house — for I am your mother's father!'
+- 5.176.30 (sim 0.828) — self-resonance: Hotravāhana promises she will behold Rāma, son of Jamadagni, in the great forest, engaged in fierce austerity — true to his word and mighty in strength.
 
 ### Pipeline Note
 

@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 191 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.191.1 (sim 0.887) — self-resonance: Śikhaṇḍin's mother truthfully recounts to her husband the whole story of the maiden Śikhaṇḍinī, opening the secret of her birth.
+- 5.191.2 (sim 0.868) — self-resonance: Being sonless and fearing her co-wives, sapatnīnāṃ bhayāt, she announced the newborn daughter Śikhaṇḍinī as a male child.
+- 5.191.4 (sim 0.859) — self-resonance: She says the daughter of the Daśārṇa lord was taken as wife for Śikhaṇḍinī, trusting the god's pronouncement, devavākyārthadarśanāt, that the girl would become a man.
+- 5.192.40 (sim 0.858) — payoff: The Yakṣas later confirm the story: Śikhaṇḍinī was born to Drupada, and Sthūṇa bestowed his male sign, puruṣalakṣaṇam, upon her.
+- 5.172.20 (sim 0.852) — cross-echo: Bhīṣma's earlier refusal to fight Śikhaṇḍin rests on this very secret: formerly a woman, strīpūrvakaḥ, having been born a maiden he became a man.
+- 5.189.3 (sim 0.852) — cross-echo: Earlier Drupada was urged to arrange a marriage for the maiden just as for a son, putravat, the entanglement that produced the Daśārṇa fraud.
+- 5.191.6 (sim 0.844) — self-resonance: After justifying the marriage alliance, sambandhakaṃ samarthya, with the Daśārṇa king, Drupada deliberates single-mindedly and reaches a firm resolution.
+- 5.191.11 (sim 0.841) — self-resonance: The queen urges reverence to the gods, devānāṃ pratipattiḥ, esteemed even by the fortunate, and far more so when plunged into an ocean of sorrow, duḥkhārṇavam.
 
 ### Pipeline Note
 

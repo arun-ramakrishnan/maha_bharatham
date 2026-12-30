@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 143 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.143.11 (sim 0.867) — self-resonance: Karṇa reads the omens: the Moon's dark mark has turned awry, somasya lakṣma vyāvṛttam, Rāhu approaches the Sun, and meteors fall with thunderclaps and tremors.
+- 5.82.25 (sim 0.865) — cross-echo: By contrast, when Kṛṣṇa earlier set out, cranes, peacocks and swans escorted Madhusūdana with auspicious sounds of triumph, maṅgalyārthapradaiḥ śabdaiḥ.
+- 5.143.1 (sim 0.863) — self-resonance: Having heard Keśava's salutary and auspicious speech, Karṇa paid deep homage to Kṛṣṇa and then spoke his reply.
+- 5.143.16 (sim 0.862) — self-resonance: The mounts of the Pāṇḍavas are spirited and glad, and wild deer pass on their auspicious right, pradakṣiṇā mṛgāḥ — a clear sign of victory.
+- 5.143.6 (sim 0.854) — self-resonance: Karṇa reports that dreadful dreams and terrible omens, utpātāḥ sudāruṇāḥ, are seen, portending the destruction of the Kṣatriyas.
+- 5.138.21 (sim 0.853) — cross-echo: The elders had already read the same sky: heavenly bodies stand adverse, wild beasts and birds behave dreadfully, and manifold portents foreshadow Kṣatriya destruction.
+- 5.182.22 (sim 0.848) — cross-echo: During the Rāma duel the very same omen struck: meteors fell by the hundreds, sanirghātāḥ sakampanāḥ, and Svarbhānu suddenly swallowed the blazing sun.
+- 5.143.22 (sim 0.838) — payoff: The omen catalogue continues: the sky pours rain of flesh and blood, māṃsaśoṇitavarṣam, and a phantom city, gandharvanagaram, appears beside the sun.
 
 ### Pipeline Note
 

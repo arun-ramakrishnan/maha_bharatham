@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 153 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.19.1 (sim 0.882) — cross-echo: The earlier muster supplies the same picture of allied strength: heroic Sātyaki, mahāratha of the Sātvatas, marched to Yudhiṣṭhira with a mighty fourfold army, caturaṅgeṇa balena.
+- 5.29.18 (sim 0.871) — cross-echo: Sañjaya's earlier report extolled Yudhiṣṭhira's constant devotion to the scriptures, the Aśvamedha and Rājasūya, and his full furnishing with bow, armor, elephants, horses, chariots and weapons.
+- 5.144.4 (sim 0.870) — cross-echo: Even encamped at Upaplavya with all that strength, Yudhiṣṭhira—powerful though he is—longs only for righteousness, dharmam eva, out of affection for his kinsmen, jñātisauhārdāt.
+- 5.153.11 (sim 0.865) — self-resonance: Duryodhana's calculation is explicit: even Ajātaśatru is completely under Bhīmasena's sway—and he too, with all his brothers, was previously wronged by me, nikṛtaś ca mayā pūrvam.
+- 5.157.6 (sim 0.863) — cross-echo: Skilled in the dharma and statecraft of emergency, āpaddharmārthakuśalaḥ, the vastly wise Yudhiṣṭhira had assembled all his brothers together with eternal Vāsudeva—the council behind this march.
+- 5.151.1 (sim 0.860) — cross-echo: The moment of decision is fixed just before this canto: having heard Janārdana's words, the righteous king Yudhiṣṭhira, steadfast in dharma, spoke to his brothers in Keśava's presence.
+- 5.153.8 (sim 0.848) — self-resonance: The counter-council begins at once: as soon as Dāśārha had departed, King Duryodhana addressed Karṇa, Duḥśāsana and Śakuni with these words—answer matching answer.
+- 5.153.1 (sim 0.836) — self-resonance: Janamejaya's framing question establishes the moment: hearing that Yudhiṣṭhira had marched forth eager for war and encamped at Kurukṣetra under Vāsudeva's protection, he asks what Duryodhana did.
 
 ### Pipeline Note
 

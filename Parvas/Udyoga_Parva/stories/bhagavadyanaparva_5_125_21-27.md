@@ -132,7 +132,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 125 vv.21–27; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.125.21 (sim 0.896) — self-resonance: Vidura's prophecy: like beggars (bhikṣukau) the parents shall wander the earth in grief, having begotten such a wicked wretch (kupūruṣam), destroyer of his own lineage.
+- 5.90.73 (sim 0.874) — cross-echo: Earlier a speaker warned that abundant dharma is wasting away and must not be made fruitless, shaming the woman who lives dependent on others (parāśrayā).
+- 5.127.3 (sim 0.873) — forward: In the next block Duryodhana retorts to Kṛṣṇa that out of sheer partiality for the Pārthas (bhaktivādena pārthānām) he berates him without cause, after weighing relative strength (balābalam).
+- 5.88.10 (sim 0.866) — cross-echo: Gāndhārī had similarly counseled that with Vāsudeva as sacred ford (tīrthena) Duryodhana should swiftly make peace (saṃśāmya) with the Pāṇḍavas.
+- 5.73.18 (sim 0.861) — cross-echo: Vidura had prayed Duryodhana not prove a firebrand to his own race (kulāṅgāraḥ), bred by Time at the age's end—vile and sinful.
+- 5.125.23 (sim 0.852) — self-resonance: Dhṛtarāṣṭra urges Duryodhana to attend to Kṛṣṇa's words and accept utterly auspicious peace (śivam atyantam), imperishable, bringing security and well-being (yogakṣemavad avyayam).
+- 5.125.26 (sim 0.846) — self-resonance: With Vāsudeva as sacred ford and means (vāsudevena tīrthena), Dhṛtarāṣṭra urges reconciliation (saṃśamam), judging this moment arrived in due season (kālaprāptam).
+- 5.125.25 (sim 0.837) — self-resonance: Dhṛtarāṣṭra tells Duryodhana to go tightly united (susaṃhataḥ) with Keśava to Yudhiṣṭhira and perform the complete rite of auspicious peace (svastyayanam) for the Bharatas' welfare.
 
 ### Pipeline Note
 

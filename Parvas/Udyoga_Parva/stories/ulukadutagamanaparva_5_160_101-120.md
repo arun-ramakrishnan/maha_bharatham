@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.101–120; store cells quoted ve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.101 (sim 0.893) — self-resonance: Ulūka mocks Arjuna as a mortal marked for death who still hopes to tread the earth and escape battle against those two.
+- 5.160.106 (sim 0.867) — self-resonance: Ulūka tells Arjuna to fight without boasting, since success in war comes through method (paryāyāt), not empty bragging.
+- 5.124.57 (sim 0.863) — cross-echo: A cross-echo praises the man who could conquer Arjuna, lift the earth with two arms, burn creatures, and hurl gods from heaven.
+- 5.160.116 (sim 0.855) — self-resonance: Ulūka taunts Arjuna with Kṣatriya punishment of the vanquished and recalls his braid and eunuch garb (ṣaṇḍaveṣa) while teaching a maiden to dance.
+- 5.179.15 (sim 0.851) — cross-echo: Rāma of Bhṛgu's line declares that one seeking prosperity (bhūtim icchatā) should act thus, and that the sacred dharma of those who battle is better.
+- 5.160.111 (sim 0.850) — self-resonance: Ulūka asks where Gāṇḍīva and Bhīmasena's strength were when Yudhiṣṭhira was won as a stake at dice (dāsapaṇaiḥ).
+- 5.162.1 (sim 0.848) — forward: In the next block Ulūka once more addresses Arjuna with Duryodhana's instructed words, goading him like an enraged serpent with a dart of speech.
+- 5.72.4 (sim 0.843) — cross-echo: A cross-echo states that victory or death is the eternal svadharma of a Kṣatriya ordained by dhātṛ, and that cowardice is never commended.
 
 ### Pipeline Note
 

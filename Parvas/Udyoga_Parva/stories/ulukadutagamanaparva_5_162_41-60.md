@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 162 vv.41–60; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.162.51 (sim 0.911) — self-resonance: Arjuna's rejoinder begins with a direct commission: 'Go, Ulūka son of the gambler, and tell Suyodhana, dear sir—that ungrateful man of malice, evil-minded stain upon his lineage:'
+- 5.163.24 (sim 0.893) — forward: The reply chain passes to the elder brother: Yudhiṣṭhira too addresses Ulūka, 'O Ulūka, go and speak my words, dear sir, unto Suyodhana'—the messenger accumulating every Pāṇḍava's message.
+- 5.160.6 (sim 0.892) — cross-echo: Duryodhana's original commission stands behind this answer: 'Go, Ulūka, son of the gambler, kaitavya, unto the Pāṇḍavas together with the Somakas; having gone thither, speak my words within the hearing of Vāsudeva.'
+- 5.161.6 (sim 0.869) — cross-echo: The delivery frame is recalled in Ulūka's own words: 'This is what the high-minded king, son of Dhṛtarāṣṭra, spoke unto you within the hearing of the Kuru heroes—give ear to it, O Yudhiṣṭhira!'
+- 5.162.6 (sim 0.858) — lead-in: Just before, the kings answer the taunt with controlled contempt: 'Depart swiftly, O son of the gambler, and say unto Suyodhana: Your speech has been heard, its meaning grasped; whatever is your wish—so let it be!'
+- 5.162.2 (sim 0.857) — lead-in: The emotional temperature is set: hearing those words, the Pāṇḍavas—already fiercely incensed before and now affronted even by the gambler's son—grew violently enraged.
+- 5.162.48 (sim 0.829) — self-resonance: The narrator characterizes the speech now sent back to Ulūka, best of the Bhāratas—conciliatory in form yet mighty in force, sāntvayuktaṃ?—as Duryodhana's words are heard and Arjuna prepares his answer.
+- 5.162.45 (sim 0.813) — self-resonance: The contrast between insult and answer: thereupon all those kings loudly applauded Dhanañjaya, marveling—foremost among monarchs—at his courteous dignity of speech, vākyopacāreṇa.
 
 ### Pipeline Note
 

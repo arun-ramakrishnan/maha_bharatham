@@ -127,7 +127,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 89 vv.21–27; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.89.25 (sim 0.865) — self-resonance: When Govinda had received hospitality, Vidura, knower of all dharma, inquired of Madhusūdana regarding the welfare of the sons of Pāṇḍu.
+- 5.89.23 (sim 0.857) — self-resonance: Having duly met those Kurus in the Kuru assembly, Mādhava then repaired to the delightful residence of Vidura (vidurāvasathaṃ ramyam).
+- 5.89.24 (sim 0.855) — self-resonance: Coming forth to greet Janārdana with every auspicious rite, Vidura worshiped Dāśārha, who had arrived bringing every blessing (sarvakāmair upasthitam).
+- 5.89.21 (sim 0.854) — self-resonance: Having received hospitality, Govinda sat surrounded by the Kurus, jesting pleasantly (parihasan) with them all and engaging in warm kinsmanly exchanges (sāmbandhikam).
+- 5.89.22 (sim 0.829) — self-resonance: Thus honored (arcitaḥ) and lauded (pūjitaḥ) by Dhṛtarāṣṭra, that vastly famous subduer of foes took leave of the king and stepped forth.
+- 5.89.27 (sim 0.828) — self-resonance: Dāśārha, who had witnessed everything directly with his own eyes (pratyakṣadarśivān), then recounted in full detail to Kṣattṛ all the doings of the Pāṇḍavas.
+- 5.89.26 (sim 0.820) — self-resonance: Vidura, best of wise men, inquires of his delighted friend—ever steadfast in dharma and right action, noble, free from all anger, and wise.
+- 5.92.1 (sim 0.846) — cross-echo: Later that night, after Kṛṣṇa had eaten and rested, Vidura would tell him plainly that his resolve to come here was not well-advised (nedaṃ samyag).
 
 ### Pipeline Note
 

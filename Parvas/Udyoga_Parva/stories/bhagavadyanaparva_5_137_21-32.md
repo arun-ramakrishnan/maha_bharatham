@@ -173,7 +173,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 137 vv.21–32; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.131.8 (sim 0.881) — cross-echo: A nearby verse pairs Saṅkarṣaṇa and Dhanañjaya, right-hand Arjuna with bow (dhanvī) and left-hand Balarāma with plough (halī).
+- 5.193.3 (sim 0.873) — forward: Later in the parva the Pāṇḍavas are protected by great bowmen led by Bhīma and Arjuna, equal to world-guardians (lokapālasamaiḥ), with Dhṛṣṭadyumna at the van.
+- 5.145.10 (sim 0.873) — cross-echo: A peace-seeker wishes Karṇa and Arjuna to flourish together like Rāma and Janārdana, united in heart and soul (saṃhitātmanoḥ).
+- 5.138.5 (sim 0.872) — cross-echo: A nearby passage describes the Pāṇḍavas supported by Arjuna master of divine weapons and resolute Bhīma (kṛtaniścayam), with Gāṇḍīva, quivers, celestial chariot and ape-banner.
+- 5.90.80 (sim 0.859) — cross-echo: A verse urges following Draupadī's path (draupadyāḥ padavīṃ cara), adding that Bhīma and Arjuna are well known like two enraged Gods of Death.
+- 5.137.26 (sim 0.829) — self-resonance: After taking leave of Bhīṣma and the other bulls among Kurus, Kṛṣṇa takes Karṇa up into his chariot (āropyātha rathe karṇam) and sets out with Sātyaki.
+- 5.137.21 (sim 0.819) — self-resonance: Kuntī says Bhīma and Arjuna are well known to Kṛṣṇa as Yama and Antaka enraged, able to dispatch even gods to their final doom (parāṃgatim).
+- 5.137.25 (sim 0.816) — self-resonance: Kṛṣṇa bows respectfully and circumambulates Kuntī, then strides forth with the playful, majestic gait of a lion (siṃhakhelagatiḥ).
 
 ### Pipeline Note
 

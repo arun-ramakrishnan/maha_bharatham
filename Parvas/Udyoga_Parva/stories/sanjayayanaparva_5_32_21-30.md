@@ -156,7 +156,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 32 vv.21–30. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.32.26 (sim 0.890) — self-resonance: Sañjaya's aphorism on public judgment: pleasant and unpleasant, joy and sorrow, censure and praise befall a man; another blames him for his offense and praises the very same man when he acts virtuously.
+- 5.37.32 (sim 0.849) — cross-echo: Vidura's earlier maxim matches the theme of royal renown: one single grace gathers all these mighty virtues—when a king honors a man, rājā yadā satkurute manuṣyam, that grace sustains them all.
+- 5.71.93 (sim 0.847) — cross-echo: Kṛṣṇa's earlier assurance anticipates Sañjaya's indictment: I know full well the wickedness of Dhṛtarāṣṭra's son; yet we shall stand blameless, avācyāḥ, before all the kings of the world.
+- 5.129.46 (sim 0.846) — cross-echo: Dhṛtarāṣṭra's later advice to his son carries the same demand: restrain the wrath of your well-wishers and rule your kingdom as befits you, after restoring to the sons of Pāṇḍu their rightful share.
+- 5.32.14 (sim 0.844) — lead-in: Just before, Sañjaya had pictured the moral reversal: casting off sin as a serpent sheds its worn-out skin, steadfast Ajātaśatru Yudhiṣṭhira shines with unassailable nobility, leaving the stain of sin upon Dhṛtarāṣṭra.
+- 5.124.52 (sim 0.843) — cross-echo: Bhīṣma's later rebuke uses the same economy of blame: what use is this mass slaughter of men, janakṣayeṇa? Let that single man be pointed out upon whose conquest victory would be yours.
+- 5.159.10 (sim 0.842) — cross-echo: Dhṛtarāṣṭra's own confession seconds the verdict: he who commits every reprehensible deed among human beings deserves to be slain by the entire world for practicing what is blameworthy.
+- 5.32.23 (sim 0.841) — self-resonance: Sañjaya's philosophy of fortune: observing these virtues wrought by karma and the impermanent coming and going of existence and non-existence, King Bali, finding no shore to them, deemed nothing other than Time, kāla, to be the cause.
 
 ### Pipeline Note
 

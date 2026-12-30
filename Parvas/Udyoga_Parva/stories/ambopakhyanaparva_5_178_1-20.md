@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 178 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.178.7 (sim 0.878) — self-resonance: Ambā demands Rāma slay Bhīṣma in battle if he desires what is dear to her, and insists whatever promise (pratiśrutam) he swore to her must be made true.
+- 5.178.1 (sim 0.871) — self-resonance: Bhīṣma recalls Rāma speaking to the weeping maiden who urged him again and again with the cry ‘Slay Bhīṣma!’—the scene's emotional frame.
+- 5.50.34 (sim 0.861) — cross-echo: Elsewhere in Udyoga, Ambā is recalled as the Kāśī princess who practiced terrible austerity desiring Bhīṣma's slaughter even in the life beyond (pretyāpi), confirming her relentless resolve.
+- 5.187.10 (sim 0.855) — forward: Later Ambā tells the Lord of Umā that her female nature makes her heart gentle and unsuited to warfare, yet Bhīṣma's defeat has been promised by him.
+- 5.178.6 (sim 0.853) — self-resonance: Rāma bids the Kāśī princess speak again, promising that at his command even the reverend Bhīṣma shall clasp both her feet with bowed head.
+- 5.178.16 (sim 0.849) — self-resonance: Rāma acknowledges the weight on the Kāśī princess's heart and resolves to go himself, taking the maiden with him, to where Bhīṣma abides.
+- 5.178.5 (sim 0.843) — self-resonance: Ambā says her sorrow must be dispelled by Rāma's worship by whatever means, and since it was born of Bhīṣma, asks him to slay Bhīṣma without delay.
+- 5.178.9 (sim 0.835) — self-resonance: Akṛtavraṇa urges Rāma not to forsake a maiden who has sought his refuge (śaraṇāgatām), proposing that Bhīṣma be summoned to combat.
 
 ### Pipeline Note
 

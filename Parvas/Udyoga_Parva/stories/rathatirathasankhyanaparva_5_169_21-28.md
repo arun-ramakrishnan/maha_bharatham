@@ -150,7 +150,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 169 vv.21–28. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.169.26 (sim 0.897) — self-resonance: Bhīṣma says Kuntī's son, aided by Vāsudeva, is fully equipped like a dark monsoon cloud at summer's end driven by a hurricane (jīmūta iva... mahāvātasamīritaḥ), and is young and accomplished.
+- 5.181.11 (sim 0.863) — cross-echo: A verse in the Bhīṣma-Rāma duel has Bhīṣma ward off fierce spears with his shield, fell the foe with his sword, then shower divine arrows on Jamadagni's son's celestial steeds and charioteer.
+- 5.48.9 (sim 0.856) — cross-echo: A cross-echo names Śaineya, Dhṛṣṭadyumna, Śikhaṇḍin and Indra-like Yudhiṣṭhira, adding that by a mere hostile thought (apadhyānāt) they could reduce earth and heaven.
+- 5.169.21 (sim 0.853) — self-resonance: Bhīṣma says the son of Kuntī commands the entire array of celestial missiles—those of Indra, Rudra, Kubera, Yama and Varuṇa—along with fearsome maces.
+- 5.48.64 (sim 0.852) — cross-echo: A cross-echo says that when Dhṛtarāṣṭra's son beholds Gāṇḍīva, Vāsudeva, the conch Pāñcajanya and Arjuna's white steeds upon the chariot, he will rue the war.
+- 5.158.32 (sim 0.851) — cross-echo: A verse describes Arjuna as born in the Kuru lineage, above all the son of Pāṇḍu, claiming Droṇa as preceptor and having Vāsudeva as ally (vāsudevaṃ ca sahāyam).
+- 5.169.23 (sim 0.837) — self-resonance: Bhīṣma says thousands of Dānavas in Hiraṇyapura were slain by this warrior from a single chariot; who then is a chariot-warrior equal to him?
+- 5.169.24 (sim 0.831) — self-resonance: Bhīṣma says this impetuous, mighty, unfailing hero could destroy your entire army while guarding his own; only Bhīṣma or Droṇa could advance to meet Dhanañjaya.
 
 ### Pipeline Note
 

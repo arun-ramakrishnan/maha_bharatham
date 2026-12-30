@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 10 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.10.18 (sim 0.871) — self-resonance: Śalya's narration has seers address Vṛtra with gentle, pleasing words: the entire universe is pervaded by his radiance, O unconquerable one.
+- 5.10.10 (sim 0.863) — self-resonance: The gods, with Indra at their head, seek refuge and say the whole universe is pervaded by Vṛtra, destroyer of Asuras.
+- 5.50.46 (sim 0.857) — cross-echo: A cross-echo says Vāsudeva is the supreme refuge (saṃśrayaḥ) of the Pāṇḍavas as Vāsava is of the gods, and relying on him they arrayed against Duryodhana.
+- 5.13.10 (sim 0.851) — cross-echo: A cross-echo says the gods, masters of speech, assembled before mighty Viṣṇu and addressed him in deep anxiety.
+- 5.69.3 (sim 0.849) — cross-echo: A cross-echo says all beings abide in him (vasanāt), the radiant indweller (vasutvāt) and source of gods (devayonitaḥ), and know him as Vāsudeva.
+- 5.71.11 (sim 0.847) — cross-echo: A cross-echo says that just as he protects the Vṛṣṇis in calamity, so the Pāṇḍavas are protected by him and delivered from great peril.
+- 5.10.21 (sim 0.840) — forward: After the block, Śalya's narration says that by slaying mighty Vṛtra with the thunderbolt, Śakra will attain happiness and the eternal worlds.
+- 5.10.7 (sim 0.830) — self-resonance: In Śalya's narration Vṛtra, tormented by terror, addresses Viṣṇu as Lord of the gods, recalling that of old Viṣṇu traversed the three worlds in three strides.
 
 ### Pipeline Note
 

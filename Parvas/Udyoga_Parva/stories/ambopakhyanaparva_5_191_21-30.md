@@ -141,7 +141,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 191 vv.21–30; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.191.21 (sim 0.868) — self-resonance: Sthūṇa's mansion stands plastered with lime-stucco and fine clay (sudhāmṛttikalepanam), rich with fragrant uśīra-root smoke (lājollāpikadhūmāḍhyam) and ringed by lofty ramparts and gateways.
+- 5.191.27 (sim 0.861) — self-resonance: Śikhaṇḍinī tells the Yakṣa her father is in dire peril and will soon be destroyed, for the lord of Daśārṇa, burning with rage, is about to march against him.
+- 5.192.38 (sim 0.847) — forward: Later at Sthūṇa's splendidly adorned mansion a voice demands why that dull-witted fellow does not come forth to attend upon him—the demon's abode revisited.
+- 5.191.23 (sim 0.844) — self-resonance: Moved with gentleness (mārdavasaṃyutaḥ), Yakṣa Sthūṇa manifests himself to her, asks the purpose of her undertaking and promises to accomplish it without delay.
+- 5.191.22 (sim 0.835) — self-resonance: Entering that abode, Śikhaṇḍinī, daughter of Drupada, fasting for many days (anaśnānā bahutitham), wastes away her body.
+- 5.192.40 (sim 0.833) — forward: Later the Yakṣas explain that to Drupada was born a daughter Śikhaṇḍinī, and Sthūṇa bestowed his male sign (puruṣalakṣaṇam) upon her.
+- 5.191.20 (sim 0.832) — lead-in: The forest was guarded by the opulent, mighty Yakṣa Sthūṇākarṇa (sthūṇākarṇena pālitam), and out of dread of him people shunned it—making her entry a desperate refuge.
+- 5.192.50 (sim 0.829) — payoff: Later the Yakṣas decree that when Śikhaṇḍin is slain, the high-minded Sthūṇa shall regain his own form—completing the bargain struck here.
 
 ### Pipeline Note
 

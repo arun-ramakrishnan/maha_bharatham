@@ -238,7 +238,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 29 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.23.20 (sim 0.873) — cross-echo: A cross-echo asks whether all the Kurus, beholding marauding bands (dasyusaṅghān), remember the Pārthas who led them in battles.
+- 5.185.11 (sim 0.866) — cross-echo: A cross-echo declares warfare the dharma of Kṣatriyas, while Vedic study, austerity and vows are the supreme wealth of Brāhmaṇas.
+- 5.29.32 (sim 0.860) — self-resonance: A verse says Dhṛtarāṣṭra and his sons seized without cause the lawful inheritance of the Pāṇḍavas, and the Kurus following them pay no heed to ancestral dharma.
+- 5.29.24 (sim 0.855) — self-resonance: A verse says a Kṣatriya studies the Veda, sacrifices and gives wealth but never begs, neither officiating nor teaching—the ancient Kṣatriya dharma.
+- 5.29.35 (sim 0.855) — self-resonance: A verse says fighting for one's rightful stake is praiseworthy even unto death, and paternal inheritance is better than another's kingdom; it proclaims the ancient laws amid kings.
+- 5.29.36 (sim 0.853) — self-resonance: A verse says deluded kings, fallen into Death's jaws through arrogance, were gathered by Dhṛtarāṣṭra's son, a wicked deed committed in assembly.
+- 5.29.25 (sim 0.852) — self-resonance: A verse says a Rājanya's dharma is protecting subjects, giving gifts, sacrificing, studying the Veda, taking wives and dwelling as a householder who performs merit.
+- 5.29.21 (sim 0.851) — self-resonance: A verse asks whether peace alone, war, or abstention from war is the king's dharma, and says it will reply according to what has been heard.
 
 ### Pipeline Note
 

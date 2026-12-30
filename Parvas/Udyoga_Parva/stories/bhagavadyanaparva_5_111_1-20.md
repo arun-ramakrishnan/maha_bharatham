@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 111 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.111.1 (sim 0.884) — self-resonance: Suparṇa explains the northern quarter is called Uttarā because one is carried safely across, uttāryate, all sin there and attains the supreme good.
+- 5.111.11 (sim 0.868) — self-resonance: Kubera, giver of wealth, was consecrated to lordship upon Mount Kailāsa, where lie the Caitraratha grove and the hermitage of the Vaikhānasa sages.
+- 5.111.27 (sim 0.850) — payoff: The quarter is famed as Uttarā, preeminent in all righteous deeds, sarvakarmasu cottarā, closing Suparṇa's detailed proclamation of the four quarters.
+- 5.111.3 (sim 0.849) — self-resonance: In this foremost northern quarter dwells no one ungentle, asaumyaḥ, no one of unsubdued mind, avidheyātmā, and no unrighteous person.
+- 5.111.2 (sim 0.846) — self-resonance: The path to the supreme northern repository of gold, uttarasya hiraṇyasya parivāpasya, is declared to lie midway between the western and eastern quarters.
+- 5.111.25 (sim 0.844) — payoff: The great sage chose as his boon that this wealth bear his name, whence it is called Jaimūta wealth, watched daily by the guardians of the quarters.
+- 5.111.13 (sim 0.843) — self-resonance: Here stands the verdant tract lofty as a banner-shaft and grow the celestial Santānaka trees, for the ever-self-controlled Siddhas who wander at will.
+- 5.109.1 (sim 0.838) — cross-echo: The southern quarter's etymology mirrors this northern one: given by Vivasvat as dakṣiṇā to his preceptor according to Vedic ordinance, establishing that direction's sacred name.
 
 ### Pipeline Note
 

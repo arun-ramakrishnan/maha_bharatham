@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 86 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.86.6 (sim 0.889) — self-resonance: Dhṛtarāṣṭra vows to give Kṛṣṇa sixteen golden chariots (rathān raukmān), each yoked with four choicest Bāhlīka-born steeds of uniform colour and finely proportioned limbs.
+- 5.86.16 (sim 0.851) — self-resonance: Dhṛtarāṣṭra decrees that whatever fair maidens of the city go forth to behold Janārdana shall go unveiled (anāvṛtāḥ).
+- 5.86.11 (sim 0.847) — self-resonance: Dhṛtarāṣṭra describes a spotless, resplendent jewel (sutejā vimalo maṇiḥ) shining both by day and by night, which he shall give Keśava, for he indeed deserves it.
+- 5.86.12 (sim 0.846) — self-resonance: Dhṛtarāṣṭra adds a carriage yoked with she-mules (yānam aśvatarīyuktam) that covers fourteen yojanas in a single day.
+- 5.86.1 (sim 0.839) — self-resonance: Dhṛtarāṣṭra tells Kṣattṛ (Vidura) that Janārdana has arrived from Upaplavya, is halting at Vṛkasthala, and will enter the city tomorrow morning.
+- 5.86.2 (sim 0.837) — self-resonance: Dhṛtarāṣṭra describes Janārdana as lord of the Āhukas, foremost of all the Sātvatas, high-souled, of immense prowess, and endowed with great spiritual fortitude (mahāsattvaḥ).
+- 5.131.37 (sim 0.855) — cross-echo: Earlier Dāruka had appeared before Kṛṣṇa with his resplendent white chariot, vast, trimmed with lattices of tiny bells (kiṅkiṇīkinā), inlaid with golden filigree and thundering like a rain-cloud.
+- 5.82.14 (sim 0.845) — cross-echo: Earlier, discerning Kṛṣṇa's will, his attendants had hastened forth (prasasruḥ) to yoke the chariot of the wielder of discus and mace—the same retinue now ordered to prepare his welcome.
 
 ### Pipeline Note
 

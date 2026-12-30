@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 94 vv.41–60; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.94.46 (sim 0.874) — self-resonance: His progress is a procession: in front of Vāsudeva walked both Karṇa and Duryodhana, while the Vṛṣṇis and Kṛtavarmā followed close behind Kṛṣṇa.
+- 5.89.17 (sim 0.868) — cross-echo: At Vidura's house Kṛṣṇa had already shown the same ceremonial tact: observing the proper order of righteous etiquette, dharmānupūrvīm, Madhusūdana greeted the assembled kings according to seniority, yathāvayaḥ.
+- 5.94.61 (sim 0.857) — forward: Immediately after, not far from Kṛṣṇa, Karṇa and Duryodhana—proud and unforgiving, amarṣaṇau—sit down together upon a single seat, ekāsane, a portent of their united front.
+- 5.94.42 (sim 0.841) — self-resonance: Hearing the thunderous rumble of his chariot—like the roar of a raincloud, parjanyaninadopamam—the monarchs thrill with delight as Kṛṣṇa draws near.
+- 5.94.41 (sim 0.839) — self-resonance: Before he is seen, the whole assembly of kings of immeasurable splendor quivers with joy, samprākampata harṣeṇa, eagerly awaiting Kṛṣṇa's arrival.
+- 5.94.48 (sim 0.831) — self-resonance: As Dāśārha draws near, that widely famed sovereign whose eyes are wisdom, prajñācakṣuḥ, stands up together with Droṇa and Bhīṣma—the blind king rising to honor him.
+- 5.94.47 (sim 0.828) — self-resonance: Placing Dhṛtarāṣṭra at their head, Bhīṣma, Droṇa, and all the rest rise from their seats, āsanebhyo'calan sarve, to pay homage to Janārdana.
+- 5.94.45 (sim 0.826) — self-resonance: Holding Vidura and Sātyaki by the hand, pāṇau gṛhītvā, the widely famed Lord eclipses all the Kurus with his radiance, as the sun eclipses the stars, jyotīṃṣy ādityavat.
 
 ### Pipeline Note
 

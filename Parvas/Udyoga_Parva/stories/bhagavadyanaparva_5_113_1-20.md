@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 113 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.113.1 (sim 0.882) — self-resonance: Alighting on the summit of Mount Ṛṣabha, the Brāhmaṇa Gālava and the great bird behold the Brāhmaṇa woman Śāṇḍilī, endowed with austere power (taponvitām).
+- 5.113.16 (sim 0.848) — self-resonance: Śāṇḍilī teaches that righteous conduct (ācāraḥ) brings forth dharma as its fruit, brings forth wealth, and through it one attains splendor (śriyam).
+- 5.113.5 (sim 0.837) — self-resonance: Garuḍa sets his mind on carrying away the radiant ascetic when suddenly he beholds himself stripped of all his feathers (bhraṣṭatanūjāṅgam)—desire instantly punished.
+- 5.113.13 (sim 0.835) — self-resonance: Pleased with him, Śāṇḍilī addresses bird and Brāhmaṇa: ‘Have no fear! You are Suparṇa (“Fair-Winged”)—cast aside your alarm!’
+- 5.114.1 (sim 0.835) — forward: Afterward Suparṇa addresses the dejected Gālava, explaining that he was created in the earth by Fire (vahninā) and purified by Wind (vāyunā).
+- 5.113.6 (sim 0.829) — self-resonance: The bird becomes like a bare lump of flesh (māṃsapiṇḍopamaḥ), left only beak and feet, and Gālava grows dismayed (vimanāḥ) and questions him.
+- 5.112.4 (sim 0.815) — lead-in: In the previous block Garuḍa told Gālava ‘Mount upon me!’ and the sage mounted his back, leading directly to this landing on Mount Ṛṣabha.
+- 5.113.9 (sim 0.813) — self-resonance: Suparṇa admits to the Brāhmaṇa that he pondered carrying the perfected lady away to the realm where Prajāpati dwells—confessing the intent behind his punishment.
 
 ### Pipeline Note
 

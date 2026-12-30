@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 57 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.57.26 (sim 0.862) — self-resonance: Dhṛtarāṣṭra says all his foolish sons, those wicked gamblers (durdyūtadevinaḥ), are already as good as dead since their vanguard battle is with mighty Bhīma.
+- 5.57.36 (sim 0.853) — self-resonance: Duryodhana protests that both sides are of the same lineage (ekajātīyau) and walk the same earth; why then does Dhṛtarāṣṭra assign victory solely to the Pāṇḍavas?
+- 5.57.31 (sim 0.850) — self-resonance: Dhṛtarāṣṭra's list names Nakula and Sahadeva, Dhṛṣṭadyumna son of Pṛṣata, Sātyaki, Drupada, and Dhṛṣṭaketu with his younger brother.
+- 5.57.22 (sim 0.834) — self-resonance: Mādrī's son Sahadeva, that hero who makes foes wail in battle (saṅkrandano yudhi), claims as his share Śakuni, Dhṛtarāṣṭra's brother-in-law.
+- 5.57.57 (sim 0.830) — self-resonance: After Yudhiṣṭhira spoke, Dhṛṣṭadyumna addressed Sañjaya with words utterly devoid of fear (gatasādhvasam), speaking for all the peoples and warriors of Duryodhana's side.
+- 5.57.21 (sim 0.828) — self-resonance: Cekitāna desires a chariot-duel (dvairathe) with Somadatta, while Yuyudhāna longs to do battle with Kṛtavarman of the Bhojas.
+- 5.79.13 (sim 0.859) — cross-echo: Elsewhere the opposing lineup sets Sātyaki against great prowess, with Virāṭa and his sons, Drupada with counsellors and Dhṛṣṭadyumna.
+- 5.171.8 (sim 0.853) — cross-echo: In the later battle roll-call, Dhṛṣṭaketu son of Śiśupāla and king of the Cedis, kinsman of the Pāṇḍavas, is declared a great archer and mahāratha.
 
 ### Pipeline Note
 

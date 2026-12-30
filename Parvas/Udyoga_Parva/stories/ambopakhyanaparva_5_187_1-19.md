@@ -217,7 +217,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 187 vv.1–19; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.187.11 (sim 0.888) — self-resonance: Ambā prays to the Bull-bannered Lord that his promise prove true: meeting Bhīṣma, son of Śāntanu, in battle, she may slay him.
+- 5.187.2 (sim 0.876) — self-resonance: Before the venerable ascetics Ambā declares she has been cast aside by Bhīṣma and stripped of the dharma of a wife, bhraṃśitā patidharmataḥ.
+- 5.187.3 (sim 0.865) — self-resonance: Her consecration, dīkṣā, is for Bhīṣma's slaughter, not heavenly worlds; only after slaying him shall she attain peace, śāntim.
+- 5.187.1 (sim 0.861) — self-resonance: Seeing her firmly resolved upon austerity, the ascetics seek to turn her back and ask what her purpose is.
+- 5.187.16 (sim 0.845) — self-resonance: Having spoken, the Great God — matted-haired and bearing the bull on his banner, kapardī vṛṣabhadhvajaḥ — vanishes on the spot before the watching Brahmins.
+- 5.187.6 (sim 0.835) — self-resonance: Utterly disgusted with womanhood, strībhāve parinirviṇṇā, and firmly resolved on manhood, puṃstvārthe kṛtaniścayā, Ambā vows to requite Bhīṣma and will not be dissuaded.
+- 5.187.10 (sim 0.833) — self-resonance: She tells the Lord of Umā that her female nature makes her heart gentle and unsuited to warfare, yet the defeat of Bhīṣma has been promised by him.
+- 5.187.13 (sim 0.824) — self-resonance: Śiva's boon foretells that she shall slay Bhīṣma in battle, attain manhood, puruṣatvaṃ, and remember all this even in another body.
 
 ### Pipeline Note
 

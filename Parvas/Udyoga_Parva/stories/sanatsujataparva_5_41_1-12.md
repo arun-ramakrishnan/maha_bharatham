@@ -168,7 +168,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 41 vv.1–12. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.41.6 (sim 0.878) — self-resonance: A verse says one born in a Brāhmaṇa womb may utter the deepest mystery without incurring the censure of the gods, and therefore it is told.
+- 5.94.2 (sim 0.872) — cross-echo: Earlier the narration says the night glided by as Kṛṣṇa listened to Vidura's varied speeches, imbued with dharma, artha and kāma and rich in wondrous meanings and syllables.
+- 5.129.1 (sim 0.872) — cross-echo: A cross-echo says Dhṛtarāṣṭra hastily addresses Vidura, knower of every duty (sarvadharmajñam).
+- 5.93.21 (sim 0.859) — cross-echo: Vidura wishes the sons of Dhṛtarāṣṭra might heed his eloquent words (vācaṃ kāvyām)—delighting in dharma, fraught with meaning, free from violence (ahiṃsrām)—for the sake of peace.
+- 5.41.10 (sim 0.853) — self-resonance: A verse says a certain doubt in Dhṛtarāṣṭra's mind cannot be answered by Vidura, so it befits the sage Sanatsujāta to expound it to him.
+- 5.41.4 (sim 0.849) — self-resonance: Dhṛtarāṣṭra asks Vidura whether he does not know what the eternal Sanatsujāta would say to him, and urges him to speak if any store of wisdom (prajñāśeṣa) remains.
+- 5.41.5 (sim 0.835) — self-resonance: Vidura says that though born of a Śūdra womb he dare not speak beyond this, yet he knows the eternal wisdom belonging to that youth.
+- 5.41.2 (sim 0.834) — self-resonance: Vidura tells Dhṛtarāṣṭra that the ancient eternal youth (kumāra) Sanatsujāta declared that death does not exist.
 
 ### Pipeline Note
 

@@ -232,7 +232,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 130 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.130.31 (sim 0.900) — self-resonance: Vidura recalls Kṛṣṇa's might: reaching the gate of Saubha and shattering a mountain with his mace, vidhūya gadayā girim, he struck down Dyumatsena with his counsellors.
+- 5.93.5 (sim 0.859) — cross-echo: Kṛṣṇa had earlier told Vidura he came knowing full well Duryodhana's wickedness, daurātmyaṃ dhārtarāṣṭrasya, and the Kṣatriya kings' hostility.
+- 5.129.16 (sim 0.854) — lead-in: At Dhṛtarāṣṭra's command and his mother's word, the steward Vidura had brought the intolerant Duryodhana back into the assembly hall.
+- 5.130.21 (sim 0.848) — self-resonance: Hearing Sātyaki's words, the farsighted Vidura, dīrghadarśivān, speaks to mighty-armed Dhṛtarāṣṭra in the midst of the Kuru assembly.
+- 5.130.34 (sim 0.840) — self-resonance: Vidura warns that just as blades of grass, tṛṇāgrāṇi, are swept helplessly under a mighty gale, all the Kauravas shall fall under the Discus-Bearer's power.
+- 5.130.25 (sim 0.838) — self-resonance: If Janārdana merely wished it, he could dispatch every one of them fighting straight to Yama's abode, as an enraged lion dispatches elephants, siṃho nāgān iva kruddhaḥ.
+- 5.130.11 (sim 0.837) — lead-in: Just before, Sātyaki had warned that Kṛṣṇa is the refuge and armor, śarma varma, of all: once the Sātvata bull is seized, the Pāṇḍavas lose all will.
+- 5.130.44 (sim 0.836) — payoff: Hearing Vidura's words, Dhṛtarāṣṭra orders him to bring at once that wicked Suyodhana, greedy for the kingdom, rājyalubdham.
 
 ### Pipeline Note
 

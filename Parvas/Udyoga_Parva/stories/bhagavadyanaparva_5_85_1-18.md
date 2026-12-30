@@ -215,7 +215,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 85 vv.1–18; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.149.1 (sim 0.864) — cross-echo: Later Vāsudeva narrates how Gāndhārī spoke and Dhṛtarāṣṭra addressed Duryodhana amidst kings.
+- 5.89.16 (sim 0.856) — cross-echo: When Kṛṣṇa approaches Dhṛtarāṣṭra with Bhīṣma, Vārṣṇeya is greeted with fitting homage.
+- 5.85.16 (sim 0.849) — self-resonance: The Kuru king has a charming, jewel-rich pavilion built at the village Vṛkasthala for Kṛṣṇa's lodging.
+- 5.68.1 (sim 0.845) — cross-echo: Earlier Dhṛtarāṣṭra asks how Mādhava is known as sarvalokamaheśvaram, lord of all worlds, while Dhṛtarāṣṭra himself does not know him.
+- 5.82.5 (sim 0.843) — lead-in: In the previous block Kṛṣṇa, yearning to secure what is righteous and beneficial for the Kurus, goes to Dhṛtarāṣṭra.
+- 5.85.1 (sim 0.830) — self-resonance: Learning from messengers that Madhusūdana is approaching, Dhṛtarāṣṭra honors Bhīṣma and addresses him.
+- 5.85.5 (sim 0.830) — self-resonance: Dhṛtarāṣṭra tells Bhīṣma the valiant Dāśārha is coming on the Pāṇḍavas' behalf and is worthy of honor and worship.
+- 5.85.6 (sim 0.815) — self-resonance: He declares that on Mādhava rests the journey of the world (yātrā lokasya); he is lord of beings (bhūtānām īśvaraḥ), and in him abide resolve and valor.
 
 ### Pipeline Note
 

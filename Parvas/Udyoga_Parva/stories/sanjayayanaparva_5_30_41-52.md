@@ -179,7 +179,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 30 vv.41–52. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.30.51 (sim 0.914) — self-resonance: Dhṛtarāṣṭra's son is told: the craving 'May I rule the Kurus without a rival' shall not be fulfilled—contemplate dharma; the Pāṇḍavas are equal sharers, so give them half and you will be a sage.
+- 5.30.41 (sim 0.859) — self-resonance: Maidservants and menservants, hunchbacks and the lame, are to be asked after their health with the greeting that all is well.
+- 5.30.43 (sim 0.853) — self-resonance: The blind, the deaf and those living by their hands are likewise to be asked after their welfare.
+- 5.30.42 (sim 0.846) — self-resonance: Dhṛtarāṣṭra's son is to be asked whether the old allowance continues and whether the maimed, destitute and dwarfs are still supported out of compassion.
+- 5.30.46 (sim 0.827) — self-resonance: Endowments established by Dhṛtarāṣṭra for present and future brāhmaṇas are to be confirmed and maintained with the same fulfillment.
+- 5.30.47 (sim 0.815) — self-resonance: Orphaned, weak and bewildered creatures struggling in the realm are to be asked after their welfare in Dhṛtarāṣṭra's name.
+- 5.47.18 (sim 0.864) — cross-echo: Elsewhere Dhṛtarāṣṭra asks Sañjaya before the kings what words the undaunted Janārdana spoke—the same message now carried through Sañjaya.
+- 5.32.9 (sim 0.860) — cross-echo: Later Dhṛtarāṣṭra greets Sañjaya and asks whether the Kaurava king is well together with sons, counsellors and younger brothers.
 
 ### Pipeline Note
 

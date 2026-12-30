@@ -104,7 +104,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 17 vv.21–25. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.112.3 (sim 0.866) — cross-echo: A cross-echo has the speaker invoke truth and righteousness, saying that through them he desires union (samāgantum) with the celestials and to behold the gods.
+- 5.100.17 (sim 0.861) — cross-echo: Kaṇva says Mātali should never do anything displeasing to the heaven-dwellers (tridivaukasām).
+- 5.35.63 (sim 0.860) — cross-echo: A cross-echo says a Kṣatriya who honors the twice-born, gives generously, acts straightforwardly and cherishes kinsmen wins heaven and protects the earth.
+- 5.17.21 (sim 0.854) — self-resonance: Śalya tells Śacī to re-enter heaven (triviṣṭapam), protect the worlds as consort of the master of the senses (jitendriyaḥ), and be extolled by great seers.
+- 5.18.19 (sim 0.853) — cross-echo: A cross-echo says whoever self-controlled recites the narrative of Indra's Victory (indravijaya) is cleansed of sin, wins heaven and rejoices in both worlds.
+- 5.17.24 (sim 0.850) — self-resonance: Śalya says all exclaimed 'By good fortune, prosper, O slayer of foes! By good fortune, the sinful Nahuṣa was struck down by the wise Agastya!'
+- 5.17.23 (sim 0.834) — self-resonance: The narration lists Gandharvas and their daughters, troops of gods, Apsarases, lakes, rivers, mountains and oceans arriving in joy.
+- 5.17.22 (sim 0.823) — self-resonance: Śalya says the gods were exceedingly pleased, surrounded by great seers, ancestors, Yakṣas, serpents and Rākṣasas.
 
 ### Pipeline Note
 

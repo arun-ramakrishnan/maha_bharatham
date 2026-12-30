@@ -121,7 +121,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 4 vv.21–26; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.4.24 (sim 0.906) — self-resonance: The list closes with Kumāra, the battle-maddened lord of the Kaliṅgas, and ends: 'Let messengers be sent to all of these with speed—this is what commends itself.'
+- 5.4.26 (sim 0.851) — self-resonance: The priest is instructed how to address Duryodhana, Bhīṣma, King Dhṛtarāṣṭra and Droṇa, foremost of chariot-warriors.
+- 5.4.21 (sim 0.835) — self-resonance: Drupada's roll-call includes Tuṇḍa, Daṇḍadhāra, the valiant Bṛhatsena, Aparājita, the Niṣāda king, Śreṇimān and Vasumān.
+- 5.2.5 (sim 0.873) — cross-echo: The earlier instructions for the envoy were to greet Bhīṣma, Dhṛtarāṣṭra, Droṇa together with Aśvatthāman, Vidura, Kṛpa and Śakuni.
+- 5.4.8 (sim 0.856) — self-resonance: Swift messengers are to depart immediately for Śalya, Dhṛṣṭaketu, Jayatsena and all the Kekaya kings.
+- 5.4.9 (sim 0.851) — self-resonance: Duryodhana too will send envoys in every direction, and noble kings once approached first honor the first summons (pūrvacodanam).
+- 5.1.25 (sim 0.864) — lead-in: The embassy chapter opened by recommending a righteous, pure, high-born and vigilant man (apramattaḥ) go as a capable envoy.
+- 5.153.6 (sim 0.861) — cross-echo: Elsewhere Dhṛṣṭadyumna of Pañcāla, Śikhaṇḍin and the valiant Yudhāmanyu are declared irresistible even to the gods—one of the allies summoned here.
 
 ### Pipeline Note
 

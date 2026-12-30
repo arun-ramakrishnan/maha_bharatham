@@ -83,7 +83,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 7 vv.41–42; the extract records BORI 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.7.41 (sim 0.954) — self-resonance: Kṛṣṇa tells Arjuna that it is most fitting he should rival Kṛṣṇa thus (yat spardhasi mayā saha), and agrees to act as his charioteer, fulfilling his heart's desire.
+- 5.7.42 (sim 0.872) — self-resonance: Vaiśampāyana says the overjoyed Pārtha, accompanied by Kṛṣṇa and escorted by foremost Dāśārhas, returned once more to Yudhiṣṭhira.
+- 5.7.40 (sim 0.872) — lead-in: Arjuna tells Kṛṣṇa that having him as charioteer (sārathyaṃ tvayā kāryam) has ever been his heart's wish, now a long-cherished desire (cirarātrepsitaṃ kāmam).
+- 5.29.1 (sim 0.872) — cross-echo: Vāsudeva tells Sañjaya he desires the safety, prosperity and welfare of the Pāṇḍavas, and likewise prays for the flourishing of King Dhṛtarāṣṭra with his many sons.
+- 5.68.5 (sim 0.868) — cross-echo: Sañjaya tells Dhṛtarāṣṭra he does not traffic in deceit or illusion (māyāṃ na seve) nor hollow religion (vṛthādharmam), but speaks with purity of heart (śuddhabhāva).
+- 5.78.1 (sim 0.867) — cross-echo: Kṛṣṇa tells Arjuna he will strive to secure freedom from harm (nirāmayam) for both the Pāṇḍavas and the Kurus, since all rests on him.
+- 5.169.19 (sim 0.864) — cross-echo: A cross-echo says Pārtha's chariot is so completely equipped (samāyuktaḥ) because Vāsudeva himself is its charioteer (saṃyantā) and Dhanañjaya the fighter.
+- 5.68.11 (sim 0.863) — cross-echo: Vyāsa tells Dhṛtarāṣṭra that he is dear to Kṛṣṇa because he has Sañjaya as envoy, who will unite him with the highest good (śreyasi yokṣyate).
 
 ### Pipeline Note
 

@@ -123,7 +123,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 106 vv.21–27; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.106.21 (sim 0.885) — self-resonance: Gālava addresses Viśvāmitra with sweet, affectionate words, asking what preceptor's fee, dakṣiṇāḥ, he should present upon completing his gurukarma.
+- 5.114.15 (sim 0.873) — payoff: Gālava later declares the preceptor's fee is ready to be given: 'Let this dakṣiṇā be given, O Gālava, if fit' — the angry ascetic's demand being met.
+- 5.106.19 (sim 0.858) — lead-in: Viśvāmitra, pleased with Gālava's service and devotion, śuśrūṣayā bhaktyā, had spoken to him with favor before this exchange.
+- 5.114.12 (sim 0.849) — forward: Granted leave, the Brāhmaṇa desirous of benefit asks Viśvāmitra what gurudakṣiṇā he may offer — the request that launches Gālava's quest.
+- 5.112.4 (sim 0.849) — cross-echo: Suparṇa tells Gālava 'Mount upon me!' and the sage mounts Garuḍa's back — the journey undertaken to procure this very fee.
+- 5.106.23 (sim 0.846) — self-resonance: Gālava reflects that the fruit of sacrifice is in heaven, that dakṣiṇā is called peace, śāntiḥ, and asks what he shall fetch.
+- 5.106.24 (sim 0.845) — self-resonance: Viśvāmitra, knowing Gālava was exhausted, urged him repeatedly, 'Go, go!' yet the sage kept insisting on rendering the fee.
+- 5.106.27 (sim 0.844) — self-resonance: The angered Viśvāmitra demands eight hundred moon-radiant steeds with dark ears on one side, ekataḥ śyāmakarṇānām, telling Gālava to go without delay.
 
 ### Pipeline Note
 

@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 176 vv.41–59; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.176.46 (sim 0.889) — self-resonance: Hotravāhana recounts that all the earth's Kṣatriya lords assembled in Kāśī, where a great festival took place on account of those maidens.
+- 5.176.41 (sim 0.867) — self-resonance: Akṛtavraṇa reports that Rāma continually calls the Sṛñjaya royal sage his dear friend, setting up Rāma's expected dawn arrival.
+- 5.178.2 (sim 0.856) — forward: Rāma later assures the Kāśī princess that he does not take up arms at will, save for the cause of the knowers of Brahman.
+- 5.176.51 (sim 0.847) — self-resonance: Ambā declares she has already chosen the heroic Lord of Śālva in her heart, so Bhīṣma ought not bestow her upon his brother.
+- 5.176.56 (sim 0.844) — self-resonance: Hotravāhana says he recognized her when her lineage was told, and that she considers Bhīṣma alone the root cause, utpatti, of her sorrow.
+- 5.174.6 (sim 0.839) — cross-echo: The original plea is recalled here in Hotravāhana's retelling: Ambā had chosen Śālva in her heart, and he had chosen her in secret.
+- 5.177.1 (sim 0.837) — forward: Akṛtavraṇa next asks Ambā which of the two men — Bhīṣma or Śālva — she desires retaliation against, sharpening the retold grievance into a demand.
+- 5.176.47 (sim 0.806) — self-resonance: As retold, Bhīṣma of mighty prowess overrode all those assembled kings and carried off the three maidens — the abduction at the festival's heart.
 
 ### Pipeline Note
 

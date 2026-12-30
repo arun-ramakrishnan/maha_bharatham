@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 124 vv.41–60; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.124.50 (sim 0.878) — self-resonance: The counselor declares all Kaurava warriors together incapable of fighting Dhanañjaya, since Arjuna is invincible to gods, Asuras, humans and Gandharvas—do not set your heart on war.
+- 5.26.3 (sim 0.872) — cross-echo: Vidura had asked why any man would resort to war or what fate-cursed creature would choose it, since the Pārthas seek happiness only through action unsevered from dharma.
+- 5.124.33 (sim 0.862) — lead-in: Just before this section the counselor urges Duryodhana to treat his foremost kinsmen likewise and not fall under the sway of wrath (mā manyuvaśam anvagāḥ).
+- 5.48.108 (sim 0.861) — cross-echo: Sañjaya earlier marveled that Dhārtarāṣṭra insists on war against men destined for victory even against all the gods led by Indra—‘Behold his delusion!’
+- 5.124.51 (sim 0.860) — self-resonance: The counselor challenges Duryodhana to point out a single man in the entire royal army who could encounter Arjuna in battle and return safely home.
+- 5.20.20 (sim 0.860) — cross-echo: Vidura had asked what mortal, knowing the vastness of the armies, Arjuna's prowess and Kṛṣṇa's supreme wisdom, would dare to fight.
+- 5.124.57 (sim 0.860) — self-resonance: Conquering Arjuna would require lifting the earth with two arms, burning creatures in wrath and hurling the gods down from heaven (pātayet tridivād devān).
+- 5.124.43 (sim 0.859) — self-resonance: When rage grips a man, every far-reaching standard of truth (ātataṃ sarvaṃ pramāṇam) is severed; better is fellowship with the Pāṇḍavas than with wicked companions (durjanāt).
 
 ### Pipeline Note
 

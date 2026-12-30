@@ -130,7 +130,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 174 vv.1–10; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.174.1 (sim 0.874) — self-resonance: Bhīṣma approaches his mother, the fisherman's daughter dāśeyī, clasps her feet in reverence, and reports carrying off the Kāśī daughters for Vicitravīrya.
+- 5.174.6 (sim 0.865) — self-resonance: Ambā declares she had already chosen the Lord of Śālva in her heart, and that he had secretly chosen her unknown to her father.
+- 5.173.14 (sim 0.855) — lead-in: Earlier Bhīṣma recognized the maidens as valor-prized vīryaśulkāḥ, lifted them onto his chariot, and cried out his name to the assembled kings.
+- 5.175.1 (sim 0.849) — payoff: Having taken counsel with Satyavatī, the ministers, sacrificial priests and royal chaplains, Bhīṣma grants leave — the release following Ambā's plea.
+- 5.177.5 (sim 0.848) — consequence: Ambā later tells Rāma that Bhīṣma carried her off unaware her heart was already set on Śālva — the plea here becomes her indictment.
+- 5.175.6 (sim 0.847) — consequence: Śālva answers Ambā's plea with rejection, saying he has no desire for her since she has belonged to another before, anyapūrvayā.
+- 5.174.2 (sim 0.838) — self-resonance: Bhīṣma reports vanquishing the earth's monarchs and carrying off the Kāśī king's daughters, whose bride-price was valor, for Vicitravīrya.
+- 5.174.7 (sim 0.827) — self-resonance: Ambā asks how Bhīṣma, transgressing royal dharma and being a Kuru, could keep a maiden in his house whose heart is given to another.
 
 ### Pipeline Note
 

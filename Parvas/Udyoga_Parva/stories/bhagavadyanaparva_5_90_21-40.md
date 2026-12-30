@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 90 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.90.21 (sim 0.928) — self-resonance: Kuntī asks first after Ajātaśatru: righteous-souled, gleaming like pure river-gold (śuddhajāmbūnadaprabhaḥ), foremost among the Kurus in dharma, sacred learning and conduct, gracious to behold and long-armed.
+- 5.90.31 (sim 0.850) — self-resonance: Kuntī's catalogue of Arjuna recalls that by his valor the resplendent, far-famed imperial sovereignty (ādhirājyam) of the Kurus over all earthly kings was won.
+- 5.90.38 (sim 0.834) — self-resonance: She asks Vārṣṇeya to tell her of Mādrī's son Sahadeva, that hero who honors his elders (jyeṣṭhopacāyinam), lord of battles, ever eager to serve her.
+- 5.90.2 (sim 0.838) — lead-in: When she beheld Kṛṣṇa arriving, radiant as the clear sun (prasannādityavarcasam), Pṛthā clasped him around the neck and wept aloud, remembering her sons.
+- 5.23.4 (sim 0.860) — cross-echo: Earlier Dhṛtarāṣṭra's envoy had similarly asked after the well-being (anāmayam) of Bhīma, Dhanañjaya and the two sons of Mādrī, family inquiry framing the embassy both times.
+- 5.50.18 (sim 0.858) — cross-echo: The Pāṇḍava muster had likewise praised Ajātaśatru as the very standard of righteousness (dharme) and foremost upholder of dharma, relying on whom they arrayed themselves.
+- 5.22.39 (sim 0.871) — cross-echo: Dhṛtarāṣṭra's earlier message described Kṛṣṇa as dear to the Pāṇḍavas and equal to their own selves, wise and ever devoted to their affairs—the intimacy through which Kuntī now asks news of each son.
+- 5.57.30 (sim 0.858) — cross-echo: At Upaplavya the Pāṇḍava host was defined as led by Yudhiṣṭhira, protected by Madhusūdana, and championed by Savyasācin and Vṛkodara—the same hierarchy Kuntī's questioning follows.
 
 ### Pipeline Note
 

@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 161 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.6 (sim 0.884) — lead-in: Duryodhana dispatches Ulūka Kaitavya to the Pāṇḍavas with the Somakas, telling him to speak his words in Vāsudeva's hearing.
+- 5.57.43 (sim 0.868) — cross-echo: Dhṛtarāṣṭra says his son, like a madman (unmatta), merely raves and has never been capable of conquering Yudhiṣṭhira.
+- 5.25.1 (sim 0.862) — cross-echo: At an earlier envoy audience Yudhiṣṭhira tells Sañjaya that the Pāṇḍavas, Sṛñjayas, Janārdana, Yuyudhāna and Virāṭa are assembled to hear Dhṛtarāṣṭra's message.
+- 5.162.51 (sim 0.857) — forward: In Arjuna's coming reply he tells Ulūka to go tell Suyodhana that he is ungrateful, malicious, and a stain upon his lineage.
+- 5.23.2 (sim 0.856) — cross-echo: Earlier the charioteer's son Sañjaya reached Yudhiṣṭhira and paid him respectful salutation (abhivādya) before delivering his message.
+- 5.161.1 (sim 0.852) — self-resonance: Sañjaya says Ulūka Kaitavya reached the Pāṇḍava camp, met the sons of Pāṇḍu, and spoke to Yudhiṣṭhira.
+- 5.161.3 (sim 0.850) — self-resonance: Yudhiṣṭhira reassures Ulūka that he has nothing to fear and should speak free of anxiety (vigatajvaraḥ) whatever is in Dhṛtarāṣṭra's son's mind.
+- 5.161.5 (sim 0.840) — self-resonance: Before Drupada with his sons, Virāṭa, and all assembled lords of the earth, Ulūka delivers Duryodhana's speech.
 
 ### Pipeline Note
 

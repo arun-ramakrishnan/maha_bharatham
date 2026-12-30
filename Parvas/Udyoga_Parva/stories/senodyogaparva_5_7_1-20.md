@@ -220,7 +220,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 7 vv.1–20; OCR peculiarities preserve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.7.6 (sim 0.889) — self-resonance: On that very same day Kuntī's son Dhanañjaya, delight of Pāṇḍu, also arrived swiftly at the charming city of the Ānartas (Dvārakā).
+- 5.7.1 (sim 0.885) — self-resonance: Having dispatched the purohita to Hāstinapura, the Pāṇḍavas sent out messengers to kings in every direction.
+- 5.7.2 (sim 0.865) — self-resonance: Having sent envoys elsewhere, that bull among men, the Kuru prince Dhanañjaya, set out in person for Dvārakā.
+- 5.7.10 (sim 0.841) — self-resonance: Awakening, Vārṣṇeya first beheld Arjuna standing before him; only afterward, turning around, did he see Duryodhana seated upon the throne.
+- 5.7.4 (sim 0.841) — self-resonance: Dhṛtarāṣṭra's son learned of all the Pāṇḍavas' movements through secret, planted spies (gūḍhaiḥ praṇihitaiś caraiḥ).
+- 5.7.9 (sim 0.819) — self-resonance: Immediately after him entered the high-souled Arjuna, wearer of the diadem (kirīṭī), standing humbly bowed with joined palms at the foot of Kṛṣṇa's couch.
+- 5.7.8 (sim 0.817) — self-resonance: Duryodhana entered first to wait upon Vāsudeva and took his place on a splendid seat at the head of Kṛṣṇa's couch.
+- 5.7.7 (sim 0.795) — self-resonance: Having reached Dvārakā, those two tigers among men, scions of Kuru, found Kṛṣṇa asleep (suptam) and approached him as he lay resting.
 
 ### Pipeline Note
 

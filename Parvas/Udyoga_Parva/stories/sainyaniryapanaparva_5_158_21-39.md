@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 158 vv.21–39; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.158.26 (sim 0.880) — self-resonance: Arjuna retorts to Rukmin: when I battled the mighty Gandharvas during the cattle expedition, who was my comrade and ally then?
+- 5.158.24 (sim 0.864) — self-resonance: Rukmin boasts that slaying his enemies he will hand over the entire earth to Arjuna.
+- 5.158.22 (sim 0.848) — self-resonance: Rukmin claims no man on earth equals him in prowess and offers to annihilate whichever sector (bhāga) is assigned to him.
+- 5.158.21 (sim 0.841) — self-resonance: Rukmin offers himself as an ally to the Pāṇḍava, saying that if afraid, his assistance will prove unbearable to the enemies.
+- 5.48.47 (sim 0.871) — cross-echo: Earlier Sañjaya likened the long-armed hero steadying to fight to a lion at enemies reeling like cattle scenting a lion.
+- 5.22.10 (sim 0.865) — cross-echo: Earlier Duryodhana had asserted that Arjuna with his Gāṇḍīva alone could rout the earth, and Kṛṣṇa was victorious and unassailable.
+- 5.169.24 (sim 0.854) — cross-echo: In the later chariot tally it is said that only Drona (or Arjuna himself) could advance to meet Dhanañjaya—confirming Arjuna's self-assessment.
+- 5.47.40 (sim 0.857) — cross-echo: Earlier Sanjaya warns that with Arjuna bearing the Gāṇḍīva and Kṛṣṇa as companion, the hostility must reach its reckoning.
 
 ### Pipeline Note
 

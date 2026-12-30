@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 55 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.55.51 (sim 0.887) — self-resonance: The speaker says Droṇa, Kṛpī and Kṛpa were all born without a womb (ayonijāḥ), and that the hero Aśvatthāman stands on his side.
+- 5.55.56 (sim 0.870) — self-resonance: The speaker boasts that in exchange for an unfailing, exceedingly terrible dart (śakti), how could Dhanañjaya survive before Aśvatthāman guarded by it?
+- 5.22.33 (sim 0.861) — cross-echo: A cross-echo says Dhanañjaya equals Śakra and the Vṛṣṇi hero is eternal Viṣṇu, while Ajātaśatru delights in dharma and cherishes modesty (hrīniṣevaḥ).
+- 5.139.4 (sim 0.861) — cross-echo: Droṇa says his supreme esteem (bahumānaḥ) and deference (sannatiḥ) for ape-bannered Dhanañjaya exceed even his regard for his own son Aśvatthāman.
+- 5.129.37 (sim 0.860) — cross-echo: A cross-echo affirms as absolute truth Bhīṣma and Droṇa's declaration that Kṛṣṇa and the Pāṇḍavas are invincible (ajeyau kṛṣṇapāṇḍavau).
+- 5.55.63 (sim 0.857) — forward: In the following lines distinguished champions on their side are named: Bhīṣma, Droṇa, Kṛpa, Aśvatthāman, Karṇa son of Vikartana, Somadatta and Bāhlika.
+- 5.55.43 (sim 0.851) — self-resonance: The speaker lists Bhīṣma, Droṇa, Kṛpa, Aśvatthāman, Karṇa, Bhūriśravas, Bhagadatta, Śalya and Jayadratha among his side's champions.
+- 5.55.46 (sim 0.840) — self-resonance: The speaker declares that Pārtha, covered helplessly by hundreds of arrow-volleys from Bhīṣma, Droṇa, Aśvatthāman and Kṛpa, will surely go to Yama's abode.
 
 ### Pipeline Note
 

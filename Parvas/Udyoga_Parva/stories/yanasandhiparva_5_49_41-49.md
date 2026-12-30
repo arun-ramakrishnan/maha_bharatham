@@ -160,7 +160,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 49 vv.41–49. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.49.44 (sim 0.865) — self-resonance: Hearing Bhīṣma's speech, the high-minded Droṇa applauds it before the royal assembly and speaks thus to Dhṛtarāṣṭra.
+- 5.49.41 (sim 0.840) — self-resonance: Bhīṣma asks: when Dhṛtarāṣṭra's son was carried off captive by the Gandharvas during the cattle expedition, where was the Sūta's son who now bellows like a bull?
+- 5.49.48 (sim 0.830) — self-resonance: Disregarding those meaningful words of Droṇa and Bhīṣma, the king turns to Sañjaya and questions him further about the Pāṇḍavas.
+- 5.49.33 (sim 0.854) — lead-in: Just before, hearing Karṇa's words, Bhīṣma turned once more to the great King Dhṛtarāṣṭra and addressed him.
+- 5.193.2 (sim 0.877) — forward: Later Duryodhana asks Bhīṣma about the arrayed Pāṇḍava army teeming with men, elephants, horses and mighty chariot-warriors.
+- 5.66.1 (sim 0.863) — forward: When Duryodhana later refused to welcome Kṛṣṇa's words, all grew silent and those bulls among men rose to depart.
+- 5.92.23 (sim 0.863) — cross-echo: Elsewhere it is said that Duryodhana aspires to unrivaled imperial sovereignty and cannot find unalloyed peace (śamaḥ kevalaḥ), deeming wealth still insufficient.
+- 5.48.3 (sim 0.867) — lead-in: Earlier the steadfast Kirīṭin, eager for combat, asked Sañjaya in Vāsudeva's presence to proclaim his message to Dhṛtarāṣṭra.
 
 ### Pipeline Note
 

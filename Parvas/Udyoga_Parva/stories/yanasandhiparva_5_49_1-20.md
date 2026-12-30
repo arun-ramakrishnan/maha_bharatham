@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 49 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.156.1 (sim 0.872) — cross-echo: Duryodhana's earlier posture before Bhīṣma's narration matches this audience: then, joining his palms in reverence, prāñjaliḥ, together with all the kings, he addressed Bhīṣma, son of Śāntanu, with these words.
+- 5.49.33 (sim 0.867) — forward: The audience breaks soon after: hearing Karṇa's words, Bhīṣma son of Śāntanu turned once more to the great King Dhṛtarāṣṭra and addressed him—the narration of Nara and Nārāyaṇa yielding to dispute.
+- 5.49.11 (sim 0.866) — self-resonance: Bhīṣma's ancient precedent: at the time when peril arose for the heaven-dwellers in the war of gods and Asuras, Indra begged a boon, varam, of the high-souled Nara and Nārāyaṇa.
+- 5.49.16 (sim 0.863) — self-resonance: The hero's deed is named: beyond the ocean this very hero shattered Hiraṇyapura, hiraṇyapuram ārujat, slaying sixty thousand Nivātakavacas in battle.
+- 5.49.2 (sim 0.857) — self-resonance: The celestial levee convenes: once Bṛhaspati and Uśanas attended upon Brahmā, together with the Maruts and Indra, and the Vasus along with Agni.
+- 5.49.1 (sim 0.857) — self-resonance: The stage for the tale is set: when all those kings were thus assembled, O Bhārata, Bhīṣma son of Śāntanu spoke these words to Duryodhana.
+- 5.49.9 (sim 0.841) — self-resonance: Brahmā's identification of the pair: through their deeds these two ever gladden the world; know them as twin forms, dvidhābhūtau, of high wisdom, scorchers of foes, worshiped by gods and Gandharvas.
+- 5.49.6 (sim 0.840) — self-resonance: Bṛhaspati voices the court's wonder: 'Who are these two who do not wait upon you, bhavantaṃ nopatiṣṭhete? Declare them to us, O Grandsire!'—the question that opens the revelation of Nara and Nārāyaṇa.
 
 ### Pipeline Note
 

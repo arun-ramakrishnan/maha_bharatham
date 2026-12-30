@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 36 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.36.22 (sim 0.888) — self-resonance: Vidura says where eight virtues of the righteous abide—austerity, self-restraint, Vedic learning, forbearance, sacrifice, worthy marriages, gentle conciliation and giving food—those are great families.
+- 5.36.21 (sim 0.875) — self-resonance: Dhṛtarāṣṭra tells Vidura that even the gods long for great families (mahākulebhyaḥ), as do men devoted to dharma and artha and learned in scripture, and asks what lineages become great.
+- 5.36.23 (sim 0.850) — self-resonance: Vidura says those whose conduct (vṛttam) never falters nor their noble birth (yoniḥ), who practice dharma with serenity of mind and shun falsehood, are great families.
+- 5.36.71 (sim 0.839) — forward: Later Vidura urges that Dhṛtarāṣṭra's sons protect the Pāṇḍavas and the Pāṇḍavas protect his sons, since they share enemies, friends and purpose (ekārimitrāḥ, ekakāryāḥ).
+- 5.29.58 (sim 0.831) — cross-echo: A cross-parva verse says Dhṛtarāṣṭra's sons are creepers and the Pāṇḍavas mighty śāla trees, for a creeper never thrives without clinging to a great tree.
+- 5.36.26 (sim 0.830) — self-resonance: Vidura says that through humiliation and slander of brāhmaṇas and embezzlement of a deposit held in trust (nyāsāpaharaṇena), noble families sink into ignobility.
+- 5.36.24 (sim 0.828) — self-resonance: Vidura says that through non-performance of sacrifices (anijyayā), improper marriages (kuvivāhāḥ), neglect of Vedic study and transgression against brāhmaṇas, noble families sink.
+- 5.36.28 (sim 0.826) — self-resonance: Vidura says families not devoid of righteous conduct, even though possessed of slender wealth (alpadhanāni api), attain the rank of noble houses and great renown.
 
 ### Pipeline Note
 

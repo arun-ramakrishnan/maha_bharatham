@@ -146,7 +146,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 80 vv.1–10; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.80.6 (sim 0.853) — self-resonance: Sātyaki endorses Sahadeva's words: only in the slaying of Duryodhana (duryodhanavadhe) will that wrath of his find peace.
+- 5.80.10 (sim 0.852) — self-resonance: All the heroes on every side hail that speech with acclaim, cheering Śaineya with cries of 'Well spoken!' (sādhu sādhv iti), burning with eagerness for battle.
+- 5.80.1 (sim 0.836) — self-resonance: Sahadeva concedes that what the king has spoken is eternal righteousness (dharma eṣa sanātanaḥ), yet tells Kṛṣṇa he must act so that war alone (yuddham eva) ensues.
+- 5.80.3 (sim 0.828) — self-resonance: Sahadeva asks how his burning wrath (manyuḥ) against Suyodhana could ever be appeased without his slaughter, after beholding Pāñcālī dragged into the assembly hall in such a state.
+- 5.80.2 (sim 0.822) — self-resonance: Sahadeva tells Dāśārha that even if the Kurus themselves should desire peace (praśamam iccheyuḥ) with the Pāṇḍavas, he should still contrive war (yuddhaṃ yojayethāḥ) with them.
+- 5.80.5 (sim 0.820) — self-resonance: Sahadeva dictates his ultimatum to Suyodhana: either the Pāṇḍavas dwell in the harsh wilderness, or else in the Elephant City (Hāstinapura).
+- 5.163.36 (sim 0.862) — cross-echo: The same vengeance is voiced later: having slain Suyodhana together with all his brothers, the speaker shall plant a foot upon his head (ākramiṣye padā mūrdhni) before the Righteous King's eyes.
+- 5.78.8 (sim 0.860) — cross-echo: Kṛṣṇa had just predicted that Suyodhana would never agree to peace by relinquishing the kingdom short of his own death (antareṇa vadham), matching Sahadeva's exclusive condition.
 
 ### Pipeline Note
 

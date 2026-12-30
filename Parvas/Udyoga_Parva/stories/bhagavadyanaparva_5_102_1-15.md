@@ -187,7 +187,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 102 vv.1–15; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.102.1 (sim 0.897) — self-resonance: Nārada identifies the seventh stratum of earth as Rasātala, where abides Surabhi, the nectar-born mother of cows, mātā gavām amṛtasambhavā.
+- 5.102.2 (sim 0.860) — self-resonance: Surabhi streams milk unceasingly — milk born of earth's essence, pṛthivīsārasambhavam, a single elixir distilled from the essence of all six tastes.
+- 5.102.11 (sim 0.853) — self-resonance: In the ocean-churning the milk was mingled with the milk of these cows, with Mount Mandara as churning-rod, the gods united with the Asuras, devair asurasaṃhitaiḥ.
+- 5.102.6 (sim 0.846) — self-resonance: The Phenapas and the foam-eaters, phenāhārāś ca, dwell in such fierce austerity that even the gods stand in awe of them.
+- 5.102.13 (sim 0.834) — self-resonance: Surabhi streams sudhā for those who subsist on sudhā, svadhā for those who partake of svadhā, and amṛta milk for those who feed on amṛta.
+- 5.102.4 (sim 0.821) — self-resonance: From her milk's stream falling on the earth's surface was formed the lake called the Ocean of Milk, kṣīranidhiḥ, proclaimed the supreme purifier.
+- 5.110.10 (sim 0.819) — cross-echo: Later in the same journey the celestial cow Surabhi reappears, pouring forth her milk on the shore of the golden mountain and ocean-like lake.
+- 5.102.7 (sim 0.813) — self-resonance: Four other cows born of Surabhi dwell in the cardinal quarters as guardians of the directions, diśāṃpālyaḥ, upholding the four quarters of space.
 
 ### Pipeline Note
 

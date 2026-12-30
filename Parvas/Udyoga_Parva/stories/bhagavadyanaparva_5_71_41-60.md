@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 71 vv.41–60; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.71.56 (sim 0.887) — self-resonance: Yudhiṣṭhira laments: Kṣatriya slays Kṣatriya, fish lives upon fish, dog kills dog, O Dāśārha—behold how this dharma has come down to us.
+- 5.71.46 (sim 0.886) — self-resonance: He says a shameless (ahrīkaḥ) or utterly deluded (vimūḍhaḥ) person is neither woman nor man, has no qualification (adhikāraḥ) for dharma, and is just like a Śūdra.
+- 5.71.41 (sim 0.885) — self-resonance: He warns that through sinful conduct a man fosters moral confusion (saṅkaram), and confusion leads straight to hell—the utmost limit of evil-doers.
+- 5.95.10 (sim 0.876) — cross-echo: Kṛṣṇa later describes the enemy as undisciplined, stripped of all moral restraint (gatamaryādāḥ) and robbed of their wits by greed, acting against their own foremost kinsmen.
+- 5.63.15 (sim 0.874) — cross-echo: A cross-parva verse observes all creatures dread the unrestrained (adāntebhyaḥ) as they do flesh-eating beasts (kravyādbhyaḥ), and that the Self-Existent created a curb for such men.
+- 5.71.54 (sim 0.864) — self-resonance: Yudhiṣṭhira calls the Kṣatriya code wretched (kṣatriyadharma) and warriors mere nominal Kṣatriyas (kṣatrabandhavaḥ), for any other livelihood is condemned to them.
+- 5.71.43 (sim 0.840) — self-resonance: He explains that upon attaining wisdom a man diligently consults the scriptures (śāstrāṇy evānvavekṣate), then pursues dharma, whose highest limb is moral modesty (hrīḥ).
+- 5.71.51 (sim 0.817) — self-resonance: Yudhiṣṭhira calls it the utmost extreme of cruel deeds, whose rise is born of destruction (raudrakarmakṣayodayā), that they should slay the Kauravas and thereby obtain those realms.
 
 ### Pipeline Note
 

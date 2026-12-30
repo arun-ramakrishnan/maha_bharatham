@@ -244,7 +244,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 42 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.42.2 (sim 0.915) — self-resonance: Dhṛtarāṣṭra asks: if death does not exist, why did gods and Asuras practice brahmacarya for immortality? Which is true?
+- 5.42.3 (sim 0.873) — self-resonance: Some say immortality is won by karma, others that death does not exist; Sanatsujāta is asked to listen and remove doubt.
+- 5.42.5 (sim 0.851) — self-resonance: Through heedlessness the Asuras were vanquished; through vigilance the gods became one with Brahman—and death does not devour one like a tiger.
+- 5.42.4 (sim 0.846) — self-resonance: Both doctrines are true from the beginning: the wise hold delusion (moha) and heedlessness (pramāda) to be death, and vigilance to be immortality.
+- 5.42.6 (sim 0.842) — self-resonance: Some call Yama a death distinct from this; immortality dwelling in the Self is brahmacarya, and that deity rules the world of the ancestors.
+- 5.42.1 (sim 0.824) — self-resonance: Dhṛtarāṣṭra, honoring Vidura's words, questions the sage Sanatsujāta in solitude, desiring supreme wisdom.
+- 5.42.19 (sim 0.830) — self-resonance: Sanatsujāta asks who impels the Unborn Ancient One—the inquiry probing the ultimate source of being and action.
+- 5.43.23 (sim 0.843) — forward: In the next section the theme resumes: self-restraint, renunciation and vigilance are declared the ground of immortality, with Truth foremost.
 
 ### Pipeline Note
 

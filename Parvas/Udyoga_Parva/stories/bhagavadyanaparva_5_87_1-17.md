@@ -209,7 +209,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 87 vv.1–17; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.87.1 (sim 0.876) — self-resonance: Vidura tells Dhṛtarāṣṭra he is highly esteemed and noblest even across the three worlds, honored by all mankind.
+- 5.153.8 (sim 0.875) — forward: In a later block, as soon as Dāśārha departs, Duryodhana addresses Karṇa, Duḥśāsana and Śakuni.
+- 5.87.6 (sim 0.874) — self-resonance: Vidura says all the vast wealth Dhṛtarāṣṭra wishes to bestow on Kṛṣṇa as a guest—and more, the whole earth—Dāśārha truly deserves.
+- 5.68.11 (sim 0.869) — cross-echo: Earlier Vyāsa tells Dhṛtarāṣṭra that Kṛṣṇa holds him dear, and Sañjaya as envoy unites him with śreyas, the good.
+- 5.87.16 (sim 0.867) — self-resonance: Vidura declares that Dāśārha desires peace for Dhṛtarāṣṭra, Duryodhana and the Pāṇḍavas alike, and urges heeding his word.
+- 5.131.26 (sim 0.855) — cross-echo: Later Dhṛtarāṣṭra tells Kṛṣṇa that he alone is the well-wisher of the entire universe and asks him to show grace (prasādaṃ kartum arhasi).
+- 5.128.51 (sim 0.850) — cross-echo: Vidura earlier urges Dhṛtarāṣṭra to bind Duryodhana and make peace with the Pāṇḍavas, so that the Kṣatriyas do not perish.
+- 5.95.3 (sim 0.847) — cross-echo: Kṛṣṇa later tells the assembly he came for peace between Kurus and Pāṇḍavas without slaughter (apraṇaśena vīrāṇām) of heroes.
 
 ### Pipeline Note
 

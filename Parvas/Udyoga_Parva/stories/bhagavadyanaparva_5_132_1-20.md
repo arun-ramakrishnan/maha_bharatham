@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 132 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.132.11 (sim 0.884) — self-resonance: Kuntī begins the Mucukunda tale: he ruled the earth won by his arms, bāhuvīryārjitām, observing the Kṣatriya dharma.
+- 5.132.16 (sim 0.849) — self-resonance: The king asks whether Time causes the king or the king causes Time, and is told the king is the cause of Time, rājā kālasya kāraṇam.
+- 5.132.3 (sim 0.847) — self-resonance: Kṛṣṇa reports that the host under Suyodhana is ripened by Time, kālapakvam, and the Kṣatriya order is being consumed by the Pāṇḍavas' fire.
+- 5.132.6 (sim 0.843) — self-resonance: Duryodhana is likened to a dull Vedic reciter, śrotriyasyeva mandakasya avipaścitaḥ, his intellect blunted by rote, anuvākahatā buddhiḥ, seeing dharma narrowly.
+- 5.132.2 (sim 0.842) — self-resonance: Kṛṣṇa tells Kuntī that many varied words with reasons, sahetukam, were spoken by the sages and by him, yet Duryodhana did not accept them.
+- 5.128.33 (sim 0.841) — cross-echo: Droṇa's earlier diagnosis in the assembly matches: the entire Kṣatriya order has been ripened by Time, kālapakvam, through Duryodhana's folly.
+- 5.132.1 (sim 0.838) — self-resonance: Entering Kuntī's residence and bowing at her feet, Kṛṣṇa recounts in brief, samāsena, all that transpired in the assembly.
+- 5.132.5 (sim 0.829) — self-resonance: Kuntī tells Kṛṣṇa to say to Yudhiṣṭhira that a greater dharma, bhūyān dharmaḥ, is slipping away and he must not make his life fruitless.
 
 ### Pipeline Note
 

@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 100 vv.1–19; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.100.1 (sim 0.873) — self-resonance: Nārada introduces Hiraṇyapura, the great foremost city belonging to Daityas and Dānavas who range through a hundred illusions (māyāśatavicāriṇām).
+- 5.100.11 (sim 0.842) — self-resonance: Some structures gleam as though made of earth (pārthivāni iva), others of ruby (padmarāgamayāni), some appear hewn of stone and others fashioned of wood—the city's deceptive material wealth.
+- 5.100.6 (sim 0.838) — self-resonance: Its dwellers are fanged, terrible of speed, with prowess swift as the wind and endowed with illusory might and valor, Nārada warns Mātali.
+- 5.100.16 (sim 0.823) — self-resonance: Nārada asks Mātali whether some appealing bridegroom might be found even in Hiraṇyapura, or whether they should proceed to another quarter of the earth.
+- 5.101.1 (sim 0.820) — forward: The very next stop after leaving Hiraṇyapura is the realm of the Suparṇas, serpent-devouring birds tireless in valor, flight and bearing heavy burdens.
+- 5.100.17 (sim 0.819) — self-resonance: Mātali replies to Nārada that he must never do anything displeasing to the dwellers of heaven (tridivaukasām), declining the Daitya city's match.
+- 5.100.3 (sim 0.815) — self-resonance: Mighty, valiant Dānavas dwell in Hiraṇyapura conjuring thousands of illusions—warriors who obtained boons in days of old.
+- 5.100.7 (sim 0.808) — self-resonance: These Dānavas are the Nivātakavacas, fierce and unrestrained in battle (yuddhadurmadāḥ), whom even Śakra is unable to subdue.
 
 ### Pipeline Note
 

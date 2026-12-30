@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 32 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.32.7 (sim 0.875) — self-resonance: Sañjaya announces himself to Yudhiṣṭhira: 'I am Sañjaya, returned from the Pāṇḍavas,' and Yudhiṣṭhira greets him and inquires after his welfare.
+- 5.32.4 (sim 0.867) — self-resonance: A doorkeeper tells Dhṛtarāṣṭra that Sañjaya is at the gate, eager to behold him, an envoy returned, asking what he should do.
+- 5.32.11 (sim 0.853) — self-resonance: Yudhiṣṭhira tells Sañjaya that compassion ranks higher than ritual dharma in the Pāṇḍava's eyes, and dharma higher than wealth; Arjuna never pursues pleasures devoid of dharma.
+- 5.32.3 (sim 0.838) — self-resonance: Sañjaya is to announce he has arrived from the Pāṇḍavas and, if Dhṛtarāṣṭra is awake, inform him; knowing he is known, he enters.
+- 5.32.6 (sim 0.825) — self-resonance: Sañjaya enters the vast hall guarded by wise, heroic and noble men, and approaches the son of Vicitravīrya seated on his throne with palms joined.
+- 5.32.9 (sim 0.823) — self-resonance: Dhṛtarāṣṭra greets Sañjaya and welcomes Ajātaśatru's return; he asks whether the Kuru king is well together with his sons, counsellors and younger brothers.
+- 5.32.5 (sim 0.817) — self-resonance: Dhṛtarāṣṭra tells the messenger to say he is well and ready to receive Sañjaya with welcome, and that he is never unavailable.
+- 5.32.10 (sim 0.805) — self-resonance: Sañjaya answers that the son of Pāṇḍu is well with his counsellors and still cherishes the former wish, being devoted to pure dharma and worldly good.
 
 ### Pipeline Note
 

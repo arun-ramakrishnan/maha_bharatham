@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 109 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.109.1 (sim 0.885) — self-resonance: Suparṇa says the southern quarter was of old given by Vivasvat as sacrificial fee, dakṣiṇā, to his preceptor according to Vedic ordinance, śrautena vidhinā.
+- 5.141.44 (sim 0.861) — cross-echo: Elsewhere the same dakṣiṇā vocabulary marks Dhṛṣṭadyumna as the radiant sacrificial fee of the Pāṇḍavas' sacrifice, echoing the south's founding offering.
+- 5.109.11 (sim 0.860) — self-resonance: Manu Sāvarṇi and the son of Yavakrīta established a fixed boundary, maryādā, which the Sun never transgresses in this quarter.
+- 5.109.16 (sim 0.857) — self-resonance: The northern region of Vasiṣṭha puts away frost and is afflicted with hunger — a contrast marking the southern quarter's boundaries.
+- 5.111.1 (sim 0.855) — cross-echo: The northern quarter's naming parallels the south's: called Uttarā from uttāraṇabalāt because there one is carried safely across all sin.
+- 5.109.6 (sim 0.840) — self-resonance: Here dharma, truth and karma are proclaimed, and here lies the destination of the actions of those who have departed.
+- 5.110.20 (sim 0.840) — cross-echo: At the close of the western description Suparṇa tells Gālava to depart through the quarter's gate, framing this southern account within the same directional tour.
+- 5.109.4 (sim 0.825) — self-resonance: This is declared the second portal of the Lord of Dharma, where the exact reckoning of Time, kālaniścayaḥ, is counted down to every truṭi and lava.
 
 ### Pipeline Note
 

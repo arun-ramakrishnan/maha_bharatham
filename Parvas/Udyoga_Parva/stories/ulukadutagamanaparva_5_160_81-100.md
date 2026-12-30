@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 160 vv.81–100; store cells quoted ver
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.160.81 (sim 0.884) — self-resonance: Ulūka frames war's two outcomes before Vāsudeva: 'Either vanquish us and rule this earth, or else, vanquished by us in battle, O hero, you shall lie slain upon the field!'
+- 5.160.96 (sim 0.883) — self-resonance: The taunt turns to Indra's peer: 'And Droṇa, foremost of the mighty and Indra's peer in war, śakrasadṛśo yuddhe—how do you hope to gain the kingdom here, O Pārtha?'
+- 5.80.1 (sim 0.880) — cross-echo: Sahadeva's earlier paradox matches the goading: 'That which the king has spoken is indeed eternal righteousness, dharma eṣa sanātanaḥ; yet you must act in such a way that war alone, yuddham eva, shall ensue!'
+- 5.83.38 (sim 0.875) — cross-echo: The Pāṇḍavas' earlier request anticipates Ulūka's own speech: 'We wish to hear the words imbued with dharma and statecraft, dharmārthasahitā vācaḥ, that you shall speak among the Kurus in the midst of the kings.'
+- 5.160.86 (sim 0.873) — self-resonance: Speech must be redeemed by action: 'Let that grand speech you uttered be proved by deeds! By inaction coupled with empty boasting, akarmaṇā katthitena, the wise recognize a despicable weakling, kupuruṣam.'
+- 5.55.1 (sim 0.873) — cross-echo: Duryodhana's earlier bluster supplies the confidence behind Ulūka's taunt: 'You ought not to fear, O Great King, nor are we objects of pity for you; mighty as we are, we are fully capable of vanquishing our enemies in battle.'
+- 5.160.72 (sim 0.872) — lead-in: Just before this speech, the instructions to Ulūka had named Sahadeva: 'Speak my words unto Sahadeva in the midst of the kings—fight strenuously in battle now, O Pāṇḍava, and remember your afflictions!'
+- 5.160.87 (sim 0.870) — self-resonance: The messenger names the war's objectives: 'Rescue your standing, sthānam, and your kingdom from the grip of your enemies! Those are the two goals of one who desires battle—therefore perform that manly deed!'
 
 ### Pipeline Note
 

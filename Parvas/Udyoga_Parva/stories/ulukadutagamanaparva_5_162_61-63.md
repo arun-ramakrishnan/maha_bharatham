@@ -93,7 +93,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 162 vv.61–63; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.21.8 (sim 0.861) — cross-echo: A cross-echo shows Karṇa wrathfully and insolently interrupting Bhīṣma and glancing at Duryodhana, the same fractious register as Ulūka's provocation.
+- 5.138.1 (sim 0.857) — cross-echo: Bhīṣma and Droṇa tell Duryodhana he defies all counsel (śāsanātigam), echoing the rebuke directed at the envoy's master.
+- 5.162.62 (sim 0.854) — self-resonance: Bhīmasena declares his words are not empty: he has already drunk Duḥśāsana's blood today.
+- 5.162.61 (sim 0.851) — self-resonance: Ulūka is warned that whether he soars through three worlds or plunges beneath the earth, everywhere he will behold Arjuna's chariot at dawn.
+- 5.37.43 (sim 0.850) — cross-echo: A cross-echo says the swollen wrath of Bhīṣma, Droṇa and the Pāṇḍavas would annihilate the world like a pale comet.
+- 5.151.29 (sim 0.849) — cross-echo: Bhīma says Śikhaṇḍin was born specifically for Bhīṣma's slaughter, a deadly pledge matching these battlefield boasts.
+- 5.124.57 (sim 0.840) — cross-echo: A cross-echo magnifies Arjuna's power: whoever could conquer him could lift the earth and hurl the gods from heaven.
+- 5.162.63 (sim 0.832) — self-resonance: Ulūka hears that neither Pārtha, Yudhiṣṭhira, Bhīmasena nor the twins take any account (samīkṣate) of a speaker of perverse words.
 
 ### Pipeline Note
 

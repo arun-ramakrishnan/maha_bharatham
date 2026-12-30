@@ -147,7 +147,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 104 vv.21–30; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.104.21 (sim 0.870) — self-resonance: Mātali asks that Sumukha come with him before the king of the gods to accomplish this purpose, bidding farewell to the serpent.
+- 5.105.34 (sim 0.866) — forward: Later Garuḍa, son of Vinatā, overwhelmed by Viṣṇu's might, has his pride completely shattered—the resolution of the threat hanging over Sumukha.
+- 5.105.33 (sim 0.863) — payoff: With the big toe of his foot Viṣṇu tosses Sumukha onto Garuḍa's chest; from that day onward Garuḍa abides together with the serpent in harmony.
+- 5.104.16 (sim 0.855) — lead-in: As he departed, Vainateya (Garuḍa) declared that in one month's time he would devour Sumukha as well—the deadline driving the embassy to Śakra.
+- 5.104.24 (sim 0.850) — self-resonance: Viṣṇu tells Purandara (Indra) to bestow nectar (amṛtam) upon this Nāga and make him equal to the immortals.
+- 5.104.22 (sim 0.830) — self-resonance: Permitted to depart by Āryaka with the words ‘Go forth!’, the mighty ones take Sumukha with them and behold Śakra seated in state.
+- 5.104.28 (sim 0.826) — self-resonance: Śakra bestows upon the Nāga an exceedingly long lifespan (āyur uttamam), yet does not make him a drinker of nectar (amṛtaprāśam).
+- 5.104.29 (sim 0.819) — self-resonance: Having obtained that boon, Sumukha (‘Fair-Faced’) truly becomes radiant of face (sumukhaḥ sambabhūva ha) and, duly wedded, returns homeward as he desired.
 
 ### Pipeline Note
 

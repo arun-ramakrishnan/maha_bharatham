@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 151 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.151.36 (sim 0.879) — self-resonance: Yudhiṣṭhira says Kṛṣṇa is the Creator and Ordainer in whom all accomplishment rests: whomever Kṛṣṇa names as chief, let him lead the host.
+- 5.151.31 (sim 0.864) — self-resonance: Bhīma says no warrior can pierce Śikhaṇḍin when he is armored in his chariot.
+- 5.151.34 (sim 0.851) — self-resonance: Yudhiṣṭhira repeats that whomever Kṛṣṇa names as chief—whether trained or untrained, old or young—is fit to command.
+- 5.151.28 (sim 0.830) — self-resonance: A swift-handed, versatile warrior (citrayodhī) with impenetrable mail, like a bull elephant leading the herd, is a choice commander.
+- 5.151.25 (sim 0.822) — self-resonance: Dhṛṣṭadyumna is described as able to withstand Bhīṣma's thunderbolt-like arrows, which come on like blazing-mouthed serpents.
+- 5.151.21 (sim 0.815) — self-resonance: Dhṛṣṭadyumna is likened to a rain-cloud whose chariot rumbles, with a lion's frame and lion-like prowess.
+- 5.151.32 (sim 0.814) — self-resonance: It is declared that no one in single combat (dvairatha) could slay Bhīṣma except Śikhaṇḍin.
+- 5.170.4 (sim 0.878) — cross-echo: In the later battle roll-call, Sātyaki (Yuyudhāna) is likewise called a commander of chariot-host commanders (rathayūthapayūthapa).
 
 ### Pipeline Note
 

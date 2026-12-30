@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 151 vv.41–60; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.151.56 (sim 0.893) — self-resonance: The vanguard is named: Abhimanyu, son of Subhadrā, the sons of Draupadī, Dhṛṣṭadyumna son of Pṛṣata, and the Prabhadraka Pañcālas marched out with Bhīmasena at their head.
+- 5.196.8 (sim 0.879) — cross-echo: The later battle-order repeats the same first division: Pāṇḍu's son sends forward Abhimanyu, Bṛhanta, all the sons of Draupadī, and those heroes headed by Dhṛṣṭadyumna, dhr̥ṣṭadyumnapuraskṛtān.
+- 5.162.15 (sim 0.876) — cross-echo: Dhṛṣṭadyumna's battle-plan echoes the roster: Abhimanyu together with the Draupadeyas, King Dhṛṣṭaketu, valiant Bhīmasena, and the twin great chariot-warriors.
+- 5.164.9 (sim 0.865) — cross-echo: Yudhiṣṭhira's matching of warriors confirms Abhimanyu's rank: against Vṛṣasena and the other monarchs he assigned Subhadrā's son, deeming him capable and even superior to Pārtha in battle.
+- 5.3.19 (sim 0.865) — cross-echo: The opening canto had already hymned the same young hero: Subhadrā's son, a mighty bowman intolerable even to the immortals, equal in valor to the Pāṇḍavas and fierce with martial ardor, madotkaṭān.
+- 5.151.45 (sim 0.864) — self-resonance: Kṛṣṇa's counsel turns to grim necessity: let the army be properly marshaled, yujyatāṃ vāhinī sādhu, for in his judgment the Dhārtarāṣṭras can be dealt with only by slaughter, vadhasādhyāḥ.
+- 5.82.31 (sim 0.863) — cross-echo: The earlier departure scene set the same military procession: as Yudhiṣṭhira set forth, Bhīmasena, Arjuna and the two Pāṇḍava sons of Mādrī followed after him.
+- 5.151.5 (sim 0.859) — lead-in: Just before Kṛṣṇa's assessment, Sanjaya had named the leaders: Sātyaki, Cekitāna and mighty Bhīmasena are army leaders, senāpraṇetāraḥ, heroes ready to lay down their very lives, tanutyajaḥ.
 
 ### Pipeline Note
 

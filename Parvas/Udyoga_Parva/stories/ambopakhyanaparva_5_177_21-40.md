@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 177 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.177.36 (sim 0.880) — self-resonance: Ambā tells Rāma she approached the king of Saubha and spoke words hard for a maiden to utter, yet he rejected her, harboring suspicion of her virtue (cāritryapariśaṅkitaḥ).
+- 5.177.31 (sim 0.878) — self-resonance: Having heard the princess's words, Jāmadagnya weighed the true course of action (arthaviniścayam) before offering his three escalating remedies.
+- 5.96.3 (sim 0.874) — cross-echo: Earlier in Udyoga, Jāmadagnya (Paraśurāma) speaks his discourse in the hushed assembly of the Kurus — the same Bhṛgu sage now hearing Ambā's plea.
+- 5.176.41 (sim 0.864) — cross-echo: Just before, Akṛtavraṇa reports that Rāma speaks of Hotravāhana continually as his dear friend — the bond that opens Rāma's door here.
+- 5.177.21 (sim 0.824) — self-resonance: At the close of their discourse, royal sage Hotravāhana addresses the mighty foremost of the Bhṛgus at the fitting moment with sweet, import-full words.
+- 5.177.30 (sim 0.823) — self-resonance: Bidden once again by Rāma to speak on, the maiden of pure smile recounts everything to the Bhārgava precisely as it had come to pass.
+- 5.177.25 (sim 0.815) — self-resonance: Eyes brimming and clouded with tears, Ambā weeps aloud and seeks refuge (śaraṇam) in the son of Bhṛgu, the supreme giver of sanctuary (śaraṇyam).
+- 5.177.27 (sim 0.810) — self-resonance: Ambā takes refuge in the keeper of great vows (mahāvrata), begging him to lift her out of this dreadful mire-ocean of grief (śokapaṅkārṇavāt).
 
 ### Pipeline Note
 

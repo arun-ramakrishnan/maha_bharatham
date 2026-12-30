@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 193 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.193.16 (sim 0.879) — self-resonance: Duryodhana asks Droṇa in how much time he could slay the soldiers of Pāṇḍu's son; thus asked, Droṇa answers him as though smiling.
+- 5.193.19 (sim 0.877) — self-resonance: Kṛpa declares he could do it in two months, Aśvatthāman pledges the host's destruction in ten nights, while Karṇa...
+- 5.193.2 (sim 0.873) — self-resonance: Duryodhana describes the Pāṇḍavas' arrayed army, sainyam udyatam, teeming with men, elephants, horses and mighty chariot-warriors, and asks how long to destroy it.
+- 5.194.3 (sim 0.861) — forward: The question carries into the next section: Duryodhana is heard questioning Gaṅgā's son of great vows how long he could take to slay the Pāṇḍava army.
+- 5.193.1 (sim 0.855) — self-resonance: When the night brightened into dawn, prabhātāyāṃ śarvaryām, Duryodhana once again questions the Grandsire Bhīṣma in the midst of the entire army.
+- 5.193.8 (sim 0.842) — self-resonance: Bhīṣma calls the inquiry worthy because it concerns the comparative strength and weakness, balābalam, of those foes, before stating his daily allotment.
+- 5.193.11 (sim 0.841) — self-resonance: Bhīṣma says he could destroy the Pāṇḍava army by slaying his allotted portions day after day, divase divase kṛtvā bhāgān bhāgān nijān mama.
+- 5.193.6 (sim 0.830) — self-resonance: Duryodhana includes Karṇa famed in battle and Droṇa's son Aśvatthāman among his masters of celestial missiles, divyāstraviduṣaḥ, each asked for an estimate.
 
 ### Pipeline Note
 

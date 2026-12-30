@@ -130,7 +130,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 130 vv.61–67; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.130.63 (sim 0.836) — self-resonance: Vidura recalls that Varuṇa and Agni were vanquished by the Lord of immeasurable prowess, and that bearing away the Pārijāta tree he defeated Indra face to face.
+- 5.130.52 (sim 0.845) — payoff: Vidura's charge that Duryodhana fails to recognize Keśava—whom neither gods, mortals, Gandharvas nor Asuras can withstand in battle—is answered by this catalogue of Kṛṣṇa's deeds.
+- 5.130.11 (sim 0.829) — payoff: The plotters thought Kṛṣṇa merely the Pāṇḍavas' refuge and armor whom they could seize; Vidura now reveals the imperishable serpent-like Lord they would assail.
+- 5.130.61 (sim 0.824) — self-resonance: Vidura lists Kṛṣṇa's victims: Ariṣṭa, Dhenuka, the mighty wrestler Cāṇūra, the demon horse-king Keśin, and the evildoer Kaṃsa, all slain by him.
+- 5.130.66 (sim 0.821) — self-resonance: Duryodhana does not know Govinda: terrifying in prowess, imperishable (acyutam), like an enraged venomous serpent, a blazing mass of splendor, irreproachable.
+- 5.130.34 (sim 0.821) — payoff: Vidura's earlier image of the Kauravas as grass blades swept under a mighty gale before the Discus-Bearer is reinforced by this account of Kṛṣṇa's irresistible power.
+- 5.67.4 (sim 0.842) — cross-echo: Earlier in the same parva, Kṛṣṇa's destruction of Naraka, Śambara, Kaṃsa and the Cedi king Śiśupāla is likewise described as done as if in mere play.
 
 ### Pipeline Note
 

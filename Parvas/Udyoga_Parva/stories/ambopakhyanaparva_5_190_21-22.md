@@ -83,7 +83,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 190 vv.21–22; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.190.21 (sim 0.910) — self-resonance: Drupada owns responsibility — 'Through me that monarch, the king of Daśārṇa, has been deceived' — and promises, 'Declare it all, and I shall perform (vidhāsye) whatever is beneficial.'
+- 5.190.22 (sim 0.896) — self-resonance: Though the king already knew the truth (jānatā), the queen is prompted openly by him so as to make it known to others (khyāpanārthaṃ parasya vai).
+- 5.189.16 (sim 0.876) — cross-echo: In the preceding chapter, maidservants reported the deception (vipralambham) to the lord of Daśārṇa and the monarch blazed with anger.
+- 5.189.21 (sim 0.868) — cross-echo: Immediately after, the Daśārṇa king, provoked to fury by this humiliation (abhiṣaṅgāt prakupitaḥ) after being deceived, sends Drupada a message.
+- 5.192.12 (sim 0.861) — forward: Later, recalling Śiva's words together with his queen, Drupada sends a message to the lord of Daśārṇa — the response this declaration sets in motion.
+- 5.192.13 (sim 0.860) — forward: Drupada's message: 'My son is indeed a man — let Your Majesty trust my word!' Meanwhile the Daśārṇa king suddenly marches up.
+- 5.190.7 (sim 0.859) — lead-in: Just before, the magnanimous kings reach a firm resolve: 'If this indeed proves true, O king, that Śikhaṇḍinī is a maiden...'
 
 ### Pipeline Note
 

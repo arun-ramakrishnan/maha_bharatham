@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 39 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.39.56 (sim 0.863) — self-resonance: Vidura says whatever a man repeatedly practices in deed, thought or speech (karmaṇā manasā vācā) becomes a habit that carries him away; therefore he should practice what is good.
+- 5.38.36 (sim 0.859) — cross-echo: Elsewhere Vidura praises freedom from deceit, generosity, keeping compacts (samayasya avyatikramaḥ) and well-applied speech, which win over all creatures.
+- 5.39.51 (sim 0.859) — self-resonance: Vidura describes the friend longed for: grateful, righteous, truthful, generous-hearted (akṣudram), steadfast in devotion (dṛḍhabhaktikam), self-controlled and firmly dutiful.
+- 5.39.54 (sim 0.857) — self-resonance: Vidura says the hero who stands on rock-firm resolve (matim āsthāya sudṛḍhām) wins back by sound policy the wealth he lost through folly.
+- 5.36.12 (sim 0.850) — cross-echo: A cross-parva verse ranks silence above speech, truth as second, and speech that is both true and pleasing as third.
+- 5.39.41 (sim 0.843) — self-resonance: Vidura lists four losses: sacred learning lost in a man devoid of self-control (anātmani), speech lost on one who will not listen, oblation poured where there is no fire, and whatever falls into the ocean.
+- 5.39.61 (sim 0.843) — forward: Later Vidura says a man may partake of whatever pleasure does not impair dharma and artha, but he should never undertake a foolish vow (mūḍhavratam).
+- 5.39.70 (sim 0.843) — forward: Later Vidura lists exertion (utthānam), self-restraint, skill (dākṣyam), vigilance (apramādaḥ), fortitude, mindfulness and acting after deliberation.
 
 ### Pipeline Note
 

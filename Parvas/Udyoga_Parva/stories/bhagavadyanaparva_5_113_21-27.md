@@ -125,7 +125,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 113 vv.21–27; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.113.21 (sim 0.895) — self-resonance: Thereupon Garuḍa's two wings grow back even stronger and swifter than before (draviṇavattarau) — restoration exceeding loss.
+- 5.119.1 (sim 0.888) — forward: Later the son of Vinatā (Garuḍa), smiling cheerfully, tells Gālava: 'By good fortune I behold you here with your purpose accomplished (kṛtārtham)!'
+- 5.113.23 (sim 0.865) — self-resonance: Viśvāmitra, standing on the road and seeing Gālava in Garuḍa's presence, addresses that foremost of speakers.
+- 5.112.4 (sim 0.859) — lead-in: Just before, Garuḍa told the Brāhmaṇa 'Mount upon me!' and the sage Gālava mounted upon Garuḍa's back for the eastward flight.
+- 5.113.27 (sim 0.843) — self-resonance: Garuḍa urges joint counsel: 'Until you have rendered the entire fee to your preceptor, you cannot rest in peace (āsitum).'
+- 5.113.6 (sim 0.839) — lead-in: Before this, the bird became like a bare lump of flesh (māṃsapiṇḍopama), left with only beak and feet; seeing him so, Gālava grew dismayed.
+- 5.113.26 (sim 0.831) — self-resonance: Suparṇa tells the dejected, anguished Gālava: 'Right before my very eyes just now, you heard what Viśvāmitra has declared!'
+- 5.113.24 (sim 0.829) — self-resonance: Viśvāmitra presses that the payment Gālava voluntarily pledged has now reached the time of fulfillment (apavargasya), or as he himself deems fit.
 
 ### Pipeline Note
 

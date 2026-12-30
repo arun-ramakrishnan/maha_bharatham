@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 184 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.180.1 (sim 0.876) — lead-in: Earlier Bhīṣma's skill-esteemed charioteer drew all arrow-barbs from himself, horses and lord — the battle's recurring repair motif before this day's Brahmāstra clash.
+- 5.184.1 (sim 0.874) — self-resonance: When the night had passed Bhīṣma awoke, and reflecting upon that dream he attained supreme joy — the previous night's revelation turning directly to battle.
+- 5.183.16 (sim 0.855) — lead-in: The prior night's instruction: 'Having conquered him, you yourself shall rouse him back on the field with the beloved awakening weapon (saṃbodhanena)' — the dream whose recollection brings joy.
+- 5.184.6 (sim 0.833) — self-resonance: Swift as a star streaking across the sky (dhiṣṇyam ākāśagaṃ yathā), Rāma's spear strikes Bhīṣma sharply upon the collarbone (jatrudeśe).
+- 5.184.2 (sim 0.826) — self-resonance: There ensues a tumultuous, wondrous battle between Rāma and Bhīṣma that makes the hair of all creatures stand on end.
+- 5.184.9 (sim 0.824) — self-resonance: Struck squarely on the forehead (lalāṭe) by Bhīṣma's arrow, the heroic foremost of the twice-born shines like a towering mountain crowned with a spire.
+- 5.184.7 (sim 0.819) — self-resonance: Dreadful blood (asram) pours from Bhīṣma, wounded by Rāma, blood-red-eyed (kṣatajekṣaṇa), like streams of red ochre gushing from a mountain.
+- 5.184.5 (sim 0.819) — self-resonance: Rāma's spear has the impact of Indra's thunderbolt and the splendor of Yama's staff, blazing like fire and licking all around with tongues of flame.
 
 ### Pipeline Note
 

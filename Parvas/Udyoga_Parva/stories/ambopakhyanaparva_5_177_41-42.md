@@ -85,7 +85,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 177 vv.41–42; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.178.7 (sim 0.874) — payoff: The demand is answered by Ambā's next plea: slay Bhīṣma in battle if you desire what is dear to me, and make true whatever promise you swore.
+- 5.177.13 (sim 0.867) — lead-in: Just before, Ambā had told the Brāhmaṇa that this very longing ever turns in her heart — somehow to cause Bhīṣma to be slain in battle.
+- 5.174.8 (sim 0.854) — cross-echo: Ambā's closing plea echoes her earlier challenge to Bhīṣma: weighing this in intellect and mind, undertake whatever is fitting for you.
+- 5.177.42 (sim 0.850) — self-resonance: Ambā asks sinless Rāma to fulfil her longing today: slay Bhīṣma, mighty-armed hero, even as Purandara Indra slew Vṛtra.
+- 5.178.5 (sim 0.848) — payoff: In the next scene Ambā tells Rāma her sorrow must be dispelled by his worship, and since it was born of Bhīṣma, slay him without delay.
+- 5.177.38 (sim 0.839) — lead-in: Ambā names Bhīṣma of mighty vows as the true root of her calamity, who brought her under his power by lifting and carrying her off by force.
+- 5.177.41 (sim 0.839) — self-resonance: Ambā dates her resolve to the abduction itself: this saṅkalpa arose in her heart even as the Bharata scion carried her away — may she cause him to be slain.
+- 5.177.5 (sim 0.833) — cross-echo: Her earlier statement to Rāma that Bhīṣma carried her off unaware her heart was set on Śālva anchors the vow to the moment of force.
 
 ### Pipeline Note
 

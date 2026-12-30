@@ -180,7 +180,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 10 vv.41–54. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.9.58 (sim 0.860) — cross-echo: The Vṛtra sequence's prelude sets the stakes: 'Therefore for Śakra's destruction I shall now bring forth Vṛtra—let the worlds behold my valor and the mighty power of my austerity!'
+- 5.10.51 (sim 0.853) — self-resonance: The drought's aftermath described: the earth took on the look of utter devastation, treeless and with parched forests; rivers ran dry in their beds and lakes stood empty of water.
+- 5.10.41 (sim 0.842) — self-resonance: Indra's solution exploits a loophole: looking at the foam he sees 'this is neither dry nor wet, nor is it a weapon either! I shall hurl this upon Vṛtra, and in an instant he shall perish!'
+- 5.10.17 (sim 0.836) — lead-in: Just before, the gods with Śakra behold Vṛtra so vast he seems to swallow the three worlds as though devouring sun and moon—the terror that prompts the foam stratagem.
+- 5.10.52 (sim 0.832) — self-resonance: The cosmic cost of the rain's failure: great distress afflicted all living beings, and the gods too grew sorely terrified, and likewise all the great seers.
+- 5.10.46 (sim 0.826) — self-resonance: The victory is religiously framed: knower of dharma, he worshipped Viṣṇu, foremost in the three worlds; then, once the mighty Vṛtra, terror of the gods, had been slain.
+- 5.10.7 (sim 0.813) — lead-in: The gods' earlier appeal to Viṣṇu is recalled: tormented by terror of Vṛtra, they remind him, 'Of old the three worlds were traversed by you with three strides!'
+- 5.10.43 (sim 0.811) — self-resonance: The cosmos answers the killing at once: when Vṛtra was slain, all the quarters grew free of darkness, an auspicious breeze began to blow, and all creatures rejoiced.
 
 ### Pipeline Note
 

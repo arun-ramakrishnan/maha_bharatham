@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 131 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.131.21 (sim 0.878) — self-resonance: The gods with Gandharvas, Kinnaras and great serpents, and the illustrious seers with the Guardians of the Worlds, bow their heads to the Supreme God and praise him.
+- 5.131.24 (sim 0.856) — self-resonance: The sages ask of what account these petty earthly kings are—what their strength, what their prowess—that for their sake the Lord has revealed his divine cosmic form.
+- 5.131.31 (sim 0.856) — self-resonance: The entire earth trembles (cacāla ca mahī kṛtsnā) and the ocean heaves in tumult (sāgaraś cāpi cukṣubhe), filling the kings with supreme astonishment (vismayam paramam).
+- 5.131.22 (sim 0.853) — self-resonance: The gods implore the Lord to withdraw his wrath (krodhaṃ prabho saṃhara saṃhara svam) and draw back the cosmic form abiding within himself before all worlds go to utter annihilation.
+- 5.131.26 (sim 0.848) — self-resonance: Dhṛtarāṣṭra tells the lotus-eyed Lord that he alone is the well-wisher of the entire universe and begs him to show grace (prasādaṃ kartum arhasi).
+- 5.131.23 (sim 0.846) — self-resonance: The seers praise him as sole Creator (kartā), Destroyer (vikartā) and supreme Protector (parirakṣase), by whom the whole universe of moving and unmoving beings is pervaded.
+- 5.128.46 (sim 0.845) — cross-echo: Just before, Supreme Lord Prajāpati thought ‘in a single instant this entire existing universe will cease to be!’—the same cosmic annihilation the gods now fear.
+- 5.131.29 (sim 0.841) — self-resonance: Most wondrous miracle: Dhṛtarāṣṭra receives his two eyes from Vāsudeva solely out of longing to behold the Cosmic Form (viśvarūpadidṛkṣayā).
 
 ### Pipeline Note
 

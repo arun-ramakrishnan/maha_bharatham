@@ -127,7 +127,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 146 vv.21–27; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.146.21 (sim 0.901) — self-resonance: Karṇa's pledge singles out Yudhiṣṭhira, Bhīma and the twins as spared—all save Arjuna alone; with Arjuna alone shall his battle be waged amid Yudhiṣṭhira's host.
+- 5.81.46 (sim 0.869) — cross-echo: A cross-parva vow promises to accomplish the task with Bhīma, Arjuna and the twin sons of Mādrī, by Yudhiṣṭhira's mandate (yudhiṣṭhiraniyogena) and destiny fashioned by Providence.
+- 5.138.14 (sim 0.858) — cross-echo: A verse urges that as Karṇa bows in homage, Yudhiṣṭhira should receive him warmly with both hands out of brotherly love.
+- 5.146.23 (sim 0.857) — self-resonance: Karṇa promises Kuntī her five sons shall never perish—either without Arjuna yet with Karṇa, or with Arjuna should he himself be slain (nirarjunāḥ sakarṇā vā sārjunā vā hate mayi).
+- 5.146.22 (sim 0.849) — self-resonance: He adds that by slaying Arjuna in battle he attains life's supreme fruit, or, slain by Savyasācin, he shall be united with eternal glory (yaśasā cāpi yujyeyam).
+- 5.146.24 (sim 0.837) — self-resonance: Hearing this, Kuntī trembles with sorrow and embraces Karṇa, who stands unshaken in steadfast resolve (dhairyād akampanam).
+- 5.146.26 (sim 0.833) — self-resonance: Kuntī bids him hold fast to the pledge of safety (abhayam) granted to his four brothers—the redemption of his pledge in battle (saṅgarapratimocanam).
+- 5.146.25 (sim 0.831) — self-resonance: Kuntī accepts that the Kauravas will surely go to destruction (kṣayaṃ yāsyanti) as Karṇa says, for Destiny is mightier than all (daivaṃ tu balavattaram).
 
 ### Pipeline Note
 

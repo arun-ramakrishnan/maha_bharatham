@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 128 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.82.3 (sim 0.891) — cross-echo: Earlier the Pāṇḍavas had asked Kṛṣṇa to speak to their impatient brother Suyodhana whatever words ought to be spoken for the sake of peace.
+- 5.128.26 (sim 0.873) — self-resonance: Hearing his brother Duḥśāsana's words, Suyodhana rises in fury and strides away, hissing like a mighty serpent, mahānāga iva śvasan.
+- 5.129.4 (sim 0.871) — cross-echo: Gāndhārī next speaks words aimed at peace, śamārtham, to the dull-witted youth surrounded by evil companions, hoping to avert calamity.
+- 5.123.21 (sim 0.866) — cross-echo: Brahmā's earlier moral to Yayāti echoes the assembly's plea: renounce pride and anger, mānaṃ krodhaṃ ca varjaya, make peace with the Pāṇḍavas.
+- 5.128.30 (sim 0.862) — self-resonance: Beholding Duryodhana rise in wrath in the midst of the hall and march out with his brothers, Bhīṣma son of Śantanu speaks.
+- 5.128.21 (sim 0.861) — self-resonance: Bhīṣma says immense gain, sumahān lābhaḥ, lies in peace for Duryodhana and Pṛthā's son, yet he takes no delight in it out of shallowness of intellect.
+- 5.128.36 (sim 0.860) — self-resonance: Bhīṣma discerns in this crisis a course of action fully suited to the hour, kālaprāptam; if carried out, it will bring the highest good.
+- 5.128.51 (sim 0.837) — forward: The assembly's drastic fallback is voiced: bind Duryodhana and then make peace with the Pāṇḍavas, letting no Kṣatriyas perish on his account.
 
 ### Pipeline Note
 

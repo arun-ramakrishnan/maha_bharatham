@@ -80,7 +80,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 118 vv.21–21; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.118.21 (sim 0.918) — self-resonance: Approaching the king and receiving the maiden back again, the Brāhmaṇa Gālava sets forth with her and beholds Garuḍa, son of Vinatā.
+- 5.112.4 (sim 0.857) — cross-echo: On their first flight Garuḍa had said ‘Mount upon me!’ and Gālava mounted the son of Vinatā's back—the earlier mount recalled as Garuḍa reappears.
+- 5.117.7 (sim 0.843) — lead-in: Just before this transit, Divodāsa received Mādhavī in accordance with sacred rites (vidhipūrvam); now Gālava receives her back and departs.
+- 5.115.20 (sim 0.842) — cross-echo: Gālava had introduced Mādhavī to King Haryaśva as a maiden who would exalt a lineage through her offspring (prasavaiḥ kulavardhinī).
+- 5.118.16 (sim 0.840) — lead-in: Immediately before, Gālava duly honored King Uśīnara, who had spoken in many noble ways concerning the maiden—the last court before this return.
+- 5.119.11 (sim 0.838) — payoff: Later Gālava, accompanied by Suparṇa, takes the steeds and the maiden and goes into the presence of Viśvāmitra, completing the guru's fee.
+- 5.119.1 (sim 0.836) — forward: Later Garuḍa smiles cheerfully and tells Gālava that by good fortune he beholds him with his purpose accomplished (kṛtārtham).
+- 5.118.1 (sim 0.832) — lead-in: Earlier in the same adhyāya Mādhavī, true to her pledge (satyasaṅgarā), renounced royal splendor, became a virgin maiden again and followed Gālava.
 
 ### Pipeline Note
 

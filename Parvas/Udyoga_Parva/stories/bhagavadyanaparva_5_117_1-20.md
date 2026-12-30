@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 117 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.117.1 (sim 0.857) — self-resonance: Gālava presents the next candidate: Divodāsa, son of Bhīmasena (bhaimaseniḥ), renowned mighty ruler and sovereign lord of the people of Kāśī.
+- 5.117.11 (sim 0.850) — self-resonance: A lineage roll-call pairs Śakti with Adṛśyantī, Vasiṣṭha with Akṣamālā (Arundhatī), Cyavana with Sukanyā and Pulastya with Sandhyā—illustrious unions behind noble offspring.
+- 5.117.18 (sim 0.829) — self-resonance: While King Divodāsa delightedly receives Mādhavī, she brings forth a single son—Pratardana—her first contribution to the four royal lineages.
+- 5.117.7 (sim 0.826) — self-resonance: Saying ‘So be it,’ the foremost Brāhmaṇa bestows the maiden upon the monarch, and the king receives her in accordance with sacred rites (vidhipūrvam).
+- 5.119.1 (sim 0.824) — forward: Later Garuḍa, smiling cheerfully, tells Gālava that by good fortune he beholds him with his purpose accomplished (kṛtārtham) after the quest succeeds.
+- 5.117.3 (sim 0.822) — self-resonance: Having approached Divodāsa and been duly honored according to propriety, Gālava urges the king to accept Mādhavī for the sake of offspring (prasavasyārthe).
+- 5.118.1 (sim 0.817) — forward: Later the illustrious Mādhavī—true to her pledge (satyasaṅgarā)—renounces royal splendor, becomes a virgin maiden again, and follows Gālava onward.
+- 5.117.21 (sim 0.814) — consequence: At the appointed time, righteous King Divodāsa, steadfast in truth (sthitaḥ satye), duly returns the maiden to Gālava, honoring the compact.
 
 ### Pipeline Note
 

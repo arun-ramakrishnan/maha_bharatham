@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 178 vv.61–80; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.178.61 (sim 0.879) — self-resonance: Bhīṣma challenges Rāma's yearly boast that he single-handedly vanquished all earth's Kṣatriyas, promising to tell the truth of that claim.
+- 5.178.71 (sim 0.869) — self-resonance: After their exchange Rāma departs for Kurukṣetra eager for battle, while Bhīṣma enters the city and reports everything to Satyavatī.
+- 5.185.8 (sim 0.867) — payoff: Later in the duel Rāma, thrilled and seeing his weapon turned back, cries out ‘Dull-witted as I am, I have been vanquished by Bhīṣma’—the boast now reversed.
+- 5.62.2 (sim 0.861) — cross-echo: Karṇa recalls obtaining the Brahmā weapon from Rāma under a false claim (mithyā pratijñāya), after which the sage called him thief—another broken-word memory around Rāma.
+- 5.178.63 (sim 0.855) — self-resonance: Bhīṣma declares no one lived then to shatter Rāma's war-mad arrogance, but now Bhīṣma is born and shall strip that pride away in battle.
+- 5.183.10 (sim 0.852) — forward: Later the prediction is voiced that Rāma will never conquer Bhīṣma, and that Bhīṣma himself shall vanquish Rāma on the field of war.
+- 5.178.66 (sim 0.847) — self-resonance: Rāma vows that Bhīṣma's mother Jāhnavī (Gaṅgā) shall behold her son slain, bristling with arrows, food for vultures, herons and crows (gṛdhrakaṅkabalāśanam).
+- 5.178.64 (sim 0.847) — self-resonance: Rāma laughs as it were (prahasann iva) and tells Bhīṣma that by good fortune (diṣṭyā) he desires battle with him in the fray.
 
 ### Pipeline Note
 

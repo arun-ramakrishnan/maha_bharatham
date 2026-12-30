@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 29 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.29.54 (sim 0.872) — self-resonance: Kṛṣṇa says Dhṛtarāṣṭra's sons are like a forest and the Pāṇḍavas tigers; one must not cut down the forest while the tigers remain, lest the tigers perish.
+- 5.29.56 (sim 0.868) — self-resonance: Kṛṣṇa repeats the image: the sons of Dhṛtarāṣṭra are creepers and the Pāṇḍavas mighty śāla trees; a creeper never thrives without clinging to a great tree.
+- 5.29.42 (sim 0.866) — self-resonance: Kṛṣṇa recalls lifting Draupadī and the Pāṇḍavas from peril like a ship from the surging sea, when Karṇa spoke to Kṛṣṇā before her fathers-in-law.
+- 5.48.92 (sim 0.866) — cross-echo: Later it is recalled that the Pāṇḍavas were forced into a harsh forest exile and a year incognito—how can the Dhārtarāṣṭras rejoice while they live?
+- 5.29.41 (sim 0.839) — self-resonance: Kṛṣṇa, without discerning dharma in the hall, now wishes to preach to the Pāṇḍava, recalling Kṛṣṇā's pure and arduous deed in entering the assembly.
+- 5.29.51 (sim 0.833) — self-resonance: Kṛṣṇa remembers the fierce harsh words Duryodhana spoke to the defeated Pāṇḍavas, and says vigilant Bhīmasena with mace in hand will remind him.
+- 5.29.45 (sim 0.831) — self-resonance: As they prepared to wear black antelope skins, Duḥśāsana hurled bitter words: 'These empty sesame-husks are ruined, gone to destruction and hell for a long age!'
+- 5.29.47 (sim 0.827) — self-resonance: Kṛṣṇa wishes to go in person to set right this ruined affair, knowing full well the delusion of Dhṛtarāṣṭra's wicked son who walks in bondage to sin.
 
 ### Pipeline Note
 

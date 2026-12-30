@@ -215,7 +215,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 135 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.135.26 (sim 0.880) — self-resonance: The counsel warns that the fruit of all undertakings is always uncertain, phale nityam anityatā; those who strive sometimes fail and sometimes succeed.
+- 5.122.7 (sim 0.878) — cross-echo: Yayāti's blessing echoes this martial renown: the glory born of Kṣatriya lineage, kṣatravaṃśodbhavam yaśaḥ, and the fruit of bearing the title hero.
+- 5.135.36 (sim 0.874) — self-resonance: Once the foe learns his adversary cares nothing for his own life, tyaktajīvitam, he shrinks back like a serpent from one who has entered his own house.
+- 5.135.31 (sim 0.871) — self-resonance: Prosperity rises before the sagacious king as the goddess Lakṣmī turns toward the eastern quarter like the rising sun, prācīm iva divākaraḥ.
+- 5.133.17 (sim 0.867) — cross-echo: The preceding counsel's maxim matches: whether winning or failing, a wise man does not grieve but initiates the next task, ānantaryaṃ.
+- 5.135.21 (sim 0.866) — self-resonance: The mother encourages her son to foresee victory, kṛcchrabhāvinam, and says he will be honored once he has slain all the Saindhavas.
+- 5.135.29 (sim 0.861) — self-resonance: She urges him to drive off affliction and the foe's prosperity, vṛddhisamṛddhī, and rise up, utthātavyaṃ, keeping watch as he yokes himself to prosperity's deeds.
+- 5.135.25 (sim 0.846) — self-resonance: She tells him never to despise himself for past reverses, pūrvābhir asamṛddhibhiḥ, since fortunes that did not exist come to be while others pass away.
 
 ### Pipeline Note
 

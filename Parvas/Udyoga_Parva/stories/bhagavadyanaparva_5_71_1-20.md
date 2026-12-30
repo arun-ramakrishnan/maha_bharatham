@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 71 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.71.1 (sim 0.903) — self-resonance: Janamejaya interrupts to ask what his forefathers, the Pāṇḍavas, did once the virtuous Sañjaya had departed for the Kauravas.
+- 5.71.6 (sim 0.879) — self-resonance: The assembly declares this the foremost course (prathamaḥ kalpaḥ) and highest good (niḥśreyam uttamam), then goes joyfully in heart to Janārdana.
+- 5.71.11 (sim 0.868) — self-resonance: Yudhiṣṭhira pleads that as Kṛṣṇa protects the Vṛṣṇis in every calamity, so the Pāṇḍavas must be protected by him: deliver us from this great peril.
+- 5.95.3 (sim 0.864) — payoff: Later Kṛṣṇa states his mission: that there may be peace between the Kurus and Pāṇḍavas without the slaughter of heroes (apraṇaśena vīrāṇām), for this alone he came to entreat.
+- 5.71.4 (sim 0.840) — self-resonance: Yudhiṣṭhira, with Virāṭa, Drupada and the Kekaya chariot-warriors, proposes approaching the wielder of conch, discus and mace to enter the Kuru assembly.
+- 5.71.13 (sim 0.838) — self-resonance: Yudhiṣṭhira tells Kṛṣṇa he has heard the intention (cikīrṣitam) of Dhṛtarāṣṭra and his sons—all that Sañjaya declared to him.
+- 5.71.87 (sim 0.833) — forward: Vaiśampāyana narrates that Janārdana replies to Dharmarāja: for the good of both alike (ubhayor eva vām arthe), I shall go to the assembly of the Kurus.
+- 5.71.8 (sim 0.828) — self-resonance: Having come into Janārdana's presence, Yudhiṣṭhira, son of Kuntī and delight of Pāṇḍu, addresses Dāśārha, slayer of hostile heroes.
 
 ### Pipeline Note
 

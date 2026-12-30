@@ -92,7 +92,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 95 vv.61–63; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.95.61 (sim 0.872) — self-resonance: Kṛṣṇa tells Dhṛtarāṣṭra that, mistaking ruin for advantage and advantage for ruin (anartham arthaṃ manvāno 'py arthaṃ cānartham ātmanaḥ), he must curb his sons who have run wild in greed.
+- 5.95.63 (sim 0.864) — self-resonance: All those earthly kings applauded Kṛṣṇa's speech within their hearts (hṛdayaiḥ samapūjayan), yet not a single man there dared step forward to utter a word in reply.
+- 5.95.62 (sim 0.856) — self-resonance: Kṛṣṇa says the Pārthas stand ready to serve Dhṛtarāṣṭra (sthitāḥ śuśrūṣitum) and ready to fight (sthitā yoddhum): he should stand firm in whichever is most salutary.
+- 5.95.54 (sim 0.859) — lead-in: Just before, Kṛṣṇa urged Duryodhana to be pacified and not yield to wrath, restoring to the Pāṇḍavas their rightful ancestral share (yathocitam) so he may enjoy royal fortune.
+- 5.95.13 (sim 0.848) — lead-in: Kṛṣṇa had framed the task as shared responsibility: peace rests solely with Dhṛtarāṣṭra and with him; Dhṛtarāṣṭra should restrain his sons, and Kṛṣṇa the others.
+- 5.95.33 (sim 0.849) — lead-in: Earlier Kṛṣṇa implored the king to save the world and not let his subjects perish, promising that if he returned to his true nature (prakṛtim) a remnant would survive.
+- 5.125.4 (sim 0.866) — cross-echo: Earlier Dhṛtarāṣṭra had been told that Kṛṣṇa's words are righteous and beneficial (dharmyam arthyam), and urged to embrace them and not destroy his subjects (prajāḥ).
+- 5.129.54 (sim 0.869) — cross-echo: Gāndhārī later echoes the diagnosis: true prosperity never arises from greed (lobhāt), so enough of greed—be pacified, O bull among the Bharatas.
 
 ### Pipeline Note
 

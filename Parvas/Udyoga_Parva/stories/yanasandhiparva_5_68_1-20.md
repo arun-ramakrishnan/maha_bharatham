@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 68 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.68.6 (sim 0.885) — self-resonance: Dhṛtarāṣṭra urges surrender to Hṛṣīkeśa Janārdana, trusting Sañjaya as an authority (āpta), and taking refuge in Keśava.
+- 5.68.1 (sim 0.872) — self-resonance: Dhṛtarāṣṭra asks how he can know Mādhava, the Great Lord of all the worlds, when he does not know him at all.
+- 5.68.16 (sim 0.870) — self-resonance: He asks Sañjaya to declare the path free from fear (akutobhayam) by which one may reach Hṛṣīkeśa and attain the highest accomplishment.
+- 5.68.2 (sim 0.834) — self-resonance: Sañjaya answers that Dhṛtarāṣṭra lacks knowledge (vidyā) while his own knowledge never wanes; shrouded in darkness, one cannot recognize Keśava.
+- 5.68.5 (sim 0.821) — self-resonance: There is no deceit or illusion (māyā), no hollow religion (vṛthādharma); through purity of feeling (śuddhabhāva) and devotion one knows Janārdana by scripture.
+- 5.68.11 (sim 0.804) — self-resonance: Vyāsa says Dhṛtarāṣṭra is dear to Kṛṣṇa, since the envoy Sañjaya unites the highest good (śreyas).
+- 5.68.21 (sim 0.804) — self-resonance: Keśava is unattainable by one whose senses are unconquered; through scripture (āgamādhigama) and yoga he reveals himself.
+- 5.71.93 (sim 0.862) — forward: Later Kṛṣṇa says he knows the wickedness of Dhṛtarāṣṭra's son, yet the Pāṇḍavas shall stand blameless before all kings—the sequel to this counsel.
 
 ### Pipeline Note
 

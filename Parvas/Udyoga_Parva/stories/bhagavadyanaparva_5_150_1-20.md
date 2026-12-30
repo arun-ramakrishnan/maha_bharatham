@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 150 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.83.11 (sim 0.872) — cross-echo: Sanjaya's earlier counsel parallels the elders' roster: salute Bhīṣma, Droṇa, Kṛpa, Bāhlika, Aśvatthāman, Somadatta and all the Bharatas individually.
+- 5.71.93 (sim 0.866) — cross-echo: Kṛṣṇa had already said he knows Duryodhana's wickedness yet will stand blameless, avācyāḥ, before all the kings — the stance behind this final report.
+- 5.150.16 (sim 0.858) — self-resonance: Kṛṣṇa says Bhīṣma son of Gaṅgā and Vidura only advise Duryodhana's welfare: let him surrender the kingdom to the Pāṇḍavas and remain without sovereignty.
+- 5.156.32 (sim 0.857) — forward: Later Duryodhana appoints Bhīṣma commander-in-chief, having Brahmins pronounce benedictions with abundant gifts of cows and gold coins — fulfilling this muster.
+- 5.150.1 (sim 0.853) — self-resonance: Kṛṣṇa says that though addressed by Bhīṣma, Droṇa, Vidura, Gāndhārī and Dhṛtarāṣṭra, the dull-witted prince refused to awaken to reason, na vai mando 'nvabudhyata.
+- 5.150.4 (sim 0.847) — self-resonance: The lords of the earth set out with their armies, appointing Bhīṣma their commander, senāpatim, exultant yet driven on by Time, kālacoditāḥ.
+- 5.150.5 (sim 0.838) — self-resonance: Eleven akṣauhiṇīs of the Kauravas assembled, their vanguard led by Bhīṣma with his golden palm-tree banner, tālaketuḥ.
+- 5.150.3 (sim 0.818) — self-resonance: The wrathful prince again and again commands the kings whose minds have perished, naṣṭacetasaḥ, to march to Kurukṣetra today under the Puṣya asterism, puṣyo 'dyeti.
 
 ### Pipeline Note
 

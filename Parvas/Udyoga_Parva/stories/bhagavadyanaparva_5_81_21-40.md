@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 81 vv.21–40; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.81.31 (sim 0.871) — self-resonance: Draupadī cries fie upon Pārtha's bowmanship (dhik pārthasya dhanuṣmattām) and Bhīmasena's strength while Duryodhana still lives on even for a single moment.
+- 5.81.30 (sim 0.862) — self-resonance: She asks whether she is not by sacred law (dharmeṇa) daughter-in-law to both Bhīṣma and Dhṛtarāṣṭra, yet that very she was enslaved by brute force (dāsīkṛtā balāt).
+- 5.81.36 (sim 0.856) — self-resonance: She declares this very hair, clutched and dragged by Duḥśāsana's hand (duḥśāsanakaroddhṛtaḥ), must ever be remembered by those who crave peace with their foes.
+- 5.81.1 (sim 0.854) — lead-in: Vaiśampāyana notes that having heard the king's words—imbued with righteousness, statecraft and benevolence—Draupadī, wasted by sorrow, addressed Dāśārha.
+- 5.81.32 (sim 0.852) — self-resonance: If she is worthy of his grace (anugrāhyā) and if he holds any compassion for her, Draupadī asks that all Kṛṣṇa's wrath be directed against the sons of Dhṛtarāṣṭra.
+- 5.81.49 (sim 0.851) — forward: Kṛṣṇa vows that the very ocean may dry up (śuṣyet toyanidhiḥ) but his word shall never prove vain; before long she shall behold her husbands united.
+- 5.81.44 (sim 0.851) — forward: Gently consoling her (parisāntvayan), mighty-armed Keśava tells Kṛṣṇā that before long she shall behold the women of the Bharatas weeping.
+- 5.81.37 (sim 0.843) — self-resonance: Draupadī says if Bhīma and Arjuna have grown pitiful and hungry for peace (kṛpaṇau sandhikāmukau), her aged father Drupada will fight alongside his chariot-warrior sons.
 
 ### Pipeline Note
 

@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 9 vv.21–40; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.9.36 (sim 0.890) — self-resonance: Indra commissions the craftsman for the gruesome work: 'I am Indra, king of the gods, O carpenter—let this be known to you! Carry out this task just as I have instructed, hesitating not herein!'
+- 5.124.30 (sim 0.849) — cross-echo: Kṛṣṇa's indictment of Dhṛtarāṣṭra echoes the theme of Indra's kin: who on earth besides you would pass over kinsmen who are mighty chariot-warriors equal to Indra, śakrasamān jñātīn, and pin hopes of rescue on others?
+- 5.18.9 (sim 0.845) — cross-echo: The restored Indra's reign was described earlier in the parva: honoring all the thirty-three gods and the seers rich in austerity, the joyous Indra ruled over his subjects in accordance with dharma, dharmeṇa.
+- 5.9.7 (sim 0.842) — lead-in: Just before the killing is planned, Śakra had beheld the power of Triśiras's austerity and his truthfulness, and fallen into despondency, thinking: 'Lest this one become Indra!'
+- 5.49.10 (sim 0.841) — cross-echo: Śakra's visit to the ascetics' grove matches his interventionist pattern: hearing them, Indra repaired straightway to where those two practiced austerity, accompanied by all the hosts of gods led by Bṛhaspati.
+- 5.9.21 (sim 0.838) — self-resonance: The Apsaras complete their office: 'Whatever must be done next, O illustrious one, let that now be carried out'—and honored and dismissed by the high-minded Śakra, they depart.
+- 5.24.8 (sim 0.837) — cross-echo: Sañjaya's defense of the Pāṇḍavas contrasts with Indra's fear: the sons of Pāṇḍu, all equals of Indra, would never abandon dharma for the sake of desire, kāma.
+- 5.9.39 (sim 0.833) — self-resonance: The carpenter voices the moral shock of the deed: 'How is it, O Śakra, that you feel no shame at so cruel an act? Having slain a seer's son, have you no terror of the sin of Brahmin-slaying, brahmahatyā?'
 
 ### Pipeline Note
 

@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 128 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.128.6 (sim 0.887) — self-resonance: Kṛṣṇa declares the game of dice destroys the intellect even of the good (satāṃ mativināśanam), and among the wicked breeds only dissensions (bhedāḥ) and dire calamities.
+- 5.77.13 (sim 0.871) — cross-echo: Earlier Sanatsujāta's teaching to Dhṛtarāṣṭra: perceiving no righteous expedient, he stole that fortune through a cruel stratagem, playing a crooked game of dice (durdyūtadevinā).
+- 5.128.1 (sim 0.870) — self-resonance: Kṛṣṇa, scion of Daśārha, laughs aloud with eyes clouded by indignation (krodhaparyākulekṣaṇa) and speaks these words to Duryodhana in the Kuru assembly.
+- 5.2.9 (sim 0.863) — cross-echo: At the very start of Udyoga, though repeatedly restrained by all his friends, Duryodhana — unskilled in the game (atajña) — persisted in staking against Śakuni.
+- 5.128.4 (sim 0.862) — self-resonance: Kṛṣṇa tells Duryodhana that consumed with envy at the Pāṇḍavas' royal splendor (śrī), he and Śakuni plotted that wicked game of dice (durmantritaṃ dyūtam).
+- 5.1.11 (sim 0.846) — cross-echo: Kṛṣṇa begins the Udyoga assembly by recalling how Yudhiṣṭhira was defeated by Śakuni through deceit (nikṛtyā) at dice and his kingdom stolen.
+- 5.128.23 (sim 0.840) — forward: While Kṛṣṇa is speaking thus to the intolerant Duryodhana, Duḥśāsana utters words right in the Kuru assembly — the insolence Kṛṣṇa's tally invites.
+- 5.128.7 (sim 0.834) — self-resonance: Kṛṣṇa says Duryodhana brought about this dreadful catastrophe headed by the dice match (dyūtamukham), disregarding virtuous conduct (sadācārān) in league with sinful companions.
 
 ### Pipeline Note
 

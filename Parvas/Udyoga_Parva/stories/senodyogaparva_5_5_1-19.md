@@ -218,7 +218,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 5 vv.1–19; OCR peculiarities preserve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.148.1 (sim 0.867) — cross-echo: The same oratorical role recurs in the sabhā: when Bhīṣma had spoken, Droṇa—skilled in speech, vacanakṣamaḥ—addressed Duryodhana amidst the assembled kings, as Kṛṣṇa now speaks.
+- 5.5.11 (sim 0.866) — self-resonance: Kṛṣṇa's warning is stark: then that dull-witted, deluded Duryodhana, together with his ministers and kinsmen, shall meet utter ruin, niṣṭhām āpatsyate, when the wielder of Gāṇḍīva is roused to wrath.
+- 5.29.1 (sim 0.863) — cross-echo: Kṛṣṇa's equal kinship claim echoes his earlier even-handed declaration: I desire the safety, prosperity and welfare of the Pāṇḍavas, and likewise pray for the flourishing of King Dhṛtarāṣṭra with his many sons.
+- 5.126.1 (sim 0.863) — cross-echo: The later intervention matches Kṛṣṇa's posture: having heard Dhṛtarāṣṭra's words, Bhīṣma and Droṇa—united in common anguish, samavyathau—address Duryodhana who was transgressing every command.
+- 5.149.1 (sim 0.862) — cross-echo: After Gāndhārī's speech, Dhṛtarāṣṭra again turns to his son before the kings: the same gathering where Kṛṣṇa calls for a chosen envoy and threatens ruin if Duryodhana persists.
+- 5.138.1 (sim 0.859) — cross-echo: Hearing Kuntī's speech, Bhīṣma and Droṇa had spoken to Duryodhana who defied all counsel, śāsanātigam—the very bull of the Kurus whose refusal Kṛṣṇa anticipates as the condition for war.
+- 5.5.9 (sim 0.822) — self-resonance: Kṛṣṇa's conditional peace: if the bull of the Kurus makes peace in accordance with justice, nyāyena, then through fraternal harmony, saubhrātreṇa, there will be no great destruction of the Kṣatriyas.
+- 5.5.1 (sim 0.818) — self-resonance: The narrator marks the speaker: when Drupada had spoken thus, that foremost of speakers—the son of Vasudeva, lion of the Vṛṣṇis—spoke these measured words, conciliatory yet holding war in reserve.
 
 ### Pipeline Note
 

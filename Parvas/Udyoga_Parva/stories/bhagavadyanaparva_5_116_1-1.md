@@ -88,7 +88,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 116 vv.1–1; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.116.1 (sim 0.842) — self-resonance: The single verse compresses the bargain: Mādhavī's auspicious marks promise a universal emperor, and her boon of renewed virginity after each childbirth yields four sons and eight hundred steeds.
+- 5.121.30 (sim 0.824) — cross-echo: Later Gālava arrives unexpectedly and grants King Yayāti an eighth part of his austerity to raise him to heaven — the same circuit of exchanged merit.
+- 5.118.1 (sim 0.823) — forward: Immediately afterward Mādhavī, true to her pledge, renounces royal splendor, becomes a virgin again, and follows Gālava.
+- 5.122.12 (sim 0.822) — consequence: Aṣṭaka, son of Viśvāmitra and Mādhavī, later addresses Yayāti — one of the four sons promised by this renewed-virginity boon.
+- 5.117.3 (sim 0.821) — payoff: Gālava urges King Haryaśva to accept Mādhavī for the sake of offspring, prasavasyārthe — the proposal compressed in this verse.
+- 5.117.7 (sim 0.821) — payoff: The Brāhmaṇa bestows the maiden upon the monarch, and the king receives her in accordance with sacred rites, vidhipūrvam.
+- 5.175.6 (sim 0.820) — cross-echo: Śālva's rejection of Ambā as anyapūrvayā, 'belonged to another before', contrasts with Mādhavī's ritual return to virginity after each son.
 
 ### Pipeline Note
 

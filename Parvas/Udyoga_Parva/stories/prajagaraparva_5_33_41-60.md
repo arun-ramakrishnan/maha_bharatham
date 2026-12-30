@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.33.56 (sim 0.869) — self-resonance: The moralist ranks forbearance first: kṣamā is the highest strength, an ornament; the mighty who possess it are truly virtuous, while the weak merely endure.
+- 5.33.57 (sim 0.854) — self-resonance: Forbearance is called the supreme spell, the mastery that conquers, the highest sword of the peaceful—power that wins without wounding, matching the discourse's praise of restraint.
+- 5.71.81 (sim 0.854) — cross-echo: Vidura's earlier political realism had warned that the weak man's bowing and the strong man's indifference or hostility breed ruin—the same calculus of strength and forbearance now generalized.
+- 5.39.60 (sim 0.853) — cross-echo: Vidura's teaching distinguishes the two forgivings: the powerless man forgives everyone out of necessity, the powerful man forgives for dharma's sake, dharmakāraṇāt.
+- 5.33.50 (sim 0.841) — self-resonance: Strategy outweighs the single shot: one arrow slays one man or none, but a wise man's stratagem destroys the enemy realm together with its king, saha rājñā.
+- 5.33.43 (sim 0.839) — self-resonance: The catalogue of fools begins: one for whom there is no śrāddha offering to the forefathers, no gods, and no true friend is a fool, mūḍhaḥ.
+- 5.33.45 (sim 0.839) — self-resonance: Another fool is the enraged man who cannot bear another's failing though guilty of the same fault himself—powerless yet judging, duṣṭo mūḍhaḥ.
+- 5.33.42 (sim 0.835) — self-resonance: The fool broadcasts confidential plans, entertains doubts, and delays action while the moment for swift deeds passes—deliberation spoiled by leaking, doubting and procrastination.
 
 ### Pipeline Note
 

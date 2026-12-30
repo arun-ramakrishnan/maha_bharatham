@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 38 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.38.36 (sim 0.878) — self-resonance: Four social means win over all creatures: freedom from deceit, avisaṃvādanam, generosity, steadfast observance of compacts, samayasyāvyatikramaḥ, and speech well applied, samyakpraṇihitā ca vāk.
+- 5.38.33 (sim 0.871) — self-resonance: Vidura corrects a simple merit theory: intellect alone does not secure wealth, nor does dullness alone cause poverty; the wise man discerns the turning course of worldly things.
+- 5.38.24 (sim 0.870) — self-resonance: Statecraft is the qualification for counsel: as an unstudied brāhmaṇa is unworthy of śrāddha, one who has never studied the sixfold policy, aśrutaṣāḍguṇyaḥ, is unworthy to hear royal counsel.
+- 5.38.31 (sim 0.869) — self-resonance: The wise man shuns fruitless quarrels, nirarthaṃ kalaham, which only fools frequent; thereby he wins renown in the world and is never embroiled in disaster.
+- 5.38.25 (sim 0.867) — self-resonance: The king whose character is never held in contempt, anavajñātaśīlasya, whose wrath and favor are never fruitless, amoghakrodhaharṣasya, and who knows his own affairs holds the whole earth under his sway.
+- 5.38.6 (sim 0.857) — lead-in: Just before, the sage is described as free from wrath, to whom clod, stone and gold are alike, samaloṣṭhāśmakāñcanaḥ, who has cast off grief and gone beyond alliance and hostility, gatasandhivigrahaḥ.
+- 5.38.43 (sim 0.856) — forward: The canto's closing warning: where a woman, a gambler, kitavaḥ, or a child or fool, bālaḥ, holds the reins of governance, those realms sink helplessly like rafts of stone on a river.
+- 5.38.20 (sim 0.848) — lead-in: Immediately prior, Vidura had defined the foremost king: one whose courtiers, pāriṣadāḥ, learn of all his undertakings in dharma, artha and kāma only after they are accomplished.
 
 ### Pipeline Note
 

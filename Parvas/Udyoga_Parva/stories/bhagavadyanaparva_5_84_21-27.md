@@ -128,7 +128,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 84 vv.21–27; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.94.6 (sim 0.839) — cross-echo: Later Kṛṣṇa performs ablutions and silent prayers, offers oblations to the fire, adorns himself and worships the rising sun—inverse counterpart to this halt's evening twilight observance.
+- 5.84.17 (sim 0.837) — lead-in: Just before, the townsfolk worship the approaching Lord radiant as a kindled sacred fire, agnim iddham iva, worthy of all worship and honored as their country's guest, deśātithim.
+- 5.83.25 (sim 0.834) — lead-in: At the previous roadside halt, Janārdana swiftly descended from his chariot, avatīrya rathāt tūrṇam, bowed reverently to the sages and honored them in due order.
+- 5.38.2 (sim 0.834) — cross-echo: Vidura's dharma teaching describes the same guest rite: offering a seat, water to wash the feet, inquiring after comfort, and making known one's own state, ātmasaṃsthām.
+- 5.84.27 (sim 0.832) — self-resonance: Hospitality seals the halt: having feasted the Brahmins with choice delicious food, sumṛṣṭaṃ bhojayitvā, Keśava dines with them all and passes the night comfortably in peace.
+- 5.84.20 (sim 0.832) — lead-in: Understanding his intent, his men swiftly prepare a camp, cakrur āvasatham, and in a moment ready savory foods and beverages, annapānāni rasavanti.
+- 5.95.35 (sim 0.830) — forward: Kṛṣṇa's later prayer at the Kuru court echoes this commensality: may these earth-lords meet in amity, feast and drink together in fellowship, saha bhuktvā ca pītvā ca, and return home in peace.
+- 5.84.25 (sim 0.817) — self-resonance: Having worshiped Dāśārha, worshiped throughout all the worlds, sarvalokeṣu pūjitam, the Brahmins offer their fine well-appointed dwellings, veśmāni guṇavanti, to the great-souled Lord.
 
 ### Pipeline Note
 

@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 94 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.94.6 (sim 0.865) — self-resonance: Rising, Janārdana performs his morning rites, ablutions and silent prayers (kṛtodakānujapyaḥ), offers oblations to fire, adorns himself and stands worshiping the rising sun.
+- 5.94.16 (sim 0.864) — self-resonance: Garuḍa, Vinatā's son, is perched on the staff like one touching the sun, and on the mighty Lord's banner shines the serpent-foe (bhujagāriḥ).
+- 5.47.1 (sim 0.858) — cross-echo: In the Sanatsujāta night, the king converses with Sanatsujāta and wise Vidura and sees the night pass (sā vyatīyāya śarvarī).
+- 5.92.1 (sim 0.849) — lead-in: A lead-in verse notes that after eating and resting, Vidura spoke at night, warning Kṛṣṇa that his resolve to come was not well-advised (nedaṃ samyag).
+- 5.94.1 (sim 0.848) — self-resonance: As the two wise men conversed, the auspicious, star-studded night (śivā nakṣatrasampannā śarvarī) passed away.
+- 5.94.11 (sim 0.845) — self-resonance: Approaching the unconquered Dāśārha after he had bestowed gems (visṛṣṭavantaṃ ratnāni), his charioteer bowed low.
+- 5.94.45 (sim 0.842) — forward: In the next block, holding Vidura and Sātyaki by the hand (pāṇau gṛhītvā), the widely famed Lord eclipses all Kurus with radiance as the sun eclipses stars.
+- 5.94.7 (sim 0.829) — self-resonance: Duryodhana and Śakuni, son of Subala, approach the unconquered Dāśārha as he stands performing morning twilight devotion (sandhyāṃ tiṣṭhantam).
 
 ### Pipeline Note
 

@@ -234,7 +234,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 50 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.50.31 (sim 0.874) — self-resonance: Sañjaya tells Dhṛtarāṣṭra that Sahadeva, who conquered Kāśī, Aṅga, Magadha and Kaliṅga in war, is arrayed against him.
+- 5.50.36 (sim 0.867) — self-resonance: Sañjaya names Śikhaṇḍin, weapon-skilled battle-maddened Pañcāla prince who vanquished the Kaliṅgas, among the champions arrayed against Dhṛtarāṣṭra.
+- 5.50.45 (sim 0.862) — self-resonance: Sañjaya says the king of the Cedis joined the Pāṇḍavas surrounded by a full akṣauhiṇī army.
+- 5.50.43 (sim 0.856) — self-resonance: Sañjaya says Abhimanyu equals Kṛṣṇa in prowess (vīrye) and Yudhiṣṭhira in self-restraint (dame), and is arrayed against the Kurus.
+- 5.50.22 (sim 0.848) — self-resonance: Sañjaya recalls that when Jayadratha carried off Draupadī (Yājñasenī), Vṛkodara was the Pāṇḍavas' saving island (dvīpaḥ).
+- 5.50.30 (sim 0.845) — self-resonance: Sañjaya names the handsome, heroic, supreme bowman Nakula, son of Mādrī, among those arrayed against Dhṛtarāṣṭra.
+- 5.50.21 (sim 0.841) — self-resonance: Sañjaya recalls that Vṛkodara was the Pāṇḍavas' saving island (dvīpaḥ) when they escaped the lacquer house and faced Hiḍimba.
+- 5.50.28 (sim 0.827) — self-resonance: Sañjaya names Vijaya (Arjuna), who brought all the lokapālas under his sway, among the champions arrayed against Dhṛtarāṣṭra.
 
 ### Pipeline Note
 

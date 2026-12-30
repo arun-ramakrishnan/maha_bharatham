@@ -219,7 +219,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 91 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.91.16 (sim 0.867) — self-resonance: Vidura frames his appeal by intimacy and competence: Kṛṣṇa is a kinsman deeply dear to Dhṛtarāṣṭra and fully knows dharma and artha in their true essence.
+- 5.93.5 (sim 0.857) — cross-echo: Kṛṣṇa had told Vidura he came to the Kurus knowing full well the wickedness of Dhṛtarāṣṭra's son, daurātmyaṃ dhārtarāṣṭrasya, and the kings' hostility.
+- 5.81.21 (sim 0.852) — cross-echo: Draupadī's appeal had named Kṛṣṇa her beloved friend, tava kṛṣṇa priyā sakhī, and reminded him she arose from the sacrificial altar—grounding the errand that sends him into Duryodhana's palace.
+- 5.91.1 (sim 0.821) — self-resonance: Taking leave of Pṛthā and reverently circumambulating her, pradakṣiṇīkṛtya, the foe-subduing Govinda Śauri proceeds to the palace of Duryodhana.
+- 5.91.9 (sim 0.815) — self-resonance: The reception proceeds by rite: having presented Janārdana a cow, the honey-mixture madhuparka and water, he sees a seat overspread with varied rich coverlets and takes his place.
+- 5.91.8 (sim 0.809) — self-resonance: Courtesy is scrupulous: Vārṣṇeya greets the assembled kings according to seniority, yathāvayaḥ, and a splendid couch made of river-gold, jāmbūnadamayam, stands ready.
+- 5.91.24 (sim 0.805) — forward: After Vidura's night counsel, the response comes: Janārdana Dāśārha looks round on Dhṛtarāṣṭra's son and his ministers, smiles slightly, prahasann iva, and replies.
+- 5.91.11 (sim 0.799) — self-resonance: All this was prepared especially for Kṛṣṇa at the command of Dhṛtarāṣṭra's son; there Govinda sits radiant as the clear sun, prasannādityasaṃnibhaḥ.
 
 ### Pipeline Note
 

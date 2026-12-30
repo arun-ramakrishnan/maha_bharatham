@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 71 vv.81–100; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.71.81 (sim 0.879) — self-resonance: Yudhiṣṭhira observes the strong habitually show indifference, anādaraḥ, or hostility, virodhaḥ, toward the weak, while the weak bows in submission, praṇipātī hi durbalaḥ.
+- 5.38.25 (sim 0.875) — cross-echo: Vidura's earlier teaching echoes this observation: a person's character never contemptibly forsakes him, and the wicked man soon meets destruction.
+- 5.73.20 (sim 0.872) — forward: Later Sañjaya warns that all kings walk humbly, adhaścarāḥ, beneath Duryodhana's sway — perhaps some may save them, so let not the Bharatas perish.
+- 5.71.86 (sim 0.867) — self-resonance: Yudhiṣṭhira asks Kṛṣṇa, beloved and desiring welfare, knowing outcomes, sarvaniścayavit — what friend is like him, who can discern what to do.
+- 5.71.101 (sim 0.860) — payoff: Yudhiṣṭhira asks Kṛṣṇa to know their case and the adversaries', and to speak whatever is beneficial to Suyodhana — the next verse's commission.
+- 5.71.84 (sim 0.857) — lead-in: Yudhiṣṭhira asks earlier what is timely and next to be done so that neither artha nor dharma is lost on either side.
+- 5.71.96 (sim 0.852) — self-resonance: Yudhiṣṭhira insists Kṛṣṇa's journey shall never be fruitless — either attainment of the goal, arthaprāptiḥ, or at least blamelessness, avācyatā.
+- 5.71.93 (sim 0.828) — self-resonance: Kṛṣṇa knows Duryodhana's wickedness, yet they shall stand blameless, avācyāḥ, before all the kings of the world — the mission's minimum gain.
 
 ### Pipeline Note
 

@@ -214,7 +214,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 75 vv.1–18; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.75.16 (sim 0.853) — self-resonance: Bhīma vows that in the murderous carnage-day he will shatter war-elephants, chariot-warriors, horsemen and foot-soldiers alike, slaughtering foremost Kṣatriyas in his fury.
+- 5.75.2 (sim 0.821) — self-resonance: Bhīma protests that Kṛṣṇa construes him otherwise than he intends, though he is utterly steadfast in resolve (praṇītabhāvam) and of unfailing prowess in battle.
+- 5.75.1 (sim 0.819) — self-resonance: Thus addressed by Vāsudeva, the ever-wrathful, intolerant hero, surging forward like a thoroughbred steed (sadaśvavat samādhāvat), immediately replies.
+- 5.75.11 (sim 0.811) — self-resonance: Bhīma boasts that not all three—Himavat, Ocean and Indra—could together rescue one seized by him, and that all battle-worthy Kṣatriya aggressors (ātatāyinaḥ) will be trampled underfoot.
+- 5.22.15 (sim 0.859) — cross-echo: Earlier Bhīma was described as nursing a grudge, impetuous, ever fiercely intolerant of insult (sadā 'tyamarṣī), and unconquerable—the temper now blazing at Kṛṣṇa's taunts.
+- 5.3.21 (sim 0.874) — cross-echo: Earlier it was declared that no unrighteousness attaches to slaying felonious aggressors (ātatāyinaḥ), the same category by which Bhīma justifies trampling his foes here.
+- 5.80.3 (sim 0.861) — cross-echo: Bhīma's undiminished wrath echoes his earlier cry to Kṛṣṇa: having seen Draupadī dragged into the assembly, how could his burning wrath ever be appeased without Suyodhana's slaughter?
 
 ### Pipeline Note
 

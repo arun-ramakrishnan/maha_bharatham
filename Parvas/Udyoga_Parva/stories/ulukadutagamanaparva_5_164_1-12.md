@@ -187,7 +187,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 164 vv.1–12; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.164.11 (sim 0.895) — self-resonance: Dhṛṣṭadyumna, the wise supreme commander (senāpatipati), marshals the army in proper array, his mind resolute.
+- 5.164.7 (sim 0.849) — self-resonance: Against Jayadratha of Sindhu he assigns Yuyudhāna Sātyaki of the Vṛṣṇis, and at the forefront against Bhīṣma he stations Śikhaṇḍin.
+- 5.164.5 (sim 0.848) — self-resonance: Bhīṣma assigns opponents according to strength and effort (yathābalam yathotsāham): Arjuna against Karṇa, and Bhīmasena against Duryodhana.
+- 5.164.1 (sim 0.837) — self-resonance: Hearing Uluka's words, Kuntī's son Yudhiṣṭhira marches his army with Dhṛṣṭadyumna at its head.
+- 5.164.4 (sim 0.835) — self-resonance: In the vanguard stands the Pāñcāla Dhṛṣṭadyumna, a mighty bowman fierce in combat and eager to encounter Droṇa, drawing the divisions forward.
+- 5.5.13 (sim 0.875) — cross-echo: Earlier, after Kṛṣṇa departed Dvārakā, Yudhiṣṭhira and Virāṭa made preparations for war, the same mobilization now culminating.
+- 5.142.8 (sim 0.873) — cross-echo: Elsewhere Yudhiṣṭhira is seen fortified by recitations and fire-oblations guarding his army—the same careful preparation.
+- 5.153.1 (sim 0.872) — cross-echo: Janamejaya narrates that Yudhiṣṭhira marched his army and encamped on Kurukṣetra under Vāsudeva's guidance.
 
 ### Pipeline Note
 

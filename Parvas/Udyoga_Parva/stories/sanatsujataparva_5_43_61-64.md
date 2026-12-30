@@ -97,7 +97,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 43 vv.61–64. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.43.61 (sim 0.896) — self-resonance: Not by silence alone is one a sage (muni), nor by dwelling in the forest: he who knows his own true characteristic (svalakṣaṇa) is the foremost sage.
+- 5.43.62 (sim 0.883) — self-resonance: He who unfolds all realities is a true grammarian (vaiyākaraṇa); one who unfolds them from their root is called vyākaraṇa.
+- 5.43.63 (sim 0.857) — self-resonance: Beholding the worlds directly, all-seeing, abiding in Truth and knowing That, he becomes all-knowing.
+- 5.43.64 (sim 0.848) — self-resonance: Standing firmly in righteousness and the virtues, he beholds Brahman in due order through the Vedas.
+- 5.43.56 (sim 0.875) — lead-in: Just before, the Vedas are said to point out the supreme Reality like a branch pointing to the crescent moon.
+- 5.43.53 (sim 0.857) — lead-in: Earlier Sanatsujāta says none truly knows the Vedas unless he abides in Truth—setting up this four-verse definition of the true knower.
+- 5.43.1 (sim 0.856) — cross-echo: The section opened with Dhṛtarāṣṭra's question about true silence (mauna); this close defines the sage by inner knowledge rather than outward silence or forest life.
+- 5.43.2 (sim 0.848) — cross-echo: The opening answer that Reality shines as the Vedic Word is completed here: the knower abides in Truth and beholds Brahman through the Vedas.
 
 ### Pipeline Note
 

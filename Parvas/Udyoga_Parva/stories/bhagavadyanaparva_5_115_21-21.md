@@ -79,7 +79,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 115 vv.21–21; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.115.20 (sim 0.852) — lead-in: Just before, Gālava tells King Haryaśva that this maiden of his will exalt a lineage through her offspring (prasavaiḥ kulavardhinī).
+- 5.115.21 (sim 0.842) — self-resonance: Gālava offers Mādhavī to Haryaśva with the bride-price (śulkena) still unnamed: 'Hear it and deliberate carefully!'
+- 5.119.21 (sim 0.841) — forward: Later, having discharged his preceptor's fee (dakṣiṇām) with Suparṇa's aid, Gālava speaks to the maiden with a deeply gladdened heart.
+- 5.115.17 (sim 0.839) — lead-in: Before this, when the king of birds had departed, Gālava pondered which king would be capable of bestowing the bride-price (kṣamaṃ dāne) and set out.
+- 5.117.3 (sim 0.835) — forward: Later Gālava approaches the next king and urges him to accept Mādhavī for the sake of offspring (prasavasyārthe) — the same price-conditioned marriage pattern.
+- 5.119.4 (sim 0.835) — cross-echo: In the Mādhavī history, Gādhi recalls when sage Ṛcīka asked for his daughter Satyavatī in marriage — a cross-echo of marriage-as-transaction.
+- 5.99.16 (sim 0.823) — cross-echo: Earlier in the sacred-tour framing, Mātali is told to look about and see if any bridegroom here pleases him by his virtues.
+- 5.115.13 (sim 0.821) — lead-in: Earlier, Mādhavī's worth is argued: kings would surely give even their kingdoms as bride-price (śulkam), what then of two sets of four hundred single-black-eared steeds?
 
 ### Pipeline Note
 

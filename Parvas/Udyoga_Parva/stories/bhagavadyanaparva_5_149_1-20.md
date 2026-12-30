@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 149 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.62.1 (sim 0.860) — cross-echo: Vaiśampāyana notes Karṇa paid no heed to Dhṛtarāṣṭra questioning about Pārtha, and spoke instead to Duryodhana, gladdening him amid the Kurus.
+- 5.125.22 (sim 0.860) — cross-echo: Elsewhere King Dhṛtarāṣṭra personally addresses Duryodhana as he sits with his brothers surrounded by allied kings—the same father-son assembly setting.
+- 5.149.16 (sim 0.843) — self-resonance: Dhṛtarāṣṭra traces the line: Devāpi was foremost (eldest), Bāhlīka came next, and third was his steadfast grandfather Śantanu.
+- 5.149.1 (sim 0.835) — self-resonance: Vāsudeva narrates that when Gāndhārī had spoken, King Dhṛtarāṣṭra addressed these words to Duryodhana amidst the assembled kings.
+- 5.149.3 (sim 0.835) — self-resonance: Dhṛtarāṣṭra begins his lesson: in days of yore Soma Prajāpati was founder and enlarger of the Kuru race; sixth in descent was Yayāti, son of Nahuṣa.
+- 5.149.5 (sim 0.832) — self-resonance: He identifies Pūru as youngest of Yayāti's sons and enlarger of our own lineage (yo'smākaṃ vaṃśavardhanaḥ), born of Śarmiṣṭhā, daughter of King Vṛṣaparvan.
+- 5.149.2 (sim 0.825) — self-resonance: Dhṛtarāṣṭra opens: listen, O Duryodhana, to what I am about to tell you; act accordingly, blessings upon you, if you hold any reverence for your father (pitṛgauravam).
+- 5.149.7 (sim 0.819) — self-resonance: Dhṛtarāṣṭra recalls Yadu, eldest of Yayāti's sons, grew puffed up with arrogance (darpapūrṇaḥ) and dull of judgment, despising the entire kṣatriya order.
 
 ### Pipeline Note
 

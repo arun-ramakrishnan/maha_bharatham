@@ -134,7 +134,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 27 vv.21–27. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.27.26 (sim 0.905) — self-resonance: Sañjaya tells Yudhiṣṭhira that even winning the earth bounded by the oceans never casts off old age and death, pleasant and unpleasant; knowing this, he should not wage war.
+- 5.133.17 (sim 0.872) — cross-echo: Kṛṣṇa's cross-echo says the wise man neither rejoices in gain nor grieves in loss, initiates the next task (ānantaryam), and does not cling to wealth at the cost of vital strength.
+- 5.27.23 (sim 0.863) — self-resonance: Sañjaya urges the king to drink down his wrath and be calm, describing anger as a bitter malady without bodily disease, a thief of glory, fruitful in sin, which the good swallow but the wicked cannot.
+- 5.36.67 (sim 0.860) — cross-echo: A cross-echo describes anger as no bodily illness—bitter, piercing, scorching, followed by sin—which the righteous drink down (satāṃ peyam) but the wicked cannot swallow.
+- 5.27.24 (sim 0.858) — self-resonance: Sañjaya asks who would crave wrath that drags in sin, saying forbearance alone is better than worldly enjoyments for whose sake Bhīṣma, Droṇa and his son would be slain.
+- 5.27.25 (sim 0.849) — self-resonance: Sañjaya lists Kṛpa, Śalya, Saumadatti, Vikarṇa, Viviṃśati, Karṇa and Duryodhana, asking what happiness would be gained by slaying them all.
+- 5.27.21 (sim 0.847) — self-resonance: Sañjaya says the unwise and ignorant may attain prosperity by fighting, but the wise who know dharma through unyielding vehemence fall from prosperity.
+- 5.27.1 (sim 0.843) — lead-in: Sañjaya begins by noting that famed conduct and great renown are fleeting and life is impermanent, so such an act should not be done.
 
 ### Pipeline Note
 

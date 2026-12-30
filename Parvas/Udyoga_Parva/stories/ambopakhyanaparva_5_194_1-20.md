@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 194 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.194.6 (sim 0.893) — self-resonance: Karṇa, master of celestial weapons, when asked in the Kuru assembly, vows to destroy the entire Pāṇḍava army along with its forces in five days.
+- 5.194.3 (sim 0.865) — self-resonance: Duryodhana questions Gaṅgā's son Bhīṣma of great vows: 'In how much time, O lord, could you slay the army of the Pāṇḍavas?'
+- 5.193.19 (sim 0.861) — lead-in: In the previous chapter the enemy pledges begin: Kṛpa names two months, Aśvatthāman ten nights, Karṇa five days — the spy report delivered here.
+- 5.194.1 (sim 0.857) — self-resonance: Having heard of this, Yudhiṣṭhira, best of the Bharatas, summons all his brothers in private (upahvare) and speaks these words.
+- 5.194.21 (sim 0.855) — forward: Continuing the catalogue, Bhīṣma's side's foes include Abhimanyu and the five sons of Draupadī — Bhīṣma himself admits they could annihilate even the three worlds.
+- 5.194.2 (sim 0.850) — self-resonance: Yudhiṣṭhira says his spies (cārapuruṣāḥ) stationed within Dhṛtarāṣṭra's armies brought this report at the close of night (vyuṣitāṃ niśām).
+- 5.194.5 (sim 0.850) — self-resonance: Gautama (Kṛpa) named twice that period, two months, says the report; while Droṇa's son Aśvatthāman, knower of great missiles, pledged ten nights.
+- 5.194.16 (sim 0.846) — self-resonance: Arjuna reassures Yudhiṣṭhira that his tiger-like allies (sahāyāḥ) are all masters of celestial missiles and all eager for battle.
 
 ### Pipeline Note
 

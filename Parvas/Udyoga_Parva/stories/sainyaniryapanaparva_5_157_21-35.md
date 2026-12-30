@@ -185,7 +185,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 157 vv.21–35; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.157.31 (sim 0.869) — self-resonance: Halāyudha's forecast hardens into certainty: 'Certain is the victory of the Pāṇḍavas, such is my settled conviction—so total is this commitment, abhiniveśaḥ, of Vāsudeva!'
+- 5.95.3 (sim 0.868) — cross-echo: Kṛṣṇa's own stated purpose matches that conviction: that there may be peace between Kurus and Pāṇḍavas without slaughter of heroes, apraṇaśena vīrāṇām, alone he came to entreat.
+- 5.142.3 (sim 0.858) — cross-echo: Sañjaya's earlier certainty used the same formula: 'Certain is the Pāṇḍavas' victory—not the slightest doubt exists!'—for the ape-bannered chariot of Arjuna already raises its banner of triumph.
+- 5.54.1 (sim 0.856) — cross-echo: Sañjaya had already agreed with Dhṛtarāṣṭra on the scale of coming destruction: in war the utter ruin of the warrior order, kṣatrasya, by Gāṇḍīva is clearly visible.
+- 5.48.108 (sim 0.854) — cross-echo: Sañjaya's earlier reflection frames Halāyudha's certainty: those destined for victory, vaijayyāḥ, even against all the gods led by Indra—with them the Dhārtarāṣṭra insists on waging war!
+- 5.168.27 (sim 0.850) — cross-echo: Duryodhana's counter-confidence appears soon after: 'I alone shall destroy the army of the Pāṇḍavas—yet if the battle goes well, all the glory will go to Bhīṣma!'
+- 5.157.21 (sim 0.847) — self-resonance: Reception precedes prophecy: the wielder of Gāṇḍīva and all the other kings present duly honor Halāyudha, Balarāma, upon his arrival at the Pāṇḍava camp.
+- 5.157.16 (sim 0.825) — lead-in: Just before, seeing the imminent and utterly devastating war, mahātyayam, close at hand, Halāyudha, wielder of the plough, enters the pavilion of the Pāṇḍava king.
 
 ### Pipeline Note
 

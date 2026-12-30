@@ -222,7 +222,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 8 vv.41–60; OCR peculiarities preserv
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.8.41 (sim 0.860) — self-resonance: Śalya praises Yudhiṣṭhira as gentle, eloquent, munificent, devoted to Brahmins, self-controlled and grounded in dharma.
+- 5.8.51 (sim 0.855) — self-resonance: Śalya listens to Yudhiṣṭhira's request that, installed as charioteer, he sap the spirit of the sūta's son in combat.
+- 5.57.51 (sim 0.859) — cross-echo: A cross-echo has Yudhiṣṭhira reply that upon Śalya's fortitude (dhairya) and prowess (vīrya) rest the Pañcālas together with the Pāṇḍavas.
+- 5.132.5 (sim 0.865) — cross-echo: Kuntī's message warns that Yudhiṣṭhira's greater dharma is slipping away, urging him not to let his life pass in vain.
+- 5.8.49 (sim 0.810) — self-resonance: Yudhiṣṭhira anticipates the single combat between Karṇa and Arjuna, when Śalya is to act as Karṇa's charioteer.
+- 5.8.46 (sim 0.810) — self-resonance: Yudhiṣṭhira commends Śalya for what he promised by word to Duryodhana, then secures his willing help against Karṇa.
+- 5.80.1 (sim 0.849) — cross-echo: Sahadeva states that a king's word is eternal dharma, yet declares he will act so that war alone results.
+- 5.140.9 (sim 0.847) — cross-echo: A cross-echo notes that by birth and dharmaśāstra Karṇa is a son of Pāṇḍu, and invites him to come and rule.
 
 ### Pipeline Note
 

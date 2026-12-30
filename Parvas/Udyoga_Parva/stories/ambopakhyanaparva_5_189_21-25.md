@@ -99,7 +99,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 189 vv.21–25; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.189.21 (sim 0.900) — self-resonance: The king of Daśārṇa, provoked to fury by the humiliation, abhiṣaṅgāt prakupitaḥ, after being deceived, sends Drupada this message.
+- 5.190.21 (sim 0.859) — payoff: Drupada later admits that through him the Daśārṇa monarch was deceived, and asks the queen to declare all so he may do what is beneficial.
+- 5.189.22 (sim 0.858) — self-resonance: The Daśārṇa king charges Drupada with contempt and evil counsel, durmantritam, for asking his daughter's hand on behalf of Drupada's own daughter.
+- 5.189.19 (sim 0.858) — lead-in: Just before, the Daśārṇa king, filled with fierce fury, dispatched an envoy to the royal palace of Drupada.
+- 5.189.16 (sim 0.851) — lead-in: The maidservants had reported the deception, vipralambha, exactly as it transpired to the lord of Daśārṇa, and that monarch blazed with anger.
+- 5.191.4 (sim 0.850) — cross-echo: Śikhaṇḍin's mother later explains why the marriage was made: she consented trusting the god's pronouncement that the girl would become a man.
+- 5.192.12 (sim 0.847) — payoff: Drupada and his queen next recall Maheśvara's words, and the king sends a message to the lord of Daśārṇa — the deception's unraveling begins.
+- 5.189.23 (sim 0.831) — self-resonance: The Daśārṇa king tells Drupada to reap today the fruit of that deception and vows to uproot, uddharāmi, him with his people and ministers.
 
 ### Pipeline Note
 

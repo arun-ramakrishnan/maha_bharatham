@@ -145,7 +145,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 92 vv.21–30; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.92.21 (sim 0.921) — self-resonance: Vidura warns Kṛṣṇa that toward men enslaved to desire and anger (kāmakrodhānuvartiṣu), even his most potent speech (samartham api te vākyam) becomes powerless.
+- 5.92.22 (sim 0.870) — self-resonance: Standing amid the elephant division and an army rich in chariots and steeds, the dull-witted fool Duryodhana, free from fear (vītabhītiḥ), imagines the entire earth already conquered by him.
+- 5.4.6 (sim 0.865) — cross-echo: Earlier Vidura observed that a wicked man regards a gentle speaker as powerless (aśaktikam), and the fool does not recognize his own welfare (hitam artham).
+- 5.48.66 (sim 0.864) — cross-echo: A prophecy says that, stripped of sovereignty, enslaved to wrath and small-minded, the dullard Dhārtarāṣṭra is struck down at the end of his pride (darpasyānte).
+- 5.92.26 (sim 0.861) — self-resonance: Vidura tells Kṛṣṇa that such conduct does not meet with his approval (na tan mataṃ mama), O hero of the Daśārhas.
+- 5.92.19 (sim 0.857) — lead-in: Vidura warns that although Kṛṣṇa may speak of Duryodhana's mighty strength, the prince harbors deep suspicion toward him (tvayy asya mahatī śaṅkā).
+- 5.92.24 (sim 0.853) — self-resonance: Vidura says this earth has been overturned and ripened by Time (paryasteyaṃ pṛthivī kālapakvā), and all warriors have converged for battle for Duryodhana's sake.
+- 5.92.23 (sim 0.839) — self-resonance: Vidura says Dhṛtarāṣṭra's son aspires to unrivaled imperial sovereignty (mahārājyam asapatnam), finds no unalloyed peace (śamaḥ kevalaḥ), and deems encumbered wealth his own.
 
 ### Pipeline Note
 

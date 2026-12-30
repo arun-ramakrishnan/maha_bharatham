@@ -149,7 +149,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.121–130. Allow-gap flags from t
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.33.124 (sim 0.860) — self-resonance: Vidura says the wise man who marries equals and not inferiors, shares friendship and converse with equals, and places the virtuous ahead has his policies well guided.
+- 5.33.122 (sim 0.857) — self-resonance: Vidura says the wise man who shuns hypocrisy, delusion, envy, wicked deeds, hostility to the king, slander, guild feuds and disputes with drunkards, madmen and the wicked is preeminent.
+- 5.39.33 (sim 0.840) — cross-echo: A verse says the discerning man carefully ponders the well-spoken counsels of the steadfast in light of consequences (phalataḥ) and then acts resolutely.
+- 5.33.52 (sim 0.836) — lead-in: Earlier Vidura warns that a leak of royal counsel destroys the king together with his kingdom and subjects, as poison slays one and a weapon fells one.
+- 5.33.121 (sim 0.835) — self-resonance: Vidura says he who masters regional usages, community conventions and laws, discerning higher from lower, wherever he goes exercises leadership over the multitude.
+- 5.33.29 (sim 0.833) — lead-in: Vidura describes the wise man as one who understands swiftly yet listens long, acts from purpose not caprice, and unasked does not spend words on another's business.
+- 5.33.111 (sim 0.833) — lead-in: Vidura says the king who casts off lust and wrath, bestows wealth on the worthy, discerns fine distinctions, is rich in learning and acts promptly is taken by the whole world as standard.
+- 5.33.126 (sim 0.804) — self-resonance: Vidura says the wise man's intended designs and retaliatory measures are unknown to others; his counsel is well guarded and duly executed, so no smallest purpose miscarries.
 
 ### Pipeline Note
 

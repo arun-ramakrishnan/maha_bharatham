@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 39 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.39.31 (sim 0.878) — self-resonance: Vidura presses the elder's duty: whatever wrong Duryodhana formerly committed against the Pāṇḍavas must now be redressed, pratyāneyam, by Dhṛtarāṣṭra as the elder of the lineage, kulavṛddhena.
+- 5.39.36 (sim 0.872) — self-resonance: The alternative is ruin: the dim-witted man who, without reflection, persists in a sin committed earlier, pūrvakṛtaṃ pāpam avimṛśyānuvartate, is hurled headlong into a treacherous bottomless mire, agādhapaṅke.
+- 5.128.3 (sim 0.871) — cross-echo: In the sabhā Kṛṣṇa answers the very denial Vidura anticipates: 'As for what you imagine, deluded one—that you committed no transgression, vyatikramaḥ, against the Pāṇḍavas—hear the full tally of your wrongs.'
+- 5.95.54 (sim 0.863) — cross-echo: Kṛṣṇa's later assembly speech asks the same remedy Vidura urges: be pacified, do not yield to wrath, restore to the Pāṇḍavas their rightful ancestral share, pitryaṃ tebhyaḥ pradāyāṃśam, and enjoy royal fortune.
+- 5.39.23 (sim 0.853) — self-resonance: Vidura defines his own office and its axiom: my duty is to speak what is beneficial—know me as seeking your true welfare; the man desiring prosperity must never wage war against kinsmen.
+- 5.39.19 (sim 0.844) — lead-in: Just before, Vidura had urged Dhṛtarāṣṭra to promote his lineage's flourishing, kulavṛddhim: by honoring one's kinsmen, jñātisatkriyām, a man is united with supreme good.
+- 5.39.20 (sim 0.843) — lead-in: Even kinsmen devoid of merit, viguṇā hy api, must be protected—how much more these virtuous Pāṇḍavas who look eagerly for Dhṛtarāṣṭra's grace, tvatprasādābhikāṅkṣiṇaḥ.
+- 5.39.21 (sim 0.842) — self-resonance: Vidura's concrete minimum: show grace to the heroic Pāṇḍavas and let at least a few villages, grāmakāḥ kecit, be granted for their livelihood, anujīvya, O sovereign.
 
 ### Pipeline Note
 

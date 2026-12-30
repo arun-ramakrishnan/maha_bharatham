@@ -214,7 +214,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 152 vv.1–18; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.152.16 (sim 0.864) — self-resonance: Mountain-like war-elephants with spiked armor and iron caparisons are said to fight hundreds and thousands of foes.
+- 5.152.1 (sim 0.839) — self-resonance: Yudhiṣṭhira pitched camp on a level, verdant stretch of land abounding in fodder and fuel.
+- 5.152.6 (sim 0.829) — self-resonance: Dhṛṣṭadyumna together with Sātyaki (Yuyudhāna) measured out the encampment ground (śibira) for the army.
+- 5.152.14 (sim 0.829) — self-resonance: Within the camp they accumulated abundant water, choice fodder, chaff and charcoal.
+- 5.152.3 (sim 0.819) — self-resonance: They encamped on a pleasant, fertile, non-saline land, pure and auspicious, avoiding cremation grounds, shrines, hermitages and sacred fords.
+- 5.152.9 (sim 0.814) — self-resonance: Keśava had camps built on the same plan for the allied kings, stocked with timber, fuel, food, grain and beverages.
+- 5.152.5 (sim 0.799) — self-resonance: Routing hundreds of Dhṛtarāṣṭra's outposts, Keśava and Arjuna patrolled and reconnoitered the terrain.
+- 5.152.8 (sim 0.794) — self-resonance: A defensive moat (parikhā) was excavated at Hiraṇvatī, and a garrison was stationed there.
 
 ### Pipeline Note
 

@@ -144,7 +144,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 151 vv.61–70; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.151.66 (sim 0.867) — self-resonance: Anādhṛṣṭi, Cekitāna, Dhṛṣṭaketu and Sātyaki march together, encircling Vāsudeva and Dhanañjaya with their forces.
+- 5.178.25 (sim 0.866) — cross-echo: In the Ambā episode, Rāma places a cow in front (gāṃ puraskṛtya) and is surrounded by Brāhmaṇas, officiating priests (ṛtvijaḥ) and domestic priests.
+- 5.141.31 (sim 0.852) — cross-echo: A cross-echo says Arjuna's Gāṇḍīva bow is his sacrificial ladle (sruk), his valor the ghee (ājyam), and his celestial weapons the oblation.
+- 5.196.24 (sim 0.848) — cross-echo: A cross-echo says Sātyaki, foremost of car-warriors, is surrounded by a hundred thousand chariots of the Vṛṣṇis.
+- 5.82.25 (sim 0.847) — cross-echo: When Kṛṣṇa departs, cranes, peacocks and swans follow him in auspicious circumambulation (pradakṣiṇānulomāḥ).
+- 5.169.19 (sim 0.845) — cross-echo: Bhīṣma describes Pārtha's fully equipped chariot, with Vāsudeva as charioteer (saṃyantā) and Dhanañjaya as the fighter.
+- 5.151.61 (sim 0.835) — self-resonance: The warriors, bestowing cows, land and gold (gāṃ hiraṇyaṃ ca) and surrounded by Brahmins who extol them, march in jeweled chariots.
+- 5.151.63 (sim 0.817) — self-resonance: Elated and satisfied, clad in armor and bearing finely adorned weapons, the warriors follow King Yudhiṣṭhira, encircling him.
 
 ### Pipeline Note
 

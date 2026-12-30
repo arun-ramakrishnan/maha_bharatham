@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 50 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.195.1 (sim 0.879) — cross-echo: The later march answers the assembly's tension: then, at the clear break of dawn, prabhāte vimale, urged on by Duryodhana son of Dhṛtarāṣṭra, the kings marched forth against the Pāṇḍavas.
+- 5.5.10 (sim 0.869) — cross-echo: Vāsudeva's earlier pledge anticipates the muster's cause: if the son of Dhṛtarāṣṭra, swollen with arrogance and blinded by delusion, refuses to make peace, send word to the other kings first and summon us.
+- 5.50.1 (sim 0.866) — self-resonance: Dhṛtarāṣṭra's question turns political: 'What did that Pāṇḍava king, the son of Dharma, say upon hearing of the vast armies assembled here out of affection for us, prītyarthaṃ naḥ samāgatāḥ?'
+- 5.50.11 (sim 0.866) — self-resonance: The narration breaks mid-report: then, without any visible cause, through destiny, animittato daivāt, a sudden faintness, kaśmalam, seized the sūta, and Vidura announced it aloud in the royal assembly.
+- 5.50.9 (sim 0.852) — self-resonance: Dhṛtarāṣṭra asks for the source of Pandava confidence: 'Tell me, Sañjaya, relying upon whom, yenāsmān, have the Pāṇḍavas arrayed themselves against us—together with Dhṛṣṭadyumna's host and the army of the Somakas?'
+- 5.50.2 (sim 0.848) — self-resonance: The king probes the command structure: 'What is Yudhiṣṭhira doing, O sūta, now that he prepares for war? And which of his brothers and sons look eagerly upon his face seeking his commands, ājñepsavo mukham?'
+- 5.50.4 (sim 0.844) — self-resonance: Sañjaya answers with unity: 'All the Pañcālas together with the Pāṇḍavas gaze upon the face of King Yudhiṣṭhira, O blessed sire—and he alone commands them all, sa sarvān anuśāsti ca!'
+- 5.50.5 (sim 0.830) — self-resonance: The army's joy is described: 'Divided into distinct hosts, pṛthagbhūtāḥ, the chariot-divisions of the Pāṇḍavas and Pañcālas hail Kuntī's son Yudhiṣṭhira with joy whenever he approaches.'
 
 ### Pipeline Note
 

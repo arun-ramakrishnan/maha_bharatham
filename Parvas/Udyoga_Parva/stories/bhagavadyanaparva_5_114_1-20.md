@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 114 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.114.1 (sim 0.916) — self-resonance: Suparṇa relates gold's origin: created in the earth by Fire, vahninā, purified by Wind, vāyunā, pervaded by gold, hiraṇmayam — hence called hiraṇya.
+- 5.114.4 (sim 0.857) — self-resonance: The gold is guarded by Aja Ekapād, Ahirbudhnya and Kubera; wealth that is unobtainable cannot be gained, and without wealth there is no means to acquire the steeds.
+- 5.114.11 (sim 0.856) — self-resonance: Suparṇa names King Yayāti, son of Nahuṣa and friend to Gālava, a treasury of austerities, tapaso nidhiḥ, who served Viśvāmitra for myriads of years.
+- 5.114.3 (sim 0.842) — self-resonance: Under the twin Proṣṭhapadā stars with Śukra and Kubera, lord of wealth, Śukra receives the wealth amassed in devotees' hearts, cittārjitam.
+- 5.114.2 (sim 0.831) — self-resonance: Suparṇa explains 'dhana' etymologically: it nourishes and sustains, dhatte dhārayate, and abides eternally in the three worlds.
+- 5.114.7 (sim 0.829) — self-resonance: Suparṇa urges Gālava to petition Yayāti, son of Nahuṣa and true in valor, satyavikramaḥ, who urged by him and petitioned by Gālava will surely give.
+- 5.114.6 (sim 0.827) — self-resonance: The friend king, born in the lunar lineage, somānvavāye, possesses great wealth and protects his subjects — fit to fulfill both aims.
+- 5.114.8 (sim 0.825) — self-resonance: Yayāti's wealth rivals Kubera's; Gālava should discharge, viśodhaya, the preceptor's fee through charity alone, dānenaiva.
 
 ### Pipeline Note
 

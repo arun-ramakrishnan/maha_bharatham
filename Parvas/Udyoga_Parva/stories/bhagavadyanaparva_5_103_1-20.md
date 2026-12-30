@@ -223,7 +223,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 103 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.103.1 (sim 0.856) — self-resonance: Nārada introduces Bhogavatī, the city ruled over by Vāsuki, rivaling Amarāvatī, the foremost city of the king of the gods.
+- 5.109.19 (sim 0.838) — forward: Later in Udyoga, Bhogavatī guarded by Vāsuki reappears as a landmark in the Gālava–Mādhavī narrative, anchoring the Nāga city in the wider parva geography.
+- 5.99.1 (sim 0.815) — lead-in: The previous stop was Pātāla, standing at the very navel of the Nāga realm (nāgalokasya nābhisthāne), inhabited by Daityas and Dānavas—leading into Bhogavatī.
+- 5.103.16 (sim 0.810) — self-resonance: Nārada names Nāgas including Virajas, Dhāraṇa, Subāhu, Mukhara, Jaya, Badhira and Andha, Viśuṇḍi, Virasa and Surasa as dwellers of Bhogavatī.
+- 5.103.11 (sim 0.809) — self-resonance: The catalogue includes Āryaka, Nandaka, the pair Kalaśa and Potaka, Kailāsaka, Piñjaraka and the Nāga Airāvata—Āryaka later becoming Mātali's prospective host.
+- 5.104.19 (sim 0.801) — forward: Later Mātali proposes that this Nāga come with him and Nārada to behold Vāsava, lord of gods and sovereign of the three worlds, shifting the search toward heaven.
+- 5.103.2 (sim 0.799) — self-resonance: The Nāga Śeṣa abides here, perpetually upholding the earth endowed with splendor (prabhāvasahitā) through supreme austerity in all the worlds.
+- 5.103.7 (sim 0.788) — self-resonance: Some Nāgas have ten heads (dvipañcaśirasaḥ) and some seven faces, mighty-hooded with immense bodies and coils vast as mountain ranges (parvatābhogabhoginaḥ).
 
 ### Pipeline Note
 

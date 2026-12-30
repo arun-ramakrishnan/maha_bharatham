@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 105 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.105.11 (sim 0.871) — self-resonance: Garuḍa tells Indra that while he remains king of the gods, Viṣṇu is not his master (na viṣṇuḥ kāraṇaṃ mama); sovereignty over the three worlds' kings rests eternally in Indra.
+- 5.105.8 (sim 0.865) — self-resonance: Hearing Suparṇa's words, Sumukha ('Fair-Faced') becomes downcast (durmukha), abandons his human guise, resumes serpent form, and rushes to cling to Viṣṇu's footstool.
+- 5.105.2 (sim 0.859) — self-resonance: Blocking the three worlds with the tempestuous wind of his wings (pakṣavātena mahatā), the bird Suparṇa, furiously enraged, swoops down upon Vāsava.
+- 5.105.6 (sim 0.858) — self-resonance: 'Now that this one has been placed beyond my reach, I have no heart to slay any other; you sport at your own caprice (kāmakāreṇa), O king of the gods!'
+- 5.104.24 (sim 0.853) — lead-in: Just before, Viṣṇu tells Purandara: 'Let nectar (amṛta) be bestowed upon this Nāga; let him be made equal to the immortals!' — the gift Garuḍa now hears of.
+- 5.105.20 (sim 0.851) — self-resonance: Hearing the bird's words — terrible in their future consequence (udarkadāruṇam) — Viṣṇu, the Wielder of the Chariot-Discus, shakes him who could not be shaken and speaks.
+- 5.105.3 (sim 0.848) — self-resonance: Garuḍa demands why his livelihood (vṛtti) has been thwarted out of contempt, and why Indra goes back on the boon to act at will (kāmakāravaram).
+- 5.105.9 (sim 0.843) — self-resonance: Indra deflects: 'This was not done by me, O Vainateya — it was mighty Viṣṇu (viṣṇunā prabhaviṣṇunā) who granted safety to Sumukha!'
 
 ### Pipeline Note
 

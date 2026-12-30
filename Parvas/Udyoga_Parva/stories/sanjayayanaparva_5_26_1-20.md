@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 26 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.26.1 (sim 0.896) — self-resonance: Yudhiṣṭhira asks what word of his, desirous of war (yuddhaiṣiṇīm), makes Sañjaya fear war from them, declaring non-war (ayuddham) far better than war.
+- 5.26.16 (sim 0.893) — self-resonance: Yudhiṣṭhira recalls that even during the dice game he thought ruin had come upon the Kurus, for Vidura's poetic words (kāvyāṃ vācam) found no favor with Dhṛtarāṣṭra.
+- 5.57.43 (sim 0.884) — cross-echo: Dhṛtarāṣṭra says his son raves like a deranged man (unmatta) and will never be capable of conquering Yudhiṣṭhira.
+- 5.26.3 (sim 0.882) — self-resonance: Yudhiṣṭhira asks why any man resorts to war, what creature cursed by fate (devaśaptaḥ) chooses war; seeking happiness, the Pārthas act unsevered from dharma.
+- 5.22.38 (sim 0.871) — cross-echo: Dhṛtarāṣṭra earlier expresses his desire for peace with the Pāṇḍavas, saying Kuntī's son never fails the word of Vāsudeva.
+- 5.26.27 (sim 0.870) — forward: Later Yudhiṣṭhira says that if the aged king with his son embraces this realization (etāṃ buddhim), the sons of Dhṛtarāṣṭra will not perish, consumed by the Pāṇḍavas' wrath.
+- 5.31.11 (sim 0.867) — cross-echo: A cross-echo asks Sañjaya to tell Vidura to speak for peace and non-war as a well-wisher of Yudhiṣṭhira.
+- 5.26.4 (sim 0.863) — self-resonance: Yudhiṣṭhira says he longs for the happiness born of dharma (dharmodayaṃ sukham), though action is painful and won through hardship (kṛcchropāyam).
 
 ### Pipeline Note
 

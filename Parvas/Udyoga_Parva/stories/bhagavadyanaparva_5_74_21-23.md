@@ -88,7 +88,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 74 vv.21–23; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.74.21 (sim 0.886) — self-resonance: Kṛṣṇa calls it a great marvel—like a mountain crawling away (parvatasyeva sarpaṇam)—that Bhīma should utter words so utterly unworthy of Bhīmasena.
+- 5.74.22 (sim 0.871) — self-resonance: Kṛṣṇa urges Bhīma to remember his own heroic deeds and his birth in this lineage, arise (uttiṣṭhasva), not yield to despondency (viṣādaṃ mā kṛthāḥ), and stand firm.
+- 5.74.4 (sim 0.868) — lead-in: Kṛṣṇa had observed that at all other times Bhīmasena praises war alone, eager to crush (mimardiṣuḥ) the cruel sons of Dhṛtarāṣṭra who delight in slaughter.
+- 5.133.8 (sim 0.864) — cross-echo: Vidulā's parallel rebuke: Rise up, O coward (uttiṣṭha he kāpuruṣa)! Lie not prostrate in defeat, gladdening adversaries and bringing sorrow to your kin.
+- 5.90.84 (sim 0.860) — cross-echo: A cross-parva verse notes that even after long years Bhīma's hostility never dies down until that crusher of foes brings his enemies to their end.
+- 5.75.2 (sim 0.859) — forward: In the next block Bhīmasena replies: you construe me otherwise than I intend, O Acyuta—me who am utterly steadfast in resolve (praṇītabhāvam) and unfailing in prowess.
+- 5.74.23 (sim 0.849) — self-resonance: Kṛṣṇa says this dejection (glāniḥ) does not befit a foe-tamer: what a Kṣatriya does not win through might (ojasā), he never enjoys.
+- 5.74.8 (sim 0.829) — lead-in: Kṛṣṇa describes Bhīma uprooting trees from their very roots like an elephant shattering them and pounding the earth with his feet, roaming about groaning.
 
 ### Pipeline Note
 

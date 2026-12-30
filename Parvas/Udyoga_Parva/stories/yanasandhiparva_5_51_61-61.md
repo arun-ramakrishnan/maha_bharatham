@@ -77,7 +77,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 51 vv.61–61. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.51.61 (sim 0.892) — self-resonance: The single closing verse gathers the Bhīma-portrait into one seasonal mechanism: just as a blazing fire in summer, fanned onward by wind, consumes dry underbrush, kakṣam, even so will that mace-bearing Pāṇḍava together with Arjuna surely annihilate all his men.
+- 5.60.9 (sim 0.863) — cross-echo: The ally who supplies the wind is named elsewhere: remembering what Arjuna did for him at the Khāṇḍava forest, Agni will surely act as his ally, sācivyakartā, in this terrifying clash of Kurus and Pāṇḍavas.
+- 5.137.21 (sim 0.847) — cross-echo: Sañjaya's praise gives the pair their deathly measure: well known to you in full are Bhīma and Arjuna—like Yama and Antaka enraged, those two could dispatch even the gods to their final doom, parāṃ gatim.
+- 5.144.8 (sim 0.846) — cross-echo: The war's inevitability tones the fire image: when dharma is forcibly fabricated and twisted by the Kurus, who would not burn with anguish? Now that Keśava has departed without peace, asāmnā, the Pāṇḍavas will surely rise up for war.
+- 5.59.7 (sim 0.845) — cross-echo: The antagonist host is the brushwood: whatever other kings have assembled there to fight for the Kauravas' pleasure—men eager to die, mumūrṣavaḥ, gathered by Dhṛtarāṣṭra's son for the blazing Pāṇḍava fire, pāṇḍavāgnau.
+- 5.32.27 (sim 0.844) — cross-echo: Sañjaya's earlier warning names the same conflagration: 'Therefore I censure you! Through this strife among the Bhāratas, surely the utter end of all these lineages will come! Unless this right course is taken, through your transgression Arjuna, whose path is Kṛṣṇa's...'
+- 5.81.37 (sim 0.843) — cross-echo: Draupadī's earlier threat sharpens the contrast: 'If Bhīma and Arjuna have grown pitiful and hungry for peace, kṛpaṇau sandhikāmukau, O Kṛṣṇa, then my aged father Drupada will fight alongside his mighty chariot-warrior sons!'
+- 5.57.38 (sim 0.843) — cross-echo: Dhṛtarāṣṭra's despairing estimate of the two war-paired archers: 'Not even Indra together with all the immortals is capable of defeating these fiery, mighty bowmen in battle, O Father; what then of the Pāṇḍavas?'
 
 ### Pipeline Note
 

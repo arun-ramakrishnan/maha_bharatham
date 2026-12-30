@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 177 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.177.16 (sim 0.876) — self-resonance: Rāma Jāmadagnya appears blazing as if with fiery radiance (prajvalann iva tejasā), surrounded by disciples, matted-locked and bark-clad—the awaited arbiter of Ambā's cause.
+- 5.176.39 (sim 0.859) — lead-in: At the close of the earlier discourse Hotravāhana questioned Akṛtavraṇa concerning Rāma, setting up this arrival of the scion of Bhṛgu.
+- 5.177.18 (sim 0.855) — self-resonance: Beholding Rāma, the ascetics and the great-austerity royal sage rise with palms joined in reverence, and the ascetic maiden stands with them.
+- 5.177.11 (sim 0.850) — self-resonance: Akṛtavraṇa argues that because Ambā was vanquished and carried off by Bhīṣma, doubt (saṃśayaḥ) arose in King Śālva's mind concerning her.
+- 5.187.7 (sim 0.850) — forward: Later the Lord of Umā (śūlapāṇi) reveals himself in his true form to that ascetic woman amid the great sages—the divine response her penance eventually draws.
+- 5.177.5 (sim 0.846) — self-resonance: Ambā swears Bhīṣma carried her off while unaware of the truth, not knowing her heart was already set upon Śālva.
+- 5.177.7 (sim 0.842) — self-resonance: Ambā leaves the target open: whether against Bhīṣma, Śālva, or both, she asks the Brāhmaṇa to accomplish whatever is right and fitting (yuktam).
+- 5.177.13 (sim 0.832) — self-resonance: Ambā confesses her constant desire is somehow to cause Bhīṣma to be slain in battle—the longing that drives the coming Rāma–Bhīṣma conflict.
 
 ### Pipeline Note
 

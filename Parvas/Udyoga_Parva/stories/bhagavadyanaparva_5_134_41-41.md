@@ -75,7 +75,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 134 vv.41–41; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.134.41 (sim 0.855) — self-resonance: Vidulā's closing charge: keep the other orders in check and cut down evildoers whether with allies or alone (sasahāyo'sahāyo vā), and live only as long as breath endures.
+- 5.72.24 (sim 0.852) — cross-echo: Earlier Vidulā declares that between disgrace (nindā) and death (vadaḥ), death is superior; never live the wretched life of infamy (nindā kujīvikā).
+- 5.96.38 (sim 0.848) — cross-echo: Vidura described the restrained, forbearing, gentle and gracious man who protects subjects yet never provokes others without knowing his strength.
+- 5.134.28 (sim 0.846) — lead-in: A preceding verse insists that no remnant of a vanquished foe should remain, sharpening the closing charge to cut down evildoers.
+- 5.162.54 (sim 0.846) — cross-echo: A later verse urges reliance on one's own prowess and challenging the Pārthas as a Kṣatriya—the self-reliant valor echoed by Vidulā's charge.
+- 5.134.23 (sim 0.841) — lead-in: Vidulā urges casting off a sinful livelihood and slaying one's foe, by which renown is won.
+- 5.134.11 (sim 0.840) — lead-in: Vidulā tells her son that knowing this he should fix his mind on war (yuddhamanā bhava), preparing the closing demand for uncompromising action.
 
 ### Pipeline Note
 

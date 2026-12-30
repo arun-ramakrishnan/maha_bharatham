@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 10 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.10.36 (sim 0.884) — self-resonance: Indra, forever anxious and searching for an opening (chidrānveṣī), caught sight of the mighty Asura Vṛtra at the ocean's shore.
+- 5.10.26 (sim 0.862) — self-resonance: Indra is described as esteemed by the righteous, a refuge, high-souled, truthful, blameless and a knower of dharma with subtle discernment.
+- 5.10.39 (sim 0.847) — self-resonance: Indra resolves that if he does not slay Vṛtra today by guile, no good will ever be his.
+- 5.10.23 (sim 0.825) — self-resonance: Vṛtra questions how there can be a treaty between himself and Śakra: what friendship can exist between two rival fires of rival splendour?
+- 5.10.33 (sim 0.812) — self-resonance: The seers established a mutual pact, and Śakra and Vṛtra returned to their respective places.
+- 5.10.21 (sim 0.811) — self-resonance: The seers promise Vṛtra he shall attain happiness and eternal worlds with Śakra, which the mighty Vṛtra hears.
+- 5.10.31 (sim 0.793) — self-resonance: Vṛtra asks whether he will be slayable by Śakra with the gods, and on these terms declares the eternal treaty pleases him.
+- 5.9.58 (sim 0.860) — lead-in: Just before, it was declared that Vṛtra was brought forth for Śakra's destruction and that the worlds would behold his valor, power and austerity.
 
 ### Pipeline Note
 

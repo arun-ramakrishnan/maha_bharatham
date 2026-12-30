@@ -170,7 +170,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 143 vv.41–52; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.143.46 (sim 0.871) — self-resonance: Kṛṣṇa replies that destruction surely stands at the door for this earth today, since his words, O Karṇa, do not enter Karṇa's heart (nopaiti hṛdayaṃ tava).
+- 5.143.51 (sim 0.865) — self-resonance: Mounting his own chariot decked with Jāmbūnada gold, high-souled Rādheya turns back, heavyhearted and sorrowful (dīnamānasaḥ), after embracing Kṛṣṇa.
+- 5.143.42 (sim 0.825) — self-resonance: Karṇa's omen sorts the armies by turban: only Aśvatthāman, Kṛpa and Kṛtavarman of the Sātvatas wear white turbans, while all other kings wear blood-red.
+- 5.143.48 (sim 0.820) — self-resonance: Karṇa asks whether they shall ever behold Kṛṣṇa again, alive and emerged from this great war and the destruction of heroic Kṣatriyas.
+- 5.143.41 (sim 0.819) — self-resonance: Karṇa prefaces his omen by telling Janārdana that in Dhṛtarāṣṭra's son's armies only three are beheld wearing white turbans (śvetoṣṇīṣāḥ).
+- 5.143.32 (sim 0.846) — lead-in: Earlier in Karṇa's dream vision he beheld gleaming white thrones and Kṛṣṇa's earth stained with blood (rudhirāvilā), which his waking turban omen now mirrors.
+- 5.140.3 (sim 0.859) — cross-echo: Dhṛtarāṣṭra had asked Sañjaya to report in full whatever Kṛṣṇa—whose voice resounds like a monsoon cloud—spoke to Karṇa, whether gentle or sharp.
+- 5.141.29 (sim 0.850) — cross-echo: Earlier Karṇa had told Kṛṣṇa that a sacrifice of weapons is about to take place for Dhṛtarāṣṭra's son, and that Kṛṣṇa himself shall be its Knower.
 
 ### Pipeline Note
 

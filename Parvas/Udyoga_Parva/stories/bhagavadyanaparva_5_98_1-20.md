@@ -228,7 +228,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 98 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.98.6 (sim 0.878) — self-resonance: Plunging beneath the earth, Mātali and Nārada beheld Varuṇa, Guardian of the World and Lord of the Waters (lokapālam apāṃ patim).
+- 5.98.11 (sim 0.877) — self-resonance: Nārada points out Varuṇa's deeply wise son, lord of the waters (gopateḥ), who excels in noble character, good conduct and purity.
+- 5.98.1 (sim 0.864) — self-resonance: Kaṇva narrates that as Mātali journeyed along the way he chanced to meet (samāgacchad yadṛcchayā) the great sage Nārada, who was going to visit Varuṇa.
+- 5.98.9 (sim 0.856) — self-resonance: Knowing every creature that dwells beneath the earth (antarbhūminivāsinām), Nārada gave the charioteer an exhaustive account of all things.
+- 5.98.10 (sim 0.855) — self-resonance: Nārada tells Mātali to behold the opulent abode of the Lord of the Waters, auspicious on every side and rich in wealth (sarvatobhadram ṛddhimat).
+- 5.98.4 (sim 0.843) — self-resonance: Nārada proposes they go together, saying he too has descended from heaven longing to behold the Lord of Waters (salileśadidṛkṣārtham).
+- 5.98.22 (sim 0.858) — forward: Later in the tour Nārada shows a mighty weapon made resplendent beyond even the discus, upheld by the sons of the Lord of Waters.
+- 5.104.2 (sim 0.848) — cross-echo: During the later bridegroom tour, Nārada introduces Mātali as the charioteer named Mātali, beloved friend of Śakra—pure, radiant, heroic and mighty.
 
 ### Pipeline Note
 

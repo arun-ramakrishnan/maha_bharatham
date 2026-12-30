@@ -240,7 +240,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 30 vv.21–40. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.30.31 (sim 0.880) — self-resonance: The inquiry lists Śakuni, mountain king of Gāndhāra, an unmatched cheating gambler, who feeds the pride of Dhṛtarāṣṭra's false-minded son.
+- 5.30.36 (sim 0.872) — self-resonance: The inquiry asks after the welfare of all the king's wives: whether they dwell diligently in their homes, well-guarded, fragrant and blameless.
+- 5.30.23 (sim 0.866) — self-resonance: The inquiry asks after Saumadatti, a dear mighty bowman, foremost noble chariot-warrior, along with his counsellors.
+- 5.32.9 (sim 0.859) — cross-echo: Dhṛtarāṣṭra's own greeting asks whether the king of the Kurus is well with his sons, counsellors and younger brothers.
+- 5.24.1 (sim 0.856) — cross-echo: Sañjaya tells Dhṛtarāṣṭra that just as he spoke, so it is with the Kurus and the people.
+- 5.26.15 (sim 0.852) — cross-echo: A cross-echo describes an unruly, luckless man nursing long grudges, betraying friends and evil-minded, whom Dhṛtarāṣṭra with eyes open cast away for pleasing his son.
+- 5.195.6 (sim 0.849) — cross-echo: A cross-echo lists Aśvatthāman, Śāntanava and Jayadratha among kings from the southern, western and mountain realms.
+- 5.30.41 (sim 0.838) — self-resonance: Yudhiṣṭhira asks that the many hunchbacks, lame dependents and other servants of the Kurus be told he is well and their health inquired.
 
 ### Pipeline Note
 

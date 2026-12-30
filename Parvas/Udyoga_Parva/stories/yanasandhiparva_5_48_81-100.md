@@ -235,7 +235,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 48 vv.81–100. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.48.96 (sim 0.885) — self-resonance: Kṛṣṇa declares as clear as direct perception that fighting, the sons of Dhṛtarāṣṭra are no more; only apart from war can the Kurus survive.
+- 5.48.86 (sim 0.876) — self-resonance: Beholding a dread deed wrought in battle, the gods granted him boons: may fatigue never touch him in combat, and may his stride move unimpeded through sky and water.
+- 5.48.91 (sim 0.875) — self-resonance: Kṛṣṇa deems it righteously won if any righteous warrior fighting the Pāṇḍavas dies—princes defeated by cruel men in a fraudulent wager for twelve long years.
+- 5.48.108 (sim 0.870) — forward: Just after, it is asked how that Dhārtarāṣṭra insists on warring against those destined for victory even against all the gods led by Indra.
+- 5.48.93 (sim 0.866) — self-resonance: If they could conquer the Pāṇḍavas even with the gods led by Mahendra as allies, then surely unrighteousness would outweigh righteousness and good action would be fruitless.
+- 5.48.82 (sim 0.860) — self-resonance: Knowing the true nature of Keśava, they appointed Kṛṣṇa to slay that foe, and Vāsudeva, sovereign lord of accomplishments, accepted that role.
+- 5.48.84 (sim 0.856) — self-resonance: There took place the battle of infinitely mighty Viṣṇu with Naraka; slain by Kṛṣṇa he fell lifeless like a karṇikāra tree shattered by the gale.
 
 ### Pipeline Note
 

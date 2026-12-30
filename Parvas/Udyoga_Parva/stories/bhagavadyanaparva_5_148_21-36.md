@@ -202,7 +202,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 148 vv.21–36; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.148.4 (sim 0.871) — lead-in: Just before, the enlarger of the Kuru line had entrusted the kingdom as a sacred charge to wise elder brother Dhṛtarāṣṭra and younger Kṣattṛ Vidura.
+- 5.128.51 (sim 0.860) — cross-echo: The assembly had earlier voiced the same drastic option: bind Duryodhana and then make peace with the Pāṇḍavas, letting no Kṣatriyas perish on his account.
+- 5.148.25 (sim 0.855) — self-resonance: Vidura urges Bhīṣma to bind the treacherous-minded, utterly wicked son of Dhṛtarāṣṭra and straightway govern the kingdom today, safeguarded by the Pāṇḍavas.
+- 5.148.30 (sim 0.855) — self-resonance: Vidura insists the Kuru kingdom is meant to be enjoyed in fitting rightful order, anurūpabhojyam; this is our inherited family law, kramāgato naḥ kuladharma eṣaḥ.
+- 5.148.26 (sim 0.854) — self-resonance: Vidura warns Bhīṣma to be gracious, tiger among kings, for vast annihilation looms over the Pāṇḍavas, the Kurus and their kings.
+- 5.148.21 (sim 0.831) — self-resonance: Vidura says these Kurus are going to their doom through Duryodhana's own deeds, duryodhanakṛtena; act now, great king, lest they utterly perish.
+- 5.148.31 (sim 0.831) — self-resonance: Wise Dhṛtarāṣṭra sits on the throne with far-sighted Vidura beside him; bypassing both, Vidura asks, how could one covet sovereignty out of delusion, mohāt?
+- 5.148.33 (sim 0.822) — self-resonance: Vidura declares the unassailable kingdom belongs to Pāṇḍu, rājyaṃ tu pāṇḍor idam apradhṛṣyam, and today his sons alone are its rightful masters.
 
 ### Pipeline Note
 

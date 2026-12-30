@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 84 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.84.11 (sim 0.871) — self-resonance: Extolled with hymns by thousands of Brahmins at every stage along the way, the Bestower of Wealth (vasupradaḥ) was worshiped with madhuparka offerings and precious gifts.
+- 5.84.16 (sim 0.856) — self-resonance: Coming forth from Upaplavya, the townsfolk (puranivāsinaḥ) stood gathered along the highway, eager for a sight of Viṣvaksena (viṣvaksenadidṛkṣayā).
+- 5.84.6 (sim 0.842) — self-resonance: The entire world was wrapped in darkness (tamaḥ saṃvṛtam), and neither cardinal directions nor intermediate quarters (na diśo nādiśaḥ) could be distinguished for the swirling dust.
+- 5.84.1 (sim 0.826) — self-resonance: Janamejaya asks in what manner the great-souled Dāśārha Madhusūdana traveled onward, and what omens (nimittāni) appeared as that mighty-spirited Lord journeyed forth.
+- 5.84.2 (sim 0.815) — self-resonance: Vaiśampāyana promises to recount all the omens of that journey—both the auspicious divine signs (daivāni) and the terrible portents (autpātikāni).
+- 5.84.7 (sim 0.807) — self-resonance: A mighty roar burst forth and a spectral form was seen in the sky (khe śarīram adṛśyata) across every land—a sight most wondrous and eerie.
+- 5.84.3 (sim 0.803) — self-resonance: A thunderbolt crash with flashes of lightning erupted in a cloudless sky (anabhre 'śaninirghoṣaḥ), and immediately afterward heavy rain poured from a clear, cloud-free heaven.
+- 5.84.25 (sim 0.858) — forward: Later, having worshiped Dāśārha—who is worshiped throughout all the worlds—the people offered their fine, well-appointed dwellings (veśmāni guṇavanti) to the great-souled Lord.
 
 ### Pipeline Note
 

@@ -134,7 +134,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 38 vv.41–47. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.38.41 (sim 0.917) — self-resonance: Vidura says those whose alienation would bring harm to security and welfare (yogakṣema) should ever be propitiated, as one propitiates the gods (devatānām iva).
+- 5.38.43 (sim 0.875) — self-resonance: Vidura says where a woman, a gambler (kitavaḥ) or a child holds the reins of governance, the realm sinks helplessly like rafts of stone on a river (aśmaplavā iva).
+- 5.124.9 (sim 0.867) — cross-echo: Kṛṣṇa tells Duryodhana that his speech aims at the happiness and welfare (śarmārtham) of him together with his dependents (sānubandhasya).
+- 5.95.39 (sim 0.866) — cross-echo: A verse says the Kurus ought to be shielded by Duryodhana, especially in calamity (vyasaneṣu viśeṣataḥ).
+- 5.125.23 (sim 0.864) — cross-echo: A verse urges acceptance of utterly auspicious peace (śivam atyantam) that brings security and welfare (yogakṣema).
+- 5.38.47 (sim 0.859) — self-resonance: Vidura warns that before long Dhṛtarāṣṭra shall see Duryodhana hurled down from sovereignty, bewildered by the intoxication of power, as Bali was cast down from the three worlds.
+- 5.38.42 (sim 0.849) — self-resonance: Vidura says riches entrusted to women, to the heedless and fallen (pramattapatiteṣu), or to ignoble men fall into peril (saṃśayaṃgatāḥ).
+- 5.38.45 (sim 0.835) — self-resonance: Vidura says the man whom gamblers, wandering minstrels (cāraṇāḥ) and harlots (bandhakyaḥ) praise does not truly live.
 
 ### Pipeline Note
 

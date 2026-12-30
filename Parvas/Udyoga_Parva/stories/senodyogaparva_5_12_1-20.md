@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 12 vv.1–20. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.12.16 (sim 0.863) — self-resonance: Bṛhaspati's vow of protection is absolute: 'Never will I abandon one who has sought my refuge, O Indrāṇī—this is my unshakeable resolve—nor forsake a woman who knows dharma and is steadfast in truth.'
+- 5.16.33 (sim 0.852) — cross-echo: The later Indra-canto recalls the crisis' aftermath: Indrāṇī tells Bṛhaspati that King Nahuṣa has grown dreadful in aspect and asks assistance, sāhyam, from the assembled gods and seers.
+- 5.12.13 (sim 0.848) — self-resonance: The gods deliver Nahuṣa's demand to the goddess: Nahuṣa is superior even to Indra and of mighty luster, so let this fair-hipped, lovely goddess choose him as her husband.
+- 5.12.1 (sim 0.845) — self-resonance: Śalya's narration sets the confrontation: seeing Nahuṣa enraged and dreadful to behold, the gods led by the seers address that king of the gods with pleading words.
+- 5.13.2 (sim 0.842) — forward: The continuation shows Nahuṣa's direct assault: 'Accept me as your husband, O fair-hipped one of lovely complexion!'—addressed thus by Nahuṣa, the Goddess devoted to her husband responds.
+- 5.12.10 (sim 0.834) — self-resonance: The gods' advocacy crosses a line: having spoken thus to Nahuṣa, those gods together with the seers go to Bṛhaspati to speak ungracious words concerning Indrāṇī's surrender.
+- 5.12.6 (sim 0.832) — self-resonance: Nahuṣa's tu quoque cites the old scandal: of old the seer's illustrious wife Ahalyā was violated by Indra while her husband lived—why was Indra not restrained by you then?
+- 5.12.12 (sim 0.828) — self-resonance: The gods press Bṛhaspati on the same point: those very gods with Gandharvas and seers now entreat you—let Indrāṇī be surrendered to Nahuṣa!
 
 ### Pipeline Note
 

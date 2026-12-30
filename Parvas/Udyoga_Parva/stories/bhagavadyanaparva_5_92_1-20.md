@@ -226,7 +226,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 92 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.92.3 (sim 0.870) — self-resonance: Vidura's diagnosis is absolute: Duryodhana violates the treatises of righteousness, dharmaśāstrātigaḥ, is deluded and wicked-souled, durātmā, and has succumbed to stubborn obstinacy, pragrahaṃ gataḥ.
+- 5.144.1 (sim 0.855) — cross-echo: Later, when Kṛṣṇa departs with conciliation unfulfilled, asiddhānunaye, Vidura again takes the mediating role, softly approaching the grieving Pṛthā as he now counsels Kṛṣṇa at night.
+- 5.88.19 (sim 0.854) — cross-echo: Bhīṣma's earlier verdict matches Vidura's night assessment: Dhṛtarāṣṭra's son is doomed and perverse, parītaḥ, choosing ruin though implored by well-wishers.
+- 5.92.1 (sim 0.851) — self-resonance: After Kṛṣṇa has eaten and rested comfortably, bhuktavantam āśvastam, Vidura speaks at night: 'This resolve of yours to come here, O Keśava, is not well-advised.'
+- 5.129.7 (sim 0.849) — cross-echo: Dhṛtarāṣṭra had already told Gāndhārī that this wicked son defies all authority, śāsanātigaḥ, and out of greed for sovereignty is about to forfeit both sovereignty and life.
+- 5.92.11 (sim 0.838) — self-resonance: Vidura reveals a conspiracy: all Dhṛtarāṣṭra's sons have formed a mutual pact, saṃvit, against Kṛṣṇa who strives for peace and longs for brotherly concord, saubhrātrakāṅkṣiṇaḥ.
+- 5.92.2 (sim 0.835) — self-resonance: Vidura adds the character portrait: transgressor of both policy and righteousness, arthadharmātigaḥ, dull-witted, mandaḥ, and ever impassioned, saṃrambhī, he destroys the honor of the worthy while craving honor.
+- 5.92.23 (sim 0.834) — forward: The next verse confirms the diagnosis: Dhṛtarāṣṭra's son aspires to unrivaled imperial sovereignty, mahārājyam asapatnam, over the earth; unalloyed peace, śamaḥ kevalaḥ, is not to be found in him.
 
 ### Pipeline Note
 

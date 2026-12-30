@@ -142,7 +142,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 81 vv.41–49; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.81.41 (sim 0.929) — self-resonance: Draupadī cries that her heart is splitting asunder (vidīryate me hṛdayam), pierced by the barbed dart of Bhīma's words—that mighty-armed warrior who today looks only upon dharma.
+- 5.81.46 (sim 0.902) — self-resonance: Kṛṣṇa swears he himself shall accomplish this with Bhīma, Arjuna and the twin sons of Mādrī—by Yudhiṣṭhira's mandate (yudhiṣṭhiraniyogena) and by destiny fashioned by Providence.
+- 5.81.49 (sim 0.837) — self-resonance: Kṛṣṇa pledges that the ocean may dry up but his word shall never prove vain: before long Kṛṣṇā shall behold her husbands united with royal glory, all enemies annihilated.
+- 5.81.44 (sim 0.834) — self-resonance: Gently consoling her, mighty-armed Keśava tells Kṛṣṇā that before long she shall behold the women of the Bharatas weeping, as kinsmen, allies and armies are slain.
+- 5.81.42 (sim 0.829) — self-resonance: Having spoken thus, with her throat choked by sobs (bāṣparuddhena kaṇṭhena), wide-eyed Kṛṣṇā wept aloud, trembling (sotkampam), her voice broken and faltering with tears.
+- 5.81.39 (sim 0.853) — lead-in: Just before, Draupadī had vowed that until she beholds Duḥśāsana's dark-hued arm severed from his body and coated in dust, what peace could ever belong to her heart?
+- 5.81.30 (sim 0.805) — lead-in: Earlier in her plaint Draupadī asked whether she is not by sacred law (dharmeṇa) the daughter-in-law of both Bhīṣma and Dhṛtarāṣṭra, yet was enslaved by brute force (dāsīkṛtā balāt).
+- 5.29.53 (sim 0.869) — cross-echo: Kṛṣṇa's earlier tree-image of the Pāṇḍavas—Yudhiṣṭhira the tree of dharma, Bhīma its branches, the twins its blossoms, Arjuna its trunk—underlies the unified vengeance pledged here.
 
 ### Pipeline Note
 

@@ -80,7 +80,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 117 vv.21–21; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.117.21 (sim 0.940) — self-resonance: The righteous King Divodāsa, steadfast in truth (sthitaḥ satye), duly returns the maiden to Gālava at the appointed time — the second cycle completed.
+- 5.117.19 (sim 0.860) — lead-in: When the appointed time arrived (samaye samanuprāpte), the revered Gālava came again to Divodāsa and spoke these words.
+- 5.115.1 (sim 0.854) — cross-echo: At the start of the previous instalment, a king addressed by Suparṇa with truthful, noble words reflected attentively and resolved the matter — the same cycle beginning.
+- 5.117.3 (sim 0.851) — lead-in: Earlier, Gālava approached Divodāsa and urged that king to accept Mādhavī for the sake of offspring (prasavasyārthe).
+- 5.118.1 (sim 0.840) — forward: Next, true to her pledge (satyasaṅgarā), Mādhavī renounces that royal splendor, becomes a virgin maiden again, and follows the Brāhmaṇa Gālava onward.
+- 5.117.7 (sim 0.831) — lead-in: Saying 'So be it,' the foremost of Brāhmaṇas bestowed the maiden upon the monarch, and the king received her according to sacred rites (vidhipūrvam).
+- 5.117.1 (sim 0.819) — lead-in: Gālava identifies Divodāsa as a mighty ruler of the earth, sovereign lord of the Kāśī people and son of Bhīmasena (bhaimaseni).
+- 5.117.18 (sim 0.819) — lead-in: While King Divodāsa delighted with her, Mādhavī brought forth a single son — Pratardana — then returned on time.
 
 ### Pipeline Note
 

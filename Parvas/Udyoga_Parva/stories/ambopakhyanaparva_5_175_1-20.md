@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 175 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.175.1 (sim 0.890) — self-resonance: Bhīṣma takes counsel with Satyavatī, ministers, sacrificial priests and royal chaplains before granting the Kāśī maiden leave to depart—due procedure framing her release.
+- 5.175.6 (sim 0.877) — self-resonance: Śālva smiles wryly and refuses Ambā as wife because she has belonged to another before (anyapūrvayā), turning his rejection into a claim of prior possession.
+- 5.187.2 (sim 0.858) — forward: Later Ambā tells the ascetics she has been cast aside by Bhīṣma and stripped of the dharma of a wife (bhraṃśitā patidharmataḥ), recalling this double rejection.
+- 5.175.11 (sim 0.855) — self-resonance: Pierced by the love-god's arrows (anaṅgaśarapīḍitā), Ambā insists to Śālva that it is by no means as he says—her devotion remains unshaken.
+- 5.178.5 (sim 0.843) — forward: Later before Rāma, Ambā says her sorrow must be dispelled and, since it was born of Bhīṣma, demands that he slay Bhīṣma without delay.
+- 5.176.53 (sim 0.835) — payoff: Granted leave by Bhīṣma, the maiden goes joyfully to Śālva, Lord of Saubha—the later journey whose hope this rejected scene sets up.
+- 5.175.7 (sim 0.829) — self-resonance: Śālva tells her to go back to Bhīṣma, saying he will not take her because she was seized by Bhīṣma by main force.
+- 5.177.5 (sim 0.827) — cross-echo: Ambā later tells Rāma that Bhīṣma carried her off unaware of the truth, not knowing her heart was already set upon Śālva.
 
 ### Pipeline Note
 

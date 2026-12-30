@@ -77,7 +77,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 20 vv.21–21. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.20.21 (sim 0.947) — self-resonance: A speaker urges that in accordance with dharma (yathādharma) and the compact (yathāsamayam), their honors should yield what must be yielded and not let the moment pass.
+- 5.38.36 (sim 0.858) — cross-echo: Elsewhere Vidura praises freedom from deceit, generosity, keeping compacts (samayasya avyatikramaḥ) and well-applied speech, which win over all creatures.
+- 5.178.54 (sim 0.855) — cross-echo: Bhīṣma tells Rāma he will proceed even in a doubtful matter contrary to justice (ayathānyāyam) and therefore fight him.
+- 5.96.51 (sim 0.855) — cross-echo: A verse urges recognizing the truth, showing no distrust, adopting a noble resolve and making peace with the Pāṇḍavas.
+- 5.162.24 (sim 0.852) — cross-echo: A speaker says, impelled by Time (kālacoditaḥ) and eager to depart for Yama's abode, let them come to battle.
+- 5.72.36 (sim 0.852) — cross-echo: A verse says one went to all the Kurus and, without sacrificing the cause, strove for peace and observed their demeanor.
+- 5.24.8 (sim 0.850) — cross-echo: A verse says the sons of Pāṇḍu never abandon dharma for desire (kāma), and urges that this matter be set aright by wisdom.
+- 5.50.18 (sim 0.850) — cross-echo: A verse calls Yudhiṣṭhira a standard of righteousness (yaḥ pramāṇaṃ dharme) among men.
 
 ### Pipeline Note
 

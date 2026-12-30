@@ -233,7 +233,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 35 vv.41–60. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.35.42 (sim 0.863) — self-resonance: Vidura says gold is tested by a wisp of burning grass, a noble ox under the yoke, a good man in dealings, a hero in terror, and friends and foes in dire calamities.
+- 5.35.45 (sim 0.861) — self-resonance: Vidura lists eight qualities that make a man shine resplendent: wisdom, noble lineage, self-restraint, sacred learning, valor, spareness of speech, giving according to means and gratitude.
+- 5.37.13 (sim 0.861) — cross-echo: A parallel passage condemns the tyrannical taskmaster who destroys another's livelihood (vṛttihantā), reduces twice-born men to menial errands and slays a suppliant seeking refuge.
+- 5.35.41 (sim 0.860) — self-resonance: Vidura says one who seizes grain with a ladle, an uninitiated outcaste (vrātya), a miser who refuses to give and one who slays a suppliant crying 'Save me!' equals brāhmaṇa-slayers.
+- 5.35.56 (sim 0.859) — self-resonance: Vidura says he who draws wisdom from the wise is truly a paṇḍita, for the wise man attaining dharma and artha flourishes in happiness.
+- 5.27.23 (sim 0.859) — cross-echo: A cross-echo urges the king to drink down bitter wrath—a thief of glory whose fruit is sin, which the good swallow and the wicked cannot.
+- 5.33.21 (sim 0.857) — cross-echo: Vidura earlier says he whom self-knowledge, enterprise, forbearance and constancy in dharma do not draw from his goal is called a wise man (paṇḍita).
+- 5.35.51 (sim 0.848) — self-resonance: Vidura says that doing evil, a man of evil repute reaps nothing but evil fruit, while doing merit, a man of pure repute reaps meritorious fruit.
 
 ### Pipeline Note
 

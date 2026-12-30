@@ -174,7 +174,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 19 vv.21–33. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.19.31 (sim 0.900) — self-resonance: The whole vast country of Vāraṇa, Vāṭadhāna and the Yamunā mountain range is described as abundant in wealth and grain.
+- 5.19.23 (sim 0.855) — self-resonance: A king marched to the Kaurava prince with an akṣauhiṇī, his vast army swarm (samāvāyaḥ) looking like a cloud of locusts (śalabhānām).
+- 5.19.24 (sim 0.846) — self-resonance: Reaching the Kaurava host, it was swallowed up within it; likewise King Nīla of Māhiṣmatī, accompanied by warriors bearing blue weapons.
+- 5.19.22 (sim 0.837) — self-resonance: Like a multiform cloud-bank tossed and driven by the wind, Sudakṣiṇa of Kamboja marched accompanied by Yavanas and Śakas.
+- 5.19.26 (sim 0.834) — self-resonance: Each of the great-souled monarchs of the earth marched to Suyodhana with a separate akṣauhiṇī from every direction.
+- 5.19.21 (sim 0.820) — self-resonance: The kings arrived making the very mountains tremble, and their dense akṣauhiṇī army shone forth.
+- 5.19.25 (sim 0.816) — self-resonance: Heroic fighters dwelling in the Southern Region marched, and the two kings of Avanti came surrounded by mighty forces.
+- 5.3.15 (sim 0.853) — cross-echo: Elsewhere it is said the enemies are no more able to withstand the onslaught of an enraged Yuyudhāna eager for battle than mountains can withstand Indra's thunderbolt.
 
 ### Pipeline Note
 

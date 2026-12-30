@@ -235,7 +235,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 33 vv.81–100. Allow-gap flags from th
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.33.96 (sim 0.869) — self-resonance: Good health, freedom from debt, not living in exile, fellowship with good men, an independent livelihood and dwelling free from fear—these are the six joys of the living world.
+- 5.33.81 (sim 0.862) — self-resonance: Vidura says five sacred fires must be tended with earnest care: father, mother, the ritual fire, one's own self, and the preceptor.
+- 5.33.86 (sim 0.852) — self-resonance: Vidura names six persons a man should abandon like a leaking boat at sea, beginning with a preceptor who does not expound and a priest who does not study.
+- 5.33.89 (sim 0.849) — self-resonance: Steady inflow of wealth, continual good health, a beloved and sweet-spoken wife, an obedient son and knowledge yielding livelihood—these are the six joys of the living world.
+- 5.33.90 (sim 0.839) — self-resonance: He who attains mastery over the six that ever dwell within the self is never touched by sins, much less by calamities.
+- 5.33.93 (sim 0.828) — self-resonance: These six perish if left unattended even for a moment: cattle, royal service, agriculture, a wife, learning, and fellowship with the low-born.
+- 5.33.82 (sim 0.825) — self-resonance: By honoring five alone a man wins pure renown in the world: the gods, the Forefathers, human elders, mendicants, and guests as the fifth.
+- 5.33.85 (sim 0.796) — self-resonance: Six faults must be cast off by a man who desires prosperity: sleep, drowsiness, fear, anger, sloth, and procrastination.
 
 ### Pipeline Note
 

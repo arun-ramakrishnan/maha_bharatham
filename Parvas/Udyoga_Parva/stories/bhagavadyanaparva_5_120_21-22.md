@@ -84,7 +84,15 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 120 vv.21–22; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.120.21 (sim 0.933) — self-resonance: Questioned in turn, the hundreds of celestial car-keepers (vimānapālāḥ), heaven's gate guardians (svargadvārābhirakṣiṇaḥ) and seat-keepers (āsanapālāḥ) all answer: 'We do not know him!'
+- 5.120.22 (sim 0.842) — self-resonance: With their knowledge veiled (āvṛtajñānāḥ), none recognize that monarch; within a single moment (muhūrtāt), the king is stripped of all his splendor (hataujāḥ).
+- 5.121.29 (sim 0.841) — forward: Next, the kings declare: 'Endowed with the virtues of kingly righteousness, we are your daughter's sons, O king — ascend to heaven!' — recognition arriving from Mādhavī's line.
+- 5.68.1 (sim 0.839) — cross-echo: Dhṛtarāṣṭra earlier asks Sañjaya how he knows Mādhava while Dhṛtarāṣṭra does not — another scene where knowledge of identity is withheld from the mighty.
+- 5.192.42 (sim 0.837) — cross-echo: In the Śikhaṇḍin annex, Sthūṇa's aerial car (vimāna) is told to halt — echoing the celestial car-keepers who fail to know Yayāti here.
+- 5.122.1 (sim 0.835) — forward: The very instant he is recognized by those righteous men, King Yayāti rises upward without touching the earth, restored to his celestial form (divyasaṃsthāna).
+- 5.122.18 (sim 0.836) — forward: The kings repeat their claim: 'Endowed with the virtues of kingly righteousness and possessed of all the qualities of dharma, we are your daughter's sons, O king.'
 
 ### Pipeline Note
 

@@ -225,7 +225,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 178 vv.41–60; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.178.51 (sim 0.896) — self-resonance: Bhīṣma declares no guilt of Brāhmaṇa-slaying attaches to one who fights thus; standing firm in the Kṣatriya code, he is a Kṣatriya.
+- 5.179.25 (sim 0.879) — payoff: Rāma next answers that he strikes solely against the Kṣatriya code Bhīṣma has taken his stand on: a Brāhmaṇa becomes a Kṣatriya when he lifts weapons.
+- 5.3.21 (sim 0.873) — cross-echo: The epic's wider doctrine echoes here: there is no unrighteousness whatsoever in slaying felonious aggressors, ātatāyinaḥ, in battle.
+- 5.179.14 (sim 0.871) — payoff: Rāma accepts the duel and asks his righteous preceptor's blessing of victory — reverence and combat joined against Bhīṣma's claim of nominal Brāhmaṇahood.
+- 5.178.57 (sim 0.868) — self-resonance: Bhīṣma warns Rāma that, slain by him and purified by the sword in mighty battle, śastrapūtaḥ, he shall attain the heavenly worlds he has conquered.
+- 5.178.46 (sim 0.865) — self-resonance: Bhīṣma cites an ancient purāṇa verse sung of old by the great-souled King Marutta to warrant his refusal.
+- 5.178.60 (sim 0.857) — self-resonance: Bhīṣma challenges Rāma to repair swiftly, war-maddened, vowing to strip away his ancient arrogance, darpaṃ paurāṇam, calling him a nominal Brāhmaṇa.
+- 5.178.42 (sim 0.848) — self-resonance: To Rāma's request to accept Ambā, Bhīṣma replies that this can never again come to pass and asks why Rāma wearies himself in vain.
 
 ### Pipeline Note
 

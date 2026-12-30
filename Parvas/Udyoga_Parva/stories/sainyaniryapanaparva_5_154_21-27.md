@@ -128,7 +128,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 154 vv.21–27; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.154.26 (sim 0.909) — self-resonance: After Arjuna's firm reply, Vāsudeva too smiles gently, smayamānaḥ, and speaks to Pārtha, affirming: 'Just so!'—evam iti bruvan—the charioteer's assent sealing his resolve.
+- 5.154.21 (sim 0.883) — self-resonance: Yudhiṣṭhira's lament is exact: that toward which we strove with all our effort has slipped away despite striving, sa no hīnaḥ prayatnataḥ, while without effort this terrible strife, kalir mahān, has come upon us.
+- 5.154.23 (sim 0.877) — self-resonance: Hearing the King of Dharma's words, the ambidextrous Arjuna recalls to his hearing the message Vāsudeva had conveyed—the report that turns lament back toward battle.
+- 5.193.21 (sim 0.862) — cross-echo: The warning later sent to Duryodhana frames the resolve now formed: as long as you have not encountered Pārtha in battle—bearing arrows, conch and bow, accompanied by Vāsudeva—heed the time.
+- 5.151.43 (sim 0.861) — cross-echo: Kṛṣṇa's earlier account matches this regret of wasted effort: I exerted immense effort so that peace might prevail; thus have we discharged our debt to dharma, dharmasya gatam ānṛṇyam.
+- 5.154.15 (sim 0.852) — lead-in: Just before Yudhiṣṭhira's lament, he had drawn the line: nor do we ever desire peace with the Kauravas at the price of abject renunciation, atyarthaṃ parityāgena; therefore war follows immediately.
+- 5.154.24 (sim 0.836) — self-resonance: Arjuna anchors his resolve in the messengers: Devakī's son reported to us the words of both Kuntī and Vidura, and you, O King, have grasped that message in its entirety.
+- 5.154.6 (sim 0.824) — lead-in: The reply that led to this moment: hearing the dharmic and practical words of King Dharma, Kṛṣṇa, whose voice was deep as a thundercloud and war-drum, meghadundubhinirghoṣaḥ, answered.
 
 ### Pipeline Note
 

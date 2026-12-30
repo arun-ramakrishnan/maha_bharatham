@@ -207,7 +207,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 65 vv.1–16. Allow-gap flags from the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.65.1 (sim 0.903) — self-resonance: Dhṛtarāṣṭra tells his dear son Duryodhana to understand what he says, like an ignorant traveler (anabhijña ivādhvagaḥ) who mistakes the wrong path for the road.
+- 5.65.6 (sim 0.834) — self-resonance: Dhṛtarāṣṭra asks whom Dhṛṣṭadyumna would not cut down today, raining arrows like Indra's thunderbolt.
+- 5.149.2 (sim 0.875) — cross-echo: Elsewhere Dhṛtarāṣṭra urges Duryodhana to listen as a dear son and act if he holds reverence for his father (pitṛgauravam).
+- 5.88.19 (sim 0.873) — cross-echo: Elsewhere Bhīṣma says a dull-witted son, perverse in understanding, chooses ruin and is already doomed.
+- 5.26.12 (sim 0.872) — cross-echo: Earlier Sañjaya says Dhṛtarāṣṭra, seeking to please his son, disregarded Vidura's words as though Vidura were an outsider.
+- 5.62.18 (sim 0.877) — cross-echo: When Bhīṣma had spoken and Karṇa laid down his weapons and departed, the short-sighted Duryodhana addressed Śāntanu's son—the same heedless prince warned here.
+- 5.130.3 (sim 0.875) — cross-echo: Earlier Duḥśāsana warns Duryodhana that unless he makes peace, the Pāṇḍavas will bind him.
+- 5.71.93 (sim 0.876) — cross-echo: Kṛṣṇa says he knows full well the wickedness of Dhṛtarāṣṭra's son, yet the Pāṇḍavas shall stand blameless before all the kings.
 
 ### Pipeline Note
 

@@ -204,7 +204,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 156 vv.21–36; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.156.25 (sim 0.858) — self-resonance: Karṇa declares he will never fight so long as Bhīṣma lives; only when Bhīṣma is slain will he battle the wielder of Gāṇḍīva.
+- 5.194.3 (sim 0.853) — forward: Later Duryodhana questions Bhīṣma, asking in how much time he could slay the entire Pāṇḍava army.
+- 5.157.13 (sim 0.849) — cross-echo: At the corresponding Pāṇḍava appointment, Dhṛṣṭadyumna is made supreme commander (sarvasenāpati), sprung from the blazing sacrificial fire for Droṇa's destruction.
+- 5.25.12 (sim 0.848) — cross-echo: A cross-echo asks who could destroy the vast enemy army without himself being diminished (akṣīyamāṇaḥ), finding no highest good in victory or defeat.
+- 5.151.32 (sim 0.847) — cross-echo: A cross-echo says none but Śikhaṇḍin could slay Bhīṣma in single combat (dvairathe), and therefore he was chosen as commander.
+- 5.156.26 (sim 0.843) — self-resonance: Dhṛtarāṣṭra's son consecrates Bhīṣma as commander-in-chief according to rite with abundant sacrificial fees (bhūridakṣiṇam), and Bhīṣma shines resplendent.
+- 5.156.21 (sim 0.836) — self-resonance: Bhīṣma vows that the sons of Pāṇḍu shall not be annihilated by him (na tvevotsādanīyā me), but he will slay ten thousand warriors daily (ayutaṃ sadā).
+- 5.156.32 (sim 0.825) — self-resonance: Appointing Bhīṣma, crusher of hostile hosts, as commander, foremost Brahmins pronounce benedictions and present cows and gold coins (niṣkaiḥ).
 
 ### Pipeline Note
 

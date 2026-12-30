@@ -230,7 +230,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 105 vv.21–40; no extract gaps (`missi
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.105.36 (sim 0.894) — self-resonance: Kaṇva's warning asks whom Bhīma, foremost of strikers and mighty son of Vāyu, and Dhanañjaya, son of Indra, would not slay in battle.
+- 5.160.95 (sim 0.858) — cross-echo: The epic's rebuke to boasting echoes Viṣṇu's rebuke of Garuḍa: 'Thus you keep boasting, O son of Kuntī — cease boasting and be a man!'
+- 5.105.26 (sim 0.855) — self-resonance: Yet the Supreme One, mightier in power, did not press down on Garuḍa with force; thus Acyuta did not destroy his life.
+- 5.105.34 (sim 0.835) — self-resonance: Thus overwhelmed by Viṣṇu's might, the mighty and illustrious Garuḍa, son of Vinatā, had his pride completely shattered.
+- 5.105.28 (sim 0.828) — self-resonance: Bowing his head to Viṣṇu, the bird, son of Vinatā, bewildered, faint and humbled, falteringly speaks a few words of confession.
+- 5.105.24 (sim 0.825) — self-resonance: The Lord lays his arm on Garuḍa's shoulder; unable to support the burden laid upon him, Garuḍa collapses — crushed by the weight, bewildered and senseless.
+- 5.105.23 (sim 0.823) — self-resonance: Viṣṇu tells Garuḍa it is not he who bears him: 'Bear just this single right arm of mine, bāhuṃ savyetaram; if you can uphold it, your vaunting is justified.'
+- 5.105.27 (sim 0.821) — self-resonance: With gaping beak, vyāttāsyaḥ, drooping frame, bewildered and overwhelmed, the bird sheds his feathers, mumoca patrāṇi, crushed by that tremendous weight.
 
 ### Pipeline Note
 

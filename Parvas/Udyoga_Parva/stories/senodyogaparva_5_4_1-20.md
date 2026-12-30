@@ -220,7 +220,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 4 vv.1–20; OCR peculiarities preserve
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.4.1 (sim 0.902) — self-resonance: Drupada says Duryodhana will never relinquish the kingdom through sweet words (madhureṇa).
+- 5.4.11 (sim 0.893) — self-resonance: Drupada urges dispatching word swiftly to Śalya and the kings following him, and to Bhagadatta dwelling beside the eastern ocean (pūrvasāgaravāsine).
+- 5.148.1 (sim 0.885) — cross-echo: A cross-echo says Droṇa, skilled in speech (vacanakṣamaḥ), addressed Duryodhana amidst the assembled kings.
+- 5.130.44 (sim 0.885) — cross-echo: Dhṛtarāṣṭra tells Vidura to bring the wicked Suyodhana, greedy for the kingdom (rājyalubdham), before him.
+- 5.47.33 (sim 0.881) — cross-echo: A cross-echo describes a foremost speaker's measured, eloquent words (vacanakṣamām), gentle at first (mṛdupūrvām) yet exceedingly terrible and inflaming the Dhārtarāṣṭras.
+- 5.4.6 (sim 0.869) — self-resonance: Drupada says a wicked man regards a gentle speaker as powerless (aśaktikam), and fool that he is, fails to recognize his own interest (hitam artham).
+- 5.4.4 (sim 0.869) — self-resonance: Drupada says never address Dhṛtarāṣṭra's son with soft speech (mṛduvacaḥ), for the evil-minded prince is not won by gentleness (mārdavasādhyaḥ).
+- 5.4.9 (sim 0.852) — self-resonance: Drupada warns that Duryodhana too sends envoys in every direction, and noble kings approached first honor the earlier summons (pūrvacodanam).
 
 ### Pipeline Note
 

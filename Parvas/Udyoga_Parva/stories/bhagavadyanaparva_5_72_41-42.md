@@ -83,7 +83,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 72 vv.41–42; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.72.42 (sim 0.882) — self-resonance: Kṛṣṇa closes his forecast: Duryodhana is in no wise willing while he lives to restore the prosperous kingdom once stolen at dice, O foremost of the Pāṇḍavas.
+- 5.128.51 (sim 0.870) — cross-echo: The assembly's drastic alternative echoes this certainty: bind Duryodhana and then make peace with the Pāṇḍavas, letting no Kṣatriyas perish on his account.
+- 5.72.40 (sim 0.869) — lead-in: Just before, Kṛṣṇa read the dusk omens: surely the dreadful Destroyer has arrived, so make ready weapons, siege-engines and battle array.
+- 5.5.13 (sim 0.867) — cross-echo: Earlier, once Kṛṣṇa had departed for Dvārakā, Yudhiṣṭhira with Virāṭa set about making every preparation for war, sāṅgrāmikaṃ sarvam.
+- 5.72.41 (sim 0.865) — self-resonance: Kṛṣṇa orders that all warriors stand resolute and alert upon elephants, horses and chariots, and that all martial supplies, sāṅgrāmikam, be completely gathered.
+- 5.128.49 (sim 0.862) — cross-echo: The same drastic proposal was voiced earlier: bind Duryodhana, Karṇa, Śakuni son of Subala and Duḥśāsana and deliver them over to the sons of Pāṇḍu.
+- 5.3.23 (sim 0.859) — cross-echo: Dhṛtarāṣṭra's son has no intention of yielding the kingdom without war: either Yudhiṣṭhira receives it today or all sleep upon the earth.
+- 5.36.69 (sim 0.859) — cross-echo: Vidura recalls warning Dhṛtarāṣṭra long ago at the dice-hall, akṣavatyām, to restrain Duryodhana — a warning then unheeded, its consequence now certain.
 
 ### Pipeline Note
 

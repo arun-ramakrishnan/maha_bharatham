@@ -215,7 +215,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 15 vv.21–38. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.15.36 (sim 0.852) — self-resonance: Agastya reaches the waters' edge: 'I have no passage there, O Brāhmaṇa; what else may I do for you?' The Preceptor of the Gods replies: 'Enter the waters, O mighty-splendored one!'
+- 5.15.31 (sim 0.841) — self-resonance: Agastya reassures Indrāṇī: 'And I shall surely find Śakra; do not be afraid—may all be well with you!' Then, kindling the fire according to due rite, he offers a supreme oblation, paramaṃ haviḥ.
+- 5.10.31 (sim 0.838) — cross-echo: The Vṛtra story's terms resonate: Vṛtra declares that on terms whereby Śakra together with the gods cannot slay him, an eternal treaty with Śakra pleases him—bargaining as metaphysical as Nahuṣa's fall.
+- 5.15.38 (sim 0.836) — self-resonance: The episode closes with a cosmic law: fire sprang from the waters, Kṣatriya power from the Brahmin, brahma, iron from stone; the all-penetrating energy of each subsides within its own respective source, svāsu yoniṣu.
+- 5.122.11 (sim 0.835) — cross-echo: The power of truth invoked by Agastya elsewhere in the parva: 'Even as Dharma is pleased with me through my truth, even as Fire and Śatakratu are pleased through my truth—by that truth, ascend to heaven!'
+- 5.38.13 (sim 0.831) — cross-echo: Vidura's earlier teaching quotes the identical maxim: from water arose fire, from brahma arose kṣatra, from stone arose iron; the all-pervading fierceness of each subsides in its own source, sarvatragaṃ tejaḥ.
+- 5.15.21 (sim 0.829) — self-resonance: Nahuṣa's boast reaches its peak: 'I am Indra among the gods and Supreme Lord, maheśvara, of all the worlds; in me abide the offerings to gods and ancestors, havya and kavya, and the eternal worlds.'
+- 5.15.22 (sim 0.825) — self-resonance: The blasphemy is explicit: 'The Seven Seers, saptarṣayaḥ, shall carry me, and all the Brahmin-sages too! Behold the power of my majesty and my prosperity, O fair-complexioned queen!'
 
 ### Pipeline Note
 

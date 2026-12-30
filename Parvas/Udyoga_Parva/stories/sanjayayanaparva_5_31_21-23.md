@@ -93,7 +93,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 31 vv.21–23. Allow-gap flags from the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.31.21 (sim 0.883) — self-resonance: Sañjaya urges that brother walk with brother, father be united with son, and the Pañcālas come smiling together with the Kurus.
+- 5.31.23 (sim 0.882) — self-resonance: Sañjaya says he is wholly ready for peace and equally for war, holding dharma and artha, gentleness and sternness in equal balance.
+- 5.95.3 (sim 0.882) — cross-echo: Kṛṣṇa says he came to entreat peace for the Kurus and Pāṇḍavas without slaughter of heroes (apraṇaśena vīrāṇām).
+- 5.31.22 (sim 0.877) — self-resonance: Sañjaya urges that for long they should behold the Kurus and Pañcālas unwounded, all glad at heart and abiding in peace, bulls of the Bhāratas.
+- 5.60.24 (sim 0.872) — cross-echo: A cross-echo says peace (śamaḥ) with the Pārthas pleases him, never war, and warns that the Pāṇḍavas are mightier (śaktimattarān) than the Kurus.
+- 5.124.19 (sim 0.869) — cross-echo: A cross-echo says that in peace lies happiness (śame śarma bhavet) for the entire world, joined with modesty, noble birth, learning and freedom from cruelty.
+- 5.138.10 (sim 0.868) — cross-echo: A cross-echo urges making peace (praśāmya) to save the earth after it has passed into Death's jaws.
+- 5.124.21 (sim 0.868) — cross-echo: A cross-echo says union with the Pāṇḍavas pleases the father and the ministers.
 
 ### Pipeline Note
 

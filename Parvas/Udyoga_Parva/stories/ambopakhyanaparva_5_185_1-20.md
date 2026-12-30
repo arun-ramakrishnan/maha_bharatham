@@ -229,7 +229,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 185 vv.1–20; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.185.11 (sim 0.889) — self-resonance: The ancestors remind Rāma that warfare is the dharma of the Kṣatriya, whereas Vedic study and austere vows (svādhyāyo vratacaryā) are the supreme wealth of Brahmins.
+- 5.185.21 (sim 0.874) — consequence: Addressed by the Pitṛs, Rāma replies that he has taken a solemn vow never to retreat in battle nor ever turned back on any field before.
+- 5.185.36 (sim 0.867) — payoff: Conceding the duel's end, Rāma tells Bhīṣma no Kṣatriya on earth equals him and sends him away in peace, deeply gratified by the battle (toṣito'haṃ bhṛśaṃ tvayā).
+- 5.179.25 (sim 0.866) — cross-echo: Bhīṣma had declared he strikes only at the Kṣatriya code (kṣatradharmasya) Rāma took up, since a Brāhmaṇa becomes Kṣatriya upon lifting weapons—the premise the ancestors now invert.
+- 5.185.10 (sim 0.865) — self-resonance: The Ancestors warn Rāma never again to commit such rashness (sāhasam), above all going into battle against Bhīṣma, a Kṣatriya.
+- 5.185.1 (sim 0.862) — self-resonance: A mighty clamor of ‘Halahalā!’ arises in heaven forbidding Bhīṣma to loose the Prasvāpa weapon, the Sleep-Inducer.
+- 5.185.29 (sim 0.855) — consequence: Gathering around Rāma, the ancestors tell him that the heart of Brahmins is soft as fresh butter (nāvanītaṃ hi hṛdayaṃ viprāṇām) and urge him to grow calm.
+- 5.185.8 (sim 0.845) — self-resonance: Thrilled (hṛṣitaḥ) as he sees the weapon turned back, Rāma cries out that, dull-witted, he has been vanquished by Bhīṣma (jito'smi bhīṣmeṇa).
 
 ### Pipeline Note
 

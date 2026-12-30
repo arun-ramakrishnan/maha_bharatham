@@ -216,7 +216,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 122 vv.1–18; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.122.1 (sim 0.894) — self-resonance: The very instant he is recognized by those righteous men, King Yayāti rises upward without touching the earth, restored to his celestial form (divyasaṃsthāna).
+- 5.122.16 (sim 0.867) — self-resonance: Through their united meritorious deeds, all those kings together straightway deliver Yayāti, who had fallen from heaven.
+- 5.123.1 (sim 0.866) — forward: Next, lifted to heaven by those righteous kings who bestowed lavish sacrificial gifts (bhūri-dakṣiṇaiḥ), Yayāti takes leave of his daughter's sons and ascends.
+- 5.122.7 (sim 0.859) — self-resonance: A king offers the merit of his Kṣatriya-born renown (kṣatravaṃśodbhavaṃ yaśaḥ) and the fruit of the hero-title (vīraśabdaphala) to Yayāti.
+- 5.122.3 (sim 0.858) — self-resonance: First of all, Vasumanas — renowned throughout the world as a lord of charity (dānapati) — raises his voice and addresses the fallen king.
+- 5.122.15 (sim 0.851) — self-resonance: Even as his daughter's sons speak to him word by word (yathāyathā... tathātathā), the king leaves the earth behind and ascends into heaven.
+- 5.122.12 (sim 0.844) — self-resonance: Then Aṣṭaka, royal sage and son of Viśvāmitra and Mādhavī, knower of dharma, addresses Yayāti, performer of many hundreds of sacrifices.
+- 5.122.4 (sim 0.840) — self-resonance: Vasumanas offers whatever merit he has gained by acting without reproach toward all four varṇas (sarvavarṇeṣv agarhayā): 'Be united with it!'
 
 ### Pipeline Note
 

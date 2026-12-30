@@ -221,7 +221,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 71 vv.61–80; no extract gaps (`missin
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.71.71 (sim 0.884) — self-resonance: Yudhiṣṭhira observes that enmities never subside so long as tale-bearers (ākhyātāraḥ) exist and a single male survives in the lineage, and that enmity is never appeased by enmity.
+- 5.71.76 (sim 0.878) — self-resonance: Yudhiṣṭhira concludes that he neither wishes to renounce the kingdom nor desires the destruction of his lineage (kulakṣayam), so whatever peace can be won through humble submission (praṇipātena) is best.
+- 5.71.61 (sim 0.843) — self-resonance: Yudhiṣṭhira argues that war is in every respect an evil (vṛjinam): who strikes is struck in return, and for the slain, victory and defeat are altogether equal.
+- 5.71.65 (sim 0.841) — self-resonance: He adds that the steadfast and noble are slain while the lesser sort escapes, and that even after slaying adversaries, remorse (anuśayaḥ) endures forever.
+- 5.71.77 (sim 0.821) — self-resonance: Yet Yudhiṣṭhira concedes that for those striving by every means to avoid war, when conciliation (sāntva) is rebuffed, war is the recognized course—not unmanly inaction (na aparākramaḥ).
+- 5.124.59 (sim 0.862) — cross-echo: Kṛṣṇa had earlier pleaded that a remnant of the Kauravas survive (astu śeṣaṃ kauravāṇām), that the lineage not be destroyed, and that Duryodhana not be called 'destroyer of the race'.
+- 5.124.19 (sim 0.858) — cross-echo: Earlier Kṛṣṇa had told Duryodhana that in peace lies happiness (śame śarma bhavet) for the entire world, appealing to his modesty, noble birth, learning and freedom from cruelty.
+- 5.93.9 (sim 0.856) — cross-echo: Kṛṣṇa had promised Vidura he would strive without guile (amāyayā) to bring about peace between the Kurus and the Sṛñjayas, otherwise doomed to perish in battle.
 
 ### Pipeline Note
 

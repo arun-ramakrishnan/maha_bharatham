@@ -224,7 +224,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 78 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.78.1 (sim 0.854) — self-resonance: Kṛṣṇa agrees with Arjuna and promises to strive for freedom from harm (nirāmayam) for both the Pāṇḍavas and the Kurus, since all of this rests on him between the two courses.
+- 5.78.16 (sim 0.849) — self-resonance: Kṛṣṇa asks Arjuna why he now suspects him as though unknown, when Arjuna knows both Suyodhana's true nature (tasya cātmānam) and Kṛṣṇa's own highest purpose.
+- 5.78.11 (sim 0.849) — self-resonance: Kṛṣṇa predicts that none of Yudhiṣṭhira's mandate will that sinful Kaurava carry out, and when it goes unfulfilled he will stand condemned as deserving death in the eyes of the entire world.
+- 5.78.18 (sim 0.846) — self-resonance: Kṛṣṇa promises that whatever can be accomplished by him through speech or deed, he shall surely do—though he holds no hope (na tv āśaṃse) of peace with the enemy.
+- 5.78.3 (sim 0.839) — self-resonance: Kṛṣṇa grants that artificial irrigation (āsekam) is rightly called human effort (pauruṣam), yet even there one beholds parching drought brought about by destiny (daivakāritam).
+- 5.78.2 (sim 0.838) — self-resonance: Kṛṣṇa's simile: even a rich, fertile field (kṣetram rasavat), pure and thoroughly prepared by labor, can never bring forth fruit without rain (ṛte varṣāt).
+- 5.141.17 (sim 0.854) — cross-echo: Karṇa's later declaration that neither slaughter, bondage, fear nor greed could make him untrue to the wise son of Dhṛtarāṣṭra confirms the hold of the counsellors Kṛṣṇa names.
+- 5.48.101 (sim 0.859) — cross-echo: The same forecast of war appears earlier: an ancient vision (dṛṣṭiḥ purāṇī) never falters—fighting, the sons of Dhṛtarāṣṭra are no more.
 
 ### Pipeline Note
 

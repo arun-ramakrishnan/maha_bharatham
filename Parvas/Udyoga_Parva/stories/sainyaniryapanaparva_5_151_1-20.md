@@ -227,7 +227,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 151 vv.1–20; store cells quoted verba
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.5.2 (sim 0.866) — cross-echo: In the assembly Vāsudeva says these fitting words from the Somakas are like a pillar and calculated to achieve Yudhiṣṭhira's purpose.
+- 5.1.14 (sim 0.857) — cross-echo: A cross-echo says they should deliberate on what is beneficial (dharmyam, yuktam) both for Yudhiṣṭhira and Duryodhana, and conducive to fame.
+- 5.151.8 (sim 0.852) — self-resonance: Yudhiṣṭhira asks who could withstand Bhīṣma blazing like fire whose flames are arrows (śarārciḥpāvakopamam), seeking Sahadeva's judgment.
+- 5.164.1 (sim 0.851) — forward: Later Yudhiṣṭhira marches out his army with Dhṛṣṭadyumna at its head.
+- 5.157.12 (sim 0.849) — forward: Later Yudhiṣṭhira consecrates seven heroes as commanders of the seven divisions of his army.
+- 5.151.16 (sim 0.842) — self-resonance: Yudhiṣṭhira says Drupada, his father-in-law and bull among monarchs who sustains them like a father, should lead the army's forefront (senāgram).
+- 5.151.1 (sim 0.837) — self-resonance: Yudhiṣṭhira speaks to his brothers in the presence of Keśava about arranging their forces for the coming war.
+- 5.151.7 (sim 0.835) — self-resonance: Yudhiṣṭhira asks who among those adept in archery and celestial weapons (iṣvastrakuśalāḥ) is fit to be appointed supreme commander of the seven armies.
 
 ### Pipeline Note
 

@@ -231,7 +231,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 99 vv.1–20; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.99.1 (sim 0.869) — self-resonance: Nārada tells Mātali that this city stands at the very navel of the Nāga realm (nāgalokasya nābhisthāne), famed as Pātāla and inhabited by Daityas and Dānavas.
+- 5.98.1 (sim 0.839) — lead-in: In the preceding block, journeying along the way, Mātali chances to meet (samāgacchad yadṛcchayā) the great sage Nārada, who was going to visit Varuṇa.
+- 5.103.18 (sim 0.834) — payoff: Later Mātali fixes his gaze intently and steadily on one among them (ekam avyagraḥ satataṃ sannirīkṣya) and questions Nārada, becoming filled with delight.
+- 5.99.11 (sim 0.828) — self-resonance: Nārada says the moon, rising perpetually here, touches nectar with its outstretched arms of rays (raśmibāhubhiḥ) and through that touch revives all embodied beings.
+- 5.100.1 (sim 0.828) — forward: In the next city Nārada describes great Hiraṇyapura, belonging to the Daityas and Dānavas who range through a hundred illusions (māyāśatavicāriṇām).
+- 5.99.5 (sim 0.826) — self-resonance: Nārada says Āditya, taking the Horse-Headed form (hayaśirāḥ) known as Suvarṇa, rises at every sacred lunar juncture (kāle parvaṇi parvaṇi), filling the universe with Vedic utterances.
+- 5.99.6 (sim 0.826) — self-resonance: Because all watery forms (jalamūrtayaḥ) descend plentifully (alam) here, Nārada says this supreme city is renowned by the very name Pātāla.
+- 5.99.20 (sim 0.819) — self-resonance: Hearing Nārada's words, Mātali replies that no one here pleases him and urges that they go elsewhere without delay.
 
 ### Pipeline Note
 

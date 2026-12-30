@@ -215,7 +215,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 79 vv.1–18; no extract gaps (`missing
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.47.33 (sim 0.867) — cross-echo: Sañjaya's earlier description of Kṛṣṇa's speech: words measured and eloquent, inflaming to the sons of Dhṛtarāṣṭra, gentle at first yet exceedingly terrible.
+- 5.79.16 (sim 0.863) — self-resonance: Nakula says Vidura, Bhīṣma, Droṇa and Bāhlika are all well able to recognize what is truly salutary (śreyaḥ) when addressed by Kṛṣṇa.
+- 5.125.11 (sim 0.861) — cross-echo: A cross-parva plea says both Bhīṣma and Kṛṣṇa, wise, self-restrained and desiring your welfare, have spoken salutary counsel: embrace it, O lord of men.
+- 5.81.1 (sim 0.861) — forward: Next in the sequence, having heard the king's words—imbued with righteousness, statecraft and benevolence—Draupadī, wasted by sorrow, addresses Dāśārha.
+- 5.49.48 (sim 0.857) — cross-echo: A cross-parva verse notes Duryodhana disregarding the meaningful words of Droṇa and Bhīṣma (anādṛtya tu tad vākyam arthavat) and questioning Sañjaya further about the Pāṇḍavas.
+- 5.79.1 (sim 0.832) — self-resonance: Nakula opens: many and varied are the words spoken by the Righteous King, who knows dharma and is generous, and all have been heard by Mādhava.
+- 5.79.11 (sim 0.827) — self-resonance: Nakula advises words prefaced by conciliation yet followed by dread (sāntvapūrvaṃ bhayottaram), so that foolish Suyodhana may not bristle in stubborn agitation.
+- 5.79.2 (sim 0.819) — self-resonance: Nakula recalls that Bhīmasena, having discerned the king's mind, proclaimed both full reconciliation (saṃśamaḥ) and the might of his own arms (bāhuvīryam).
 
 ### Pipeline Note
 

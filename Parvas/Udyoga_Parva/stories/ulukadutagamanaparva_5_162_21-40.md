@@ -232,7 +232,16 @@ Kumbhakonam Vulgate Udyoga Parva adhyaya 162 vv.21–40; store cells quoted verb
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2026-12-30 from `sana_query.py` (source-store bge leg, parva 5) and `katha_query.py` (parva 5 not yet indexed; katha hits=0):
+
+- 5.162.31 (sim 0.886) — self-resonance: Bhīma speaks words worthy of a proud valiant hero, like a Sūta's son amid warriors: 'Listen, sinner, and repeat my words to your father.'
+- 5.162.21 (sim 0.881) — self-resonance: Bhīma tells Uluka to repeat his words before Suyodhana amid all the Kṣatriyas, within hearing of Karṇa and his wicked father Śakuni.
+- 5.162.40 (sim 0.848) — self-resonance: He addresses heroes headed by Dhṛṣṭadyumna and his friends: 'You have heard the speech of Dhṛtarāṣṭra's wicked son.'
+- 5.162.36 (sim 0.825) — self-resonance: After that Bhīma vows to slay Śakuni while all the bowmen look on; hearing his words, Bhīma and Sahadeva rejoice.
+- 5.78.1 (sim 0.874) — cross-echo: Earlier Kṛṣṇa urges striving for freedom from harm for both Pāṇḍavas and Kurus, since welfare rests on peace—contrasting with Bhīma's war vow.
+- 5.193.20 (sim 0.870) — cross-echo: Later, hearing the Sūta's son's boast, Bhīṣma laughs aloud—the same mocking reaction to Karṇa's and Uluka's swelling words.
+- 5.30.51 (sim 0.867) — cross-echo: Earlier Sañjaya warned Duryodhana that the craving 'May I rule the Kurus without a rival' would not be fulfilled, while the Pāṇḍavas are equal sharers.
+- 5.47.36 (sim 0.862) — cross-echo: Earlier Kṛṣṇa had said that reaching the assembly his words would be heard by Bhīṣma, Droṇa and the other Kuru leaders—the same public speaking before the kings.
 
 ### Pipeline Note
 
