@@ -34,10 +34,15 @@ report-only in both modes (converge via fix_sanskrit READING batches).
 Usage:
   fresh.py --check [--legs sana,katha,...]
   fresh.py --check --apply          # make search-fresh APPLY=1
+
+Each selected leg tees its check/apply output live to logs/fresh_<leg>.log
+(rewritten per run, line-flushed so `tail -f logs/fresh_katha.log` works
+while a long embed is running).
 """
 import argparse
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import time
@@ -54,6 +59,7 @@ ROOT = parva_io.ROOT
 SHLOKAS_DB = parva_io.SHLOKAS_DB
 DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
 STAMPS = ROOT / "Parvas" / "database" / "fresh_stamps.json"
+LOGS_DIR = ROOT / "logs"
 DOC_GLOBS = ("doc/design/**/*.md", "doc/procedures/**/*.md")
 STORIES_DIR = ROOT / "Parvas" / "Adi_Parva" / "stories"
 
@@ -75,6 +81,39 @@ def _save_stamps(stamps: dict) -> None:
 
 def _now() -> str:
     return datetime.now(UTC).isoformat(timespec="seconds")
+
+
+# Per-leg live logs under logs/.  Each run rewrites logs/fresh_<leg>.log,
+# flushing every line so `tail -f logs/fresh_<leg>.log` works while a long
+# leg (katha/sana embed) is still running.
+_LEG_LOGS: dict[str, object] = {}
+
+
+def _init_leg_log(leg: str) -> None:
+    LOGS_DIR.mkdir(parents=True, exist_ok=True)
+    fh = open(LOGS_DIR / f"fresh_{leg}.log", "w", encoding="utf-8", buffering=1)
+    fh.write(f"=== fresh {leg} {datetime.now().astimezone().isoformat(timespec='seconds')} ===\n")
+    fh.flush()
+    _LEG_LOGS[leg] = fh
+
+
+def _leg_log(leg: str, msg: str) -> None:
+    fh = _LEG_LOGS.get(leg)
+    if fh is None:
+        return
+    if not msg.endswith("\n"):
+        msg += "\n"
+    fh.write(msg)
+    fh.flush()
+
+
+def _close_leg_logs() -> None:
+    for fh in _LEG_LOGS.values():
+        try:
+            fh.close()
+        except Exception:
+            pass
+    _LEG_LOGS.clear()
 
 
 def _sha_rows(db: Path, table: str, cols: str, order: str = "") -> str:
@@ -223,9 +262,26 @@ CHECKS = {
 # --------------------------------------------------------------------------- #
 
 def _run(cmd: list, label: str) -> bool:
-    print(f"  [{label}] $ {' '.join(cmd)}")
-    r = subprocess.run(cmd, cwd=ROOT)
-    return r.returncode == 0
+    line = f"  [{label}] $ {' '.join(cmd)}"
+    print(line)
+    _leg_log(label, line)
+    fh = _LEG_LOGS.get(label)
+    env = dict(os.environ)
+    env["PYTHONUNBUFFERED"] = "1"  # keep child progress lines live in the log
+    proc = subprocess.Popen(
+        cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+        text=True, bufsize=1, env=env,
+    )
+    assert proc.stdout is not None
+    for out in proc.stdout:
+        sys.stdout.write(out)
+        sys.stdout.flush()
+        if fh is not None:
+            fh.write(out)
+            fh.flush()
+    rc = proc.wait()
+    _leg_log(label, f"  [{label}] exit={rc}")
+    return rc == 0
 
 
 def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
@@ -233,13 +289,16 @@ def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
     for leg in stale_legs:
         if leg not in selected:
             continue
-        print(f"apply {leg}:")
+        msg = f"apply {leg}:"
+        print(msg)
+        _leg_log(leg, f"[{_now()}] {msg}")
         if leg == "sana":
             if _run([sys.executable, str(ROOT / "helpers" / "sana_fresh.py"), "--apply", "--parva", "0"], "sana"):
                 emb = _null_embeds(SHLOKAS_DB, "shlokas", "embedding")
                 if emb == 0:
                     stamps["sana"] = {"hash": _sha_rows(SHLOKAS_DB, "shlokas", "parva, adhyaya, verse, sanskrit, english", "ORDER BY parva, adhyaya, verse"), "at": _now()}
                     _save_stamps(stamps)
+                    _leg_log("sana", "[sana] stamped")
         elif leg == "katha":
             _run([sys.executable, str(ROOT / "helpers" / "katha_fresh.py"), "--update"], "katha")
         elif leg == "apparatus":
@@ -247,11 +306,14 @@ def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
                 # table fully embedded — the only drift is the stamp
                 stamps["apparatus"] = {"hash": _sha_rows(KATHA_DB, "apparatus", "id, text", "ORDER BY id"), "at": _now()}
                 _save_stamps(stamps)
-                print("  [apparatus] table healthy — stamped")
+                msg = "  [apparatus] table healthy — stamped"
+                print(msg)
+                _leg_log("apparatus", msg)
             else:
                 if _run([sys.executable, str(ROOT / "helpers" / "apparatus_fresh.py"), "--apply", "--embed"], "apparatus"):
                     stamps["apparatus"] = {"hash": _sha_rows(KATHA_DB, "apparatus", "id, text", "ORDER BY id"), "at": _now()}
                     _save_stamps(stamps)
+                    _leg_log("apparatus", "[apparatus] stamped")
         elif leg == "doc":
             build_doc_index()
             h = hashlib.sha256()
@@ -261,17 +323,24 @@ def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
                     h.update(p.read_bytes())
             stamps["doc"] = {"hash": h.hexdigest(), "at": _now()}
             _save_stamps(stamps)
+            _leg_log("doc", "[doc] stamped")
         elif leg == "story":
             if apply_story:
                 _run([sys.executable, str(ROOT / "helpers" / "render_resync.py"), "--apply"], "story")
             else:
-                print("  [story] skipped — rewrite renders only via --legs story (invasive)")
+                msg = "  [story] skipped — rewrite renders only via --legs story (invasive)"
+                print(msg)
+                _leg_log("story", msg)
         elif leg == "git":
             stamps["git"] = {"head": _head(), "at": _now()}
             _save_stamps(stamps)
-            print("  [git] HEAD stamped")
+            msg = "  [git] HEAD stamped"
+            print(msg)
+            _leg_log("git", msg)
         elif leg == "ingest":
-            print("  [ingest] report-only — converge via fix_sanskrit READING batches, then --update-baseline")
+            msg = "  [ingest] report-only — converge via fix_sanskrit READING batches, then --update-baseline"
+            print(msg)
+            _leg_log("ingest", msg)
 
 
 def build_doc_index():
@@ -286,7 +355,9 @@ def build_doc_index():
         con.execute("CREATE INDEX IF NOT EXISTS idx_doc_path ON doc_index(path)")
     finally:
         con.close()
-    print(f"  doc index rebuilt: {len(lines)} lines")
+    msg = f"  doc index rebuilt: {len(lines)} lines"
+    print(msg)
+    _leg_log("doc", msg)
 
 
 def main():
@@ -305,23 +376,13 @@ def main():
     if unknown:
         raise SystemExit(f"unknown legs: {sorted(unknown)}; have: {', '.join(LEGS)}")
 
-    print("freshness report (v2):")
-    stale = []
     for leg in LEGS:
-        if leg not in selected:
-            continue
-        try:
-            bad, detail, hint = CHECKS[leg]()
-        except Exception as e:
-            bad, detail, hint = True, f"ERROR {type(e).__name__}: {e}", "investigate"
-        print(f"  {leg:10s} {'STALE' if bad else 'fresh':6s} {detail}" + (f"  [apply: {hint}]" if bad and hint else ""))
-        if bad:
-            stale.append(leg)
+        if leg in selected:
+            _init_leg_log(leg)
 
-    if a.apply and stale:
-        apply_legs(stale, selected, apply_story=not default_all)
-        print("post-apply recheck:")
-        rc = 0
+    try:
+        print("freshness report (v2):")
+        stale = []
         for leg in LEGS:
             if leg not in selected:
                 continue
@@ -329,14 +390,41 @@ def main():
                 bad, detail, hint = CHECKS[leg]()
             except Exception as e:
                 bad, detail, hint = True, f"ERROR {type(e).__name__}: {e}", "investigate"
-            print(f"  {leg:10s} {'STALE' if bad else 'fresh':6s} {detail}")
+            line = f"  {leg:10s} {'STALE' if bad else 'fresh':6s} {detail}" + (
+                f"  [apply: {hint}]" if bad and hint else ""
+            )
+            print(line)
+            _leg_log(leg, f"[{_now()}] check: {line.strip()}")
             if bad:
-                rc = 1
-    else:
-        rc = 1 if stale else 0
+                stale.append(leg)
 
-    print(f"elapsed {time.time() - t0:.1f}s — {'ALL FRESH' if not stale else 'stale legs: ' + ', '.join(stale)}")
-    return rc
+        if a.apply and stale:
+            apply_legs(stale, selected, apply_story=not default_all)
+            print("post-apply recheck:")
+            rc = 0
+            for leg in LEGS:
+                if leg not in selected:
+                    continue
+                try:
+                    bad, detail, hint = CHECKS[leg]()
+                except Exception as e:
+                    bad, detail, hint = True, f"ERROR {type(e).__name__}: {e}", "investigate"
+                line = f"  {leg:10s} {'STALE' if bad else 'fresh':6s} {detail}"
+                print(line)
+                _leg_log(leg, f"[{_now()}] recheck: {line.strip()}")
+                if bad:
+                    rc = 1
+        else:
+            rc = 1 if stale else 0
+
+        summary = f"elapsed {time.time() - t0:.1f}s — {'ALL FRESH' if not stale else 'stale legs: ' + ', '.join(stale)}"
+        print(summary)
+        for leg in LEGS:
+            if leg in selected:
+                _leg_log(leg, f"[{_now()}] {summary}")
+        return rc
+    finally:
+        _close_leg_logs()
 
 
 if __name__ == "__main__":

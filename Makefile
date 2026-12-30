@@ -102,11 +102,11 @@ sana-check:
 	$(PY) $(H)/sana_fresh.py --check
 
 sana-apply:
-	$(PY) $(H)/sana_fresh.py --apply
+	mkdir -p logs && bash -o pipefail -c '$(PY) $(H)/sana_fresh.py --apply 2>&1 | tee logs/fresh_sana.log'
 
 # default = incremental update (cheap, scale-safe); full rebuild on APPLY=1
 katha-fresh: preflight story-check
-	$(PY) $(H)/katha_fresh.py $(if $(APPLY),--apply,--update)
+	mkdir -p logs && bash -o pipefail -c '$(PY) $(H)/katha_fresh.py $(if $(APPLY),--apply,--update) 2>&1 | tee logs/fresh_katha.log'
 
 katha-check:
 	$(PY) $(H)/katha_fresh.py --check
