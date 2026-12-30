@@ -24,3 +24,9 @@ name, date executed, and a one-line outcome.
   queries, per-text parallel POSTs, shared cache);
   `helpers/resonance_pass.py` runs single-server. katha_fresh bulk
   balancing deferred to end-of-arc work.
+- `tooling/parayana_audio_2026_12_30.md` — executed 2026-12-31;
+  S1–S5 mirrored 37,750 per-verse Vāgdhenu m4a from itihasa R2 into
+  gitignored `Parvas/<Name>_Parva/parayana/` and combined 952 adhyāyas
+  losslessly (Adi 260, Sabha 103, Vana 315, Virata 78, Udyoga 196);
+  S6 added `helpers/parayana_query.py`, `make parayana-query`, and the
+  `parayana` fresh leg (all five parvas fresh).

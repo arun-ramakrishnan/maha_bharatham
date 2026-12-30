@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Composite freshness gate over all seven search legs.
+"""Composite freshness gate over all eight freshness legs.
 
 `make search-fresh` runs `fresh.py --check` (exit 1 if any leg is stale);
 `make search-fresh APPLY=1` converges every leg that has a mechanical
@@ -16,6 +16,8 @@ gate, which could not see content drift):
              regression vs baseline = stale — no stamp
   git        HEAD stamp — stale when HEAD moved since the last apply
              (surfaces "new git content"; the git-log leg itself is live)
+  parayana   pārāyaṇa audio mirror — per-verse m4a manifest/files and
+             per-adhyaya combined m4a manifest/files vs shlokas.duckdb
   sana       verse store embeds (shlokas.duckdb) — NULL-embed count AND a
              sha256 over (parva, adhyaya, verse, sanskrit, english) compared
              against the stamp in fresh_stamps.json
@@ -27,9 +29,10 @@ never blocks the short legs.
 
 `--apply` rebuilds: sana (sana_fresh --apply), katha (katha_fresh --update),
 apparatus (apparatus_fresh --apply --embed), doc (in-process rebuild), git
-(restamp).  story applies only when explicitly selected (`--legs story` — it
-rewrites render blockquotes via helpers/render_resync.py); ingest is
-report-only in both modes (converge via fix_sanskrit READING batches).
+(restamp), parayana (parayana_audio --apply + --combine for stale parvas).
+story applies only when explicitly selected (`--legs story` — it rewrites
+render blockquotes via helpers/render_resync.py); ingest is report-only in
+both modes (converge via fix_sanskrit READING batches).
 
 Usage:
   fresh.py --check [--legs sana,katha,...]
@@ -65,7 +68,7 @@ STORIES_DIR = ROOT / "Parvas" / "Adi_Parva" / "stories"
 
 # Check/apply order. The slow legs (sana: whole-store embed; katha: full
 # story re-parse) run last so they never block the short legs.
-LEGS = ("apparatus", "doc", "story", "ingest", "git", "sana", "katha")
+LEGS = ("apparatus", "doc", "story", "ingest", "git", "parayana", "sana", "katha")
 
 
 def _load_stamps() -> dict:
@@ -246,6 +249,80 @@ def leg_git():
     return False, f"HEAD {head[:12]}", ""
 
 
+def _parayana_issues(parva: int):
+    name, _short = parva_io.PARVA_MAP[parva]
+    base = parva_io.PARVAS / name.replace(" ", "_") / "parayana"
+    con = duckdb.connect(str(SHLOKAS_DB), read_only=True)
+    try:
+        verse_count = con.execute(
+            "SELECT COUNT(*) FROM shlokas WHERE parva = ?", [parva]
+        ).fetchone()[0]
+        adhyaya_count = con.execute(
+            "SELECT COUNT(DISTINCT adhyaya) FROM shlokas WHERE parva = ?", [parva]
+        ).fetchone()[0]
+    finally:
+        con.close()
+    issues = []
+    try:
+        am = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
+    except Exception:
+        am = {}
+    if not am:
+        issues.append("verse manifest missing")
+    else:
+        verses = am.get("verses", [])
+        if not am.get("complete") or len(verses) != verse_count or am.get("expected") != verse_count:
+            issues.append(f"verse manifest {len(verses)}/{verse_count} (complete={am.get('complete')})")
+        missing = bad = 0
+        for e in verses:
+            p = base / str(e.get("path", ""))
+            try:
+                st = p.stat()
+                if st.st_size != int(e.get("bytes", -1)):
+                    bad += 1
+            except OSError:
+                missing += 1
+        if missing or bad:
+            issues.append(f"verse files missing={missing} bad_size={bad}")
+
+    try:
+        cm = json.loads((base / "adhyaya_manifest.json").read_text(encoding="utf-8"))
+    except Exception:
+        cm = {}
+    if not cm:
+        issues.append("adhyaya manifest missing")
+    else:
+        ads = cm.get("adhyayas", [])
+        if not cm.get("complete") or len(ads) != adhyaya_count or cm.get("expected_adhyayas") != adhyaya_count:
+            issues.append(f"adhyaya manifest {len(ads)}/{adhyaya_count} (complete={cm.get('complete')})")
+        missing = bad = 0
+        for e in ads:
+            p = base / str(e.get("path", ""))
+            try:
+                st = p.stat()
+                if st.st_size != int(e.get("bytes", -1)):
+                    bad += 1
+            except OSError:
+                missing += 1
+        if missing or bad:
+            issues.append(f"adhyaya files missing={missing} bad_size={bad}")
+    return issues, verse_count, adhyaya_count
+
+
+def leg_parayana():
+    problems = []
+    bits = []
+    for parva in sorted(parva_io.PARVA_MAP):
+        issues, vc, ac = _parayana_issues(parva)
+        if issues:
+            problems.append(f"p{parva}: " + ", ".join(issues))
+        else:
+            bits.append(f"p{parva}={vc}v/{ac}a")
+    if problems:
+        return True, "; ".join(problems), "parayana_audio --apply/--combine (workers 2/3)"
+    return False, "audio+combined " + " ".join(bits), ""
+
+
 CHECKS = {
     "sana": leg_sana,
     "katha": leg_katha,
@@ -254,6 +331,7 @@ CHECKS = {
     "story": leg_story,
     "ingest": leg_ingest,
     "git": leg_git,
+    "parayana": leg_parayana,
 }
 
 
@@ -337,6 +415,15 @@ def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
             msg = "  [git] HEAD stamped"
             print(msg)
             _leg_log("git", msg)
+        elif leg == "parayana":
+            for parva in sorted(parva_io.PARVA_MAP):
+                issues, _vc, _ac = _parayana_issues(parva)
+                if not issues:
+                    continue
+                _run([sys.executable, str(ROOT / "helpers" / "parayana_audio.py"),
+                      "--apply", "--parva", str(parva), "--workers", "2"], "parayana")
+                _run([sys.executable, str(ROOT / "helpers" / "parayana_audio.py"),
+                      "--combine", "--parva", str(parva), "--workers", "3"], "parayana")
         elif leg == "ingest":
             msg = "  [ingest] report-only — converge via fix_sanskrit READING batches, then --update-baseline"
             print(msg)
@@ -366,7 +453,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--legs", default=None,
-                    help="comma-separated leg subset (default: all seven; "
+                    help="comma-separated leg subset (default: all eight; "
                          "story apply is invasive — only runs when --legs names it)")
     a = ap.parse_args()
 

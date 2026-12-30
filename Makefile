@@ -8,6 +8,7 @@ PARVA ?= 0
         bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
+        parayana-check parayana-apply parayana-combine parayana-query \
         ingest-check preflight story-check story-qa story-citation-check \
         render-closeout \
         okf-concepts \
@@ -43,6 +44,10 @@ help:
 	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
 	@echo "  make search-fresh LEGS=katha[,sana]   Restrict check/apply to named legs"
+	@echo "  make parayana-check PARVA=N Pārāyaṇa m4a coverage check (one parva)"
+	@echo "  make parayana-apply PARVA=N Mirror missing pārāyaṇa m4a for PARVA"
+	@echo "  make parayana-combine PARVA=N Combine per-verse m4a into per-adhyaya m4a (ffmpeg copy)"
+	@echo "  make parayana-query PARVA=N [ADHYAYA=A VERSE=V] Resolve local pārāyaṇa audio (JSON=1, PLAY=1)"
 	@echo "  make story-citation-check   Read-only citation/prose consistency check (errors block)"
 	@echo "  make judge-check            sha256 freshness of bulk-judge verdict ledgers"
 	@echo "  make store-qa               Store invariant checks (ingest + gloss review)"
@@ -130,6 +135,18 @@ master-query:
 
 search-fresh:
 	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply) $(if $(LEGS),--legs $(LEGS))
+
+parayana-check:
+	$(PY) $(H)/parayana_audio.py --check --parva $(PARVA) $(if $(ADHYAYA),--adhyaya $(ADHYAYA),)
+
+parayana-apply:
+	$(PY) $(H)/parayana_audio.py --apply --parva $(PARVA) $(if $(ADHYAYA),--adhyaya $(ADHYAYA),)
+
+parayana-combine:
+	$(PY) $(H)/parayana_audio.py --combine --parva $(PARVA) $(if $(ADHYAYA),--adhyaya $(ADHYAYA),) $(if $(FORCE),--force,)
+
+parayana-query:
+	$(PY) $(H)/parayana_query.py --parva $(PARVA) $(if $(ADHYAYA),--adhyaya $(ADHYAYA),) $(if $(VERSE),--verse $(VERSE),) $(if $(SUMMARY),--summary,) $(if $(JSON),--json,) $(if $(PLAY),--play,)
 
 ingest-check:
 	$(PY) $(H)/ingest_check.py --check --gloss-review

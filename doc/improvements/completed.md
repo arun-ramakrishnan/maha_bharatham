@@ -339,3 +339,21 @@ Proposal `katha_sana_embed_twoserver_investigation_20261225.md`
   (`EMBED_URLS = [SQ.HTTP_URL]`, line 79).
 - katha_fresh bulk-queue balancing remains possible end-of-arc work;
   no production two-server configuration is kept.
+
+## 11. Parayana audio mirror + per-adhyaya concat (2026-12-31)
+
+Proposal `parayana_audio_2026_12_30.md` (archived at
+`doc/improvements/archive/tooling/`).
+
+- **S1–S5**: mirrored 37,750 per-verse Vāgdhenu m4a files from itihasa
+  R2 into gitignored `Parvas/<Name>_Parva/parayana/` (Adi 10,961;
+  Sabha 4,383; Vana 12,211; Virata 3,482; Udyoga 6,713), then combined
+  every adhyāya losslessly with ffmpeg concat `-c copy`: Adi 260,
+  Sabha 103, Vana 315, Virata 78, Udyoga 196 adhyāyas. Manifests record
+  bytes/sha256/durations; all complete with 0 missing.
+- **S6**: `helpers/parayana_query.py` resolves verse/adhyaya/parva
+  audio (`--json`, `--play`; `make parayana-query`); `helpers/fresh.py`
+  gained the eighth `parayana` leg checking both manifests/files
+  against `shlokas.duckdb` counts (fresh in 1.0 s, log
+  `logs/fresh_parayana.log`). Audio/manifests stay ignored; no mp3
+  transcode and no local GPU/OpenCL synthesis.

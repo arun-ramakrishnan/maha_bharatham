@@ -14,6 +14,9 @@ models
 # OCR slices (regenerate via ocr_all_even.py / indra)
 **/ocr_sanskrit/
 
+# Parayana audio mirrors (Vāgdhenu m4a via itihasa R2; regenerate via helpers/parayana_audio.py)
+Parvas/*_Parva/parayana/
+
 # pdf_pipeline derived outputs (md/json/verify/images)
 **/pdf_pipeline/
 
