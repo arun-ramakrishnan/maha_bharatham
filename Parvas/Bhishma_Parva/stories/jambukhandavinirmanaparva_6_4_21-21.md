@@ -33,7 +33,7 @@ Sañjaya ends the fourth adhyāya with one compressed sentence that explains the
 
 **What happens:** Sañjaya concludes that dominion over the soil carries with it dominion over every living and unmoving thing upon it; because kings crave that prize beyond measure, they turn on one another and deal death instead of sharing it.
 
-**Word-by-word:** यस्य (imper. 2 sg. — whose) · भूमिस्तस्य (gerund — bhūmistasya) · सर्वं (nom. sg. m. — all, every) · जगत्स्थावरजङ्गमम् (nom. sg. m. — jagatsthāvarajaṅgamam) · तत्रातिगृद्धा (nom. sg. m. — tatrātigṛddhā) · राजानो (nom. sg. m. — kings) · विनिघ्नन्तीतरेतरम् (acc. sg. n. — vinighnantītaretaram)
+**Word-by-word:** यस्य (gen. sg. m. — unto whomsoever) · भूमिः (nom. sg. f. — belongs the earth) · तस्य (gen. sg. m. — unto him belongs) · सर्वम् (nom. sg. n. — entire) · जगत् (nom. sg. n. — this world) · स्थावरजङ्गमम् (nom. sg. n. — of moving and unmoving creatures) · तत्र (indecl. — for her, therein) · अतिगृद्धाः (nom. pl. m. — intensely greedy) · राजानः (nom. pl. m. — kings) · विनिघ्नन्ति (pres. 3 pl. — slay) · इतरेतरम् (acc. sg. m. — one another)
 
 **Imagery, sound & craft:** The verse balances a sweeping possession — the entire world of sthāvara and jaṅgama — against the tight, repeated possessive yasya ... tasya, then closes on the reciprocal verb vinighnanti, striking one another, so that greed collapses into mutual ruin in a single line.
 
@@ -84,5 +84,5 @@ Deferred to the post-render embedding pass.
 - Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: verses=1; groups=1; store cells 21–21 quoted byte-for-byte.
 - PASS jambukhandavinirmanaparva_6_4_21-21.md verses=1
-- GRAMMAR jambukhandavinirmanaparva_6_4_21-21.md scored=7 agree=1 limitation=0 mismatch=0 lacuna=0 no_parse=6 coverage=100.0% of-parsed=100.0%
-- COVERAGE jambukhandavinirmanaparva_6_4_21-21.md coverage=100.0% tagged=7 skipped=0 min=90.0%
+- GRAMMAR jambukhandavinirmanaparva_6_4_21-21.md scored=11 agree=9 limitation=0 mismatch=0 lacuna=1 no_parse=1 coverage=100.0% of-parsed=100.0%
+- COVERAGE jambukhandavinirmanaparva_6_4_21-21.md coverage=100.0% tagged=11 skipped=0 min=90.0%

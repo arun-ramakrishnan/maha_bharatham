@@ -33,7 +33,7 @@ The twelfth chapter of the Śrīmad Bhagavadgītā ends here under the title Bha
 
 **What happens:** The colophon closes the twelfth chapter of the Bhagavadgītā, naming it Bhakti-Yoga, the Yoga of Devotion. It places the chapter among the Upaniṣads of the Śrīmad Bhagavadgītā, in the Science of Brahman and the Scripture of Yoga, in the dialogue between Śrī Kṛṣṇa and Arjuna.
 
-**Word-by-word:** इति (indecl. — thus) · श्रीमद्भगवद्गीतासूपनिषत्सु (nom. sg. m. — śrīmadbhagavadgītāsūpaniṣatsu) · ब्रह्मविद्यायां (acc. sg. n. — brahmavidyāyāṃ) · योगशास्रे (loc. sg. m. — yogaśāsre) · श्रीकृष्णार्जुनसंवादे1 (nom. sg. m. — śrīkṛṣṇārjunasaṃvāde1) · भक्तियोगोनाम (nom. sg. m. — bhaktiyogonāma) · द्वादशोऽध्यायः (nom. sg. m. — dvādaśo'dhyāyaḥ)
+**Word-by-word:** । (indecl. — thus) · इति (indecl. — thus) · श्रीमद्भगवद्गीतासु (printed श्रीमद्भगवद्गीतासूपनिषत्सु, read श्रीमद्भगवद्गीतासु उपनिषत्सु; loc. pl. f. — in the Upaniṣads of the Śrīmad Bhagavadgītā)) · उपनिषत्सु (indecl. — —) · ब्रह्मविद्यायां (loc. sg. f. — in the Science of Brahman) · योगशास्रे (printed योगशास्रे, read योगशास्त्रे; loc. sg. n. — in the Scripture of Yoga) · श्रीकृष्णार्जुनसंवादे1 (printed श्रीकृष्णार्जुनसंवादे1, read श्रीकृष्णार्जुनसंवादे; loc. sg. m. — in the dialogue between Śrī Kṛṣṇa and Arjuna) · भक्तियोगः (printed भक्तियोगोनाम, read भक्तियोगः नाम; nom. sg. m. — entitled Bhakti-Yoga)) · नाम (indecl. — —) · द्वादशः (printed द्वादशोऽध्यायः, read द्वादशः अध्यायः; nom. sg. m. — the twelfth chapter)) · अध्यायः (nom. sg. m. — —)
 
 **Imagery, sound & craft:** A formal Sanskrit colophon sets a seal on the chapter that moved from the question of personal versus unmanifest worship to the portrait of the Lord's beloved devotee.
 
@@ -69,7 +69,7 @@ The chain continues with 6.37.1–20 in `bhagavadgitaparva_6_37_1-20.md`, follow
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 36 vv.21–21 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed OCR peculiarities retained include v21: leading danda/numeral, internal `|`, fused `श्रीमद्भगवद्गीतासूपनिषत्`. Printed forms kept verbatim include `। इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां | योगशास्रे श्रीकृष्णार्जुनसंवादे`, `[BORI CE 6.34.16]`, and `1 भक्तियोगोनाम द्वादशोऽध्यायः` with its leading numeral `1`.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 36 vv.21–21 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed OCR peculiarities retained include v21: leading danda/numeral, internal `|`, fused `श्रीमद्भगवद्गीतासूपनिषत्`. Printed forms kept verbatim include `। इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां | योगशास्रे श्रीकृष्णार्जुनसंवादे` and `1 भक्तियोगोनाम द्वादशोऽध्यायः` with its leading numeral `1`.
 
 ### Embedding-confirmed resonances
 
@@ -81,5 +81,5 @@ Deferred to the post-render embedding pass.
 - Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: verses=1; groups=1; store cells 21–21 quoted byte-for-byte.
 - PASS bhagavadgitaparva_6_36_21-21.md verses=1
-- GRAMMAR bhagavadgitaparva_6_36_21-21.md scored=7 agree=1 limitation=0 mismatch=0 lacuna=0 no_parse=6 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhagavadgitaparva_6_36_21-21.md coverage=100.0% tagged=7 skipped=0 min=90.0%
+- GRAMMAR bhagavadgitaparva_6_36_21-21.md scored=11 agree=6 limitation=0 mismatch=0 lacuna=1 no_parse=4 coverage=100.0% of-parsed=100.0%
+- COVERAGE bhagavadgitaparva_6_36_21-21.md coverage=100.0% tagged=11 skipped=0 min=90.0%

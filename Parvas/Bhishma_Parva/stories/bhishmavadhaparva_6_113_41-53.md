@@ -25,119 +25,121 @@ citations:
 
 The son of the Wind cleaves Jayadratha's javelin in two with a kṣurapra arrow and shatters the battle-axe into three pieces with three shafts as easily as a sesame stalk; nine heron-feathered arrows break Kṛpa's spiked śataghnī, and he cuts Śalya's dart and Bhagadatta's spear clean out of the air while intercepting all other dreadful shafts with straight-jointed arrows. Battle-proud Bhīmasena splits each single missile into three fragments and repays every great bowman with three arrows apiece. As that mighty combat rages, Dhanañjaya drives up on his chariot, seeing Bhīma slaying foes and holding them off with his shafts; at the sight of the two high-souled Pāṇḍavas united, the Kaurava warriors abandon hope of victory. Arjuna, bent on Bhīṣma's death and placing Śikhaṇḍin before him, bears down on the ten Kaurava heroes and pierces every one of them out of love for Bhīma. Duryodhana then sends Suśarman, king of Trigarta and lord of Prasthala, surrounded by floods of troops, to kill both Dhanañjaya and Vṛkodara; Suśarman charges the two archers and encircles them with many thousands of chariots, and a fierce battle begins between Arjuna and his foes.
 
-## 6.113.41-45 — Javelin, axe, śataghnī and spear splintered in midair [Bhīṣmavadhaparva]
+## 6.113.41–44 — Sesame stalks and three fragments [Bhīṣmavadhaparva]
 
 > तोमरं च द्विधा चक्रे क्षुरप्रेणानिलात्मजः । पट्टसं च त्रिभिर्बाणैश्चिच्छेद तिलकाण्डवत् ॥ ४१ ॥
->
+
 > स बिभेद शतम्नीं च नवभिः कङ्कपत्रिभिः । मद्राजप्रयुक्तं च शरं छित्त्वा महारथः ॥ ४२ ॥
->
+
 > शक्तिं चिच्छेद सहसा भगदत्तेरितां रणे। तथेतराज्शरान्योराज्शरैः सन्नतपर्वभिः ॥ ४३ ॥
->
+
 > भीमसेनो रणश्नाघी त्रिधैकैकं समाच्छिनत्। तांश्च सर्वान्महेष्वासांख्रिभिखिभिरताडयत् ॥ ४४ ॥
+
 >
 > ततो धनञ्जयस्तत्र वर्तमाने महारणे । आजगाम रथेनाजौ भीमं दृष्ट्टा महारथम् ॥ ४५ ॥
 
-**Translation:** **[6.113.41]** The son of the Wind cleft the javelin in two with a _kṣurapra_ arrow, and cut the battle-axe to pieces with three shafts like a sesame stalk ( _tilakāṇḍavat_ ). **[6.113.42]** He shattered the _śataghnī_ with nine heron-feathered arrows, and that mighty chariot-warrior severed the shaft launched by the king of Madra; **[6.113.43]** he instantly cut down the spear hurled by Bhagadatta in battle, and likewise intercepted the other dreadful arrows with straight-jointed shafts. **[6.113.44]** Bhīmasena, renowned in battle ( _raṇaślāghī_ ), severed each single missile into three fragments and struck every one of those great bowmen with three arrows apiece. **[6.113.45]** Then, while that mighty battle was raging there, Dhanañjaya drove up in his chariot upon seeing the great chariot-warrior Bhīma
+**Translation:**
+- [6.113.41] "The son of the Wind cleft the javelin in two with a _kṣurapra_ arrow, and cut the battle-axe to pieces with three shafts like a sesame stalk ( _tilakāṇḍavat_ )."
+- [6.113.42] "He shattered the _śataghnī_ with nine heron-feathered arrows, and that mighty chariot-warrior severed the shaft launched by the king of Madra;"
+- [6.113.43] "he instantly cut down the spear hurled by Bhagadatta in battle, and likewise intercepted the other dreadful arrows with straight-jointed shafts."
+- [6.113.44] "Bhīmasena, renowned in battle ( _raṇaślāghī_ ), severed each single missile into three fragments and struck every one of those great bowmen with three arrows apiece."
 
-**What happens:** The son of the Wind Vāyu split Jayadratha's javelin clean in two with a kṣurapra arrow, and with three shafts hacked the battle-axe to bits as though it were a stalk of sesame. Nine heron-feathered arrows shattered Kṛpa's spiked iron śataghnī, and that mighty chariot-warrior cut the shaft sent by the king of Madra in two as well. With one swift stroke he severed the strong spear hurled by Bhagadatta in the fight, and caught every other dreadful arrow on straight-jointed shafts. Battle-glorious Bhīmasena divided each individual missile into three fragments and struck all those great bowmen with three arrows apiece — and even as that mighty battle raged, Dhanañjaya drove up to the spot in his chariot, having seen Bhīma the great chariot-warrior in the press.
+**What happens:** The Wind's son clefts the javelin in two with a razor arrow and cuts the battle-axe apart with three shafts like a sesame stalk. He shatters the śataghnī with nine heron-feathered arrows, severs the Madra king's launched shaft, instantly cuts Bhagadatta's hurled spear, and intercepts the other dreadful arrows with straight-jointed shafts. Renowned Bhīmasena severs each single missile into three fragments and gives every great bowman three arrows apiece.
 
-**Word-by-word:** तोमरं (acc. sg. n. — tomaraṃ) · च (indecl. — and) · द्विधा (indecl. — in two) · चक्रे (perf. 3 sg. — made) · क्षुरप्रेणानिलात्मजः (nom. sg. m. — kṣurapreṇānilātmajaḥ) · पट्टसं (acc. sg. n. — paṭṭasaṃ) · च (indecl. — and) · त्रिभिर्बाणैश्चिच्छेद (nom. sg. m. — tribhirbāṇaiściccheda) · तिलकाण्डवत् (nom. sg. m. — tilakāṇḍavat) · स (nom. sg. m. — he) · बिभेद (perf. 3 sg. — pierced) · शतम्नीं (acc. sg. n. — a hundred) · च (indecl. — and) · नवभिः (instr. pl. — navan (stem नवन्)) · कङ्कपत्रिभिः (nom. sg. m. — kaṅkapatribhiḥ) · मद्राजप्रयुक्तं (acc. sg. n. — madrājaprayuktaṃ) · च (indecl. — and) · शरं (acc. sg. n. — śaraṃ) · छित्त्वा (gerund — having cut) · महारथः (nom. sg. m. — great chariot-warrior) · शक्तिं (nom. sg. m. — Śakti) · चिच्छेद (perf. 3 sg. — severed) · सहसा (nom. sg. f. — suddenly) · भगदत्तेरितां (acc. sg. n. — bhagadatteritāṃ) · रणे (loc. sg. m. — in battle; printed रणे।) · तथेतराज्शरान्योराज्शरैः (nom. sg. m. — tathetarājśarānyorājśaraiḥ) · सन्नतपर्वभिः (nom. sg. m. — bent-knotted) · भीमसेनो (nom. sg. m. — Bhīmasena) · रणश्नाघी (nom. sg. m. — raṇaśnāghī) · त्रिधैकैकं (acc. sg. n. — tridhaikaikaṃ) · समाच्छिनत् (nom. sg. m. — samācchinat; printed समाच्छिनत्।) · तांश्च (nom. sg. m. — tāṃśca) · सर्वान्महेष्वासांख्रिभिखिभिरताडयत् (nom. sg. m. — sarvānmaheṣvāsāṃkhribhikhibhiratāḍayat) · ततो (nom. sg. m. — then) · धनञ्जयस्तत्र (nom. sg. m. — dhanañjayastatra) · वर्तमाने (loc. sg. m. past part. — governed by the following locative, 'in the Kṛta age') · महारणे (loc. sg. m. — in the great battle) · आजगाम (nom. sg. m. — came) · रथेनाजौ (nom. sg. m. — with chariot) · भीमं (nom. sg. m. — Bhīma) · दृष्ट्टा (nom. sg. m. — having seen) · महारथम् (acc. sg. m. — great chariot-warrior)
+**Word-by-word:** तोमरम् (acc. sg. n. — javelin) · च (indecl. — and) · द्विधा (indecl. — in two) · चक्रे (perf. 3 sg. mid. — cleft [printed चक्रे]) · क्षुरप्रेण (instr. sg. m. — with a razor arrow [printed क्षुरप्रेणानिलात्मजः]) · अनिलात्मजः (nom. sg. m. — son of the Wind [Bhīma]) · पट्टसम् (acc. sg. m. — battle-axe [printed पट्टसं च]) · च (indecl. — and) · त्रिभिः (instr. pl. m. — with three) · बाणैः (instr. pl. m. — shafts [printed बाणैश्चिच्छेद]) · चिच्छेद (perf. 3 sg. — cut to pieces) · तिलकाण्डवत् (indecl. — like a sesame stalk) · सः (nom. sg. m. — he [printed स]) · बिभेद (perf. 3 sg. — shattered) · शतघ्नीम् (acc. sg. f. — śataghnī [printed शतम्नीं]) · च (indecl. — and) · नवभिः (instr. pl. m. — with nine) · कङ्कपत्रिभिः (instr. pl. m. — with heron-feathered [arrows]) · मद्रराजप्रयुक्तम् (acc. sg. m. — launched by the king of Madra [printed मद्राजप्रयुक्तं]) · च (indecl. — and) · शरम् (acc. sg. m. — shaft) · छित्त्वा (gerund. — having severed) · महारथः (nom. sg. m. — mighty chariot-warrior) · शक्तिम् (acc. sg. f. — spear) · चिच्छेद (perf. 3 sg. — cut down) · सहसा (indecl. — instantly) · भगदत्तेरिताम् (acc. sg. f. past part. — hurled by Bhagadatta) · रणे (loc. sg. m. — in battle) · तथा (indecl. — likewise [printed तथेतरान्]) · इतरान् (acc. pl. m. — the others) · शरान् (acc. pl. m. — arrows [printed शरान्योरान्]) · घोरान् (acc. pl. m. — dreadful) · शरैः (instr. pl. m. — with shafts) · सन्नतपर्वभिः (instr. pl. m. — with straight-jointed [shafts]) · भीमसेनः (nom. sg. m. — Bhīmasena [printed भीमसेनो]) · रणश्लाघी (nom. sg. m. — renowned in battle [printed रणश्नाघी]) · त्रिधा (indecl. — into three [printed त्रिधैकैकं]) · एकैकम् (acc. sg. n. — each single [missile]) · समाच्छिनत् (imperf. 3 sg. — severed) · तान् (acc. pl. m. — those [printed तांश्च]) · च (indecl. — and) · सर्वान् (acc. pl. m. — all [printed सर्वान्महेष्वासान्]) · महेष्वासान् (acc. pl. m. — great bowmen) · त्रिभिः (instr. pl. m. — with three [printed त्रिखिभिः]) · त्रिभिः (instr. pl. m. — apiece) · अताडयत् (imperf. 3 sg. caus. — struck)
 
-**Imagery, sound & craft:** Every exotic weapon in the Kaurava arsenal — javelin, axe, hundred-killer, dart, golden spear — is neatly bisected or tri-sected out of the air like so many sesame stalks, until a second chariot enters the frame.
+**Imagery, sound & craft:** The counter-storm is told as joinery: _dvidhā cakre_, "made [it] in two," the axe cut _tilakāṇḍavat_ — like a sesame stalk, a plant stem snapped with three strokes. Where the previous range catalogued weapons by owner, this one breaks each by type: javelin, axe, club, shaft, spear, arrows — an armoury disassembled in order. The heron-feathered arrows (_kaṅkapatribhiḥ_) answer the śataghnī's spiked iron with plumage: softness shattering iron.
 
-**The human moment:** The casual ease of the sesame-stalk comparison turns terror into almost playful mastery, making Bhīma's defence feel effortless even amid lethal odds.
+**The human moment:** Each missile severed "into three fragments" (_tridhā_ _ekaikam_) is virtuosity made routine — not one feat but a method. Bhīma is no longer enduring the storm; he is processing it, item by item, like grain through a mill.
 
-**Significance:** The first five verses resolve the missile barrage of v38–40 with a clean catalogue of interceptions before Arjuna's arrival changes the scale of the battle.
+**Significance:** The interception-verses close Bhīma's solo stand and prove his invulnerability in the only terms the range respects: counted, itemised, unanswerable. The field must now be re-manned — and it is, by the second brother's arrival.
 
 ---
+## 6.113.45–48 — The second brother arrives [Bhīṣmavadhaparva]
 
-## 6.113.46-49 — Two Pāṇḍavas united, and Bībhatsu's loving volley [Bhīṣmavadhaparva]
-
+> ततो धनञ्जयस्तत्र वर्तमाने महारणे । आजगाम रथेनाजौ भीमं दृष्ट्टा महारथम् ॥ ४५ ॥
 > निम्नन्तं समरे शत्रून्योधयानं च सायकैः । तौ तु तत्र महात्मानौ समेतौ वीक्ष्य पाण्डवौ ॥ ४६ ॥
->
 > न शशंसुर्जयं तत्र तावकाः पुरुषर्षभाः । अथार्जुनो रणे भीमं योधयन्तं महारथान् ॥ ४७ ॥
->
 > भीष्मस्य निधनाकाङ्गी पुरस्कृत्य शिखण्डिनम्। आससाद रणे वीरांस्तावकान्दश भारत ॥ ४८ ॥
 >
 > ये स्म भीमं रणे राजन्योधयन्तो व्यवस्थिताः। बीभत्सुस्तानथाविध्यद्धीमस्य प्रियकाम्यया ॥ ४९ ॥
 
-**Translation:** **[6.113.46]** slaying foes in combat and fighting them off with his arrows. Beholding those two high-souled sons of Pāṇḍu united there together, **[6.113.47]** your foremost warriors no longer had hope of victory ( _na śaśaṃsur jayam_ ). Then Arjuna, seeing Bhīma battling those mighty chariot-warriors in combat, **[6.113.48]** desiring the death of Bhīṣma and placing Śikhaṇḍin in front of him, bore down upon those ten heroes of your side in battle, O Bharata. **[6.113.49]** Those warriors who stood there fighting Bhīma in combat, O King—Bībhatsu pierced them all out of love for Bhīma ( _Bhīmasya priyakāmyayā_ ).
+**Translation:**
+- [6.113.45] "Then, while that mighty battle was raging there, Dhanañjaya drove up in his chariot upon seeing the great chariot-warrior Bhīma"
+- [6.113.46] "slaying foes in combat and fighting them off with his arrows. Beholding those two high-souled sons of Pāṇḍu united there together,"
+- [6.113.47] "your foremost warriors no longer had hope of victory ( _na śaśaṃsur jayam_ ). Then Arjuna, seeing Bhīma battling those mighty chariot-warriors in combat,"
+- [6.113.48] "desiring the death of Bhīṣma and placing Śikhaṇḍin in front of him, bore down upon those ten heroes of your side in battle, O Bharata."
 
-**What happens:** Dhanañjaya had watched Bhīmasena destroying the enemy in the combat and beating them off with his arrows. When those two high-souled sons of Pāṇḍu stood united there together, your foremost warriors, O tiger among men, gave up all hope of victory in that place. Then Arjuna, seeing Bhīma contending against those mighty chariot-warriors and longing for the death of Bhīṣma, placed Śikhaṇḍin in front of him and bore down upon the ten heroes of your side, O Bhārata. Every warrior who had been standing there fighting Bhīma, O king, Bībhatsu pierced clean through out of affection for his brother and desire to please him.
+**What happens:** Dhanañjaya drives up on seeing Bhīma slaying foes and fighting them off with arrows. The two high-souled Pāṇḍavas stand united there, and your foremost warriors no longer reckon on victory. Arjuna, seeing Bhīma battling the mighty chariot-warriors, desiring Bhīṣma's death and placing Śikhaṇḍin before him, bears down on your ten heroes.
 
-**Word-by-word:** निम्नन्तं (nom. sg. m. — nimnantaṃ) · समरे (loc. sg. m. — in battle) · शत्रून्योधयानं (acc. sg. n. — śatrūnyodhayānaṃ) · च (indecl. — and) · सायकैः (instr. pl. m. — with arrows) · तौ (nom. du. m. — those two) · तु (indecl. — but) · तत्र (indecl. — there) · महात्मानौ (nom. du. m. — the two great-souled ones) · समेतौ (nom. du. m. — reunited/met) · वीक्ष्य (indecl. — having beheld) · पाण्डवौ (nom. du. m. — the two Pāṇḍavas) · न (indecl. — not) · शशंसुर्जयं (acc. sg. n. — śaśaṃsurjayaṃ) · तत्र (indecl. — there) · तावकाः (acc. pl. f. — tāvaka (stem तावक)) · पुरुषर्षभाः (nom. pl. m. — bulls among men) · अथार्जुनो (nom. sg. m. — athārjuno) · रणे (loc. sg. m. — in battle) · भीमं (nom. sg. m. — Bhīma) · योधयन्तं (acc. sg. n. — yodhayantaṃ) · महारथान् (acc. pl. m. — great chariot-warriors) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · निधनाकाङ्गी (nom. sg. m. — nidhanākāṅgī) · पुरस्कृत्य (indecl. — having placed in front) · शिखण्डिनम् (acc. sg. m. — Śikhaṇḍin; printed शिखण्डिनम्।) · आससाद (nom. sg. m. — reached) · रणे (loc. sg. m. — in battle) · वीरांस्तावकान्दश (nom. sg. m. — vīrāṃstāvakāndaśa) · भारत (indecl. — O Bhārata) · ये (loc. sg. n. — who) · स्म (indecl. — indeed) · भीमं (nom. sg. m. — Bhīma) · रणे (loc. sg. m. — in battle) · राजन्योधयन्तो (nom. sg. m. — rājanyodhayanto) · व्यवस्थिताः (acc. pl. f. — stationed; printed व्यवस्थिताः।) · बीभत्सुस्तानथाविध्यद्धीमस्य (gerund — bībhatsustānathāvidhyaddhīmasya) · प्रियकाम्यया (instr. sg. f. — for [his] dear desire)
+**Word-by-word:** ततः (indecl. — then) · धनञ्जयः (nom. sg. m. — Dhanañjaya) · तत्र (indecl. — there) · वर्तमाने (loc. sg. n. pres. ptc. — raging) · महारणे (loc. sg. n. — in the mighty battle) · आजगाम (perf. 3 sg. — drove up) · रथेन (instr. sg. m. — in [his] chariot) · आजौ (loc. sg. m. — in combat) · भीमम् (acc. sg. m. — Bhīma) · दृष्ट्वा (gerund. — seeing [printed दृष्ट्टा]) · महारथम् (acc. sg. m. — great chariot-warrior) · निम्नन्तम् (acc. sg. m. pres. ptc. — slaying down) · समरे (loc. sg. m. — in combat) · शत्रून् (acc. pl. m. — foes) · योधयन्तम् (acc. sg. m. pres. ptc. caus. — fighting off) · च (indecl. — and) · सायकैः (instr. pl. m. — with arrows) · तौ (nom. du. m. — those two) · तु (indecl. — but) · तत्र (indecl. — there) · महात्मानौ (nom. du. m. — high-souled [two]) · समेतौ (nom. du. m. past part. — united) · वीक्ष्य (gerund. — beholding) · पाण्डवौ (nom. du. m. — the two sons of Pāṇḍu) · न (indecl. — not) · शशंसुः (perf. 3 pl. — reckoned) · जयम् (acc. sg. m. — victory) · तत्र (indecl. — there) · तावकाः (nom. pl. m. — yours) · पुरुषर्षभाः (nom. pl. m. — foremost warriors) · अथ (indecl. — then) · अर्जुनः (nom. sg. m. — Arjuna) · रणे (loc. sg. m. — in battle) · भीमम् (acc. sg. m. — Bhīma) · योधयन्तम् (acc. sg. m. pres. ptc. caus. — battling) · महारथान् (acc. pl. m. — mighty chariot-warriors) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · निधनाकाङ्क्षी (nom. sg. m. — desiring [his] death) · पुरस्कृत्य (gerund. — having placed before) · शिखण्डिनम् (acc. sg. m. — Śikhaṇḍin) · आससाद (perf. 3 sg. — bore down on) · रणे (loc. sg. m. — in battle) · वीरान् (acc. pl. m. — heroes) · तावकान् (acc. pl. m. — your [men] [printed तावकान्दश]) · दश (indecl. — ten) · भारत (voc. sg. m., stem bharata — O Bharata)
 
-**Imagery, sound & craft:** The single hero holding ten at bay is joined by a second whose first act is a brotherly volley, while the opposing commanders' hope visibly drains away.
+**Imagery, sound & craft:** The reunion is told in perception, not action: Arjuna _sees_ Bhīma (_dṛṣṭvā_), the hosts _behold_ the pair (_vīkṣya_), and the verdict is immediately perceptual too — _na śaśaṃsur jayam_, they no longer reckoned on victory. Hope is the first casualty, before any arrow flies. Śikhaṇḍin placed in front (_puraskṛtya_) turns the pair into a formation with a purpose: the whole Bhīṣma-duel strategy compressed into one gerund.
 
-**The human moment:** Bhīmasya priyakāmyayā — out of love for Bhīma — gives Arjuna's attack an unexpectedly tender motive inside a massacre.
+**The human moment:** Brother meets brother mid-storm and no word passes; the text gives only seeing and reckoning. Arjuna's love is then stated plainly as motive — _Bhīmasya priyakāmyayā_, "out of desire for what is dear to Bhīma" — the epic's rare admission that this fight is, at root, fraternal.
 
-**Significance:** The union of Bhīma and Arjuna and the placement of Śikhaṇḍin in front mark the tactical turning-point toward Bhīṣma's eventual fall.
+**Significance:** The united brothers re-scale the duel: one Pāṇḍava against ten was a feat, two against ten is a crisis for your side. Duryodhana's counter-command (next group) acknowledges exactly that.
 
 ---
+## 6.113.49–53 — "Slay these two sons of Pāṇḍu" [Bhīṣmavadhaparva]
 
-## 6.113.50-53 — Duryodhana dispatches Suśarman, who encircles the brothers with thousands of cars [Bhīṣmavadhaparva]
-
+> ये स्म भीमं रणे राजन्योधयन्तो व्यवस्थिताः। बीभत्सुस्तानथाविध्यद्धीमस्य प्रियकाम्यया ॥ ४९ ॥
 > ततो दुर्ोधनो राजा सुशर्माणमचोदयत् । अर्जुनस्य वधार्थाय भीमसेनस्य चोभयोः ॥ ५० ॥
->
 > सुशर्मन्गच्छ शीघ्रं त्वं बलौघैः परिवारितः । जहि पाण्डुसुतावेतौ धनञ्जयवृकोदरौ ॥ ५१ ॥
->
 > तच्छुत्वा वचनं तस्य त्रैगर्तः प्रस्थलाधिपः । अभिद्रुत्य रणे भीममर्जुनं चैव धन्विनौ ॥ ५२ ॥
->
 > । रथैरनेकसाहस्रैः समन्तात्पर्यवारयत् । ततः प्रववृते युद्द्धमर्जुनस्य परैः सह ॥ ५३ ॥
+>
+> — 6.113.49–53, Sanskrit (shlokas.sanskrit)
 
-**Translation:** **[6.113.50]** Thereupon King Duryodhana urged Suśarman onward to slay both Arjuna and Bhīmasena. **[6.113.51]** ’Go swiftly, O Suśarman, surrounded by floods of troops ( _balaughaiḥparivāritaḥ_ ), and slay these two sons of Pāṇḍu—Dhanañjaya and Vṛkodara!’ **[6.113.52]** Hearing his command, the king of Trigarta, lord of Prasthala, rushed in battle against those two bowmen, Bhīma and Arjuna, **[6.113.53]** and ringed them on every side with many thousands of chariots. Then ensued a fierce battle between Arjuna and his foes.
+**Translation:**
+- [6.113.49] "Those warriors who stood there fighting Bhīma in combat, O King—Bībhatsu pierced them all out of love for Bhīma ( _Bhīmasya priyakāmyayā_ )."
+- [6.113.50] "Thereupon King Duryodhana urged Suśarman onward to slay both Arjuna and Bhīmasena."
+- [6.113.51] "’Go swiftly, O Suśarman, surrounded by floods of troops ( _balaughaiḥparivāritaḥ_ ), and slay these two sons of Pāṇḍu—Dhanañjaya and Vṛkodara!’"
+- [6.113.52] "Hearing his command, the king of Trigarta, lord of Prasthala, rushed in battle against those two bowmen, Bhīma and Arjuna,"
+- [6.113.53] "and ringed them on every side with many thousands of chariots. Then ensued a fierce battle between Arjuna and his foes."
 
-**What happens:** Thereupon King Duryodhana sent Suśarman onward to slay both Arjuna and Bhīmasena, urging: 'Go swiftly, O Suśarman, surrounded by floods of troops, and kill these two sons of Pāṇḍu — Dhanañjaya and Vṛkodara!' Hearing his command, the king of the Trigartas, lord of Prasthala, charged into the battle against both archers, Bhīma and Arjuna, and encircled them on every side with many thousands of chariots. Then a fierce battle broke out between Arjuna and his encircling foes.
+**What happens:** Bībhatsu pierces all who stood fighting Bhīma, out of love for Bhīma. Duryodhana urges Suśarman to slay both Arjuna and Bhīmasena: go swiftly, ringed by floods of troops, slay these two sons of Pāṇḍu. Hearing the command, the Trigarta king, lord of Prasthala, rushes against Bhīma and Arjuna and rings them on every side with many thousands of chariots; fierce battle with Arjuna ensues.
 
-**Word-by-word:** ततो (nom. sg. m. — then) · दुर्ोधनो (nom. sg. m. — durodhano) · राजा (nom. sg. m. — king) · सुशर्माणमचोदयत् (nom. sg. m. — suśarmāṇamacodayat) · अर्जुनस्य (gen. sg. m. — of Arjuna) · वधार्थाय (nom. sg. m. — vadhārthāya) · भीमसेनस्य (gen. sg. m. — of Bhīmasena) · चोभयोः (nom. sg. m. — and of both) · सुशर्मन्गच्छ (nom. sg. m. — suśarmangaccha) · शीघ्रं (nom. sg. m. — swiftly) · त्वं (nom. sg. m. — you) · बलौघैः (instr. pl. m. — balaugha (stem बलौघ)) · परिवारितः (nom. sg. m. — surrounded) · जहि (imper. 2 sg. — slay) · पाण्डुसुतावेतौ (nom. sg. m. — pāṇḍusutāvetau) · धनञ्जयवृकोदरौ (nom. sg. m. — dhanañjayavṛkodarau) · तच्छुत्वा (nom. sg. m. — that having heard) · वचनं (nom. sg. m. — word) · तस्य (gen. sg. m. — his) · त्रैगर्तः (nom. sg. m. — traigarta (stem त्रैगर्त)) · प्रस्थलाधिपः (nom. sg. m. — prasthalādhipaḥ) · अभिद्रुत्य (nom. sg. m. — having rushed) · रणे (loc. sg. m. — in battle) · भीममर्जुनं (acc. sg. n. — bhīmamarjunaṃ) · चैव (indecl. — and also) · धन्विनौ (acc. du. m. — dhanvin (stem धन्विन्)) · रथैरनेकसाहस्रैः (nom. sg. m. — rathairanekasāhasraiḥ) · समन्तात्पर्यवारयत् (nom. sg. m. — samantātparyavārayat) · ततः (nom. sg. m. — then) · प्रववृते (nom. sg. m. — commenced) · युद्द्धमर्जुनस्य (gerund — yudddhamarjunasya) · परैः (instr. pl. m. — by others) · सह (imper. 2 sg. — together)
+**Word-by-word:** ये (nom. pl. m. rel. — those who) · स्म (indecl. — indeed) · भीमम् (acc. sg. m. — Bhīma) · रणे (loc. sg. m. — in battle) · राजन् (voc. sg. m., stem rājan — O King) · योधयन्तः (nom. pl. m. pres. ptc. caus. — fighting) · व्यवस्थिताः (nom. pl. m. past part. — stood) · बीभत्सुः (nom. sg. m. — Bībhatsu) · तान् (acc. pl. m. — them) · अथ (indecl. — then) · अविध्यत् (imperf. 3 sg. — pierced) · भीमस्य (gen. sg. m. — of Bhīma) · प्रियकाम्यया (instr. sg. f. — out of love for [him] [printed धीमस्य]) · ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana [printed दुर्ोधनो]) · राजा (nom. sg. m. — king) · सुशर्माणम् (acc. sg. m. — Suśarman) · अचोदयत् (imperf. 3 sg. caus. — urged on) · अर्जुनस्य (gen. sg. m. — of Arjuna) · वधार्थाय (dat. sg. m. — for the slaying) · भीमसेनस्य (gen. sg. m. — of Bhīmasena) · च (indecl. — and) · उभयोः (gen. du. m. — of both) · सुशर्मन् (voc. sg. m., stem suśarman — O Suśarman) · गच्छ (imper. 2 sg. — go) · शीघ्रम् (indecl. — swiftly) · त्वम् (nom. sg. m. — you) · बलौघैः (instr. pl. m. — by floods of troops) · परिवारितः (nom. sg. m. past part. — surrounded) · जहि (imper. 2 sg. — slay!) · पाण्डुसुतौ (acc. du. m. — the two sons of Pāṇḍu) · एतौ (acc. du. m. — these two) · धनञ्जयवृकोदरौ (acc. du. m. — Dhanañjaya and Vṛkodara) · तत् (indecl. — that) · श्रुत्वा (gerund. — having heard [printed तच्छुत्वा]) · वचनम् (acc. sg. n. — command) · तस्य (gen. sg. m. — [his]) · त्रैगर्तः (nom. sg. m. — the Trigarta king) · प्रस्थलाधिपः (nom. sg. m. — lord of Prasthala) · अभिद्रुत्य (gerund. — having rushed at) · रणे (loc. sg. m. — in battle) · भीमम् (acc. sg. m. — Bhīma) · अर्जुनम् (acc. sg. m. — Arjuna) · च (indecl. — and) · एव (indecl. — indeed) · धन्विनौ (acc. du. m. — the two bowmen) · रथैः (instr. pl. m. — with chariots) · अनेकसाहस्रैः (instr. pl. m. — [numbering] many thousands) · समन्तात् (indecl. — on every side) · पर्यवारयत् (imperf. 3 sg. caus. — ringed) · ततः (indecl. — then) · प्रववृते (perf. 3 sg. mid. — ensued) · युद्धम् (nom. sg. n. — battle [printed युद्द्धम्]) · अर्जुनस्य (gen. sg. m. — of Arjuna) · परैः (instr. pl. m. — with [his] foes) · सह (indecl. — with)
 
-**Imagery, sound & craft:** A commanded charge by floods of soldiery and thousands of chariot-wheels closes around two brothers who had just begun to clear the field.
+**Imagery, sound & craft:** The command is pure imperative cascade — _gaccha_, _jahi_ — "go!", "slay!" — addressed to a named man with named victims in dual: _pāṇḍusutau etau dhanañjayavṛkodarau_, "these two sons of Pāṇḍu, Dhanañjaya and Vṛkodara," the dvandva itself a ring. Suśarman's answer is geometrical: _samantāt paryavārayat_, "he ringed [them] on every side," with thousands of chariots — the circle motif of the previous ranges now applied by your side, en masse.
 
-**The human moment:** Duryodhana's answer to the brothers' reunion is not a duel of champions but an enveloping mass, revealing his fear of what two united Pāṇḍavas can do.
+**The human moment:** Duryodhana outsources vengeance to a subordinate with a flood of troops — command as delegation. The text's quiet irony: the king who could not be endured unhorsed now needs thousands to face two men, and even so the battle that ensues is named for Arjuna alone.
 
-**Significance:** The introduction of Suśarman and the Trigarta host closes 6.113.41–53 and opens the next tactical phase of the adhyāya.
+**Significance:** The range closes by re-framing the duel: Bhīma's solo feat has drawn Arjuna in, and Arjuna's arrival has drawn the Trigarta host. The next stretch inherits a general engagement where a private tally was.
 
 ---
-
 ## Story Analysis
 
-Chapter 113's closing thirteen verses complete Bhīma's missile-defence and bring Arjuna onto the field. Anilātmajaḥ cleft the tomaram with a kṣurapra, cut the paṭṭasam with three arrows tilakāṇḍavat, broke the śataghnīm with nine kṅkapatrabhiḥ, sliced the Madra-rāja's śaram and Bhagadatta's śaktim in an instant, and intercepted the remaining arrows with sannataparvabhiḥ. Raṇaślāghī Bhīmasena split ekakaṃ tridhā and paid every mahiṣvāsāḥ tribhiḥ tribhiḥ (v41–44).
-
-Dhanañjaya arrives (v45–47) in his ratha, having seen Bhīma nimnantam samare śatrūn yodhayānaṃ ca sāyakaiḥ; seeing the two mahātmānau Pāṇḍavāḥ sametau, tava pṛṣṭhato 'pi na śaśaṃsur jayam puruṣarṣabhāḥ. Arjuna, bhīṣmasya nidhanākāṅgī, places Śikhaṇḍinam puraskṛtya and attacks the ten tava vīrān; Bībhatsu pierces every foe Bhīmasya priyakāmyayā (v48–49).
-
-Duryodhana responds by sending Suśarman to kill arjunasya vadhārthāya bhīmasenasya cobhayoḥ, 'gaccha śīghraṃ balaughaiḥ parivāritaḥ, jahi pāṇḍusutāv etau'. The Trigarta king, Prasthala's lord, rushes at bhīmam arjunaṃ caiva dhanvinau, surrounds them samantāt with anekasāhasraiḥ rathaiḥ, and a ghoraṃ yuddham begins between Arjuna and his foes (v50–53).
+This stretch is the hinge between a feat and a battle. Its first movement (41–44) completes Bhīma's solo performance in a deliberately anti-climactic register: weapons are no longer counted but _processed_ — cleft, shattered, severed, intercepted — each verb a kitchen or workshop action applied to an armoury. The sesame-stalk simile lowers the war's metaphors from lions and Death to garden produce, which is precisely the point: what was apocalyptic in the weapons-storm is now small work in practiced hands. The second movement (45–48) is perceptual: seeing, beholding, reckoning — the battle decided first in eyes and hopes, then in formation (Śikhaṇḍin forward). The third (49–53) converts love and command into mass: Bībhatsu's fraternal motive, Duryodhana's shouted order, Suśarman's thousand-chariot ring. The range thus moves from craft to kinship to command — three different engines, each replacing the last.
 
 ### The arc, scene by scene
 
-- **6.113.41–45 — Javelin, axe, śataghnī and spear splintered in midair:** Bhīma cleaves the javelin, cuts the axe like a sesame stalk, shatters the śataghnī with nine heron-feathered shafts and slices away Śalya's dart and Bhagadatta's spear, splitting every missile in three and answering each archer with three arrows.
-- **6.113.46–49 — Two Pāṇḍavas united, and Bībhatsu's loving volley:** Dhanañjaya arrives in his chariot to find Bhīma still fighting off the host; seeing the two Pāṇḍavas united, the Kaurava champions give up hope, and Arjuna puts Śikhaṇḍin ahead and wounds all ten out of love for Bhīma.
-- **6.113.50–53 — Duryodhana dispatches Suśarman, who encircles the brothers with thousands of cars:** Duryodhana sends Suśarman with floods of troops to kill both brothers; the Trigarta lord charges Bhīma and Arjuna, rings them with thousands of chariots and opens a fierce battle with Arjuna.
+1. **Processing the storm (vv.41–44):** Javelin cleft, axe cut like sesame, śataghnī shattered, Bhāgadatta's spear cut down; every missile severed into three; three apiece returned.
+2. **The second brother arrives (vv.45–48):** Dhanañjaya drives up; the two Pāṇḍavas united, your foremost reckon no victory; Arjuna, desiring Bhīṣma's death with Śikhaṇḍin forward, bears on the ten.
+3. **Love and command (vv.49–53):** Bībhatsu pierces Bhīma's opponents out of love; Duryodhana orders Suśarman to slay both; the Trigarta king rings the brothers with thousands of chariots; fierce battle ensues.
 
 ### Character studies
 
-- **Bhīmasena / Anilātmaja / Raṇaślāghī (v41–52):** The Wind's son who splinters every special missile in the air and holds the whole Kaurava command until Arjuna arrives.
-- **Arjuna / Dhanañjaya / Bībhatsu (v45–53):** The brother who joins the fight with Śikhaṇḍin ahead, pierces all ten foes out of affection for Bhīma, and faces Suśarman's encircling chariots.
-- **Śikhaṇḍin (v48):** Placed in the forefront of Arjuna's charge against the ten Kaurava heroes in pursuit of Bhīṣma's death.
-- **Suśarman / Trigarta / Prasthala's lord (v50–53):** Duryodhana's emissary who rushes upon both brothers with thousands of chariots.
-- **Duryodhana / Rājan (v50):** The king who orders Suśarman to destroy Dhanañjaya and Vṛkodara together.
-- **Jayadratha, Kṛpa, Śalya and Bhagadatta (v41–43):** The wielders of the javelin, śataghnī, dart and golden spear that Bhīma cuts apart.
-- **The ten Kaurava heroes and the dispirited warriors (v47–49):** Champions who lose hope once the two Pāṇḍavas stand together.
-- **Sañjaya and Dhṛtarāṣṭra / Rājan / Bhārata / Narasiṃha (v45, v47–49):** The reporter and blind king addressed through the shift in battle.
+- **Bhīmasena** — the processor: severing each missile into three, unhurried, his solo stand complete before Arjuna arrives (vv.41–47).
+- **Arjuna (Dhanañjaya/Bībhatsu)** — arrives on sight, places Śikhaṇḍin forward toward Bhīṣma's death, and fights the ten out of love for Bhīma (vv.45–49).
+- **Śikhaṇḍin** — placed in front as the Bhīṣma-duel's living shield and standard (v.48).
+- **Duryodhana** — the delegating king: imperative command, victims named in dual, vengeance outsourced to floods of troops (vv.50–51).
+- **Suśarman** — the Trigarta lord who hears, rushes, and rings the brothers with thousands of chariots (vv.52–53).
 
 ### Themes
 
-- **Mastery over every weapon** — v41–44 reduce javelin, axe, śataghnī, dart and spear to three-fragment splinters.
-- **The power of two brothers together** — v45–49 make their union the moment Kaurava hope collapses.
-- **Affection as a battle motive** — v49 explain Arjuna's volley through Bhīmasya priyakāmyayā.
-- **Mass encirclement as a response** — v50–53 answer paired heroism with floods of troops and thousands of chariots.
+- **Craft over storm** — sesame stalks, severed missiles, three fragments each (vv.41–44).
+- **Brotherhood as motive** — Bhīmasya priyakāmyayā (v.49).
+- **The ring answered by the ring** — samantāt paryavārayat (v.53).
 
 ### What comes next
 
-The chain continues with 6.114.1–20 in `bhishmavadhaparva_6_114_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
+6.114.1–20 — see bhishmavadhaparva_6_114_1-20.md.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 113 vv.41–53 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed OCR peculiarities retained include v41: fused `क्षुरप्रेणानिलात्मजः`; v43: fused `तथेतराज्शरान्योराज्शरैः`; v44: fused `सर्वान्महेष्वासांख्रिभिख`; v49: fused `बीभत्सुस्तानथाविध्यद्धीम`; v53: leading danda/numeral. Printed forms kept verbatim include `तोमरं च द्विधा चक्रे क्षुरप्रेणानिलात्मजः` and `पट्टसं च त्रिभिर्बाणैश्चिच्छेद तिलकाण्डवत्` (v41), `स बिभेद शतम्नीं च नवभिः कङ्कपत्रिभिः` and `मद्राजप्रयुक्तं च शरं छित्त्वा महारथः` (v42), `शक्तिं चिच्छेद सहसा भगदत्तेरितां रणे` and `तथेतराज्शरान्योराज्शरैः सन्नतपर्वभिः` (v43), `भीमसेनो रणश्नाघी त्रिधैकैकं समाच्छिनत्` and `ख्रिभिखिभिरताडयत्` (v44), `भीमं दृष्ट्टा महारथम्` (v45), `निम्नन्तं समरे शत्रून्योधयानं च सायकैः` (v46), `न शशंसुर्जयं तत्र तावकाः पुरुषर्षभाः` (v47), `भीष्मस्य निधनाकाङ्गी पुरस्कृत्य शिखण्डिनम्` and `आससाद रणे वीरांस्तावकान्दश भारत` (v48), `बीभत्सुस्तानथाविध्यद्धीमस्य प्रियकाम्यया` (v49), `दुर्ोधनो राजा सुशर्माणमचोदयत्` (v50), `सुशर्मन्गच्छ शीघ्रं त्वं बलौघैः परिवारितः` (v51), `त्रैगर्तः प्रस्थलाधिपः` (v52), and `। रथैरनेकसाहस्रैः समन्तात्पर्यवारयत्` and `ततः प्रववृते युद्द्धमर्जुनस्य परैः सह` (v53).
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 113, verses 41–53. Preflight: gaps: none. Printed forms preserved in the blockquotes (e.g. शतम्नीं, दृष्ट्टा, युद्द्धम्).
 
 ### Embedding-confirmed resonances
 
@@ -145,9 +147,7 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Generated 2026-12-31 (model opencode-go/hy4-flash#high) from /mnt/data/tmp/opencode/bhishma_extract/6_113_41-53.txt.
-- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
-- Census: verses=13; groups=3; store cells 41–53 quoted byte-for-byte.
-- PASS bhishmavadhaparva_6_113_41-53.md verses=3
-- GRAMMAR bhishmavadhaparva_6_113_41-53.md scored=113 agree=56 limitation=0 mismatch=0 lacuna=0 no_parse=57 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhishmavadhaparva_6_113_41-53.md coverage=100.0% tagged=113 skipped=0 min=90.0%
+Rendered 2026-12-31 in the Bhīṣma judge-fail repair lane (census vv.41–53, 13 verses); preflight gaps: none.
+GRAMMAR bhishmavadhaparva_6_113_41-53.md scored=148 agree=115 limitation=3 mismatch=0 lacuna=5 no_parse=25 coverage=100.0% of-parsed=97.5%
+COVERAGE bhishmavadhaparva_6_113_41-53.md coverage=100.0% tagged=148 skipped=0 min=90.0%
+PASS bhishmavadhaparva_6_113_41-53.md verses=3

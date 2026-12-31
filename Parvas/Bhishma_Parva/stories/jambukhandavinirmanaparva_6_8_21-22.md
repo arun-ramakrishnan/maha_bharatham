@@ -35,7 +35,7 @@ Dhṛtarāṣṭra's sentence about Time draws to its close in two verses of the
 
 **What happens:** Time does not only gather the universe in; it also brings everything forth again, so that nothing here can be called lasting. Beyond that cycle stand Nara and Nārāyaṇa together, the all-knowing lord who holds the heart of every creature, whom the divine assembly names Vaikuṇṭha and whom the Vedas declare to be the supreme master Viṣṇu.
 
-**Word-by-word:** सृजते (dat. sg. m. past part. — he creates) · च (indecl. — and) · पुनः (nom. sg. m. — again) · सर्वं (nom. sg. m. — all, every) · नेह (perf. 2 pl. — not here) · विद्यति (nom. sg. m. — vidyati) · शाश्वतम् (acc. sg. m. — eternal) · नरो (nom. sg. m. — a man) · नारायणश्चैव (nom. sg. m. — nārāyaṇaścaiva) · सर्वज्ञः (nom. sg. m. — all-knowing) · सर्वभूतहत् (nom. sg. m. — sarvabhūtahat) · देवा (nom. sg. f. — the gods) · वैकुण्ठ (indecl. — vaikuṇṭha (stem वैकुण्ठ)) · इत्यद्युवेदा (nom. sg. m. — ityadyuvedā) · विष्णुरिति (pres. 3 sg. — viṣṇuriti) · प्रभुम् (acc. sg. m. — lord)
+**Word-by-word:** सृजते (pres. 3 sg. — creates) · च (indecl. — and) · पुनः (indecl. — anew) · सर्वम् (acc. sg. n. — everything) · न (indecl. — nothing) · इह (indecl. — here) · विद्यते (pres. 3 sg. — abides) · शाश्वतम् (nom. sg. n. — forever) · नरः (nom. sg. m., stem नर — Nara) · नारायणः (nom. sg. m., stem नारायण — Nārāyaṇa) · च (indecl. — and) · एव (indecl. — only) · सर्वज्ञः (nom. sg. m. — the omniscient) · सर्वभूतहृत् (nom. sg. m. — who draws all beings to Himself) · देवाः (nom. pl. m. — the gods call him) · वैकुण्ठम् (printed वैकुण्ठ, read वैकुण्ठम्; acc. sg. m. — Vaikuṇṭha) · इति (indecl. — thus) · आहुः (perf. 3 pl. — [the gods] call) · वेदाः (nom. pl. m. — and the Vedas proclaim) · विष्णुम् (acc. sg. m., stem विष्णु — Viṣṇu) · इति (indecl. — as) · प्रभुम् (acc. sg. m. — the Supreme Lord)
 
 **Imagery, sound & craft:** The verse balances two verbs of Time — contraction and fresh creation — against a single unchanging identity expressed through stacked names: Nara, Nārāyaṇa, omniscient, heart of all beings, Vaikuṇṭha, Viṣṇu.
 
@@ -86,5 +86,5 @@ Deferred to the post-render embedding pass.
 - Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: verses=2; groups=1; store cells 21–22 quoted byte-for-byte.
 - PASS jambukhandavinirmanaparva_6_8_21-22.md verses=1
-- GRAMMAR jambukhandavinirmanaparva_6_8_21-22.md scored=16 agree=9 limitation=0 mismatch=0 lacuna=0 no_parse=7 coverage=100.0% of-parsed=100.0%
-- COVERAGE jambukhandavinirmanaparva_6_8_21-22.md coverage=100.0% tagged=16 skipped=0 min=90.0%
+- GRAMMAR jambukhandavinirmanaparva_6_8_21-22.md scored=22 agree=18 limitation=0 mismatch=0 lacuna=2 no_parse=2 coverage=100.0% of-parsed=100.0%
+- COVERAGE jambukhandavinirmanaparva_6_8_21-22.md coverage=100.0% tagged=22 skipped=0 min=90.0%

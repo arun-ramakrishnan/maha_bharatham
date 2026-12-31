@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 54
+adhyaya: 47
 verse_start: 121
 verse_end: 124
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_121-124.md
 ---
 
-# 6.54.121–124 — Kali and car-warriors in the press of battle
+# 6.54.121–124 — By good fortune: Kaliṅga king and Ketumat slain, single-handed crushing praised, embrace and renewed fury
 
 > **Chain:** [« 6.54.101–120](bhishmavadhaparva_6_54_101-120.md) · **6.54.121–124** · [6.55.1–20 »](bhishmavadhaparva_6_55_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,70 +23,63 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.54.121–124 sequence follows Kali, Prince Ketumat, Having, Pāṇḍava through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Kali; ’By good fortune ( _diṣṭyā_ ) the Kaliṅga ruler, royal scion Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga force have every been killed in combat!. By the sheer prowess and might of your own arms, that dense formation of elephant steeds, steeds, and cars, abounding in mighty warriors and staffed by steadfast fighters. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+Speech withheld for a verse is now delivered as praise: "By good fortune ( _diṣṭyā_ ) the Kaliṅga king, Prince Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga host have all been slain in battle! By the sheer prowess and might of your own arms, that dense formation of elephants, steeds, and chariots — abounding in great heroes and staffed by steadfast fighters — that mighty Kaliṅga array has been crushed single-handedly by you ( _ekena mṛditas tvayā_ )!" Having spoken thus, the long-armed grandson of Śini, subduer of foes, bound from chariot to chariot and clasped the Pāṇḍava in his arms. Then remounting his own chariot, that great car-warrior once again fell to slaying your troops in fury, lending fresh strength to Bhīma's arm.
 
----
+## 6.54.121-124 — Good-fortune praise names slain chiefs, single-handed verdict, chariot-to-chariot embrace, renewed slaying [Bhīṣmavadhaparva]
 
-## 6.54.121–124 — Kali and car-warriors in the press of battle [Bhīṣmavadhaparva]
-
-> दिष्ट्या कलिङ्गराजश्च राजपुत्रश्च केतुमान् । शक्रदेवश्च कालिङ्गः कलिङ्गाश्च मृधे हताः ॥ १२१ ॥
+> दिष्ट्या कलिङ्गराजश्च राजपुत्रश्च केतुमान् । शक्रदेवश्च कालिङ्गः कलिङ्गाश्च मृधे हताः
 >
-> स्वबाहुबलवीर्येण नागाश्वरथसंकुलः । 1 महापुरुषभूयिष्ठो धीरयोधनिषेवितः ॥ १२२ ॥
+> स्वबाहुबलवीर्येण नागाश्वरथसंकुलः । 1 महापुरुषभूयिष्ठो धीरयोधनिषेवितः
 >
-> महाव्यूहः कलिङ्गानामेकेन मृदितस्त्वया । एवमुक्त्वा शिनिर्नप्ता दीर्घबाहुररिन्दम। रथाद्रथमभिद्गुत्य पर्यष्वजत पाण्डवम् ॥ १२३ ॥
+> महाव्यूहः कलिङ्गानामेकेन मृदितस्त्वया । एवमुक्त्वा शिनिर्नप्ता दीर्घबाहुररिन्दम। रथाद्रथमभिद्गुत्य पर्यष्वजत पाण्डवम्
 >
-> ततः स्वरथमास्थाय पुनरेव महारथः । तावकानवधीत्क्रुद्धो भीमस्य बलमादधत् ॥ १२४ ॥
->
+> ततः स्वरथमास्थाय पुनरेव महारथः । तावकानवधीत्क्रुद्धो भीमस्य बलमादधत्
 
 **Translation:** **[6.54.121]** ’By good fortune ( _diṣṭyā_ ) the Kaliṅga king, Prince Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga host have all been slain in battle! **[6.54.122]** By the sheer prowess and might of your own arms, that dense formation of elephants, steeds, and chariots— abounding in great heroes and staffed by steadfast fighters— **[6.54.123]** that mighty Kaliṅga array has been crushed single-handedly by you ( _ekena_ _mṛditas_ _tvayā_ )!’ Having spoken thus, the long-armed grandson of Śini, O subduer of foes, bounded from chariot to chariot and clasped the Pāṇḍava in his arms. **[6.54.124]** Then remounting his own chariot, that great car-warrior once again fell to slaying your troops in fury, lending fresh strength to Bhīma’s arm.
 
-**What happens:** This stretch of the fighting turns on Kali; ’By good fortune ( _diṣṭyā_ ) the Kaliṅga ruler, royal scion Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga force have every been killed in combat! By the sheer prowess and might of your own arms, that dense formation of elephant steeds, steeds, and cars, abounding in mighty warriors and staffed by steadfast fighters. Thereafter, that mighty Kaliṅga formation has been crushed single-handedly by you !’ Having spoken in this wise, the long-armed grandson of Śini, O subduer of foes, bounded from car to car and clasped the Pāṇḍava in his arms. Remounting his own car, that mighty charioteer once again toppled to slaying your troops in fury, lending fresh strength to Bhīma’s arm.
+**What happens:** Praise lists the dead before it credits the killer: fortune-by ( _diṣṭyā_ ) Kaliṅga-king and prince Ketumat, Śakradeva Kaliṅga and Kaliṅgas battle-in slain. Instrument then widens deed: own-arm strength-prowess-by elephant-horse-chariot-crowded, great-men-most, steadfast-fighter-attended formation — that Kaliṅga great-array single-by crushed-by-you ( _ekena mṛditas tvayā_ )! Speech converts to embrace: thus having-spoken Śini-grandson long-armed foe-subduer, chariot-from chariot-to bounding-upon, Pāṇḍava embraces-arm-around. Return to war completes affection's circuit: then own-chariot mounting-again great-car-warrior again-even thine slew wrathful, Bhīma's strength imparting.
 
-**Word-by-word:** दिष्ट्या (instr. sg. f. — by good fortune) · कलिङ्गराजश्च (nom. sg. m. — (the) Kaliṅgas; printed as stored) · राजपुत्रश्च (nom. sg. m. — shone; son; printed in sandhi) · केतुमान् (nom. sg. m. of केतुमत्. — Ketumān) · शक्रदेवश्च (nom. sg. m. — Śakra; श्च; printed in sandhi) · कालिङ्गः (nom. sg. m. — of Kaliṅga) · कलिङ्गाश्च (nom. sg. m. — (the) Kaliṅgas; printed as stored) · मृधे (dat sg. f., stem mṛdh. — locative singular) · हताः (nom. pl. m. past part. of हन्. — slain) · स्वबाहुबलवीर्येण (instr. sg. n. — by the prowess of his own arms: स्व own + बाहु arm + बल strength + वीर्य valour) · नागाश्वरथसंकुलः (nom. sg. m. — serpents; boon; कुलं; printed in sandhi) · महापुरुषभूयिष्ठो (nom. sg. m. — worthy of the great Purāṇas: महापुराण + संभाव्य; BORI CE splits into two kings Mahāpurāṇa and Saṃbhāvya; printed as stored) · धीरयोधनिषेवितः (abl. sg. m. — word in context; printed form retained) · महाव्यूहः (nom. sg. m.; great battle-array. — compound of two members) · कलिङ्गानामेकेन (instr. sg. m. — (the) Kaliṅgas; printed as stored) · मृदितस्त्वया (nom. sg. m. — here, from this place; by you; printed in sandhi) · एवमुक्त्वा (nom. sg. m. — having spoken thus) · शिनिर्नप्ता (past part. — foremost hero of the Śinis; printed as stored) · दीर्घबाहुररिन्दम (nom. sg. m. — that long-armed; printed as stored) · रथाद्रथमभिद्गुत्य (nom. sg. m. — word in context; printed form retained) · पर्यष्वजत (imperf. 3 sg. of pari-√ṣvaj. — embraced) · पाण्डवम् (acc. sg. m. — the Pāṇḍava) · ततः (indecl., stem tatas. — then) · स्वरथमास्थाय (dat. sg. m., stem sva-ratha-mā-sthā. — with their own + chariot + do not + stood) · पुनरेव (nom. sg. m. — again indeed) · महारथः (nom. sg. m. — great chariot-warrior) · तावकानवधीत्क्रुद्धो (nom. sg. m. — of your people; printed तावकानामपि) · भीमस्य (gen. sg. m. — of Bhīma) · बलमादधत् (nom. sg. m. — strength of oneself; printed as stored)
+**Word-by-word:** दिष्ट्या (instr. sg. f. — by good fortune ( _diṣṭyā_ )) · कलिङ्गराजः (nom. sg. m. — the Kaliṅga king (Kaliṅga-king)) · च (indecl. — and) · राजपुत्रः (nom. sg. m. — Prince (king's son)) · च (indecl. — and) · केतुमान् (nom. sg. m., proper name, stem केतुमत् — Ketumat) · शक्रदेवः (nom. sg. m., proper name, stem शक्रदेव — Śakradeva) · च (indecl. — and) · कालिङ्गः (nom. sg. m., proper name, stem कालिङ्ग — of Kaliṅga (Kāliṅga)) · कलिङ्गाः (nom. pl. m., proper name, stem कलिङ्ग — the Kaliṅga (host)) · च (indecl. — and) · मृधे (loc. sg. m. — in battle) · हताः (nom. pl. m. past part. — (have been) slain) · स्वबाहुबलवीर्येण (instr. sg. n. — by the sheer prowess and might of your own arms (own-arm-strength-prowess-by)) · नागाश्वरथसंकुलः (nom. sg. m. — (that) dense formation of elephants, steeds, and chariots (elephant-horse-chariot-crowded)) · महापुरुषभूयिष्ठः (nom. sg. m. — abounding in great heroes (great-men-most)) · धीरयोधनिषेवितः (nom. sg. m. — staffed by steadfast fighters (steadfast-fighter-attended)) · महाव्यूहः (nom. sg. m. — that mighty (Kaliṅga) array (great-array)) · कलिङ्गानाम् (gen. pl. m., proper name, stem कलिङ्ग — Kaliṅga (of the Kaliṅgas)) · एकेन (instr. sg. m. — single-handedly (by a single ( _ekena_ ))) · मृदितः (nom. sg. m. past part. — crushed ( _mṛditaḥ_ )) · त्वया (instr. sg. m. — by you ( _tvayā_ )) · एवम् (indecl. — thus) · उक्त्वा (gerund — having spoken) · शिनिनप्ता (nom. sg. m. — the grandson of Śini (Śini-grandson)) · दीर्घबाहुः (nom. sg. m. — long-armed) · अरिन्दम (voc. sg. m. — O subduer of foes) · रथात् (abl. sg. m. — from (chariot)) · रथम् (acc. sg. m. — chariot (to chariot)) · अभिद्गुत्य (gerund as received — bounded from ... to (having bounded up)) · पर्यष्वजत (imperf. 3 sg. mid. — clasped ... in his arms (embraced)) · पाण्डवम् (acc. sg. m., proper name, stem पाण्डव — the Pāṇḍava) · ततः (indecl. — then) · स्वरथम् (acc. sg. m. — (his) own chariot) · आस्थाय (gerund — remounting (having mounted)) · पुनः (indecl. — once again) · एव (indecl. — again (indeed)) · महारथः (nom. sg. m. — that great car-warrior (great-chariot-warrior)) · तावकान् (acc. pl. m. — your (troops)) · अवधीत् (imperf. 3 sg. — slew) · क्रुद्धः (nom. sg. m. — in fury (wrathful)) · भीमस्य (gen. sg. m., proper name, stem भीम — Bhīma’s) · बलम् (acc. sg. n. — strength) · आदधत् (nom. sg. m. pres. part. — lending (imparting))
 
-**Imagery, sound & craft:** Among the printed forms, दिष्ट्या, कलिङ्गराजश्च, राजपुत्रश्च carry the descriptive load. The English surfaces the mass of elephant steeds; the rolling of chariots. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Chariot-to-chariot bounding (_rathād ratham abhidgutya_) makes embrace a battlefield traversal, praise performed as movement.
 
-**The human moment:** Kinship sharpens the pain of the fight: For Kali, Prince Ketumat, the issue is not abstract strategy but what their own eyes and kin must endure.
+**The human moment:** Good fortune (_diṣṭyā_) opens praise for a friend's total victory — gratitude spoken before arms touch.
 
-**Significance:** Within adhyāya 54, vv.121–124, this movement matters because the fall recorded here shifts the balance of the day's fighting and deepens the bill of loss that Bhīṣmaparva keeps mounting against both houses.
+**Significance:** Verses 121–124 name fortune-somehow slain Kaliṅga-king prince-Ketumat Śakradeva-Kāliṅga Kaliṅgas battle-in, credit own-arm might elephant-horse-chariot-crowded great-men-most steadfast-attended mighty Kaliṅga array single-crushed-by-you, bound chariot-to-chariot long-armed Śini-grandson foe-subduer embrace Pāṇḍava, and remount own-chariot great-car-warrior thine-in-fury slays again Bhīma-strength imparting.
 
 ---
 
 ## Story Analysis
 
-The 6.54.121–124 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Kali; ’By good fortune ( _diṣṭyā_ ) the Kaliṅga ruler, royal scion Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga force have every been killed in combat! By the sheer prowess and might of your own arms, that dense formation of elephant steeds, steeds, and cars, abounding in mighty warriors and staffed by steadfast fighters. Thereafter, that mighty Kaliṅga formation has been crushed single-handedly by you !’ Having spoken in this wise, the long-armed grandson of Śini, O subduer of foes, bounded from car to car and clasped the Pāṇḍava in his arms. Remounting his own car, that mighty charioteer once again toppled to slaying your troops in fury, lending fresh strength to Bhīma’s arm.
+The withheld speech resolves as eulogy-in-battle: by good fortune (_diṣṭyā_) the Kaliṅga king, Prince Ketumat, Śakradeva the Kāliṅga, and the Kaliṅga host are all slain in battle — praise begins with fortune, then reassigns agency to its true instrument. By the sheer prowess and might of your own arms the dense elephant-horse-chariot-crowded formation, abounding in great men and staffed by steadfast fighters, is crushed single-handedly (_ekena mṛditas tvayā_). The description's crowdedness matters: this was no depleted array but a full instrument crushed by one unaided enough for the verse to insist on singularity.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Kali, Prince Ketumat, Having, Pāṇḍava — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+Affection then becomes choreography. Having spoken thus, long-armed grandson of Śini, subduer of foes, bounds from chariot to chariot and clasps the Pāṇḍava in his arms — the embrace crosses vehicles as praise crossed fear. No pause follows: remounting his own chariot, the great car-warrior falls again to slaying your troops in fury, lending fresh strength to Bhīma's arm. The segment's circuit is fortune → credit → embrace → renewed war, friendship returning its recipient to battle strengthened.
 
 ### The arc, scene by scene
 
-1. **6.54.121–124 — Opening movement:** This stretch of the fighting turns on Kali; ’By good fortune ( _diṣṭyā_ ) the Kaliṅga ruler, royal scion Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga force have every been killed in combat! By the sheer prowess and might of your own arms, that dense formation of elephant steeds, steeds, and cars, abounding in mighty warriors and staffed by steadfast fighters.
-2. **6.54.121–124 — Turning point:** Thereafter, that mighty Kaliṅga formation has been crushed single-handedly by you !’ Having spoken in this wise, the long-armed grandson of Śini, O subduer of foes, bounded from car to car and clasped the Pāṇḍava in his arms. Remounting his own car, that mighty charioteer once again toppled to slaying your troops in fury, lending fresh strength to Bhīma’s arm.
+- **6.54.121–122 — Fortune names the dead and credits the single-handed feat:** By good fortune the Kaliṅga king and prince Ketumat, Śakradeva Kāliṅga and the Kāliṅgas are slain in battle; own-arm strength and prowess, with elephant, horse and chariot-crowded great men and the most steadfast fighters attending, crushed the Kaliṅgas' great array single-handedly.
+- **6.54.123–124 — Embrace and renewed slaughter:** Thus having spoken, the Śini-grandson, long-armed foe-subduer, bounds from his chariot upon the Pāṇḍava and embraces him; then, having mounted his own chariot, the great car-warrior again slays thine in wrath, imparting strength to Bhīmasena.
 
 ### Character studies
 
-- **Kali (vv.121–124):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Prince Ketumat (vv.121–124):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Having (vv.121–124):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Pāṇḍava (vv.121–124):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Bhīma (vv.121–124):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Sātyaki / Śini-grandson (vv121–124):** Fortune-praising speechmaker, single-handed credit assigner, chariot-bounding embracer, remounted renewed slayer strengthening Bhīma.
+- **Bhīmasena / Pāṇḍava (vv122–124):** Praised own-arm crusher of dense Kaliṅga array, embraced friend, strength-receiving beneficiary.
+- **Kaliṅga king, Prince Ketumat, Śakradeva (v121):** Named slain chiefs of the fortune-list.
+- **Kaliṅga host / array (vv121–123):** Slain crowd, elephant-horse-chariot dense, great-men-most steadfast-attended, single-crushed mighty formation.
 
 ### Themes
 
-- **Kinship within the opposing hosts** — vv.121–124 "’By good fortune ( _diṣṭyā_ ) the Kaliṅga king, Prince Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga host have all been slain in battle!" reminds us that the combatants are bound to one another by blood and marriage.
-- **Kinship within the opposing hosts** — vv.121–124 "That mighty Kaliṅga array has been crushed single-handedly by you ( _ekena_ _mṛditas_ _tvayā_ )!’ Having spoken thus, the long-armed grandson of…" reminds us that fathers, sons and brothers confront one another on this field.
-- **The instruments and craft of war** — vv.121–124 "By the sheer prowess and might of your own arms, that dense formation of elephants, steeds, and chariots, abounding in great heroes and staffed by…" keeps the chariot and its driver at the centre of the battle's visual grammar.
-- **Loss and the bill of the war** — vv.121–124 "’By good fortune ( _diṣṭyā_ ) the Kaliṅga king, Prince Ketumat, Śakradeva of Kaliṅga, and the Kaliṅga host have all been slain in battle!" sets each fallen champion against the grief of those who loved him.
+- **Fortune to agency** — v121 *diṣṭyā* shifts to v122–123 own arms single.
+- **Praise as embrace** — vv123 bounding chariot-to-chariot clasp.
+- **Friendship returns to war** — v124 remount strengthens arm it praised.
 
 ### What comes next
 
-The chain continues with 6.55.1–20 in `bhishmavadhaparva_6_55_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.55.1–20 in `bhishmavadhaparva_6_55_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.121–124; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.121–124 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `दिष्ट्या कलिङ्गराजश्च राजपुत्रश्च केतुमान्` (v121), `शक्रदेवश्च कालिङ्गः कलिङ्गाश्च मृधे हताः` (v121), `स्वबाहुबलवीर्येण नागाश्वरथसंकुलः` (v122), `महापुरुषभूयिष्ठो धीरयोधनिषेवितः` (v122, with a stray `1` before it in the cell as received), `महाव्यूहः कलिङ्गानामेकेन मृदितस्त्वया` (v123), `एवमुक्त्वा शिनिर्नप्ता दीर्घबाहुररिन्दम` (v123), `रथाद्रथमभिद्गुत्य पर्यष्वजत पाण्डवम्` (v123, as received), `ततः स्वरथमास्थाय पुनरेव महारथः` (v124), and `तावकानवधीत्क्रुद्धो भीमस्य बलमादधत्` (v124).
 
 ### Embedding-confirmed resonances
 
@@ -94,6 +87,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_54_121-124.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 4 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_54_121-124.md verses=1; GRAMMAR bhishmavadhaparva_6_54_121-124.md scored=29 agree=10 limitation=0 mismatch=0 lacuna=0 no_parse=19 coverage=100.0% of-parsed=100.0%; COVERAGE bhishmavadhaparva_6_54_121-124.md coverage=100.0% tagged=29 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_54_121-124.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 4 verses, 1 group; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_54_121-124.md verses=1
+- GRAMMAR bhishmavadhaparva_6_54_121-124.md scored=44 agree=30 limitation=2 mismatch=0 lacuna=1 no_parse=11 coverage=100.0% of-parsed=93.8%
+- COVERAGE bhishmavadhaparva_6_54_121-124.md coverage=100.0% tagged=44 skipped=0 min=90.0%

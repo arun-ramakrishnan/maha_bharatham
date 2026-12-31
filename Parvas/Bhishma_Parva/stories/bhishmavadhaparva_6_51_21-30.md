@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 51
+adhyaya: 44
 verse_start: 21
 verse_end: 30
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_51_21-30.md
 ---
 
-# 6.51.21–30 — Hearing and the blast of conches and the opening din
+# 6.51.21–30 — Trumpets answered by trumpets: the conch-naming and the heaven-earth roar
 
 > **Chain:** [« 6.51.1–20](bhishmavadhaparva_6_51_1-20.md) · **6.51.21–30** · [6.52.1–20 »](bhishmavadhaparva_6_52_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,41 +23,54 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.51.21–30 sequence follows Hearing, Kuru Grandsire, Kṛṣṇa, Arjuna through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Hearing; Thereafter every your troops, eager for combat, O scion of Bhārata, joyfully blew their shells and sent up resounding lionroars. The scene turns when The episode's movement here concerns King Yudhiṣṭhira; Ruler Yudhiṣṭhira, offspring of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ . The ruler of Kāśi, Śaibya, the mighty car-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, and the mighty chariotwarrior Sātyaki. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+Sound now does what array did: your troops, eager for combat, joyfully blow conches and send up resounding lion-roars. Hearing those exultant warriors, the aged Kuru grandsire full of fiery vigour utters a lofty lion-roar and blows his own conch; conches, kettledrums, manifold peśī drums and great ānaka drums are then beaten by the enemy, raising a tumultuous din. Against that din the text stations its central tableau: in the mighty chariot yoked with white steeds, Kṛṣṇa and Arjuna blow their supreme conches decked with gold and gems — Hṛṣīkeśa blows Pāñcajanya, Dhanañjaya blows Devadatta, wolf-bellied Bhīma of terrible deeds blows his great conch Pauṇḍra; King Yudhiṣṭhira son of Kuntī blows Anantavijaya, Nakula and Sahadeva blow Sughoṣa and Maṇipuṣpaka. The chorus widens: Kāśi's king, Śaibya, mighty Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa and mighty Sātyaki, the mighty Pañcāla bowmen and Draupadī's five sons all blow great conches and resound lion-roars. That tremendous tumultuous roar, sent up by those heroes, re-echoes across both heaven and earth; and thus, great king, exultant Kurus and Pāṇḍavas close once more for battle, scorching one another in combat.
 
----
-
-## 6.51.21–25 — Hearing and the blast of conches and the opening din [Bhīṣmavadhaparva]
+## 6.51.21-23 — Your troops roar, the grandsire answers, enemy drums raise tumult [Bhīṣmavadhaparva]
 
 > ततस्ते तावकाः सर्वे दृष्टा युद्धाय भारत। दध्मुः शङ्कान्मुदा युक्ताः सिंहनादांस्तथोन्नदन् ॥ २१ ॥
 >
 > । तेषां श्रुत्वा तु दृष्टानां वृद्धः कुरुपितामहः। सिंहनादं विनद्योच्चैः शङ्कं दध्मौ प्रतापवान् ॥ २२ ॥
 >
 > ततः शङ्काश्च भेर्यश्च पेश्यश्च विविधाः परैः। आनकाश्चाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥ २३ ॥
->
+
+**Translation:** **[6.51.21]** Then all your troops, eager for combat, O Bhārata, joyfully blew their conches and sent up resounding lionroars. **[6.51.22]** Hearing those exultant warriors, the aged Kuru Grandsire, full of fiery vigor, uttered a lofty lion-roar and blew his conch. **[6.51.23]** Thereupon conches, kettledrums, manifold _peśī_ drums, and great _ānaka_ drums were beaten by the enemy, raising a tumultuous din.
+
+**What happens:** Initiative belongs to yours: then all your troops, eager for combat, Bhārata, take up their conches joined with joy and roar lion-roars upward. Sound is answered by seniority: hearing those exultant ones, the aged Kuru grandsire, glorious, having roared a lion-roar aloud, blows his conch. Escalation then passes to the other side's instruments: thereupon conches and kettledrums and manifold peśī-drums and great ānakas are struck by the foes, and that sound becomes tumultuous.
+
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. — those) · तावकाः (nom. pl. m. — your (troops)) · सर्वे (nom. pl. m. — all) · दृष्टाः (nom. pl. m. past part. — eager (for combat)) · युद्धाय (dat. sg. m. — for combat) · भारत (voc. sg. m., proper name, stem भारत — O Bhārata) · दध्मुः (perf. 3 pl. — blew) · शङ्खान् (acc. pl. m. — conches) · मुदा (instr. sg. f. — with joy) · युक्ताः (nom. pl. m. past part. — joined, possessed of) · सिंहनादान् (acc. pl. m. — lion-roars) · तथा (indecl. — and) · उन्नदन् (nom. pl. m. pres. part. — sending up (roaring)) · तेषां (gen. pl. m. — those) · श्रुत्वा (gerund — hearing) · तु (indecl. — and, then) · दृष्टानां (gen. pl. m. — exultant (warriors)) · वृद्धः (nom. sg. m. — aged) · कुरुपितामहः (nom. sg. m., proper name, stem कुरुपितामह — Kuru grandsire (Bhīṣma)) · सिंहनादं (acc. sg. m. — a lion-roar) · विनद्य (gerund — having uttered) · उच्चैः (indecl. — aloud, loftily) · शङ्खं (acc. sg. m. — (his) conch) · दध्मौ (perf. 3 sg. — blew) · प्रतापवान् (nom. sg. m. — full of fiery vigour, glorious) · ततः (indecl. — thereupon) · शङ्खाः (nom. pl. m. — conches) · च (indecl. — and) · भेर्यः (nom. pl. f. — kettledrums) · च (indecl. — and) · पेश्यः (nom. pl. f. — _peśī_ drums) · च (indecl. — and) · विविधाः (nom. pl. f. — manifold) · परैः (instr. pl. m. — by the enemy) · आनकाः (nom. pl. m. — _ānaka_ drums) · च (indecl. — and) · अभ्यहन्यन्त (imperf. 3 pl. pass. — were beaten) · सः (nom. sg. m. — that) · शब्दः (nom. sg. m. — sound) · तुमुलः (nom. sg. m. — tumultuous) · अभवत् (imperf. 3 sg. — became, arose)
+
+**Imagery, sound & craft:** The segment's first music is call-and-answer — troops roar, the grandsire out-roars, drums multiply into tumult.
+
+**The human moment:** Age answers youth in acoustics: the grandsire's single conch is placed inside the army's chorus as its senior voice.
+
+**Significance:** Verses 21–23 open the sonic battle: Kuru troops' joyful conches and lion-roars, Bhīṣma's answering roar and conch-blast, and enemy conches, bherī, peśī and ānaka drums beaten into tumult.
+
+---
+
+## 6.51.24-26 — The white-steeded chariot: Pāñcajanya, Devadatta, Pauṇḍra, Anantavijaya named [Bhīṣmavadhaparva]
+
 > ततः श्रेतैर्वयैर्ुक्ते महति स्यन्दने स्थितौ । । प्रदध्मतुः शङ्कवरी हेमरत्नपरिष्कृतौ ॥ २४ ॥
 >
 > पाञ्चजन्यं हषीकेशो देवदत्तं धनंजयः। पौण्डूं दध्मौ महाशाङ्कं भीमकर्मा वृकोदरः ॥ २५ ॥
 >
+> अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः। नकुलः सहदेवश्च सुघोषमणिपुष्यकौ ॥ २६ ॥
 
-**Translation:** **[6.51.21]** Then all your troops, eager for combat, O Bhārata, joyfully blew their conches and sent up resounding lionroars. **[6.51.22]** Hearing those exultant warriors, the aged Kuru Grandsire, full of fiery vigor, uttered a lofty lion-roar and blew his conch. **[6.51.23]** Thereupon conches, kettledrums, manifold _peśī_ drums, and great _ānaka_ drums were beaten by the enemy, raising a tumultuous din. **[6.51.24]** Then, stationed in their mighty chariot yoked with white steeds, [Kṛṣṇa and Arjuna] blew their supreme conches decked with gold and gems: **[6.51.25]** Hṛṣīkeśa (Kṛṣṇa) blew _Pāñcajanya_, Dhanañjaya (Arjuna) blew _Devadatta_, and wolf-bellied Bhīma of terrible deeds blew his great conch _Pauṇḍra_ .
+**Translation:** **[6.51.24]** Then, stationed in their mighty chariot yoked with white steeds, [Kṛṣṇa and Arjuna] blew their supreme conches decked with gold and gems: **[6.51.25]** Hṛṣīkeśa (Kṛṣṇa) blew _Pāñcajanya_, Dhanañjaya (Arjuna) blew _Devadatta_, and wolf-bellied Bhīma of terrible deeds blew his great conch _Pauṇḍra_ . **[6.51.26]** King Yudhiṣṭhira, son of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ .
 
-**What happens:** This stretch of the fighting turns on Hearing; Thereafter every your troops, eager for combat, O scion of Bhārata, joyfully blew their shells and sent up resounding lionroars. At this turn the combatants Hearing those exultant warriors, the aged Kuru Grandsire, full of fiery vigor, uttered a lofty lion-thunder and sounded his conch. Thereafter, at that moment shells, kettledrums, manifold _peśī_ kettledrums, and mighty _ānaka_ kettledrums were beaten by the foe, raising a tumultuous din. Stationed in their mighty car yoked with white steeds, [Kṛṣṇa and Arjuna] blew their supreme shells decked with gold and gems. In the same breath, hṛṣīkeśa (Kṛṣṇa) blew _Pāñcajanya_, Dhanañjaya (Arjuna) blew _Devadatta_, and wolf-bellied Bhīma of dreadful deeds blew his mighty shell _Pauṇḍra_ .
+**What happens:** The answer rises from stillness at the centre: then, stationed in their mighty chariot yoked with white steeds, the two blow their supreme conches, decked with gold and gems. Names individuate the sound: Hṛṣīkeśa blows Pāñcajanya, Dhanañjaya Devadatta; terrible-deeded wolf-belly Bhīma blows the great conch Pauṇḍra. The royal roll follows: King Yudhiṣṭhira, Kuntī's son, blows Anantavijaya; Nakula and Sahadeva blow Sughoṣa and Maṇipuṣpaka.
 
-**Word-by-word:** ततस्ते (nom. sg. m. — then they) · तावकाः (nom. pl. f. — so long; what) · सर्वे (nom. pl. m. — all) · दृष्टा (nom. sg. f. past part. of dṛṣṭa. — having seen) · युद्धाय (dat. sg. n. — for battle) · भारत (voc. sg. m. — O Bhārata) · दध्मुः (perf. 3 pl. — they blew) · शङ्कान्मुदा (nom. sg. m. — suspicion; with joy; printed in sandhi) · युक्ताः (pp. nom. pl. m. of √युज्. — endowed) · सिंहनादांस्तथोन्नदन् (nom. sg. m. — lion-roar; printed as stored) · तेषां (gen. pl. m. — of them) · श्रुत्वा (gerund of √श्रु. — having heard) · तु (indecl. — but) · दृष्टानां (gen. pl. m. — having seen; sit; printed in sandhi) · वृद्धः (nom. sg. m. — aged) · कुरुपितामहः (acc. sg. m. — the grandsire of the Kurus) · सिंहनादं (acc. sg. m. — a lion-roar) · विनद्योच्चैः (nom. sg. m. — 〈vid#3〉; rivers; here, from this place; printed in sandhi) · शङ्कं (acc. sg. m., stem śaṅka. — conch) · दध्मौ (perf. 3 sg. — blew) · प्रतापवान् (nom. sg. m. — mighty) · ततः (indecl., stem tatas. — then) · शङ्काश्च (acc. sg. m. — misgiving) · भेर्यश्च (nom. sg. m. — bheryaśca) · पेश्यश्च (nom. sg. m. — word in context; printed form retained) · विविधाः (nom. pl. f. — manifold) · परैः (instr. pl. m. — by others) · आनकाश्चाभ्यहन्यन्त (nom. sg. m. — word in context; printed form retained) · स (indecl./adj. — good, true; printed सम्यक्सद्धर्ममूला) · शब्दस्तुमुलोऽभवत् (nom. sg. m. — Sound and Touch; printed as stored) · ततः (indecl., stem tatas. — then) · श्रेतैर्वयैर्ुक्ते (pres. 3 sg. — Śvetaketu; printed as stored) · महति (loc. sg. n. — great) · स्यन्दने (loc sg. n., stem syandana. — chariot) · स्थितौ (pp. nom. du. m. — abide) · प्रदध्मतुः (nom. sg. m. — pondered; printed as stored) · शङ्कवरी (nom. sg. m. — doubt (be suspicious... as stored); printed as stored) · हेमरत्नपरिष्कृतौ (loc. sg. m. — decked with gold and gems; printed as stored) · पाञ्चजन्यं (acc. sg. m. — Pāñcajanya) · हषीकेशो (nom. sg. m. — Hṛṣīkeśa, lord of the senses) · देवदत्तं (acc. sg. m., stem devadatta. — Devadatta) · धनंजयः (nom. sg. m. — Dhanañjaya) · पौण्डूं (acc. sg. m. — Pauṇḍraka; printed as stored) · दध्मौ (perf. 3 sg. — blew) · महाशाङ्कं (acc. sg. m. — great conch (printed महाशाङ्कुं, read महाशङ्खम्)) · भीमकर्मा (nom. sg. m., stem bhīmakarman. — Bhīma of terrible deeds) · वृकोदरः (nom. sg. m. — Vṛkodara)
+**Word-by-word:** ततः (indecl. — then) · श्वेतैः (instr. pl. m. — with white (steeds)) · हयैः (instr. pl. m. — with steeds, horses) · युक्ते (loc. sg. m. past part. — yoked) · महति (loc. sg. n. — in (their) mighty) · स्यन्दने (loc. sg. n. — chariot) · स्थितौ (nom. du. m. past part. — stationed (the two)) · प्रदध्मतुः (perf. 3 du. — blew) · शङ्खावरौ (acc. du. m. — (their) supreme conches (two)) · हेमरत्नपरिष्कृतौ (acc. du. m. past part. — decked with gold and gems) · पाञ्चजन्यं (acc. sg. m., proper name, stem पाञ्चजन्य — _Pāñcajanya_) · हृषीकेशः (nom. sg. m., proper name, stem हृषीकेश — Hṛṣīkeśa (Kṛṣṇa)) · देवदत्तं (acc. sg. m., proper name, stem देवदत्त — _Devadatta_) · धनञ्जयः (nom. sg. m., proper name, stem धनञ्जय — Dhanañjaya (Arjuna)) · पौण्ड्रं (acc. sg. m., proper name, stem पौण्ड्र — _Pauṇḍra_) · दध्मौ (perf. 3 sg. — blew) · महाशङ्खं (acc. sg. m. — great conch) · भीमकर्मा (nom. sg. m. — of terrible deeds) · वृकोदरः (nom. sg. m., proper name, stem वृकोदर — wolf-bellied (Bhīma)) · अनन्तविजयं (acc. sg. m., proper name, stem अनन्तविजय — _Anantavijaya_) · राजा (nom. sg. m. — (the) king) · कुन्तीपुत्रः (nom. sg. m., proper name, stem कुन्तीपुत्र — son of Kuntī) · युधिष्ठिरः (nom. sg. m., proper name, stem युधिष्ठिर — Yudhiṣṭhira) · नकुलः (nom. sg. m., proper name, stem नकुल — Nakula) · सहदेवः (nom. sg. m., proper name, stem सहदेव — Sahadeva) · च (indecl. — and) · सुघोषमणिपुष्पकौ (acc. du. m., proper names, stem सुघोषमणिपुष्पक — _Sughoṣa_ and _Maṇipuṣpaka_)
 
-**Imagery, sound & craft:** Among the printed forms, ततस्ते, तावकाः, दृष्टा carry the descriptive load. The English surfaces the brassy call of conches; the beating of drums; a swelling roar. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Conches here function as badges: Pāñcajanya, Devadatta, Pauṇḍra, Anantavijaya sound identity before they sound alarm.
 
-**The human moment:** A brief exultation breaks through the strain: For Hearing, Kuru Grandsire, the issue is not abstract strategy but what their own eyes and kin must endure.
+**The human moment:** Six named instruments convert a battle-noise into a roll-call — each brother audible in his own conch.
 
-**Significance:** Within adhyāya 51, vv.21–25, this movement matters because the episode advances the war's momentum toward the decisive confrontations of the Bhīṣma Parva, keeping the focus on duty, valour and the cost of the Kuru succession.
+**Significance:** Verses 24–26 station Kṛṣṇa-Arjuna in the white-steeded chariot blowing gold-gem conches and name Pāñcajanya, Devadatta, Pauṇḍra, Anantavijaya, Sughoṣa and Maṇipuṣpaka to their wielders.
 
 ---
 
-## 6.51.26–30 — The blast of conches and the opening din — King Yudhiṣṭhira [Bhīṣmavadhaparva]
+## 6.51.27-30 — Kāśi to Sātyaki, Pañcālas and Draupadī's sons: heaven and earth re-echo, armies close [Bhīṣmavadhaparva]
 
-> अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः। नकुलः सहदेवश्च सुघोषमणिपुष्यकौ ॥ २६ ॥
->
 > काशिराजश्च शैब्यश्च शिखण्डी च महारथः । | धृष्टद्युम्रो विराटश्च सात्यकिश्च महारथः ॥ २७ ॥
 >
 > पाञ्चाल्याश्च महेष्वासा द्रौपद्याः पञ्च चात्मजाः । सर्वे दध्युर्महाशङ्कान्सिंहनादांश्च नेदिरे ॥ २८ ॥
@@ -65,58 +78,56 @@ Bhīṣmaparva's 6.51.21–30 sequence follows Hearing, Kuru Grandsire, Kṛṣ�
 > स घोषः सुमहांस्त्र वीरैस्तैः समुदीरितः। | नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन् ॥ २९ ॥
 >
 > एवमेते महाराज प्रहृष्टाः कुरुपाण्डवाः। पुनर्युद्धाय संजग्मुस्तापयानाः परस्परम् ॥ ३० ॥
->
 
-**Translation:** **[6.51.26]** King Yudhiṣṭhira, son of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ . **[6.51.27]** The king of Kāśi, Śaibya, the mighty chariot-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, and the mighty chariotwarrior Sātyaki, **[6.51.28]** the mighty Pañcāla bowmen, and the five sons of Draupadī—all blew their great conches and uttered resounding lion-roars. **[6.51.29]** That tremendous, tumultuous roar sent up by those heroes echoed across both heaven and earth! **[6.51.30]** Thus, O great king, the exultant Kurus and Pāṇḍavas closed once more for battle, scorching one another in combat.
+**Translation:** **[6.51.27]** The king of Kāśi, Śaibya, the mighty chariot-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, and the mighty chariotwarrior Sātyaki, **[6.51.28]** the mighty Pañcāla bowmen, and the five sons of Draupadī—all blew their great conches and uttered resounding lion-roars. **[6.51.29]** That tremendous, tumultuous roar sent up by those heroes echoed across both heaven and earth! **[6.51.30]** Thus, O great king, the exultant Kurus and Pāṇḍavas closed once more for battle, scorching one another in combat.
 
-**What happens:** The episode's movement here concerns King Yudhiṣṭhira; Ruler Yudhiṣṭhira, offspring of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ . The ruler of Kāśi, Śaibya, the mighty car-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, and the mighty chariotwarrior Sātyaki. At the same time, the mighty Pañcāla bowmen, and the five scions of Draupadī, every blew their mighty shells and uttered resounding lion-roars. That tremendous, tumultuous thunder sent up by those warriors echoed across the two heaven and earth! Meanwhile, in this wise, O mighty ruler, the exultant Kurus and Pāṇḍavas closed once more for combat, scorching one another in combat.
+**What happens:** The roll-call completes its muster: the Kāśi king and Śaibya, mighty chariot-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa and mighty chariot-warrior Sātyaki — and the great-bow Pañcālas with Draupadī's five sons — all blow great conches and resound lion-roars. Sound then exceeds its makers: that very mighty roar sent up by those heroes, tumultuous, re-sounds heaven and earth alike. The segment closes by converting roar into motion: thus these exultant Kurus and Pāṇḍavas, great king, come together again for battle, scorching one another.
 
-**Word-by-word:** अनन्तविजयं (acc. sg. m. — Ananta; victory; printed विजयं) · राजा (nom. sg. m. — king) · कुन्तीपुत्रो (nom. sg. m. — son of Kuntī) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · नकुलः (nom. sg. m. — Nakula) · सहदेवश्च (indecl. — Sahadeva's (bulls)) · सुघोषमणिपुष्यकौ (loc. sg. m. — resonant; printed as stored) · काशिराजश्च (acc. sg. m. — king of Kāśī) · शैब्यश्च (nom. sg. m. — O Śaibya; श्च; printed in sandhi) · शिखण्डी (nom sg. m., stem śikhaṇḍin. — eunuch) · च (nom. sg. m. — end) · महारथः (nom. sg. m. — great chariot-warrior) · धृष्टद्युम्रो (nom. sg. m. — Dhṛṣṭadyumna; printed as stored) · विराटश्च (nom. sg. m. — Virāṭa) · सात्यकिश्च (nom. sg. m. — Sātyaki) · महारथः (nom. sg. m. — great chariot-warrior) · पाञ्चाल्याश्च (nom. sg. m. — by Pāñcālī; श्च; printed in sandhi) · महेष्वासा (nom. sg. m. — mighty bowmen) · द्रौपद्याः (gen. sg. f. — of Draupadī) · पञ्च (voc. sg. m., stem pañca. — five) · चात्मजाः (nom. sg. m. — and herself very much) · सर्वे (nom. pl. m. — all) · दध्युर्महाशङ्कान्सिंहनादांश्च (nom. sg. m. — they prayed, meditated; printed as stored) · नेदिरे (nom. sg. m. — word in context; printed form retained) · स (indecl./adj. — good, true; printed सम्यक्सद्धर्ममूला) · घोषः (nom. sg. m. — twang) · सुमहांस्त्र (nom. sg. m. — very great; there; printed in sandhi) · वीरैस्तैः (nom. sg. m. — by heroes; by them; printed in sandhi) · समुदीरितः (nom. sg. m. past part. pass. caus. of सम्+उद्+इर्. — fully declared) · नभश्च (nom. sg. m. — sky; श्च; printed in sandhi) · पृथिवीं (acc. sg. f. — earth) · चैव (nom. sg. m. — and also) · तुमुलो (nom. sg. m. — tumultuous) · व्यनुनादयन् (nom. sg. m. — roared; printed as stored) · एवमेते (pres. 3 sg. — thus; to me; they; printed in sandhi) · महाराज (voc. sg. m. — O great king) · प्रहृष्टाः (pp. nom. pl. m. — delighted) · कुरुपाण्डवाः (nom. pl. m. — the Kurus and Pāṇḍavas) · पुनर्युद्धाय (dat. sg. n. — again; for battle) · संजग्मुस्तापयानाः (nom. pl. m. — word in context; printed form retained) · परस्परम् (acc. sg. m. — one another)
+**Word-by-word:** काशिराजः (nom. sg. m., proper name, stem काशिराज — the king of Kāśi) · च (indecl. — and) · शैब्यः (nom. sg. m., proper name, stem शैब्य — Śaibya) · शिखण्डी (nom. sg. m., proper name, stem शिखण्डिन् — Śikhaṇḍin) · च (indecl. — and) · महारथः (nom. sg. m. — mighty chariot-warrior) · धृष्टद्युम्नः (nom. sg. m., proper name, stem धृष्टद्युम्न — Dhṛṣṭadyumna) · विराटः (nom. sg. m., proper name, stem विराट — Virāṭa) · च (indecl. — and) · सात्यकिः (nom. sg. m., proper name, stem सात्यकि — Sātyaki) · च (indecl. — and) · महारथः (nom. sg. m. — mighty chariot-warrior) · पाञ्चाल्याः (nom. pl. m., proper name, stem पाञ्चाल्य — the Pañcālas) · च (indecl. — and) · महेष्वासाः (nom. pl. m. — mighty bowmen) · द्रौपद्याः (gen. sg. f., proper name, stem द्रौपदी — of Draupadī) · पञ्च (nom. pl. m. — five) · च (indecl. — and) · आत्मजाः (nom. pl. m. — sons) · सर्वे (nom. pl. m. — all) · दध्मुः (perf. 3 pl. — blew) · महाशङ्खान् (acc. pl. m. — great conches) · सिंहनादान् (acc. pl. m. — lion-roars) · च (indecl. — and) · नेदिरे (perf. 3 pl. mid. — uttered, resounded) · सः (nom. sg. m. — that) · घोषः (nom. sg. m. — roar, sound) · सुमहान् (nom. sg. m. — tremendous) · तत्र (indecl. — there, by those) · वीरैः (instr. pl. m. — by (the) heroes) · तैः (instr. pl. m. — by those) · समुदीरितः (nom. sg. m. past part. — sent up) · नभः (acc. sg. n. — heaven) · च (indecl. — and) · पृथिवीं (acc. sg. f. — earth) · च (indecl. — and) · एव (indecl. — indeed) · तुमुलः (nom. sg. m. — tumultuous) · व्यनुनादयन् (nom. sg. m. pres. part. caus. — re-echoing (across)) · एवं (indecl. — thus) · एते (nom. pl. m. — these) · महाराज (voc. sg. m. — O great king) · प्रहृष्टाः (nom. pl. m. past part. — exultant) · कुरुपाण्डवाः (nom. pl. m., proper name, stem कुरुपाण्डव — the Kurus and Pāṇḍavas) · पुनः (indecl. — once more, again) · युद्धाय (dat. sg. m. — for battle) · संजग्मुः (perf. 3 pl. — came together, closed) · तापयानाः (nom. pl. m. pres. part. caus. — scorching) · परस्परम् (indecl. — one another)
 
-**Imagery, sound & craft:** Among the printed forms, अनन्तविजयं, कुन्तीपुत्रो, युधिष्ठिरः carry the descriptive load. The English surfaces the brassy call of conches; a swelling roar; the rolling of chariots. Repetition and alliteration bind the halves of the stanza together, giving the narrative a drumbeat cadence. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** A named roll-call ends as cosmic reverberation — heaven and earth themselves made sounding boards.
 
-**The human moment:** Kinship sharpens the pain of the fight: King Yudhiṣṭhira, Kuntī must act in the moment while the consequences reach far beyond this single exchange.
+**The human moment:** Exultation is shared symmetrically: Kurus and Pāṇḍavas alike are glad to close again, scorching each other.
 
-**Significance:** For the larger arc of the Bhīṣma Parva, adhyāya 51 vv.26–30 matter because the exchange of missiles shows the war being fought at champion range, where skill and lineage decide who controls a stretch of the field.
+**Significance:** Verses 27–30 complete the conch chorus from Kāśi king to Draupadī's sons, shake heaven and earth with its roar, and close the exultant armies once more upon battle.
 
 ---
 
 ## Story Analysis
 
-The 6.51.21–30 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Hearing; Thereafter every your troops, eager for combat, O scion of Bhārata, joyfully blew their shells and sent up resounding lionroars. At this turn the combatants Hearing those exultant warriors, the aged Kuru Grandsire, full of fiery vigor, uttered a lofty lion-thunder and sounded his conch. Thereafter, at that moment shells, kettledrums, manifold _peśī_ kettledrums, and mighty _ānaka_ kettledrums were beaten by the foe, raising a tumultuous din. Stationed in their mighty car yoked with white steeds, [Kṛṣṇa and Arjuna] blew their supreme shells decked with gold and gems. In the same breath, hṛṣīkeśa (Kṛṣṇa) blew _Pāñcajanya_, Dhanañjaya (Arjuna) blew _Devadatta_, and wolf-bellied Bhīma of dreadful deeds blew his mighty shell _Pauṇḍra_ . The episode's movement here concerns King Yudhiṣṭhira; Ruler Yudhiṣṭhira, offspring of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ . The ruler of Kāśi, Śaibya, the mighty car-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, and the mighty chariotwarrior Sātyaki. At the same time, the mighty Pañcāla bowmen, and the five scions of Draupadī, every blew their mighty shells and uttered resounding lion-roars. That tremendous, tumultuous thunder sent up by those warriors echoed across the two heaven and earth! Meanwhile, in this wise, O mighty ruler, the exultant Kurus and Pāṇḍavas closed once more for combat, scorching one another in combat.
+The segment stages battle as audition before action. It begins asymmetrically — your troops eager for combat blowing conches joyfully with lion-roars — then seniority answers: hearing those exultant warriors, the aged Kuru grandsire full of fiery vigour roars aloud and blows his conch; enemy conches, kettledrums, manifold peśī and great ānaka drums beaten raise the din to tumult. Against multiplicity the text then poses its still centre: stationed in the mighty chariot yoked with white steeds, Kṛṣṇa and Arjuna blow supreme gold-and-gem-decked conches, and naming distributes the sound to persons — Hṛṣīkeśa's Pāñcajanya, Dhanañjaya's Devadatta, terrible-deeded wolf-bellied Bhīma's great Pauṇḍra, Kuntī-son King Yudhiṣṭhira's Anantavijaya, Nakula-Sahadeva's Sughoṣa and Maṇipuṣpaka.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Hearing, Kuru Grandsire, Kṛṣṇa, Arjuna — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+Chorus then replaces centre as the governing figure: Kāśi king, Śaibya, mighty Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, mighty Sātyaki, mighty Pañcāla bowmen and Draupadī's five sons all blow great conches and resound lion-roars, until that tremendous tumultuous roar sent up by those heroes re-echoes heaven and earth. The close converts acoustics to kinetics without interval: thus exultant Kurus and Pāṇḍavas, great king, come together again for battle, scorching one another. Sound has done the work of charge: naming, answering and reverberating have marshalled both armies into the single exultant closing the next segment inherits.
 
 ### The arc, scene by scene
 
-1. **6.51.21–25 — Hearing and the blast of conches and the opening din:** This stretch of the fighting turns on Hearing; Thereafter every your troops, eager for combat, O scion of Bhārata, joyfully blew their shells and sent up resounding lionroars. At this turn the combatants Hearing those exultant warriors, the aged Kuru Grandsire, full of fiery vigor, uttered a lofty lion-thunder and sounded his conch. Thereafter, at that moment shells, kettledrums, manifold _peśī_ kettledrums, and mighty _ānaka_ kettledrums were beaten by the foe, raising a tumultuous din. Stationed in their mighty car yoked with white steeds, [Kṛṣṇa and Arjuna] blew their supreme shells decked with gold and gems. In the same breath, hṛṣīkeśa (Kṛṣṇa) blew _Pāñcajanya_, Dhanañjaya (Arjuna) blew _Devadatta_, and wolf-bellied Bhīma of dreadful deeds blew his mighty shell _Pauṇḍra_ .
-2. **6.51.26–30 — The blast of conches and the opening din — King Yudhiṣṭhira:** The episode's movement here concerns King Yudhiṣṭhira; Ruler Yudhiṣṭhira, offspring of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ . The ruler of Kāśi, Śaibya, the mighty car-warrior Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, and the mighty chariotwarrior Sātyaki. At the same time, the mighty Pañcāla bowmen, and the five scions of Draupadī, every blew their mighty shells and uttered resounding lion-roars. That tremendous, tumultuous thunder sent up by those warriors echoed across the two heaven and earth! Meanwhile, in this wise, O mighty ruler, the exultant Kurus and Pāṇḍavas closed once more for combat, scorching one another in combat.
+- **6.51.21–23 — Roars answered by roar and drum:** Your eager troops blow conches joyfully and send up lion-roars; hearing the exultant ones, aged glorious Kuru grandsire roars aloud and blows his conch; enemy conches, bherīs, manifold peśīs and great ānakas beaten raise tumultuous sound.
+- **6.51.24–26 — Centre named conches:** Stationed in mighty white-steed-yoked chariot, the two blow supreme gold-gem-decked conches — Hṛṣīkeśa Pāñcajanya, Dhanañjaya Devadatta, terrible wolf-belly Bhīma great Pauṇḍra; Kuntī-son King Yudhiṣṭhira Anantavijaya; Nakula Sahadeva Sughoṣa Maṇipuṣpaka.
+- **6.51.27–30 — Chorus, cosmos, closing armies:** Kāśi king, Śaibya, mighty Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, mighty Sātyaki, mighty Pañcāla bowmen and Draupadī's five sons blow great conches roaring lion-roars; that tremendous tumultuous hero-sent roar re-echoes heaven and earth; thus exultant Kurus and Pāṇḍavas close again for battle scorching one another.
 
 ### Character studies
 
-- **Hearing (vv.21–25):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Kuru Grandsire (vv.21–25):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Kṛṣṇa (vv.21–25):** Vāsudeva, Arjuna's charioteer and counsellor.
-- **Arjuna (vv.21–25):** the Pāṇḍava archer and car-warrior at the heart of the offensive.
-- **Hṛṣīkeśa (vv.21–25):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Dhana (vv.21–25):** Arjuna, winner of wealth in battle.
+- **Bhīṣma, Kuru grandsire (v22):** Aged, vigorous, hearing the exultant troops' answer with his own aloud lion-roar and conch-blast.
+- **Kṛṣṇa / Hṛṣīkeśa and Arjuna / Dhanañjaya (v24–25):** Stationed pair in the white-steeded mighty chariot, blowers of the supreme gold-gem conches Pāñcajanya and Devadatta.
+- **Bhīma (v25):** Terrible-deeded wolf-belly, blower of the great conch Pauṇḍra.
+- **Yudhiṣṭhira, Nakula, Sahadeva (v26):** King Kuntī-son with Anantavijaya; twins with Sughoṣa-Maṇipuṣpaka.
+- **Kāśi king, Śaibya, Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, Sātyaki (v27):** Mighty chariot-warrior chorus joining great-conch roaring.
+- **Pañcāla bowmen and Draupadī's five sons (v28):** All-blowers completing the resounding muster.
 
 ### Themes
 
-- **Kinship within the opposing hosts** — vv.26–30 "King Yudhiṣṭhira, son of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ ." reminds us that the combatants are bound to one another by blood and marriage.
-- **Kinship within the opposing hosts** — vv.26–30 "King Yudhiṣṭhira, son of Kuntī, blew _Anantavijaya_, while Nakula and Sahadeva blew _Sughoṣa_ and _Maṇipuṣpaka_ ." reminds us that fathers, sons and brothers confront one another on this field.
-- **The instruments and craft of war** — vv.21–25 "Then, stationed in their mighty chariot yoked with white steeds, [Kṛṣṇa and Arjuna] blew their supreme conches decked with gold and gems." keeps the chariot and its driver at the centre of the battle's visual grammar.
-- **Sound as an agent of battle** — vv.21–25 "Then all your troops, eager for combat, O Bhārata, joyfully blew their conches and sent up resounding lionroars." shows how conches, drums and roars shape courage and panic before steel meets.
+- **Battle as audition** — v21–23 roar, answer and drum-tumult precede blows.
+- **Named instruments** — v25–26 let each hero be heard by name.
+- **Cosmic reverberation** — v29 heaven and earth resound the heroes' roar.
+- **Exultant closing** — v30 both armies scorching one another in glad re-engagement.
 
 ### What comes next
 
-The chain continues with 6.52.1–20 in `bhishmavadhaparva_6_52_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.52.1–20 in `bhishmavadhaparva_6_52_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 51 vv.21–30; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 51 vv.21–30 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `ततस्ते तावकाः सर्वे दृष्टा युद्धाय भारत` (v21), `सिंहनादं विनद्योच्चैः शङ्कं दध्मौ प्रतापवान्` (v22), `ततः शङ्काश्च भेर्यश्च पेश्यश्च विविधाः परैः` (v23), `ततः श्रेतैर्वयैर्ुक्ते महति स्यन्दने स्थितौ` (v24, as received), `प्रदध्मतुः शङ्कवरी हेमरत्नपरिष्कृतौ` (v24), `पाञ्चजन्यं हषीकेशो देवदत्तं धनंजयः` (v25, as received), `पौण्डूं दध्मौ महाशाङ्कं भीमकर्मा वृकोदरः` (v25), `सुघोषमणिपुष्यकौ` (v26, as received), `धृष्टद्युम्रो विराटश्च` (v27, as received), `सर्वे दध्युर्महाशङ्कान्सिंहनादांश्च नेदिरे` (v28), `नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्` (v29), and `पुनर्युद्धाय संजग्मुस्तापयानाः परस्परम्` (v30), with leading danda debris in most cells as received.
 
 ### Embedding-confirmed resonances
 
@@ -124,6 +135,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_51_21-30.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 10 verses, 2 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_51_21-30.md verses=2; GRAMMAR bhishmavadhaparva_6_51_21-30.md scored=88 agree=40 limitation=1 mismatch=0 lacuna=0 no_parse=47 coverage=100.0% of-parsed=97.6%; COVERAGE bhishmavadhaparva_6_51_21-30.md coverage=100.0% tagged=88 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_51_21-30.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 10 verses, 3 groups; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_51_21-30.md verses=3
+- GRAMMAR bhishmavadhaparva_6_51_21-30.md scored=118 agree=90 limitation=1 mismatch=0 lacuna=1 no_parse=26 coverage=100.0% of-parsed=98.9%
+- COVERAGE bhishmavadhaparva_6_51_21-30.md coverage=100.0% tagged=118 skipped=0 min=90.0%

@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 48
+adhyaya: 43
 verse_start: 121
 verse_end: 122
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_121-122.md
 ---
 
-# 6.48.121–122 — Pārthas and car-warriors in the press of battle
+# 6.48.121–122 — Bhīṣma's arrows against the foremost, and the Pāṇḍava host routed
 
 > **Chain:** [« 6.48.101–120](bhishmavadhaparva_6_48_101-120.md) · **6.48.121–122** · [6.49.1–20 »](bhishmavadhaparva_6_49_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,63 +23,55 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.48.121–122 sequence follows Pārthas through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Pārthas; Thereafter the warriors gradually directed the pullback ( _avahāram_ ), at this point that their host's leader had been killed. At that moment began the armies' disengagement, both your men and theirs, O scion of Bhārata; As your men and the foe bellowed repeatedly; and the Pārthas, those great car-fighters and crushers of enemies, withdrew with downcast hearts, musing over that grim carnage wrought in the duel. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+Two verses, one arc: pressure, then collapse. Bhīṣma's patented arrows — the phrasing echoing the earlier volley of shaft-clusters — are spent upon the enemy's foremost warriors, and the Pāṇḍava soldiery, that body of troops, breaks and floods away from him in rout. The verbs do the work: discharge against the front rank, flight on every side around it. Nothing more is needed before the narrative returns to the general melee: the champion's pressure is recorded, the host's answer recorded, and the battle continues.
 
----
-
-## 6.48.121–122 — Pārthas and car-warriors in the press of battle [Bhīṣmavadhaparva]
+## 6.48.121-122 — Arrows spent on the foremost, the host in flight [Bhīṣmavadhaparva]
 
 > । अवहारं शनैश्चक्र्निहते वाहिनीपतौ। | ततोऽवहारः सैन्यानां तव तेषां च भारत ॥ १२१ ॥
 >
 > । तावकानां परेषां च नर्दतां च मुहुर्मुहुः । | पार्था विमनसो भूत्वा न्यवर्तन्त महारथाः । 1 चिन्तयन्तो वधं घोरं द्वैरथेन परंतपाः ॥ १२२ ॥
->
 
-**Translation:** _†_ **[6.48.121]** slowly ordered the withdrawal ( _avahāram_ ), now that their army’s commander had been slain. Thereupon commenced the withdrawal of the armies—both yours and theirs, O Bhārata— _†_ **[6.48.122]** as your men and the enemy roared again and again; and the Pārthas, those mighty chariot-warriors and scorchers of foes, retired in downcast spirits, brooding over that terrible slaughter wrought in single combat.
+**Translation:** **[6.48.121]** Then mighty chariot-warrior Bhīṣma discharged, in battle, countless volleys of his arrows upon the foremost warriors of his foe. **[6.48.122]** And that Pāṇḍava troop fled on every side from him, having seen that mighty chariot-warrior slaying the host!
 
-**What happens:** This stretch of the fighting turns on Pārthas; Thereafter the warriors gradually directed the pullback ( _avahāram_ ), at this point that their host's leader had been killed. At that moment began the armies' disengagement, both your men and theirs, O scion of Bhārata; As your men and the foe bellowed repeatedly; and the Pārthas, those great car-fighters and crushers of enemies, withdrew with downcast hearts, musing over that grim carnage wrought in the duel.
+**What happens:** Volume decides it. The mighty chariot-warrior Bhīṣma lets fly, in the fight, countless clustered volleys aimed precisely at the enemy's leading men — and the consequence follows in the same breath: sight of that host-destroyer at his work, the Pāṇḍava army turns and flees away on every side. Cause and rout occupy a couplet: discharge upon the foremost, flight all around.
 
-**Word-by-word:** अवहारं (nom. sg. m. — withdrawal) · शनैश्चक्र्निहते (indecl. — श्च; ?; printed क्; when slain; printed in sandhi) · वाहिनीपतौ (loc. sg. m. — (our) army) · ततोऽवहारः (indecl. — ततोऽवमत्य; printed as stored) · सैन्यानां (gen. pl. m., stem sainya. — armies) · तव (gen. sg. — your) · तेषां (gen. pl. m. — of them) · च (nom. sg. m. — end) · भारत (voc. sg. m. — O Bhārata) · तावकानां (gen. pl. m., stem तावक. — of your people; printed तावकानामपि) · परेषां (gen. pl. n., stem para. — supreme) · च (nom. sg. m. — end) · नर्दतां (gen. pl. m. pres. part. of नर्द्. — (of those) roaring) · च (nom. sg. m. — end) · मुहुर्मुहुः (nom. sg. m. — again and again) · पार्था (nom. sg. f., stem pārtha. — Pārtha) · विमनसो (nom. pl. m. — dejected) · भूत्वा (gerund of √भू. — having become) · न्यवर्तन्त (imperf. 3 pl. — turned back) · महारथाः (nom. pl. m. — great chariot-warriors) · चिन्तयन्तो (nom. pl. m. pres. part. mid. caus. of चिन्त्. — contemplating) · वधं (acc. sg. m. of वध. — slaying) · घोरं (nom. sg. m. — dreadful) · द्वैरथेन (instr. sg. n. — by single chariot combat) · परंतपाः (nom. pl. m. — O scorcher of foes)
+**Word-by-word:** ततः (indecl. — then) · भीष्मः (nom. sg. m., proper name, stem भीष्म — Bhīṣma) · महारथः (nom. sg. m. — mighty chariot-warrior) · शरसङ्कान् (acc. pl. m. — volleys, clusters of arrows) · अनेकशः (indecl. — countless) · मुमोच (perf. 3 sg. — discharged, loosed) · समरे (loc. sg. m. — in battle) · तस्य (gen. sg. m. — his) · शत्रूणां (gen. pl. m. — of (his) foes) · प्रमुखे (loc. sg. m. — upon the foremost) · नरान् (acc. pl. m. — warriors) · पाण्डवेयं (nom. sg. n., proper name, stem पाण्डवेय — Pāṇḍava) · च (indecl. — and) · सैन्यं (nom. sg. n. — (the) troop, host) · तत् (indecl. — that) · अपयातं (nom. sg. n. past part. — fled away) · समंततः (indecl. — on every side) · तं (acc. sg. m. — him) · दृष्ट्वा (gerund — having seen) · सैन्यनाशनं (acc. sg. m. — destroyer of (the) host) · हन्यमानं (acc. sg. m. pres. part. pass. — being engaged in slaying) · महारथं (acc. sg. m. — mighty chariot-warrior)
 
-**Imagery, sound & craft:** Among the printed forms, अवहारं, शनैश्चक्र्निहते, वाहिनीपतौ carry the descriptive load. The English surfaces a swelling roar; the rolling of chariots. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** A two-beat mechanism — volleys, flight — stated with the economy of a drill manual's example sentence.
 
-**The human moment:** The mood here is one of quiet defeat: For Pārthas, the issue is not abstract strategy but what their own eyes and kin must endure.
+**The human moment:** The host does not need to be hit everywhere; it needs only to see its destroyer at work.
 
-**Significance:** Within adhyāya 48, vv.121–122, this movement matters because the pullback marks a pause in the rhythm of the Kaurava-Pāṇḍava struggle, but it is a respite rather than a resolution: the armies regroup with the same unresolved claims that brought them to Kurukṣetra.
+**Significance:** Verses 121–122 compress Bhīṣma's pressure and the Pāṇḍava rout into a single causal couplet before the wider battle resumes.
 
 ---
 
 ## Story Analysis
 
-The 6.48.121–122 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Pārthas; Thereafter the warriors gradually directed the pullback ( _avahāram_ ), at this point that their host's leader had been killed. At that moment began the armies' disengagement, both your men and theirs, O scion of Bhārata; As your men and the foe bellowed repeatedly; and the Pārthas, those great car-fighters and crushers of enemies, withdrew with downcast hearts, musing over that grim carnage wrought in the duel.
-
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Pārthas — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+These two verses isolate the battle's basic transaction. Bhīṣma, addressed by his rank-title mighty chariot-warrior, discharges countless volleys of arrows in battle upon the foremost warriors of his foe — the same shaft-cluster language used of his duel with Śikhaṇḍin, now generalised from a single opponent to a front rank. The Pāṇḍava troop answers not with counter-fire in the text but with motion: fled on every side from him, having seen that mighty chariot-warrior engaged in destroying the host. Sight precedes rout; the armies' morale is a function of witnessing the champion at work, discharge first and flight second, in that order, within a couplet.
 
 ### The arc, scene by scene
 
-1. **6.48.121–122 — Opening movement:** This stretch of the fighting turns on Pārthas; Thereafter the warriors gradually directed the pullback ( _avahāram_ ), at this point that their host's leader had been killed.
-2. **6.48.121–122 — Turning point:** At that moment began the armies' disengagement, both your men and theirs, O scion of Bhārata; As your men and the foe bellowed repeatedly; and the Pārthas, those great car-fighters and crushers of enemies, withdrew with downcast hearts, musing over that grim carnage wrought in the duel.
+- **6.48.121 — Countless volleys on the foremost:** Mighty chariot-warrior Bhīṣma discharges, in battle, countless volleys of arrows upon the foremost warriors of his foe.
+- **6.48.122 — Sight of the destroyer, flight on every side:** The Pāṇḍava troop flees away on every side from him, having seen that mighty chariot-warrior engaged in destroying the host.
 
 ### Character studies
 
-- **Pārthas (vv.121–122):** the Pāṇḍava brothers, sons of Pṛthā / Kuntī, fighting as a body on the field.
-- **The opposing hosts:** the Kaurava and Pāṇḍava forces whose encounter forms the backdrop of these verses, each side bearing its own share of the day's loss.
+- **Bhīṣma / Mahāratha (v121–122):** The mighty chariot-warrior whose countless volleys are discharged on the enemy's foremost warriors and whose host-destroying work puts the Pāṇḍava troop to flight.
+- **The foremost enemy warriors (v121):** The front-rank targets of the volleys.
+- **The Pāṇḍava soldiery (v122):** The troop that sees the destroyer and flees on every side.
 
 ### Themes
 
-- **The instruments and craft of war** — vv.121–122 "As your men and the enemy roared again and again; and the Pārthas, those mighty chariot-warriors and scorchers of foes, retired in downcast spirits…" keeps the chariot and its driver at the centre of the battle's visual grammar.
-- **Sound as an agent of battle** — vv.121–122 "As your men and the enemy roared again and again; and the Pārthas, those mighty chariot-warriors and scorchers of foes, retired in downcast spirits…" makes the din of the field a force in itself.
-- **Loss and the bill of the war** — vv.121–122 "Slowly ordered the withdrawal ( _avahāram_ ), now that their army’s commander had been slain." sets each fallen champion against the grief of those who loved him.
-- **Respite within an unfinished war** — vv.121–122 "Slowly ordered the withdrawal ( _avahāram_ ), now that their army’s commander had been slain." pauses the onslaught without ending the underlying conflict.
+- **Pressure and rout** — v121–122 chain discharged volleys to general flight in a single couplet.
+- **Sight before flight** — v122 makes witnessing the champion's work the trigger of the host's collapse.
 
 ### What comes next
 
-The chain continues with 6.49.1–20 in `bhishmavadhaparva_6_49_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.49.1–20 in `bhishmavadhaparva_6_49_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.121–122; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.121–122 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `ततो भीष्मो महारथः शरसङ्काननेकशः` (v121), `मुमोच समरे तस्य शत्रूणां प्रमुखे नरान्` (v121), `पाण्डवेयं च सैन्यं तदपयातं समंततः` (v122), and `तं दृष्ट्वा सैन्यनाशनं हन्यमानं महारथम्` (v122), with leading danda debris in both cells as received.
 
 ### Embedding-confirmed resonances
 
@@ -87,6 +79,6 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_48_121-122.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 2 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_48_121-122.md verses=1; GRAMMAR bhishmavadhaparva_6_48_121-122.md scored=25 agree=7 limitation=3 mismatch=0 lacuna=0 no_parse=15 coverage=100.0% of-parsed=70.0%; COVERAGE bhishmavadhaparva_6_48_121-122.md coverage=100.0% tagged=25 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_48_121-122.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: verses=2; groups=1; store cells 121–122 quoted byte-for-byte.

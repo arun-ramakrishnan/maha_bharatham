@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 62
+adhyaya: 55
 verse_start: 61
 verse_end: 65
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_62_61-65.md
 ---
 
-# 6.62.61–65 — Heavy and a volley of shafts across the field
+# 6.62.61–65 — Yama-rod thunderbolt-boom dread slaughter mace: hair marrow clotted gore plastered Pināka Rudra sacrificial beasts, herdsman staff cattle herd Bhīma elephant division mace drives, battered mace arrow-showered every side elephants flee headlong own ranks trampling, mighty wind clouds scattering elephants Bhīma tumult towering cremation ground trident-bearing Śiva [Bhīṣmavadhaparva]
 
 > **Chain:** [« 6.62.41–60](bhishmavadhaparva_6_62_41-60.md) · **6.62.61–65** · [6.63.1–20 »](bhishmavadhaparva_6_63_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,72 +23,68 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.62.61–65 sequence follows Heavy, Yama, Indra, Clotted through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Heavy; Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we saw that dread, slaughtering club, O mighty ruler. Clotted with hair and marrow and plastered thick with gore, it resembled the Pināka arc of wrathful Rudra slaughtering sacrificial beasts ( _paśūn_ ). Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+Weapon portrait before herd result: Yama-staff-like heavy Indra-thunderbolt-equal-sounding dread slaughtering mace great-king-O we-beheld. Matter coating identifies slaughter source: hair marrow mixed-by gore-by smeared-thickly Pināka like Rudra's-of wrathful-of beasts slaughtering sacrificial victims (_paśūn_). Herding simile converts elephant division livestock: as cattle's herd-by staff-by herdsman drives-onward, thus Bhīma elephant-division mace-by drove-onward-equal. Dual causation flight own ranks trampling again: mace-by being-slaughtered-by those arrows-by too all-around, their-own divisions trampling elephants thy fled-away. Dispersal wind cremation tower: mighty-wind as-if clouds blowing-scattering elephants having, stood tumult-in Bhīma cremation-ground-in as-if trident-bearer Śiva (_śmaśāna iva śūlabhṛt_).
 
----
+## 6.62.61-65 — Yama staff thunderbolt sound slaughter mace behold, hair marrow gore Pināka sacrificial, herdsman staff herd mace drives elephant division equal, mace battered arrows showered own ranks trampling flee, wind clouds scattering elephants tumult standing trident cremation [Bhīṣmavadhaparva]
 
-## 6.62.61–65 — Heavy and a volley of shafts across the field [Bhīṣmavadhaparva]
-
-> यमदण्डोपमां गुर्वीमिन्द्राशनिसमस्वनाम् । अपश्याम महाराय रौद्रां विशसनीं गदाम् ॥ ६१ ॥
+> यमदण्डोपमां गुर्वीमिन्द्राशनिसमस्वनाम् । अपश्याम महाराय रौद्रां विशसनीं गदाम्
 >
-> विमिश्रां केशमज्जाभिः प्रदिग्धां रुधिरेण च। पिनाकमिव रुद्रस्य क्रुद्धस्याभिन्नतः पशून् ॥ ६२ ॥
+> विमिश्रां केशमज्जाभिः प्रदिग्धां रुधिरेण च। पिनाकमिव रुद्रस्य क्रुद्धस्याभिन्नतः पशून्
 >
-> यथा पशूनां सङ्घातं यष्ट्या पालः प्रकालयेत्। तथा भीमो गजानीकं गदया समकालयत् ॥ ६३ ॥
+> यथा पशूनां सङ्घातं यष्ट्या पालः प्रकालयेत्। तथा भीमो गजानीकं गदया समकालयत्
 >
-> गदया वध्यमानास्ते मार्गणैश्च समन्ततः। स्वान्यनीकानि मृद्वन्तः प्राद्रवन्कुञ्जरास्तव ॥ ६४ ॥
+> गदया वध्यमानास्ते मार्गणैश्च समन्ततः। स्वान्यनीकानि मृद्वन्तः प्राद्रवन्कुञ्जरास्तव
 >
-> महावात इवाभ्राणि विधमित्वा स वारणान्। अतिष्ठत्तुमुले भीमः स्मशान इव शूलभृत् ॥ ६५ ॥
->
+> महावात इवाभ्राणि विधमित्वा स वारणान्। अतिष्ठत्तुमुले भीमः स्मशान इव शूलभृत्
 
 **Translation:** **[6.62.61]** Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we beheld that dread, slaughtering mace, O great king. **[6.62.62]** Clotted with hair and marrow and plastered thick with gore, it resembled the Pināka bow of wrathful Rudra slaughtering sacrificial beasts ( _paśūn_ ). **[6.62.63]** Just as a herdsman drives a herd of cattle before him with his staff, so did Bhīma drive that elephant division before him with his mace. **[6.62.64]** Battered by the mace and showered with arrows from every side, your elephants fled headlong, trampling their own ranks underfoot. **[6.62.65]** Having scattered those war-elephants as a mighty wind disperses banks of clouds, Bhīma stood towering amidst the tumult like the trident-bearing Lord (Śiva) in a cremation ground ( _śmaśāna iva śūlabhṛt_ ).
 
-**What happens:** This stretch of the fighting turns on Heavy; Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we saw that dread, slaughtering club, O mighty ruler. Clotted with hair and marrow and plastered thick with gore, it resembled the Pināka arc of wrathful Rudra slaughtering sacrificial beasts ( _paśūn_ ). Thereafter, just as a herdsman drives a herd of cattle before him with his staff, so did Bhīma drive that elephant division before him with his club. Battered by the club and showered with shafts from every side, your elephant steeds fled headlong, trampling their own ranks underfoot. In the same breath, having scattered those conflict-elephant steeds as a mighty wind disperses banks of clouds, Bhīma held position towering amidst the tumult like the trident-bearing Lord (Śiva) in a cremation ground ( _śmaśāna iva śūlabhṛt_ ).
+**What happens:** Weapon similes stack god instruments: Yama-staff-like heavy Indra-thunderbolt-equal-sound dread slaughtering mace great-king-O we-beheld. Coating catalogue makes mace Pināka corpse-laden: hair-marrow-by mixed thick gore-by plastered-smeared Pināka like Rudra's-of wrathful's-of beasts sacrificial-slitting slaughtering (_paśūn_). Herd husbandry replaces war tactics: as cattle's mass-herd staff-by herdsman drives-forward, thus Bhīma elephant-division mace-by drove-onward-together-equally. Flight double agents mace arrows surroundings: mace-by being-slaughtered-to-death those arrow-shafts-by too all-around, their-own divisions crushing thy elephants fled-away headlong. Dispersal standing cremation end: mighty-wind as-if clouds blowing-scattered having elephants he, stood tumult-in towering Bhīma cremation-ground-in as-if trident-holder Śiva (_śmaśāna iva śūlabhṛt_).
 
-**Word-by-word:** यमदण्डोपमां (gen. pl. m. — resembling Yama's staff; compound यमदण्ड + प्रतीकाश; printed as stored) · गुर्वीमिन्द्राशनिसमस्वनाम् (gen. pl. m. — heavy; printed as stored) · अपश्याम (imperf. 1 pl. of अप+दृश्. — we beheld, saw) · महाराय (nom. sg. m. — O great king; printed as stored) · रौद्रां (nom. pl. m. — fierce) · विशसनीं (acc. sg. m. — enter; printed as stored) · गदाम् (acc. sg. f. — mace) · विमिश्रां (gen. pl. m. — commingled; printed as stored) · केशमज्जाभिः (nom. sg. m. — by hairs, marrow, bones and fat; printed as stored) · प्रदिग्धां (gen. pl. m. — pra; smeared; sit; printed in sandhi) · रुधिरेण (instr. sg. n. — with blood) · च (nom. sg. m. — end) · पिनाकमिव (nom. sg. m. — ‘armed with the bow or spear Pināka ’; printed as stored) · रुद्रस्य (gen. sg. m. — Rudra's) · क्रुद्धस्याभिन्नतः (abl. sg. m. — enraged; printed as stored) · पशून् (acc. pl. m., stem paśu. — beasts) · यथा (indecl. — as) · पशूनां (gen. pl. m. — of animals) · सङ्घातं (acc. sg. m. — 〈saṅgha〉; printed as stored) · यष्ट्या (instr. sg. f. — with his staff) · पालः (nom. sg. m. — word in context (printed form retained)) · प्रकालयेत् (opt. 3 sg. — should drive, master) · तथा (indecl., stem tathā. — likewise) · भीमो (nom. sg. m., stem bhīma. — Bhīma) · गजानीकं (acc. sg. n., compound गज + अनीक. — the elephant division; printed as stored) · गदया (instr sg. f., stem gada#1. — with [your] mace) · समकालयत् (nom. sg. m. — equal; time; which; printed in sandhi) · गदया (instr sg. f., stem gada#1. — with [your] mace) · वध्यमानास्ते (pres. 3 sg. — (being) beaten; as#1; printed in sandhi) · मार्गणैश्च (nom. sg. m. — path; श्च; printed in sandhi) · समन्ततः (indecl., stem samantatas. — on every side) · स्वान्यनीकानि (nom. sg. m. — his own; desiring to lead; what [are]; printed in sandhi) · मृद्वन्तः (abl. sg. m. — trampling (crushing); printed as stored) · प्राद्रवन्कुञ्जरास्तव (nom. sg. m. — fled; printed as stored) · महावात (voc. sg. m. — 〈mahāvāta〉; printed fused as महावातसमीरितः) · इवाभ्राणि (nom. sg. m. — here, from this place; shone; printed in sandhi) · विधमित्वा (gerund. — 〈vid#3〉; you; printed in sandhi) · स (indecl./adj. — good, true; printed सम्यक्सद्धर्ममूला) · वारणान् (acc. pl. m. — elephants) · अतिष्ठत्तुमुले (nom. sg. m. — stood; tumultuous; printed in sandhi) · भीमः (nom. sg. m. — Bhīma) · स्मशान (acc. sg. n., stem śmaśāna. — cremation ground) · इव (printed सैवम्. — thus) · शूलभृत् (printed शूलभृद्धगनेत्रहा, split शूलभृत् + भगनेत्रहा. — the trident-bearer)
+**Word-by-word:** यमदण्डोपमाम् (acc. sg. f. — Heavy as the rod of Yama (Yama-staff-like)) · गुर्वीम् (acc. sg. f. — Heavy (heavy)) · इन्द्राशनिसमस्वनाम् (acc. sg. f. — booming with the crash of Indra’s thunderbolt (Indra-thunderbolt-equal-sounding)) · अपश्याम (imperf. 1 pl. — we beheld (beheld)) · महाराज (voc. sg. m. as received महाराय — O great king) · रौद्राम् (acc. sg. f. — dread (Rudra-like)) · विशसनीम् (acc. sg. f. — slaughtering (slaughtering)) · गदाम् (acc. sg. f. — mace) · विमिश्राम् (acc. sg. f. past part. — Clotted (mixed)) · केशमज्जाभिः (instr. pl. f. — with hair and marrow (hair-marrow-by)) · प्रदिग्धाम् (acc. sg. f. past part. — plastered thick (smeared-over)) · रुधिरेण (instr. sg. n. — with gore (blood-by)) · च (indecl. — and) · पिनाकम् (acc. sg. n. — Pināka (bow)) · इव (indecl. — resembled (like)) · रुद्रस्य (gen. sg. m. — of wrathful Rudra (Rudra's-of)) · क्रुद्धस्य (gen. sg. m. — wrathful (wrathful-of)) · अभिन्नतः (indecl. as received अभिन्नतः — slaughtering (splitting-all-around)) · पशून् (acc. pl. m. — sacrificial beasts ( _paśūn_ )) · यथा (indecl. — Just as (as ( _yathā_ ))) · पशूनाम् (gen. pl. m. — of cattle (beasts'-of)) · सङ्घातम् (acc. sg. m. — a herd (mass-together)) · यष्ट्या (instr. sg. f. — with his staff (staff-by)) · पालः (nom. sg. m. — a herdsman (herder)) · प्रकालयेत् (opt. 3 sg. caus. — drives ... before him (drives-forward)) · तथा (indecl. — so (thus)) · भीमः (nom. sg. m. as received भीमो in sandhi — Bhīma) · गजानीकम् (acc. sg. n. — that elephant division (elephant-host)) · गदया (instr. sg. f. — with his mace (mace-by)) · समकालयत् (imperf. 3 sg. caus. — drive ... before him (drove-onward-equally)) · गदया (instr. sg. f. — by the mace (mace-by)) · वध्यमानाः (nom. pl. m. pres. part. pass. — Battered (being-slaughtered)) · ते (nom. pl. m. — your elephants (those)) · मार्गणैः (instr. pl. m. — with arrows (arrow-shafts-by)) · च (indecl. — and ( _ca_ )) · समन्ततः (indecl. — from every side (all-around)) · स्वान् (acc. pl. n. as received स्वान्यनीकानि in sandhi — their own (own)) · अनीकानि (acc. pl. n. as received in स्वान्यनीकानि — ranks (divisions)) · मृद्नन्तः (nom. pl. m. pres. part. as received मृद्वन्तः — trampling (crushing)) · प्राद्रवन् (imperf. 3 pl. as received प्राद्रवन्कुञ्जरास्तव in sandhi — fled (fled-away)) · कुञ्जराः (nom. pl. m. as received in प्राद्रवन्कुञ्जरास्तव — elephants) · तव (gen. sg. m. as received in कुञ्जरास्तव — your) · महावातः (nom. sg. m. as received महावात इवाभ्राणि in sandhi — mighty wind (great-wind)) · इव (indecl. as received in महावात इवाभ्राणि — as (like)) · अभ्राणि (acc. pl. n. as received in महावात इवाभ्राणि — banks of clouds (clouds)) · विधमित्वा (gerund — Having scattered (having blown-scattered)) · सः (nom. sg. m. as received विधमित्वा स in sandhi — (Bhīma) (he)) · वारणान् (acc. pl. m. — those war-elephants (elephants)) · अतिष्ठत् (imperf. 3 sg. — stood towering (stood)) · तुमुले (loc. sg. m. — amidst the tumult (tumult-in)) · भीमः (nom. sg. m. as received भीमः स्मशान in sandhi — Bhīma) · स्मशाने (loc. sg. n. as received स्मशान — in a cremation ground (cremation-ground-in)) · इव (indecl. — like ( _iva_ )) · शूलभृत् (nom. sg. m. — the trident-bearing Lord (Śiva) (trident-bearer ( _śūlabhṛt_ )))
 
-**Imagery, sound & craft:** Among the printed forms, यमदण्डोपमां, गुर्वीमिन्द्राशनिसमस्वनाम्, अपश्याम carry the descriptive load. The English surfaces a thunderous reverberation; flight after flight of arrows; the stain of blood. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Herdsman staff (_yaṣṭyā pālaḥ_) demotes elephant division to cattle: military mass becomes livestock under one stick.
 
-**The human moment:** Wrath lends the encounter its heat: For Heavy, Yama, the issue is not abstract strategy but what their own eyes and kin must endure.
+**The human moment:** Standing towering amidst tumult (_atiṣṭhat tumule_) after scattering herd is stillness after herding — shepherd surveying dispersed cloud-cattle.
 
-**Significance:** Within adhyāya 62, vv.61–65, this movement matters because the fall recorded here shifts the balance of the day's fighting and deepens the bill of loss that Bhīṣmaparva keeps mounting against both houses.
+**Significance:** Verses 61–65 behold dread slaughtering mace heavy Yama-staff-like heavy Indra-thunderbolt-equal-booming great king-O we beheld, resemble Pināka-like Rudra-wrathful's-of sacrificial beasts _paśūn_ slitting hair-marrow-clotted mixed gore-plastered-smeared thick mace, drive elephant-division Bhīma mace-by herdsman-staff-cattle-herd-like as drives-forward so equally- drove-onward-equal together, flee headlong elephants-thy own-divisions trampling crushing slaughtered-being mace-by arrows-by-too all-around showered battered, and stand towering tumult-amidst Bhīma cremation-ground-in trident-bearer-Śiva-like-fire-lord _śmaśāna iva śūlabhṛt_ wind-mighty-like clouds banks scattering blown elephants having scattered-after.
 
 ---
 
 ## Story Analysis
 
-The 6.62.61–65 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Heavy; Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we saw that dread, slaughtering club, O mighty ruler. Clotted with hair and marrow and plastered thick with gore, it resembled the Pināka arc of wrathful Rudra slaughtering sacrificial beasts ( _paśūn_ ). Thereafter, just as a herdsman drives a herd of cattle before him with his staff, so did Bhīma drive that elephant division before him with his club. Battered by the club and showered with shafts from every side, your elephant steeds fled headlong, trampling their own ranks underfoot. In the same breath, having scattered those conflict-elephant steeds as a mighty wind disperses banks of clouds, Bhīma held position towering amidst the tumult like the trident-bearing Lord (Śiva) in a cremation ground ( _śmaśāna iva śūlabhṛt_ ).
+Weapon becomes biography in five verses: Yama rod likeness heavy thunderbolt-equal sound dread slaughterer mace beheld great king addressed — sound first instrument of god-titles. Coating hair marrow mixed gore plastered thick converts mace to Pināka Rudra wrathful slaughtering sacrificial beasts (_paśūn_) — ritual killing vocabulary imposed on war-club. Then herding simile deliberately low: cattle mass staff herdsman drives so Bhīma elephant division mace drives — deification interrupted by husbandry, elephant army lowered to managed stock. Result again recoil: mace slaughtered arrows showered all-around elephants flee trampling own divisions. Owners' mass turns against owners because herding pressure direction inward.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Heavy, Yama, Indra, Clotted — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+Dispersal and stance finish theophany sequence without dance abstraction: mighty wind clouds banks scattering elephants blown having, Bhīma stood towering tumult-in cremation-ground-in trident-bearer Śiva-like (_śmaśāna iva śūlabhṛt_). Cremation ground is place where herded dead accumulate; trident-bearer standing among them shepherds aftermath rather than combat. Segment's arc from Yama staff through Pināka, herdsman staff, to Śiva trident makes mace a divine implement whose human bearer progressively god-named by similes, while elephants descend kingship war-mass to cattle herd to cloud banks — symbolic demotion tracks physical dispersal.
 
 ### The arc, scene by scene
 
-1. **6.62.61–65 — Opening movement:** This stretch of the fighting turns on Heavy; Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we saw that dread, slaughtering club, O mighty ruler. Clotted with hair and marrow and plastered thick with gore, it resembled the Pināka arc of wrathful Rudra slaughtering sacrificial beasts ( _paśūn_ ).
-2. **6.62.61–65 — Turning point:** Thereafter, just as a herdsman drives a herd of cattle before him with his staff, so did Bhīma drive that elephant division before him with his club. Battered by the club and showered with shafts from every side, your elephant steeds fled headlong, trampling their own ranks underfoot. In the same breath, having scattered those conflict-elephant steeds as a mighty wind disperses banks of clouds, Bhīma held position towering amidst the tumult like the trident-bearing Lord (Śiva) in a cremation ground ( _śmaśāna iva śūlabhṛt_ ).
+- **6.62.61–62 — Yama-staff mace and gore:** We beheld the great king's dread mace, heavy as a thunderbolt, booming and slaughtering like Yama's staff; smeared with thick gore mixed with hair and marrow, it was like Pināka-bearing Rudra in wrath slaughtering sacrificial beasts.
+- **6.62.63–65 — Herdsman drives cattle; Kaurava rout:** As a herdsman drives a cattle-herd onward with his staff, Bhīma drives the elephant division onward with his mace; those slaughtered by the mace flee on all sides, trampling their own divisions with elephants, while Bhīma, scattering the elephants like mighty wind scattering cloud-banks, stands in the tumult like a trident in a cremation ground.
 
 ### Character studies
 
-- **Heavy (vv.61–65):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Yama (vv.61–65):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Indra (vv.61–65):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Clotted (vv.61–65):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Pināka (vv.61–65):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Rudra (vv.61–65):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Bhīma (vv61–65):** God-staff mace bearer beholder-subject, herdsman cattle driver elephant division mace driver, tumult tower cremation trident bearer likeness stander.
+- **Mace (vv61–65):** Yama rod heavy thunderbolt boom slaughter dread, hair marrow gore clotted Pināka sacrificial, herd-driving staff instrument.
+- **Elephants thy (vv63–65):** Herd cattle mass, battered arrow showered fleeing own tramplers, wind scattered cloud banks.
+- **Herdsman (v63):** Staff driving cattle mass simile agent.
+- **Rudra / Śiva (vv61–65):** Wrathful Pināka sacrificial slaughterer likeness source, trident-bearing cremation ground stander comparison.
+- **Great king addressee (v61):** Beholder summoned witness O great king.
 
 ### Themes
 
-- **Kinship within the opposing hosts** — vv.61–65 "Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we beheld that dread, slaughtering mace, O great king." reminds us that the combatants are bound to one another by blood and marriage.
-- **The instruments and craft of war** — vv.61–65 "Clotted with hair and marrow and plastered thick with gore, it resembled the Pināka bow of wrathful Rudra slaughtering sacrificial beasts ( _paśūn_ )." gives the poem its exact vocabulary of bows, shafts, cars and lances.
-- **Kingship and the stakes of the field** — vv.61–65 "Heavy as the rod of Yama and booming with the crash of Indra’s thunderbolt, we beheld that dread, slaughtering mace, O great king." ties the fighting to the sovereignty that both houses claim.
+- **God-implement accumulation** — v61–62 Yama thunderbolt Pināka Rudra naming weapon divinity.
+- **Herd demotion** — v63 herdsman staff cattle elephants livestock.
+- **Recoil trampling** — v64 own divisions crushed fleeing.
+- **Cremation stance** — v65 wind scattering clouds trident tower tumult end.
 
 ### What comes next
 
-The chain continues with 6.63.1–20 in `bhishmavadhaparva_6_63_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.63.1–20 in `bhishmavadhaparva_6_63_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 62 vv.61–65; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 62 vv.61–65 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `यमदण्डोपमां गुर्वीमिन्द्राशनिसमस्वनाम्` (v61), `अपश्याम महाराय रौद्रां विशसनीं गदाम्` (v61, as received), `विमिश्रां केशमज्जाभिः प्रदिग्धां रुधिरेण च` (v62), `पिनाकमिव रुद्रस्य क्रुद्धस्याभिन्नतः पशून्` (v62, as received), `यथा पशूनां सङ्घातं यष्ट्या पालः प्रकालयेत्` (v63), `तथा भीमो गजानीकं गदया समकालयत्` (v63), `गदया वध्यमानास्ते मार्गणैश्च समन्ततः` (v64), `स्वान्यनीकानि मृद्वन्तः प्राद्रवन्कुञ्जरास्तव` (v64, as received), `महावात इवाभ्राणि विधमित्वा स वारणान्` (v65), and `अतिष्ठत्तुमुले भीमः स्मशान इव शूलभृत्` (v65).
 
 ### Embedding-confirmed resonances
 
@@ -96,6 +92,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_62_61-65.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 5 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_62_61-65.md verses=1; GRAMMAR bhishmavadhaparva_6_62_61-65.md scored=42 agree=16 limitation=1 mismatch=0 lacuna=0 no_parse=25 coverage=95.5% of-parsed=94.1%; COVERAGE bhishmavadhaparva_6_62_61-65.md coverage=95.5% tagged=42 skipped=2 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_62_61-65.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 5 verses, 1 group; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_62_61-65.md verses=1
+- GRAMMAR bhishmavadhaparva_6_62_61-65.md scored=54 agree=41 limitation=3 mismatch=0 lacuna=0 no_parse=10 coverage=100.0% of-parsed=93.2%
+- COVERAGE bhishmavadhaparva_6_62_61-65.md coverage=100.0% tagged=54 skipped=0 min=90.0%

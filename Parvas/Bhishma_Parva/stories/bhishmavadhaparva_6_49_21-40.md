@@ -182,4 +182,6 @@ Deferred to the post-render embedding pass.
 
 - Source: `/mnt/data/tmp/opencode/bhishma_extract/6_49_21-40.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
 - Census: 20 verses, 4 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_49_21-40.md verses=4; GRAMMAR bhishmavadhaparva_6_49_21-40.md scored=167 agree=66 limitation=7 mismatch=0 lacuna=0 no_parse=94 coverage=98.8% of-parsed=90.4%; COVERAGE bhishmavadhaparva_6_49_21-40.md coverage=98.8% tagged=167 skipped=2 min=90.0%.
+- PASS bhishmavadhaparva_6_49_21-40.md verses=4
+- GRAMMAR bhishmavadhaparva_6_49_21-40.md scored=167 agree=66 limitation=7 mismatch=0 lacuna=0 no_parse=94 coverage=98.8% of-parsed=90.4%
+- COVERAGE bhishmavadhaparva_6_49_21-40.md coverage=98.8% tagged=167 skipped=2 min=90.0%

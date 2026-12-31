@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_67_21-24.md
 ---
 
-# 6.67.21–24 — Know Him and benediction and the turn of fate
+# 6.67.21–24 — Know Him preceptor father teacher grace worlds conquered imperishable, refuge peril Keśava reciting account welfare happiness, surrender never deluded sunk peril protects ever Janārdana, essence true knowing Yudhiṣṭhira refuge whole soul Great-Souled Keśava universe Lord yogas Master Sovereign King O
 
 > **Chain:** [« 6.67.1–20](bhishmavadhaparva_6_67_1-20.md) · **6.67.21–24** · [6.68.1–20 »](bhishmavadhaparva_6_68_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,70 +23,66 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.67.21–24 sequence follows Know Him, Preceptor, Father, Supreme Teacher through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Know Him; Know Him in this wise to be the Preceptor ( _ācāryam_ ), the sire ( _pitaram_ ), and the Supreme Teacher ( _gurum_ ); he upon whom Kṛṣṇa bestows His grace ( _prasīdeta_ ) has already conquered imperishable worlds ( _lokās tenākṣayā jitāḥ_ ). And whichever man, in a time of peril ( _bhayasthāne_ ), takes refuge in this Keśava and ever recites this account, he becomes blessed with welfare ( _svastimān_ ) and attains happiness. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+The cosmogony turns practical: know Him thus — preceptor, father, supreme teacher — and whom Kṛṣṇa graces has already conquered imperishable worlds. Whoever in peril takes refuge in this Keśava and ever recites this account becomes welfare-blessed and happy. Mortals who surrender to Kṛṣṇa are never deluded; Janārdana ever protects those sunk in great peril. The lesson lands on a named exile: knowing Him thus in true essence, O scion of Bharata, Yudhiṣṭhira has with his whole soul taken refuge in that Great-Souled Keśava, Lord of the universe, Sovereign Master of all yogas, O King.
 
 ---
 
-## 6.67.21–24 — Know Him and benediction and the turn of fate [Bhīṣmavadhaparva]
+## 6.67.21-24 — Preceptor father teacher thus Know Him, grace His whom Kṛṣṇa upon worlds imperishable conquered already, peril place in refuge Keśava takes who man ever reciting this welfare blessed happy becomes, Kṛṣṇa surrender who mortals deluded never they, peril great in sunk protects ever Janārdana, Bharata scion O essence true by knowing thus Him, soul whole with Keśava Great-Souled universe Lord refuge taken Yudhiṣṭhira, King O yogas of Master Sovereign [Bhīṣmavadhaparva]
 
-> एवमेनं विजानीहि आचार्यं पितरं गुरुम् । कृष्गो यस्य प्रसीदेत लोकास्तेनाक्षया जिताः ॥ २१ ॥
+> एवमेनं विजानीहि आचार्यं पितरं गुरुम् । कृष्गो यस्य प्रसीदेत लोकास्तेनाक्षया जिताः
 >
-> यश्चैवैनं भयस्थाने केशवं शरणं ब्रजेत् । सदा नरः पठंश्चेदं स्वस्तिमान्स सुखी भवेत् ॥ २२ ॥
+> यश्चैवैनं भयस्थाने केशवं शरणं ब्रजेत् । सदा नरः पठंश्चेदं स्वस्तिमान्स सुखी भवेत्
 >
-> ये च कृष्णं प्रपद्यन्ते ते न मुह्मन्ति मानवाः । भये महति मग्रांश्च पाति नित्यं जनार्दनः ॥ २३ ॥
+> ये च कृष्णं प्रपद्यन्ते ते न मुह्मन्ति मानवाः । भये महति मग्रांश्च पाति नित्यं जनार्दनः
 >
-> स तं युधिष्ठिरो ज्ञात्वा याथातथ्येन भारत। सर्वात्मना महात्मानं केशवं जगदीश्वरम्। प्रपन्नः शरणं राजन्योगानां प्रभुमीश्वरम् ॥ २४ ॥
->
+> स तं युधिष्ठिरो ज्ञात्वा याथातथ्येन भारत। सर्वात्मना महात्मानं केशवं जगदीश्वरम्। प्रपन्नः शरणं राजन्योगानां प्रभुमीश्वरम्
 
 **Translation:** **[6.67.21]** Know Him thus to be the Preceptor ( _ācāryam_ ), the Father ( _pitaram_ ), and the Supreme Teacher ( _gurum_ ); he upon whom Kṛṣṇa bestows His grace ( _prasīdeta_ ) has already conquered imperishable worlds ( _lokās tenākṣayā jitāḥ_ ). **[6.67.22]** And whichever man, in a time of peril ( _bhayasthāne_ ), takes refuge in this Keśava and ever recites this account, he becomes blessed with welfare ( _svastimān_ ) and attains happiness. **[6.67.23]** Those mortals who surrender unto Kṛṣṇa ( _prapadyante_ ) are never deluded ( _na_ _muhyanti_ ); and those sunk in great peril Janārdana ever protects. **[6.67.24]** Knowing Him thus in His true essence ( _yāthātathyena_ ), O scion of Bharata, Yudhiṣṭhira has with his whole soul ( _sarvātmanā_ ) taken refuge in that Great-Souled Keśava, the Lord of the universe, the Sovereign Master of all yogas, O King.
 
-**What happens:** This stretch of the fighting turns on Know Him; Know Him in this wise to be the Preceptor ( _ācāryam_ ), the sire ( _pitaram_ ), and the Supreme Teacher ( _gurum_ ); he upon whom Kṛṣṇa bestows His grace ( _prasīdeta_ ) has already conquered imperishable worlds ( _lokās tenākṣayā jitāḥ_ ). And whichever man, in a time of peril ( _bhayasthāne_ ), takes refuge in this Keśava and ever recites this account, he becomes blessed with welfare ( _svastimān_ ) and attains happiness. Thereafter, those mortals who surrender unto Kṛṣṇa ; and those sunk in mighty peril Janārdana ever protects. Knowing Him in this wise in His true essence ( _yāthātathyena_ ), O scion of Bharata, Yudhiṣṭhira has with his whole soul ( _sarvātmanā_ ) taken refuge in that high-souled Keśava, the Lord of the universe, the Sovereign Master of every yogas, O ruler.
+**What happens:** Thus Him know Preceptor Father Teacher, whom-upon Kṛṣṇa would-be-gracious, worlds imperishable by-him conquered: thus Him know-thou Preceptor Father Guru; on-whom Kṛṣṇa would-be-well-pleased, worlds undecaying by-that-one conquered-are. Who-and-indeed Him peril-place-in Keśava refuge would-go-to, ever man reciting-and this welfare-possessed happy would-become: who-and indeed Him in-peril-place Keśava refuge would-take-go, ever man and-reciting this, welfare-blessed happy would-be. Who-and Kṛṣṇa surrender-to mortals those not are-deluded, peril great-in sunk-and protects ever Janārdana: who-and to-Kṛṣṇa go-for-refuge, they not delude themselves mortals; in-peril great sunk ones-and guards always Janārdana. He Him Yudhiṣṭhira having-known as-truly-as-it-is Bharata-O, whole-soul-by Great-Souled Keśava universe-Lord, refuge gone-to King-O yogas-of Master Sovereign: he Him Yudhiṣṭhira having-known in-true-reality Bharata; with-whole-soul Great-Souled Keśava world-Lord; refuge gone-to O-King, of-yogas Master Sovereign.
 
-**Word-by-word:** एवमेनं (acc. sg. m. — thus; to me; our; printed in sandhi) · विजानीहि (imper. 2 sg. of vi-√jñā. — know) · आचार्यं (acc. sg. m., stem ācārya. — preceptor) · पितरं (acc. sg. m. — father) · गुरुम् (acc. sg. m. — heavy) · कृष्गो (nom. sg. m. — Kṛṣṇā; printed as stored) · यस्य (gen. sg. m. — whose) · प्रसीदेत (nom. sg. m. — be gracious; printed as stored) · लोकास्तेनाक्षया (nom. sg. m. — worlds; as#1; destruction; printed in sandhi) · जिताः (nom. pl. m. — conquered) · यश्चैवैनं (acc. sg. m. — and he who; our; printed in sandhi) · भयस्थाने (voc. du. n. — fear; in his station) · केशवं (acc. sg. m. of केशव. — to Keśava) · शरणं (acc. sg. n., stem śaraṇa. — refuge, shelter) · ब्रजेत् (opt. 3 sg. — ब्रजेत्) · सदा (indecl., stem sadā. — ever) · नरः (nom. sg. m. — man) · पठंश्चेदं (acc. sg. m. — word in context; printed form retained) · स्वस्तिमान्स (nom. sg. m. — well-being; मां; printed in sandhi) · सुखी (nom. sg. m. — happy) · भवेत् (opt. 3 sg. of √भू. — would be) · ये (nom. pl. m. — who) · च (nom. sg. m. — end) · कृष्णं (nom. sg. m. — Kṛṣṇa (acc. sg.)) · प्रपद्यन्ते (pres. 3 pl. — attains; printed as stored) · ते (nom. pl. m. — they) · न (gen. pl. of अस्मद्. — our) · मुह्मन्ति (pres. 3 pl. — grows faint (is bewildered); printed as stored) · मानवाः (nom. pl. m. — men) · भये (acc. du. n. — bhaya) · महति (loc. sg. n. — great) · मग्रांश्च (nom. sg. m. — word in context; printed form retained) · पाति (pres. 3 sg. of √पा. — protects) · नित्यं (nom. sg. m. — ever) · जनार्दनः (nom sg. m., stem janārdana. — Janārdana [Kṛṣṇa]) · स (indecl./adj. — good, true; printed सम्यक्सद्धर्ममूला) · तं (nom. sg. m. — him) · युधिष्ठिरो (nom. sg. m. — Yudhiṣṭhira) · ज्ञात्वा (gerund of √ज्ञा. — having known) · याथातथ्येन (instr. sg. n., stem yāthātathya. — with exactitude) · भारत (voc. sg. m. — O Bhārata) · सर्वात्मना (instr. sg. m. — with his whole soul) · महात्मानं (nom. sg. m. — great-souled) · केशवं (acc. sg. m. of केशव. — to Keśava) · जगदीश्वरम् (acc. sg. m. — world; 〈da〉; boon) · प्रपन्नः (nom. sg. m. past part. pass. of प्र-पद्. — taken) · शरणं (acc. sg. n., stem śaraṇa. — refuge, shelter) · राजन्योगानां (gen. pl. m. — O king; bring here; sit; printed in sandhi) · प्रभुमीश्वरम् (acc. sg. m. — lord; boon; printed in sandhi)
+**Word-by-word:** एवम् (indecl. — thus) · एनम् (acc. sg. m. — Him) · विजानीहि (imper. 2 sg. — Know (know thou well)) · आचार्यम् (acc. sg. m. — the Preceptor ( _ācāryam_ )) · पितरम् (acc. sg. m. — the Father ( _pitaram_ )) · गुरुम् (acc. sg. m. — Supreme Teacher ( _gurum_ )) · कृष्णः (nom. sg. m. as received कृष्गो misprint — Kṛṣṇa) · यस्य (gen. sg. m. — upon whom (on whom)) · प्रसीदेत (opt. 3 sg. Ā. — bestows His grace (would be well-pleased ( _prasīdeta_ ))) · लोकाः (nom. pl. m. — worlds) · तेन (instr. sg. m. — by him (by-that-one)) · अक्षयाः (nom. pl. m. as received अक्षया in sandhi — imperishable (undecaying)) · जिताः (nom. pl. m. past part. — conquered ( _jitāḥ_ )) · यः (nom. sg. m. — whichever (who)) · च (indecl. — And) · एव (indecl. — indeed) · एनम् (acc. sg. m. — this (Him)) · भयस्थाने (loc. sg. n. — in a time of peril (in peril-place ( _bhayasthāne_ ))) · केशवम् (acc. sg. m. — Keśava) · शरणम् (acc. sg. n. — refuge) · ब्रजेत् (opt. 3 sg. — takes (would go to)) · सदा (indecl. — ever (always)) · नरः (nom. sg. m. — man) · पठन् (nom. sg. m. pres. part. — recites (reciting)) · च (indecl. — and) · इदम् (acc. sg. n. — this (account)) · स्वस्तिमान् (nom. sg. m. as received स्वस्तिमान्स in sandhi — blessed with welfare ( _svastimān_ )) · सुखी (nom. sg. m. — happy (happiness-possessed)) · भवेत् (opt. 3 sg. — becomes (would be)) · ये (nom. pl. m. — Those) · च (indecl. — and) · कृष्णम् (acc. sg. m. — Kṛṣṇa) · प्रपद्यन्ते (pres. 3 pl. Ā. — surrender unto (go for refuge ( _prapadyante_ ))) · ते (nom. pl. m. — they) · न (indecl. — never (not)) · मुह्यन्ति (pres. 3 pl. as received मुह्मन्ति misprint — are deluded (they delude themselves ( _muhyanti_ ))) · मानवाः (nom. pl. m. — mortals) · भये (loc. sg. n. — in peril (in fear)) · महति (loc. sg. n. — great) · मग्रान् (acc. pl. m. as received मग्रांश्च in sandhi — those sunk (sunk ones)) · च (indecl. as received in मग्रांश्च — and) · पाति (pres. 3 sg. — protects (guards)) · नित्यम् (indecl./acc. sg. n. — ever (always)) · जनार्दनः (nom. sg. m. — Janārdana) · सः (nom. sg. m. — He (that)) · तम् (acc. sg. m. — Him) · युधिष्ठिरः (nom. sg. m., proper name, stem युधिष्ठिर — Yudhiṣṭhira) · ज्ञात्वा (gerund — Knowing (having known)) · याथातथ्येन (instr. sg. n. — in His true essence (in reality ( _yāthātathyena_ ))) · भारत (voc. sg. m. — O scion of Bharata) · सर्वात्मना (instr. sg. m. — with his whole soul ( _sarvātmanā_ )) · महात्मानम् (acc. sg. m. — Great-Souled ( _mahātmānam_ )) · केशवम् (acc. sg. m. — Keśava) · जगदीश्वरम् (acc. sg. m. — Lord of the universe (world-Lord)) · प्रपन्नः (nom. sg. m. past part. — taken refuge (gone to for refuge)) · शरणम् (acc. sg. n. — (into) refuge) · राजन् (voc. sg. m. — O King) · योगानाम् (gen. pl. m. — of all yogas (yogas-of)) · प्रभुम् (acc. sg. m. — Master (Lord)) · ईश्वरम् (acc. sg. m. — Sovereign ( _īśvaram_ ))
 
-**Imagery, sound & craft:** Among the printed forms, एवमेनं, विजानीहि, आचार्यं carry the descriptive load. The English surfaces the sun's glare. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Triple kinship title preceptor-father-teacher (_ācāryaṁ pitaraṁ gurum_) stacks authority roles before grace makes worlds already conquered; recitation converts hearing into welfare technology.
 
-**The human moment:** Kinship sharpens the pain of the fight: For Know Him, Preceptor, the issue is not abstract strategy but what their own eyes and kin must endure.
+**The human moment:** Yudhiṣṭhira with whole soul (_sarvātmanā_) anchors abstract surrender in the eldest Pāṇḍava's exile posture: refuge is shown done, not merely advised.
 
-**Significance:** Within adhyāya 67, vv.21–24, this movement matters because the episode advances the war's momentum toward the decisive confrontations of the Bhīṣma Parva, keeping the focus on duty, valour and the cost of the Kuru succession.
+**Significance:** Verses 21–24 thus know Him Father Preceptor Teacher Supreme whom Kṛṣṇa graces worlds imperishable conquered already, Keśava refuge peril-time man reciting ever account this welfare-blessed happy becomes whoever, mortals deluded never Kṛṣṇa-to surrender who, sunk great-peril-in protects Janārdana ever, scion Bharata O knowing thus essence true Yudhiṣṭhira soul whole with refuge gone-to universe Lord Keśava Great-Souled, Sovereign Master yogas-of King O.
 
 ---
 
 ## Story Analysis
 
-The 6.67.21–24 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Know Him; Know Him in this wise to be the Preceptor ( _ācāryam_ ), the sire ( _pitaram_ ), and the Supreme Teacher ( _gurum_ ); he upon whom Kṛṣṇa bestows His grace ( _prasīdeta_ ) has already conquered imperishable worlds ( _lokās tenākṣayā jitāḥ_ ). And whichever man, in a time of peril ( _bhayasthāne_ ), takes refuge in this Keśava and ever recites this account, he becomes blessed with welfare ( _svastimān_ ) and attains happiness. Thereafter, those mortals who surrender unto Kṛṣṇa ; and those sunk in mighty peril Janārdana ever protects. Knowing Him in this wise in His true essence ( _yāthātathyena_ ), O scion of Bharata, Yudhiṣṭhira has with his whole soul ( _sarvātmanā_ ) taken refuge in that high-souled Keśava, the Lord of the universe, the Sovereign Master of every yogas, O ruler.
-
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Know Him, Preceptor, Father, Supreme Teacher — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+Four verses convert the _Viśvopākhyāna_ from report to practice. First comes right knowledge with social titles — know Him as preceptor, father, guru (21) — then grace logic: whom Kṛṣṇa favours has already conquered undecaying worlds, victory tense shifted to perfect before any battle. Second comes peril practice: refuge in peril-place plus ever reciting this account yields welfare and happiness (22); surrenderers are never deluded and the sunk in great peril are ever protected (23). Theology is thus tested under fear, not under leisure. The closing exemplar (24) names Yudhiṣṭhira knowing in true reality and gone to refuge with whole soul in Keśava, world-Lord, Master of yogas — the king listening to Bhīṣma is shown his elder brother's already-taken shelter, and Duryodhana, who asked, is implicitly measured against it.
 
 ### The arc, scene by scene
 
-1. **6.67.21–24 — Opening movement:** This stretch of the fighting turns on Know Him; Know Him in this wise to be the Preceptor ( _ācāryam_ ), the sire ( _pitaram_ ), and the Supreme Teacher ( _gurum_ ); he upon whom Kṛṣṇa bestows His grace ( _prasīdeta_ ) has already conquered imperishable worlds ( _lokās tenākṣayā jitāḥ_ ). And whichever man, in a time of peril ( _bhayasthāne_ ), takes refuge in this Keśava and ever recites this account, he becomes blessed with welfare ( _svastimān_ ) and attains happiness.
-2. **6.67.21–24 — Turning point:** Thereafter, those mortals who surrender unto Kṛṣṇa ; and those sunk in mighty peril Janārdana ever protects. Knowing Him in this wise in His true essence ( _yāthātathyena_ ), O scion of Bharata, Yudhiṣṭhira has with his whole soul ( _sarvātmanā_ ) taken refuge in that high-souled Keśava, the Lord of the universe, the Sovereign Master of every yogas, O ruler.
+- **6.67.21–22 — Know titles, grace conquered worlds, peril refuge recitation welfare:** Thus Him know Preceptor Father Guru, on-whom Kṛṣṇa well-pleased worlds undecaying conquered-by-him; who Him peril-place-in Keśava refuge takes, ever this reciting man welfare-blessed happy becomes.
+- **6.67.23–24 — Surrender undeluded protected, Yudhiṣṭhira whole-soul refuge exemplar:** To-Kṛṣṇa refuge-goers mortals not deluded, great-peril-in sunk Janārdana always guards; Him in-true-reality knowing Yudhiṣṭhira whole-soul-by Great-Souled Keśava universe-Lord refuge gone-to, yogas-of Master Sovereign King O.
 
 ### Character studies
 
-- **Know Him (vv.21–24):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Preceptor (vv.21–24):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Father (vv.21–24):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Supreme Teacher (vv.21–24):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Kṛṣṇa (vv.21–24):** Vāsudeva, Arjuna's charioteer and counsellor.
-- **Keśava (vv.21–24):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Bhīṣma speaker (vv21–24):** Know-thou instructor refuge doctrine teller Yudhiṣṭhira witness.
+- **Vāsudeva Kṛṣṇa Keśava Janārdana (vv21–24):** Preceptor Father Guru grace-giver worlds conqueror refuge peril protector sunk-ones guard Great-Souled universe-Lord yogas Master Sovereign.
+- **Man mortal surrender-er (vv22–23):** Peril refuge taker account reciter welfare happy undeluded.
+- **Yudhiṣṭhira (v24):** Knowing-in-reality whole-soul refuge-gone exemplar.
+- **King Duryodhana addressee (v24):** O King addressed Bharata-scion counsel hearer.
 
 ### Themes
 
-- **Kinship within the opposing hosts** — vv.21–24 "Knowing Him thus in His true essence ( _yāthātathyena_ ), O scion of Bharata, Yudhiṣṭhira has with his whole soul ( _sarvātmanā_ ) taken refuge in…" reminds us that the combatants are bound to one another by blood and marriage.
-- **Kinship within the opposing hosts** — vv.21–24 "Know Him thus to be the Preceptor ( _ācāryam_ ), the Father ( _pitaram_ ), and the Supreme Teacher ( _gurum_ ); he upon whom Kṛṣṇa bestows His grace…" reminds us that the war cuts across family lines.
-- **Kingship and the stakes of the field** — vv.21–24 "Knowing Him thus in His true essence ( _yāthātathyena_ ), O scion of Bharata, Yudhiṣṭhira has with his whole soul ( _sarvātmanā_ ) taken refuge in…" ties the fighting to the sovereignty that both houses claim.
+- **Know Him teacher father guru** — v21 titles precede grace.
+- **Grace already conquers** — v21 undecaying worlds perfect tense.
+- **Peril refuge and recitation** — v22 welfare happiness practice.
+- **Surrender never deluded** — v23 protection of sunk in great peril.
+- **Yudhiṣṭhira exemplar** — v24 whole-soul refuge shown done.
 
 ### What comes next
 
-The chain continues with 6.68.1–20 in `bhishmavadhaparva_6_68_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.68.1–20 in `bhishmavadhaparva_6_68_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 67 vv.21–24; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities such as प्रसीदेत, लोकास्तेनाक्षया, यश्चैवैनं, भयस्थाने, पठंश्चेदं, स्वस्तिमान्स; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 67 vv.21–24 as preserved in the store's `sanskrit` cells, quoted verbatim above without silent repair. Printed forms kept verbatim include `कृष्गो` for कृष्णः (v21), `मुह्मन्ति` for मुह्यन्ति (v23). Allow-gaps: none — missing_en=[] missing_sk=[] gloss_mismatch=[] per preflight.
 
 ### Embedding-confirmed resonances
 
@@ -94,6 +90,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_67_21-24.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_67_21-24.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: 4 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_67_21-24.md verses=1; GRAMMAR bhishmavadhaparva_6_67_21-24.md scored=49 agree=22 limitation=2 mismatch=0 lacuna=0 no_parse=25 coverage=100.0% of-parsed=91.7%; COVERAGE bhishmavadhaparva_6_67_21-24.md coverage=100.0% tagged=49 skipped=0 min=90.0%.
+- PASS bhishmavadhaparva_6_67_21-24.md verses=1
+- GRAMMAR bhishmavadhaparva_6_67_21-24.md scored=60 agree=55 limitation=0 mismatch=0 lacuna=0 no_parse=5 coverage=100.0% of-parsed=100.0%
+- COVERAGE bhishmavadhaparva_6_67_21-24.md coverage=100.0% tagged=60 skipped=0 min=90.0%

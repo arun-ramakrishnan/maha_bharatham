@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_66_41-41.md
 ---
 
-# 6.66.41–41 — Vāsudeva and Dvārakā in the press of battle
+# 6.66.41–41 — That very Vāsudeva creates again and again age after age entire realm gods mortals ocean-girdled city human dwelling
 
 > **Chain:** [« 6.66.21–40](bhishmavadhaparva_6_66_21-40.md) · **6.66.41–41** · [6.67.1–20 »](bhishmavadhaparva_6_67_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,58 +23,60 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.66.41–41 sequence follows Vāsudeva, Dvārakā through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Vāsudeva; That very Vāsudeva creates repeatedly, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set within the girdle of the ocean ( _samudrakakṣyāntaritāṃpurīṃca_ ), and His own human dwelling!. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+One verse seals the long identification of Vāsudeva with a single act repeated without end. That very one (sa eṣa) creates again and again, age after age, the entire realm of gods and mortals, his city set within the ocean's girdle, and his own human dwelling. Creation here is not a finished cosmogony but a habit of ages: each yuga finds the same maker remaking the same double world, the sea-girt city and the human habitation alike dependent on his recurring will.
 
 ---
 
-## 6.66.41 — Vāsudeva and Dvārakā in the press of battle [Bhīṣmavadhaparva]
+## 6.66.41 — That very Vāsudeva creates again and again age after age entire realm gods mortals ocean-girdled city human dwelling [Bhīṣmavadhaparva]
 
 > पुनःपुनः सृजते वासुदेवः ॥ ४१ ॥
 >
+> युगेयुगे मानुषं चैव वासं
+>
+> पुनःपुनः सृजते वासुदेवः
 
 **Translation:** **[6.66.41]** That very Vāsudeva creates again and again, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set within the girdle of the ocean ( _samudrakakṣyāntaritāṃpurīṃca_ ), and His own human dwelling!
 
-**What happens:** This stretch of the fighting turns on Vāsudeva; That very Vāsudeva creates repeatedly, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set within the girdle of the ocean ( _samudrakakṣyāntaritāṃpurīṃca_ ), and His own human dwelling!
+**What happens:** That-very-he entire all gods-and-mortals-world, ocean-girdle-encircled city-and: that-very-one all god-mortal-world, ocean's-girdle-within-city and; age-after-age human indeed dwelling, again-and-again creates Vāsudeva: in-age-in-age human indeed habitation, again-again creates Vāsudeva.
 
-**Word-by-word:** पुनःपुनः (indecl. adv. — again and again) · सृजते (dat. sg m., stem sfjat. — he creates) · वासुदेवः (nom. sg. m. — Vāsudeva)
+**Word-by-word:** सः (nom. sg. m. as received स in sandhi — That (he)) · एषः (nom. sg. m. as received एष in sandhi — very (that-very-one ( _eṣa_ ))) · सर्वम् (acc. sg. m. — entire (all)) · सुरमर्त्यलोकम् (acc. sg. m. — realm of gods and mortals (god-mortal-world)) · समुद्रक्ष्यान्तरिताम् (acc. sg. f. as received in store cell, gloss mismatch — ocean-girdled (set within the girdle of the ocean)) · पुरीम् (acc. sg. f. as received पुरीं — city) · च (indecl. — and) · युगे (loc. sg. n. as received युगेयुगे in sandhi — age after age ( _yuge yuge_ )) · युगे (loc. sg. n. as received in युगेयुगे — (age (second member))) · मानुषम् (acc. sg. m. — human ( _mānuṣam_ )) · च (indecl. — and) · एव (indecl. — indeed) · वासम् (acc. sg. m. as received वासं — dwelling (habitation)) · पुनःपुनः (indecl. — again and again) · सृजते (pres. 3 sg. Ā. — creates) · वासुदेवः (nom. sg. m. — Vāsudeva)
 
-**Imagery, sound & craft:** Among the printed forms, पुनःपुनः, वासुदेवः carry the descriptive load. The English surfaces the press of bodies and the clang of weapons. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** _Samudrakakṣyāntaritā_ packs the ocean as a girdle (_kakṣyā_) worn round the city: geography becomes clothing, and the doubled _punaḥ punaḥ_ heartbeat of the line makes creation itself rhythmic, yuga answering yuga like a refrain.
 
-**The human moment:** Behind the formal tally of blows, Vāsudeva, Dvārakā are people choosing honour, duty and survival under pressure.
+**The human moment:** Closing a twenty-verse identification, the single verse returns from doctrine to dwelling: even the human habitation (_mānuṣaṁ vāsam_) is his making, so the war's charioteer is also the householder of the world.
 
-**Significance:** Within adhyāya 66, vv.41–41, this movement matters because the episode advances the war's momentum toward the decisive confrontations of the Bhīṣma Parva, keeping the focus on duty, valour and the cost of the Kuru succession.
+**Significance:** The lone closing verse converts the preceding theology into cosmology: the God who sustains Pāṇḍavas and Kuru king alike is the recurrent creator of gods' realm, mortals' world, ocean-girt city, and human dwelling _yuge yuge_ — no age escapes his remaking.
 
 ---
 
 ## Story Analysis
 
-The 6.66.41–41 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Vāsudeva; That very Vāsudeva creates repeatedly, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set within the girdle of the ocean ( _samudrakakṣyāntaritāṃpurīṃca_ ), and His own human dwelling!
+A single verse is made to carry the weight the previous twenty built up. After Brahmā's dismissal and Bhīṣma's audition, after refuge, doer-undoer and where-Kṛṣṇa-there-_dharma_, the discourse ends not with a command but with a maker: _sa eṣa... punaḥ punaḥ sṛjate vāsudevaḥ_. The repetition is the argument. What Vāsudeva is, he does age after age; identity and act coincide, and the ocean-girt city stands as visible product inside the invisible habit.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Vāsudeva, Dvārakā — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+The verse also chooses its objects with care. Gods and mortals together (_sura-martya-loka_) deny him a partisan cosmos; the city within the ocean's girdle names Dvārakā without flattering it into heaven; the human dwelling closes the list at the smallest scale. Macrocosm to habitation in three objects mirrors the earlier arc from all-beings' refuge to friend-loving protector. The segment thus ends the _Viśvopākhyāna_ proper by returning creation to its agent just before the war narrative resumes with his human presence on the field.
 
 ### The arc, scene by scene
 
-1. **6.66.41 — Opening movement:** This stretch of the fighting turns on Vāsudeva; That very Vāsudeva creates repeatedly, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set within the girdle of the ocean ( _samudrakakṣyāntaritāṃpurīṃca_ ), and His own human dwelling!
+- **6.66.41 (first movement) — Entire realm and ocean-girdled city:** That-very-one all god-mortal-world, ocean's-girdle-within city and — the cosmos and Dvārakā named as created objects before the agent is named.
+- **6.66.41 (second movement) — Age after age human dwelling, again and again creates Vāsudeva:** In-age-in-age human indeed habitation, again-again creates Vāsudeva — repetition predicates the maker last, sealing identity with act.
 
 ### Character studies
 
-- **Vāsudeva (v41):** the charioteer and ally who steadies the Pāṇḍava effort.
-- **Dvārakā (v41):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Vāsudeva (v41):** That-very-one recurrent creator; maker gods-and-mortals realm, ocean-girdled city, human dwelling age after age.
+- **Gods and mortals realm (v41):** _Sura-martya-loka_ entire created audience whose world depends on repeated creation.
 
 ### Themes
 
-- **Valour under the Kuru succession** — v41 "That very Vāsudeva creates again and again, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set with" the fighters act out a quarrel that has outgrown any single battlefield.
-- **Valour under the Kuru succession** — v41 "That very Vāsudeva creates again and again, age after age ( _yuge yuge_ ), the entire realm of gods and mortals, His city (Dvārakā) set with" the fighters act out a quarrel that has outgrown any single battlefield.
+- **Recurrent creation** — _punaḥ punaḥ... yuge yuge_ making repeated each age.
+- **Ocean-girt city and human dwelling** — macrocosm to habitation all his products.
 
 ### What comes next
 
-The chain continues with 6.67.1–20 in `bhishmavadhaparva_6_67_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.67.1–20 in `bhishmavadhaparva_6_67_1-20.md`, following this closing verse of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 66 vv.41–41; allow-gap gloss_mismatch=[41]; store not repaired. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 66 v.41 as preserved in the store's `sanskrit` cell, quoted verbatim above without silent repair. Printed forms kept verbatim include `समुद्रक्ष्यान्तरितां` (store spelling for समुद्रकक्ष्यान्तरिताम्) and `युगेयुगे` sandhi. Allow-gap: gloss_mismatch=[41] — store cell lacks its english gloss 'samudrakakṣyāntaritāṃpurīṃca' (preflighted OCR/store gap; store not repaired). missing_en=[] missing_sk=[] mismatch_vs_store=[].
 
 ### Embedding-confirmed resonances
 
@@ -84,4 +86,6 @@ Deferred to the post-render embedding pass.
 
 - Source: `/mnt/data/tmp/opencode/bhishma_extract/6_66_41-41.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[41]` (report-only preflight gaps; store not repaired).
 - Census: 1 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_66_41-41.md verses=1; GRAMMAR bhishmavadhaparva_6_66_41-41.md scored=3 agree=2 limitation=0 mismatch=0 lacuna=0 no_parse=1 coverage=100.0% of-parsed=100.0%; COVERAGE bhishmavadhaparva_6_66_41-41.md coverage=100.0% tagged=3 skipped=0 min=90.0%.
+- PASS bhishmavadhaparva_6_66_41-41.md verses=1
+- GRAMMAR bhishmavadhaparva_6_66_41-41.md scored=16 agree=12 limitation=0 mismatch=0 lacuna=1 no_parse=3 coverage=100.0% of-parsed=100.0%
+- COVERAGE bhishmavadhaparva_6_66_41-41.md coverage=100.0% tagged=16 skipped=0 min=90.0%

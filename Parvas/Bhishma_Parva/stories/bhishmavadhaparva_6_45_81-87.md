@@ -23,9 +23,9 @@ citations:
 
 ## Storyline
 
-Thousands of paired single combats rage between chariots, elephants, horses and foot-soldiers of the two hosts in the dense fray. For a brief moment the battle is even lovely to behold, with elephant meeting elephant, charioteer advancing on charioteer, horseman charging horseman and footman engaging footman; then, like men possessed by frenzy, nothing can any longer be distinguished, and the fight turns fiercely chaotic and irresistible as heroes collide headlong. Above, divine seers, Siddhas and Cāraṇas gather to gaze down on that terrible earthly battle rivaling the ancient war of gods and asuras. Below, thousands of elephants and chariots, with surging masses of horsemen and footmen, clash indiscriminately in violation of order, and everywhere across the field chariots, elephants, infantry and cavalry are seen fighting furiously again and again.
+The paired combats multiply to thousands: chariots, elephants, horses and foot of both hosts locked in that dense fray. For a brief hour the fighting is almost lovely to watch; then, frenzy-like, nothing can be told apart. At first matching arms meet matching arms — elephant elephant, chariot-warrior chariot-warrior, horse horse, foot foot — then the battle spins fierce, chaotic, irresistible, heroes colliding headlong. Divine seers, Siddhas and Cāraṇas assembled aloft look down on an earthly battle rivalling the old war of gods and asuras. Then thousands of elephants and chariots with surging horse- and foot-masses clash indiscriminately, order violated; and everywhere on the field, tiger among men, chariots, elephants, foot and cavalry are seen fighting furiously again and again.
 
-## 6.45.81-84 — Thousands of duels, a brief lovely order, then frenzy [Bhīṣmavadhaparva]
+## 6.45.81-84 — Thousands of pairs, a lovely hour, then undifferentiable frenzy [Bhīṣmavadhaparva]
 
 > एवं द्रन्द्रसहस्राणि रथवारणवाजिनाम् । पदातीनां च समरे तव तेषां च संकुले ॥ ८१ ॥
 >
@@ -37,19 +37,19 @@ Thousands of paired single combats rage between chariots, elephants, horses and 
 
 **Translation:** **[6.45.81]** Thus thousands of paired single combats ( _dvandvasahasrāṇi_ ) raged between chariots, elephants, horses, and foot-soldiers of your host and theirs in that dense fray. **[6.45.82]** For a brief hour ( _muhūrtam iva_ ), that battle was even lovely to behold ( _madhuradarśanam_ ); then, like men possessed by frenzy ( _unmattavat_ ), O king, nothing at all could be distinguished! **[6.45.83]** At first elephant met elephant upon the field, chariot-warrior advanced on chariot-warrior, horseman charged horseman, and foot-soldier engaged foot-soldier— **[6.45.84]** thereupon the battle turned fiercely chaotic and irresistible ( _sudurdharṣaṃvyākulam_ ), as heroes collided headlong with one another upon the field.
 
-**What happens:** In that crowded press of battle, thousands of one-to-one combats rage between the chariots, elephants, horses and infantry of your army and theirs. For a single brief muhūrta the fighting is even sweet to look upon: elephant encounters elephant on the field, chariot-warrior rides at chariot-warrior, horseman charges horseman and foot-soldier closes with foot-soldier. Then, O king, as though a madness had seized everyone, nothing whatsoever can be made out; the battle becomes tumultuous and past all holding back as heroes rush headlong into one another.
+**What happens:** Scale first: thousands of man-to-man pairings flare up between the car-and-elephant-and-horse arms and the foot of both sides inside one packed melee. For the space of a muhūrta the spectacle is almost sweet to look at — ordered likeness against likeness — and then the sweetness curdles: madness fashion, king, nothing whatsoever can be picked out. Initially the matching is exact, beast to beast and rank to rank, elephant undertaking elephant, chariot-man closing with chariot-man, rider charging rider, footman engaging footman; after that the whole thing wheels into a fierce, ungovernable muddle as brave men smash into each other at random.
 
-**Word-by-word:** एवं (indecl. — thus) · द्रन्द्रसहस्राणि (nom. sg. m. — drandrasahasrāṇi) · रथवारणवाजिनाम् (pres. 3 sg. — rathavāraṇavājinām) · पदातीनां (nom. sg. m. — of foot-soldiers) · च (indecl. — and) · समरे (loc. sg. m. — in battle) · तव (gen. sg. — your) · तेषां (nom. sg. m. — of them) · च (indecl. — and) · संकुले (loc. sg. n. — saṃkula (stem संकुल)) · मुहूर्तमिव (nom. sg. m. — a moment) · तद्युद्धमासीन्मधुरदर्शनम् (acc. sg. n. — tadyuddhamāsīnmadhuradarśanam) · तत (indecl. — then) · उन्मत्तवद्राजन्न (nom. sg. m. — unmattavadrājanna) · प्राज्ञायत (nom. sg. m. — could be seen (was known)) · किंचन (nom. sg. m. — anything) · गजो (nom. sg. m. — gajo) · गजेन (instr. sg. m. — gaja (stem गज)) · समरे (loc. sg. m. — in battle) · रथिनं (nom. sg. m. — rathinaṃ) · च (indecl. — and) · रथी (indecl. — a chariot-warrior (you, clad in armor upon your chariot)) · ययौ (perf. 3 sg. — went) · अश्वोऽश्वचं (acc. sg. n. — aśvo'śvacaṃ) · समभिप्रायात्पदातिश्च (nom. sg. m. — samabhiprāyātpadātiśca) · पदातिनम् (acc. sg. m. — padātin (stem पदातिन्)) · ततो (nom. sg. m. — then) · युद्धं (nom. sg. m. — battle) · सुदुर्धरष (nom. sg. m. — sudurdharaṣa) · व्याकुलं (acc. sg. n. — vyākulaṃ) · समपद्यत (nom. sg. m. — became; printed समपद्यत।) · शूराणां (acc. sg. n. — valiant) · समरे (loc. sg. m. — in battle) · तत्र (indecl. — there) · समासाद्येतरेतरम् (acc. sg. n. — samāsādyetaretaram)
+**Word-by-word:** एवम् (indecl. — thus) · द्रन्द्रसहस्राणि (nom. pl. n. — thousands of paired combats) · रथवारणवाजिनाम् (gen. pl. m. — of chariots, elephants and horses) · पदातीनाम् (gen. pl. m. — of foot-soldiers) · च (indecl. — and) · समरे (loc. sg. n. — in that dense fray) · तव (gen. sg. — your (host)) · तेषाम् (gen. pl. m. — theirs) · च (indecl. — and) · संकुले (loc. sg. n. — in the thick of it) · मुहूर्तम् (acc. sg. n. — a brief hour) · इव (indecl. — as it were) · तत् (nom. sg. n. — that) · युद्धम् (nom. sg. n. — battle) · आसीत् (imperf. 3 sg. — was) · मधुरदर्शनम् (nom. sg. n. — lovely to behold) · ततः (indecl. — then) · उन्मत्तवत् (indecl. — like men possessed by frenzy) · राजन् (voc. sg. m., proper name, stem राजन् — O king) · न (indecl. — not) · प्राज्ञायत (imperf. 3 sg. pass. — could be distinguished) · किञ्चन (nom. sg. n. — anything at all) · गजः (nom. sg. m. — elephant) · गजेन (instr. sg. m. — elephant) · समरे (loc. sg. n. — upon the field) · रथिनम् (acc. sg. m. — chariot-warrior) · च (indecl. — and) · रथी (nom. sg. m. — chariot-warrior) · ययौ (perf. 3 sg. — advanced on) · अश्वः (nom. sg. m. — horseman) · अश्वम् (acc. sg. m. — horseman) · समभिप्रायात् (imperf. 3 sg. — charged at) · पदातिः (nom. sg. m. — foot-soldier) · च (indecl. — and) · पदातिनम् (acc. sg. m. — foot-soldier) · ततः (indecl. — thereupon) · युद्धम् (nom. sg. n. — the battle) · सुदुर्धर्षम् (nom. sg. n. — fiercely chaotic and irresistible) · व्याकुलम् (nom. sg. n. — chaotic) · समपद्यत (imperf. 3 sg. — turned, became) · शूराणाम् (gen. pl. m. — of heroes) · समरे (loc. sg. n. — in battle) · तत्र (indecl. — there) · समासाद्य (gerund — having collided) · इतरेतरम् (indecl. — with one another)
 
-**Imagery, sound & craft:** A moment of almost choreographed symmetry — like facing pieces in a game or a martial dance — shatters into blind, possessed confusion in the space of one line.
+**Imagery, sound & craft:** The matched-pairs catalogue gives chaos a grammar for three verses, then grammar itself is what dissolves at v84.
 
-**The human moment:** Sañjaya's regret for the madhuradarśanam of that instant gives the chaos an aesthetic ache: the order was beautiful precisely because it did not last.
+**The human moment:** Beauty is granted to slaughter for exactly one muhūrta — long enough to be remembered, short enough to be lost.
 
-**Significance:** The preflighted gloss mismatch on dvandvasahasrāṇi (v81) is a store-cell label gap, not a grammar mismatch; the passage is the chapter's pivot from named duels to mass melée.
+**Significance:** Verses 81–84 mark the threshold where the forenoon's ordered dyads give way to the general melee.
 
 ---
 
-## 6.45.85-87 — Celestial witnesses and the indiscriminate clash of all four arms [Bhīṣmavadhaparva]
+## 6.45.85-87 — Heaven watching, then all arms clashing everywhere [Bhīṣmavadhaparva]
 
 > तत्र देवर्षयः सिद्द्वाश्चारणाश्च समागताः । प्रेक्षन्त तद्रणं घोरं देवासुरसमं भुवि ॥ ८५ ॥
 >
@@ -59,42 +59,37 @@ Thousands of paired single combats rage between chariots, elephants, horses and 
 
 **Translation:** **[6.45.85]** Divine seers, Siddhas, and Cāraṇas assembled aloft gazed down upon that terrifying earthly battle, which rivaled the ancient war of gods and asuras. **[6.45.86]** Then thousands of elephants and chariots, O Māriṣa, together with surging masses of horsemen and footmen, clashed indiscriminately in violation of order ( _viparītam_ )! **[6.45.87]** Everywhere across the field, O tiger among men, chariots, elephants, foot-soldiers, and cavalry could be seen fighting furiously again and again.
 
-**What happens:** Divine seers, Siddhas and Cāraṇas assemble in the sky above and look down upon that dreadful battle on earth, which matches the ancient war between gods and asuras. Below, thousands of elephants and chariots, O Māriṣa, together with surging crowds of horsemen and footmen, collide without regard to rank or formation in utterly confused fashion. Here and there across the whole field, O tiger among men, chariots, elephants, infantry and cavalry are seen battling furiously over and over again.
+**What happens:** Overhead the gallery has filled: god-seers, perfected ones and wandering bards have assembled and watch that dread earth-fight, now the peer of the primal god-demon war. Below, order comes apart entirely — elephant-thousands and chariot-thousands, Māriṣa, with floodtides of horses and floods of men, pile into one another backwards, against all pairing. And spread point by point over the ground, tiger among men, cars, elephants, infantry and riders are repeatedly to be seen at furious work, with no shore to the fighting anywhere.
 
-**Word-by-word:** तत्र (indecl. — there) · देवर्षयः (nom. pl. m. — divine seers: देव + ऋषि) · सिद्द्वाश्चारणाश्च (nom. sg. m. — siddvāścāraṇāśca) · समागताः (acc. pl. f. — assembled) · प्रेक्षन्त (nom. sg. m. — prekṣanta) · तद्रणं (acc. sg. n. — tadraṇaṃ) · घोरं (nom. sg. m. — dreadful) · देवासुरसमं (acc. sg. n. — devāsurasamaṃ) · भुवि (loc. sg. f. — on earth) · ततो (nom. sg. m. — then) · दन्तिसहस्राणि (nom. sg. m. — dantisahasrāṇi) · रथानां (nom. sg. m. — of their chariots) · चापि (indecl. — and also) · मारिष (indecl. — O worthy kinsman; printed मारिष।) · अश्वौघाः (nom. sg. m. — aśvaughāḥ) · पुरुषौघाश्च (nom. sg. m. — puruṣaughāśca) · विपरीतं (nom. sg. m. — viparītaṃ) · समाययुः (nom. sg. m. — samāyayuḥ) · तत्रतत्र (nom. sg. m. — here and there) · प्रद्दश्यन्ते (pres. 3 sg. — praddaśyante) · रथवारणपत्तयः (nom. sg. m. — rathavāraṇapattayaḥ) · सादिनश्च (nom. sg. m. — sādinaśca) · नरव्याघ्र (indecl. — O tiger among men) · युध्यमाना (nom. sg. f. past part. — yudhyamāna (stem युध्यमान)) · मुहुर्मुहुः (nom. sg. m. — again and again)
+**Word-by-word:** तत्र (indecl. — there (aloft)) · देवर्षयः (nom. pl. m. — divine seers) · सिद्धाः (nom. pl. m. — Siddhas) · चारणाः (nom. pl. m. — Cāraṇas) · च (indecl. — and) · समागताः (nom. pl. m. past part. — assembled) · प्रेक्षन्त (perf. 3 pl. — gazed down upon) · तत् (acc. sg. n. — that) · रणम् (acc. sg. n. — battle) · घोरम् (acc. sg. n. — terrifying) · देवासुरसमम् (acc. sg. n. — rivalling the ancient war of gods and asuras) · भुवि (loc. sg. f. — on earth) · ततः (indecl. — then) · दन्तिसहस्राणि (nom. pl. n. — thousands of elephants) · रथानाम् (gen. pl. m. — of chariots) · च (indecl. — and) · अपि (indecl. — also) · मारिष (voc. sg. m., proper name, stem मारिष — O Māriṣa) · अश्वौघाः (nom. pl. m. — surging masses of horsemen) · पुरुषौघाः (nom. pl. m. — floods of footmen) · च (indecl. — and) · विपरीतम् (indecl. — indiscriminately, in violation of order) · समाययुः (perf. 3 pl. — clashed together) · तत्रतत्र (indecl. — everywhere (point by point)) · प्रदृश्यन्ते (pres. 3 pl. pass. — could be seen) · रथवारणपत्तयः (nom. pl. m. — chariots, elephants, foot-soldiers) · सादिनः (nom. pl. m. — cavalry, horsemen) · च (indecl. — and) · नरव्याघ्र (voc. sg. m., proper name, stem नरव्याघ्र — O tiger among men) · युध्यमानाः (nom. pl. m. pres. part. — fighting furiously) · मुहुर्मुहुः (indecl. — again and again)
 
-**Imagery, sound & craft:** The gods watching from above equate the mortal carnage to their own primordial conflict, while below, all four arms of the army dissolve into a swirling, unordered sea of combat.
+**Imagery, sound & craft:** The celestial gallery returns from the muster, now as comparison: earthly melee measured against the gods' first war.
 
-**The human moment:** The removal of every last pairing leaves the reader, like Sañjaya, able only to point to 'tatra tatra' — fighting everywhere, with no story of who faces whom.
+**The human moment:** Watchers aloft preserve the memory of order while below not even the narrator can tell the arms apart.
 
-**Significance:** These three verses close the forenoon panorama of chapter 45 by widening the scale to celestial spectators and total disorder, completing Dvandvayuddhavarṇanam.
+**Significance:** Verses 85–87 close the forenoon's paired combats by dissolving pairing into ubiquitous, orderless fighting.
 
 ---
 
 ## Story Analysis
 
-The closing seven verses of chapter 45 (6.45.81–87) summarise the entire forenoon's transition. Verse 81 counts dvandvasahasrāṇi rathavāraṇavājinām padātīnāṃ ca in the saṃkule of the two armies; the preflighted gloss_mismatch=[81] concerns the store cell lacking the English gloss for dvandvasahasrāṇi and does not affect verse coverage or grammatical agreement. Verse 82 gives the famous aesthetic judgement: muhūrtam iva tad yuddham āsīt madhuradarśanam, tata unmattavat rājan na prājñāyata kiṃcana.
-
-Verse 83 expresses that brief order in a pure taxonomic quatrain — gajo gajena, rathinaṃ ca rathī yayau, aśvo 'śvacam samabhiprayāt, padātiś ca padātinam — before v84 overturns it: tato yuddhaṃ sudurdharṣaṃ vyākulaṃ samapadyata, śūrāṇāṃ samare tatra samāsādya itaretaram. The celestial audience arrives in v85: devarṣayaḥ siddhāś cāraṇāś ca samāgatāḥ, prekṣanta tad raṇaṃ ghoraṃ devāsurasamaṃ bhuvy. Verses 86–87 then depict the dissolution of formation: dantisahasrāṇi, rathānāṃ ca, aśvaughāḥ, pauruṣaughāḥ viparītaṃ samāyayuḥ, and everywhere tatra tatra pradṛśyante rathavāraṇapattayaḥ sādinś ca yudhyamānāḥ muhur muhuḥ.
+The seven verses are a coda in two movements: order remembered, order lost. Verses 81–84 first scale the dyad-chain to thousands of pairings in the packed fray, then mark its brief beauty — a muhūrta of lovely, distinguishable matching, elephant to elephant and rank to rank — and its collapse into frenzy where nothing can be distinguished, heroes colliding headlong in a fierce chaotic battle. The coda's second movement (85–87) lifts the gaze: seers, Siddhas and Cāraṇas assembled aloft watch an earthly battle rivalling the gods-and-asuras war, while below thousands of elephants, chariots, horse-floods and man-floods clash indiscriminately and fighting is visible at every point of the field. The paired-combat chapter thus ends by un-pairing war itself.
 
 ### The arc, scene by scene
 
-- **6.45.81–84 — Thousands of duels, a brief lovely order, then frenzy:** Thousands of paired duels unfold between chariots, elephants, cavalry and infantry of both hosts.
-- **6.45.85–87 — Celestial witnesses and the indiscriminate clash of all four arms:** For a brief moment elephant faces elephant, chariot faces chariot, horseman faces horseman and footman faces footman in a lovely, legible order; then frenzy takes over, nothing can be distinguished and the combat becomes an irresistible head-long chaos.
+- **6.45.81–84 — Thousands of pairs, a lovely hour, then undifferentiable frenzy:** Thousands of single combats rage in the dense fray of both hosts; for a brief hour the battle is lovely to behold, then frenzy-like nothing can be distinguished as elephant meets elephant, chariot chariot, horse horse, foot foot, until the fight turns fiercely chaotic with heroes colliding headlong.
+- **6.45.85–87 — Heaven watching, then all arms clashing everywhere:** Divine seers, Siddhas and Cāraṇas assembled aloft gaze on that terrifying earthly battle rivalling the gods-asuras war; thousands of elephants and chariots with horse- and man-floods clash indiscriminately against order, and everywhere chariots, elephants, foot and cavalry fight furiously again and again.
 
 ### Character studies
 
-- **Sañjaya (v81–87):** The witness who moves from counting paired combats to confessing that nothing at all could be distinguished.
-- **Dhṛtarāṣṭra / Rājan / Māriṣa / Naravyāghra (v82, v86–87):** The blind king addressed as the ordered duels dissolve into universal chaos.
-- **The four arms of both armies (v81–84, v86–87):** Elephants, chariot-warriors, horsemen and foot-soldiers who first fight in matched pairs and then in indiscriminate masses.
-- **Devarṣayaḥ, Siddhāḥ and Cāraṇāḥ (v85):** The celestial seers and singers gathered aloft to watch an earthly battle equal to the gods' own war.
+- **Sañjaya (v81–87):** The reporter who closes the paired combats with the turn to general melee.
+- **The paired hosts (v81–87):** Chariots, elephants, horses and foot of both sides, first matched arm-to-arm, then indistinguishable in frenzy.
 
 ### Themes
 
-- **A thousand duels** — v81–83 catalogue the formal, even beautiful pairing of like against like.
-- **The instant order breaks** — v82 and v84 mark the sharp turn from madhuradarśanam to unmattavat confusion.
-- **Earthly war as divine battle** — v85 set the celestial audience above a conflict matching devāsura yuddham.
-- **Formlessness of the mêlée** — v86–87 end with all four arms surging viparītam and fighting everywhere without distinction.
+- **Order's brief beauty** — v82's muhūrta of lovely distinguishability.
+- **Pairing dissolved** — v84's headlong collisions and v86's indiscriminate clash.
+- **Heaven as gallery** — v85's seers measuring earth by the gods-asuras war.
 
 ### What comes next
 
@@ -102,7 +97,7 @@ The chain continues with 6.46.1–20 in `bhishmavadhaparva_6_46_1-20.md`, follow
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.81–87 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair; allow-gap gloss_mismatch=[81]. Printed OCR peculiarities retained include v82: fused `तद्युद्धमासीन्मधुरदर्शनम`; v83: fused `समभिप्रायात्पदातिश्च`. Printed forms kept verbatim include `एवं द्रन्द्रसहस्राणि रथवारणवाजिनाम्` (v81), `मुहूर्तमिव तद्युद्धमासीन्मधुरदर्शनम्` and `तत उन्मत्तवद्राजन्न प्राज्ञायत किंचन` (v82), `गजो गजेन समरे रथिनं च रथी ययौ` and `अश्वोऽश्वचं समभिप्रायात्पदातिश्च पदातिनम्` (v83), `ततो युद्धं सुदुर्धरष व्याकुलं समपद्यत` (v84), `देवर्षयः सिद्द्वाश्चारणाश्च समागताः` and `देवासुरसमं भुवि` (v85), `दन्तिसहस्राणि रथानां चापि मारिष` and `अश्वौघाः पुरुषौघाश्च विपरीतं समाययुः` (v86), and `तत्रतत्र प्रद्दश्यन्ते रथवारणपत्तयः` and `सादिनश्च नरव्याघ्र युध्यमाना मुहुर्मुहुः` (v87).
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.81–87 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair; allow-gap gloss_mismatch=[81]. Printed forms kept verbatim include `द्रन्द्रसहस्राणि` (printed द्रन्द्र-) (v81), `मुहूर्तमिव तद्युद्धमासीन्मधुरदर्शनम्` (v82), `अश्वोऽश्वचं समभिप्रायात्पदातिश्च पदातिनम्` (v83), `सुदुर्धरष व्याकुलं` (printed सुदुर्धरष) (v84), `सिद्द्वाश्चारणाश्च` (printed सिद्द्वाः) (v85), `विपरीतं समाययुः` (v86), and `प्रद्दश्यन्ते रथवारणपत्तयः` (printed प्रद्दश्यन्ते) (v87).
 
 ### Embedding-confirmed resonances
 
@@ -110,9 +105,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Generated 2026-12-31 (model opencode-go/hy4-flash#high) from /mnt/data/tmp/opencode/bhishma_extract/6_45_81-87.txt.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_45_81-87.txt.
 - Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[81] | GAPS (allowed: preflighted OCR/store gaps; see Pipeline Note) — gloss_mismatch=[81]; allow-gap gloss_mismatch=[81].
 - Census: verses=7; groups=2; store cells 81–87 quoted byte-for-byte.
 - PASS bhishmavadhaparva_6_45_81-87.md verses=2
-- GRAMMAR bhishmavadhaparva_6_45_81-87.md scored=60 agree=22 limitation=0 mismatch=0 lacuna=0 no_parse=38 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhishmavadhaparva_6_45_81-87.md coverage=100.0% tagged=60 skipped=0 min=90.0%
+- GRAMMAR bhishmavadhaparva_6_45_81-87.md scored=76 agree=53 limitation=3 mismatch=0 lacuna=4 no_parse=16 coverage=100.0% of-parsed=94.6%
+- COVERAGE bhishmavadhaparva_6_45_81-87.md coverage=100.0% tagged=76 skipped=0 min=90.0%

@@ -23,80 +23,76 @@ citations:
 
 ## Storyline
 
-Taking up six more gold-adorned shafts, mighty-armed Śveta shears off the banner-crests of the six remaining kings, pierces their horses and charioteers, buries them beneath a storm of arrows and drives straight at Śalya's chariot, while a loud murmur of alarm runs through the Kaurava ranks. Then Duryodhana, placing Bhīṣma at the forefront and surrounded by the entire army, rushes at Śveta's car and rescues the king of the Madras from the very mouth of Death. A tumultuous, hair-raising battle erupts between the two hosts with chariots and elephants inextricably entangled; and upon all the Pāṇḍava lions — Subhadrā's son Abhimanyu, Bhīmasena, the mahāratha Sātyaki, the Kekaya prince, Virāṭa, Dhṛṣṭadyumna son of Pṛṣata, together with the Cedis and Matsyas — the aged Kuru patriarch Grandfather Bhīṣma pours down relentless torrents of arrows.
+Taking up six more gold-adorned arrows, mighty-armed Śveta shears the banner-crests of the six remaining kings, pierces their horses and charioteers, scorcher of foes, smothers them under shaft-storm, and drives straight toward Śalya's chariot. A loud murmur of alarm breaks across your ranks, Bhārata, as they behold the Pāṇḍava commander racing headlong toward Śalya's car. Then your mighty son, placing Bhīṣma at the forefront and surrounded by the entire army, rushes against Śveta's chariot and snatches the Madras king, arrived at Death's mouth, free; whereupon a tumultuous, hair-raising battle breaks out between your forces and the enemy, chariots and elephants locked inextricably together. On Subhadrā's son, on Bhīmasena and Sātyaki the mahāratha, on the Kekaya prince, Virāṭa and Dhṛṣṭadyumna son of Pṛṣata — on all those lions among men, and on Cedis and Matsyas alike — aged Kuru patriarch Grandfather Bhīṣma pours down relentless torrents of arrows.
 
-## 6.47.61-64 — Six crests felled, alarm in Kaurava ranks, and Duryodhana's rescue [Bhīṣmavadhaparva]
+## 6.47.61-63 — Six banner-crests shorn, and a headlong drive at Śalya's car [Bhīṣmavadhaparva]
 
 > । ततोऽन्यान्षट्र समादाय श्रेतो हेमविभूषितान् । । तेषां षण्णां महाबाहुर्वजशीर्षाण्यपातयत् ॥ ६१ ॥
 >
 > हयांश्च तेषां निर्भिद्य सारथींश्च परंतप । 1 शरैश्चैतान्समाकीर्य प्रायाच्छल्यरथं प्रति ॥ ६२ ॥
 >
 > । ततो हलहलाशब्दस्तव सैन्येषु भारत। । दृष्ट्या सेनापति तूर्णं यान्तं शल्यरथं प्रति ॥ ६३ ॥
->
-> । ततो भीष्मं पुरस्कृत्य तव पुत्रो महाबलः । । वृतस्तु सर्वसैन्येन प्रायाच्छ्रेतरथं प्रति ॥ ६४ ॥
 
-**Translation:** **[6.47.61]** Then, taking up six more gold-adorned arrows, mighty-armed Śveta sheared away the banner-crests ( _dhva-_ _jaśīrṣāṇi_ ) of the remaining six kings! **[6.47.62]** Piercing their horses and charioteers as well, O scorcher of foes, and smothering them beneath a storm of shafts, he drove straight onward toward Śalya’s chariot. **[6.47.63]** Thereupon a loud murmur of alarm ( _halahalāśabdaḥ_ ) broke out across your ranks, O Bhārata, as they beheld the Pāṇḍava commander racing headlong toward Śalya’s chariot! **[6.47.64]** Then your mighty son, placing Bhīṣma at the forefront and surrounded by the entire army, rushed forward against Śveta’s chariot
+**Translation:** **[6.47.61]** Then, taking up six more gold-adorned arrows, mighty-armed Śveta sheared away the banner-crests ( _dhva-_ _jaśīrṣāṇi_ ) of the remaining six kings! **[6.47.62]** Piercing their horses and charioteers as well, O scorcher of foes, and smothering them beneath a storm of shafts, he drove straight onward toward Śalya’s chariot. **[6.47.63]** Thereupon a loud murmur of alarm ( _halahalāśabdaḥ_ ) broke out across your ranks, O Bhārata, as they beheld the Pāṇḍava commander racing headlong toward Śalya’s chariot!
 
-**What happens:** Then mighty-armed Śveta took up six more arrows decked with gold and struck down the banner-crests of those six surviving kings; he pierced their horses and charioteers as well, O scorcher of foes, and shrouding them in a storm of shafts he drove on straight toward Śalya's chariot. At the sight of the Pāṇḍava commander racing headlong for the Madras king's car, a loud hubbub of alarm broke out through your ranks, O Bhārata. Your mighty son Duryodhana then placed Bhīṣma at the very front and, enclosed by the whole army, charged toward Śveta's chariot.
+**What happens:** First the sixfold reply is completed: taking up six more gold-adorned arrows, mighty-armed Śveta shears off the banner-crests of the six remaining kings. Piercing their horses and their charioteers too, scorcher of foes, and covering them under a storm of shafts, he drives straight on toward Śalya's chariot. At the sight of the Pāṇḍava commander racing headlong at that car, a loud murmur of alarm breaks out across your ranks, Bhārata.
 
-**Word-by-word:** ततोऽन्यान्षट्र (nom. sg. m. — tato'nyānṣaṭra) · समादाय (indecl. — having taken up) · श्रेतो (nom. sg. m. — śreto) · हेमविभूषितान् (nom. sg. m. — hemavibhūṣitān) · तेषां (nom. sg. m. — of them) · षण्णां (acc. sg. n. — ṣaṇṇāṃ) · महाबाहुर्वजशीर्षाण्यपातयत् (nom. sg. m. — mahābāhurvajaśīrṣāṇyapātayat) · हयांश्च (nom. sg. m. — hayāṃśca) · तेषां (nom. sg. m. — of them) · निर्भिद्य (nom. sg. m. — nirbhidya) · सारथींश्च (nom. sg. m. — sārathīṃśca) · परंतप (indecl. — O scorcher of foes) · शरैश्चैतान्समाकीर्य (gerund — śaraiścaitānsamākīrya) · प्रायाच्छल्यरथं (acc. sg. n. — prāyācchalyarathaṃ) · प्रति (indecl. — toward) · ततो (nom. sg. m. — then) · हलहलाशब्दस्तव (nom. sg. m. — halahalāśabdastava) · सैन्येषु (loc. pl. n. — army) · भारत (indecl. — O Bhārata; printed भारत।) · दृष्ट्या (instr. sg. f. — having seen) · सेनापति (indecl. — army) · तूर्णं (nom. sg. m. — swiftly) · यान्तं (nom. sg. m. — passing by) · शल्यरथं (acc. sg. n. — O Śalya) · प्रति (indecl. — toward) · ततो (nom. sg. m. — then) · भीष्मं (nom. sg. m. — Bhishma) · पुरस्कृत्य (indecl. — having placed in front) · तव (gen. sg. — your) · पुत्रो (nom. sg. m. — putra) · महाबलः (nom. sg. m. — mighty) · वृतस्तु (pres. 3 sg. — vṛtastu) · सर्वसैन्येन (nom. sg. m. — sarvasainyena) · प्रायाच्छ्रेतरथं (acc. sg. n. — prāyācchretarathaṃ) · प्रति (indecl. — toward)
+**Word-by-word:** ततः (indecl. — then) · अन्यान् (acc. pl. m. — six more (arrows)) · षट् (nom. pl. m. — six) · समादाय (gerund — taking up) · श्वेतः (nom. sg. m., proper name, stem श्वेत — Śveta) · हेमविभूषितान् (acc. pl. m. — gold-adorned) · तेषाम् (gen. pl. m. — of the six) · षण्णाम् (gen. pl. m. — remaining) · महाबाहुः (nom. sg. m. — mighty-armed (Śveta)) · वजशीर्षाणि (acc. pl. n. — banner-crests) · अपातयत् (imperf. 3 sg. — struck off, sheared away) · हयान् (acc. pl. m. — horses) · च (indecl. — and) · तेषाम् (gen. pl. m. — of them (the six)) · निर्भिद्य (gerund — piercing through) · सारथीन् (acc. pl. m. — charioteers) · च (indecl. — and) · परंतप (voc. sg. m., proper name, stem परंतप — O scorcher of foes) · शरैः (instr. pl. m. — with (a storm of) shafts) · च (indecl. — and) · एतान् (acc. pl. m. — them) · समाकीर्य (gerund — smothering (covering)) · प्रायात् (imperf. 3 sg. — drove straight on) · शल्यरथम् (acc. sg. m. — toward Śalya's chariot) · प्रति (indecl. — toward) · ततः (indecl. — thereupon) · हलहलाशब्दः (nom. sg. m. — a loud murmur of alarm) · तव (gen. sg. — (in) your) · सैन्येषु (loc. pl. n. — ranks (armies)) · भारत (voc. sg. m., proper name, stem भारत — O Bhārata) · दृष्टा (gerund — beholding (him)) · सेनापतिम् (acc. sg. m. — the commander) · तूर्णम् (indecl. — headlong, swiftly) · यान्तम् (acc. sg. m. pres. part. — as he raced) · शल्यरथम् (acc. sg. m. — toward Śalya's chariot) · प्रति (indecl. — toward)
 
-**Imagery, sound & craft:** Six golden arrows topple six crests in a sweep, and the resulting panic sends a hubbub through an army before its own prince leads the countercharge behind the grandfather.
+**Imagery, sound & craft:** Six gold arrows answer six bows in kind; the alarm murmur is the sound of a ring discovering it has failed.
 
-**The human moment:** The sound of alarm — halahalāśabdaḥ — is the moment the Kaurava host collectively realizes that Śveta is going to reach Śalya.
+**The human moment:** The rescued ring watches its banners fall and can only make the noise of a crowd that sees disaster arriving.
 
-**Significance:** Verses 61–64 complete the sevenfold disarmament motif and explain how Śalya is extracted from the danger he had entered after Uttara's death.
+**Significance:** Verses 61–63 finish Śveta's victimless disarming — crests, horses, drivers — and aim his charge directly at the man in Death's mouth.
 
 ---
 
-## 6.47.65-67 — Snatched from Death's mouth, and Bhīṣma's rain on every Pāṇḍava lion [Bhīṣmavadhaparva]
+## 6.47.64-67 — Duryodhana snatches Śalya from Death, and Bhīṣma rains on the lions [Bhīṣmavadhaparva]
 
+> । ततो भीष्मं पुरस्कृत्य तव पुत्रो महाबलः । । वृतस्तु सर्वसैन्येन प्रायाच्छ्रेतरथं प्रति ॥ ६४ ॥
+>
 > । मृत्योरास्यमनुप्राप्तं मद्रराजममोचयत् । | ततो युद्द्धं समभवत्तुमुलं रोमहर्षणम् ॥ ६५ ॥
 >
 > । तावकानां परेषां च व्यतिषक्तरथद्धिपम् । | सौभद्रे भीमसेन च सात्यकौ च महारथे ॥ ६६ ॥
 >
 > । कैकेये च विराटे च धृष्टद्युमने च पार्षते । | एतेषु नरसिंहेषु चेदिमत्स्येषु चैव ह । | ववर्ष शरवर्षाणि कुरुवृद्धः पितामहः ॥ ६७ ॥
 
-**Translation:** **[6.47.65]** and snatched the king of the Madras out of the very mouth of Death ( _mṛtyor āsyam anuprāptam_ )! Thereupon broke out a tumultuous, hair-raising battle **[6.47.66]** between your forces and the enemy, with chariots and elephants locked inextricably together! Upon Subhadrā’s son, Bhīmasena, the mahāratha Sātyaki, **[6.47.67]** the Kekaya prince, Virāṭa, Dhṛṣṭadyumna son of Pṛṣata—upon all those lions among men, and upon the Cedis and Matsyas alike—the aged Kuru patriarch Grandfather Bhīṣma poured down relentless torrents of arrows!
+**Translation:** **[6.47.64]** Then your mighty son, placing Bhīṣma at the forefront and surrounded by the entire army, rushed forward against Śveta’s chariot **[6.47.65]** and snatched the king of the Madras out of the very mouth of Death ( _mṛtyor āsyam anuprāptam_ )! Thereupon broke out a tumultuous, hair-raising battle **[6.47.66]** between your forces and the enemy, with chariots and elephants locked inextricably together! Upon Subhadrā’s son, Bhīmasena, the mahāratha Sātyaki, **[6.47.67]** the Kekaya prince, Virāṭa, Dhṛṣṭadyumna son of Pṛṣata—upon all those lions among men, and upon the Cedis and Matsyas alike—the aged Kuru patriarch Grandfather Bhīṣma poured down relentless torrents of arrows!
 
-**What happens:** Duryodhana snatched the king of the Madras out of the very mouth of Death, and straightway a tumultuous, hair-raising battle broke out between your forces and the enemy, with chariots and elephants locked inextricably together. Against Subhadrā's son, Bhīmasena and the great chariot-warrior Sātyaki, against the Kekaya prince, Virāṭa and Dhṛṣṭadyumna son of Pṛṣata — upon all those lions among men, and upon the Cedis and Matsyas too — the aged Kuru patriarch, Grandfather Bhīṣma, poured down unceasing showers of arrows.
+**What happens:** The answer comes from the other host: your mighty son, Bhīṣma placed at the forefront, ringed by the entire army, rushes forward against Śveta's chariot and snatches the Madras king — already arrived at Death's mouth — free. Thereupon a tumultuous, hair-raising battle breaks out between your forces and the enemy, chariots and elephants locked inextricably together. And the rain that now falls is Bhīṣma's: upon Subhadrā's son, Bhīmasena and the mahāratha Sātyaki, the Kekaya prince, Virāṭa, Dhṛṣṭadyumna son of Pṛṣata — upon all those lions among men and upon Cedis and Matsyas alike — the aged Kuru patriarch, Grandfather Bhīṣma, pours relentless arrow-torrents.
 
-**Word-by-word:** मृत्योरास्यमनुप्राप्तं (acc. sg. n. — mṛtyorāsyamanuprāptaṃ) · मद्रराजममोचयत् (nom. sg. m. — madrarājamamocayat) · ततो (nom. sg. m. — then) · युद्द्धं (nom. sg. m. — battle (printed युद्द्धं, read युद्धम्)) · समभवत्तुमुलं (acc. sg. n. — samabhavattumulaṃ) · रोमहर्षणम् (acc. sg. m. — hair-raising) · तावकानां (acc. sg. n. — tāvakānāṃ) · परेषां (nom. sg. m. — supreme) · च (indecl. — and) · व्यतिषक्तरथद्धिपम् (acc. sg. n. — vyatiṣaktarathaddhipam) · सौभद्रे (loc. sg. n. — saubhadra (stem सौभद्र)) · भीमसेन (indecl. — O Bhīmasena) · च (indecl. — and) · सात्यकौ (loc. sg. m. — sātyaki (stem सात्यकि)) · च (indecl. — and) · महारथे (loc. sg. n. — mahāratha (stem महारथ)) · कैकेये (loc. sg. n. — kaikeya (stem कैकेय)) · च (indecl. — and) · विराटे (loc. sg. m. — in Virāṭa('s city)) · च (indecl. — and) · धृष्टद्युमने (loc. sg. m. — dhṛṣṭadyumane) · च (indecl. — and) · पार्षते (loc. sg. n. — pārṣata (stem पार्षत)) · एतेषु (loc. pl. n. — these) · नरसिंहेषु (loc. pl. m. — narasiṃha (stem नरसिंह)) · चेदिमत्स्येषु (nom. sg. m. — cedimatsyeṣu) · चैव (indecl. — and also) · ह (indecl. — indeed) · ववर्ष (perf. 3 sg. — rained) · शरवर्षाणि (acc. pl. n. — arrow-showers) · कुरुवृद्धः (nom. sg. m. — kuruvṛddha (stem कुरुवृद्ध)) · पितामहः (nom. sg. m. — the Grandsire)
+**Word-by-word:** ततः (indecl. — then) · भीष्मम् (acc. sg. m., proper name, stem भीष्म — Bhīṣma) · पुरस्कृत्य (gerund — placing at the forefront) · तव (gen. sg. — your) · पुत्रः (nom. sg. m. — son (Duryodhana)) · महाबलः (nom. sg. m. — mighty) · वृतः (nom. sg. m. past part. — surrounded) · तु (indecl. — (then)) · सर्वसैन्येन (instr. sg. n. — by the entire army) · प्रायात् (imperf. 3 sg. — rushed forward) · श्वेतरथम् (acc. sg. m. — against Śveta's chariot) · प्रति (indecl. — against) · मृत्योः (gen. sg. m. — of Death) · आस्यम् (acc. sg. n. — (the) mouth) · अनुप्राप्तम् (acc. sg. m. past part. — arrived at (Death's mouth)) · मद्रराजम् (acc. sg. m., proper name, stem मद्रराज — king of the Madras (Śalya)) · अमोचयत् (imperf. 3 sg. — snatched (freed)) · ततः (indecl. — thereupon) · युद्धम् (acc. sg. n. — (a) battle) · समभवत् (imperf. 3 sg. — broke out) · तुमुलम् (acc. sg. n. — tumultuous) · रोमहर्षणम् (acc. sg. n. — hair-raising) · तावकानाम् (gen. pl. m. — between your forces) · परेषाम् (gen. pl. m. — and the enemy('s)) · च (indecl. — and) · व्यतिषक्तरथद्विपम् (acc. sg. n. — with chariots and elephants locked inextricably together) · सौभद्रे (loc. sg. m., proper name, stem सौभद्र — upon Subhadrā's son (Abhimanyu)) · भीमसेने (loc. sg. m., proper name, stem भीमसेन — Bhīmasena) · च (indecl. — and) · सात्यकौ (loc. sg. m., proper name, stem सात्यकि — Sātyaki) · च (indecl. — and) · महारथे (loc. sg. m. — the mahāratha) · कैकेये (loc. sg. m., proper name, stem कैकेय — the Kekaya prince) · च (indecl. — and) · विराटे (loc. sg. m., proper name, stem विराट — Virāṭa) · च (indecl. — and) · धृष्टद्युम्ने (loc. sg. m., proper name, stem धृष्टद्युम्न — Dhṛṣṭadyumna) · च (indecl. — and) · पार्षते (loc. sg. m., proper name, stem पार्षत — son of Pṛṣata) · एतेषु (loc. pl. m. — upon all those) · नरसिंहेषु (loc. pl. m. — lions among men) · चेदिमत्स्येषु (loc. pl. m., proper name, stem चेदिमत्स्य — (upon) the Cedis and Matsyas) · च (indecl. — and) · एव (indecl. — alike) · ह (indecl. — indeed) · ववर्ष (perf. 3 sg. — poured down) · शरवर्षाणि (acc. pl. n. — torrents of arrows) · कुरुवृद्धः (nom. sg. m. — aged Kuru patriarch) · पितामहः (nom. sg. m. — Grandfather (Bhīṣma))
 
-**Imagery, sound & craft:** From the narrow rescue of one king from Death's jaws the scene widens to a tangled mass of vehicles and beasts, and then to one old man's impartial rain of arrows over every opposing hero.
+**Imagery, sound & craft:** A rescue snatched from Death's mouth detonates into general battle, chariots and elephants wedged together.
 
-**The human moment:** The aged kuru-iddhaḥ is set alone against a roll-call of sons, brothers and whole peoples, giving the final line a grand, almost lonely ferocity.
+**The human moment:** The grandfather who minutes ago received blessings now leads the counter-charge that saves his own driver-to-be.
 
-**Significance:** The closing three verses close chapter 47 by returning the narrative focus to Bhīṣma's overwhelming archery, which will dominate the days ahead.
+**Significance:** Verses 64–67 rescue Śalya by royal intervention and reopen the war at full scale under Bhīṣma's arrow-rain.
 
 ---
 
 ## Story Analysis
 
-The final seven verses of Uttarakumāravadhaḥ bring the sevenfold sequence to its completion and resolve the rescue. Śveta takes anyān ṣaṭ memavibhūṣitān arrows and pātayat teṣāṃ ṣaṇṇāṃ dhvajaśīrṣāṇi (printed vajaśīrṣāṇi), pierces their horses and charioteers, samākīrya śaraiḥ, and heads prāyāt śalyarathaṃ prati. Seeing the senāpatiḥ racing toward Śalya, halahalāśabdaḥ rises in the Kaurava army; Duryodhana, bhīṣmaṃ puraskṛtya vṛtaḥ sarvasainyena, charges śvetarathaṃ prati and amocayat madrarājaṃ mṛtyor āsyam anuprāptam.
-
-The resulting fight is tumulaṃ romaharṣaṇam, vyatiṣakta-rathadvipam between tāvakānāṃ and pareṣām. Verse 66–67 name the targets of the aged Kuru patriarch's śaravarṣāṇi: Saubhadram, Bhīmasenam, Sātyakim mahāratham, Kekayam, Virāṭam, Dhṛṣṭadyumnaṃ Pārṣatam, eteṣu narasiṃheṣu, and the Cedimatsyeṣu as well — kuru-iddhaḥ pitāmahaḥ vavarṣa. The chapter closes with Bhīṣma once more the central, the rain-giving figure of the battlefield.
+The seven verses are a coda in two movements: completion and reversal. Completion first: the disarming arithmetic of the previous segment is closed out — six gold arrows for the six remaining banner-crests, horses and charioteers pierced, the ring smothered under shafts — and Śveta's unchecked drive at Śalya's car draws the alarm-murmur from the whole host like a held breath escaping. Reversal follows: Duryodhana answers not with another counter but with mass — Bhīṣma placed forefront, the entire army ringing his son — and snatches the Madras king out of Death's very mouth. The rescued moment detonates into general battle, and the segment ends by re-centring Bhīṣma, now not a recipient of homage but its repayment: on Abhimanyu, Bhīmasena, Sātyaki, the Kekaya prince, Virāṭa, Dhṛṣṭadyumna, Cedis and Matsyas, the aged patriarch pours arrow-torrents. Śveta's private vendetta has been absorbed back into the war it briefly interrupted.
 
 ### The arc, scene by scene
 
-- **6.47.61–64 — Six crests felled, alarm in Kaurava ranks, and Duryodhana's rescue:** Śveta fells the six remaining banner-crests with six golden arrows, kills their horses and drivers and drives toward Śalya while alarm swells through the Kaurava ranks.
-- **6.47.65–67 — Snatched from Death's mouth, and Bhīṣma's rain on every Pāṇḍava lion:** Duryodhana puts Bhīṣma at the head of the whole army and charges to snatch Śalya from the very mouth of Death.
+- **6.47.61–63 — Banners shorn, horses and drivers pierced, alarm sounded:** Six more gold arrows shear the six remaining banner-crests; horses and charioteers are pierced and the ring smothered under shafts as Śveta drives at Śalya's car; a loud murmur of alarm breaks across your ranks at the commander racing headlong.
+- **6.47.64–67 — Royal rescue and general battle under Bhīṣma's rain:** Your mighty son, Bhīṣma forefront and whole army around him, rushes at Śveta's chariot and snatches the Madras king from Death's mouth; tumultuous hair-raising battle breaks out with chariots and elephants locked together, and Grandfather Bhīṣma pours arrow-torrents on Subhadrā's son, Bhīmasena, Sātyaki, Kekaya, Virāṭa, Dhṛṣṭadyumna, and Cedis and Matsyas alike.
 
 ### Character studies
 
-- **Śveta / Senāpati / Mahābāhu (v61–64):** Virāṭa's son who strips six more crests and races straight at Śalya before Duryodhana's countercharge.
-- **Duryodhana / Tava putra / Mahābala (v64–65):** The Kaurava prince who leads the full army behind Bhīṣma and pulls Śalya from Death's mouth.
-- **Śalya / Madrarāja (v62–65):** The Madras king rescued twice in succession from imminent death.
-- **Bhīṣma / Kuru-iddha / Pitāmaha (v64, v67):** The aged grandfather placed at the forefront who finally rains arrows on every opposing lion.
-- **Abhimanyu / Saubhadra, Bhīmasena, Sātyaki, the Kekaya prince, Virāṭa and Dhṛṣṭadyumna Pārṣata (v66–67):** The Pāṇḍava champions and their Cedi and Matsya allies under Bhīṣma's arrow-storm.
-- **Sañjaya and Dhṛtarāṣṭra / Parantapa / Bhārata (v62–63, v66):** The witness and listener.
+- **Śveta (v61–63):** The mighty-armed prince who completes the sixfold disarming and drives unchecked at Śalya's car.
+- **Duryodhana (v64–65):** Your mighty son who, Bhīṣma forefront and army ringing him, snatches Śalya out of Death's mouth.
+- **Bhīṣma / Kuruvṛddha Pitāmaha (v64, v67):** First placed at the rescue's forefront, then recentered pouring arrow-torrents on the named lions of the rival host.
+- **Śalya / Madrarāja (v62, v65):** The rescued king whose car is the charge's target and Death's mouth the measure of his peril.
+- **Abhimanyu (Saubhadra), Bhīmasena, Sātyaki, Kekaya prince, Virāṭa, Dhṛṣṭadyumna, Cedis and Matsyas (v66–67):** The named recipients of Bhīṣma's rain as general battle reignites.
 
 ### Themes
 
-- **Six more crests and an alarmed host** — v61–63 complete the arithmetic of seven and turn skill into panic.
-- **Rescue from Death's jaws** — v64–65 make Duryodhana's intervention a literal snatch from mṛtyor āsyam.
-- **The upset tangle of war** — v66 fuse chariots and elephants vyatiṣaktam into one inseparable mass.
-- **The aged archer's impartial rain** — v67 set one grandfather against a whole catalogue of lions, Cedis and Matsyas.
+- **Arithmetic completed** — v61's six gold arrows close the sevenfold account begun with the bows.
+- **Mass answers mastery** — v64's whole-army ring and royal rescue break the solo duel.
+- **From vendetta to war** — v65–67's locked chariots and elephants, and Bhīṣma's generalized rain, restore the battlefield.
 
 ### What comes next
 
@@ -104,7 +100,7 @@ The chain continues with 6.48.1–20 in `bhishmavadhaparva_6_48_1-20.md`, follow
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 47 vv.61–67 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed OCR peculiarities retained include v61: leading danda/numeral, fused `महाबाहुर्वजशीर्षाण्यपातय`; v63: leading danda/numeral; v64: leading danda/numeral; v65: leading danda/numeral, internal `|`, fused `मृत्योरास्यमनुप्राप्तं`; v66: leading danda/numeral, internal `|`; v67: leading danda/numeral, internal `|`. Printed forms kept verbatim include `ततोऽन्यान्षट्र समादाय श्रेतो हेमविभूषितान्` and `तेषां षण्णां महाबाहुर्वजशीर्षाण्यपातयत्` (v61), `हयांश्च तेषां निर्भिद्य सारथींश्च परंतप` and `शरैश्चैतान्समाकीर्य प्रायाच्छल्यरथं प्रति` (v62), `ततो हलहलाशब्दस्तव सैन्येषु भारत` and `दृष्ट्या सेनापति तूर्णं यान्तं शल्यरथं प्रति` (v63), `भीष्मं पुरस्कृत्य तव पुत्रो महाबलः` and `वृतस्तु सर्वसैन्येन प्रायाच्छ्रेतरथं प्रति` (v64), `मृत्योरास्यमनुप्राप्तं मद्रराजममोचयत्` (v65), `तावकानां परेषां च व्यतिषक्तरथद्धिपम्` and `सौभद्रे भीमसेन च सात्यकौ च महारथे` (v66), `कैकेये च विराटे च धृष्टद्युमने च पार्षते` and `एतेषु नरसिंहेषु चेदिमत्स्येषु चैव ह` and `ववर्ष शरवर्षाणि कुरुवृद्धः पितामहः` (v67).
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 47 vv.61–67 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `ततोऽन्यान्षट्र समादाय श्रेतो हेमविभूषितान्` and `तेषां षण्णां महाबाहुर्वजशीर्षाण्यपातयत्` (v61), `हयांश्च तेषां निर्भिद्य सारथींश्च परंतप` and `शरैश्चैतान्समाकीर्य प्रायाच्छल्यरथं प्रति` (v62), `ततो हलहलाशब्दस्तव सैन्येषु भारत` and `दृष्ट्या सेनापति तूर्णं यान्तं शल्यरथं प्रति` (v63), `ततो भीष्मं पुरस्कृत्य तव पुत्रो महाबलः` and `प्रायाच्छ्रेतरथं प्रति` (v64), `मृत्योरास्यमनुप्राप्तं मद्रराजममोचयत्` and `ततो युद्द्धं समभवत्तुमुलं रोमहर्षणम्` (v65), `तावकानां परेषां च व्यतिषक्तरथद्धिपम्` and `सौभद्रे भीमसेन च सात्यकौ च महारथे` (v66), and `कैकेये च विराटे च धृष्टद्युमने च पार्षते`, `एतेषु नरसिंहेषु चेदिमत्स्येषु चैव ह`, and `ववर्ष शरवर्षाणि कुरुवृद्धः पितामहः` (v67).
 
 ### Embedding-confirmed resonances
 
@@ -112,9 +108,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Generated 2026-12-31 (model opencode-go/hy4-flash#high) from /mnt/data/tmp/opencode/bhishma_extract/6_47_61-67.txt.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_47_61-67.txt.
 - Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: verses=7; groups=2; store cells 61–67 quoted byte-for-byte.
 - PASS bhishmavadhaparva_6_47_61-67.md verses=2
-- GRAMMAR bhishmavadhaparva_6_47_61-67.md scored=67 agree=33 limitation=0 mismatch=0 lacuna=0 no_parse=34 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhishmavadhaparva_6_47_61-67.md coverage=100.0% tagged=67 skipped=0 min=90.0%
+- GRAMMAR bhishmavadhaparva_6_47_61-67.md scored=85 agree=68 limitation=4 mismatch=0 lacuna=3 no_parse=10 coverage=100.0% of-parsed=94.4%
+- COVERAGE bhishmavadhaparva_6_47_61-67.md coverage=100.0% tagged=85 skipped=0 min=90.0%

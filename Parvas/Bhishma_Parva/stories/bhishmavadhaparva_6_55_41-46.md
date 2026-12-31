@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 55
+adhyaya: 48
 verse_start: 41
 verse_end: 46
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_55_41-46.md
 ---
 
-# 6.55.41–46 — Therefore and car-warriors in the press of battle
+# 6.55.41–46 — Withdrawal deemed arrived: exhausted terrified warriors will not fight, Bhīṣma signals retreat, victors roar drums home at twilight
 
 > **Chain:** [« 6.55.21–40](bhishmavadhaparva_6_55_21-40.md) · **6.55.41–46** · [6.56.1–20 »](bhishmavadhaparva_6_56_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,92 +23,69 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.55.41–46 sequence follows Therefore, Having, Droṇa, Bhīṣma through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Therefore; ’Therefore I deem the proper moment for pullback ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not combat on by any means.’. The scene turns when The episode's movement here concerns Battle; In this wise concludes the combat of the Second Day ( _dvitīyadivasayuddham_ ). Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+Bhīṣma's verdict concludes in signal: therefore I deem the proper moment for withdrawal (_avahāram_) has arrived, bull among men; exhausted and terrified, our warriors will not fight on by any means. Having spoken thus to Droṇa, foremost of preceptors, great car-warrior Bhīṣma sounded withdrawal for your divisions. Then Pāñcālas and Pāṇḍavas — having won the day's victory with chariots elephants steeds together with Somakas — roared aloud again and again, and marched back straight to encampment with Dhanañjaya marching at their head (_dhanañjayapuraskṛtāḥ_), great chariot-warriors exulting amid thunder of martial drums and instruments. Thus took place withdrawal of both your army and theirs, Bhārata, as sun went down and twilight hour settled in (_sandhyākāle ca vartati_). Thus concludes Battle of the Second Day (_dvitīyadivasayuddham_).
 
----
+## 6.55.41-46 — Withdrawal arrived deemed, Droṇa addressed, signal sounded, victors drum home Dhanañjaya-headed twilight [Bhīṣmavadhaparva]
 
-## 6.55.41–45 — Therefore and car-warriors in the press of battle [Bhīṣmavadhaparva]
-
-> तत्रावहारं संप्राप्तं मन्येऽहं पुरुषर्षभ । श्रान्ता भीताश्च नो योधा न योत्स्यन्ति कथंचन ॥ ४१ ॥
+> तत्रावहारं संप्राप्तं मन्येऽहं पुरुषर्षभ । श्रान्ता भीताश्च नो योधा न योत्स्यन्ति कथंचन
 >
-> एवमुक्त्वा ततो भीष्मो द्रोणमाचार्यसत्तमम् । अवहारमथो चक्रे तावकानां महारथः ॥ ४२ ॥
+> एवमुक्त्वा ततो भीष्मो द्रोणमाचार्यसत्तमम् । अवहारमथो चक्रे तावकानां महारथः
 >
 > ततः सरथनागाश्वा जंय प्राप्य समोपकाः। | पाञ्चालाः पाण्डवाश्चैव प्रणेदुश्च पुनः पुनः ॥ ४३ ॥
 >
-> । प्रययुः शिबिरायैव धनञ्चयपुरस्कृताः। 1 वादित्रघोषैः संहृष्टा प्रणद्यन्तो महारथाः ॥ ४४ ॥
+> । प्रययुः शिबिरायैव धनञ्चयपुरस्कृताः। 1 वादित्रघोषैः संहृष्टा प्रणद्यन्तो महारथाः
 >
-> ततोऽवहारः सैन्यानां तव तेषां च भारत। अस्तं गच्छति सूर्येऽभूत्सन्ध्याकाले च वर्तति ॥ ४५ ॥
+> ततोऽवहारः सैन्यानां तव तेषां च भारत। अस्तं गच्छति सूर्येऽभूत्सन्ध्याकाले च वर्तति
 >
+> 1 ।। इति द्वितीयदिवसयुद्धम्
 
-**Translation:** **[6.55.41]** ’Therefore I deem the proper moment for withdrawal ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not fight on by any means.’ **[6.55.42]** Having spoken thus to Droṇa, foremost of preceptors, that great car-warrior Bhīṣma sounded the withdrawal ( _avahāram_ ) for your divisions. _†_ **[6.55.43]** Then the Pañcālas and Pāṇḍavas—having won the day’s victory with their chariots, elephants, and steeds, together with the Somakas—roared aloud again and again, _†_ **[6.55.44]** and marched back straight to their encampment with Dhanañjaya marching at their head ( _dhanañjaya-_ _puraskṛtāḥ_ ), those great chariot-warriors exulting amid the thunder of martial drums and instruments. **[6.55.45]** Thus took place the withdrawal of both your army and theirs, O Bhārata, as the sun went down and the hour of twilight settled in ( _sandhyākāle ca vartati_ ).
+**Translation:** **[6.55.41]** ’Therefore I deem the proper moment for withdrawal ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not fight on by any means.’ **[6.55.42]** Having spoken thus to Droṇa, foremost of preceptors, that great car-warrior Bhīṣma sounded the withdrawal ( _avahāram_ ) for your divisions. **[6.55.43]** Then the Pañcālas and Pāṇḍavas—having won the day’s victory with their chariots, elephants, and steeds, together with the Somakas—roared aloud again and again, **[6.55.44]** and marched back straight to their encampment with Dhanañjaya marching at their head ( _dhanañjaya-_ _puraskṛtāḥ_ ), those great chariot-warriors exulting amid the thunder of martial drums and instruments. **[6.55.45]** Thus took place the withdrawal of both your army and theirs, O Bhārata, as the sun went down and the hour of twilight settled in ( _sandhyākāle ca vartati_ ). **[6.55.46]** Thus concludes the Battle of the Second Day ( _dvitīyadivasayuddham_ ).
 
-**What happens:** This stretch of the fighting turns on Therefore; ’Therefore I deem the proper moment for pullback ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not combat on by any means.’. Having spoken in this wise to Droṇa, foremost of preceptors, that mighty charioteer Bhīṣma sounded the pullback ( _avahāram_ ) for your divisions. Thereafter, the Pañcālas and Pāṇḍavas, having won the day’s triumph with their cars, elephant steeds, and steeds, together with the Somakas, bellowed aloud repeatedly. And trooped back straight to their encampment with Dhanañjaya marching at their crest ( _dhanañjaya-_ _puraskṛtāḥ_ ), those mighty car-warriors exulting amid the thunder of martial kettledrums and instruments. In the same breath, in this wise took place the pullback of the two your host and theirs, O scion of Bhārata, as the sun went down and the hour of twilight settled in ( _sandhyākāle ca vartati_ ).
+**What happens:** Judgment becomes signal in four beats: therefore withdrawal arrived-at I-deem, man-bull; exhausted afraid our warriors not will-fight somehow. Addressee named then signal given: thus having-spoken then Bhīṣma Droṇa-to preceptor-best-among, withdrawal then makes thine-of, great-car-warrior. Enemy answer is acoustic: then chariot-elephant-horse-with victory having-won (जंय as received) Somakas-together, Pāñcālas Pāṇḍavas too roar again again. Procession home formalises: they-go camp-to indeed Dhanañjaya-headed (_dhanañjayapuraskṛtāḥ_), instrument-sounds-by exultant roaring great-car-warriors. Both armies' withdrawal then twilight-sealed: then armies-of withdrawal thine theirs too Bhārata, setting-to Sun-in-when-went was twilight-time-in and being (_sandhyākāle ca vartati_). Colophon names whole: thus second-day-battle (_dvitīyadivasayuddham_)concludes.
 
-**Word-by-word:** तत्रावहारं (acc. sg. m. — तत्राभिषेकं; printed as stored) · संप्राप्तं (acc. sg. n., stem saṃprāpta. — attained (reached)) · मन्येऽहं (acc. sg. m. — I deem (think); indeed; printed in sandhi) · पुरुषर्षभ (voc. sg. m. — O bull among men) · श्रान्ता (nom. sg. f. past part. — exhausted) · भीताश्च (nom. sg. m. — fear; and those; printed in sandhi) · नो (voc. sg. m. — upon us) · योधा (nom. sg. m. — warriors) · न (gen. pl. of अस्मद्. — our) · योत्स्यन्ति (fut. 3pl. of युध्. — will (come out to) fight) · कथंचन (nom. sg. m. — in any way) · एवमुक्त्वा (nom. sg. m. — having spoken thus) · ततो (nom. sg. m. — then) · भीष्मो (nom. sg. m. — Bhishma) · द्रोणमाचार्यसत्तमम् (acc. sg. m. — of Droṇa and the rest; printed as stored) · अवहारमथो (nom. sg. m. — are charged; printed as stored) · चक्रे (perfect 3 sg. middle of √कृ. — made) · तावकानां (gen. pl. m., stem तावक. — of your people; printed तावकानामपि) · महारथः (nom. sg. m. — great chariot-warrior) · ततः (indecl., stem tatas. — then) · सरथनागाश्वा (nom. sg. m. — serpents; dog; printed in sandhi) · जंय (nom. sg. m. — word in context; printed form retained) · प्राप्य (voc sg. n., stem prāpya. — having reached) · समोपकाः (nom. pl. m. — word in context; printed form retained) · पाञ्चालाः (nom. pl. m. — the Pāñcālas) · पाण्डवाश्चैव (nom. sg. m. — the Pāṇḍavas; and also; printed in sandhi) · प्रणेदुश्च (nom. sg. m. — roared; श्च; printed in sandhi) · पुनः (gen sg. n., stem pū#2. — again) · पुनः (gen sg. n., stem pū#2. — again) · प्रययुः (nom. sg. m. — went forth) · शिबिरायैव (nom. sg. m. — encampments; printed as stored) · धनञ्चयपुरस्कृताः (nom. pl. m. — Dhanañjaya; made; printed in sandhi) · वादित्रघोषैः (nom. sg. m. — instrumental music; twang; here, from this place; printed in sandhi) · संहृष्टा (nom. sg. f. — joyful) · प्रणद्यन्तो (nom. sg. m. — crying aloud (ones); printed as stored) · महारथाः (nom. pl. m. — great chariot-warriors) · ततोऽवहारः (indecl. — ततोऽवमत्य; printed as stored) · सैन्यानां (gen. pl. m., stem sainya. — armies) · तव (gen. sg. — your) · तेषां (gen. pl. m. — of them) · च (nom. sg. m. — end) · भारत (voc. sg. m. — O Bhārata) · अस्तं (nom sg n past part.., stem asta. — sunset) · गच्छति (pres. 3 sg. of gam. — goes) · सूर्येऽभूत्सन्ध्याकाले (nom. sg. m. — resembling sun, moon, and fire; printed सूर्यन्दुज्वलनोपमैः) · च (nom. sg. m. — end) · वर्तति (pres. 3 sg. of √वृत्. — remains)
+**Word-by-word:** तत्र (indecl. — therefore (there)) · अवहारं (acc. sg. m. — withdrawal ( _avahāram_ )) · संप्राप्तं (acc. sg. m. past part. — has arrived (arrived-at)) · मन्ये (pres. 1 sg. mid. — I deem) · अहं (nom. sg. m. — I) · पुरुषर्षभ (voc. sg. m. — O bull among men (man-bull)) · श्रान्ताः (nom. pl. m. past part. as received — exhausted) · भीताः (nom. pl. m. past part. — terrified (afraid)) · च (indecl. — and) · नः (gen. pl. m. — our) · योधाः (nom. pl. m. — warriors (fighters)) · न (indecl. — not (will not)) · योत्स्यन्ति (fut. 3 pl. — will fight on) · कथंचन (indecl. — by any means (somehow)) · एवम् (indecl. — thus) · उक्त्वा (gerund — having spoken) · ततः (indecl. — then) · भीष्मः (nom. sg. m., proper name, stem भीष्म — Bhīṣma) · द्रोणम् (acc. sg. m., proper name, stem द्रोण — (to) Droṇa) · आचार्यसत्तमम् (acc. sg. m. — foremost of preceptors (preceptor-best-among)) · अवहारम् (acc. sg. m. — withdrawal ( _avahāram_ )) · अथो (indecl. as received — then (_atho_)) · चक्रे (perf. 3 sg. mid. — sounded (made)) · तावकानां (gen. pl. n. — for your (divisions) (of thine)) · महारथः (nom. sg. m. — that great car-warrior) · ततः (indecl. — then) · सरथनागाश्वाः (nom. pl. m. — with their chariots, elephants, and steeds (chariot-elephant-horse-with)) · जयम् (acc. sg. m. as received जंय — the day’s victory (victory)) · प्राप्य (gerund — having won (having attained)) · सोमकाः (nom. pl. m. as received समोपकाः — together with the Somakas (Somaka-with)) · पाञ्चालाः (nom. pl. m., proper name, stem पाञ्चाल — the Pañcālas) · पाण्डवाः (nom. pl. m., proper name, stem पाण्डव — (and) Pāṇḍavas) · च (indecl. — and) · एव (indecl. — (Pāṇḍavas) too) · प्रणेदुः (perf. 3 pl. — roared aloud) · च (indecl. — and) · पुनः (indecl. — again) · पुनः (indecl. — again (and again)) · प्रययुः (perf. 3 pl. — marched back (went)) · शिबिराय (dat. sg. n. — to their encampment (camp-to)) · एव (indecl. — straight (indeed)) · धनञ्जयपुरस्कृताः (nom. pl. m. — with Dhanañjaya marching at their head ( _dhanañjayapuraskṛtāḥ_ )) · वादित्रघोषैः (instr. pl. m. — amid the thunder of martial drums and instruments (instrument-sounds-by)) · संहृष्टाः (nom. pl. m. past part. — exulting) · प्रणद्यन्तः (nom. pl. m. pres. part. as received — roaring (amid thunder)) · महारथाः (nom. pl. m. — those great chariot-warriors) · ततः (indecl. — thus (then)) · अवहारः (nom. sg. m. — withdrawal) · सैन्यानां (gen. pl. n. — of both ... armies (of the armies)) · तव (gen. sg. m. — your) · तेषां (gen. pl. m. — and theirs) · च (indecl. — and) · भारत (voc. sg. m., proper name, stem भारत — O Bhārata) · अस्तं (acc. sg. m. — to set (setting)) · गच्छति (pres. 3 sg. — went down (when ... goes)) · सूर्ये (loc. sg. m. — as the sun (Sun-in)) · अभूत् (imperf. 3 sg. — took place (was)) · सन्ध्याकाले (loc. sg. m. — at the hour of twilight (twilight-time-in ( _sandhyākāle_ ))) · च (indecl. — and) · वर्तति (pres. 3 sg. — settled in (is being ( _vartati_ ))) · इति (indecl. — thus) · द्वितीयदिवसयुद्धम् (nom. sg. n. — the Battle of the Second Day ( _dvitīyadivasayuddham_ ))
 
-**Imagery, sound & craft:** Among the printed forms, तत्रावहारं, संप्राप्तं, मन्येऽहं carry the descriptive load. The English surfaces the beating of drums; a swelling roar; a thunderous reverberation. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Withdrawal _avahāram_ is first deemed, then sounded, then both armies perform it — judgment becoming signal becoming twilight.
 
-**The human moment:** Behind the formal tally of blows, Therefore, Having are people choosing honour, duty and survival under pressure.
+**The human moment:** Exhausted afraid warriors (_śrāntā bhītāś ca no yodhāḥ_) who will not fight somehow is command mercy: Bhīṣma reads his men's limit aloud.
 
-**Significance:** Within adhyāya 55, vv.41–45, this movement matters because the pullback marks a pause in the rhythm of the Kaurava-Pāṇḍava struggle, but it is a respite rather than a resolution: the armies regroup with the same unresolved claims that brought them to Kurukṣetra.
-
----
-
-## 6.55.46 — Battle and Second Day in the press of battle [Bhīṣmavadhaparva]
-
-> 1 ।। इति द्वितीयदिवसयुद्धम् ॥ ४६ ॥
->
-
-**Translation:** _†_ **[6.55.46]** Thus concludes the Battle of the Second Day ( _dvitīyadivasayuddham_ ).
-
-**What happens:** The episode's movement here concerns Battle; In this wise concludes the combat of the Second Day ( _dvitīyadivasayuddham_ ).
-
-**Word-by-word:** इति (indecl., stem इति. — thus) · द्वितीयदिवसयुद्धम् (acc. sg. m. — second; battle; printed in sandhi)
-
-**Imagery, sound & craft:** Among the printed forms, द्वितीयदिवसयुद्धम् carry the descriptive load. The English surfaces the press of bodies and the clang of weapons. Repetition and alliteration bind the halves of the stanza together, giving the narrative a drumbeat cadence.and the sandhi-bound wording keeps the verse tightly knit.
-
-**The human moment:** For Battle, Second Day, every move on the field is made in the sight of allies and kin whose judgment they cannot escape.
-
-**Significance:** For the larger arc of the Bhīṣma Parva, adhyāya 55 vv.46–46 matter because the episode advances the war's momentum toward the decisive confrontations of the Bhīṣma Parva, keeping the focus on duty, valour and the cost of the Kuru succession.
+**Significance:** Verses 41–46 deem withdrawal-arrived man-bull exhausted-afraid our-warriors somehow-not-fighting, speak Droṇa preceptor-best Bhīṣma great-car-warrior signal thine-divisions, roar-again Pāñcāla-Pāṇḍava victory-won Somaka-with chariot-elephant-horse, march camp-indeed Dhanañjaya-headed instrument-thunder exultant-roaring great-car-warriors, withdraw both armies Bhārata sun-setting twilight-being, and conclude second-day-battle thus.
 
 ---
 
 ## Story Analysis
 
-The 6.55.41–46 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Therefore; ’Therefore I deem the proper moment for pullback ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not combat on by any means.’. Having spoken in this wise to Droṇa, foremost of preceptors, that mighty charioteer Bhīṣma sounded the pullback ( _avahāram_ ) for your divisions. Thereafter, the Pañcālas and Pāṇḍavas, having won the day’s triumph with their cars, elephant steeds, and steeds, together with the Somakas, bellowed aloud repeatedly. And trooped back straight to their encampment with Dhanañjaya marching at their crest ( _dhanañjaya-_ _puraskṛtāḥ_ ), those mighty car-warriors exulting amid the thunder of martial kettledrums and instruments. In the same breath, in this wise took place the pullback of the two your host and theirs, O scion of Bhārata, as the sun went down and the hour of twilight settled in ( _sandhyākāle ca vartati_ ). The episode's movement here concerns Battle; In this wise concludes the combat of the Second Day ( _dvitīyadivasayuddham_ ).
+Bhīṣma converts assessment into order without interval. The deeming (_manye 'ham_) addresses Droṇa as bull among men: withdrawal has arrived; exhausted and terrified our warriors will not fight somehow. Speech to foremost of preceptors then becomes signal sounded for your divisions — the smiling father of previous segment now retreating commander, read of limits overriding honour. The victors' acoustic mirror answers: chariots elephants horses with day-victory won, Somakas together, Pāñcālas and Pāṇḍavas roar again and again, march straight to encampment Dhanañjaya-headed (_dhanañjayapuraskṛtāḥ_) amid instrument-thunder exulting.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Therefore, Having, Droṇa, Bhīṣma — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+Symmetry closes day: withdrawal of both armies, yours and theirs, Bhārata, Sun setting, twilight being (_sandhyākāle ca vartati_). Colophon (_dvitīyadivasayuddham_) names what narrative performed — second day concluded not by nightfall alone but by commander's recognition that exhausted fear has become fact no signal can override except retreat itself. Victory procession drums home what withdrawal signal sent away: same sound measures both ends of day.
 
 ### The arc, scene by scene
 
-1. **6.55.41–45 — Therefore and car-warriors in the press of battle:** This stretch of the fighting turns on Therefore; ’Therefore I deem the proper moment for pullback ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not combat on by any means.’. Having spoken in this wise to Droṇa, foremost of preceptors, that mighty charioteer Bhīṣma sounded the pullback ( _avahāram_ ) for your divisions. Thereafter, the Pañcālas and Pāṇḍavas, having won the day’s triumph with their cars, elephant steeds, and steeds, together with the Somakas, bellowed aloud repeatedly. And trooped back straight to their encampment with Dhanañjaya marching at their crest ( _dhanañjaya-_ _puraskṛtāḥ_ ), those mighty car-warriors exulting amid the thunder of martial kettledrums and instruments. In the same breath, in this wise took place the pullback of the two your host and theirs, O scion of Bhārata, as the sun went down and the hour of twilight settled in ( _sandhyākāle ca vartati_ ).
-2. **6.55.46 — Battle and Second Day in the press of battle:** The episode's movement here concerns Battle; In this wise concludes the combat of the Second Day ( _dvitīyadivasayuddham_ ).
+- **6.55.41–43 — Bhīṣma orders withdrawal:** Deeming a man-bull exhausted and afraid that their warriors might somehow not fight, Bhīṣma speaks to Droṇa, best of preceptors, and orders withdrawal of thine great car-warriors.
+- **6.55.44–46 — Victory roar, camp procession, twilight:** Having won victory with chariots, elephants and horses, Somaka with the Pāñcālas and Pāṇḍavas roars again and again; Dhanañjaya leads the exultant great car-warriors to camp with instruments sounding, and as the sun goes down the armies withdraw at twilight, closing the second day's battle.
 
 ### Character studies
 
-- **Therefore (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Having (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Droṇa (vv.41–45):** the royal teacher and master of weaponry.
-- **Bhīṣma (vv.41–45):** the Kuru grandsire whose vow and valour anchor the Kaurava side.
-- **Pāṇḍavas (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Somakas (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Bhīṣma (vv41–42):** Withdrawal-deemer, Droṇa-addresser, signal-maker great car-warrior.
+- **Droṇa (v42):** Preceptor-best addressee of verdict.
+- **Dhanañjaya (v44):** Head of victors' camp-march.
+- **Pāñcālas, Pāṇḍavas, Somakas (vv43–44):** Victory-won roarers, camp-marchers, drum-thunder exultants.
+- **Your warriors / armies both (vv41,45):** Exhausted afraid non-fighters, then twilight-withdrawn hosts.
 
 ### Themes
 
-- **The instruments and craft of war** — vv.41–45 "Then the Pañcālas and Pāṇḍavas, having won the day’s victory with their chariots, elephants, and steeds, together with the Somakas, roared aloud…" keeps the chariot and its driver at the centre of the battle's visual grammar.
-- **Sound as an agent of battle** — vv.41–45 "Then the Pañcālas and Pāṇḍavas, having won the day’s victory with their chariots, elephants, and steeds, together with the Somakas, roared aloud…" makes the din of the field a force in itself.
-- **The contest for victory** — vv.41–45 "Then the Pañcālas and Pāṇḍavas, having won the day’s victory with their chariots, elephants, and steeds, together with the Somakas, roared aloud…" keeps the outcome of the Kuru succession before every engagement.
-- **Respite within an unfinished war** — vv.41–45 "’Therefore I deem the proper moment for withdrawal ( _avahāram_ ) has arrived, O bull among men; exhausted and terrified, our warriors will not fight…" pauses the onslaught without ending the underlying conflict.
+- **Limit read aloud** — v41 exhausted terrified will-not-fight-however.
+- **Signal as mercy** — v42 withdrawal sounded for divisions.
+- **Victory acoustics** — vv43–44 roaring again drums procession.
+- **Twilight colophon** — vv45–46 sun sets, second day concluded.
 
 ### What comes next
 
-The chain continues with 6.56.1–20 in `bhishmavadhaparva_6_56_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.56.1–20 in `bhishmavadhaparva_6_56_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 55 vv.41–46; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 55 vv.41–46 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `तत्रावहारं संप्राप्तं मन्येऽहं पुरुषर्षभ` (v41), `श्रान्ता भीताश्च नो योधा न योत्स्यन्ति कथंचन` (v41), `एवमुक्त्वा ततो भीष्मो द्रोणमाचार्यसत्तमम्` (v42), `अवहारमथो चक्रे तावकानां महारथः` (v42), `ततः सरथनागाश्वा जंय प्राप्य समोपकाः` (v43, as received), `पाञ्चालाः पाण्डवाश्चैव प्रणेदुश्च पुनः पुनः` (v43, with leading pipe debris in the cell as received), `प्रययुः शिबिरायैव धनञ्चयपुरस्कृताः` (v44, as received), `वादित्रघोषैः संहृष्टा प्रणद्यन्तो महारथाः` (v44, with a stray `1` in the cell as received), `ततोऽवहारः सैन्यानां तव तेषां च भारत` (v45), `अस्तं गच्छति सूर्येऽभूत्सन्ध्याकाले च वर्तति` (v45), and `इति द्वितीयदिवसयुद्धम्` (v46, with a stray `1` and danda debris in the cell as received).
 
 ### Embedding-confirmed resonances
 
@@ -116,6 +93,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_55_41-46.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 6 verses, 2 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_55_41-46.md verses=2; GRAMMAR bhishmavadhaparva_6_55_41-46.md scored=49 agree=17 limitation=3 mismatch=0 lacuna=0 no_parse=29 coverage=100.0% of-parsed=85.0%; COVERAGE bhishmavadhaparva_6_55_41-46.md coverage=100.0% tagged=49 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_55_41-46.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 6 verses, 1 group; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_55_41-46.md verses=1
+- GRAMMAR bhishmavadhaparva_6_55_41-46.md scored=62 agree=38 limitation=3 mismatch=0 lacuna=3 no_parse=18 coverage=100.0% of-parsed=92.7%
+- COVERAGE bhishmavadhaparva_6_55_41-46.md coverage=100.0% tagged=62 skipped=0 min=90.0%

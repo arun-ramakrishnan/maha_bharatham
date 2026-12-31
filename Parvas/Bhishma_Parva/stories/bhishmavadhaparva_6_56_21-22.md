@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 56
+adhyaya: 49
 verse_start: 21
 verse_end: 22
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_56_21-22.md
 ---
 
-# 6.56.21–22 — The Kurus and car-warriors in the press of battle
+# 6.56.21–22 — Crashing together everywhere: chariot-tides racing, deafening drum tumult touching heaven's vaults in mutual slaughter
 
 > **Chain:** [« 6.56.1–20](bhishmavadhaparva_6_56_1-20.md) · **6.56.21–22** · [6.57.1–20 »](bhishmavadhaparva_6_57_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,62 +23,61 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.56.21–22 sequence follows the Kaurava and Pāṇḍava hosts through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on the opposing hosts; Meanwhile, were saw crashing together everywhere as they slaughtered one another; and from the racing car-tides and men slaying each other in scattered duels. There surged up a deafening tumult mingled with the booming of conflict-kettledrums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ ), from heroic men hacking one another down in that wildly tumultuous clash between your troops and theirs, O scion of Bhārata! Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+Formation gives way to impact noise. The two hosts are beheld crashing together everywhere as they slaughter one another; from racing chariot-tides and men slaying each other in scattered duels there surges a deafening tumult mingled with booming war-drums (_dundubhisvanaiḥ_), touching the very vaults of heaven (_divaspṛk_), from heroic men hacking one another down in that wildly tumultuous clash between your troops and theirs, Bhārata. The segment is a bridge of pure physics: Crescent and Garuḍa locked, then sound rising from locked chariots to sky.
 
----
+## 6.56.21-22 — Mutual slaughter beheld crashing, chariot-tides racing, heaven-touching drum tumult [Bhīṣmavadhaparva]
 
-## 6.56.21–22 — The Kurus and car-warriors in the press of battle [Bhīṣmavadhaparva]
-
-> संपतन्तो व्यदृश्यन्त निघ्नन्तस्ते परस्परम् । धावतां च रथौघानां निन्नतां च पृथक् पृथक् ॥ २१ ॥
+> $$[ B O R I \ C E \ 6 . 5 2 . 1 8 { - } 1 9 ]$$
 >
-> बभूव तुमुलः शब्दो विमिश्रो दुन्दुभिस्वनैः दिवस्पृङ्करवीराणां निन्नतामितरेतरम् । संप्रहारे सुतुमुले तव तेषां च भारत ॥ २२ ॥
+> [BORI CE 6.52.19–20]
 >
+> संपतन्तो व्यदृश्यन्त निघ्नन्तस्ते परस्परम् । धावतां च रथौघानां निन्नतां च पृथक् पृथक्
+>
+> बभूव तुमुलः शब्दो विमिश्रो दुन्दुभिस्वनैः दिवस्पृङ्करवीराणां निन्नतामितरेतरम् । संप्रहारे सुतुमुले तव तेषां च भारत
 
 **Translation:** **[6.56.21]** were beheld crashing together everywhere as they slaughtered one another; and from the racing chariot-tides and men slaying each other in scattered duels, **[6.56.22]** there surged up a deafening tumult mingled with the booming of war-drums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ ), from heroic men hacking one another down in that wildly tumultuous clash between your troops and theirs, O Bhārata!
 
-**What happens:** This stretch of the fighting turns on the opposing hosts; Meanwhile, were saw crashing together everywhere as they slaughtered one another; and from the racing car-tides and men slaying each other in scattered duels. There surged up a deafening tumult mingled with the booming of conflict-kettledrums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ ), from heroic men hacking one another down in that wildly tumultuous clash between your troops and theirs, O scion of Bhārata!
+**What happens:** The suspended catalogue of floods resolves as collision sightline: swooping together they are-seen, slaughtering they one-another — and racing chariot-floods-of, separately separately slaying-of (genitives hanging like suspended participles). Sound then becomes subject: there-was tumultuous noise drum-sounds-with mingled (_dundubhisvanaiḥ_), heaven-touching heroic men's (_divaspṛk_) mutual mutual-slaying-from (निन्नतामितरेतरम्), in the exceedingly tumultuous clash, thine-of theirs-of too, Bhārata.
 
-**Word-by-word:** संपतन्तो (nom. sg. m. — being; fall; word; printed in sandhi) · व्यदृश्यन्त (imperf. pass. 3 pl., stem वि-दृश्. — were seen; printed व्यद्ृस्यन्त) · निघ्नन्तस्ते (pres. 3 sg. — slaughtering; printed as stored) · परस्परम् (acc. sg. m. — one another) · धावतां (gen. pl. m. pres. part., stem dhāvat. — running) · च (nom. sg. m. — end) · रथौघानां (gen. pl. m. — hosts of chariots: रथ + ओघ; printed as stored) · निन्नतां (gen. pl. m. — they strike down; printed निन्नन्त्येते) · च (nom. sg. m. — end) · पृथक् (indecl. — separately) · पृथक् (indecl. — separately) · बभूव (perfect 3 sg. of √भू. — became) · तुमुलः (nom. sg. m. — tumultuous) · शब्दो (nom. sg. m. — uproar) · विमिश्रो (nom. sg. m. — 〈vid#3〉; illustrious, endowed with splendour; printed in sandhi) · दुन्दुभिस्वनैः (instr. pl. m. — war-drum-sounding) · दिवस्पृङ्करवीराणां (gen. pl. m. — sky-touching; printed as stored) · निन्नतामितरेतरम् (acc. sg. m. — they strike down; printed निन्नन्त्येते) · संप्रहारे (nom. sg. m. — clash; printed as stored) · सुतुमुले (loc. sg. n. — exceedingly tumultuous: सु + तुमुल) · तव (gen. sg. — your) · तेषां (gen. pl. m. — of them) · च (nom. sg. m. — end) · भारत (voc. sg. m. — O Bhārata)
+**Word-by-word:** संपतन्तः (nom. pl. m. pres. part. — crashing together (swooping)) · व्यदृश्यन्त (imperf. 3 pl. pass. — were beheld (were seen)) · निघ्नन्तः (nom. pl. m. pres. part. — slaughtering (smiting)) · ते (nom. pl. m. — they) · परस्परम् (acc. sg. n. — one another (mutually)) · धावतां (gen. pl. m. pres. part. — of the racing (running)) · च (indecl. — and) · रथौघानां (gen. pl. m. — of the chariot-tides (chariot-floods-of)) · निन्नतां (gen. pl. m. pres. part. — (of) men slaying each other (slaying)) · च (indecl. — and) · पृथक् (indecl. — in scattered (separately)) · पृथक् (indecl. — duels (separately)) · बभूव (perf. 3 sg. — there surged up (was (became))) · तुमुलः (nom. sg. m. — deafening (tumultuous)) · शब्दः (nom. sg. m. as received शब्दो in sandhi — tumult (noise)) · विमिश्रः (nom. sg. m. past part. — mingled) · दुन्दुभिस्वनैः (instr. pl. m. — with the booming of war-drums (drum-sounds-with ( _dundubhisvanaiḥ_ ))) · दिवस्पृङ्करवीराणां (gen. pl. m. as received — from heroic men touching the very vaults of heaven (heaven-touching-heroic-men-of ( _divaspṛk_ ))) · निन्नताम् (gen. pl. m. pres. part. — hacking one another down (slaying)) · इतरेतरम् (indecl. — one another (mutually)) · संप्रहारे (loc. sg. m. — clash (in the hand-to-hand fighting)) · सुतुमुले (loc. sg. m. as received — wildly tumultuous (exceedingly tumultuous)) · तव (gen. sg. m. — your (troops)) · तेषां (gen. pl. m. — and theirs (of them)) · च (indecl. — and) · भारत (voc. sg. m., proper name, stem भारत — O Bhārata)
 
-**Imagery, sound & craft:** Among the printed forms, संपतन्तो, व्यदृश्यन्त, निघ्नन्तस्ते carry the descriptive load. The English surfaces the beating of drums; the rolling of chariots. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Noise itself becomes the protagonist: _tumulaḥ śabdaḥ_ mingled with drum-booms (_dundubhisvanaiḥ_) rises until it touches heaven (_divaspṛk_).
 
-**The human moment:** Behind the formal tally of blows, the warriors on either side are people choosing honour, duty and survival under pressure.
+**The human moment:** Separate scattered duels (_pṛthak pṛthak_) inside mass collision — each pair's private killing inside public tumult.
 
-**Significance:** Within adhyāya 56, vv.21–22, this movement matters because the fall recorded here shifts the balance of the day's fighting and deepens the bill of loss that Bhīṣmaparva keeps mounting against both houses.
+**Significance:** Verses 21–22 behold swooping slaughtering mutual-crashers, race racing chariot-floods separately-slaying genitives, surge drum-mingled heaven-touching tumult throat of heroic men's mutual hacking-down clash-in thine-theirs Bhārata.
 
 ---
 
 ## Story Analysis
 
-The 6.56.21–22 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on the opposing hosts; Meanwhile, were saw crashing together everywhere as they slaughtered one another; and from the racing car-tides and men slaying each other in scattered duels. There surged up a deafening tumult mingled with the booming of conflict-kettledrums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ ), from heroic men hacking one another down in that wildly tumultuous clash between your troops and theirs, O scion of Bhārata!
+This two-verse coda converts deployment into acoustics. The Crescent and Garuḍa formations of the preceding segment lock — chariots and elephants interlocked in the prior verse's suspension — and what the narrative registers next is not a move but a sound-field: beholding gives way to hearing. Swooping-together slaughterers (_sampatanto … nighnantas te parasparam_) are first seen, then genitives of racing chariot-floods and separately-slaying men (_dhāvatāṃ rathāughānāṃ … ninnatāṃ pṛthak pṛthak_) pile without finite verb until the tumult itself becomes subject: there was tumultuous noise mingled with drum-sounds (_dundubhisvanaiḥ_), heaven-touching (_divaspṛk_) from heroic men's mutual hacking-down in exceedingly tumultuous clash between your troops and theirs.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — the opposing hosts — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+The suspended syntax is the point: sound has no single agent, so grammar refuses one. Where the Garuḍa roster assigned every people a body-part, battle's audible reality erases assignment into _pṛthak pṛthak_ — separately, separately — private duels audible inside collective roar. Segment ends addressee-bound (_tava teṣāṃ ca bhārata_) precisely because neither side owns the noise anymore.
 
 ### The arc, scene by scene
 
-1. **6.56.21–22 — Opening movement:** This stretch of the fighting turns on the opposing hosts; Meanwhile, were saw crashing together everywhere as they slaughtered one another; and from the racing car-tides and men slaying each other in scattered duels.
-2. **6.56.21–22 — Turning point:** There surged up a deafening tumult mingled with the booming of conflict-kettledrums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ ), from heroic men hacking one another down in that wildly tumultuous clash between your troops and theirs, O scion of Bhārata!
+- **6.56.21 — Chariot floods seen clashing:** Swooping together, they are seen slaughtering one another; racing chariot-floods also slay separately.
+- **6.56.22 — Heaven-touching tumult:** There rises a tumult mingled with drum-sounds, heaven-touching, from the mutual slaughter of heroic men — an exceedingly tumultuous clash of thine and theirs, O Bhārata.
 
 ### Character studies
 
-- **The combatants:** the warriors whose actions drive this stretch of the battle.
-- **The opposing hosts:** the Kaurava and Pāṇḍava forces whose encounter forms the backdrop of these verses, each side bearing its own share of the day's loss.
+- **The two hosts / your troops and theirs (vv21–22):** Swooping mutual slaughterers beheld crashing, racing chariot-floods, separately dueling slayers whose clash generates heaven-touching tumult.
+- **Heroic men (v22):** Heaven-touching mutual hackers-down source of drum-mingled noise.
 
 ### Themes
 
-- **Kinship within the opposing hosts** — vv.21–22 "There surged up a deafening tumult mingled with the booming of war-drums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ )…" reminds us that the combatants are bound to one another by blood and marriage.
-- **The instruments and craft of war** — vv.21–22 "Were beheld crashing together everywhere as they slaughtered one another; and from the racing chariot-tides and men slaying each other in scattered…" keeps the chariot and its driver at the centre of the battle's visual grammar.
-- **Kingship and the stakes of the field** — vv.21–22 "There surged up a deafening tumult mingled with the booming of war-drums ( _dundubhisvanaiḥ_ ), touching the very vaults of heaven ( _divaspṛk_ )…" ties the fighting to the sovereignty that both houses claim.
+- **Sound as battle's subject** — vv21–22 beheld crash resolves into _tumulaḥ śabdaḥ_ drum-mingled.
+- **Scattered privacy in mass war** — v21 _pṛthak pṛthak_ duels inside chariot-tides.
+- **Unownable noise** — v22 _tava teṣāṃ ca bhārata_ divides the clash both ways.
 
 ### What comes next
 
-The chain continues with 6.57.1–20 in `bhishmavadhaparva_6_57_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.57.1–20 in `bhishmavadhaparva_6_57_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 56 vv.21–22; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 56 vv.21–22 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include the BORI/CE debris lines `$$[ B O R I \ C E \ 6 . 5 2 . 1 8 { - } 1 9 ]$$` and `[BORI CE 6.52.19–20]` of v21 as received, `संपतन्तो व्यदृश्यन्त निघ्नन्तस्ते परस्परम्` (v21), `धावतां च रथौघानां निन्नतां च पृथक् पृथक्` (v21, as received), `बभूव तुमुलः शब्दो विमिश्रो दुन्दुभिस्वनैः` (v22), `दिवस्पृङ्करवीराणां निन्नतामितरेतरम्` (v22, as received), and `संप्रहारे सुतुमुले तव तेषां च भारत` (v22).
 
 ### Embedding-confirmed resonances
 
@@ -86,6 +85,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_56_21-22.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 2 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_56_21-22.md verses=1; GRAMMAR bhishmavadhaparva_6_56_21-22.md scored=24 agree=9 limitation=3 mismatch=0 lacuna=0 no_parse=12 coverage=100.0% of-parsed=75.0%; COVERAGE bhishmavadhaparva_6_56_21-22.md coverage=100.0% tagged=24 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_56_21-22.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 2 verses, 1 group; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_56_21-22.md verses=1
+- GRAMMAR bhishmavadhaparva_6_56_21-22.md scored=26 agree=15 limitation=1 mismatch=0 lacuna=1 no_parse=9 coverage=100.0% of-parsed=93.8%
+- COVERAGE bhishmavadhaparva_6_56_21-22.md coverage=100.0% tagged=26 skipped=0 min=90.0%

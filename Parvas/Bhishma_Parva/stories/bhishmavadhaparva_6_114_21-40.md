@@ -25,151 +25,173 @@ citations:
 
 Watching Bhīma and Arjuna's prowess, Duryodhana hastens close to Bhīṣma's chariot while Kṛpa, Kṛtavarman, Jayadratha and the Avanti twins hold their ground; the two Pāṇḍavas drive violently into the dreadful Kaurava host. Kings rain tens of thousands and hundreds of millions of peacock-feathered arrows on Dhanañjaya's car, yet Pārtha checks them all with a dense arrow-net and sends them to Death on every side. Śalya, sporting in battle, strikes Jiṣṇu's chest with straight-jointed broadheads; Pārtha cuts his bow and arm-guard with five shafts and pierces a vital point, and the enraged lord of Madra takes a sturdier bow to hit Jiṣṇu with three, Vāsudeva with five and Bhīma with nine on arms and chest. Sent by Duryodhana, Droṇa and the Magadha mahāratha Jayatsena arrive where the two Pāṇḍavas are slaughtering the army: Jayatsena wounds dread-weaponed Bhīma with eight arrows, Bhīma returns ten and five and knocks his driver from the chariot-box with a broadhead, so the Magadha king flees before the whole host on bolting steeds. Droṇa spots an opening and drives sixty-five sharpened iron shafts into Bhīma, who answers his revered, father-like teacher with sixty-five broadheads. Arjuna meanwhile pierces Suśarman with countless iron arrows and scatters his army like wind scattering colossal clouds. Bhīṣma, Duryodhana and Bṛhadbala of Kosala close furiously around Bhīma and Dhanañjaya, while the heroic Pāṇḍavas and Dhṛṣṭadyumna rush on Bhīṣma like gaping Death — and Śikhaṇḍin, reaching the Grandsire of the Bharatas, casts aside all fear and charges exultantly.
 
-## 6.114.21-25 — Duryodhana flees to Bhīṣma, and Pārtha's arrow-net against millions [Bhīṣmavadhaparva]
+## 6.114.21–25 — Storm on one chariot [Bhīṣmavadhaparva]
 
 > पुत्रस्तु तव तं दृष्ट्रा भीमार्जुनपराक्रमम् । गाङ्गेयस्य रथाभ्याशमुपजग्मे महाबलः ॥ २१ ॥
->
+
 > कृपश्च कृतवर्मा च सैन्धवश्च जयद्रथः । विन्दानुविन्दावावन्त्यौ नाजहुः संयुगं तदा ॥ २२ ॥
->
+
 > ततो भीमो महेष्वासः फल्गुनश्च महारथः । कौरवाणां चमूं घोरां भृशं दुद्रुवतू रणे ॥ २३ ॥
->
+
 > ततो बर्हिणवाजानामयुतान्यर्वुदानि च। धनञ्जयरथे तूर्णं पातयन्ति स्म भूमिपाः ॥ २४ ॥
->
+
 > ततस्ताज्शरजालेन सन्निवार्य महारथान् । पार्थः समन्तात्समरे प्रेषयामास मृत्यवे ॥ २५ ॥
 
-**Translation:** **[6.114.21]** Beholding that mighty prowess of Bhīma and Arjuna, your mighty son (Duryodhana) hurried close to the chariot of Gaṅgā’s son (Bhīṣma). **[6.114.22]** Kṛpa, Kṛtavarman, Jayadratha king of Sindhu, and Vinda and Anuvinda of Avanti did not abandon the fight even then. **[6.114.23]** Then the great bowman Bhīma and the mighty chariot-warrior Phalguna violently harried the dreadful army of the Kauravas in combat. **[6.114.24]** Thereupon the kings swiftly showered tens of thousands and hundreds of millions ( _ayutāny arbudāni ca_ ) of peacock-feathered arrows ( _barhiṇavājānām_ ) upon Dhanañjaya’s chariot. **[6.114.25]** Checking all those mighty chariot-warriors with a dense net of arrows ( _śarajālena_ ), Pārtha dispatched them on every side to Death in battle.
+>
+> शल्यस्तु समरे जिष्णुं क्रीडन्निव महारथः । आजघानोरसि क्रुद्धो भ्लैः सन्नतपर्वभिः ॥ २६ ॥
 
-**What happens:** Seeing the mighty valour of Bhīma and Arjuna, your powerful son hurried up close to the chariot of Gaṅgā's son, while Kṛpa, Kṛtavarman, Jayadratha of Sindhu and the two Avanti brothers Vinda and Anuvinda still refused to leave the fight. Great archer Bhīma and mighty chariot-warrior Phalguna then harried the dreadful Kaurava army violently in battle. In response the earthly kings swiftly poured tens of thousands and hundreds of millions of peacock-feathered arrows straight onto Dhanañjaya's chariot; but Pārtha, holding all those mahārathas in check with a dense net of shafts, dispatched them on every side to Death.
+**Translation:**
+- [6.114.21] "But your mighty son, beholding that mighty prowess of Bhīma and Arjuna, hurried close to the chariot of Gaṅgā’s son (Bhīṣma)."
+- [6.114.22] "Kṛpa, Kṛtavarman, Jayadratha king of Sindhu, and Vinda and Anuvinda of Avanti did not abandon the fight even then."
+- [6.114.23] "Then the great bowman Bhīma and the mighty chariot-warrior Phalguna violently harried the dreadful army of the Kauravas in combat."
+- [6.114.24] "Thereupon the kings swiftly showered tens of thousands and hundreds of millions (_ayutāny arbudāni ca_) of peacock-feathered arrows (_barhiṇavājānām_) upon Dhanañjaya’s chariot."
+- [6.114.25] "Checking all those mighty chariot-warriors with a dense net of arrows (_śarajālena_), Pārtha dispatched them on every side to Death in battle."
 
-**Word-by-word:** पुत्रस्तु (pres. 3 sg. — putra) · तव (gen. sg. — your) · तं (nom. sg. m. — him) · दृष्ट्रा (nom. sg. m. — having seen) · भीमार्जुनपराक्रमम् (acc. sg. n. — bhīmārjunaparākramam) · गाङ्गेयस्य (gen. sg. m. — O son of Gaṅgā) · रथाभ्याशमुपजग्मे (loc. sg. m. — rathābhyāśamupajagme) · महाबलः (nom. sg. m. — mighty) · कृपश्च (nom. sg. m. — kṛpaśca) · कृतवर्मा (nom. sg. m. — Kṛtavarman) · च (indecl. — and) · सैन्धवश्च (nom. sg. m. — O Saindhava) · जयद्रथः (nom. sg. m. — Jayadratha) · विन्दानुविन्दावावन्त्यौ (nom. sg. m. — Vinda and Anuvinda of Avanti) · नाजहुः (pres. 3 sg. — nājahuḥ) · संयुगं (nom. sg. m. — in combat) · तदा (indecl. — then) · ततो (nom. sg. m. — then) · भीमो (nom. sg. m. — Bhīma) · महेष्वासः (nom. sg. m. — great bowman) · फल्गुनश्च (nom. sg. m. — O Phalguna) · महारथः (nom. sg. m. — great chariot-warrior) · कौरवाणां (nom. sg. m. — of the Kauravas) · चमूं (nom. sg. m. — camūṃ) · घोरां (nom. sg. m. — dreadful) · भृशं (nom. sg. m. — sorely; printed fused) · दुद्रुवतू (nom. sg. m. — dudruvatū) · रणे (loc. sg. m. — in battle) · ततो (nom. sg. m. — then) · बर्हिणवाजानामयुतान्यर्वुदानि (nom. sg. m. — barhiṇavājānāmayutānyarvudāni) · च (indecl. — and; printed च।) · धनञ्जयरथे (loc. sg. m. — O Dhanañjaya) · तूर्णं (nom. sg. m. — swiftly) · पातयन्ति (pres. 3 pl. — felling) · स्म (indecl. — indeed) · भूमिपाः (nom. pl. m. — kings: भूमि earth + प protector) · ततस्ताज्शरजालेन (nom. sg. m. — tatastājśarajālena) · सन्निवार्य (gerund — sannivārya) · महारथान् (acc. pl. m. — great chariot-warriors) · पार्थः (nom. sg. m. — Pārtha) · समन्तात्समरे (loc. sg. m. — samantātsamare) · प्रेषयामास (nom. sg. m. — sent) · मृत्यवे (dat. sg. m. — mṛtyu (stem मृत्यु))
+**What happens:** Your mighty son beholds Bhīma and Arjuna's prowess and hurries close to Bhīṣma's chariot. Kṛpa, Kṛtavarman, Jayadratha and the Avanti brothers do not abandon the fight. Bhīma and Phalguna violently harry your dreadful army in battle; the kings shower tens of thousands and hundreds of millions of peacock-feathered arrows upon Dhanañjaya's chariot. Pārtha checks all those mighty chariot-warriors with a net of arrows and dispatches them to Death on every side.
 
-**Imagery, sound & craft:** A frightened son takes refuge near his grandfather while an extravagant hyperbole of millions of peacock-plumed arrows is stopped by one woven net of Pārtha's shafts.
+**Word-by-word:** पुत्रः (nom. sg. m. — son [printed पुत्रस्तु]) · तु (indecl. — but) · तव (gen. sg. — your) · तम् (acc. sg. m. — that) · दृष्ट्वा (gerund. — beholding [printed दृष्ट्रा]) · भीमार्जुनपराक्रमम् (acc. sg. m. — prowess of Bhīma and Arjuna) · गाङ्गेयस्य (gen. sg. m. — of Gaṅgā's son) · रथाभ्याशम् (acc. sg. m. — close to the chariot [printed रथाभ्याशमुपजग्मे]) · उपजग्मे (perf. 3 sg. mid. — hurried up) · महाबलः (nom. sg. m. — mighty) · कृपः (nom. sg. m. — Kṛpa [printed कृपश्च]) · च (indecl. — and) · कृतवर्मा (nom. sg. m. — Kṛtavarman) · च (indecl. — and) · सैन्धवः (nom. sg. m. — [king] of Sindhu [printed सैन्धवश्च]) · च (indecl. — and) · जयद्रथः (nom. sg. m. — Jayadratha) · विन्दानुविन्दौ (nom. du. m. — Vinda and Anuvinda [printed विन्दानुविन्दावावन्त्यौ]) · आवन्त्यौ (nom. du. m., stem avantī — the two Avanti [brothers]) · न (indecl. — not) · अजहुः (perf. 3 pl. — abandoned) · संयुगम् (acc. sg. n. — the fight) · तदा (indecl. — even then) · ततः (indecl. — then [printed ततो]) · भीमः (nom. sg. m. — Bhīma) · महेष्वासः (nom. sg. m. — great bowman) · फल्गुनः (nom. sg. m. — Phalguna [printed फल्गुनश्च]) · च (indecl. — and) · महारथः (nom. sg. m. — mighty chariot-warrior) · कौरवाणाम् (gen. pl. m. — of the Kauravas [printed कौरवाणां]) · चमूम् (acc. sg. f. — army [printed चमूं]) · घोराम् (acc. sg. f. — dreadful [printed घोरां]) · भृशम् (indecl. — violently) · दुद्रुवतुः (perf. 3 du. — harried [the two of them] [printed दुद्रुवतू]) · रणे (loc. sg. m. — in battle) · ततः (indecl. — thereupon [printed ततो]) · बर्हिणवाजानाम् (gen. pl. m. — of peacock-feathered [arrows]) · अयुतानि (nom. pl. n. — tens of thousands [printed अयुतान्यर्वुदानि]) · अर्बुदानि (nom. pl. n. — hundreds of millions) · च (indecl. — and) · धनञ्जयरथे (loc. sg. m. — upon Dhanañjaya's chariot) · तूर्णम् (indecl. — swiftly [printed तूर्णं]) · पातयन्ति (pres. 3 pl. caus. — shower) · स्म (indecl. — [past]) · भूमिपाः (nom. pl. m. — kings) · ततः (indecl. — then [printed ततस्तान्]) · तान् (acc. pl. m. — those) · शरजालेन (instr. sg. n. — with a net of arrows) · सन्निवार्य (gerund. — having checked) · महारथान् (acc. pl. m. — mighty chariot-warriors) · पार्थः (nom. sg. m. — Pārtha) · समन्तात् (indecl. — on every side [printed समन्तात्समरे]) · समरे (loc. sg. m. — in battle) · प्रेषयामास (perf. 3 sg. caus. — dispatched) · मृत्यवे (dat. sg. m. — to Death)
 
-**The human moment:** Duryodhana's rush to Bhīṣma's chariot is an unspoken admission that the two brothers have outgrown every other champion on the field.
+**Imagery, sound & craft:** The numbers leave arithmetic for astronomy: _ayutāni_ and _arbudāni_ — tens of thousands and hundreds of millions — raining on one chariot (_pañjayanti sma... dhanañjayarathe_). Against the cosmic count stands a single technical image: the _śarajāla_, the "net of arrows," with which Pārtha checks the shower and returns it — a fisherman's net turned shield. Duryodhana's movement (_upajagme... rathābhyāśam_) is the political geometry of the range: the king shelters beside Bhīṣma precisely as the storm concentrates.
 
-**Significance:** The opening five verses establish the scale of the Kaurava response and Arjuna's effortless containment of it.
+**The human moment:** The named defenders "did not abandon the fight even then" (_nājahuḥ saṃyugaṃ tadā_) — endurance enumerated like the arrows. And Duryodhana hurrying to Bhīṣma's side is the range's quiet confession: the king seeks cover behind his grandsire while his best men hold the line.
+
+**Significance:** The storm on one chariot proves the point of the previous range's tally: named men and massed kings together still cannot fix Arjuna. Reinforcement will have to come from named commanders dispatched by name — Droṇa and Jayatsena, next group.
 
 ---
-
-## 6.114.26-30 — Śalya's straight broadheads and the duel of two sturdier bows [Bhīṣmavadhaparva]
+## 6.114.26–30 — Bow for bow [Bhīṣmavadhaparva]
 
 > शल्यस्तु समरे जिष्णुं क्रीडन्निव महारथः । आजघानोरसि क्रुद्धो भ्लैः सन्नतपर्वभिः ॥ २६ ॥
->
+
 > तस्य पार्थो धनुश्छि्त्वा हस्तावापं च पञ्चभिः । अथैनं सायकैस्तीक्षणैर्भृशं विव्याध मर्मणि ॥ २७ ॥
->
+
 > अथान्यद्धनुरादाय समरे भारसाधनम् । मद्रेश्वरो रणे जिष्णगुं ताडयामास रोषितः ॥ २८ ॥
->
+
 > त्रिभिः शरैर्महाराज वासुदेवं च पञ्चभिः । भीमसेनं च नवभिर्बाह्लोरुरसि चार्पयत् ॥ २९ ॥
->
+
 > ततो द्रोणो महाराज मागधश्च महारथः । दुर्योधनसमादिष्टी तं देशमुपजग्मतुः ॥ ३० ॥
 
-**Translation:** **[6.114.26]** Then the mighty chariot-warrior Śalya, as though sporting in battle, enraged, struck Jiṣṇu in the chest with straight-jointed broad-headed shafts. **[6.114.27]** Severing his bow and leather arm-guard ( _hastāvāpam_ ) with five arrows, Pārtha then pierced him deeply in a vital point with keen shafts. **[6.114.28]** Seizing another bow capable of bearing great strain ( _bhārasādhanam_ ) in combat, the enraged lord of Madra struck Jiṣṇu in the fray **[6.114.29]** with three arrows, O great King, Vāsudeva with five, and drove nine shafts into the arms and chest of Bhīmasena. **[6.114.30]** Thereupon, O great King, Droṇa and the mighty chariot-warrior of Magadha (Jayatsena), dispatched by Duryodhana, arrived at that very spot
+>
+> यत्र पार्थो महाराज भीमसेनश्च पाण्डवः । कौरव्यस्य महासेनां जप्नुतुः सुमहारथौ ॥ ३१ ॥
 
-**What happens:** Mighty chariot-warrior Śalya, sporting in battle as though at play, struck Jiṣṇu in the chest in anger with straight-jointed broadheaded arrows. Pārtha severed his bow and leather wrist-guard with five shafts and then drove keen arrows deep into a vital place; taking up another bow able to bear a heavy strain, the enraged lord of Madra struck Jiṣṇu with three arrows, Vāsudeva with five, and planted nine shafts in Bhīmasena's arms and chest.
+**Translation:**
+- [6.114.26] "Then the mighty chariot-warrior Śalya, as though sporting in battle, enraged, struck Jiṣṇu in the chest with straight-jointed broad-headed shafts."
+- [6.114.27] "Severing his bow and leather arm-guard (_hastāvāpam_) with five arrows, Pārtha then pierced him deeply in a vital point with keen shafts."
+- [6.114.28] "Seizing another bow capable of bearing great strain (_bhārasādhanam_) in combat, the enraged lord of Madra struck Jiṣṇu in the fray"
+- [6.114.29] "with three arrows, O great King, Vāsudeva with five, and drove nine shafts into the arms and chest of Bhīmasena."
+- [6.114.30] "Thereupon, O great King, Droṇa and the mighty chariot-warrior of Magadha (Jayatsena), dispatched by Duryodhana, arrived at that very spot"
 
-**Word-by-word:** शल्यस्तु (pres. 3 sg. — śalyastu) · समरे (loc. sg. m. — in battle) · जिष्णुं (nom. sg. m. — Jiṣṇu) · क्रीडन्निव (nom. sg. m. — sporting) · महारथः (nom. sg. m. — great chariot-warrior) · आजघानोरसि (nom. sg. m. — ājaghānorasi) · क्रुद्धो (nom. sg. m. — enraged) · भ्लैः (nom. sg. m. — bhlaiḥ) · सन्नतपर्वभिः (nom. sg. m. — bent-knotted) · तस्य (gen. sg. m. — his) · पार्थो (nom. sg. m. — Pārtha) · धनुश्छि्त्वा (gerund — dhanuśchitvā) · हस्तावापं (acc. sg. n. — hastāvāpaṃ) · च (indecl. — and) · पञ्चभिः (instr. pl. — five) · अथैनं (nom. sg. m. — then him) · सायकैस्तीक्षणैर्भृशं (acc. sg. n. — sāyakaistīkṣaṇairbhṛśaṃ) · विव्याध (perf. 3 sg. — pierced) · मर्मणि (loc. sg. n. — marman (stem मर्मन्)) · अथान्यद्धनुरादाय (nom. sg. m. — athānyaddhanurādāya) · समरे (loc. sg. m. — in battle) · भारसाधनम् (acc. sg. n. — bhārasādhana (stem भारसाधन)) · मद्रेश्वरो (nom. sg. m. — madreśvaro) · रणे (loc. sg. m. — in battle) · जिष्णगुं (acc. sg. n. — jiṣṇaguṃ) · ताडयामास (nom. sg. m. — struck) · रोषितः (nom. sg. m. past part. — roṣita#1 (stem रोषित#१)) · त्रिभिः (instr. pl. f. — with three) · शरैर्महाराज (nom. sg. m. — śarairmahārāja) · वासुदेवं (nom. sg. m. — to Vāsudeva) · च (indecl. — and) · पञ्चभिः (instr. pl. — five) · भीमसेनं (nom. sg. m. — Bhīmasena) · च (indecl. — and) · नवभिर्बाह्लोरुरसि (nom. sg. m. — navabhirbāhlorurasi) · चार्पयत् (nom. sg. m. — cārpayat) · ततो (nom. sg. m. — then) · द्रोणो (nom. sg. m. — Droṇa) · महाराज (indecl. — O great king) · मागधश्च (nom. sg. m. — māgadhaśca) · महारथः (nom. sg. m. — great chariot-warrior) · दुर्योधनसमादिष्टी (nom. sg. m. — duryodhanasamādiṣṭī) · तं (nom. sg. m. — him) · देशमुपजग्मतुः (pres. 3 sg. — deśamupajagmatuḥ)
+**What happens:** Śalya, sporting as if at play, strikes Jiṣṇu's chest in rage with straight-jointed broad-headed shafts. Pārtha severs his bow and leather arm-guard with five arrows and pierces him deeply in a vital point with keen shafts. The enraged Madra lord seizes another strain-bearing bow and strikes Jiṣṇu with three arrows, Vāsudeva with five, driving nine into Bhīmasena's arm and chest. Droṇa and Jayatsena of Magadha, dispatched by Duryodhana, arrive at that very spot.
 
-**Imagery, sound & craft:** An old champion playing at war loses bow and wrist-guard in five arrows, then reaches for a heavy-duty bow and hits three targets in one measured reply.
+**Word-by-word:** शल्यः (nom. sg. m. — Śalya) · तु (indecl. — then) · समरे (loc. sg. m. — in battle) · जिष्णुम् (acc. sg. m. — Jiṣṇu) · क्रीडन् (nom. sg. m. pres. ptc. — sporting) · इव (indecl. — as though) · महारथः (nom. sg. m. — mighty chariot-warrior) · आजघान (perf. 3 sg. — struck) · उरसि (loc. sg. n. — in the chest) · क्रुद्धः (nom. sg. m. past part. — enraged) · भल्लैः (instr. pl. m. — with broad-headed shafts [printed भ्लैः]) · सन्नतपर्वभिः (instr. pl. m. — with straight-jointed [shafts]) · तस्य (gen. sg. m. — his) · पार्थः (nom. sg. m. — Pārtha) · धनुः (acc. sg. n. — bow) · छित्वा (gerund. — having severed) · हस्तावापम् (acc. sg. m. — leather arm-guard) · च (indecl. — and) · पञ्चभिः (instr. pl. m. — with five) · अथ (indecl. — then) · एनम् (acc. sg. m. — him) · सायकैः (instr. pl. m. — with shafts) · तीक्षणैः (instr. pl. m. — with keen) · भृशम् (indecl. — deeply) · विव्याध (perf. 3 sg. — pierced) · मर्मणि (loc. sg. n. — in a vital point) · अथ (indecl. — then) · अन्यत् (acc. sg. n. — another) · धनुः (acc. sg. n. — bow) · आदाय (gerund. — having seized) · समरे (loc. sg. m. — in combat) · भारसाधनम् (acc. sg. n. — bearing great strain) · मद्रेश्वरः (nom. sg. m. — lord of Madra) · रणे (loc. sg. m. — in the fray) · जिष्णुम् (acc. sg. m. — Jiṣṇu [printed जिष्णगुं]) · ताडयामास (perf. 3 sg. caus. — struck) · रोषितः (nom. sg. m. past part. — enraged) · त्रिभिः (instr. pl. m. — with three) · शरैः (instr. pl. m. — with arrows) · महाराज (voc. sg. m., stem mahārājan — O great King) · वासुदेवम् (acc. sg. m. — Vāsudeva) · च (indecl. — and) · पञ्चभिः (instr. pl. m. — with five) · भीमसेनम् (acc. sg. m. — Bhīmasena) · च (indecl. — and) · नवभिः (instr. pl. m. — with nine) · बाह्लोरुरसि (loc. sg. n. — in arm and chest) · च (indecl. — and) · अर्पयत् (imperf. 3 sg. caus. — drove) · ततः (indecl. — thereupon) · द्रोणः (nom. sg. m. — Droṇa) · महाराज (voc. sg. m., stem mahārājan — O great King) · मागधः (nom. sg. m. — [the king] of Magadha) · च (indecl. — and) · महारथः (nom. sg. m. — mighty chariot-warrior) · दुर्योधनसमादिष्टौ (nom. du. m. past part. — dispatched by Duryodhana [two]) · तम् (acc. sg. m. — that) · देशम् (acc. sg. m. — spot) · उपजग्मतुः (perf. 3 du. — arrived [the two of them])
 
-**The human moment:** Kṛṣṇa's presence in the tally — five shafts from Śalya — quietly reminds the listener that even the charioteer is now a target in the storm.
+**Imagery, sound & craft:** The exchange is a duel of equipment. Śalya "sporting" (_krīḍann iva_) — the verb of the lions now borrowed by their opponent — is answered on the level of gear: bow severed, arm-guard (_hastāvāpa_) severed, vital point pierced. Śalya's reply is likewise ergonomic: _bhārasādhana_, a bow "that accomplishes the burden," heavy-drawn tackle seized mid-fight. Even the numbers return to weapon-logic: three for the bowman, five for the charioteer (Vāsudeva), nine for the arm-and-chest of Bhīmasena.
 
-**Significance:** The Śalya–Arjuna exchange keeps the immediate personal duel sharp inside the mass battle before higher command enters.
+**The human moment:** Rage is the group's accelerant — _kruddho_, _roṣitaḥ_ — yet the actions are craftsmanlike: seize, draw, strike. Śalya sporting while enraged is the range's psychology in one oxymoron: play and fury in the same gesture, answered by Pārtha's cold precision on bow and guard.
+
+**Significance:** The bow-for-bow exchange clears the stage for the dispatched pair: Droṇa and Jayatsena arrive (_upajagmatuḥ_) at the exact spot where the brothers slaughter — Duryodhana's answer to the storm is two named champions, and the next group tests them.
 
 ---
-
-## 6.114.31-35 — Jayatsena routed, and Droṇa's sixty-five iron shafts [Bhīṣmavadhaparva]
+## 6.114.31–35 — Jayatsena swept away [Bhīṣmavadhaparva]
 
 > यत्र पार्थो महाराज भीमसेनश्च पाण्डवः । कौरव्यस्य महासेनां जप्नुतुः सुमहारथौ ॥ ३१ ॥
->
+
 > जयत्सेनस्तु समरे भीमं भीमायुधं युधि। विव्याध निशितैर्बाणैरष्टभिर्भरतर्षभ ॥ ३२ ॥
->
+
 > तं भीमो दशभिर्विद्धा पुनर्विव्याध पञ्चभिः । 1 सारथिं चास्य भल्लेन रथनीडादपातयत् ॥ ३३ ॥
->
+
 > उद्धांतैस्तुरगैः सोऽथ द्रवमाणैः समन्ततः । मागधोऽपसृतो राजा सर्वसैन्यस्य पश्यतः ॥ ३४ ॥
->
+
 > द्रोणश्च विवरं दृष्ट्रा भीमसेनं शिलीमुखैः । विव्याध बाणैर्निशितैः पञ्चषष्टिभिरायसैः ॥ ३५ ॥
 
-**Translation:** **[6.114.31]** where Pārtha and the Pāṇḍava Bhīmasena, those two towering chariot-warriors, O great King, were slaughtering the great army of the Kaurava. **[6.114.32]** In combat Jayatsena pierced the dread-weaponed Bhīma ( _Bhīmaṃbhīmāyudham_ ) in battle with eight sharpened shafts, O bull of the Bharatas. **[6.114.33]** Piercing him with ten arrows and again with five, Bhīma knocked his charioteer down from the chariot-box ( _rathanīḍāt_ ) with a broad-headed shaft. **[6.114.34]** Swept away by his panicked steeds bolting wildly in every direction, King Jayatsena of Magadha fled the field ( _apasṛtaḥ_ ) before the eyes of the entire army. **[6.114.35]** Spotting an opening ( _vivaraṃdṛṣṭvā_ ), Droṇa pierced Bhīmasena with sixty-five sharpened, solid-iron arrows ( _pañcaṣaṣṭibhir āyasaiḥ_ ).
+>
+> तं भीमः समरश्नाघी गुरुं पितृसमं रणे। विव्याध पञ्चभिर्भ्लवैस्तथा ष्ट्या च भारत ॥ ३६ ॥
 
-**What happens:** At that moment, O great king, Droṇa and the great chariot-warrior of Magadha, dispatched by Duryodhana, reached the very spot where Pārtha and the Pāṇḍava Bhīma, those two towering chariot-warriors, were laying waste the great Kaurava army. Jayatsena pierced fearsome-weaponed Bhīma with eight sharpened arrows; Bhīma answered with ten and again with five and struck Jayatsena's driver down from the chariot-box with a broadhead. Swept off by his panicked horses bolting in every direction, the king of Magadha fled the field before the eyes of the whole army. Then Droṇa, spying an opening, pierced Bhīmasena with sixty-five sharpened solid-iron shafts.
+**Translation:**
+- [6.114.31] "where Pārtha and the Pāṇḍava Bhīmasena, those two towering chariot-warriors, O great King, were slaughtering the great army of the Kaurava."
+- [6.114.32] "In combat Jayatsena pierced the dread-weaponed Bhīma (_Bhīmaṃbhīmāyudham_) in battle with eight sharpened shafts, O bull of the Bharatas."
+- [6.114.33] "Piercing him with ten arrows and again with five, Bhīma knocked his charioteer down from the chariot-box (_rathanīḍāt_) with a broad-headed shaft."
+- [6.114.34] "Swept away by his panicked steeds bolting wildly in every direction, King Jayatsena of Magadha fled the field (_apasṛtaḥ_) before the eyes of the entire army."
+- [6.114.35] "Spotting an opening (_vivaraṃdṛṣṭvā_), Droṇa pierced Bhīmasena with sixty-five sharpened, solid-iron arrows (_pañcaṣaṣṭibhir āyasaiḥ_)."
 
-**Word-by-word:** यत्र (indecl. — where) · पार्थो (nom. sg. m. — Pārtha) · महाराज (indecl. — O great king) · भीमसेनश्च (nom. sg. m. — O Bhīmasena) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · कौरव्यस्य (gen. sg. m. — Kauravya) · महासेनां (acc. sg. n. — mahāsenāṃ) · जप्नुतुः (pres. 3 sg. — japnutuḥ) · सुमहारथौ (nom. du. m. — sumahāratha (stem सुमहारथ)) · जयत्सेनस्तु (pres. 3 sg. — jayatsenastu) · समरे (loc. sg. m. — in battle) · भीमं (nom. sg. m. — Bhīma) · भीमायुधं (acc. sg. n. — to Bhīma) · युधि (loc. sg. f. — in battle; printed युधि।) · विव्याध (perf. 3 sg. — pierced) · निशितैर्बाणैरष्टभिर्भरतर्षभ (nom. sg. m. — niśitairbāṇairaṣṭabhirbharatarṣabha) · तं (nom. sg. m. — him) · भीमो (nom. sg. m. — Bhīma) · दशभिर्विद्धा (nom. sg. m. — daśabhirviddhā) · पुनर्विव्याध (nom. sg. m. — punarvivyādha) · पञ्चभिः (instr. pl. — five) · सारथिं (nom. sg. m. — (as) charioteer) · चास्य (nom. sg. m. — and his) · भल्लेन (instr. sg. m. — bhalla (stem भल्ल)) · रथनीडादपातयत् (nom. sg. m. — rathanīḍādapātayat) · उद्धांतैस्तुरगैः (nom. sg. m. — uddhāṃtaisturagaiḥ) · सोऽथ (nom. sg. m. — so'tha) · द्रवमाणैः (instr. pl. n. — dravamāṇa (stem द्रवमाण)) · समन्ततः (indecl. — on every side) · मागधोऽपसृतो (nom. sg. m. — māgadho'pasṛto) · राजा (nom. sg. m. — king) · सर्वसैन्यस्य (gerund — sarvasainyasya) · पश्यतः (nom. sg. m. — (him) looking on) · द्रोणश्च (nom. sg. m. — a disciple of Droṇa) · विवरं (nom. sg. m. — vivaraṃ) · दृष्ट्रा (nom. sg. m. — having seen) · भीमसेनं (nom. sg. m. — Bhīmasena) · शिलीमुखैः (instr. pl. n. — śilīmukha (stem शिलीमुख)) · विव्याध (perf. 3 sg. — pierced) · बाणैर्निशितैः (nom. sg. m. — bāṇairniśitaiḥ) · पञ्चषष्टिभिरायसैः (nom. sg. m. — pañcaṣaṣṭibhirāyasaiḥ)
+**What happens:** At the spot where Pārtha and Bhīmasena slaughter your great army, Jayatsena pierces dread-weaponed Bhīma with eight sharpened shafts. Bhīma pierces him with ten arrows and again with five, and knocks his charioteer down from the chariot-box with a broad-headed shaft. Swept away by his panicked, bolting steeds, King Jayatsena of Magadha flees the field before the whole army's eyes. Droṇa spots an opening and pierces Bhīmasena with sixty-five sharpened, solid-iron arrows.
 
-**Imagery, sound & craft:** A fatherly preceptor and a Magadha king enter the fray; one is bundled off by his own terrified horses, the other finds his opening and looses sixty-five iron arrows.
+**Word-by-word:** यत्र (indecl. — where) · पार्थः (nom. sg. m. — Pārtha) · महाराज (voc. sg. m., stem mahārājan — O great King) · भीमसेनः (nom. sg. m. — Bhīmasena) · च (indecl. — and) · पाण्डवः (nom. sg. m. — Pāṇḍava) · कौरव्यस्य (gen. sg. m. — of the Kaurava) · महासेनाम् (acc. sg. f. — great army) · जघ्नतुः (perf. 3 du. — slaughtered [the two of them] [printed जप्नुतुः]) · सुमहारथौ (nom. du. m. — towering chariot-warriors [two]) · जयत्सेनः (nom. sg. m. — Jayatsena) · तु (indecl. — but) · समरे (loc. sg. m. — in combat) · भीमम् (acc. sg. m. — Bhīma) · भीमायुधम् (acc. sg. m. — dread-weaponed) · युधि (loc. sg. m. — in battle) · विव्याध (perf. 3 sg. — pierced) · निशितैः (instr. pl. m. — with sharpened) · बाणैः (instr. pl. m. — with shafts) · अष्टभिः (instr. pl. m. — with eight) · भरतर्षभ (voc. sg. m., stem bharatarṣabha — O bull of the Bharatas) · तम् (acc. sg. m. — him) · भीमः (nom. sg. m. — Bhīma) · दशभिः (instr. pl. m. — with ten) · विद्ध्वा (gerund. — having pierced [printed विद्धा]) · पुनः (indecl. — again) · विव्याध (perf. 3 sg. — pierced) · पञ्चभिः (instr. pl. m. — with five) · सारथिम् (acc. sg. m. — charioteer) · च (indecl. — and) · अस्य (gen. sg. m. — his) · भल्लेन (instr. sg. m. — with a broad-headed shaft) · रथनीडात् (abl. sg. m. — from the chariot-box) · अपातयत् (imperf. 3 sg. caus. — knocked down) · उद्धांतैः (instr. pl. m. past part. pass. — by panicked) · तुरगैः (instr. pl. m. — by steeds) · सः (nom. sg. m. — he) · अथ (indecl. — then) · द्रवमाणैः (instr. pl. m. pres. ptc. mid. — bolting) · समन्ततः (indecl. — in every direction) · मागधः (nom. sg. m. — [the king] of Magadha) · अपसृतः (nom. sg. m. past part. — fled away) · राजा (nom. sg. m. — king) · सर्वसैन्यस्य (gen. sg. n. — of the entire army) · पश्यतः (gen. sg. n. pres. ptc. — beholding) · द्रोणः (nom. sg. m. — Droṇa) · च (indecl. — and) · विवरम् (acc. sg. n. — opening) · दृष्ट्वा (gerund. — spotting) · भीमसेनम् (acc. sg. m. — Bhīmasena) · शिलीमुखैः (instr. pl. m. — with [arrows]) · विव्याध (perf. 3 sg. — pierced) · बाणैः (instr. pl. m. — with arrows) · निशितैः (instr. pl. m. — with sharpened) · पञ्चषष्टिभिः (instr. pl. f. — with sixty-five) · आयसैः (instr. pl. m. — with solid-iron [arrows])
 
-**The human moment:** Jayatsena's flight before the entire army is a vivid reversal of royal dignity, while Droṇa's cold calculation of vivaram shows a commander reading the field.
+**Imagery, sound & craft:** Jayatsena's defeat is told as ballistics and horseflesh: ten, then five, then the targeted charioteer felled from the _rathanīḍa_, the driver's box — one broad-headed shaft (_bhallena_) converting a king into freight. His exit (_apasṛtaḥ_) is passive and public: "before the eyes of the entire army" (_sarvasainyasya paśyataḥ_), swept (_uddhatāiḥ... samantataḥ_) by his own panicked team. Against this rout, Droṇa's sixty-five iron arrows (_pañcaṣaṣṭibhir āyasaiḥ_) reassert count and metal — the old arithmetic returns, heavier.
 
-**Significance:** The arrival of Droṇa raises the stakes from champion duels to the army's revered teacher, setting up the striking symmetry of v35–36.
+**The human moment:** The charioteer falls first — the servant absorbs the aimed shaft meant for the master, and the king's horses do the rest. Public flight "before the eyes of the entire army" is shame engineered as spectacle; Droṇa watching for an opening (_vivaraṃ dṛṣṭvā_) then shows the professional's patience the rout lacked.
+
+**Significance:** Jayatsena's removal proves the brothers' combined wall: individually dispatched champions break on it. Droṇa's escalation to sixty-five sets the price of admission for the next group's answer — Bhīma's matching sixty-five.
 
 ---
-
-## 6.114.36-40 — Sixty-five returned to a father-like guru, wind and clouds, and Śikhaṇḍin's charge [Bhīṣmavadhaparva]
+## 6.114.36–40 — Sixty-five answered; the charge on Bhīṣma [Bhīṣmavadhaparva]
 
 > तं भीमः समरश्नाघी गुरुं पितृसमं रणे। विव्याध पञ्चभिर्भ्लवैस्तथा ष्ट्या च भारत ॥ ३६ ॥
->
+
 > अर्जुनस्तु सुशर्माणं वि्द्धा बहुभिरायसैः। व्यधमत्तस्य तत्सैन्यं महाभ्राणि यथाऽनिलः ॥ ३७ ॥
->
+
 > ततो भीष्मश्च राज च कौसल्यश्च बृहद्धलः । समवर्तन्त संक्रुद्धा भीमसेनधनञ्चयौ ॥ ३८ ॥
->
+
 > तथैव पाण्डवाः शूरा धृष्टद्यु्श्च पार्षतः । अभ्यद्रवन्रणे भीष्मं व्यादितास्यमिवान्तकम् ॥ ३९ ॥
->
+
 > शिखण्डी तु समासाद्य भरतानां पितामहम् । अभ्यद्रवत संहष्टो भयं त्यक्त्वा महारथात् ॥ ४० ॥
 
-**Translation:** **[6.114.36]** Battle-famed Bhīma pierced that preceptor, equal to a father ( _guruṃpitṛsamam_ ), in combat with sixty-five broad-headed shafts, O Bharata. **[6.114.37]** Arjuna meanwhile pierced Suśarman with countless iron arrows and blew his entire army apart, as the wind disperses colossal clouds ( _mahābhrāṇi yathānilaḥ_ ). **[6.114.38]** Then Bhīṣma, King (Duryodhana), and Bṛhadbala of Kosala furiously closed in around Bhīmasena and Dhanañjaya. **[6.114.39]** Likewise the heroic Pāṇḍavas and Dhṛṣṭadyumna, son of Pṛṣata, rushed in battle against Bhīṣma, who seemed like Death with jaws gaping wide ( _vyāditāsyam ivāntakam_ ). **[6.114.40]** And Śikhaṇḍin, reaching the Grandsire of the Bharatas, cast aside all fear of that mighty chariot-warrior and charged him in exultation.
+>
+> युधिष्ठिरमुखाः पार्थाः पुरस्कृत्य शिखण्डिनम् । अयोधयन्रणे भीष्मं सहिताः सर्वसृञ्चयैः ॥ ४१ ॥
 
-**What happens:** Battle-famed Bhīma repaid that preceptor, honoured as a father, with sixty-five broadheaded shafts in the fight. Arjuna, meanwhile, riddled Suśarman with countless iron arrows and blew his entire host apart, just as the wind scatters towering rain-clouds. Then Bhīṣma, the King and Bṛhadbala of Kosala furiously converged upon Bhīmasena and Dhanañjaya. In like manner the heroic Pāṇḍavas and Dhṛṣṭadyumna, son of Pṛṣata, charged Bhīṣma, who looked like Death with his jaws gaping wide; and Śikhaṇḍin, coming face to face with the Grandsire of the Bharatas, cast off all fear of that mighty chariot-warrior and rushed at him in exultation.
+**Translation:**
+- [6.114.36] "Battle-famed Bhīma pierced that preceptor, equal to a father (_guruṃpitṛsamam_), in combat with sixty-five broad-headed shafts, O Bharata."
+- [6.114.37] "Arjuna meanwhile pierced Suśarman with countless iron arrows and blew his entire army apart, as the wind disperses colossal clouds (_mahābhrāṇi yathānilaḥ_)."
+- [6.114.38] "Then Bhīṣma, King (Duryodhana), and Bṛhadbala of Kosala furiously closed in around Bhīmasena and Dhanañjaya."
+- [6.114.39] "Likewise the heroic Pāṇḍavas and Dhṛṣṭadyumna, son of Pṛṣata, rushed in battle against Bhīṣma, who seemed like Death with jaws gaping wide (_vyāditāsyam ivāntakam_)."
+- [6.114.40] "And Śikhaṇḍin, reaching the Grandsire of the Bharatas, cast aside all fear of that mighty chariot-warrior and charged him in exultation."
 
-**Word-by-word:** तं (nom. sg. m. — him) · भीमः (nom. sg. m. — Bhīma) · समरश्नाघी (nom. sg. m. — samaraśnāghī) · गुरुं (nom. sg. m. — gurus, venerable guides) · पितृसमं (acc. sg. n. — pitṛsamaṃ) · रणे (loc. sg. m. — in battle; printed रणे।) · विव्याध (perf. 3 sg. — pierced) · पञ्चभिर्भ्लवैस्तथा (nom. sg. m. — pañcabhirbhlavaistathā) · ष्ट्या (nom. sg. m. — ṣṭyā) · च (indecl. — and) · भारत (indecl. — O Bhārata) · अर्जुनस्तु (pres. 3 sg. — arjunastu) · सुशर्माणं (acc. sg. n. — Suśarman) · वि्द्धा (nom. sg. f. past part. — viddha (stem विद्ध)) · बहुभिरायसैः (nom. sg. m. — bahubhirāyasaiḥ; printed बहुभिरायसैः।) · व्यधमत्तस्य (gerund — vyadhamattasya) · तत्सैन्यं (acc. sg. n. — tatsainyaṃ) · महाभ्राणि (acc. pl. n. — mahābhra (stem महाभ्र)) · यथाऽनिलः (nom. sg. m. — yathā'nilaḥ) · ततो (nom. sg. m. — then) · भीष्मश्च (nom. sg. m. — Bhīṣma) · राज (imper. 2 sg. — shone) · च (indecl. — and) · कौसल्यश्च (nom. sg. m. — kausalyaśca) · बृहद्धलः (nom. sg. m. — Bṛhaddhala) · समवर्तन्त (nom. sg. m. — samavartanta) · संक्रुद्धा (nom. sg. f. — saṃkruddha (stem संक्रुद्ध)) · भीमसेनधनञ्चयौ (nom. sg. m. — bhīmasenadhanañcayau) · तथैव (indecl. — likewise) · पाण्डवाः (acc. pl. f. — the Pāṇḍavas) · शूरा (nom. sg. f. — valiant) · धृष्टद्यु्श्च (nom. sg. m. — dhṛṣṭadyuśca) · पार्षतः (nom. sg. m. — Pārṣata) · अभ्यद्रवन्रणे (loc. sg. m. — rushed upon) · भीष्मं (nom. sg. m. — Bhishma) · व्यादितास्यमिवान्तकम् (nom. sg. m. — vyāditāsyamivāntakam) · शिखण्डी (nom. sg. m. — eunuch) · तु (indecl. — but) · समासाद्य (indecl. — having reached) · भरतानां (acc. sg. n. — Bharata) · पितामहम् (acc. sg. m. — the Grandsire) · अभ्यद्रवत (nom. sg. m. — abhyadravata) · संहष्टो (nom. sg. m. — saṃhaṣṭo) · भयं (nom. sg. m. — fear) · त्यक्त्वा (gerund — having abandoned) · महारथात् (abl. sg. n. — mahāratha)
+**What happens:** Battle-famed Bhīma pierces that father-equal preceptor Droṇa with sixty-five broad-headed shafts. Arjuna pierces Suśarman with countless iron arrows and blows his army apart like wind dispersing colossal clouds. Bhīṣma, King Duryodhana and Bṛhadbala of Kosala close furiously around Bhīmasena and Dhanañjaya. The heroic Pāṇḍavas and Dhṛṣṭadyumna rush against Bhīṣma, like Death with gaping jaws. Śikhaṇḍin reaches the Bharatas' Grandsire, casts aside all fear of that mighty chariot-warrior, and charges him in exultation.
 
-**Imagery, sound & craft:** Sixty-five iron shafts are answered by sixty-five broadheads, an army is blown away like clouds, and a former king steps out without fear toward a grandfather shaped like open-mouthed Death.
+**Word-by-word:** तम् (acc. sg. m. — him) · भीमः (nom. sg. m. — Bhīma) · समरश्लाघी (nom. sg. m. — battle-famed [printed समरश्नाघी]) · गुरुम् (acc. sg. m. — preceptor) · पितृसमम् (acc. sg. m. — equal to a father) · रणे (loc. sg. m. — in combat) · विव्याध (perf. 3 sg. — pierced) · पञ्चभिः (instr. pl. m. — with five [printed पञ्चभिः]) · भल्लैः (instr. pl. m. — with broad-headed shafts [printed भ्लवैः]) · तथा (indecl. — and) · षष्ट्या (instr. sg. f. — with sixty [printed ष्ट्या]) · च (indecl. — and) · भारत (voc. sg. m., stem bharata — O Bharata) · अर्जुनः (nom. sg. m. — Arjuna) · तु (indecl. — meanwhile) · सुशर्माणम् (acc. sg. m. — Suśarman) · विद्ध्वा (gerund. — having pierced [printed वि्द्धा]) · बहुभिः (instr. pl. m. — with countless) · आयसैः (instr. pl. m. — with iron [arrows]) · व्यधमत् (imperf. 3 sg. — blew apart) · तस्य (gen. sg. m. — his) · तत् (acc. sg. n. — that) · सैन्यम् (acc. sg. n. — army) · महाभ्राणि (acc. pl. n. — colossal clouds) · यथा (indecl. — as) · अनिलः (nom. sg. m. — wind) · ततः (indecl. — then) · भीष्मः (nom. sg. m. — Bhīṣma) · च (indecl. — and) · राजा (nom. sg. m. — the King) · कौसल्यः (nom. sg. m. — [the king] of Kosala) · च (indecl. — and) · बृहद्बलः (nom. sg. m. — Bṛhadbala) · समवर्तन्त (imperf. 3 pl. mid. — closed in) · संक्रुद्धाः (nom. pl. m. past part. — furiously [enraged]) · भीमसेनधनञ्जयौ (acc. du. m. — Bhīmasena and Dhanañjaya) · तथा (indecl. — likewise) · एव (indecl. — indeed) · पाण्डवाः (nom. pl. m. — Pāṇḍavas) · शूराः (nom. pl. m. — heroic) · धृष्टद्युम्नः (nom. sg. m. — Dhṛṣṭadyumna [printed धृष्टद्यु्श्च]) · च (indecl. — and) · पार्षतः (nom. sg. m. — son of Pṛṣata) · अभ्यद्रवन् (imperf. 3 pl. — rushed at) · रणे (loc. sg. m. — in battle) · भीष्मम् (acc. sg. m. — Bhīṣma) · व्यादितास्यम् (acc. sg. m. — with jaws gaping wide) · इव (indecl. — like) · अन्तकम् (acc. sg. m. — Death) · शिखण्डी (nom. sg. m. — Śikhaṇḍin) · तु (indecl. — and) · समासाद्य (gerund. — having reached) · भरतानाम् (gen. pl. m. — of the Bharatas) · पितामहम् (acc. sg. m. — the Grandsire) · अभ्यद्रवत (imperf. 3 sg. — charged) · संहृष्टः (nom. sg. m. past part. — in exultation) · भयम् (acc. sg. n. — fear) · त्यक्त्वा (gerund. — having cast aside) · महारथात् (abl. sg. m. — of that mighty chariot-warrior)
 
-**The human moment:** Bhīma's respectful comparison guruṃ pitṛsamam alongside his sixty-five returning arrows holds reverence and violence in the same breath, while Śikhaṇḍin's joy is tinged with dread.
+**Imagery, sound & craft:** Sixty-five answered by sixty-five: the duel's arithmetic reaches exact symmetry — metal for metal, count for count. Around it, weather replaces weaponry: Arjuna blows Suśarman's army apart "_mahābhrāṇi yathānilaḥ_", as wind disperses colossal clouds — the storm-net of v.25 now become mere climate. The Pāṇḍava charge on Bhīṣma is figured as destiny itself (_vyāditāsyam ivāntakam_, "like Death with gaping jaws"), and Śikhaṇḍin's exultant charge (_saṃhṛṣṭaḥ... bhayaṃ tyaktvā_) answers figure with feeling: joy in the face of the devourer.
 
-**Significance:** The closing verses gather Bhīṣma, Duryodhana, Bṛhadbala, the Pāṇḍavas, Dhṛṣṭadyumna and Śikhaṇḍin into the confrontation that will carry the war toward the Grandfather's fall.
+**The human moment:** Bhīma pierces "that preceptor, equal to a father" (_guruṃ pitṛsamam_) — the text insists on the kinship even as the shafts fly, sixty-five of them. Reverence and lethality share a verse without cancelling either. Śikhaṇḍin's discarded fear is the range's emotional crest: the man who was Bhīṣma's shield now charges him gladly.
+
+**Significance:** With Droṇa answered in kind and Suśarman's army dispersed like cloud, the range hands over a battlefield reconfigured around one target: Bhīṣma, now charged by the united Pāṇḍavas and Śikhaṇḍin with fear cast aside. The next range inherits the Grandsire's answer.
 
 ---
-
 ## Story Analysis
 
-Chapter 114's second half escalates from massed arrows to higher command. Duryodhana, seeing bhīmārjunaparākramam, approaches Gāṅgeyasya rathābhyāśam, while Kṛpa, Kṛtavarman, Saindhava Jayadratha and the Āvanti brothers do not abandon the fight. Bhīma and Phalguna hammer the Kaurava cmū, and the bhūmipāḥ rain barhiṇavājānām ayutāny arbudāni ca on Dhanañjaya's chariot — all checked by Pārtha's śarajālena and sent samantāt ... mṛtyave.
-
-Śalya, krīḍann iva, hits Jiṣṇu in the oraḥ with bhallaiḥ sannataparvabhiḥ; Pārtha cuts dhanuḥ and hastāvāpam with five and wounds him in the marman with tīkṣṇaiḥ sāyakaiḥ. Śalya takes anyad dhanuḥ bhārasādhanam and strikes Jiṣṇu with three, Vāsudevaṃ pañcabhiḥ, Bhīmasenaṃ navabhiḥ bāhlor urasi. Duryodhana then dispatches Droṇa and Māgadha mahāratha Jayatsena to the spot; Jayatsena hits Bhīmaṃ bhīmāyudham with aṣṭabhiḥ niśitaiḥ bāṇaiḥ, Bhīma returns daśabhiḥ, punaḥ pañcabhiḥ, and knocks the sārathi from the rathanīḍam with a bhalla, so uddhāntair turagaiḥ the Māgadha king flees apasṛtaḥ before the whole army.
-
-Droṇa spots the vivaram and drives pañcaṣaṣṭibhir āyasaiḥ into Bhīma, who answers guruṃ pitṛsamam with pañcabhih ... ṣaṣṭyā ca bhallaiḥ. Arjuna pierces Suśarman with bahubhiḥ āyasaiḥ and scatters his force vyadhamat ... mahābhrāṇi yathā 'nilaḥ. Verses 38–40 converge all sides: Bhīṣma, Rājan and Kausalya Bṛhadbala surround Bhīma and Dhanañjaya, while Pāṇḍavāḥ śūrāḥ and Dhṛṣṭadyumna Pārṣata rush on Bhīṣmaṃ vyāditāsyam ivāntakam, and Śikhaṇḍin, approaching Bharatānāṃ pitāmaham, tyaktvā bhayaṃ abhyadravat saṃhṛṣṭaḥ.
+This range tests the brothers' wall with dispatched champions and finds it holds. Its opening movement (vv.21–25) is mass against mastery: Duryodhana shelters by Bhīṣma, four named defenders refuse to quit, and an astronomical arrow-rain (_ayutāni... arbudāni_) is netted and returned by Pārtha. The middle (vv.26–35) personalises the fight into equipment duels — bow severed, arm-guard severed, strain-bow seized — and then into rout: Jayatsena, dispatched by name, loses his charioteer to one aimed shaft and is swept off publicly by his own panicked horses, while Droṇa professionalises the reply with sixty-five iron arrows from a spotted opening. The close (vv.36–40) resolves both threads at once: Bhīma matches Droṇa's sixty-five exactly (and the text keeps calling Droṇa "equal to a father" while doing it), Arjuna disperses Suśarman's host like wind through cloud, and the whole Pāṇḍava side — brothers, sons of Pṛṣata, Śikhaṇḍin exultant — converges on Bhīṣma as Death with gaping jaws. The adhyāya's arc is thus complete: storm, tally, wall, rout, convergence.
 
 ### The arc, scene by scene
 
-- **6.114.21–25 — Duryodhana flees to Bhīṣma, and Pārtha's arrow-net against millions:** Duryodhana hastens to Bhīṣma's chariot as Bhīma and Arjuna ravage the Kaurava host, and although kings pour millions of peacock-feathered arrows on Dhanañjaya's car, Pārtha's arrow-net sends their champions to Death.
-- **6.114.26–30 — Śalya's straight broadheads and the duel of two sturdier bows:** Śalya strikes Jiṣṇu's chest with straight broadheads; Pārtha cuts his bow and arm-guard with five shafts and pierces a vital spot, and Śalya's heavier bow answers with three on Jiṣṇu, five on Vāsudeva and nine on Bhīma.
-- **6.114.31–35 — Jayatsena routed, and Droṇa's sixty-five iron shafts:** Droṇa and Jayatsena arrive: Jayatsena's eight arrows are answered by ten, five and a driver's fall, and the Magadha king flees on runaway horses; Droṇa finds an opening with sixty-five iron shafts and Bhīma returns sixty-five broadheads to his father-like teacher.
-- **6.114.36–40 — Sixty-five returned to a father-like guru, wind and clouds, and Śikhaṇḍin's charge:** Arjuna scatters Suśarman's army like wind-blown clouds; Bhīṣma, Duryodhana and Bṛhadbala close on the brothers while the Pāṇḍavas and Dhṛṣṭadyumna charge Bhīṣma like gaping Death and Śikhaṇḍin rushes at the Grandsire without fear.
+1. **Storm on one chariot (vv.21–25):** Duryodhana hurries to Bhīṣma's side; Kṛpa, Kṛtavarman, Jayadratha and the Avantis hold; kings shower arabudāni of peacock-feathered arrows on Dhanañjaya, who nets them and dispatches the mighty to Death.
+2. **Bow for bow (vv.26–30):** Śalya sports and strikes; Pārtha severs bow and guard, pierces a vital; Śalya seizes a strain-bow, strikes Jiṣṇu thrice, Vāsudeva five times, Bhīma ninefold; Droṇa and Jayatsena arrive, dispatched.
+3. **Jayatsena swept away (vv.31–35):** Eight sharpened shafts answered by ten and five; charioteer felled; the Magadha king swept off by bolting steeds before the whole army; Droṇa's sixty-five iron arrows from an opening.
+4. **Sixty-five answered (vv.36–40):** Bhīma's sixty-five broad-headed shafts into father-equal Droṇa; Suśarman's army blown apart like cloud; Bhīṣma, King and Bṛhadbala close in; Pāṇḍavas, Dhṛṣṭadyumna and fearless Śikhaṇḍin charge Bhīṣma.
 
 ### Character studies
 
-- **Arjuna / Pārtha / Jiṣṇu / Dhanañjaya (v21–40):** The archer whose arrow-net defeats millions of shafts, disarms Śalya, scatters Suśarman's army with iron arrows and joins the charge on Bhīṣma.
-- **Bhīmasena / Bhīmāyudha (v21–40):** The brother who harries the host, unseats Jayatsena's driver and returns sixty-five broadheads to Droṇa despite honouring him as a father.
-- **Śalya / Madreśvara (v26–29):** The sporting mahāratha who pierces Jiṣṇu, Vāsudeva and Bhīma with successive counted volleys from two bows.
-- **Droṇa / Guru Pitṛsama (v30–36):** Duryodhana's envoy whose sixty-five iron shafts find an opening and are answered in exact kind.
-- **Jayatsena / Māgadha mahāratha (v30–34):** The Magadha king who wounds Bhīma eight times and then flees before the army on panicked horses.
-- **Duryodhana / Tava putra / Rājan (v21, v30, v38):** The prince who flees to Bhīṣma for refuge and sends Droṇa and Jayatsena and later Bṛhadbala into the fight.
-- **Śikhaṇḍin (v40):** The champion who casts aside fear of the mighty Grandsire and charges exultantly.
-- **Bhīṣma / Pitāmaha, Bṛhadbala of Kosala, Dhṛṣṭadyumna Pārṣata and Suśarman (v37–40):** The leaders converging on the brothers or overwhelmed by them.
-- **Sañjaya and Dhṛtarāṣṭra / Rājan / Mahārāja / Bharataśreṣṭha (v29–31, v33, v36):** The reporter and blind king.
+- **Arjuna (Pārtha/Jiṣṇu)** — nets the arrow-rain, severs Śalya's gear, disperses Suśarman's host like wind (vv.25, 27, 37).
+- **Bhīma (Bhīmasena)** — harries with Phalguna, ninefold-struck yet answering: fells Jayatsena's charioteer, matches Droṇa's sixty-five (vv.23, 29, 33, 36).
+- **Śalya** — sporting striker, vital-pierced, re-armed with the strain-bow (vv.26–29).
+- **Jayatsena** — dispatched champion, eight shafts given, charioteer lost, publicly swept away (vv.30–34).
+- **Droṇa** — spots the opening, looses sixty-five iron arrows, receives sixty-five in return (vv.30, 35–36).
+- **Duryodhana** — shelters by Bhīṣma, dispatches Droṇa and Jayatsena by name (vv.21, 30).
+- **Suśarman** — countless-struck, army dispersed as clouds (v.37).
+- **Śikhaṇḍin** — charges the Grandsire fearless and exultant (v.40).
 
 ### Themes
 
-- **Millions of arrows against one net** — v21–25 turn hyperbolic scarcity of advantage into Pārtha's containment.
-- **Counted reciprocal volleys** — v26–36 answer three, five, nine, eight, ten, five and sixty-five with exact returns.
-- **Reverence inside violence** — v36 pair guruṃ pitṛsamam with sixty-five broadheaded shafts.
-- **Closing on the Grandsire** — v37–40 sweep Suśarman's host away and gather every leader toward Bhīṣma and fearless Śikhaṇḍin.
+- **Mass against mastery** — ayutāni... arbudāni netted (vv.24–25).
+- **Equipment as biography** — bow, guard, strain-bow, chariot-box (vv.27–28, 33).
+- **Reverence pierced** — guruṃ pitṛsamam (v.36).
 
 ### What comes next
 
-The chain continues with 6.114.41–47 in `bhishmavadhaparva_6_114_41-47.md`, following this portion of the Bhīṣmavadhaparva account.
+6.114.41–47 — see bhishmavadhaparva_6_114_41-47.md.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114 vv.21–40 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed OCR peculiarities retained include v22: fused `विन्दानुविन्दावावन्त्यौ`; v24: fused `बर्हिणवाजानामयुतान्यर्वु`; v27: fused `सायकैस्तीक्षणैर्भृशं`; v32: fused `निशितैर्बाणैरष्टभिर्भरतर`; v39: fused `व्यादितास्यमिवान्तकम्`. Printed forms kept verbatim include `भीमार्जुनपराक्रमम्` and `गाङ्गेयस्य रथाभ्याशमुपजग्मे महाबलः` (v21), `विन्दानुविन्दावावन्त्यौ नाजहुः संयुगं तदा` (v22), `कौरवाणां चमूं घोरां भृशं दुद्रुवतू रणे` (v23), `बर्हिणवाजानामयुतान्यर्वुदानि च` and `धनञ्जयरथे तूर्णं पातयन्ति स्म भूमिपाः` (v24), `ततस्ताज्शरजालेन सन्निवार्य महारथान्` (v25), `आजघानोरसि क्रुद्धो भ्लैः सन्नतपर्वभिः` (v26), `धनुश्छि्त्वा हस्तावापं च पञ्चभिः` (v27), `अथान्यद्धनुरादाय समरे भारसाधनम्` and `जिष्णगुं ताडयामास रोषितः` (v28), `भीमसेनं च नवभिर्बाह्लोरुरसि चार्पयत्` (v29), `दुर्योधनसमादिष्टी तं देशमुपजग्मतुः` (v30), `जप्नुतुः सुमहारथौ` (v31), `जयत्सेनस्तु समरे भीमं भीमायुधं युधि` (v32), `1 सारथिं चास्य भल्लेन रथनीडादपातयत्` (v33), `उद्धांतैस्तुरगैः` and `मागधोऽपसृतो राजा सर्वसैन्यस्य पश्यतः` (v34), `विव्याध बाणैर्निशितैः पञ्चषष्टिभिरायसैः` (v35), `गुरुं पितृसमं रणे` and `पञ्चभिर्भ्लवैस्तथा ष्ट्या च भारत` (v36), `व्यधमत्तस्य तत्सैन्यं महाभ्राणि यथाऽनिलः` (v37), `ततो भीष्मश्च राज च कौसल्यश्च बृहद्धलः` (v38), `धृष्टद्यु्श्च पार्षतः` and `व्यादितास्यमिवान्तकम्` (v39), and `अभ्यद्रवत संहष्टो भयं त्यक्त्वा महारथात्` (v40).
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114, vv.21–40. Preflight: gaps: none. Printed forms preserved in the blockquotes (e.g. दृष्ट्रा, भ्लैः, जिष्णगुं, विद्धा, भ्लवैः, ष्ट्या).
 
 ### Embedding-confirmed resonances
 
@@ -177,9 +199,7 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Generated 2026-12-31 (model opencode-go/hy4-flash#high) from /mnt/data/tmp/opencode/bhishma_extract/6_114_21-40.txt.
-- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
-- Census: verses=20; groups=4; store cells 21–40 quoted byte-for-byte.
-- PASS bhishmavadhaparva_6_114_21-40.md verses=4
-- GRAMMAR bhishmavadhaparva_6_114_21-40.md scored=174 agree=70 limitation=0 mismatch=0 lacuna=0 no_parse=104 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhishmavadhaparva_6_114_21-40.md coverage=100.0% tagged=174 skipped=0 min=90.0%
+Rendered 2026-12-31 in the Bhīṣma judge-fail repair lane (census vv.21–40, 20 verses); preflight gaps: none.
+GRAMMAR bhishmavadhaparva_6_114_21-40.md scored=229 agree=186 limitation=7 mismatch=0 lacuna=7 no_parse=29 coverage=100.0% of-parsed=96.4%
+COVERAGE bhishmavadhaparva_6_114_21-40.md coverage=100.0% tagged=229 skipped=0 min=90.0%
+PASS bhishmavadhaparva_6_114_21-40.md verses=4

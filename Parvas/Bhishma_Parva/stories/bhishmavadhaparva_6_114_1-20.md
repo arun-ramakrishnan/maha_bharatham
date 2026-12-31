@@ -25,148 +25,174 @@ citations:
 
 Arjuna wraps the striving Śalya in straight-jointed arrows and strikes Suśarman, Kṛpa, Bhagadatta, Jayadratha, Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa and the two Avanti mahārathas with three heron-and-peacock-plumed shafts apiece, crushing the Kaurava army. From Citrasena's chariot Jayadratha wounds both Arjuna and Bhīma, while Śalya and Kṛpa repeatedly pierce Jiṣṇu in vital places and your sons send five whetted arrows each into both brothers; undaunted, the two Kuntī sons crush the great Trigarta host, and Suśarman roars as he looses nine swift arrows at Pārtha. Sharpened gold-feathered shafts rain on both brothers from other heroic charioteers, yet the two sons of Kuntī gleam in their splendid cars like two proud, flesh-hungry lions among cattle, sporting at ease. Sweeping through every direction they snap heroes' bows and shafts and fell heads by the hundreds; smashed chariots, slain horses and elephants with their riders collapse across the field, where wounded chariot-warriors and horsemen writhe on every side. Earth is carpeted with dead elephants, foot-soldiers, horses and splintered cars, with shredded parasols, toppled banners, cast-off goads and rich trappings, armlets, bracelets, pearl necklaces, trampled deer-wool blankets, turbans, double-edged swords, fly-whisks and sandal-anointed arms and royal thighs. Sañjaya marvellingly reports Pārtha's astounding skill: holding every champion at bay with his arrows, the mighty warrior cuts down their ranks.
 
-## 6.114.1-5 — Arjuna's three-apiece heron-plumed volley, and Jayadratha's counter [Bhīṣmavadhaparva]
+## 6.114.1–5 — Arjuna's tally [Bhīṣmavadhaparva]
 
 > अर्जुनस्तु रणे शल्यं यतमानं महारथम्। छादयामास समरे शरैः सन्नतपर्वभिः ॥ १ ॥
->
+
 > सुशर्माणं कृपं चैव त्रिभिस्रिभिरविध्यत। प्राग्ज्योतिषं च समरे सैन्धवं च जयद्रथम् ॥ २ ॥
->
+
 > चित्रसेनं विकर्णं च कृतवर्माणमेव च । दुर्मर्षणं च राजेन्द्र ह्यावन्त्यौ च महारथौ ॥ ३ ॥
->
+
 > एकैकं त्रिभिरानर्च्छत्कङ्कब्हिणवाजितैः । शरैरतिरथो युद्द्धे पीडयन्वाहिनीं तव ॥ ४ ॥
->
+
 > जयद्रथो रणे पार्थ विद्द्वा भारत सायकैः । भीमं विव्याध तरसा चित्रसेनरथे स्थितः ॥ ५ ॥
 
-**Translation:** **[6.114.1]** Sañjaya said: Arjuna then enveloped the striving great chariot-warrior Śalya in battle with straight-jointed arrows ( _śaraiḥsannataparvabhiḥ_ ). **[6.114.2]** He pierced Suśarman and Kṛpa with three arrows apiece, as well as the king of Prāgjyotiṣa (Bhagadatta) and Jayadratha, lord of Sindhu, in the fight, **[6.114.3]** along with Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa, O lord of kings, and the two mighty chariot-warriors of Avanti (Vinda and Anuvinda)— **[6.114.4]** that surpassing chariot-warrior ( _atirathaḥ_ ) struck every single one of them with three shafts plumed with heron and peacock feathers ( _kaṅkabarhiṇavājitaiḥ_ ), crushing your army in combat. **[6.114.5]** Jayadratha, standing aboard Citrasena’s chariot, O Bharata, pierced Pārtha in battle with arrows and furiously pierced Bhīma as well.
+>
+> शल्यश्च समरे जिष्णुं कृपश्च रथिनां वरः ॥ विव्याधाते महाराज बहुधा मर्मभेदिभिः ॥ ६ ॥
 
-**What happens:** Sañjaya reports that Arjuna in battle shrouded the striving great chariot-warrior Śalya with smooth-jointed arrows. He drove three shafts apiece into Suśarman, Kṛpa, Bhagadatta of Prāgjyotiṣa and Jayadratha of Sindhu, then three each into Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa and the two mighty Avanti chariot-warriors; that surpassing atiratha harried your whole army with heron- and peacock-feathered shafts. Yet standing upon Citrasena's chariot, O Bhārata, Jayadratha pierced Pārtha with his arrows and furiously wounded Bhīma as well.
+**Translation:**
+- [6.114.1] "[Sañjaya said:] Arjuna then enveloped the striving great chariot-warrior Śalya in battle with straight-jointed arrows (_śaraiḥsannataparvabhiḥ_)."
+- [6.114.2] "He pierced Suśarman and Kṛpa with three arrows apiece, as well as the king of Prāgjyotiṣa (Bhagadatta) and Jayadratha, lord of Sindhu, in the fight,"
+- [6.114.3] "along with Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa, O lord of kings, and the two mighty chariot-warriors of Avanti (Vinda and Anuvinda)—"
+- [6.114.4] "that surpassing chariot-warrior (_atirathaḥ_) struck every single one of them with three shafts plumed with heron and peacock feathers (_kaṅkabarhiṇavājitaiḥ_), crushing your army in combat."
+- [6.114.5] "Jayadratha, standing aboard Citrasena’s chariot, O Bharata, pierced Pārtha in battle with arrows and furiously pierced Bhīma as well."
 
-**Word-by-word:** अर्जुनस्तु (pres. 3 sg. — arjunastu) · रणे (loc. sg. m. — in battle) · शल्यं (nom. sg. m. — Śalya) · यतमानं (nom. sg. m. — yatamānaṃ) · महारथम् (acc. sg. n. — great chariot-warrior; printed महारथम्।) · छादयामास (nom. sg. m. — they two covered) · समरे (loc. sg. m. — in battle) · शरैः (instr. pl. m. — with arrows) · सन्नतपर्वभिः (nom. sg. m. — bent-knotted) · सुशर्माणं (acc. sg. n. — Suśarman) · कृपं (nom. sg. m. — Kṛpa) · चैव (indecl. — and also) · त्रिभिस्रिभिरविध्यत (nom. sg. m. — tribhisribhiravidhyata; printed त्रिभिस्रिभिरविध्यत।) · प्राग्ज्योतिषं (nom. sg. m. — compound of two members) · च (indecl. — and) · समरे (loc. sg. m. — in battle) · सैन्धवं (nom. sg. m. — prince of Sindhu (Jayadratha)) · च (indecl. — and) · जयद्रथम् (acc. sg. m. — Jayadratha) · चित्रसेनं (nom. sg. m. — O Citrasena) · विकर्णं (nom. sg. m. — Vikarṇa) · च (indecl. — and) · कृतवर्माणमेव (nom. sg. m. — kṛtavarmāṇameva) · च (indecl. — and) · दुर्मर्षणं (acc. sg. n. — durmarṣaṇaṃ) · च (indecl. — and) · राजेन्द्र (indecl. — O lord of kings) · ह्यावन्त्यौ (nom. sg. m. — hyāvantyau) · च (indecl. — and) · महारथौ (acc. du. m. — great chariot-warriors) · एकैकं (nom. sg. m. — one single) · त्रिभिरानर्च्छत्कङ्कब्हिणवाजितैः (nom. sg. m. — tribhirānarcchatkaṅkabhiṇavājitaiḥ) · शरैरतिरथो (nom. sg. m. — śarairatiratho) · युद्द्धे (nom. sg. m. — in battle) · पीडयन्वाहिनीं (acc. sg. n. — pīḍayanvāhinīṃ) · तव (gen. sg. — your) · जयद्रथो (nom. sg. m. — O Jayadratha) · रणे (loc. sg. m. — in battle) · पार्थ (indecl. — O Pārtha) · विद्द्वा (nom. sg. m. — viddvā) · भारत (indecl. — O Bhārata) · सायकैः (instr. pl. m. — with arrows) · भीमं (nom. sg. m. — Bhīma) · विव्याध (perf. 3 sg. — pierced) · तरसा (indecl. — swiftly) · चित्रसेनरथे (loc. sg. m. — O Citrasena) · स्थितः (nom. sg. m. past part. — standing)
+**What happens:** Arjuna covers Śalya under straight-jointed arrows while the Madra king strives. Suśarman and Kṛpa take three apiece, then Bhagadatta of Prāgjyotiṣa and Jayadratha of Sindhu, then Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa and the two Avanti brothers — three heron-and-peacock-plumed shafts to every single man, crushing your army all the while. Jayadratha answers from Citrasena's chariot, piercing Pārtha and then Bhīma furiously.
 
-**Imagery, sound & craft:** A measured distribution of three plumed shafts to each of nine named champions turns an army's command structure into a tally, before one displaced prince answers from a borrowed car.
+**Word-by-word:** अर्जुनः (nom. sg. m. — Arjuna [printed अर्जुनस्तु]) · तु (indecl. — then) · रणे (loc. sg. m. — in battle) · शल्यम् (acc. sg. m. — Śalya) · यतमानम् (acc. sg. m. pres. ptc. mid. — striving) · महारथम् (acc. sg. m. — great chariot-warrior) · छादयामास (perf. 3 sg. caus. — enveloped) · समरे (loc. sg. m. — in combat) · शरैः (instr. pl. m. — with arrows) · सन्नतपर्वभिः (instr. pl. m. — with straight-jointed [arrows]) · सुशर्माणम् (acc. sg. m. — Suśarman) · कृपम् (acc. sg. m. — Kṛpa) · च (indecl. — and) · एव (indecl. — indeed) · त्रिभिः (instr. pl. m. — with three [printed त्रिभिस्रिभिः]) · त्रिभिः (instr. pl. m. — apiece) · अविध्यत् (imperf. 3 sg. — pierced [printed अविध्यत]) · प्राग्ज्योतिषम् (acc. sg. m. — [the king] of Prāgjyotiṣa) · च (indecl. — and) · समरे (loc. sg. m. — in the fight) · सैन्धवम् (acc. sg. m. — lord of Sindhu) · च (indecl. — and) · जयद्रथम् (acc. sg. m. — Jayadratha) · चित्रसेनम् (acc. sg. m. — Citrasena) · विकर्णम् (acc. sg. m. — Vikarṇa) · च (indecl. — and) · कृतवर्माणम् (acc. sg. m. — Kṛtavarman) · एव (indecl. — indeed) · च (indecl. — and) · दुर्मर्षणम् (acc. sg. m. — Durmarṣaṇa) · च (indecl. — and) · राजेन्द्र (voc. sg. m., stem rājendra — O lord of kings) · हि (indecl. — indeed) · आवन्त्यौ (nom. du. m., stem avantī — the two Avanti [brothers] [printed ह्यावन्त्यौ]) · च (indecl. — and) · महारथौ (nom. du. m. — mighty chariot-warriors [two]) · एकैकम् (acc. sg. m. — every single one) · त्रिभिः (instr. pl. m. — with three [printed त्रिभिरानर्च्छत्]) · आनर्च्छत् (imperf. 3 sg. — struck) · कङ्कबर्हिणवाजितैः (instr. pl. m. — plumed with heron and peacock feathers [printed कङ्कब्हिणवाजितैः]) · शरैः (instr. pl. m. — with shafts [printed शरैरतिरथो]) · अतिरथः (nom. sg. m. — surpassing chariot-warrior) · युद्धे (loc. sg. n. — in combat [printed युद्द्धे]) · पीडयन् (nom. sg. m. pres. ptc. caus. — crushing [printed पीडयन्वाहिनीं]) · वाहिनीम् (acc. sg. f. — army) · तव (gen. sg. — your) · जयद्रथः (nom. sg. m. — Jayadratha) · रणे (loc. sg. m. — in battle) · पार्थम् (acc. sg. m. — Pārtha [printed पार्थ]) · विद्ध्वा (gerund. — having pierced [printed विद्द्वा]) · भारत (voc. sg. m., stem bharata — O Bharata) · सायकैः (instr. pl. m. — with arrows) · भीमम् (acc. sg. m. — Bhīma) · विव्याध (perf. 3 sg. — pierced) · तरसा (indecl. — furiously) · चित्रसेनरथे (loc. sg. m. — on Citrasena's chariot) · स्थितः (nom. sg. m. past part. — standing)
 
-**The human moment:** Jayadratha fighting from Citrasena's chariot after losing his own is a quiet detail of survival and stubborn pride amid the overwhelming Pāṇḍava arrow-fire.
+**Imagery, sound & craft:** The tally is rhythmic: _tribhis tribhiḥ_, "threes, threes," then _ekaikam_, "each single one" — arithmetic as style. Against Bhīma's disassembly of weapons, Arjuna's verse disassembles _men_, name after name in accusative procession, until the heron-and-peacock pluming (_kaṅkabārhiṇavājitaiḥ_) makes the shafts themselves ornamental. The answer comes from another man's chariot: Jayadratha borrows Citrasena's platform to strike both brothers — alliance made literal, one stand for two kings.
 
-**Significance:** The preflighted gloss_mismatch=[4] concerns the store cell lacking English glosses for atirathaḥ and kaṅkabarhiṇavājitaiḥ; the verses open chapter 114 (Bhīmārjunayoḥ Kurusenāpramathanam) with Arjuna's coordinated counter-offensive.
+**The human moment:** "Crushing your army all the while" (_pīḍayan vāhinīṃ tava_) — the tally is not sport; every three-arrow courtesy is paid into a general advance. And Jayadratha's fury (_tarasā_) from a borrowed chariot shows how personal the targeting has become: named men, named brothers, no anonymity left in the storm.
+
+**Significance:** Arjuna's name-list converts the duel into a roster of the wounded and the warned. Your side's great men are now individually catalogued as targets — the precondition for the lions-among-cattle verses that follow.
 
 ---
-
-## 6.114.6-10 — Vital-piercing replies from Śalya, Kṛpa and the Kaurava sons [Bhīṣmavadhaparva]
+## 6.114.6–10 — The answer in kind [Bhīṣmavadhaparva]
 
 > शल्यश्च समरे जिष्णुं कृपश्च रथिनां वरः ॥ विव्याधाते महाराज बहुधा मर्मभेदिभिः ॥ ६ ॥
->
+
 > चित्रसेनादयश्चैव पुत्रास्तव विशांपते । पञ्चभिः पञ्चभिस्तूर्ण संयुगे निशितैः शरैः ॥ ७ ॥
->
+
 > आजप्रुर्जुनं सङ्कोे भीमसेनं च मारिष । तौ तत्र रथिनां श्रेष्ठौ कौन्तेयौ भरतर्षभौ ॥ ८ ॥
->
+
 > अपीडयेतां समरे त्रिगर्तानां महद्धलम् । सुशर्मापि रणे पार्थं शरैर्नवभिराशुगैः ॥ ९ ॥
->
+
 > ननाद बलवन्नादं त्रासयानो महद्धलम् । अन्ये च रथिनः शूरा भीमसेनधनञ्जयौ ॥ १० ॥
 
-**Translation:** **[6.114.6]** In combat Śalya and Kṛpa, foremost of chariot-warriors, pierced Jiṣṇu (Arjuna) repeatedly, O great King, with arrows that rend the vitals ( _marmabhedibhiḥ_ ). **[6.114.7]** And your sons headed by Citrasena, O lord of the people, swiftly with five whetted arrows apiece in battle **[6.114.8]** struck both Arjuna and Bhīmasena in the thick of combat, O respected sir. Yet those two foremost chariotwarriors, sons of Kuntī and bulls of the Bharatas, **[6.114.9]** heavily crushed the vast Trigarta host in battle. Suśarman, striking Pārtha in the fray with nine swift-flying arrows, **[6.114.10]** let loose a mighty roar, striking terror into the great host; and other heroic chariot-warriors aimed at Bhīmasena and Dhanañjaya
+>
+> विव्यधुर्निशितैर्बाणै रुक्मपुङ्गैरजिह्मगैः । तेषां च रथिनां मध्ये कौन्तेयौ भरतर्षभौ ॥ ११ ॥
 
-**What happens:** Śalya and Kṛpa, foremost of chariot-warriors, repeatedly drove vital-cleaving arrows into Jiṣṇu in the combat, O great king, while your sons led by Citrasena swiftly planted five whetted shafts apiece into both Arjuna and Bhīmasena. Still those two chief chariot-warriors, the sons of Kuntī and bulls of the Bhāratas, inflicted crushing devastation on the great Trigarta host; and Suśarman, striking Pārtha with nine swift-flying arrows, let out a mighty bellow that struck terror into the vast army, as other heroic chariot-warriors aimed at Bhīma and Dhanañjaya.
+**Translation:**
+- [6.114.6] "In combat Śalya and Kṛpa, foremost of chariot-warriors, pierced Jiṣṇu (Arjuna) repeatedly, O great King, with arrows that rend the vitals (_marmabhedibhiḥ_)."
+- [6.114.7] "And your sons headed by Citrasena, O lord of the people, swiftly with five whetted arrows apiece in battle"
+- [6.114.8] "struck both Arjuna and Bhīmasena in the thick of combat, O respected sir. Yet those two foremost chariot-warriors, sons of Kuntī and bulls of the Bharatas,"
+- [6.114.9] "heavily crushed the vast Trigarta host in battle. Suśarman, striking Pārtha in the fray with nine swift-flying arrows,"
+- [6.114.10] "let loose a mighty roar, striking terror into the great host; and other heroic chariot-warriors aimed at Bhīmasena and Dhanañjaya"
 
-**Word-by-word:** शल्यश्च (nom. sg. m. — O Śalya) · समरे (loc. sg. m. — in battle) · जिष्णुं (nom. sg. m. — Jiṣṇu) · कृपश्च (nom. sg. m. — kṛpaśca) · रथिनां (nom. sg. m. — of chariot-warriors) · वरः (nom. sg. m. — foremost) · विव्याधाते (pres. 3 sg. — pierced) · महाराज (indecl. — O great king) · बहुधा (indecl. — in many ways) · मर्मभेदिभिः (instr. pl. m. — marmabhedin (stem मर्मभेदिन्)) · चित्रसेनादयश्चैव (nom. sg. m. — citrasenādayaścaiva) · पुत्रास्तव (nom. sg. m. — putrāstava) · विशांपते (nom. sg. m. — O lord of the people) · पञ्चभिः (instr. pl. — five) · पञ्चभिस्तूर्ण (nom. sg. m. — pañcabhistūrṇa) · संयुगे (loc. sg. m. — in battle) · निशितैः (instr. pl. m. — sharp) · शरैः (instr. pl. m. — with arrows) · आजप्रुर्जुनं (acc. sg. n. — ājaprurjunaṃ) · सङ्कोे (nom. sg. m. — in battle (the clash)) · भीमसेनं (nom. sg. m. — Bhīmasena) · च (indecl. — and) · मारिष (indecl. — O worthy kinsman) · तौ (acc. du. m. — those two) · तत्र (indecl. — there) · रथिनां (nom. sg. m. — of chariot-warriors) · श्रेष्ठौ (acc. du. m. — O foremost) · कौन्तेयौ (acc. du. m. — O son of Kuntī) · भरतर्षभौ (acc. du. m. — O bull of the Bharatas) · अपीडयेतां (acc. sg. n. — apīḍayetāṃ) · समरे (loc. sg. m. — in battle) · त्रिगर्तानां (nom. sg. m. — of the Trigartas) · महद्धलम् (nom. sg. m. — mahaddhalam) · सुशर्मापि (nom. sg. m. — Suśarman) · रणे (loc. sg. m. — in battle) · पार्थं (nom. sg. m. — Pārtha) · शरैर्नवभिराशुगैः (nom. sg. m. — śarairnavabhirāśugaiḥ) · ननाद (perf. 3 sg. — roared) · बलवन्नादं (acc. sg. n. — balavannādaṃ) · त्रासयानो (nom. sg. m. — trāsayāno) · महद्धलम् (nom. sg. m. — mahaddhalam) · अन्ये (loc. sg. n. — others) · च (indecl. — and) · रथिनः (nom. sg. m. — chariot-warriors) · शूरा (nom. sg. f. — valiant) · भीमसेनधनञ्जयौ (nom. sg. m. — Bhīmasena and Dhanañjaya)
+**What happens:** Śalya and Kṛpa pierce Jiṣṇu repeatedly with vital-rending arrows. Your sons under Citrasena strike Arjuna and Bhīma five whetted shafts apiece in the thick of battle. The two sons of Kuntī, foremost chariot-warriors and bulls of the Bharatas, crush the vast Trigarta host in return. Suśarman looses nine swift arrows at Pārtha and roars mightily, terrifying the great host, while other heroic chariot-warriors aim at Bhīmasena and Dhanañjaya.
 
-**Imagery, sound & craft:** Equal volleys of vital-cleaving and five-apiece arrows bounce off two brothers who answer with the crushing weight of bulls, while a Trigarta king roars to rally a frightened host.
+**Word-by-word:** शल्यः (nom. sg. m. — Śalya) · च (indecl. — and) · समरे (loc. sg. m. — in combat) · जिष्णुम् (acc. sg. m. — Jiṣṇu [Arjuna]) · कृपः (nom. sg. m. — Kṛpa) · च (indecl. — and) · रथिनाम् (gen. pl. m. — of chariot-warriors) · वरः (nom. sg. m. — foremost) · विव्याधाते (perf. 3 du. — pierced [the two of them]) · महाराज (voc. sg. m., stem mahārājan — O great King) · बहुधा (indecl. — repeatedly) · मर्मभेदिभिः (instr. pl. m. — with vital-rending [arrows]) · चित्रसेनादयः (nom. pl. m. — [those] headed by Citrasena) · च (indecl. — and) · एव (indecl. — indeed) · पुत्राः (nom. pl. m. — sons) · तव (gen. sg. — your) · विशाम्पते (voc. sg. m., stem viśāmpati — O lord of the people) · पञ्चभिः (instr. pl. m. — with five) · पञ्चभिः (instr. pl. m. — apiece) · तूर्णम् (indecl. — swiftly) · संयुगे (loc. sg. m. — in battle) · निशितैः (instr. pl. m. — with whetted) · शरैः (instr. pl. m. — with arrows) · आजप्रुः (perf. 3 pl. — struck [printed]) · अर्जुनम् (acc. sg. m. — Arjuna) · सङ्कटे (loc. sg. n. — in the thick [printed सङ्कोे]) · भीमसेनम् (acc. sg. m. — Bhīmasena) · च (indecl. — and) · मारिष (voc. sg. m., stem mariṣa — O respected sir) · तौ (nom. du. m. — those two) · तत्र (indecl. — there) · रथिनाम् (gen. pl. m. — of chariot-warriors) · श्रेष्ठौ (nom. du. m. sup. — foremost [two]) · कौन्तेयौ (nom. du. m. — sons of Kuntī [two]) · भरतर्षभौ (nom. du. m. — bulls of the Bharatas) · अपीडयेताम् (imperf. 3 du. caus. — crushed [the two of them]) · समरे (loc. sg. m. — in battle) · त्रिगर्तानाम् (gen. pl. m. — of the Trigartas) · महत् (acc. sg. n. — vast) · बलम् (acc. sg. n. — host) · सुशर्मा (nom. sg. m. — Suśarman) · अपि (indecl. — also) · रणे (loc. sg. m. — in the fray) · पार्थम् (acc. sg. m. — Pārtha) · शरैः (instr. pl. m. — with arrows) · नवभिः (instr. pl. m. — with nine) · आशुगैः (instr. pl. m. — swift-flying) · ननाद (perf. 3 sg. — roared) · बलवत् (acc. sg. m. — mighty) · नादम् (acc. sg. m. — roar) · त्रासयानः (nom. sg. m. pres. ptc. caus. — terrifying [printed त्रासयानो]) · महत् (acc. sg. n. — great) · बलम् (acc. sg. n. — host) · अन्ये (nom. pl. m. — other) · च (indecl. — and) · रथिनः (nom. pl. m. — chariot-warriors) · शूराः (nom. pl. m. — heroic) · भीमसेनधनञ्जयौ (acc. du. m. — Bhīmasena and Dhanañjaya)
 
-**The human moment:** Suśarman's terror-inducing roar is the sound of a commander trying to hold his own army together, contrasted with the silent efficiency of the two Kuntī sons.
+**Imagery, sound & craft:** The answering fire is also arithmetic: _pañcabhiḥ pañcabhiḥ_, fives apiece, against Arjuna's threes. The dual verbs carry the symmetry — _vivyadhāte_ (the two pierced), _apīḍayetām_ (the two crushed) — grammar itself pairing the brothers against paired opponents. Suśarman's roar (_nanāda balavan nādam_) punctuates the exchange acoustically: sound as a weapon, terror as its payload.
 
-**Significance:** The five verses register that the Kaurava and Trigarta counterattacks are real and wounding, making the brothers' ensuing dominance all the more striking.
+**The human moment:** Between the volleys, the text pauses for the vocatives — _mahārāja_, _viśāmpate_, _māriṣa_ — Sañjaya steadying his king through honorifics while reporting his sons being pierced. The courtesy formulas do emotional work: they keep the narration bearable at court.
+
+**Significance:** The exchange establishes parity of _aim_ but not of _effect_: fewers strike more. The next group states the asymmetry directly — the brothers sport amid the fire.
 
 ---
-
-## 6.114.11-15 — Gold-feathered shafts, two lions among kine, and heaps of fallen heroes [Bhīṣmavadhaparva]
+## 6.114.11–15 — Lions among cattle [Bhīṣmavadhaparva]
 
 > विव्यधुर्निशितैर्बाणै रुक्मपुङ्गैरजिह्मगैः । तेषां च रथिनां मध्ये कौन्तेयौ भरतर्षभौ ॥ ११ ॥
->
+
 > क्रीडमानौ रथोदारौ चित्ररूपौ व्यदृस्यताम् । आमिषेप्सू गवां मध्ये सिंहाविव मदोत्कटौ ॥ १२ ॥
->
+
 > छित्त्वा धनूंषि शूराणां शरांश्च बहुधा रणे । पातयामासतुर्वीरौ शिरांसि शतशो नृणाम् ॥ १३ ॥
->
+
 > रथाश्च बहवो भग्ना हयाश्च शतशो हताः। गजाश्च सगजारोहाः पेतुरुर्व्यां महाहवे ॥ १४ ॥
->
+
 > रथिनः सादिनश्चापि तत्रतत्र निषूदिताः। दृश्यन्ते बहवो राजन्वेषमानाः समन्ततः ॥ १५ ॥
 
-**Translation:** **[6.114.11]** and pierced them with sharpened, gold-feathered, straight-flying arrows. Amid those chariot-warriors, the two sons of Kuntī, bulls of the Bharatas, **[6.114.12]** appeared magnificent in their splendorous chariots, sporting at ease ( _krīḍamānau_ ), like two proud, fleshhungry lions ( _āmiṣepsū ..._ _siṃhāv iva madotkaṭau_ ) amidst a herd of kine. **[6.114.13]** Cleaving the bows and shafts of heroes in every direction in battle, those two champions brought down heads of men by the hundreds. **[6.114.14]** Multitudes of chariots were smashed, hundreds of horses were slain, and elephants together with their riders crashed to the earth in that mighty combat. **[6.114.15]** Chariot-warriors and horsemen alike, struck down here and there, were seen in great numbers, O King, writhing in agony ( _veṣamāṇāḥ_ ) on every side.
+>
+> हतैर्गजपदात्योघैर्वाजिभिश्च निषूदितैः। रथैश्च बहुधा भग्नैः समास्तीर्यत मेदिनी ॥ १६ ॥
 
-**What happens:** Sharp gold-feathered, straight-flying arrows struck Bhīmasena and Dhanañjaya from every side, yet amid that crowd of chariot-warriors the two sons of Kuntī, bulls of the Bhāratas, were seen shining in their splendid, richly wrought cars as though sporting at ease — like two proud, flesh-hungry lions standing among a herd of cattle. Cutting apart heroes' bows and shafts in all directions, those two champions brought down men's heads by the hundreds. Many chariots were broken, hundreds of horses killed, and elephants toppled with their riders onto the ground in that tremendous fight, while countless struck-down charioteers and horsemen lay writhing in pain here and there on every side.
+**Translation:**
+- [6.114.11] "and pierced them with sharpened, gold-feathered, straight-flying arrows. Amid those chariot-warriors, the two sons of Kuntī, bulls of the Bharatas,"
+- [6.114.12] "appeared magnificent in their splendorous chariots, sporting at ease (_krīḍamānau_), like two proud, flesh-hungry lions (_āmiṣepsū ... siṃhāv iva madotkaṭau_) amidst a herd of kine."
+- [6.114.13] "Cleaving the bows and shafts of heroes in every direction in battle, those two champions brought down heads of men by the hundreds."
+- [6.114.14] "Multitudes of chariots were smashed, hundreds of horses were slain, and elephants together with their riders crashed to the earth in that mighty combat."
+- [6.114.15] "Chariot-warriors and horsemen alike, struck down here and there, were seen in great numbers, O King, writhing in agony (_veṣamāṇāḥ_) on every side."
 
-**Word-by-word:** विव्यधुर्निशितैर्बाणै (nom. sg. m. — vivyadhurniśitairbāṇai) · रुक्मपुङ्गैरजिह्मगैः (nom. sg. m. — rukmapuṅgairajihmagaiḥ) · तेषां (nom. sg. m. — of them) · च (indecl. — and) · रथिनां (nom. sg. m. — of chariot-warriors) · मध्ये (loc. sg. m. — in the midst) · कौन्तेयौ (acc. du. m. — O son of Kuntī) · भरतर्षभौ (acc. du. m. — O bull of the Bharatas) · क्रीडमानौ (acc. du. m. — krīḍamāna (stem क्रीडमान)) · रथोदारौ (nom. sg. m. — rathodārau) · चित्ररूपौ (nom. sg. m. — citrarūpau) · व्यदृस्यताम् (pres. 3 sg. — vyadṛsyatām) · आमिषेप्सू (nom. sg. m. — āmiṣepsū) · गवां (nom. sg. m. — gavāṃ) · मध्ये (loc. sg. m. — in the midst) · सिंहाविव (nom. sg. m. — a lion) · मदोत्कटौ (acc. du. m. — madotkaṭa (stem मदोत्कट)) · छित्त्वा (gerund — having cut) · धनूंषि (nom. pl. n. — bows) · शूराणां (acc. sg. n. — valiant) · शरांश्च (nom. sg. m. — śarāṃśca) · बहुधा (indecl. — in many ways) · रणे (loc. sg. m. — in battle) · पातयामासतुर्वीरौ (nom. sg. m. — pātayāmāsaturvīrau) · शिरांसि (nom. pl. n. — heads) · शतशो (nom. sg. m. — by hundreds) · नृणाम् (gen. pl. m. — of men) · रथाश्च (nom. sg. m. — rathāśca) · बहवो (nom. sg. m. — many) · भग्ना (nom. sg. f. past part. — bhagna (stem भग्न)) · हयाश्च (nom. sg. m. — hayāśca) · शतशो (nom. sg. m. — by hundreds) · हताः (nom. pl. f. — slain; printed हताः।) · गजाश्च (nom. sg. m. — gajāśca) · सगजारोहाः (acc. pl. f. — sagajāroha (stem सगजारोह)) · पेतुरुर्व्यां (acc. sg. n. — petururvyāṃ) · महाहवे (loc. sg. m. — in the great battle) · रथिनः (nom. sg. m. — chariot-warriors) · सादिनश्चापि (nom. sg. m. — sādinaścāpi) · तत्रतत्र (nom. sg. m. — here and there) · निषूदिताः (acc. pl. f. — annihilated; printed निषूदिताः।) · दृश्यन्ते (pres. 3 pl. — are seen) · बहवो (nom. sg. m. — many) · राजन्वेषमानाः (nom. sg. m. — rājanveṣamānāḥ) · समन्ततः (indecl. — on every side)
+**What happens:** Other heroes pierce the brothers with sharpened, gold-feathered, straight-flying arrows. Amid the chariot-warriors, the two sons of Kuntī appear magnificent in their splendid chariots, sporting at ease like two proud, flesh-hungry lions among cattle. Cleaving heroes' bows and arrows in every direction, the two champions bring down heads by the hundreds, and chariots, horses and elephants with riders crash down — chariot-warriors and horsemen struck down here and there, writhing on every side.
 
-**Imagery, sound & craft:** The famous simile of two intoxicated lions among cows captures the disparity of the contest in one effortless, predatory picture, then the aftermath fills the field with broken wheels, heads and writhing bodies.
+**Word-by-word:** विव्यधुः (perf. 3 pl. — pierced) · निशितैः (instr. pl. m. — with sharpened) · बाणैः (instr. pl. m. — with arrows) · रुक्मपुङ्खैः (instr. pl. m. — with gold-feathered) · अजिह्मगैः (instr. pl. m. — with straight-flying) · तेषाम् (gen. pl. m. — of those) · च (indecl. — and) · रथिनाम् (gen. pl. m. — of chariot-warriors) · मध्ये (loc. sg. m. — amid) · कौन्तेयौ (nom. du. m. — sons of Kuntī [two]) · भरतर्षभौ (nom. du. m. — bulls of the Bharatas) · क्रीडमानौ (nom. du. m. pres. ptc. mid. — sporting) · रथोदारौ (nom. du. m. — splendid in [their] chariots) · चित्ररूपौ (nom. du. m. — varied in form) · व्यदृश्यताम् (imperf. 3 du. pass. — were seen) · आमिषेप्सू (nom. du. m. — flesh-hungry [two]) · गवाम् (gen. pl. f. — of cattle) · मध्ये (loc. sg. m. — amidst) · सिंहौ (nom. du. m. — lions [two]) · इव (indecl. — like) · मदोत्कटौ (nom. du. m. — proud [with rut] [two]) · छित्त्वा (gerund. — having cleaved) · धनूंषि (acc. pl. n. — bows) · शूराणाम् (gen. pl. m. — of heroes) · शरान् (acc. pl. m. — arrows) · च (indecl. — and) · बहुधा (indecl. — in every direction) · रणे (loc. sg. m. — in battle) · पातयामासतुः (perf. 3 du. caus. — brought down [the two of them]) · वीरौ (nom. du. m. — champions [two]) · शिरांसि (acc. pl. n. — heads) · शतशः (indecl. — by hundreds) · नृणाम् (gen. pl. m. — of men) · रथाः (nom. pl. m. — chariots) · च (indecl. — and) · बहवः (nom. pl. m. — many) · भग्नाः (nom. pl. m. past part. — smashed) · हयाः (nom. pl. m. — horses) · च (indecl. — and) · शतशः (indecl. — by hundreds) · हताः (nom. pl. m. past part. — slain) · गजाः (nom. pl. m. — elephants) · च (indecl. — and) · सगजारोहाः (nom. pl. m. — with their riders) · पेतुः (perf. 3 pl. — fell) · उर्व्याम् (loc. sg. f. — to earth) · महाहवे (loc. sg. m. — in the mighty combat) · रथिनः (nom. pl. m. — chariot-warriors) · सादिनः (nom. pl. m. — horsemen) · च (indecl. — and) · अपि (indecl. — also) · तत्र (indecl. — there) · तत्र (indecl. — there) · निषूदिताः (nom. pl. m. past part. pass. — struck down) · दृश्यन्ते (pres. 3 pl. pass. — are seen) · बहवः (nom. pl. m. — many) · राजन् (voc. sg. m., stem rājan — O King) · वेषमानाः (nom. pl. m. pres. ptc. mid. — writhing) · समन्ततः (indecl. — on every side)
 
-**The human moment:** Krīḍamānau — playing as though at sport — is an unsettling judgment on how uneven the slaughter has become.
+**Imagery, sound & craft:** The centre-image is pastoral: lions _sporting_ (_krīḍamānau_) among cattle — play and predation in one verb. Around them the damage is inventoried by species and vehicle: chariots, horses, elephants with riders, warriors and horsemen writhing (_veṣamāṇāḥ_). The writhing participle refuses euphemism; the field is not a tableau but a hospital without doctors.
 
-**Significance:** The middle group delivers the chapter's defining image of the Pāṇḍava brothers at the height of their joyous, terrifying superiority.
+**The human moment:** "Sporting at ease" amid an arrow-storm is the epic's coldest compliment: mastery so complete it reads as leisure. Against it, Sañjaya's/plain present tense for the fallen — _dṛśyante_, "are seen" — collapses reportage into witnessing.
+
+**Significance:** The lions-simile fixes the brothers' asymmetry for the remainder of the adhyāya: they are no longer combatants among combatants but predators among a herd, and the carpet-of-the-dead verses that follow are the herd's fate made ground.
 
 ---
-
-## 6.114.16-20 — An earth strewn with spoils, and Sañjaya's wonder at Pārtha [Bhīṣmavadhaparva]
+## 6.114.16–20 — The earth carpeted [Bhīṣmavadhaparva]
 
 > हतैर्गजपदात्योघैर्वाजिभिश्च निषूदितैः। रथैश्च बहुधा भग्नैः समास्तीर्यत मेदिनी ॥ १६ ॥
->
+
 > छत्रैश्व बहुधा च्छन्नैर्जैश्च विनिपातितैः । अङ्कुशैरपविन्द्वैश्च परिस्तोमैश्च भारत ॥ १७ ॥
->
+
 > केयूरैरङ्गदैहारै राङ्कवर्मृदितैस्तथा । उष्णीषैर्रष्टिभिश्चैव चामरव्यजनैरपि ॥ १८ ॥
->
+
 > तत्रतत्रापविन्द्रैश् बाहुभिश्चन्दनोक्षितैः । ऊरुभिश्च नरेन्द्राणां समास्तीर्यत मेदिनी ॥ १९ ॥
->
+
 > तत्राद्भुतमपश्याम रणे पार्थस्य विक्रमम् । शरैः संवार्य तान्वीरान्यञ्जघान महाबलः ॥ २० ॥
 
-**Translation:** **[6.114.16]** With slain herds of elephants and hordes of foot-soldiers, with slaughtered steeds and splintered chariots, the earth became completely carpeted. **[6.114.17]** With parasols shredded on every side, banners felled, elephant-goads flung away, and rich caparisons ( _paris-_ _tomaiḥ_ ), O Bharata, **[6.114.18]** with armlets, bracelets, pearl necklaces, trampled deer-wool blankets ( _rāṅkavair_ _mṛditaiḥ_ ), turbans, doubleedged swords, and yak-tail fly-whisks, **[6.114.19]** and with sandal-smeared arms ( _bāhubhiś_ _candanokṣitaiḥ_ ) and thighs of kings scattered here and there, the earth was strewn all over. **[6.114.20]** There we beheld the astonishing prowess of Pārtha in battle: holding back all those heroes with his arrows, the mighty warrior cut down their ranks.
+>
+> पुत्रस्तु तव तं दृष्ट्रा भीमार्जुनपराक्रमम् । गाङ्गेयस्य रथाभ्याशमुपजग्मे महाबलः ॥ २१ ॥
 
-**What happens:** The ground was thoroughly carpeted with herds of slain elephants and multitudes of foot-soldiers, with killed horses and chariots splintered in every direction. Shredded parasols, felled banners, discarded elephant-goads and gorgeous caparisons lay scattered, O Bhārata, together with armlets, bracelets, pearl necklaces, trampled deer-wool blankets, turbans, twin-edged swords and yak-tail fly-whisks. Sandal-smeared arms and the thighs of kings torn from their bodies lay here and there, covering the earth completely. Sañjaya concludes that there he beheld the wondrous prowess of Pārtha in battle: checking all those heroes with his arrows, the mighty warrior hewed down their very ranks.
+**Translation:**
+- [6.114.16] "With slain herds of elephants and hordes of foot-soldiers, with slaughtered steeds and splintered chariots, the earth became completely carpeted."
+- [6.114.17] "With parasols shredded on every side, banners felled, elephant-goads flung away, and rich caparisons (_paris-tomaiḥ_), O Bharata,"
+- [6.114.18] "with armlets, bracelets, pearl necklaces, trampled deer-wool blankets (_rāṅkavair mṛditaiḥ_), turbans, double-edged swords, and yak-tail fly-whisks,"
+- [6.114.19] "and with sandal-smeared arms (_bāhubhiś candanokṣitaiḥ_) and thighs of kings scattered here and there, the earth was strewn all over."
+- [6.114.20] "There we beheld the astonishing prowess of Pārtha in battle: holding back all those heroes with his arrows, the mighty warrior cut down their ranks."
 
-**Word-by-word:** हतैर्गजपदात्योघैर्वाजिभिश्च (nom. sg. m. — hatairgajapadātyoghairvājibhiśca) · निषूदितैः (instr. pl. m. — niṣūdita (stem निषूदित); printed निषूदितैः।) · रथैश्च (nom. sg. m. — rathaiśca) · बहुधा (indecl. — in many ways) · भग्नैः (instr. pl. n. past part. — bhagna (stem भग्न)) · समास्तीर्यत (nom. sg. m. — samāstīryata) · मेदिनी (indecl. — earth) · छत्रैश्व (nom. sg. m. — chatraiśva) · बहुधा (indecl. — in many ways) · च्छन्नैर्जैश्च (nom. sg. m. — cchannairjaiśca) · विनिपातितैः (instr. pl. m. — vinipātita (stem विनिपातित)) · अङ्कुशैरपविन्द्वैश्च (nom. sg. m. — aṅkuśairapavindvaiśca) · परिस्तोमैश्च (nom. sg. m. — paristomaiśca) · भारत (indecl. — O Bhārata) · केयूरैरङ्गदैहारै (nom. sg. m. — keyūrairaṅgadaihārai) · राङ्कवर्मृदितैस्तथा (nom. sg. m. — rāṅkavarmṛditaistathā) · उष्णीषैर्रष्टिभिश्चैव (nom. sg. m. — uṣṇīṣairraṣṭibhiścaiva) · चामरव्यजनैरपि (nom. sg. m. — cāmaravyajanairapi) · तत्रतत्रापविन्द्रैश् (nom. sg. m. — tatratatrāpavindraiś) · बाहुभिश्चन्दनोक्षितैः (nom. sg. m. — bāhubhiścandanokṣitaiḥ) · ऊरुभिश्च (nom. sg. m. — ūrubhiśca) · नरेन्द्राणां (nom. sg. m. — of kings) · समास्तीर्यत (nom. sg. m. — samāstīryata) · मेदिनी (indecl. — earth) · तत्राद्भुतमपश्याम (nom. sg. m. — tatrādbhutamapaśyāma) · रणे (loc. sg. m. — in battle) · पार्थस्य (gen. sg. m. — of Pārtha) · विक्रमम् (acc. sg. m. — prowess) · शरैः (instr. pl. m. — with arrows) · संवार्य (indecl. — having checked) · तान्वीरान्यञ्जघान (nom. sg. m. — tānvīrānyañjaghāna) · महाबलः (nom. sg. m. — mighty)
+**What happens:** Slain elephant-herds and foot-hordes, slaughtered steeds and splintered chariots carpet the earth. Shredded parasols, felled banners, flung elephant-goads and rich caparisons join armlets, bracelets, pearl necklaces, trampled deer-wool blankets, turbans, swords and yak-tail whisks — and sandal-smeared arms and kings' thighs scattered here and there strew the ground completely. There we beheld Pārtha's astonishing prowess: holding back all those heroes with his arrows, the mighty warrior cut down their ranks.
 
-**Imagery, sound & craft:** The battlefield becomes a still-life of luxury — sandal-oiled arms, pearl strings, fly-whisks and deer-skin rugs — strewn indistinguishably among wrecked cars and severed royal limbs.
+**Word-by-word:** हतैः (instr. pl. m. past part. — with slain) · गजपदात्योघैः (instr. pl. m. — with herds of elephants and foot-soldiers) · वाजिभिः (instr. pl. m. — with steeds) · च (indecl. — and) · निषूदितैः (instr. pl. m. past part. pass. — with slaughtered) · रथैः (instr. pl. m. — with chariots) · च (indecl. — and) · बहुधा (indecl. — in many [pieces]) · भग्नैः (instr. pl. m. past part. — with splintered) · समास्तीर्यत (imperf. 3 sg. pass. — was carpeted) · मेदिनी (nom. sg. f. — the earth) · छत्रैः (instr. pl. n. — with parasols) · च (indecl. — and) · बहुधा (indecl. — on every side) · छिन्नैः (instr. pl. n. past part. — with shredded) · ध्वजैः (instr. pl. m. — with banners) · च (indecl. — and) · विनिपातितैः (instr. pl. m. past part. caus. — with felled) · अङ्कुशैः (instr. pl. m. — with elephant-goads) · अपविद्धैः (instr. pl. m. past part. — with flung away) · च (indecl. — and) · परिस्तोमैः (instr. pl. m. — with rich caparisons) · च (indecl. — and) · भारत (voc. sg. m., stem bharata — O Bharata) · केयूरैः (instr. pl. m. — with armlets) · अङ्गदैः (instr. pl. m. — with bracelets) · हारैः (instr. pl. m. — with pearl necklaces) · राङ्कवैः (instr. pl. n. — with deer-wool blankets) · मृदितैः (instr. pl. n. past part. — with trampled) · तथा (indecl. — likewise) · उष्णीषैः (instr. pl. m. — with turbans) · ऋष्टिभिः (instr. pl. f. — with double-edged swords) · च (indecl. — and) · एव (indecl. — indeed) · चामरव्यजनैः (instr. pl. n. — with yak-tail fly-whisks) · अपि (indecl. — also) · तत्र (indecl. — there) · तत्र (indecl. — there) · अपविद्धैः (instr. pl. m. past part. — with scattered [printed अपविन्द्रैश्]) · बाहुभिः (instr. pl. m. — with arms) · चन्दनोक्षितैः (instr. pl. m. past part. — with sandal-smeared) · ऊरुभिः (instr. pl. m. — with thighs) · च (indecl. — and) · नरेन्द्राणाम् (gen. pl. m. — of kings) · समास्तीर्यत (imperf. 3 sg. pass. — was strewn) · मेदिनी (nom. sg. f. — the earth) · तत्र (indecl. — there) · अद्भुतम् (acc. sg. n. — astonishing [thing]) · अपश्याम (imperf. 1 pl. — we beheld) · रणे (loc. sg. m. — in battle) · पार्थस्य (gen. sg. m. — of Pārtha) · विक्रमम् (acc. sg. m. — prowess) · शरैः (instr. pl. m. — with arrows) · संवार्य (gerund. — having held back) · तान् (acc. pl. m. — those) · वीरान् (acc. pl. m. — heroes) · अजघान (perf. 3 sg. — cut down) · महाबलः (nom. sg. m. — mighty warrior)
 
-**The human moment:** The list of ornaments gives each nameless dead noble a personal, bodily particularity that the tally of hundreds of heads would otherwise erase.
+**Imagery, sound & craft:** Three verses of pure instrumental inventory (_hatāiḥ... bhagnāiḥ... chinnāiḥ... vinipātitāiḥ... apaviddhāiḥ... mṛditāiḥ... candanokṣitāiḥ_) accumulate with no finite verb until _samāstīryata medinī_ — "the earth was carpeted" — arrives twice, as refrain. The ornaments are royal and intimate: armlets, pearl necklaces, deer-wool blankets, sandal-smeared arms. Luxury debris is the measure of the fall's height. Then the wonder-verb _apaśyāma_ — "we beheld" — reframes the whole catalogue as spectacle witnessed, not merely suffered.
 
-**Significance:** The closing five verses close 6.114.1–20 by translating military dominance into a vivid material panorama and Sañjaya's awed verdict on Arjuna.
+**The human moment:** The catalogue ends not on bodies but on cosmetics — sandal paste on severed arms — the last trace of the toilette of kings. Sañjaya's "we beheld" (_apaśyāma_) admits awe into the losses report; wonder and grief share a sentence.
+
+**Significance:** The carpeted earth is the adhyāya's accounting made visible: what Arjuna's threes and Bhīma's severings cost, itemised in gold, wool and sandalwood. The astonishing prowess (_adbhutam... vikramam_) that closes the range is the verdict the next adhyāya inherits.
 
 ---
-
 ## Story Analysis
 
-Chapter 114, Bhīmārjunayoḥ Kurusenāpramathanam, opens with Arjuna's systematic neutralization of the command ring around Bhīma. He covers Śalya with śaraiḥ sannataparvabhiḥ, then tribhiḥ tribhiḥ strikes Suśarman, Kṛpa, Prāgjyotiṣa, Saindhava Jayadratha, Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa and the two Āvantya mahārathāḥ with kaṅkabarhiṇavājitaiḥ shafts, pīḍayan vāhinīṃ tava (v1–4; preflighted gloss_mismatch=[4] concerns atirathaḥ and kaṅkabarhiṇavājitaiḥ). Jayadratha from Citrasena's car hits both Pārtha and Bhīma; Śalya and Kṛpa repeatedly pierce Jiṣṇu with marmabhedibhiḥ; Citrasena-ādayaḥ putrāḥ hit both brothers pañcabhiḥ pañcabhiḥ; Suśarman hits Pārtha with navabhiḥ āśugaiḥ and roars to terrify the host.
-
-The brothers' counter-image is one of the epic's most memorable: kṛīḍamānau rathodārau citrarūpau vyadṛśyetām, āmiṣepsū gavāṃ madhye siṃhāv iva madotkaṭau (v12). They cut bows and arrows and fell śirāṃsi śataśo nṛṇām; rathāś ca bahavo bhagnāḥ, hayāś ca śataśo hatāḥ, gajāś ca sagojārohāḥ petur urvyāṃ, and rathinaḥ sādinaś ca veyamānāḥ lie samantataḥ (v13–15).
-
-Verses 16–19 produce a dense inventory of ruin: hatair gajapadātyoughair, vājibhiś ca niṣūditaiḥ, rathaiś ca bahudhā bhagnaiḥ samāstīryata medinī; then chatraiś ca bahudhā cchannaiḥ, jaiś ca vinipātitaiḥ, aṅkuśair apavindvaiś ca, paristomaiś ca; keyūraiḥ, aṅgadaiḥ, hāraiḥ, rāṅkavair mṛditaiḥ, uṣṇīṣaiḥ, dviṣṭibhiś ca, cāmaravyajanair api, bāhubhiś candanokṣitaiḥ and narendrāṇāṃ ūrubhiś ca. Verse 20 closes with Sañjaya's adbhutam apaśyāma rāṇe pārthasya vikramam: śaraiḥ saṃvārya tān vīrān, jaghāna mahābalaḥ.
+This range is a tally-sheet that becomes a landscape. Its opening movement (vv.1–5) is almost clerical: name, name, name, thrice each — Arjuna's courtesy-shots distributed like wages. The middle (vv.6–15) answers with kindred arithmetic (fives apiece, nine arrows, a roar) and then breaks the symmetry with the lions-simile: the brothers are not exchanging fire but _sporting_ within it (_krīḍamānau_), while around them heads fall by hundreds and elephants crash with their riders. The close (vv.16–20) inventories the result as matter: bodies, vehicles, ornaments, cosmetics — a field strewn (_samāstīryata_) twice over with the debris of kingship. The arc from arithmetic to ambience to archaeology is the adhyāya's real subject: what a duel between named men does to a whole army's material world.
 
 ### The arc, scene by scene
 
-- **6.114.1–5 — Arjuna's three-apiece heron-plumed volley, and Jayadratha's counter:** Arjuna wraps Śalya in smooth-jointed shafts and strikes nine named Kaurava champions with three heron-and-peacock-plumed arrows apiece, while Jayadratha from Citrasena's car wounds both brothers.
-- **6.114.6–10 — Vital-piercing replies from Śalya, Kṛpa and the Kaurava sons:** Śalya, Kṛpa and the Kaurava sons answer with vital-piercing and five-apiece arrows, and Suśarman roars over nine swift shafts, yet the two Kuntī sons crush the Trigarta host.
-- **6.114.11–15 — Gold-feathered shafts, two lions among kine, and heaps of fallen heroes:** Showered with gold-feathered arrows, the brothers shine like two proud lions among kine, snapping bows, felling heads by the hundreds and strewing broken chariots, slain horses, elephants and writhing riders over the field.
-- **6.114.16–20 — An earth strewn with spoils, and Sañjaya's wonder at Pārtha:** Earth is covered with dead multitudes and scattered finery — parasols, banners, armlets, pearls, sword-belts, fly-whisks and sandal-anointed royal limbs — as Sañjaya marvels at Pārtha holding every hero at bay and cutting down their ranks.
+1. **Arjuna's tally (vv.1–5):** Śalya enveloped; Suśarman, Kṛpa, Bhagadatta, Jayadratha, Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa and the two Avantis struck thrice each; Jayadratha replies from Citrasena's chariot.
+2. **The answer in kind (vv.6–10):** Śalya and Kṛpa pierce Jiṣṇu with vital-rending arrows; Citrasena's sons strike fives apiece; the brothers crush the Trigarta host; Suśarman roars over nine swift arrows.
+3. **Lions among cattle (vv.11–15):** Amid gold-feathered arrows the brothers sport at ease like lions among kine; heads fall by hundreds; chariots, horses, elephants and riders crash; warriors writhe.
+4. **The earth carpeted (vv.16–20):** Slain herds, shredded parasols, felled banners, armlets, pearl necklaces, turbans, swords, yak-tail whisks, sandal-smeared arms strewn all over; Pārtha's astonishing prowess beheld.
 
 ### Character studies
 
-- **Arjuna / Pārtha / Jiṣṇu / Dhanañjaya (v1–20):** The atiratha who systematically strikes nine champions three apiece, withstands vital-piercing arrows and closes the segment by hewing down the ranks.
-- **Bhīmasena / Vṛkodara (v5–15):** The brother fighting beside Arjuna, wounded by Jayadratha and five-apiece shafts, yet crushing the Trigarta host beside him.
-- **Śalya, Kṛpa and Jayadratha (v1–6):** The champions who wrap Arjuna in vital-cleaving arrows and strike both brothers from Citrasena's car.
-- **Suśarman / Trigarta king (v2, v9–10):** The commander whose nine swift arrows and mighty roar cannot stop the crushing of his host.
-- **Citrasena, Vikarṇa, Kṛtavarman, Durmarṣaṇa, Vinda, Anuvinda and the other Kaurava sons (v3–11):** The named opponents receiving three plumed shafts each and answering with five apiece.
-- **Sañjaya and Dhṛtarāṣṭra / Rājendra / Mahārāja / Māriṣa / Bhārata (v1–4, v7–8, v17, v20):** The awed witness and the blind king addressed throughout.
+- **Arjuna (Pārtha/Jiṣṇu)** — the tally-keeper: threes distributed by name, then the astonishment of v.20 (vv.1–4, 20).
+- **Śalya** — striving under the enveloping arrows, then joint author of the vital-rending reply (vv.1, 6).
+- **Suśarman** — thrice-struck, then nine-arrowed and roaring: resilience as noise (vv.2, 9–10).
+- **Kṛpa** — thrice-struck and co-piercer of Jiṣṇu (vv.2, 6).
+- **Jayadratha** — striking both brothers furiously from Citrasena's borrowed chariot (v.5).
+- **Bhīma (Bhīmasena)** — co-lion: sporting amid the storm, his arrows the uncounted half of the head-tally (vv.8, 11–13).
+- **Citrasena** — heads the answering sons and lends his chariot as platform (vv.5, 7).
+- **Durmarṣaṇa, Vikarṇa, Kṛtavarman** — named targets of the tally (v.3).
+- **Vinda and Anuvinda (the two Avantis)** — the dual target, struck as one (v.3).
 
 ### Themes
 
-- **Arithmetic of the counterstroke** — v1–11 exchange exact three-, five- and nine-arrow volleys across the whole commander class.
-- **Lions among cattle** — v12 make the brothers' ease amid the host the chapter's central, unsettling image.
-- **The material cost of victory** — v16–19 carpet the ground with dead beasts and scattered aristocratic ornaments.
-- **Wonder at Pārtha's checked mastery** — v20 close on holding everyone at bay before cutting them down.
+- **Arithmetic of honour** — threes apiece, fives apiece, nine arrows (vv.2, 4, 7, 9).
+- **Predation as sport** — krīḍamānau... siṃhāv iva (v.12).
+- **Luxury as debris** — candanokṣitāiḥ bāhubhiḥ (v.19).
 
 ### What comes next
 
-The chain continues with 6.114.21–40 in `bhishmavadhaparva_6_114_21-40.md`, following this portion of the Bhīṣmavadhaparva account.
+6.114.21–40 — see bhishmavadhaparva_6_114_21-40.md.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114 vv.1–20 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair; allow-gap gloss_mismatch=[4]. Printed OCR peculiarities retained include v2: fused `त्रिभिस्रिभिरविध्यत।`; v4: fused `त्रिभिरानर्च्छत्कङ्कब्हि`; v11: fused `विव्यधुर्निशितैर्बाणै`; v16: fused `हतैर्गजपदात्योघैर्वाजिभि`; v17: fused `अङ्कुशैरपविन्द्वैश्च`; v18: fused `उष्णीषैर्रष्टिभिश्चैव`; v19: fused `तत्रतत्रापविन्द्रैश्`. Printed forms kept verbatim include the header `॥ श्रीमन्महाभारते भीष्मपर्व – भीष्मवधपर्व ॥` and `॥ ११४तमः अध्यायः – भीमार्जुनयोः कुरुसेनाप्रमथनम् ॥`, `## सञ्चय उवाच।` and `छादयामास समरे शरैः सन्नतपर्वभिः` (v1), `[BORI CE 6.110.1]`, `$$[ B O R I \ C E \ 6 . 1 1 0 . 2 ]$$` and `ह्यावन्त्यौ च महारथौ` (v3), `एकैकं त्रिभिरानर्च्छत्कङ्कब्हिणवाजितैः` and `शरैरतिरथो युद्द्धे पीडयन्वाहिनीं तव` (v4), `जयद्रथो रणे पार्थ विद्द्वा भारत सायकैः` (v5), `विव्याधाते महाराज बहुधा मर्मभेदिभिः` (v6), `पञ्चभिः पञ्चभिस्तूर्ण संयुगे निशितैः शरैः` (v7), `आजप्रुर्जुनं सङ्कोे भीमसेनं च मारिष` (v8), `अपीडयेतां समरे त्रिगर्तानां महद्धलम्` (v9), `| ननाद बलवन्नादं त्रासयानो महद्धलम्` (v10), `विव्यधुर्निशितैर्बाणै रुक्मपुङ्गैरजिह्मगैः` (v11), `क्रीडमानौ रथोदारौ चित्ररूपौ व्यदृस्यताम्` and `सिंहाविव मदोत्कटौ` (v12), `पातयामासतुर्वीरौ शिरांसि शतशो नृणाम्` (v13), `गजाश्च सगजारोहाः पेतुरुर्व्यां महाहवे` (v14), `वेषमानाः समन्ततः` (v15), `समास्तीर्यत मेदिनी` (v16), `अङ्कुशैरपविन्द्वैश्च परिस्तोमैश्च भारत` (v17), `केयूरैरङ्गदैहारै राङ्कवर्मृदितैस्तथा` and `उष्णीषैर्रष्टिभिश्चैव चामरव्यजनैरपि` (v18), `तत्रतत्रापविन्द्रैश् बाहुभिश्चन्दनोक्षितैः` (v19), and `तत्राद्भुतमपश्याम रणे पार्थस्य विक्रमम्` and `शरैः संवार्य तान्वीरान्यञ्जघान महाबलः` (v20).
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114, vv.1–20. Preflight: gaps: none (allow-gap gloss_mismatch=[4]; store not repaired). Printed forms preserved in the blockquotes (e.g. कङ्कब्हिणवाजितैः, युद्द्धे, आजप्रुः, सङ्कोे).
 
 ### Embedding-confirmed resonances
 
@@ -174,9 +200,7 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Generated 2026-12-31 (model opencode-go/hy4-flash#high) from /mnt/data/tmp/opencode/bhishma_extract/6_114_1-20.txt.
-- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[4] | GAPS (allowed: preflighted OCR/store gaps; see Pipeline Note) — gloss_mismatch=[4]; allow-gap gloss_mismatch=[4].
-- Census: verses=20; groups=4; store cells 1–20 quoted byte-for-byte.
-- PASS bhishmavadhaparva_6_114_1-20.md verses=4
-- GRAMMAR bhishmavadhaparva_6_114_1-20.md scored=170 agree=80 limitation=0 mismatch=0 lacuna=0 no_parse=90 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhishmavadhaparva_6_114_1-20.md coverage=100.0% tagged=170 skipped=0 min=90.0%
+Rendered 2026-12-31 in the Bhīṣma judge-fail repair lane (census vv.1–20, 20 verses); preflight gaps: gloss_mismatch=[4] allowed.
+GRAMMAR bhishmavadhaparva_6_114_1-20.md scored=233 agree=204 limitation=4 mismatch=0 lacuna=1 no_parse=24 coverage=100.0% of-parsed=98.1%
+COVERAGE bhishmavadhaparva_6_114_1-20.md coverage=100.0% tagged=233 skipped=0 min=90.0%
+PASS bhishmavadhaparva_6_114_1-20.md verses=4

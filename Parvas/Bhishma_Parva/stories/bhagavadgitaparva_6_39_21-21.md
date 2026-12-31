@@ -33,7 +33,7 @@ The fifteenth chapter closes here under the name Puruṣottama-Yoga, the Yoga of
 
 **What happens:** The colophon closes the fifteenth chapter of the glorious Bhagavadgītā, naming it Puruṣottama-Yoga, the Yoga of the Supreme Person. It locates the chapter among the Gita's Upaniṣads, in the Science of Brahman and the Scripture of Yoga, in the dialogue between Śrī Kṛṣṇa and Arjuna.
 
-**Word-by-word:** इति (indecl. — thus) · श्रीमद्धगवद्गीतासूपनिषत्सु (nom. sg. m. — śrīmaddhagavadgītāsūpaniṣatsu) · ब्रह्मविद्यायां (acc. sg. n. — brahmavidyāyāṃ) · योगशास्रे (loc. sg. m. — yogaśāsre) · श्रीकृष्णार्जुनसंवादे (loc. sg. m. — śrīkṛṣṇārjunasaṃvāde) · पुरुषोत्तमयोगोनाम (nom. sg. m. — puruṣottamayogonāma) · पञ्चदशोऽध्यायः (nom. sg. m. — pañcadaśo'dhyāyaḥ)
+**Word-by-word:** । (indecl. — thus) · इति (indecl. — thus) · श्रीमद्भगवद्गीतासु (printed श्रीमद्धगवद्गीतासूपनिषत्सु, read श्रीमद्भगवद्गीतासु उपनिषत्सु; loc. pl. f. — in the Upaniṣads of the glorious Bhagavadgītā)) · उपनिषत्सु (indecl. — —) · ब्रह्मविद्यायां (loc. sg. f. — in the Science of Brahman) · योगशास्रे (printed योगशास्रे, read योगशास्त्रे; loc. sg. n. — in the Scripture of Yoga) · श्रीकृष्णार्जुनसंवादे (loc. sg. m. — in the dialogue between Śrī Kṛṣṇa and Arjuna) · पुरुषोत्तमयोगः (printed पुरुषोत्तमयोगोनाम, read पुरुषोत्तमयोगः नाम; nom. sg. m. — entitled Puruṣottama-Yoga)) · नाम (indecl. — —) · पञ्चदशः (printed पञ्चदशोऽध्यायः, read पञ्चदशः अध्यायः; nom. sg. m. — the fifteenth chapter)) · अध्यायः (nom. sg. m. — —)
 
 **Imagery, sound & craft:** A formal closing verse sets the seal of the Supreme Person's name upon a chapter that moved from the roots-above sacred fig to the fourth, all-pervading puruṣa.
 
@@ -81,5 +81,5 @@ Deferred to the post-render embedding pass.
 - Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: verses=1; groups=1; store cells 21–21 quoted byte-for-byte.
 - PASS bhagavadgitaparva_6_39_21-21.md verses=1
-- GRAMMAR bhagavadgitaparva_6_39_21-21.md scored=7 agree=1 limitation=0 mismatch=0 lacuna=0 no_parse=6 coverage=100.0% of-parsed=100.0%
-- COVERAGE bhagavadgitaparva_6_39_21-21.md coverage=100.0% tagged=7 skipped=0 min=90.0%
+- GRAMMAR bhagavadgitaparva_6_39_21-21.md scored=11 agree=5 limitation=0 mismatch=0 lacuna=1 no_parse=5 coverage=100.0% of-parsed=100.0%
+- COVERAGE bhagavadgitaparva_6_39_21-21.md coverage=100.0% tagged=11 skipped=0 min=90.0%

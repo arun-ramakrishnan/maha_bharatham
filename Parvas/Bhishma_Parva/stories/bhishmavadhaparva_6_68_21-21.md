@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_68_21-21.md
 ---
 
-# 6.68.21–21 — Sacred Discourse and Cosmic Lord in the press of battle
+# 6.68.21–21 — Thus concludes _Viśvopākhyāna_ Sacred Discourse Cosmic Lord on
 
 > **Chain:** [« 6.68.1–20](bhishmavadhaparva_6_68_1-20.md) · **6.68.21–21** · [6.69.1–20 »](bhishmavadhaparva_6_69_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,58 +23,56 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.68.21–21 sequence follows Sacred Discourse, Cosmic Lord through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Sacred Discourse; In this wise concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord). Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+A single colophon line closes the whole discourse: thus concludes the _Viśvopākhyāna_, the Sacred Discourse on the Cosmic Lord. After hymn, counsel, silence and night-rest, the text names itself finished — _samāptam_ — sealing the long identification of Vāsudeva that began with Brahmā's voice and passed through Bhīṣma's audition, Duryodhana's question, and the choral hymn of seers.
 
 ---
 
-## 6.68.21 — Sacred Discourse and Cosmic Lord in the press of battle [Bhīṣmavadhaparva]
+## 6.68.21 — Thus concludes _Viśvopākhyāna_ Sacred Discourse Cosmic Lord on [Bhīṣmavadhaparva]
 
 > 1 11 विश्वोपाख्यानं समाप्तम् ॥ २१ ॥
->
 
-**Translation:** _†_ **[6.68.21]** Thus concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord).
+**Translation:** **[6.68.21]** Thus concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord).
 
-**What happens:** This stretch of the fighting turns on Sacred Discourse; In this wise concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord).
+**What happens:** World-discourse thus concluded: _Viśvopākhyāna_ completed/finished — the named account reaches its end-word.
 
-**Word-by-word:** विश्वोपाख्यानं (acc. sg. m. — Viśvāmitra; printed as stored) · समाप्तम् (pp. nom. sg. n. of सम् + √आप्. — completed)
+**Word-by-word:** विश्वोपाख्यानम् (nom. sg. n. — _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord (world-discourse))) · समाप्तम् (nom. sg. n. past part. — concludes (completed ( _samāptam_ )))
 
-**Imagery, sound & craft:** Among the printed forms, विश्वोपाख्यानं, समाप्तम् carry the descriptive load. The English surfaces the press of bodies and the clang of weapons. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter.and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** _Samāptam_ is a seal-word: short, past-participial, final — the discourse does not trail off but is stamped complete after night silence.
 
-**The human moment:** Behind the formal tally of blows, Sacred Discourse, Cosmic Lord are people choosing honour, duty and survival under pressure.
+**The human moment:** After father silent on couch and king on spotless bed, the colophon speaks in no person's voice: narration itself takes leave, leaving hearers overnight with what was heard.
 
-**Significance:** Within adhyāya 68, vv.21–21, this movement matters because the episode advances the war's momentum toward the decisive confrontations of the Bhīṣma Parva, keeping the focus on duty, valour and the cost of the Kuru succession.
+**Significance:** The lone colophon verse certifies closure of the _Viśvopākhyāna_ across adhyāyas 66–68: Brahmā's naming, Bhīṣma's witness-chain, Duryodhana's origin-question, hymn, peace-counsel — all now _samāptam_, finished and available for recitation fruit promised earlier.
 
 ---
 
 ## Story Analysis
 
-The 6.68.21–21 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Sacred Discourse; In this wise concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord).
+One line carries colophon weight disproportionate to its length. _Viśva-upākhyānaṁ samāptam_ names the work by its subject (the discourse on the All-Lord) and ends it with a participial seal borrowed from inscription practice. Coming after two beds and a night (6.68.19–20), the line converts narrative rest into textual rest: the story sleeps, and the book declares itself complete in the same breath.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Sacred Discourse, Cosmic Lord — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+The verse also retrospects the whole arc it closes. Brahmā dismissing beings (6.66.24–25), Bhīṣma hearing in assembly (6.66.26), Duryodhana asking origin and foundation (6.67.1), the seers' hymn (6.68.1–12), peace urged and night fallen (6.68.17–20) — each phase is gathered under the single title-word. Nothing new is asserted; completion itself is the assertion, and its brevity after so much catalogue performs the _saṁkṣepa_ Bhīṣma promised beside _vistara_.
 
 ### The arc, scene by scene
 
-1. **6.68.21 — Opening movement:** This stretch of the fighting turns on Sacred Discourse; In this wise concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord).
+- **6.68.21 (first movement) — Title named:** _Viśvopākhyāna_ world-discourse — the Sacred Discourse on the Cosmic Lord is named as a completed whole.
+- **6.68.21 (second movement) — Seal stamped:** _Samāptam_ concluded — participial end-word closes discourse after hymn, counsel, silence and night.
 
 ### Character studies
 
-- **Sacred Discourse (v21):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Cosmic Lord (v21):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Viśvopākhyāna (v21):** Title-named sacred discourse on the Cosmic Lord, concluded/completed subject of colophon.
+- **Cosmic Lord (viśva in compound, v21):** World-All referent inside title gloss, discourse's lord subject.
 
 ### Themes
 
-- **Valour under the Kuru succession** — v21 "Thus concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord)." the fighters act out a quarrel that has outgrown any single battlefield.
-- **Valour under the Kuru succession** — v21 "Thus concludes the _Viśvopākhyāna_ (the Sacred Discourse on the Cosmic Lord)." the fighters act out a quarrel that has outgrown any single battlefield.
+- **Completion seal** — _samāptam_ participial closure after night rest.
+- **Title retrospect** — _Viśvopākhyāna_ gathers Brahmā voice witness hymn counsel arc.
 
 ### What comes next
 
-The chain continues with 6.69.1–20 in `bhishmavadhaparva_6_69_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.69.1–20 in `bhishmavadhaparva_6_69_1-20.md`, following this colophon of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 68 vv.21–21; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities such as विश्वोपाख्यानं; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 68 v.21 as preserved in the store's `sanskrit` cell, quoted verbatim above without silent repair, including leading numerals `1 11`. Allow-gaps: none — missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] per preflight.
 
 ### Embedding-confirmed resonances
 
@@ -82,6 +80,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_68_21-21.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_68_21-21.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
 - Census: 1 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_68_21-21.md verses=1; GRAMMAR bhishmavadhaparva_6_68_21-21.md scored=2 agree=1 limitation=0 mismatch=0 lacuna=0 no_parse=1 coverage=100.0% of-parsed=100.0%; COVERAGE bhishmavadhaparva_6_68_21-21.md coverage=100.0% tagged=2 skipped=0 min=90.0%.
+- PASS bhishmavadhaparva_6_68_21-21.md verses=1
+- GRAMMAR bhishmavadhaparva_6_68_21-21.md scored=2 agree=1 limitation=0 mismatch=0 lacuna=0 no_parse=1 coverage=100.0% of-parsed=100.0%
+- COVERAGE bhishmavadhaparva_6_68_21-21.md coverage=100.0% tagged=2 skipped=0 min=90.0%

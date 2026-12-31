@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 53
+adhyaya: 46
 verse_start: 41
 verse_end: 41
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_53_41-41.md
 ---
 
-# 6.53.41–41 — Kali and Bhīṣma in the press of battle
+# 6.53.41 — World-destruction-making: the Kaliṅga battle, dreadful in aspect, terrifying
 
 > **Chain:** [« 6.53.21–40](bhishmavadhaparva_6_53_21-40.md) · **6.53.41–41** · [6.54.1–20 »](bhishmavadhaparva_6_54_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,59 +23,54 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.53.41–41 sequence follows Kali, Bhīṣma, Bhīma through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Kali; Meanwhile, between the Kaliṅgas and the high-souled Bhīṣma [BORI: Bhīma], dreadful in aspect, terrifying, and bringing destruction upon the world!. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+A single fragmentary verse closes the Droṇa–Dhṛṣṭadyumna sequence by naming the battle its rescue has ignited: between the Kaliṅgas and the great-souled Bhīṣma [BORI: Bhīma] — dreadful in aspect, terrifying, and bringing destruction upon the world. The received Sanskrit reads of the Kaliṅgas in battle and of great-souled Bhīṣma, the world's destruction-maker, dreadful-formed and fear-bringing; the received English expands the pairing with the bracketed variant reading Bhīma, the very rescuer whose hoist and seven arrows provoked Duryodhana's Kaliṅga deployment. Grammatical incompleteness is the point: the clause arrives as a fragment — "between … and …" — as if the general battle erupting under the tumultuous hair-raising clash of the previous verse could not wait for a complete sentence. Two halves of the one verse carry two beats: first the staging (Kaliṅgas against the great-souled one in battle), then the characterisation (world-destruction-making, dreadful-formed, fear-bringing), a battle announced by its devastation rather than described in acts.
 
----
-
-## 6.53.41 — Kali and Bhīṣma in the press of battle [Bhīṣmavadhaparva]
+## 6.53.41-41 — Between the Kaliṅgas and the great-souled one, world-destroying dread [Bhīṣmavadhaparva]
 
 > कलिङ्गानां च समरे भीष्मस्य च महात्मनः । जगतः प्रक्षयकरं घोररूपं भयावहम् ॥ ४१ ॥
->
 
 **Translation:** **[6.53.41]** between the Kaliṅgas and the great-souled Bhīṣma [BORI: Bhīma]—dreadful in aspect, terrifying, and bringing destruction upon the world!
 
-**What happens:** This stretch of the fighting turns on Kali; Meanwhile, between the Kaliṅgas and the high-souled Bhīṣma [BORI: Bhīma], dreadful in aspect, terrifying, and bringing destruction upon the world!
+**What happens:** The fragment poses its pair as a phrase between which the coming battle stands: of the Kaliṅgas and in battle of great-souled Bhīṣma — the received English adding the bracketed recension variant Bhīma in place of the Sanskrit's Bhīṣma. Characterisation then takes the whole clause in apposition: maker of the world's destruction, dreadful in form, fear-bringing. No verb completes the sentence within the verse; the battle itself, just erupted tumultuous and hair-raising, supplies the missing predicate.
 
-**Word-by-word:** कलिङ्गानां (gen. pl. m. — of the Kaliṅgas) · च (nom. sg. m. — end) · समरे (loc. sg. m. — in battle) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · च (nom. sg. m. — end) · महात्मनः (gen. sg. m. — of the great-souled) · जगतः (gen. sg. n. — of the world) · प्रक्षयकरं (acc. sg. m. — pra; destruction; printed in sandhi) · घोररूपं (nom. sg. m. — घोररूपं) · भयावहम् (acc. sg. m. — awe-inspiring/fear-bringing)
+**Word-by-word:** कलिङ्गानां (gen. pl. m., proper name, stem कलिङ्ग — of the Kaliṅgas) · च (indecl. — and, between (… and …)) · समरे (loc. sg. m. — in battle (between (them) in battle)) · भीष्मस्य (gen. sg. m., proper name, stem भीष्म — of (the) great-souled Bhīṣma [BORI: Bhīma]) · च (indecl. — and) · महात्मनः (gen. sg. m. — of the great-souled (one)) · जगतः (gen. sg. n. — of the world) · प्रक्षयकरं (acc. sg. n. — bringing destruction (destruction-making)) · घोररूपं (acc. sg. n. — dreadful in aspect (dreadful-formed)) · भयावहम् (acc. sg. n. — terrifying (fear-bringing))
 
-**Imagery, sound & craft:** Among the printed forms, कलिङ्गानां, भीष्मस्य, महात्मनः carry the descriptive load. The English surfaces the press of bodies and the clang of weapons. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter.and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** A verbless threshold: dread is predicated before any blow lands, the fragment itself enacting a battle too large for its sentence.
 
-**The human moment:** Behind the formal tally of blows, Kali, Bhīṣma are people choosing honour, duty and survival under pressure.
+**The human moment:** The variant bracket — Bhīṣma read, Bhīma noted — preserves at miniature scale the epic's own uncertainty over whose rescue-battle this destructive rage belongs to.
 
-**Significance:** Within adhyāya 53, vv.41–41, this movement matters because every turn involving Bhīṣma tells against the odds he faces: the grandsire's valour holds the Kaurava cause together even as the Pāṇḍavas press for an opening.
+**Significance:** Verse 41 stages Kaliṅgas against great-souled Bhīṣma-[Bhīma variant] in battle as world-destruction-making dreadful-formed fear-bringing fragment closing the Droṇa–Dhṛṣṭadyumna sequence.
 
 ---
 
 ## Story Analysis
 
-The 6.53.41–41 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Kali; Meanwhile, between the Kaliṅgas and the high-souled Bhīṣma [BORI: Bhīma], dreadful in aspect, terrifying, and bringing destruction upon the world!
-
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Kali, Bhīṣma, Bhīma — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+One verse, two beats, and a recension fork. The Kaliṅga host ordered out to protect Bharadvāja's son and bearing swiftly down on Bhīma at your son's command (6.53.37–38) here receives its opening declaration — and the declaration is a fragment. Between the Kaliṅgas and the great-souled one in battle stands only an appositive triad: destruction-making for the world, dreadful in form, fear-bringing. The Sanskrit names Bhīṣma; the received English prints Bhīṣma with [BORI: Bhīma], aligning the pair instead with Bhīma, the rescuer-hoister whose seven arrows pierced Droṇa and whose chariot took Pārṣata up (6.53.35–36). Either reading serves the fragment's rhetoric: a grand sire or an enraged cousin, the battle opposed to Kaliṅga mass is characterised purely by its devastation-potential, as if the tumultuous hair-raising war erupting at the previous verse's close (6.53.40) had outrun grammar itself.
 
 ### The arc, scene by scene
 
-1. **6.53.41 — Opening movement:** This stretch of the fighting turns on Kali; Meanwhile, between the Kaliṅgas and the high-souled Bhīṣma [BORI: Bhīma], dreadful in aspect, terrifying, and bringing destruction upon the world!
+- **6.53.41a — The staging pair:** Between the Kaliṅgas and great-souled Bhīṣma [BORI-variant Bhīma] in battle — the ordered protective host now facing its named opponent.
+- **6.53.41b — The devastation characterisation:** World-destruction-making, dreadful-formed, fear-bringing — the erupting battle announced by destructive aspect before acts, fragment closing the sequence.
 
 ### Character studies
 
-- **Kali (v41):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Bhīṣma (v41):** the Kuru grandsire whose vow and valour anchor the Kaurava side.
-- **Bhīma (v41):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **The Kaliṅgas (v41):** Ordered protective host now staged between whom the dreadful battle stands.
+- **Bhīṣma [variant Bhīma] (v41):** Great-souled opponent, dreadful-formed fear-bringer, the received English's BORI bracket preserving the recension alternative against the Sanskrit's Bhīṣma.
+- **The world (v41):** Destruction's object named in the apposition — scope of the coming battle.
 
 ### Themes
 
-- **Valour under the Kuru succession** — v41 "Between the Kaliṅgas and the great-souled Bhīṣma [BORI: Bhīma], dreadful in aspect, terrifying, and bringing destruction upon the world!" the fighters act out a quarrel that has outgrown any single battlefield.
-- **Valour under the Kuru succession** — v41 "Between the Kaliṅgas and the great-souled Bhīṣma [BORI: Bhīma], dreadful in aspect, terrifying, and bringing destruction upon the world!" the fighters act out a quarrel that has outgrown any single battlefield.
+- **Fragment as ignition** — verbless between-phrase opens a battle bigger than its sentence.
+- **Dread before acts** — vv41 characterisation by devastation-potential alone.
+- **Recension fork preserved** — Bhīṣma/Bhīma variant kept bracketed, not silently resolved.
 
 ### What comes next
 
-The chain continues with 6.54.1–20 in `bhishmavadhaparva_6_54_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.54.1–20 in `bhishmavadhaparva_6_54_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 53 vv.41–41; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 53 v.41 as preserved in the store's `sanskrit` cell, quoted verbatim below without silent repair. Printed form kept verbatim: `कलिङ्गानां च समरे भीष्मस्य च महात्मनः` and `जगतः प्रक्षयकरं घोररूपं भयावहम्` (v41), with leading danda debris in the cell as received; the received English carries the bracketed recension variant `[BORI: Bhīma]` against the Sanskrit's भीष्मस्य, reproduced as received without resolution.
 
 ### Embedding-confirmed resonances
 
@@ -83,6 +78,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_53_41-41.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 1 verses, 1 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_53_41-41.md verses=1; GRAMMAR bhishmavadhaparva_6_53_41-41.md scored=10 agree=5 limitation=2 mismatch=0 lacuna=0 no_parse=3 coverage=100.0% of-parsed=71.4%; COVERAGE bhishmavadhaparva_6_53_41-41.md coverage=100.0% tagged=10 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_53_41-41.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 1 verse, 1 group, 2 arc beats; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_53_41-41.md verses=1
+- GRAMMAR bhishmavadhaparva_6_53_41-41.md scored=10 agree=7 limitation=0 mismatch=0 lacuna=0 no_parse=3 coverage=100.0% of-parsed=100.0%
+- COVERAGE bhishmavadhaparva_6_53_41-41.md coverage=100.0% tagged=10 skipped=0 min=90.0%

@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 58
+adhyaya: 51
 verse_start: 41
 verse_end: 46
 status: stable
@@ -13,7 +13,7 @@ citations:
   - Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_58_41-46.md
 ---
 
-# 6.58.41–46 — Hearing and the blast of conches and the opening din
+# 6.58.41–46 — Laughter rolling eyes, many-times truth, spent-life old man alone checking all Pāṇḍusons before world eyes, conch-drums answering conch-drums
 
 > **Chain:** [« 6.58.21–40](bhishmavadhaparva_6_58_21-40.md) · **6.58.41–46** · [6.59.1–20 »](bhishmavadhaparva_6_59_1-20.md) · thread: Bhishmavadhaparva
 
@@ -23,92 +23,69 @@ citations:
 
 ## Storyline
 
-Bhīṣmaparva's 6.58.41–46 sequence follows Hearing, Bhīṣma, Pāṇḍavas, Indra through the turning fortunes of the field. The narration opens as this stretch of the fighting turns on Hearing; Thereafter the warriors Hearing those words, Bhīṣma burst out laughing repeatedly ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya cakṣuṣī_ ), replied to your scion. The scene turns when The episode's movement here concerns Pāṇḍavas; And hearing that tremendous clamor, O ruler, the Pāṇḍava host too blew their shells and kettledrums and made their _muraja_ -tabors thunder aloud. Across these verses the poem keeps faith with its larger concern: how a war of kinship is fought through ordered valour, heavy loss, and duties that none of the combatants can set aside.
+The reproached grandsire answers in two registers at once: hearing those words, Bhīṣma bursts out laughing again and again (_prahasan vai muhur muhuḥ_), rolling his eyes in anger (_krodhād udvṛtya cakṣuṣī_), and replies to your son — the son who just charged him with favouring the enemy. The charge restated as memory: many times, O king, have I spoken to you truthful and salutary counsel — the Pāṇḍavas cannot be conquered in battle even by the gods with Indra at their head (_devair api savāsavaiḥ_)! Then the vow turns personal and temporal: whatever can be accomplished today by me — an old man whose allotted span of life is spent (_vṛddhenādya gatāyuṣā_) — that I shall do to the utmost of my strength; behold now, together with your kinsmen! Today, standing alone, I shall check all the sons of Pāṇḍu together with their armies and allies right before the eyes of the entire world (_sarvalokasya paśyataḥ_)! The vow converts instantly to sound: when Bhīṣma had spoken thus, lord of men, your sons blew their conches filled with joy and beat fiercely upon their war-drums; and hearing that tremendous clamor, O king, the Pāṇḍavas too blew their conches and drums and made their muraja-tabors thunder aloud — two armies tuning battle to each other before contact.
 
----
+## 6.58.41-46 — Laughter-eye-roll reply, many-times truth gods-Indra-unconquerable, spent-life utmost, alone check before world watching, joy conches, answering thunder [Bhīṣmavadhaparva]
 
-## 6.58.41–45 — Hearing and the blast of conches and the opening din [Bhīṣmavadhaparva]
-
-> एतच्छुत्वा वचो भीष्मः प्रहसन्वै मुहुर्मुहुः । अब्रवीत्तनयं तुभ्यं क्रोधादुद्धृत्य चक्षुषी ॥ ४१ ॥
+> एतच्छुत्वा वचो भीष्मः प्रहसन्वै मुहुर्मुहुः । अब्रवीत्तनयं तुभ्यं क्रोधादुद्धृत्य चक्षुषी
 >
-> बहुशोऽसि मया राजंस्तथ्यमुक्तो हितं वचः। अजेयाः पाण्डवा युद्े देवैरपि सवासवैः ॥ ४२ ॥
+> बहुशोऽसि मया राजंस्तथ्यमुक्तो हितं वचः। अजेयाः पाण्डवा युद्े देवैरपि सवासवैः
 >
-> यत्तु शक्यं मया कर्तु वृद्धेनाद्य गतायुषा। करिष्यामि यथाशक्ति पश्येदानीं सबान्धवः ॥ ४३ ॥
+> यत्तु शक्यं मया कर्तु वृद्धेनाद्य गतायुषा। करिष्यामि यथाशक्ति पश्येदानीं सबान्धवः
 >
-> अद्य पाण्डुसुतानेकः ससैन्यान्सह बन्धुभिः । सोऽहं निवारयिष्यामि सर्वलोकस्य पश्यतः ॥ ४४ ॥
+> अद्य पाण्डुसुतानेकः ससैन्यान्सह बन्धुभिः । सोऽहं निवारयिष्यामि सर्वलोकस्य पश्यतः
 >
-> एवमुक्ते तु भीष्मेण पुत्रास्तव जनेश्वर । दध्मुः शङ्कान्मुदा युक्ता भेरीः संजञ्चिरे भृशम् ॥ ४५ ॥
+> एवमुक्ते तु भीष्मेण पुत्रास्तव जनेश्वर । दध्मुः शङ्कान्मुदा युक्ता भेरीः संजञ्चिरे भृशम्
 >
+> पाण्डवा हि ततो राजञ्श्रुत्वा तं निनदं महत्। दध्मुः शङ्कांश्च भेरीश्च मुरजांश्चाप्यनादयन्
 
-**Translation:** **[6.58.41]** Hearing those words, Bhīṣma burst out laughing again and again ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya cakṣuṣī_ ), replied to your son: **[6.58.42]** ’Many times, O king, have I spoken to you truthful and salutary counsel: the Pāṇḍavas cannot be conquered in battle even by the gods with Indra at their head ( _devair api savāsavaiḥ_ )! **[6.58.43]** Yet whatever can be accomplished today by me—an old man whose allotted span of life is spent ( _vṛddhenādya_ _gatāyuṣā_ )—that I shall do to the utmost of my strength; behold now, together with your kinsmen! **[6.58.44]** Today, standing alone, I shall check all the sons of Pāṇḍu together with their armies and allies right before the eyes of the entire world ( _sarvalokasya paśyataḥ_ )!’ **[6.58.45]** When Bhīṣma had spoken thus, O lord of men, your sons blew their conches filled with joy and beat fiercely upon their war-drums.
+**Translation:** **[6.58.41]** Hearing those words, Bhīṣma burst out laughing again and again ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya cakṣuṣī_ ), replied to your son: **[6.58.42]** ’Many times, O king, have I spoken to you truthful and salutary counsel: the Pāṇḍavas cannot be conquered in battle even by the gods with Indra at their head ( _devair api savāsavaiḥ_ )! **[6.58.43]** Yet whatever can be accomplished today by me—an old man whose allotted span of life is spent ( _vṛddhenādya_ _gatāyuṣā_ )—that I shall do to the utmost of my strength; behold now, together with your kinsmen! **[6.58.44]** Today, standing alone, I shall check all the sons of Pāṇḍu together with their armies and allies right before the eyes of the entire world ( _sarvalokasya paśyataḥ_ )!’ **[6.58.45]** When Bhīṣma had spoken thus, O lord of men, your sons blew their conches filled with joy and beat fiercely upon their war-drums. **[6.58.46]** And hearing that tremendous clamor, O king, the Pāṇḍavas too blew their conches and drums and made their _muraja_ -tabors thunder aloud.
 
-**What happens:** This stretch of the fighting turns on Hearing; Thereafter the warriors Hearing those words, Bhīṣma burst out laughing repeatedly ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya cakṣuṣī_ ), replied to your scion. ’Many times, O ruler, have I spoken to you truthful and salutary counsel: the Pāṇḍava host cannot be conquered in combat even by the gods with Indra at their crest ( _devair api savāsavaiḥ_ )! Thereafter, yet whatever can be accomplished today by me, an old man whose allotted span of life is spent , that I shall do to the utmost of my strength; behold at this point, together with your kinsmen! Today, standing alone, I shall check every the scions of Pāṇḍu together with their hosts and allies right before the eyes of the entire world ( _sarvalokasya paśyataḥ_ )!’; When Bhīṣma had spoken in this wise, O king of men, your scions blew their shells pervaded by gladness and beat fiercely upon their conflict-kettledrums.
+**What happens:** Face performs contradiction first: this word having-heard Bhīṣma laughing-on again-again (_prahasan vai muhur muhuḥ_), spoke son-to thy anger-from having-rolled-up eyes-dual (_krodhād udvṛtya cakṣuṣī_) — mirth and wrath in one gesture toward the reproach just delivered. Memory then indicts the hearer: many-times thou-by-me king truth spoken salutary word; unconquerable Pāṇḍavas battle-in (युद्े as received) gods-by too Indra-with (_devair api savāsavaiḥ_). Remaining life becomes the vow's budget: which-but able-by-me to-do old-by today life-gone-by (_vṛddhenādya gatāyuṣā_) — that will-do strength-as-far-as look now kinsmen-with together-with. Scope widens from ability to spectacle: today Pāṇḍu-sons alone armies-with allies-with together, that-I will-check entire-world-of watching-in-seeing (_sarvalokasya paśyataḥ_)! Sound then answers sound: thus-spoken-when Bhīṣma-by lord-of-men-sir thy sons blew conches joy-joined drums fiercely beat-struck; hearing that great roar-outcry king, Pāṇḍavas indeed then conches blew drums too muraja-tabors too thundered-made.
 
-**Word-by-word:** एतच्छुत्वा (nom. sg. m. — having done) · वचो (nom. sg. n., stem vacas. — (this) refusal/word) प्रपतेत् (opt. 3 sg., stem प्र+पत् - mi) · भीष्मः (nom. sg. m. — Bhīṣma) · प्रहसन्वै (nom. sg. m. — laughing; indeed; printed in sandhi) · मुहुर्मुहुः (nom. sg. m. — again and again) · अब्रवीत्तनयं (acc. sg. m. — spoke; son; printed in sandhi) · तुभ्यं (dat. sg., stem tvad. — to you) · क्रोधादुद्धृत्य (nom. sg. m. — from wrath; printed as stored) · चक्षुषी (nom du. n., stem cakṣus. — eyesight [two eyes]) · बहुशोऽसि (nom. sg. m. — repeatedly; that very (enmity); printed in sandhi) · मया (instr. sg. — by me) · राजंस्तथ्यमुक्तो (nom. sg. m. — O king; true; freed; printed in sandhi) · हितं (nom. sg. n., stem hita. — beneficial) · वचः (acc. sg. n. — words) · अजेयाः (nom. pl. m. — invincible) · पाण्डवा (nom. sg f., stem pARqava. — Pāṇḍavas; OCR drops visarga) · युद्े (loc. sg. m., stem yu-dā. — word + having taken) · देवैरपि (nom. sg. m. — by the gods; protect; printed in sandhi) · सवासवैः (instr. pl. m. — with Indra: स + वासव) · यत्तु (nom. sg. m. — yet whatever) · शक्यं (nom. sg. m. — possible) · मया (instr. sg. — by me) · कर्तु (nom sg. n., stem kartu. — to do) · वृद्धेनाद्य (nom. sg. m. — aged; today; printed in sandhi) · गतायुषा (instr. sg. m. — short-lived) · करिष्यामि (fut. 1 sg. — I shall do) · यथाशक्ति (indecl., stem yathāśakti. — to the utmost of their power) · पश्येदानीं (acc. sg. m. — behold; bring here; printed in sandhi) · सबान्धवः (nom. sg. m. — with kinsmen: स + बान्धव) · अद्य (indecl. adv. — today) · पाण्डुसुतानेकः (nom. sg. m. — son of Pāṇḍu; of a single person alone; printed in sandhi) · ससैन्यान्सह (nom. sg. m. — with their hosts; printed as stored) · बन्धुभिः (instr. pl. m. — by kinsmen) · सोऽहं (nom. sg. m. — I, however) · निवारयिष्यामि (nom. sg. m. — checking; pres. part; printed as stored) · सर्वलोकस्य (gen sg. m., stem sarvaloka. — of all the worlds) · पश्यतः (gen. sg. m. pres. part. of दृश्. — (him) looking on) · एवमुक्ते (nom. sg. m. — thus spoken) · तु (indecl. — but) · भीष्मेण (instr. sg. m. — by Bhīṣma) · पुत्रास्तव (acc. sg. m. — your sons today (printed पुत्रास्तेऽद्य, read पुत्राः ते अद्य)) · जनेश्वर (voc. sg. m. — O lord of men) · दध्मुः (perf. 3 pl. — they blew) · शङ्कान्मुदा (nom. sg. m. — suspicion; with joy; printed in sandhi) · युक्ता (nom. sg f., stem yukta. — blessed/endowed/joined) · भेरीः (acc. pl. f. of भेरी. — kettledrums) · संजञ्चिरे (nom. sg. m. — word in context; printed form retained) · भृशम् (nom. sg. n., stem bhṛśa. — greatly (overwhelmingly) (adv.))
+**Word-by-word:** एतत् (acc. sg. n. — those (words)) · श्रुत्वा (gerund — hearing (having heard)) · वचः (acc. sg. n. — words (word)) · भीष्मः (nom. sg. m., proper name, stem भीष्म — Bhīṣma) · प्रहसन् (nom. sg. m. pres. part. — laughing ( _prahasan_ )) · वै (indecl. — indeed ( _vai_ )) · मुहुः (indecl. — again and again ( _muhur_ )) · मुहुः (indecl. — (again and again) ( _muhuḥ_ )) · अब्रवीत् (imperf. 3 sg. — replied (spoke)) · तनयम् (acc. sg. m. — (to your) son) · तुभ्यम् (dat. sg. m. — your) · क्रोधात् (abl. sg. m. — in anger (from anger ( _krodhāt_ ))) · उद्धृत्य (gerund — rolling (having rolled up ( _udvṛtya_ ))) · चक्षुषी (acc. du. n. — (his) eyes ( _cakṣuṣī_ )) · बहुशः (indecl. as received बहुशो in sandhi — many times) · असि (pres. 2 sg. — have (thou art)) · मया (instr. sg. m. — by me (to you spoken by me)) · राजन् (voc. sg. m. as received राजंस्तथ्यमुक्तो in sandhi — O king) · तथ्यम् (acc. sg. n. — truthful (truth)) · उक्तः (nom. sg. m. past part. — spoken (told)) · हितम् (acc. sg. n. — salutary (beneficial)) · वचः (acc. sg. n. — counsel (word)) · अजेयाः (nom. pl. m. — cannot be conquered (unconquerable)) · पाण्डवाः (nom. pl. m., proper name, stem पाण्डव — the Pāṇḍavas) · युद्े (loc. sg. n. as received — in battle (in the fight)) · देवैः (instr. pl. m. — by the gods) · अपि (indecl. — even) · सवासवैः (instr. pl. m. — with Indra at their head (Indra-with ( _savāsavaiḥ_ ))) · यत् (acc. sg. n. — whatever) · तु (indecl. — yet (but)) · शक्यम् (acc. sg. n. gerundive — can be accomplished (able)) · मया (instr. sg. m. — by me) · कर्तुम् (infin. — to be accomplished (to do)) · वृद्धेन (instr. sg. m. — by ... an old man (by old)) · अद्य (indecl. — today) · गतायुषा (instr. sg. m. — whose allotted span of life is spent (life-gone-by ( _gatāyuṣā_ ))) · करिष्यामि (fut. 1 sg. — I shall do) · यथाशक्ति (indecl. — to the utmost of my strength (strength-as-far-as)) · पश्य (imper. 2 sg. — behold (look)) · इदानीम् (indecl. — now) · सबान्धवः (nom. sg. m. — together with your kinsmen (kinsmen-with)) · अद्य (indecl. — today) · पाण्डुसुतान् (acc. pl. m., proper name, stem पाण्डुसुत — all the sons of Pāṇḍu (Pāṇḍu-sons)) · एकः (nom. sg. m. — standing alone (alone)) · ससैन्यान् (acc. pl. m. — together with their armies (armies-with)) · सह (indecl. — together (with)) · बन्धुभिः (instr. pl. m. — (their) allies (kinsmen-with)) · सः (nom. sg. m. as received सोऽहं in sandhi — that) · अहम् (nom. sg. m. — I) · निवारयिष्यामि (fut. 1 sg. — I shall check (will turn back)) · सर्वलोकस्य (gen. sg. m. — of the entire world (whole-world-of)) · पश्यतः (gen. sg. m. pres. part. — before the eyes of (watching ( _paśyataḥ_ ))) · एवम् (indecl. — thus) · उक्ते (loc. sg. n. past part. — spoken (when ... had spoken)) · तु (indecl. — (when ... spoken) then) · भीष्मेण (instr. sg. m., proper name, stem भीष्म — by Bhīṣma) · पुत्राः (nom. pl. m. as received पुत्रास्तव in sandhi — your sons) · तव (gen. sg. m. — your) · जनेश्वर (voc. sg. m. — O lord of men) · दध्मुः (perf. 3 pl. — blew) · शङ्खान् (acc. pl. m. — conches) · मुदा (instr. sg. f. — (filled) with joy (joy-with)) · युक्ताः (nom. pl. m. past part. — (filled with joy) joined) · भेरीः (acc. pl. f. — war-drums (drums)) · संजघ्निरे (perf. 3 pl. mid. as received संजञ्चिरे — beat fiercely (struck)) · भृशम् (indecl. — fiercely (vehemently)) · पाण्डवाः (nom. pl. m., proper name, stem पाण्डव — the Pāṇḍavas) · हि (indecl. — indeed (too)) · ततः (indecl. — then) · राजन् (voc. sg. m. as received राजञ्श्रुत्वा in sandhi — O king) · श्रुत्वा (gerund — hearing (having heard)) · तम् (acc. sg. m. — that) · निनदम् (acc. sg. m. — clamor (roar-outcry)) · महत् (acc. sg. m. — tremendous (great)) · दध्मुः (perf. 3 pl. — blew) · शङ्खान् (acc. pl. m. — conches) · च (indecl. — and) · भेरीः (acc. pl. f. — drums) · च (indecl. — and) · मुरजान् (acc. pl. m. — muraja-tabors) · च (indecl. — and) · अपि (indecl. — too) · अनादयन् (imperf. 3 pl. caus. — made ... thunder aloud (thundered-made))
 
-**Imagery, sound & craft:** Among the printed forms, एतच्छुत्वा, भीष्मः, प्रहसन्वै carry the descriptive load. The English surfaces the brassy call of conches; the beating of drums. The verse builds its force by piling concrete details rather than by abstract praise, so the ear registers the physical weight of the encounter. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
+**Imagery, sound & craft:** Laughter with rolled-up eyes (_prahasan … krodhād udvṛtya cakṣuṣī_) makes Bhīṣma's face itself argue: amusement at the charge, wrath at its injustice.
 
-**The human moment:** Anger drives the exchange: For Hearing, Bhīṣma, the issue is not abstract strategy but what their own eyes and kin must endure.
+**The human moment:** An old man whose life is spent (_vṛddhenādya gatāyuṣā_) budgeting his last strength aloud converts reproach into covenant.
 
-**Significance:** Within adhyāya 58, vv.41–45, this movement matters because every turn involving Bhīṣma tells against the odds he faces: the grandsire's valour holds the Kaurava cause together even as the Pāṇḍavas press for an opening.
-
----
-
-## 6.58.46 — The blast of conches and the opening din — Pāṇḍavas [Bhīṣmavadhaparva]
-
-> पाण्डवा हि ततो राजञ्श्रुत्वा तं निनदं महत्। दध्मुः शङ्कांश्च भेरीश्च मुरजांश्चाप्यनादयन् ॥ ४६ ॥
->
-
-**Translation:** **[6.58.46]** And hearing that tremendous clamor, O king, the Pāṇḍavas too blew their conches and drums and made their _muraja_ -tabors thunder aloud.
-
-**What happens:** The episode's movement here concerns Pāṇḍavas; And hearing that tremendous clamor, O ruler, the Pāṇḍava host too blew their shells and kettledrums and made their _muraja_ -tabors thunder aloud.
-
-**Word-by-word:** पाण्डवा (nom. sg f., stem pARqava. — Pāṇḍavas; OCR drops visarga) · हि (indecl., stem हि. — indeed) · ततो (nom. sg. m. — then) · राजञ्श्रुत्वा (gerund. — shone; having heard; printed in sandhi) · तं (nom. sg. m. — him) · निनदं (acc. sg. m., stem ninada. — trumpeting) · महत् (nom. sg. n. — great) · दध्मुः (perf. 3 pl. — they blew) · शङ्कांश्च (nom. sg. m. — suspicion; श्च; printed in sandhi) · भेरीश्च (nom. sg. m. — drum-sounds; printed as stored) · मुरजांश्चाप्यनादयन् (nom. sg. m. — word in context; printed form retained)
-
-**Imagery, sound & craft:** Among the printed forms, पाण्डवा, राजञ्श्रुत्वा, दध्मुः carry the descriptive load. The English surfaces the brassy call of conches; the beating of drums; a thunderous reverberation. Repetition and alliteration bind the halves of the stanza together, giving the narrative a drumbeat cadence. The poet's compounds pack image and action into single long forms, and the sandhi-bound wording keeps the verse tightly knit.
-
-**The human moment:** For Pāṇḍavas, every move on the field is made in the sight of allies and kin whose judgment they cannot escape.
-
-**Significance:** For the larger arc of the Bhīṣma Parva, adhyāya 58 vv.46–46 matter because the episode advances the war's momentum toward the decisive confrontations of the Bhīṣma Parva, keeping the focus on duty, valour and the cost of the Kuru succession.
+**Significance:** Verses 41–46 laugh again-again Bhīṣma hear-word eyes-rolled anger-from son-to-thy speak, recall many-times truth salutary spoken king-to-me-by unconquerable Pāṇḍavas gods-Indra-with even battle-in, vow today able old-life-spent-me-by to-do strength-far-as will-do kinsmen-with look-now, check alone-I-today Pāṇḍu-sons armies-allies-with together entire-world watching-before, and answer joy-conches fierce drums thy-sons blown when-thus-Bhīṣma-spoken lord-of-men, hearing great roar Pāṇḍavas conches drums muraja too thunder king.
 
 ---
 
 ## Story Analysis
 
-The 6.58.41–46 portion of the Bhīṣma Parva carries the fighting forward in a sequence of closely observed turns. This stretch of the fighting turns on Hearing; Thereafter the warriors Hearing those words, Bhīṣma burst out laughing repeatedly ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya cakṣuṣī_ ), replied to your scion. ’Many times, O ruler, have I spoken to you truthful and salutary counsel: the Pāṇḍava host cannot be conquered in combat even by the gods with Indra at their crest ( _devair api savāsavaiḥ_ )! Thereafter, yet whatever can be accomplished today by me, an old man whose allotted span of life is spent , that I shall do to the utmost of my strength; behold at this point, together with your kinsmen! Today, standing alone, I shall check every the scions of Pāṇḍu together with their hosts and allies right before the eyes of the entire world ( _sarvalokasya paśyataḥ_ )!’; When Bhīṣma had spoken in this wise, O king of men, your scions blew their shells pervaded by gladness and beat fiercely upon their conflict-kettledrums. The episode's movement here concerns Pāṇḍavas; And hearing that tremendous clamor, O ruler, the Pāṇḍava host too blew their shells and kettledrums and made their _muraja_ -tabors thunder aloud.
+The segment stages reply as physiology then covenant. Hearing the favour charge, Bhīṣma laughs again and again (_prahasan vai muhur muhuḥ_) while rolling his eyes up in anger (_krodhād udvṛtya cakṣuṣī_) — the two affects the charge provoked, performed simultaneously toward your son. Content first re-litigates memory: many times truthful salutary word spoken to you king by me; Pāṇḍavas unconquerable even gods-with-Indra (_devair api savāsavaiḥ_) in battle. The hearer is thus convicted not of disobeying counsel but of forgetting it had been given — reproach answered by archive.
 
-Read together, the verses trace a change in the balance of the day rather than a static catalogue of blows. 
-
-The named actors — Hearing, Bhīṣma, Pāṇḍavas, Indra — are presented neither as mere allegorical figures nor as uncomplicated villains. They fight inside a web of obligation, kin and reputation that the poet keeps in view even at the height of the uproar. The narration's shifts from large formations to individual blows, and from the noise of arms to the inward weight of loss, give this stretch its characteristic Bhīṣmaparva rhythm: public history told through the bodies of particular warriors.
+The vow then limits itself by the speaker's own expiry: whatever able me old today life-gone to do (_vṛddhenādya gatāyuṣā_), that will do strength-as-far-as; look now kinsmen-with. Spendable remainder becomes pledge scale — utmost not metaphor but budget. Today-alone check Pāṇḍu-sons-with-armies-allies before entire world watching (_sarvalokasya paśyataḥ_) converts budget into spectacle-witnessed. Acceptance is acoustic: thus spoken, thy sons blow conches joy-joined, drums fiercely struck; hearing great roar, Pāṇḍavas blow conches drums muraja thunder. Segment thus contains a whole diplomatic arc — charge, memory, vow, ratification by noise — before a shaft is loosed; battle resumes pre-tuned by reciprocal thunder.
 
 ### The arc, scene by scene
 
-1. **6.58.41–45 — Hearing and the blast of conches and the opening din:** This stretch of the fighting turns on Hearing; Thereafter the warriors Hearing those words, Bhīṣma burst out laughing repeatedly ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya cakṣuṣī_ ), replied to your scion. ’Many times, O ruler, have I spoken to you truthful and salutary counsel: the Pāṇḍava host cannot be conquered in combat even by the gods with Indra at their crest ( _devair api savāsavaiḥ_ )! Thereafter, yet whatever can be accomplished today by me, an old man whose allotted span of life is spent , that I shall do to the utmost of my strength; behold at this point, together with your kinsmen! Today, standing alone, I shall check every the scions of Pāṇḍu together with their hosts and allies right before the eyes of the entire world ( _sarvalokasya paśyataḥ_ )!’; When Bhīṣma had spoken in this wise, O king of men, your scions blew their shells pervaded by gladness and beat fiercely upon their conflict-kettledrums.
-2. **6.58.46 — The blast of conches and the opening din — Pāṇḍavas:** The episode's movement here concerns Pāṇḍavas; And hearing that tremendous clamor, O ruler, the Pāṇḍava host too blew their shells and kettledrums and made their _muraja_ -tabors thunder aloud.
+- **6.58.41–43 — Bhīṣma laughs and answers his son:** Hearing this word, Bhīṣma laughs again and again, rolls up his eyes in anger and speaks to his son: many times have you heard salutary truth from me; the Pāṇḍavas are unconquerable in battle even by the gods with Indra.
+- **6.58.44–46 — Vow to check the Pāṇḍavas; drums answer:** "What I am able to do today with life gone by, that I will do with all my strength; today I will check the Pāṇḍu sons alone with their armies and allies while the whole world watches." When Bhīṣma says this, thy sons join in joy, blow conches and fiercely strike drums; hearing that great roar…
 
 ### Character studies
 
-- **Hearing (vv.41–45, v46):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Bhīṣma (vv.41–45):** the Kuru grandsire whose vow and valour anchor the Kaurava side.
-- **Pāṇḍavas (vv.41–45, v46):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Indra (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Yet (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
-- **Today (vv.41–45):** a warrior named in this stretch of the fighting, whose part in the day's turns is measured by the verses around him.
+- **Bhīṣma (vv41–44):** Laughing eye-rolling replier, many-times truth-speaker reminder, old spent-life vower, alone-check promiser before world.
+- **Duryodhana / your son (vv41–42,45):** Addressed son, many-times counsel hearer king, joy-conch-blowing ratifier via sons plural.
+- **Pāṇḍavas / Pāṇḍu-sons (vv42,44,46):** Gods-Indra-unconquerable, alone-to-be-checked with armies allies, great-roar-hearing answering blowers.
+- **Your sons (v45):** Joy-joined conch-blowers fierce drum-beaters.
+- **Entire world (v44):** Watching-before spectacle witness.
 
 ### Themes
 
-- **Kinship within the opposing hosts** — vv.41–45 "’Many times, O king, have I spoken to you truthful and salutary counsel: the Pāṇḍavas cannot be conquered in battle even by the gods with Indra at…" reminds us that the combatants are bound to one another by blood and marriage.
-- **Kinship within the opposing hosts** — vv.41–45 "Hearing those words, Bhīṣma burst out laughing again and again ( _prahasan vai muhur muhuḥ_ ), and rolling his eyes in anger ( _krodhād udvṛtya…" reminds us that fathers, sons and brothers confront one another on this field.
-- **Sound as an agent of battle** — vv.41–45 "When Bhīṣma had spoken thus, O lord of men, your sons blew their conches filled with joy and beat fiercely upon their war-drums." shows how conches, drums and roars shape courage and panic before steel meets.
-- **Kingship and the stakes of the field** — vv.41–45 "’Many times, O king, have I spoken to you truthful and salutary counsel: the Pāṇḍavas cannot be conquered in battle even by the gods with Indra at…" ties the fighting to the sovereignty that both houses claim.
+- **Mirth-wrath face** — v41 laughing again-again eyes anger-rolled.
+- **Counsel archive** — v42 many-times truth salutary gods-Indra unconquerable.
+- **Spent-life budget** — vv43–44 old life-gone utmost alone-check world-watching.
+- **Ratification by sound** — vv45–46 joy conches answering thunder muraja.
 
 ### What comes next
 
-The chain continues with 6.59.1–20 in `bhishmavadhaparva_6_59_1-20.md`, carrying the Bhīṣmavadhaparva account forward after this stretch of the fighting.
+The chain continues with 6.59.1–20 in `bhishmavadhaparva_6_59_1-20.md`, following this portion of the Bhīṣmavadhaparva account.
 
 ### Recension note
 
-Kumbhakonam Vulgate Bhīṣma Parva adhyāya 58 vv.41–46; no preflight gaps. Store Devanagari cells are quoted verbatim in the blockquotes, preserving OCR peculiarities; no silent repairs were made to the store.
+Kumbhakonam Vulgate Bhīṣma Parva adhyāya 58 vv.41–46 as preserved in the store's `sanskrit` cells, quoted verbatim below without silent repair. Printed forms kept verbatim include `एतच्छुत्वा वचो भीष्मः प्रहसन्वै मुहुर्मुहुः` (v41), `अब्रवीत्तनयं तुभ्यं क्रोधादुद्धृत्य चक्षुषी` (v41), `बहुशोऽसि मया राजंस्तथ्यमुक्तो हितं वचः` (v42), `अजेयाः पाण्डवा युद्े देवैरपि सवासवैः` (v42, as received), `यत्तु शक्यं मया कर्तु वृद्धेनाद्य गतायुषा` (v43), `करिष्यामि यथाशक्ति पश्येदानीं सबान्धवः` (v43), `अद्य पाण्डुसुतानेकः ससैन्यान्सह बन्धुभिः` (v44), `सोऽहं निवारयिष्यामि सर्वलोकस्य पश्यतः` (v44), `एवमुक्ते तु भीष्मेण पुत्रास्तव जनेश्वर` (v45), `दध्मुः शङ्कान्मुदा युक्ता भेरीः संजञ्चिरे भृशम्` (v45, as received), `पाण्डवा हि ततो राजञ्श्रुत्वा तं निनदं महत्` (v46), and `दध्मुः शङ्कांश्च भेरीश्च मुरजांश्चाप्यनादयन्` (v46).
 
 ### Embedding-confirmed resonances
 
@@ -116,6 +93,9 @@ Deferred to the post-render embedding pass.
 
 ### Pipeline Note
 
-- Source: `/mnt/data/tmp/opencode/bhishma_extract/6_58_41-46.txt` with `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` (report-only preflight gaps; store not repaired).
-- Census: 6 verses, 2 groups; dated 2026-12-31.
-- Host gates (2026-12-31): PASS bhishmavadhaparva_6_58_41-46.md verses=2; GRAMMAR bhishmavadhaparva_6_58_41-46.md scored=59 agree=24 limitation=0 mismatch=0 lacuna=0 no_parse=35 coverage=100.0% of-parsed=100.0%; COVERAGE bhishmavadhaparva_6_58_41-46.md coverage=100.0% tagged=59 skipped=0 min=90.0%.
+- Generated 2026-12-31 (model agent.render/v1) from /mnt/data/tmp/opencode/bhishma_extract/6_58_41-46.txt.
+- Preflight footer: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Census: 6 verses, 1 group; dated 2026-12-31.
+- PASS bhishmavadhaparva_6_58_41-46.md verses=1
+- GRAMMAR bhishmavadhaparva_6_58_41-46.md scored=82 agree=64 limitation=6 mismatch=0 lacuna=1 no_parse=11 coverage=98.8% of-parsed=91.4%
+- COVERAGE bhishmavadhaparva_6_58_41-46.md coverage=98.8% tagged=82 skipped=1 min=90.0%
