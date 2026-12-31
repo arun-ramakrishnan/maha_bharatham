@@ -170,7 +170,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 95 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.95.39 (sim 0.848) — self-resonance: Seeing that elephant charging down upon them, mighty Pāṇḍava chariot-warriors led by Bhīmasena rush swiftly to confront him. The elephant-confrontation is this segment's set-piece.
+- 6.95.22 (sim 0.843) — self-resonance: Seeing him charge like a thundering rain-cloud, enraged mighty Pāṇḍava chariot-warriors surge out to meet him. The rain-cloud charge opens this segment's surge.
+- 6.95.1 (sim 0.842) — self-resonance: Amid great battle-uproar, King Duryodhana could not endure his defeat at the rākṣasa's hands and approached Gaṅgā's son. The unendured defeat precedes this segment's elephant rush.
+- 6.89.39 (sim 0.850) — cross-echo: Great destruction befell the Pāṇḍavas when enraged Bhīṣma and Droṇa foremost of chariot-warriors struck. The destruction-weather answers this segment's thundering charge.
 
 ### Pipeline Note
 

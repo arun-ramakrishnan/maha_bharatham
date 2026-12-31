@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 47 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.47.23 (sim 0.849) — self-resonance: Even as Bhīṣma looses shafts at the valorous youth, Abhimanyu slices every bow-released arrow in mid-air. Mid-air slicing answers the previous segment's banner-strike with total interception.
+- 6.47.24 (sim 0.845) — self-resonance: With nine unfailing shafts that hero severs Bhīṣma's standard on the field, and tremendous outcry bursts from all warriors. Nine-shaft standard-severing is the segment's climactic feat.
+- 6.47.21 (sim 0.840) — self-resonance: Intercepting thousands of shafts with dense arrow-showers, mighty Kārṣṇi roars aloud loosing straight at Bhīṣma. Roaring interception opens the youth's pressing of the grandsire.
+- 6.48.68 (sim 0.843) — cross-echo: A warrior elsewhere severs Bhīṣma's bow with mighty shaft-rain, and Bhīṣma seizes another bow. Bow-severing answered by re-seizing is the exchange grammar behind Abhimanyu's standard-severing here.
+- 6.109.40 (sim 0.849) — cross-echo: Assailed by many bowmen elsewhere, Bhīṣma stands enveloped in arrows like a mountain shrouded in storm clouds. Enveloped-mountain imagery reckons the pressure Abhimanyu here concentrates on one youth's interception.
 
 ### Pipeline Note
 

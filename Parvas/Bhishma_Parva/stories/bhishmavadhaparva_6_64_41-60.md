@@ -184,7 +184,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 64 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.64.42 (sim 0.829) — self-resonance: Thus addressed all Dhṛtarāṣṭra son's warriors charged wrathfully upon mighty Bhīmasena. Behold-address obeyed wrath-charge is victims named then seized here.
+- 6.64.43 (sim 0.843) — self-resonance: Bhagadatta mounted rutting war-elephant suddenly bore down upon very spot where Bhīma stood. Rutting-elephant bearing down on Bhīma's spot is escalation here.
+- 6.64.45 (sim 0.832) — self-resonance: Relying might own arms great chariot-warriors headed Abhimanyu could not bear see Bhīma thus eclipsed battle. Cannot-bear-eclipsed sighting mirrors cannot-endure prior beat here.
+- 6.64.46 (sim 0.826) — self-resonance: They encircled Bhagadatta every side rain arrows riddled war-elephant every quarter hail shafts. Encircled-by-arrow-rain answers spot-bearing elephant here.
+- 6.95.37 (sim 0.839) — cross-echo: Seeing them slain mighty Bhagadatta blazed anger urged lordly elephant straight at Bhīmasena's chariot elsewhere. Anger-urged elephant charge recurs now aimed at Bhīma himself here.
 
 ### Pipeline Note
 

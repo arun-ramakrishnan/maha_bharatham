@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.48.41 (sim 0.840) — self-resonance: Spying the commander, Bhīṣma swiftly drives straight at Śveta; Śveta at once envelops Bhīṣma in a vast net of arrows. Commander-spotting and arrow-netting state the segment's final duel before verdict.
+- 6.109.5 (sim 0.858) — cross-echo: Neither bow shatters nor chariot breaks elsewhere as Bhīṣma fights slaying enemies with straight-jointed shafts. Unshattered bow and unbroken chariot are the fixed-star state this segment returns to after Śveta is gone.
+- 6.89.39 (sim 0.856) — cross-echo: Great destruction elsewhere befalls Pāṇḍavas when Bhīṣma and Droṇa are enraged. Enraged Bhīṣma re-centred after Śveta's destroyed effort matches this segment's return to the grandsire smiting at the host's head.
+- 6.85.13 (sim 0.855) — cross-echo: Bhīṣma elsewhere leaves Dhanañjaya aside and rushes back upon Yudhiṣṭhira beholding noble weapon-skilled Pāṇḍava warriors. Re-rushing the elder Pāṇḍava is the same abiding-at-head pressure this segment resumes.
+- 6.74.33 (sim 0.856) — cross-echo: Impassioned Pāṇḍavas elsewhere press hard against mighty Bhīṣma. Pressing hard against him is the effort this segment pronounces utterly destroyed by his valour.
 
 ### Pipeline Note
 

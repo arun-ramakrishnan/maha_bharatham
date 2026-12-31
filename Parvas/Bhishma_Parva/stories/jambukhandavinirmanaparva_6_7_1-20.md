@@ -169,7 +169,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 7 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.7.2 (sim 0.871) — self-resonance: South of Nīla and on Meru's northern flank lie sacred Uttarakurus frequented by perfected Siddhas, O King. The Siddha-frequented land opens this segment's northern sacred geography.
+- 6.7.19 (sim 0.854) — self-resonance: South of Nīla north of Niṣadha stands the eternal gigantic Jambū tree named Sudarśana. The named tree is this segment's central wonder.
+- 6.7.15 (sim 0.848) — self-resonance: That auspicious Kālāmra tree ever bears blossoms and fruit, towering a full yojana, frequented by Siddhas and Cāraṇas. The ever-fruiting tree precedes this segment's Sudarśana naming.
+- 6.6.24 (sim 0.826) — cross-echo: Upon its northern flank lies a celestial delightful Karṇikāra grove carpeted with flowers of every season amid rocky crags. The flower-carpeted grove prepares this segment's tree-sanctity.
 
 ### Pipeline Note
 

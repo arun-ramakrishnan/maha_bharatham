@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 63 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.63.8 (sim 0.839) — self-resonance: Having stemmed surging tides of troops with mace Bhīma foremost chariot-warriors stood firm amidst tumult immovable Mount Meru. Meru-immovable standing stems counterattack tides here.
+- 6.54.87 (sim 0.847) — cross-echo: All divisions mounts trembled every side by Bhīma rampaging everywhere like lordly elephant elsewhere. Lordly-elephant rampaging trembling-every-side is pressure counterattack here must stem.
+- 6.77.81 (sim 0.840) — cross-echo: Pāṇḍava army chariots elephants cavalry trembled gave way as Bhīmasena Pārṣata looked elsewhere. Trembling giving way inverts when Bhīma stands Meru-immovable here.
+- 6.78.29 (sim 0.837) — cross-echo: Bhīṣma drove Pāṇḍava army before him herdsman drives cattle elsewhere. Herd-driving pressure is force Bhīma's mace-stemmed tides here answer.
+- 6.54.106 (sim 0.837) — cross-echo: Bhīṣma hearing tremendous tumult battlefield rushed swiftly toward Bhīma divisions marshaled every side elsewhere. Rushing toward Bhīma at tumult is fixed-star response this segment follows.
 
 ### Pipeline Note
 

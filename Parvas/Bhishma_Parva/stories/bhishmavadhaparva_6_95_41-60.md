@@ -168,7 +168,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 95 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.95.43 (sim 0.833) — self-resonance: With gushing blood-streams like a mountain-king streaked with red mineral ores, the lord of Daśārṇa mounted on a mountain-like elephant advances. The ore-streaked mountain is this segment's elephant-body.
+- 6.95.44 (sim 0.832) — self-resonance: He charges straight against Bhagadatta's war-elephant; as that rival tusker surges forward in battle, that sovereign of elephants. The tusker-surge duel is this segment's centre.
+- 6.95.39 (sim 0.829) — self-resonance: Seeing that elephant charging down upon them, mighty Pāṇḍava chariot-warriors led by Bhīmasena rush swiftly to confront him. The confronting rush precedes this segment's elephant charge.
+- 6.111.7 (sim 0.834) — cross-echo: Enraged Bhagadatta strikes Mādhava with keenly whetted arrows as a mahout goads a mighty elephant. The goading image parallels this segment's elephant sovereigns.
 
 ### Pipeline Note
 

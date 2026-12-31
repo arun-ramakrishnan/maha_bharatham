@@ -138,7 +138,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 98 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.98.43 (sim 0.854) — self-resonance: Hearing Duryodhana's command, all those warriors immediately surround Gaṅgā's son on every side with a massive phalanx of chariots. The commanded surround executes this segment's guard-order.
+- 6.98.42 (sim 0.848) — self-resonance: Let maternal uncle Śakuni, Śalya, Kṛpa, Droṇa and Viviṃśati vigilantly guard Gaṅgā's son; while he is protected, our victory is assured. The named guard-list is this segment's protective charter.
+- 6.98.41 (sim 0.843) — self-resonance: For even a wolf may slay a lion if left unguarded in great combat; let us not suffer Gaṅgā's son to be slain by the wolf Śikhaṇḍin. The wolf-lion proverb motivates this segment's phalanx.
+- 6.16.24 (sim 0.860) — cross-echo: Beholding Bhīṣma at the army's forefront, Pāṇḍavas and mighty-bowed Sṛñjayas headed by Dhṛṣṭadyumna tremble like small deer seeing a yawning lion. The deer-trembling answers this segment's guarded-lion proverb.
 
 ### Pipeline Note
 

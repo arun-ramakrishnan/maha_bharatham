@@ -196,7 +196,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 116, vv.41–60. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.116.41 (sim 0.906) — self-resonance: Śalya, lord of Madra, enraged in combat, hard-presses Yudhiṣṭhira for Bhīṣma's sake. It states this segment's opening motive: duel after duel fought not for themselves but over Bhīṣma.
+- 6.116.54 (sim 0.868) — self-resonance: The terrible, hair-raising great duel between Droṇa and Pārṣata is said to rage over Bhīṣma. Naming Bhīṣma as the stake rather than either combatant matches this segment's repeated interposed-duel pattern.
+- 6.113.30 (sim 0.880) — cross-echo: Elsewhere a wrath-filled mighty chariot-warrior of the Pāṇḍavas severely pierces the lord of Madra with three arrows. The Madra king who hard-presses Yudhiṣṭhira here is himself pierced in return there.
+- 6.85.16 (sim 0.879) — cross-echo: Jayadratha, king of unfailing resolve, forcibly severs the bows of mighty chariot-warriors with his superb bow. The same Sindhu king who strikes Virāṭa with nine and thirty shafts in this segment is shown elsewhere breaking bows wholesale.
+- 6.59.34 (sim 0.876) — cross-echo: Yudhiṣṭhira's mighty army shatters into a thousand fragments, scorched by a rain of shafts until the great host quakes. The hard-pressed Dharma's son at this segment's opening elsewhere sees his whole host break under such a rain.
 
 ### Pipeline Note
 

@@ -88,7 +88,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 71 vv.41–44. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.71.41 (sim 0.883) — self-resonance: Chariot-warriors with shattered cars are seized by elephants by the hair, swung like tree-branches and crushed to pulp. The hair-seizure is this four-verse segment's whole-and-only horror.
+- 6.71.42 (sim 0.855) — self-resonance: War-elephants drag entangled chariots across all quarters, stampeding everywhere and roaring with every kind of cry. Entanglement and noise widen the segment from seizure to stampede.
+- 6.115.41 (sim 0.855) — cross-echo: Chariot-warriors fall on chariot-warriors, horsemen on horsemen, elephants strike elephants and foot-soldiers foot-soldiers. The like-on-like massacre is this segment's blind melee generalized into law.
+- 6.46.27 (sim 0.853) — cross-echo: Elephants hoist horses and horsemen aloft on their tusks and crush clusters of bannered chariots beneath them. The tusk-lifting reprises this segment's elephant agency as acrobatics turned slaughter.
 
 ### Pipeline Note
 

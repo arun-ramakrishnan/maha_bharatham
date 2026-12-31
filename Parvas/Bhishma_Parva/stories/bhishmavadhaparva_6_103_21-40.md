@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 103 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.103.24 (sim 0.826) — self-resonance: War-elephants bereft of skilled riders trampled their own divisions and charged wildly toward every clamor. The riderless trampling opens this segment's rout imagery.
+- 6.103.21 (sim 0.826) — self-resonance: Chariot-warriors stripped of their chariots — clad in armor, radiant, wearing earrings, turbans, golden necklaces and armlets. The dismounted splendor contrasts this segment's chaos.
+- 6.103.30 (sim 0.824) — self-resonance: One elephant colliding with another fleeing elephant plunged straight ahead, trampling foot-soldiers and horses, crushing whole chariot-corps. The collision-chain carries this segment's disorder.
+- 6.103.37 (sim 0.823) — self-resonance: Casting aside fear, many heroic Kṣatriyas forded that river upon rafts of chariots, elephants and steeds. The raft-fording escape closes this segment's flight picture.
+- 6.96.71 (sim 0.848) — cross-echo: Earth strewn with shattered engines, golden javelins and dust-tawny gold-plated breastplates. This earlier littered-field vision anticipates the wreckage this segment surveys.
 
 ### Pipeline Note
 

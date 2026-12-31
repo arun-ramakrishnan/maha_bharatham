@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 43 vv.81–100 as preserved in the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.43.81 (sim 0.845) — self-resonance: Śalya says had Yudhiṣṭhira not come resolved on war, he would surely have cursed him to utter destruction in battle. The averted curse opens Śalya's leave with threat turned aside.
+- 6.43.88 (sim 0.861) — self-resonance: Yudhiṣṭhira calls in the war-preparation boon: Śalya must sap the fiery spirit of Karṇa, the Sūta's son, in battle. Spirit-sapping named as boon is this segment's specific ask.
+- 6.43.89 (sim 0.849) — self-resonance: Śalya pledges the wish shall come to pass just as desired; go fight untroubled, I pledge my word. Word pledged under wealth-bond closes Śalya's leave.
+- 6.43.45 (sim 0.853) — cross-echo: Ever wishing my welfare, fight on for the Kaurava cause — that shall be my chosen boon, Yudhiṣṭhira elsewhere asks Bhīṣma. The fight-freely boon asked here repeats the paradox chosen from the grandsire.
+- 6.116.41 (sim 0.851) — cross-echo: Śalya elsewhere, enraged in combat, hard-presses Yudhiṣṭhira for Bhīṣma's sake. The wealth-bound willing helper here is elsewhere the hard-pressing enemy at the war's height.
 
 ### Pipeline Note
 

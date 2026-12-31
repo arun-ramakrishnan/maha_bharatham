@@ -143,7 +143,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 113, verses 41–53. Preflight: gap
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.113.41 (sim 0.842) — self-resonance: The son of the Wind cleft the javelin in two with a kṣurapra arrow and cut the battle-axe to pieces like a sesame stalk. Bhīma's weapon-splitting defense opens this segment's close.
+- 6.113.45 (sim 0.878) — self-resonance: While that mighty battle raged, Dhanañjaya drove up in his chariot upon seeing great chariot-warrior Bhīma. Arjuna's arrival-to-aid turns this segment's battle.
+- 6.113.49 (sim 0.869) — self-resonance: Those warriors fighting Bhīma — Bībhatsu pierced them all out of love for Bhīma. Arjuna's brother-love piercing crowns this segment's rescue.
+- 6.113.47 (sim 0.870) — self-resonance: Your foremost warriors no longer had hope of victory. Then Arjuna, seeing Bhīma battling those mighty chariot-warriors, arrived. The lost-hope moment sets up this segment's aid.
+- 6.113.12 (sim 0.867) — cross-echo: Bhīma roared in jubilation striking Sindhu's king again with three; then Gautama Kṛpa took up another bow. This preceding jubilant strike is the pressure this segment's volley answered.
 
 ### Pipeline Note
 

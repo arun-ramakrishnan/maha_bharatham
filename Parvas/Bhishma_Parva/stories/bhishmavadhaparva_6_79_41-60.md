@@ -191,7 +191,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 79 vv.41–60. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.79.56 (sim 0.870) — self-resonance: Durmukha, Durjaya and youthful Durmarṣaṇa advance like mighty bull elephants confronting rival elephants. The elephant-confrontation is this segment's closing muster.
+- 6.79.47 (sim 0.866) — self-resonance: While the fight goes on, Duṣkarṇa beside his brother looses keen snake-sharp arrows and, blind with fury, severs Nakula's son's bow. The fraternal severing is this segment's centre.
+- 6.79.42 (sim 0.836) — self-resonance: Swiftly in combat, Jayatsena severs Śrutakīrti's loud-sounding bow even as he draws it. The drawn-bow severing rivals Duṣkarṇa's fury-cut within this segment's bow-war.
+- 6.90.2 (sim 0.872) — cross-echo: Sātvata hero Kṛtavarman son of Hṛdīka charges in battle against the Pāṇḍava host. The charging Sātvata answers this segment's bull-elephant advance from the other house.
 
 ### Pipeline Note
 

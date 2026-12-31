@@ -165,7 +165,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 50 vv.41–58 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.50.41 (sim 0.814) — self-resonance: Form that very counter-array properly, destroyer of hostile divisions; let kings with Kurus behold today a formation never seen before. Unseen-before formation is the architectural instruction opening this segment.
+- 6.50.42 (sim 0.842) — self-resonance: Thus instructed — like Viṣṇu addressed by thunderbolt-bearing Indra — at daybreak he placed Dhanañjaya at very forefront of all armies. Indra-Viṣṇu obedience puts Arjuna at the forefront here.
+- 6.50.47 (sim 0.810) — self-resonance: Kuntibhoja and Cedi king formed its two eyes; Daśārṇakas and Prabhadrakas with Dāśeraka clans followed. Eyes of the formation are named before this segment's body unfolds.
+- 6.60.11 (sim 0.820) — cross-echo: Warriors beheld that sovereign battle-array devised and guarded by Diademed One elsewhere, teeming with elephants. Sovereign-array beholding is the counter-array's answer this segment builds toward.
+- 6.20.20 (sim 0.822) — cross-echo: That host whose leaders are Keśava and Arjuna elsewhere is deemed truly immense and unassailable. Keśava-Arjuna-led unassailability is the quality the unseen formation here claims.
 
 ### Pipeline Note
 

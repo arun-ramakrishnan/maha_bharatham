@@ -214,7 +214,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 83 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.83.37 (sim 0.867) — self-resonance: The king of Prāgjyotiṣa, laughing lightly as it were, fells his four horses in the encounter with his arrows. The light laugh over the kill is this segment's Bhagadatta signature.
+- 6.83.33 (sim 0.862) — self-resonance: Cutting down shafts from the Rākṣasa's bow, the king swiftly strikes Bhīmasena's son in every vital spot. The vital-spot striking answers Ghaṭotkaca's rush within the segment.
+- 6.111.42 (sim 0.865) — cross-echo: A mighty-armed warrior strikes great chariot-warrior Pṛṣata's son, who pierces back with nine shafts. The reciprocal nine answers this segment's vital-spot exchange.
+- 6.77.63 (sim 0.859) — cross-echo: Follow swiftly in the tracks of Bhīma and Pārṣata, twelve armored heroes headed by Abhimanyu. The pursuit-order contextualizes this segment's Ghaṭotkaca rushing Bhagadatta.
 
 ### Pipeline Note
 

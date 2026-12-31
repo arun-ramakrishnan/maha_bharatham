@@ -217,7 +217,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 83 vv.41–59. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.83.57 (sim 0.875) — self-resonance: Beholding the Madra king's chariot turned away from battle, Dhṛtarāṣṭra's sons all become despondent: 'All is lost!' The universal despondency closes this segment.
+- 6.83.53 (sim 0.864) — self-resonance: Valiant Sahadeva ablaze with wrath lifts an arrow aimed straight at the Madra king and lets it fly. The aimed wrath-arrow is this segment's counterstroke.
+- 6.47.38 (sim 0.865) — cross-echo: Standing fast on his horse-slayed chariot, the Madra lord hurls an all-iron spear gliding like a venomous serpent. The serpent-gliding spear answers this segment's Sahadeva aim.
+- 6.113.38 (sim 0.858) — cross-echo: Mighty Bhagadatta hurls at him a swift-flying gold-shafted spear. The gold-shafted throw parallels this segment's heavy-weapon exchanges around Śalya.
 
 ### Pipeline Note
 

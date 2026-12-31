@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.117
+adhyaya: 117
 verse_start: 21
 verse_end: 40
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 117, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.117.21 (sim 0.906) — self-resonance: Duḥśāsana regains his breath again and again and fights on, intoxicated with martial fury, while Arjuna shines resplendent fighting him back. The breathing-again and again refrain sets this segment's tempo of wounds absorbed and battle resumed.
+- 6.117.26 (sim 0.890) — self-resonance: Duryodhana calls out to all the troops to charge upon Phalguna from every direction in this battle. The all-direction charge on Arjuna is the segment's answer to a duel it has just shown its fighters cannot finish alone.
+- 6.52.3 (sim 0.870) — cross-echo: Elsewhere Duryodhana, standing in their midst, commands all the armored warriors to fight on. His direct battlefield commands elsewhere frame the order he gives here to charge Phalguna from every direction.
+- 6.86.37 (sim 0.871) — cross-echo: Duryodhana elsewhere, exerting his full effort, surrounds Vinda and Anuvinda in battle and takes his stand. Personal exertion and surrounding tactics recur here, where he orders the whole troop to close on Phalguna from every side.
+- 6.86.32 (sim 0.868) — cross-echo: A mighty cry of distress elsewhere arises from high-souled troops being slaughtered in combat by Dhṛṣṭadyumna. Slaughter cries on the other side mirror this segment's balance, where Bhīṣma burns up the Pāṇḍava armies as others fall to Pārṣata.
 
 ### Pipeline Note
 

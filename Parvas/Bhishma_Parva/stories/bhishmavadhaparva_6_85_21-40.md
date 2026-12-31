@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.85
+adhyaya: 85
 verse_start: 21
 verse_end: 40
 status: stable
@@ -194,7 +194,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 85, vv.21–40. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.85.21 (sim 0.880) — self-resonance: Yet you do not make that vow bear fruit, since you do not slay Devavrata in combat; do not become an oath-breaker, O hero. Yudhiṣṭhira's taunt opens this segment's goad.
+- 6.85.36 (sim 0.874) — self-resonance: Bhīma lets out a sudden roar and rushes to meet him, menacing with his mace; beholding the Yama-rod-like raised mace, all Kauravas on every side abandon your son. The rout-before-the-blow closes this segment.
+- 6.114.32 (sim 0.868) — cross-echo: Jayatsena pierces dread-weaponed Bhīma with eight sharpened shafts in battle. The eight-count answering strikes measures this segment's five-hundred-arrow disregard.
+- 6.63.26 (sim 0.868) — cross-echo: Seeing Bhīṣma advancing like Destroyer Death with gaping jaws, mighty-armed Bhīma strides forth in wrath to meet him. The Death-advance mirrors this segment's Yama-rod mace raised.
 
 ### Pipeline Note
 

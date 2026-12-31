@@ -76,7 +76,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 4 vv.21–21 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.4.21 (sim 0.812) — self-resonance: Unto whomsoever belongs the earth, unto him belongs this entire world of moving and unmoving creatures; intensely greedy for her, kings slay one another. The single verse is ownership-as-totality stated.
+- 6.4.11 (sim 0.836) — self-resonance: Of all mobile creatures, O King, the womb-born are supreme; foremost among womb-born are humans and sacrificial beasts. The supremacy precedes this segment's earth-ownership claim.
+- 6.4.4 (sim 0.805) — self-resonance: Casting away their lives for the sake of earth, these monarchs never desist from slaying and swelling Yama's abode. The life-casting motivates this segment's greed-diagnosis.
+- 6.95.12 (sim 0.855) — cross-echo: Or against Arjuna, or the twins, or Bhīmasena, or other earth-lords, for a king properly engages a king. The like-engages-like rule ironizes this segment's slaying-one-another greed.
 
 ### Pipeline Note
 

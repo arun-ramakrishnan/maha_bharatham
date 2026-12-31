@@ -181,7 +181,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 65 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.65.1 (sim 0.840) — self-resonance: Exceedingly great dread seized me Sañjaya profound astonishment hearing feats Pāṇḍu sons deeds hard even gods accomplish. Dread-plus-astonishment staging opens interrogation here.
+- 6.65.2 (sim 0.825) — self-resonance: Hearing every side defeat my sons mighty anxiety consumes me Sūta how will this all turn out. How-will-it-turn-out anxiety is blind king's question here.
+- 6.65.5 (sim 0.827) — self-resonance: By what cause great-souled mighty Pāṇḍu sons unslayable by whom boons granted what secret knowledge possess. Boons-or-secret-knowledge alternative frames unslayability here.
+- 6.65.19 (sim 0.823) — self-resonance: For that reason Pārthas unslayable battle ever attended victory sovereign earth your sons wicked-souled evil-delighting. Unslayable-attended-versus-wicked contrast is secret's answer half here.
+- 6.53.4 (sim 0.851) — cross-echo: Listen steady heart exceedingly dreadful battle Pāṇḍavas cannot be conquered even gods led Indra Sañjaya elsewhere. Cannot-be-conquered-even-by-gods is claim this segment's dread seeks cause for.
 
 ### Pipeline Note
 

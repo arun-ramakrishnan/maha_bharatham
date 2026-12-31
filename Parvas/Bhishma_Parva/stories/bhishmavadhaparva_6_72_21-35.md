@@ -158,7 +158,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 72 vv.21–35. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.72.21 (sim 0.890) — self-resonance: Wrath-filled Bhīṣma, foremost of chariot-warriors, checks mighty Bhīmasena while the entire army looks on. The public checking is this segment's central duel-pause.
+- 6.72.29 (sim 0.826) — self-resonance: Bhīṣma strikes down Sātyaki's charioteer, and the leaderless steeds bolt in terror. The driverless team is this segment's emblem of command interrupted.
+- 6.59.44 (sim 0.886) — cross-echo: The vow declares all Dhṛtarāṣṭra's warriors headed by Bhīṣma and Droṇa will be slain with their followers. It measures this segment's checking of Bhīmasena against a promise of totality.
+- 6.120.17 (sim 0.884) — cross-echo: When Bhīṣma is struck down, your sons stand utterly at a loss. The late helplessness reverses this segment's Bhīṣma checking Bhīmasena before the whole army's eyes.
 
 ### Pipeline Note
 

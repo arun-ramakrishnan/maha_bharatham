@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 91 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.91.2 (sim 0.841) — self-resonance: Seeing Irāvān slain on the battlefield, rākṣasa Ghaṭotkaca son of Bhīmasena lets out a tremendous thunderous roar. The half-brother's roar opens this segment's vengeance-register.
+- 6.91.10 (sim 0.838) — self-resonance: King Duryodhana himself charges straight against Ghaṭotkaca, seizing his mighty bow and roaring again and again like a lion. The lion-roaring king answers the rākṣasa's roar within the segment.
+- 6.95.1 (sim 0.848) — cross-echo: King Duryodhana scorcher of foes could not endure his defeat at the rākṣasa's hands amid the great battle-uproar, and approaches Gaṅgā's son. The unendured defeat echoes this segment's lion-roar exchange.
+- 6.94.40 (sim 0.844) — cross-echo: In fury he cuts down fierce-looking rākṣasas marching ahead as Ghaṭotkaca's vanguard, seen turned to flight by Droṇa's son's arrows. The vanguard-cutting answers this segment's roar-meeting.
 
 ### Pipeline Note
 

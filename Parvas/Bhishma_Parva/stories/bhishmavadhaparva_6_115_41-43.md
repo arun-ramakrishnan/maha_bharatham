@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.115
+adhyaya: 115
 verse_start: 41
 verse_end: 43
 status: stable
@@ -82,7 +82,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 115, vv.41–43. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.115.42 (sim 0.860) — self-resonance: There raged a stupendous battle between Kurus and Pāṇḍavas on account of Bhīṣma, like two hawks contending over a morsel of flesh. The hawk-image is this three-verse segment's climax.
+- 6.115.41 (sim 0.831) — self-resonance: Chariot-warriors fell upon chariot-warriors, horsemen upon horsemen; elephants struck elephants, foot-soldiers slew foot-soldiers. The like-on-like slaughter opens this segment's close.
+- 6.115.7 (sim 0.879) — cross-echo: On that tenth day, in Bhīṣma's and Arjuna's great encounter, an exceedingly dreadful unremitting slaughter raged. This preceding tenth-day slaughter is the battle this segment's hawks-image crowns.
+- 6.115.21 (sim 0.845) — cross-echo: Having made that solemn resolve on the tenth day, Pāṇḍavas intent on Brahmā's realm closed in, wrath-intoxicated. This preceding resolve-press is what this segment's stupendous battle discharges.
+- 6.115.1 (sim 0.871) — cross-echo: How, O Sañjaya, did Bhīṣma fight on the tenth day against Pāṇḍavas with Sṛñjayas? The opening question of the day's account frames this closing segment.
 
 ### Pipeline Note
 

@@ -89,7 +89,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 58 vv.41–46 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.58.41 (sim 0.849) — self-resonance: Hearing those words Bhīṣma burst out laughing again and again rolling eyes in anger replied to your son. Laughing-rolling-eyes answer opens reproached grandsire's two registers here.
+- 6.58.42 (sim 0.848) — self-resonance: Many times have I spoken truthful salutary counsel: Pāṇḍavas cannot be conquered even by gods with Indra head. Counsel remembered is charge restated as memory here.
+- 6.58.45 (sim 0.860) — self-resonance: When Bhīṣma had spoken thus your sons blew conches filled with joy beat fiercely war-drums. Joy-conches after rebuke answer the laughter on Kuru side.
+- 6.58.46 (sim 0.855) — self-resonance: Hearing tremendous clamor Pāṇḍavas too blew conches drums made muraja-tabors thunder aloud. Thundering tabors answering clamor closes exchange acoustically here.
+- 6.88.1 (sim 0.858) — cross-echo: Enraged scorching all sides Bhīṣma could not be gazed upon by Pāṇḍavas like blazing sun elsewhere. Ungazeable blazing sun is anger this segment first shows as rolling eyes.
 
 ### Pipeline Note
 

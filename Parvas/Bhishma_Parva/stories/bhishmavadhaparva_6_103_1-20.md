@@ -173,7 +173,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 103 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.103.4 (sim 0.838) — self-resonance: Dhṛṣṭadyumna, Śikhaṇḍin, Virāṭa and Drupada closed upon Bhīṣma and struck that mighty chariot-warrior with volleys. The fourfold closing assault opens this segment's Bhīṣma battle.
+- 6.103.9 (sim 0.838) — self-resonance: Drupada pierced Bhīṣma with five-and-twenty arrows, Virāṭa ten, Śikhaṇḍin five-and-twenty. The counted piercings pace this segment's many-on-one assault.
+- 6.103.12 (sim 0.849) — self-resonance: Seizing another bow, Drupada pierced Bhīṣma with five keen shafts and his charioteer with three at the forefront. The re-armed Drupada sustains this segment's pressure.
+- 6.103.5 (sim 0.833) — self-resonance: Piercing Dhṛṣṭadyumna and Virāṭa each with three arrows, Bhīṣma hurled an iron nārāca at Drupada. Bhīṣma's aimed return answers this segment's closing assault.
+- 6.47.34 (sim 0.846) — cross-echo: Bhīma pierced Śāntanu's son Bhīṣma with three shafts, Kṛpa with one, Kṛtavarmā with eight. This earlier pierced-Bhīṣma precedent precedes this segment's renewed multi-hero attack.
 
 ### Pipeline Note
 

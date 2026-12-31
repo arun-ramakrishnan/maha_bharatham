@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.21 (sim 0.829) — self-resonance: Fusing all quarters into one unbroken stream with arrows strict-vow hero targeted cut down Pāṇḍava chariots one by one. Quarter-fusing one-by-one cutting answers chapter question kinematically here.
+- 6.59.23 (sim 0.835) — self-resonance: Through astonishing swiftness Pāṇḍavas with Sṛñjayas beheld single warrior multiplied into hundreds of thousands. Multiplied-hundred-thousands is swiftness seen from below here.
+- 6.90.88 (sim 0.846) — cross-echo: Bhīṣma scorcher slew mighty chariot-warriors vital-piercing arrows making Pāṇḍava army tremble elsewhere. Army-trembling is ground bass under this segment's multiplied warrior.
+- 6.118.38 (sim 0.846) — cross-echo: Bull among foremost Kurus Bhīṣma shattered into countless fragments his own arrow-swarms flights loosed by Pāṇḍava elsewhere. Shattered arrow-flights reverse when Bhīṣma fuses quarters here.
+- 6.85.13 (sim 0.849) — cross-echo: Bhīṣma left Dhanañjaya aside rushed swiftly back upon Yudhiṣṭhira beholding weapon-skilled Pāṇḍavas elsewhere. Singling chariots one by one here is that rushing-back precision.
 
 ### Pipeline Note
 

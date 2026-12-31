@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 98 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.98.21 (sim 0.851) — self-resonance: For Śikhaṇḍin was born first as a woman in the royal palace and became a man only by a boon; she is none other than that woman Śikhaṇḍinī. The birth-history is this segment's doctrinal core.
+- 6.98.34 (sim 0.831) — self-resonance: For that pure-souled hero has declared: I will never slay Śikhaṇḍin; born formerly as a woman, O King, he must be shunned by me in combat. The declared refusal is this segment's vow-statement.
+- 6.98.37 (sim 0.840) — self-resonance: This Śikhaṇḍin was formerly a woman, O King, as you may have heard; all was recounted during the war-preparations, how Śikhaṇḍinī came to be. The heard-before appeal closes this segment's history.
+- 6.103.7 (sim 0.853) — cross-echo: Śikhaṇḍin pierces the Bharatas' grandsire, yet unswerving Bhīṣma, reflecting that Śikhaṇḍin was of feminine nature, would not strike back. The unswerving non-return enacts this segment's declared shunning.
 
 ### Pipeline Note
 

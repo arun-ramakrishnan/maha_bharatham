@@ -187,7 +187,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 53 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.53.28 (sim 0.834) — self-resonance: Bow severed, chariot ruined, horses and charioteer slain, Dhṛṣṭadyumna stepped down mace in hand displaying supreme heroism. Dismounting mace-in-hand is this segment's ruined-car heroism.
+- 6.53.22 (sim 0.826) — self-resonance: Seizing another bow, mighty Dhṛṣṭadyumna rallied and pierced Droṇa with five arrows. Another bow seized precedes the ruin just described, the rallying beat here.
+- 6.53.34 (sim 0.838) — self-resonance: Checked by Droṇa, mighty Dhṛṣṭadyumna parried all shaft-torrents with shield like seasoned swordsman. Seasoned-swordsman parrying answers torrents before the mace dismount.
+- 6.53.5 (sim 0.834) — cross-echo: Droṇa elsewhere pierced Dhṛṣṭadyumna and felled his charioteer from seat with broad-headed shaft. Felled charioteer is the earlier duel-beat this segment's blood-drinking shafts resume.
+- 6.53.17 (sim 0.824) — cross-echo: Droṇa checking shaft-rain elsewhere snapped Drupada's son's bow clean in middle. Bow snapped in middle is the severing this segment's bow-severed mace-hero inherits.
 
 ### Pipeline Note
 

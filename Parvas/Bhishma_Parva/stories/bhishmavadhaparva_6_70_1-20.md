@@ -188,7 +188,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 70 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.70.1 (sim 0.900) — self-resonance: Desiring to rescue Dhṛtarāṣṭra's sons from fear of Bhīmasena, Bhīṣma wages a tumultuous battle. The rescue-purpose stated first governs this segment's forenoon slaughter.
+- 6.70.6 (sim 0.892) — self-resonance: Severed heads tumbling through the sky fall like a hailstorm of stones. The weatherized carnage is this segment's signature image of the forenoon clash.
+- 6.109.40 (sim 0.904) — cross-echo: Assailed by many great bowmen, Bhīṣma stands enveloped in arrows like a mountain shrouded in storm clouds. The enveloped-mountain image completes this segment's Bhīṣma wading through the forenoon storm.
+- 6.119.117 (sim 0.887) — cross-echo: When unslayable Bhīṣma is struck down, the Kuru lords are plunged into anguish and foresee sudden ruin. The late grief answers this segment's rescue-purpose with its failure made visible.
 
 ### Pipeline Note
 

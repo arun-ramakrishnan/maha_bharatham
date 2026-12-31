@@ -92,7 +92,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 88 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.88.45 (sim 0.854) — self-resonance: Thus ends the eighty-eighth adhyāya, in the Battle of the Eighth Day within the Bhīṣmavadhaparva. The colophon seals this five-verse exhortation segment.
+- 6.88.43 (sim 0.853) — self-resonance: Therefore, O King, be steadfast, steel your mind firmly for combat, and fight the Pārthas making heaven your supreme goal. The heaven-goal exhortation is this segment's core command.
+- 6.88.44 (sim 0.847) — self-resonance: The Pāṇḍavas cannot be conquered even by gods and asuras together with Indra; therefore make your resolve firm and fight on. The god-proof theorem closes the appeal.
+- 6.98.18 (sim 0.858) — cross-echo: Having provoked this great enmity with Pāṇḍavas and Sṛñjayas, go fight them today; let us see you prove yourself a man. The prove-yourself dare echoes this segment's heaven-goal steeling.
 
 ### Pipeline Note
 

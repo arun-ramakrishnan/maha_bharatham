@@ -212,7 +212,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 90 vv.61–80. Preflight: gaps: glo
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.90.77 (sim 0.874) — self-resonance: Irāvān assumes a colossal form like cosmic serpent Ananta himself and covers the rākṣasa with serpents of every kind. The Ananta-form is this segment's maternal-lineage climax.
+- 6.90.81 (sim 0.858) — self-resonance: When Arjuna's heroic son had been slain by the rākṣasa, Dhṛtarāṣṭra's sons with allied kings were freed from all grief. The grief-release prices Irāvān's death in the next breath of this arc.
+- 6.100.31 (sim 0.857) — cross-echo: Enraged rākṣasa drawing near Arjuna's son in battle begins scattering his nearby-stationed division. The scattering approach mirrors this segment's division-scattering duels.
+- 6.60.25 (sim 0.854) — cross-echo: Valiant Abhimanyu Arjuna's own son swiftly bears down on them all, cutting down mighty missiles. The son's bearing-down parallels this segment's Irāvān bearing the rākṣasa fight.
 
 ### Pipeline Note
 

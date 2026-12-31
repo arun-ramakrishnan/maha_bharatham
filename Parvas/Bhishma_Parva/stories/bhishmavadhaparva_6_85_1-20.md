@@ -219,7 +219,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 85 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.85.17 (sim 0.868) — self-resonance: Blazing with wrath and poisonous with fury, high-souled Duryodhana strikes Yudhiṣṭhira, Bhīmasena, the twins, Pārtha and Kṛṣṇa with fire-like shafts. The fivefold striking is this segment's king-centred climax.
+- 6.85.5 (sim 0.859) — self-resonance: Thirty-two other chariot-warriors, rear-guards of those chariots, swoop down upon Pārtha, encircling him in the same manner. The rear-guard swoop opens this segment's encirclement.
+- 6.79.18 (sim 0.860) — cross-echo: Mighty Sindhu king Jayadratha surrounded by his retainers moves in to guard Duryodhana's rear. The rear-guard posting answers this segment's thirty-two swooping rear-guards.
+- 6.104.2 (sim 0.858) — cross-echo: Suśarman pierces Pārtha with arrows, striking Vāsudeva with seventy shafts and Pārtha once more with nine. The counted striking parallels this segment's fivefold king-strikes.
 
 ### Pipeline Note
 

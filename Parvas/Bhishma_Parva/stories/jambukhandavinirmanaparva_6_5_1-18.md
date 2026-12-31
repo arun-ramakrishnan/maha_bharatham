@@ -163,7 +163,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 5 vv.1–18 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.5.4 (sim 0.865) — self-resonance: Earth, water, wind, fire and space each surpasses the preceding in qualities, and among them earth is foremost. The elemental ladder establishes earth-foremost at this segment's root.
+- 6.5.5 (sim 0.832) — self-resonance: Sound, touch, form, taste and odor as fifth are declared by truth-knowing seers to be earth's qualities. The five-quality definition follows this segment's elemental ranking.
+- 6.5.1 (sim 0.850) — self-resonance: Tell me, O Sañjaya, the names of rivers, mountains, realms and all else resting upon the earth. The master-request elicits this segment's elemental grounding.
+- 6.31.4 (sim 0.834) — cross-echo: Earth, water, fire, air, ether, mind, intellect and ego-sense: thus My Nature is divided eightfold. The eightfold prakṛti expands this segment's five elements toward the Gītā's total.
 
 ### Pipeline Note
 

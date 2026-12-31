@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 46 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.46.21 (sim 0.828) — self-resonance: Hurled by horsemen, great gold-adorned lances dart through the air like venomous serpents. Serpent-lances open this segment's horseman-and-elephant fighting.
+- 6.46.24 (sim 0.806) — self-resonance: Rutting gold-decked elephants looming like fresh rain-clouds snatch horses with trunks and crush them underfoot. Trunk-snatch and foot-crush state the elephants' dominance here.
+- 6.46.27 (sim 0.808) — self-resonance: Hoisting horses and horsemen on tusk-tips, elephants range the field crushing bannered chariot clusters. Tusk-hoisted cavalry carries the elephant passages to their height.
+- 6.57.11 (sim 0.818) — cross-echo: Horsemen elsewhere are felled by horsemen with spotless lances and darts in the fray. Lance-felling in matched cavalry mirrors this segment's serpent-lances, though here elephants unhorse the horsemen.
+- 6.105.22 (sim 0.817) — cross-echo: Horsemen struck by double-edged swords elsewhere shed heads like trees dropping fruits. Head-shedding horsemen belong to the same close melee this segment fills with leaping heroes and sheared heads.
 
 ### Pipeline Note
 

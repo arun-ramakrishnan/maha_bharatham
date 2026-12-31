@@ -173,7 +173,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.101–120 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.48.104 (sim 0.826) — self-resonance: Śveta drew his sword and severed Bhīṣma's bow; casting aside that severed bow, the Grandsire made haste. Sword-cut bow answered by instant re-seizing is the segment's hinge.
+- 6.48.112 (sim 0.824) — self-resonance: Mighty Bhīṣma bore straight down upon Śveta drawing an arrow equal to Death, incomparable, bearing the heaviest burden. Death-equal arrow answers the severed bow directly.
+- 6.116.68 (sim 0.843) — cross-echo: Bhīṣma elsewhere checks the advancing Pāṇḍava army slaying Somakas who followed Pārtha. Checking all advances like a mountain checking torrents is here done by Bhīṣma with Droṇa, Śalya and Kṛpa against six rescuers.
+- 6.88.5 (sim 0.843) — cross-echo: Bhīṣma elsewhere swiftly severs arms and heads of chariot-warriors in battle. Severing speed marks the grandsire Śveta here dares cut the bow of, inviting the Death-equal reply.
+- 6.119.48 (sim 0.843) — cross-echo: Mighty Bhīṣma elsewhere swiftly pierces attackers back with shafts against their loosed arrows. Piercing-back is the grandsire's constant answer, here concentrated on the bow-cutting Śveta.
 
 ### Pipeline Note
 

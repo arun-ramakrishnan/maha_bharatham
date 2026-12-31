@@ -83,7 +83,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.121–124 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.121 (sim 0.876) — self-resonance: By good fortune Kaliṅga king Prince Ketumat Śakradeva of Kaliṅga and Kaliṅga host have all been slain in battle. Good-fortune praise names slain king prince host here.
+- 6.54.123 (sim 0.899) — self-resonance: That mighty Kaliṅga array has been crushed single-handedly by you; long-armed grandson of Śini bounded chariot to chariot. Single-handed crushing praised is this segment's withheld speech delivered.
+- 6.54.124 (sim 0.866) — self-resonance: Remounting own chariot great car-warrior once again fell to slaying your troops in fury lending fresh strength to Bhīma's arm. Remounted fury lending Bhīma strength closes the praise.
+- 6.88.5 (sim 0.863) — cross-echo: Bhīṣma swiftly severed arms heads of chariot-warriors elsewhere. Single-handed crushing praised here measures against the grandsire's severing standard.
+- 6.106.81 (sim 0.861) — cross-echo: All Pāṇḍava warriors with Sṛñjayas crushed in battle by Bhīṣma slayer of foes elsewhere. Crushed-by-Bhīṣma reverses here into Kaliṅga array crushed single-handedly.
 
 ### Pipeline Note
 

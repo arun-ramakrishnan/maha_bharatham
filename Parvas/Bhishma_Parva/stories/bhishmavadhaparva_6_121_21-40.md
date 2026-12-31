@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.121
+adhyaya: 121
 verse_start: 21
 verse_end: 40
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 121, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.121.23 (sim 0.846) — self-resonance: Arjuna drives his chariot in solemn clockwise circumambulation around Bhīṣma lying there, foremost of wielders of arms. Ritual circling of the fallen grandsire turns the water-commission into rite.
+- 6.121.24 (sim 0.838) — self-resonance: Fitting a blazing arrow, consecrating it with mantras and uniting it with the Rain-Cloud missile before the eyes of the entire world, Arjuna executes the commission. Mantra-consecrated rain-making is this segment's marvel at the arrow-bed.
+- 6.43.6 (sim 0.859) — cross-echo: Elsewhere chariot-warriors send up a tremendous war-cry beholding Dhanañjaya grasping arrows and Gāṇḍīva once more. The same Gāṇḍīva-grasping here makes all creatures tremble at its twang before the water rite.
+- 6.48.106 (sim 0.867) — cross-echo: A swift mighty charioteer elsewhere strings yet another bow radiant as Indra's rainbow in a single instant. Instant stringing elsewhere matches Arjuna here stringing Gāṇḍīva with mighty force at Bhīṣma's word.
+- 6.121.36 (sim 0.864) — self-resonance: The sun is supreme among luminaries, Himavat best among mountains, the Brāhmaṇa foremost among orders, and YOU supreme among bowmen. Bhīṣma's ranking praise crowns Arjuna after the water marvel.
 
 ### Pipeline Note
 

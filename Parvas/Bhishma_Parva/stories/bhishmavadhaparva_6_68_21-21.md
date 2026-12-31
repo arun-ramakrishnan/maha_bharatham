@@ -76,7 +76,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 68 v.21 as preserved in the store's
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.68.21 (sim 0.855) — self-resonance: Thus concludes Viśvopākhyāna Sacred Discourse Cosmic Lord. Single colophon samāptam seals long identification here.
+- 6.68.1 (sim 0.834) — cross-echo: Hear now scion Bharata Vedic-infused hymn praise Kṛṣṇa proclaimed old Brahmarṣis gods just prior segment. Hear-now introduction is discourse this colophon concludes.
+- 6.66.25 (sim 0.835) — cross-echo: Gods Gandharvas sages Apsaras having heard sacred narrative chanted Brahmā went joyfully back heaven elsewhere. Joyful return after hearing mirrors colophon sealing hearing here.
+- 6.42.74 (sim 0.834) — cross-echo: Sañjaya Thus heard wondrous hair-raising dialogue Vāsudeva great-souled Pārtha Gītā close elsewhere. Heard-dialogue sealing echoes concludes-discourse colophon form here.
+- 6.35.2 (sim 0.835) — cross-echo: Heard from You full detail lotus-eyed Lord arising dissolution all beings imperishable majesty Arjuna elsewhere. Arising-dissolution heard-in-full is content colophon here seals.
 
 ### Pipeline Note
 

@@ -173,7 +173,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 64 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.64.24 (sim 0.852) — self-resonance: Seeing Bhīma thus distressed great Pāṇḍava chariot-warriors mighty bowmen headed Abhimanyu could not endure. Cannot-endure beholding distress triggers rain here.
+- 6.64.37 (sim 0.853) — self-resonance: Dispatching two proud sons yours to Yama's abode then Bhīma great battle razor-edged kṣurapra shaft. Yama-abode dispatch answered by razor shaft turn here.
+- 6.64.40 (sim 0.843) — self-resonance: Śāntanu's son Bhīṣma addressed all great chariot-warriors behold enraged Bhīma battle mighty chariot-warriors Dhṛtarāṣṭra sons. Behold-enraged-Bhīma address mobilizes sons here.
+- 6.119.84 (sim 0.864) — cross-echo: Pierced keen arrows headed Kṛṣṇa's warrior troops Droṇa Droṇa's son Kṛpa Śalya Śala forsook Bhīṣma elsewhere. Forsaking Bhīṣma late echoes Abhimanyu-headed cannot-endure here.
+- 6.90.88 (sim 0.863) — cross-echo: Bhīṣma scorcher slew mighty chariot-warriors vital-piercing arrows army trembling elsewhere. Trembling-after-vital-piercing is Bhīma swoon-on-terrace condition here.
 
 ### Pipeline Note
 

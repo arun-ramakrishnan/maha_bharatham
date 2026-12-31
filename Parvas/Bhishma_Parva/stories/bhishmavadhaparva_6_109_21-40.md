@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 109 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.109.32 (sim 0.843) — self-resonance: Having spoken thus, scattering Kṣatriyas with his shafts, that unconquerable hero plunged into the Pāṇḍava army. Bhīṣma's plunge after his speech opens this segment's climax.
+- 6.109.21 (sim 0.835) — self-resonance: 'Valiant Dhṛṣṭadyumna and the Rākṣasa Ghaṭotkaca have suddenly routed my army in this great battle!' The routed-army cry is what Bhīṣma's plunge answers in this segment.
+- 6.109.22 (sim 0.830) — self-resonance: 'My host being slaughtered by all these mighty chariot-warriors, I behold no other refuge, whether in standing fast or fighting.' Duryodhana's no-refuge plea motivates this segment's plunge.
+- 6.109.30 (sim 0.834) — self-resonance: 'The mighty Pāṇḍavas cannot be conquered even by gods led by Indra — how much less by a mortal Kṣatriya!' The gods-cannot-conquer premise limits this segment's Bhīṣma rescue.
+- 6.109.1 (sim 0.835) — cross-echo: How did enraged Śikhaṇḍin rush against Gāṅgeya, righteous grandsire of steadfast vows? This preceding question frames the rush this segment's plunge counters.
 
 ### Pipeline Note
 

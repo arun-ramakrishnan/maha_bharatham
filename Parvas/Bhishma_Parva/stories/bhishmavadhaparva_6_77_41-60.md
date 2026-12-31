@@ -189,7 +189,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 77 vv.41–60. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.77.55 (sim 0.895) — self-resonance: Droṇa supreme among weapon-bearers closes with King Drupada and pierces him with three terrible arrows. The preceptor's counted hit is this segment's duel-turn.
+- 6.77.51 (sim 0.865) — self-resonance: A great-souled hero discharges against your army the exceedingly potent Pramohana stupefying weapon bestowed by Droṇa. The stupefaction-weapon is this segment's magical pivot.
+- 6.96.33 (sim 0.875) — cross-echo: Vṛkodara both slew your sons in combat and held Droṇa himself at bay, a marvelous feat. The held-at-bay preceptor answers this segment's Droṇa closing on Drupada.
+- 6.114.29 (sim 0.865) — cross-echo: Three arrows strike Jiṣṇu, five Vāsudeva, nine drive into Bhīmasena's arms and chest. The counted distribution rhymes with Droṇa's three terrible arrows here.
 
 ### Pipeline Note
 

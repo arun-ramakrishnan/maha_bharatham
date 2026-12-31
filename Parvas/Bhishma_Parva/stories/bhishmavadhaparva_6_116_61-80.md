@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.116
+adhyaya: 116
 verse_start: 61
 verse_end: 80
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 116, vv.61–80. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.116.61 (sim 0.905) — self-resonance: Bhagadatta, king of Prāgjyotiṣa, breaks off from the Pāṇḍava and speeds toward Drupada's chariot. It launches this segment's renewed battle by redirecting a named king to a named target.
+- 6.116.71 (sim 0.879) — self-resonance: Bhīṣma, foremost of weapon-bearers, strips chariots, elephants and steeds of their men across the battlefield. The depopulated field is this segment's measure of the grandsire's renewed advance.
+- 6.78.29 (sim 0.876) — cross-echo: Elsewhere Bhīṣma drives the Pāṇḍava army before him as a herdsman drives herds of cattle. The same one-way pressure defines this segment, where Bhīṣma strips chariots and checks the advancing host.
+- 6.104.37 (sim 0.871) — cross-echo: The Pāṇḍavas encircle Bhīṣma in battle with chariots, elephants and cavalry to rescue Sātyaki. Encirclement as the answer to Bhīṣma's advance recurs here in this segment's massed charges upon him.
+- 6.83.26 (sim 0.866) — cross-echo: Bhagadatta elsewhere advances mounted on his lordly elephant like thunderbolt-bearing Indra in the Tārakāmaya war. The Prāgjyotiṣa king who breaks off toward Drupada here is elsewhere given that same elephant-borne, godlike entry.
 
 ### Pipeline Note
 

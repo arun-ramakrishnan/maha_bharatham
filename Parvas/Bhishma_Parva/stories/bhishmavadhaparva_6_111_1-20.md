@@ -173,7 +173,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 111 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.111.1 (sim 0.828) — self-resonance: As armored Sātyaki pressed forward against Bhīṣma, the mighty bowman Alambuṣa intercepted him in the fray. The interception opens this segment's multi-duel sprawl.
+- 6.111.3 (sim 0.861) — self-resonance: In the same way the enraged Rākṣasa assailed Mādhava Sātyaki with nine arrows. The nine-arrow assault on Sātyaki signals this segment's diversion.
+- 6.111.8 (sim 0.832) — self-resonance: Leaving the Rākṣasa behind, Śini's scion launched straight-jointed shafts at Bhagadatta king of Prāgjyotiṣa. Sātyaki's pivot to Bhagadatta shifts this segment's duel.
+- 6.111.9 (sim 0.828) — self-resonance: Like a practiced master, Prāgjyotiṣa's king severed Mādhava's mighty bow with a hundred-edged broad-headed shaft. The bow-severing counters this segment's Sātyaki thrust.
+- 6.111.10 (sim 0.832) — self-resonance: Seizing another powerful bow, Sātyaki pierced enraged Bhagadatta with sharply whetted arrows. The re-armed answer sustains this segment's exchange.
 
 ### Pipeline Note
 

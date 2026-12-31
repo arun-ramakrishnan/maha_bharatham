@@ -115,7 +115,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 44 vv.21–30 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.44.21 (sim 0.834) — self-resonance: Sañjaya beheld the astonishing sleight-of-hand of Droṇa's disciples, unerring marksmen loosing rapid torrents of arrows. School-trained marksmanship shifts attention from Bhīma's roar to Droṇa's pupils.
+- 6.44.23 (sim 0.840) — self-resonance: All other kings stood like mere spectators gazing on that wondrous yet dreadful collision of kinsmen. Spectator-kings frame the kin-collision this short segment watches.
+- 6.44.24 (sim 0.834) — self-resonance: Inflamed by long-nurtured wrath and mutual grievances, mighty chariot-warriors strove furiously in fierce rivalry. Nurtured wrath and grievance supply the collision's motive force.
+- 6.87.40 (sim 0.843) — cross-echo: The tangled battle elsewhere rages with men, horses, chariots and elephants locked furiously together. Locked-together melee is the mature form of this segment's opening collision.
+- 6.19.41 (sim 0.841) — cross-echo: Earth split with deafening roar elsewhere amid lightning-blasts and dense pall of dust. Portentous noise and dust overshadow this segment's first dreadful meeting of kin.
 
 ### Pipeline Note
 

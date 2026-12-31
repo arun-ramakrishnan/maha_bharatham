@@ -201,7 +201,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 81 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.81.36 (sim 0.891) — self-resonance: Boiling with wrath, Arjuna speaks to Vārṣṇeya Kṛṣṇa: behold Dhṛtarāṣṭra's son's armies in battle. The wrathful report is this segment's closing address.
+- 6.81.31 (sim 0.888) — self-resonance: Hiḍimbā's son foremost of rākṣasas charges impetuously against Prāgjyotiṣa's mighty bowman like one rutting elephant charging another. The elephant-charge is this segment's beast-duel.
+- 6.96.36 (sim 0.877) — cross-echo: Bhīṣma, Bhagadatta and Kṛpa, all mighty chariot-warriors, strive to hold back impetuous Pāṇḍava Arjuna. The triple holding answers this segment's Ghaṭotkaca charging Bhagadatta.
+- 6.92.19 (sim 0.874) — cross-echo: Judging by this dreadful rākṣasa roar, Hiḍimbā's son is surely engaged with King Duryodhana. The roar-inference echoes this segment's elephant-charge acoustics.
 
 ### Pipeline Note
 

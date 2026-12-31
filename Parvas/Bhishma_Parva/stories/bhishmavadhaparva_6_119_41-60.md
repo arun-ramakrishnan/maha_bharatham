@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 41
 verse_end: 60
 status: stable
@@ -192,7 +192,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.41–60. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.41 (sim 0.836) — self-resonance: Great was the agitation among the thirty gods as Bhīṣma, beloved of all worlds, was about to fall from his chariot. Heaven's agitation registers how near the fall stands in this segment.
+- 6.119.51 (sim 0.877) — self-resonance: Placing Śikhaṇḍin in front, Arjuna severs Bhīṣma's bow, pierces him with nine arrows and cuts down his banner with a single shaft. Fronted Śikhaṇḍin with severed bow and banner is this segment's fall-mechanism in miniature.
+- 6.48.55 (sim 0.875) — cross-echo: Piercing with twenty-five arrows, a feat truly wondrous, is elsewhere answered by Bhīṣma piercing back with ten shafts. Counted piercing and counter-piercing recur here in Dhanañjaya's repeated hundreds against the grandsire.
+- 6.47.9 (sim 0.868) — cross-echo: A hero elsewhere strikes Bhīṣma's palm-banner with a razor-sharp feathered shaft and battles fiercely against him with his chariot-guards. Banner-striking against the guarded grandsire is the same target practice this segment brings to severing.
+- 6.101.39 (sim 0.867) — cross-echo: Kṛpa elsewhere covers Arjuna, standing right in front of Bhīṣma, with five-and-twenty arrows. Arjuna stationed in front of Bhīṣma under covering fire is the posture this segment weaponises with Śikhaṇḍin fronted.
 
 ### Pipeline Note
 

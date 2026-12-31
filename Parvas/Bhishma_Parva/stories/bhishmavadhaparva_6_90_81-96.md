@@ -165,7 +165,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 90 vv.81�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.90.88 (sim 0.861) — self-resonance: Meanwhile Bhīṣma scorcher of foes slays mighty chariot-warriors with vital-piercing arrows, making the Pāṇḍava army tremble. The trembling-making grandsire resumes this segment's centre.
+- 6.90.85 (sim 0.850) — self-resonance: Arjuna, still unaware his own begotten son had been slain, keeps cutting down valiant kings who guard Bhīṣma. The father's unknowing cutting is this segment's dramatic irony.
+- 6.90.84 (sim 0.851) — self-resonance: Throngs of foot-soldiers, chariots and multitudes of horses are slain in that melee by chariot-warriors of both sides. The bilateral melee-tally surrounds the unknowing father.
+- 6.85.13 (sim 0.855) — cross-echo: Beholding noble weapon-skilled Pāṇḍava chariot-warriors, Bhīṣma leaves Dhanañjaya aside and rushes swiftly back. The leaving-aside of Arjuna sharpens this segment's unaware Arjuna still cutting.
 
 ### Pipeline Note
 

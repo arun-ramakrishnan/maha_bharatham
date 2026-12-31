@@ -167,7 +167,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 104 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.113.18 (sim 0.849) — cross-echo: Bow sundered, chariotless, horses and driver slain, Jayadratha hastily climbed aboard Citrasena's chariot. This later dis-charioted rescue echoes this segment's chariot-war emergencies.
+- 6.86.10 (sim 0.838) — cross-echo: Even before it reached him, mighty Bhīṣma severed the shaft loosed from Yudhiṣṭhira's bow in midair with a razor-headed arrow. This earlier midair-severing feat belongs to the same duel-air as this segment.
+- 6.49.40 (sim 0.837) — cross-echo: Leaping from his chariot whose horses were slain, Śaṅkha seized his sword and ran, reaching Bībhatsu's chariot, and found safety there. This earlier leap-to-safety parallels this segment's escapes.
+- 6.72.29 (sim 0.836) — cross-echo: Bhīṣma struck down Sātyaki's charioteer from his car, and with charioteer slain Sātyaki's steeds bolted in terror. This earlier charioteer-killing terror echoes this segment's driver casualties.
+- 6.64.1 (sim 0.836) — cross-echo: Bhūriśravas, filled with fierce wrath, pierced Sātyaki with nine arrows like a mahout goading a huge elephant. This friendly-fire-turned-duel anger precedes this segment's wrath exchanges.
 
 ### Pipeline Note
 

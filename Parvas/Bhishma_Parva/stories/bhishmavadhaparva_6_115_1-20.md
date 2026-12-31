@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.115
+adhyaya: 115
 verse_start: 1
 verse_end: 20
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 115, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.115.1 (sim 0.865) — self-resonance: Dhṛtarāṣṭra said: How, O Sañjaya, did Bhīṣma, mighty son of Śantanu, fight on the tenth day against Pāṇḍavas with Sṛñjayas? The tenth-day question opens this segment's final-day account.
+- 6.115.6 (sim 0.890) — self-resonance: Beholding Bhīṣma fighting alongside Kurus and Arjuna advancing with Śikhaṇḍin, all onlookers were filled with anxious suspense. The suspense-viewing frames this segment's Bhīṣma-Śikhaṇḍin standoff.
+- 6.115.16 (sim 0.892) — self-resonance: Perceiving that inner resolve, truth-seeing Yudhiṣṭhira advanced against Bhīṣma with the Sṛñjayas. Yudhiṣṭhira's advance answers this segment's suspense.
+- 6.115.7 (sim 0.847) — self-resonance: On that tenth day, in the great encounter between Bhīṣma and Arjuna, an exceedingly dreadful unremitting slaughter raged across the field. The tenth-day slaughter scale marks this segment's battle.
+- 6.115.42 (sim 0.864) — cross-echo: There raged a stupendous battle between Kurus and Pāṇḍavas on account of Bhīṣma, like two hawks contending over flesh. This following hawk-image sums the confrontation this segment sets up.
 
 ### Pipeline Note
 

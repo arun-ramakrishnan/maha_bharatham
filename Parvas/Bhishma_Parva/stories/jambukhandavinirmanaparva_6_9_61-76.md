@@ -160,7 +160,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 9 vv.61–76 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.9.71 (sim 0.880) — self-resonance: According to virtue and strength, the Earth duly cultivated and governed yields like a wish-granting cow. The governed-yield doctrine opens this segment's moral close.
+- 6.9.73 (sim 0.855) — self-resonance: Truly Earth is supreme refuge for bodies of gods and mortals; yet kings snatch her from one another just as hounds tear at meat. The hound-tearing image follows this segment's yield-doctrine.
+- 6.9.75 (sim 0.840) — self-resonance: Therefore Kurus and Pāṇḍavas strive to possess Earth by conciliation, dissension, gifts and force, O Bharata. The four-means striving concludes this segment's catalogue.
+- 6.4.9 (sim 0.842) — cross-echo: According to my understanding, O deeply wise king, I shall declare earth's virtues; behold them with scripture's eye. The scripture-eye promise echoes this segment's virtue-strength yielding.
 
 ### Pipeline Note
 

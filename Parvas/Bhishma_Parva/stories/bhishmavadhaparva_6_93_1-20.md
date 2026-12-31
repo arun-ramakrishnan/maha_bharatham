@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 93 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.93.1 (sim 0.853) — self-resonance: Having forced all your warriors to turn back, the rākṣasa rushes straight against Duryodhana eager to slay him. The forced-back turning opens this segment's royal hunt.
+- 6.93.8 (sim 0.835) — self-resonance: Assuredly the rākṣasa battles Dhṛtarāṣṭra's sons' mighty chariot-warriors, to judge by this frightful roar reaching our ears. The roar-inference is this segment's acoustic evidence.
+- 6.93.5 (sim 0.831) — self-resonance: Deeply pierced and stung with pain like an elephant pricked by goads, Ghaṭotkaca springs swiftly up into the sky like Vainateya Garuḍa. The Garuḍa-spring is this segment's escape-and-return figure.
+- 6.83.32 (sim 0.847) — cross-echo: Ghaṭotkaca covers Bhagadatta in great combat with arrows just as a raincloud shrouds Mount Meru. The Meru-shrouding answers this segment's sky-spring with cloud-cover.
 
 ### Pipeline Note
 

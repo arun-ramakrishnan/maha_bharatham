@@ -165,7 +165,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 105 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.105.22 (sim 0.858) — self-resonance: Struck hard by double-edged swords, horsemen shed their heads like mighty trees dropping their fruits. The fruit-dropping trees simile opens this segment's cavalry slaughter.
+- 6.105.24 (sim 0.843) — self-resonance: Slaughtered thus and stricken with terror, the cavalry broke and fled like deer frantic for their lives upon encountering a lion. The deer-lion flight carries this segment's rout.
+- 6.105.31 (sim 0.853) — self-resonance: Righteous King Yudhiṣṭhira struck the Madras king in the chest with ten shafts, while Nakula and Sahadeva pierced him with seven. The brothers' combined strike shifts this segment to the Madras duel.
+- 6.105.23 (sim 0.838) — self-resonance: Horses with their riders, slain here and there, were seen on every side — some already fallen and others falling still. The falling-fallen tableau fills this segment's field.
+- 6.105.19 (sim 0.849) — cross-echo: Those chariot-warriors with straight-jointed shafts severed the heads of the horsemen. This preceding beheading is the sword-work this segment's double-edged slaughter continues.
 
 ### Pipeline Note
 

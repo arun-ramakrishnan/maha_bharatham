@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 107 vv.81�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.107.83 (sim 0.852) — self-resonance: 'Let valiant Arjuna, clad in armor, place Śikhaṇḍin in front and rush straight against me with keen shafts!' Bhīṣma's own battle-plan is this segment's revelation.
+- 6.107.81 (sim 0.864) — self-resonance: 'There stands in your army that mighty chariot-warrior, son of Drupada — Śikhaṇḍin, fierce in battle-wrath.' The named Śikhaṇḍin directs this segment's solution.
+- 6.107.79 (sim 0.846) — cross-echo: 'Upon one conquered by women, dominated by women, or running after women; upon a woman, or one bearing a woman's name...' This preceding non-striking catalogue is the rule-list Bhīṣma's Śikhaṇḍin instruction applies.
+- 6.107.77 (sim 0.832) — cross-echo: 'Not even gods and Asuras can conquer me while I hold my weapons; only when I have laid them down...' The preceding laid-down condition is made actionable by this segment's Śikhaṇḍin placement.
+- 6.107.30 (sim 0.841) — cross-echo: 'If you behold victory in Bhīṣma's fall, I myself in a single chariot will slay the aged grandsire this very day!' This earlier single-chariot boast is chastened by the method this segment learns.
 
 ### Pipeline Note
 

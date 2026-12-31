@@ -196,7 +196,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 84 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.84.15 (sim 0.872) — self-resonance: While all armies look on, the king pierces the bowless warrior between the breasts with an iron-shafted nārāca. The witnessed breast-hit is this segment's signature wound.
+- 6.84.3 (sim 0.850) — self-resonance: Checking the son-of-Dharma's dispatched shafts, mighty bowman King Śrutāyuṣ looses seven arrows back at Kaunteya. The returned seven open this segment's exchange.
+- 6.45.56 (sim 0.856) — cross-echo: The Sindhu king strikes Drupada with three sharp shafts, and Drupada pierces him back promptly. The prompt return mirrors this segment's checked-and-returned volleys.
+- 6.50.38 (sim 0.856) — cross-echo: Every arrogant warrior will be confronted today, and a thunderous cheer breaks out among mighty Pāṇḍava bowmen. The cheer contextualizes this segment's witnessed breast-hit before armies.
 
 ### Pipeline Note
 

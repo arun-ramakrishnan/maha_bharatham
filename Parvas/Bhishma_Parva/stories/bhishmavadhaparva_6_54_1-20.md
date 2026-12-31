@@ -189,7 +189,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.1 (sim 0.843) — self-resonance: Dhṛtarāṣṭra asks how Kaliṅga army-commander dispatched at son's command engaged mighty wondrous-deeded Bhīmasena. Dispatch-question supplies battle image this segment answers.
+- 6.54.3 (sim 0.832) — self-resonance: Thus commanded by your son, that mighty warrior guarded by vast army advanced straight toward Bhīma's chariot. Commanded straight advance is Sañjaya's motion-answer here.
+- 6.54.5 (sim 0.831) — self-resonance: Bhīmasena charged headlong smashing into Kaliṅga army and Ketumat Niṣāda prince advancing alongside Cedis. Headlong smash meets the advance here.
+- 6.54.8 (sim 0.832) — self-resonance: He completely hemmed Bhīmasena in on every side; Cedis, Matsyas, Karūṣas marching in Bhīmasena's wake. Hemming-in with wake-marching is the Kaliṅga pressure here.
+- 6.89.1 (sim 0.841) — cross-echo: Seeing many sons slain by single warrior elsewhere, Dhṛtarāṣṭra asks what Bhīṣma, Droṇa, Kṛpa were doing. What-were-they-doing question is the form this segment answers at Kaliṅga scale.
 
 ### Pipeline Note
 

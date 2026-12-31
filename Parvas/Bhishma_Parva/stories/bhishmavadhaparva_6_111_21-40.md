@@ -173,7 +173,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 111 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.111.22 (sim 0.846) — self-resonance: Aged Virāṭa and Drupada held back a great army and charged furiously toward Bhīṣma. The aged kings' charge opens this segment's Bhīṣma-ward rushes.
+- 6.111.26 (sim 0.854) — self-resonance: Aśvatthāman pierced Virāṭa and Drupada with many shafts as they surged toward Bhīṣma. The piercing check answers this segment's aged charge.
+- 6.111.34 (sim 0.843) — self-resonance: Enraged Vikarṇa pierced Nakula with sixty shafts, guarding mighty Bhīṣma. The guarding sixty-shaft volley shows this segment's Kaurava screen.
+- 6.111.31 (sim 0.836) — self-resonance: Taking up another strain-bearing bow, elated enraged Kṛpa struck Mādrī's son with ten sharp shafts. Kṛpa's re-armed strike continues this segment's interceptions.
+- 6.111.42 (sim 0.847) — cross-echo: That warrior struck Pṛṣata's son; in return Pṛṣata's son pierced Hārdikya with nine shafts. This following exchange is the kind of duel this segment's Bhīṣma-ward charges provoke.
 
 ### Pipeline Note
 

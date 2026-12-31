@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.122
+adhyaya: 122
 verse_start: 1
 verse_end: 20
 status: stable
@@ -191,7 +191,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 122, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.122.1 (sim 0.823) — self-resonance: When Bhīṣma has fallen silent, all monarchs depart once more to their own quarters. Public silence dispersing the kings opens this segment's private Karṇa audience.
+- 6.122.2 (sim 0.825) — self-resonance: Hearing Bhīṣma struck down, Karṇa, slightly touched with awe and dread, comes hastening thither. Awe and dread, not rivalry, govern Karṇa's approach to the arrow-bed here.
+- 6.122.6 (sim 0.865) — self-resonance: Hearing the voice, the aged patriarch, eyes veiled by arrows, beheld the place secluded and sent away the guards. Seclusion contrived for Karṇa makes this audience the segment's private centre.
+- 6.115.8 (sim 0.880) — cross-echo: Bhīṣma elsewhere, knower of supreme missiles, slew warriors by tens of thousands. The missile-knower who slew by tens of thousands is the fallen man Karṇa here beholds and is ranked against.
+- 6.122.16 (sim 0.862) — self-resonance: In archery science, drawing heavy bows, lightness of hand and celestial-missile power, you are the very equal of Phalguna and great-souled Kṛṣṇa. Bhīṣma's ranking of Karṇa beside Arjuna and Kṛṣṇa seals the private audience.
 
 ### Pipeline Note
 

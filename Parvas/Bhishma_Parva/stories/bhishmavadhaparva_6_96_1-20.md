@@ -172,7 +172,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 96 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.96.1 (sim 0.876) — self-resonance: Hearing his son Irāvān had been slain, Dhanañjaya Arjuna is overwhelmed by intense grief and hisses deeply like a serpent. The serpent-hiss is this segment's grief-sound.
+- 6.96.3 (sim 0.817) — self-resonance: This dreadful mutual annihilation of Kurus and Pāṇḍavas, for which that great-minded sage tried to restrain King Dhṛtarāṣṭra. The restraint-attempt frames this segment's grief inside prudence.
+- 6.96.4 (sim 0.818) — self-resonance: So many other heroes have been slain in battle by the Kauravas, and so many Kauravas by us. The mutual tally widens Irāvān's death into the segment's ledger.
+- 6.90.85 (sim 0.849) — cross-echo: Arjuna, still unaware his own begotten son had been slain, kept cutting down valiant kings who guarded Bhīṣma. The unknowing cutting is the irony this segment's hearing breaks.
 
 ### Pipeline Note
 

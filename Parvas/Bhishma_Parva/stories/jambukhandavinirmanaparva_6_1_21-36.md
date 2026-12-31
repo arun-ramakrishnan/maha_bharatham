@@ -162,7 +162,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 1 vv.21–36 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.1.24 (sim 0.835) — self-resonance: Both armies fiercely exhilarated for battle stood poised ready upon Kurukṣetra like two agitated oceans. The ocean-simile is this segment's poised-host image.
+- 6.1.28 (sim 0.826) — self-resonance: Thereupon Kurus, Pāṇḍavas and Somakas framed a solemn compact and established the laws of righteous warfare. The compact-framing closes this segment's threshold before combat.
+- 6.1.3 (sim 0.827) — self-resonance: Hear now how those heroes fought at Kurukṣetra, the sacred austerity field. The hearing-invitation precedes this segment's ocean-poised armies.
+- 6.16.27 (sim 0.853) — cross-echo: Appearing like two cosmic oceans surging together at the age's dissolution, never seen or heard before by us. The dissolution-oceans answer this segment's agitated-ocean armies.
 
 ### Pipeline Note
 

@@ -220,7 +220,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 87 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.87.17 (sim 0.870) — self-resonance: Pṛṣata's fierce son fashions a most dreadful counter-array, the Śṛṅgāṭaka formation, destroyer of hostile arrays. The counter-array is this segment's tactical invention.
+- 6.87.13 (sim 0.860) — self-resonance: Behind Duryodhana marched Śaradvat's son Kṛpa, and thus the mighty ocean-like battle-array moved forward. The ocean-array behind the king frames this segment's dispositions.
+- 6.20.5 (sim 0.859) — cross-echo: Kurus stood facing west, Pārthas east, eager to fight, the Kaurava host resembling the Daitya army. The facing-postures echo this segment's counter-array geometry.
+- 6.119.84 (sim 0.859) — cross-echo: Pierced by keen arrows headed by Kṛṣṇa's warrior, your troops including Droṇa, his son, Kṛpa, Śalya and Śala forsook Bhīṣma. The late forsaking reverses this segment's arrayed advance.
 
 ### Pipeline Note
 

@@ -223,7 +223,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 88 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.88.29 (sim 0.878) — self-resonance: Enraged Bhīma dispatches Bahvāśin to Yama's abode with a straight-jointed arrow. The named dispatch is this segment's tally-entry.
+- 6.88.37 (sim 0.866) — self-resonance: My valiant brothers have been slain in combat by Bhīmasena, and all our other striving soldiers are being cut down as well. The lament closes this segment's accounting.
+- 6.73.42 (sim 0.877) — cross-echo: Long-armed wrath-filled Bhīṣma smites the Pāṇḍavas' army with celestial weapons. The celestial smiting answers this segment's straight-jointed dispatches.
+- 6.79.63 (sim 0.876) — cross-echo: He shatters the great-souled princes' army and dispatches the Pañcāla divisions straight to Yama's abode. The Yama-dispatch currency is shared with this segment's Bahvāśin.
 
 ### Pipeline Note
 

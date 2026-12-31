@@ -190,7 +190,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 77 vv.61–80. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.77.63 (sim 0.865) — self-resonance: Follow swiftly in the tracks of Bhīma and Pārṣata, twelve armored chariot-heroes headed by Abhimanyu. The pursuit-order is this segment's mobilizing cry.
+- 6.77.58 (sim 0.861) — self-resonance: Resplendent Droṇa foremost among weapon-bearers hears that your sons had been stupefied by the Pramohana weapon. The hearing triggers this segment's counter-movement.
+- 6.77.76 (sim 0.852) — self-resonance: Ever mindful of his master's salt, Droṇa looses hundreds of shafts upon Pārṣata for Duryodhana's welfare. Salt-memory authors this segment's loyal barrage.
+- 6.53.34 (sim 0.867) — cross-echo: Checked by Droṇa, Dhṛṣṭadyumna parries all shaft-torrents with his shield like a seasoned swordsman. The seasoned parry answers this segment's hundreds loosed on Pārṣata.
 
 ### Pipeline Note
 

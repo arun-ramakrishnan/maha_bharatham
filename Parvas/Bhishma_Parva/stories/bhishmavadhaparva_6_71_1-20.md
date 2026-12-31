@@ -191,7 +191,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 71 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.71.6 (sim 0.849) — self-resonance: The dreadful slap of Bhīma's two leather-guarded palms booms like Indra roaring in storm as he cuts down the army. The sound is this segment's acoustic signature of Bhīma's rampage.
+- 6.71.1 (sim 0.848) — self-resonance: Beholding his brothers and kings locked in battle with Bhīṣma, Arjuna rushes straight at Gaṅgā's son with weapons upraised. The rescue-rush opens this segment's counterweight to Bhīma's noise.
+- 6.61.4 (sim 0.862) — cross-echo: Pārtha beholds his son exerting valor with steadfast readiness and sounds a mighty lion-roar. The father's roar answers this segment's son charging the grandsire, sound answering sight.
+- 6.116.1 (sim 0.862) — cross-echo: Valiant Abhimanyu engages vast-host-backed Duryodhana for Bhīṣma's sake. The proxy duel replays this segment's moves for the grandsire from the next generation's hands.
 
 ### Pipeline Note
 

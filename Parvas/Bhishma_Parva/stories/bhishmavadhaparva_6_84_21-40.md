@@ -203,7 +203,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 84 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.84.24 (sim 0.839) — self-resonance: With that hero-slaying mace, foremost of mace-fighters kills Gautama's steeds and strikes down his charioteer too. The equipage-kill is this segment's mace-signature.
+- 6.84.26 (sim 0.816) — self-resonance: Enraged Cekitāna hurls that mace once more, longing for Gautama's death as Purandara longed for Vṛtra's. The Indra-Vṛtra longing frames this segment's second throw.
+- 6.116.23 (sim 0.857) — cross-echo: Cedi king Dhṛṣṭaketu strikes bull-among-men Paurava on the collarbone with his keen broadsword. The collarbone-target parallels this segment's mace-and-sword closeness.
+- 6.55.9 (sim 0.858) — cross-echo: Blazing with wrath, Duryodhana's son pierces Subhadrā's son in a feat seeming altogether wondrous. The wonder-feat answers this segment's marvel-seeming wheel.
 
 ### Pipeline Note
 

@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.118
+adhyaya: 118
 verse_start: 41
 verse_end: 54
 status: stable
@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 118, vv.41–54. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.118.41 (sim 0.917) — self-resonance: The five sons of Draupadī, Śikhaṇḍin, valiant Kuntibhoja, Virāṭa and the mighty Pāṇḍava warriors complete the roster. Naming them closes the suspended list this segment resolves into rescue by Phalguna.
+- 6.118.54 (sim 0.872) — self-resonance: Amid that clash rivaling the ancient war of gods and demons, Kirīṭin struck Bhīṣma keeping Śikhaṇḍin at his front. Arjuna striking with Śikhaṇḍin fronted is the segment's closing mechanism, mythic in scale.
+- 6.116.68 (sim 0.835) — cross-echo: Slaying the Somakas who followed in Pārtha's footsteps, Bhīṣma elsewhere checks the advancing Pāṇḍava army. Followers slain around their leader contrast with this segment, where the rostered warriors rush on Bhīṣma protected by Arjuna.
+- 6.115.32 (sim 0.891) — cross-echo: Your sons with allied kings elsewhere swoop down eager to slay Śikhaṇḍin and Dhanañjaya. The paired target Śikhaṇḍin-and-Arjuna recurs here, reversed in protection: Śikhaṇḍin rushes on Bhīṣma shielded by Kirīṭin.
+- 6.45.46 (sim 0.888) — cross-echo: Mighty Śikhaṇḍin elsewhere charges forward against Droṇa's son, Aśvatthāmā inflamed beholding him come before him. Śikhaṇḍin advancing on a grandsire-figure belongs to the same pattern this segment turns toward Bhīṣma himself.
 
 ### Pipeline Note
 

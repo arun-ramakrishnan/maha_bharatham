@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.120
+adhyaya: 120
 verse_start: 21
 verse_end: 40
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 120, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.120.21 (sim 0.894) — self-resonance: Kuntī's son sports exultantly in boundless joy after forcefully felling a foe of immense might. Exultation opens this segment, which then follows the news into wailing and collapsed discipline.
+- 6.120.23 (sim 0.834) — self-resonance: When Bhīṣma is felled, all becomes a scene of wailing and all order and discipline collapse. The collapse of order is the segment's middle state between joy and the waiting attendants.
+- 6.117.52 (sim 0.865) — cross-echo: Seeing the Grandsire display supreme valor elsewhere, your sons refused to turn back, setting Brahmā's realm before them. Resolve before the living grandsire contrasts with this segment's fainting and waiting once he is fallen.
+- 6.21.1 (sim 0.861) — cross-echo: Yudhiṣṭhira elsewhere, beholding Dhṛtarāṣṭra's son's army drawn up for combat, fell into dejection. Dejection before a ready array is reversed here, where the joy is the Pāṇḍavas' and dismay falls on the Kurus.
+- 6.105.7 (sim 0.856) — cross-echo: Duḥśāsana elsewhere, encompassed by a vast host, takes his stand encircling Bhīṣma when commanded. The encircling stand around Bhīṣma becomes, in this segment, a crowd around Duḥśāsana racing to tell of the fall.
 
 ### Pipeline Note
 

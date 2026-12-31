@@ -88,7 +88,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 62 vv.61–65 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.62.61 (sim 0.845) — self-resonance: Heavy as rod of Yama booming crash of Indra's thunderbolt beheld dread slaughtering mace great king. Weapon portrait before herd result opens this segment.
+- 6.62.62 (sim 0.848) — self-resonance: Clotted hair marrow plastered thick gore resembled Pināka bow of wrathful Rudra slaughtering sacrificial beasts. Gore-clotted Pināka identifies slaughter source matter here.
+- 6.62.63 (sim 0.830) — self-resonance: Just as herdsman drives herd cattle before him with staff so Bhīma drove elephant division before him with mace. Herding simile converts division livestock here.
+- 6.62.65 (sim 0.852) — self-resonance: Having scattered war-elephants mighty wind disperses cloud banks Bhīma stood towering tumult like trident-bearing Lord cremation ground. Wind-scattered clouds Śiva-in-cremation-ground closes portrait here.
+- 6.78.29 (sim 0.849) — cross-echo: Bhīṣma drove Pāṇḍava army before him herdsman drives herds cattle elsewhere. Herdsman-driving idiom transfers to Bhīma mace-driving elephant division here.
 
 ### Pipeline Note
 

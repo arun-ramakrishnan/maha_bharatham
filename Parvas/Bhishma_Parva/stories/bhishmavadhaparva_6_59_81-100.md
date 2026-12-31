@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.81–100 as preserved in the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.81 (sim 0.885) — self-resonance: Seeing Yudhiṣṭhira's army breaking flight foremost Śini hero called whither fleeing kṣatriyas not ancient righteous dharma. Sātyaki's appeal answered only by overhearer opens this segment.
+- 6.59.83 (sim 0.839) — self-resonance: Seeing Pārtha's mild restrained fighting Bhīṣma rising ever-increasing might unable endure great-souled Lord — resolved. Mild-versus-rising sighting is Kṛṣṇa's trigger here.
+- 6.59.85 (sim 0.868) — self-resonance: Behold Bhīṣma felled from chariot today by me Droṇa too with host not single Kaurava escape charioteer wrath. Felled-by-me vow is discus resolve stated here.
+- 6.59.86 (sim 0.867) — self-resonance: Seizing terrible wheel-discus I shall take life of mighty-vowed one having slain Bhīṣma followers Droṇa foremost chariot-warriors. Terrible wheel seized is vow enacted here.
+- 6.63.27 (sim 0.854) — cross-echo: Truth-vowed Sātyaki foremost Śini hero charged upon grandsire slaying foes sturdy bow army trembling elsewhere. Sātyaki charging Bhīṣma recurs as appeal-first here.
 
 ### Pipeline Note
 

@@ -89,7 +89,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 77 vv.81–84. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.77.81 (sim 0.894) — self-resonance: The Pāṇḍava army, chariots elephants and cavalry alike, trembles and gives way as Bhīmasena and Pārṣata look on. The trembling-giving-way is this four-verse segment's whole event.
+- 6.77.82 (sim 0.873) — self-resonance: Seeing the host broken by immeasurable-splendored Droṇa, all great chariot-warriors together are powerless to check the rout. Powerlessness completes the segment's collapse.
+- 6.90.88 (sim 0.886) — cross-echo: Bhīṣma slays mighty chariot-warriors with vital-piercing arrows, making the Pāṇḍava army tremble. The trembling-making grandsire stands behind this segment's trembling host.
+- 6.57.38 (sim 0.884) — cross-echo: All the Pāṇḍavas backed by a mighty host advance to meet Droṇa and Bhīṣma, vigilant foe-subduers. The advance-to-meet frames this segment's rout as Droṇa's work received.
 
 ### Pipeline Note
 

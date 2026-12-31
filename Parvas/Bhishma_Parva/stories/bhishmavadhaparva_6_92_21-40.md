@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 92 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.92.21 (sim 0.827) — self-resonance: Rush to the aid of that mighty-armed king sorely pressed by the rākṣasa, for this is the highest duty of us all, O scorcher of foes. The duty-formula launches this segment's rescue muster.
+- 6.92.22 (sim 0.839) — self-resonance: Hearing the Grandsire's words, those mighty chariot-warriors hasten at utmost speed toward where the Kaurava king stood. The utmost-speed hastening executes the duty just pronounced.
+- 6.82.3 (sim 0.858) — cross-echo: Witnessing Pārtha's prowess, Duryodhana hurries over addressing all kings, especially valiant Suśarman at their head. The hurrying-address parallels this segment's Grandsire-worded hastening.
+- 6.98.43 (sim 0.845) — cross-echo: Hearing Duryodhana's command, all those warriors immediately surround Gaṅgā's son on every side with a massive chariot-phalanx. The surrounding-command answers this segment's king-aid rush.
 
 ### Pipeline Note
 

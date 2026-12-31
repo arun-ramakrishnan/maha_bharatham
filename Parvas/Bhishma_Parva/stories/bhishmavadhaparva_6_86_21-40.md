@@ -2,7 +2,7 @@
 type: story
 parva: Bhīṣma
 upaparva: Bhīṣmavadhaparva
-adhyaya: 6.86
+adhyaya: 86
 verse_start: 21
 verse_end: 40
 status: rendered
@@ -212,7 +212,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 86, verses 21–40. Preflight: gaps
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.86.26 (sim 0.865) — self-resonance: Disregarding Śikhaṇḍin in battle, bearing his former womanhood in mind, Bhīṣma sweeps wrathfully on against the Sṛñjayas. The disregard-and-sweep is this segment's ruling gesture.
+- 6.86.21 (sim 0.857) — self-resonance: In combat Bhīṣma fells chariot-warriors' heads as a skilled man brings down ripe fruits from palmyra palms. The harvest-simile opens this segment's head-taking.
+- 6.64.40 (sim 0.882) — cross-echo: Śantanu's son addresses all great chariot-warriors: behold this enraged Bhīma in battle. The behold-the-enraged address contrasts this segment's disregarded Śikhaṇḍin.
+- 6.77.63 (sim 0.876) — cross-echo: Follow swiftly in the tracks of Bhīma and Pārṣata battle-in, twelve armored heroes headed by Abhimanyu. The track-following pursuit answers this segment's sweeps against the Sṛñjayas.
 
 ### Pipeline Note
 

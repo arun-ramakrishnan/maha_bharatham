@@ -214,7 +214,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 107 vv.41–60. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.107.41 (sim 0.856) — self-resonance: Yudhiṣṭhira said: it is just as you say, O Mādhava; all these warriors combined are utterly unequal to withstanding your onset. The agreed insufficiency opens this segment's turn to Bhīṣma himself.
+- 6.107.43 (sim 0.863) — self-resonance: 'With you as my protector, O Govinda, I could vanquish even gods led by Indra — what then of mighty Bhīṣma?' The protector-confidence claim tests this segment's council logic.
+- 6.107.45 (sim 0.851) — self-resonance: 'A certain compact was made with me by Bhīṣma: I shall offer counsel for your welfare, though I will by no means fight...' The remembered compact motivates this segment's embassy.
+- 6.107.7 (sim 0.852) — cross-echo: Brooding over Bhīṣma's deeds and afflicted by his arrows, the Pāṇḍavas could find no peace at that hour. This preceding sleeplessness is what this segment's council answers.
+- 6.107.74 (sim 0.849) — cross-echo: 'Tell us the exact means whereby we may vanquish you, who in wrath resemble Death holding his fatal staff.' This following direct question to Bhīṣma fulfills the embassy this segment resolves to send.
 
 ### Pipeline Note
 

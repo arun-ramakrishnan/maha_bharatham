@@ -196,7 +196,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 81 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.81.11 (sim 0.881) — self-resonance: He gives him an auspicious potent medicinal herb called Viśalyakaraṇī, arrow-extracting healer, and Duryodhana becomes completely freed. The herb-gift is this segment's miraculous centre.
+- 6.81.1 (sim 0.840) — self-resonance: Seeing your son sunk once more in anxious meditation, Gaṅgā's son Bhīṣma speaks gladdening words to cheer him. The cheering speech opens this segment's recovery.
+- 6.99.1 (sim 0.876) — cross-echo: Bhīṣma marches forth with the army and draws up his great Sarvatobhadra array. The renewed array-setting answers this segment's healed king returning to command.
+- 6.120.1 (sim 0.871) — cross-echo: Bereft of mighty godlike lifelong-celibate Bhīṣma, how did warriors fare? The late bereavement-question reverses this segment's herbal restoration at the war's other end.
 
 ### Pipeline Note
 

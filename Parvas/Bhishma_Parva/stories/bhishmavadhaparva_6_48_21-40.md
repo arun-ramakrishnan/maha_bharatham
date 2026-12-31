@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.48.21 (sim 0.840) — self-resonance: Amid deafening roar of bowstrings and banners as men fight with shafts, no battle-cries exchanged by warriors could be heard. Sound drowning challenge opens this segment's sensory dissolution.
+- 6.88.5 (sim 0.855) — cross-echo: Bhīṣma elsewhere swiftly severs arms and heads of chariot-warriors. Severing amid unhearable turmoil belongs to the same tangled combat where names and lineages go unheard here.
+- 6.86.10 (sim 0.845) — cross-echo: Bhīṣma elsewhere severs in midair the shaft loosed from Yudhiṣṭhira's bow with a razor-headed arrow. Midair interception is individual mastery inside the mass sound this segment describes.
+- 6.54.110 (sim 0.844) — cross-echo: Holding great chariot-warriors at bay with a thousand shafts elsewhere, Bhīṣma slews Bhīmasena's horses. Thousand-shaft bay-holding is the pressure under which this segment's fighters lose names and calls.
+- 6.119.48 (sim 0.841) — cross-echo: Bhīṣma elsewhere swiftly pierces attackers back with shafts. Piercing-back amid tangled combat recurs here where heroes set each other's hearts trembling.
 
 ### Pipeline Note
 

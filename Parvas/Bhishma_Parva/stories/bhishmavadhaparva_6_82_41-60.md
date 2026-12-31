@@ -221,7 +221,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 82 vv.41–60. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.82.45 (sim 0.870) — self-resonance: Having vanquished that demon unconquerable even by Indra, Śini's grandson Sātyaki roars in triumph before your warriors' eyes. The demon-conquest roar is this segment's climax.
+- 6.82.37 (sim 0.869) — self-resonance: Severely battered by sharp shafts, Śikhaṇḍin swiftly climbs aboard great-souled Mādhava Sātyaki's chariot. The rescue-boarding sets up this segment's Sātyaki vindication.
+- 6.104.28 (sim 0.877) — cross-echo: Checking Kṛtavarman with manifold arrows, Sātyaki advances straight against grandsire Bhīṣma. The straight advance parallels this segment's Sātyaki turning the demon-fight outward.
+- 6.74.27 (sim 0.877) — cross-echo: Vṛṣṇi hero Sātyaki roars aloud and charges straight at Bhūriśravas, ramming chariot against chariot. The roar-and-ram echoes this segment's triumph-roar before your eyes.
 
 ### Pipeline Note
 

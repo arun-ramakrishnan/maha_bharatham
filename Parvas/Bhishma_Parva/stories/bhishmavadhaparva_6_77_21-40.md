@@ -184,7 +184,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 77 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.77.63 (sim 0.849) — self-resonance: Follow swiftly in the tracks of Bhīma and Pārṣata, headed by Subhadrā's son Abhimanyu with twelve armored heroes. The track-following order extends this segment's Bhīma dive into pursuit.
+- 6.77.23 (sim 0.847) — self-resonance: Cleaving through the vast host, that bull among men comes upon Bhīmasena's empty chariot. The empty car is this segment's evidence of Bhīma's foot-war.
+- 6.77.9 (sim 0.840) — self-resonance: Beholding the furiously enraged Dhārtarāṣṭras, great chariot-warrior Bhīma plunges deep into the Bhīṣma-guarded host. The plunge states this segment's ingress before the empty chariot.
+- 6.59.51 (sim 0.862) — cross-echo: Bhīṣma roaring again and again like a lion swiftly blankets Dhanañjaya's chariot under arrow-torrents. The lion-blanketing answers this segment's empty-car discovery with the grandsire's weather.
 
 ### Pipeline Note
 

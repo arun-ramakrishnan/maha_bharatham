@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 106 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.106.25 (sim 0.832) — self-resonance: Though Pāṇḍava heroes strove with all might, they could not stem the flight of great chariot-warriors overwhelmed by Bhīṣma's arrows. The unstemmable flight states this segment's outcome.
+- 6.106.27 (sim 0.832) — self-resonance: Its chariots, elephants, horses pierced and tangled, choked with fallen standards, Pāṇḍu's host dissolved into cries of 'Alas!' and lost all sense. The alas-dissolution pictures this segment's collapse.
+- 6.106.21 (sim 0.853) — self-resonance: With shattered chariots and guard-rails, felled charioteers, arrows, split armor coats and sharp axes. The wreckage inventory opens this segment's rout tableau.
+- 6.106.19 (sim 0.823) — cross-echo: Encountering Bhīṣma like Death with jaws agape, they sank into the next world with horses, chariots, elephants. This preceding death-encounter is the fate this segment's flight flees.
+- 6.106.10 (sim 0.819) — cross-echo: That Bhīṣma-fire with chariot for chamber and arrows for sparks. This preceding fire-image is the blaze whose overwhelm this segment's host cannot stem.
 
 ### Pipeline Note
 

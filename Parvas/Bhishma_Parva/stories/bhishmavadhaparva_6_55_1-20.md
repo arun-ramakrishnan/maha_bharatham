@@ -178,7 +178,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 55 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.55.2 (sim 0.874) — self-resonance: Pañcāla prince Dhṛṣṭadyumna clashed simultaneously with three great chariot-warriors Droṇa's son Śalya great-souled Kṛpa. Simultaneous triple clash opens this segment late in day.
+- 6.55.3 (sim 0.853) — self-resonance: With ten whetted swift-flying arrows mighty heir of Pañcāla slew world-renowned horses of Droṇa's son. Ten arrows slew famed horses is the clash's first counted blow.
+- 6.55.4 (sim 0.841) — self-resonance: Deprived of steeds Droṇa's son swiftly mounted Śalya's chariot rained showers of arrows upon heir of Pañcāla. Śalya's chariot mounted answers horse-loss here.
+- 6.55.7 (sim 0.839) — self-resonance: In return Droṇa's son swiftly struck Arjuna's son with feathered shaft Śalya with ten Kṛpa with three whetted arrows. Counted return strikes spread across three targets here.
+- 6.61.35 (sim 0.841) — cross-echo: Enraged Sāṃyamani struck Pṛṣata's son with three arrows like mahout goading elephant elsewhere. Three-arrow prod strikes recur against Dhṛṣṭadyumna this segment makes triple-clashed.
 
 ### Pipeline Note
 

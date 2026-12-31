@@ -169,7 +169,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 107 vv.61�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.107.62 (sim 0.846) — self-resonance: The heavy-hearted yet affectionate king spoke: 'How may we conquer, O all-knowing one? How may we regain our kingdom?' Yudhiṣṭhira's direct question to Bhīṣma drives this segment.
+- 6.107.61 (sim 0.863) — self-resonance: 'Setting aside battle, have no hesitation! With my whole soul I shall perform whatever you ask, however exceedingly difficult.' Bhīṣma's open pledge receives this segment's question.
+- 6.107.77 (sim 0.844) — self-resonance: 'Not even gods and Asuras led by Indra can conquer me while I hold weapons, stand vigilant, grip my peerless bow; only when I have laid down my weapons...' The laid-down-weapons condition is this segment's strategic key.
+- 6.107.64 (sim 0.825) — self-resonance: 'How could we withstand you? Not even the tiniest opening exists in your defense, O grandsire of the Kurus!' The no-opening premise motivates this segment's direct asking.
+- 6.107.43 (sim 0.830) — cross-echo: 'With you as protector I could vanquish even gods led by Indra — what then of Bhīṣma?' This preceding protector-claim is the confidence this segment's embassy tests against Bhīṣma himself.
 
 ### Pipeline Note
 

@@ -195,7 +195,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.114.21 (sim 0.878) — self-resonance: Beholding Bhīma's and Arjuna's mighty prowess, your son Duryodhana hurried close to Gaṅgā's son's chariot. Duryodhana's flight-to-Bhīṣma opens this segment's Bhīṣma-appeal climax.
+- 6.114.26 (sim 0.882) — self-resonance: Mighty Śalya, as though sporting in battle, enraged struck Jiṣṇu in the chest with straight-jointed broad-headed shafts. Śalya's sporting chest-strike marks this segment's duel peak.
+- 6.114.36 (sim 0.894) — self-resonance: Battle-famed Bhīma pierced that preceptor equal to a father with sixty-five broad-headed shafts. The sixty-five-shaft guru-piercing is this segment's sensational climax hit.
+- 6.114.39 (sim 0.868) — self-resonance: Likewise the heroic Pāṇḍavas and Dhṛṣṭadyumna rushed against Bhīṣma, who seemed like Death with jaws gaping wide. The Death-jaws image frames this segment's Bhīṣma-ward rushes.
+- 6.114.6 (sim 0.844) — cross-echo: In combat Śalya and Kṛpa pierced Jiṣṇu repeatedly with vital-rending arrows. This preceding piercing is the duel pressure this segment's chest-strike escalates.
 
 ### Pipeline Note
 

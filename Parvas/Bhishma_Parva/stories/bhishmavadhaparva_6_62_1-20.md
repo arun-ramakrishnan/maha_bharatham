@@ -180,7 +180,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 62 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.62.1 (sim 0.877) — self-resonance: Dhṛtarāṣṭra deems destiny supreme even over human exertion seeing son's army slaughtered by Pāṇḍu's son. Destiny-over-exertion theology opens report here.
+- 6.62.4 (sim 0.834) — self-resonance: Even fighting utmost strength striving hard victory Pāṇḍavas alone conquer my men alone vanquished. Alone-conquer alone-vanquished pattern indictment is catalogue logic here.
+- 6.53.2 (sim 0.831) — cross-echo: Destiny mightier than human effort seeing even Bhīṣma could not surpass Pāṇḍava elsewhere Dhṛtarāṣṭra judged. Same destiny verdict recurs widened from duel to army slaughter here.
+- 6.14.41 (sim 0.844) — cross-echo: Relying whose prowess Duryodhana counted Pāṇḍavas nothing how could he be slain by enemy Dhṛtarāṣṭra elsewhere asks. Counted-nothing reliance inverted is destiny-supreme deeming here.
+- 6.95.1 (sim 0.843) — cross-echo: Duryodhana amid battle-uproar could not endure defeat at rākṣasa's hands approaching Gaṅgā's son bowing humbly elsewhere. Endure-not approaching Bhīṣma is posture behind destiny-question here.
 
 ### Pipeline Note
 

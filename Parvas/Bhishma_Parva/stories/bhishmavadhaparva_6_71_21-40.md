@@ -201,7 +201,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 71 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.71.36 (sim 0.852) — self-resonance: Charioteers with drivers, horses and fighters are crushed flat by a single mighty war-elephant. The elephant's solo crushing is this segment's mechano-apex.
+- 6.71.21 (sim 0.841) — self-resonance: The Avanti prince clashes with the Kāśi king, Jayadratha with Bhīmasena, and Yudhiṣṭhira with the Madra bull. The pairing-table opens this segment's matched-duel catalogue.
+- 6.59.121 (sim 0.847) — cross-echo: In a dreadful clash, heroes perish with chariots, horses and charioteers, and banner-bearing elephants in golden girths fall. The composite wreckage mirrors this segment's elephant-flattened field.
+- 6.74.25 (sim 0.841) — cross-echo: Once their bows are cut in two, heads are sheared off with straight-jointed shafts. The shearing economy answers this segment's crushing masses with the blade's arithmetic.
 
 ### Pipeline Note
 

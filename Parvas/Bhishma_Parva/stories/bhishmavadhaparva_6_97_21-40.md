@@ -188,7 +188,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 97 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.97.36 (sim 0.831) — self-resonance: Having saluted Bhīṣma, he sits upon a splendid golden sarvatobhadra throne spread with sumptuous rugs, and with folded palms, choked throat and tear-filled eyes speaks. The throne-sitting grief is this segment's audience-image.
+- 6.97.21 (sim 0.827) — self-resonance: Wearing armlets, a fastened diadem and ornaments upon his wrists, Dhṛtarāṣṭra's son shines resplendent as he advances along the road. The road-shine opens this segment's procession to the pavilion.
+- 6.97.24 (sim 0.827) — self-resonance: As that tiger among men proceeds toward Bhīṣma's pavilion, mighty bowmen archers from every realm follow in his train with his mighty bow-wielding brothers. The train-following massed this segment's approach.
+- 6.20.7 (sim 0.836) — cross-echo: Enthroned at Kurus' centre upon a lotus-hued war-elephant girt with golden belt and brocade netting streaming rut, Duryodhana sat extolled by bards. The elephant-throne parallels this segment's golden-throne sitting.
 
 ### Pipeline Note
 

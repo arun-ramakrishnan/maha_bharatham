@@ -170,7 +170,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.61–80 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.61 (sim 0.841) — self-resonance: Seen lying cast down here and there across great battlefield, with variegated lances war-engines spotless gleaming weapons. Fallen gear scattered opens as carpet becomes blossoms here.
+- 6.54.63 (sim 0.851) — self-resonance: He felled them with sword together with banners that Pāṇḍava, repeatedly springing upward darting every direction. Sword-with-banners felling is Bhīma's bounding aloft here.
+- 6.54.64 (sim 0.842) — self-resonance: He trod wondrous sword-paths till men gazed in astonishment; some slew with kicks, others hurled aside dashed. Astonished gazing at sword-paths measures this segment.
+- 6.54.78 (sim 0.842) — self-resonance: Kaliṅga kṣatriyas buckled in armor hemmed unforgiving Bhīmasena with divisions numbering many thousands. Many-thousand hemming answers the bounding hero here.
+- 6.54.17 (sim 0.852) — cross-echo: Relying on own arms might while showered weapons Bhīmasena did not budge inch from chariot-platform elsewhere. Not-budging-inch steadfastness contrasts bounding darting ground-war here.
 
 ### Pipeline Note
 

@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 106 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.106.4 (sim 0.823) — self-resonance: Nakula pierced the Grandsire with twelve arrows, Sātyaki three, Dhṛṣṭadyumna seventy, Bhīmasena seven, Yudhiṣṭhira twelve. The counted multi-hero assault opens this segment's Bhīṣma battle.
+- 6.106.2 (sim 0.862) — self-resonance: Piercing Bhīma with twelve arrows, Sātyaki nine, Nakula three, Sahadeva seven. Bhīṣma's answering volley balances this segment's exchange.
+- 6.106.6 (sim 0.860) — self-resonance: Sātyaki and Bhīma pierced Droṇa in return with three straight arrows each, as keepers prod a giant elephant with goads. The goad-elephant simile carries this segment's counterattack.
+- 6.106.10 (sim 0.841) — self-resonance: That Bhīṣma-fire — chariot its fire-chamber, bow its flame, swords and elephants its fuel, arrows its flying sparks. The fire-conceit defines this segment's Bhīṣma.
+- 6.106.16 (sim 0.841) — self-resonance: Unerring fell your father's arrows; no shaft from Bhīṣma's bow ever stopped short in a warrior's armor. The armor-piercing claim crowns this segment's Bhīṣma praise.
 
 ### Pipeline Note
 

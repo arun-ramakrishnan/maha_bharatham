@@ -168,7 +168,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 96 vv.61�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.96.62 (sim 0.815) — self-resonance: With blood-smeared golden coats of mail scattered everywhere, the ground glows intensely like dying fires whose flames have subsided. The subsided-fire glow is this segment's ground-light.
+- 6.96.61 (sim 0.803) — self-resonance: With severed heads of bull-eyed heroes adorned with choice crest-jewels and earrings, so shines the earth, O Bhārata. The jewelled-heads shine opens this segment's litter-catalogue.
+- 6.106.23 (sim 0.820) — cross-echo: With severed arms, bows, swords, earring-adorned heads, leather arm-guards, finger-protectors, fallen standards and snapped bows, the field is strewn. The strewn inventory matches this segment's jewelled heads.
+- 6.71.39 (sim 0.824) — cross-echo: Driven forward by choice war-elephants, elephants with warriors and standards crash shattered to earth in combat. The crashed elephants add their mass to this segment's glowing ground.
 
 ### Pipeline Note
 

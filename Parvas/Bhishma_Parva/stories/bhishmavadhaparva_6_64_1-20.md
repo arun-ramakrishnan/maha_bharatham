@@ -172,7 +172,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 64 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.64.1 (sim 0.849) — self-resonance: Bhūriśravas filled fierce wrath pierced Sātyaki nine arrows like mahout goading huge elephant iron prods. Mahout-prod nine arrows resumes duel here.
+- 6.64.7 (sim 0.820) — self-resonance: Piercing him six stone-whetted shafts plumed heron feathers then Duryodhana assailed great Bhīmasena. Six heron-feathered before Duryodhana assailing Bhīma widens duel here.
+- 6.64.8 (sim 0.827) — self-resonance: Striking wrathfully chest nine sharpened arrows mighty-armed exceedingly strong Bhīma returned to own car. Nine-to-chest return-to-car is Bhīma re-entry here.
+- 6.74.32 (sim 0.839) — cross-echo: Duryodhana swiftly hoisted Bhūriśravas onto own chariot while bowmen looked on elsewhere. Hoisted-onto-chariot rescue precedes Bhūriśravas wrathful piercing here.
+- 6.82.57 (sim 0.837) — cross-echo: Battered by shafts transcendent weapon-skilled Sātvata never flinched struck Bhīma back keen arrows elsewhere. Never-flinched striking-back is Sātyaki checking posture resumed here.
 
 ### Pipeline Note
 

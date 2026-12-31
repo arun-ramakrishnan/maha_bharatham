@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 109 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.109.8 (sim 0.850) — self-resonance: True to his pledge, that conqueror Bhīṣma ceaselessly wrought havoc upon the Pārthas in the fray. The pledge-true havoc opens this segment's tenth-day slaughter.
+- 6.109.3 (sim 0.830) — self-resonance: How did mighty Bhīṣma son of Śantanu fight on that tenth day against Pāṇḍavas with Sṛñjayas? The tenth-day question frames this segment.
+- 6.109.10 (sim 0.830) — self-resonance: Now that the tenth day had come, Bhīṣma scorched that hostile army shrouded by hundreds and thousands of keen arrows. The arrow-shroud quantifies this segment's havoc.
+- 6.109.4 (sim 0.829) — self-resonance: I cannot bear the thought of Bhīṣma confronted by Śikhaṇḍin! Surely his chariot did not break, nor bow shatter? The blind king's anxiety voices this segment's dread.
+- 6.109.5 (sim 0.826) — self-resonance: Sañjaya said: neither bow shattered nor chariot broke as Bhīṣma fought, slaying enemies with straight shafts. The reassurance answers this segment's opening dread.
 
 ### Pipeline Note
 

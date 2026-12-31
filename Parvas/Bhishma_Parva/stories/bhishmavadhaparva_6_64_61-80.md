@@ -175,7 +175,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 64 vv.61–80 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.64.61 (sim 0.828) — self-resonance: Rushed in all four directions blazing fury four-tusked gored Bhagadatta's elephant fiercely every side tusks. Rescue elephants become assault from four directions here.
+- 6.64.62 (sim 0.833) — self-resonance: Tormented elephants wracked pain pierced arrows elephant let tremendous shriek echoing crash Indra's thunderbolt. Thunderbolt-crash shriek measures tormented pivot here.
+- 6.64.64 (sim 0.847) — self-resonance: Hearing exceedingly dreadful terrifying cry shrieking elephant Bhīṣma spoke to Droṇa King Suyodhana. Dreadful-cry heard by grandsire triggers rescue council here.
+- 6.64.71 (sim 0.827) — self-resonance: Hearing words Bhīṣma all great chariot-warriors placing Droṇa Bhīṣma head eagerness rescue Bhagadatta — mobilized. Head-placed rescue eagerness answers shriek here.
+- 6.95.39 (sim 0.855) — cross-echo: Seeing elephant charging down mighty Pāṇḍava chariot-warriors led Bhīmasena rushed swiftly confront him elsewhere. Rushing-to-confront charging elephant is posture this segment's four-tuskers enact.
 
 ### Pipeline Note
 

@@ -148,7 +148,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 61 vv.21–36 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.61.21 (sim 0.862) — self-resonance: Son of Sāṃyamani Śala pierced battle-maddened Pañcāla prince thirty arrows charioteer ten. Thirty-and-ten piercing opens rescue-turned-duel here.
+- 6.61.23 (sim 0.833) — self-resonance: Next swiftly struck him twenty-five arrows slew horses along with both flank-charioteers. Twenty-five with horses flank-drivers slain escalates dismount here.
+- 6.61.28 (sim 0.837) — self-resonance: As warrior rushed straight against Pañcāla heir holding whetted sword one hand bearing arrow-warding shield. Sword-and-shield rush is duel on foot joined here.
+- 6.61.10 (sim 0.845) — cross-echo: As Śalya let fly swift arrows Phālguna's son severed his bow with fiercely rushing bhalla Arjuna's heir slew four horses four arrows elsewhere this chapter. Bow-severed horse-slew pattern precedes this duel's twenty-five here.
+- 6.55.3 (sim 0.849) — cross-echo: Mighty heir of Pañcāla slew world-renowned horses of Droṇa's son with ten whetted swift arrows elsewhere. Horse-slaying by Pañcāla heir inverts: his horses flank-drivers slew here.
 
 ### Pipeline Note
 

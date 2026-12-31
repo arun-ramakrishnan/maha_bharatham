@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 6 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.6.4 (sim 0.844) — self-resonance: Stretching eastward, O great King, are these six boundary-mountains plunging at both ends into eastern and western oceans. The sixfold frame opens this segment's construction.
+- 6.6.53 (sim 0.850) — self-resonance: Mount Śveta is called the abode of all gods and Asuras; Gandharvas dwell on Niṣadha, brahmarṣis on Nīla, while Śṛṅgavat is the resort. The inhabited peaks follow this segment's frame.
+- 6.6.43 (sim 0.844) — self-resonance: North of Kailāsa toward Maināka rises mighty celestial jewel-wrought Hiraṇyaśṛṅga, 'Golden-Peaked.' The golden peak crowns this segment's northern landmarks.
+- 6.12.4 (sim 0.850) — cross-echo: In the middle continent stands great Gaura of red arsenic; west stands dark Kṛṣṇa, Nārāyaṇa's beloved companion. The coloured middles answer this segment's boundary frame.
 
 ### Pipeline Note
 

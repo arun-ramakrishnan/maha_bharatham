@@ -180,7 +180,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 60 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.60.1 (sim 0.810) — self-resonance: When night had passed into dawn great-souled Bhīṣma wrath-roused surrounded entire host marched forth against foes at vanguard. Dawn-passed wrath-roused march opens day four weather-first here.
+- 6.60.5 (sim 0.823) — self-resonance: Protected by Śāntanu's son packed great chariot-warriors elephants steeds army shone like monsoon sky clouds lightning thunder. Monsoon-sky army is entourage catalogue's weather here.
+- 6.60.8 (sim 0.827) — self-resonance: Bull among men rode forth due time bannered chariot white steeds resolved conquering hostile hosts as god-lord marches against armies. God-lord-like riding forth is Bhīṣma's dawn resolution here.
+- 6.60.11 (sim 0.826) — self-resonance: Your warriors beheld sovereign battle-array devised guarded by Diademed One supreme chariot-warrior weapons raised four thousand elephants. Sovereign-array beheld by Kuru warriors is dawn's spectacle here.
+- 6.56.1 (sim 0.835) — cross-echo: When night brightened into dawn Bhīṣma son of Śantanu gave orders divisions march forth into array elsewhere day three. Dawn-array ordering recurs: day four marches at vanguard after day three formation.
 
 ### Pipeline Note
 

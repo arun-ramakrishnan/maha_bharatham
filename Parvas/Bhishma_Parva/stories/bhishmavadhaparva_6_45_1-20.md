@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.45.1 (sim 0.836) — self-resonance: In the forenoon of that terrible day began an exceedingly dreadful battle hacking down the bodies of kings. Body-hacking forenoon opens this segment's dvandva programme.
+- 6.45.2 (sim 0.851) — self-resonance: From Kurus and Sṛñjayas mutually eager for victory arose a lion-like roar making heaven and earth resound. Mutual eagerness sounded as one roar sets the paired-duel rhythm.
+- 6.45.8 (sim 0.826) — self-resonance: Śāntanu's son rushed straight at Dhanañjaya gripping his dread bow like the staff of Death. The Death-staff bow charge is the segment's paired duel in first position.
+- 6.45.10 (sim 0.825) — self-resonance: Both tigers among Kurus hungered for each other's fall, yet Gaṅgā's son pierced Pārtha without making him waver. Pierced-yet-unwavering reciprocity governs the duels that follow.
+- 6.52.21 (sim 0.840) — cross-echo: Terrifying heroes and crushing them with shafts, Bhīṣma elsewhere rushes shielded by Prācyas, Sauvīras and Kekayas to confront Arjuna. Shielded rushes on Arjuna recur here as the opening pair's first movement.
 
 ### Pipeline Note
 

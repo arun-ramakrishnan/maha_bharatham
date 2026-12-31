@@ -166,7 +166,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 9 vv.21–40 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.9.37 (sim 0.865) — self-resonance: All of these are mothers of the universe and all yield mighty fruit; likewise lesser-known rivers by the hundred. The mother-rivers summation crowns this segment's hydrology.
+- 6.9.24 (sim 0.850) — self-resonance: The Purāvatī, Anuṣṇā, Śaibyā and Kāpī, O Bharata; Sadānīrā, Adhṛṣyā and great Kuśadhārā. The name-roll continues this segment's river-cadence.
+- 6.9.14 (sim 0.841) — self-resonance: They drink the waters of mighty rivers: Gaṅgā, Sindhu, Sarasvatī, Godāvarī, Narmadā and great Bāhudā. The drinking-list precedes this segment's mother-rivers.
+- 6.11.32 (sim 0.845) — cross-echo: Sukumārī, Kumārī, Śītāśī and Veṇikā; Mahānadī likewise and Maṇijalā river. The continuing roll answers this segment's hundred lesser-known rivers.
 
 ### Pipeline Note
 

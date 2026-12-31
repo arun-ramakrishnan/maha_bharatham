@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 3 vv.61–80 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.3.66 (sim 0.870) — self-resonance: When sacrificial fire shines with clear brilliance, rays darting upward, flame swirling clockwise and smokeless, it is pure. The clockwise smokeless flame opens this segment's counter-omens of favour.
+- 6.3.69 (sim 0.846) — self-resonance: Where auspiciously crying birds, royal swans parrots curlews and woodpeckers, wheel clockwise in battle, brahmins declare victory. The clockwise birds follow this segment's favourable fire.
+- 6.3.76 (sim 0.843) — self-resonance: Whether in a small army or a huge one, this is settled truth: the cheerfulness and morale of the warrior host is called the one sure sign of victory. The morale-doctrine closes this segment's favour-catalogue.
+- 6.24.1 (sim 0.857) — cross-echo: Whose warriors fight jubilantly at the vanguard? Who are uplifted in spirit, and who dejected and bewildered? The morale-question interrogates this segment's sure sign from the field.
 
 ### Pipeline Note
 

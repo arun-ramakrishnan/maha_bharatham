@@ -170,7 +170,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.81–100 as preserved in the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.48.81 (sim 0.811) — self-resonance: Leaving his bow behind on his wrecked chariot, Śveta seized a golden javelin. Bow abandoned for javelin marks the duel's weapon-escalation.
+- 6.48.82 (sim 0.829) — self-resonance: Dreadful as Time's staff, hissing like Death's own tongue, Śveta shouted to Bhīṣma in combat. Hissing-Time's-staff is the javelin's dread-description.
+- 6.48.88 (sim 0.829) — self-resonance: Bhīṣma sliced that finest-gold javelin apart with eight or nine feathered arrows, the weapon cut to pieces by whetted shafts. Eight-or-nine slicing is the unruffled answer to the hissing javelin.
+- 6.85.35 (sim 0.812) — cross-echo: Jayadratha elsewhere abandons his shattered-horse chariot fleeing Bhīma's terror to the Kuru king. Abandoned chariots recur here inverted: Śveta abandons his bow on the wrecked chariot to seize the javelin.
+- 6.119.5 (sim 0.835) — cross-echo: Bhīṣma elsewhere does not flinch as vital spots are pierced, blazing with arrow-fire fanned by celestial weapons. Unflinching under piercing is the state that here slices a golden javelin to pieces.
 
 ### Pipeline Note
 

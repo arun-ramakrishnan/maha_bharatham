@@ -196,7 +196,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.114.1 (sim 0.840) — self-resonance: Arjuna then enveloped striving great chariot-warrior Śalya in battle with straight-jointed arrows. The enveloping opens this segment's Śalya-Arjuna duel.
+- 6.114.6 (sim 0.833) — self-resonance: In combat Śalya and Kṛpa pierced Jiṣṇu repeatedly with vital-rending arrows. The joint piercing counters this segment's envelopment.
+- 6.114.4 (sim 0.830) — self-resonance: That surpassing chariot-warrior struck every one of them with three heron-and-peacock-plumed shafts, crushing your army. The three-shafts-each answer shows this segment's Arjuna counter.
+- 6.114.11 (sim 0.871) — self-resonance: They pierced them with sharpened gold-feathered straight-flying arrows; amid those warriors stood the two sons of Kuntī. The brothers amid foes image anchors this segment's climax.
+- 6.114.37 (sim 0.828) — cross-echo: Arjuna pierced Suśarman with countless iron arrows, blowing his army apart as wind disperses colossal clouds. This following cloud-dispersal extends this segment's brother-duo dominance.
 
 ### Pipeline Note
 

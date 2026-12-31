@@ -135,7 +135,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 7 vv.21–32 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.7.24 (sim 0.841) — self-resonance: The fruit-juice of that Jambū tree becomes a mighty river and circumambulating Mount Meru clockwise flows onward into Uttarakuru. The clockwise river enacts this segment's pradakṣiṇa hydrology.
+- 6.7.22 (sim 0.839) — self-resonance: Two thousand five hundred cubits is the circumference of that tree's fruits, which burst open with their own juice. The measured circumference quantifies this segment's wonder.
+- 6.7.28 (sim 0.835) — self-resonance: Known by the name Saṃvartaka, the Fire of Time, and upon Mālyavān's summit lies an eastward-trending hill chain. The time-fire naming closes this segment's geography with eschatology.
+- 6.11.27 (sim 0.834) — cross-echo: Surrounding them in length and breadth stands in the continent's centre a mighty tree measured by Jambūdvīpa's scale. The centred tree answers this segment's Sudarśana particulars with island-scale.
 
 ### Pipeline Note
 

@@ -184,7 +184,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 65 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.65.44 (sim 0.844) — self-resonance: Recognizing Him deep meditation Brahmā self-controlled folding palms reverence bowed heart overflowing joy Supreme Person Sovereign Lord. Meditation-recognition palms-folded bowing grounds ancient testimony here.
+- 6.65.46 (sim 0.839) — self-resonance: Having duly worshiped Him Brahmā foremost knowers Brahman creator universe knower supreme dharma addressed Supreme Lord. Duly-worshiped creator addressing Lord follows recognition here.
+- 6.66.24 (sim 0.839) — cross-echo: Having spoken thus of old to gods hosts ṛṣis Blessed Lord Brahmā dismissed all beings Bhīṣma narrates next segment. Dismissed-beings close is sequel this segment's assembled gods wait upon.
+- 6.35.37 (sim 0.850) — cross-echo: Why should they not bow before You Great-Souled One greater even than Brahmā primal creator Arjuna elsewhere. Greater-than-Brahmā bowing logic echoes Brahmā bowing Supreme Person here.
+- 6.120.61 (sim 0.853) — cross-echo: Lords diverse realms filled supreme astonishment beholding transcendent steadfastness Bhīṣma arrow-bed elsewhere. Astonishment at steadfastness mirrors gods beholding blazing vimāna here.
 
 ### Pipeline Note
 

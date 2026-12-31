@@ -168,7 +168,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 95 vv.61�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.95.61 (sim 0.863) — self-resonance: Seeing that pike hurtling suddenly toward him, Prāgjyotiṣa's king looses a gleaming sharp exceedingly dreadful crescent arrow. The crescent-answer opens this segment's pike-duel.
+- 6.95.63 (sim 0.855) — self-resonance: Like a great thunderbolt loosed by Śakra falling shattered from the heavens; seeing the pike cut in two and fallen, that king. The shattered-thunderbolt fall is this segment's verdict-image.
+- 6.95.65 (sim 0.837) — self-resonance: Seeing that spear streaking through the sky toward him like a thunderbolt, the rākṣasa springs swiftly into the air, catches it mid-flight, and roars aloud. The mid-flight catch is this segment's marvel.
+- 6.83.35 (sim 0.843) — cross-echo: Enraged Prāgjyotiṣa king hurls fourteen iron lances at him in battle, and the rākṣasa shears them all apart. The sheared fourteen answer this segment's cut-in-two pike.
 
 ### Pipeline Note
 

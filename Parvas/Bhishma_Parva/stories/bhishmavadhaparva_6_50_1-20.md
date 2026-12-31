@@ -178,7 +178,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 50 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.50.1 (sim 0.844) — self-resonance: When first withdrawal of armies made, Bhīṣma still raging for combat and Duryodhana exultant. Raging grandsire amid exultation frames the council this segment opens.
+- 6.50.4 (sim 0.835) — self-resonance: Behold mighty bowman Bhīṣma of terrible valour burning up my army with shafts like fire consuming dry grass in summer. Dry-grass burning is Yudhiṣṭhira's image for the pressure driving him to Kṛṣṇa here.
+- 6.85.13 (sim 0.855) — cross-echo: Bhīṣma beholding noble weapon-skilled Pāṇḍava chariot-warriors elsewhere left Dhanañjaya aside and rushed swiftly back upon Yudhiṣṭhira. Rushing upon the Righteous King is the targeting this segment's lament fears.
+- 6.16.24 (sim 0.848) — cross-echo: Beholding Bhīṣma at army forefront elsewhere, Pāṇḍavas and Sṛñjayas trembled like small deer seeing yawning lion. Deer-before-lion trembling is the camp mood this segment's hurried council answers.
+- 6.90.88 (sim 0.850) — cross-echo: Bhīṣma scorcher of foes elsewhere slew mighty chariot-warriors with vital-piercing arrows making Pāṇḍava army tremble. Vital-piercing trembling is the dry-grass burning felt at army scale here.
 
 ### Pipeline Note
 

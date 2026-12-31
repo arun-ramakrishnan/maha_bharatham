@@ -170,7 +170,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 92 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.92.1 (sim 0.857) — self-resonance: Yet the lord of kings withstands that arrow-shower, unbearable even to Dānavas, just as a great elephant endures a downpour. The elephant-endurance opens this segment's Ghaṭotkaca duel.
+- 6.92.5 (sim 0.844) — self-resonance: That flesh-eating warrior fixes his mind on the king's destruction and seizes a colossal mountain-cleaving spear. The spear-seizure is this segment's escalation-signal.
+- 6.113.38 (sim 0.844) — cross-echo: Mighty Bhagadatta hurls at him a swift-flying gold-shafted spear, O high-minded King. The gold-shafted throw answers this segment's colossal spear with royal metal.
+- 6.54.18 (sim 0.844) — cross-echo: With whetted shafts he blankets the entire Kaliṅga host, yet the Kaliṅga monarch with his great-chariot-warrior son stands. The blanketed-yet-standing host parallels this segment's elephant-endurance.
 
 ### Pipeline Note
 

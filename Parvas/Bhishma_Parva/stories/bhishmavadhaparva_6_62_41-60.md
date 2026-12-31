@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 62 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.62.41 (sim 0.848) — self-resonance: Protecting Bhīma's rear rushed forward showered elephants torrents arrows like rain-clouds pouring down upon mountain ranges. Rear-protecting rain-cloud shower opens weather rear here.
+- 6.62.47 (sim 0.842) — self-resonance: Seeing gigantic Magadha king elephant rushing upon him valiant son of Subhadrā slayer hostile heroes felled it single arrow. Single-arrow felling gigantic elephant is head harvest answered here.
+- 6.62.49 (sim 0.831) — self-resonance: Plunging straight into elephant division Pāṇḍava Bhīmasena roamed battlefield crushing war-elephants as Indra shatters mountains. Indra-shattering plunge is rear weather become storm here.
+- 6.62.50 (sim 0.828) — self-resonance: Elephants felled by Bhīmasena single blow apiece like mountain peaks blasted by thunderbolt beheld battle. One-blow-apiece peaks blasted measure crushing here.
+- 6.116.37 (sim 0.827) — cross-echo: Bhīmasena shone brilliantly battling elephant division like thunderbolt-bearing Śakra splitting foremost mountains elsewhere. Śakra-splitting mountains recurs as Indra-shatters idiom here.
 
 ### Pipeline Note
 

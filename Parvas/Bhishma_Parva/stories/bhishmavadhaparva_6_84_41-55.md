@@ -184,7 +184,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 84 vv.41–55. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.84.53 (sim 0.863) — self-resonance: Advancing on heroic Arjuna surrounded by many kings, he hems him in from front, behind, flanks and every side. The total hem-in is this segment's closing geometry.
+- 6.84.45 (sim 0.846) — self-resonance: White-steeded Kaunteya Arjuna tells Vāsudeva: drive the horses, Hṛṣīkeśa, straight where those massed chariots are. The drive-order opens this segment's Abhimanyu struggle.
+- 6.84.41 (sim 0.835) — self-resonance: Fierce combat breaks out between Abhimanyu and those three, like the body struggling with wind, bile and phlegm. The humoral simile is this segment's opening figure.
+- 6.63.7 (sim 0.857) — cross-echo: Without slightest flurry, Bhīmasena checks with his mace all roused kings with horses, chariots and elephants. The unflurried checking complements this segment's hemmed-in Arjuna.
 
 ### Pipeline Note
 

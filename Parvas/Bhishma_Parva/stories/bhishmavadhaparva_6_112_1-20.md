@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 112 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.112.1 (sim 0.855) — self-resonance: That heroic mighty bowman, striding with a rutting elephant's prowess, seizing his great bow capable of checking rutting elephants. The elephant-checking stride opens this segment's Droṇa speech.
+- 6.112.4 (sim 0.803) — self-resonance: Droṇa said: 'This is that fateful day, dear son, on which mighty Pārtha, eager to slay Bhīṣma, will put forth his utmost effort.' The fateful-day declaration grounds this segment's omens.
+- 6.112.8 (sim 0.807) — self-resonance: 'Herons, vultures and cranes scream again and again, while fierce ill-omened jackals howl, heralding overwhelming terror.' The omen-list voices this segment's dread.
+- 6.112.27 (sim 0.807) — cross-echo: 'Bright sharp lances, gold-blazing spears and war-pennants of elephants — all shattered by enraged Kirīṭin Arjuna.' This following shattering details the fateful effort this segment's Droṇa predicts.
+- 6.94.40 (sim 0.857) — cross-echo: In fury he cut down the fierce rākṣasas marching as Ghaṭotkaca's vanguard. This earlier fury-cutting belongs to the battle-air of Droṇa's fateful-day warning.
 
 ### Pipeline Note
 

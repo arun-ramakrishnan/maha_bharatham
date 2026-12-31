@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 9 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.9.1 (sim 0.846) — self-resonance: This Bhāratavarṣa, where this vast host now assembled in swelling might stands and toward which my son Duryodhana is exceedingly greedy. The greed-premise opens this segment's correction.
+- 6.9.3 (sim 0.838) — self-resonance: The Pāṇḍavas are not greedy for it, hear my words O King; rather Duryodhana is greedy for it, and Śakuni son of Subala as well. The correction is this segment's moral pivot.
+- 6.9.58 (sim 0.846) — self-resonance: Now hear of the southern realms: Draviḍas, Keralas, Prācyas, Bhūṣikas and Vanavāsikas. The southern roll follows this segment's greed-correction into geography.
+- 6.81.27 (sim 0.846) — cross-echo: Bhāradvāja Droṇa advances against Matsya king Virāṭa, Aśvatthāman against Śikhaṇḍin, Duryodhana himself charges Pārṣata. The named charges enact the greed this segment assigns.
 
 ### Pipeline Note
 

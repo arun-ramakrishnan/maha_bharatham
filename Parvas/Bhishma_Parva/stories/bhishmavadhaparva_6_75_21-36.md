@@ -182,7 +182,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 75 vv.21–36. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.75.29 (sim 0.875) — self-resonance: Enraged valorous Droṇa, ever proud in battle, pierces Bhīma with nine iron shafts aimed squarely at his vital points. The counted vitals-hits are this segment's duel-peak.
+- 6.75.32 (sim 0.858) — self-resonance: Cut down by Droṇa and Bhīṣma, the foremost Sṛñjayas reel as your own host, mangled by Bhīma and Arjuna, reels in turn. The reciprocal reeling closes the segment's exchange.
+- 6.57.39 (sim 0.868) — cross-echo: Blazing-wrath Arjuna sweeps every side against foremost kings while Abhimanyu and Sātyaki charge Śakuni's army. The sweeping charge answers this segment's Droṇa counter-piercing.
+- 6.74.32 (sim 0.868) — cross-echo: Duryodhana swiftly hoists Bhūriśravas onto his own chariot while all bowmen look on. The rescue-lift parallels this segment's bodily rescues across the line.
 
 ### Pipeline Note
 

@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 102 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.102.1 (sim 0.823) — self-resonance: Dhṛtarāṣṭra asks how great bowman Droṇa and Pāṇḍava Dhanañjaya, two bulls among men, met in full battle-array. The guru-disciple question frames this segment's duel.
+- 6.102.4 (sim 0.861) — self-resonance: Putting Kṣatriya duty foremost, neither does Droṇa recognize the Pārtha as beloved pupil nor the Pārtha his preceptor in the fray. The mutual non-recognition under duty is this segment's stated heart.
+- 6.102.6 (sim 0.855) — self-resonance: Pierced by the Pārtha with three shafts, Droṇa paid no heed at all to those arrows. The guru's disregard exemplifies this segment's duty-over-bond ethic.
+- 6.102.3 (sim 0.845) — self-resonance: How did those two chariot-warriors, exultant and fierce as aroused lions, engage so vigilantly — Bharadvāja's son and Dhanañjaya? The lion-pair image carries this segment's question.
+- 6.102.7 (sim 0.833) — self-resonance: When the Pārtha covered him again with a rain of arrows, Droṇa blazed up in wrath like a mighty fire roaring in a dense forest. The forest-fire simile escalates this segment's duel.
 
 ### Pipeline Note
 

@@ -194,7 +194,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 75 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.75.11 (sim 0.850) — self-resonance: Mighty bowman Śikhaṇḍin surrounded by Somakas and valiant Irāvān stand stationed at the Makara's tail. The tail-station is this segment's formation-closing detail.
+- 6.75.18 (sim 0.850) — self-resonance: Bhagadatta lord of Prāgjyotiṣa with Madras, Sauvīras and Kekayas forms the breast amid a vast army. The breast-station completes this segment's Makara anatomy.
+- 6.87.1 (sim 0.870) — cross-echo: Having passed the night in restful sleep, Kauravas and Pāṇḍavas march forth once again for battle. The dawn re-marshalment answers this segment's arrays with their daily renewal.
+- 6.56.4 (sim 0.866) — cross-echo: Aśvatthāman and Kṛpa form the head with Trigartas, Kaikeyas and Vāṭadhānas joined in battle. The head-station rivals this segment's body-part dispositions.
 
 ### Pipeline Note
 

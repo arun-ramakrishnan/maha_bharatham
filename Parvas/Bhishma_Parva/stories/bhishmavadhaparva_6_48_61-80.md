@@ -170,7 +170,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.61–80 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.48.62 (sim 0.837) — self-resonance: Strive earnestly to rescue Bhīṣma guarding him on every side; let not Śāntanu's heroic son meet death at Śveta's hands before our eyes. Rescue-before-our-eyes urgency opens the segment's eight-warrior muster.
+- 6.48.68 (sim 0.825) — self-resonance: Śveta severed Bhīṣma's bow with mighty shaft-rain; seizing another bow in battle, Bhīṣma son of Śantanu fought on. Bow severed, bow re-seized is the duel's hinge here.
+- 6.48.69 (sim 0.824) — self-resonance: Bhīṣma pierced Śveta with keen heron-feathered shafts; enraged, the general struck Bhīṣma with many iron arrows. Pierced and answering in iron is the exchange's escalation.
+- 6.119.48 (sim 0.841) — cross-echo: Bhīṣma elsewhere swiftly pierces attackers back with shafts. Piercing-back is the grandsire's constant here turned on the bow-severing Śveta.
+- 6.14.20 (sim 0.844) — cross-echo: How could Bhīṣma, hard to assail even for gods, be struck down by Śikhaṇḍin, Dhṛtarāṣṭra elsewhere asks. Unassailability questioned later frames this segment, where Śveta's hands nearly do what gods could not.
 
 ### Pipeline Note
 

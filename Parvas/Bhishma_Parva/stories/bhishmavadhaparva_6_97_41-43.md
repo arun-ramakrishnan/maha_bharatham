@@ -81,7 +81,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 97 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.97.43 (sim 0.887) — self-resonance: Having spoken thus, that monarch your son Duryodhana said not another word to Bhīṣma of unfailing prowess. The wordless close is this three-verse segment's entire after-speech.
+- 6.97.8 (sim 0.875) — self-resonance: To the monarch the Sūta's son then replied: grieve not, O best of Bharatas; I shall accomplish what is dear to you. Karṇa's consolation precedes this segment's silence.
+- 6.97.1 (sim 0.882) — self-resonance: King Duryodhana together with Śakuni, Duḥśāsana and invincible Sūta's son Karṇa approaches. The approaching party's silence ends this segment where its approach began.
+- 6.108.26 (sim 0.906) — cross-echo: I shall relate what your father Bhīṣma did when your son's army was hard-pressed by Pāṇḍavas and Sṛñjayas. The hard-pressed narration frames this segment's unspeaking king.
 
 ### Pipeline Note
 

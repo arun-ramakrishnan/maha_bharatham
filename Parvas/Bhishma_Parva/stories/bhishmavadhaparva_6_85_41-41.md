@@ -2,7 +2,7 @@
 type: story
 parva: Bhīṣma
 upaparva: Bhīṣmavadhaparva
-adhyaya: 6.85
+adhyaya: 85
 verse_start: 41
 verse_end: 41
 status: rendered
@@ -76,7 +76,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 85 verse 41. Preflight: gaps: none.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.85.41 (sim 0.914) — self-resonance: Beholding that stupendous marvel, O Bhārata, all your troops filled with joy shout together on every side and acclaim your son's valor. The single verse is acclamation after the meteor-mace.
+- 6.85.34 (sim 0.847) — self-resonance: Beholding that matchless-might hero, your son Citrasena comes racing swiftly on his chariot like the god-king with weapons upraised. The god-king-like approach is the marvel this verse acclaims.
+- 6.85.40 (sim 0.817) — self-resonance: That mace strikes his resplendent chariot, smashing it with steeds and charioteer, and plunges like a blazing meteor from the sky. The meteor-fall precedes this verse's acclamation.
+- 6.48.89 (sim 0.874) — cross-echo: All your warriors raise a great shout of triumph beholding his javelin shattered. The triumph-shout parallels this segment's shouting acclamation of valor.
 
 ### Pipeline Note
 

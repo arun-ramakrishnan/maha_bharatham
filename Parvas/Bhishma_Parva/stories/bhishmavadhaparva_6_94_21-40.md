@@ -172,7 +172,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 94 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.94.29 (sim 0.845) — self-resonance: Heroic lord of Anūpa Nīla, Bhīma's beloved friend dark as a blue rain-cloud, charges in fury against Droṇa's son Aśvatthāman. The blue-cloud friend's charge is this segment's entrance.
+- 6.94.38 (sim 0.841) — self-resonance: Mighty-armed Bhīmasena lifts Nīla radiant as blue collyrium onto his own chariot and rushes straight against Duryodhana. The lift-and-rush closes this segment's rescue.
+- 6.94.26 (sim 0.838) — self-resonance: All warriors led by Bharadvāja's son Droṇa, eager to slay Bhīmasena, rain weapons of every kind down upon Bhīma's chest. The chest-rain frames this segment's friend-charge.
+- 6.72.29 (sim 0.837) — cross-echo: Bhīṣma strikes down Vṛṣṇi hero Sātyaki's charioteer, and the leaderless steeds bolt in terror. The bolted-team image answers this segment's chariot-lifted Nīla.
 
 ### Pipeline Note
 

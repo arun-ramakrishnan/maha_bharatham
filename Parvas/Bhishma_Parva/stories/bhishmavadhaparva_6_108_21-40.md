@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 108 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.108.24 (sim 0.824) — self-resonance: Dhṛtarāṣṭra asks: beholding our army sorely pressed by the Pārthas, what did valiant Bhīṣma do in wrath? The king's question drives this segment's rescue narrative.
+- 6.108.26 (sim 0.835) — self-resonance: Sañjaya says: I shall relate what your father Bhīṣma did when your son's army was hard-pressed by Pāṇḍavas and Sṛñjayas. The report-promise frames this segment's Bhīṣma intervention.
+- 6.108.23 (sim 0.857) — self-resonance: Your troops could find no protector, slaughtered by keen shafts of Pāṇḍavas and Sṛñjayas. The protectorless rout is what this segment's Bhīṣma rescues.
+- 6.108.21 (sim 0.858) — self-resonance: Slaughtered in battle, your warriors could not check the mighty Pāṇḍava army. The uncheckable advance states this segment's pressure.
+- 6.108.11 (sim 0.853) — cross-echo: The Kurus placed mighty Bhīṣma at the front of all armies. This preceding front-placement is the shield whose wrathful action this segment's questions pursue.
 
 ### Pipeline Note
 

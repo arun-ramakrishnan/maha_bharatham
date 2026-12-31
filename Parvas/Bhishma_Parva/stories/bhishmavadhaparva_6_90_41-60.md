@@ -172,7 +172,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 90 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.90.43 (sim 0.853) — self-resonance: Drawing his sharp sword and seizing his shield, he advances swiftly on foot, eager to slay Subala's sons in the fray. The foot-advance is this segment's Hṛdīka-son escalation.
+- 6.90.52 (sim 0.848) — self-resonance: Ṛśyaśṛṅga's son Alambuṣa, great bowman and master of illusion, is an ancient enemy of Bhīmasena on account of Baka's slaying. The grudge-backstory arms this segment's antagonist.
+- 6.60.25 (sim 0.843) — cross-echo: Valiant Abhimanyu Arjuna's own son swiftly bears down on them all, cutting down great chariot-warriors' mighty missiles. The son-clearing path parallels this segment's Irāvān solo stand.
+- 6.101.39 (sim 0.840) — cross-echo: Śaradvat's son Kṛpa covers Arjuna standing right in front of Bhīṣma with twenty-five arrows. The front-of-Bhīṣma covering echoes this segment's Bhīṣma-centred heat.
 
 ### Pipeline Note
 

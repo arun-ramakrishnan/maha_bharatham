@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.118
+adhyaya: 118
 verse_start: 21
 verse_end: 40
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 118, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.118.21 (sim 0.898) — self-resonance: Wise Rāma had imparted to Bhīṣma the supreme weapon-science that destroys hostile armies, and taking his stand upon that lore he wreaks havoc on the enemy host. The inherited lore is made this segment's explanation for havoc measured in tens of thousands.
+- 6.118.36 (sim 0.883) — self-resonance: Halt him by force right where our army is splitting apart, for no one else has the strength to endure Bhīṣma's arrows. The splitting army and the plea for a single halter state this segment's crisis in one command.
+- 6.109.34 (sim 0.868) — cross-echo: Displaying his utmost strength on that tenth day, Bhīṣma elsewhere slew a hundred thousand warriors. Counted slaughter on the tenth day is the scale this segment reckons backward from, naming the day Bhīṣma stood alone.
+- 6.119.79 (sim 0.864) — cross-echo: Having slain ten thousand warriors upon that tenth day, Bhīṣma elsewhere still stood fast though all his vital spots were pierced. Standing fast pierced answers this segment's portrait of the grandsire enduring what his arrows inflict.
+- 6.117.71 (sim 0.860) — cross-echo: As Bhīṣma advances, armored Śikhaṇḍin rushes in front of him and Bhīṣma instantly withdraws his fire-like missile. The withheld missile before Śikhaṇḍin is the restraint operative behind this segment's account of the tenth day.
 
 ### Pipeline Note
 

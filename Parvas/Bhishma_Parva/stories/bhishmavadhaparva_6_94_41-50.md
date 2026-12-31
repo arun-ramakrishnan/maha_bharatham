@@ -118,7 +118,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 94 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.94.7 (sim 0.856) — self-resonance: Ghaṭotkaca blazes up in fury like a fire eager to consume the world, with mighty Pāṇḍava chariot-warriors led by Abhimanyu behind. The world-fire blaze drives this segment's illusion-war.
+- 6.94.40 (sim 0.852) — self-resonance: In fury he cuts down fierce-looking rākṣasas marching ahead as Ghaṭotkaca's vanguard, seen turned to flight by Droṇa's son's arrows. The vanguard's flight opens this segment's rout-mechanics.
+- 6.64.55 (sim 0.851) — cross-echo: Wrathful Rākṣasa Ghaṭotkaca vanished right on the spot, weaving a terrible terror-magnifying illusion. The vanishing illusion parallels this segment's blazing-up fire.
+- 6.58.27 (sim 0.845) — cross-echo: Cut down by Pārtha's shafts, the Kaurava army fled headlong trembling with despondency and terror. The headlong fleeing matches this segment's turned-to-flight vanguard.
 
 ### Pipeline Note
 

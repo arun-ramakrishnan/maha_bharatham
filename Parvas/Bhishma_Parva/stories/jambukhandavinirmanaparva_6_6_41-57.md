@@ -162,7 +162,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 6 vv.41–57 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.6.48 (sim 0.832) — self-resonance: There the divine Triple-Pathed River first established herself; descending from Brahmaloka, she divides into seven streams. The sevenfold descent is this segment's hydrological climax.
+- 6.6.43 (sim 0.832) — self-resonance: North of Kailāsa toward Maināka rises mighty celestial jewel-wrought Hiraṇyaśṛṅga. The golden peak stands before this segment's river-descent in its northern gathering.
+- 6.6.41 (sim 0.840) — self-resonance: Hemakūṭa itself is the towering mountain named Kailāsa, where Vaiśravaṇa Kubera rejoices together with the Guhyakas. Kubera's rejoicing opens this segment's shrine-register.
+- 6.11.13 (sim 0.848) — cross-echo: Here too are seven jewel-adorned mountains and gem-bearing rivers; hear their names from me, O King. The seven-mountain naming echoes this segment's seven-stream river.
 
 ### Pipeline Note
 

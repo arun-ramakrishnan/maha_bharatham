@@ -106,7 +106,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 95 vv.81�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.95.81 (sim 0.862) — self-resonance: Beholding his mighty chariot-warrior brothers hard at battle, swift Pāṇḍava Arjuna plunges into the fray scattering arrows. The brother-seeing plunge is this segment's entry.
+- 6.95.83 (sim 0.849) — self-resonance: Against that oncoming mighty Kaurava host, white-steeded Pāṇḍava Arjuna charges with irresistible speed. The irresistible-speed charge closes this segment's elephant sequence.
+- 6.95.39 (sim 0.856) — self-resonance: Seeing that elephant charging down upon them, mighty Pāṇḍava chariot-warriors led by Bhīmasena rush swiftly to confront him. The elephant-confrontation precedes Arjuna's plunge in this arc.
+- 6.59.136 (sim 0.860) — cross-echo: Having slain ten thousand chariots in battle, Arjuna has struck down seven hundred elephants too, with easterners and Sauvīra legions. The ten-thousand tally answers this segment's scattering plunge.
 
 ### Pipeline Note
 

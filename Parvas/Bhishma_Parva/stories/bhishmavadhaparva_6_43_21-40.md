@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 43 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.43.38 (sim 0.830) — self-resonance: Clasping with both hands the feet of war-arrayed Bhīṣma, Yudhiṣṭhira addresses him. Feet-clasped leave-seeking is the gesture this segment's silence-vow walk was for.
+- 6.43.39 (sim 0.853) — self-resonance: I seek your formal leave, O unconquerable one; we are about to battle you — grant permission, sire, and bestow blessings. Leave-asked-before-battle states the segment's whole ritual premise.
+- 6.43.25 (sim 0.835) — self-resonance: Ancient lore declares whoever fights without elders' sanction incurs the silent reproach of those greater. The purākalpe maxim explains why the eldest king walks silent through his brothers' cries.
+- 6.43.49 (sim 0.850) — cross-echo: Yudhiṣṭhira elsewhere follows this leave with, reveal yourself the means of your own death in battle. Blessing asked here becomes death-means asked next, the sequence this segment begins.
+- 6.26.9 (sim 0.852) — cross-echo: Guḍākeśa elsewhere declares to Hṛṣīkeśa, I will not fight, and falls silent. Twice-silent Arjuna contrasts with Yudhiṣṭhira's willed silence here, silence as rite rather than collapse.
 
 ### Pipeline Note
 

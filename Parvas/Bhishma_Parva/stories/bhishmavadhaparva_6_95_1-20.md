@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 95 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.95.1 (sim 0.850) — self-resonance: Amid great battle-uproar, King Duryodhana scorcher of foes could not endure his defeat at the rākṣasa's hands; approaching Gaṅgā's son Bhīṣma, he speaks. The unendured defeat drives this segment's embassy.
+- 6.95.16 (sim 0.850) — self-resonance: Namely King Bhagadatta, equal of Purandara in battle; having spoken thus to the king, Bhīṣma addressed Bhagadatta. The Indra-equal naming delegates this segment's answer.
+- 6.95.21 (sim 0.844) — self-resonance: Hearing commander-in-chief Bhīṣma's words, Bhagadatta speeds swiftly forward toward the foe with a lion's roar. The lion-roar advance executes this segment's delegation.
+- 6.52.21 (sim 0.866) — cross-echo: Terrifying heroes and crushing them with shafts, Bhīṣma shielded by named peoples rushes on. The shielded rush parallels this segment's Bhagadatta speeding lion-roaring.
 
 ### Pipeline Note
 

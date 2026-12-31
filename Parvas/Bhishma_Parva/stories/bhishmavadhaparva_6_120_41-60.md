@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.120
+adhyaya: 120
 verse_start: 41
 verse_end: 60
 status: stable
@@ -192,7 +192,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 120, vv.41–60. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.120.41 (sim 0.863) — self-resonance: Arjuna commands himself to the Grandsire: foremost of the Kurus, best of wielders of arms, I am your humble servant — what shall be done? Self-offering opens this segment, and the pillow request answers it exactly.
+- 6.120.42 (sim 0.850) — self-resonance: Śantanu's son replies that his head hangs down and asks Arjuna to lay a pillow beneath it, such as befits a hero's bed. The hanging head makes the pillow the segment's central rite.
+- 6.120.46 (sim 0.892) — self-resonance: Arjuna props Bhīṣma's head with three keen, swift-flying arrows, and Bhīṣma, perceiving the ambidextrous Arjuna has understood his exact intent, is deeply gratified. Arrows as furniture complete the fall: the shafts that felled him now support him.
+- 6.110.1 (sim 0.867) — cross-echo: Seeing Bhīṣma's awesome prowess elsewhere, Arjuna spoke to Śikhaṇḍin to advance straight against the Grandsire. The same Arjuna who ordered the advance here attends the fallen man and asks what shall be done.
+- 6.120.56 (sim 0.851) — self-resonance: Physicians expert in extracting shafts, furnished with all surgical instruments, well-trained and skilled, then come. Surgery arriving after the pillow rite marks this segment's turn from ceremony to failed remedy.
 
 ### Pipeline Note
 

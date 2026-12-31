@@ -165,7 +165,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 42 vv.61–79 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.42.66 (sim 0.831) — self-resonance: Abandoning all dharmas, take refuge in Me alone; I shall liberate you from all sins, grieve not. The surrender-verse is this final segment's charter promise.
+- 6.42.63 (sim 0.833) — self-resonance: Wisdom more secret than all secrets declared to you; having reflected fully, act as you choose. The reflect-and-choose ending preserves agency within this segment's intimate counsel.
+- 6.42.64 (sim 0.832) — self-resonance: Hear once again My supreme word, deepest secret: because you are steadfastly beloved to Me, I speak for your benefit. The beloved-hearer refrain frames this segment's concluding secrecy.
+- 6.42.62 (sim 0.832) — self-resonance: Take refuge in Him alone with your whole being, O Bhārata; by His grace you shall attain supreme peace and the eternal abode. The refuge-counsel leads into this segment's surrender climax.
+- 6.42.78 (sim 0.817) — self-resonance: Wherever is Kṛṣṇa, Lord of Yoga, and wherever Pārtha wielder of the bow — there dwell splendor, victory, prosperity and morality. The closing where-Kṛṣṇa verse seals this segment and the whole Gītā.
 
 ### Pipeline Note
 

@@ -173,7 +173,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 108 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.108.1 (sim 0.827) — self-resonance: Dhṛtarāṣṭra asks how Śikhaṇḍin advanced against Gāṅgeya and how the Pāṇḍavas assailed Bhīṣma. The king's question frames this segment's tenth-day battle.
+- 6.108.3 (sim 0.831) — self-resonance: While pale-white conches were blown on every side, the Pāṇḍavas marched out placing Śikhaṇḍin at their very fore. The foreward Śikhaṇḍin enacts Bhīṣma's own stipulation in this segment.
+- 6.108.11 (sim 0.824) — self-resonance: The Kurus placed mighty Bhīṣma at the very front of all armies and marched against the Pāṇḍavas. The mirrored front placements structure this segment's arrays.
+- 6.108.2 (sim 0.842) — self-resonance: At clear bright dawn as the sun rose, amid beating kettledrums, mṛdaṅgas and war-tabors. The dawn-drum prelude opens this segment's tenth day.
+- 6.108.16 (sim 0.835) — self-resonance: Day after day as battle dawned, Bhīṣma arrayed Asura, Piśāca and Rākṣasa formations. The formation habit precedes the unprecedented Śikhaṇḍin-front this segment reports.
 
 ### Pipeline Note
 

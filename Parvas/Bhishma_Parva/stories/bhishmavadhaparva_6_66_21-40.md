@@ -181,7 +181,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 66 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.66.23 (sim 0.852) — self-resonance: Knowing true reality foremost gods Vāsudeva Lord Lords Worlds bowed-down-to by all worlds I Brahmā master universe am His own son. Knowing-truth bowed-down-to son-of-Him sanction follows here.
+- 6.66.29 (sim 0.827) — self-resonance: Whose own son is Brahmā father entire universe how should Vāsudeva not be worshiped adored sacrifice. Son-is-Brahmā worship argument extends sanction here.
+- 6.66.24 (sim 0.820) — self-resonance: Having spoken thus of old gods hosts ṛṣis Blessed Lord Brahmā dismissed all beings returned own abode. Spoken-thus dismissal abode-return closes summons here.
+- 6.35.37 (sim 0.824) — cross-echo: Why bow not Great-Souled One greater than Brahmā primal Creator Infinite Abode universe Arjuna elsewhere. Greater-than-creator bowing echoes Brahmā son-of-Vāsudeva bowed-down-to here.
+- 6.32.3 (sim 0.829) — cross-echo: Supreme Imperishable is Brahman its essential nature called — Blessed Lord elsewhere defines. Supreme-Abode Brahman identification matches Brahmā's Supreme Reality naming prior segment.
 
 ### Pipeline Note
 

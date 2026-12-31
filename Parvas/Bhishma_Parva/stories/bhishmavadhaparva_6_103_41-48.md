@@ -129,7 +129,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 103 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.103.44 (sim 0.865) — self-resonance: Thus spurred on by Duryodhana, all the kings fought furiously; and there raged between Kurus and Pāṇḍavas that dreadful dice-game-born massacre. The spurred-on furious fighting is this segment's thrust.
+- 6.103.48 (sim 0.852) — self-resonance: Thus ends the hundred-and-third Adhyāya, in the Battle of the Ninth Day within the Bhīṣmavadha-parva. The colophon closes this segment's ninth-day account.
+- 6.95.1 (sim 0.862) — cross-echo: Amid battle-uproar Duryodhana, scorcher of foes, could not endure defeat at the rākṣasa's hands and approached Gaṅgā's son. This earlier appeal-to-Bhīṣma pattern precedes this segment's Duryodhana-spurred fighting.
+- 6.85.13 (sim 0.856) — cross-echo: Bhīṣma, beholding noble weapon-skilled Pāṇḍava chariot-warriors, left Dhanañjaya aside in the vanguard and rushed swiftly back to aid the rest. This earlier Bhīṣma rush-back is the kind of relief action this segment's spur evokes.
+- 6.89.1 (sim 0.854) — cross-echo: Seeing so many of my sons slain by a single warrior, what were Bhīṣma, Droṇa and Kṛpa doing? This earlier paternal question shadows this segment's massacre.
 
 ### Pipeline Note
 

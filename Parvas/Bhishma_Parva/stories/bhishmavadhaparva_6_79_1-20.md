@@ -195,7 +195,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 79 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.79.16 (sim 0.890) — self-resonance: As though smiling, great chariot-warrior Bhīma strikes the hero with ten arrows, as one prods a mighty elephant with iron goads. The goad-simile is this segment's central cruelty.
+- 6.79.1 (sim 0.840) — self-resonance: As the sun grows crimson in the west, impetuous King Duryodhana charges furiously against Bhīma eager to slay him. The red-sun charge opens this segment's evening duel.
+- 6.74.34 (sim 0.870) — cross-echo: As the sun grows crimson, Arjuna speeds across the field and slays twenty-five thousand mighty chariot-warriors. The red-sun slaughter answers this segment's crimson opening with its scale.
+- 6.64.1 (sim 0.866) — cross-echo: Wrath-filled Bhūriśravas pierces Sātyaki with nine arrows, like a mahout goading a huge elephant with iron prods. The goading image mirrors this segment's Bhīma prodding as one prods an elephant.
 
 ### Pipeline Note
 

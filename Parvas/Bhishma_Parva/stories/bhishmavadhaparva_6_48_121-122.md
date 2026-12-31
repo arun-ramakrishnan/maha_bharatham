@@ -75,7 +75,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.121–122 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.88.5 (sim 0.885) — cross-echo: Bhīṣma elsewhere swiftly severs arms and heads of chariot-warriors in battle. Severing speed is the patented pressure this two-verse segment spends on the enemy front rank before rout.
+- 6.106.25 (sim 0.880) — cross-echo: Pāṇḍava heroes elsewhere strive with all might yet cannot stem flight of great chariot-warriors overwhelmed by Bhīṣma's arrows. Unstemmable flight from his arrows is the collapse this segment's second verse enacts.
+- 6.116.68 (sim 0.888) — cross-echo: Bhīṣma elsewhere checks the advancing Pāṇḍava army slaying Somakas who followed Pārtha. Checking the advance is the pressure-half of the pressure-then-collapse arc these two verses complete.
+- 6.77.9 (sim 0.885) — cross-echo: Bhīma elsewhere plunges deep into the vast host guarded by Bhīṣma beholding enraged Dhṛtarāṣṭra's sons. Plunging into Bhīṣma-guarded hosts is the counter-pressure that fails to stem this segment's rout.
+- 6.85.13 (sim 0.878) — cross-echo: Bhīṣma elsewhere leaves Dhanañjaya aside and rushes swiftly back upon Yudhiṣṭhira. The grandsire's re-rush is the fixed-star pressure to which this segment returns after Śveta's effort is destroyed.
 
 ### Pipeline Note
 

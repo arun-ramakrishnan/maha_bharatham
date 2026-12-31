@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.117
+adhyaya: 117
 verse_start: 1
 verse_end: 20
 status: stable
@@ -191,7 +191,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 117, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.117.1 (sim 0.851) — self-resonance: Śikhaṇḍin reaches Bhīṣma in battle and strikes him squarely in the chest with ten whetted broad-headed shafts. The counted ten shafts open this segment's study of the grandsire struck yet withholding his hand.
+- 6.117.11 (sim 0.882) — self-resonance: Though surrounded on every side, Bhīṣma scorches the heroes in combat like a blazing fire sweeping through a forest. Encircled yet burning, he is this segment's image of the surrounded grandsire still consuming his attackers.
+- 6.119.24 (sim 0.873) — cross-echo: Elsewhere a warrior pierces the bowless Bhīṣma with ten shafts, strikes his charioteer with ten more, and severs his banner with a single arrow. The counted-ten pattern against Bhīṣma that opens this segment is elsewhere pressed to disarming him completely.
+- 6.121.10 (sim 0.874) — cross-echo: Bhīṣma, mastering his pain through heroic fortitude though sorely scorched by arrows, speaks. Pain mastered rather than answered matches this segment's portrait of the grandsire absorbing Śikhaṇḍin's ten shafts without striking back.
+- 6.118.38 (sim 0.863) — cross-echo: Bhīṣma elsewhere shatters into countless fragments, with his own arrow-swarms, the flights of arrows loosed by the Pāṇḍava. Surrounded and showered here, he is elsewhere shown reducing the answering flights to fragments.
 
 ### Pipeline Note
 

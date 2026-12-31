@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 49 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.49.1 (sim 0.813) — self-resonance: Dhṛtarāṣṭra asks when General Śveta was slain by our side, what did the mighty bowmen, Pañcālas with Pāṇḍavas, do? The blind king's what-did-they-do question opens day two's reckoning.
+- 6.49.19 (sim 0.831) — self-resonance: What did profoundly wise powerful Dhṛṣṭadyumna do when Śveta was struck down in combat? Drupada's son singled out for the fallen general is the question the report fragmentarily answers.
+- 6.25.1 (sim 0.846) — cross-echo: Assembled on dharmakṣetre Kurukṣetra eager for battle, what did my sons and Pāṇḍu's do, the blind king elsewhere opens the whole report asking. The same question-form here narrows to one slain general's aftermath.
+- 6.24.1 (sim 0.843) — cross-echo: Whose warriors fight jubilantly at the vanguard elsewhere, who uplifted and who dejected, Dhṛtarāṣṭra asks. Uplifted-versus-dejected sorting is what his Śveta question here seeks among Pañcālas and Pāṇḍavas.
+- 6.49.7 (sim 0.793) — self-resonance: A source of perpetual wonder to kings of old, though stubbornly opposed to us — how was that warrior devoted to Yudhiṣṭhira slain? Wonder at the devotee's fall is the segment's questioning tone.
 
 ### Pipeline Note
 

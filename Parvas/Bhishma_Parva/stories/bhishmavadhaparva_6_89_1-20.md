@@ -175,7 +175,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 89 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.89.3 (sim 0.873) — self-resonance: In this war all my sons are vanquished and never conquer, even amid Bhīṣma, Droṇa and high-souled Kṛpa. The vanquished-even-amid-greatness paradox opens this segment.
+- 6.89.1 (sim 0.853) — self-resonance: Seeing so many of my sons slain by a single warrior, O Sañjaya, what were Bhīṣma, Droṇa and Kṛpa doing in battle? The father's question is this segment's engine.
+- 6.62.1 (sim 0.854) — cross-echo: Truly I deem destiny supreme even over human exertion, seeing my son's army slaughtered by Pāṇḍu's son. The destiny-verdict underwrites this segment's unanswered guardians.
+- 6.20.1 (sim 0.857) — cross-echo: At sunrise, who surged forward first rejoicing for battle, my sons led by Bhīṣma or the others? The first-surge question parallels this segment's what-were-they-doing grief.
 
 ### Pipeline Note
 

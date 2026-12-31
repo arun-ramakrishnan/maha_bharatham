@@ -175,7 +175,12 @@ Store cells for 6.1.1–20 carry `bori_ce` empty and `page` null; verse 1 bears 
 
 ### Embedding-confirmed resonances
 
-Deferred to D7 resonance pass. Deferred to the post-render embedding pass.
+Deferred to D7 resonance pass. Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.1.3 (sim 0.881) — self-resonance: Hear now how those heroes, Kurus Pāṇḍavas and Somakas, fought at Kurukṣetra, the sacred field of austerity. The battlefield-as-austerity-field frames this opening segment's whole telling.
+- 6.1.2 (sim 0.876) — self-resonance: How did those heroes wage battle, Kurus Pāṇḍavas Somakas and great-souled kings assembled from many lands? Janamejaya's question opens this segment as the frame's demand.
+- 6.1.1 (sim 0.845) — self-resonance: Obeisance to Śrī Vedavyāsa, having bowed to Nārāyaṇa, to Nara supreme among men, and to Goddess Sarasvatī, let one proclaim Jaya. The invocation seals this segment's opening as victory-text.
+- 6.25.1 (sim 0.842) — cross-echo: Assembled upon the field of righteousness Kurukṣetra eager for battle, what did my sons and theirs do? The dharmakṣetre question echoes this segment's tapaḥkṣetre hearing.
 
 ### Pipeline Note
 

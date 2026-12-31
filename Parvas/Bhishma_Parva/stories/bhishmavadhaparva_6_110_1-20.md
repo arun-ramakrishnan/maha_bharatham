@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 110 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.110.1 (sim 0.837) — self-resonance: Seeing Bhīṣma's awesome prowess, Arjuna spoke to Śikhaṇḍin: 'Advance straight against the Grandsire!' Arjuna's command enacts Bhīṣma's stipulation in this segment.
+- 6.110.3 (sim 0.843) — self-resonance: Thus addressed, Śikhaṇḍin — hearing Pārtha's words — rushed straight against Gāṅgeya. Śikhaṇḍin's rush under Arjuna's shield carries this segment's plan.
+- 6.110.18 (sim 0.843) — self-resonance: Impetuous Arjuna, keeping Śikhaṇḍin before him, rushed on eager for Bhīṣma, lighting up all ten quarters. The quarter-lighting rush displays this segment's execution.
+- 6.110.4 (sim 0.869) — self-resonance: Dhṛṣṭadyumna and Abhimanyu, thrilled with joy upon hearing Pārtha's speech, charged upon Bhīṣma. The joyful supporting charge widens this segment's assault.
+- 6.110.21 (sim 0.839) — cross-echo: That mighty chariot-warrior incensed rushed alone upon Bhīṣma crying: 'Behold, Arjuna marches straight upon Bhīṣma!' This following lone rush is the advance this segment launches.
 
 ### Pipeline Note
 

@@ -187,7 +187,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 66 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.66.1 (sim 0.865) — self-resonance: Blessed God Lord Lords Worlds replied Brahmā voice tender deep. Tender-deep-voice reply resumes narrative summons-dismissal here.
+- 6.66.6 (sim 0.818) — self-resonance: He Supreme Reality all shall be ordained to be Inner Soul all creatures Sovereign Lord Supreme Abode Brahman. Supreme-Reality identification answers gods' who-is-this question here.
+- 6.66.7 (sim 0.830) — self-resonance: It is He gracious Lord Universe just now conversed with me bulls among gods out compassion world jagato'nugrahārthāya petitioned Master Cosmos. Compassion-for-world petition motive is stated here.
+- 6.66.10 (sim 0.830) — self-resonance: To slay them Blessed Sovereign Lord accompanied by Nara shall assume human birth walk earth surface. Nara-accompanied human birth is incarnation sanction here.
+- 6.35.37 (sim 0.858) — cross-echo: Why bow not before Great-Souled One greater than Brahmā primal Creator Abode universe Arjuna elsewhere. Greater-than-creator bowing echoes Brahmā identifying converser here.
 
 ### Pipeline Note
 

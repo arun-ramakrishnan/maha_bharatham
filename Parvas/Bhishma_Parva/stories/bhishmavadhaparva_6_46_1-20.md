@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 46 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.46.1 (sim 0.843) — self-resonance: Sañjaya will describe how hundreds of thousands of foot-soldiers fought beyond all bounds of restraint. Unrestraint announced opens this segment's mixed-fight description.
+- 6.46.4 (sim 0.834) — self-resonance: Tigers among men drive chariots straight into hostile divisions so yokes shatter against yokes. Yoke-against-yoke impact is the segment's chariot-collision signature.
+- 6.46.5 (sim 0.829) — self-resonance: Chariot-poles crash poles, yoke-pins lock yokes, warriors collide head-on eager to slay. Pole-and-pin locking escalates the collision from vehicles to men.
+- 6.87.40 (sim 0.849) — cross-echo: The tangled battle elsewhere rages with men, horses, chariots and elephants locked furiously together. Locked-together tangling is the general form of this segment's wedged cars and colliding tuskers.
+- 6.46.13 (sim 0.813) — cross-echo: Foot-guards of elephants armed with lances, bows and gleaming axes are elsewhere described in the same melee. Elephant-attendant fighting belongs beside this segment's tusk-goring of towered elephants.
 
 ### Pipeline Note
 

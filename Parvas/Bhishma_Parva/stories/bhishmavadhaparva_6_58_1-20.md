@@ -182,7 +182,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 58 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.58.1 (sim 0.834) — self-resonance: Enraged monarchs sighting Phalguna hemmed him every side with many thousands of chariots. Sighting-then-hemming opens encirclement provoking heaven's applause here.
+- 6.58.4 (sim 0.822) — self-resonance: They hurled furiously toward Phalguna's chariot yet torrent of missiles advancing like swarm of locusts. Locust-swarm torrent intercepted is Phalguna's answer here.
+- 6.58.8 (sim 0.822) — self-resonance: Enraged Gāndhāras of Subala's house hacked Vṛṣṇi scion Sātyaki's noble chariot into sesame-sized splinters. Sesame-splintered chariot is collateral encirclement fury here.
+- 6.117.35 (sim 0.837) — cross-echo: All swooped down upon Pārtha like moths plunging into blazing fire elsewhere facing great chariot-warriors with divisions. Moths-to-fire swooping is the encirclement impulse here turned on Phalguna.
+- 6.82.3 (sim 0.848) — cross-echo: Duryodhana witnessing Pārtha's prowess hurried over addressed all kings especially Suśarman exhilarating them amid enemies elsewhere. Exhilarating kings amid prowess witnessed is royal response this segment's monarchs enact first.
 
 ### Pipeline Note
 

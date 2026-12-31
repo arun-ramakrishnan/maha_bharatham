@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 121
 verse_end: 125
 status: stable
@@ -91,7 +91,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.121–125. Preflight: gaps:
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.121 (sim 0.852) — self-resonance: Bhīmasena slaps his arms mightily and roars aloud, yet when the son of Gaṅgā is struck down, in both armies alike warriors lay aside weapons and brood. Triumph and dissolution in one breath close the adhyāya here.
+- 6.119.123 (sim 0.851) — self-resonance: Some curse the warrior's code while others worship Bhīṣma, and ṛṣis and ancestral Pitṛs extol him of the great vow. Divided verdicts on the fallen grandsire give this closing segment its still, reciting register.
+- 6.91.2 (sim 0.885) — cross-echo: Ghaṭotkaca elsewhere, seeing Irāvān slain, lets out a tremendous thunderous roar. Roaring over the slain belongs to the same war whose greatest fall here draws Bhīmasena's roar and both armies' brooding.
+- 6.54.106 (sim 0.877) — cross-echo: Bhīṣma elsewhere, hearing tremendous tumult on the battlefield, rushes swiftly toward Bhīma. The grandsire answering tumult contrasts with this close, where tumult subsides into grief, flight and swoon around his fall.
+- 6.120.17 (sim 0.871) — cross-echo: When Bhīṣma is struck down, your sons elsewhere are utterly at a loss what to do. Leaderless loss of direction carries this segment's both-armies dissolution forward into the next adhyāya.
 
 ### Pipeline Note
 

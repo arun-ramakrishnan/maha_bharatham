@@ -120,7 +120,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 63 vv.21–33 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.63.27 (sim 0.837) — self-resonance: At very instant truth-vowed Sātyaki foremost Śini hero charged upon grandsire Bhīṣma slaying foes sturdy bow army trembling. Instant-charge upon grandsire narrows beholding psychology here.
+- 6.77.42 (sim 0.845) — cross-echo: Beholding Bhīmasena beset all sides terrible tightly massed host mighty Pārṣata Dhṛṣṭadyumna intervened elsewhere. Beset-all-sides beholding is gaze geometry this segment splits quarterwise.
+- 6.53.3 (sim 0.843) — cross-echo: Enraged Bhīṣma could slay all moving unmoving worlds how did he not overcome Pāṇḍava by might Dhṛtarāṣṭra elsewhere asks. World-slaying might failing frames mindless-heartless warriors here.
+- 6.90.88 (sim 0.845) — cross-echo: Bhīṣma scorcher slew mighty chariot-warriors vital-piercing arrows Pāṇḍava army trembling elsewhere. Trembling army is beholding warriors become mindless-heartless condition here.
+- 6.85.13 (sim 0.843) — cross-echo: Bhīṣma left Dhanañjaya aside rushed swiftly back upon Yudhiṣṭhira beholding weapon-skilled Pāṇḍavas elsewhere. Rushing-back grandsire is figure Sātyaki here charges at instant.
 
 ### Pipeline Note
 

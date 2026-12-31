@@ -187,7 +187,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 68 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.68.1 (sim 0.869) — self-resonance: Bhīṣma Hear now scion Bharata Vedic-infused hymn praise Kṛṣṇa proclaimed old earth Brahmarṣis gods. Veda-joined old-proclaimed hymn introduction opens choral sequence here.
+- 6.68.2 (sim 0.831) — self-resonance: You are Lord Sovereign God gods even Sādhyas celestials Creator worlds Knower inner natures thus Nārada declared You. Nārada-declared God-of-gods Creator opens authority sequence here.
+- 6.68.5 (sim 0.832) — self-resonance: You are Vāsudeva among Vasus Establisher Indra God gods among celestials thus declared Dvaipāyana Vyāsa. Vyāsa-declared Establisher-of-Indra continues named authorities here.
+- 6.68.14 (sim 0.825) — self-resonance: Bhīṣma spoke once more great King You have now heard monarch supreme glory great-souled Keśava. You-have-now-heard closure frames hymn as completed audition here.
+- 6.67.2 (sim 0.841) — cross-echo: Bhīṣma Vāsudeva Supreme Being Deity all deities nothing higher Lotus-Eyed beheld bull Bharatas just prior segment. Nothing-higher Lotus-Eyed is thesis choral hymn here variations support.
 
 ### Pipeline Note
 

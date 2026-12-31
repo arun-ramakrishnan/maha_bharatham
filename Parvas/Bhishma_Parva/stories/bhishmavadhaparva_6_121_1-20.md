@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.121
+adhyaya: 121
 verse_start: 1
 verse_end: 20
 status: stable
@@ -192,7 +192,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 121, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.121.1 (sim 0.842) — self-resonance: When night had passed into dawn, all monarchs, both Pāṇḍavas and sons of Dhṛtarāṣṭra, repair to wait upon the Grandsire. United dawn attendance opens this segment at the arrow-bed.
+- 6.121.11 (sim 0.871) — self-resonance: His body burning from the shafts and well-nigh fainting from the storm of weapons, Bhīṣma looks upon the kings and says, Water. One-word thirst is the fallen hero's first dawn utterance here.
+- 6.106.8 (sim 0.855) — cross-echo: Elsewhere kings from many lands rush upon the Pāṇḍavas and the Pāṇḍavas close in around the Grandsire. Closing around Bhīṣma in battle becomes, at this dawn, closing around him laid down, armor unbuckled.
+- 6.110.1 (sim 0.849) — cross-echo: Arjuna elsewhere orders Śikhaṇḍin to advance straight against the Grandsire at sight of his prowess. The advance ordered there ends here in joined-palm attendance, asking what shall I do.
+- 6.121.17 (sim 0.839) — self-resonance: Arjuna steps forward, bows low before the Grandsire, stands humbly with joined palms and asks, What shall I do? The feller's humility before the felled answers this segment's dawn rite.
 
 ### Pipeline Note
 

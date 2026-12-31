@@ -101,7 +101,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.81–87 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.45.81 (sim 0.868) — self-resonance: Thousands of paired single combats rage between chariots, elephants, horses and foot of both hosts in that dense fray. Multiplication to thousands closes the dvandva programme this chapter built pair by pair.
+- 6.45.83 (sim 0.847) — self-resonance: At first elephant met elephant, chariot-warrior chariot-warrior, horseman horseman, foot foot. Matched-arms matching is the brief loveliness before order dissolves.
+- 6.45.86 (sim 0.864) — self-resonance: Thousands of elephants and chariots with horsemen and foot clash indiscriminately in violation of order. Order violated is the segment's terminal state.
+- 6.93.22 (sim 0.854) — cross-echo: Horses clash horses, infantry infantry, chariots chariots, elephants elephants elsewhere in eager rivalry. Matched clash described there is this segment's first hour before indiscriminate clash.
+- 6.71.25 (sim 0.857) — cross-echo: Steeds galloping furiously and elephants and chariots wheeling in confusion elsewhere clash on every side. Wheeling confusion is the mature form of this segment's fierce chaotic turn.
 
 ### Pipeline Note
 

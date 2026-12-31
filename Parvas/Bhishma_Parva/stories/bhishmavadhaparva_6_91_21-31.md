@@ -137,7 +137,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 91 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.91.21 (sim 0.820) — self-resonance: With four arrows that mighty hero slew all four of them; thereafter of immeasurable spirit he poured forth an irresistible rain of arrows. The four-kill and rain close this segment's duel-ledger.
+- 6.91.25 (sim 0.814) — self-resonance: Your son Duryodhana did not flinch at all, O great King; then the wrathful fierce rākṣasa, eyes suffused with blood, spoke to him. The unflinching king draws this segment's blood-eyed speech.
+- 6.91.10 (sim 0.828) — self-resonance: King Duryodhana himself charged straight against Ghaṭotkaca, seizing his mighty bow and roaring again and again like a lion. The lion-roar charge precedes this segment's four-arrow answer.
+- 6.94.42 (sim 0.836) — cross-echo: Bewildering Droṇa's son in combat, that illusion-wielding lord of rākṣasas threw all your troops into rout through his magic. The rout-magic parallels this segment's irresistible arrow-rain.
 
 ### Pipeline Note
 

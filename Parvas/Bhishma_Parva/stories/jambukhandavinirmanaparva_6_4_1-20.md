@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 4 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.4.10 (sim 0.846) — self-resonance: Twofold are living beings on earth: mobile and stationary; of mobile beings the origin is threefold, egg-born and the rest. The twofold taxonomy opens this segment's creation-account.
+- 6.4.14 (sim 0.828) — self-resonance: Stationary beings are called earth-sprouting, and their kinds are five alone: trees, shrubs, vines, creepers and hollow grass. The fivefold stationary follows this segment's mobile origins.
+- 6.4.1 (sim 0.823) — self-resonance: Having spoken thus to wise Dhṛtarāṣṭra, Vyāsa departed; and Dhṛtarāṣṭra, having heard his words, sank into deep reflection. The departure-and-reflection frames this segment's taxonomy.
+- 6.9.71 (sim 0.831) — cross-echo: According to virtue and strength, the Earth duly cultivated and governed yields like a wish-granting cow. The yielding earth answers this segment's sprouting kinds with governance.
 
 ### Pipeline Note
 

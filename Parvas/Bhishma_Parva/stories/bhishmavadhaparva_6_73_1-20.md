@@ -193,7 +193,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 73 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.73.11 (sim 0.870) — self-resonance: Unperturbed Drauni keeps loosing arrow-showers just as before, eager to guard great-vowed Bhīṣma. The preceptor-son's stand-fast defense anchors this segment's second half.
+- 6.73.3 (sim 0.819) — self-resonance: Droṇa's son pierces Gāṇḍīva-wielder Arjuna full in the chest with six arrows. The counted chest-hits open this segment's archer-versus-archer exchange.
+- 6.25.4 (sim 0.879) — cross-echo: Heroic bowmen peers of Bhīma and Arjuna stand named: Yuyudhāna, Virāṭa and Drupada. The rostered peers frame this segment's Virāṭa opening strike at Bhīṣma.
+- 6.114.29 (sim 0.868) — cross-echo: Three arrows strike Jiṣṇu, five Vāsudeva, and nine drive into Bhīmasena's arms and chest. The counted distribution echoes this segment's three-and-six arrow arithmetic.
 
 ### Pipeline Note
 

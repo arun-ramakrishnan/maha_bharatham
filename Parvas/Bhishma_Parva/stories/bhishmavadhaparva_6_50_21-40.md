@@ -166,7 +166,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 50 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.50.31 (sim 0.844) — self-resonance: Śikhaṇḍin too is verily the destined cause of Bhīṣma's death; hearing this, Dharma's son addressed Dhṛṣṭadyumna. Destiny-cause named is how this segment arms the answer to the burning grandsire.
+- 6.88.5 (sim 0.845) — cross-echo: Bhīṣma swiftly severed arms and heads of chariot-warriors elsewhere. Limb-by-limb smiting cried out by Pāṇḍavas here is that severing felt from below.
+- 6.78.29 (sim 0.844) — cross-echo: Bhīṣma drove Pāṇḍava army before him as herdsman drives herds elsewhere. Herd-driving advance matches the son of Śantanu moving now against car-fighters, now elephant-lords here.
+- 6.85.13 (sim 0.854) — cross-echo: Bhīṣma left Dhanañjaya aside and rushed swiftly back upon Yudhiṣṭhira elsewhere. Rushing back upon the Righteous King is the fixed-star pressure this segment's council must answer.
+- 6.108.11 (sim 0.849) — cross-echo: Kurus placed mighty Bhīṣma at very front of all armies elsewhere. Front-placed grandsire is the image this segment's king-question — what did Bhīṣma do — takes up.
 
 ### Pipeline Note
 

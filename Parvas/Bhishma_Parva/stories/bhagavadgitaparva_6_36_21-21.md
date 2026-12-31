@@ -33,7 +33,7 @@ The twelfth chapter of the Śrīmad Bhagavadgītā ends here under the title Bha
 
 **What happens:** The colophon closes the twelfth chapter of the Bhagavadgītā, naming it Bhakti-Yoga, the Yoga of Devotion. It places the chapter among the Upaniṣads of the Śrīmad Bhagavadgītā, in the Science of Brahman and the Scripture of Yoga, in the dialogue between Śrī Kṛṣṇa and Arjuna.
 
-**Word-by-word:** । (indecl. — thus) · इति (indecl. — thus) · श्रीमद्भगवद्गीतासु (printed श्रीमद्भगवद्गीतासूपनिषत्सु, read श्रीमद्भगवद्गीतासु उपनिषत्सु; loc. pl. f. — in the Upaniṣads of the Śrīmad Bhagavadgītā)) · उपनिषत्सु (indecl. — —) · ब्रह्मविद्यायां (loc. sg. f. — in the Science of Brahman) · योगशास्रे (printed योगशास्रे, read योगशास्त्रे; loc. sg. n. — in the Scripture of Yoga) · श्रीकृष्णार्जुनसंवादे1 (printed श्रीकृष्णार्जुनसंवादे1, read श्रीकृष्णार्जुनसंवादे; loc. sg. m. — in the dialogue between Śrī Kṛṣṇa and Arjuna) · भक्तियोगः (printed भक्तियोगोनाम, read भक्तियोगः नाम; nom. sg. m. — entitled Bhakti-Yoga)) · नाम (indecl. — —) · द्वादशः (printed द्वादशोऽध्यायः, read द्वादशः अध्यायः; nom. sg. m. — the twelfth chapter)) · अध्यायः (nom. sg. m. — —)
+**Word-by-word:** । (indecl. — thus) · इति (indecl. — thus) · श्रीमद्भगवद्गीतासु (printed श्रीमद्भगवद्गीतासूपनिषत्सु, read श्रीमद्भगवद्गीतासु उपनिषत्सु; loc. pl. f. — in the Upaniṣads of the Śrīmad Bhagavadgītā)) · उपनिषत्सु (indecl. — in the Upaniṣads) · ब्रह्मविद्यायां (loc. sg. f. — in the Science of Brahman) · योगशास्रे (printed योगशास्रे, read योगशास्त्रे; loc. sg. n. — in the Scripture of Yoga) · श्रीकृष्णार्जुनसंवादे1 (printed श्रीकृष्णार्जुनसंवादे1, read श्रीकृष्णार्जुनसंवादे; loc. sg. m. — in the dialogue between Śrī Kṛṣṇa and Arjuna) · भक्तियोगः (printed भक्तियोगोनाम, read भक्तियोगः नाम; nom. sg. m. — entitled Bhakti-Yoga)) · नाम (indecl. — named) · द्वादशः (printed द्वादशोऽध्यायः, read द्वादशः अध्यायः; nom. sg. m. — the twelfth chapter)) · अध्यायः (nom. sg. m. — chapter)
 
 **Imagery, sound & craft:** A formal Sanskrit colophon sets a seal on the chapter that moved from the question of personal versus unmanifest worship to the portrait of the Lord's beloved devotee.
 
@@ -73,7 +73,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 36 vv.21–21 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.36.21 (sim 0.951) — self-resonance: Thus in the Upaniṣads of the Śrīmad Bhagavadgītā, in the Science of Brahman, in the Scripture of Yoga, in the dialogue between Śrī Kṛṣṇa and Arjuna, ends the twelfth chapter entitled Bhakti-Yoga. The colophon is this single-verse segment itself.
+- 6.36.2 (sim 0.829) — cross-echo: Those fixing mind deeply in Me, ever steadfastly united, worship Me endowed with supreme faith are most perfect. This chapter-opening verdict is what this colophon seals as Bhakti-Yoga's teaching.
+- 6.36.1 (sim 0.826) — cross-echo: Arjuna compared devotees worshipping the personal manifestation with contemplators of the Imperishable. The chapter-opening question frames the devotion-teaching this colophon closes.
+- 6.36.9 (sim 0.824) — cross-echo: If you cannot steady mind in Me, seek Me through constant practice. This preceding fallback belongs to the graded devotion-path the Bhakti-Yoga colophon summarizes.
+- 6.36.6 (sim 0.808) — cross-echo: Those renouncing all actions in Me, holding Me supreme, worship with undivided Yoga. This preceding renouncement-worship is among the practices this colophon gathers under Bhakti-Yoga.
 
 ### Pipeline Note
 

@@ -72,7 +72,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 82 verse 61. Preflight: gaps: none.
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.82.61 (sim 0.924) — self-resonance: Enraged Bhīmasena charges into your host, slaughtering it in fury like Death with his staff in hand. The single verse is Death-staffed slaughter unadorned.
+- 6.82.20 (sim 0.833) — self-resonance: Enraged Bhāradvāja discharges an arrow deadly as a venomous serpent straight at Prince Śaṅkha. The serpent-arrow precedes this segment's Death-charge in the same adhyāya's escalation.
+- 6.77.40 (sim 0.853) — cross-echo: A terrible 'Alas! Alas!' wail erupts from your host as it is slaughtered by versatile Bhīmasena. The wail is the sound this segment's Death-charge produces.
+- 6.62.59 (sim 0.842) — cross-echo: Holding his blood-smeared mace splashed with elephant-gore, fierce-souled Bhīmasena appears like Destroyer Death incarnate. The incarnate Death matches this segment's like-Death slaughter.
 
 ### Pipeline Note
 

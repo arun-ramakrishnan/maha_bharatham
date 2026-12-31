@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.116
+adhyaya: 116
 verse_start: 1
 verse_end: 20
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 116, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.116.1 (sim 0.892) — self-resonance: Valiant Abhimanyu engaged your son Duryodhana, backed by a vast host, in battle for Bhīṣma's sake. Abhimanyu's Bhīṣma-staked engagement opens this segment.
+- 6.116.2 (sim 0.854) — self-resonance: Enraged in combat, Duryodhana struck Abhimanyu in the chest with nine straight-jointed shafts, and again with three. Duryodhana's chest-strike answers this segment's engagement.
+- 6.116.6 (sim 0.887) — self-resonance: And again he struck unforgiving Duryodhana square in the chest with ten terrible arrows. Abhimanyu's ten-arrow chest-return balances this segment's duel.
+- 6.116.15 (sim 0.868) — self-resonance: Great chariot-warrior Paurava sliced Dhṛṣṭaketu's bow in two, roared thunderously, and pierced him with sharpened arrows. The bow-slicing landslide marks this segment's second duel.
+- 6.116.34 (sim 0.857) — cross-echo: He struck him besides with thirty heron-feathered shafts, seizing another bow, Prince Bṛhadbala. This following volley-and-rearm continues the interchange pattern this segment establishes.
 
 ### Pipeline Note
 

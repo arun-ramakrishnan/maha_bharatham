@@ -101,7 +101,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 106 vv.81�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.106.83 (sim 0.893) — self-resonance: Even while grinding down the Pāṇḍava host, the thousand-rayed Sun went down to his setting; then Bhīṣma held back the sons of Pāṇḍu. The sunset-still-grinding close ends this short segment.
+- 6.106.81 (sim 0.859) — self-resonance: In the same way all Pāṇḍava warriors with the Sṛñjayas were crushed in battle by Bhīṣma, slayer of foes. The crushed-host summary states this segment's day-verdict.
+- 6.106.82 (sim 0.838) — self-resonance: They could not bear to gaze upon unshakable Bhīṣma, showering floods of shafts and scorching kings like the blazing sun. The ungazeable-sun image seals this segment's Bhīṣma portrait.
+- 6.106.25 (sim 0.855) — cross-echo: Pāṇḍava heroes could not stem the flight overwhelmed by Bhīṣma's arrows. This preceding unstemmable flight is the crushing this segment's sunset summary recapitulates.
+- 6.106.41 (sim 0.849) — cross-echo: Bhīṣma, roaring like a lion, buried Dhanañjaya's chariot beneath showers of arrows. This preceding lion-burial is an instance of the sun-like scorching this segment generalizes.
 
 ### Pipeline Note
 

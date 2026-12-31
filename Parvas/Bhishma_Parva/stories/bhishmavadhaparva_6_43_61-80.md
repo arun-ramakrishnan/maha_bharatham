@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 43 vv.61–80 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.43.61 (sim 0.843) — self-resonance: Droṇa assures certain victory for the king whose counsellor is Hari himself, granting sanction to conquer enemies in battle. Certainty grounded in Hari's counsel opens Droṇa's leave.
+- 6.43.62 (sim 0.821) — self-resonance: Where dharma is, there is Kṛṣṇa; where Kṛṣṇa, there victory — go forth and fight, son of Kuntī. The dharma-Kṛṣṇa-victory chain is Droṇa's blessing-formula here.
+- 6.43.63 (sim 0.842) — self-resonance: Yudhiṣṭhira asks the foremost brahmin how he may conquer him in battle, invincible as he is. The death-means question asked of Bhīṣma is now asked of Droṇa.
+- 6.43.39 (sim 0.833) — cross-echo: Yudhiṣṭhira elsewhere seeks formal leave of the unconquerable one, asking permission and blessings before battle. Leave-and-blessing asked of Bhīṣma is the rite Droṇa here completes with certainty.
+- 6.35.34 (sim 0.841) — cross-echo: Do not tremble, fight and you shall conquer, Kṛṣṇa elsewhere urges regarding Droṇa, Bhīṣma, Jayadratha and Karṇa already slain by Me. Victory-by-Kṛṣṇa logic underlies Droṇa's own certainty here.
 
 ### Pipeline Note
 

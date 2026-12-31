@@ -75,7 +75,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 109 v.41 a
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.109.41 (sim 0.918) — self-resonance: Meanwhile your sons together with a vast host encircled Gāṅgeya on every side; and thereupon a fierce battle raged on. The encirclement verse is this single-verse segment itself.
+- 6.109.39 (sim 0.844) — cross-echo: Incensed and sorely afflicted by that mighty bowman, Pāṇḍavas and Sṛñjaya warriors rushed upon Bhīṣma to slay him. This preceding rush explains the encirclement this verse records.
+- 6.109.33 (sim 0.813) — cross-echo: As Gāṅgeya stood in the midst of the host like a wrathful venomous serpent, the Pāṇḍavas checked him on every side. The serpent surrounded precedes this segment's encirclement.
+- 6.114.39 (sim 0.871) — cross-echo: The heroic Pāṇḍavas and Dhṛṣṭadyumna rushed against Bhīṣma, who seemed like Death with jaws gaping wide. A later rush on Bhīṣma repeats this segment's encircling-to-slay pattern.
+- 6.89.15 (sim 0.868) — cross-echo: At Yudhiṣṭhira's command all Pāṇḍava hosts surged forward with sole intent of slaying Bhīṣma. The earlier surge-intent precedes this segment's encirclement outcome.
 
 ### Pipeline Note
 

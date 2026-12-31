@@ -138,7 +138,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 13 vv.1–13 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.13.3 (sim 0.868) — self-resonance: Sañjaya greets the king and announces that Bhīṣma, son of Śāntanu and grandsire of the Bhāratas, has been slain. This is the eyewitness report that opens the segment's frame of news carried to Dhṛtarāṣṭra.
+- 6.13.5 (sim 0.859) — self-resonance: The verse recalls that Bhīṣma, on whose prowess Duryodhana relied in the dice game, now lies struck down by Śikhaṇḍin. It sharpens the segment's grief by naming both the fallen grandsire and the hand that felled him.
+- 6.52.21 (sim 0.870) — cross-echo: Bhīṣma rushes out shielded by Prācyas, Sauvīras and Kekayas to confront Arjuna, terrifying heroes with shafts. The living charge behind the fall announced here makes Sañjaya's news a reversal of that battlefield dominance.
+- 6.14.49 (sim 0.869) — cross-echo: The son of Jamadagni vanquished host after host yet could not slay the wise Bhīṣma. Measuring Bhīṣma against that unslayable record deepens this segment's stunned announcement that Śikhaṇḍin has now struck him down.
+- 6.45.8 (sim 0.868) — cross-echo: Śāntanu's son rushes straight at Dhanañjaya gripping his dread bow like the staff of Death. The image of Bhīṣma in full assault resonates with the report of his fall that frames this segment.
 
 ### Pipeline Note
 

@@ -173,7 +173,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 90 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.90.37 (sim 0.830) — self-resonance: All Subala's sons, unable to endure it in battle, rush straight at Irāvān and surround him on every side. The total surround is this segment's pressure-peak.
+- 6.90.25 (sim 0.845) — self-resonance: Your horsemen clash with theirs in battle, and those cavalry warriors work dreadful mutual slaughter. The cavalry reciprocity frames this segment's surrounding.
+- 6.75.24 (sim 0.841) — cross-echo: Horsemen clash with steeds and chariot-warriors; horsemen, chariot-warriors and cavalrymen alike assail elephant-riders. The arm-against-arm catalogue matches this segment's cavalry slaughter.
+- 6.45.70 (sim 0.834) — cross-echo: Slaying his adversary's horses, Arjuna's son lets out a mighty roar reverberating through the hostile army. The roar answers this segment's surrounded Irāvān from within.
 
 ### Pipeline Note
 

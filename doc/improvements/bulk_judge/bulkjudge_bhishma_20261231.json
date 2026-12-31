@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T15:56:50Z",
+ "generated_at": "2027-01-01T07:45:23Z",
  "what": "one-pass bulk judge over the 355 Bhishma Parva story files (Parvas/Bhishma_Parva/stories/, 6.1.1-6.122.44), plus Ember re-render repairs of the 275 judge-FAIL files and host-fixed residual findings",
  "authorized": "operator-directed one-pass bulk judge and Ember re-render repair (2026-12-31; doc/procedures/story_render.md §8.2)",
  "tool": "one-pass judge: 3 Hy4.1-flash/high reviewer lanes (verdicts_lane{1,2,3}: 80 PASS / 275 FAIL); repairs: 3 Ember lanes full inline re-render of the 275 FAIL files (verdicts_repair_lane{1,2,3}: 253 PASS / 22 FAIL); judge round 2 FAILs were host-fixed (Rule 3/6 pointers/arcs, sandhi token, BORI citation) or re-rendered by Ember lane 2 (3 residual template files); ledger built by helpers/judge_ledger.py --build from verdicts_final",
@@ -12,2485 +12,2485 @@
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_13_1-13.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f22e2dfbb290ab1bb93666abf509de8df237e7508142804245a59c5d3a81ffa1",
+   "sha256_at_verdict": "3b66cc743b9902bfccb148d7fd2ae8f43394c5c56c1364d5b2c2feaed16c4aaf",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_14_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3b762d539899f8a98618f41ca51d3f16dd06f1cf23f7e46cd3966aa4b998e883",
+   "sha256_at_verdict": "cac92007d27cdbcb3d3e3eb97f5a1da471da581ee877087092447c8204b03471",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_14_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0ddd040a09ac3826a48630581323a8a962a27d9db62ae4634cf80bba1770c28d",
+   "sha256_at_verdict": "c37bf29faf0f42a2059e2f5388923630ad2ce89d33beebbfbb1c7eaf58fb2e19",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_14_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "77af0c17820001a43bf125757c28f9614aecf141b69db7d1be44158cd470b976",
+   "sha256_at_verdict": "bc4fd304898194d0814162499a070c72919d6895862da4b214d6e4cb18b8107d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_14_61-78.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "81924b01fd0d695e9bde1acd980c470f1f5db7fcab406b5b09dc682bc3f23585",
+   "sha256_at_verdict": "707a61cc9b779076b83684d558d5bb7b991dd19af0cef2df031e12c913c6585c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_15_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0fa3524d072c3e1012a009028d9d60fca2c9f3f06b758e223db9e6d53c8ee080",
+   "sha256_at_verdict": "18cc64cd78efbed169be6a2a1ba7de1c5e1955332a31db7dd221a5825f6ec3f8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_16_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "63285aa1523f6a3842fa82f470a8ca87697d6d98aecbbcfa053478f479b24276",
+   "sha256_at_verdict": "086dd900455eb970d082fdf047b83c054f09ac4eb6015db28d04faf15867a02c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_16_21-27.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ecae6119df10c9b7a4399c24d4ddfce6bffffd4f09b86d314ac6a060e1ecaa36",
+   "sha256_at_verdict": "5279f0376c5266c08b1d6e2875cdbbcba29af0b28cf511ca6a3ee894fdd877ca",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_17_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4803f6c9bc1b65231c24aa30140712ff068c0c366474437105d35689f40740fa",
+   "sha256_at_verdict": "5c69d898b64aa2ed659500714fd55d5be2ad29a1b18e3a399c4df550eec95338",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_17_21-39.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "eb552499c6937a8f765af78ce4bb2eac66867fb253ccbc92815df1591dc4ab74",
+   "sha256_at_verdict": "1d54fa0d2241826b9b02daff2b9418e9dee008d6f65593596db2f4bb630cea41",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_18_1-18.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a6905aeac119fe928cc486f7b6bd736694c75c88dc19016d8cc9cd9881546f03",
+   "sha256_at_verdict": "c6cc024de606fa6a45a667c1ff99f59a0b5c07f622418de8ae5ac6a51d953b2e",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_19_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "12cb94bb230ff4f02610191b2e755d35b75ba5d11dba1c603d938f75f9f6f7d3",
+   "sha256_at_verdict": "6ee97679d36a793d4b804141a01bd67f8ec87b6df1c0bfcd8782a604fd8c76bc",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_19_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0bd4034194f00c8ec8b37ed0ee6a93dba96f9297c48d561def5500d9130e2027",
+   "sha256_at_verdict": "4583694b8005d5406e621bdb713eaea20840b9d61b571ae9d29ae90898333c5f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_19_41-45.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "95a2455c806a2790a0845889bcb54cab95bd64e8651440cc811d375dd3b135c3",
+   "sha256_at_verdict": "7b0ad8d8dd4dfa2a2d203f994b64aca07fe8f3b53707eac1e5ad817792c012b3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_20_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8eb806148dffafed7bae76b4a93c249d78d4fac5bddf4e789dfe549cb7149cca",
+   "sha256_at_verdict": "1091b86644a223b3a813674c63dd154b811b10561f11101a259c32257cb613b7",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_21_1-17.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "50de2e5f31e8c510eb921b6fe680088be6e0ebcb42fd8e385f26ec7a46781000",
+   "sha256_at_verdict": "57af66680aa8880565c120d68ed724b0b6bd0f907b68de144ad499f6aa2980c8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_22_1-16.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e0f0eeaad258d8b8696e331e5da2b68870f01aaf13299224d6712259134a31c9",
+   "sha256_at_verdict": "cca8c09f8fcfc436654acb1568f1c6caee88bd555eb97334f3d5a1ed90f12ec8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_23_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "915600beeed2edbb7c9bae4ad9da4888a20e8b51ab846b096b5c3af2f4651bcc",
+   "sha256_at_verdict": "8b216adca39235c61dfe08d5db8604b434ffcf0dd14323baac1e492ed3e3ec70",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_23_21-29.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e1aa0cbeaa5f169c9129802bd6fff58e7aa8743ebaea0c4aa765dc303c892b40",
+   "sha256_at_verdict": "b0654b62877f9edf21afecd65f304eb874e497d22d3480f996e186a5cff85a2e",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_24_1-7.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0e000f6d86a1012d0a45bc414bae259a7a4891e4454772edf3c99f8cf89e34cd",
+   "sha256_at_verdict": "40e0246a0c8d48e3abd5c9712ac1c9eed27d9a0a00863f77b14fd35101dba96a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_25_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d593e2484868665eab3b57f31b69f27c1f61095e82e7b79fae7e4e34349863ac",
+   "sha256_at_verdict": "74a51fa4fa4da4e15a89116675e22b829a26758730e816839c53a2bc0754c14f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_25_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "988d5d87b8a09f25b2ad856e390848fd50e569206a8f6bd3cdc65b78f67b5def",
+   "sha256_at_verdict": "b64b71272430c91a5708da525145c347809df660b9bb4fe5811175ef1227d177",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_25_41-49.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d95d9defe1f429b85d20a044efa72037244983023dbcbcaa3aacbc3a99dc7195",
+   "sha256_at_verdict": "3531eb53d92c8c76f6583602e30101e0f80e25b445b8b162fb70e4d0e1ef751c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_26_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "375b801dca7c200b54f00550ece88dcc29e4f65539f096e6d507218d212ceda5",
+   "sha256_at_verdict": "dae9282f1267ca8f3c6b8be40a247ffe4c69e902da3738804ed71861477db488",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_26_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5a91b8989455f09c9c3d82f494d749b2f3af768efaa9bc03a7e1f492ed5f906f",
+   "sha256_at_verdict": "41a8eff502a76346aac12e1b7616cf43fbfe21293b783deea318d7c8e4543f95",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_26_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9629a0312f1b3ec0a9dfa4af31c1f355dd21307df3546b19a929b288bb996452",
+   "sha256_at_verdict": "84417fd6097cbc8ea7d46e9a46ec6f30c66ba293a04498b1497f03d83f206269",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_26_61-73.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "87f445d2ec7d241f6c2e6c45b4bbd1555ebad809eaa1a8f209c489b377c11e2e",
+   "sha256_at_verdict": "5392f199dbf7d931dbf6ea9fa106a4489c4c2bd9c0927acd5f7053dede7b3c1d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_27_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "204584cc2912dd765a1cd294af177d3917c6780d67ef6a1322c3c8031ebc7d6a",
+   "sha256_at_verdict": "47fe927ceed65696819b25c0d95d603263c3b77cd4184c05a3d660077466edda",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_27_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b8354dd41a42220213c0e98e9b9a1c5b62b3fcc435830813b576342ac5e2bce9",
+   "sha256_at_verdict": "3a69e4417528c36d3b0c1ffc4b3911cae0fadf17828999fd9173cfe025d5a7a5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_27_41-44.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "27543d0638ee572131f3d9c4f0f82434f955593075d1db6d43f1b776a843200d",
+   "sha256_at_verdict": "b5667d99ccab78e9511704025d20db1b00633eeeda839188973c90f996bb057a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_28_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5357dbc1aca83f11577994657a72658b494368153d3753009d4784a95832938b",
+   "sha256_at_verdict": "b3900195f0e370290798a0fe041a04a2cc1992967f8c8a4028821695dbb1f1a4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_28_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b2ba8d0a746a21d8b8c63044eddc8339fcde8eb5f7db7248b5e8a1a7e16c03f5",
+   "sha256_at_verdict": "68aa786facac33282362be0b3c9b627795bb6502c621e94072b0002cd5b98527",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_28_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c6dd10708e216661fa31450c4473c5d685c04d9f09a9be35676809c72ecab079",
+   "sha256_at_verdict": "fc6edc2a9c120f50d65e26d95c2be0e2c4d893a10f38c6865e78d663553640cc",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_29_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b7cd68b6c40b13f4e8009362240f6970167f63f3fec3cb2482704c8ff21f0625",
+   "sha256_at_verdict": "f355f515dd9d096aff68cbea9c02076edb625a66bf5ceab2243512769e9d3803",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_29_21-30.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c42f7fcdd68103aeb483ba7aa15a074858b951ab17c27eb1ecdc8cd1fd5502b7",
+   "sha256_at_verdict": "6839f317d209f03025ce91ed763b91cb148ef393d7f0257cf17f59dcc9189192",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_30_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6a7d9f717b8ad3711c843dc3c4b4a2ad3508f8c6ba975fe315ab29936818bba5",
+   "sha256_at_verdict": "0413c538833bec6159ef09c566c996a51d966e2ea101c531c79b2024fdf84f36",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_30_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bdfc9e391e4a7ae27372a48457566bfc4b040d66205184e81d5d15fc7e2cb5c5",
+   "sha256_at_verdict": "06adb2561f1dea6ad5914f66fb3cb60c643d119d16b7e87c8396c6fee288ac6e",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_30_41-48.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f0500cbebcaa2af3d04e2a55d271e82cf007f04f2bd5f1c1707369bb9dade9c0",
+   "sha256_at_verdict": "ce17c7711aaeacb80359eb8629333a9aa4a738a5cef4caac1287fb72d45c8a4d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_31_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "468eee0177d478de89af0c5ecf349801f38d771eed520cbfb49c2020b05e223c",
+   "sha256_at_verdict": "44596fddf3a17122a795d0c05382482f730b0099fbd107e6ed6802670b094f1c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_31_21-31.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9894e29405c632f20dcc69ac5d54a1dba13eda52f7610840ef024b761e55baa4",
+   "sha256_at_verdict": "6fe920300ac27a3c713fdedb8cd7da6c3be7f4ce48563052c41fec37f8c38475",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_32_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "de1f1755d9ee73f26eac0d5071fa237dd83489b57e847c737e5fba7020c23275",
+   "sha256_at_verdict": "b0e08a442aa8ceeeac4414c062f7d2914dfd94567d9ed739050de0393cbfde29",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_32_21-29.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "187d862a360678e8cb58122eb749ecf5c8fb7e17836d8b49b21407d5b50f7794",
+   "sha256_at_verdict": "b567501e3d040101cab0d212c32407b63d44c4b94d07a3fdca1cc42233433bfd",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_33_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8b72c5b7511a706b4251ca433aa81c1144cb220c282f71ed5cacf1861b5d765e",
+   "sha256_at_verdict": "de656845ef4dcc53b2cef4cae1f0b8f91a0d7ff8a9191bc04617f26f70d09012",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_33_21-35.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4494154a784122d060ddba3772398e0b5203c1b90a20a7770e4f0e418a51dadb",
+   "sha256_at_verdict": "207f17a53b58914c3f263233790d421dc1c3d344b13fdbf06660c7bce16f6e75",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_34_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4597fcb86b62ea7d3d7f4f0eb187d062a5045992e9b5f1a380b3a27a14de5b4f",
+   "sha256_at_verdict": "ac788bbba2f104dd5d0996ad033b3d82316de7f6b83e798434e550de864a3470",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_34_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5382d00a84d479062d90c11b245692d0ddec6cd6a815acb194a3f53884772901",
+   "sha256_at_verdict": "9c313a6f445c6027990e7b7f09f9459983ac14dfc9a2255d9325425b827682bc",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_34_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a5c3f77a5e3ddec8de381025b04f0ed7360509d090cccf898e1383b856e34646",
+   "sha256_at_verdict": "f80f8a2948fca2a87e96c9cab740a7a0f72ba4b41159c83253fdef5007467a8d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_35_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fb5434cb45e0953576fc970dd7a45d390adef887994a241d855a76b6820e699d",
+   "sha256_at_verdict": "e8c1f83f48acbd1d7c73648ce15ddbb9cd5f9b97eac2004a6156d5081eab4ae1",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_35_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0cce411cd03d087a95819ac7908248c843c1fcc35fde52d9aebb4bbb44648c0e",
+   "sha256_at_verdict": "660ae6fc45ddad73d10ecff00562509c57171d11e1eca1cda5082d6cb1ee4a65",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_35_41-56.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0687b030e608682cdde7b2d934ba8a48b8127fb810d7808a80b4e02959a5ae91",
+   "sha256_at_verdict": "4bbcb3bab70643edf62756e57b29e52af740f781b527a06ecbee67e0bc4a99a3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_36_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "45d6ca1d8f3420bc4067506ad06dbce1614a1ed756d1dd0d6ecc8a0c029944b5",
+   "sha256_at_verdict": "f4b4171a537dfde5b539e6c5aa592ff1e917ba409dd137064805e8b4da2fc6cc",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_36_21-21.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "25713b34220e050b0f4ba0c0dba2fd4ed21b5c83b92c2bcb15ea79c4ec2457d6",
+   "sha256_at_verdict": "e08a25a714566fc91da3e3817c9b8f2fc3ecf6bbf3bdf5f8ce00d5f4cbad64d8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_37_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5fcf4389128a26796056b63c6110494b09ddcf6dda07264c429e952e6507174b",
+   "sha256_at_verdict": "e4ccd6d70d56ff6d62758cd709b8c32cdca81a4e11242ac2ea588f36be6307d4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_37_21-36.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "55824cae8bb5305d5cc8d292d0e9f6a90a52254279ffd332f35707ef0eb3981c",
+   "sha256_at_verdict": "71e7df47cf9434447c7f40c9a7c5772de3ccc9624bc4c037ab13e260ab000a92",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_38_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c889737100bd1519fa2823cab049165848cbfdd2e6ca81ef1e685c11fd9fffb9",
+   "sha256_at_verdict": "757ef9de2a4f99d55a0129556a99d2efdbde8970761e1f803634fe84981e78ce",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_38_21-28.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e9b39f2571904cd6741b481ddd29988c662e9139c207d051434a39bb9e5c5adc",
+   "sha256_at_verdict": "1bd649922dd92638e11e297b51006249eb2b47b2e70021c064be6452773bcdd0",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_39_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0bda763eafcb43749903ca464f458ca247c7d033a0c51938723843d8ce016ddf",
+   "sha256_at_verdict": "ce8308ecd74dcb6cbd62bb650bd2666928236b8f380feb7dcccf1e4d5e465ef9",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_39_21-21.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bc60dff8bd7cffc48c49bae3a6e043bf0e401110801d9b2fa33ad1baba3a6210",
+   "sha256_at_verdict": "ff8bc9261059cb3f4c599fdd0a8fe415c6cf53d9031e99146feae080499a29ca",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_40_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "61c347a192685023d99d1f92bb6a0f5d5c6e2f79814cb736d18d9601b52a9387",
+   "sha256_at_verdict": "73513683a3879ec40bcfea1f3bb5522ab8eb12d4dd90f261565fe04153ffeae2",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_40_21-25.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ff20dfde40396932521a11debb4992066892489ba296674c8af5f8165edffd8f",
+   "sha256_at_verdict": "1a0ac6253dd165df425ad05e2b3d68dd03d5bc02a04557e405caa5dac21e8112",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_41_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "acc6570850f44b19f5ed5050dad653fb518bad27e59e0bb238afe47a9112ff70",
+   "sha256_at_verdict": "47c9ab0ed21b0ade4011f1510634a5570b81d83548659762136232f3a36058db",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_41_21-29.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0044360902b36cfd30d9cba40da62592012500c9f82c857adafa25fff9106837",
+   "sha256_at_verdict": "a738786966fe46fc80d29ca1ad6fed1751ec062243a2d71d26d19c3e5fdd5248",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_42_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7eca4148fd07d0ac46d6f50d20d478ee7aa1177467c5affdcbe7e9eaa5fd56b8",
+   "sha256_at_verdict": "66ce420aa04b2ee2b445e579cc9afb067ad85db0faa99f831d0fae5a6c2571f2",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_42_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4b64aa317c854a400506b10be701dc6b66b2545936c03bf8592274c06251862f",
+   "sha256_at_verdict": "8674635542542bf2752ada5163fdc72fd0ad545d8fd4c4cdb771ff2d384eaed4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_42_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c54a0ffe722c3e11786d3b15120c50e423b4eb0e3d856613bc00cec60b11a6c6",
+   "sha256_at_verdict": "e1d7ff923dd615562affad4b52343a7479be51a7ca1f299338fb15110fe6b3c7",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhagavadgitaparva_6_42_61-79.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "789fbb4ab54ef8bc9c0f02431f47cb59acdaac7166fc97c9c0ced3d602b67cac",
+   "sha256_at_verdict": "f886cf7d45d17549f5720da594ec8f94d72c6da73e73d8ad55c0d9459822dea0",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_100_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "43d61b306b88b2ad3b71379f4e7edeb7c4d02aea49378396c5327a589695c397",
+   "sha256_at_verdict": "c71fbc93120382ed8ac3d663088e828c7838a6e61b93240576e703462bc9ffa1",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_100_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f83bb93380ab56e5bd28b264ca7c37c3f0766d2abfcd0c18d65c386857cb0db7",
+   "sha256_at_verdict": "2ff29e3c503591dad54b517d2ed283903a3eee2f70966069039fa765c34d703f",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_100_41-54.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "2444223d41bfbbc110744d1e4740a18f4835e3308fbd7d43c70e3dd61e072f03",
+   "sha256_at_verdict": "d329e331163cd652ec558e02fc6e838901ff2561fbbeeddc09ac211cbd5a86aa",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_101_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0054d65ef5112596ddd8e9cb831cba7d514e6adb524260630a1ee36058fbb83a",
+   "sha256_at_verdict": "feb0f6fc1081c021a101203f57e197ae2a8b4316b7cd2ef6302934230c1f4211",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_101_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7d84363eb5dc53d4c7ed51c261e4759ff31c808c1d6e0dc025395fdc955513ce",
+   "sha256_at_verdict": "1a3052f413d038a5f62a1f2dbe8599d462cd74994b494fa96878191830082993",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_101_41-59.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f5b2398f97fc7a1a3a8613d62632b6b72d18eb6455c3f985c5b48dcaefc22c7c",
+   "sha256_at_verdict": "8d09fc712e2ffa382a2746e60fc48240b3f24c02f5bb391137e05b2d63469b1d",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_102_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "17c7d746ce74c1a3356dfb017ffd1311873584e8f0179e9cf0883024b436b12c",
+   "sha256_at_verdict": "45890f561e6b291e38ffe0f6c796788ede7489c2a025f86e0684494f57bf35af",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_102_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d6a57fc527f11ce6b5702ada774659a6ea0ba4cf0ea842be81549f613cf70511",
+   "sha256_at_verdict": "4ec51194695ada75cd8b35473305c120ce8942275a12c177f33cfccf9d264467",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_103_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9e87efdc0d179448ce70578f29823d6cfd3f1f4ae7772c81579b109c3bafe8d2",
+   "sha256_at_verdict": "9fb880756db09884dd9dc4100a9fff5a34674a0991e4dcc3829f6b6de3f6fd19",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_103_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "be9c02483f90358adb66c60289c1d993224aac68278a3f3e566b46471055d289",
+   "sha256_at_verdict": "e628c45ccc589dd30900ebab7c315616a0400bb96db25d9252be8d68492b61fe",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_103_41-48.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3037d31e6158aa1307ed16578c6fd62439852e48a8fd8c02761b1c83ab67e4f3",
+   "sha256_at_verdict": "422489baeaf63b8b0a2f2fcb41d974662d642db1609de4128761bc4027732bc5",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_104_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "eccad60a96a26f39fb8303b0d83905237a7a62b7d6c950d3048f8dab1aab339b",
+   "sha256_at_verdict": "6a0d2384af3e3369a9a67fa9fdfb5030975de19aab2856177ccebc12c188b0fd",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_104_21-38.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f45373cb24680c3ca0169b4bf99dcdfb0192d22c2814004b95f317ade28ee042",
+   "sha256_at_verdict": "0eb2cb542efe6d026e3b56f643f5b8211d6dba588de54ee3363f026d9af0bf59",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_105_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ed9f08f0c0992fd1f1ff951303fb81f3377702171f854e189edb8398a584a3ef",
+   "sha256_at_verdict": "63291b0d1fc82e4dadc38628bdbf13b17c1d81553ec14ac17e10cafabb12022d",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_105_21-37.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "974abff81e65787e0379fcfc7ecd9137224bb6f959632fb69a70ffa1feff967d",
+   "sha256_at_verdict": "48e2fed53e1e2d7499a4e79381bad254efdc1f244667f78436e4f350ae34ea87",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_106_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4860f198bf7e892186c99d5aee5a810c86d9dd33d4b45513bec9ac904ecfcf53",
+   "sha256_at_verdict": "d8e17cd72db2d2f4a02196828aa513f925456bdbd89521b37b6de6a34308e1eb",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_106_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "06a5163e10446ec4e8f5955062425d3cb23b62cf5f983c142f04f3a309fce3b7",
+   "sha256_at_verdict": "9d808c7aadac04d35e88a3865885ac59c2019f689bc062ae4e374217e2bf87af",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_106_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "42e2f8dd146467499fb07cec12e19f031cfd172897a03797ffee92b21c0f68fa",
+   "sha256_at_verdict": "f67c1034b4f1cea1339a523301d5ae5d65f49e55740763be27c6e560b4b433dd",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_106_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "de1c10d8369c749bf6191370e0e9b1810ccb8ca36f1f06b2b673b81e92407be6",
+   "sha256_at_verdict": "48a7851545ec260ac88867375df1206048b6e5fc85fc062e2d1e4b101e394f13",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_106_81-84.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5104f705578926d987b1aa69dd5f8a4788aaf49256b11ad48077fa928d07df4c",
+   "sha256_at_verdict": "38fcadce539b061268b11ca0d6a9531636b18e2315496d8cdab6a5d1c8aa7be4",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_107_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "276b55ebc68e76c739ddbd7d942aef0f9e6a852fd50f5ad676b49688cec9c28c",
+   "sha256_at_verdict": "f1c97e097cec58bbab3d5e6da6bd2d2fcc0e4af9c4e355988d6bdd93ad8599fb",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_107_101-109.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1f56140f1d99d0736d4a33b7c014428476f132655e2b3e5e47bdb943826a6180",
+   "sha256_at_verdict": "4e540ca33b1e5df9ea65d910e76eef169c6081d32d52982525aac6492cb4b95f",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_107_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "181afdedcc0701982c37d3f0286da2769fdfe3ce29ff1755c8ea417379d0c57f",
+   "sha256_at_verdict": "a097623599d11e723bafe68cdb759b4be4a49e7a08ecfff050b2d2119078f024",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_107_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e8cb6504237f3610c00c2551fe22adad719a9f91af3f94a7396f896b3600910e",
+   "sha256_at_verdict": "32c075566e79e2b4138bd2980eed8e2f8b5647aae828a90a21cdb833f7392d5c",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_107_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "375db728bb7ca32a1f3a4205ebf5da29e236684ccab15f7c1a76c7008af54c4d",
+   "sha256_at_verdict": "5d6afb7a4009fdbe3e3b2dec9999a7bf138dbb7cade4584db03b11ebab3d363b",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_107_81-100.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "68f84b4ddbb363665d040d184a97018c1199198186ca5d2fb6979ff54e91d3b3",
+   "sha256_at_verdict": "f1167cc9d799c80fc60b84a8bc0e88fde58c8ac4d9ee9ecb124d2b1d5c0e8465",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_108_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "38e7ba86a043511500aa59bd05893ff406968b8886da1b435727adf1589eb090",
+   "sha256_at_verdict": "b78cb9907b88d804d6f7d0c1b9f756158ca450b0b4ff889a46a3dd0213fff0b5",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_108_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ead25d29ee27182a72e5cb8c33d8d61c0278e0e79e340d722413c1c9cbd0b6c8",
+   "sha256_at_verdict": "232e68b5edc0025c65df910795be76b32bb5bd0a462475435c198e4e5dd0ab62",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_108_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bf1db6516206af7fcf1aecfcdb3d20b37eaa58e5397f6bce617f15399116ab24",
+   "sha256_at_verdict": "00cbdedadc58c1dc959f919777a9173c98af840029791894e7ec47dec22e43c7",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_109_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a15cd35b5ebbc85eb7a42adef45d3d38197661b444b047358d0f1daf8dcccbe9",
+   "sha256_at_verdict": "4238e83d524cebf7f5ffb0e8e195889d8dee9bb6e8be7e8ab092ee58a9dd0f40",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_109_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fe24536826f72cab77ae20c559709c9109c963e81d0cbd930e4fba9febdc4951",
+   "sha256_at_verdict": "38a99ca0e222f2e8e8285a454391b3aee6896f3e3c1ba014a76ee4cd7882fb57",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_109_41-41.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "994ae3f7e7aa3395099ca70d906e9218e84f47aeec9ff3783ddba1251ef0665b",
+   "sha256_at_verdict": "d7d56ddc83d23b18a4c666a7af52033d64275eef98eec0cef3442081479e9fc5",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_110_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "91e6377e4c898f6a19e5d403864a2bd6e6f01d85568668b4498a79ca80c32f90",
+   "sha256_at_verdict": "b6bb683465a7de1bb710de34d9765a86d62d4fc757015ee42eb97059033f8b74",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_110_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0d01e52f166a3d888bb0ff8743231352894d307080e31a193050e1318c689be8",
+   "sha256_at_verdict": "66fbc82b42e3479538952e877044eaae76a014fd619e139f7a2fce8e9b8548b8",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_110_41-48.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a5553393b82ab68b8dec3363eef0ecbe31877baa2b8b5c1be3e1e5fee54a1b0f",
+   "sha256_at_verdict": "6d08554dd015cc844912c6d5a936eeefa70d44721185ac33b38adf3fcef15bb1",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_111_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "018e27275626f998bf8aa753ed5ffaa1a4075eb4c23217cba108fa38f5f2bc98",
+   "sha256_at_verdict": "b9df4ea180d1a41a8aa92319afaa2ad48d36709d1f5a226ea3067ddf211f5b22",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_111_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9d762b901eae7abee80f419e514bfd7207ffd8e02b4348ebcab0391198a9226c",
+   "sha256_at_verdict": "0232987f8b3777f5d7103b43e97a63e9bc3f2b8a1123929e7b874176e5571505",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_111_41-58.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "aa9d891ab194f6c0bdbc460ccdc614c17167ae60804a8ad4c8ff7fe556d1e04b",
+   "sha256_at_verdict": "84b04bc67cb20bb9160566c71abcc845f1f40065918c326a276074ea5f90d3f7",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_112_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "153c1b2d9f8c125251a7d7c59c4e1c558a3364291f7f27ace9d13d5b3a272cdf",
+   "sha256_at_verdict": "d73a0803fe095800f70e3f8295af8d5cce343094bcc8c232861479a072c45532",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_112_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bf0272eeed0a077a0821213a4621ff83efeb81254ea1628b50c6f27077100d36",
+   "sha256_at_verdict": "404ba7c1d34b628d6adddd434a39242b379e2bd93f148956845a19b2a9c36e2d",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_112_41-42.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "223e0061360e07a6a67943afa6e9bb58274598856cbcf0c9d5c049389d551e79",
+   "sha256_at_verdict": "010fb531eb9eb68f34c1396a488267bb087cee27c3a51b304653e562591ebee6",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_113_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9198b89799b44147b8fe1451c169b75f16d61ef8aa9a88f158ca18789f1385fa",
+   "sha256_at_verdict": "aa29e8e4cf00a44a5370dfe97c4e47ac71232a5921894dc78bdcf5471122f03d",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_113_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1a43f77e391c55df64262c9c85c17b770ee456fe8db14902ef1d673a6ede4089",
+   "sha256_at_verdict": "8f77e91bc5e27ea4d25171a2d2491b45ef25b2bbb39f9a9a76703fabb26fb0fa",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_113_41-53.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fc7eefca7284659a5bc2fb7ae0b7707d6f2101ef2d9586fbdd653a5823bc83de",
+   "sha256_at_verdict": "20f8bd02a04df65e28dc780c04a2867cddad69f403c6b5df580af65578aabf9f",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_114_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "991fff61f3bc98c01406ac2fbffca2d1fea23e26563a42991181f12763fee3ec",
+   "sha256_at_verdict": "07b1c193524d531b32cdf076934ffd1a88a12e02dafc4ece45f3480651cfbe98",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_114_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0d6177ef8cf932acc60232ecaf9d650c50a899ea17abab82895c143e4ad157ff",
+   "sha256_at_verdict": "5bf1b7f9eaee8f0d95024dba120205160b4c71e41329bbbc2610dea3ba1a726f",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_114_41-47.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b31c4855b6986f2a387d4824eed446b5c2b92fc9346c26706a6c87fc1ba738b5",
+   "sha256_at_verdict": "472a077fafc8bc328af343ce97eb8782513dd1184127114d632254bafcd6c009",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_115_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6cde2ee8453a742b5dc3dff4f8ce266989e5f80e4832b1c28e85542607f11362",
+   "sha256_at_verdict": "673bc91529e7aca061e673ddafdeadf8912a2649bdf5ca0103300f5739ffb015",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_115_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bd128641dc0b6499021ab61477118221725d8ae09b9c6578bec8b12a83cf9b63",
+   "sha256_at_verdict": "d78bff7e3b36b84a57f40266b5d49350a0607702b0784e3b860b873aaee2a231",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_115_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bad3a297bd42605f89ce4618a9c7acb1569fc1dfe2dad8c9ee5ab9997493a8dd",
+   "sha256_at_verdict": "e25cfadb23871f2eb2270d6d6dabfd9068d204fb26401b6232b4ae0d7a0adc51",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_116_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9d991f1daa719a67e3269ac97dba73d58d417af49dab15a410af9f11c0375939",
+   "sha256_at_verdict": "abd8abd5f1abaf57b9d6c5fa521ee25ceaa44202650c4ec3670b23bf02802257",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_116_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b7970d1d00695133fd511b89b06f091197baea84c05547014bad721e4a5c362b",
+   "sha256_at_verdict": "da58133305ad11791b5034bdec3cc91ba8500a4ba006d43cbb77a33c7e1e06a3",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_116_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "27c679ebc5adc2d7496ba3adc29b6da039837b7b96a4669c0e33ef2734ab602c",
+   "sha256_at_verdict": "dfde37dacdd3cb0eb5e6ee280f9343f43283c0735ccc5b04d9a45fd78e719f0b",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_116_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1aa9320605a366bd496a0ab6f2db71f824b19690871fc5918fa70f4c6b7d7c1f",
+   "sha256_at_verdict": "62a2c8a391e17b1918a1a7476dfd06fa51c909998b06f2c4c5a578f05b23a682",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_117_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "2a38f13b0af005545139ccd013f2bfdef2431aee49bd1bf2abb50b32eaa4564a",
+   "sha256_at_verdict": "d81455c19d207adff1461eb43325b9075fb5be9730f46542c7e9ef2b93544cae",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_117_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "662413bf1a86524f3240fcf69bd3e306f46f040d2583a3e16ff5da0853913f0e",
+   "sha256_at_verdict": "fa9445df5f841a629d9d1a5d88d4b99c48669b4dd1b52aabd69555b93e67c4c8",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_117_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c6ad6a1557192d02aab71401d6e4f0308bc3f017c891a969ac396930ad6c9987",
+   "sha256_at_verdict": "8022602f83c9b4fa98be40cb02bb8bcbdb5996e5749c3b26dff8e8b33a3201df",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_117_61-72.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "dd6a82c44a3af0ea9dd6c7eb2303ad3ad8f4c09725e33c3f1b1ff2a1a0c090dd",
+   "sha256_at_verdict": "9c671d9af5c36fb20dd7d979d52f41c4030615a4b0d35654c9ca1cf23a625ddc",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_118_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "316a409c61d3c012341e6624419db5b77f78e1064e0513a7b2d9fbefab7a57f6",
+   "sha256_at_verdict": "54fcc61eec35a0935372189d12b7c42d3c05b65bc35c842e5aa5c7605a290872",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_118_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b5a23c7d29c65c82e0f9edf8271c10e439a5da78ae392943adde6b5d6db9b930",
+   "sha256_at_verdict": "361822657c6ef811902d2ea82540ab38811a4cf8bd521575ec99300b6ad09c64",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_118_41-54.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "dd6a9075521fae9775d0d12a3e168531475887abe8e88eaac248dbb4ac6c053c",
+   "sha256_at_verdict": "4b5581d3da5b837299d51fdf96ba0c5d1ecac8381cedcf6fc31e2883f3ee5d49",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "255e65e0704be11b9d8639fb716005daa90e11d973a6b52e38f03ca61b414478",
+   "sha256_at_verdict": "652569940f91b791b61abef8527545e4485486b32e22c6b0f35e50cdd2bcef10",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_101-120.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "70820717fe4dca18ac9f2cd23cc96411f21d2ea4769a33bb3b605f9ddd5cc579",
+   "sha256_at_verdict": "041ac2b84fda2d105d805d4bfd23c5da8a051c47ca457e0b6032868864e16b7e",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_121-125.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1beda17368d502082500225ea74a174bb63a1c7dc5bc42baa0067fd6281003ec",
+   "sha256_at_verdict": "61b1d52ff7f0fff62f674fdb4b1f29c790237d95b3d61f0cc1c1f69d0248a8f2",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "622baec50eaf32bdf8c95e3bfb290ebdc0c34eae2ade412e1e423ba620c6b998",
+   "sha256_at_verdict": "f335807b183b759739d0aa58422ff997ac16025c101757765d32c4220ced867a",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "761b94e5d609480fba9701303989d5358139f03076763f8e531caf5f082ed9dc",
+   "sha256_at_verdict": "64172d83100e8625c7199ffe2db0814402b0b619c182ad44637b772be50fd2dd",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "07e0a817b0702f13e6b9c637037ba446eb15b9a4a30f165b4f802afa24d94b05",
+   "sha256_at_verdict": "58f1aa91e618f5affdc2faf72fdb7b82f54bea60eccf928bc262e09b33ba758d",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_119_81-100.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "57f0f8d160a26b289eec03457af3eaa436f3723a4a7e53cd5ffe936cf98ebb74",
+   "sha256_at_verdict": "e19bd8ebc0cafa17ec38353d2da4c7c59306b3e4659a7eef1f7763981f3d9221",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_120_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a601eacc69a73a221499bd1709e7d95dce09a370a8eb20c37eaa29e58d7d718c",
+   "sha256_at_verdict": "7af4f78e3a4661ad78c15abf9fdaa4e23763bb36ecb8514ac584e08d4d56aa5f",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_120_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1f2fb9374401375a39b2378fac34d3403fe6e1e32b836d4efcf506d0dc5fb073",
+   "sha256_at_verdict": "713383ae7666c9d82be22f9c764de393da00f1caf7b93af72226538fffe31b16",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_120_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4124cdcc1ddf5d47d6dbfb2e61cfbf5b3c15d892fdebe6ac14aed144ce978736",
+   "sha256_at_verdict": "627f2c5145eaa012c9f765e9b5cb6107fb427bd1f3e149463eb91c2f73d2ac7c",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_120_61-74.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d3ad239298a0a9670a6f6f99d8eaf0a673a26b4ed4f1575b2d1802610d56456a",
+   "sha256_at_verdict": "377bf03d9cdff004458894b48f3ebe8ea36ca0b074bceed5565bcf51821fc448",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_121_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "707d6baabd472870be897140e5293d32d0afcf2d2ebf5bdc2aaa788bb4c3c633",
+   "sha256_at_verdict": "9a28abfa7807dd258e43f05feea6f2dc1775b761efc68c45d0cb77760f310580",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_121_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0f0434f3d0252ef22beebee21a5ffbae22972e47c232c76fedf3f3e433c9dcc9",
+   "sha256_at_verdict": "f16a500ca24ffb6939410c51adcf4a29f3641798acf226bb0431a74e7c6f4f2e",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_121_41-58.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d65752d7f3fd63577b120bc240efb113aa14ff6cd7e6d9e7c73e3a6d2897157a",
+   "sha256_at_verdict": "eaecb0213ab3b57b56ed78c76d2560c66ba975759d4c028d789cda33207b4924",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_122_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "268fc7c9fcc6ebc7dc0a7c3ff622976c0beb3295e2341f732f2f5b803531d527",
+   "sha256_at_verdict": "767556203f05e0c14148c89ad6f5b6b566183d1fa826aee264b98437b57c1d57",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_122_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "228b743c76455f2a7f26cdc74da8eb4856552386eaa954d0f0b8afd6e2302c11",
+   "sha256_at_verdict": "66b092a1ed9093e0d4f3cce57670f2202a587f2f50be1dc85a1955ec91ab0453",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_122_41-44.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b37ef4a0d51f23d83633760e06b67abb2913bef8bd009455ba198579e8b5fdb1",
+   "sha256_at_verdict": "a1485308c22f3e2d3dfeb5ffb96db4c5d955ba74e260b3d92fbbcd275b72a12d",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_43_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fbdcdfd3857c43ae885dda1597bcb3bb69c983a2580fc6782d535714376be54f",
+   "sha256_at_verdict": "a7bf0102789402760d69dcac48c1e426aef44913020d5d7acd198344ba69ee05",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_43_101-111.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c0dd93cbc35ce61aad490d233bbdaac30a427e3bf0bf790d09ed5e0323720cf0",
+   "sha256_at_verdict": "9e1ca2bb0616a607deb15076b6d692464b9adbda74df39a0a48dfee42275e85a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_43_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "00d2012dcdc048307d7d06a6af37278afc590aaf2f366ded804f18940c1defbd",
+   "sha256_at_verdict": "e1549188f3f14fc6582145f9d63e5e6aa021660ea1a4a080e99c229368ff67c0",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_43_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "df18272bbc66aa2dc83523e18f197284452613f2ecf9e84f99b6dcd12e6914fa",
+   "sha256_at_verdict": "ddaaf869f8e71c3a6443048e096dbc38eba0aaeb6eef7323d1132d0e9393f97f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_43_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b85ded4d068e25b53cc6cb2d8810c54329166e62eeef25022f0e42352fb74f99",
+   "sha256_at_verdict": "931137025eb318cf3a9e0c00992d699bb7a85f297fd550711f97a35419990732",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_43_81-100.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3a5d9af9870aa747a57b6c644d4d0a97826f2aa88cb940e550c4b40baf6f987b",
+   "sha256_at_verdict": "f187c5d913eb426fb3283157b857a1fba896d33dcc2485d8b6b4ad128d2d897a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_44_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e07988a4a00e8736420bbb3b5cd72783435aa75ea6cb58488297fc49e75a3112",
+   "sha256_at_verdict": "fb747d931c7cada1985a4e7c0216f8a838e9bfc396844d1927de0bbf1195b7ad",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_44_21-30.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b8197447e2ad9750e4cdc9a746839f53e1a56b07bcebbfe0a82f74bcc38eb441",
+   "sha256_at_verdict": "f2ca0d8f34c1812658f7a13801d3b718b602bf81411743881ca7d29b6b93d5df",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_45_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bd420818a6f3db01c0667eb2df7fedee1c12b24508f9208595d5a592fb90a9c5",
+   "sha256_at_verdict": "881990c0a247621b3d4306ffe16e59b8b23dd87949be60fc8275eb7326ef1eca",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_45_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f8a1d8e1a8f946f6992f477a89ca1ed1fc72e1ae65ccb198c01d40ea491669c6",
+   "sha256_at_verdict": "2e6a03b2f2c3291434c69f90013db37ba11bc20ee785bc326fa90ab86ce5824f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_45_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7e33761146db5e532a6ba00996cb39149224b72446f9817c78719798a245f91d",
+   "sha256_at_verdict": "56d6940ab383eecc8d653de25dcf215418830b61a90fc11d347cfe82ae5791fb",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_45_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "472dd27344e9641d778ee0dc8375a21420b948f9d1cb9050630920ad9ae4658d",
+   "sha256_at_verdict": "2b92aefc5c3464acc2325359cd177a68a5410cecda472c2376a32eefe42defe5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_45_81-87.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c2401434cd6e86795637968282e7db7a2ec0dcb5bd72013b30ff19822a5a3d66",
+   "sha256_at_verdict": "5dd316a3cac2582db5d28eda5905854143f433d760a2313b8c4026cc05087249",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_46_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1ca09531bddf6e5c3439da248c7574ec858d3cd7ba7f9f2e801cbd43396396c9",
+   "sha256_at_verdict": "974be1bbf9cbbb62842b2cf410ed996b0a011a0cd003e3b3368ecf6323ec142a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_46_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b5f7330f463f4b9d4fa0382d239d33a687f163e7bf4750b06eefa6520b76787a",
+   "sha256_at_verdict": "55a5bd0b1dc76bc155d00cf3f71145cea49389420e868663ebe6d7ca7fa16753",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_46_41-49.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f4c87f6184f5b1dad6427d0c5e1e462bf799372d58f2225d4ec2f446259fba11",
+   "sha256_at_verdict": "8ac7f44b21e6231c0d06de53d66c36c716c57ea922d7f59f0d2b6bd5fea9a9bf",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_47_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "882ac8decba1cbd2b6bebba516b1a6eb305fd0e97cfd0f0aaae34d050453ba24",
+   "sha256_at_verdict": "73362ac6f8179a6325bd861effc3388382cc9caf6d94457b185508f863401f40",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_47_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4eda015f8e9644a5bb5cc32449a667448f61a1c1dd058b7eb84e5182f0f69624",
+   "sha256_at_verdict": "957a4e91b78fdcb567d95d139158be77799c976518c01c211098eed1d64558e3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_47_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7a07a67a69a65352dc636614534805edf763f2b8a2abb6c2adebe415ae0a2ce2",
+   "sha256_at_verdict": "a681177991eced13d336c7d1cc6de268dd800b153684363604e231e9636acc71",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_47_61-67.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9e07503f8e7285542e6529e0d083c8b4c8cc07dec774bc548761f001a97c9930",
+   "sha256_at_verdict": "98c0f34fa7fb1edc9a27fa2360b4586b39de42c428511c3a0200974772c247d4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9a5d1ab2e70d881c57d11d26d9e6c55e988a4553a0d7abe5643e696e7a0bfb9c",
+   "sha256_at_verdict": "b22b0a2febbba73ab87bc01e5848dd9102a2536eed9575d5f83bedab063d2f48",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_101-120.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "774324eb05340532aae2dc44556cf191eb644c5b7628e40202baea755744389c",
+   "sha256_at_verdict": "f3117a08361901919209903b441f0935a8a7866eadda6a3ed8559e0d63e9c326",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_121-122.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "db731c0ed6c8033f0d321204078676f68c22a21eaf4937475732113ad1b1137f",
+   "sha256_at_verdict": "d4fec047f4ce9de3e38da3931d7780e0625418ba4ae9021ecfce8bc3fefb2995",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "562b8ee1d0dbd51e5ecff9103746a1459d9d680c84982a785a32b931ce6e2918",
+   "sha256_at_verdict": "456f5b7169387629ac68daf2df17acad52e29b86c69a6a6512b16e5e46efc963",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4793c17f7daf66d95ce36cc7f88870aee3b5a403f2c24e3d499dcaad0b76e5bd",
+   "sha256_at_verdict": "18c1f9118c5503640a0f9e23225d4148889605735024b1bd4a45bcb53ec98393",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f3bb54e36331d66573daa9a98d0e77b902cf8d99b6a6ab81588c38ad558d40f0",
+   "sha256_at_verdict": "0c295dbb72f77e8d3f52826b239acb33d8aa7738948987e43261bd7f59307ea2",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_48_81-100.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0c10a314603f7bb0fd0afa9f85dfa73168306b991e42a924c310b6eee34caf9a",
+   "sha256_at_verdict": "c3ae5c8064476e109a1f7908e822e07fdbf8bc930fac50cecb6d22f51a7ceec5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_49_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "617555beaa72fc9a192d7eb4fe502960345daea390e02b5cc2792f1b7d047ed1",
+   "sha256_at_verdict": "2590b7078f7dc9897a6c76dda19beeabd09b0347ca81cb442c2d52022967c9ec",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_49_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "2c7aa59afb75a9ca14a1b6745e3621ea78459da7a0f552a8be4df933e2e7f76a",
+   "sha256_at_verdict": "a42034b0cc85fdd60ac7f90bbb9d6b9c26d1830c4c89fb2ed1971468be071517",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_49_41-54.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "691391408cb336f04cff3944c26e355f7e629dea5e2f1374abac2c54574da53d",
+   "sha256_at_verdict": "54b69b5f27fbb24b365ad3b694f0f5a90368962e658ccba97c28aa5bbd26f7d3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_50_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d63f5cde8d8a6963a4945e86c5597199ff0f477d3f020cdde2cd9fbd1e626e74",
+   "sha256_at_verdict": "13972628e3cb3c2d7ac7f3cc2c78c0fee8fd849ca5c351c56171474e7d26c380",
    "verdict_recorded_at": "2026-12-31T15:56:37Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_50_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "80a3ae15c6faa003e57ddaa6560f9c745f5c79add673f448ed67c0ea4e48f8ca",
+   "sha256_at_verdict": "03024756d0a6fb113c90ebeea8733ef22343b594be862d0ea8864617e3e5c7f3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_50_41-58.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "489aacca479fd254c205c3f6b4ce8649294b809f0bf576468c5ae884b3587beb",
+   "sha256_at_verdict": "61ad26d51aa66869d0b5e875b7424694c62583db91d4fb9b5cefff2250a51d46",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_51_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f96fcb4e3c8a865c75a2d7ade9ae239b3b0e61c7ccb1ee38da973410b2cbb57b",
+   "sha256_at_verdict": "e7476e08832b076a6b06154460a62f52de79dbcdc30e752262ddac27cac3f895",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_51_21-30.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3233edb55bb1f23e3067b3d7284311998a3c597e6152ecd66e733a6f6463651c",
+   "sha256_at_verdict": "5b0f880b42049f97d89f76f1c146ee865db862aed29d2015c3b280029f6fd49b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_52_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "455f81dacdc90f67a4f67b00b7c2341f7d5d810be9e09aa183c9bc47715338fd",
+   "sha256_at_verdict": "26e317742197597100fe530262bfb503a97e8996d16c03f5aa27f267c95c4f8b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_52_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "21c350108cf30fef9dd81028b402200ca823815aab6b188b5ddc18ad22d50aca",
+   "sha256_at_verdict": "2806a85641723fa3f2d94403cdd73344169238418272b38af4ed269cae6f9e2c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_52_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "afb20fcb3997961357efc28fd238187529f77d409e00cd5645220f2a37d14cd4",
+   "sha256_at_verdict": "c9d4bd8e0ef375629b93a8016be5a5c0362ddf68b2093e4fd83c3d2ba206e86e",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_52_61-71.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8f3c9c315dfab85e09f14b273219c09bbe9f602d921d7af0337f6fe34825421b",
+   "sha256_at_verdict": "feca1a753ffd3af431fbf69936bc80f2da8a7afa2eb7e567b047ad4b4aa4810b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_53_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "eca68f108183b65729093f523d20fe1fa2e2b35a86b1e4a0ace9a64847b8c77c",
+   "sha256_at_verdict": "e0e5a2e87ddc1ca1ba8de1b2a6bd95d553768ec272860c5a007ce3d15be6bf7b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_53_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1b00d91c213c8e0e5428fd6109fffa00148e4fd0263983d41758765fd44eb2af",
+   "sha256_at_verdict": "c7e4ab25eb89517b5dd2e3590b0b084f15a1a2e82657207d046906d7956dd9a6",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_53_41-41.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9b512c12dade7b1d1878481b1d32de85c94340d33a3079590f0394046e3316c5",
+   "sha256_at_verdict": "b232fe486f054bdbadd98569e1c073513292c98ba7fd2e95939ed29434b55c2a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "098b13ed3e3128d4b65b18024542108b80a638d4d8e1f51e57307601ef6a2e55",
+   "sha256_at_verdict": "e0f1982adb11bb7636deb309bc1f0638b0be2207e7ee505ecd9a9c61138f3caa",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_101-120.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c9f01a9195e8a0bdd3126fe6601de66d86398a2806d8d1089701576b1bfbbbb6",
+   "sha256_at_verdict": "356590045622e0534ce169a435f0b434eef454655ea90176f6790e320f19b9d4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_121-124.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4a0e620f564c2ea81c3318cbd71e7e8c543435b3d8ec50c6fc4590e25715bff1",
+   "sha256_at_verdict": "a7f46d62a68481a10ce55c76a7f7f6b097d1f5e80f3c6bccc22c5e1a9be3711c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a46da7ab8aa0762cb54a7e2cf610c596c8cc8280f355e82960b1d6d321a82ed4",
+   "sha256_at_verdict": "5997fb9c6577266ffc7ba77521ca6b9d18597aa157f932b88a4386c09b2e4570",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3ccb0c50a83175cb91d309f17b79053f550bf8e124f6f3615bc44d25c3c87188",
+   "sha256_at_verdict": "7682d972ebc49ab29d1b3e962acd2916dc07397ddc5506b4a9311d7569c6bb54",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8fb6f840d93d02392c70dc61682fb9283a4ba74dca7680f8b640347aaa2c3f27",
+   "sha256_at_verdict": "0c8a06042963ebd5a473955b5c87d039d53771271ff52315a96fc6a3ed3192b4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_54_81-100.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e66970a5f4868a95940a562d7dde67aea42c6032406d1e315112f59274761907",
+   "sha256_at_verdict": "efc2529618fb55f31bebb2bf8d8468f9d8c32a6514b4fdaeccb239475b0a76c4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_55_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fc4b57e8dcd6879c5c70985fa5b01863dce571bd0f3ddd3faff1d051e833d3af",
+   "sha256_at_verdict": "813a1e3d0e98524d832d4b675bc1559e821824815f96c2d293f982d84818210a",
    "verdict_recorded_at": "2026-12-31T15:52:34Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_55_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "439922166c403b62d98570b68db0a72ebcf4ef6503601372295d448c6137546a",
+   "sha256_at_verdict": "0951b079d6946d90898d25e0bec7bd4929bb369c7c0ca9c6d411d0599bb14556",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_55_41-46.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5cba51d37acc911b942ca69da9cefa0ba68bed66a5510b84cffa5c2523ddef39",
+   "sha256_at_verdict": "42258d2c1bbfb2cdada689373e7d212b93a583da23a90854c42be548b389b9b6",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_56_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "feb8465ccb80f91003f9c16aa72ef227511f1bf9c99758f3f4eec998927c0987",
+   "sha256_at_verdict": "82ba3373d6c46e62cb232136e5e00038b01aa1c606aafb14b51e04719e6b7b4a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_56_21-22.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "acbeee5f49277c5000990dab73fea36d5c0ed130d4b6df211f264637773baeec",
+   "sha256_at_verdict": "dbbd6ded3456b918627c39ab80c77a8a0d2fcbd7beba0fb3083309a2e82c50e8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_57_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9d34007469b9fed8420021df5d3ba5656b937808c0f1c3f632d61825b8c0d88c",
+   "sha256_at_verdict": "775e180621ca549bcf12c5ebfc5a730b4ff70b55223e01305197283292360fa5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_57_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "827b295e5857bdd9f9378fcdea9fec139dfe34dc3215357c88eb50cf0bf21ac6",
+   "sha256_at_verdict": "af51b3d0b4bd512619ac6afb622fe427059542bb787e0390ef6fef7dff7298c5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_58_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f4fe365bee05e79b3eee70ce9b9d65894966718ff0c76a8b83ba1738132992b9",
+   "sha256_at_verdict": "37bd179aa73fe805c71fa85aac7df885c2d70f7d06fe233ce4e1d14be1d6df7a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_58_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7577d53e63dcc337616e4764f01f0164dcef05f01c1240320285e8e42b5cf681",
+   "sha256_at_verdict": "42a457682333cea14e66c086359684379a93b88909d8205e8c848bcb9892864f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_58_41-46.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ba288bf0bcc4e040f3a99411badee6a932d92ea04474f69e19e20bdbc93b42f8",
+   "sha256_at_verdict": "677995e8741be820f825d80da9a537ee05d506beff17b1d6ff3896210033ed14",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6f04a7c6ebd6a7af00d99109944e51e7bfbcc9a6aa97b9ee49fa8c6dfa7db029",
+   "sha256_at_verdict": "f0086464be37fbf9a7bc82474a3380eb921cb70384e50339518e8e0633799a83",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_101-120.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d9f657781b4a4ba2627a4e5fdc499620f5e803f1b0dc45ebbadb0830185818ea",
+   "sha256_at_verdict": "0323803dbcaa91270d4dba75db79972614796585472509463bdba3fbe11fbea0",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_121-140.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "cf94a6001295e4df70c78e075b45635d60cd8e7ab8d17c9ba7d422d3b0992b35",
+   "sha256_at_verdict": "440ea7a495e6ef1796a0bfed0f32a399a74e4825539df9c18becd098dd2c9ddd",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f2b589f50e38d10dc4a287d142e7506961375996956d8789638cad57fbdace80",
+   "sha256_at_verdict": "6fc5f8fd4d6309012107cf62af3e3f4c4057a3fa720923950bada0db1545629c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ab20649daaeaeea9735955dd2e61e5fc72a3b68f70f410e41be22fdfa84a4de3",
+   "sha256_at_verdict": "ab0f41d67ce7434cd09da515f623307e2c62b2739a5b330b467b31e6e8ad6266",
    "verdict_recorded_at": "2026-12-31T15:52:34Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "db3895821d7423ddf1eae6ac2ed3af4c6a035ae1e324409ed467142cbc93b416",
+   "sha256_at_verdict": "9bbe46cc9036069e658d0befa18b50463a16c2895acf4bb0f3f0b874da2065a5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_59_81-100.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9f4103edc5b157817c60a8fd02d8ad1d4ab6746d5c106986d949d306c48a453f",
+   "sha256_at_verdict": "afa81aa973739c273a4317e60304ff919544924183d9c8e2c35042992b9dda0c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_60_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "2625f3667682f35776fe6da3cb5f4b83f20f0fcce74b6816b54f6ee2a7c81ee8",
+   "sha256_at_verdict": "b7a5058e545c28ebe4314bed59fabc9fcda4cbe33c5340d3154a5c5f7fc07f53",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_60_21-30.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "38ebbe33f5655535b4b70099cdbdaf794ac49e310ca29e26d31dd569fa88b099",
+   "sha256_at_verdict": "e4b561e5f03b81a504c45c30bfd34198efa674d81d89b05a3ce2bc424fcf17d2",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_61_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "841a75f12cd841dd1b53fd2bcd8087df73f172358d1461ba822464e329a8769c",
+   "sha256_at_verdict": "a8ffd007508068b7654bc9f587dfbd153a46d481f033a8ba7947b95ab782d6bf",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_61_21-36.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6469a96245fc7db0277d7caff0846ab42228f1bc7e027623a3c5ea9bbf10cdcb",
+   "sha256_at_verdict": "5bb29a1fb9cd8d497b13b8d2c27328427c8c51a081e44ea155f2ec535e408bf7",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_62_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6da1c89c8e90d55259e572a8be3442c483463552f31fb84748bf22975c719976",
+   "sha256_at_verdict": "d8fb64960d5240921a5ee3d78a95c3a06122288a0ddf26cfbf89c29ea9c0fa54",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_62_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "41705058419bece6471e2e048253a805b84b30e07de45efe978dfa89a9a18010",
+   "sha256_at_verdict": "ca44c7ea30bdc33d7f473a95827271a81c9ea8ded585fc2734f70e06ed3004c8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_62_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1de007fe100eced8301eb2cc7ad765238d48e631e7c1b7371a4ac740236b0675",
+   "sha256_at_verdict": "9a409b74f8a5a213d5e0f043c68b4d2fe469537a455789b649753dc7de94bda7",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_62_61-65.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "24e4f5c5e77aea3c0704dabbda62866102d5c7f97b7d345104ac13202294e0d7",
+   "sha256_at_verdict": "81abd14e722f85653495bd3919485dcf4cafe31f180c8c25977904db3ed42ae1",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_63_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7f327e7ab89aeab791e99a7751463006778ef022d85c54ad08a3ce285cb2d45d",
+   "sha256_at_verdict": "2a2fb64ee735d7c0e6c8ec58472cd18a4f1c49407689ea6d16d89ff9de4b2edf",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_63_21-33.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "11601789be78a11ae2b58defef3f87d8a9d8521a3fab3c6ded2ba9a69e1e7a43",
+   "sha256_at_verdict": "f7f2b4e7316e973ce9d8c40ad184552bf4ba2cd55294b185557756ea3852ffbf",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_64_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "101a505ffc1a20a901ab1afb23b4e37960f7251864033c5eeb9abbb013be3b82",
+   "sha256_at_verdict": "eea2efb82e26e7acedb3bd5a14a804cfaa7be7a6be4ec203e93b6a7f26cf9abc",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_64_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "818d4d29f6cd27e17468a4ce7b4d8948f3a52e57590e568a29250e3adebbff92",
+   "sha256_at_verdict": "5507904bc1cee0dda05682d61ae19322f2d55463da1f063e49cb94912f745d45",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_64_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b137c1231e6a28b2c7353f05d83e9a0585c62c8d5b0c669c04baa9d5d72a56c2",
+   "sha256_at_verdict": "69dcdc482d11b38d439f1db9ac3b21ed2b57ffed0c5eae7294cd9510cb76d397",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_64_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f03153841a517826b0d65dbec681093918bb859bc70ccb023e2be5b49798224e",
+   "sha256_at_verdict": "d4ca83286991a284b7c5338c02a8e5a8df114784d8c38478431940c4cf8c1663",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_64_81-89.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d88c1e01e0ef722985e639781960d6e494d343a68034c0ffd1e03e2f70ef2cfa",
+   "sha256_at_verdict": "40ab149c0c68061ace7981d173552ea3332cf708ecef3f320edc13b588e44373",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_65_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "391b4ee0c7cacf35a63d0ce7450a9e90d6bb8df07a77c3cc569f69def001ecf7",
+   "sha256_at_verdict": "093c10b9a717d6bcf22c1310ba6dabf3a3cd6944e50d0eee9ad26364997d11d3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_65_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "52559ba57afd826fe014c9ad2c777ff8d192f98b1c83871274f5f12bb467d0c2",
+   "sha256_at_verdict": "f3bcfd4107640664c5fc816f71d4ca9de6a9ed73fad691d3c95f5beb9ff951ee",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_65_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3066ca4ca840ad5a2b2223d5011e52dd35d03b338e9cc11532f2769bf9a0642b",
+   "sha256_at_verdict": "9c4f209992e971a460266dad296431b93689a1274b8cca1e91702291bd0b4cf7",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_65_61-75.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "311358316da94ae29789f97c208e3a0a70f683adab5902e7d5a8feeb7c6b568c",
+   "sha256_at_verdict": "0c3d1d2ad845710fba7d1c2bac5b3df81bfee00a52994cb42af65d5af1e92e88",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_66_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1417e0bef3b4b2d44a179d644ad62f15aa1f722ee0f913dd7f1c0ca2233e7fe4",
+   "sha256_at_verdict": "70c091831059a2cf4883215ba28441b7416a93c5cc49b143d949e956a6d8ec23",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_66_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "832488c6f554e450fc4e8e809368b9d444122ef9724f85f3ebbee2871fd674b4",
+   "sha256_at_verdict": "a957febdfb048587a9ef8fb996e41d0c0e22b93562c473b65cdd78d34c79e065",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_66_41-41.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f73b183aa3dcd4bbb3f1d0b2af10b5e03a230f44129262e5ae33369826d0f67b",
+   "sha256_at_verdict": "b7e20ce070193d5158142a60954e948c3ac3f87ca6e3242f355898f7c8a231ae",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_67_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5e4194bb599927b32a495be4f9152c31e946d114fd6ece3a51d66f0dab7a7881",
+   "sha256_at_verdict": "7919a652635db704c041263d33c49f66bf2d59de286646a47b4408cf5d6edb7c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_67_21-24.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ee8b947a1b3eb614faa7f11eb4e549b05d3cf4fc8b669094b12d8e3873eb9b42",
+   "sha256_at_verdict": "72ac3bde915c4655c8271a7a3655512ba2a4aa06050cbdaf03070a12e4ca51c9",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_68_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "126de8e847ad667a518eedbd7d19f9f6bb52bd3463f197e6a58a0126318ab9af",
+   "sha256_at_verdict": "a6e149f5fb1b6de598f501cc2e1282db7dad2f680a85de95f106eaf0f749b0fa",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_68_21-21.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "611ed06c9fde0395d90848d9757463a798e39739dc5b34346925ca6c54dab602",
+   "sha256_at_verdict": "c2113d61e3719d372af51369f78558d3eb40e2229d6ad8560ea797ed094d0054",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_69_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "885af5844a8ed5b21c0f47478a00daa4cb7bbf7666fc3bb19b8a082cbe4d2488",
+   "sha256_at_verdict": "348e510b4a438513b3272fa16de7ff0a0396dfe6760743e3d5812d61800fc88c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_69_21-39.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e7adac3c3b5815dce5b9a204062567b0e5041730b4f6d360bf42b0908b258dc1",
+   "sha256_at_verdict": "8a324aa40f94ccda742c7a21e6ab5bb186b6d2dc88b0f9d013be3de1d0e22c4d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_70_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9de614504d24514053d52e6f8431bc2db75a533b7cf3c8a0011eb17dd5153bfd",
+   "sha256_at_verdict": "fa3bb2e21cf7990ee91f837f94bf33a92dff07fcbd70bed23e6ff3fc57185dd8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_70_21-29.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "23cfd69e4affdd54a00a2aa01466bf3c53710fb36d42603b39d7b86f7afda85a",
+   "sha256_at_verdict": "7d7355203c6c46b0fc75d83a967d701cfbecf1f7b69b15cf2bdfaf125ab27cb8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_71_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "18236ebb1cdfe52714362ceca3b7eaae7892c6843d11408491b930e527f46619",
+   "sha256_at_verdict": "1afbb4c97eb760f022f5df510cba8415e31ad9bea526c3d279aa6a944948e16e",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_71_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5af437237f43d50adb5dbddfdbd400485a41a5dbc562f268d545b0ab4de9b8c7",
+   "sha256_at_verdict": "01aace0491aeba7075332bad3c922aab53463bf975957119c6b1a75d2ec19214",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_71_41-44.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b04f60ab063527d92ff8bcabe6fd19dc1151c23860c3577f3d88262806f6f2f7",
+   "sha256_at_verdict": "f51f7bd16df4d6c204144585f240be1a31185f1a2e81ba4fb36c218dfa325eec",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_72_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1fa0028d3a756e4159ef3103185531d2ebd017b4fa3e03f8f7459abaaa323671",
+   "sha256_at_verdict": "1024dc9f96393d3f97282102fa695cb6c26a51f840d4ed6fece932a2837e10a1",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_72_21-35.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "675cdda44c56732fda9e61cd62b96f042ec85edc87b31f6fe8e28cce0203a3a4",
+   "sha256_at_verdict": "b215bcc030001cf1eea2b5351d3867717591c9b57a37dabe964a796d8da8cbf8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_73_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "0041eedf421cfef859f117479b5b207aeecd430dadb83552a391aaa0f041986e",
+   "sha256_at_verdict": "798ec7659ce5abcd3bd39f699d90c0b67ff4f265f7cdf87af89718b036467d4f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_73_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f8ed3190b2b27b30f3d1aa92a5540f9d1a784a3a04070c922fa99900d8249683",
+   "sha256_at_verdict": "802e862d0304a92d9a76037f1efe81556146449a51bd5dedba8c0de51a09ca5f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_73_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a250e5a9d7c3b40511fcb88abb3ba0632c576f59b8fed2c86e8da168ebb2f6b2",
+   "sha256_at_verdict": "69ce96e052034a494869a1eb32eac63f574f14a20ea9de320f098a09355db28d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_74_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3194d2a1768785ddcfdfab554228aa4126cc416928dedca31abe3aea9fc91e58",
+   "sha256_at_verdict": "c2984e38b217572cbc8eed986fba3eab5052361a4a0ceb57b9cd1e0b9ed8bf25",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_74_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "694da38c3e722bc60b2b8e490c52a6f25d77fa3b95fa4f14ab234c7664669999",
+   "sha256_at_verdict": "e7cd3a95c92c9fef1cbef02205ac3aec307e4dbb864f67fc8e36cea635c7f53c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_75_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ca81d790b75219b15fd444242941b6947259430da83e64fb42bf0ce158fe3404",
+   "sha256_at_verdict": "c354a1810b1675b669460f746aa18fd78d2c2c8952ba5ceb7986e70a59cd8e75",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_75_21-36.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "de0c60181d5e4ddec389d16ae55cefe93f2be3d3f472c4ddbdb0fd5ed40922dd",
+   "sha256_at_verdict": "7ae8273f068ab232e2f2ff4414a9f519342ffe7307d03625b970f8ab7d682b3b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_76_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "886ed8b094b84b4d68f456a01ac6478481c46d267ec641f57c95730acaaf5e72",
+   "sha256_at_verdict": "17c580b9d6cf20706c0b1b55454d4c44ecba5e3c4d8d85ca8536f84d649640fe",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_76_21-26.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1262f18f48d5c6c8d1105a3994c8e7f33464783bfa96b2cae633bb3a03fd74a2",
+   "sha256_at_verdict": "e9ab1e7fb888120f28b541da32b80e30bff036ca5e9453912da1ae0345aed975",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_77_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "cc7227a49bae6bb19358a0a5caaf25c46b4314018969fcfb6f8ed6e64fd2677f",
+   "sha256_at_verdict": "43df6a0280714759c07d20b4beefcd0862085a4bc9bf4e3be5725645f79f240b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_77_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5d69d8a736a1c74f1b708061ffdf4292f5b1168ddedff8fcf2bae6b06aa3a832",
+   "sha256_at_verdict": "0aa07829eeafdc6e638f7836bb7cf37eabb3f28b09265265d4573fdc46f41f76",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_77_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "064a978f5cd6081a99a7944c81f77b9f2456e661bdeeb0a7a8bf24349fa01b95",
+   "sha256_at_verdict": "e79bf19c08e8f0fcfdd49e64eeccd6890cc86ed7056ecb1f5de8e32fbff6f947",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_77_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "592e6140818d9f6ec065a7e6991fee1e732b7f271b15fc82ccfe9f8ddddcc66f",
+   "sha256_at_verdict": "779904363ca2ac3bbb13e94d61585dab7ff8abd34f1a6183daff36680849c65b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_77_81-84.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "57945d2b15f7cc31421a88c64d368daa33d435947074d7abdd037a05bb09bf65",
+   "sha256_at_verdict": "d3129b68b96754feb60676b4ae3a84ff5c5edc086f7fe4f55753cf9a0a4d2d33",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_78_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "936ffd7eacf98ccc5a8e9098fbc6997b22cf850738ab9c0813c2217735572072",
+   "sha256_at_verdict": "075f0621d0d1dfac4faf3b38a8b90cf12eab859ed9d262419b0d50e6b2238224",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_78_21-36.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e32b57d607020b3968ba403a2b11d47fd37fc6b9bff2b766be8e8b4a725260cd",
+   "sha256_at_verdict": "7f3f07dc3c1b22f4e8868d23ba036c8acc5337cef828ca68ac7b0d51e2760ee9",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_79_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7187281d0ca4f02a7796cffdfbe687964db67ac228f7d35dfeb1a1adc5da0c04",
+   "sha256_at_verdict": "a780f5fa577ec2aeb2d108af28fe5b59f61db9e3e0450020a6e04f54bf52ce03",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_79_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "17dd7d768f52cdd4579a1cc5f56bfd38c8fe8b5ed40e424ba2b4c5484e27d180",
+   "sha256_at_verdict": "15d2ef8357c3f7ea3cc7fc58b220b9d802da53f8782a41da3b98230ddf127fe3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_79_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "2837c31f48ecaaa0f63d17a3109b6d324b52d8976b5bfbf65ed2be4cf9d50836",
+   "sha256_at_verdict": "53bcf44f1d0a99b2c1d0f2e48a010d0846e130f3c36424371042fee788ca9cc5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_79_61-67.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ac8a073bf0a35e5a62f3ac431e8e264bbe211c1911e7d914154bf96dbd68e6a6",
+   "sha256_at_verdict": "a3dceda1196504597f23fec1359372c73d0bd28ac597ff7abf1e69b40a731ac6",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_80_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "47e4cca3005deb007cbfaaf6bf644dddfa621f9db10d1e420f0a2421287b7bed",
+   "sha256_at_verdict": "840bc903676c6685a1c5811a19304ce6cb5bb30cd5853c86ec69a66efbaa142a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_81_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d54a9b93e38745fd18016d2e12584fd68a8d7a6e80b38f67ed9bc424cedc76c4",
+   "sha256_at_verdict": "0af94d3b81db2c7a543c8cfbad963d68dbd65b6fbeaa88d04afa38ae395c2192",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_81_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "40242edaa1e0b5925802a8b4d47c70d5cd121867f800c835385fd525e1f18f91",
+   "sha256_at_verdict": "7bd0df4d427c18ea32580f2ef3608c4185c64ac95e536b25cd14e22a75d1b40c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_81_41-48.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "48665fba28eaa2026905cb261e66ef187c84743444b437fca597773320f9e4b2",
+   "sha256_at_verdict": "fb9abcb5f465e8ecc99723221ea492b184a203185de895ee19023679f47baf0d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_82_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1f19409b362e23ac2cf40adf46fa33ca291277f44097986744b646db2b1cbc56",
+   "sha256_at_verdict": "bdfd0e2f749bb20ae6e2e5cd2294317f89ac06ec04ed48b3ba16f0ec46b6c06b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_82_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f996d64ceda3be8ee1bc2939c6f136937347d79a67b6e07809d84f4f21158fd8",
+   "sha256_at_verdict": "a82bd04c183b611212a904115a66cf46b68d75cb16674b962904b0139044e6c8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_82_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bf5af1b92679bab15d3b318f98b11f9ce8ec5818e4fa06ff01c275a7b098aafd",
+   "sha256_at_verdict": "7da678556d10ed96bce3b936af7b20af8d048b117eccbe8da1ae0858953df022",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_82_61-61.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e205da447fe8ef8de45331fa0b786c263d563284cb0fc6378282e2f162d2afc9",
+   "sha256_at_verdict": "81a00ffdb4ef490241600b19084b16f9064b2437cb04ef8b631a6bcc31716a0b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_83_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8285d0d82c9276eeaa1b7d4da6f035fc5f65be849adf8308c90feb7d6d94b040",
+   "sha256_at_verdict": "c46acbed5799e03832ca9ad2417e95988229f8a19e8bd7d24c16d5989b0c1093",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_83_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "70ded46e254c4e92a1caa1ef1132d3139625150453eab26cb1ee6fe4a1d337c7",
+   "sha256_at_verdict": "949edafd3aee0e082959738b2df10c4d3b2fd342ca9015b82a87ea5a627306b3",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_83_41-59.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "3fa3eaa66b36a3773389baf633308a0b94bb040098b214d979cacd072174e7e9",
+   "sha256_at_verdict": "cc3b5314d8ffbd790a79cb8bd24a3416cb0a91118fc544317d21a7d18e80a84a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_84_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e4da28a0f8ee09126c75a6481caaa055927c222ca746df9e4c5100dce51de695",
+   "sha256_at_verdict": "f641de8a78842d7f82c535ebd3b78b09ea3c3bc9ac1d33d8b868aa2b4dcab847",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_84_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "13ddf15a58eac0d28b1400a61af4cc87dd5d1c5033033d241bc19352bc8324ef",
+   "sha256_at_verdict": "4f6cb44a49e7b4804949e251422ec4d24a157419606100c83d23e618ffbf8e85",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_84_41-55.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "5f0f805a22ddffd6e882ce7b11be778a39ebb99b641c719d1651d8390ab6ab3c",
+   "sha256_at_verdict": "c63c98d39d0d827390c274da6e9f429f42fc99c9df6c6fd31565c7fb28d42640",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_85_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4f2a3db6add8135c3e8ea69d812e6c2ec4fdf040541c485aeb47f5f9589eb75e",
+   "sha256_at_verdict": "001bbba2a2d103cc47168b6c850d45cae5899d64f1e936bf34695773e779d096",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_85_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "cc91794f703071e7e70e4623cbf06a3a6d73988e3e80bf9ac9f6b79009295d5a",
+   "sha256_at_verdict": "2b23e3336703b453e3ffbde864170d8479d5b771f6085ea0b31ea2ca1f3aa1e4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_85_41-41.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "377472f67e65654e3f5cf564d696032d6cdb2087bb364969501c33d9dda7d864",
+   "sha256_at_verdict": "63a31eccc964c396f7d78f4dae40e80fb02bad5af6740d39301f7b3c9c8df4ad",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_86_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "36d6e7cc7576917effef7b2d06095d838caeacaa2889d19a51959d4b0fc38d3d",
+   "sha256_at_verdict": "9d7bee4be3e493d183bdf7b79f28475365071e3eacb878aebac2b03833040227",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_86_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4efe7f9c3882634ce66043fe5a0c9ae9f192c6f660ba92ddf8d06190441b6f7d",
+   "sha256_at_verdict": "1931d0ad65351b2954eb2039fbb78ec6b797268224eb75de8dcf65589d49f622",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_86_41-57.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b11e1d16f3322e6dffdffa89c34911182886db79800381b17f38fa33a3390bc5",
+   "sha256_at_verdict": "39a5c680e7ee1e15b750e054150b94f1d33475ca8f1a0d68b592e1d1dff73d83",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_87_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "18f5cb95e3c8ed6c785b8652b0138d41b61b9cc6c99ce11187c412cf9da8958a",
+   "sha256_at_verdict": "64901997281fef70da3ba5eb866a15dd70db97e9123ae86afde1afda1927a305",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_87_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6bc0c59317d2e08cdd0095b439d03769bc67a444478319e45db2d2c2c12a324a",
+   "sha256_at_verdict": "22e77eb05cde2294d1448635183e08c6c34de2b279147c9625fbdd88c88f081b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_88_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "141e8aec575efd94182afadaf275466527ecf7fed4e178ac8312f53d3439d6eb",
+   "sha256_at_verdict": "9fd1b95d515d573e6fd8fff15c34554bf2af45e55faa135f058b0cd20cd83b3c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_88_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "46fce3879c004cfb57a4fbc1f969e3aace88abf46024fe52c06933b47bec899d",
+   "sha256_at_verdict": "2e212f74a84f3faaff8d48ba0862fc59dabcaced225dc7dc0beeea86c967d300",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_88_41-45.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "933facc389eb877e2e82fe9f88635104372f16cc50139bb0f65c3812725a6bfe",
+   "sha256_at_verdict": "2c2576badc91d0b221baa8424a69640bc56ec67e96d330fc323777f75a3c1fa4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_89_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "811fe7ceeff0889fb5c1d5053194656af6541dc333ca92184631b422e3d6a915",
+   "sha256_at_verdict": "495383c6f87d26b7ba0c30acb1dcd24f287935f4db632f3c0a72604db4212ae9",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_89_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "46058a0b8aaef74b077918e835a24e9f4e6f294722ea80b7334206bb4a0814eb",
+   "sha256_at_verdict": "e66664c49869fc4848662e27538823009f4b182cd6f2957507195789e496a085",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_89_41-41.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "311afa2f0005fe6256db8071008f47575abfdf4bd7fc1595cb4de9d9ff3b8ae5",
+   "sha256_at_verdict": "f9395970143acbd2d2c26d13ea2311fecb86fd238d4b767d3c2c29eb22658dd0",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_90_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "554619fe44b5261813614d280cd3894b8a29ccdc10aa07b9a2ec80de7101718d",
+   "sha256_at_verdict": "c1f59a1e79f5b305aad47627a46d707209414c21f2a35ba9dc9e6d102a14d4a5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_90_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4ecc0a4c4117bd5247aac2713e1e2593359edaf31023ae7f01e6a3b665188eb9",
+   "sha256_at_verdict": "020580b3f5652e4883ecfd517ab327b81fce1ee22c6aec71353853650b17e14a",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_90_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ecb418369892bda11e6c13acc414cf3ae9b76ba6b439216a874078440558dea3",
+   "sha256_at_verdict": "a826e6481f6c0b4bdb0224da85e8ad8cbc80dc93525d08b9d86bf1d07cd896b2",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_90_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6baef400c87e18d0b7f28e63b3d8c8b39bb4993345301c147b449f3c601dad2e",
+   "sha256_at_verdict": "9dfaaa2c6f01aef02d86788319f72b4402c120169914b2efd5cf16c01acb26a5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_90_81-96.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d858e383d0540f8541aea8ebe9059810255b1e4cdcf415507b7f276e918333da",
+   "sha256_at_verdict": "3c75317d941d674ff15a1561d5f436e5b3fef6ddff9d58cd638ee6ff03ed009d",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_91_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "bf1da6966f6c0c8d64836159d5c5b6711b4dfcb47f533b8a74a130c3263e3977",
+   "sha256_at_verdict": "cb4d10bd8a073f0c3e5d7793500fc5ad73a921f77052c7d879e98b96339ce80a",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_91_21-31.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c521175ea64e434fddb5feae053f262c4d2835a1817f6ac0d23436ec2e6aae0b",
+   "sha256_at_verdict": "b273e86a18ffd6e362932b31b50815d7955aed363a9c94bf7f24e6be420cb7af",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_92_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b33a8da99de2e2b2df5bf187a69b4ecf3f09efe193d6fc672f32b28041ed7989",
+   "sha256_at_verdict": "cd8a5be54c1261a4b2912a6bbe379ab9650c8c16cdb1994c96b7779ad320edf2",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_92_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "de72a659546d998151751bcde1e5986c76be71174400018f4b11dff230304290",
+   "sha256_at_verdict": "7ad9e94d7769c949b89370139040a2f2d319f9b7b61208af172294eca8514bd5",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_92_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "736ca211beb9fc546991c3b4f6806d7321da366f2fc4b961d1285b633d141970",
+   "sha256_at_verdict": "343ccd13fa79d93ef193560a30ce20136b36095d61eb5dc5f3e1aed06006c17c",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_93_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b5718a33a5a7ce2a32dadaa41fba6f23d463d72ba01188105f23c6994ca7bd6a",
+   "sha256_at_verdict": "98dee0764064ff965a462fb050a2782df385335a9962e20343e15d6430ddb4c5",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_93_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "e124f2401dc61bad86e6755e5f03afe344e980a83f095539b285974c0beb49a4",
+   "sha256_at_verdict": "cbeefb08408813f615aed93768acf2d47c80b15d1afb8c0ee01b20ebc52ceb87",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_93_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d2bcb95449833ecb671ca3e56a7a84bfe2a8da90d82dfe7eed2878c4518d67db",
+   "sha256_at_verdict": "d65d5c2d1b44582cc7549bc8075fa7ef5f339fadb707b12e36768b8dcfed25a4",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_94_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "2fa6f557c201e8e6c3f9e3de3582142671be6cdc5a2592451a589ee250350b00",
+   "sha256_at_verdict": "8ad56ce7e1f46973efa009fb3f5e60521d2b0647c6d64c212d4955e65604f290",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_94_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1b0d6c06d7d100ae1e6a398ad7583fc49dc435eebe0784d959d89ccf745083cb",
+   "sha256_at_verdict": "32fb36e9118dd9e3640fd92c7ae988d297d89f758276e3347c0fffd83c3f5d59",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_94_41-50.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b42ab389e4d60ccf0074b2fa79d485724ded108dc098728387471847ba23e4a9",
+   "sha256_at_verdict": "16b176747c744a03b16a0c0faef2aeee4875ed641bf4fc49638e948fd29d1eab",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_95_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f62d5780e2c59e1678b4edab75c4ec59435ed3dc900bdc5c0bdd676ce6d7c830",
+   "sha256_at_verdict": "6bb7eaaee72e6ee6f70be8b04565168f9e964e214890a7548abc359bef1fa61e",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_95_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "15a06771f56b57a706e7355de4719b5996d5bf59a10d7571dcdad07a5714d803",
+   "sha256_at_verdict": "b0be9892225c92367a11bf5d0fa181603001ce161a43415f8c5b723daafccc31",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_95_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "afa209d574de42902c9292969b44027166ea618c288f83ebc630d3165c4cf8eb",
+   "sha256_at_verdict": "94c7301194ddd0292a9963b4af36a1c118408fb0fe387f6a96b48cc394055b29",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_95_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7a858449153a72db6208e0d8519314980eaf9e7d4695bbb0da24bd2e8e3ea3c4",
+   "sha256_at_verdict": "f6a9bcdabe646d1769f5ad8aab0ab71a1fc3e8af7f817154b2c098eb2b484b07",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_95_81-86.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f86e1f5d195e2d523070a831d156b474edc5d7bf51ecadc2946f6ac7232298b0",
+   "sha256_at_verdict": "6261effc2a82f15f973cacecebe477da84171cb20f99035e4fa607bf0a701dd0",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_96_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6eb1201216e4c3931abdb3acd99baa8fefb60bcf278951b40e2ed69d156df49b",
+   "sha256_at_verdict": "cb46990b99f06c5db8242b4c08829985471d879de6e3a4259377607f76b08446",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_96_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f1734b159424a2dd7cfd15ddcea2cbf5c23938a737e72eae01757b3e9d849204",
+   "sha256_at_verdict": "30c9d789ca57eb737bdd8002efce0249f55be00e08a5dcf62f732cf4f75cf712",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_96_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "1e1e22a76394bac4cbb5b262cdad7b694401f9552ab9817c02d5b729d8555f2a",
+   "sha256_at_verdict": "da171b599929c447055e125b43341a7d771d7a0bfe7cf104107a156649ed9a27",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_96_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b644270ffc50984f9b4bc968448e76a6d129bdbe75ab17e8561214f17c7fdf2e",
+   "sha256_at_verdict": "cea0fe925ddf1dccfa1b80d2156b521a26282ae7cfae81140c3f0c8e84aa4823",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_97_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "72c5c433967e356f38f7ba576b112606c40101f644b8192dc3bbc6d3ffccdb1a",
+   "sha256_at_verdict": "cad1a48e3b5387d587ddff4b65b49ff91eb63bf8a4231526a789015a25de8307",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_97_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "35fc341c3dae6e85e0606de652c1120741d8077ab2423f8d71102d01c7486c36",
+   "sha256_at_verdict": "f50424684c5b7971f00bbf67be4a8f8340097734adb5f08638b974b4408d9496",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_97_41-43.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "590c2564f98b652a3e403b3f22a9ec69e305d632e1ac937e83c97a14a2ef5400",
+   "sha256_at_verdict": "c11175d59c6b6722031b40adb80c28ca306c2754942dbf62cffa2b38e6935ebc",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_98_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fdd822c1fa6ea4aa78f76c8ebb8bcf50d9df2afea65372317df31153e414c8ba",
+   "sha256_at_verdict": "b508e20de897211004ba9aeb3ed90d5b29d6076d7d630844b6283dab19b9ff10",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_98_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "79de7f1a6f89723088f25453a13fe47c253f65105726feaaf718f4746e5209d4",
+   "sha256_at_verdict": "4a568a00c6148bf47e3f36733c913477de01cde31144b80c710d2b670b2624f8",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_98_41-51.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b04a526475827f07889c74b36b82eb017a1c6c85aa679c67c5d0cedbf85f50bd",
+   "sha256_at_verdict": "321c6538e54f856cc2c681073f95bd6520c0b71e3c96575f05a248c66b340bc0",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_99_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f080717a59d86c0b5dbbc1884c492952c7ca20ccbaff85f2330e2e76a68c9929",
+   "sha256_at_verdict": "f3cd91e25d5dd37e199ed14c889c0a7e37a8396db015f7839946e18a83ae2b56",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhishmavadhaparva_6_99_21-31.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "81221e92dc1de9632cddf205e47e18681e4dfc5f7e3a77ae36f91d657584cad1",
+   "sha256_at_verdict": "203fed730d6f48ff9c685df78c822800ff648f4f74bab86b53015d941d3d8139",
    "verdict_recorded_at": "2026-12-31T15:48:58Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhumiparva_6_11_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b37a1ee6b442df8125780993f996526fced930ee8ac522ea5e655c21ddba4d67",
+   "sha256_at_verdict": "c9ed474f2ffb09791075e0fbd6e52df84f66bcf08f165ea76d735ca5b0274b63",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhumiparva_6_11_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "57a9816fb0b75166543cacb92b764a7580e3c0ba48403a74af048f4c70c0c40d",
+   "sha256_at_verdict": "760573a0f864c4933592546e0839db1cf7dfdb40f685f842c76f23db59020539",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhumiparva_6_12_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "b6d62097aab9fdfc8df9eaf5d0611d7b79b834c657b0b5f629a9deca316be0f7",
+   "sha256_at_verdict": "e56819d4220bda14b9314e9b59d5342ba9cebe8b2ee4f2b39eaf042e0c1df2b8",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhumiparva_6_12_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "72849dfcf829584ec826d3745c8aec78b142e2167e36b03ac7d5ad4a7b6b19cb",
+   "sha256_at_verdict": "840f642a8289400532db2ad4ede3ec646b736d0cdaba610d3ed28892b9211659",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/bhumiparva_6_12_41-52.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "886d61cc31f6bea3b6dd2b6312ed24698e64028e4bedbb2789a46050e09b3e82",
+   "sha256_at_verdict": "4fb88dc06435d9fe5d7e5e11c1c58ba3c92bef49ff222c41847fbe13931b7fd9",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_10_1-15.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9dc87868e5a825298416138daec6fd6968a08f4004b71febe56a46c59b5b85e4",
+   "sha256_at_verdict": "7253f22154033d3f33b86b56a8d5b77f57ccb1cdfcc47b9d4ac03ed22b0f8c78",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_1_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7344fae84521cf391552f14a40b743cd2f60566e1ad0358a3593fca726d566ef",
+   "sha256_at_verdict": "0ec4db9cf894cff86a9422f29494a56f368221ba9250c771563b55affb8e1f09",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_1_21-36.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "fd5cdb14a8c1995f43735d0b093ae77b8cd8e1995a4af7dc6c1d864ee5c4afd1",
+   "sha256_at_verdict": "146d402824764f610b9a1e9061e42e51ab0ad2d2b3eb2b96d7f120e8818bc89c",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_2_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9ac54528167e58092adba834dc9509b5f3d68885d468a904fa9b0eb237639f23",
+   "sha256_at_verdict": "bcb8efadb3fffb87f260bc1c5b169b1e2efaa2b488cfefe36ae8e059908cd7cc",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_2_21-34.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c5cf4d4b055a900f3cc696b43ef808dce0ef0f9e5a4048fe487cf05585f5bc5e",
+   "sha256_at_verdict": "ec02428c5777bb6066c6a4c824264afc316ab9dde6b8e01c467c62dd1bcc1bc4",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_3_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7b803c0282166cca026b4b9f93083a822d03a1b2e5d5606124b91110559b9a4d",
+   "sha256_at_verdict": "19259a71126377f4a0bc5a787ca7a59506812a1122560fe01d29039e6bbcbb80",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_3_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "7efc963bc0dde20df4c818145574762f4f752f44ef603e6bf3e67c747b50ea4c",
+   "sha256_at_verdict": "74be3623a3eafe6528077846ef73166e5db499489d18d72b644febbdeb55b017",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_3_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "8817c9067ebbb9021a4a17d8f4b5c163c1f78a4896d59273a7f1e500bdba2728",
+   "sha256_at_verdict": "02a15daabb2212266251b6308f068dba1ffe932c556ff03a9e3d77ededdaedcf",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_3_61-80.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "57387049d3b82b1112072b73b6d57946ca029b42d9da1af39afef69f7eb978b4",
+   "sha256_at_verdict": "df9ffb2a1a1cf568fe6fd1b02c98b937878d0e0a74932cd38549a9f6e7ef4e0f",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_3_81-86.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "80ff366a42a3e98651807414f0ab394d5ce051ee624dd50aa4af688a5a642b38",
+   "sha256_at_verdict": "e52e12231d6dd3414f42a6b07ffc38356d8b9c63c4c3c8f43d79b98cbbd6e2ad",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_4_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ae39cfc1b218701865a51d376ea1b397d835a0fcbf3c5118621fc02d2ca5a198",
+   "sha256_at_verdict": "01cc84e04f6cc9682f9d1ab3debadb2b2ca6bbc9814d0f4f56123c9e4adc5e83",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_4_21-21.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f64768bcc78c320bcd117616523f4276e7a039d4c16ec262959d6903b63b001d",
+   "sha256_at_verdict": "052746f86c8f456f84c10a2422289198e85301b8fd854c1f2b111cafd608bf2b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_5_1-18.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "41a0381523f802912b12027cc60c0520fbcb3430c7e086f3288be45c35a1b423",
+   "sha256_at_verdict": "5c7fc71787c09ce9fab9e902a0ab3810ea218f8aaa7421b7b2927db28c2fedc5",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_6_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "a6a31cb316093eb45262efbfb3d7d7cded8887a19d5e4dab407acf84275a079a",
+   "sha256_at_verdict": "6b233ced5cc2bf6a50297d8e2f0153bd4a7c67546485f303cf90d6952567f3bd",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_6_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "afae8e2a835dbdd1312621695b4a6f867498a4ae845af7c72042998886e498b8",
+   "sha256_at_verdict": "1792fc84020f0613537bc8536b83605b4d30c481e22d7aeecda2fa014f25ac33",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_6_41-57.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "979096c1cc9fe1c53785a3e98756f1659d86ed9ff2d4f4866680b1dbc33bf0eb",
+   "sha256_at_verdict": "bf6572e91daaaf1e485e3eac472bf1dadfeab9e97747fd7ef9289f8facd08c38",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_7_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "35977bcc0e8e78bb4ed47b280438bc06a23dcfdcffba5d011f96b8600be65bc7",
+   "sha256_at_verdict": "9504341d195c1a73a5e23a699daf5f8869d62786e9d0929e0387b8ed982f4dea",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_7_21-32.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "d9a52127a920c1f6f9cd35e850fa814530bb54dac909d46fabc8f20f790691f5",
+   "sha256_at_verdict": "432a542e4d63e6cde2bf33f2d5e5bed8fe1fb524595d4a885890f6b15a2a6bec",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_8_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "9531444ff2ccec44687a015828c9b202f06133d330eed3142f7719ffbc79f290",
+   "sha256_at_verdict": "3604d55b8a993c3f67dffc121562f09fb8c3535620968c4bcc5f550df004c92b",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_8_21-22.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "c7b4c40049bc6c3ae499afd6a251cc174f2aee6587b1231e570f4f98bde441db",
+   "sha256_at_verdict": "88828eb63444f0f196e95e3b288e3f496016fb1ae9fd4ed85e820d97b95d8b15",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_9_1-20.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "6f0c65e01d8c9e6f9e7d73d8f9e78a2f49084675c768d0c0357f3d41d973130c",
+   "sha256_at_verdict": "03537ed740edf5e0e8778bf230b1bc51bbc6b8e072155f2d1daa44cade7db3fb",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_9_21-40.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "f33907171eae30fb07685a9f9ab7a93a7b13cd6a14e3a74b8062b2557ac0f7c6",
+   "sha256_at_verdict": "acff6001126d9061009d5314b5c43d47ec6eff3494522bf1230a1b29091c9015",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_9_41-60.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "ce0c8a4ce2cefd22397f26abd18901808ce97dd1709a1c65571834ddbef9ce7c",
+   "sha256_at_verdict": "1c78227cc4febfff0571f8331e6f325fe28691c3e4c9d1915451c5606483e277",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   },
   {
    "file": "Parvas/Bhishma_Parva/stories/jambukhandavinirmanaparva_6_9_61-76.md",
    "verdict": "PASS",
    "rounds": 1,
-   "sha256_at_verdict": "4a0b13a0afb0e1a7028747eeca8ecd03863ff94f9f1b34ad62f4e25c77f2c863",
+   "sha256_at_verdict": "b3edf2271c681e8c6a97eb5d2868d1bdd99b24d24f5290892c41923740076910",
    "verdict_recorded_at": "2026-12-31T15:48:57Z"
   }
  ]

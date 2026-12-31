@@ -115,7 +115,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 43 vv.101–111 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.43.102 (sim 0.838) — self-resonance: Yuyutsu abandons the Kauravas, Dhṛtarāṣṭra's sons, and marches to Pāṇḍu's sons' army bidding his war-drum resound. Drum-resounding defection seals the acceptance this segment opens in embrace-language.
+- 6.43.103 (sim 0.830) — self-resonance: Yudhiṣṭhira overjoyed with his younger brothers buckles on once more gleaming armor bright as burnished gold. Re-armoring after Yuyutsu's coming is the segment's visible joy.
+- 6.43.106 (sim 0.824) — self-resonance: Beholding the Pāṇḍava tigers once more standing on their chariots, all kings headed by Dhṛṣṭadyumna rejoice anew. Allied rejoicing at the remounting closes the defection sequence.
+- 6.21.1 (sim 0.835) — cross-echo: Yudhiṣṭhira elsewhere falls into dejection beholding Dhṛtarāṣṭra's son's immense army drawn up ready. Dejection before the drawn-up host is reversed here, where a prince's defection turns dejection to re-armoring joy.
+- 6.22.1 (sim 0.829) — cross-echo: King Yudhiṣṭhira elsewhere urges his army forward counter-arraying against Bhīṣma's divisions. The counter-arraying king who fell into dejection is here seen overjoyed, buckling gold-bright armor after Yuyutsu joins.
 
 ### Pipeline Note
 

@@ -215,7 +215,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 107 vv.1–20. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.107.1 (sim 0.845) — self-resonance: Sañjaya said: even as they fought on, the sun sank; a dreadful twilight descended, and we could no longer discern the battle. The indistinguishable twilight opens this segment's nightfall.
+- 6.107.2 (sim 0.874) — self-resonance: Yudhiṣṭhira, beholding twilight and his troops slaughtered by Bhīṣma, casting away weapons, distraught with terror. The king's terror at twilight carries this segment's withdrawal.
+- 6.107.5 (sim 0.850) — self-resonance: Yudhiṣṭhira sounded withdrawal of his armies, and likewise a withdrawal of your armies took place at that hour. The double withdrawal closes this segment's fighting day.
+- 6.107.9 (sim 0.869) — self-resonance: Retired to camp surrounded by jubilant Kurus, then fell night casting bewilderment over all creatures. The bewildering nightfall seals this segment.
+- 6.59.140 (sim 0.874) — cross-echo: Lit by thousands of blazing torches and shining lamps, the Kuru army, every warrior terrified by the Diadem-wearer, settled into camp. This earlier torch-lit camp anticipates the night encampment this segment ends with.
 
 ### Pipeline Note
 

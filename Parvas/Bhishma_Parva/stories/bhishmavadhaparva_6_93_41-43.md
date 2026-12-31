@@ -84,7 +84,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 93 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.93.43 (sim 0.857) — self-resonance: Yet while that hair-raising battle thus rages on, the mighty army of Dhṛtarāṣṭra's son turns its back and gives way in rout. The back-turning rout is this segment's closing vector.
+- 6.93.41 (sim 0.838) — self-resonance: Noble-born chariot-warriors heedless of their own lives fight rival chariot-warriors, exerting utmost might and performing fearless deeds. The life-heedless exertion opens this segment's final push.
+- 6.86.32 (sim 0.857) — cross-echo: A mighty cry of distress arises from your high-souled troops being slaughtered in combat by Pṛṣata's high-souled son. The distress-cry parallels this segment's hair-raising rout.
+- 6.52.71 (sim 0.856) — cross-echo: Heroes of both armies hack one another down while dreadful fierce battle rages and a tremendous Droṇa encounter erupts. The mutual hacking frames this segment's turned backs.
 
 ### Pipeline Note
 

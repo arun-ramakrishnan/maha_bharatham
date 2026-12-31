@@ -207,7 +207,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 72 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.72.1 (sim 0.892) — self-resonance: With Virāṭa, king of the Matsyas, Śikhaṇḍin swiftly closes on unconquerable great bowman Bhīṣma. The proxy's approach opens this segment's multi-front advance.
+- 6.72.6 (sim 0.875) — self-resonance: Wronged by Duryodhana, mighty Yudhiṣṭhira advances against the Kaurava elephant division. The elder brother's grievance-fuelled charge is this segment's second front.
+- 6.45.11 (sim 0.884) — cross-echo: Pāṇḍu's son could not make Bhīṣma waver, while Sātyaki charged straight against Kṛtavarmā. The unwavering grandsire contextualizes this segment's Śikhaṇḍin closing unanswered.
+- 6.90.1 (sim 0.881) — cross-echo: While terrible carnage rages, Śakuni son of Subala rushes fiercely against the Pāṇḍavas. His arrival answers this segment's Sahadeva rushing upon Śakuni and Ulūka in reciprocal grammar.
 
 ### Pipeline Note
 

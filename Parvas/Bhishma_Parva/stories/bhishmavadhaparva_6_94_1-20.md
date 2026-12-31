@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 94 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.94.1 (sim 0.848) — self-resonance: Seeing his own army slaughtered, King Duryodhana himself rushes in fierce rage against foe-subduer Bhīmasena. The king's personal rush opens this segment's retaliation.
+- 6.94.16 (sim 0.846) — self-resonance: Mighty-armed Bharadvāja's son Droṇa stretches his great bow and pierces Bhīma with twenty-six arrows. The twenty-six-count is this segment's preceptor-answer.
+- 6.94.20 (sim 0.844) — self-resonance: Beholding their preceptor thus grievously stricken, King Duryodhana himself and Droṇa's son rush together in wrath against Bhīmasena. The joint wrath-rush closes this segment's opening movement.
+- 6.75.29 (sim 0.863) — cross-echo: Enraged valorous Droṇa ever proud in battle pierces Bhīma with nine iron shafts aimed squarely at vital points. The nine-count precedent scales this segment's twenty-six.
 
 ### Pipeline Note
 

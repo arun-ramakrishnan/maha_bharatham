@@ -223,7 +223,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 82 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.82.13 (sim 0.882) — self-resonance: Droṇa pierces Matsya king Virāṭa with a feathered shaft and severs banner and bow with single arrows. The triple severing is this segment's duel-signature.
+- 6.82.3 (sim 0.858) — self-resonance: Witnessing Pārtha's prowess, Duryodhana hurries over and addresses all kings, especially valiant Suśarman at their head. The king's exhortation opens this segment's rally.
+- 6.52.21 (sim 0.867) — cross-echo: Bhīṣma shielded by Prācyas, Sauvīras and Kekayas led by Jayadratha rushes terrifying heroes. The shielded rush answers this segment's Duryodhana rallying kings around the grandsire.
+- 6.85.13 (sim 0.865) — cross-echo: Beholding noble Pāṇḍava chariot-warriors, Bhīṣma leaves Dhanañjaya aside and rushes swiftly back. The leaving-aside contrasts this segment's Bhīṣma marching eager for Dhanañjaya.
 
 ### Pipeline Note
 

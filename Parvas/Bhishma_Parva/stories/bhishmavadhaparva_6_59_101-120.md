@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.101–120 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.101 (sim 0.849) — self-resonance: Bowing low reverence before halted Kṛṣṇa Arjuna gold-garlanded glad implored withdraw Thy wrath sole refuge of Pāṇḍavas. Bowing-low withdrawal implored reverses chase in deference here.
+- 6.59.103 (sim 0.844) — self-resonance: Hearing solemn vow pledge Janārdana heart pleased ascended chariot once more discus in hand abiding. Pleased ascension discus-in-hand is pledge accepted here.
+- 6.59.104 (sim 0.851) — self-resonance: Bhīṣma having beheld own pledge fulfilled joined palms reverent salutation offered praise gazing blazing cosmic splendor. Palms-joined praise from target is this segment's wonder.
+- 6.59.105 (sim 0.851) — self-resonance: Grasping conch taking reins once again slayer of foes resumed post Arjuna enveloping Bhīṣma slicing Bhūriśravas bow twain. Resumed post with bow sliced is chase reversed in act here.
+- 6.35.35 (sim 0.858) — cross-echo: Hearing Keśava's words diadem-crowned trembling Arjuna palms joined bowed terrified prostrating elsewhere. Palms-joined bowing trembling recurs as Arjuna imploring Kṛṣṇa here.
 
 ### Pipeline Note
 

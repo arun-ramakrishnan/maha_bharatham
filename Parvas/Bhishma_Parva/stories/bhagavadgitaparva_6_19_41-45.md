@@ -86,7 +86,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 19 vv.41–45 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.19.41 (sim 0.839) — self-resonance: The earth splits with a deafening roar, lightning-blasts resound in all quarters, and a dense pall of dust rises. The portents close this segment's account of the armies arming for battle.
+- 6.19.45 (sim 0.851) — self-resonance: The sight of Bhīmasena standing at the forefront, mace in hand, seems to devour the very marrow of the Kaurava warriors. Bhīma's looming figure is this segment's final omen-image.
+- 6.19.43 (sim 0.827) — self-resonance: Lofty sun-radiant standards topped with pennants ring with a clashing metallic din like palmyra groves. The din of standards carries this segment's crescendo of battle sounds.
+- 6.19.40 (sim 0.856) — cross-echo: As the armies arm, the sun rises bereft of luster and the earth trembles with a rumbling crash. This preceding verse's dimmed sun and tremor sound the prelude this segment's portents fulfil.
+- 6.117.28 (sim 0.862) — cross-echo: A later voice points out Bhīṣma beneath his towering palm banner as shelter and armor of Dhṛtarāṣṭra's sons. The shelter claim stands against this segment's omens of the host's coming undoing.
 
 ### Pipeline Note
 

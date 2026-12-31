@@ -176,7 +176,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 49 vv.21–40; no preflight gaps. S
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.49.21 (sim 0.856) — self-resonance: Brooding over wrath day and night, I find no peace because of Duryodhana's deeds; tell me everything how that battle went. The blind king's sleepless brooding opens this segment's blame-exchange.
+- 6.49.22 (sim 0.843) — self-resonance: Sañjaya answers: listen with steady heart, the great lapse of statecraft is yours; blame should not rest solely on Duryodhana. The apanayana charge redirects the brooding king's question.
+- 6.49.35 (sim 0.830) — self-resonance: Mighty-armed Bhīṣma roaring like thundercloud grasped his bow tall as palm tree and rushed at Śaṅkha. Palm-tall bow grasped in roar is the grandsire's re-entry this segment stages.
+- 6.14.76 (sim 0.861) — cross-echo: Whatever transpired, born of dull-witted prince's folly, whether ill- or well-conducted, recount it all, Dhṛtarāṣṭra elsewhere demands. Total-recount demand is the form this segment answers with fault assigned upward.
+- 6.95.1 (sim 0.857) — cross-echo: Duryodhana elsewhere cannot endure defeat at rākṣasa's hands and humbly approaches Gaṅgā's son. Approaching Bhīṣma in defeat-distress is the same posture behind this segment's charged counsel.
 
 ### Pipeline Note
 

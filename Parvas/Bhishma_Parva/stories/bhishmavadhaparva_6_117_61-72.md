@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.117
+adhyaya: 117
 verse_start: 61
 verse_end: 72
 status: stable
@@ -149,7 +149,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 117, vv.61–72. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.117.61 (sim 0.857) — self-resonance: The strewn battlefield, sprinkled all over with the blood of thronging elephants, horses and chariots, glows like a crimson autumn cloud. Blood-red sky imagery gives this segment's carnage its closing colour.
+- 6.117.69 (sim 0.871) — self-resonance: Hearing their generalissimo's command, the Somakas together with the Sṛñjayas rush upon the son of Gaṅgā from every side with a torrent of weapons. The obedient rush on Bhīṣma answers his charge to attack, closing the segment by turning description back into assault.
+- 6.59.16 (sim 0.869) — cross-echo: Elsewhere a field strewn with variegated armor and gleaming helmets shines like the cloudless sky in autumn. Autumn-sky shining over a strewn field recurs here, darkened to crimson over blood-sprinkled ground.
+- 6.60.5 (sim 0.861) — cross-echo: An army protected by Śantanu's son elsewhere shines like the monsoon sky swollen with gathering clouds, flashing with lightning. Sky-mass imagery for Bhīṣma's host contrasts with this segment's autumn cloud reddened by the field's own blood.
+- 6.112.29 (sim 0.858) — cross-echo: Elsewhere Arjuna is hailed crossing in his chariot the dreadful, impassable river of battle, swirling with eddies of chariots, elephants and steeds. The battle-as-river picture belongs to the same war this segment leaves strewn and glowing.
 
 ### Pipeline Note
 

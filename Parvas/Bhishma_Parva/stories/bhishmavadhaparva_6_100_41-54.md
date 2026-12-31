@@ -140,7 +140,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 100 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.100.46 (sim 0.843) — self-resonance: Smiling as it were and dancing on his chariot floor, mighty Alambuṣa struck each of them with five arrows. The smiling return-fire opens this segment's duel escalation.
+- 6.100.42 (sim 0.834) — self-resonance: All five brothers pierced the Rākṣasa king in that great battle with sharp gold-decked shafts. The fivefold piercing provokes this segment's wrath-flare.
+- 6.100.43 (sim 0.817) — self-resonance: Pierced as though bitten by provoked serpents, Alambuṣa flared into fierce wrath like a mighty tusker. The tusker-flare simile carries this segment's escalation.
+- 6.100.50 (sim 0.827) — self-resonance: Seeing them hard-pressed by that wicked-souled Rākṣasa, Arjuna's son rushed straight at the Rākṣasa on the field. Abhimanyu's direct rush resumes this segment's central duel.
+- 6.100.31 (sim 0.828) — cross-echo: That enraged Rākṣasa, drawing near to Arjuna's son, began scattering his division stationed not far away. This preceding scattering is what this segment's five brothers answer.
 
 ### Pipeline Note
 

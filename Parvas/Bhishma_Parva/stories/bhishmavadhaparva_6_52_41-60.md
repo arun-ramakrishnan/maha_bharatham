@@ -166,7 +166,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 52 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.52.42 (sim 0.851) — self-resonance: Gaṅgā's son struck Pārtha with nine arrows in combat; Arjuna pierced him back with ten vital-cleaving shafts. Nine-against-ten counted exchange opens this segment.
+- 6.52.43 (sim 0.840) — self-resonance: With well-aimed thousand arrows famed-in-warfare Arjuna blocked every direction around Bhīṣma. Thousand-arrow blocking is the net the segment then checks.
+- 6.52.44 (sim 0.830) — self-resonance: Yet with counter-net of arrows Bhīṣma son of Śantanu checked that entire arrow-net of Pārtha's. Counter-net checking whole net is the grandsire's answer here.
+- 6.52.51 (sim 0.829) — self-resonance: Pierced by arrows from Bhīṣma's bow, Madhusūdana shone radiantly like kiṃśuka tree in scarlet bloom. Blooming-tree simile receives Kṛṣṇa's wounding in this segment.
+- 6.52.52 (sim 0.826) — self-resonance: Arjuna blazing with rage seeing Mādhava wounded pierced charioteer of Kuru elder with sharpened arrows. Rage at wounded Mādhava turns the fight's target here.
 
 ### Pipeline Note
 

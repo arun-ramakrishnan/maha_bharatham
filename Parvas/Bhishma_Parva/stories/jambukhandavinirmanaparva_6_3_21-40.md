@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 3 vv.21–40 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.3.24 (sim 0.831) — self-resonance: Across all quarters beasts and birds cry out with blazing jaws, signalling grave calamity and immense terror for kṣatriyas. The quarter-wide crying is this segment's acoustic omen.
+- 6.3.17 (sim 0.834) — self-resonance: The Pole Star blazing dreadfully turns counterclockwise; thus the harsh planet stationed between Citrā and Svātī afflicts. The reversed pole anchors this segment's celestial disorder.
+- 6.3.13 (sim 0.829) — self-resonance: A most dreadful comet stands seizing Puṣya; that mighty planet shall bring dreadful calamity upon both armies. The comet-seizure precedes this segment's quarter-cries.
+- 6.19.41 (sim 0.842) — cross-echo: The earth split open with deafening roar, portentous lightning-blasts resounded across all quarters, and a dense dust-pall arose. The quarter-resounding parallels this segment's all-quarters crying.
 
 ### Pipeline Note
 

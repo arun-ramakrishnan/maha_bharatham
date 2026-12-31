@@ -171,7 +171,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 104 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.104.1 (sim 0.834) — self-resonance: Arjuna, tiger among men, dispatched the kings following Suśarman to the Lord of the Dead's abode with razor-sharp shafts. The dispatching opens this segment's Trigarta slaughter.
+- 6.104.3 (sim 0.837) — self-resonance: Checking him with a torrent of arrows, mighty Śakra's son Arjuna sent Suśarman's warriors to Yama's dwelling. The torrent-check is this segment's continued killing.
+- 6.85.4 (sim 0.842) — cross-echo: Overwhelmed by Pārtha's might, princes of varied splendors fell to earth and perished together; seeing them slain, Trigarta's king Suśarman reacted. This earlier overwhelmed-princes scene precedes this segment's dispatching.
+- 6.102.13 (sim 0.840) — cross-echo: Arjuna uttered a mighty battle-cry and pierced Trigarta's king together with his son with keen shafts. This immediately preceding father-and-son piercing is the momentum this segment continues.
+- 6.61.10 (sim 0.838) — cross-echo: As Śalya let fly swift arrows, Phālguna's son severed his bow with a rushing bhalla shaft. This earlier bow-severing against Śalya parallels this segment's Suśarman assault.
 
 ### Pipeline Note
 

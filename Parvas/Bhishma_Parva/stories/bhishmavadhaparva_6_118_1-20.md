@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.118
+adhyaya: 118
 verse_start: 1
 verse_end: 20
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 118, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.118.1 (sim 0.901) — self-resonance: As the divisions fall out of array, pressing onward, all warriors set their hearts wholly upon the realm of Brahmā. The eleventh day opens in dissolution here: array lost, and heaven-ward resolve in its place.
+- 6.118.6 (sim 0.889) — self-resonance: Duḥśāsana and Vikarṇa, mounting resplendent chariots, heroically shake the banner-decked Pāṇḍava army in battle. Amid general array-loss, named Kaurava princes still land their shaking blows.
+- 6.118.16 (sim 0.866) — cross-echo: Heroes wholly bent on Brahmā's realm cast aside fear, recalling afflictions inflicted in the past by you together with your son. Grievance remembered as fuel for fearlessness matches this segment's heaven-ward, past-charged onset.
+- 6.17.38 (sim 0.884) — cross-echo: Elsewhere a fierce battle array anatomised as chariot divisions, elephant body, kingly head and cavalry wings sweeps downward terribly. The ordered body-array is precisely what this segment's divisions have fallen out of.
+- 6.109.32 (sim 0.873) — cross-echo: Sañjaya elsewhere reports an unconquerable hero scattering Kṣatriyas with his shafts and plunging into the Pāṇḍava army. Plunging into a loosened host belongs to the same melee this segment opens by dissolving array on both sides.
 
 ### Pipeline Note
 

@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 1
 verse_end: 20
 status: stable
@@ -192,7 +192,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.1 (sim 0.838) — self-resonance: All the Pāṇḍavas, placing Śikhaṇḍin at their forefront, surround Bhīṣma on every side in battle and pierce him with their shafts. The prescribed formation executed at scale opens this segment's encirclement.
+- 6.119.5 (sim 0.838) — self-resonance: Bhīṣma does not flinch even as his vital spots are pierced, blazing with the fire of his arrows and bow fanned by celestial weapons. Unflinching under piercing is the grandsire's state inside the encirclement.
+- 6.48.5 (sim 0.874) — cross-echo: Placing Śikhaṇḍin in front, great chariot-warriors elsewhere charge eager to shield him against Bhīṣma's gold-adorned chariot. The Śikhaṇḍin-fronted charge executed here at full scale is there driven in squadron form.
+- 6.103.12 (sim 0.865) — cross-echo: Drupada elsewhere seizes another bow and pierces Bhīṣma with five keen shafts and his charioteer with three. Counted piercings of Bhīṣma and his driver recur here, multiplied to ten arrows each from every surrounding warrior.
+- 6.47.7 (sim 0.865) — cross-echo: Abhimanyu elsewhere, blazing with wrath on choice tawny steeds, drives straight toward Bhīṣma's chariot. Single-warrior charges on the grandsire's chariot here mass into an all-sided surrounding.
 
 ### Pipeline Note
 

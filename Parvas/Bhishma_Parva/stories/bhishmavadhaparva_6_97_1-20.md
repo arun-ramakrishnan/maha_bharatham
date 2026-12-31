@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 97 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.97.14 (sim 0.842) — self-resonance: Once Bhīṣma has laid down his weapons, behold the Pāṇḍavas slain in battle by me alone, O King, with all their friends and kinsmen. The boast-conditioned-on-laying-down is this segment's Karṇa speech.
+- 6.97.11 (sim 0.842) — self-resonance: For Bhīṣma ever shows compassion toward the Pāṇḍavas and is incapable of conquering those mighty chariot-warriors in battle. The incapacity-charge opens this segment's night-council.
+- 6.97.1 (sim 0.854) — self-resonance: King Duryodhana together with Śakuni son of Subala, your son Duḥśāsana and invincible Sūta's son Karṇa approaches. The named party assembles this segment's night audience.
+- 6.85.13 (sim 0.860) — cross-echo: Beholding noble weapon-skilled Pāṇḍava chariot-warriors, Bhīṣma leaves Dhanañjaya aside and rushes swiftly back. The leaving-aside of Arjuna foreshadows this segment's laying-down condition.
 
 ### Pipeline Note
 

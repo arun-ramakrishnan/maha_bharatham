@@ -179,7 +179,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 57 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.57.1 (sim 0.850) — self-resonance: When both divisions stood fully arrayed Dhanañjaya cut down your chariot host. Fully-arrayed opening with Dhanañjaya cutting host is this segment's paradox start.
+- 6.57.2 (sim 0.847) — self-resonance: Supreme car-warrior ripping leaders of chariot-wings with shafts; slaughtered by Pārtha as though by Time at eon's end. Time-at-eon-end slaughter is the tempo here.
+- 6.57.3 (sim 0.828) — self-resonance: Dhārtarāṣṭras strove strenuously to fight back coveting blazing renown making death alone point of retreat. Death-as-retreat striving is slaughter without disintegration here.
+- 6.57.5 (sim 0.826) — self-resonance: Amid fleeing shattered wheeling-back both Pāṇḍavas Kauravas alike nothing could be clearly distinguished. Indistinguishability amid wheeling is the Crescent-Garuḍa lock's fog here.
+- 6.102.14 (sim 0.843) — cross-echo: Cut down by Pārtha like Time at age end Trigartas resolved upon death surged straight against Pārtha elsewhere. Death-resolved surge recurs as Dhārtarāṣṭra striving here.
 
 ### Pipeline Note
 

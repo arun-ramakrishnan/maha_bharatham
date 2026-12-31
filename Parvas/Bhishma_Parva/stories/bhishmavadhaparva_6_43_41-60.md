@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 43 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.43.48 (sim 0.851) — self-resonance: Bhīṣma beholds no man who could vanquish him fighting in battle, not even Indra of the hundred sacrifices in person. Unconquerability stated at the leave-granting limits every boon exchanged here.
+- 6.43.44 (sim 0.846) — self-resonance: Maintained by Kaurava wealth, Bhīṣma speaks like a helpless eunuch: ask what you wish, save my refraining from battle. Wealth-bound speech defines the generosity's hard edge.
+- 6.43.45 (sim 0.846) — self-resonance: Yudhiṣṭhira chooses as boon: ever wishing my welfare, fight on for the Kaurava cause. The enemy-fighting boon is the segment's paradoxical centre.
+- 6.43.38 (sim 0.854) — cross-echo: Clasping Bhīṣma's feet with both hands, Yudhiṣṭhira elsewhere opens this very leave-seeking. The feet-clasp precedes the boon-choice here, where fighting for the other side is chosen as greatest gift.
+- 6.97.11 (sim 0.859) — cross-echo: Bhīṣma elsewhere is said ever to show compassion toward Pāṇḍavas and to be incapable of conquering those mighty chariot-warriors. Compassion-plus-incapacity is the later battlefield form of this segment's helpless-eunuch confession.
 
 ### Pipeline Note
 

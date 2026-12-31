@@ -84,7 +84,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 73 vv.41–43. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.73.42 (sim 0.873) — self-resonance: Long-armed Bhīṣma filled with wrath smites the great-souled Pāṇḍavas' army with celestial weapons. The divine counterstroke is this three-verse segment's climax.
+- 6.73.41 (sim 0.866) — self-resonance: Hair streaming loose, armor stripped, chariotless and bow-shattered, Sṛñjayas and Kurus grapple with bare arms. The disarmed grappling is the segment's opening destitution.
+- 6.90.88 (sim 0.889) — cross-echo: Bhīṣma slays mighty chariot-warriors with vital-piercing arrows, making the Pāṇḍava army tremble. The trembling host extends this segment's celestial smiting into consequence.
+- 6.114.23 (sim 0.870) — cross-echo: Great bowman Bhīma and mighty Phalguna violently harry the dreadful Kaurava army. The harrying pair answers this segment's Bhīṣma smiting from the opposite bank.
 
 ### Pipeline Note
 

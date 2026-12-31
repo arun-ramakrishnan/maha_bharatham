@@ -185,7 +185,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.2 (sim 0.837) — self-resonance: What did Bhīṣma accomplish among Pāṇḍava forces and how did Pañcālas answer Grandsire tell me all. Vow-provoked question opens chapter this segment resets clock answering.
+- 6.85.13 (sim 0.856) — cross-echo: Bhīṣma beholding noble weapon-skilled Pāṇḍavas left Dhanañjaya aside rushed swiftly back upon Yudhiṣṭhira elsewhere. Rushing upon Yudhiṣṭhira is accomplishment-shape this segment's forenoon measures.
+- 6.101.35 (sim 0.851) — cross-echo: Heroic Dhanañjaya slaughtering soldiers burning wrath eagerness to reach son charged straight at Bhīṣma elsewhere. Charging straight at Bhīṣma is answer-shape Pañcāla reply here takes.
+- 6.49.1 (sim 0.848) — cross-echo: Dhṛtarāṣṭra asks when General Śveta slain what did mighty bowmen Pañcālas with Pāṇḍavas do elsewhere. What-did-bowmen-do question recurs expanded to vow-accomplishment here.
+- 6.114.46 (sim 0.856) — cross-echo: Hearing generalissimo's command armored Pāṇḍava host cast away care for lives rushed swiftly upon Bhīṣma elsewhere. Life-care cast away rushing is the answer's ardour this segment anticipates.
 
 ### Pipeline Note
 

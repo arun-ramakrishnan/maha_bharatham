@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.120
+adhyaya: 120
 verse_start: 61
 verse_end: 74
 status: stable
@@ -155,7 +155,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 120, vv.61–74. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.120.61 (sim 0.908) — self-resonance: Lords of diverse realms are filled with supreme astonishment beholding the transcendent steadfastness in dharma of Bhīṣma of boundless splendor. Astonishment at steadfastness frames this segment's rite-and-theology close.
+- 6.120.71 (sim 0.902) — self-resonance: From Your grace comes victory and from Your wrath defeat, You alone are our refuge, O Kṛṣṇa, bestower of fearlessness on devotees. Refuge-language to Kṛṣṇa gives the day its theological register.
+- 6.115.5 (sim 0.890) — cross-echo: True to his vow elsewhere, Bhīṣma ceaselessly wrought devastation on the Pārthas' host. Vow-true devastation in life is what astonishment here beholds transfigured into steadfastness on the arrow-bed.
+- 6.107.58 (sim 0.889) — cross-echo: The Pāṇḍavas elsewhere bow low and seek refuge in Bhīṣma. Refuge-seeking reversed genders this segment, where both hosts approach the fallen hero on his auspicious couch and bow in reverence.
+- 6.120.67 (sim 0.831) — self-resonance: Mādhava speaks to Yudhiṣṭhira: by good fortune you conquer, by good fortune has Bhīṣma been felled. Kṛṣṇa's fitting-hour verdict closes the day by naming fortune over prowess.
 
 ### Pipeline Note
 

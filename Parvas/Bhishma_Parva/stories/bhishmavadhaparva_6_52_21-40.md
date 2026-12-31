@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 52 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.52.21 (sim 0.881) — self-resonance: Terrifying heroes and crushing them with shafts, Bhīṣma shielded by Prācyas, Sauvīras, Kekayas led by Sindhu king rushed suddenly out to confront Arjuna. Unhurried exclusivity toward Arjuna opens this segment.
+- 6.52.23 (sim 0.863) — self-resonance: Bhīṣma foremost chariot-warrior of entire world covered Arjuna with seventy-seven iron nārāca shafts. Seventy-seven iron shafts quantify the confrontation here.
+- 6.52.31 (sim 0.851) — self-resonance: Bhīṣma pierced the Pāṇḍava with eighty sharpened shafts; Pāṇḍavas raised loud cry. Eighty shafts and answering cry mark the exchange's volume.
+- 6.52.28 (sim 0.847) — self-resonance: Śalya with three arrows, Duryodhana with five — so diadem-decked Arjuna retaliated. Counted retaliation answers the grandsire's cover here.
+- 6.69.18 (sim 0.851) — cross-echo: Dhanañjaya elsewhere sped forward swiftly and pierced Bhīṣma with thousand arrows at forefront. Thousand-arrow piercing is the reciprocal scale this segment's seventy-seven begins.
 
 ### Pipeline Note
 

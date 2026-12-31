@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 81
 verse_end: 100
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.81–100. Preflight: gaps: 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.96 (sim 0.908) — self-resonance: Rain falls, earth trembles, and even as he falls Bhīṣma beholds the sun moving upon its southern course. Falling under a southern sun seals this segment's fall to the solstice doctrine.
+- 6.119.81 (sim 0.878) — self-resonance: With their shafts the Pāṇḍavas scatter and rout all who followed in Bhīṣma's wake. Witness collapsing into flight begins here, with the grandsire's following routed around him.
+- 6.106.83 (sim 0.891) — cross-echo: While Bhīṣma grinds down the Pāṇḍava host elsewhere, the thousand-rayed Sun goes down to setting and Bhīṣma holds back the sons of Pāṇḍu. Sunset pausing the grandsire's grind contrasts with this fall, where he notes the sun's southern course as he drops.
+- 6.105.1 (sim 0.880) — cross-echo: Bhīṣma surrounded by Pāṇḍavas elsewhere resembles the sun enveloped by clouds at the close of summer. Envelopment imagery recurs here as the following forsakes him and he falls alone.
+- 6.86.5 (sim 0.876) — cross-echo: Loosing thousands of arrows, the Pāṇḍava king elsewhere shrouds Bhīṣma as a raincloud shrouds the sun. Shrouding the sun-grandsire in arrow-clouds is the enveloping this segment completes in rout and fall.
 
 ### Pipeline Note
 

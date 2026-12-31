@@ -89,7 +89,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 55 vv.41–46 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.55.41 (sim 0.840) — self-resonance: Therefore I deem proper moment for withdrawal has arrived; exhausted terrified warriors will not fight on by any means. Verdict-concludes-in-signal opens this segment.
+- 6.55.42 (sim 0.858) — self-resonance: Having spoken thus to Droṇa foremost of preceptors great car-warrior Bhīṣma sounded withdrawal for your divisions. Withdrawal sounded to Droṇa is the verdict enacted.
+- 6.55.45 (sim 0.831) — self-resonance: Thus took place withdrawal of both armies as sun went down hour of twilight settled. Both-armies withdrawal at twilight closes the day here.
+- 6.49.53 (sim 0.863) — cross-echo: Beholding Bhīṣma still surging fiercely Pārthas sounded withdrawal of their armies elsewhere. Withdrawal sounded seeing Bhīṣma surging reverses: here Bhīṣma himself sounds it.
+- 6.55.44 (sim 0.839) — self-resonance: Marched back straight to encampment with Dhanañjaya marching at head great chariot-warriors exulting amid drums. Dhanañjaya-headed encampment march is victory's procession here.
 
 ### Pipeline Note
 

@@ -167,7 +167,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 9 vv.41–60 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.9.41 (sim 0.833) — self-resonance: The Uttamas, Daśārṇas and Mekalas with Utkalas; Pañcālas, Kosalas, Naikapṛṣṭhas and Dhurandharas. The janapada-roll opens this segment's peoples-catalogue.
+- 6.9.47 (sim 0.817) — self-resonance: Bāhlīkas, Vāṭadhānas, Ābhīras and Kālatoyakas; Aparāntas, Parāntas, Pañcālas and Carmamaṇḍalas. The continuing peoples follow this segment's regional association.
+- 6.9.42 (sim 0.816) — self-resonance: Godhas, Madra-Kaliṅgas, Kāśis and Apara-Kāśis; Jaṭharas, Kukuras and Sa-Daśārṇas, O Bharata. The vocative-sealed roll keeps this segment's cadence.
+- 6.71.14 (sim 0.819) — cross-echo: With Madras, Sauvīras, Gāndhāras and Traigartas, O lord of people, and Kaliṅga king surrounded by foremost Kaliṅga warriors. The battle-muster reuses this segment's peoples as armies.
 
 ### Pipeline Note
 

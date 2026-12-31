@@ -166,7 +166,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 48 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.48.1 (sim 0.839) — self-resonance: Dhṛtarāṣṭra asks when Śveta had reached Śalya's chariot, what did Kurus and Pāṇḍavas do, O Sañjaya? The blind king's question opens the chapter by handing agency to the teller.
+- 6.48.5 (sim 0.804) — self-resonance: Placing Śikhaṇḍin in front, great chariot-warriors eager to shield him charge against Bhīṣma's gold-adorned chariot. Śikhaṇḍin-fronted shielding charge is the shield-wall's first movement.
+- 6.20.1 (sim 0.855) — cross-echo: At sunrise elsewhere Dhṛtarāṣṭra asks who first surged rejoicing, sons led by Bhīṣma or Pāṇḍavas led by Bhīma. First-surge questions are this blind king's refrain when battle resumes sight unseen.
+- 6.89.1 (sim 0.846) — cross-echo: Seeing many sons slain by a single warrior elsewhere, Dhṛtarāṣṭra asks what Bhīṣma, Droṇa and Kṛpa were doing. Single-warrior slaughter prompting the same question echoes this segment's Śveta-at-Śalya's-car crisis.
+- 6.116.41 (sim 0.844) — cross-echo: Śalya elsewhere, enraged, hard-presses Yudhiṣṭhira for Bhīṣma's sake. The Madra king Śveta reaches here is elsewhere the hard-presser, making Śveta's arrival at his car the segment's charged destination.
 
 ### Pipeline Note
 

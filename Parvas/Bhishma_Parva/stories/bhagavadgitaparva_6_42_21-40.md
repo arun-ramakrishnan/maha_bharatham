@@ -168,7 +168,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 42 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.42.26 (sim 0.840) — self-resonance: Free from attachment, not speaking of 'I', endowed with fortitude and zest, unmoved in success or failure — such an agent is sāttvic. The detached-agent portrait exemplifies this segment's typology.
+- 6.42.24 (sim 0.839) — self-resonance: Action performed with great effort by one craving desires or filled with egoism is declared rājasic. The effortful-egoic action contrasts this segment's sāttvic agent.
+- 6.42.22 (sim 0.837) — self-resonance: Knowledge clinging to a single limited effect as if it were the whole, irrational, devoid of true reality, is tāmasic. The partial-knowledge case extends this segment's threefold analysis.
+- 6.42.7 (sim 0.864) — cross-echo: Abandonment of obligatory action is not proper; relinquishment out of delusion is tāmasic. This preceding renunciation-verdict supplies the tāmasic pole this segment's agent-typology presupposes.
+- 6.42.11 (sim 0.839) — cross-echo: Impossible for an embodied being to abandon actions altogether; the fruit-relinquisher is the true renouncer. The preceding impossibility grounds this segment's agent portraits in fruit-relinquishment.
 
 ### Pipeline Note
 

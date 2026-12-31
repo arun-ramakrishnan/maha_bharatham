@@ -175,7 +175,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 89 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.89.21 (sim 0.852) — self-resonance: Divided into three battle-wings, Pāṇḍavas slaughter Kauravas, and in the same way enemies are slaughtered by Kauravas. The three-wing reciprocity is this segment's structure.
+- 6.89.23 (sim 0.839) — self-resonance: A mighty cry of distress breaks out among high-souled Sṛñjayas slaughtered by Bharadvāja's bowman son. The distress-cry answers the segment's mutual slaughter.
+- 6.52.21 (sim 0.856) — cross-echo: Terrifying heroes and crushing them with shafts, Bhīṣma shielded by Prācyas, Sauvīras and Kekayas rushes on. The shielded crushing supports this segment's three-wing symmetry.
+- 6.85.13 (sim 0.848) — cross-echo: Beholding noble weapon-skilled Pāṇḍava chariot-warriors, Bhīṣma leaves Dhanañjaya aside and rushes swiftly back. The leaving-aside contrasts this segment's symmetric wings.
 
 ### Pipeline Note
 

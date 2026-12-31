@@ -216,7 +216,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 82 vv.21–40. Preflight: gaps: v.3
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.82.25 (sim 0.856) — self-resonance: Śikhaṇḍin closes with Droṇa's son and strikes him squarely between the eyebrows with three swift iron arrows. The eyebrow-hit is this segment's opening wound.
+- 6.82.30 (sim 0.852) — self-resonance: Wheeling sword in hand, Droṇa's son could not find a single opening, and that seemed a marvel. The openingless wheel is this segment's defensive wonder.
+- 6.45.47 (sim 0.848) — cross-echo: Pierced deeply with a sharp iron shaft and made to tremble, Śikhaṇḍin in return struck Droṇa's son. The reciprocal striking answers this segment's eyebrow-hit.
+- 6.111.29 (sim 0.846) — cross-echo: Heroic Kṛpa swiftly strikes Mādrī's mighty son with seventy gold-ornamented arrows. The seventy-count barrage contrasts this segment's three-arrow precision.
 
 ### Pipeline Note
 

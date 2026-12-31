@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.122
+adhyaya: 122
 verse_start: 21
 verse_end: 40
 status: stable
@@ -191,7 +191,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 122, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.122.21 (sim 0.912) — self-resonance: The valiant Pāṇḍavas are your own womb-born brothers; unite with them if you wish to do what is dear to me. Brotherhood urged opens the absolution that this segment turns into Karṇa's refusal.
+- 6.122.23 (sim 0.839) — self-resonance: Karṇa replies he well knows all this: just as you tell me, I am indeed Kuntī's son, not a charioteer's. Acknowledged birth without altered allegiance is the refusal's ground.
+- 6.122.31 (sim 0.865) — self-resonance: This terrible feud cannot be cast aside; taking joy in my own warrior-dharma, I shall battle Dhanañjaya. Uncastable feud in warrior-dharma's joy states the refusal plainly.
+- 6.121.46 (sim 0.875) — cross-echo: So long as Kṛṣṇa remains open to accord, make peace right now with valiant Pārtha, Bhīṣma elsewhere urges Duryodhana. The peace-now urgency given to one Kaurava here is refused by the other.
+- 6.122.36 (sim 0.891) — self-resonance: I give you my blessing: attain whatever you desire; through Dhanañjaya you shall win the celestial worlds conquered by warrior-dharma. Blessing after refusal closes the audience with worlds promised through the very duel refused to be avoided.
 
 ### Pipeline Note
 

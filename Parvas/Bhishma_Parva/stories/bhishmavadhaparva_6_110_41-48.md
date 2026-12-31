@@ -110,7 +110,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 110 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.110.43 (sim 0.835) — self-resonance: Your son pierced Pārtha with keenly whetted arrows; thereupon Pārtha, furious, fitting arrows to his bow, launched many dreadful Yama-rod-like shafts. Arjuna's fury-volley opens this segment's duel climax.
+- 6.110.41 (sim 0.855) — self-resonance: Enraged at him, the Pāṇḍava launched many dreadful shafts resembling Yama's rod. The Yama-rod simile measures this segment's Arjuna intensity.
+- 6.110.42 (sim 0.839) — self-resonance: Your son severed those arrows in mid-air even before they reached him, though Pārtha strove with all might — a sheer marvel! The mid-air severing highlights this segment's Duḥśāsana feat.
+- 6.110.48 (sim 0.863) — self-resonance: Piercing Pārtha as Indra pierced Vṛtra, yet mighty-framed Arjuna did not flinch in the least. Arjuna's unflinching endurance closes this segment's duel.
+- 6.110.38 (sim 0.856) — cross-echo: Hard-pressed, your son pierced Pārtha with heron-feathered stone-whetted shafts. This preceding piercing is the pressure this segment's mid-air severing answers.
 
 ### Pipeline Note
 

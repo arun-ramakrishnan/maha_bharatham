@@ -168,7 +168,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 100 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.100.1 (sim 0.813) — self-resonance: Sañjaya said: riding his splendid chariot drawn by tawny steeds, radiant Abhimanyu charged headlong into Duryodhana's massive army. The charge opens this segment's Abhimanyu assault narration.
+- 6.100.2 (sim 0.825) — self-resonance: Showering torrents of arrows as a raincloud pours water, enraged son of Subhadrā could not be withstood by warriors. The raincloud-arrow simile carries this segment's assault image.
+- 6.52.8 (sim 0.841) — cross-echo: Raining showers of shafts upon Subhadrā's son, Bhīmasena, Sātyaki, the Kekaya prince, Virāṭa and Dhṛṣṭadyumna. This earlier shaft-rain names the hero this segment charges into Duryodhana's host.
+- 6.77.63 (sim 0.838) — cross-echo: Follow swiftly in the tracks of Bhīma and Pārṣata — twelve armored chariot-heroes headed by Subhadrā's son Abhimanyu! The earlier pursuit-order precedes this segment's lone charge.
+- 6.79.25 (sim 0.838) — cross-echo: Resembling thunderbolts and Death itself, released from his resplendent bow, none could endure the assault against Subhadrā's son, foremost of chariot-warriors. The earlier unendurable-assault note anticipates this segment's irresistible entry.
 
 ### Pipeline Note
 

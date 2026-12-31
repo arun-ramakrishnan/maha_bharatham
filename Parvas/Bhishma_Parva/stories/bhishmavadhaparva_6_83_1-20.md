@@ -237,7 +237,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 83 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.83.4 (sim 0.861) — self-resonance: According to utmost strength and ardor your warriors strive, displaying supreme manly prowess. The effort-creed frames this segment's paired-prince assault.
+- 6.83.19 (sim 0.860) — self-resonance: Standing together on a single chariot, the two valiant Avanti princes swiftly loose arrow-showers at high-souled Yudhamanyu. The shared-car assault is this segment's set-piece.
+- 6.25.6 (sim 0.859) — cross-echo: Valiant Yudhāmanyu and mighty Uttamaujas, Subhadrā's son and Draupadī's sons, every one a great chariot-warrior, are mustered. The roster confirms this segment's shower-target as peer-ranked.
+- 6.120.38 (sim 0.857) — cross-echo: Turning his gaze, Bhīṣma addresses foremost long-armed Dhanañjaya, supreme chariot-warrior of all worlds. The gaze-address parallels this segment's yathāśakti-yathotsāham striving formula.
 
 ### Pipeline Note
 

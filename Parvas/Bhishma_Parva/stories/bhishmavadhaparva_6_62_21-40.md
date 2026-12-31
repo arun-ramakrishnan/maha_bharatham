@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 62 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.62.21 (sim 0.854) — self-resonance: While fierce terrifying ten-chariot combat raged chariot-warriors both sides enemy became mere spectators. Spectator-armies swallowing set-piece duel opens this segment.
+- 6.62.27 (sim 0.828) — self-resonance: Viviṃśati five Duḥśāsana three thereupon Pṛṣata's son Dhṛṣṭadyumna scorcher foes pierced them back. Counted piercing-back continues duel accounting here.
+- 6.62.29 (sim 0.826) — self-resonance: Abhimanyu pierced each ten shafts twin sons Mādrī delighting mother assailed maternal uncle Śalya battle. Ten-each and mother-delighting twins widen duel kinship here.
+- 6.113.7 (sim 0.836) — cross-echo: Durmarṣaṇa pierced Pāṇḍava twenty whetted shafts yet Bhīma facing all ten shining individually elsewhere. Facing-ten-shining is ten-combat posture this segment stages.
+- 6.52.71 (sim 0.832) — cross-echo: Heroes both armies hacked one another down dreadful fierce battle raged Droṇa-Dhṛṣṭadyumna encounter erupted elsewhere. Southeast duel erupting amid mutual hacking precedes ten-chariot spectacle here.
 
 ### Pipeline Note
 

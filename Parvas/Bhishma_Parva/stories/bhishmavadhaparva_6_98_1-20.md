@@ -170,7 +170,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 98 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.98.1 (sim 0.867) — self-resonance: Deeply pierced by your son with word-darts, that high-souled hero stricken with grief uttered not the slightest word, neither harsh nor gentle. The wordless pierced silence opens this segment.
+- 6.98.4 (sim 0.859) — self-resonance: He spoke gently to your son: why, O Duryodhana, do you thus hack me to pieces with shafts of speech. The gentle counter-speech answers the word-darts within this segment.
+- 6.58.16 (sim 0.861) — cross-echo: Inflamed with anger yet smiling as it were, Bhīmasena pierces unforgiving Duryodhana squarely in the heart with a feathered shaft. The heart-piercing smiles back at this segment's speech-shafts.
+- 6.90.88 (sim 0.859) — cross-echo: Bhīṣma scorcher of foes slays mighty chariot-warriors with vital-piercing arrows, making the Pāṇḍava army tremble. The trembling-making grandsire is the pierced speaker of this segment.
 
 ### Pipeline Note
 

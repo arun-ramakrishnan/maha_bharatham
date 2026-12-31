@@ -157,7 +157,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 65 vv.61–75 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.65.61 (sim 0.839) — self-resonance: Twin Aśvins ever Thy two ears Goddess Sarasvatī Thy tongue Vedas abide ritual perfection upon Thee rests entire universe. Body-completion ears-tongue-Vedas rests universe here.
+- 6.65.63 (sim 0.846) — self-resonance: Steadfast devotion to Thee God taking refuge Thee sacred vows ever worship Thee Viṣṇu Supreme Lord Great Sovereign. Devotion-institutionalized mystery refuge-vowed worship follows limit-confession here.
+- 6.65.72 (sim 0.837) — self-resonance: Thus fashioned wholly by Thee having Vāsudeva supreme essence I beseech Lord Worlds Fourfold Self dividing Thyself portions. Vāsudeva-essenced fashioning beseeching portion-division petitions here.
+- 6.65.75 (sim 0.832) — self-resonance: All multitudes beings abide Thee Boon-Giver mighty arms sole refuge without beginning middle end boundless Yoga Brāhmaṇas proclaim Bridge Dam. Bridge-Dam proclamation closes body-completion hymn here.
+- 6.35.37 (sim 0.864) — cross-echo: Why should they not bow before You Great-Souled One greater even than Brahmā primal Creator Infinite One Lord gods Abode universe elsewhere. Greater-than-Brahmā abode-universe logic echoes upon-Thee-rests-universe here.
 
 ### Pipeline Note
 

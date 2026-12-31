@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 102 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.102.28 (sim 0.814) — self-resonance: Beholding that charging division of war-elephants, Vṛkodara Bhīma licked the corners of his mouth like a heroic king of beasts in the forest. The beast-king lip-lick opens this segment's Bhīma entry.
+- 6.102.32 (sim 0.809) — self-resonance: With his mace that bull among Pāṇḍavas blasted apart the elephant-corps as wind disperses a bank of storm-clouds. The wind-cloud simile carries this segment's elephant rout.
+- 6.102.33 (sim 0.818) — self-resonance: Battered by mighty Bhīmasena, those war-elephants raised screams of agony like thundering monsoon clouds. The monsoon-thunder screams complete this segment's storm imagery.
+- 6.102.20 (sim 0.816) — cross-echo: Beholding the dreadful Wind-weapon, Droṇa loosed the Mountain-weapon. This preceding weapon-exchange is the duel-air this segment leaves for Bhīma's elephant charge.
+- 6.88.12 (sim 0.865) — cross-echo: Bhīma slew Bhīṣma's charioteer and his chariot bolted wildly with runaway horses. This earlier Bhīma-disorder anticipates the elephant-corps chaos this segment unleashes.
 
 ### Pipeline Note
 

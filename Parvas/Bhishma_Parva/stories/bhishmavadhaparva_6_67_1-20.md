@@ -191,7 +191,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 67 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.67.1 (sim 0.857) — self-resonance: Duryodhana Vāsudeva proclaimed all worlds Supreme Being wish know origin foundation Grandsire. Origin-and-foundation question whole Viśvopākhyāna prepared opens here.
+- 6.67.2 (sim 0.821) — self-resonance: Bhīṣma Vāsudeva Supreme Being Deity all deities nothing higher Lotus-Eyed beheld bull Bharatas. Nothing-higher formula answers origin question here.
+- 6.67.4 (sim 0.823) — self-resonance: Mārkaṇḍeya recounts great marvel Govinda Great-Souled Supreme Person primal source indwelling Self all beings. Witness-chain Mārkaṇḍeya backs nothing-higher here.
+- 6.67.8 (sim 0.822) — self-resonance: He created worlds beginning gods sages immortality death source origin dissolution all creatures. Origin-dissolution source pair is foundation answer here.
+- 6.66.41 (sim 0.832) — cross-echo: That very Vāsudeva creates again again age after age realm gods mortals ocean-girdled Dvārakā just preceding. Age-after-age creating is habit origin-foundation question here presupposes.
 
 ### Pipeline Note
 

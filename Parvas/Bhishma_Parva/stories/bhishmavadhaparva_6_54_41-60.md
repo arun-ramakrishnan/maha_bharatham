@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.41 (sim 0.854) — self-resonance: With neck severed herd-leader elephant shrieked crashed down like peaked mountain undermined by mighty river rush. Elephant crashing like landscape opens this segment's ground-fight.
+- 6.54.42 (sim 0.857) — self-resonance: Leaping swiftly down from falling elephant Bharata hero stood armoured on earth sword in hand undaunted. Falling-elephant dismount undaunted is the hero's earth-standing here.
+- 6.54.57 (sim 0.853) — self-resonance: With slain elephants fore-hind limbs trunks hacked away earth lay carpeted as though with toppled mountains. Toppled-mountain carpeting measures the elephant slaughter here.
+- 6.54.83 (sim 0.861) — cross-echo: Fixing gaze upon great chariot-warrior Bhīṣma swiftly in battle elsewhere, elephants deprived of drivers by Pāṇḍava. Driver-deprived elephants are the chaos this segment's falling elephant belongs to.
+- 6.106.19 (sim 0.849) — cross-echo: Encountering Bhīṣma like Death jaws agape elsewhere warriors sank into next world with horses chariots elephants. Sinking with elephants is the fate-scale against which this segment's elephant crash stands out.
 
 ### Pipeline Note
 

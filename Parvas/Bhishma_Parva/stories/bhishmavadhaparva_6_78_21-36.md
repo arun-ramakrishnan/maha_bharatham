@@ -165,7 +165,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 78 vv.21–36. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.78.31 (sim 0.855) — self-resonance: Headless trunks rise up on every side upon the battlefield, alike among Kuru and Pāṇḍava armies. The symmetric trunk-rising is this segment's closing horror.
+- 6.78.21 (sim 0.834) — self-resonance: Slaying Vikarṇa's horses, Abhimanyu pierces him with twenty-five short darting arrows. The counted darting hits open this segment's Abhimanyu duel.
+- 6.119.55 (sim 0.865) — cross-echo: Arjuna pierces Bhīṣma with twenty-five short-shafted arrows, and the sorely pierced bowman speaks to Duḥśāsana. The same twenty-five count ties this segment's Vikarṇa hits to the fall's.
+- 6.116.2 (sim 0.863) — cross-echo: Enraged Duryodhana strikes Abhimanyu in the chest with nine straight-jointed shafts, then three more. The chest-counting answers this segment's twenty-five darts against Vikarṇa.
 
 ### Pipeline Note
 

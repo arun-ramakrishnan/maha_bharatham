@@ -115,7 +115,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 107 vv.101
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.107.104 (sim 0.862) — self-resonance: Arjuna said: Śikhaṇḍin shall surely become the instrument of Bhīṣma's death, O Kṛṣṇa; the instant Bhīṣma beholds that Pañcāla prince, he always turns away! The Śikhaṇḍin-instrument insight is this short segment's core.
+- 6.107.108 (sim 0.862) — self-resonance: Hearing Arjuna's words bearing on Bhīṣma's slaying, the Pāṇḍavas with Kṛṣṇa rejoiced, hairs standing on end in thrilled relief. The thrilled relief seals this segment's council.
+- 6.107.83 (sim 0.843) — cross-echo: 'Let Arjuna place Śikhaṇḍin in front and rush straight against me with keen shafts!' Bhīṣma's own stipulation precedes and authorizes the instrument Arjuna names in this segment.
+- 6.107.97 (sim 0.835) — cross-echo: Vāsudeva said: having vowed of old to slay Bhīṣma, how — standing in Kṣatriya dharma — will you not slay him? This preceding vow-reminder presses the decision this segment resolves.
+- 6.120.2 (sim 0.872) — cross-echo: From that moment I count the Kurus as slain, when Bhīṣma out of scrupulous restraint refrained from striking Drupada's son! This later reckoning confirms the Śikhaṇḍin restraint this segment discovers.
 
 ### Pipeline Note
 

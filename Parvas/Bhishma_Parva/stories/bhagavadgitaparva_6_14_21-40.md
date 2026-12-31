@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 14 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.14.24 (sim 0.848) — self-resonance: Dhṛtarāṣṭra asks whether the Kurus did not stand steadfast and refuse to forsake Bhīṣma when all the Pāṇḍavas with Śikhaṇḍin at their head surged against him. The loyal stand around the fall is this segment's recurring question.
+- 6.14.33 (sim 0.845) — self-resonance: The verse asks who stood in front of Bhīṣma as he performed his heroic deeds for Duryodhana's welfare. It probes the screen of warriors around the grandsire in this segment's reconstruction of the battle.
+- 6.14.40 (sim 0.833) — self-resonance: Bhīṣma is called the very island of refuge on which the Kurus drew breath, now sunk beneath the waves. The drowning-island image closes this segment's lament for the host's lost shelter.
+- 6.14.49 (sim 0.863) — cross-echo: Jamadagni's son vanquished champion after champion yet could not slay wise Bhīṣma, now slain by Śikhaṇḍin. This proceeding verse supplies the measure of prowess against which this segment's questions are posed.
+- 6.14.2 (sim 0.837) — cross-echo: The earlier verse asks Sañjaya how the warriors fared bereft of Bhīṣma, celibate for his father's sake. Its opening question frames the steadfastness and refuge anxieties pursued throughout this segment.
 
 ### Pipeline Note
 

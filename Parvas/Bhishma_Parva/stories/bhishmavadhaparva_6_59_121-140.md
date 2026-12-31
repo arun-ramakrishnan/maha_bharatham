@@ -172,7 +172,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.121–140 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.121 (sim 0.824) — self-resonance: In exceedingly dreadful clash great heroes perished together with chariots horses charioteers. Dreadful-clash perishing opens Aindra hydrology here.
+- 6.59.125 (sim 0.826) — self-resonance: By whetted arrow-floods of Diadem-wearer set flowing right across battlefield exceedingly — river set flowing. Arrow-flood river flowing is weapon rendered hydrology here.
+- 6.59.37 (sim 0.828) — self-resonance: Broke completely no two men even ran together men elephants horses pierced tangled. Completely-broken tangled piercing measures disintegration within range here.
+- 6.103.37 (sim 0.837) — cross-echo: Casting aside fear many heroic Kṣatriyas mighty chariot-warriors forded that river upon rafts of chariots elsewhere. Fording river on chariot-rafts literalizes arrow-river this segment sets flowing.
+- 6.112.29 (sim 0.821) — cross-echo: Behold monkey-bannered warrior Arjuna crossing in chariot dreadful impassable river of battle elsewhere. Crossing impassable battle-river is Diadem-wearer's mastery this segment's flood presumes.
 
 ### Pipeline Note
 

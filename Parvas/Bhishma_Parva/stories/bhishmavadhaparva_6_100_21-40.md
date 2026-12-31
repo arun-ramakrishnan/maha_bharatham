@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 100 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.100.23 (sim 0.832) — self-resonance: King Duryodhana addressed Ārśyaśṛṅgi Alambuṣa: yonder Kārṣṇi Abhimanyu, like a second Arjuna. The second-Arjuna identification sets this segment's duel pairing.
+- 6.100.30 (sim 0.806) — self-resonance: Kārṣṇi Abhimanyu, filled with joy, grasping his bow, dancing as it were on his chariot floor, charged straight at that Rākṣasa. The dancing charge carries this segment's duel momentum.
+- 6.100.37 (sim 0.818) — self-resonance: Enraged, the five Draupadeyas rushed against the Rākṣasa like five planets assailing the sun. The five-brothers' intervention widens this segment's duel.
+- 6.100.1 (sim 0.804) — cross-echo: Radiant Abhimanyu charged headlong into Duryodhana's massive army on his tawny-steeded chariot. This preceding charge is the entry this segment's Alambuṣa duel answers.
+- 6.100.46 (sim 0.817) — cross-echo: Smiling as it were and dancing on his chariot floor, mighty Alambuṣa struck each of them with five arrows. This following return-fire mirrors the dancing charge this segment describes.
 
 ### Pipeline Note
 

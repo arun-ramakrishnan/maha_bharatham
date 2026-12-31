@@ -172,7 +172,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 99 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.99.1 (sim 0.881) — self-resonance: Then Bhīṣma son of Śantanu marched forth with the army and drew up his great Sarvatobhadra, 'Auspicious on All Sides,' battle-array. The all-sides array opens this segment's ninth-day disposition.
+- 6.99.16 (sim 0.851) — self-resonance: Marched out against the Pārthas placing Bhīṣma at their forefront, O King; and even so the Pāṇḍavas led by Bhīmasena advanced. The forefront-placing is this segment's reciprocal formation.
+- 6.99.3 (sim 0.844) — self-resonance: Together with Bhīṣma and all your sons, O scion of Bharata, they took stand at the very forefront of all armies, at the head of the array. The forefront-stand anchors this segment's order of battle.
+- 6.20.1 (sim 0.874) — cross-echo: At sunrise, who surged forward first rejoicing for battle, my sons led by Bhīṣma or the others? The first-surge question frames this segment's Sarvatobhadra drawing-up.
 
 ### Pipeline Note
 

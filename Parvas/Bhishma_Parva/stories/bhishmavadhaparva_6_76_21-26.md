@@ -114,7 +114,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 76 vv.21–26. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.76.24 (sim 0.905) — self-resonance: Though Vidura incessantly spoke wholesome counsel, dull-witted Duryodhana would not heed. The unheeded counsel is this segment's moral hinge.
+- 6.76.23 (sim 0.864) — self-resonance: The gods themselves seem assembled for the Pāṇḍavas, fighting on their side as my army is slaughtered. The divine-aid suspicion closes this segment's theology.
+- 6.62.1 (sim 0.888) — cross-echo: Dhṛtarāṣṭra deems destiny supreme even over human exertion, seeing his son's army slaughtered by Pāṇḍu's son. The earlier verdict underwrites this segment's conclusion.
+- 6.14.45 (sim 0.866) — cross-echo: Hearing weapon-mastered, tranquil Bhīṣma lies slain, the rest are deemed ruined. The fall-notice echoes this segment's gods-on-their-side inference.
 
 ### Pipeline Note
 

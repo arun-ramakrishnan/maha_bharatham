@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 108 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.108.41 (sim 0.853) — self-resonance: Śikhaṇḍin pierced him squarely in the chest with three shafts — wrathful as a venomous serpent, terrible as Death dispatched by Time. The chest-piercing opens this segment's confrontation.
+- 6.108.42 (sim 0.836) — self-resonance: Sorely pierced, Bhīṣma glanced at Śikhaṇḍin, then looked away in anger and with a scornful laugh spoke. The averted gaze enacts this segment's restraint.
+- 6.108.43 (sim 0.820) — self-resonance: 'Strike at your pleasure or do not — I will by no means fight with you! For just as the Creator fashioned you, that very same woman Śikhaṇḍin...' Bhīṣma's refusal-rationale states this segment's mechanism.
+- 6.108.50 (sim 0.841) — self-resonance: Having spoken thus, he pierced Bhīṣma with five straight shafts, goading him with arrow-like words. The word-arrows continue this segment's goading duel.
+- 6.108.44 (sim 0.835) — self-resonance: Hearing those words, Śikhaṇḍin, blinded with fury, licking his lips, addressed Bhīṣma in battle. Śikhaṇḍin's fury answers this segment's scornful refusal.
 
 ### Pipeline Note
 

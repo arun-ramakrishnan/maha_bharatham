@@ -181,7 +181,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 65 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.65.21 (sim 0.819) — self-resonance: Treacherous wrongs inflicted upon Pāṇḍavas just as base men act yet disregarding transgression your sons. Treacherous-wrongs indictment completes before narration here.
+- 6.65.22 (sim 0.857) — self-resonance: Pāṇḍavas remained ever rooted dharma ever forbearing elder brother Pāṇḍu yet your sons never esteemed them deserved lord people. Rooted-in-dharma unesteemed contrast is indictment core here.
+- 6.65.27 (sim 0.836) — self-resonance: Now listen once more real truth what you ask best Bharatas true cause behind victory Pāṇḍavas. True-cause invitation pivots indictment to secret here.
+- 6.58.42 (sim 0.836) — cross-echo: Many times spoken truthful salutary counsel Pāṇḍavas cannot be conquered even gods Indra head Bhīṣma elsewhere. Truthful-counsel repeated becomes cause-explanation this segment inherits.
+- 6.65.19 (sim 0.836) — cross-echo: Pārthas unslayable ever victory-attended your sons wicked-souled evil-delighting just preceding segment. Wicked-versus-rooted contrast is completed here in dharma-rooting.
 
 ### Pipeline Note
 

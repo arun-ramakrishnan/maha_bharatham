@@ -131,7 +131,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 51 vv.21–30 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.51.22 (sim 0.824) — self-resonance: Hearing exultant warriors, aged Kuru Grandsire full of fiery vigour uttered lofty lion-roar and blew his conch. Hearing-then-roaring is the grandsire's answer to the din here.
+- 6.51.25 (sim 0.828) — self-resonance: Hṛṣīkeśa blew Pāñcajanya, Dhanañjaya blew Devadatta, wolf-bellied Bhīma blew great Pauṇḍra. Named conches sounded are the tableau this segment stations against the Kuru din.
+- 6.51.28 (sim 0.841) — self-resonance: Mighty Pañcāla bowmen and five sons of Draupadī blew great conches and uttered resounding lion-roars. Pañcāla-Upapāṇḍava roars complete the answering side here.
+- 6.59.108 (sim 0.854) — cross-echo: Thunder of mṛdaṅga, kettledrums, tabors, chariot-rims, war-drums and fierce lion-roars surged across Kuru divisions elsewhere. Surging drum-thunder is the same soundscape this segment opens with.
+- 6.112.14 (sim 0.839) — cross-echo: Throughout both armies resounds Pāñcajanya's mighty blast and Gāṇḍīva's thunderous twang elsewhere. Both-armies resounding is the acoustic condition this segment's conch-tableau establishes.
 
 ### Pipeline Note
 

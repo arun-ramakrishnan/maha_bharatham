@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 3 vv.41–60 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.3.41 (sim 0.845) — self-resonance: With leftward-curling flames and foul odor the fire burns emitting dreadful sound; touch scent and taste have turned perverse, O lord of earth. The perverted senses open this segment's elemental omens.
+- 6.3.46 (sim 0.840) — self-resonance: Such threefold evil portents, terrestrial celestial and atmospheric, arise unceasingly for the ruin of kings. The threefold classification closes this segment's catalogue.
+- 6.3.23 (sim 0.840) — self-resonance: The earth shall swirl with blood-eddies and teem with banners like little rafts in the slaughter of Kurus. The blood-swirl prophecy precedes this segment's threefold taxonomy.
+- 6.99.29 (sim 0.844) — cross-echo: In that mighty battle-clash hosts trembled at conch and mṛdaṅga blasts like shaken forests. The trembling forests answer this segment's unceasing portents in battle-time.
 
 ### Pipeline Note
 

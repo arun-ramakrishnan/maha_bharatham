@@ -85,7 +85,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 92 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.92.41 (sim 0.898) — self-resonance: With a keen yellow-shafted arrow drawn to full span, he pierces right through Prince Bṛhadbala, O great King. The full-span yellow shaft is this three-verse segment's opening strike.
+- 6.92.43 (sim 0.874) — self-resonance: Razor-sharp deadly arrows resembling venomous serpents pierce straight into war-skilled Śalya, O great King. The serpent-arrows close this segment's rescue battle.
+- 6.81.46 (sim 0.868) — cross-echo: Of those thousands of kings with steeds and war-elephants, Pārtha pierces every one with two or three arrows apiece. The apiece-counting parallels this segment's full-span single piercings.
+- 6.86.10 (sim 0.864) — cross-echo: Even before it reached him, Bhīṣma severs Yudhiṣṭhira-loosed shaft midair with a razor-headed arrow. The midair severing answers this segment's through-piercings with interception.
 
 ### Pipeline Note
 

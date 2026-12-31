@@ -186,7 +186,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 56 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.56.2 (sim 0.876) — self-resonance: Desiring victory for your sons Bhīṣma grandsire fashioned mighty Garuḍa battle-array. Victory-desiring Garuḍa fashioning opens day three as cartography here.
+- 6.56.4 (sim 0.807) — self-resonance: Illustrious Aśvatthāman and Kṛpa formed head joined by Trigartas Kaikeyas Vāṭadhānas. Head formed by Droṇa's son and Kṛpa places guardians at bird-head here.
+- 6.56.5 (sim 0.842) — self-resonance: Bhūriśravas Śala Śalya Bhagadatta with Madrakas Sindhu-Sauvīras Five Rivers warriors. Neck-listed kings are formation anatomy named here.
+- 6.87.6 (sim 0.851) — cross-echo: At very vanguard marched Bhīṣma son of Śantanu with Mālavas Southerners Avanti warriors elsewhere. Vanguard-marching Bhīṣma is placement this Garuḍa beak-placing of himself refines.
+- 6.20.10 (sim 0.854) — cross-echo: In his division marched Dhṛtarāṣṭra's sons Bāhlīka contingent Śala Ambaṣṭha Sindhu Sauvīra Five Rivers men elsewhere. Division musters like these are tissue the Garuḍa body here organizes.
 
 ### Pipeline Note
 

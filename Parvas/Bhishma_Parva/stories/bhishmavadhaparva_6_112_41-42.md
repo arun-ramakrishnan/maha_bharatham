@@ -81,7 +81,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 112 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.112.41 (sim 0.876) — self-resonance: 'Look — yonder in the thick of combat Bhīṣma is scorching the mighty host, equal in battle, dear son, to Yama and Varuṇa!' The Yama-Varuṇa scorching is this two-verse segment's opening sight.
+- 6.112.42 (sim 0.890) — self-resonance: Having thus instructed his son, majestic Bharadvāja's son Droṇa engaged Righteous King Yudhiṣṭhira in mighty combat. The instruction-to-combat turn closes this short segment.
+- 6.115.16 (sim 0.885) — cross-echo: Perceiving that inner resolve, truth-seeing Yudhiṣṭhira advanced against Bhīṣma with the Sṛñjayas. This later advance completes the Droṇa-Yudhiṣṭhira engagement this segment begins.
+- 6.108.26 (sim 0.883) — cross-echo: I shall relate what your father Bhīṣma did when your son's army was hard-pressed. This earlier report-promise precedes the scorching-host action this segment sights.
+- 6.99.1 (sim 0.883) — cross-echo: Bhīṣma marched forth and drew up his great Sarvatobhadra array. The earlier array-formation is the front from which this segment's scorching proceeds.
 
 ### Pipeline Note
 

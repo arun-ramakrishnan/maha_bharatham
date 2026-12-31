@@ -171,7 +171,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 112 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.112.23 (sim 0.843) — self-resonance: 'Invincible in battle even by gods with Indra, mighty and wise, conqueror of fatigue is that foremost warrior.' Droṇa's Arjuna-portrait opens this segment's warning catalogue.
+- 6.112.22 (sim 0.840) — self-resonance: 'High-souled, mighty, heroic, master of celestial weapons, of unflagging vigor, long-ranging, skilled in reading signs is that son of Pāṇḍu.' The epithet-list continues this segment's portrait.
+- 6.112.24 (sim 0.845) — self-resonance: 'Ever victorious and wielder of fearsome missiles is that Pāṇḍava; seeing him risen with dread weapons, avoid his path!' The avoid-his-path counsel crowns this segment's warning.
+- 6.112.21 (sim 0.846) — self-resonance: 'Yudhiṣṭhira's wrath, Bhīṣma's clash with Arjuna, and my own strained resort to weapons — all this bodes ruin for the peoples.' The ruin-omen triad frames this segment's speech.
+- 6.112.41 (sim 0.832) — cross-echo: 'Look — yonder Bhīṣma is scorching the mighty host, equal in battle to Yama and Varuṇa!' This following scorching sight is the present Droṇa herein only predicts.
 
 ### Pipeline Note
 

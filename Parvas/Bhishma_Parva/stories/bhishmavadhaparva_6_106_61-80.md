@@ -169,7 +169,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 106 vv.61�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.106.61 (sim 0.868) — self-resonance: Beholding the Lotus-Eyed One rushing upon him, Bhīṣma drew his mighty bow without agitation and addressed Govinda with a wholly serene heart. Bhīṣma's serenity at the charge opens this segment.
+- 6.106.63 (sim 0.826) — self-resonance: 'Even to be slain in battle by You, O Lord, sinless Kṛṣṇa, brings me supreme blessedness everywhere!' Bhīṣma's blessedness-at-being-slain crowns this segment's charge episode.
+- 6.106.66 (sim 0.825) — self-resonance: Even while clasped by Pārtha, lotus-eyed Kṛṣṇa kept striding swiftly onward, carrying Arjuna along with him! The dragging stride carries this segment's momentum.
+- 6.106.67 (sim 0.838) — self-resonance: Pārtha, bracing his two feet firmly with all his might, barely halted Hṛṣīkeśa at the tenth step. Arjuna's tenth-step halt resolves this segment's charge.
+- 6.106.55 (sim 0.826) — cross-echo: That mighty hero charged straight at Bhīṣma, bare arms his weapon, whip in hand, blazing with splendor. This preceding charge is the rush this segment's serene Bhīṣma receives.
 
 ### Pipeline Note
 

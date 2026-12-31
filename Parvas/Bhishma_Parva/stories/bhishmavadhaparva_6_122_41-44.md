@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.122
+adhyaya: 122
 verse_start: 41
 verse_end: 44
 status: stable
@@ -86,7 +86,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 122, vv.41–44. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.122.41 (sim 0.872) — self-resonance: Whoever causes this parva to be recited to Brāhmaṇas mastered in the Vedas, and faithful listeners who hear it, shake off sins and attain Viṣṇu's supreme abode. Recitation and hearing promise closes the adhyāya here.
+- 6.122.43 (sim 0.860) — self-resonance: Therefore with utmost endeavor let any mortal desiring perfection in this world or next hear the Mahābhārata. The phalaśruti's exhortation turns the whole parva into a hearing for siddhi.
+- 6.122.44 (sim 0.880) — self-resonance: At completion of the Bhīṣmaparva one should feed Brāhmaṇas adorned with fragrant sandal and garlands and offer pure excellent water. Feeding and water-gift ritualize the parva's completion.
+- 6.122.40 (sim 0.857) — cross-echo: Vaiśampāyana elsewhere just before this declares he has recounted the entire auspicious sin-destroying Bhīṣmaparva rich with wondrous episodes. The completed-recital claim is what these phalaśruti verses now reward.
+- 6.68.1 (sim 0.853) — cross-echo: Bhīṣma elsewhere bids hear the Vedic-infused hymn in praise of Kṛṣṇa proclaimed of old by Brahmarṣis and gods. Hymn-hearing praised inside the parva echoes the hearing-promise this close pronounces over the whole book.
 
 ### Pipeline Note
 

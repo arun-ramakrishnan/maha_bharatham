@@ -174,7 +174,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.61–80 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.63 (sim 0.868) — self-resonance: Once more deeply aroused Bhīṣma veiled every quarter around two Kṛṣṇas with hundreds-of-thousands shafts Pārtha incensed checked quarters around Bhīṣma. Mutual quarter-veiling is this segment's duel measure.
+- 6.59.69 (sim 0.846) — self-resonance: In single day Bhīṣma could annihilate even gods Dānavas in war what then of Pāṇḍu's sons troops followers. Single-day annihilation scale bounds Pārtha's mild fighting here.
+- 6.59.65 (sim 0.844) — self-resonance: Beholding Bhīṣma's overwhelming prowess observing Pārtha's mild restrained fighting mighty-armed Kṛṣṇa — resolved. Mild-restrained fighting beheld is trigger for Kṛṣṇa resolve here.
+- 6.90.88 (sim 0.868) — cross-echo: Bhīṣma scorcher slew mighty chariot-warriors vital-piercing arrows army trembling elsewhere. Overwhelming prowess beheld here is that scorcher-pressure incarnate.
+- 6.85.13 (sim 0.866) — cross-echo: Bhīṣma left Dhanañjaya aside rushed swiftly back upon Yudhiṣṭhira elsewhere. Even so-transfixed duo here still faces grandsire rushing back unchecked.
 
 ### Pipeline Note
 

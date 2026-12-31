@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 47 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.47.3 (sim 0.836) — self-resonance: Protected by five super-charioteers, Bhīṣma plunges deep into the Pāṇḍava divisions. The five-atiratha screen is the segment's protective frame for the plunge.
+- 6.47.6 (sim 0.850) — self-resonance: As Bhīṣma seemed to dance along the chariot-tracks, vital-struck war-elephants raised cries of anguish. Dancing movement amid elephant anguish is the segment's central image of the plunge.
+- 6.47.9 (sim 0.846) — self-resonance: Striking Bhīṣma's palm-banner with a razor-sharp feathered shaft, that hero battles fiercely against Bhīṣma with his chariot-guards. Palm-banner striking introduces the standard-falling arc this chapter pursues.
+- 6.47.15 (sim 0.842) — self-resonance: Seeing Abhimanyu's unerring marksmanship, all chariot-warriors headed by Bhīṣma deemed the youth equal to Dhanañjaya himself. Equality to Arjuna is the verdict the screen-warriors pass inside the segment.
+- 6.98.45 (sim 0.857) — cross-echo: Mighty chariot-warriors elsewhere encircle Bhīṣma with chariots and war-elephants clad in armor ready for fray. Encircling Bhīṣma elsewhere contrasts with this segment, where five atirathas instead screen his plunge inward.
 
 ### Pipeline Note
 

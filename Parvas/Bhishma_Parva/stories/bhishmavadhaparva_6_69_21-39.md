@@ -194,7 +194,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 69 vv.21–39. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.69.26 (sim 0.917) — self-resonance: Droṇa pledges that to the utmost of his strength and valor he will do his duty for the king, then plunges into the enemy host. The pledge is this segment's hinge between Duryodhana's appeal and Droṇa's fighting.
+- 6.69.31 (sim 0.868) — self-resonance: Abhimanyu and Draupadī's sons, filled with wrath, pierce the foes with keen arrows as they stand with weapons upraised. Their answering volley closes the exchange Droṇa's plunge opened.
+- 6.54.91 (sim 0.873) — cross-echo: Dhṛṣṭadyumna cries 'Fight on!' to his divisions amid shattered Kaliṅga fighters. The Pāṇḍava commander's rallying shout echoes this segment's Droṇa-centered appeal and promise.
+- 6.101.56 (sim 0.869) — cross-echo: Droṇa, eager to rescue his son hard-pressed by the Vṛṣṇi hero, pierces Sātyaki. The father's rescue mirrors this segment's Droṇa plunging in for Duryodhana, duty turning familial.
 
 ### Pipeline Note
 

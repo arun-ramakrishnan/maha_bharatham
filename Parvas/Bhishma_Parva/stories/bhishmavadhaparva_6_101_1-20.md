@@ -171,7 +171,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 101 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.101.1 (sim 0.842) — self-resonance: Dhṛtarāṣṭra said: how did Alambuṣa fight against Arjuna's heroic son as he slaughtered our great chariot-warriors? The blind king's question frames this segment's duel report.
+- 6.101.2 (sim 0.825) — self-resonance: How did Subhadrā's son, slayer of hostile heroes, combat Ārśyaśṛṅgi? Tell me all truthfully, exactly as transpired. The truthful-report request governs this segment's narration.
+- 6.101.15 (sim 0.823) — self-resonance: Enraged in turn, Abhimanyu pierced the broad chest of the Rākṣasa king with nine sharp straight-jointed shafts. The nine-shaft chest-piercing marks this segment's duel turn.
+- 6.101.12 (sim 0.818) — self-resonance: Kārṣṇi Abhimanyu pierced Ārśyaśṛṅgi with three sharp arrows and pierced him again with five. The counted piercings pace this segment's exchange.
+- 6.101.10 (sim 0.819) — self-resonance: Against the great bowman Ārśyaśṛṅgi, bitterest enemy of his father — thus man and Rākṣasa rushed together. The father-enemy framing charges this segment's pairing with inherited feud.
 
 ### Pipeline Note
 

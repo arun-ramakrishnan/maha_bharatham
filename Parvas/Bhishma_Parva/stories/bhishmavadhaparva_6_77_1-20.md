@@ -189,7 +189,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 77 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.77.16 (sim 0.878) — self-resonance: Leaping down from his chariot and seizing his mace, Pāṇḍu's son tells his charioteer to stay right there. The dismount opens this segment's foot-war movement.
+- 6.77.6 (sim 0.850) — self-resonance: Cleaving the mighty host with well-sharpened arrows, heroic Bhīmasena falls upon all Duryodhana's younger brothers. The brother-targeting is this segment's declared carnary.
+- 6.77.42 (sim 0.855) — self-resonance: Beholding Bhīmasena beset on all sides by a tightly massed host, Pārṣata moves. The rescue-sight extends this segment's Bhīma dive into its sequel.
+- 6.13.3 (sim 0.876) — cross-echo: Sañjaya announces to the bull of Bharatas that Bhīṣma son of Śāntanu is slain. The newsframe bookends this segment's younger-brothers slaughter with the war's verdict.
 
 ### Pipeline Note
 

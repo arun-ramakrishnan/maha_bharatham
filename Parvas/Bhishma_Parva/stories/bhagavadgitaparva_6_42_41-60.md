@@ -168,7 +168,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 42 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.42.41 (sim 0.830) — self-resonance: Duties of Brāhmaṇas, Kṣatriyas, Vaiśyas and Śūdras are apportioned according to guṇas born of their own nature. The varṇa-by-guṇa apportionment opens this segment's duty-teaching.
+- 6.42.42 (sim 0.839) — self-resonance: Serenity, self-restraint, austerity, purity, forbearance, uprightness, knowledge, direct realization and faith in the hereafter are Brāhmaṇas' duties born of their nature. The Brāhmaṇa list exemplifies this segment's guṇa-based duties.
+- 6.42.43 (sim 0.817) — self-resonance: Heroism, vigor, fortitude, resourcefulness, never fleeing battle, generosity and lordliness are Kṣatriyas' duties born of their nature. The Kṣatriya list continues this segment's varṇa inventory.
+- 6.42.45 (sim 0.812) — self-resonance: Devoted each to his own proper duty, a human being attains perfection — hear how one so dedicated finds perfection. The own-duty-to-perfection promise structures this segment's close.
+- 6.42.47 (sim 0.812) — self-resonance: Better one's own duty though imperfect than another's well performed; doing work ordained by one's nature, one incurs no sin. The own-duty maxim crowns this segment's svadharma teaching.
 
 ### Pipeline Note
 

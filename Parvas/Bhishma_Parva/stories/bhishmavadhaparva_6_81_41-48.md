@@ -123,7 +123,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 81 vv.41–48. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.81.42 (sim 0.858) — self-resonance: A great 'Alas! Alas!' cry arises in your army at the sight of the two Kṛṣṇas deeply shrouded by arrows. The lamentation is this segment's public sound.
+- 6.81.44 (sim 0.835) — self-resonance: Enraged Arjuna invokes the Aindra weapon, and there we behold Vijaya's wondrous prowess. The divine missile's invocation is this segment's counter-miracle.
+- 6.62.12 (sim 0.873) — cross-echo: He covers his opponent with an arrow-downpour as monsoon clouds shroud a mountain with rain. The mountain-shrouding answers this segment's shrouded Kṛṣṇas.
+- 6.63.31 (sim 0.864) — cross-echo: Your warriors shower him as clouds drench a mountain, yet cannot check him blazing like midday. The unchecked blaze parallels Vijaya's wondrous prowess here.
 
 ### Pipeline Note
 

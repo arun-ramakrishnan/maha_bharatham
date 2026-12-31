@@ -170,7 +170,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 93 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.93.23 (sim 0.820) — self-resonance: Instantly from that collision a blinding massive dust-cloud surges aloft, churned by feet and chariot-rims of elephants, horses, chariots and foot-soldiers. The dust-surge is this segment's atmosphere made visible.
+- 6.93.33 (sim 0.818) — self-resonance: Driven by mahouts, hostile war-elephants clash with rival elephants and gore one another with tusk-tips in battle. The tusk-goring is this segment's elephant duel proper.
+- 6.93.37 (sim 0.814) — self-resonance: Other foremost tuskers, flanks ripped open by rival elephants, pour floods of blood like mountains oozing red mineral ores. The ore-oozing mountains close this segment's elephant carnage.
+- 6.59.121 (sim 0.833) — cross-echo: In exceedingly dreadful clash great heroes perish with chariots, horses and charioteers, and huge banner-bearing elephants in golden girths fall. The composite falling matches this segment's dust and tusk chaos.
 
 ### Pipeline Note
 

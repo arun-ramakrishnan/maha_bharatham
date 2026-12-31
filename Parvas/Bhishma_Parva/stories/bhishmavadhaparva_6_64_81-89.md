@@ -114,7 +114,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 64 vv.81–89 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.64.81 (sim 0.849) — self-resonance: Thus raged battle all day long bull of Bharatas between Pāṇḍavas Kurus Ghaṭotkaca placed forefront. All-day-long accounting opens day's close here.
+- 6.55.43 (sim 0.809) — cross-echo: Pañcālas Pāṇḍavas having won day's victory chariots elephants steeds Somakas roared aloud again again elsewhere. Day's-victory roaring is idiom for defeated Kauravas returning shame-headed here.
+- 6.75.1 (sim 0.810) — cross-echo: Having rested after previous day's combat Kurus Pāṇḍavas night passed marched forth once more battle elsewhere. Rested-night-marched-forth is tomorrow this segment's camp-return sets up.
+- 6.104.4 (sim 0.805) — cross-echo: Slaughtered by Pārtha like Time age end great chariot-warriors seized terror broke fled elsewhere. Terror-broken flight is pressure behind hanging-heads nightfall return here.
+- 6.112.4 (sim 0.805) — cross-echo: Droṇa calls fateful day dear son mighty-armed Pārtha eager slay Bhīṣma elsewhere. Fateful-day naming shadows joyful limb-torn march to camp here.
 
 ### Pipeline Note
 

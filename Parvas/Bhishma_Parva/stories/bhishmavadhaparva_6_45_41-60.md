@@ -171,7 +171,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.45.42 (sim 0.828) — self-resonance: Ghaṭotkaca, doer of fierce deeds, rushes against dread-working rākṣasa Alambusa as Indra charged asura Bala. God-charging-asura simile sets this segment's rākṣasa duel at mythic scale.
+- 6.45.44 (sim 0.820) — self-resonance: Alambusa rents Bhīmasena's mighty son in many places with smooth-jointed arrows. Renting in many places is the rākṣasa's answering half of the ninety-shaft exchange.
+- 6.45.46 (sim 0.824) — self-resonance: Mighty Śikhaṇḍin charges forward against Droṇa's son; inflamed Aśvatthāmā beholds Śikhaṇḍin come before him. Beholding Śikhaṇḍin approach is the trigger this segment uses for the next pair.
+- 6.116.9 (sim 0.833) — cross-echo: Droṇa's son elsewhere, enraged as bull among brāhmaṇas, strikes impetuous Sātyaki in the chest with an iron nārāca. Aśvatthāmā's nārāca striking chests elsewhere sharpens his inflammation at Śikhaṇḍin's approach here.
+- 6.45.51 (sim 0.826) — self-resonance: Bhagadatta swiftly envelops Virāṭa with arrows as a massive cloud shrouds the newly risen sun. Cloud-shrouded sun gives this segment's Virāṭa enveloping its sky image.
 
 ### Pipeline Note
 

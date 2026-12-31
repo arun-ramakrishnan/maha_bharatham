@@ -171,7 +171,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 44 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.44.1 (sim 0.832) — self-resonance: Dhṛtarāṣṭra asks, armies marshaled mine and theirs, who struck the very first blow, Kurus or Pāṇḍavas? The blind king's first-blow question resumes the suspended narrative.
+- 6.44.6 (sim 0.846) — self-resonance: In the colossal collision of Pāṇḍava and Kaurava forces, vast divisions tremble at conches and tabors like forests shaken by tempest. Collision-as-tempest gives the first blows their scale.
+- 6.20.1 (sim 0.837) — cross-echo: At sunrise elsewhere Dhṛtarāṣṭra asks who first surged forward rejoicing, my sons led by Bhīṣma or Pāṇḍavas led by Bhīma. The first-surge question there is here answered by the advance itself.
+- 6.16.24 (sim 0.842) — cross-echo: Beholding Bhīṣma at the forefront elsewhere, Pāṇḍavas and mighty-bowed Sṛñjayas tremble like small deer before a yawning lion. Forefront-Bhīṣma terror contrasts with this segment's gladdened Pāṇḍavas marching eagerly to battle him.
+- 6.44.9 (sim 0.844) — self-resonance: Conches, kettledrums, trumpeting elephants and soldier lion-roars are all drowned out by Bhīmasena's thunderous shout. One shout drowning the host's roar marks Bhīma's entrance into the collision.
 
 ### Pipeline Note
 

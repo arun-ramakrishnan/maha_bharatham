@@ -168,7 +168,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 101 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.101.57 (sim 0.842) — self-resonance: Leaving the preceptor's son aside on the field, Sātyaki pierced Droṇa with twenty all-iron shafts. The guru-turn pivot shifts this segment's duel to Droṇa himself.
+- 6.101.46 (sim 0.826) — self-resonance: Snatching another sturdy foe-slaying bow, Sātyaki planted sixty arrows into arms and chest of Droṇa's son. The sixty-arrow volley defines this segment's Sātyaki-Aśvatthāman exchange.
+- 6.101.48 (sim 0.825) — self-resonance: Soon regaining consciousness, the valiant son of Droṇa, burning with fury, struck the Vṛṣṇi hero with an iron nārāca shaft. Aśvatthāman's revival-answer sustains this segment's duel.
+- 6.101.42 (sim 0.825) — self-resonance: Enraged in turn, Śini's grandson bent his bow and fixed a deadly arrow aimed to end Gautama's life. Sātyaki's life-aimed arrow sets this segment's mortal stakes.
+- 6.101.43 (sim 0.814) — cross-echo: As that bolt sped blazing like Indra's thunderbolt, Droṇa's exceedingly wrathful son cut it cleanly in two. The mid-air severing answers Sātyaki's aim within this segment's own exchange.
 
 ### Pipeline Note
 

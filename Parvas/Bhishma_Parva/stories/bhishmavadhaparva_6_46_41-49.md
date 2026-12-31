@@ -110,7 +110,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 46 vv.41–49 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.46.41 (sim 0.837) — self-resonance: Valiant kṣatriyas bound by deep mutual enmity neither drop weapons nor cry out, but joyfully taunt and challenge across the field. Joyful taunting without cries is this short segment's human register.
+- 6.46.44 (sim 0.870) — self-resonance: Chariotless heroes striving for another's chariot fall mid-way trampled by elephants, gleaming crimson like kiṃśuka trees in flower. Crimson-flowering fallen men give the segment its closing image.
+- 6.46.48 (sim 0.838) — self-resonance: While unrestrained carnage rages, the Pārtha army trembles violently upon colliding with Bhīṣma. Colliding-with-Bhīṣma trembling names the carnage's cause at the segment's end.
+- 6.90.88 (sim 0.857) — cross-echo: Bhīṣma elsewhere slays mighty chariot-warriors with vital-piercing arrows making the Pāṇḍava army tremble. Trembling on collision is here generalised; elsewhere it is Bhīṣma's vitals-piercing arrows that make them tremble.
+- 6.46.49 (sim 0.837) — self-resonance: Beneath his towering silver palm-tree banner of five stars, mighty-armed Bhīṣma shines resplendent on his grand chariot. Resplendent-under-banner closes the segment by re-centring the grandsire the carnage served.
 
 ### Pipeline Note
 

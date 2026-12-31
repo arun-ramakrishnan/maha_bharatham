@@ -171,7 +171,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 96 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.96.21 (sim 0.848) — self-resonance: Your sons cover Kuntī's son Bhīma with arrow-showers like rain-clouds blanketing a mountain in the monsoon. The monsoon-blanketing is this segment's weather of retaliation.
+- 6.96.25 (sim 0.841) — self-resonance: Next Bhīmasena fits to his bowstring seven razor-sharp stone-whetted arrows to slay your remaining sons, O bull of the Bharatas. The seven-fit is this segment's counted vengeance.
+- 6.96.26 (sim 0.844) — self-resonance: Loosed by firm-bowed Bhīmasena, those arrows fell your mighty chariot-warrior sons right out of their chariots. The chariot-unseating completes this segment's count.
+- 6.88.5 (sim 0.852) — cross-echo: In battle hero Bhīṣma son of Śantanu swiftly severs arms and heads of chariot-warriors. The severing grandsire stands behind this segment's arrow-showers.
 
 ### Pipeline Note
 

@@ -173,7 +173,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 57 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.57.22 (sim 0.810) — self-resonance: By skilled elephant-riders foot-soldiers seen felled here there elephant-fighters in turn brought down by foot-soldiers. Mirror reciprocity elephant-foot is this segment's spectacle.
+- 6.57.26 (sim 0.818) — self-resonance: With painted housings small woven rugs costly woolen blankets earth shone as though variegated with festoon. Festoon-variegated earth is fallen-gear inventory here.
+- 6.57.27 (sim 0.817) — self-resonance: With fallen bodies men horses elephants earth became impassable mired in mud of flesh and blood. Impassable flesh-blood mud closes the mirror slaughter here.
+- 6.90.83 (sim 0.827) — cross-echo: Elephants horses foot-soldiers mingled trampled by tuskers chariots horses elephants struck down by infantrymen elsewhere. Mingled trampling is the same reciprocal falling this segment mirrors.
+- 6.54.57 (sim 0.824) — cross-echo: With slain elephants limbs trunks hacked earth carpeted as though toppled mountains elsewhere. Toppled-mountain carpeting is earlier idiom for this segment's festooned impassable earth.
 
 ### Pipeline Note
 

@@ -2,7 +2,7 @@
 type: story
 parva: Bhīṣma
 upaparva: Bhīṣmavadhaparva
-adhyaya: 6.113
+adhyaya: 113
 verse_start: 21
 verse_end: 40
 status: rendered
@@ -173,7 +173,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 113, verses 21–40. Preflight: gap
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.113.21 (sim 0.864) — self-resonance: Fitting keen whetstone-honed arrows, Śalya pierced Bhīma in combat and shouted 'Stand! Stand!' Śalya's stand-challenge opens this segment's Madra duel.
+- 6.113.30 (sim 0.884) — self-resonance: Filled with wrath, that mighty Pāṇḍava chariot-warrior severely pierced the lord of Madra with three arrows. Bhīma's answering three-arrow wrath-hit balances this segment's duel.
+- 6.113.25 (sim 0.862) — self-resonance: Śalya pierced Bhīma with nine arrows and struck him again with five, deeply wounding his charioteer in a vital spot. The vital-spot charioteer wound raises this segment's stakes.
+- 6.113.39 (sim 0.875) — self-resonance: Sindhu's king hurled javelin and battle-axe; Kṛpa cast a spiked iron śataghnī, and Śalya loosed a lethal dart. The joint weapon-volley shows this segment's combined assault.
+- 6.113.52 (sim 0.879) — cross-echo: Hearing his command, Trigarta's king rushed against the two bowmen Bhīma and Arjuna. This following double rush answers the command-pressure this segment builds.
 
 ### Pipeline Note
 

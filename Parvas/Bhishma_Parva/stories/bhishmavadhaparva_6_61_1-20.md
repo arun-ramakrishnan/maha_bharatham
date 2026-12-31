@@ -184,7 +184,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 61 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.61.1 (sim 0.839) — self-resonance: Droṇa's son Bhūriśravas Śalya Citrasena noble lord Sāṃyamani's son surround Subhadrā's son. Five-man encirclement muster is first spectacle here.
+- 6.61.2 (sim 0.828) — self-resonance: Onlookers beheld solitary youth engaged battle with five exceedingly fiery tigers among men like lion-cub. Lion-cub beset image is encirclement spectacle here.
+- 6.61.4 (sim 0.833) — self-resonance: Beholding own son subduer of foes thus exerting valor steadfast readiness Pārtha Arjuna then — fatherly rescue begins. Father beholding son exerting valor triggers first rescue here.
+- 6.61.13 (sim 0.807) — cross-echo: Foremost masters archery invincible foes surrounded Diademed Arjuna together with son eager slay them elsewhere. Father-son surrounded is encirclement this segment narrows to son alone.
+- 6.52.21 (sim 0.830) — cross-echo: Bhīṣma shielded by Prācyas Sauvīras Kekayas led Sindhu king rushed suddenly confront Arjuna elsewhere. Shielded rushing pressure is climate five-man encirclement here breathes.
 
 ### Pipeline Note
 

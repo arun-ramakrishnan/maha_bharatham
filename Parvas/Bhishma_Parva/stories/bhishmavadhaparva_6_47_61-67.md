@@ -104,7 +104,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 47 vv.61–67 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.47.61 (sim 0.843) — self-resonance: Taking six more gold-adorned arrows, mighty-armed Śveta shears the banner-crests of the remaining six kings. Six-for-six counted shearing drives Śveta straight toward Śalya's chariot.
+- 6.47.64 (sim 0.848) — self-resonance: Your mighty son, placing Bhīṣma at the forefront surrounded by the entire army, rushes against Śveta's chariot. Forefront-Bhīṣma plus whole army is the answer mustered to Śveta's headlong run.
+- 6.116.68 (sim 0.860) — cross-echo: Slaying Somakas who followed in Pārtha's footsteps elsewhere, Bhīṣma checks the advancing Pāṇḍava army. Checking advances is the grandsire's office here assumed against Śveta, closing the short segment with torrents poured on all lions.
+- 6.88.12 (sim 0.860) — cross-echo: Bhīma elsewhere slew Bhīṣma's charioteer and his chariot bolted wildly with runaway horses. Driver-loss bolting is the vulnerability Śveta's sheared crests and pierced charioteers here threaten in sequence.
+- 6.79.62 (sim 0.860) — cross-echo: Wrathful Bhīṣma elsewhere with straight-jointed shafts leaves chariot-warriors and horsemen scattered by thousands. Scattered thousands are the harvest of the relentless torrents this segment ends by pouring.
 
 ### Pipeline Note
 

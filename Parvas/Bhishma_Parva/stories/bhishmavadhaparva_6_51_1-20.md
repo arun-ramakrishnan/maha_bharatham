@@ -168,7 +168,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 51 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.51.1 (sim 0.859) — self-resonance: Beholding that impenetrable exceedingly dreadful Krauñca array guarded by boundless-splendour Pārtha, your son (Duryodhana) sought the preceptor. Beholding-then-seeking opens this segment inside another man's looking.
+- 6.51.5 (sim 0.852) — self-resonance: Each of you mighty chariot-warriors can singly slay Pāṇḍu's sons with armies — how much more united! Single-handed sufficiency multiplied by union is the morale speech here.
+- 6.51.10 (sim 0.853) — self-resonance: Bhīṣma, Droṇa, and your sons arrayed a mighty counter-formation to check the Pāṇḍavas. Counter-formation arrayed is the speech's immediate harvest.
+- 6.54.3 (sim 0.868) — cross-echo: Thus commanded by your son, that mighty warrior guarded by vast army advanced straight toward Bhīma's chariot elsewhere. Commanded advance toward Bhīma recurs as the counter-array's spearhead logic here.
+- 6.119.84 (sim 0.865) — cross-echo: Troops including Droṇa, Droṇa's son, Kṛpa, Śalya, Śala forsook Bhīṣma pierced by Arjuna-headed arrows elsewhere. Forsaking the grandsire late in the war darkens the united array mustered here.
 
 ### Pipeline Note
 

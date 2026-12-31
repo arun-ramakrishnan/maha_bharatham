@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.114
+adhyaya: 114
 verse_start: 41
 verse_end: 47
 status: stable
@@ -116,7 +116,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 114, vv.41–47. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.114.41 (sim 0.856) — self-resonance: The Pārthas headed by Yudhiṣṭhira, placing Śikhaṇḍin at their front, battled Bhīṣma in unison with all Sṛñjayas. Śikhaṇḍin-front placement opens this segment's final assault.
+- 6.114.45 (sim 0.883) — self-resonance: Dhṛṣṭadyumna urged on all divisions: 'Charge upon the son of Gaṅgā! Do not fear, O foremost of chariot-warriors!' The generalissimo's charge-order drives this segment's climax.
+- 6.114.44 (sim 0.850) — self-resonance: In your warriors' bid for victory Bhīṣma himself was the wager; upon him hung the entire dice-match, for triumph or ruin! The dice-match wager image stakes this segment's battle.
+- 6.114.43 (sim 0.865) — self-resonance: Then broke out a terrifying battle of Kauravas with Pāṇḍu's sons over Bhīṣma's triumph. The triumph-over-Bhīṣma battle defines this segment's fight.
+- 6.114.39 (sim 0.849) — cross-echo: Likewise the heroic Pāṇḍavas and Dhṛṣṭadyumna rushed against Bhīṣma, who seemed like Death with jaws gaping wide. This preceding Death-jaw rush is what this segment's charge-order renews.
 
 ### Pipeline Note
 

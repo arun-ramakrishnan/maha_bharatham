@@ -33,7 +33,7 @@ The fifteenth chapter closes here under the name Puruṣottama-Yoga, the Yoga of
 
 **What happens:** The colophon closes the fifteenth chapter of the glorious Bhagavadgītā, naming it Puruṣottama-Yoga, the Yoga of the Supreme Person. It locates the chapter among the Gita's Upaniṣads, in the Science of Brahman and the Scripture of Yoga, in the dialogue between Śrī Kṛṣṇa and Arjuna.
 
-**Word-by-word:** । (indecl. — thus) · इति (indecl. — thus) · श्रीमद्भगवद्गीतासु (printed श्रीमद्धगवद्गीतासूपनिषत्सु, read श्रीमद्भगवद्गीतासु उपनिषत्सु; loc. pl. f. — in the Upaniṣads of the glorious Bhagavadgītā)) · उपनिषत्सु (indecl. — —) · ब्रह्मविद्यायां (loc. sg. f. — in the Science of Brahman) · योगशास्रे (printed योगशास्रे, read योगशास्त्रे; loc. sg. n. — in the Scripture of Yoga) · श्रीकृष्णार्जुनसंवादे (loc. sg. m. — in the dialogue between Śrī Kṛṣṇa and Arjuna) · पुरुषोत्तमयोगः (printed पुरुषोत्तमयोगोनाम, read पुरुषोत्तमयोगः नाम; nom. sg. m. — entitled Puruṣottama-Yoga)) · नाम (indecl. — —) · पञ्चदशः (printed पञ्चदशोऽध्यायः, read पञ्चदशः अध्यायः; nom. sg. m. — the fifteenth chapter)) · अध्यायः (nom. sg. m. — —)
+**Word-by-word:** । (indecl. — thus) · इति (indecl. — thus) · श्रीमद्भगवद्गीतासु (printed श्रीमद्धगवद्गीतासूपनिषत्सु, read श्रीमद्भगवद्गीतासु उपनिषत्सु; loc. pl. f. — in the Upaniṣads of the glorious Bhagavadgītā)) · उपनिषत्सु (indecl. — in the Upaniṣads) · ब्रह्मविद्यायां (loc. sg. f. — in the Science of Brahman) · योगशास्रे (printed योगशास्रे, read योगशास्त्रे; loc. sg. n. — in the Scripture of Yoga) · श्रीकृष्णार्जुनसंवादे (loc. sg. m. — in the dialogue between Śrī Kṛṣṇa and Arjuna) · पुरुषोत्तमयोगः (printed पुरुषोत्तमयोगोनाम, read पुरुषोत्तमयोगः नाम; nom. sg. m. — entitled Puruṣottama-Yoga)) · नाम (indecl. — named) · पञ्चदशः (printed पञ्चदशोऽध्यायः, read पञ्चदशः अध्यायः; nom. sg. m. — the fifteenth chapter)) · अध्यायः (nom. sg. m. — chapter)
 
 **Imagery, sound & craft:** A formal closing verse sets the seal of the Supreme Person's name upon a chapter that moved from the roots-above sacred fig to the fourth, all-pervading puruṣa.
 
@@ -73,7 +73,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 39 vv.21–21 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.39.21 (sim 0.940) — self-resonance: Thus in the Upaniṣads of the glorious Bhagavadgītā, Science of Brahman, Scripture of Yoga, dialogue between Śrī Kṛṣṇa and Arjuna, ends the fifteenth chapter entitled Puruṣottama-Yoga. The colophon is this single-verse segment itself.
+- 6.39.17 (sim 0.804) — cross-echo: The Supreme Person is other than perishable and imperishable, declared Supreme Self, imperishable Lord. This preceding Puruṣottama definition is what this colophon names and seals.
+- 6.38.28 (sim 0.884) — cross-echo: Thus ends the fourteenth chapter in the Upaniṣads of the glorious Bhagavadgītā. The previous chapter's identical colophon form precedes this segment's own sealing of chapter fifteen.
+- 6.36.21 (sim 0.880) — cross-echo: Thus ends the twelfth chapter entitled Bhakti-Yoga. An earlier colophon in the same series shows the formula this segment repeats for the Puruṣottama chapter.
+- 6.40.25 (sim 0.884) — cross-echo: Thus ends the sixteenth chapter, Yoga of the Division of Divine and Demonic Endowments. The next chapter's colophon continues the series this segment joins.
 
 ### Pipeline Note
 

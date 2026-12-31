@@ -204,7 +204,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 69 vv.1–20. Preflight: allow-gap 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.69.11 (sim 0.883) — self-resonance: Bhīmasena shines at the beak of the array, with Śikhaṇḍin and Dhṛṣṭadyumna as its eyes. It is the Hawk formation's anatomy in mid-segment, the body-map this opening segment exists to unfold.
+- 6.69.17 (sim 0.851) — self-resonance: Bhīṣma unleashes mighty celestial weapons and bewilders the Pāṇḍava host. The Makara's answering blow is the test of the Hawk form within the same dawn deployment.
+- 6.99.1 (sim 0.867) — cross-echo: Bhīṣma draws up his great Sarvatobhadra, 'Auspicious on All Sides,' array. The later all-sides formation answers this segment's Makara guarded on every side with a different totalizing geometry.
+- 6.119.1 (sim 0.860) — cross-echo: All the Pāṇḍavas, placing Śikhaṇḍin at their forefront, surround Bhīṣma and pierce him. The late surround replays this segment's Śikhaṇḍin-led Hawk anatomy at the war's climax.
 
 ### Pipeline Note
 

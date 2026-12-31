@@ -206,7 +206,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 73 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.73.1 (sim 0.846) — self-resonance: Virāṭa strikes Bhīṣma with three arrows and pierces his steeds with three more. The near hit stands over this segment as its counted-arrows overture recalled.
+- 6.54.69 (sim 0.860) — cross-echo: Immeasurable Bhīmasena is pierced squarely in the chest, struck like an elephant goaded by a prod. The chest-targeting answers this segment's Bhīma-centered exchanges.
+- 6.69.29 (sim 0.856) — cross-echo: Enraged Bhīmasena pierces Bharadvāja's son while shielding Sātyaki from Droṇa. The shield-and-smite pairing mirrors this segment's rescuing strikes.
+- 6.116.35 (sim 0.855) — cross-echo: Enraged in combat, Phalguna's son is pierced with arrow-showers in a duel raging for Bhīṣma's sake. The proxy duel's stated cause matches this segment's fought-for-grandsire structure.
 
 ### Pipeline Note
 

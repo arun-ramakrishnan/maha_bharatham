@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 110 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.110.21 (sim 0.840) — self-resonance: That mighty chariot-warrior incensed rushed alone upon Bhīṣma crying: 'Behold, Arjuna marches straight upon Bhīṣma in battle!' The lone-rush cry opens this segment's general assault.
+- 6.110.22 (sim 0.821) — self-resonance: 'Charge forward! Have no fear — Bhīṣma shall never reach you! Not even Indra dares contend with Arjuna.' The no-fear exhortation sustains this segment's advance.
+- 6.110.23 (sim 0.855) — self-resonance: 'How much less Bhīṣma, whose vigor is spent and life nearly over!' Hearing their commander's words, the Pāṇḍava warriors charged. The spent-vigor claim fuels this segment's charge.
+- 6.110.25 (sim 0.838) — self-resonance: Your rejoicing bulls among men checked them firmly, and mighty Duḥśāsana, casting aside all fear, charged to save Bhīṣma's life. The Kaurava check answers this segment's rush.
+- 6.110.4 (sim 0.847) — cross-echo: Dhṛṣṭadyumna and Abhimanyu, thrilled upon hearing Pārtha's speech, charged upon Bhīṣma. This preceding joyful charge is the momentum this segment's lone rush continues.
 
 ### Pipeline Note
 

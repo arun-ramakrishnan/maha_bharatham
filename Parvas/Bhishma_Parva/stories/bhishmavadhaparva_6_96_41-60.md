@@ -170,7 +170,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 96 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.96.42 (sim 0.840) — self-resonance: Seeing that sword parried cleanly by Subhadrā's son in battle, a loud cheer of 'Well done! Well done!' rises from the armies. The army-cheer is this segment's applause for the deflection.
+- 6.96.41 (sim 0.834) — self-resonance: Skilled in every maneuver of war, Subhadrā's son, slayer of hostile heroes, deftly deflects that hurtling sword with supreme lightness of hand. The lightness-of-hand deflection opens this segment's Abhimanyu duel.
+- 6.55.9 (sim 0.846) — cross-echo: Blazing with wrath, Duryodhana's son pierces Subhadrā's son in battle in a feat seeming altogether wondrous. The wonder-feat answers this segment's Well-done cheer with its cost.
+- 6.59.113 (sim 0.838) — cross-echo: With just two shafts that hero slices mid-air both Bhīṣma's lightning-bright spear and Śalya's cast mace. The mid-air slicing parallels this segment's sword-deflection.
 
 ### Pipeline Note
 

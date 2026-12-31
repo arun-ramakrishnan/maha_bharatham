@@ -74,7 +74,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 53 v.41 as preserved in the store's
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.53.41 (sim 0.871) — self-resonance: Between Kaliṅgas and great-souled Bhīṣma — dreadful in aspect, terrifying, bringing destruction upon world. Single-verse naming of battle ignited is this whole segment.
+- 6.111.33 (sim 0.851) — cross-echo: Dreadful terrifying duel ensued between two longing for Bhīṣma's death elsewhere. Dreadful-terrifying duel framing matches this verse's destruction-bringing aspect.
+- 6.121.27 (sim 0.855) — cross-echo: Bhīṣma bull of Kurus divine of divine prowess at Pārtha's wondrous deed elsewhere. Divine-prowess Bhīṣma is the great-souled figure this verse sets against Kaliṅgas.
+- 6.89.26 (sim 0.851) — cross-echo: Mighty Bhīmasena wrought dreadful havoc among Kauravas raging like second God of Death elsewhere. Dreadful havoc by the BORI-variant name here shadows Bhīma/Bhīṣma ambiguity.
+- 6.119.41 (sim 0.848) — cross-echo: Great agitation among thirty gods as Bhīṣma beloved of all worlds was about to fall elsewhere. World-grief at Bhīṣma's fall gives this verse's world-destruction its later weight.
 
 ### Pipeline Note
 

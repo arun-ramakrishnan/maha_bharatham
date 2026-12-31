@@ -170,7 +170,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 52 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.52.1 (sim 0.846) — self-resonance: Dhṛtarāṣṭra asks how, divisions arrayed mine and enemy's, foremost strikers launched battle. Arrayed-then-launched is the blind king's question framing this segment.
+- 6.52.3 (sim 0.838) — self-resonance: Standing in their midst, your son Duryodhana commanded all armoured warriors: Fight on! Midst-standing command is the launch this segment's question sought.
+- 6.63.1 (sim 0.854) — cross-echo: Duryodhana urged all armies forward crying Slay Bhīmasena elsewhere after elephant division destroyed. Urging-forward cry is the same royal voice here reduced to Fight on.
+- 6.20.19 (sim 0.847) — cross-echo: Ocean-roaring westward array marshaled by Bhīṣma elsewhere, swollen with chariot-warriors. Bhīṣma-marshaled ocean array is the host Duryodhana here stands within commanding.
+- 6.52.71 (sim 0.845) — cross-echo: Heroes of both armies hacked one another down elsewhere as Droṇa-Dhṛṣṭadyumna encounter erupted. Mutual hacking under way is where this segment's Fight on command leads.
 
 ### Pipeline Note
 

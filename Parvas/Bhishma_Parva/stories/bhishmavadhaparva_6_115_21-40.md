@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.115
+adhyaya: 115
 verse_start: 21
 verse_end: 40
 status: stable
@@ -194,7 +194,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 115, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.115.21 (sim 0.898) — self-resonance: Having made that solemn resolve on the tenth day, Pāṇḍavas intent on Brahmā's supreme realm closed in, intoxicated with wrath. The solemn-resolve closing-in opens this segment's final advance.
+- 6.115.26 (sim 0.846) — self-resonance: Accompanied by Cedis and Pañcālas, monkey-bannered Arjuna marched upon Bhīṣma, keeping Śikhaṇḍin in front. Arjuna's Śikhaṇḍin-front march executes this segment's resolve.
+- 6.115.32 (sim 0.840) — self-resonance: Your sons, with allied kings eager to slay them, swooped down upon Śikhaṇḍin and Pāṇḍava Dhanañjaya. The Kaurava swoop answers this segment's march.
+- 6.115.25 (sim 0.838) — self-resonance: Your heroic warriors, placing great-vowed Bhīṣma at their front, engaged Pārthas led by Śikhaṇḍin. Bhīṣma-front placement mirrors this segment's Śikhaṇḍin-front advance.
+- 6.115.1 (sim 0.841) — cross-echo: How did Bhīṣma fight on the tenth day against Pāṇḍavas with Sṛñjayas? This preceding tenth-day question is what this segment's resolve-and-march answers.
 
 ### Pipeline Note
 

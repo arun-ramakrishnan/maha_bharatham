@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.120
+adhyaya: 120
 verse_start: 1
 verse_end: 20
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 120, vv.1–20. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.120.2 (sim 0.836) — self-resonance: From that moment Dhṛtarāṣṭra counts the Kurus slain, when Bhīṣma out of scrupulous restraint refrained from striking Drupada's son. The blind king's retrospective dating of ruin is this segment's opening verdict.
+- 6.120.11 (sim 0.871) — self-resonance: When that boundary-tree of the Kurus, ever victorious in battle, fell, dread entered the Kṣatriyas of both armies alike. The felled boundary-tree gives the fall its shared, two-army dread.
+- 6.24.1 (sim 0.871) — cross-echo: Dhṛtarāṣṭra elsewhere asks Sañjaya whose warriors fight jubilantly at the vanguard and who are dejected and bewildered. The blind king's vanguard questions frame this segment, where his question is bereft warriors after the fall.
+- 6.14.50 (sim 0.866) — cross-echo: Śikhaṇḍin elsewhere must surpass even battle-fierce Paraśurāma in splendor, prowess and strength. The restraint shown toward Drupada's son here is measured against that same son's elsewhere-praised surpassing.
+- 6.73.11 (sim 0.863) — cross-echo: Unperturbed Drauṇi elsewhere keeps loosing arrow showers eager to guard the great-vowed Bhīṣma. Guarding the great-vowed grandsire elsewhere contrasts with this segment's grief, where no guarding avails the fallen vow-keeper.
 
 ### Pipeline Note
 

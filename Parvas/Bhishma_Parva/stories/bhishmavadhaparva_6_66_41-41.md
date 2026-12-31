@@ -80,7 +80,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 66 v.41 as preserved in the store's
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.66.41 (sim 0.903) — self-resonance: That very Vāsudeva creates again and again age after age entire realm gods mortals His city Dvārakā ocean girdle set within. Yuge-yuge creating seals identification single act repeated here.
+- 6.65.72 (sim 0.826) — cross-echo: Thus fashioned wholly by Thee having Vāsudeva supreme essence beseech Lord Worlds Fourfold Self dividing Thyself portions elsewhere. Portion-dividing fashioning is petition-age Vāsudeva yuge-yuge creating answers.
+- 6.67.8 (sim 0.821) — cross-echo: He created worlds beginning along gods sages both immortality death source origin dissolution all creatures next segment. Created-worlds-in-beginning is first-age instance of age-after-age creating here.
+- 6.80.19 (sim 0.827) — cross-echo: Kings stretched bows tumultuous dreadful roar thunder great ocean churned gods Asuras first age ādiyuge elsewhere. First-age ocean-churning echoes ocean-girdled city remade yuge yuge here.
+- 6.35.50 (sim 0.820) — cross-echo: Having spoken Arjuna Vāsudeva revealed once more familiar Form assuming again gentle gracious body elsewhere. Assuming-again gracious body is form-side of creating-again habit here.
 
 ### Pipeline Note
 

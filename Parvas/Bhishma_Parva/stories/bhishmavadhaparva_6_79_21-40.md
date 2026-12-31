@@ -191,7 +191,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 79 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.79.21 (sim 0.878) — self-resonance: Dhṛṣṭaketu, valorous Abhimanyu, Kekayas and Draupadī's sons engage your sons in battle. The rostered engagement opens this segment's multi-front melee.
+- 6.79.26 (sim 0.862) — self-resonance: Sharp arrows pour down just as storm-clouds drench Mount Meru, hard-pressing the fierce weapon-master in combat. The Meru-drenching is this segment's weather of arrows.
+- 6.77.49 (sim 0.873) — cross-echo: Arrows rain on Drupada's son just as storm-clouds drench a mountain, yet he pierces them back with razor-sharp shafts. The mountain-drenching reciprocates this segment's Meru-poured storm.
+- 6.96.33 (sim 0.869) — cross-echo: Vṛkodara both slew your sons in combat and held Droṇa himself at bay, a marvelous feat. The held-at-bay preceptor stands behind this segment's hard-pressed masters.
 
 ### Pipeline Note
 

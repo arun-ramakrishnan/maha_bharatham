@@ -105,7 +105,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 3 vv.81–86 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.3.85 (sim 0.838) — self-resonance: Garuḍa son of Vinatā does not care for a vast throng, seeing even a huge host can be scattered and destroyed by himself alone, O Bharata. The Garuḍa-alone precedent closes this omen-dialogue segment.
+- 6.3.82 (sim 0.821) — self-resonance: Victory by diplomacy they call best, victory through sowing dissension middling, and lowest of all is victory won by battle. The victory-hierarchy is this segment's doctrinal close.
+- 6.3.49 (sim 0.838) — self-resonance: If kings are slain in battle according to kṣatradharma, attaining the heroes' world they win unalloyed bliss. The heroes'-world promise precedes this segment's victory-ranking.
+- 6.84.46 (sim 0.854) — cross-echo: For these many warriors are valiant skilled in arms and fierce in combat; drive so they may not destroy our army, O Mādhava. The battlefield application tests this segment's victory-hierarchy in practice.
 
 ### Pipeline Note
 

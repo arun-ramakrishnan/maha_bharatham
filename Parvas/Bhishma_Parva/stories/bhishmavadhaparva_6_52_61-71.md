@@ -147,7 +147,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 52 vv.61–71 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.52.61 (sim 0.833) — self-resonance: No one could spy flaw or opening in either in battle, as none finds crookedness in one firmly established in dharma. Vivaram-free like dharma-firmness is the verdict opening this segment.
+- 6.52.64 (sim 0.878) — self-resonance: When aroused in battle neither mighty chariot-warrior can be vanquished even by all worlds with gods, Asuras, Gandharvas combined. Combined-worlds unvanquishability is the gods' praise here.
+- 6.52.66 (sim 0.854) — self-resonance: Neither can Bhīṣma be vanquished by wise Pārtha so long as he stands on car with bow and steeds scattering shafts. Standing-on-car condition bounds Arjuna's power in this praise.
+- 6.52.68 (sim 0.847) — self-resonance: Even until end of worlds this battle will remain evenly matched; praise rang everywhere over Gaṅgā's son and Arjuna's encounter. Evenly-matched-until-world-end is the crowd verdict here.
+- 6.14.20 (sim 0.843) — cross-echo: How could Bhīṣma hard to assail even for gods be struck down by Śikhaṇḍin, Dhṛtarāṣṭra elsewhere asks. God-unassailability questioned later is asserted without opening by this segment's twin praise.
 
 ### Pipeline Note
 

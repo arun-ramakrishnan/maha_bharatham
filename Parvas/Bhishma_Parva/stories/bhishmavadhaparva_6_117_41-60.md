@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.117
+adhyaya: 117
 verse_start: 41
 verse_end: 60
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 117, vv.41–60. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.117.41 (sim 0.871) — self-resonance: The army is seen fleeing in terror toward every quarter under Pārtha's shafts, and he routes that armored host. Rout toward every quarter opens this segment's ledger of chariots stripped and standards cut down.
+- 6.117.51 (sim 0.889) — self-resonance: In that exceedingly dreadful slaughter of foremost heroes, the Pāṇḍavas together with the Sṛñjayas put forth their utmost prowess against Bhīṣma. The united utmost effort against the grandsire is the segment's declared centre amid its counted strippings.
+- 6.84.6 (sim 0.881) — cross-echo: Elsewhere Pārtha, foremost of chariot-warriors, swiftly cuts down the high-souled king's standard from his chariot to the ground with a crescent-headed shaft. Standard-cutting elsewhere matches this segment's stripping of Viviṃśati and others of their chariots.
+- 6.114.31 (sim 0.879) — cross-echo: Pārtha and Bhīmasena, those two towering chariot-warriors, are elsewhere slaughtering the great army of the Kaurava. Joint slaughter by the two towering warriors echoes this segment's army routed and heroes stripped on every side.
+- 6.116.71 (sim 0.878) — cross-echo: Bhīṣma elsewhere strips chariots, elephants and steeds of their men across the battlefield. Stripping men from mounts is there the grandsire's work; here Arjuna's shafts strip Kṛpa, Śalya, Duḥśāsana, Vikarṇa and Viviṃśati of their chariots.
 
 ### Pipeline Note
 

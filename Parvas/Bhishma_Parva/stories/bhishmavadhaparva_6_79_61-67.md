@@ -119,7 +119,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 79 vv.61–67. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.79.61 (sim 0.924) — self-resonance: Fiercely offending against one another they swell Yama's realm, even for a full muhūrta after the sun had set. The after-sunset extension is this short segment's temporal offence.
+- 6.79.65 (sim 0.847) — self-resonance: Meanwhile the two heroes Dhṛṣṭadyumna and Vṛkodara lay waste the Kaurava divisions with straight-jointed shafts. The paired wasting closes this segment's after-dark fighting.
+- 6.48.52 (sim 0.866) — cross-echo: Both great-souled, they fought on like Vṛtra and Vāsava of old, each bent on the other's death. The primordial pairing dignifies this segment's mutual offence.
+- 6.116.49 (sim 0.864) — cross-echo: Enraged Pārṣata slayer of enemy champions hurls at Droṇa a heavy mace resembling Death's staff. The Death-staff hurl from the preceptor's killer mirrors this segment's wasted divisions.
 
 ### Pipeline Note
 

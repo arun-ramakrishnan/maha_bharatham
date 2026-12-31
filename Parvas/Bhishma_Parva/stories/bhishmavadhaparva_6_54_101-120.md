@@ -170,7 +170,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.101–120 as preserved in the
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.107 (sim 0.844) — self-resonance: Against him rushed Sātyaki Bhīmasena Dhṛṣṭadyumna son of Pṛṣata converging upon Bhīṣma's gold-ornamented chariot. Three-hero convergence on gold chariot completes the guard here.
+- 6.54.67 (sim 0.852) — cross-echo: Rallying around Bhīṣma in battle surged once more against Bhīmasena in Kaliṅga vanguard elsewhere this chapter. Surging against Bhīmasena resumes pressure the third hero's rearguard here answers.
+- 6.116.68 (sim 0.858) — cross-echo: Slaying Somakas following Pārtha's footsteps Bhīṣma checked advancing Pāṇḍava army elsewhere. Checking advance is the fixed-star pressure converging heroes here confront.
+- 6.111.1 (sim 0.859) — cross-echo: Armoured Sātyaki pressing forward against Bhīṣma intercepted by Alambuṣa son of Ṛśyaśṛṅga elsewhere. Sātyaki pressing-forward recurs as rearguard-taking here.
+- 6.88.12 (sim 0.850) — cross-echo: Bhīma slew Bhīṣma's charioteer elsewhere chariot bolting wildly runaway horses. Charioteer-slaying bolt is the converse of Bhīma fiercely glaring assumed here.
 
 ### Pipeline Note
 

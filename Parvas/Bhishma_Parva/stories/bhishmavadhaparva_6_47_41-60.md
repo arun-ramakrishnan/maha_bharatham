@@ -167,7 +167,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 47 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.47.41 (sim 0.823) — self-resonance: Its vitals pierced by hundreds of arrows and trunk lopped off, the war-elephant cries in agony, collapses and dies. Elephant death by pierced vitals opens this segment's Śveta movement.
+- 6.47.45 (sim 0.839) — self-resonance: The valiant prince rushes headlong against Śalya lord of Madras bent on slaying him, surrounded by great chariot host. Headlong vengeance-rush on Śalya defines Śveta's entry.
+- 6.47.47 (sim 0.837) — self-resonance: Seven mighty chariot-warriors surround him eager to rescue the Madra king fallen between Death's fangs. Rescue encirclement answers the headlong rush blade for blade.
+- 6.49.29 (sim 0.843) — cross-echo: Seven chariot-warriors elsewhere surround him eager to rescue the Madra king stepped between Death's fangs. The identical rescue formula recurs here, marking Śalya's peril as a set-piece.
+- 6.46.33 (sim 0.845) — cross-echo: Elephants elsewhere seize entire chariots horses and all with their trunks amid sword-shield-axe clashes. Trunk-seizing elephants belong to the same melee world where this segment's lordly elephant dies vitals-pierced.
 
 ### Pipeline Note
 

@@ -192,7 +192,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 78 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.78.11 (sim 0.890) — self-resonance: Furiously enraged resplendent Bhīma strikes your son Citrasena with a heavy iron nārāca. The named iron hit is this segment's personal climax.
+- 6.78.6 (sim 0.884) — self-resonance: Deeply pierced by your bow-wielding son, mighty Bhīma, eyes blood-red with rage, swiftly swings up his bow. The blood-red recovery launches this segment's counterattack.
+- 6.78.16 (sim 0.873) — self-resonance: Blazing and dazzling with golden diadems, your mighty sons abandon their assault on Bhīma. The abandonment closes this segment's exchange.
+- 6.51.1 (sim 0.872) — cross-echo: Beholding the impenetrable dreadful Krauñca array guarded by boundless Arjuna, your son reacts. The array-beholding frames this segment's assaults as formation against formation.
 
 ### Pipeline Note
 

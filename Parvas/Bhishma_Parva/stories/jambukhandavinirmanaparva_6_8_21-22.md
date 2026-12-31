@@ -78,7 +78,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 8 vv.21–22 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.8.21 (sim 0.857) — self-resonance: And creates everything anew; nothing here abides forever; only Nara and Nārāyaṇa, omniscient Lord drawing all beings to Himself. The permanence-exception is this two-verse segment's whole doctrine.
+- 6.8.17 (sim 0.836) — self-resonance: He is the Lord of all beings and all-pervading, O bull of Bharatas; He is contraction and expansion. The contraction-expansion pair precedes this segment's creation-anew.
+- 6.8.15 (sim 0.833) — self-resonance: North of the Ocean of Milk abides Supreme Lord Hari Vaikuṇṭha upon a gold-resplendent chariot. The milk-ocean abode grounds this segment's eternal pair.
+- 6.98.15 (sim 0.859) — cross-echo: Vāsudeva of infinite might, creator and destroyer of all worlds, Supreme Lord of all, God of gods, Eternal Supreme Self. The supreme-self formulas gloss this segment's Nārāyaṇa exception.
 
 ### Pipeline Note
 

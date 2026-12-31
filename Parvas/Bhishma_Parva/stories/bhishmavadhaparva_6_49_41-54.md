@@ -121,7 +121,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 49 vv.41–54 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.49.40 (sim 0.830) — cross-echo: Leaping swiftly from horse-slain chariot, Śaṅkha seized sword and ran, reaching Arjuna's chariot found safety. Sword-in-hand flight to Pārtha's chariot is the safety this segment spends on cosmology's volley.
+- 6.52.31 (sim 0.837) — cross-echo: Bhīṣma pierced the Pāṇḍava with eighty sharpened shafts elsewhere and the Pāṇḍavas raised loud cry. Eighty-shaft piercing with answering cry matches the darkness-volley striking Śaṅkha's rejoined fight here.
+- 6.74.33 (sim 0.836) — cross-echo: Impassioned Pāṇḍavas elsewhere press hard in combat against mighty Bhīṣma. Pressing against him is what Śaṅkha's hastening back to the fight here re-attempts.
+- 6.78.29 (sim 0.830) — cross-echo: Bhīṣma elsewhere drove Pāṇḍava army before him as herdsman drives herds. Herd-driving pressure is the force under which leaping survivors here regain only borrowed safety.
+- 6.47.3 (sim 0.831) — cross-echo: Protected by five super-charioteers, Bhīṣma elsewhere plunged deep into Pāṇḍava divisions. Plunging deep behind atiratha guard contrasts the unguarded darkness this segment lets fall on the field.
 
 ### Pipeline Note
 

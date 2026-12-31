@@ -178,7 +178,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 59 vv.41–60 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.59.41 (sim 0.841) — self-resonance: So appeared Yudhiṣṭhira's army crying anguish; beholding army shattered routed delight of Yādavas reined noble chariot. Shattered-army beholding prompts Kṛṣṇa's speech here.
+- 6.59.46 (sim 0.840) — self-resonance: Behold kings of Yudhiṣṭhira's host taking flight seeing Bhīṣma like Death jaws gaping wide. Death-jaws-gaping is Bhīṣma seen by fleeing kings here.
+- 6.59.48 (sim 0.842) — self-resonance: Urge horses straight toward where Bhīṣma stands; I will plunge into ocean of troops bring down unassailable aged grandsire. Plunge-and-bring-down vow answers shattered army here.
+- 6.59.51 (sim 0.855) — self-resonance: Bhīṣma foremost Kurus roaring again again like lion swiftly blanketed Dhanañjaya's chariot under arrow-torrents. Lion-roaring blanketing meets the vowed plunge here.
+- 6.106.31 (sim 0.848) — cross-echo: Seeing army breaking in pieces delight of Yādavas reined supreme chariot spoke to Pārtha Bībhatsu elsewhere. Reining-in and speaking recurs as this segment's hour-arrived counsel.
 
 ### Pipeline Note
 

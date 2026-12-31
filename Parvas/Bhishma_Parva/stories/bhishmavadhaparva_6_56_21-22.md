@@ -81,7 +81,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 56 vv.21–22 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.56.22 (sim 0.866) — self-resonance: Deafening tumult mingled booming war-drums touching vaults of heaven from heroic men hacking one another down. Heaven-touching tumult is formation giving way to impact noise here.
+- 6.96.44 (sim 0.872) — cross-echo: Tremendous clamor rose from both troops striking one another relentlessly elsewhere. Both-troops clamor matches this segment's crashing-together hosts.
+- 6.115.35 (sim 0.869) — cross-echo: From striving warriors charging headlong upon one another thunderous roar filling every quarter arose elsewhere. Headlong-charge roar is acoustics of the wildly tumultuous clash here.
+- 6.93.26 (sim 0.866) — cross-echo: Tremendous clamor rose from clashing weapons roaring men sounding like cries elsewhere. Clashing-weapons clamor recurs as Garuḍa-vs-Crescent impact sound here.
+- 6.52.10 (sim 0.867) — cross-echo: Battle-array cracked open in clash of heroes vast commingling ensued among all elsewhere. Cracked-open commingling is what this segment's crashing hosts enact.
 
 ### Pipeline Note
 

@@ -169,7 +169,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 111 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.111.41 (sim 0.839) — self-resonance: Hārdikya piercing Pṛṣata's son with five iron shafts and swiftly fifty more, shouted 'Stand! Stand!' The stand-shout opens this segment's interception duels.
+- 6.111.42 (sim 0.842) — self-resonance: That mighty-armed warrior struck Pṛṣata's son; in return he pierced Hārdikya with nine shafts. The returned nine-shaft answer balances this segment's exchange.
+- 6.111.48 (sim 0.838) — self-resonance: They hurled sun-bright smith-burnished arrows at one another: Bhīma, eager for Bhīṣma's death, assailed Saumadatti. The sun-bright volley image carries this segment's Bhīma duel.
+- 6.111.45 (sim 0.830) — self-resonance: Bhūriśravas rushed swiftly shouting 'Stand! Stand!' and struck Bhīma squarely in the chest. Saumadatti's chest-strike answers this segment's Bhīma thrust.
+- 6.111.40 (sim 0.832) — cross-echo: Hārdikya intercepted Dhṛṣṭadyumna as he advanced desiring Bhīṣma's fall. This preceding interception is the block this segment's duel works to break.
 
 ### Pipeline Note
 

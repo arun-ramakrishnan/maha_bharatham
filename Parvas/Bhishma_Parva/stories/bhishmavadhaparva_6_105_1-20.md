@@ -188,7 +188,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 105 vv.1�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.105.7 (sim 0.862) — self-resonance: Thus commanded in battle, your son Duḥśāsana, encompassed by a vast host, took his stand encircling Bhīṣma. Duḥśāsana's encircling stand is this segment's protective ring.
+- 6.106.83 (sim 0.862) — cross-echo: Even while he was grinding down the Pāṇḍava host, the thousand-rayed Sun went down to his setting; and then Bhīṣma held back the son. This following sunset-halt bounds the grinding this segment's encirclement sustains.
+- 6.20.1 (sim 0.859) — cross-echo: At sunrise, who surged forward first rejoicing for battle — my sons led by Bhīṣma, or the Pāṇḍavas? This earlier sunrise question frames the day-order this segment's encirclement serves.
+- 6.101.35 (sim 0.852) — cross-echo: Heroic Dhanañjaya, slaughtering your soldiers and burning with wrath to reach his son, charged straight at Bhīṣma. This preceding charge-at-Bhīṣma is the pressure this segment's ring resists.
+- 6.108.26 (sim 0.851) — cross-echo: I shall relate what your father Bhīṣma did when your son's army was hard-pressed by Pāṇḍavas and Sṛñjayas. This later report-promise covers the hard-pressing this segment's ring answers.
 
 ### Pipeline Note
 

@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.116
+adhyaya: 116
 verse_start: 21
 verse_end: 40
 status: stable
@@ -197,7 +197,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 116, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.116.21 (sim 0.875) — self-resonance: Executing intricate circular maneuvers, advances and retreats, they wheeled about displaying skill and probing each other for an opening. The wheel-and-probe fencing opens this segment's close duels.
+- 6.116.26 (sim 0.881) — self-resonance: Valiant wrathful Sahadeva lifted Dhṛṣṭaketu from the battle and carried him to safety. The rescue-lift resolves this segment's Paurava duel.
+- 6.116.1 (sim 0.859) — cross-echo: Valiant Abhimanyu engaged Duryodhana, backed by a vast host, in battle for Bhīṣma's sake. This preceding Bhīṣma-staked engagement is the duel-field this segment's fencing extends.
+- 6.116.45 (sim 0.873) — cross-echo: Droṇa, encountering Pāñcāla's son Dhṛṣṭadyumna in that great war, waged mighty conflict with straight-jointed shafts. This following Droṇa-Dhṛṣṭadyumna clash continues this segment's duel-chain.
+- 6.116.41 (sim 0.858) — cross-echo: Valiant lord of Madra Śalya, enraged, hard-pressed Dharma's son Yudhiṣṭhira for Bhīṣma's sake. This following Bhīṣma-staked pressing mirrors this segment's contexts.
 
 ### Pipeline Note
 

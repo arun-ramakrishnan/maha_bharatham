@@ -2,7 +2,7 @@
 type: story
 parva: Bhīṣma
 upaparva: Bhīṣmavadhaparva
-adhyaya: 6.113
+adhyaya: 113
 verse_start: 1
 verse_end: 20
 status: rendered
@@ -173,7 +173,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 113, verses 1–20. Preflight: gaps
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.113.1 (sim 0.888) — self-resonance: Bhagadatta, Kṛpa, Śalya, Kṛtavarman likewise, Vinda and Anuvinda of Avanti, and Jayadratha king of Sindhu. The named Kaurava champions open this segment's Bhīma duel.
+- 6.113.20 (sim 0.859) — self-resonance: He deprived the king of Sindhu of his chariot before the eyes of the entire host! Śalya could not endure that display of Bhīmasena's valor. Bhīma's public dis-charioting triggers this segment's revenge.
+- 6.113.18 (sim 0.856) — self-resonance: Bow sundered, chariotless, horses and driver slain, Jayadratha hastily climbed aboard Citrasena's chariot. Jayadratha's rescue-transfer follows this segment's dis-charioting.
+- 6.113.26 (sim 0.872) — cross-echo: Seeing Viśoka pierced, mighty Bhīmasena drove three arrows into Śalya's arms and chest. This following Bhīma-Śalya exchange continues the valor-display this segment provokes.
+- 6.113.23 (sim 0.870) — cross-echo: Durmarṣaṇa, Vikarṇa and the Sindhu king swiftly pierced Bhīma to aid Śalya. This following aid-piercing answers the Śalya-wrath this segment ignites.
 
 ### Pipeline Note
 

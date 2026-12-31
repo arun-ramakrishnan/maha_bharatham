@@ -222,7 +222,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 88 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.88.13 (sim 0.885) — self-resonance: With a keen razor-headed arrow Bhīma swiftly shears off Sunābha's head; slain, he falls dead to earth. The named shearing opens this segment's head-tally.
+- 6.88.5 (sim 0.879) — self-resonance: In battle hero Bhīṣma son of Śantanu swiftly severs the arms and heads of chariot-warriors. The grandsire's severing is this segment's counter-signature.
+- 6.88.17 (sim 0.871) — self-resonance: Mahodara pierces Bhīma with nine thunderbolt-like feathered shafts, as Vṛtra-slayer struck Namuci. The Indra-Namuci simile dignifies this segment's ninth-hit exchange.
+- 6.82.55 (sim 0.877) — cross-echo: Kṛtavarman assails Bhīma with arrows, completely covering him as a massive rain-cloud veils the sun. The sun-veiling parallels this segment's sheared heads under shaft-weather.
 
 ### Pipeline Note
 

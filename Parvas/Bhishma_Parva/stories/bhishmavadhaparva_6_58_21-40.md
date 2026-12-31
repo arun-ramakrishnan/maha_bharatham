@@ -173,7 +173,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 58 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.58.22 (sim 0.836) — self-resonance: Neither Bhīṣma nor Droṇa great car-warriors could check; even checked and rallied by Bhīṣma and great-souled Droṇa. Uncheckable by the two greats opens this rout here.
+- 6.58.23 (sim 0.834) — self-resonance: That host simply kept fleeing before very eyes of Droṇa and Bhīṣma while thousands chariots fled scattered hither thither. Fleeing before their eyes is rally-attempt's failure measured.
+- 6.58.28 (sim 0.841) — self-resonance: Beholding them in flight Bhīṣma and Droṇa fired with resolve seeking Duryodhana's welfare strove to turn them back. Striving to turn back is the rescue the fleeing host ignores here.
+- 6.58.24 (sim 0.850) — self-resonance: Two heroes mounted single car Subhadrā's son and Śini's bull Sātyaki mowed down army of Subala's son every side. Single-car mowing is pressure rout cannot arrest here.
+- 6.119.84 (sim 0.851) — cross-echo: Troops including Droṇa Droṇa's son Kṛpa Śalya Śala forsook Bhīṣma pierced by Arjuna-headed arrows elsewhere. Forsaking grandsire echoes host fleeing before Droṇa-Bhīṣma's eyes here.
 
 ### Pipeline Note
 

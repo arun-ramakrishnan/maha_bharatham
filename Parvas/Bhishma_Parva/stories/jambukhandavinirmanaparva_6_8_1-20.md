@@ -169,7 +169,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 8 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.8.5 (sim 0.856) — self-resonance: South of Śṛṅgin north of Śveta lies the continent Hiraṇmaya where flows river Hairaṇvatī. The golden continent is this segment's named varṣa.
+- 6.8.15 (sim 0.849) — self-resonance: North of the Ocean of Milk abides Supreme Lord Hari Vaikuṇṭha upon a chariot resplendent with gold. The golden-charioted Hari crowns this segment's northern geography.
+- 6.8.2 (sim 0.847) — self-resonance: South of Śveta north of Nīla lies continent Ramaṇaka; the humans born there are described next. Ramaṇaka opens this segment's continent-sequence.
+- 6.5.1 (sim 0.843) — cross-echo: Tell me the names of rivers, mountains, realms and all else resting upon the earth. The master-request elicits this segment's continent-names.
 
 ### Pipeline Note
 

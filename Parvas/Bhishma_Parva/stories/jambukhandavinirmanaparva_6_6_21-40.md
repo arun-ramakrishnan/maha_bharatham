@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 6 vv.21–40 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.6.22 (sim 0.814) — self-resonance: Upon its very summit sports Uśanas Kāvya Śukra together with Daityas, O lord of earth; his are these jewels, his these jewel-mountains. The summit-sporter personifies this segment's Meru heights.
+- 6.6.24 (sim 0.811) — self-resonance: Upon its northern flank lies a celestial delightful Karṇikāra grove, carpeted with flowers of every season amid rocky crags. The flower-carpeted grove softens this segment's mineral frame.
+- 6.6.10 (sim 0.818) — self-resonance: Beyond Mālyavat rises Gandhamādana; circular between those two stands golden Meru radiant as rising sun like smokeless fire. The circular golden centre precedes this segment's summit sports.
+- 6.7.2 (sim 0.829) — cross-echo: South of Nīla and on Meru's northern flank lie sacred Uttarakurus frequented by perfected Siddhas. The Siddha-frequented flank extends this segment's inhabited heights.
 
 ### Pipeline Note
 

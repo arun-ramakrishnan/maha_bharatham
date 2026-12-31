@@ -139,7 +139,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 2 vv.21–34 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.2.21 (sim 0.831) — self-resonance: At both morning and evening twilights I constantly behold the sun at rising and setting ringed round by headless trunks. The trunk-ringed sun is this segment's first omen-image.
+- 6.2.22 (sim 0.824) — self-resonance: Tri-colored halos, black inner rim white and red outer borders flashing with lightning, enclose the sun at twilight. The halo-triad follows the trunk-ring in this segment's catalogue.
+- 6.2.24 (sim 0.829) — self-resonance: I behold the full moon of Kārttika shorn of luster, and the moon turned fire-hue in a sky colored like a red lotus. The luster-shorn moon completes this segment's twilight cycle.
+- 6.57.26 (sim 0.832) — cross-echo: With painted housings, woven rugs and costly woolen blankets the earth shone, O best of Bharatas. The earth-shining splendour inverts this segment's luster-shorn luminaries.
 
 ### Pipeline Note
 

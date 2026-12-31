@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 2 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.2.9 (sim 0.851) — self-resonance: When the king declined to see the battle yet desired to hear of it, Vyāsa lord of boons conferred a boon upon Sañjaya. The sight-for-hearing boon originates this segment's narration.
+- 6.2.4 (sim 0.841) — self-resonance: Your sons and earthly monarchs are overtaken by Time; clashing together in battle they are as good as destroying one another. The Time-overtaken verdict frames this segment's boon.
+- 6.2.1 (sim 0.846) — self-resonance: Beholding eastern and western armies, blessed seer Vyāsa son of Satyavatī foremost of Veda-knowers speaks. The seer beholding opens this segment's commission.
+- 6.20.5 (sim 0.848) — cross-echo: Kurus stood facing west, Pārthas east, eager to fight, the Kaurava host resembling the Daitya army. The faced-armies posture is what Vyāsa's boon lets the blind king hear begun.
 
 ### Pipeline Note
 

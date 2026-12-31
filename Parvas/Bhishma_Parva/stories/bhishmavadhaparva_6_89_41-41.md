@@ -73,7 +73,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 89 v.41 as
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.89.41 (sim 0.866) — self-resonance: Thus ends the eighty-ninth adhyāya in the Battle of the Eighth Day within the Bhīṣmavadhaparva. The colophon is this single-verse segment entire.
+- 6.89.15 (sim 0.828) — self-resonance: At Dharma-son's command all Pāṇḍava hosts surge furiously forward with sole intent of slaying Bhīṣma. The surge precedes this segment's colophon as its final movement.
+- 6.88.45 (sim 0.860) — cross-echo: Thus ends the eighty-eighth adhyāya in the Battle of the Eighth Day. The parallel colophon frames this segment as the day's second sealed unit.
+- 6.116.8 (sim 0.835) — cross-echo: To bring about Bhīṣma's fall and Pārtha's triumph, Subhadrā's son and the Kuru bull fought on. The stated causes reach forward from this segment's surge-intent.
 
 ### Pipeline Note
 

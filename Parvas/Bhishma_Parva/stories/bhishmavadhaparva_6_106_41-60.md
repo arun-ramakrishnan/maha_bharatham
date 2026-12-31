@@ -170,7 +170,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 106 vv.41�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.106.41 (sim 0.850) — self-resonance: Bhīṣma, roaring again and again like a lion, swiftly buried Dhanañjaya's chariot beneath showers of arrows. The lion-roar burial opens this segment's Arjuna-Kṛṣṇa crisis.
+- 6.106.55 (sim 0.846) — self-resonance: That mighty hero charged straight at Bhīṣma, bare arms his weapon, charioteer's whip in hand, blazing with splendor. Kṛṣṇa's whip-in-hand charge is this segment's climax image.
+- 6.106.49 (sim 0.829) — self-resonance: Vāsudeva displayed supreme horsemanship, rendering Bhīṣma's arrows fruitless as he wheeled through intricate chariot circles. The wheeling mastery answers this segment's arrow-burial.
+- 6.106.48 (sim 0.841) — self-resonance: Bhīṣma took up yet another splendid bow and loosed shafts toward Pārtha's chariot. The fresh-bow answer sustains this segment's duel before Kṛṣṇa's charge.
+- 6.106.25 (sim 0.829) — cross-echo: Pāṇḍava heroes could not stem the flight overwhelmed by Bhīṣma's arrows. This preceding unstemmable flight is the desperation Kṛṣṇa's charge in this segment breaks.
 
 ### Pipeline Note
 

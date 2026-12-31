@@ -172,7 +172,13 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 101 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.101.25 (sim 0.818) — self-resonance: Abhimanyu invoked the exceedingly fierce Solar weapon; at once the entire world shone bright with light. The solar invocation answers this segment's darkness-illusion.
+- 6.101.23 (sim 0.815) — self-resonance: The Rākṣasa conjured a mighty illusion of darkness, destroyer of enemies; instantly all warriors were shrouded in gloom. The darkness-māyā provokes this segment's solar counter.
+- 6.101.35 (sim 0.815) — self-resonance: Heroic Dhanañjaya, slaughtering your soldiers and burning with wrath in eagerness to reach his son, charged straight at Bhīṣma. Arjuna's fatherly charge widens this segment beyond the duel.
+- 6.101.22 (sim 0.812) — self-resonance: Forced the Rākṣasa to turn his back, just as Śakra drove back the demon Bala. The Śakra-Bala simile dignifies this segment's turning-point.
+- 6.101.8 (sim 0.807) — cross-echo: Bellowing a tremendous roar and menacing Abhimanyu again and again, Alambuṣa pressed the duel. This preceding menace is what this segment's solar weapon finally breaks.
 
 ### Pipeline Note
 

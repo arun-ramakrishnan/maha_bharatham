@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.121
+adhyaya: 121
 verse_start: 41
 verse_end: 58
 status: stable
@@ -185,7 +185,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 121, vv.41–58. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.121.51 (sim 0.880) — self-resonance: Even now let friendship with the heroic Pāṇḍavas be pleasing to you as to me; let this war end with me — make peace with the Pāṇḍavas. The dying grandsire's treaty counsel is this segment's turn from praise to peace.
+- 6.121.53 (sim 0.856) — self-resonance: Cast aside wrath and be reconciled with the Pārthas; let what Phalguna has done suffice; from Bhīṣma's end let friendship blossom anew, let the survivors live. Suffice-and-blossom is the counsel's emotional core here.
+- 6.122.21 (sim 0.876) — cross-echo: The Pāṇḍavas elsewhere are urged as your own womb-born brothers, unite with them if you wish what is dear to me. Brotherhood urged after this segment becomes, in the next, the same peace urged upon Karṇa.
+- 6.107.73 (sim 0.867) — cross-echo: Bhīṣma elsewhere gives full permission to strike him, deeming it well done since when he is slain all is won. The permission that felled him here ripens into counsel that the war should end with him.
+- 6.121.44 (sim 0.835) — self-resonance: Impossible ever to vanquish that son of Pāṇḍu in battle, that great-souled hero of superhuman deeds. Unvanquishability is the premise Bhīṣma lays under his make-peace-now urgings.
 
 ### Pipeline Note
 

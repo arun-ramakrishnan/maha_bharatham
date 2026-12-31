@@ -186,7 +186,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.21 (sim 0.849) — self-resonance: Śakradeva slew Bhīmasena's horses with arrows; beholding foe-subduer thus chariotless, mighty Śakradeva charged showering razor shafts. Horses slew then charge opens this segment at full pressure.
+- 6.54.24 (sim 0.836) — self-resonance: Bhīma hurled heavy mace wrought wholly of forged iron at Śakradeva; struck, Kaliṅga prince fell from chariot. Iron-mace hurl answers chariotlessness here.
+- 6.54.26 (sim 0.843) — self-resonance: Hemmed in every quarter with thousands of chariots and ten thousand elephants surrounded by Niṣādas, Bhīma abandoning weighty tremendous mace. Every-quarter hemming forces the mace-abandonment.
+- 6.54.39 (sim 0.835) — self-resonance: Kaliṅga prince hurled lance Bhīma split in twain, and with broad sword clove Bhānumān straight through middle. Split lance and cloven middle escalate hand-to-hand here.
+- 6.49.40 (sim 0.855) — cross-echo: Śaṅkha leaping from horse-slain chariot seized sword ran to Arjuna's chariot found safety elsewhere. Horse-slain flight to another's chariot contrasts Bhīma standing firm horseless here.
 
 ### Pipeline Note
 

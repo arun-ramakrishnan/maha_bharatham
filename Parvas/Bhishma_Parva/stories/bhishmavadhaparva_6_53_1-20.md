@@ -184,7 +184,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 53 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.53.1 (sim 0.858) — self-resonance: Dhṛtarāṣṭra asks how Droṇa mighty bowman and Pañcāla prince son of Pṛṣata closed together in full readiness. Closing-together readiness is the question this segment answers.
+- 6.53.2 (sim 0.850) — self-resonance: Destiny is mightier than human effort, seeing even Bhīṣma son of Śantanu could not surpass Pāṇḍava in combat. Destiny-over-effort verdict precedes the telling here.
+- 6.53.5 (sim 0.848) — self-resonance: Droṇa pierced Dhṛṣṭadyumna with sharpened arrows and with broad-headed shaft felled his charioteer from chariot-seat. Charioteer felled is the encounter's first telling blow.
+- 6.53.7 (sim 0.846) — self-resonance: Heroic Dhṛṣṭadyumna laughing aloud pierced Droṇa with ninety sharpened shafts shouting Stand fast! Stand fast! Laughing ninety-shaft answer matches Droṇa's charioteer-felling here.
+- 6.62.1 (sim 0.851) — cross-echo: Dhṛtarāṣṭra deems destiny supreme over human exertion elsewhere seeing his son's army slaughtered by Pāṇḍu's son. Destiny-supremacy recurs as this segment's frame for Droṇa's unequal duel.
 
 ### Pipeline Note
 

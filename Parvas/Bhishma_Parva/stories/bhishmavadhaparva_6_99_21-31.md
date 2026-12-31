@@ -134,7 +134,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 99 vv.21�
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.99.24 (sim 0.847) — self-resonance: Heralding a vast impending calamity, O great King, the sky's quarters burst into flame and a shower of dust fell down. The flaming-quarters omen is this segment's sky-signature.
+- 6.99.29 (sim 0.839) — self-resonance: Then in that mighty battle-clash hosts of Pāṇḍavas and Dhārtarāṣṭras tremble at conch and mṛdaṅga blasts like forests shaken. The forest-tremble closes this segment's clash.
+- 6.99.21 (sim 0.826) — self-resonance: Then charging against one another they join in fierce combat, and at that mighty roar the very earth trembles. The earth-trembling roar opens this segment's joined combat.
+- 6.70.6 (sim 0.837) — cross-echo: Of heads severed and tumbling by sharp arrows there fell as it were a hailstorm of stones through the sky. The stone-hail parallels this segment's dust-shower from the sky.
 
 ### Pipeline Note
 

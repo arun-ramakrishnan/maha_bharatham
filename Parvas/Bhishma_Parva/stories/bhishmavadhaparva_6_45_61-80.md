@@ -171,7 +171,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.61–80 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.45.61 (sim 0.847) — self-resonance: Suśarmā checks mahāratha Cekitāna with a mighty downpour of arrows. Downpour-checking opens this segment's third movement of paired combats.
+- 6.45.64 (sim 0.836) — self-resonance: Blazing Prativindhya tears into Subala's son with sharpened arrows like Indra rending a Dānava. Indra-rending-Dānava simile raises the Upapandava-Śakuni pair to divine combat.
+- 6.45.67 (sim 0.846) — self-resonance: Though Sudakṣiṇa pierces Sahadeva's son, he cannot shake him any more than Mount Maināka can be shaken. Unshakeable-mountain is this segment's measure of a pierced son standing firm.
+- 6.108.59 (sim 0.839) — cross-echo: Valiant Saumadatti, rākṣasa Alambuṣa and Trigarta king Suśarmā together with great chariot-warriors are elsewhere mustered. Suśarmā the downpour-checker here is elsewhere named among the gathered great warriors.
+- 6.61.35 (sim 0.840) — cross-echo: Enraged Sāṃyamani elsewhere strikes Dhṛṣṭadyumna with three arrows like a mahout goading a huge elephant. Go-ad striking belongs to the same counted-piercing grammar as this segment's deep piercings of unshaken sons.
 
 ### Pipeline Note
 

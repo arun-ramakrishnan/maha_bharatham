@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 61
 verse_end: 80
 status: stable
@@ -192,7 +192,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.61–80. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.61 (sim 0.835) — self-resonance: With thunderbolt touch and lightning, finely feathered, keenly whetted, flawlessly loosed in unbroken stream — these are NOT the arrows of Śikhaṇḍin. The anaphoric identification by arrow-quality opens this segment's aloud-conducted diagnosis.
+- 6.119.62 (sim 0.868) — self-resonance: Slicing through my vital spots and shattering stout armor, they batter me like iron pestles — these are NOT the arrows of Śikhaṇḍin. Effect on armor and vitals is the second diagnostic verse of the identification.
+- 6.107.83 (sim 0.875) — cross-echo: Bhīṣma elsewhere bids valiant armored Arjuna place Śikhaṇḍin in front and rush straight against him with keen shafts. The prescribed arrangement there is here executed, and the arrow-quality tells Bhīṣma whose shafts truly strike.
+- 6.13.12 (sim 0.864) — cross-echo: Unshakable as Śakra, showering arrows by thousands, Bhīṣma elsewhere slew a vast myriad of warriors over ten days. The ten-day showerer is the armored target whose vital spots these NOT-Śikhaṇḍin shafts slice here.
+- 6.52.51 (sim 0.866) — cross-echo: Pierced by arrows loosed from Bhīṣma's bow, Kṛṣṇa elsewhere shines like a kiṃśuka tree in scarlet bloom. Pierced-yet-radiant imagery contrasts with this segment, where Bhīṣma reads his own piercing as iron pestles and names the shooter.
 
 ### Pipeline Note
 

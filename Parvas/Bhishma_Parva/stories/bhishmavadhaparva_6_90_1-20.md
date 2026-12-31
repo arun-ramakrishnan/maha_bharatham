@@ -174,7 +174,12 @@ This segment follows the Kumbhakonam Vulgate Bhīṣma Parva adhyāya 90 vv.1–
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.90.1 (sim 0.843) — self-resonance: While terrible carnage of foremost heroes rages, illustrious Śakuni son of Subala rushes fiercely against the Pāṇḍavas. The Subala-son rush opens this segment's Irāvān arc.
+- 6.90.7 (sim 0.830) — self-resonance: He was Arjuna's illustrious valorous son Irāvān, begotten by wise Pārtha upon the Nāga king's daughter. The parentage-identification is this segment's pivot to family history.
+- 6.60.24 (sim 0.830) — cross-echo: Kṛpa, Śalya, Viviṃśati, Duryodhana and Somadatta's son advance from the chariot-vanguard in gold-inlaid armor. The vanguard muster answers this segment's Śakuni rush.
+- 6.95.13 (sim 0.826) — cross-echo: You must not fight that wicked-souled son of Hiḍimbā; myself, Droṇa, Kṛpa, Aśvatthāman, Kṛtavarman, Śalya, Vṛṣasena and mighty chariot-warriors are named. The named guardianship echoes this segment's Irāvān defender-role.
 
 ### Pipeline Note
 

@@ -197,7 +197,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 74 vv.21–40. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.74.36 (sim 0.865) — self-resonance: Matsyas and Kekayas, masters of archery-science, rally protectively round Pārtha with his son Abhimanyu. The protective rally is this segment's closing formation.
+- 6.74.31 (sim 0.847) — self-resonance: Rushing to sword-gripping Sātyaki, Bhīmasena swiftly hoists him onto his own chariot. The rescue-lift is this segment's centerpiece of fraternity under fire.
+- 6.52.8 (sim 0.857) — cross-echo: Shaft-showers rain upon Subhadrā's son, Bhīmasena, Sātyaki, the Kekaya prince, Virāṭa and Dhṛṣṭadyumna. The named target-list matches this segment's rallied protectors.
+- 6.85.4 (sim 0.853) — cross-echo: Overwhelmed by Pārtha's might, princes of varied splendors fall together, and the Trigarta king draws back. The falling princes answer this segment's rally with its price.
 
 ### Pipeline Note
 

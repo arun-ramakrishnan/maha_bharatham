@@ -195,7 +195,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 76 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.76.1 (sim 0.855) — self-resonance: Dhṛtarāṣṭra marvels at an army rich in excellence, arrayed in strict accord with military science. The science-ordered host is this segment's opening paradox.
+- 6.76.19 (sim 0.849) — self-resonance: Guarded by the world's mightiest heroes, the army is slaughtered anyway, proving Destiny supreme. The conclusion is this nineteen-verse catalogue's verdict.
+- 6.44.1 (sim 0.849) — cross-echo: Dhṛtarāṣṭra asks who struck the first blow when the armies stood marshaled. The first-blow question frames this segment's catalogue of a science-arrayed host undone.
+- 6.13.4 (sim 0.849) — cross-echo: The pinnacle of all warriors, radiance of all archers, the grandsire lies struck down. The late fall answers this segment's Destiny-supreme conclusion with its named centre.
 
 ### Pipeline Note
 

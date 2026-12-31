@@ -168,7 +168,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 55 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.55.22 (sim 0.817) — self-resonance: Neither firmament quarters earth nor radiant Sun could be discerned beneath dense shaft-flights loosed by Diadem-wearer. Undiscernible sun under shaft-flights is cosmos registering rout here.
+- 6.55.23 (sim 0.825) — self-resonance: Chariots elephants shattered chariot-warriors horse-slain leaders' cars bolting away panic. Shattered bolting disarray is rout made visible here.
+- 6.117.40 (sim 0.829) — cross-echo: Elephant-riders crashed down together with tuskers struck by Kirīṭin's arrows elsewhere entire earth carpeted. Kirīṭin-arrow crashing is the same dense-flight rout this segment's cosmos registers.
+- 6.60.20 (sim 0.818) — cross-echo: Bull-like war-elephants pierced by arrows from foremost chariot-warriors laid low upon ground elsewhere. Laid-low elephants belong to the shattered disarray this segment sees spreading.
+- 6.60.11 (sim 0.817) — cross-echo: Warriors beheld sovereign battle-array devised guarded by Diademed One teeming four thousand elephants elsewhere. Sovereign array beheld contrasts the undiscernible firmament under his flights here.
 
 ### Pipeline Note
 

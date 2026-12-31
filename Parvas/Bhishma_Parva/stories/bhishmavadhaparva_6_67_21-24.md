@@ -86,7 +86,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 67 vv.21–24 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.67.21 (sim 0.856) — self-resonance: Know Him thus Preceptor Father Supreme Teacher he upon whom Kṛṣṇa bestows grace already conquered imperishable worlds. Triad Preceptor-Father-Teacher grace-conquered turns cosmogony practical here.
+- 6.67.24 (sim 0.911) — self-resonance: Knowing Him thus true essence scion Bharata Yudhiṣṭhira whole soul taken refuge Great-Souled Keśava Lord universe Sovereign. Yudhiṣṭhira whole-soul refuge lands lesson named here.
+- 6.66.34 (sim 0.859) — cross-echo: He sustains three worlds Sovereign Preceptor all moving unmoving beings Warrior elsewhere this discourse. Sovereign-Preceptor sustaining echoes Preceptor-Father-Teacher triad here.
+- 6.42.78 (sim 0.876) — cross-echo: Wherever Kṛṣṇa Lord Yoga wherever Pārtha bow-wielder there unfailing splendor victory dwell elsewhere Gītā close. Wherever-Kṛṣṇa splendor-victory echoes grace-conquered imperishable worlds here.
+- 6.67.19 (sim 0.866) — cross-echo: By worshiping Keśava Brahman incarnate Yoga incarnate new-moon day — worship practice just prior segment. Worshiping incarnate Keśava is practice refuge-taking here completes.
 
 ### Pipeline Note
 

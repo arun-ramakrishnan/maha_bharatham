@@ -115,7 +115,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 60 vv.21–30 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.60.22 (sim 0.831) — self-resonance: Seeing from afar Monkey-bannered Arjuna hemmed round by mighty chariot-warriors he whose lofty standard crowned five palm-trees Bhīṣma riding wondrous heroic car. Afar-seeing hemmed Arjuna triggers Bhīṣma charge here.
+- 6.60.23 (sim 0.813) — self-resonance: Śāntanu's son charged straight at Diademed One blazing thunderbolt-like arrows mighty missiles Droṇa chieftains likewise rushed upon Indra's son. Straight charge at Diademed is sound acquiring target here.
+- 6.60.25 (sim 0.822) — self-resonance: Valiant Abhimanyu Arjuna's own son swiftly bore down upon them all cutting down mighty missiles great chariot-warriors Kṛṣṇa's nephew irresistible deeds. Abhimanyu bearing down answers encirclement attempt here.
+- 6.60.29 (sim 0.813) — self-resonance: Great-souled Arjuna quickly rained down upon Bhīṣma torrents arrows bright bhalla spears web of missiles Monkey-bannered struck down. Torrents rained back measure duel scale here.
+- 6.52.21 (sim 0.836) — cross-echo: Bhīṣma terrifying heroes crushing shafts shielded by Prācyas Sauvīras Kekayas rushed suddenly to confront Arjuna elsewhere. Rushing to confront Arjuna recurs as dawn charge target here.
 
 ### Pipeline Note
 

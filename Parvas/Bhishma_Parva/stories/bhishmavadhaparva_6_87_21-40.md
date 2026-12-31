@@ -216,7 +216,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 87 vv.21–40. Preflight: gaps: glo
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.87.33 (sim 0.878) — self-resonance: Chariots driven swiftly into the supreme fray lock yoke-pole against yoke-pole as bulls among kings fight. The locked-yoke clash is this segment's mechanical sublime.
+- 6.87.37 (sim 0.877) — self-resonance: Closing together, Kuru and Pāṇḍava soldiers dispatch one another to Yama's realm with dreadful manifold weapons. The mutual dispatching closes this segment's lock-and-kill.
+- 6.46.5 (sim 0.865) — cross-echo: Chariot-poles crash against poles and yoke-pins lock against yokes while warriors collide head-on eager to slay. The pole-crash catalogue supplies this segment's locking verb its precedent.
+- 6.83.19 (sim 0.851) — cross-echo: Standing together on a single chariot, the two Avanti princes loose arrow-showers at high-souled Yudhamanyu. The shared-car shower answers this segment's locked-pole press.
 
 ### Pipeline Note
 

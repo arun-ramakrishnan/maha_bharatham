@@ -192,7 +192,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 74 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.74.11 (sim 0.878) — self-resonance: Unable to withstand, they break and flee in every direction, abandoning battle-fierce Sātyaki on the field. The rout that abandons Sātyaki is this segment's turning point.
+- 6.74.1 (sim 0.833) — self-resonance: Long-armed Sātyaki fierce in battle draws his unsurpassed heavy-straining bow upon the field. The drawn heavy bow is the segment's opening engine.
+- 6.109.32 (sim 0.866) — cross-echo: Scattering kṣatriyas with his shafts, that unconquerable hero plunges into the Pāṇḍava army. The plunge answers this segment's Sātyaki abandoned yet the battle still raging.
+- 6.83.4 (sim 0.867) — cross-echo: According to utmost strength and ardor your warriors strive, displaying supreme manly prowess. The effort-creed echoes this segment's heavy-straining bow drawn to its limit.
 
 ### Pipeline Note
 

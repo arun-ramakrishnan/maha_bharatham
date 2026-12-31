@@ -218,7 +218,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 107 vv.21–40. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.107.33 (sim 0.858) — self-resonance: 'Your brother is my friend, my kinsman, my disciple; for Phalguna's sake I would cut off and give my very flesh.' The flesh-offering pledge opens this segment's night-council offers.
+- 6.107.29 (sim 0.858) — self-resonance: 'If Phalguna is unwilling, I shall summon Bhīṣma and slay him before the very eyes of Dhṛtarāṣṭra's sons!' The self-appointment offer presses this segment's council toward action.
+- 6.107.24 (sim 0.846) — self-resonance: 'If we deserve your grace, O Keśava, speak what is truly salutary without transgressing our own dharma!' Yudhiṣṭhira's constrained request frames this segment's seeking.
+- 6.107.27 (sim 0.836) — self-resonance: 'Arjuna and Bhīmasena rival Wind and Fire in splendor, and the Mādrī twins are like the Aśvins among celestials.' The elemental praise inventories this segment's Pāṇḍava strengths.
+- 6.107.97 (sim 0.832) — cross-echo: Having vowed of old to slay Bhīṣma, how — standing in Kṣatriya dharma — will you not slay him? This later vow-reminder answers the hesitation this segment's offers circle around.
 
 ### Pipeline Note
 

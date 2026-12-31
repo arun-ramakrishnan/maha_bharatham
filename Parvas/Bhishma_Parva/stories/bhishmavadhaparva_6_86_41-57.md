@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.86
+adhyaya: 86
 verse_start: 41
 verse_end: 57
 status: stable
@@ -190,7 +190,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 86, vv.41–57. Preflight: gaps: no
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.86.41 (sim 0.898) — self-resonance: As the sun turns crimson, King Duryodhana calls to all your troops: make haste. The red-sun urgency opens this segment's nightfall.
+- 6.86.51 (sim 0.876) — self-resonance: Sātyaki and Dhṛṣṭadyumna, gathering and guarding their warriors, march back toward camp. The paired guarding-withdrawal is this segment's penultimate symmetry.
+- 6.86.55 (sim 0.863) — self-resonance: Having performed auspicious protective rites and been extolled by bards, illustrious warriors divert themselves amid song and instrumental music. The bardic diversion crowns this segment's settlement.
+- 6.74.38 (sim 0.860) — cross-echo: At twilight hour Bhīṣma, mounts spent with fatigue, sounds the withdrawal. The heard withdrawal-horn parallels this segment's mirrored camp-returns.
 
 ### Pipeline Note
 

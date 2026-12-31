@@ -121,7 +121,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 70 vv.21–29. Preflight: gaps: non
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.70.21 (sim 0.909) — self-resonance: Heaps of severed feet, jewels and golden armlets are seen wherever Bhīṣma and Bhīma clash. The ornamented debris is this short segment's battlefield inventory in miniature.
+- 6.70.26 (sim 0.885) — self-resonance: With fallen, falling and writhing sprawled across the earth, the battlefield becomes a scene of horror on every side. The triad of the wounded states this segment's closing landscape.
+- 6.53.41 (sim 0.871) — cross-echo: The Kaliṅga fighters and dreadful Bhīṣma are locked in a world-destroying clash. The named pairing behind this segment's jewel-heaps gives the debris its causal duel.
+- 6.120.12 (sim 0.867) — cross-echo: Seeing armor- and banner-shattered Bhīṣma, Kurus and Pāṇḍavas gather round him. The late gathering reverses this segment's scattered horror into convergence on one body.
 
 ### Pipeline Note
 

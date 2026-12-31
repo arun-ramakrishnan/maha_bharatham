@@ -168,7 +168,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 54 vv.81–100 as preserved in the 
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.54.81 (sim 0.844) — self-resonance: Bhīma led seven hundred heroes straight to Yama's dwelling; crusher of foes sent two thousand Kaliṅgas onward. Seven-hundred and two-thousand counts breach scale here.
+- 6.54.82 (sim 0.833) — self-resonance: To realm of Death feat seemed altogether miraculous; thus again and again he shattered Kaliṅga divisions swiftly. Miraculous-seeming shattering is the count's verdict here.
+- 6.54.83 (sim 0.862) — self-resonance: Swiftly in battle even as he fixed gaze upon great chariot-warrior Bhīṣma; elephants deprived of drivers by Pāṇḍava. Gaze fixed on Bhīṣma amid driverless elephants orients this segment.
+- 6.54.87 (sim 0.835) — self-resonance: All divisions mounts trembled every side by Bhīma rampaging everywhere like lordly elephant. Lordly-elephant rampaging makes every side tremble here.
+- 6.106.19 (sim 0.859) — cross-echo: Encountering Bhīṣma like Death jaws agape elsewhere warriors sank into next world with horses chariots elephants. Sinking-to-next-world is idiom this segment literalizes in Kaliṅga counts.
 
 ### Pipeline Note
 

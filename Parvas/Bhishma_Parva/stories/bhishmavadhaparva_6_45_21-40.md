@@ -169,7 +169,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 45 vv.21–40 as preserved in the s
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.45.22 (sim 0.834) — self-resonance: Duḥśāsana pierces Nakula with many vital-cleaving sharpened arrows; smiling as it were, Mādrī's son severs his standard and strung bow. Smile amid severing is the Mādrī dyads' signature here.
+- 6.45.29 (sim 0.831) — self-resonance: Casting aside his shattered bow, Yudhiṣṭhira takes up another bow swifter and far more powerful. Bow-for-bow replacement keeps the elder king in the duel programme.
+- 6.45.28 (sim 0.821) — self-resonance: Yudhiṣṭhira charges Śalya king of Madras, whose arrow cuts Yudhiṣṭhira's bow cleanly in two. King-on-king charge answered by clean bow-cutting continues the dyads.
+- 6.79.47 (sim 0.847) — cross-echo: Duṣkarṇa elsewhere, blind with fury beside his brother, severs the bow of Nakula's son with snake-sharp arrows. Mādrī-son bow-severing recurs here, answered smiling with standard and bow cut in return.
+- 6.116.15 (sim 0.833) — cross-echo: Paurava elsewhere slices Dhṛṣṭaketu's bow in two, roars thunderously and pierces him with sharpened arrows. Bow-sliced, roar, pierce is the same exchange grammar this segment sees in Nakula's answering smile.
 
 ### Pipeline Note
 

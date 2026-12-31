@@ -168,7 +168,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 3 vv.1–20 as preserved in the sto
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.3.1 (sim 0.830) — self-resonance: Asses are born from cows, sons mate with their mothers, forest trees put forth flowers and fruits out of season. The nature-inversions open this segment's portent catalogue.
+- 6.3.2 (sim 0.822) — self-resonance: Pregnant women and even the not-conceived give birth to terrifying creatures, while flesh-eating beasts and birds devour one another together. The devouring births follow this segment's inversions.
+- 6.3.4 (sim 0.826) — self-resonance: Born with gaping mouths uttering dreadful cries, three-footed crested four-tusked horned eagles appear. The monstrous eagles close this segment's bestiary of omens.
+- 6.100.38 (sim 0.820) — cross-echo: Hard-pressed on every side by valiant princes, foremost of rākṣasas shone like the moon afflicted by five planets at an age's dreadful close. The planet-afflicted moon answers this segment's inverted births.
 
 ### Pipeline Note
 

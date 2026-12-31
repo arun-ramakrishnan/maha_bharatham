@@ -213,7 +213,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 80 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.80.9 (sim 0.861) — self-resonance: Many terrible great chariot-warriors aiding the Pāṇḍavas, renowned and supremely valiant, have conquered fatigue and breathe free. The fatigue-conquering aides are this segment's answering strength.
+- 6.80.6 (sim 0.828) — self-resonance: Beholding him enraged, I sank into a swoon of terror and find no peace today; through your favour, O truth-keeper, I long to win victory. The swoon-confession drives this segment's dialogue.
+- 6.80.3 (sim 0.815) — self-resonance: Your son submerged in anxiety, limbs smeared with oozing blood, addresses the Grandsire. The blood-smeared supplication opens this segment's Bhīṣma audience.
+- 6.106.25 (sim 0.864) — cross-echo: Though Pāṇḍava heroes strove with all their might, they could not stem the flight of great chariot-warriors overwhelmed by Bhīṣma's arrows. The unstemmable flight answers this segment's fatigue-conquered helpers.
 
 ### Pipeline Note
 

@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 101
 verse_end: 120
 status: stable
@@ -192,7 +192,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.101–120. Preflight: gaps:
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.103 (sim 0.856) — self-resonance: The swan-formed sages approach and behold Bhīṣma, upholder of the Kuru race, resting upon his couch of shafts. Gaṅgā's messengers framing the fallen grandsire on his arrow-bed is this segment's opening sight.
+- 6.119.105 (sim 0.851) — self-resonance: The wise sages ask how Bhīṣma, great-souled, can pass away during the southern solstice. The solstice question names the death-delay doctrine this segment then tests against his own boon.
+- 6.110.45 (sim 0.859) — cross-echo: Wild geese elsewhere dive into a lake, O scion of Bharata, sorely afflicted by that great-souled Pāṇḍava. Swan-kind flight to water elsewhere echoes the Lake Mānasa swans flying here to the arrow-bed.
+- 6.43.65 (sim 0.859) — cross-echo: Yudhiṣṭhira elsewhere prostrates and asks Bhīṣma tell me the means of your own slaying. The asked-for means bears its fruit here: the grandsire fallen, sustained only by his own command of breath.
+- 6.107.73 (sim 0.858) — cross-echo: Bhīṣma elsewhere gives full permission, strike me as you please, deeming it well done since when he is slain all is won. The permission granted there is what places him, here, holding death under his own will.
 
 ### Pipeline Note
 

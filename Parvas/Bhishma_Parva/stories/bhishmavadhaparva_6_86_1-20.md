@@ -219,7 +219,12 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 86 vv.1–20. Preflight: gaps: none
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.86.11 (sim 0.866) — self-resonance: Having severed that Death-like iron shaft in battle, Bhīṣma slew the gold-caparisoned steeds of Kuru sovereign Yudhiṣṭhira. The horseless king is this segment's severing climax.
+- 6.86.4 (sim 0.863) — self-resonance: Mighty Kaurava king Yudhiṣṭhira with the twins advances straight against tiger-among-men mighty bowman Bhīṣma son of Śantanu. The twin-flanked advance opens this segment's duel.
+- 6.111.48 (sim 0.884) — cross-echo: Bhīma eager for Bhīṣma's death assails mighty Saumadatti with sun-bright smith-burnished arrows hurled at one another. The mutual hurling answers this segment's severed Death-like shaft.
+- 6.14.22 (sim 0.882) — cross-echo: Tell me of slain Bhīṣma, through whose fall we can find no peace or refuge. The refugeless fall retroactively prices this segment's Yudhiṣṭhira advance against the grandsire.
 
 ### Pipeline Note
 

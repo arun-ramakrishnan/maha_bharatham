@@ -2,7 +2,7 @@
 type: story
 parva: bhishma
 upaparva: bhishmavadhaparva
-adhyaya: 6.119
+adhyaya: 119
 verse_start: 21
 verse_end: 40
 status: stable
@@ -193,7 +193,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 119, vv.21–40. Preflight: gaps: n
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.119.21 (sim 0.876) — self-resonance: Both Virāṭa and Drupada, the rākṣasa Ghaṭotkaca and wrathful Abhimanyu — all seven maddened with fury — charge swiftly forward bearing resplendent bows. The massed rescue of the screen is this segment's opening surge.
+- 6.119.24 (sim 0.830) — self-resonance: Śikhaṇḍin, guarded by Arjuna, pierces bowless Bhīṣma with ten shafts, strikes his charioteer with ten more, and severs his banner with a single arrow. Counted tens against grandsire, driver and banner state the disarming this segment pursues.
+- 6.106.44 (sim 0.882) — cross-echo: Pārtha elsewhere, gripping his celestial bow thundering like a raincloud, severs Bhīṣma's bow with keen shafts and fells it to the ground. Bow-severing as the screen's method recurs here, repeated against every bow Bhīṣma takes up.
+- 6.59.54 (sim 0.880) — cross-echo: Pārtha elsewhere seizes Gāṇḍīva thundering like a raincloud and severs Bhīṣma's bow with three shafts, sending it crashing down. The three-shaft crashing bow is the earlier form of this segment's again-and-again severing.
+- 6.47.23 (sim 0.878) — cross-echo: Abhimanyu elsewhere cleanly slices apart in mid-air every arrow released from Bhīṣma's bow. A rescue-warrior nullifying Bhīṣma's looses matches this segment, where the seven mass to cover Śikhaṇḍin's counted tens.
 
 ### Pipeline Note
 

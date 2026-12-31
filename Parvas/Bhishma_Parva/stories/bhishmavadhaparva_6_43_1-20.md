@@ -171,7 +171,13 @@ Kumbhakonam Vulgate Bhīṣma Parva adhyāya 43 vv.1–20 as preserved in the st
 
 ### Embedding-confirmed resonances
 
-Deferred to the post-render embedding pass.
+Filled 2027-01-01 from `sana_query.py` (source-store bge leg, parva 6) and `katha_query.py` (parva 6):
+
+- 6.43.1 (sim 0.839) — self-resonance: Vaiśampāyana says the Gītā ought to be well sung and deeply pondered, what need of vast other scriptures when it issued from Padmanābha's lotus mouth. Sung-and-pondered praise opens this post-Gītā segment.
+- 6.43.3 (sim 0.828) — self-resonance: Where Gītā, Gaṅgā, Gāyatrī and Govinda abide in the heart, united in four ga-syllables, there is no rebirth. The four-ga indwelling states the segment's no-rebirth promise.
+- 6.42.78 (sim 0.841) — cross-echo: Wherever Kṛṣṇa lord of Yoga and Pārtha bow-wielder dwell, there dwell splendor and victory. The wherever-dwelling formula of the Gītā's close underwrites this segment's praise of the song just ended.
+- 6.42.73 (sim 0.837) — cross-echo: Arjuna elsewhere declares delusion destroyed and remembrance regained through Acyuta's grace, standing firm with doubts dispelled. Regained remembrance is the state this segment's praise of the Gītā presupposes.
+- 6.43.6 (sim 0.835) — self-resonance: Beholding Dhanañjaya grasping arrows and Gāṇḍīva once more, mighty chariot-warriors again send up a tremendous war-cry. Praise ends and war resumes at the Gāṇḍīva's re-grasping.
 
 ### Pipeline Note
 
