@@ -11,7 +11,7 @@ PARVA ?= 0
         parayana-check parayana-apply parayana-combine parayana-query \
         ingest-check preflight story-check story-qa story-citation-check \
         render-closeout \
-        okf-concepts \
+        okf-concepts ontology-check \
         judge-check store-qa validate \
         maint maint-check snapshot db-backup
 
@@ -55,6 +55,7 @@ help:
 	@echo "  make story-check            Story-render structural gate: locked template blocks (PARVA=N renders)"
 	@echo "  make render-closeout        Host-side closeout after lanes: story-check --grammar --no-cache + resync + nav + judge ledger (PARVA=N)"
 	@echo "  make okf-concepts           Check generated OKF concept notes (APPLY=1 emits/prunes)"
+	@echo "  make ontology-check         UPAPARVA_REGISTRY / ontology.md / concept-note parity (scope-free)"
 	@echo "  make story-qa               Fast validation layer: static checks + keys doc + md-lint (FULL=1 corpus)"
 	@echo "  make validate               Pre-commit gate: story-check --changed + katha-check + story-qa"
 	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
@@ -161,6 +162,9 @@ okf-concepts:
 	$(PY) $(H)/validators/okf_concepts.py $(if $(APPLY),--apply,--check)
 	$(PY) $(H)/validators/okf_concepts.py --check-doc
 
+ontology-check:
+	$(PY) $(H)/validators/static_checks.py --ontology-only
+
 story-qa:
 	$(PY) $(H)/validators/static_checks.py $(if $(FULL),--full,)
 	$(PY) $(H)/validators/frontmatter_schema.py --check-doc
@@ -187,6 +191,7 @@ validate:
 	$(MAKE) katha-check
 	$(MAKE) apparatus-check
 	$(MAKE) story-qa
+	$(MAKE) ontology-check
 	$(MAKE) story-citation-check
 	$(MAKE) judge-check
 
@@ -201,6 +206,7 @@ render-closeout:
 	$(PY) $(H)/story_nav.py --apply --force --parva $(PARVA)
 	$(PY) $(H)/story_nav.py --check
 	$(PY) $(H)/judge_ledger.py --check
+	$(MAKE) ontology-check
 
 # render-side gate: cheap store census (the GATED four), no OCR scan
 preflight:

@@ -80,6 +80,26 @@ UPAPARVA_REGISTRY = {
         "indralokabhigamanparva",
         "nalopakhyanaparva",
         "tirthayatratparva",
+        "jatasuravadhaparva",
+        "yaksayuddhaparva",
+        "nivatakavacayuddhaparva",
+        "ajagaraparva",
+        "markandeyasamasyaparva",
+        "draupadisatyabhamasamvadaparva",
+        "ghosayatratparva",
+        "mrgasvapnodabhavaparva",
+        "vrihidraunikaparva",
+        "draupadiharanaparva",
+        "ramopakhyanaparva",
+        "kundalaharanaparva",
+        "araneyaparva",
+    ),
+    "virata": (
+        "gograhanaparva",
+        "kicakavadhaparva",
+        "pandavapravesaparva",
+        "vaivahikapava",
+        "virata",
     ),
     "udyoga": (
         "senodyogaparva",
@@ -95,9 +115,34 @@ UPAPARVA_REGISTRY = {
     ),
     "bhishma": (
         "jambukhandavinirmanaparva",
+        "bhumiparva",
+        "bhagavadgitaparva",
+        "bhishmavadhaparva",
+    ),
+    "drona": (
+        "dronabhishekaparva",
+        "samsaptakavadhaparva",
+        "abhimanyuvadhaparva",
+        "pratijnaparva",
+        "jayadrathavadhaparva",
+        "ghatotkacavadhaparva",
+        "dronavadhaparva",
+        "narayanastramoksaparva",
     ),
 }
 UPAPARVA_SLUGS = tuple(slug for slugs in UPAPARVA_REGISTRY.values() for slug in slugs)
+
+# Legacy prose/diacritic frontmatter strings in older Virata/Bhishma renders
+# map to their canonical slug for ontology/roster parity without rewriting
+# those story files (rewriting would invalidate bulk-judge ledger hashes).
+UPAPARVA_LEGACY_ALIASES = {
+    "Bhīṣmavadhaparva": "bhishmavadhaparva",
+    "Gograhaṇaparva (Kīcakavadha arc tail)": "gograhanaparva",
+    "Gograhaṇaparva (wedding close)": "gograhanaparva",
+}
+# Legacy frontmatter also carries numeric/titled parva values in these files.
+PARVA_KEY_ALIASES = {str(n): short for n, (_name, short) in PARVA_REGISTRY.items()}
+PARVA_KEY_ALIASES["Bhīṣma"] = "bhishma"
 
 
 def upaparva_slug(name: str) -> str:
@@ -135,12 +180,16 @@ def observed_upaparvas() -> dict[str, set[str]]:
             continue
         parva, slug = meta.get("parva"), meta.get("upaparva")
         if parva and slug:
-            out.setdefault(str(parva), set()).add(str(slug))
+            parva = str(parva)
+            parva = PARVA_KEY_ALIASES.get(parva, parva)
+            slug = str(slug)
+            slug = UPAPARVA_LEGACY_ALIASES.get(slug, slug)
+            out.setdefault(parva, set()).add(slug)
     return out
 
 # parva number → (dir name, short db name) for the currently ingested parvas
 # (paths/DB loops use PARVA_MAP; schema/ontology checks use PARVA_REGISTRY).
-PARVA_MAP = {n: PARVA_REGISTRY[n] for n in (1, 2, 3, 4, 5, 6)}
+PARVA_MAP = {n: PARVA_REGISTRY[n] for n in (1, 2, 3, 4, 5, 6, 7)}
 
 
 def parva_info(parva: int) -> tuple[str, Path, Path]:

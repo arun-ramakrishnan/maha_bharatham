@@ -670,6 +670,11 @@ def main(argv: list[str] | None = None) -> int:
         help="alias for the default check run",
     )
     ap.add_argument(
+        "--ontology-only",
+        action="store_true",
+        help="run only checks 8–9 (UPAPARVA_REGISTRY / ontology.md / concept notes parity)",
+    )
+    ap.add_argument(
         "--spot-sample",
         type=int,
         default=SPOT_AUDIT_LIMIT,
@@ -688,7 +693,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  … dirty-gated: {len(_SCOPE)} story file(s)")
 
     total = 0
-    for label, fn in CHECKS:
+    for label, fn in (CHECKS[-2:] if args.ontology_only else CHECKS):
         failures = fn()
         if failures:
             total += len(failures)

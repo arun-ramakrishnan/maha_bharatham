@@ -255,6 +255,10 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
       see §8.1) — run it BEFORE flipping COVERAGE to ✅.
 - [ ] File saved under `stories/`; if the user asked for it, also rendered
       in chat.
+- [ ] If this render introduced a new upaparva slug: added it to
+      `UPAPARVA_REGISTRY`, regenerated the `upaparva_names` roster and
+      concept notes (`make okf-concepts APPLY=1`), and `make ontology-check`
+      passes.
 - [ ] No commits/pushes (user owns stgit).
 
 **Validation targets (2026-12-19).** `make validate` runs the per-file
@@ -569,6 +573,15 @@ CLI.
   - Filename stem: `<upaparva_slug>_<P>_<adhyaya>_<lo>-<hi>.md`, using
     the registered `UPAPARVA_REGISTRY` slug and COVERAGE row order for
     Chain links (`story_nav.py`).
+  - Registry/concept parity is a closeout gate: whenever a render
+    introduces a new `<upaparva_slug>`, add it to
+    `helpers/parva_io.py::UPAPARVA_REGISTRY`, regenerate the
+    `upaparva_names` roster in `doc/okf/ontology.md`, run
+    `make okf-concepts APPLY=1`, and confirm `make ontology-check`
+    (wired into `make validate` and `make render-closeout`). Legacy
+    prose/diacritic frontmatter strings are normalized through
+    `UPAPARVA_LEGACY_ALIASES` / `PARVA_KEY_ALIASES` in `parva_io.py`
+    rather than rewriting hashed story files.
 - After applying nav lines, re-index the katha leg
   (`helpers/katha_fresh.py --apply`) — the H1 block is a section and
   its text changed.

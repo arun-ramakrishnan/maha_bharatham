@@ -31,6 +31,14 @@ For the next agent session: follow this file top to bottom.
   - DB: `<dir>/<short>.duckdb`
   - md: `<dir>/pdf_pipeline/*.md`
   - OCR: `<dir>/ocr_sanskrit/even_*.txt`
+- `UPAPARVA_REGISTRY` in `helpers/parva_io.py` is live truth for observed
+  upaparva slugs. When a new upaparva's first story lands, add its
+  canonical ASCII slug in parva order, regenerate the `upaparva_names`
+  roster in `doc/okf/ontology.md`, and run `make okf-concepts APPLY=1`
+  in the same change. Note not-yet-rendered upaparvas in a code comment
+  instead of registering them early — roster parity treats registered
+  slugs with no stories as stale. `make ontology-check` (also wired into
+  `make validate` and `make render-closeout`) fails on any drift.
 
 ## 2. Convert the PDF to markdown (per-parva pipeline)
 
